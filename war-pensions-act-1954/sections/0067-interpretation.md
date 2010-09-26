@@ -28,7 +28,7 @@
 
   **income** has the same meaning as in section 3(1) of the Social Security Act 1964
 
-  **Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person in receipt of a veteran’s pension and his or her spouse or civil union partner or de facto partner in excess of $80 per week
+  **Income Test 3** means that the applicable rate of veterans’ pension must be reduced by 70 cents for every $1 of the combined income of the person in receipt of a veteran’s pension and his or her spouse or civil union partner or de facto partner in excess of $100 per week
 
   **New Zealand superannuation** means New Zealand superannuation paid or payable under the New Zealand Superannuation and Retirement Income Act 2001
 
@@ -52,6 +52,7 @@
 - Section 67(1) *employment income* paragraph (a)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 67(1) *employment income* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 67(1) *employment income* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 67(1) *Income Test 3*: amended, on 27 September 2010, by section 4 of the War Pensions Amendment Act (No 2) 2010 (2010 No 106).
 - Section 67(1) *Income Test 3*: amended, on 1 April 2007, by section 5 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 67(1) *Income Test 3*: amended, on 26 April 2005, by section 3 of the War Pensions Amendment Act 2005 (2005 No 24).
 - Section 67(1) *New Zealand superannuation*: amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
