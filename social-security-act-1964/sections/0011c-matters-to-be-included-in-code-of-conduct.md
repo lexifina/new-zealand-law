@@ -2,11 +2,11 @@
 
 - **(1)** The code of conduct established under section 11B must contain the following matters:
 
-  - **(a)** provisions—
+  - **(a)** provisions
 
     - **(i)** requiring any information or document to be first sought from a beneficiary; and
 
-    - **(ii)** allowing the beneficiary a reasonable time to provide it—
+    - **(ii)** allowing the beneficiary a reasonable time to provide it
 
     before a requirement under section 11(1) is issued to a person other than the beneficiary, except where compliance with such provision would prejudice the maintenance of the law:
 
@@ -16,7 +16,7 @@
 
   - **(d)** provisions otherwise restricting requirements under section 11(1) made to employers to specified information relating to that employment and the address of the employee or former employee.
 
-- **(2)** In subsection (1)(b), **reasonable cause** includes—
+- **(2)** In subsection (1)(b), **reasonable cause** includes
 
   - **(a)** cause to suspect that the beneficiary has committed an offence under this Act or has obtained by fraud any payment or credit or advance under this Act:
 

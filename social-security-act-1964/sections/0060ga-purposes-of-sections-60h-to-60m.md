@@ -4,7 +4,4 @@
 
 ## History
 
-- Section 60GA: inserted, on 1 April 1997, by section 16 Social Security Amendment Act 1996 (1996 No 20).
-- Paragraph (b)(ii): amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting the words or a young job seeker's allowance.
-- Paragraph (b)(ii): substituted, on 1 October 1998, by section 28 Social Security Amendment Act 1998 (1998 No 19).
-- Section 60GA: repealed, on 1 October 1998, by section 8 Social Security (Work Test) Amendment Act 1998 (1998 No 94). *See* section 10(4) of that Act as to persons subject to sanction immediately before 1 October 1998.
+- Section 60GA: repealed, on 1 October 1998, by section 8 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).

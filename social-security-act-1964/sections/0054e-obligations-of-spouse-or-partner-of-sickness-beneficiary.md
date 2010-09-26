@@ -1,8 +1,8 @@
 # Section 54E: Obligations of spouse or partner of sickness beneficiary
 
-From the time that payment of the sickness benefit commences, the spouse or partner of a person granted a sickness benefit at a work-test married rate—
+From the time that payment of the sickness benefit commences, the spouse or partner of a person granted a sickness benefit at a work-test married rate
 
-- **(a)** must comply with—
+- **(a)** must comply with
 
   - **(i)** a requirement under section 60Q; and
 
@@ -13,6 +13,3 @@ From the time that payment of the sickness benefit commences, the spouse or part
 ## History
 
 - Section 54E: substituted, on 24 September 2007, by section 27 of the Social Security Amendment Act 2007 (2007 No 20).
-- Sections 54B to 54F were inserted, on 1 July 2001, by section 14 Social Security Amendment Act 2001 (2001 No 1).
-- The heading to section 54E: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Section 54E: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.

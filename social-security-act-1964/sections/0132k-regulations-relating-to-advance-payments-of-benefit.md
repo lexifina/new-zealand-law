@@ -1,6 +1,6 @@
 # Section 132K: Regulations relating to advance payments of benefit
 
-- **(1)** The Governor-General may, by Order in Council, make regulations for the purpose of section 82(6) (which relates to advance payments of a benefit), including, without limitation, provisions that—
+- **(1)** The Governor-General may, by Order in Council, make regulations for the purpose of section 82(6) (which relates to advance payments of a benefit), including, without limitation, provisions that
 
   - **(a)** specify the manner and form in which an application for advance payments of a benefit may be made under that section, which may differ depending on the number of times the beneficiary has applied for advance payments of a benefit under that section, or for special assistance under section 124(1)(d), or for both:
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 132K: inserted, on 24 August 2010, by section 31 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132K: inserted, on 24August 2010, by section 31 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

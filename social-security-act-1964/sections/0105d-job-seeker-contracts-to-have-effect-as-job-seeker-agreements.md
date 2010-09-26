@@ -1,11 +1,7 @@
 # Section 105D: Job seeker contracts to have effect as job seeker agreements
 
-Every job seeker contract that was in effect under this Act on 30 June 2001 continues in effect, in relation to a work-tested beneficiary, after that date as if it were a job seeker agreement entered into under section 105B, and remains in effect until—
-
-- **(a)** the person to whom it applies ceases to be a work-tested beneficiary; or
-
-- **(ba)** it is replaced by a new job seeker agreement entered into under section 105B.
+*[repealed]*
 
 ## History
 
-- Sections 105A to 105D were inserted, on 1 July 2001, by section 33 Social Security Amendment Act 2001 (2001 No 1).
+- Section 105D: repealed, on 27September 2010, by section23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).

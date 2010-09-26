@@ -1,86 +1,72 @@
 # Section 60H: Voluntary unemployment or loss of employment through misconduct, etc
 
-- **(1)** In this section, unless the context otherwise requires,—
+- **(1)** In this section, unless the context otherwise requires,
 
-  **Benefit** means a work-tested benefit
+  **benefit** means a work-tested benefit
 
-  **Employment** means,—
+  **employment** means,
 
-  - **(a)** In the case of an applicant for a work-tested benefit,—
+  - **(a)** in the case of an applicant for a work-tested benefit,
 
-    - **(i)** Full-time employment; or
+    - **(i)** full-time employment; or
 
-    - **(ii)** Part-time employment if the chief executive is satisfied that, for a period of not less than 13 weeks preceding the termination of the employment, the income from that employment was sufficient to maintain the person; or
+    - **(ii)** part-time employment if the chief executive is satisfied that, for a period of not less than 13 weeks preceding the termination of the employment, the income from that employment was sufficient to maintain the person; or
 
-  - **(b)** In the case of a part-time work-tested beneficiary, regular part-time work; and
+  - **(b)** in the case of a part-time work-tested beneficiary, regular part-time work; and
 
-  - **(c)** In the case of any other work-tested beneficiary, full-time employment.
+  - **(c)** in the case of any other work-tested beneficiary, full-time employment
 
-> Employment: paragraph (b): amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting young job seeker's allowance for job search allowance.
+  **scheme** means a Government-assisted scheme that the chief executive considers analogous to a benefit
 
-> Employment: this definition: substituted, on 1 October 1998, by section 29(1)(a) Social Security Amendment Act 1998 (1998 No 19).
+  **unemployed** means resigning from or otherwise leaving employment, other than by dismissal.
 
-> Employment: paragraph (c) of this definition: substituted, on 1 July 2001, by section 15(6) Social Security Amendment Act 2001 (2001 No 1).
+- **(2)** This section applies to a person who is
 
-  **Rate of the benefit**
+  - **(a)** a person who is an applicant for a benefit if, on the grant of the benefit, he or she would be a work-tested beneficiary; or
 
-> Rate of the benefit: this definition: repealed, on 1 October 1998, by section 4(1) Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+  - **(b)** a person who is the spouse or partner of an applicant for a married rate of benefit, if, on the grant of the benefit, he or she would be a work-tested spouse or partner; or
 
-  **Regular**
+  - **(c)** a work-tested beneficiary.
 
-> Regular: this definition: repealed, on 1 October 1998, by section 29(1)(b) Social Security Amendment Act 1998 (1998 No 19).
+- **(3)** This section applies if the chief executive is satisfied that a person referred to in subsection (2)
 
-  **Scheme** means a Government-assisted scheme that the chief executive considers analogous to a benefit
+  - **(a)** has voluntarily become unemployed without good and sufficient reason; or
 
-> on 1 October 1998, a reference in this section to Director-General were replaced by a reference to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+  - **(b)** has been in receipt of payments under a scheme and has voluntarily ceased to be part of that scheme without good and sufficient reason; or
 
-  **Unemployed** means resigning from or otherwise leaving employment, other than by dismissal.
+  - **(c)** has lost his or her employment because of misconduct as an employee; or
 
-- **(2)** This section applies to a person who is—
+  - **(d)** has ceased to be part of a scheme by reason of any misconduct.
 
-  - **(a)** A person who is an applicant for a benefit if, on the grant of the benefit, he or she would be a work-tested beneficiary; or
+- **(4)** If this section applies, the chief executive must cancel the benefit (if granted), and the person is not entitled to the cancelled benefit or a work-tested benefit during the period of 13 weeks commencing on
 
-  - **(b)** A person who is the spouse or partner of an applicant for a married rate of benefit, if, on the grant of the benefit, he or she would be a work-tested spouse or partner; or
+  - **(a)** the date the person's employment ceased; or
 
-  - **(c)** A work-tested beneficiary.
+  - **(b)** the date the person's participation in the scheme ceased.
 
-- **(3)** This section applies if the chief executive is satisfied that a person referred to in subsection (2) of this section—
+- **(5)** Subsection (4) is subject to subsection (6) and to sections 120, 121, 123, 123A, and 123B.
 
-  - **(a)** Has voluntarily become unemployed without good and sufficient reason; or
+- **(6)** If this section applies because of misconduct
 
-  - **(b)** Has been in receipt of payments under a scheme and has voluntarily ceased to be part of that scheme without good and sufficient reason; or
+  - **(a)** the chief executive may, in his or her discretion, decide not to apply subsection (4) of this section to the person; or
 
-  - **(c)** Has lost his or her employment because of misconduct as an employee; or
+  - **(b)** the chief executive may pay the benefit, or the benefit without the reduction, on the condition that the person will repay the amount to which he or she would not be entitled but for this paragraph, if
 
-  - **(d)** Has ceased to be part of a scheme by reason of any misconduct.
+    - **(i)** a Court, person, or body authorised by law to determine the matter determines the misconduct to be proved; and
 
-- **(4)** If this section applies, the chief executive must cancel the benefit (if granted), and the person is not entitled to the cancelled benefit or a work-tested benefit during the period of 13 weeks commencing on—
+    - **(ii)** the chief executive, in his or her discretion, so directs.
 
-  - **(a)** The date the person's employment ceased; or
-
-  - **(b)** The date the person's participation in the scheme ceased.
-
-- **(5)** Subsection (4) is subject to subsection (6) and to sections 123, 123A, and 123B.
-
-- **(6)** If this section applies because of misconduct—
-
-  - **(a)** The chief executive may, in his or her discretion, decide not to apply subsection (4) of this section to the person; or
-
-  - **(b)** The chief executive may pay the benefit, or the benefit without the reduction, on the condition that the person will repay the amount to which he or she would not be entitled but for this paragraph, if—
-
-    - **(i)** A Court, person, or body authorised by law to determine the matter determines the misconduct to be proved; and
-
-    - **(ii)** The chief executive, in his or her discretion, so directs.
-
-- **(7)** Any amount that the chief executive directs to be repayable under subsection (6)(b) of this section may be recovered from the person under section 86(1) of this Act.
+- **(7)** Any amount that the chief executive directs to be repayable under subsection (6)(b) may be recovered from the person under section 86(1).
 
 ## History
 
-- Sections 60H to 60L were inserted, on 1 March 1991, by section 16 Social Security Amendment Act 1991 (1991 No 1).
-- Section 60H: substituted, on 1 April 1997, by section 17 Social Security Amendment Act 1996 (1996 No 20). *See* section 21 of that Act as to the transitional provisions.
-- Subsection (2)(c): amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by inserting the words or a young job seeker's allowance.
-- Subsection (2): substituted, on 1 October 1998, by section 29(2) Social Security Amendment Act 1998 (1998 No 19).
-- Subsection (2)(b): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse in both places it appears.
-- Subsections (4) and (5) were substituted, on 1 October 1998, by section 4(2) Social Security (Work Test) Amendment Act 1998 (1998 No 94). *See* section 10 Social Security (Work Test) Amendment Act 1998 (1998 No 94) as to the transitional provisions.
-- Subsection (7): amended, on 26 September 2002, by section 10 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28) by substituting 86(1) for 86(1A).
-- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 60H: substituted, on 1 April 1997, by section 17 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 60H(1) *employment*: substituted, on 1 October 1998, by section 29(1)(a) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(1) *employment* paragraph (c): substituted, on 1 July 2001, by section 15(6) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 60H(1) *rate of the benefit*: repealed, on 1 October 1998, by section 4(1) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60H(1) *regular*: repealed, on 1 October 1998, by section 29(1)(b) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(2): substituted, on 1 October 1998, by section 29(2) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 60H(4) and (5): substituted, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60H(5): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60H(7): amended, on 26 September 2002, by section 10 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

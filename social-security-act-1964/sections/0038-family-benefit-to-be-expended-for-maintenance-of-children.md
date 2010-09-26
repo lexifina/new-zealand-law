@@ -4,5 +4,4 @@
 
 ## History
 
-- The words Director-General were substituted, on 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- Sections 32 to 39 were repealed, on 1 April 1991, by section 7(1) Social Security Amendment Act 1991 (1991 No 1).
+- Section 38: repealed, on 1 April 1991, by section 7(1) of the Social Security Amendment Act 1991 (1991 No 1).

@@ -2,21 +2,21 @@
 
 - **(1)** With the consent of the Minister (given in relation to a particular applicant or applicants of a stated kind or description) a benefit (or a benefit of a stated kind) may commence at a time earlier than the time an application for it was made.
 
-- **(2)** The Minister must not give consent unless satisfied that—
+- **(2)** The Minister must not give consent unless satisfied that
 
-  - **(a)** in the case of a particular applicant, the particular applicant—
+  - **(a)** in the case of a particular applicant, the particular applicant
 
     - **(i)** could not reasonably have been expected to apply at the earlier time because of some erroneous action or inaction on the part of the department; or
 
     - **(ii)** at or before the earlier time, tried to apply or applied incompletely, and did not proceed because of some erroneous action or inaction on the part of the department; or
 
-  - **(b)** in the case of applicants of a stated kind or description,—
+  - **(b)** in the case of applicants of a stated kind or description,
 
     - **(i)** applicants of that kind or description could not reasonably have been expected to apply at earlier times because of some erroneous action or inaction on the part of the department in relation to applicants of that kind or description; or
 
     - **(ii)** at earlier times, some applicants of that kind or description tried to apply or applied incompletely, and did not proceed because of some erroneous action or inaction on the part of the department.
 
-- **(3)** For the purposes of subsection (2), examples of erroneous action or inaction are—
+- **(3)** For the purposes of subsection (2), examples of erroneous action or inaction are
 
   - **(a)** giving wrong advice:
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 80AA: inserted, on 2 July 2007, by section 12(1) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Section 80AA: inserted, on 2 July 2007, by section 12(1) of the Social Security Amendment Act 2007 (2007 No 20).

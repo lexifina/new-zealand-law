@@ -2,7 +2,7 @@
 
 - **(1)** A benefit must not be granted to an applicant unless the requirement stated in subsection (2) has been complied with.
 
-- **(2)** The requirement referred to in subsection (1) is that the department has received—
+- **(2)** The requirement referred to in subsection (1) is that the department has received
 
   - **(a)** an application form (provided by the chief executive for the purpose) completed by or on behalf of the applicant and his or her spouse or partner (if any) to the chief executive's satisfaction; and
 
@@ -12,9 +12,9 @@
 
 - **(4)** The receipt by the department of a completed application form relating to a benefit of one kind is sufficient compliance with subsection (2)(a) to enable the granting of a benefit of another kind.
 
-- **(5)** The chief executive—
+- **(5)** The chief executive
 
-  - **(a)** may waive all or part of a requirement to provide information under this section if satisfied that the department—
+  - **(a)** may waive all or part of a requirement to provide information under this section if satisfied that the department
 
     - **(i)** already holds the information concerned; or
 

@@ -2,19 +2,19 @@
 
 - **(1)** A person granted an independent youth benefit is subject to the obligations set out in subsection (2) or (3) from the day on which the benefit is first paid.
 
-- **(2)** Unless subsection (3) applies, the obligations are—
+- **(2)** Unless subsection (3) applies, the obligations are
 
-  - **(a)** when required by the chief executive, to participate, for at least 30 hours a week and not more than 40 hours a week, in any approved activities the person has previously agreed in writing to undertake; or
+  - **(a)** when required by the chief executive, to participate, for at least 30 hours a week and not more than 40 hours a week, in any approved activities; or
 
-  - **(b)** to be available for, and take reasonable steps to obtain, full-time employment, to the satisfaction of the chief executive.
+  - **(b)** when required by the chief executive, to be available for, and take reasonable steps to obtain, full-time employment, to the satisfaction of the chief executive.
 
 - **(3)** The obligations of a person granted an independent youth benefit on the grounds stated in section 60F(6) are to participate when required by the chief executive in at least one approved activity (being an educational, training, or developmental activity) for at least 3 hours a week.
 
 - **(4)** A failure without good and sufficient reason to comply with obligations under this section is subject to sanctions, as provided in section 115A.
 
-- **(5)** In this section—
+- **(5)** In this section
 
-  **approved activity**, in relation to a person, means—
+  **approved activity**, in relation to a person, means
 
   - **(a)** attending and participating in education or employment-related training; or
 
@@ -41,3 +41,5 @@
 ## History
 
 - Section 60GAB: inserted, on 24 September 2007, by section 28(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60GAB(2)(a): amended, on 27September 2010, by section9(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60GAB(2)(b): amended, on 27September 2010, by section9(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).

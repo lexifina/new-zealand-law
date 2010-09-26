@@ -1,20 +1,16 @@
 # Section 60O: Interpretation
 
-In sections 60P to 60Z, unless the context otherwise requires,—
+In sections 60P to 60Z, unless the context otherwise requires,
 
-**chief executive** includes—
+**chief executive** includes
 
 - **(a)** an officer of the department acting under a delegation from the chief executive; and
 
 - **(b)** a person authorised by the chief executive to act on behalf of the chief executive (except in sections 60U to 60Y)
 
-**personal development and employment plan** or **plan** means a plan that—
+**employment plan** means a plan that
 
-- **(a)** has goals—
-
-  - **(i)** to assist the beneficiary to move towards employment; and
-
-  - **(ii)** designed to support the economic and social participation of the beneficiary who developed it:
+- **(a)** has goals to assist the beneficiary to move towards employment:
 
 - **(b)** sets out a plan of action designed to meet the goals referred to in paragraph (a), including the activities that will be undertaken by the beneficiary to facilitate the achievement of those goals:
 
@@ -22,12 +18,14 @@ In sections 60P to 60Z, unless the context otherwise requires,—
 
   - **(i)** achieve the goals referred to in paragraph (a):
 
-  - **(ii)** improve his or her capabilities (including employment capabilities):
+  - **(ii)** improve his or her employment capabilities:
 
   - **(iii)** obtain employment:
 
-- **(d)** includes, if agreed to by the chief executive, a statement of the assistance that the department will provide to assist the beneficiary to do 1 or more of the things described in paragraph (c)(i) to (iii).
+- **(d)** includes, if agreed to by the chief executive, a statement of the assistance that the department will provide to assist the beneficiary to do 1 or more of the things described in paragraph (c)(i) to (iii)
 
 ## History
 
-- Sections 60O to 60Z were inserted, on 10 March 2003, by section 11 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60O: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60O *employment plan*: inserted, on 27September 2010, by section10(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60O *personal development and employment plan*: repealed, on 27September 2010, by section10(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).

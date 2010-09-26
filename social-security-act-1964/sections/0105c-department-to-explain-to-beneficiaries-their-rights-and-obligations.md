@@ -1,6 +1,6 @@
 # Section 105C: Department to explain to beneficiaries their rights and obligations
 
-The chief executive must take reasonable and appropriate steps to make every work-tested beneficiary aware, before he or she signs a job seeker agreement, of—
+The chief executive must take reasonable and appropriate steps to make every work-tested beneficiary aware, before he or she signs a job seeker agreement, of
 
 - **(a)** his or her obligations arising from payment of a work-tested benefit; and
 
@@ -14,4 +14,4 @@ The chief executive must take reasonable and appropriate steps to make every wor
 
 ## History
 
-- Sections 105A to 105D were inserted, on 1 July 2001, by section 33 Social Security Amendment Act 2001 (2001 No 1).
+- Section 105C: inserted, on 1 July 2001, by section 33 of the Social Security Amendment Act 2001 (2001 No 1).

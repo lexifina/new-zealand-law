@@ -1,14 +1,16 @@
 # Section 54B: Sickness benefit: medical examinations
 
-- **(1)** A person who applies for a sickness benefit must include in the application a certificate by—
+- **(1)** A person who applies for a sickness benefit must include in the application a certificate by
 
   - **(a)** a medical practitioner; or
 
   - **(b)** a dentist (in respect of a condition that is within the ambit of his or her profession); or
 
-  - **(c)** a midwife (in respect of a pregnancy, childbirth, or any related condition that is within the ambit of his or her profession).
+  - **(c)** a midwife (in respect of a pregnancy, childbirth, or any related condition that is within the ambit of his or her profession); or
 
-- **(2)** The certificate under subsection (1) must—
+  - **(d)** a health practitioner of a kind specified in regulations made under section 132 (in respect of a condition within the ambit of his or her scope of practice).
+
+- **(2)** The certificate under subsection (1) must
 
   - **(a)** certify that the applicant's capacity for work is affected by sickness, injury, or disability; and
 
@@ -23,5 +25,8 @@
 
 ## History
 
-- Sections 54B to 54F were inserted, on 1 July 2001, by section 14 Social Security Amendment Act 2001 (2001 No 1).
-- Subsection (1)(b) and (c): amended, on 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 54B: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 54B(1)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 54B(1)(c): amended, on 27September 2010, by section6 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 54B(1)(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 54B(1)(d): added, on 27September 2010, by section6 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).

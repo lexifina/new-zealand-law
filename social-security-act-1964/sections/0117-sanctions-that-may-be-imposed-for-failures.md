@@ -1,14 +1,18 @@
 # Section 117: Sanctions that may be imposed for failures
 
-- **(1)** The sanctions that the chief executive must apply in respect of failures under section 115 or section 115A are,—
+- **(1)** The sanctions that the chief executive must apply in respect of failures under section 115 or section 115A are,
 
-  - **(a)** for a first failure, suspension of the person's benefit until the person recomplies:
+  - **(a)** for a first failure,
+
+    - **(i)** the person's benefit must be reduced by 50% until the person recomplies; and
+
+    - **(ii)** if the person has not recomplied within 4 weeks after the date on which the reduction took effect, the person's benefit must be reduced by a further 50% (so that the total reduction is 100%) until the person recomplies:
 
   - **(b)** for a second failure (being a failure that occurs after the person has recomplied following a first failure), suspension of the person's benefit until the person recomplies:
 
   - **(c)** for a third failure (being a failure that occurs after the person has recomplied following a second failure), cancellation of the benefit.
 
-- **(2)** A person whose benefit is cancelled under subsection (1)(c)—
+- **(2)** A person whose benefit is cancelled under subsection (1)(c)
 
   - **(a)** is not entitled to receive any benefit for 13 weeks from the date of cancellation; and
 
@@ -16,9 +20,11 @@
 
 - **(3)** Subsection (2) is subject to sections 120 and 121, and to sections 123 to 123B.
 
+- **(4)** If a person's unemployment benefit is reduced or suspended under subsection (1) and the person is re-granted an unemployment benefit under section 99AB, the reduction or suspension continues to apply to the re-granted unemployment benefit on and after its commencement until the person recomplies.
+
 ## History
 
-- Part 2 (sections 87 to 123A): repealed, on 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Sections 101 to 123D were inserted, on 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Sections 115 to 117 were substituted, and section 118: repealed, on 1 July 2001, by section 36 Social Security Amendment Act 2001 (2001 No 1).
+- Section 117: substituted, on 1 July 2001, by section 36 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 117(1): amended, on 24 September 2007, by section 42(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 117(1)(a): substituted, on 27September 2010, by section25(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 117(4): added, on 27September 2010, by section25(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).

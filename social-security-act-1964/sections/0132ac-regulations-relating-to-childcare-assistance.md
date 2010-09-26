@@ -1,8 +1,8 @@
 # Section 132AC: Regulations relating to childcare assistance
 
-- **(1)** Without limiting the general power to make regulations under section 132, the Governor-General may, by Order in Council, make regulations for the purposes of section 61GA (which relates to childcare assistance) including, without limitation, provisions that—
+- **(1)** Without limiting the general power to make regulations under section 132, the Governor-General may, by Order in Council, make regulations for the purposes of section 61GA (which relates to childcare assistance) including, without limitation, provisions that
 
-  - **(a)** prescribe or provide for the setting of eligibility criteria for receiving childcare assistance, and which may include (without limitation) criteria based on—
+  - **(a)** prescribe or provide for the setting of eligibility criteria for receiving childcare assistance, and which may include (without limitation) criteria based on
 
     - **(i)** the income of the principal caregiver and his or her spouse or partner:
 
@@ -12,7 +12,7 @@
 
     - **(iv)** whether there is another person available to care for the child:
 
-    - **(v)** whether the principal caregiver is undertaking employment or is engaged in—
+    - **(v)** whether the principal caregiver is undertaking employment or is engaged in
 
       - **(A)** an employment-related activity arranged or approved by the department; or
 
@@ -30,7 +30,7 @@
 
   - **(f)** prescribe kinds of childcare facilities or programmes for which childcare assistance may be paid:
 
-  - **(g)** authorise the chief executive to approve other kinds of childcare facilities or programmes for which childcare assistance may be paid and regulate—
+  - **(g)** authorise the chief executive to approve other kinds of childcare facilities or programmes for which childcare assistance may be paid and regulate
 
     - **(i)** the period for which approval may be granted; and
 
@@ -52,9 +52,9 @@
 
 ## History
 
-- Section 132AC: inserted, on 4 June 2004, by section 18 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
-- Subsection (1)(a)(i): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by adding the words or partner.
-- Subsections (1)(c) and (2) were amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
-- Section 132AC(2): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 132AC(3): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 132AC(4): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC: inserted, on 4 June 2004, by section 18 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 132AC(1)(a)(i): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AC(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AC(2): repealed, on 24August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC(3): repealed, on 24August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC(4): repealed, on 24August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

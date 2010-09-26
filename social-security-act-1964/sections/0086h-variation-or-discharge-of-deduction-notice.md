@@ -6,10 +6,10 @@
 
 - **(3)** Where the Registrar is satisfied that an error has been made and the notice ought to be varied or discharged, the Registrar may vary or discharge the notice.
 
-- **(4)** The variation or discharge shall take effect when notice of it is served on the person in accordance with section 86J of this Act.
+- **(4)** The variation or discharge shall take effect when notice of it is served on the person in accordance with section 86J.
 
 - **(5)** The Registrar shall forthwith send a copy of the variation or discharge of the notice by registered letter to the office of the Department from which the notice was issued.
 
 ## History
 
-- Sections 86A to 86I were inserted, on 30 June 1993, by section 26 Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86H: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).

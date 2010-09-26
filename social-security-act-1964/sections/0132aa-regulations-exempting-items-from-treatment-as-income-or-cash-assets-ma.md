@@ -1,6 +1,6 @@
 # Section 132AA: Regulations exempting items from treatment as income or cash assets may have retrospective effect
 
-- **(1)** This section applies to regulations made under section 132 that—
+- **(1)** This section applies to regulations made under section 132 that
 
   - **(a)** declare items or amounts of income or income from a specified source not to be income; or
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 132AA: inserted, on 26 September 2002, by section 28 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 132AA: inserted, on 26 September 2002, by section 28 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

@@ -4,5 +4,4 @@
 
 ## History
 
-- Sections 59B to 59E were inserted, on 1 January 1998, by section 4 Social Security Amendment Act (No 3) 1997 (1997 No 23).
-- Sections 58 to 60C were repealed, on 1 October 1998, by section 25(1) Social Security Amendment Act 1998 (1998 No 19).
+- Section 59E: repealed, on 1 October 1998, by section 25(1) of the Social Security Amendment Act 1998 (1998 No 19).

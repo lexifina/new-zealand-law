@@ -1,16 +1,16 @@
 # Section 54F: Transfer from community wage to sickness benefit on 1 July 2001
 
-- **(1)** This section applies to a person who, immediately before 1 July 2001, was—
+- **(1)** This section applies to a person who, immediately before 1 July 2001, was
 
   - **(a)** in receipt of a community wage on the ground of the person's sickness, injury, or disability; and
 
-  - **(b)** either—
+  - **(b)** either
 
     - **(i)** was fulfilling the conditions of entitlement to the community wage on that ground; or
 
     - **(ii)** was eligible to be granted a community wage on that ground under former section 90.
 
-- **(2)** On 1 July 2001, in relation to a person to whom this section applies,—
+- **(2)** On 1 July 2001, in relation to a person to whom this section applies,
 
   - **(a)** the community wage becomes a sickness benefit as if it were granted under section 54; and
 
@@ -18,7 +18,7 @@
 
   - **(c)** any sanctions to which the person was subject under any of former sections 115, 116, or 118 cease to apply.
 
-- **(3)** For the avoidance of doubt, the operation of subsection (2) does not affect—
+- **(3)** For the avoidance of doubt, the operation of subsection (2) does not affect
 
   - **(a)** the rate of benefit paid to the person and his or her spouse (if any); and
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Sections 54B to 54F were inserted, on 1 July 2001, by section 14 Social Security Amendment Act 2001 (2001 No 1).
+- Section 54F: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).

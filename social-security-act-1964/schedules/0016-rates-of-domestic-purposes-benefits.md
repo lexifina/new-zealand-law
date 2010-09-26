@@ -7,13 +7,13 @@
 | 2 |  | To a beneficiary without any dependent children | $202.20 a week, subject to Income Test 1 |
 | 3 |  | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |
 
-> Schedule 16 clause 1: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+> Schedule 16 clause 1: amended, on 1April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 16 clause 1: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 16 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 16 clause 2: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+> Schedule 16 clause 2: amended, on 1April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 16 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 

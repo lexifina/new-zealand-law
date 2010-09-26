@@ -1,10 +1,10 @@
 # Section 99A: Transfer from community wage to unemployment benefit on 1 July 2001
 
-- **(1)** This section applies to a person who, immediately before 1 July 2001, was—
+- **(1)** This section applies to a person who, immediately before 1 July 2001, was
 
   - **(a)** in receipt of a community wage on a ground other than the person's sickness, injury, or disability; and
 
-  - **(b)** either—
+  - **(b)** either
 
     - **(i)** was fulfilling the conditions of entitlement to the community wage; or
 
@@ -12,7 +12,7 @@
 
 - **(2)** On 1 July 2001, in relation to a person to whom this section applies, the community wage becomes an unemployment benefit as if it were granted under section 89.
 
-- **(3)** For the avoidance of doubt, the operation of subsection (2) does not affect, in relation to a person to whom this section applies and his or her spouse (if any),—
+- **(3)** For the avoidance of doubt, the operation of subsection (2) does not affect, in relation to a person to whom this section applies and his or her spouse (if any),
 
   - **(a)** the rate of benefit paid; and
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 99A: inserted, on 1 July 2001, by section 27 Social Security Amendment Act 2001 (2001 No 1).
+- Section 99A: inserted, on 1 July 2001, by section 27 of the Social Security Amendment Act 2001 (2001 No 1).

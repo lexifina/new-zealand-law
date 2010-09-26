@@ -4,7 +4,4 @@
 
 ## History
 
-- Section 104: repealed, by section 129(1) Mental Health Act 1969.
-- Part 2 (sections 87 to 123A): repealed, on 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Sections 101 to 123D were inserted, on 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Section 104: repealed, on 10 March 2003, by section 25 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 104: repealed, on 10 March 2003, by section 25 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

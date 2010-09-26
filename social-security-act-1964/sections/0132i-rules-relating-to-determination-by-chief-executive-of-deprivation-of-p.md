@@ -1,6 +1,6 @@
 # Section 132I: Rules relating to determination by chief executive of deprivation of property or income
 
-- **(1)** The Governor-General may, by Order in Council, for the purposes of section 74(1)(d) make rules—
+- **(1)** The Governor-General may, by Order in Council, for the purposes of section 74(1)(d) make rules
 
   - **(a)** relating to the deprivation of property, income, or both; and
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Sections 132H and 132I were inserted, on 2 July 2007, by section 15 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Section 132I: inserted, on 2 July 2007, by section 15 of the Social Security Amendment Act 2007 (2007 No 20).

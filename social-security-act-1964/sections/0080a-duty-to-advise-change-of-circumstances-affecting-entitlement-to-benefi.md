@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 80A: inserted, on 21 November 1984, by section 7 Social Security Amendment Act 1984 (1984 No 8).
-- Subsection (2): repealed, on 1 April 1991. by section 33 Social Security Amendment Act 1991 (1991 No 1).
+- Section 80A: inserted, on 21 November 1984, by section 7 of the Social Security Amendment Act 1984 (1984 No 8).
+- Section 80A(2): repealed, on 1 April 1991, by section 33 of the Social Security Amendment Act 1991 (1991 No 1).

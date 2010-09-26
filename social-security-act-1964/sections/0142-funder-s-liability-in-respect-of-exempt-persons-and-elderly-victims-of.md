@@ -2,9 +2,9 @@
 
 - **(1)** In the case of an exempt person, the funder must pay the amount determined in accordance with the following formula:
 
-> p = c − (b − a)
+> p = c (b a)
 
-  where
+  - **(where)**
 
   - **(p)** is the amount the funder must pay
 
@@ -18,7 +18,7 @@
 
 - **(2)** In the case of an elderly victim of crime, the funder must pay the full cost of contracted care services provided to the person.
 
-- **(3)** The funder's liability under subsection (1) or subsection (2) arises—
+- **(3)** The funder's liability under subsection (1) or subsection (2) arises
 
   - **(a)** on the date on which the person, being a resident assessed as requiring care, is confirmed under regulations made under section 155 as being an exempt person or elderly victim of crime, as the case requires; or
 
@@ -26,6 +26,6 @@
 
 ## History
 
-- Part 4 (comprising sections 136 to 155): inserted, on 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
-- Subsection (1): substituted, on 22 November 2006, by section 10 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Subsection (1A): inserted, on 22 November 2006, by section 10 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 142: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 142(1): substituted, on 22 November 2006, by section 10 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 142(1A): inserted, on 22 November 2006, by section 10 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

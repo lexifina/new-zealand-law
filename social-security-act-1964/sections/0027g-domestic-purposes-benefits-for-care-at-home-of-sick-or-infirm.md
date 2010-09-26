@@ -2,7 +2,7 @@
 
 - **(1)** In this section, **patient** means any sick or infirm person receiving the full time care and attention of an applicant for a domestic purposes benefit.
 
-- **(2)** Subject to the provisions of this Act, an applicant who has attained the age of 16 years and meets the residential requirements in section 74AA is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive—
+- **(2)** Subject to the provisions of this Act, an applicant who has attained the age of 16 years and meets the residential requirements in section 74AA is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive
 
   - **(a)** hospital care, rest home care, or residential disability care, within the meaning of the Health and Disability Services (Safety) Act 2001; or
 
@@ -16,23 +16,17 @@
 
 - **(4)** Any benefit granted under this section may, in the discretion of the chief executive, be continued for any period not exceeding 4 weeks notwithstanding that the patient was not during that period in the full-time care of the beneficiary.
 
-- **(4A)** It is a condition of a benefit under this section that the beneficiary shall attend and participate in a mandatory interview if requested to do so under section 60HA of this Act.
+- **(4A)** It is a condition of a benefit under this section that the beneficiary shall attend and participate in a mandatory interview if requested to do so under section 60HA.
 
 - **(5)**
 
 ## History
 
-- Sections 27A to 27H were inserted, on 14 November 1973, by section 6(1) Social Security Amendment Act 1973 (1973 No 34).
-- Subsection (2): amended, on 1 July 1998, by section 2(3) Social Security Amendment Act 1998 (1998 No 19) by substituting this Act for this Part of this Act.
-- Subsection (2): amended, on 1 October 2002 by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93) by substituting receive hospital care within the meaning of the Health and Disability Services (Safety) Act 2001 for be admitted to hospital within the meaning of section 88 of this Act. *See* section 11 of that Act for transitional provisions.
-- Subsection (2): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or civil union partner after wife.
-- Subsection (2): amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by substituting spouse or partner for husband or wife or civil union partner. *See* section 6 of that Act as to the transitional provision regarding relationships in the nature of marriage.
-- Subsection (2): substituted, on 2 July 2007, by section 7 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
-- Subsection (2A): inserted, on 2 July 2007, by section 7 Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
-- Subsection (3): amended, on 23 June 1987, pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106) by substituting in the Director-General's discretion for in its discretion.
-- Subsection (3): amended pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by substituting Director-General's for chief executive's.
-- Subsection (3): amended, on 1 October 2002 by section 58(1) Health and Disability Services (Safety) Act 2001 (2001 No 93) by substituting receive such services for be admitted to such a hospital in both places that they occur. *See* section 11 of that Act for transitional provisions.
-- Subsection (4A): inserted, on 1 April 1997, by section 8 Social Security Amendment Act 1996 (1996 No 20).
-- Subsection (5): repealed, on 1 April 1990, by section 37(2) Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- The words Director-General were substituted, on 23 June 1987, for section Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 27G: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 27G(2): substituted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27G(2A): inserted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27G(3): amended, on 23 June 1987, pursuant to section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 27G(3): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 27G(3): amended, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 27G(4A): inserted, on 1 April 1997, by section 8 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 27G(5): repealed, on 1 April 1990, by section 37(2) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).

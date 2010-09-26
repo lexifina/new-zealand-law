@@ -10,8 +10,6 @@
 
 ## History
 
-- Section 123A: inserted, on 1 May 1986, by section 110(1) Commerce Act 1986 (1986 No 5).
-- Part 2 (sections 87 to 123A): repealed, on 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Sections 101 to 123D were inserted, on 1 October 1998, by section 7 Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Subsection (1): amended, on 1 July 2001, by section 40(1) Social Security Amendment Act 2001 (2001 No 1) by substituting section 117 for section 115 or section 116.
-- Subsection (3): repealed, on 1 July 2001, by section 40(2) Social Security Amendment Act 2001 (2001 No 1).
+- Section 123A: substituted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 123A(1): amended, on 1 July 2001, by section 40(1) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 123A(3): repealed, on 1 July 2001, by section 40(2) of the Social Security Amendment Act 2001 (2001 No 1).

@@ -1,6 +1,6 @@
 # Section 145: Date of means assessment
 
-In this Part, **date of means assessment** means,—
+In this Part, **date of means assessment** means,
 
 - **(a)** in the case of a first means assessment conducted under this Part, the date on which the application for the means assessment is received:
 
@@ -12,7 +12,7 @@ In this Part, **date of means assessment** means,—
 
 - **(e)** in the case of a review under section 150(2), the date on which the chief executive initiated the review.
 
-- **(f)** in the case of a review under section 150(2A)—
+- **(f)** in the case of a review under section 150(2A)
 
   - **(i)** conducted by the chief executive in the event of a general adjustment of rates of benefits or allowances, the date of that general adjustment; or
 
@@ -22,5 +22,5 @@ In this Part, **date of means assessment** means,—
 
 ## History
 
-- Part 4 (comprising sections 136 to 155): inserted, on 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
-- Paragraph (f): inserted, on 22 November 2006, by section 12 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 145: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 145(f): inserted, on 22 November 2006, by section 12 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

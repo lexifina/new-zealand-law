@@ -4,5 +4,4 @@ Where a child aged 18 years or over is not financially independent and is attend
 
 ## History
 
-- Section 63A: inserted, on 1 April 1991, by section 23 Social Security Amendment Act 1991 (1991 No 1).
-- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 63A: inserted, on 1 April 1991, by section 23 of the Social Security Amendment Act 1991 (1991 No 1).

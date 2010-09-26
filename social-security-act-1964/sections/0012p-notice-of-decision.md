@@ -5,5 +5,4 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 ## History
 
 - Section 12P: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
-- The words Director-General were substituted, on 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12P: words substituted, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

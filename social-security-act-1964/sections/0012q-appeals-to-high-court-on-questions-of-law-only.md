@@ -16,7 +16,7 @@
 
 - **(7)** The settling and signing of the case by the Chairman shall be deemed to be the statement of the case by the Authority.
 
-- **(8)** If within 14 days after the lodging of the notice of appeal, or within such time as may be allowed, the appellant does not lodge a case pursuant to subsection (4) of this section, the Chairman of the Authority may certify that the appeal has not been prosecuted.
+- **(8)** If within 14 days after the lodging of the notice of appeal, or within such time as may be allowed, the appellant does not lodge a case pursuant to subsection (4), the Chairman of the Authority may certify that the appeal has not been prosecuted.
 
 - **(9)** The Court or a Judge thereof may in its or his discretion, on the application of the appellant or intending appellant, extend any time prescribed or allowed under this section for the lodging of a notice of appeal or the stating of any case.
 
@@ -25,4 +25,7 @@
 ## History
 
 - Section 12Q: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
-- Subsection (2): repealed, on 15 August 1991, by section 3(4) Judicature Amendment Act 1991 (1991 No 60)
+- Section 12Q heading: words substituted, on 1 April 1980, by section (12) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q(1): words substituted, on 1 April 1980, by section (12) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q(2): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60)
+- Section 12Q(6): words substituted, on 1 April 1980, by section (12) of the Judicature Amendment Act 1979 (1979 No 124).

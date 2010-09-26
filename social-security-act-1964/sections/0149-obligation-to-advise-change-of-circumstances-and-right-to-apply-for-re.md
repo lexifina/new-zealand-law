@@ -1,12 +1,12 @@
 # Section 149: Obligation to advise change of circumstances and right to apply for review
 
-- **(1)** Every person listed in subsection (2) is obliged to advise the Department of any change in the financial or other circumstances of a person who has been means assessed, or of that person's spouse or partner, if the person—
+- **(1)** Every person listed in subsection (2) is obliged to advise the Department of any change in the financial or other circumstances of a person who has been means assessed, or of that person's spouse or partner, if the person
 
   - **(a)** knows or ought to know of the change of circumstances; and
 
   - **(b)** knows or ought to know that the change might mean that the means assessment is no longer accurate.
 
-- **(1A)** However, subsection (1) does not apply if—
+- **(1A)** However, subsection (1) does not apply if
 
   - **(a)** a funder has no liability under section 140 or section 142 in respect of the cost of contracted care services provided to the person who has been means assessed; or
 
@@ -22,7 +22,7 @@
 
   - **(d)** the provider who provides services to the person who has been means assessed.
 
-- **(3)** Every funder is obliged to take all practicable steps to ensure that every resident assessed as requiring care—
+- **(3)** Every funder is obliged to take all practicable steps to ensure that every resident assessed as requiring care
 
   - **(a)** is advised of the right, under section 150(1)(a), to apply for a review of the person's means assessment; and
 
@@ -30,5 +30,5 @@
 
 ## History
 
-- Part 4 (comprising sections 136 to 155): inserted, on 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
-- Subsection (1A): inserted, on 22 November 2006, by section 15 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 149: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 149(1A): inserted, on 22 November 2006, by section 15 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

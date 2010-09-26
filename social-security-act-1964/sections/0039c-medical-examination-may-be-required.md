@@ -1,12 +1,10 @@
 # Section 39C: Medical examination may be required
 
-- **(1)** The chief executive may determine that an application for a child disability allowance be supported by the certificate of a medical practitioner certifying whether or not, in the opinion of the medical practitioner, the child in respect of whom the application is made is a child with a serious disability within the meaning of subsections (1) and (2) of section 39A of this Act.
+- **(1)** The chief executive may determine that an application for a child disability allowance be supported by the certificate of a medical practitioner certifying whether or not, in the opinion of the medical practitioner, the child in respect of whom the application is made is a child with a serious disability within the meaning of subsections (1) and (2) of section 39A.
 
 - **(2)** Before an application for a child disability allowance is granted, the chief executive may require the child in respect of whom the application is made to be examined by a medical practitioner nominated by the chief executive for the purpose.
 
 ## History
 
-- Sections 39A to 39F were inserted, on 18 October 1978, by section 9(1) Social Security Amendment Act 1978 (1978 No 58).
-- Section 39C: amended, on 1 September 1998, by section 12(4)(a) Social Security Amendment Act 1998 (1998 No 19) by substituting child disability allowance for handicapped child's allowance. It: amended by section 12(4)(b) of that Act by substituting child with a serious disability for seriously handicapped child.
-- The words Director-General were substituted, on 23 June 1987, for Commission pursuant to section 2(3)(b) Social Security Amendment Act 1987 (1987 No 106).
-- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 39C: inserted, on 18 October 1978, by section 9(1) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 39C: amended, on 1 September 1998, by section 12(4)(a) of the Social Security Amendment Act 1998 (1998 No 19) .

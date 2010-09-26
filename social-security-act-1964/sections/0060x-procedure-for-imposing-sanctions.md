@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if a sanction is to be imposed on a beneficiary under section 60Y.
 
-- **(2)** If this section applies, the chief executive must not reduce a benefit payable to a beneficiary unless the chief executive has first given the beneficiary written notice—
+- **(2)** If this section applies, the chief executive must not reduce a benefit payable to a beneficiary unless the chief executive has first given the beneficiary written notice
 
   - **(a)** stating that the beneficiary has failed to comply with a specified obligation under this Act; and
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 60O to 60Z were inserted, on 10 March 2003, by section 11 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60X: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

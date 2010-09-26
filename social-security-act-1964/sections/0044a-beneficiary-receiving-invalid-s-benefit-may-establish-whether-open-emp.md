@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this section is to encourage persons who are receiving an invalid's benefit to undertake open employment in order to establish whether they can sustain that employment and cease receiving that benefit.
 
-- **(2)** This section applies to a person who—
+- **(2)** This section applies to a person who
 
   - **(a)** is receiving an invalid's benefit granted on the ground of permanent and severe restriction of capacity for work; and
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 44A: inserted, on 1 July 2004, by section 5(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Section 44A: inserted, on 1 July 2004, by section 5(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).

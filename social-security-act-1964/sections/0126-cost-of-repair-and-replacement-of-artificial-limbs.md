@@ -4,11 +4,9 @@ There shall from time to time be paid out of the Crown Bank Account out of money
 
 ## History
 
-- The reference to the Consolidated Account: substituted for a reference to the Consolidated Revenue Account, on 1 April 1978, pursuant to section 114(6) Public Finance Act 1977 (1977 No 65).
-- The words Consolidated Account were substituted, on 1 July 1989, by the words Crown Bank Account pursuant to section 83(7) Public Finance Act 1989 (1989 No 44).
-- Section 126: amended, on 1 November 1976, by section 35(1) Social Security Amendment Act 1976 (1976 No 40) by substituting Rehabilitation League NZ (Incorporated) for Disabled Re-establishment League Incorporated.
-- Section 126: amended, on 1 November 1976, by section 35(2) Social Security Amendment Act 1976 (1976 No 40) by substituting section 110 of the Accident Compensation Act 1972 for section 23A of the Workers' Compensation Act 1956 (as inserted by section 2 of the Workers' Compensation Amendment Act 1963). This reference: substituted by a reference to section 77 of the Accident Compensation Act 1982 (1982 No 181).
-- Section 126: amended, on 1 October 1998, by section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) by omitting of Labour.
-- Section 126: amended, on 1 July 1999, by section 415(1) Accident Insurance Act 1998 (1998 No 114) by substituting Part 3 of Schedule 1 of the Accident Insurance Act 1998 for section 77 of the Accident Compensation Act 1982.
-- Section 126: amended, on 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49) by substituting Part 1 of Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 for Part 3 of Schedule 1 of the Accident Insurance Act 1998. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Section 126: amended, on 15 April 2005, by section 15 Social Security (Social Assistance) Amendment Act 2005 (2005 No 30) by substituting New Zealand Artificial Limb Board for Rehabilitation League N.Z. (Incorporated).
+- Section 126: amended, on 1 November 1976, by section 35(1) of the Social Security Amendment Act 1976 (1976 No 40).
+- Section 126: amended, on 1 November 1976, by section 35(2) of the Social Security Amendment Act 1976 (1976 No 40).
+- Section 126: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126: amended, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 126: amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 126: amended, on 15 April 2005, by section 15 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).

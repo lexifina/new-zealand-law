@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Social Security Act 1964.
-The eprint incorporates all the amendments to the Act as at 24 August 2010.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+The eprint incorporates all the amendments to the Act as at 27September 2010.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -25,9 +25,9 @@ For more information about eprints and officialisation, please *see* http://www.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105): sections 4(1), 14, 17, 30 and 31
+Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010
 
-Social Security Amendment Act (No 2) 2010
+Social Security Amendment Act (No2)2010
 
 Social Security Amendment Act 2010
 

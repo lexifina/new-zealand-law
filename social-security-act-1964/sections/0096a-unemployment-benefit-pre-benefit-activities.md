@@ -24,13 +24,13 @@
 
 - **(9)** This subsection applies to a person if the chief executive considers that he or she has, without a good and sufficient reason, failed to comply with a requirement under paragraph (b) or (c) of subsection (2).
 
-- **(10)** If subsection (9) applies to a person, the chief executive must, as the case requires,—
+- **(10)** If subsection (9) applies to a person, the chief executive must, as the case requires,
 
   - **(a)** refuse to grant the person an unemployment benefit; or
 
   - **(b)** terminate any grant of unemployment benefit already made to the person.
 
-- **(11)** This subsection applies to a person if—
+- **(11)** This subsection applies to a person if
 
   - **(a)** his or her application for an unemployment benefit has lapsed under subsection (7); or
 
@@ -40,7 +40,7 @@
 
 - **(12)** A person to whom subsection (11) applies cannot become entitled to an unemployment benefit without applying for it again and establishing his or her eligibility to receive it.
 
-- **(13)** In this section, **pre-benefit activity**—
+- **(13)** In this section, **pre-benefit activity**
 
   - **(a)** means any of the following:
 
@@ -59,4 +59,4 @@
 ## History
 
 - Section 96A: inserted, on 24 September 2007, by section 38 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 96A(8): amended, on 7 July 2010, by section 14 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 96A(8): amended, on 7July 2010, by section 14 of the Social Security Amendment Act (No2)2010 (2010 No85).

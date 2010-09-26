@@ -1,6 +1,6 @@
 # Section 136AA: Purpose of this Part
 
-The purpose of this Part is to—
+The purpose of this Part is to
 
 - **(a)** specify the circumstances in which certain older persons are required to pay for their own long-term residential care; and
 
@@ -12,4 +12,4 @@ The purpose of this Part is to—
 
 ## History
 
-- Sections 136AA and 136AB were inserted, on 22 November 2006, by section 5 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 136AA: inserted, on 22 November 2006, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

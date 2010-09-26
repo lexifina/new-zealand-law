@@ -11,7 +11,7 @@
 
 - **(4)** It shall not be lawful to publish any part of the proceedings before the Appeal Authority unless in any case the Authority orders otherwise.
 
-- **(5)** Every person who acts in contravention of subsection (4) of this section commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
+- **(5)** Every person who acts in contravention of subsection (4) commits an offence and shall be liable on summary conviction to a fine not exceeding $100.
 
 ## History
 

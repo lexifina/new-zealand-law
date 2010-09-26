@@ -4,4 +4,4 @@ Every person who commits an offence against this Act or any regulations made und
 
 ## History
 
-- Section 129: amended, on 30 June 1993, by section 31 Social Security Amendment Act (No 3) 1993 (1993 No 57) 1993 No 57 by substituting $1,000 and, if the offence is a continuing one, to a further fine not exceeding $50 for every day or part of a day during which the offence has continued for $40.
+- Section 129: amended, on 30 June 1993, by section 31 of the Social Security Amendment Act (No 3) 1993 (1993 No 57) 1993 No 57.

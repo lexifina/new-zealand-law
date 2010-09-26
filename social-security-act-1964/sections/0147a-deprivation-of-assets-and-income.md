@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 147A: inserted, on 22 November 2006, by section 14 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 147A: inserted, on 22 November 2006, by section 14 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

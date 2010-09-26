@@ -4,7 +4,7 @@
 
 - **(2)** The principal caregiver of a dependent child is eligible for financial assistance (**childcare assistance**) if he or she satisfies any prescribed criteria and any other requirements set out in regulations made under section 132AC.
 
-- **(3)** Childcare assistance granted to an applicant, in accordance with this section and regulations made under section 132AC, must be granted—
+- **(3)** Childcare assistance granted to an applicant, in accordance with this section and regulations made under section 132AC, must be granted
 
   - **(a)** in the prescribed amount; and
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 61GA: inserted, on 4 October 2004, by section 11(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+- Section 61GA: inserted, on 4 October 2004, by section 11(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).

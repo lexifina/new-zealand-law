@@ -4,5 +4,4 @@
 
 ## History
 
-- Sections 61DA to 61DG were inserted, on 28 September 1982, by section 9(1) Social Security Amendment Act 1982 (1982 No 16).
-- Section 61DG: repealed, on 12 December 1985, by section 12 Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 61DG: repealed, on 12 December 1985, by section 12 of the Social Security Amendment Act (No 2) 1985 (1985 No 159).

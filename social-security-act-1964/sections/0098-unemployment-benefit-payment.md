@@ -13,9 +13,6 @@
 
 ## History
 
-- In subsection (1) the words District Court Judge were substituted for Magistrate, on 1 April 1980, pursuant to section 18(2) District Courts Amendment Act 1979 (1979 No 125).
-- Subsections (4A) and (4B) were inserted, on 20 October 1972, by section 36 Social Security Amendment Act 1972 (1972 No 133).
-- Part 2 (sections 87 to 123A): repealed, on 1 July 1993, by section 24(1) Health Reforms (Transitional Provisions) Act 1993 (1993 No 23).
-- Part 2 (sections 87 to 100): inserted, on 1 October 1998, by section 53 Social Security Amendment Act 1998 (1998 No 19). *See* section 54 of that Act as to the transfer of existing beneficiaries to the community wage.
-- Section 98: substituted, on 1 July 2001, by section 25 Social Security Amendment Act 2001 (2001 No 1).
-- Subsections (3) and (4) were repealed, on 2 July 2007, by section 13(2) Social Security Amendment Act 2007 (2007 No 20). *See* section 20 of that Act for transitional arrangements for financially disadvantaged people.
+- Section 98: substituted, on 1 July 2001, by section 25of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 98(3): repealed, on 2 July 2007, by section 13(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 98(4): repealed, on 2 July 2007, by section 13(2) of the Social Security Amendment Act 2007 (2007 No 20).

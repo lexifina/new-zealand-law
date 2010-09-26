@@ -10,13 +10,13 @@
 
 - **(5)** The date of a person's needs assessment is the date shown as such on the assessment.
 
-- **(6)** A copy of the assessment must be provided to—
+- **(6)** A copy of the assessment must be provided to
 
   - **(a)** the person to whom it applies; and
 
   - **(b)** the provider (if any) who is currently providing long-term residential care to the person.
 
-- **(7)** For the purposes of a needs assessment (and, in particular, consent to a needs assessment), the Code of Health and Disability Services Consumers' Rights (made under section 74 of the Health and Disability Commissioner Act 1994) applies as if—
+- **(7)** For the purposes of a needs assessment (and, in particular, consent to a needs assessment), the Code of Health and Disability Services Consumers' Rights (made under section 74 of the Health and Disability Commissioner Act 1994) applies as if
 
   - **(a)** the needs assessment were a service; and
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Part 4 (comprising sections 136 to 155): inserted, on 1 July 2005, by section 5 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101). *See* sections 7 to 11 of that Act for the transitional provisions.
+- Section 137: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).

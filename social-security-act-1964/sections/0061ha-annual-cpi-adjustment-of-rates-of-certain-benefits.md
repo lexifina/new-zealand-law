@@ -1,0 +1,21 @@
+# Section 61HA: Annual CPI adjustment of rates of certain benefits
+
+- **(1)** In this section, **CPI** means the consumers price index-all groups published by Statistics New Zealand.
+
+- **(2)** The rates of benefits set out in Schedules 3, 4, 6, 9, 16, 17, and 26, and in clause 1 of Schedule 22 must be adjusted, by Order in Council, as at 1April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31December 1 year before the immediately preceding 31December and the CPI for the quarter ended with the immediately preceding 31December.
+
+- **(3)** The adjustments (by any percentage movement upwards in the CPI) required under subsection (2) as at1April 2011,1April 2012, and1April 2013 must, despite subsections (1) and (2), be calculated,
+
+  - **(a)** if, and insofar as, they relate to movements during quarters that end before 29April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
+
+  - **(b)** if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the consumers price index-all groups excluding cigarettes and other tobacco products published by Statistics New Zealand.
+
+- **(4)** An adjustment under subsection (2) must not reduce the weekly amounts of benefits payable under those schedules.
+
+- **(5)** Every Order in Council made under subsection (2) comes into force or is considered to come into force on 1April of the calendar year in which it is made, and applies to benefits payable on and after that date.
+
+- **(6)** Section 61H(3) to (6) apply to every Order in Council made under subsection (2) as if that order were made under that section.
+
+## History
+
+- Section 61HA: inserted, on 27September 2010, by section15 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
