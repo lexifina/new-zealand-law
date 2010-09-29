@@ -8,5 +8,5 @@ Every credit union shall keep available for inspection (without charge) by a mem
 
 ## History
 
-- Section 132 was substituted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106). *See* section 44(6) of that Act for the transitional provisions.
-- The words statement of financial position were substituted, as from 1 October 1997, for the words balance sheet pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 132: substituted, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 132: substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

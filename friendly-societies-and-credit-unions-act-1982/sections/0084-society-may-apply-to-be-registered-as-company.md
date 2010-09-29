@@ -16,6 +16,7 @@
 
 ## History
 
-- The original subsections (1) and (4) were amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words Companies Act 1993 for the words Companies Act 1955.
-- The original subsection (3) was repealed, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- This section was substituted, as from 1 September 1996, by section 51 Co-operative Companies Act 1996 (1996 No 24). *See* clause 2 Co-operative Companies Act Commencement Order 1996 (SR 1996/211).
+- Section 84: substituted, on 1 September 1996, by section 51 of the Co-operative Companies Act 1996 (1996 No 24).
+- Section 84(1): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 84(3): repealed, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 84(4): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

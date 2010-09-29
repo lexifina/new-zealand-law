@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (1)(b) was substituted, as from 22 November 2006, by section 6 Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 104(1)(b): substituted, on 22 November 2006, by section 6 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1997, by section 17 Arbitration Act 1996 (1996 No 99) by omitting the words in the Arbitration Act 1908 or.
+- Section 80(1): amended, on 1 July 1997, by section 17 of the Arbitration Act 1996 (1996 No 99).

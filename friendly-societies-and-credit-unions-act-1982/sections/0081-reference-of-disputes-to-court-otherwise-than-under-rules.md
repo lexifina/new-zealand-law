@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was substituted, as from 1 March 1989, by section 82(2) Disputes Tribunal Act 1988 (1988 No 110).
+- Section 81(3): substituted, on 1 March 1989, by section 82(2) of the Disputes Tribunal Act 1988 (1988 No 110).

@@ -22,16 +22,6 @@ In this Act, unless the context otherwise requires,—
 
 **bank** means a person carrying on in New Zealand the business of banking; and includes the Reserve Bank of New Zealand, Post Office Bank Limited, any savings bank company under the Private Savings banks (Transfer of Undertakings) Act 1992, and any trustee bank's successor company incorporated under the Companies Act 1993
 
-> Bank: this definition was amended, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117) by substituting the words Post Office Bank Limited for the words the Post Office Savings Bank.
-
-> References to the Banking Act 1982, the Private Savings Bank Act 1983, and the Trustee Banks Act 1983 replaced earlier references to the Banking Act 1908, the Private Savings Bank Act 1964, and the Trustee Banks Act 1948.
-
-> Bank: the words person carrying on in New Zealand the business of banking were substituted, as from 30 June 1995, for the words bank within the meaning of the Banking Act 1982 pursuant to section 2(2) Banking Act Repeal Act 1995 (1995 No 32).
-
-> Bank: the words trustee bank's successor company incorporated under the Companies Act 1955 were substituted, as from 1 May 1988, for the words trustee savings bank constituted under the Trustee Banks Act 1983 pursuant to section 40(1) Trustee Bank Restructuring Act 1988 (1988 No 90). The reference to the Companies Act 1993 was in turn substituted, for the reference to the Companies Act 1955, as from the close of the 30 June 1997, pursuant to section 2(1) Companies Act Repeal Act 1993 (1993 No 126).
-
-> Bank: the words savings bank company under the Private Savings banks (Transfer of Undertakings) Act 1992 were substituted, as from 10 September 1993, for the words private savings bank constituted under the Private Savings Banks Act 1983 pursuant to section 23(1) Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
-
 **benevolent society** means a society of the kind specified in section 11(1)(b) of this Act
 
 **branch** means any number of the members of a society, under the control of a central body, having a separate fund administered by themselves or by a committee or officers appointed by themselves, and bound to contribute to a fund under the control of a central body; and includes a branch of a branch of a society
@@ -81,3 +71,12 @@ In this Act, unless the context otherwise requires,—
 **trustee company** means a trustee company within the meaning of the Trustee Companies Act 1967
 
 **working men's club** means a society of the kind specified in section 11(1)(c) of this Act.
+
+## History
+
+- Section 2 *bank*: References to the Banking Act 1982, the Private Savings Bank Act 1983, and the Trustee Banks Act 1983 replaced earlier references to the Banking Act 1908, the Private Savings Bank Act 1964, and the Trustee Banks Act 1948.
+- Section 2 *bank*: amended, on the close of 30 June 1997, pursuant to section 2(1) of the Companies Act Repeal Act 1993 (1993 No 126).
+- Section 2 *bank*: amended, on 30 June 1995, pursuant to section 2(2) of the Banking Act Repeal Act 1995 (1995 No 32).
+- Section 2 *bank*: amended, on 10 September 1993, pursuant to section 23(1) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
+- Section 2 *bank*: amended, on 1 May 1988, pursuant to section 40(1) of the Trustee Bank Restructuring Act 1988 (1988 No 90).
+- Section 2 *bank*: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).

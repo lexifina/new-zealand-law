@@ -22,5 +22,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1987, by section 25(1) Official Information Amendment Act 1987 (1987 No 8) by omitting the words Subject to subsection (2) of this section,.
-- Subsections (2) and (3) were repealed, as from 1 April 1987, by section 25(1) Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(1): amended, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(2): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 8(3): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).

@@ -12,4 +12,4 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 1 October 1988, by section 14(1) Trustee Amendment Act 1988 (1988 No 119) by substituting the words Without limiting the powers of investment contained in section 52 of this Act, invest for the word Invest.
+- Section 53(1)(b): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

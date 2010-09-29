@@ -16,4 +16,5 @@
 
 ## History
 
-- The words person subject to a property order under the Protection of Personal and Property Rights Act 1988 in subsection (1)(a) and (b) were substituted, as from 1 October 1988, for the words protected patient within the meaning of the Mental Health Act 1969 and the words protection order under the Aged and Infirm Persons Protection Act 1912, respectively, pursuant to section 117(3) Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 30(1)(a): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 30(1)(b): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).

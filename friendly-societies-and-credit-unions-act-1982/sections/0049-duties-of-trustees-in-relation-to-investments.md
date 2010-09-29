@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 October 1988, by section 14(1) Trustee Amendment Act 1988 (1988 No 119) by substituting the words Without limiting the matters to which a trustee may have regard pursuant to Part 2 of the Trustee Act 1956, in the exercise for the words In the exercise.
+- Section 49(2): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

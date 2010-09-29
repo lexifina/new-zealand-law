@@ -24,5 +24,5 @@
 
 ## History
 
-- Subsection (2)(a) was amended, as from 15 April 2004, by section 3(1) Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28) by inserting the words (unless that member or person is a trustee appointed under section 33(2)(a) of the Securities Act 1978) after the words through a member.
-- Subsection (2)(b) was amended, as from 15 April 2004, by section 3(2) Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28) by inserting the words (unless that person aggrieved or other person claiming through that person is a trustee appointed under section 33(2)(a) of the Securities Act 1978) after the words such person aggrieved.
+- Section 78(2)(a): amended, on 15 April 2004, by section 3(1) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 78(2)(b): amended, on 15 April 2004, by section 3(2) of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).

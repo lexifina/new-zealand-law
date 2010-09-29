@@ -12,4 +12,4 @@
 
 ## History
 
-- The reference to the State Sector Act 1988 in subsection (1) was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to section 88(1) State Sector Act 1988 (1988 No 20).
+- Section 4(1): amended, on 1 April 1988, pursuant to section 88(1) of the State Sector Act 1988 (1988 No 20).

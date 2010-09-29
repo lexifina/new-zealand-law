@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39) by substituting the expression section 229 for the expression section 230.
-- Subsection (2) was repealed, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39).
+- Section 155(1): amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 155(2): repealed, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).

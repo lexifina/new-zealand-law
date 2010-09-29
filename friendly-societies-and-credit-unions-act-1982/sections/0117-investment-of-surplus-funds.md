@@ -26,4 +26,4 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 October 1988, by section 14(1) Trustee Amendment Act 1988 (1988 No 119).
+- Section 117(2): substituted, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

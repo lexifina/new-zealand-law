@@ -16,4 +16,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 17 December 1985, by section 2 Friendly Societies and Credit Unions Amendment (No 2) Act 1985 (1985 No 177) by substituting the words all rank equally and be for the words be of one class all ranking equally and.
+- Section 107(1): amended, on 17 December 1985, by section 2 of the Friendly Societies and Credit Unions Amendment (No 2) Act 1985 (1985 No 177).

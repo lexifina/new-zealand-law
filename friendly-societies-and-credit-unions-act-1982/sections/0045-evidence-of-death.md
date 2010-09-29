@@ -13,6 +13,6 @@
 ## History
 
 - Section 45(1)(a): substituted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (1)(a) was substituted, as from 28 July 1997, by section 7 Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
+- Section 45(1)(a): substituted, on 28 July 1997, by section 7 of the Births, Deaths, and Marriages Registration Amendment Act 1997 (1997 No 35).
 - Section 45(1)(ab): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 45(2): amended, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).

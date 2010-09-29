@@ -8,5 +8,5 @@ Every registered society or branch shall keep available for inspection (without 
 
 ## History
 
-- Section 73 was substituted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106). *See* section 44(6) of that Act for the transitional provisions.
-- The words statement of financial position in paragraph (a) were substituted, as from 1 October 1997, for the words balance sheet pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 73: substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 73(a): substituted, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

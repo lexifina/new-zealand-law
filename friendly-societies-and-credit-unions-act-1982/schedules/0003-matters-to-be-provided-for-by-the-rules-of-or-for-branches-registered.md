@@ -23,8 +23,6 @@
 
 - **(9)** The manner in which disputes of a kind referred to in section 78(2) must be settled.
 
-> Clause 9 was substituted, as from 15 April 2004, by section 6 Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
-
 - **(10)** In the case of dividing societies, a provision for meeting all claims upon the branch existing at the time of division before any such division takes place.
 
 - **(11)** The voluntary dissolution of the branch by the consent of the central body and of at least 75 percent of the number of its members.
@@ -34,3 +32,5 @@
 - **(13)** In the case of a branch of a friendly society, the keeping of a separate account of the expenses of management and of all contributions and other money which may be applied to those expenses.
 
 - **(14)** Such other matters as may be specified by the Registrar.
+
+> Schedule 3, clause 9: substituted, on 15 April 2004, by section 6 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).

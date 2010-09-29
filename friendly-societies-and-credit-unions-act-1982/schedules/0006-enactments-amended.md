@@ -14,7 +14,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-> This Schedule was amended by omitting the following items:
+> Schedule: amended by omitting the following items:
 
 > Labour Department Act 1954: omitted as from 16 October 1989 by section 2(2) Labour Department Act Repeal Act 1989 (1989 No 82).
 

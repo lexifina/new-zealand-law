@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (4) was substituted, as from 22 November 2006, by section 7 Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 105(4): substituted, on 22 November 2006, by section 7 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

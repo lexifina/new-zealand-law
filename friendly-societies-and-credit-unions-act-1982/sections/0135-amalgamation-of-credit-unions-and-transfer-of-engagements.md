@@ -20,5 +20,5 @@
 
 ## History
 
-- Subsection (4) was substituted, as from 22 November 2006, by section 9 Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65). *See* section 13 of that Act as to the transitional provision.
-- Subsection (4A) was inserted, as from 22 November 2006, by section 9 Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65). *See* section 13 of that Act as to the transitional provision.
+- Section 135(4): substituted, on 22 November 2006, by section 9 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 135(4A): inserted, on 22 November 2006, by section 9 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

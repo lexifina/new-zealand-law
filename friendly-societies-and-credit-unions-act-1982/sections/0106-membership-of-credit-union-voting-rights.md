@@ -24,6 +24,7 @@
 
 ## History
 
-- Subsections (1) and (2) were substituted, as from 22 November 2006, by section 8 Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Subsection (3) was amended by regulation 3 Friendly Societies and Credit Unions Order 1987 (SR 1987/30) by substituting the expression $20,000 for the expression $10,000. This amount was further increased, as from 29 June 1990, by regulation 3 Friendly Societies and Credit Unions Order 1990 (SR 1990/144) by substituting the expression $30,000 for the expression $20,000.
-- Subsection (3) was further amended, as from 9 April 1998, by regulation 3 Friendly Societies and Credit Unions Order 1998 (SR 1998/41) by substituting the expression $40,000 for the expression $30,000.
+- Section 106(1): substituted, on 22 November 2006, by section 8 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 106(3): amended, on 9 April 1998, by clause 3 of the Friendly Societies and Credit Unions Order 1998 (SR 1998/41).
+- Section 106(3): amended, on 29 June 1990, by clause 3 of the Friendly Societies and Credit Unions Order 1990 (SR 1990/144).
+- Section 106(3): amended by clause 3 of the Friendly Societies and Credit Unions Order 1987 (SR 1987/30).

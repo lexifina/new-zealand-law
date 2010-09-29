@@ -6,7 +6,7 @@
 
   **total assets** means the amount shown as the value of the assets of a credit union in the latest statement of financial position of the credit union lodged with the Registrar in accordance with this Part of this Act.
 
-> Subsection (1) Total assets: the words statement of financial position were substituted, as from 1 October 1997, for the words balance sheet pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17).
+> Section 119(1): substituted, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
 
 - **(2)** Every credit union shall out of its profits, from year to year, establish and maintain a general reserve which shall not be distributed until the credit union is being wound up or is dissolved, but may be applied for the following purposes:
 

@@ -36,5 +36,5 @@
 
 ## History
 
-- Subsection (3)(e) was substituted, as from 22 November 2006, by section 12(1) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Subsection (4) was substituted, as from 22 November 2006, by section 12(2) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 143(3)(e): substituted, on 22 November 2006, by section 12(1) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 143(4): substituted, on 22 November 2006, by section 12(2) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

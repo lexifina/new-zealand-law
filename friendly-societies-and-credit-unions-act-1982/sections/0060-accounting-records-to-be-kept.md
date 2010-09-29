@@ -24,4 +24,4 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106). *See* section 44(6) of that Act for the transitional provisions.
+- Section 60(2): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

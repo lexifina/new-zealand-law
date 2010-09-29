@@ -28,5 +28,7 @@
 
 ## History
 
-- Subsection (3)(b) and (c) and subsection (4) were substituted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106). *See* section 44(6) of that Act for the transitional provisions.
-- The words statement of financial position were substituted, as from 1 October 1997, for the words balance sheet pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 127: substituted, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 127(3)(b): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 127(3)(c): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 127(4): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

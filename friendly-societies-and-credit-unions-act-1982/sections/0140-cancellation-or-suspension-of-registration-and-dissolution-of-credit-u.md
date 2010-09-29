@@ -34,5 +34,5 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 22 November 2006, by section 11 Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Subsection (1A) was inserted, as from 22 November 2006, by section 11 Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65). *See* section 13 of that Act as to the transitional provision.
+- Section 140(1): substituted, on 22 November 2006, by section 11 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 140(1A): inserted, on 22 November 2006, by section 11 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

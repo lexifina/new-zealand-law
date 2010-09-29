@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (4) was substituted, as from 1 March 1989, by section 82(2) Disputes Tribunals Act 1988 (1988 No 110) .
+- Section 93(4): substituted, on 1 March 1989, by section 82(2) of the Disputes Tribunals Act 1988 (1988 No 110) .

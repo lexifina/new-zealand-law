@@ -10,4 +10,4 @@ The Registrar may from time to time prepare, cause to be circulated, or publish,
 
 ## History
 
-- The words statements of financial position were substituted, as from 1 October 1997, for the words balance sheets pursuant to section 6(1) Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 9: amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

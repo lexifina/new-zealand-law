@@ -36,5 +36,6 @@
 
 ## History
 
-- Subsections (1) and (2) were substituted, as from 22 November 2006, by section 5 Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Subsection (4) was substituted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 102(1): substituted, on 22 November 2006, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 102(2): substituted, on 22 November 2006, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 102(4): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

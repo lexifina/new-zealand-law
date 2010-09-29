@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (4)(b) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or the Companies Act 1993, as the case may be.
+- Section 82(4)(b): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

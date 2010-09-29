@@ -20,4 +20,4 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 15 April 2004, by section 5 Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 112(1A): inserted, on 15 April 2004, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).

@@ -18,5 +18,5 @@ Subject to this Act, a society may apply for registration as a credit union unde
 
 ## History
 
-- Paragraph (a) was substituted, as from 22 November 2006, by section 4(1) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Paragraph (d) was substituted, as from 22 November 2006, by section 4(2) Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 100(a): substituted, on 22 November 2006, by section 4(1) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 100(d): substituted, on 22 November 2006, by section 4(2) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
