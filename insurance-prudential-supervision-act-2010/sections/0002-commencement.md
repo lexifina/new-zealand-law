@@ -9,3 +9,7 @@
 - **(4)** To the extent that it is not previously brought into force under subsection (3), the rest of this Act comes into force on the day that is 18 months after the date on which this Act receives the Royal assent.
 
 - **(5)** Subsection (4) is subject to subsection (2).
+
+## History
+
+- Section 2(3): section 244 brought into force, on 30 September 2010, by the Insurance (Prudential Supervision) Act Commencement Order 2010 (SR 2010/324).
