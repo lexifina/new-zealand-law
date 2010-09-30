@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 24A, 24B, 25A, 26B, and 26C were inserted, as from 15 November 2000, by section 88 Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 24B: inserted, on 15 November 2000, by section 88 of the Referenda (Postal Voting) Act 2000 (2000 No 48).

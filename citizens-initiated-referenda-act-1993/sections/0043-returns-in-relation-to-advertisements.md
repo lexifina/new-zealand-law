@@ -6,19 +6,15 @@
 
   **advertiser** means a person for whom, or at whose direction, an advertisement is published or broadcast
 
-  **appropriate official**
-
-> Appropriate official: this definition was repealed, as from 28 February 2002, by section 101(2) Electoral Amendment Act 2002 (2002 No 1).
-
   **return** means a document that—
 
   - **(a)** lists where every advertisement was published or broadcast; and
 
   - **(b)** states the cost of every advertisement.
 
-- **(1A)** Every advertiser must make a return to the Chief Electoral Officer as follows:
+- **(1A)** Every advertiser must make a return to the Electoral Commission as follows:
 
-  - **(a)** if the petition finally lapses under this Act, within 1 month after the date on which the petition finally lapses; or
+  - **(a)** if the petition finally lapses under this Act, within 1 month after the date on which the petition finally lapses; or
 
   - **(b)** if the result of the indicative referendum is notified in the *Gazette* under section 40(2), within 1 month after the date on which the result is notified; or
 
@@ -30,22 +26,24 @@
 
 - **(4)** Every person who makes, under subsection (1A), a return that is false in any material particular—
 
-  - **(a)** Is, if the person makes the return knowing that the return is false in a material particular, guilty of a corrupt practice and is liable on conviction on indictment to imprisonment for a term not exceeding one year or to a fine not exceeding $20,000, or to both; and
+  - **(a)** is, if the person makes the return knowing that the return is false in a material particular, guilty of a corrupt practice and is liable on conviction on indictment to imprisonment for a term not exceeding 1 year or to a fine not exceeding $20,000, or to both; and
 
-  - **(b)** Is, in any other case, guilty of an illegal practice, and is liable on conviction on indictment to a fine not exceeding $20,000, unless the person proves:
+  - **(b)** is, in any other case, guilty of an illegal practice, and is liable on conviction on indictment to a fine not exceeding $20,000, unless the person proves:
 
-    - **(i)** That he or she had no intention to mis-state or conceal the facts; and
+    - **(i)** that he or she had no intention to mis-state or conceal the facts; and
 
-    - **(ii)** That he or she took all reasonable steps in the circumstances to ensure that the information in the return was accurate.
+    - **(ii)** that he or she took all reasonable steps in the circumstances to ensure that the information in the return was accurate.
 
-- **(5)** Every person charged with an offence against subsection (4)(a) of this section may be convicted of an offence against subsection (4)(b) of this section.
+- **(5)** Every person charged with an offence against subsection (4)(a) may be convicted of an offence against subsection (4)(b).
 
 ## History
 
-- Section 43 was substituted, as from 6 December 1995, by section 14 Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
-- Subsection (1) was substituted, and subsection (1A) inserted, as from 15 November 2000, by section 93(1) Referenda (Postal Voting) Act 2000 (2000 No 48).
-- Subsection (1A) was amended, as from 28 February 2002, by section 101(2) Electoral Amendment Act 2002 (2002 No 1) by substituting the words Chief Electoral Officer for the words appropriate official.
-- Subsection (1A)(b) was amended, as from 28 February 2002, by section 101(2) Electoral Amendment Act 2002 (2002 No 1) by substituting the expression section 40(2) for the expression section 40(3)(a).
-- Subsection (2) was repealed, as from 15 November 2000, by section 93(1) Referenda (Postal Voting) Act 2000 (2000 No 48).
-- Subsection (3) was amended, as from 15 November 2000, by section 93(2) Referenda (Postal Voting) Act 2000 (2000 No 48) by substituting the expression subsection (1A) for the expression subsection (1) of this section.
-- Subsection (4) was amended, as from 15 November 2000, by section 93(3) Referenda (Postal Voting) Act 2000 (2000 No 48) by substituting the expression subsection (1A) for the expression subsection (1) of this section.
+- Section 43: substituted, on 6 December 1995, by section 14 of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
+- Section 43(1): substituted, on 15 November 2000, by section 93(1) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 43(1)*appropriate official*: repealed, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 43(1A): inserted, on 15 November 2000, by section 93(1) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 43(1A): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 43(1A)(b): amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 43(2): repealed, on 15 November 2000, by section 93(1) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 43(3): amended, on 15 November 2000, by section 93(2) of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 43(4): amended, on 15 November 2000, by section 93(3) of the Referenda (Postal Voting) Act 2000 (2000 No 48).

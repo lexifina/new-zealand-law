@@ -8,4 +8,4 @@ The person complained of is a respondent to the application if the person is—
 
 ## History
 
-- Sections 48 to 51 were substituted, as from 15 November 2000, by section 97 Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 50: substituted, on 15 November 2000, by section 97 of the Referenda (Postal Voting) Act 2000 (2000 No 48).

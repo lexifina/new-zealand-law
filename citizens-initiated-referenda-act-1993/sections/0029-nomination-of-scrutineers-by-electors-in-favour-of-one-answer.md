@@ -4,4 +4,4 @@ Any 10 or more electors who are in favour of one answer to the question may, by 
 
 ## History
 
-- Section 29 was amended, as from 28 February 2002, by section 101(2) Electoral Amendment Act 2002 (2002 No 1) by substituting the words 1 or more scrutineers to act at each polling place for the words one scrutineer to act at each polling booth.
+- Section 29: amended, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).

@@ -4,14 +4,14 @@
 
 - **(2)** The proposal shall be accompanied by—
 
-  - **(a)** A draft of the proposed indicative referendum petition; and
+  - **(a)** a draft of the proposed indicative referendum petition; and
 
-  - **(b)** The prescribed fee.
+  - **(b)** the prescribed fee.
 
 - **(3)** The proposal shall clearly state—
 
-  - **(a)** The name of the proposer; and
+  - **(a)** the name of the proposer; and
 
-  - **(b)** An address in New Zealand at which the proposer or a representative of the proposer can be contacted; and
+  - **(b)** an address in New Zealand at which the proposer or a representative of the proposer can be contacted; and
 
-  - **(c)** Where a representative of the proposer is the person to be contacted, the name of that representative.
+  - **(c)** where a representative of the proposer is the person to be contacted, the name of that representative.

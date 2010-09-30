@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 46 was repealed, as from 6 December 1995, by section 15 Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
+- Section 46: repealed, on 6 December 1995, by section 15 of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).

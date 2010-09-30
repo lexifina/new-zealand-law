@@ -4,7 +4,7 @@
 
 - **(2)** No person, except for some purpose authorised by law, shall—
 
-  - **(a)** Interfere with or attempt to interfere with a voter when marking his or her vote:
+  - **(a)** interfere with or attempt to interfere with a voter when marking his or her vote:
 
   - **(b)** attempt to obtain in a polling place information as to the answer for which a voter in the polling place is about to vote or has voted:
 
@@ -16,5 +16,6 @@
 
 ## History
 
-- Sections 40A and 40B were inserted, as from 6 December 1995, by section 11 Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
-- Subsections (2)(b) and (2)(c) were substituted, as from 28 February 2002, by section 101(2) Electoral Amendment Act 2002 (2002 No 1).
+- Section 40A: inserted, on 6 December 1995, by section 11 of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
+- Section 40A(2)(b): substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 40A(2)(c): substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).

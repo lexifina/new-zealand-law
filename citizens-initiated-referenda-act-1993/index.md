@@ -9,7 +9,7 @@
 
 ### Part 1: Indicative referendum petition
 
-> This heading was substituted for the previous heading *Indicative referendum petition*, as from 15 November 2000, by section 84 Referenda (Postal Voting) Act 2000 (2000 No 48).
+> Heading: substituted, on 15 November 2000, by section 84 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
 - [Section 3: Indicative referendum petition](sections/0003-indicative-referendum-petition.md)
 - [Section 4: Prohibitions](sections/0004-prohibitions.md)
@@ -38,7 +38,7 @@
 
 ### Part 2: Indicative referendum
 
-> This heading was substituted for the previous heading *Indicative Referendum*, as from 15 November 2000, by section 87 Referenda (Postal Voting) Act 2000 (2000 No 48).
+> Heading: substituted, on 15 November 2000, by section 87 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
 - [Section 24: Application of Electoral Act 1993 to indicative referendum not conducted by postal voting](sections/0024-application-of-electoral-act-1993-to-indicative-referendum-not-conduct.md)
 - [Section 24A: Application of Electoral Act 1993 to indicative referendum conducted by postal voting](sections/0024a-application-of-electoral-act-1993-to-indicative-referendum-conducted-b.md)
@@ -69,21 +69,26 @@
 
 ### Part 3: Publicity
 
-> This heading was substituted for the previous heading *Publicity*, as from 15 November 2000, by section 91 Referenda (Postal Voting) Act 2000 (2000 No 48).
+> Heading: substituted, on 15 November 2000, by section 91 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
 - [Section 41: Publicity for indicative referendum](sections/0041-publicity-for-indicative-referendum.md)
 - [Section 42: Limits on expenditure](sections/0042-limits-on-expenditure.md)
 - [Section 43: Returns in relation to advertisements](sections/0043-returns-in-relation-to-advertisements.md)
-- [Section 44: Duty of Chief Electoral Officer](sections/0044-duty-of-chief-electoral-officer.md)
+- [Section 44: Duty of Electoral Commission](sections/0044-duty-of-electoral-commission.md)
 - [Section 45: Return to be open for public inspection](sections/0045-return-to-be-open-for-public-inspection.md)
 - [Section 46: Transmission of copy of return to Chief Electoral Officer](sections/0046-transmission-of-copy-of-return-to-chief-electoral-officer.md) *(repealed)*
 
 ### Part 4: Application for inquiry into conduct of indicative referendum
 
-> This heading was substituted for the previous heading *Petition for Inquiry*, as from 15 November 2000, by section 96 Referenda (Postal Voting) Act 2000 (2000 No 48).
+> Heading: substituted, on 15 November 2000, by section 96 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
+> Heading: inserted, on 15 November 2000, by section 97 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
-*Petition for inquiry*
+> Heading: inserted, on 15 November 2000, by section 97 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+
+> Heading: inserted, on 15 November 2000, by section 97 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
+
+> Heading: inserted, on 15 November 2000, by section 97 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
 - [Section 47: Sections of Electoral Act 1993 applied](sections/0047-sections-of-electoral-act-1993-applied.md)
 
@@ -107,12 +112,12 @@
 
 *Court's decision*
 
-- [Section 51F: Decision of Court as to result of indicative referendum](sections/0051f-decision-of-court-as-to-result-of-indicative-referendum.md)
+- [Section 51F: Decision of court as to result of indicative referendum](sections/0051f-decision-of-court-as-to-result-of-indicative-referendum.md)
 - [Section 51G: Fresh indicative referendum](sections/0051g-fresh-indicative-referendum.md)
 
 ### Part 5: Offences
 
-> This heading was substituted for the previous heading *Offences*, as from 15 November 2000, by section 98 Referenda (Postal Voting) Act 2000 (2000 No 48).
+> Heading: substituted on 15 November 2000, by section 98 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
 - [Section 52: Interfering with or influencing voters](sections/0052-interfering-with-or-influencing-voters.md)
 - [Section 53: Power to remove statements, names, emblems, slogans, or logos](sections/0053-power-to-remove-statements-names-emblems-slogans-or-logos.md)
@@ -122,7 +127,7 @@
 
 ### Part 6: Miscellaneous provisions
 
-> This heading was substituted for the previous heading *Miscellaneous Provisions*, as from 15 November 2000, by section 99 Referenda (Postal Voting) Act 2000 (2000 No 48).
+> Heading: substituted, on 15 November 2000, by section 99 of the Referenda (Postal Voting) Act 2000 (2000 No 48).
 
 - [Section 55: Two or more referenda](sections/0055-two-or-more-referenda.md)
 - [Section 56: Appropriation](sections/0056-appropriation.md)

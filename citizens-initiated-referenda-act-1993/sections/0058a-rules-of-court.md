@@ -4,4 +4,4 @@ Rules of court may be made in the manner prescribed in the Judicature Act 1908 f
 
 ## History
 
-- Section 58A was inserted, as from 15 November 2000, by section 101 Referenda (Postal Voting) Act 2000 (2000 No 48).
+- Section 58A: inserted, on 15 November 2000, by section 101 of the Referenda (Postal Voting) Act 2000 (2000 No 48).

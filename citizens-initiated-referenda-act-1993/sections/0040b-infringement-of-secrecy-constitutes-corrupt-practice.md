@@ -4,4 +4,4 @@ Every person is guilty of a corrupt practice within the meaning of the Electoral
 
 ## History
 
-- Sections 40A and 40B were inserted, as from 6 December 1995, by section 11 Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
+- Section 40B: inserted, on 6 December 1995, by section 11 of the Citizens Initiated Referenda Amendment Act 1995 (1995 No 62).
