@@ -94,10 +94,13 @@ If section RD 67(a) applies, the amount of tax is determined by applying the rel
 
 | Row | ESCT rate threshold amount | Tax rate |
 | --- | --- | --- |
-| 1 | $0 – $16,800 | 0.125 |
-| 2 | $16,801 – $57,600 | 0.210 |
-| 3 | $57,601 upwards | 0.330 |
+| 1 | $0 – $16,800 | 0.105 |
+| 2 | $16,801 – $57,600 | 0.175 |
+| 3 | $57,601 – $84,000 | 0.300 |
+| 4 | $84,001 upwards | 0.330 |
 | How to use this table:Find the range in the second column for the last dollar of the amount of salary or wages under section RD 69(1), and apply the relevant rate in the third column. |  |  |
+
+> Schedule 1 Part D table 1: substituted, on 1 October 2010, by section 31 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 Part D table 1: substituted, on 1 April 2009, by section 12(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
@@ -119,46 +122,51 @@ If section RD 67(b) applies, the amount of tax is determined by applying the rat
 
 If clause 4 does not apply does not apply, the payment rate for a payment of resident passive income that consists of interest is set out in table 2.
 
-| *Table 2* |  |  |  |  |
+| Row | Conditions | Payment rate |  |  |
 | --- | --- | --- | --- | --- |
-| *Row* | *Conditions* | *Payment rate* |  |  |
-| 1 | The payer of the interest has not been supplied with the tax file number of the person who is paid the interest. | 0.380 |  |  |
+| 1 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.330 |  |  |
 |  |  |  |  |  |
-| 2 | For a person who opens a new account after 31 March 2010 the payer of the interest— |  |  |  |
-|  | (a) |  | has been supplied with the tax file number of the person; and |  |
-|  | (b) |  | has not received a payment rate election from the person. | 0.380 |
-| 3 | For a person who chooses the payment rate of 0.380, the payer of the interest— |  |  |  |
-|  | (a) |  | has been supplied with the tax file number of the person; and |  |
-|  | (b) |  | has received a payment rate election from the person. | 0.380 |
-| 3B | For a person who chooses the payment rate of 0.390 before 1 April 2010, the payer of the interest— |  |  |  |
-|  | (a) |  | has been supplied with the tax file number of the person; and |  |
-|  | (b) |  | has received a payment rate election from the person. | 0.380 |
-| 4 | For a person who chooses the payment rate of 0.330, the payer of the interest— |  |  |  |
-|  | (a) |  | has been supplied with the tax file number of the person; and |  |
-|  | (b) |  | has received a payment rate election from the person. | 0.330 |
-| 5 | For a person in relation to whom RWT is withheld at the payment rate of 0.195 before 1 April 2010, the payer of the interest— |  |  |  |
-|  | (a) |  | has been supplied with the tax file number of the person; and |  |
-|  | (b) |  | has not received a payment rate election from the person. | 0.210 |
-| 6 | For a person who chooses the payment rate of 0.210, the payer of the interest— |  |  |  |
-|  | (a) |  | has been supplied with the tax file number of the person; and |  |
-|  | (b) |  | has received a payment rate election from the person. | 0.210 |
-| 7 | For a person other than a trustee who chooses the payment rate of 0.125 and has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less, the payer of the interest— |  |  |  |
-|  | (a) |  | has been supplied with the tax file number of the person; and |  |
-|  | (b) |  | has received a payment rate election from the person. | 0.125 |
-| 8 | For a person— |  |  |  |
-|  | (a) | who— |  |  |
-|  |  | (i) | receives interest as a trustee of a testamentary trust to which section HC 37 applies; and |  |
-|  |  | (ii) | chooses the payment rate of 0.125; and |  |
-|  | (b) | in relation to whom, the payer of the interest— |  |  |
-|  |  | (i) | has been supplied with the tax file number of the person; and |  |
-|  |  | (ii) | has received a payment rate election from the person. | 0.125 |
-| *How to use this table* |  |  |  |  |
-| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
-|  |  |  |  |  |
+| 2 | The payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of a person who opens a new account after 31 March 2010 and who is paid the interest; and |  |
+|  | (b) |  | has not received a payment rate election from the recipient of the interest: |  |
+|  | (c) |  | is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994. | 0.330 |
+| 3 | The payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) |  | has received a payment rate election from the recipient of the interest–– |  |
+|  |  | (i) | before 1 October 2010, choosing the 0.390 or 0.380 payment rate, and the payer is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
+|  |  | (ii) | on or after 1 October 2010, choosing the 0.330 payment rate. | 0.330 |
+| 4 | The payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) |  | has received a payment rate election from the recipient of the interest–– |  |
+|  |  | (i) | before 1 October 2010, choosing the 0.330 payment rate, and the payer is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
+|  |  | (ii) | on or after 1 October 2010, choosing the 0.300 payment rate. | 0.300 |
+| 5 | The payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of a person who has not opened a new account after 31 March 2010 and who is paid the interest; and |  |
+|  | (b) |  | has not received a payment rate election from the recipient of the interest; and |  |
+|  | (c) |  | is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994. | 0.175 |
+| 6 | The payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of a person who is paid the interest; and |  |
+|  | (b) |  | has received a payment rate election from the recipient of the interest–– |  |
+|  |  | (i) | before 1 October 2010, choosing the 0.195 or 0.210 payment rate, and the payer is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
+|  |  | (ii) | on or after 1 October 2010, choosing the 0.175 payment rate. | 0.175 |
+| 7 | The payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of a person, other than a trustee, who is paid the interest; and |  |
+|  | (b) |  | has received a payment rate election from the recipient of the interest–– |  |
+|  |  | (i) | before 1 October 2010, choosing the 0.125 payment rate, and the payer is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
+|  |  | (ii) | on or after 1 October 2010, choosing the 0.105 payment rate; and |  |
+|  | (c) |  | the recipient has a reasonable expectation at the time of the election that their income for the income year will be $14,000 or less. | 0.105 |
+| 8 | The payer of the interest— |  |  |  |
+|  | (a) |  | has been supplied with the tax file number of a person who is paid the interest as a trustee of a testamentary trust to which section HC 37 applies; and |  |
+|  | (b) |  | has received a payment rate election from the recipient of the interest–– |  |
+|  |  | (i) | before 1 October 2010, choosing the 0.125 payment rate, and the payer of the interest is not required to use a rate notified by the Commissioner under section 25A of the Tax Administration Act 1994: |  |
+|  |  | (ii) | on or after 1 October 2010, choosing the 0.105 payment rate. | 0.105 |
+| How to use this table:Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
 
 > Schedule 1 Part D clause 3: amended (with effect on 1 April 2008), on 7 December 2009, by section 122(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Schedule 1 Part D clause 3: amended (with effect from 1 April 2008), on 29 May 2008, by section 50(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+
+> Schedule 1 Part D table 2: substituted, on 1 October 2010, by section 32 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 Part D table 2: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -179,11 +187,11 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 |  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
 |  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.33 |  |
 | 3 | The payer of the interest— |  |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
-|  | (b) | either— |  |  |
-|  |  | (i) | has received a payment rate election from the recipient of the interest, choosing the 0.38 payment rate; or |  |
-|  |  | (ii) | has received a payment rate election from the recipient of the interest, choosing the 0.39 payment rate before 1 April 2010. | 0.38 |
-| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.38 |  |  |
+|  | (a) | has been supplied with the tax file number of a person who is paid interest; and |  |  |
+|  | (b) | has received a payment rate election from the recipient of the interest,–– |  |  |
+|  |  | (i) | on or after 1 October 2010, choosing the 0.33 payment rate: |  |
+|  |  | (ii) | before 1 October 2010, choosing the 0.39 or 0.38 payment rate. | 0.33 |
+| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.33 |  |  |
 | *How to use this table* |  |  |  |  |
 | Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
 |  |  |  |  |  |
@@ -194,9 +202,9 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 
 > Schedule 1 Part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by section 120(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 1 Part D table 3 row 3(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+> Schedule 1 Part D table 3 row 3: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 1 Part D table 3 row 4: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+> Schedule 1 Part D table 3 row 4: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 5: Dividends and replacement payments
 
@@ -213,7 +221,7 @@ The payment rate for a payment of resident passive income that consists of a tax
 | 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.38 payment rate in row 2. | 0.195 |  |
 | 2 | The Maori authority: |  |  |
 |  | (a) | makes a taxable Maori authority distribution that is more than $200; and |  |
-|  | (b) | does not have a record of the tax file number of the member to whom the distribution is made. | 0.380 |
+|  | (b) | does not have a record of the tax file number of the member to whom the distribution is made. | 0.33 |
 
 | *How to use this table* |
 | --- |
@@ -222,6 +230,8 @@ The payment rate for a payment of resident passive income that consists of a tax
 > Schedule 1 Part D clause 6: amended (with effect on 1 April 2008), on 7 December 2009, by section 122(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Schedule 1 Part D table 4 row 1: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(5)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+> Schedule 1 Part D table 4 row 2: amended, on 1 October 2010, by section 34 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 Part D table 4 row 2: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(5)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -233,24 +243,24 @@ The payment rate for a payment of resident passive income that consists of a tax
 
 The payment rate for an amount of a retirement scheme contribution made by a retirement scheme contributor for a person is set out in table 5.
 
-| *Table 5* |  |  |  |
+| Row | Conditions | Payment rate |  |
 | --- | --- | --- | --- |
-| *Row* | *Conditions* | *Payment rate* |  |
 | 1 | The person responsible for withholding RSCT— |  |  |
-|  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 12.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
-|  | (b) | has been supplied with the tax file number of the person. | 0.125 |
-| 2 | The person is a non-resident and a distribution of no more than $200 is made to them by a retirement scheme contributor that is a Maori authority. | 0.125 |  |
+|  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 12.5 or 10.5 cents in the dollar is the person's retirement scheme prescribed rate; and |  |
+|  | (b) | has been supplied with the tax file number of the person. | 0.105 |
+| 2 | The person is a non-resident and a distribution of no more than $200 is made to them by a retirement scheme contributor that is a Maori authority. | 0.105 |  |
 | 3 | The person responsible for withholding RSCT— |  |  |
-|  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 21 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
-|  | (b) | has been supplied with the tax file number of the person. | 0.210 |
+|  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 21 or 17.5 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
+|  | (b) | has been supplied with the tax file number of the person. | 0.175 |
 | 4 | The person responsible for withholding RSCT— |  |  |
-|  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 33 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
-|  | (b) | has been supplied with the tax file number of the person. | 0.330 |
-| 5 | When none of rows 1 to 4 apply. | 0.380 |  |
-| *How to use this table* |  |  |  |
-| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |
+|  | (a) | has been notified under section 28C of the Tax Administration Act 1994 that 33 or 30 cents in the dollar is equal to or greater than the person's retirement scheme prescribed rate; and |  |
+|  | (b) | has been supplied with the tax file number of the person. | 0.300 |
+| 5 | When none of rows 1 to 4 apply. | 0.330 |  |
+| How to use this table:Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |
 
 > Schedule 1 Part D clause 7: added, on 1 April 2008, by section 554(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 1 Part D table 5: substituted, on 1 October 2010, by section 35 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 Part D table 5: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 

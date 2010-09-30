@@ -24,7 +24,7 @@
 ### Relationships and modification of standard method
 
 - **(4)** Subsections (5) to (7) override subsection (3).
-  Sections RZ 3 and RZ 5B (which relate to tax rate changes) modify subsections (2) and (3).
+  Section RZ 3 (Standard method: 2010–11 to 2012–13 income years) modifies subsections (2) and (3).
 
 ### Estimation method
 
@@ -48,4 +48,5 @@
 
 ## History
 
+- Section RC 5(4): amended, on 1 October 2010, by section 25 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 5(4): amended, on 1 October 2008, by section 39 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

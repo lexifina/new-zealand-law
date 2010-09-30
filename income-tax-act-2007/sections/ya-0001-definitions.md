@@ -3557,7 +3557,15 @@ Australian wine producer rebate) for the purposes of that section
 
 **new business** is defined in section EY 29 (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
 
-**new personal tax rate person** means a person whose basic rate of income tax is calculated under schedule 1, part A, clause 1 for the 2008–09 income year or a later income year
+**new company tax rate person**,––
+
+- **(a)** means a person who uses a 28% basic tax rate for the 2011–12 income year or later income years:
+
+- **(b)** includes, for the purposes of subpart OZ (Terminating provisions), a multi-rate PIE:
+
+- **(c)** does not include, for the purposes of subpart RZ (Terminating provisions), a multi-rate PIE
+
+**new personal tax rate person** means a person whose basic rate of income tax is calculated under schedule 1, part A, clause 1 for the 2010–11 income year or a later income year
 
 **new reporting standard** is defined in section DB 35 (Some definitions) for the purposes of section DB 34 (Research or development)
 
@@ -3567,11 +3575,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** paid by the Government of New Zealand to a person in relation to an emergency event
 
-**new tax rate person**,—
-
-- **(a)** means a person who uses a 30% basic tax rate for 2008–09 and later income years:
-
-- **(b)** includes a multi-rate PIE
+**new tax rate person**
 
 **New Zealand** includes—
 
@@ -3797,7 +3801,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **notice period** is defined in section FM 38(6) (Notice requirements on forming or joining consolidated group) for the purposes of that section
 
-**notified investor rate**, for a multi-rate PIE and an investor, means an investor rate notified under section HM 60 (Notified rates)
+**notified investor rate**, for a multi-rate PIE and an investor, means an investor rate notified under section HM 60 (Notified investor rates) or a notified investor rate under section HM 58 (Transition of rate for certain investors)
 
 **notify** means to give notice
 
@@ -3843,7 +3847,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **offshore permit area** is defined in section CW 57 (Non-resident company involved in exploration and development activities) for the purposes of that section
 
-**old company tax rate** means a 33% basic tax rate applying before the 2008–09 income year
+**old company tax rate** means a 30% basic tax rate applying before the 2008–09 income year
 
 **old financial arrangements rules** means—
 
@@ -6247,11 +6251,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *net family scheme income*: amended, on 1 April 2008, by section 550(30) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *net mining loss*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(14) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *new business*: inserted, on 1 July 2010, by section 557(124) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *new company tax rate person*: inserted, on 1 October 2010, by section 30(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 *new personal tax rate person*: substituted, on 1 October 2010, by section 30(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *new personal tax rate person*: inserted (with effect from 1 April 2008), on 29 May 2008, by section 48(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 *new reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(15) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *new start grant*: substituted, on 6 October 2009, by section 557(125) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *new tax rate person*: inserted, on 1 April 2008, by section 550(31) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *new tax rate person* paragraph (b): amended, on 1 April 2010, by section 557(126) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *new tax rate person*: repealed, on 1 October 2010, by section 30(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *New Zealand emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(127) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *New Zealand partnership*: inserted, on 1 April 2008, by section 23(10) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *New Zealand unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(127) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6270,6 +6275,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *non-resident entertainer* paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(134) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *non-resident seasonal worker*: inserted, on 6 October 2009, by section 557(135) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *notified investor rate*: inserted, on 1 April 2010, by section 557(136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *notified investor rate*: amended, on 1 October 2010, by section 30(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *novelty*: inserted, on 1 April 2008, by section 550(34) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *NZIAS 2*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *NZIAS 8*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6280,6 +6286,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *NZIAS 41*: inserted, on 1 April 2008, by section 550(35) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *offshore development*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(138) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *old company tax rate*: inserted, on 1 April 2008, by section 550(36) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *old company tax rate*: amended, on 1 October 2010, by section 30(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *old reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(16) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *onshore development*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(139) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *operating lease*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(140) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

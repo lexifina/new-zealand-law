@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 26 September 2010.
+The eprint incorporates all the amendments to the Act as at 1 October 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -25,11 +25,11 @@ For more information about eprints and officialisation, please *see* http://www.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 5–11, 14, 15, 17–67, 70, 72(3), (4), 73–87, 89–93, 95, 97–110, 112, 113, 115, 116, 117(2), (4)-(15), (18)-(26), (28), (29), (31), (33)-(35), 118–124
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 5–11, 14, 15, 17–67, 69–87, 89–93, 95, 97–113, 115, 116, 117(2), (4)-(15), (18)-(26), (28), (29), (31), (33)-(35), 118–124
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): section 7
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): 59(1), 60(1), 61(1), 62(1), 63(1), 64(1), 65(1), 66(1), 67(1), 68(1), 69(1), 70(1), 71(1), 72(1), 75, 76, 77(1)-(3), 78, 79, 80, 81(1), (2), 84, 92, 94, 96(2)-(4)
+Taxation (Budget Measures) Act 2010 (2010 No 27): sections 4–40 59(1), 60(1), 61(1), 62(1), 63(1), 64(1), 65(1), 66(1), 67(1), 68(1), 69(1), 70(1), 71(1), 72(1), 75, 76, 77(1)-(3), 78, 79, 80, 81(1), (2), 84, 92, 94, 96(2)-(4)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 

@@ -12,7 +12,7 @@
 
     - **(i)** was 1 to which section OZ 8 applied; or
 
-    - **(ii)** has a ratio of 33/67, for a reason other than the application of section OZ 8.
+    - **(ii)** has a ratio of 30/70, for a reason other than the application of section OZ 8.
 
 ### When ratio treated as same as ratio for benchmark dividend
 
@@ -24,10 +24,12 @@
 
   - **(a)** in the case of a benchmark dividend described in subsection (1)(c)(i), section OZ 8 does not apply to the later dividend through the lack of a relevant credit balance described in section OZ 8 (1)(b):
 
-  - **(b)** in the case of a benchmark dividend described in subsection (1)(c)(ii), the later dividend has a ratio of 30/70.
+  - **(b)** in the case of a benchmark dividend described in subsection (1)(c)(ii), the later dividend has a ratio of 28/72.
 
 *Defined in this Act: benchmark dividend, company, dividend, FDP ratio, imputation ratio, transitional period*
 
 ## History
 
 - Section OZ 9: added, on 1 April 2008, by section 520 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OZ 9(1)(c)(ii): amended, on 1 October 2010, by section 16(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 9(3)(b): amended, on 1 October 2010, by section 16(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

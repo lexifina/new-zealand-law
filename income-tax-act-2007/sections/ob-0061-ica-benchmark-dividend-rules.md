@@ -22,6 +22,7 @@
 ### Same imputation ratio
 
 - **(4)** The imputation ratio of a dividend paid after the benchmark dividend must be the same as the imputation ratio of the benchmark dividend.
+  This subsection is modified by section OZ 9 (Benchmark dividends: ratio change).
 
 ### Breach of imputation ratio
 
@@ -50,5 +51,6 @@
 
 ## History
 
+- Section OB 61(4): amended, on 1 October 2010, by section 12 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OB 61(7) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 397(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 61(7): repealed (with effect on 1 April 2008), on 6 October 2009, by section 397(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

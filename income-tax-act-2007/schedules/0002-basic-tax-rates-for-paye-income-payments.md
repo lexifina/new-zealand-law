@@ -42,21 +42,29 @@ If an employee’s tax code under section 24B(3) of the Tax Administration Act 1
 
 ## 4: S tax code
 
-If an employee has notified their employer that the employee’s tax code is S under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.21 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is S under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.175 for each dollar of the payment.
+
+> Schedule 2 Part A clause 4: amended, on 1 October 2010, by section 36(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 5: SH tax code
 
-If an employee has notified their employer that the employee’s tax code is SH under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.33 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is SH under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.300 for each dollar of the payment.
+
+> Schedule 2 Part A clause 5: amended, on 1 October 2010, by section 36(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 6: ST tax code
 
-If an employee has notified their employer that the employee’s tax code is ST under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.38 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is ST under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.330 for each dollar of the payment.
+
+> Schedule 2 Part A clause 6: amended, on 1 October 2010, by section 36(c) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 2 Part A clause 6: amended, on 1 April 2009, by section 13(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 ## 7: CAE or EDW tax code
 
-If an employee has notified their employer that the employee’s tax code is CAE or EDW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural worker or an election day worker (as applicable) is set by applying the rate of 0.21 for each dollar of the payment.
+If an employee has notified their employer that the employee’s tax code is CAE or EDW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a casual agricultural worker or an election day worker (as applicable) is set by applying the rate of 0.175 for each dollar of the payment.
+
+> Schedule 2 Part A clause 7: amended, on 1 October 2010, by section 36(d) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 8: NSW tax code
 
@@ -66,20 +74,22 @@ If an employee has notified their employer that the employee's tax code is NSW u
 
 ## 9: “SB” tax code
 
-If an employee has notified their employer that the employee's tax code is “SB” under section 24B(3)(bb) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.125 for each dollar of the payment.
+If an employee has notified their employer that the employee's tax code is “SB” under section 24B(3)(bb) of the Tax Administration Act 1994, the basic tax rate amount for a payment of secondary employment earnings is set by applying the rate of 0.105 for each dollar of the payment.
 
 > Schedule 2 Part A clause 9: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 123(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
+> Schedule 2 Part A clause 9: amended, on 1 October 2010, by section 36(e) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
 ### Part B: Extra pays
 
-| *Table 1* |  |  |
+| Row | Condition | Tax rate |
 | --- | --- | --- |
-| *Row* | *Condition* | *Payment rate* |
-| 1 | Section RD 17(2)(a) applies and the sum is $14,000 or less. | 0.125 |
-| 2 | Section RD 10(2)(a) or RD 17(2)(b) applies. | 0.210 |
-| 3 | Section RD 10(2)(b) or RD 17(2)(c) applies. | 0.330 |
-| 4 | Section RD 10(2)(c) or RD 17(2)(d) applies. | 0.380 |
-| *How to use this table* |  |  |
-| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |
+| 1 | Section RD 17(2)(a) applies and the sum is $14,000 or less. | 0.105 |
+| 2 | Section RD 10(2)(a) or RD 17(2)(b) applies. | 0.175 |
+| 3 | Section RD 10(2)(b) or RD 17(2)(c) applies. | 0.300 |
+| 4 | Section RD 10(2)(c) or RD 17(2)(d) applies. | 0.330 |
+| How to use this table:Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |
+
+> Schedule 2 Part B table 1: substituted, on 1 October 2010, by section 37 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 2 Part B table 1: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 123(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

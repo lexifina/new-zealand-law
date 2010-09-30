@@ -29,9 +29,9 @@
 
   - **(a)** *rate* is—
 
-    - **(i)** the tax rate under section HM 60 relating to the investor for the period; or
+    - **(i)** the tax rate under section HM 58 or HM 60, as applicable, that relates to the investor for each day for the period; or
 
-    - **(ii)** 30%, if the PIE is treated as the sole investor under section HM 37:
+    - **(ii)** 28%, if the PIE is treated as the sole investor under section HM 37:
 
   - **(b)** *amount* is the amount calculated under sections HM 36(1) and (2) and HM 37, as applicable, for the investor.
 
@@ -46,3 +46,5 @@
 ## History
 
 - Section HM 47: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 47(4)(a)(i): amended, on 1 October 2010, by section 6(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section HM 47(4)(a)(ii): amended, on 1 October 2010, by section 6(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

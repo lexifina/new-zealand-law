@@ -3251,6 +3251,7 @@
 
 - [Section HM 41: Options for calculation and payment of tax](sections/hm-0041-options-for-calculation-and-payment-of-tax.md)
 - [Section HM 42: Exit calculation option](sections/hm-0042-exit-calculation-option.md)
+- [Section HM 42B: Part-year tax calculations for PIEs under the exit calculation option for the 2010–11 tax year](sections/hm-0042b-part-year-tax-calculations-for-pies-under-the-exit-calculation-option.md)
 - [Section HM 43: Quarterly calculation option](sections/hm-0043-quarterly-calculation-option.md)
 - [Section HM 44: Provisional tax calculation option](sections/hm-0044-provisional-tax-calculation-option.md)
 - [Section HM 45: Voluntary payments](sections/hm-0045-voluntary-payments.md)
@@ -3275,7 +3276,7 @@
 
 - [Section HM 56: Prescribed investor rates: schedular rates](sections/hm-0056-prescribed-investor-rates-schedular-rates.md)
 - [Section HM 57: Prescribed investor rates for certain investors: 0%](sections/hm-0057-prescribed-investor-rates-for-certain-investors-0.md)
-- [Section HM 58: Transitional rate for certain investors](sections/hm-0058-transitional-rate-for-certain-investors.md)
+- [Section HM 58: Transition of rate for certain investors](sections/hm-0058-transition-of-rate-for-certain-investors.md)
 - [Section HM 59: Prescribed investor rates for certain investors: 0%](sections/hm-0059-prescribed-investor-rates-for-certain-investors-0.md) *(repealed)*
 - [Section HM 60: Notified investor rates](sections/hm-0060-notified-investor-rates.md)
 - [Section HM 61: Certain exiting investors zero-rated](sections/hm-0061-certain-exiting-investors-zero-rated.md)
@@ -5289,11 +5290,11 @@
 
 - [Section RZ 1: Certain elections to become person with provisional tax liability](sections/rz-0001-certain-elections-to-become-person-with-provisional-tax-liability.md)
 - [Section RZ 2: Amount of provisional tax based on 1997–98 or earlier tax year](sections/rz-0002-amount-of-provisional-tax-based-on-199798-or-earlier-tax-year.md)
-- [Section RZ 3: Standard method: 2008–09 and 2009–10 income years](sections/rz-0003-standard-method-200809-and-200910-income-years.md)
-- [Section RZ 4: GST ratio method: 2008–09 and 2009–10 income years](sections/rz-0004-gst-ratio-method-200809-and-200910-income-years.md)
-- [Section RZ 5: Calculating amounts under standard method: 2008–09 and 2009–10 income years](sections/rz-0005-calculating-amounts-under-standard-method-200809-and-200910-income-yea.md)
-- [Section RZ 5B: Standard method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005b-standard-method-new-personal-tax-rate-persons-from-1-october-2008-to-e.md)
-- [Section RZ 5C: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005c-gst-ratio-method-new-personal-tax-rate-persons-from-1-october-2008-to.md)
+- [Section RZ 3: Standard method: 2010–11 to 2012–13 income years](sections/rz-0003-standard-method-201011-to-201213-income-years.md)
+- [Section RZ 4: GST ratio method: 2010–11 to 2013–14 income years](sections/rz-0004-gst-ratio-method-201011-to-201314-income-years.md)
+- [Section RZ 5: Calculating amounts under standard method: 2010–11 to 2012–13 income years](sections/rz-0005-calculating-amounts-under-standard-method-201011-to-201213-income-year.md)
+- [Section RZ 5B: Standard method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005b-standard-method-new-personal-tax-rate-persons-from-1-october-2008-to-e.md) *(repealed)*
+- [Section RZ 5C: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005c-gst-ratio-method-new-personal-tax-rate-persons-from-1-october-2008-to.md) *(repealed)*
 
 *Refunds*
 

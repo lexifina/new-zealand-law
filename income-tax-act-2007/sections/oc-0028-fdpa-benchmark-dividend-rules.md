@@ -20,6 +20,7 @@
 ### Same FDP ratio
 
 - **(4)** The FDP ratio of a dividend paid after the benchmark dividend must be the same as the FDP ratio of the benchmark dividend.
+  This subsection is modified by section OZ 9 (Benchmark dividends: ratio change).
 
 ### Breach of FDP ratio
 
@@ -47,3 +48,7 @@
 - **(9)** In the application of this section to a consolidated group, a dividend paid between group companies is disregarded.
 
 *Defined in this Act: amount, arrangement, benchmark dividend, Commissioner, company, consolidated group, co-operative company, dividend, FDP, FDP debit, FDP ratio, FDPA company, pay, statutory producer board, tax advantage, tax year*
+
+## History
+
+- Section OC 28(4): amended, on 1 October 2010, by section 13 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

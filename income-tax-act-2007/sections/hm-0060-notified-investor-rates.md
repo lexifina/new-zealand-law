@@ -11,8 +11,13 @@
 
 ### Application of rate
 
-- **(3)** A multi-rate PIE must apply the investor rate last notified by an investor in relation to every day of the period.
-  However, this subsection does not apply if the PIE has made a voluntary payment of tax under section HM 45 that is intended to satisfy its income tax liability for the period in relation to the investor unless the rate last notified applies to the voluntary payment.
+- **(3)** For an investor for an income year, a multi-rate PIE must apply the most recent notified investor rate to every day in the period.
+  However, for the 2010–11 income year, the most recent notified investor rate on or after 1 October 2010 is applied only to every day on or after 1 October 2010.
+  For a day before 1 October 2010, the multi-rate PIE may apply a notified investor rate corresponding to the most recent notified investor rate, ignoring the Taxation (Budget Measures) Act 2010 (*for example*: a notified investor rate of 12.5% may be applied before 1 October 2010, if the most recent notified investor rate on or after 1 October 2010 is 10.5%).
+
+### Exception
+
+- **(3B)** Subsection (3) does not apply if the PIE has made a voluntary payment of tax under section HM 45 that is intended to satisfy its income tax liability for the period in relation to the investor unless the rate last notified applies to the voluntary payment.
 
 ### When chosen rate lower than rate in sections HM 56 to HM 58
 
@@ -25,7 +30,7 @@
 
 ### When no rate notified
 
-- **(6)** If an investor does not advise a multi-rate PIE of their notified investor rate, the rate applying for a period is 30%.
+- **(6)** If an investor does not advise a multi-rate PIE of their notified investor rate, the rate applying for a period is 28%.
 
 *Defined in this Act: Commissioner, excluded income, income, investor, multi-rate PIE, notify, notified investor rate, pay, PIE, prescribed investor rate, tax file number*
 
@@ -35,9 +40,16 @@
 - Section HM 60 heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(2)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(1): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(2)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(3) heading: substituted, on 1 October 2010, by section 9(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section HM 60(3): substituted, on 1 October 2010, by section 9(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section HM 60(3): amended, on 1 October 2010, by section 72(1)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 60(3): amended, on 1 October 2010, by section 72(1)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 60(3B) heading: inserted, on 1 October 2010, by section 72(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 60(3B): inserted, on 1 October 2010, by section 72(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 60(4) heading: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(3)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(4): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 72(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(3)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(4): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(3)(c) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60(6): amended, on 1 October 2010, by section 9(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section HM 60(6): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 50(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

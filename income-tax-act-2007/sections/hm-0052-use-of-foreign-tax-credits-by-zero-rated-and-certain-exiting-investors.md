@@ -19,9 +19,9 @@
 
   - **(a)** the total amount of the attributed foreign tax credits for the tax year or exit period, as applicable:
 
-  - **(b)** the amount calculated by multiplying the attributed PIE income of the investor from the PIE for the tax year by,—
+  - **(b)** the amount calculated by multiplying the attributed PIE income of the investor from the PIE for the tax year or exit period, as applicable by,—
 
-    - **(i)** for an exiting investor described in subsection (1)(b), the notified investor rate in relation to the investor for the attribution period before their exit period; or
+    - **(i)** for an exiting investor described in subsection (1)(b), the notified investor rate in relation to the investor that the PIE would have used had the period not been an exit period; or
 
     - **(ii)** for a zero-rated investor, their basic tax rate set out in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year.
 
@@ -38,3 +38,5 @@
 ## History
 
 - Section HM 52: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 52(3)(b): amended, on 1 October 2010, by section 7(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section HM 52(3)(b)(i): amended, on 1 October 2010, by section 7(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

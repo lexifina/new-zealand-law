@@ -22,9 +22,9 @@
 
   - **(a)** **residual income tax** is a person’s residual income tax, as applicable—
 
-    - **(i)** for the preceding tax year, uplifted by 5% (modified as applicable by sections RZ 5 and RZ 5B (which relate to tax rate changes); or
+    - **(i)** for the preceding tax year, uplifted by 5% (modified as applicable by sections RZ 5 (Calculating amounts under standard method: 2010–11 to 2012–13 income years); or
 
-    - **(ii)** for the tax year before the preceding tax year, uplifted by 10% (modified as applicable by sections RZ 5 and RZ 5B); or
+    - **(ii)** for the tax year before the preceding tax year, uplifted by 10% (modified as applicable by section RZ 5); or
 
     - **(iii)** the amount estimated by them:
 
@@ -43,5 +43,7 @@
 ## History
 
 - Section RC 10(1)(b): amended, on 1 April 2008, by section 530 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 10(3)(a)(i): amended, on 1 October 2010, by section 27(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 10(3)(a)(i): amended, on 1 October 2008, by section 41(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 10(3)(a)(ii): amended, on 1 October 2010, by section 27(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 10(3)(a)(ii): amended, on 1 October 2008, by section 41(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

@@ -6,7 +6,7 @@
 
   - **(a)** the prescribed investor rate for the investor in the relevant calculation period is more than zero; and
 
-  - **(b)** that rate is not more than the tax rate notified under section HM 60 (Notified rates) in relation to the investor when the PIE calculates—
+  - **(b)** that rate is not more than the notified investor rate in relation to the investor when the PIE calculates—
 
     - **(i)** its income tax liability under section HM 47 (Calculation of tax liability or tax credit of multi-rate PIEs) in relation to the income; or
 
@@ -25,9 +25,11 @@
 
 - **(3)** The amount is excluded income of the investor.
 
-*Defined in this Act: amount, attribution period, calculation period, excluded income, income, income tax liability, income year, investor, multi-rate PIE, pay, PIE, prescribed investor rate, quarter*
+*Defined in this Act: amount, attribution period, calculation period, excluded income, income, income tax liability, income year, investor, multi-rate PIE, notified investor rate, pay, PIE, prescribed investor rate, quarter*
 
 ## History
 
 - Section CX 56: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 65(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 56(1)(b): amended, on 1 October 2010, by section 5(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section CX 56(2)(b): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by section 8(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CX 56 list of defined terms *notified investor rate*: inserted, on 1 October 2010, by section 5(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
