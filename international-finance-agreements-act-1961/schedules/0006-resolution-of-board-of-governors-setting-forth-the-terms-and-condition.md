@@ -1,24 +1,24 @@
 # Schedule 6: Resolution of Board of Governors setting forth the terms and conditions governing admission to membership in the International Finance Corporation
 
-*Made under Sections 3, 5(c)*
+*Made under ss 3, 5(c)*
 
 WHEREAS, the Government of New Zealand has applied for admission to membership in the International Finance Corporation in accordance with Section 1(b) of Article II of the Articles of Agreement of the Corporation; and
 
-WHEREAS, pursuant to Section 17 of the bylaws of the Corporation, the Board of Directors, after consultation with representatives of the Government of New Zealand, have made recommendations to the Board of Governors regarding the application of said Government;
+WHEREAS, pursuant to Section 17 of the By-Laws of the Corporation, the Board of Directors, after consultation with representatives of the Government of New Zealand, have made recommendations to the Board of Governors regarding the application of said Government;
 
-NOW THEREFORE, the Board of Governors hereby RESOLVES:
+Now THEREFORE, the Board of Governors hereby RESOLVES:
 
 THAT the terms and conditions upon which New Zealand shall be admitted to membership in the Corporation shall be as follows:
 
 - **(1.)** *Definitions:* As used in this Resolution:
 
-  - **(a)** Corporation means International Finance Corporation:
+  - **(a)** Corporation means International Finance Corporation.
 
-  - **(b)** Articles means the Articles of Agreement of the Corporation:
+  - **(b)** Articles means the Articles of Agreement of the Corporation.
 
-  - **(c)** Dollars or $ means United States dollars:
+  - **(c)** Dollars or $ means United States dollars.
 
-  - **(d)** Subscription means the capital stock of the Corporation subscribed by a member:
+  - **(d)** Subscription means the capital stock of the Corporation subscribed by a member.
 
   - **(e)** Member means member of the Corporation.
 

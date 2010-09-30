@@ -15,7 +15,8 @@
 ## History
 
 - Section 8 heading: amended, on 20 September 2007, by section 11 of the International Finance Agreements Amendment Act 2007 (2007 No 87).
-- Subs (2A) was inserted by section 6 of the International Finance Agreements Amendment Act 1976.
-- In subsection (3), section 9 of the Western Samoa Act 1961 substituted for the words the Tokelau Islands and Western Samoa the words and the Tokelau Islands, and the reference to Tokelau was substituted for the reference to the Tokelau Islands by section 3(8) Tokelau Amendment Act 1976.
-- Subsection (5) was repealed by section 10(1) of the Western Samoa Act 1961.
-- Subsection (4) was repealed by section 58 of the Cook Islands Amendment Act 1964.
+- Section 8(2A): inserted, on 21 April 1978, by section 6 of the International Finance Agreements Amendment Act 1976 (1976 No 25).
+- Section 8(3): amended, on 9 December 1976, pursuant to section 3(8) of the Tokelau Amendment Act 1976 (1976 No 122).
+- Section 8(3): amended, at 11 pm on 1 January 1962, by section 9 of the Western Samoa Act 1961 (1961 No 68).
+- Section 8(4): repealed, on 17 November 1964, by section 58 of the Cook Islands Amendment Act 1964 (1964 No 70).
+- Section 8(5): repealed, at 11 pm on 1 January 1962, by section 10(1) of the Western Samoa Act 1961 (1961 No 68).

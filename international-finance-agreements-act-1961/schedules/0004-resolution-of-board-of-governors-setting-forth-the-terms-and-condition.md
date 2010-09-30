@@ -1,12 +1,12 @@
 # Schedule 4: Resolution of Board of Governors setting forth the terms and conditions governing admission to membership in the International Monetary Fund
 
-*Made under Sections 3, 5(a)*
+*Made under ss 3, 5(a)*
 
 WHEREAS, the Government of New Zealand on April 17, 1961, applied for admission to membership in the International Monetary Fund in accordance with Section 2 of Article II of the Articles of Agreement of the Fund; and
 
-WHEREAS, pursuant to Section 21 of the bylaws of the Fund, the Executive Directors have consulted with representatives of that Government and have agreed upon the terms and conditions which, in the opinion of the Executive Directors, the Board of Governors may wish to prescribe for admitting New Zealand to membership in the Fund;
+WHEREAS, pursuant to Section 21 of the By-Laws of the Fund, the Executive Directors have consulted with representatives of that Government and have agreed upon the terms and conditions which, in the opinion of the Executive Directors, the Board of Governors may wish to prescribe for admitting New Zealand to membership in the Fund;
 
-NOW, THEREFORE, the Board of Governors, having considered the recommendations of the Executive Directors, hereby resolves that the terms and conditions upon which New Zealand shall be admitted to membership in the Fund shall be as follows:
+Now, THEREFORE, the Board of Governors, having considered the recommendations of the Executive Directors, hereby resolves that the terms and conditions upon which New Zealand shall be admitted to membership in the Fund shall be as follows:
 
 - **(1.)** *Definitions:* As used in this Resolution:
 
@@ -37,4 +37,4 @@ NOW, THEREFORE, the Board of Governors, having considered the recommendations of
 
   - **(b)** New Zealand shall sign the original copy of the Articles held in the Archives of the Government of the United States of America.
 
-- **(9.)** *Limitation on Period for Acceptance of Membership:* New Zealand may accept membership in the Fund pursuant to this Resolution within 6 months of the effective date of this Resolution, which date shall be the date of its adoption by the Board of Governors; provided, however, that, if extraordinary circumstances are deemed by the Executive Directors to warrant an extension of the period during which the applicant may accept membership pursuant to this Resolution, the Executive Directors may extend such period until such later date as they may determine.
+- **(9.)** *Limitation on Period for Acceptance of Membership:* New Zealand may accept membership in the Fund pursuant to this Resolution within six months of the effective date of this Resolution, which date shall be the date of its adoption by the Board of Governors; provided, however, that, if extraordinary circumstances are deemed by the Executive Directors to warrant an extension of the period during which the applicant may accept membership pursuant to this Resolution, the Executive Directors may extend such period until such later date as they may determine.

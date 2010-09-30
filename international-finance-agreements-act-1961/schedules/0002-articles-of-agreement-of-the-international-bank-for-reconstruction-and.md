@@ -1,16 +1,14 @@
-# Schedule 2
+# Schedule 2: Articles of Agreement of the International Bank for Reconstruction and Development
 
-*Made under Sections 2, 7, 8(2)*
+*Made under ss 2, 7, 8(2)*
 
-### ARTICLES OF AGREEMENT OF THE INTERNATIONAL BANK FOR RECONSTRUCTION AND DEVELOPMENT
+The Governments on whose behalf the present Agreement is signed agree as follows:
 
-PreambleThe Governments on whose behalf the present Agreement is signed agree as follows:
-
-## INTRODUCTORY ARTICLE
+### Introductory Article
 
 The International Bank for Reconstruction and Development is established and shall operate in accordance with the following provisions:
 
-## ARTICLE I: PURPOSES
+### Article I: Purposes
 
 The purposes of the Bank are:
 
@@ -26,103 +24,103 @@ The purposes of the Bank are:
 
 The Bank shall be guided in all its decisions by the purposes set forth above.
 
-## ARTICLE II: MEMBERSHIP IN AND CAPITAL OF THE BANK
+### Article II: Membership in and capital of the Bank
 
-### SECTION 1 MEMBERSHIP
+### Section 1: Membership
 
-- **(a)** The original members of the Bank shall be those members of the International Monetary Fund which accept membership in the Bank before the date specified in Article XI, Section 2(e).
+- **(a)** The original members of the Bank shall be those members of the International Monetary Fund which accept membership in the Bank before the date specified in Article XI, section 2(e).
 
 - **(b)** Membership shall be open to other members of the Fund, at such times and in accordance with such terms as may be prescribed by the Bank.
 
-### SECTION 2 AUTHORISED CAPITAL
+### Section 2: Authorised capital
 
-- **(a)** The authorised capital stock of the Bank shall be $10,000,000,000, in terms of United States dollars of the weight and fineness in effect on 1 July 1944.
+- **(a)** The authorized capital stock of the Bank shall be $10,000,000,000, in terms of United States dollars of the weight and fineness in effect on 1 July 1944.
   The capital stock shall be divided into 100,000 shares having a par value of $100,000 each, which shall be available for subscription only by members.
 
 - **(b)** The capital stock may be increased when the Bank deems it advisable by a three-fourths majority of the total voting power.
 
-### SECTION 3 SUBSCRIPTION OF SHARES
+### Section 3: Subscription of shares
 
 - **(a)** Each member shall subscribe shares of the capital stock of the Bank.
   The minimum number of shares to be subscribed by the original members shall be those set forth in Schedule A. The minimum number of shares to be subscribed by other members shall be determined by the Bank, which shall reserve a sufficient portion of its capital stock for subscription by such members.
 
-- **(b)** The Bank shall prescribe rules laying down the conditions under which members may subscribe shares of the authorised capital stock of the Bank in addition to their minimum subscriptions.
+- **(b)** The Bank shall prescribe rules laying down the conditions under which members may subscribe shares of the authorized capital stock of the Bank in addition to their minimum subscriptions.
 
-- **(c)** If the authorised capital stock of the Bank is increased, each member shall have a reasonable opportunity to subscribe, under such conditions as the Bank shall decide, a proportion of the increase of stock equivalent to the proportion which its stock theretofore subscribed bears to the total capital stock of the Bank, but no member shall be obligated to subscribe any part of the increased capital.
+- **(c)** If the authorized capital stock of the Bank is increased, each member shall have a reasonable opportunity to subscribe, under such conditions as the Bank shall decide, a proportion of the increase of stock equivalent to the proportion which its stock theretofore subscribed bears to the total capital stock of the Bank, but no member shall be obligated to subscribe any part of the increased capital.
 
-### SECTION 4 ISSUE PRICE OF SHARES
+### Section 4: Issue price of shares
 
 Shares included in the minimum subscriptions of original members shall be issued at par.
 Other shares shall be issued at par unless the Bank by a majority of the total voting power decides in special circumstances to issue them on other terms.
 
-### SECTION 5 DIVISION AND CALLS OF SUBSCRIBED CAPITAL
+### Section 5: Division and calls of subscribed capital
 
-The subscription of each member shall be divided into 2 parts as follows:
+The subscription of each member shall be divided into two parts as follows:
 
-- **(i)** Twenty percent shall be paid or subject to call under section 7(i) of this Article as needed by the Bank for its operations:
+- **(i)** Twenty per cent shall be paid or subject to call under section 7(i) of this article as needed by the Bank for its operations:
 
-- **(ii)** The remaining 80 percent shall be subject to call by the Bank only when required to meet obligations of the Bank created under Article IV, section 1(a)(ii) and (iii).
+- **(ii)** The remaining 80 per cent shall be subject to call by the Bank only when required to meet obligations of the Bank created under Article IV, section 1(a)(ii) and (iii).
 
 Calls on unpaid subscriptions shall be uniform on all shares.
 
-### SECTION 6 LIMITATION ON LIABILITY
+### Section 6: Limitation on liability
 
 Liability on shares shall be limited to the unpaid portion of the issue price of the shares.
 
-### SECTION 7 METHOD OF PAYMENT OF SUBSCRIPTIONS FOR SHARES
+### Section 7: Method of payment of subscriptions for shares
 
 Payment of subscriptions for shares shall be made in gold or United States dollars and in the currencies of the members as follows:
 
-- **(i)** Under Section 5(i) of this Article, 2 percent of the price of each share shall be payable in gold or United States dollars, and, when calls are made, the remaining 18 percent shall be paid in the currency of the member:
+- **(i)** Under section 5(i) of this article, 2 per cent of the price of each share shall be payable in gold or United States dollars, and, when calls are made, the remaining 18 per cent shall be paid in the currency of the member:
 
-- **(ii)** When a call is made under Section 5(ii) of this Article, payment may be made at the option of the member either in gold, United States dollars or in the currency required to discharge the obligations of the Bank for the purpose for which the call is made:
+- **(ii)** When a call is made under section 5(ii) of this article, payment may be made at the option of the member either in gold, United States dollars or in the currency required to discharge the obligations of the Bank for the purpose for which the call is made:
 
 - **(iii)** When a member makes payments in any currency under (i) and (ii) above, such payments shall be made in amounts equal in value to the member's liability under the call.
-  This liability shall be a proportionate part of the subscribed capital stock of the Bank as authorised and defined in Section 2 of this Article.
+  This liability shall be a proportionate part of the subscribed capital stock of the Bank as authorized and defined in section 2 of this article.
 
-### SECTION 8 TIME OF PAYMENT OF SUBSCRIPTIONS
+### Section 8: Time of payment of subscriptions
 
-- **(a)** The 2 percent payable on each share in gold or United States dollars under Section 7(i) of this Article shall be paid within 60 days of the date on which the Bank begins operations, provided that:
+- **(a)** The 2 per cent payable on each share in gold or United States dollars under section 7(i) of this article shall be paid within 60 days of the date on which the Bank begins operations, provided that:
 
-  - **(i)** Any original member of the Bank whose metropolitan territory has suffered from enemy occupation or hostilities during the present war shall be granted the right to postpone payment of 1/2 percent until 5 years after that date:
+  - **(i)** Any original member of the Bank whose metropolitan territory has suffered from enemy occupation or hostilities during the present war shall be granted the right to postpone payment of 1/2 per cent until five years after that date:
 
   - **(ii)** An original member who cannot make such a payment because it has not recovered possession of its gold reserves which are still seized or immobilised as a result of the war may postpone all payment until such date as the Bank shall decide.
 
-- **(b)** The remainder of the price of each share payable under section 7(i) of this Article shall be paid as and when called by the Bank, provided that:
+- **(b)** The remainder of the price of each share payable under section 7(i) of this article shall be paid as and when called by the Bank, provided that:
 
-  - **(i)** The Bank shall, within one year of its beginning operations, call not less than 8 percent of the price of the share in addition to the payment of 2 percent referred to in (a) above:
+  - **(i)** The Bank shall, within one year of its beginning operations, call not less than 8 per cent of the price of the share in addition to the payment of 2 per cent referred to in (a) above:
 
-  - **(ii)** Not more than 5 percent of the price of the share shall be called in any period of 3 months.
+  - **(ii)** Not more than 5 per cent of the price of the share shall be called in any period of three months.
 
-### SECTION 9 MAINTENANCE OF VALUE OF CERTAIN CURRENCY HOLDINGS OF THE BANK
+### Section 9: Maintenance of value of certain currency holdings of the Bank
 
-- **(a)** Whenever (i) the par value of a member's currency is reduced, or (ii) the foreign exchange value of a member's currency has, in the opinion of the Bank, depreciated to a significant extent within that member's territories, the member shall pay to the Bank within a reasonable time an additional amount of its own currency sufficient to maintain the value, as of the time of initial subscription, of the amount of the currency of such member, which is held by the Bank and derived from currency originally paid in to the Bank by the member under Article II, Section 7(i), from currency referred to in Article IV, Section 2(b), or from any additional currency furnished under the provisions of the present paragraph, and which has not been repurchased by the member for gold or for the currency of any member which is acceptable to the Bank.
+- **(a)** Whenever (i) the par value of a member's currency is reduced, or (ii) the foreign exchange value of a member's currency has, in the opinion of the Bank, depreciated to a significant extent within that member's territories, the member shall pay to the Bank within a reasonable time an additional amount of its own currency sufficient to maintain the value, as of the time of initial subscription, of the amount of the currency of such member, which is held by the Bank and derived from currency originally paid in to the Bank by the member under Article II, section 7(i), from currency referred to in Article IV, section 2(b), or from any additional currency furnished under the provisions of the present paragraph, and which has not been repurchased by the member for gold or for the currency of any member which is acceptable to the Bank.
 
 - **(b)** Whenever the par value of a member's currency is increased, the Bank shall return to such member within a reasonable time an amount of that member's currency equal to the increase in the value of the amount of such currency described in (a) above.
 
 - **(c)** The provisions of the preceding paragraphs may be waived by the Bank when a uniform proportionate change in the par values of the currencies of all its members is made by the International Monetary Fund.
 
-### SECTION 10 RESTRICTION ON DISPOSAL OF SHARES
+### Section 10: Restriction on disposal of shares
 
 Shares shall not be pledged or encumbered in any manner whatever and they shall be transferable only to the Bank.
 
-## ARTICLE III: GENERAL PROVISIONS RELATING TO LOANS AND GUARANTEES
+### Article III: General provisions relating to loans and guarantees
 
-### SECTION 1 USE OF RESOURCES
+### Section 1: Use of resources
 
 - **(a)** The resources and the facilities of the Bank shall be used exclusively for the benefit of members with equitable consideration to projects for development and projects for reconstruction alike.
 
 - **(b)** For the purpose of facilitating the restoration and reconstruction of the economy of members whose metropolitan territories have suffered great devastation from enemy occupation or hostilities, the Bank, in determining the conditions and terms of loans made to such members, shall pay special regard to lightening the financial burden and expediting the completion of such restoration and reconstruction.
 
-### SECTION 2 DEALINGS BETWEEN MEMBERS AND THE BANK
+### Section 2: Dealings between members and the Bank
 
 Each member shall deal with the Bank only through its Treasury, central bank, stabilisation fund or other similar fiscal agency, and the Bank shall deal with members only by or through the same agencies.
 
-### SECTION 3 LIMITATIONS ON GUARANTEES AND BORROWINGS OF THE BANK
+### Section 3: Limitations on guarantees and borrowings of the Bank
 
-The total amount outstanding of guarantees, participations in loans and direct loans made by the Bank shall not be increased at any time, if by such increase the total would exceed 100 percent of the unimpaired subscribed capital, reserves and surplus of the Bank.
+The total amount outstanding of guarantees, participations in loans and direct loans made by the Bank shall not be increased at any time, if by such increase the total would exceed 100 per cent of the unimpaired subscribed capital, reserves and surplus of the Bank.
 
-### SECTION 4 CONDITIONS ON WHICH THE BANK MAY GUARANTEE OR MAKE LOANS
+### Section 4: Conditions on which the Bank may guarantee or make loans
 
 The Bank may guarantee, participate in, or make loans to any member or any political subdivision thereof and any business, industrial, and agricultural enterprise in the territories of a member, subject to the following conditions:
 
@@ -130,7 +128,7 @@ The Bank may guarantee, participate in, or make loans to any member or any polit
 
 - **(ii)** The Bank is satisfied that in the prevailing market conditions the borrower would be unable otherwise to obtain the loan under conditions which in the opinion of the Bank are reasonable for the borrower:
 
-- **(iii)** A competent committee, as provided for in Article V, Section 7, has submitted a written report recommending the project after a careful study of the merits of the proposal:
+- **(iii)** A competent committee, as provided for in Article V, section 7, has submitted a written report recommending the project after a careful study of the merits of the proposal:
 
 - **(iv)** In the opinion of the Bank the rate of interest and other charges are reasonable and such rate, charges and the schedule for repayment of principal are appropriate to the project:
 
@@ -140,7 +138,7 @@ The Bank may guarantee, participate in, or make loans to any member or any polit
 
 - **(vii)** Loans made or guaranteed by the Bank shall, except in special circumstances, be for the purpose of specific projects of reconstruction or development.
 
-### SECTION 5 USE OF LOANS GUARANTEED, PARTICIPATED IN, OR MADE BY THE BANK
+### Section 5: Use of loans guaranteed, participated in, or made by the Bank
 
 - **(a)** The Bank shall impose no conditions that the proceeds of a loan shall be spent in the territories of any particular member or members.
 
@@ -149,13 +147,13 @@ The Bank may guarantee, participate in, or make loans to any member or any polit
 - **(c)** In the case of loans made by the Bank, it shall open an account in the name of the borrower, and the amount of the loan shall be credited to this account in the currency or currencies in which the loan is made.
   The borrower shall be permitted by the Bank to draw on this account only to meet expenses in connection with the project as they are actually incurred.
 
-## ARTICLE IV: OPERATIONS
+### Article IV: Operations
 
-### SECTION 1 METHODS OF MAKING OR FACILITATING LOANS
+### Section 1: Methods of making or facilitating loans
 
 - **(a)** The Bank may make or facilitate loans which satisfy the general conditions of Article III in any of the following ways:
 
-  - **(i)** By making or participating in direct loans out of its own funds corresponding to its unimpaired paid-up capital and surplus and, subject to Section 6 of this Article, to its reserves:
+  - **(i)** By making or participating in direct loans out of its own funds corresponding to its unimpaired paid-up capital and surplus and, subject to section 6 of this article, to its reserves:
 
   - **(ii)** By making or participating in direct loans out of funds raised in the market of a member, or otherwise borrowed by the Bank:
 
@@ -163,7 +161,7 @@ The Bank may guarantee, participate in, or make loans to any member or any polit
 
 - **(b)** The Bank may borrow funds under (a)(ii) above or guarantee loans under (a)(iii) above only with the approval of the member in whose markets the funds are raised and the member in whose currency the loan is denominated, and only if those members agree that the proceeds may be exchanged for the currency of any other member without restriction.
 
-### SECTION 2 AVAILABILITY AND TRANSFERABILITY OF CURRENCIES
+### Section 2: Availability and transferability of currencies
 
 - **(a)** Currencies paid into the Bank under Article II, Section 7(i), shall be loaned only with the approval in each case of the member whose currency is involved; provided, however, that if necessary, after the Bank's subscribed capital has been entirely called, such currencies shall, without restriction by the members whose currencies are offered, be used or exchanged for the currencies required to meet contractual payments of interest, other charges or amortisation on the Bank's own borrowings, or to meet the Bank's liabilities with respect to such contractual payments on loans guaranteed by the Bank.
 
@@ -171,13 +169,13 @@ The Bank may guarantee, participate in, or make loans to any member or any polit
 
 - **(c)** Currencies received by the Bank from borrowers or guarantors in payment on account of principal of direct loans made by the Bank under section 1(a)(ii) of this article, shall be held and used without restriction by the members, to make amortisation payments, or to anticipate payment of or repurchase part or all of the Bank's own obligations.
 
-- **(d)** All other currencies available to the Bank, including those raised in the market or otherwise borrowed under Section 1(a)(ii) of this Article, those obtained by the sale of gold, those received as payments of interest and other charges for direct loans made under section 1(a)(i) and (ii), and those received as payments of commissions and other charges under Section 1(a)(iii), shall be used or exchanged for other currencies or gold required in the operations of the Bank without restriction by the members whose currencies are offered.
+- **(d)** All other currencies available to the Bank, including those raised in the market or otherwise borrowed under section 1(a)(ii) of this article, those obtained by the sale of gold, those received as payments of interest and other charges for direct loans made under section 1(a)(i) and (ii), and those received as payments of commissions and other charges under section 1(a)(iii), shall be used or exchanged for other currencies or gold required in the operations of the Bank without restriction by the members whose currencies are offered.
 
-- **(e)** Currencies raised in the markets of members by borrowers on loans guaranteed by the Bank under Section 1(a)(iii) of this Article, shall also be used or exchanged for other currencies without restriction by such members.
+- **(e)** Currencies raised in the markets of members by borrowers on loans guaranteed by the Bank under section 1(a)(iii) of this article, shall also be used or exchanged for other currencies without restriction by such members.
 
-### SECTION 3 PROVISION OF CURRENCIES FOR DIRECT LOANS
+### Section 3: Provision of currencies for direct loans
 
-The following provisions shall apply to direct loans under Section 1(a)(i) and (ii) of this Article:
+The following provisions shall apply to direct loans under section 1(a)(i) and (ii) of this article:
 
 - **(a)** The Bank shall furnish the borrower with such currencies of members other than the member in whose territories the project is located as are needed by the borrower for expenditures to be made in the territories of such other members to carry out the purposes of the loan:
 
@@ -187,37 +185,37 @@ The following provisions shall apply to direct loans under Section 1(a)(i) and (
 
 - **(d)** The Bank may, in exceptional circumstances, at the request of a member in whose territories a portion of the loan is spent, repurchase with gold or foreign exchange a part of that member's currency thus spent, but in no case shall the part so repurchased exceed the amount by which the expenditure of the loan in those territories gives rise to an increased need for foreign exchange.
 
-### SECTION 4 PAYMENT PROVISIONS FOR DIRECT LOANS
+### Section 4: Payment provisions for direct loans
 
-Loan contracts under Section 1(a)(i) or (ii) of this Article shall be made in accordance with the following payment provisions:
+Loan contracts under section 1(a)(i) or (ii) of this article shall be made in accordance with the following payment provisions:
 
 - **(a)** The terms and conditions of interest and amortisation payments, maturity and dates of payment of each loan shall be determined by the Bank.
   The Bank shall also determine the rate and any other terms and conditions of commission to be charged in connection with such loans.
 
-  In the case of loans made under Section 1(a)(ii) of this Article during the first 10 years of the Bank's operations, this rate of commission shall be not less than 1 percent per annum and not greater than 1 1/2 percent per annum, and shall be charged on the outstanding portion of any such loan.
-  At the end of this period of 10 years, the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already made and to future loans, if the reserve accumulated by the Bank under Section 6 of this Article and out of other earnings is considered by it sufficient to justify a reduction.
+  In the case of loans made under section 1(a)(ii) of this article during the first 10 years of the Bank's operations, this rate of commission shall be not less than 1 per cent per annum and not greater than 11/2 per cent per annum, and shall be charged on the outstanding portion of any such loan.
+  At the end of this period of 10 years, the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already made and to future loans, if the reserve accumulated by the Bank under section 6 of this article and out of other earnings is considered by it sufficient to justify a reduction.
   In the case of future loans the Bank shall also have discretion to increase the rate of commission beyond the above limit, if experience indicates that an increase is advisable:
 
 - **(b)** All loan contracts shall stipulate the currency or currencies in which payments under the contract shall be made to the Bank.
   At the option of the borrower, however, such payments may be made in gold, or subject to the agreement of the Bank, in the currency of a member other than that prescribed in the contract:
 
-  - **(i)** In the case of loans made under Section 1(a)(i) of this Article, the loan contracts shall provide that payments to the Bank of interest, other charges and amortisation shall be made in the currency loaned, unless the member whose currency is loaned agrees that such payments shall be made in some other specified currency or currencies.
-    These payments subject to the provisions of Article II, Section 9(c), shall be equivalent to the value of such contractual payments at the time the loans were made, in terms of a currency specified for the purpose by the Bank by a three-fourths majority of the total voting power:
+  - **(i)** In the case of loans made under section 1(a)(i) of this article, the loan contracts shall provide that payments to the Bank of interest, other charges and amortisation shall be made in the currency loaned, unless the member whose currency is loaned agrees that such payments shall be made in some other specified currency or currencies.
+    These payments, subject to the provisions of Articles II, section 9(c), shall be equivalent to the value of such contractual payments at the time the loans were made, in terms of a currency specified for the purpose by the Bank by a three-fourths majority of the total voting power.
 
-  - **(ii)** In the case of loans made under Section 1(a)(ii) of this Article, the total amount outstanding and payable to the Bank in any one currency shall at no time exceed the total amount of the outstanding borrowings made by the Bank under Section 1(a)(ii) and payable in the same currency:
+  - **(ii)** In the case of loans made under section 1(a)(ii) of this article, the total amount outstanding and payable to the Bank in any one currency shall at no time exceed the total amount of the outstanding borrowings made by the Bank under section 1(a)(ii) and payable in the same currency:
 
 - **(c)** If a member suffers from an acute exchange stringency, so that the service of any loan contracted by that member or guaranteed by it or by one of its agencies cannot be provided in the stipulated manner, the member concerned may apply to the Bank for a relaxation of the conditions of payment.
   If the Bank is satisfied that some relaxation is in the interests of the particular member and of the operations of the Bank and of its members as a whole, it may take action under either, or both, of the following paragraphs with respect to the whole, or part, of the annual service:
 
-  - **(i)** The Bank may, in its discretion, make arrangements with the member concerned to accept service payments on the loan in the member's currency for periods not to exceed 3 years upon appropriate terms regarding the use of such currency and the maintenance of its foreign exchange value; and for the repurchase of such currency on appropriate terms:
+  - **(i)** The Bank may, in its discretion, make arrangements with the member concerned to accept service payments on the loan in the member's currency for periods not to exceed three years upon appropriate terms regarding the use of such currency and the maintenance of its foreign exchange value; and for the repurchase of such currency on appropriate terms:
 
   - **(ii)** The Bank may modify the terms of amortisation or extend the life of the loan, or both.
 
-### SECTION 5 GUARANTEES
+### Section 5: Guarantees
 
 - **(a)** In guaranteeing a loan placed through the usual investment channels, the Bank shall charge a guarantee commission payable periodically on the amount of the loan outstanding at a rate determined by the Bank.
-  During the first 10 years of the Bank's operations this rate shall be not less than 1 percent per annum and not greater than 1 1/2 percent per annum.
-  At the end of this period of 10 years the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already guaranteed and to future loans if the reserves accumulated by the Bank under Section 6 of this Article and out of other earnings are considered by it sufficient to justify a reduction.
+  During the first 10 years of the Bank's operations this rate shall be not less than 1 per cent per annum and not greater than 11/2 per cent per annum.
+  At the end of this period of 10 years the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already guaranteed and to future loans if the reserves accumulated by the Bank under section 6 of this article and out of other earnings are considered by it sufficient to justify a reduction.
   In the case of future loans the Bank shall also have discretion to increase the rate of commission beyond the above limit if experience indicates that an increase is advisable.
 
 - **(b)** Guarantee commissions shall be paid directly to the Bank by the borrower.
@@ -226,31 +224,31 @@ Loan contracts under Section 1(a)(i) or (ii) of this Article shall be made in ac
 
 - **(d)** The Bank shall have power to determine any other terms and conditions of the guarantee.
 
-### SECTION 6 SPECIAL RESERVE
+### Section 6: Special reserve
 
-The amount of commissions received by the Bank under Sections 4 and 5 of this Article shall be set aside as a special reserve, which shall be used only for meeting liabilities of the Bank in accordance with Section 7 of this Article.
+The amount of commissions received by the Bank under sections 4 and 5 of this article shall be set aside as a special reserve, which shall be used only for meeting liabilities of the Bank in accordance with section 7 of this article.
 The special reserve shall be held in such liquid form, permitted under this Agreement, as the Executive Directors may decide.
 
-### SECTION 7 METHODS OF MEETING LIABILITIES OF THE BANK IN CASE OF DEFAULTS
+### Section 7: Methods of meeting liabilities of the Bank in case of defaults
 
 In cases of default on loans made, participated in, or guaranteed by the Bank:
 
-- **(a)** The Bank shall make such arrangements as may be feasible to adjust the obligations under the loans, including arrangements under or analogous to those provided in Section 4(c) of this Article:
+- **(a)** The Bank shall make such arrangements as may be feasible to adjust the obligations under the loans, including arrangements under or analogous to those provided in section 4(c) of this article:
 
-- **(b)** The payments in discharge of the Bank's liabilities on borrowings or guarantees under Section 1(a)(ii) and (iii) of this Article shall be charged:
+- **(b)** The payments in discharge of the Bank's liabilities on borrowings or guarantees under section 1(a)(ii) and (iii) of this article shall be charged:
 
-  - **(i)** First, against the special reserve provided in Section 6 of this Article:
+  - **(i)** First, against the special reserve provided in section 6 of this article;
 
   - **(ii)** Then, to the extent necessary and at the discretion of the Bank, against the other reserves, surplus and capital available to the Bank.
 
-- **(c)** Whenever necessary to meet contractual payments of interest, other charges or amortisation on the Bank's own borrowings, or to meet the Bank's liabilities with respect to similar payments on loans guaranteed by it, the Bank may call an appropriate amount of the unpaid subscriptions of members in accordance with Article II, Sections 5 and 7.
-  Moreover, if it believes that a default may be of long duration, the Bank may call an additional amount of such unpaid subscriptions not to exceed in any one year 1 percent of the total subscriptions of the members for the following purposes:
+- **(c)** Whenever necessary to meet contractual payments of interest, other charges or amortisation on the Bank's own borrowings, or to meet the Bank's liabilities with respect to similar payments on loans guaranteed by it, the Bank may call an appropriate amount of the unpaid subscriptions of members in accordance with Article II, sections 5 and 7.
+  Moreover, if it believes that a default may be of long duration, the Bank may call an additional amount of such unpaid subscriptions not to exceed in any one year 1 per cent of the total subscriptions of the members for the following purposes:
 
-  - **(i)** To redeem prior to maturity or otherwise discharge its liability on all or part of the outstanding principal of any loan guaranteed by it in respect of which the debtor is in default:
+  - **(i)** To redeem prior to maturity or otherwise discharge its liability on all or part of the outstanding principal of any loan guaranteed by it in respect of which the debtor is in default.
 
   - **(ii)** To repurchase or otherwise discharge its liability on all or part of its own outstanding borrowings.
 
-### SECTION 8 MISCELLANEOUS OPERATIONS
+### Section 8: Miscellaneous operations
 
 In addition to the operations specified elsewhere in this Agreement, the Bank shall have the power:
 
@@ -260,30 +258,30 @@ In addition to the operations specified elsewhere in this Agreement, the Bank sh
 
 - **(iii)** To borrow the currency of any member with the approval of that member:
 
-- **(iv)** To buy and sell such other securities as the Directors by a three-fourths majority of the total voting power may deem proper for the investment of all or part of the special reserve under Section 6 of this Article.
+- **(iv)** To buy and sell such other securities as the Directors by a three-fourths majority of the total voting power may deem proper for the investment of all or part of the special reserve under section 6 of this article.
 
 In exercising the powers conferred by this section, the Bank may deal with any person, partnership, association, corporation or other legal entity in the territories of any member.
 
-### SECTION 9 WARNING TO BE PLACED ON SECURITIES
+### Section 9: Warning to be placed on securities
 
 Every security guaranteed or issued by the Bank shall bear on its face a conspicuous statement to the effect that it is not an obligation of any government unless expressly stated on the security.
 
-### SECTION 10 POLITICAL ACTIVITY PROHIBITED
+### Section 10: Political activity prohibited
 
 The Bank and is officers shall not interfere in the political affairs of any member; nor shall they be influenced in their decisions by the political character of the member or members concerned.
 Only economic considerations shall be relevant to their decisions, and these considerations shall be weighed impartially in order to achieve the purposes stated in Article I.
 
-## ARTICLE V: ORGANISATION AND MANAGEMENT
+### Article V: Organisation and management
 
-### SECTION 1 STRUCTURE OF THE BANK
+### Section 1: Structure of the Bank
 
 The Bank shall have a Board of Governors, Executive Directors, a President and such other officers and staff to perform such duties as the Bank may determine.
 
-### SECTION 2 BOARD OF GOVERNORS
+### Section 2: Board of Governors
 
-- **(a)** All the powers of the Bank shall be vested in the Board of Governors consisting of one Governor and one Alternate appointed by each member in such manner as it may determine.
-  Each Governor and each Alternate shall serve for 5 years, subject to the pleasure of the member appointing him, and may be reappointed.
-  No Alternate may vote except in the absence of his principal.
+- **(a)** All the powers of the Bank shall be vested in the Board of Governors consisting of one Governor and one alternate appointed by each member in such manner as it may determine.
+  Each Governor and each alternate shall serve for five years, subject to the pleasure of the member appointing him, and may be reappointed.
+  No alternate may vote except in the absence of his principal.
   The Board shall select one of the Governors as Chairman.
 
 - **(b)** The Board of Governors may delegate to the Executive Directors authority to exercise any powers of the Board, except the power to:
@@ -296,70 +294,70 @@ The Bank shall have a Board of Governors, Executive Directors, a President and s
 
   - **(iv)** Decide appeals from interpretations of this Agreement given by the Executive Directors:
 
-  - **(v)** Make arrangements to co-operate with other international organisations (other than informal arrangements of a temporary and administrative character):
+  - **(v)** Make arrangements to cooperate with other international organisations (other than informal arrangements of a temporary and administrative character):
 
-  - **(vi)** Decide to suspend permanently the operations of the Bank and to distribute is assets:
+  - **(vi)** Decide to suspend permanently the operations of the Bank and to distribute its assets:
 
   - **(vii)** Determine the distribution of the net income of the Bank.
 
 - **(c)** The Board of Governors shall hold an annual meeting and such other meetings as may be provided for by the Board or called by the Executive Directors.
-  Meetings of the Board shall be called by the Directors whenever requested by 5 members or by members having one-quarter of the total voting power.
+  Meetings of the Board shall be called by the Directors whenever requested by five members or by members having one-quarter of the total voting power.
 
 - **(d)** A quorum for any meeting of the Board of Governors shall be a majority of the Governors, exercising not less than two-thirds of the total voting power.
 
-- **(e)** The Board of Governors may be regulation establish a procedure whereby the Executive Directors, when they deem such action to be in the best interests of the Bank, may obtain a vote of the Governors on a specific question without calling a meeting of the Board.
+- **(e)** The Board of Governors may by regulation establish a procedure whereby the Executive Directors, when they deem such action to be in the best interests of the Bank, may obtain a vote of the Governors on a specific question without calling a meeting of the Board.
 
 - **(f)** The Board of Governors, and the Executive Directors to the extent authorised, may adopt such rules and regulations as may be necessary or appropriate to conduct the business of the Bank.
 
-- **(g)** Governors and Alternates shall serve as such without compensation from the Bank, but the Bank shall pay them reasonable expenses incurred in attending meetings.
+- **(g)** Governors and alternates shall serve as such without compensation from the Bank, but the Bank shall pay them reasonable expenses incurred in attending meetings.
 
 - **(h)** The Board of Governors shall determine the remuneration to be paid to the Executive Directors and the salary and terms of the contract of service of the President.
 
-### SECTION 3 VOTING
+### Section 3: Voting
 
 - **(a)** Each member shall have 250 votes, plus one additional vote for each share of stock held.
 
 - **(b)** Except as otherwise specifically provided, all matters before the Bank shall be decided by a majority of the votes cast.
 
-### SECTION 4 EXECUTIVE DIRECTORS
+### Section 4: Executive Directors
 
 - **(a)** The Executive Directors shall be responsible for the conduct of the general operations of the Bank, and for this purpose, shall exercise all the powers delegated to them by the Board of Governors.
 
-- **(b)** There shall be 12 Executive Directors, who need not be Governors and of whom:
+- **(b)** There shall be 12 Executive Directors, who need not be Governors, and of whom:
 
-  - **(i)** Five shall be appointed, one by each of the 5 members having the largest number of shares;
+  - **(i)** Five shall be appointed, one by each of the five members having the largest number of shares:
 
-  - **(ii)** Seven shall be elected according to Schedule B by all the Governors other than those appointed by the 5 members referred to in (i) above.
+  - **(ii)** Seven shall be elected according to Schedule B by all the Governors other than those appointed by the five members referred to in (i) above.
 
-  For the purpose of this paragraph, members means governments of countries whose names are set forth in Schedule A, whether they are original members or become members in accordance with Article II, Section 1(b).
+  For the purpose of this paragraph, members means governments of countries whose names are set forth in Schedule A, whether they are original members or become members in accordance with Article II, section 1(b).
   When governments of other countries become members, the Board of Governors may, by a four-fifths majority of the total voting power, increase the total number of Directors by increasing the number of Directors to be elected.
 
-  Executive Directors shall be appointed or elected every 2 years.
+  Executive Directors shall be appointed or elected every two years.
 
-- **(c)** Each Executive Director shall appoint an Alternate with full power to act for him when he is not present.
-  When the Executive Directors appointing them are present, Alternates may participate in meetings but shall not vote.
+- **(c)** Each Executive Director shall appoint an alternate with full power to act for him when he is not present.
+  When the Executive Directors appointing them are present, alternates may participate in meetings but shall not vote.
 
 - **(d)** Directors shall continue in office until their successors are appointed or elected.
   If the office of an elected Director becomes vacant more than 90 days before the end of his term, another Director shall be elected for the remainder of the term by the Governors who elected the former Director.
   A majority of the votes cast shall be required for election.
-  While the office remains vacant, the Alternate of the former Director, shall exercise his powers, except that of appointing an Alternate.
+  While the office remains vacant, the alternate of the former Director shall exercise his powers, except that of appointing an alternate.
 
 - **(e)** The Executive Directors shall function in continuous session at the principal office of the Bank and shall meet as often as the business of the Bank may require.
 
 - **(f)** A quorum for any meeting of the Executive Directors shall be a majority of the Directors, exercising not less than one-half of the total voting power.
 
-- **(g)** Each appointed Director shall be entitled to cast the number of votes allotted under Section 3 of this Article to the member appointing him.
+- **(g)** Each appointed Director shall be entitled to cast the number of votes allotted under section 3 of this article to the member appointing him.
   Each elected Director shall be entitled to cast the number of votes which counted toward his election.
   All the votes which a Director is entitled to cast shall be cast as a unit.
 
 - **(h)** The Board of Governors shall adopt regulations under which a member not entitled to appoint a Director under (b) above may send a representative to attend any meeting of the Executive Directors when a request made by, or a matter particularly affecting, that member is under consideration.
 
-- **(i)** The Executive Directors may appoint such Committees as they deem advisable.
-  Membership of such committees need not be limited to Governors or Directors or their Alternates.
+- **(i)** The Executive Directors may appoint such committees as they deem advisable.
+  Membership of such committees need not be limited to Governors or Directors or their alternates.
 
-### SECTION 5 PRESIDENT AND STAFF
+### Section 5: President and staff
 
-- **(a)** The Executive Directors shall select a President who shall not be a Governor or an Executive Director or an Alternate for either.
+- **(a)** The Executive Directors shall select a President who shall not be a Governor or an Executive Director or an alternate for either.
   The President shall be Chairman of the Executive Directors, but shall have no vote except a deciding vote in case of an equal division.
   He may participate in meetings of the Board of Governors, but shall not vote at such meetings.
   The President shall cease to hold office when the Executive Directors so decide.
@@ -367,94 +365,94 @@ The Bank shall have a Board of Governors, Executive Directors, a President and s
 - **(b)** The President shall be chief of the operating staff of the Bank and shall conduct, under the direction of the Executive Directors, the ordinary business of the Bank.
   Subject to the general control of the Executive Directors, he shall be responsible for the organisation, appointment and dismissal of the officers and staff.
 
-- **(c)** The President, officers and staff of the Bank, in the discharge of their officers, owe their duty entirely to the Bank and to no other authority.
+- **(c)** The President, officers and staff of the Bank, in the discharge of their offices, owe their duty entirely to the Bank and to no other authority.
   Each member of the Bank shall respect the international character of this duty and shall refrain from all attempts to influence any of them in the discharge of their duties.
 
 - **(d)** In appointing the officers and staff the President shall, subject to the paramount importance of securing the highest standards of efficiency and of technical competence, pay due regard to the importance of recruiting personnel on as wide a geographical basis as possible.
 
-### SECTION 6 ADVISORY COUNCIL
+### Section 6: Advisory Council
 
-- **(a)** There shall be an Advisory Council of not less than 7 persons selected by the Board of Governors including representatives of banking, commercial, industrial, labour, and agricultural interests, and with as wide a national representation as possible.
+- **(a)** There shall be an Advisory Council of not less than seven persons selected by the Board of Governors including representatives of banking, commercial, industrial, labour, and agricultural interests, and with as wide a national representation as possible.
   In those fields where specialised international organisations exist, the members of the Council representative of those fields shall be selected in agreement with such organisations.
   The Council shall advise the Bank on matters of general policy.
   The Council shall meet annually and on such other occasions as the Bank may request.
 
-- **(b)** Councillors shall serve for 2 years, and may be reappointed.
-  They shall be paid their reasonable expenses incurred in behalf of the Bank.
+- **(b)** Councillors shall serve for two years, and may be reappointed.
+  They shall be paid their reasonable expenses incurred on behalf of the Bank.
 
-### SECTION 7 LOAN COMMITTEES
+### Section 7: Loan committees
 
 The committees required to report on loans under Article III, section 4, shall be appointed by the Bank.
 Each such committee shall include an expert selected by the Governor representing the member in whose territories the project is located and one or more members of the technical staff of the Bank.
 
-### SECTION 8 RELATIONSHIP TO OTHER INTERNATIONAL ORGANISATIONS
+### Section 8: Relationship to other international organisations
 
-- **(a)** The Bank, within the terms of this Agreement, shall co-operate with any general international organisation and with public international organisations having specialised responsibilities in related fields.
-  Any arrangements for such co-operation which would involve a modification of any provision of this Agreement may be effected only after amendment to this Agreement under Article VIII.
+- **(a)** The Bank, within the terms of this Agreement, shall cooperate with any general international organisation and with public international organisations having specialised responsibilities in related fields.
+  Any arrangements for such cooperation which would involve a modification of any provision of this Agreement may be effected only after amendment to this Agreement under Article VIII.
 
 - **(b)** In making decisions on applications for loans or guarantees relating to matters directly within the competence of any international organisation of the types specified in the preceding paragraph and participated in primarily by members of the Bank, the Bank shall give consideration to the views and recommendations of such organisation.
 
-### SECTION 9 LOCATION OF OFFICES
+### Section 9: Location of offices
 
 - **(a)** The principal office of the Bank shall be located in the territory of the member holding the greatest number of shares.
 
 - **(b)** The Bank may establish agencies or branch offices in the territories of any member of the Bank.
 
-### SECTION 10 REGIONAL OFFICES AND COUNCILS
+### Section 10: Regional offices and councils
 
 - **(a)** The Bank may establish regional offices and determine the location of, and the areas to be covered by, each regional office.
 
 - **(b)** Each regional office shall be advised by a regional council representative of the entire area and selected in such manner as the Bank may decide.
 
-### SECTION 11 DEPOSITORIES
+### Section 11: Depositories
 
 - **(a)** Each member shall designate its central bank as a depository for all the Bank's holdings of its currency or, if it has no central bank, it shall designate such other institution as may be acceptable to the Bank.
 
-- **(b)** The Bank may hold other assets, including gold, in depositories designated by the 5 members having the largest number of shares and, in such other designated depositories as the Bank may select.
-  Initially, at least one-half of the gold holdings of the Bank shall be held in the depository designated by the member in whose territory the Bank has its principal office, and at least 40 percent shall be held in the depositories designated by the remaining 4 members referred to above, each of such depositories to hold, initially, not less than the amount of gold paid on the shares of the member designating it.
+- **(b)** The Bank may hold other assets, including gold, in depositories designated by the five members having the largest number of shares and in such other designated depositories as the Bank may select.
+  Initially, at least one-half of the gold holdings of the Bank shall be held in the depository designated by the member in whose territory the Bank has its principal office, and at least 40 per cent shall be held in the depositories designated by the remaining four members referred to above, each of such depositories to hold, initially, not less than the amount of gold paid on the shares of the member designating it.
   However, all transfers of gold by the Bank shall be made with due regard to the cost of transport and anticipated requirements of the Bank.
   In an emergency the Executive Directors may transfer all or any part of the Bank's gold holdings to any place where they can be adequately protected.
 
-### SECTION 12 FORM OF HOLDINGS OF CURRENCY
+### Section 12: Form of holdings of currency
 
-The Bank shall accept from any member, in place of any part of the member's currency paid into the Bank under Article II, Section 7(i), or to meet amortisation payments on loans made with such currency, and not needed by the Bank in its operations, notes or similar obligations issued by the government of the member or the depository designated by such member, which shall be non-negotiable, non-interest bearing and payable at their par value on demand by credit to the account of the Bank in the designated depository.
+The Bank shall accept from any member, in place of any part of the member's currency paid into the Bank under Article II, section 7(i), or to meet amortisation payments on loans made with such currency, and not needed by the Bank in its operations, notes or similar obligations issued by the government of the member or the depository designated by such member, which shall be non-negotiable, non-interest bearing and payable at their par value on demand by credit to the account of the Bank in the designated depository.
 
-### SECTION 13 PUBLICATION OF REPORTS AND PROVISION OF INFORMATION
+### Section 13: Publication of reports and provision of information
 
-- **(a)** The Bank shall publish an annual report containing an audited statement of its accounts and shall circulate to members at intervals of 3 months or less a summary statement of its financial position and a profit and loss statement showing the results of its operations.
+- **(a)** The Bank shall publish an annual report containing an audited statement of its accounts and shall circulate to members at intervals of three months or less a summary statement of its financial position and a profit and loss statement showing the results of its operations.
 
 - **(b)** The Bank may publish such other reports as it deems desirable to carry out its purposes.
 
 - **(c)** Copies of all reports, statements and publications made under this section shall be distributed to members.
 
-### SECTION 14 ALLOCATION OF NET INCOME
+### Section 14: Allocation of net income
 
 - **(a)** The Board of Governors shall determine annually what part of the Bank's net income, after making provision for reserves, shall be allocated to surplus, and what part, if any, shall be distributed.
 
-- **(b)** If any part is distributed, up to 2 percent non-cumulative shall be paid, as a first charge against the distribution for any year, to each member on the basis of the average amount of the loans outstanding during the year made under Article IV, Section 1(a)(i), out of currency corresponding to its subscription.
-  If 2 percent is paid as a first charge, any balance remaining to be distributed shall be paid to all members in proportion to their shares.
+- **(b)** If any part is distributed, up to 2 per cent non-cumulative shall be paid, as a first charge against the distribution for any year, to each member on the basis of the average amount of the loans outstanding during the year made under Article IV, section 1(a)(i), out of currency corresponding to its subscription.
+  If 2 per cent is paid as a first charge, any balance remaining to be distributed shall be paid to all members in proportion to their shares.
   Payments to each member shall be made in its own currency, or, if that currency is not available, in other currency acceptable to the member.
   If such payments are made in currencies other than the member's own currency, the transfer of the currency and its use by the receiving member after payment shall be without restriction by the members.
 
-## ARTICLE VI: WITHDRAWAL AND SUSPENSION OF MEMBERSHIP: SUSPENSION OF OPERATIONS
+### Article VI: Withdrawal and suspension of membership: Suspension of operations
 
-### SECTION 1 RIGHT OF MEMBERS TO WITHDRAW
+### Section 1: Right of members to withdraw
 
 Any member may withdraw from the Bank at any time by transmitting a notice in writing to the Bank at its principal office.
 Withdrawal shall become effective on the date such notice is received.
 
-### SECTION 2 SUSPENSION OF MEMBERSHIP
+### Section 2: Suspension of membership
 
 If a member fails to fulfil any of its obligations to the Bank, the Bank may suspend its membership by decision of a majority of the Governors, exercising a majority of the total voting power.
 The member so suspended shall automatically cease to be a member one year from the date of its suspension unless a decision is taken by the same majority to restore the member to good standing.
 
 While under suspension, a member shall not be entitled to exercise any rights under this Agreement, except the right of withdrawal, but shall remain subject to all obligations.
 
-### SECTION 3 CESSATION OF MEMBERSHIP IN INTERNATIONAL MONETARY FUND
+### Section 3: Cessation of membership in International Monetary Fund
 
-Any member which ceases to be a member of the International Monetary Fund shall automatically cease after 3 months to be a member of the Bank unless the Bank by three-fourths of the total voting power has agreed to allow it to remain a member.
+Any member which ceases to be a member of the International Monetary Fund shall automatically cease after three months to be a member of the Bank unless the Bank by three-fourths of the total voting power has agreed to allow it to remain a member.
 
-### SECTION 4 SETTLEMENT OF ACCOUNTS WITH GOVERNMENTS CEASING TO BE MEMBERS
+### Section 4: Settlement of accounts with governments ceasing to be members
 
 - **(a)** When a government ceases to be a member, it shall remain liable for its direct obligations to the Bank and for its contingent liabilities to the Bank so long as any part of the loans or guarantees contracted before it ceased to be a member are outstanding; but it shall cease to incur liabilities with respect to loans and guarantees entered into thereafter by the Bank and to share either in the income or the expenses of the Bank.
 
@@ -465,18 +463,18 @@ Any member which ceases to be a member of the International Monetary Fund shall 
 
   - **(i)** Any amount due to the government for its shares shall be withheld so long as the government, its central bank or any of its agencies remains liable, as borrower or guarantor, to the Bank, and such amount may at the option of the Bank, be applied on any such liability as it matures.
     No amount shall be withheld on account of the liability of the government resulting from its subscription for shares under Article II, Section 5(ii).
-    In any event, no amount due to a member for its shares shall be paid until 6 months after the date upon which the government ceases to be a member:
+    In any event, no amount due to a member for its shares shall be paid until six months after the date upon which the government ceases to be a member:
 
   - **(ii)** Payments for shares may be made from time to time, upon their surrender by the government, to the extent by which the amount due as the repurchase price in (b) above exceeds the aggregate of liabilities on loans and guarantees in (c)(i) above until the former member has received the full repurchase price:
 
   - **(iii)** Payments shall be made in the currency of the country receiving payment or at the option of the Bank in gold:
 
-  - **(iv)** If losses are sustained by the Bank on any guarantees, participations in loans, or loans which were outstanding on the date when the government ceases to be a member, and the amount of such losses exceeds the amount of the reserve provided against losses on the date when the government ceased to be a member, such government shall be obligated to repay upon demand the amount by which the repurchase price of its shares would have been reduced, if the losses had been taken into account when the repurchase price was determined.
+  - **(iv)** If losses are sustained by the Bank on any guarantees, participations in loans, or loans which were outstanding on the date when the government ceased to be a member, and the amount of such losses exceeds the amount of the reserve provided against losses on the date when the government ceased to be a member, such government shall be obligated to repay upon demand the amount by which the repurchase price of its shares would have been reduced, if the losses had been taken into account when the repurchase price was determined.
     In addition, the former member government shall remain liable on any call for unpaid subscriptions under Article II, Section 5(ii), to the extent that it would have been required to respond if the impairment of capital had occurred and the call had been made at the time the repurchase price of its shares was determined.
 
-- **(d)** If the Bank suspends permanently its operations under Section 5(b) of this Article, within 6 months of the date upon which any government ceases to be a member, all rights of such government shall be determined by the provisions of Section 5 of this Article.
+- **(d)** If the Bank suspends permanently its operations under section 5(b) of this article, within six months of the date upon which any government ceases to be a member, all rights of such government shall be determined by the provisions of section 5 of this article.
 
-### SECTION 5 SUSPENSION OF OPERATIONS AND SETTLEMENT OF OBLIGATIONS
+### Section 5: Suspension of operations and settlement of obligations
 
 - **(a)** In an emergency the Executive Directors may suspend temporarily operations in respect of new loans and guarantees pending an opportunity for further consideration and action by the Board of Governors.
 
@@ -494,7 +492,7 @@ Any member which ceases to be a member of the International Monetary Fund shall 
 
   - **(ii)** A majority of the Governors, exercising a majority of the total voting power, have decided to make a distribution.
 
-- **(f)** After a decision to make a distribution has been taken under (e) above, the Executive Directors may be a two-thirds majority vote make successive distributions of the assets of the Bank to members until all of the assets have been distributed.
+- **(f)** After a decision to make a distribution has been taken under (e) above, the Executive Directors may by a two-thirds majority vote make successive distributions of the assets of the Bank to members until all of the assets have been distributed.
   This distribution shall be subject to the prior settlement of all outstanding claims of the Bank against each member.
 
 - **(g)** Before any distribution of assets is made, the Executive Directors shall fix the proportionate share of each member according to the ratio of its shareholding to the total outstanding shares of the Bank.
@@ -511,13 +509,13 @@ Any member which ceases to be a member of the International Monetary Fund shall 
 
 - **(i)** Any member receiving assets distributed by the Bank in accordance with (h) above shall enjoy the same rights with respect to such assets as the Bank enjoyed prior to their distribution.
 
-## ARTICLE VII: STATUS, IMMUNITIES, AND PRIVILEGES
+### Article VII: Status, immunities, and privileges
 
-### SECTION 1 PURPOSE OF ARTICLE
+### Section 1: Purpose of article
 
-To enable the Bank to fulfil the functions with which it is entrusted, the status, immunities and privileges set forth in this Article shall be accorded to the Bank in the territories of each member.
+To enable the Bank to fulfil the functions with which it is entrusted, the status, immunities and privileges set forth in this article shall be accorded to the Bank in the territories of each member.
 
-### SECTION 2 STATUS OF THE BANK
+### Section 2: Status of the Bank
 
 The Bank shall possess full juridical personality, and, in particular, the capacity:
 
@@ -527,31 +525,31 @@ The Bank shall possess full juridical personality, and, in particular, the capac
 
 - **(iii)** To institute legal proceedings.
 
-### SECTION 3 POSITION OF THE BANK WITH REGARD TO JUDICIAL PROCESS
+### Section 3: Position of the Bank with regard to judicial process
 
-Actions may be brought against the Bank only in a Court of competent jurisdication in the territories of a member in which the Bank has an office, has appointed an agent for the purpose of accepting service or notice of process, or has issued or guaranteed securities.
+Actions may be brought against the Bank only in a Court of competent jurisdiction in the territories of a member in which the Bank has an office, has appointed an agent for the purpose of accepting service or notice of process, or has issued or guaranteed securities.
 No actions shall, however, be brought by members or persons acting for or deriving claims from members.
 The property and assets of the Bank shall, wheresoever located and by whomsoever held, by immune from all forms of seizure, attachment or execution before the delivery of final judgment against the Bank.
 
-### SECTION 4 IMMUNITY OF ASSETS FROM SEIZURE
+### Section 4: Immunity of assets from seizure
 
 Property and assets of the Bank, wherever located and by whomsoever held, shall be immune from search, requisition, confiscation, expropriation or any other form of seizure by executive or legislative action.
 
-### SECTION 5 IMMUNITY OF ARCHIVES
+### Section 5: Immunity of archives
 
 The archives of the Bank shall be inviolable.
 
-### SECTION 6 FREEDOM OF ASSETS FROM RESTRICTIONS
+### Section 6: Freedom of assets from restrictions
 
 To the extent necessary to carry out the operations provided for in this Agreement and subject to the provisions of this Agreement, all property and assets of the Bank shall be free from restrictions, regulations, controls and moratoria of any nature.
 
-### SECTION 7 PRIVILEGE FOR COMMUNICATIONS
+### Section 7: Privilege for communications
 
 The official communications of the Bank shall be accorded by each member the same treatment that it accords to the official communications of other members.
 
-### SECTION 8 IMMUNITIES AND PRIVILEGES OF OFFICERS AND EMPLOYEES
+### Section 8: Immunities and privileges of officers and employees
 
-All Governors, Executive Directors, Alternates, officers and employees of the Bank:
+All Governors, Executive Directors, alternates, officers and employees of the Bank:
 
 - **(i)** Shall be immune from legal process with respect to acts performed by them in their official capacity except when the Bank waives this immunity:
 
@@ -559,12 +557,12 @@ All Governors, Executive Directors, Alternates, officers and employees of the Ba
 
 - **(iii)** Shall be granted the same treatment in respect of travelling facilities as is accorded by members to representatives, officials and employees of comparable rank of other members.
 
-### SECTION 9 IMMUNITIES FROM TAXATION
+### Section 9: Immunities from taxation
 
 - **(a)** The Bank, its assets, property, income and its operations and transactions authorised by this Agreement, shall be immune from all taxation and from all Customs duties.
   The Bank shall also be immune from liability for the collection or payment of any tax or duty.
 
-- **(b)** No tax shall be levied on or in respect of salaries and emoluments paid by the Bank to Executive Directors, Alternates, officials or employees of the Bank who are not local citizens, local subjects, or other local nationals.
+- **(b)** No tax shall be levied on or in respect of salaries and emoluments paid by the Bank to Executive Directors, alternates, officials or employees of the Bank who are not local citizens, local subjects, or other local nationals.
 
 - **(c)** No taxation of any kind shall be levied on any obligation or security issued by the Bank (including any dividend or interest thereon) by whomsoever held:
 
@@ -578,11 +576,11 @@ All Governors, Executive Directors, Alternates, officers and employees of the Ba
 
   - **(ii)** If the sole jurisdictional basis for such taxation is the location of any office or place of business maintained by the Bank.
 
-### SECTION 10 APPLICATION OF ARTICLE
+### Section 10: Application of article
 
-Each member shall take such action as is necessary in its own territories for the purpose of making effective in terms of its own law the principles set forth in this Article, and shall inform the Bank of the detailed action which it has taken.
+Each member shall take such action as is necessary in its own territories for the purpose of making effective in terms of its own law the principles set forth in this article, and shall inform the Bank of the detailed action which it has taken.
 
-## ARTICLE VIII: AMENDMENTS
+### Article VIII: Amendments
 
 - **(a)** Any proposal to introduce modifications in this Agreement, whether emanating from a member, a Governor or the Executive Directors, shall be communicated to the Chairman of the Board of Governors, who shall bring the proposal before the Board.
   If the proposed amendment is approved by the Board, the Bank shall, by circular letter or telegram, ask all members whether they accept the proposed amendment.
@@ -590,67 +588,65 @@ Each member shall take such action as is necessary in its own territories for th
 
 - **(b)** Notwithstanding (a) above, acceptance by all members is required in the case of any amendment modifying:
 
-  - **(i)** The right to withdraw from the Bank provided in Article VI, Section 1:
+  - **(i)** The right to withdraw from the Bank provided in Article VI, section 1:
 
-  - **(ii)** The right secured by Article II, Section 3(c):
+  - **(ii)** The right secured by Article II, section 3(c):
 
-  - **(iii)** The limitation on liability provided in Article II, Section 6.
+  - **(iii)** The limitation on liability provided in Article II, section 6.
 
-- **(c)** Amendments shall enter into force for all members 3 months after the date of the formal communication unless a shorter period is specified in the circular letter or telegram.
+- **(c)** Amendments shall enter into force for all members three months after the date of the formal communication unless a shorter period is specified in the circular letter or telegram.
 
-## ARTICLE IX: INTERPRETATION
+### Article IX: Interpretation
 
 - **(a)** Any question of interpretation of the provisions of this Agreement arising between any member and the Bank or between any members of the Bank shall be submitted to the Executive Directors for their decision.
-  If the question particularly affects any member not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Article V, Section 4(h).
+  If the question particularly affects any member not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Article V, section 4(h).
 
 - **(b)** In any case where the Executive Directors have given a decision under (a) above, any member may require that the question be referred to the Board of Governors, whose decision shall be final.
   Pending the result of the reference to the Board, the Bank may so far as it deems necessary, act on the basis of the decision of the Executive Directors.
 
-- **(c)** Whenever a disagreement arises between the Bank and a country which has ceased to be a member, or between the Bank and any member during the permanent suspension of the Bank, such disagreement shall be submitted to arbitration by a tribunal of 3 arbitrators, one appointed by the Bank, another by the country involved and an umpire who, unless the parties otherwise agree, shall be appointed by the President of the Permanent Court of International Justice or such other authority as may have been prescribed by regulation adopted by the Bank.
+- **(c)** Whenever a disagreement arises between the Bank and a country which has ceased to be a member, or between the Bank and any member during the permanent suspension of the Bank, such disagreement shall be submitted to arbitration by a tribunal of three arbitrators, one appointed by the Bank, another by the country involved and an umpire who, unless the parties otherwise agree, shall be appointed by the President of the Permanent Court of International Justice or such other authority as may have been prescribed by regulation adopted by the Bank.
   The umpire shall have full power to settle all questions of procedure in any case where the parties are in disagreement with respect thereto.
 
-## ARTICLE X: APPROVAL DEEMED GIVEN
+### Article X: Approval deemed given
 
 Whenever the approval of any member is required before any act may be done by the Bank, except in Article VIII, approval shall be deemed to have been given unless the member presents an objection within such reasonable period as the Bank may fix in notifying the member of the proposed act.
 
-## ARTICLE XI: FINAL PROVISIONS
+### Article XI: Final provisions
 
-### SECTION 1 ENTRY INTO FORCE
+### Section 1: Entry into force
 
-This Agreement shall enter into force when it has been signed on behalf of governments whose minimum subscriptions comprise not less than 65 percent of the total subscriptions set forth in Schedule A and when the instruments referred to in Section 2(a) of this Article have been deposited on their behalf, but in no event shall this Agreement enter into force before 1 May 1945.
+This Agreement shall enter into force when it has been signed on behalf of governments whose minimum subscriptions comprise not less than 65 per cent of the total subscriptions set forth in Schedule A and when the instruments referred to in section 2(a) of this article have been deposited on their behalf, but in no event shall this Agreement enter into force before 1 May 1945.
 
-### SECTION 2 SIGNATURE
+### Section 2: Signature
 
-- **(a)** Each government on whose behalf this Agreement is signed shall deposit with the Government of the United States of America an instrument seting forth that it has accepted this Agreement in accordance with its law and has taken all steps necessary to enable it to carry out all of its obligations under this Agreement.
+- **(a)** Each government on whose behalf this Agreement is signed shall deposit with the Government of the United States of America an instrument setting forth that it has accepted this Agreement in accordance with its law and has taken all steps necessary to enable it to carry out all of its obligations under this Agreement.
 
-- **(b)** Each government shall become a member of the Bank as from the date of the deposit on its behalf of the instrument referred to in (a) above, except that no government shall become a member before this Agreement enters into force under Section 1 of this Article.
+- **(b)** Each government shall become a member of the Bank as from the date of the deposit on its behalf of the instrument referred to in (a) above, except that no government shall become a member before this Agreement enters into force under section 1 of this article.
 
-- **(c)** The Government of the United States of America shall inform the governments of all countries whose names are set forth in Schedule A, and all governments whose membership is approved in accordance with Article II, Section 1(b), of all signatures of this Agreement and of the deposit of all instruments referred to in (a) above.
+- **(c)** The Government of the United States of America shall inform the governments of all countries whose names are set forth in Schedule A, and all governments whose membership is approved in accordance with Article II, section 1(b), of all signatures of this Agreement and of the deposit of all instruments referred to in (a) above.
 
-- **(d)** At the time this Agreement is signed on its behalf, each government shall transmit to the Government of the United States of America one one-hundredth of 1 percent of the price of each share in gold or United States dollars for the purpose of meeting administrative expenses of the Bank.
-  This payment shall be credited on account of the payment to be made in accordance with Article II, Section 8(a).
-  The Government of the United States of America shall hold such funds in a special deposit account and shall transmit them to the Board of Governors of the Bank when the intial meeting has been called under Section 3 of this Article.
+- **(d)** At the time this Agreement is signed on its behalf, each government shall transmit to the Government of the United States of America one one-hundredth of 1 per cent of the price of each share in gold or United States dollars for the purpose of meeting administrative expenses of the Bank.
+  This payment shall be credited on account of the payment to be made in accordance with Article II, section 8(a).
+  The Government of the United States of America shall hold such funds in a special deposit account and shall transmit them to the Board of Governors of the Bank when the initial meeting has been called under section 3 of this article.
   If this Agreement has not come into force by 31 December 1945, the Government of the United States of America shall return such funds to the governments that transmitted them.
 
 - **(e)** This Agreement shall remain open for signature at Washington on behalf of the governments of the countries whose names are set forth in Schedule A until 31 December 1945.
 
-- **(f)** After 31 December 1945 this Agreement shall be open for signature on behalf of the government of any country, whose membership has been approved in accordance with Article II, Section 1(b).
+- **(f)** After 31 December 1945 this Agreement shall be open for signature on behalf of the government of any country whose membership has been approved in accordance with Article II, section 1(b).
 
 - **(g)** By their signature of this Agreement, all governments accept it both on their own behalf and in respect of all their colonies, overseas territories, all territories under their protection, suzerainty, or authority and all territories in respect of which they exercise a mandate.
 
 - **(h)** In the case of governments whose metropolitan territories have been under enemy occupation, the deposit of the instrument referred to in (a) above may be delayed until 180 days after the date on which these territories have been liberated.
   If, however, it is not deposited by any such government before the expiration of this period, the signature affixed on behalf of that government shall become void and the portion of its subscription paid under (d) above shall be returned to it.
 
-- **(i)** Paragraph (d) and (h) shall come into force with regard to each signatory government as from the date of its signature.
+- **(i)** Paragraphs (d) and (h) shall come into force with regard to each signatory government as from the date of its signature.
 
-### SECTION 3 INAUGURATION OF THE BANK
+### Section 3: Inauguration of the Bank
 
-Done at Washington, in a single copy which shall remain deposited in the archives of the Government of the United States of America which shall transmit certified copies to all governments whose names are set forth in Schedule A and to all governments whose membership is approved in accordance with Article II, Section 1(b).
-
-- **(a)** As soon as this Agreement enters into force under Section 1 of this Article, each member shall appoint a Governor and the member to whom the largest number of shares is allocated in Schedule A shall call the first meeting of the Board of Governors.
+- **(a)** As soon as this Agreement enters into force under section 1 of this article, each member shall appoint a Governor and the member to whom the largest number of shares is allocated in Schedule A shall call the first meeting of the Board of Governors.
 
 - **(b)** At the first meeting of the Board of Governors arrangements shall be made for the selection of provisional Executive Directors.
-  The governments of the 5 countries to which the largest number of shares are allocated in Schedule A shall appoint provisional Executive Directors.
+  The governments of the five countries to which the largest number of shares are allocated in Schedule A shall appoint provisional Executive Directors.
   If one or more of such governments have not become members the executive directorships which they would be entitled to fill shall remain vacant until they become members, or until 1 January 1946, whichever is the earlier.
   Seven provisional Executive Directors shall be elected in accordance with the provisions of Schedule B and shall remain in office until the date of the first regular election of Executive Directors which shall be held as soon as practicable after 1 January 1946.
 
@@ -658,59 +654,50 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 
 - **(d)** The Bank shall notify members when it is ready to commence operations.
 
-[Here follow the signatures.]
+Done at Washington, in a single copy which shall remain deposited in the archives of the Government of the United States of America which shall transmit certified copies to all governments whose names are set forth in Schedule A and to all governments whose membership is approved in accordance with Article II, section 1(b).
 
-### A: SUBSCRIPTIONS
+[*Here follow the signatures*.]
 
-|  | $(million) |  | $(million) |
-| --- | --- | --- | --- |
-| Australia | 200 | India | 400 |
-| Belgium | 225 | Iran | 25 |
-| Bolivia | 10 | Iraq | 8 |
-| Brazil | 150 | Liberia | .5 |
-| Canada | 300 | Luxembourg | 10 |
-| Chile | 50 | Mexico | 90 |
-| China | 550 | Netherlands | 275 |
-| Colombia | 50 | New Zealand | 50 |
-| Costa Rica | 5 | Nicaragua | 2 |
-| Cuba | 50 | Norway | 50 |
-| Czechoslovakia | 125 | Panama | .5 |
-| *Denmark | * | Paraguay | 2 |
-| Dominican Republic | 5 | Peru | 25 |
-| Ecuador | 5 | Phillipine Commonwealth | 15 |
-| Egypt | 45 | Poland | 125 |
-| El Salvador | 2.5 | Union of South Africa | 100 |
-| Ethiopia | 6 | Union of Soviet Socialist Republic | 1200 |
-| France | 450 | United Kingdom | 1300 |
-| Greece | 40 | United States | 2750 |
-| Guatemala | 5 | Uruguay | 15 |
-| Haiti | 5 | Venezuela | 15 |
-| Honduras | 2.5 | Yugoslavia | 60 |
-| Iceland | 1 | Total | 9100 |
-| *The quota of Denmark shall be determined by the Fund after the Danish Government has declared its readiness to sign this Agreement but before signature takes place. |  |  |  |
+### Schedule A: Subscriptions
 
-### B: ELECTION OF EXECUTIVE DIRECTORS
+|  | *$(million)* |  |  | *$(million)* |
+| --- | --- | --- | --- | --- |
+| Australia | 200 |  | Iran | 24 |
+| Belgium | 225 |  | Iraq | 6 |
+| Bolivia | 7 |  | Liberia | 0.5 |
+| Brazil | 105 |  | Luxembourg | 10 |
+| Canada | 325 |  | Mexico | 65 |
+| Chile | 35 |  | Netherlands | 275 |
+| China | 600 |  | New Zealand | 50 |
+| Colombia | 35 |  | Nicaragua | 0.8 |
+| Costa Rica | 2 |  | Norway | 50 |
+| Cuba | 35 |  | Panama | 0.2 |
+| Czechoslovakia | 125 |  | Paraguay | 0.8 |
+| *Denmark | * |  | Peru | 17.5 |
+| Dominican Republic | 2 |  | Phillipine Commonwealth | 15 |
+| Ecuador | 3.2 |  | Poland | 125 |
+| Egypt | 40 |  | Union of South Africa | 100 |
+| El Salvador | 1 |  | Union of Soviet Socialist Republics | 1,200 |
+| Ethiopia | 3 |  | United Kingdom | 1,300 |
+| France | 450 |  | United States | 3,175 |
+| Greece | 25 |  | Uruguay | 10.5 |
+| Guatemala | 2 |  | Venezuela | 10.5 |
+| Haiti | 2 |  | Yugoslavia | 40 |
+| Honduras | 1 |  | *Total* | 9,100 |
+| Iceland | 1 |  |  |  |
+| India | 400 |  |  |  |
+| *The subscription of Denmark shall be determined by the Bank after Denmark accepts membership in accordance with these Articles of Agreement. |  |  |  |  |
 
-## 1
+### Schedule B: Election of Executive Directors
 
-The election of the elective executive Directors shall be by ballot of the Governors eligible to vote under Article V, Section 4(b).
+- **(1.)** The election of the elective Executive Directors shall be by ballot of the Governors eligible to vote under Article V, section 4(b).
 
-## 2
+- **(2.)** In balloting for the elective Executive Directors, each Governor eligible to vote shall cast for one person all of the votes to which the member appointing him is entitled under section 3 of Article V. The seven persons receiving the greatest number of votes shall be Executive Directors, except that no person who receives less than 14 per cent of the total of the votes which can be cast (eligible votes) shall be considered elected.
 
-In balloting for the elective Executive Directors, each Governor eligible to vote shall cast for one person all of the votes to which the member appointing him is entitled under Section 3 of Article V. The 7 persons receiving the greatest number of votes shall be Executive Directors, except that no person who receives less than 14 percent of the total of the votes which can be cast (eligible votes) shall be considered elected.
+- **(3.)** When seven persons are not elected on the first ballot, a second ballot shall be held in which the person who received the lowest number of votes shall be ineligible for election and in which there shall vote only (a) those Governors who voted in the first ballot for a person not elected and (b) those Governors whose votes for a person elected are deemed under 4 below to have raised the votes cast for that person above 15 per cent of the eligible votes.
 
-## 3
+- **(4.)** In determining whether the votes cast by a Governor are to be deemed to have raised the total of any person above 15 per cent of the eligible votes, the 15 per cent shall be deemed to include, first, the votes of the Governor casting the largest number of votes for such person, then the votes of the Governor casting the next largest number, and so on until 15 per cent is reached.
 
-When 7 persons are not elected on the first ballot, a second ballot shall be held in which the person who received the lowest number of votes shall be ineligible for election and in which there shall vote only (a) those Governors who voted in the first ballot for a person not elected and (b) those Governors whose votes for a person elected are deemed under 4 below to have raised the votes cast for that person above 15 percent of the eligible votes.
+- **(5.)** Any Governor, part of whose votes must be counted in order to raise the total of any person above 14 per cent, shall be considered as casting all of his votes for such person even if the total votes for such person thereby exceed 15 per cent.
 
-## 4
-
-In determining whether the votes cast by a Governor are to be deemed to have raised the total of any person above 15 percent of the eligible votes, the 15 percent shall be deemed to include, first, the votes of the Governor casting the largest number of votes for such person, then the votes of the Governor casting the next largest number, and so on until 15 percent is reached.
-
-## 5
-
-Any Governor, part of whose votes must be counted in order to raise the total of any person above 14 percent, shall be considered as casting all of his votes for such person even if the total votes for such person thereby exceed 15 percent.
-
-## 6
-
-If after the second ballot, 7 persons have not been elected, further ballots shall be held on the same principles until 7 persons have been elected, provided that after 6 persons are elected, the seventh, may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.
+- **(6.)** If, after the second ballot, seven persons have not been elected, further ballots shall be held on the same principles until seven persons have been elected, provided that after six persons are elected, the seventh may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.

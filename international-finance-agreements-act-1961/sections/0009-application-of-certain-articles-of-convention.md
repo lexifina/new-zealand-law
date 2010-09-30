@@ -4,4 +4,4 @@ Articles 44 to 48 and 50 of the Convention (which relate to privileges and immun
 
 ## History
 
-- Section 9: added, on 20 September 2007, by section 12 of the International Finance Agreements Amendment Act 2007 (2007 No 87).
+- Section 9: inserted, on 20 September 2007, by section 12 of the International Finance Agreements Amendment Act 2007 (2007 No 87).

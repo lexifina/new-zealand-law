@@ -17,14 +17,10 @@
 
 ### Schedules
 
-- [Schedule 1](schedules/0001.md)
-- [Schedule 2](schedules/0002.md)
-- [Schedule 3](schedules/0003.md)
+- [Schedule 1: Articles of Agreement of the International Monetary Fund](schedules/0001-articles-of-agreement-of-the-international-monetary-fund.md)
+- [Schedule 2: Articles of Agreement of the International Bank for Reconstruction and Development](schedules/0002-articles-of-agreement-of-the-international-bank-for-reconstruction-and.md)
+- [Schedule 3: Articles of Agreement of the International Finance Corporation](schedules/0003-articles-of-agreement-of-the-international-finance-corporation.md)
 - [Schedule 4: Resolution of Board of Governors setting forth the terms and conditions governing admission to membership in the International Monetary Fund](schedules/0004-resolution-of-board-of-governors-setting-forth-the-terms-and-condition.md)
 - [Schedule 5: Resolution of Board of Governors setting forth the terms and conditions governing admission to membership in the International Bank for Reconstruction and Development](schedules/0005-resolution-of-board-of-governors-setting-forth-the-terms-and-condition.md)
 - [Schedule 6: Resolution of Board of Governors setting forth the terms and conditions governing admission to membership in the International Finance Corporation](schedules/0006-resolution-of-board-of-governors-setting-forth-the-terms-and-condition.md)
 - [Schedule 7: Convention Establishing the Multilateral Investment Guarantee Agency](schedules/0007-convention-establishing-the-multilateral-investment-guarantee-agency.md)
-- [Schedule I: Guarantees of Sponsored Investments Under Article 24](schedules/i-guarantees-of-sponsored-investments-under-article-24.md)
-- [Schedule II: Settlement of Disputes Between A Member and the Agency Under Article 57](schedules/ii-settlement-of-disputes-between-a-member-and-the-agency-under-article-5.md)
-- [Schedule A: Membership and Subscriptions (original list as per Convention booklet)](schedules/a-membership-and-subscriptions-original-list-as-per-convention-booklet.md)
-- [Schedule B: Election of Directors](schedules/b-election-of-directors.md)
