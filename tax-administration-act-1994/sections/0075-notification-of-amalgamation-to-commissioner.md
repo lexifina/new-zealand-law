@@ -10,7 +10,7 @@ Where an amalgamation occurs, the amalgamated company shall, within 63 working d
 
 give notice to the Commissioner, in such form as the Commissioner may approve, detailing—
 
-- **(d)** The name and tax file number (if any) of each amalgamating company and the amalgamated company; and
+- **(d)** the name and tax file number (if any) of each amalgamating company and the amalgamated company; and
 
 - **(e)** the date upon which the amalgamation has effect; and
 
@@ -20,4 +20,4 @@ give notice to the Commissioner, in such form as the Commissioner may approve, d
 
 ## History
 
-- Section 75: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 75: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

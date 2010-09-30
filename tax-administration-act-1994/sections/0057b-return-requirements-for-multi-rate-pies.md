@@ -22,7 +22,7 @@
 
     - **(i)** the end of the month that follows the month in which the exit period ends:
 
-    - **(ii)** 15 January after the end of the exit period, if the period ends in November; and
+    - **(ii)** 15 January after the end of the exit period, if the period ends in November; and
 
   - **(b)** for an investor who holds an investor interest at the end of the tax year, for the tax year by the end of the month after the end of the tax year.
 
@@ -30,11 +30,11 @@
 
   - **(a)** the end of the month that follows the month in which the period ends:
 
-  - **(b)** 15 January after the end of the period, if the period ends in November.
+  - **(b)** 15 January after the end of the period, if the period ends in November.
 
 - **(7)** For a tax year, the PIE must file a return in the prescribed form in relation to information prescribed by the Commissioner—
 
-  - **(a)** by the 30 June after the end of the tax year if—
+  - **(a)** by the 30 June after the end of the tax year if—
 
     - **(i)** the PIE has a corresponding income year that does not end after the end of the tax year; and
 

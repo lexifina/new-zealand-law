@@ -40,15 +40,15 @@
 
 ## History
 
-- Section 91AAO: inserted, on 1 April 2007, by section 193 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 91AAO(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 651(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(2): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 91AAO(2)(b)(i): substituted (with effect on 30 June 2009), on 6 October 2009, by section 651(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO: inserted, on 1 April 2007, by section 193 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 91AAO(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 651(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAO(2): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(2)(b)(i): substituted (with effect on 30 June 2009), on 6 October 2009, by section 651(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(2)(b)(i): amended (with effect on 30 June 2009), on 7 September 2010, by section 149(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAO(3): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 91AAO(3B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(3): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(3B): inserted (with effect from 1 April 2007), on 19 December 2007, by section 228(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(3C): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 651(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAO(3D): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 651(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 91AAO(5): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 91AAO(5): substituted (with effect from 1 April 2007), on 19 December 2007, by section 228(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 91AAO(5)(a): amended, on 7 September 2010, by section 149(2)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAO(5)(a): amended, on 7 September 2010, by section 149(2)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

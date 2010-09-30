@@ -12,7 +12,7 @@
 
     - **(i)** the amount that, at the time at which the deduction or extraction is required to be made in compliance with the notice, is the amount required to be so deducted or extracted:
 
-    - **(ii)** The amount that, at the time at which, according to the notice, the amount of the instalment is required to be deducted or extracted, is the amount payable,—
+    - **(ii)** the amount that, at the time at which, according to the notice, the amount of the instalment is required to be deducted or extracted, is the amount payable,—
 
     and require that person to pay to the Commissioner, within such time as is specified in the notice, every sum so deducted or extracted, to the credit of,—
 
@@ -60,7 +60,7 @@
 
 - **(10)** In this section—
 
-  **Amount payable**, in relation to a person and to any taxpayer, means—
+  **amount payable**, in relation to a person and to any taxpayer, means—
 
   - **(a)** any amount that, on the day on which a notice to the person is given under subsection (1) in relation to the taxpayer, is payable by the person (whether on the person's own account, or as an agent, or as a trustee, or otherwise however) to the taxpayer:
 
@@ -84,17 +84,17 @@
 
   - **(f)** a Farm Ownership Account within the meaning of the Farm Ownership Savings Act 1974; or
 
-  - **(g)** a Fishing Vessel Ownership Account within the meaning of the Fishing Vessel Ownership Savings Act 1977:
+  - **(g)** a Fishing Vessel Ownership Account within the meaning of the Fishing Vessel Ownership Savings Act 1977
 
-  **Bank** means—
+  **bank** means—
 
   - **(a)** any building society registered under the Building Societies Act 1965, in respect of any deposits with the building society:
 
-  - **(b)** any person (not being a person of the kind referred to in paragraph (a)) that is a bank within the meaning of the Banking Act 1982:
+  - **(b)** any person (not being a person of the kind referred to in paragraph (a)) that is a bank within the meaning of the Banking Act 1982
 
-  **Income tax** includes—
+  **income tax** includes—
 
-  - **(a)** income tax payable under the Income Tax Act 2007 and the Income Tax Act 2004 and the Income Tax Act 1994 and the Income Tax Act 1976.
+  - **(a)** income tax payable under the Income Tax Act 2007 and the Income Tax Act 2004 and the Income Tax Act 1994 and the Income Tax Act 1976:
 
   - **(b)** an amount of tax withheld, or combined tax and earner-related payment, to which section RD 4(1) of the Income Tax Act 2007 applies, or a tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction to which section NC 15 of the Income Tax Act 2004 or of the Income Tax Act 1994 and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or section 221 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies or a tax deduction to which section 353 of the Income Tax Act 1976 applied:
 
@@ -112,11 +112,7 @@
 
   - **(h)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that relates to a compulsory employer contribution:
 
-  - **(i)** an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006.
-
-  **Penalty**
-
-> Section 157 *Penalty*: repealed, by section 45(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+  - **(i)** an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006
 
   **taxpayer**—
 
@@ -124,39 +120,38 @@
 
   - **(b)** in relation to income tax within the meaning of paragraph (e) of the definition of *income tax* in this subsection, includes an employer.
 
-> Section 157 *Taxpayer*: substituted, by section 140(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
-
 ## History
 
-- Section 157(1): substituted, by section 45(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 157(1): substituted, on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 157(1), before the paragraphs: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(1)(c): substituted, by section 476(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Section 157(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 157(1A): inserted, on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 157(1B): inserted, on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 157(4): amended, by section 229 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 157(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(6): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157 *Income Tax* paragraph (a): substituted, on 1 April 1995, by section 99(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 157 *Income Tax* paragraph (a): substituted, by section 476(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Section 157(10) *income tax* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 157 *Income Tax* paragraph (a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(10) *income tax* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 157 *Income Tax* paragraph (b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 157 *Income Tax* paragraph (b): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 157 *Income Tax* paragraph (b): amended, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 157 *Income Tax* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157 *Income Tax* paragraph (bb): inserted, on 1 April 2003, by section 140(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 157(10) *income tax* paragraph (bb): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 157 *Income Tax* paragraph (bb): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(10) *income tax* paragraph (c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 157 *Income Tax* paragraph (c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157(10) *income tax* paragraph (e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 157 *Income Tax* paragraph (e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 157 *Income Tax* paragraph (f): inserted, on 20 May 1999, by section 111(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 157 *Income Tax*: paragraph (g): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 157(10) *income tax* paragraph (h): added, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 157(10) *income tax* paragraph (i): added, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(1): substituted, on 26 July 1996, by section 45(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 157(1): substituted, on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(1)(c): substituted, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 476(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 157(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 157(1A): inserted (with effect on 1 April 1997), on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(1B): inserted (with effect on 1 April 1997), on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(4): amended, on 24 October 2001 (applies to the 2002–03 and subsequent income years), by section 229 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 157(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(10) *income tax* paragraph (a): substituted (with effect on 1 April 1995), on 1 April 1995, by section 99(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(10) *income tax* paragraph (a): substituted, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 476(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 157(10) *income tax* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 157(10) *income tax* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(10) *income tax* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 157(10) *income tax* paragraph (b): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 157(10) *income tax* paragraph (b): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 157(10) *income tax* paragraph (b): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 157(10) *income tax* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(10) *income tax* paragraph (bb): inserted, on 1 April 2003, by section 140(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 157(10) *income tax* paragraph (bb): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 157(10) *income tax* paragraph (bb): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(10) *income tax* paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 157(10) *income tax* paragraph (c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(10) *income tax* paragraph (e): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 157(10) *income tax* paragraph (e): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(10) *income tax* paragraph (f): added, on 20 May 1999, by section 111(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 157(10) *income tax*: paragraph (g): added, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 157(10) *income tax* paragraph (h): added, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(10) *income tax* paragraph (i): added, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 157(10) *penalty*: repealed, on 26 July 1996, by section 45(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 157(10) *taxpayer*: substituted, on 26 March 2003 applies for pay periods beginning on and after 1 April 2004, by section 140(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

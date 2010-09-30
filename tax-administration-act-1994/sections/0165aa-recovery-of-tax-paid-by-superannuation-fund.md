@@ -18,12 +18,10 @@
 
 ## History
 
-- Section 165AA: inserted, by section 39(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34) with application as from 14 September 2000.
-- Section 165AA(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 165AA(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 165AA(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 165AA(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 165AA(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 165AA(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 165AA(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 165AA(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 165AA: inserted, on 25 September 2000 (applies on and after 14 September 2000), by section 39(1) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
+- Section 165AA(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 165AA(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 165AA(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 165AA(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 165AA(4): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 165AA(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

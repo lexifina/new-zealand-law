@@ -8,7 +8,7 @@
 
 - **(4)** The Commissioner and every person who is interested in the subject-matter of the inquiry may be represented by a barrister or solicitor, who may examine, cross-examine, and re-examine, in accordance with the ordinary practice, any person so summoned:
 
-  Provided that every person so summoned may be cross-examined by the Commissioner or by the Commissioner's barrister or solicitor.
+  provided that every person so summoned may be cross-examined by the Commissioner or by the Commissioner's barrister or solicitor.
 
 - **(5)** Every examination under this section shall take place in chambers.
 

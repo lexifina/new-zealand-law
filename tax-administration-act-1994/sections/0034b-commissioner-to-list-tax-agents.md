@@ -6,7 +6,7 @@
 
   - **(a)** prepares the returns of income required to be furnished for 10 or more taxpayers; and
 
-  - **(b)** is 1 of the following:
+  - **(b)** is one of the following:
 
     - **(i)** a practitioner carrying on a professional public practice:
 
@@ -86,4 +86,4 @@
 
 ## History
 
-- Section 34B: inserted, on 19 December 2007, by section 199 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 34B: inserted, on 19 December 2007, by section 199 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

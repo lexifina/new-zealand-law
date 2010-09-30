@@ -24,10 +24,10 @@
 
 ## History
 
-- Section 141A: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 141A(1): amended, by section 93(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 141A(2B): inserted, on 1 April 2008, by section 251(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141A(3): substituted, by section 93(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 141A(3): amended, by section 124(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141A(4): inserted, by section 124(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
-- Section 141A(5): added, on 1 October 2007, by section 250(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 141A: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 141A(1): amended, on 23 September 1997, by section 93(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141A(2B): inserted, on 1 April 2008 (applies for tax positions taken on or after 1 April 2008), by section 251(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141A(3): substituted, 23 September 1997, by section 93(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141A(3): amended, on 26 March 2003 (apply to a tax position that a taxpayer takes on or after 1 April 2003), by section 124(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141A(4): inserted, on 26 March 2003 (apply to a tax position that a taxpayer takes on or after 1 April 2003), by section 124(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141A(5): added, on 1 October 2007 (applies for a tax position taken by a taxpayer after 1 April 2003), by section 250(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

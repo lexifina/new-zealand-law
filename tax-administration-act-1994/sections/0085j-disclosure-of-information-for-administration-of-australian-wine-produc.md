@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 85J: inserted, on 21 December 2005, by section 11 of the Taxation (Urgent Measures) Act 2005 (2005 No 121).
+- Section 85J: inserted, on 21 December 2005, by section 11 of the Taxation (Urgent Measures) Act 2005 (2005 No 121).

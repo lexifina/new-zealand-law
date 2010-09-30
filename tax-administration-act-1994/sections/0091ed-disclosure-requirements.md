@@ -16,4 +16,4 @@
 
 ## History
 
-- Part 5A section 91ED: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91ED: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).

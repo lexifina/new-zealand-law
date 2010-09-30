@@ -4,7 +4,7 @@
 
 - **(2)** For the purposes of this section,—
 
-  - **(a)** the Commissioner of Police, or any authorised officer of the police, must, within 10 working days of a request by the Commissioner, provide the(3) Commissioner with the information specified in subsection that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under subpart 4 of Part 5A of the Child Support Act 1991; and
+  - **(a)** the Commissioner of Police, or any authorised officer of the police, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subsection (3) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under subpart 4 of Part 5A of the Child Support Act 1991; and
 
   - **(b)** the chief executive of the Ministry, or any authorised officer of the Ministry, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subsection (3) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under Child Support Act 1991subpart 4 of Part 5A of the .
 
@@ -44,5 +44,5 @@
 
 ## History
 
-- Section 85K: inserted, on 26 September 2006, by section 52 of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 85K(5) *authorised officer of the police*: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 85K: inserted, on 26 September 2006, by section 52 of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 85K(5) *authorised officer of the police*: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

@@ -34,7 +34,7 @@
 
   - **(b)** the total interest, dividends treated as interest, or dividends to which section RE 9(2) of the Income Tax Act 2007 applies that are paid to the recipient; and
 
-  - **(c)** the recipient’s tax file number, unless the recipient is, at the time of payment, a person to whom any of section 32E(2)(a) to (c) applies; and
+  - **(c)** the recipient’s tax file number, unless the recipient is, at the time of payment, a person to whom any of section 32E(2)(a) to (c)applies; and
 
   - **(d)** further information that the Commissioner considers relevant.
 
@@ -42,7 +42,7 @@
 
 - **(3)** Where any person is required to provide any information to the Commissioner under subsection (2) or subsection (2A), that person shall provide such information to the Commissioner—
 
-  - **(a)** In any case where the Commissioner has requested such information not less than 20 working days before the date upon which that person is required to furnish a statement under subsection (1), with that statement; or
+  - **(a)** in any case where the Commissioner has requested such information not less than 20 working days before the date upon which that person is required to furnish a statement under subsection (1), with that statement; or
 
   - **(b)** in any other case, within 20 working days of the request from the Commissioner.
 
@@ -72,34 +72,33 @@
 
 ## History
 
-- Section 51 heading: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(1): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(1B): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 51(1) (after paragraph (b)): amended, on 3 April 2006, by section 220(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 51(2): substituted, by section 78(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 51(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(d): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(e): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2)(f): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51 heading: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(1): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(1B): inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 51(1): amended, on 3 April 2006, by section 220(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 51(2): substituted, on 17 October 2002, by section 78(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 51(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2)(e): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 51(2)(g): repealed (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010-11 and later tax years), by section 137(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 51(2)(g): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2A): inserted, by section 78(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 51(2A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2A)(b): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2A)(c): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(2A)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 51(2B): inserted, by section 78(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 51(3): amended, by section 78(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 51(4): amended, on 3 April 2006, by section 220(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 51(4)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(5): amended, on 3 April 2006, by section 220(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 51(5B): inserted, on 3 April 2006, by section 220(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 51(5C): inserted, on 3 April 2006, by section 220(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 51(5B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(5B): amended, on 3 April 2006, by section 187(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 51(5C)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 51(5C)(c): amended, on 3 April 2006, by section 187(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 51(7): inserted, on 21 December 2004, by section 130 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 51(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2A): inserted, on 17 October 2002, by section 78(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 51(2A): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2A)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2A)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(2A)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 51(2B): inserted, on 17 October 2002, by section 78(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 51(3): amended, on 17 October 2002, by section 78(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 51(4): amended, on 3 April 2006, by section 220(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 51(4)(a): amended, on 1 April 2008 (effective for 2005–06 tax year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(5): amended, on 1 April 2008 (effective for 2005–06 tax year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(5): amended, on 3 April 2006, by section 220(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 51(5B): inserted, on 3 April 2006, by section 220(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 51(5B): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(5B): amended, on 3 April 2006, by section 187(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 51(5C): inserted, on 3 April 2006, by section 220(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 51(5C)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 51(5C)(c): amended, on 3 April 2006, by section 187(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 51(7): inserted, on 21 December 2004, by section 130 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 51(7): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

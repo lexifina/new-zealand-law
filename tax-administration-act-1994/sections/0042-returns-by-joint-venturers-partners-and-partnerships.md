@@ -22,13 +22,12 @@
 
 ## History
 
-- Section 42: substituted, on 1 April 2008, by section 29(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section 42: substituted, by section 439 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 42(1)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 42(1)(b)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 42(1)(b)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 42(1)(b)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 42(1)(b)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 42(1)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 42(1)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 42(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42: substituted, on 1 April 2008, by section 29(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 42: substituted, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 439 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 42(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(1)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 42(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

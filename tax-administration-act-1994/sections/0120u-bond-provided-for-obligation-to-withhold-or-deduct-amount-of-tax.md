@@ -10,8 +10,8 @@ the due date for the purpose of the definition of **date interest starts** for w
 
 ## History
 
-- Section 120U: substituted, by a new Part 7 (comprising sections 120A to 120U) by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120U heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 120U: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 120U(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 120U(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120U: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 120U heading: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120U: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120U(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120U(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

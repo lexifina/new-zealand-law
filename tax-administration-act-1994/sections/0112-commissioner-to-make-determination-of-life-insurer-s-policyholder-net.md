@@ -4,5 +4,4 @@
 
 ## History
 
-- Section 112(1) to (3): amended, by section 483(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 112: repealed, by section 215 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
+- Section 112: repealed, on 24 October 2001 (applies on the first day of the 2002–03 income year), by section 215 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

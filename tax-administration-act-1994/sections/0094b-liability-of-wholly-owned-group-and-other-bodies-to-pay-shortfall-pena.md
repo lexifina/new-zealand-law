@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 94B: inserted by section 17 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 94B(2): amended, by section 454 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 94B: inserted, on 26 July 1996, by section 17 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 94B(2): amended, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 454 of the Taxation (Core Provisions) Act 1996 (1996 No 67).

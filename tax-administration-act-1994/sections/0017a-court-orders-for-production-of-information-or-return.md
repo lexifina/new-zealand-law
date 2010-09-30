@@ -2,9 +2,9 @@
 
 - **(1)** The purpose of this section is to provide the Commissioner with an alternative remedy to prosecuting taxpayers for the offences of—
 
-  - **(a)** Failing to provide the information required under section 17; or
+  - **(a)** failing to provide the information required under section 17; or
 
-  - **(b)** Failing to provide tax returns required to be provided by the tax laws.
+  - **(b)** failing to provide tax returns required to be provided by the tax laws.
 
 - **(2)** If a person fails to provide information to the Commissioner as required by a written notice under section 17 and within the time limit specified in the notice, the Commissioner may apply to the District Court for an order requiring the person to produce the information for review.
 
@@ -14,21 +14,21 @@
 
 - **(5)** Notice of the application must be given by the Commissioner to—
 
-  - **(a)** The person in respect of whom the order is sought; and
+  - **(a)** the person in respect of whom the order is sought; and
 
-  - **(b)** Any other person the District Court directs.
+  - **(b)** any other person the District Court directs.
 
 - **(6)** The Commissioner and each person who is given notice of an application is entitled to appear and to be heard on the hearing of the application.
 
 - **(7)** The District Court may—
 
-  - **(a)** Order the information requested under section 17 to be produced to the District Court; and
+  - **(a)** order the information requested under section 17 to be produced to the District Court; and
 
-  - **(b)** Review the information to determine—
+  - **(b)** review the information to determine—
 
-    - **(i)** Whether or not to make an order requiring the taxpayer to produce the information to the Commissioner; and
+    - **(i)** whether or not to make an order requiring the taxpayer to produce the information to the Commissioner; and
 
-    - **(ii)** Whether or not the information is the subject of legal professional privilege (whether within the meaning of section 20 or otherwise at law); and
+    - **(ii)** whether or not the information is the subject of legal professional privilege (whether within the meaning of section 20 or otherwise at law); and
 
     - **(iii)** whether or not the information is contained in a tax advice document; and
 
@@ -50,9 +50,9 @@
 
 - **(10)** This section applies notwithstanding any enactment or rule of law that obliges taxpayers—
 
-  - **(a)** Not to disclose information or to keep information secret; or
+  - **(a)** not to disclose information or to keep information secret; or
 
-  - **(b)** Not to perform an obligation.
+  - **(b)** not to perform an obligation.
 
 - **(11)** Compliance with this section is not a breach of any enactment, rule, or obligation referred to in subsection (10).
 
@@ -72,13 +72,13 @@
 
 - **(15)** In this section—
 
-  **Information** includes a book or document
+  **information** includes a book or document
 
-  **Taxpayer** includes a person (other than the Commissioner) referred to in subsection (2).
+  **taxpayer** includes a person (other than the Commissioner) referred to in subsection (2).
 
 ## History
 
-- Section 17A: inserted, on 1 October 1996, by section 7(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 17A(7)(b)(ii): amended, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iii): inserted, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iv): inserted, on 21 June 2005, by section 121 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A: inserted, on 1 October 1996, by section 7(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 17A(7)(b)(ii): amended, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)(b)(iii): inserted, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)(b)(iv): inserted, on 21 June 2005, by section 121 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

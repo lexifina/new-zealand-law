@@ -26,6 +26,6 @@
 
 ## History
 
-- Part 3A section 80I: inserted, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 80I(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 80I(2)(c): substituted, by section 201(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80I: inserted, on 7 October 1998, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80I(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80I(2)(c): substituted, on 24 October 2001, by section 201(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

@@ -4,4 +4,4 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 ## History
 
-- Section 36E: inserted, by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 36E: inserted, on 7 October 1998, by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

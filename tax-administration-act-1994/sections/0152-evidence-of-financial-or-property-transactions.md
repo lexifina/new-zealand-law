@@ -54,21 +54,21 @@
 
 - **(18)** In this section—
 
-  **Business** means—
+  **business** means—
 
   - **(a)** in respect of offences that do not relate to GST, a business, profession, trade, manufacture, occupation, or calling of any kind; and includes the activities of a Department of State or of an organisation or society:
 
-  - **(b)** in respect of offences that relate to GST, a taxable activity as defined in section 6 of the Goods and Services Tax Act 1985:
+  - **(b)** in respect of offences that relate to GST, a taxable activity as defined in section 6 of the Goods and Services Tax Act 1985
 
-  **Record** means—
+  **record** means—
 
   - **(a)** a book of account or accounting record recording receipts, payments, sales, purchases, income, expenditure, or other financial or property transactions, dealings, or matters:
 
   - **(b)** a voucher, invoice, receipt, or other document or paper recording receipts, payments, sales, purchases, income, expenditure, or other financial or property transactions, dealings, or matters, or verifying, explaining, or relating to any entry in any such book of account or accounting record:
 
-  - **(c)** a wages book or wages record:
+  - **(c)** a wages book or wages record
 
-  **Record holder**, in relation to a record or to a copy of a record, means—
+  **record holder**, in relation to a record or to a copy of a record, means—
 
   - **(a)** the person carrying on the business in the regular course of which the record or the copy of the record was made:
 
@@ -80,5 +80,5 @@
 
 ## History
 
-- Section 152: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 152(11): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 152: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 152(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -16,7 +16,7 @@
 
   - **(b)** the CFC has, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
 
-  - **(c)** the CFC or a company in the group of companies to which the CFC belongs, before and after 30 June 2009,—
+  - **(c)** the CFC or a company in the group of companies to which the CFC belongs, before and after 30 June 2009,—
 
     - **(i)** was controlled by a New Zealand resident; and
 
@@ -24,7 +24,7 @@
 
 - **(3)** A group of CFCs satisfies this subsection if—
 
-  - **(a)** the group is a group of companies that, before and after 30 June 2009,––
+  - **(a)** the group is a group of companies that, before and after 30 June 2009,––
 
     - **(i)** was controlled by a New Zealand resident; and
 
@@ -72,5 +72,5 @@
 
 ## History
 
-- Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAQ(8): amended, on 7 September 2010, by section 150 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

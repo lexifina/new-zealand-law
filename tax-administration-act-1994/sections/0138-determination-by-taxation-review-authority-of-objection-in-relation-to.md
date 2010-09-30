@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 138(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 138(2): substituted, by section 472 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Section 138(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 138(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 138(2): substituted, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 472 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 138(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

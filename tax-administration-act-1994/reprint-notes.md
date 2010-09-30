@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Tax Administration Act 1994.
-The eprint incorporates all the amendments to the Act as at 7 September 2010.
+The eprint incorporates all the amendments to the Act as at 1 October 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -27,7 +27,7 @@ For more information about eprints and officialisation, please *see* http://www.
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): section 126–131, 134–172
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): 73(1), 100
+Taxation (Budget Measures) Act 2010 (2010 No 27): sections 42, 43, 55, 5673(1), 100
 
 Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3): sections 28, 29
 

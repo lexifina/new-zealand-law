@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 16C: inserted, on 18 December 2006, by section 173 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 16C: inserted, on 18 December 2006, by section 173 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

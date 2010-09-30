@@ -22,22 +22,21 @@
 
 - **(4)** This section applies only where a taxpayer lodges a competent objection.
 
-- **(5)** Part 7 applies to interest calculated on deferrable tax on and after 1 April 1997, irrespective of whether the competent objection or challenge relates to a tax year before the 1997-98 tax year.
+- **(5)** Part 7 applies to interest calculated on deferrable tax on and after 1 April 1997, irrespective of whether the competent objection or challenge relates to a tax year before the 1997–98 tax year.
 
-- **(6)** If the competent objection or challenge relates to the 1996-97 or an earlier tax year, interest must be calculated on deferrable tax on and after the date that the period of deferral starts.
+- **(6)** If the competent objection or challenge relates to the 1996–97 or an earlier tax year, interest must be calculated on deferrable tax on and after the date that the period of deferral starts.
 
 ## History
 
-- Section 128: substituted, on 1 October 1996, by section 39 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Heading to section 128: substituted, on 1 April 2003, by section 114(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(1): repealed, on 1 April 2003, by section 114(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(2B): inserted, on 1 April 2003, by section 114(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(3)(a): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(3)(b): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(5): inserted, by section 72 of the Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 1 April 1997.
-- Section 128(5): amended, on 1 April 2003, by section 114(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 128(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 128(6): inserted, by section 72 of the Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 1 April 1997.
-- Section 128(6): amended, on 1 April 2003, by section 114(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(6): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 128: substituted, on 1 October 1996, by section 39 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 128 heading: substituted, on 1 April 2003, by section 114(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(1): repealed, on 1 April 2003, by section 114(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(2B): inserted, on 1 April 2003, by section 114(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(3)(a): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(3)(b): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(5): added, on 8 September 1999 (applies on and after 1 April 1997), by section 72 of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 128(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 128(5): amended, on 1 April 2003, by section 114(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(6): added, on 8 September 1999 (applies on and after 1 April 1997), by section 72 of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 128(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 128(6): amended, on 1 April 2003, by section 114(6) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

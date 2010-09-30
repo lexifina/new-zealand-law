@@ -12,9 +12,9 @@
 - **(3)** For an employer who chooses to pay under the close company option, the return must be provided no later than the employer’s terminal tax date for the relevant income year.
   The employer is liable to pay the amount calculated by the terminal tax date.
 
-- **(4)** For an employer who chooses to pay under the small business option, the return must be provided no later than 31 May after the end of the relevant tax year.
-  The employer is liable to pay the amount calculated by 31 May.
+- **(4)** For an employer who chooses to pay under the small business option, the return must be provided no later than 31 May after the end of the relevant tax year.
+  The employer is liable to pay the amount calculated by 31 May.
 
 ## History
 
-- Section 46C: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 46C: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

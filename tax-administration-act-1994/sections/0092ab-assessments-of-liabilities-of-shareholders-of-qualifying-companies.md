@@ -4,7 +4,7 @@
 
 - **(2)** A person assessed under subsection (1) is liable as agent for the company.
 
-- **(3)** The Commissioner may reduce a person’s agreed liability if, in the relevant income year, —
+- **(3)** The Commissioner may reduce a person’s agreed liability if, in the relevant income year,—
 
   - **(a)** they first acquire shares in the company; or
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 92AB: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 92AB: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

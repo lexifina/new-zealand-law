@@ -18,9 +18,9 @@
 
 - **(5)** In this section,—
 
-  **Child tax credit** has the same meaning as in section YA 1 of the Income Tax Act 2007
+  **child tax credit** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **Continuation period**, in relation to a person receiving weekly compensation, means the period beginning on the first day of the person's eligibility for weekly compensation and ending on the earlier of—
+  **continuation period**, in relation to a person receiving weekly compensation, means the period beginning on the first day of the person's eligibility for weekly compensation and ending on the earlier of—
 
   - **(a)** the day having the same date as the first day of the person's continuous period of eligibility for weekly compensation and occurring in the third calendar month after that first day; and
 
@@ -28,22 +28,20 @@
 
   **Corporation** means the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation
 
-  **Independent family tax credit**
-
-  **Weekly compensation** means compensation of the kind referred to in paragraph (b)(xii) or (xiii) of the definition of *salary or wages* in section OB 1 of the Income Tax Act 2004 paid by the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation or its agent.
+  **weekly compensation** means compensation of the kind referred to in paragraph (b)(xii) or (xiii) of the definition of *salary or wages* in section OB 1 of the Income Tax Act 2004 paid by the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation or its agent.
 
 ## History
 
-- Section 46A: inserted, on 1 July 1996, by section 10(1) of the Tax Administration Amendment Act 1996 (1996 No 19).
-- Section 46A(1): amended, by section 18(1) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(3): amended, by section 18(1) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 46A(3): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 46A(3): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 46A(5) *child tax credit*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 46A(5) *child tax credit*: inserted, by section 18(2) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(5) *child tax credit*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 46A(5) *Corporation*: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 46A(5) *Independent family tax credit*: repealed, by section 18(2) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(5) *Weekly compensation*: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 46A(5) *Weekly compensation*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46A: inserted, on 1 July 1996, by section 10(1) of the Tax Administration Amendment Act 1996 (1996 No 19).
+- Section 46A(1): amended, on 24 May 1999, by section 18(1) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 46A(3): amended, on 24 May 1999, by section 18(1) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 46A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46A(3): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
+- Section 46A(3): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
+- Section 46A(5) *child tax credit*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 46A(5) *child tax credit*: inserted, on 24 May 1999, by section 18(2) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 46A(5) *child tax credit*: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46A(5) *Corporation*: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 46A(5) *independent family tax credit*: repealed, on 24 May 1999, by section 18(2) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 46A(5) *weekly compensation*: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 46A(5) *Weekly compensation*: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

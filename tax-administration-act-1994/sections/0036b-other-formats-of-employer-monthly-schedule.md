@@ -26,26 +26,26 @@
 
 - **(7)** An authorisation cancelled by the Commissioner applies until the later of—
 
-  - **(a)** 1 April following the year in which cancellation is notified; or
+  - **(a)** 1 April following the year in which cancellation is notified; or
 
-  - **(b)** six months after the date cancellation is notified.
+  - **(b)** 6 months after the date cancellation is notified.
 
 - **(8)** If the Commissioner is satisfied that the number of employees of an employer did not or will not exceed the number provided in subsection (2)(c) or (d), an employer does not have to make the calculation under subsection (2)(c) or (d).
 
-- **(9)** If an employer is authorised not to furnish an employer monthly schedule electronically and employed an average of more than 50 employees but not more than 100 employees in the 1999-2000 tax year,—
+- **(9)** If an employer is authorised not to furnish an employer monthly schedule electronically and employed an average of more than 50 employees but not more than 100 employees in the 1999–2000 tax year,—
 
   - **(a)** subsection (7) does not apply; and
 
-  - **(b)** the authorisation under this section expires on the last day of the 1999-2000 tax year.
+  - **(b)** the authorisation under this section expires on the last day of the 1999–2000 tax year.
 
 ## History
 
-- Section 36B: inserted by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 36B(2)(c): amended, by section 13(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 36B(2)(d): amended, by section 13(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 36B(2)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 36B(2)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 36B(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 36B(5)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 36B(9), before paragraph (a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 36B(9)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 36B: inserted, on 7 October 1998by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 36B(2)(c): amended, on 7 October 1998, by section 13(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 36B(2)(d): amended, on 7 October 1998, by section 13(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 36B(2)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 36B(2)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 36B(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 36B(5)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 36B(9): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 36B(9)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

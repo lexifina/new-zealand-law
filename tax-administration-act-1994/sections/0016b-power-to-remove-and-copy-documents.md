@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 16B: inserted, on 26 March 2003, by section 84 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16B: inserted, on 26 March 2003, by section 84 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

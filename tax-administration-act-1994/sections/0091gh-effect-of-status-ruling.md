@@ -4,4 +4,4 @@ If a person applies a taxation law in accordance with a status ruling, the Commi
 
 ## History
 
-- Section 91GH: inserted, on 20 May 1999, by section 96(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GH: inserted, on 20 May 1999, by section 96(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

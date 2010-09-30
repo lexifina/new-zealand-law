@@ -16,23 +16,21 @@
 
 - **(8)** In this section—
 
-  **Beneficiary** means a person who is receiving, or who has received, a benefit, and includes an applicant for a benefit
+  **beneficiary** means a person who is receiving, or who has received, a benefit, and includes an applicant for a benefit
 
-  **Beneficiary information**
+  **benefit** includes an allowance paid pursuant to regulations made under section 303 of the Education Act 1989
 
-  **Benefit** includes an allowance paid pursuant to regulations made under section 303 of the Education Act 1989
-
-  **Information about a beneficiary** means information that—
+  **information about a beneficiary** means information that—
 
   - **(a)** identifies the beneficiary; and
 
-  - **(b)** identifies the benefit that the beneficiary is receiving, has received, or for which the beneficiary has applied:
+  - **(b)** identifies the benefit that the beneficiary is receiving, has received, or for which the beneficiary has applied.
 
 - **(9)** A secrecy obligation or other restriction imposed does not prevent the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 or an authorised officer of that department from receiving information disclosed by the Commissioner.
 
 ## History
 
-- Section 82A: inserted, by section 24(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 82A(5): amended, on 25 November 2003, by section 231 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 82A(8) *beneficiary information:* repealed, on 20 May 1999, by section 71(1)(a) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 82A(8) *information about a beneficiary*: inserted, on 20 May 1999, by section 71(1)(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 82A: inserted, on 7 October 1998, by section 24(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 82A(5): amended, on 25 November 2003, by section 231 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 82A(8) *beneficiary information:* repealed, on 20 May 1999, by section 71(1)(a) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 82A(8) *information about a beneficiary*: inserted, on 20 May 1999, by section 71(1)(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

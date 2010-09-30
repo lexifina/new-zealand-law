@@ -10,7 +10,7 @@
 
 - **(2)** The excess provisional tax that may be transferred on a particular date (**date A**) is calculated according to the formula:
 
-> provisional tax paid — refunds — provisional tax liability
+> provisional tax paid − refunds − provisional tax liability
 
   where—
 
@@ -18,9 +18,9 @@
 
     - **(a)** voluntary payments made under section RC 12 of the Income Tax Act 2007; and
 
-    - **(b)** tax transferred to the taxpayer:
+    - **(b)** tax transferred to the taxpayer
 
-  - **(refunds)** are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax:
+  - **(refunds)** are the refunds of the provisional tax that are paid to the taxpayer on or before date A, including transfers by the taxpayer or offsets by the Commissioner against unpaid tax
 
   - **(provisional tax liability)** is the provisional tax payable by date A.
 
@@ -28,10 +28,9 @@
 
 ## History
 
-- Section 173P: inserted, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 173P(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 173P(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 173P(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 173P(2) formula item *provisional tax paid* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 173P(2) formula item *provisional tax paid* paragraph (a): amended, on 1 October 2007, by section 258(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 173P(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 173P: inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 173P(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 173P(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 173P(2) formula item *provisional tax paid* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 173P(2) formula item *provisional tax paid* paragraph (a): amended, on 1 October 2007 (applies for income years corresponding to the 2008–09 and subsequent tax years), by section 258(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 173P(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

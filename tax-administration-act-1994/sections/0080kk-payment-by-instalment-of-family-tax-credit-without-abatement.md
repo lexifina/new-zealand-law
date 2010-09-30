@@ -24,10 +24,10 @@
 
 ## History
 
-- Section 80KK: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 80KK heading: amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KK(1): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KK(2): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KK(3)(a)(ii): amended, on 1 April 2008, by section 212(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KK(4): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KK(5): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KK heading: amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK(1): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK(2): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK(3)(a)(ii): amended, on 1 April 2008, by section 212(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK(4): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK(5): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

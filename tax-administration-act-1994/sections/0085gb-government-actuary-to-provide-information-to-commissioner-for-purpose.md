@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 85GB: inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 85GB: inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).

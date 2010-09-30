@@ -8,4 +8,4 @@ An employer must furnish the particulars required to be included in an employer 
 
 ## History
 
-- Section 36D: inserted, by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 36D: inserted, on 7 October 1998, by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

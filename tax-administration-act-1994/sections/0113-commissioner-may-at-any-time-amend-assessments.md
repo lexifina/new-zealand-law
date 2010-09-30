@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 113(1): amended, on 19 December 2007, by section 234(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 111(1): amended, on 21 December 2004, by section 118(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 111(2): amended, on 21 December 2004, by section 118(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 113(1): amended, on 19 December 2007, by section 234(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 111(1): amended, on 21 December 2004, by section 118(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 111(2): amended, on 21 December 2004, by section 118(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

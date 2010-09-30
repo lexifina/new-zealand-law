@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 17(1B): substituted, on 25 November 2003, by section 105(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 17(1C): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 17(1C): amended, on 25 November 2003, by section 105(2)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 17(1B): substituted, on 25 November 2003, by section 105(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 17(1C): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 17(1C): amended, on 25 November 2003, by section 105(2)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 17(1C)(a): substituted, on 1 April 2010, by section 599(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 17(1D): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 17(1D): inserted, on 26 March 2003, by section 85 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

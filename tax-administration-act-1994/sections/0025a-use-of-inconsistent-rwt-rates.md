@@ -10,4 +10,4 @@
 ## History
 
 - Section 25A: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 25A(1): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010-11 income year), by section 129(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 25A(1): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 income year), by section 129(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

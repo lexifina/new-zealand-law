@@ -14,4 +14,4 @@ Where information is supplied to the Commissioner under section 85B(2), the Comm
 
 ## History
 
-- Section 85C: inserted, on 23 November 2000, by section 9 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 85C: inserted, on 23 November 2000, by section 9 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).

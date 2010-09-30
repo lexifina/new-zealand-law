@@ -10,9 +10,9 @@
 
   - **(b)**
 
-  shall in all Courts and in all proceedings (including proceedings before a Taxation Review Authority) be sufficient evidence of the fact that the form or electronic format was prescribed.
+  shall in all courts and in all proceedings (including proceedings before a Taxation Review Authority) be sufficient evidence of the fact that the form or electronic format was prescribed.
 
 ## History
 
-- Section 33(2): repealed, on 1 April 1999, by section 10(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 33(3)(b): repealed, on 1 April 1999, by section 10(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 33(2): repealed, on 1 April 1999, by section 10(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 33(3)(b): repealed, on 1 April 1999, by section 10(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

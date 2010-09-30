@@ -24,9 +24,9 @@ A taxpayer must do the following:
 
 ## History
 
-- Section 15B2A: inserted by section 6 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 15B(aa): inserted, by section 190 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 15B(a): amended by section 45(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 15B(h): inserted by section 5(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 15B(h): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 15B(i): inserted by section 5(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 15B: inserted, on 1 April 1997, by section 6 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 15B(aa): inserted, on ???, by section 190 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 15B(a): amended, on ???, by section 45(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 15B(h): inserted, on 1 April 1999, by section 5(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 15B(h): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 15B(i): inserted, on 1 April 1999, by section 5(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

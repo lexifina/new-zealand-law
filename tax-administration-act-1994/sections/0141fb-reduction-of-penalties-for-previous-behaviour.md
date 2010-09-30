@@ -18,13 +18,13 @@
 
   - **(a)** an offence under section 143A, 143B, 143F, 143G, 143H or 145 for which a conviction is entered—
 
-    - **(i)** on or after 26 March 2003; and
+    - **(i)** on or after 26 March 2003; and
 
     - **(ii)** before the taxpayer takes the tax position to which the current penalty relates:
 
   - **(b)** an offence under section 143 or 144 that relates to the type of tax to which the current penalty relates and for which a conviction is entered—
 
-    - **(i)** on or after 26 March 2003; and
+    - **(i)** on or after 26 March 2003; and
 
     - **(ii)** after the date that precedes, by the period specified in subsection (4), the date on which the taxpayer takes the tax position to which the current penalty relates; and
 
@@ -40,7 +40,7 @@
 
     - **(iii)** is not reduced for voluntary disclosure by the taxpayer; and
 
-    - **(iv)** relates to a tax position that is taken on or after 26 March 2003 and before the date on which the taxpayer takes the tax position to which the current penalty relates:
+    - **(iv)** relates to a tax position that is taken on or after 26 March 2003 and before the date on which the taxpayer takes the tax position to which the current penalty relates:
 
   - **(b)** for the purpose of subsection (2), a shortfall penalty that—
 
@@ -56,7 +56,7 @@
 
     - **(iv)** relates to a tax position that is taken—
 
-      - **(A)** on or after 26 March 2003; and
+      - **(A)** on or after 26 March 2003; and
 
       - **(B)** after the date that precedes, by the period specified in subsection (4), the date on which the taxpayer takes the tax position to which the current penalty relates; and
 
@@ -68,11 +68,11 @@
 
     - **(i)** the taxpayer's application of the PAYE rules:
 
-    - **(ii)** FBT
+    - **(ii)** FBT:
 
-    - **(iii)** GST
+    - **(iii)** GST:
 
-    - **(iv)** RWT
+    - **(iv)** RWT:
 
   - **(b)** 4 years, if the period is not given by paragraph (a).
 
@@ -88,10 +88,10 @@
 
 ## History
 
-- Section 141FB: inserted, by section 129(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141FB(2)(b)(i): repealed, on 26 March 2003, by section 130 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 141FB: substituted, on 21 December 2004, by section 127 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 141FB(4)(a)(ii): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FB(4)(a)(iii): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FB(4)(a)(iv): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FB(5): amended, on 21 December 2004, by section 148 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 141FB: inserted, on 26 March 2003 applies to a tax position that a taxpayer takes on or after 1 April 2000 unless the taxpayer is liable, before 26 March 2003, to pay a shortfall penalty for taking the tax position, by section 129(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141FB(2)(b)(i): repealed (with effect on 26 March 2003), on 26 March 2003, by section 130 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 141FB: substituted, on 21 December 2004, by section 127 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 141FB(4)(a)(ii): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(4)(a)(iii): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(4)(a)(iv): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(5): amended (with effect on 21 December 2004), on 21 December 2004 , by section 148 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

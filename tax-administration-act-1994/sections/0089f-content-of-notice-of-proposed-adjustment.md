@@ -26,6 +26,6 @@
 
 ## History
 
-- Part 4A section 89F: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89F: amended, by section 28(1) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 89F: substituted, by section 99(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89F: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89F: amended, on 26 November 1998, by section 28(1) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 89F: substituted, on 21 December 2004, by section 99(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

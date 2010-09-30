@@ -6,7 +6,7 @@
 
   - **(b)** subsequently be bound to maintain and aid in maintaining the secrecy of all restricted information that comes to his or her knowledge, and shall not at any time communicate such information to any person, except for any purpose for which, and to the extent to which, the Commissioner authorises such disclosure.
 
-- **(2)** Without limiting the generality of subsection (1), no person shall be required to produce in any Court or tribunal any book or document, or to divulge or communicate to any Court or tribunal any restricted information.
+- **(2)** Without limiting the generality of subsection (1), no person shall be required to produce in any court or tribunal any book or document, or to divulge or communicate to any court or tribunal any restricted information.
 
 - **(3)** The certificate referred to in subsection (1) shall be given in the form prescribed by the Commissioner, and shall include the full name, address, and signature of the person giving the certificate and the date on which the certificate is given.
 
@@ -44,18 +44,15 @@
 
 ## History
 
-- Section 87(4)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 87(4)(c): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 87(4)(db): inserted, on 28 March 2007, by section 44(5) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 87(4)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 87(4)(c): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 87(4)(db): inserted, on 28 March 2007, by section 44(5) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(4)(dc): inserted, on 1 December 2009, by section 217(1) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 87(5): amended, on 26 March 2003, by section 107(a) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 87(5): amended, on 26 March 2003, by section 107(a) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 87(5)(a)(i): amended, on 1 December 2009, by section 217(2) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 87(5)(a)(i): amended, on 21 December 2004, by section 94(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 87(5)(a)(i): amended, on 21 June 2005, by section 136 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 87(5)(a)(i): amended, on 28 March 2007, by section 44(6) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 85(5)(c): inserted, on 26 March 2003, by section 107(b) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 85(5)(c): amended, on 25 November 2003, by section 119(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 85(5)(d): inserted, on 25 November 2003, by section 119(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 87(5)(d): substituted, on 6 October 2009, by section 641 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 87(5)(d): amended, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
-- Section 87(5)(e): inserted, on 21 April 2005, by section 67(1) of the Public Records Act 2005 (2005 No 40).
+- Section 87(5)(a)(i): amended, on 28 March 2007, by section 44(6) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 87(5)(a)(i): amended, on 21 June 2005, by section 136 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 87(5)(a)(i): amended, on 21 December 2004, by section 94(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(5)(c): amended, on 25 November 2003, by section 119(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 85(5)(c): inserted, on 26 March 2003, by section 107(b) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 87(5)(d): substituted, on 6 October 2009, by section 641 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

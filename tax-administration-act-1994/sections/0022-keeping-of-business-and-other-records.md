@@ -22,7 +22,7 @@
 
   - **(e)** the charts and codes of accounts, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each income year in the carrying on of that business.
 
-- **(2)** Subject to subsections (2B),(3), (4), and (6), every person who—
+- **(2)** Subject to subsections (2B), (3), (4), and (6), every person who—
 
   - **(a)** carries on any business in New Zealand:
 
@@ -132,78 +132,78 @@
 
 ## History
 
-- Section 22 heading: amended, on 19 December 2007, by section 189(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1): amended, on 1 April 2005, by section 211(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(1)(c)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(c)(iii): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 22(1)(c)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(1)(c)(iii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(c)(iii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(c)(iv): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 22(1)(c)(iv): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(1)(c)(iv): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(c)(iv): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(c)(iv): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 221)(c)(iv): amended, on 1 April 2005, by section 211(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(1)(c)(v): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 22(1)(c)(v): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(1)(c)(v): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(1)(e): amended, on 1 April 2005, by section 211(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(2): amended, on 1 April 2005, by section 211(2)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2): amended, on 1 April 2005, by section 211(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(2) : amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(2)(b): substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Subsection (2)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(2)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(2)(cb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 189(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(2)(d):substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Subsection (2)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(2)(eb): inserted, on 19 December 2007, by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(2)(ec): inserted, on 19 December 2007, by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22 heading: amended, on 19 December 2007, by section 189(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1): amended, on 1 April 2005, by section 211(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(1)(c)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)(c)(iii): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 22(1)(c)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(1)(c)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)(c)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)(c)(iv): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 22(1)(c)(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(1)(c)(iv): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)(c)(iv): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)(c)(iv): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 221)(c)(iv): amended, on 1 April 2005, by section 211(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(1)(c)(v): inserted, on 26 November 1998, by section 26 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 22(1)(c)(v): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(1)(c)(v): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(1)(e): amended, on 1 April 2005, by section 211(1)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2): amended, on 1 April 2005, by section 211(2)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2): amended, on 1 April 2005, by section 211(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2) : amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2)(b): substituted, on ???, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Subsection (2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(cb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 189(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(d): substituted, on ???, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(2)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2)(eb): inserted, on 19 December 2007, by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(ec): inserted, on 19 December 2007, by section 189(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(ed): inserted, on 7 January 2010, by section 605(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)(f): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(2)(f): amended, on 1 April 2005, by section 211(2)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2)(fb): inserted, on 1 April 2005, by section 211(2)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2)(g): substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Subsection (2)(g): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(2)(h):substituted, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 22(2)(h): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(2)(j): repealed (with effect on 30 June 2009), on 6 October 2009, by section 605(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)(k): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(2)(kb): repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(2)(kb): inserted by section 86(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 22(2)(kc): inserted, on 19 December 2007, by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(2)(kd): inserted, on 19 December 2007, by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(f): amended, on 1 April 2005, by section 211(2)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2)(fb): inserted, on 1 April 2005, by section 211(2)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2)(g): substituted, on ???, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(2)(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2)(h): substituted, on ???, by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(2)(h): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(2)(j): repealed (with effect on 30 June 2009), on 6 October 2009, by section 605(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 22(2)(k): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(kb): inserted, on 26 March 2003, by section 86(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 22(2)(kc): inserted, on 19 December 2007, by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(kd): inserted, on 19 December 2007, by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(ke): inserted, on 7 January 2010, by section 605(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 22(2)(l): amended, on 1 April 2008, by section 17 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 22(2)(l): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(2)(l): amended, on 1 April 2005, by section 211(2)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2)(lb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 189(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(2)(m): inserted, on 1 April 2005, by section 211(2)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2B): inserted, on 1 April 2005, by section 211(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2C): inserted, on 1 October 2006, by section 211(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(3): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(3): amended, by section 3(1) of the Tax Administration Amendment Act 1996 (1996 No 19).
-- Section 22(3): substituted, by section 432(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 22(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(3): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(3): amended, on 1 April 2005, by section 211(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(4)(a): amended, on 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words in writing.
-- Section 22(4)(b): amended, on 1 April 2008, by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section 22(4)(c): added, on 1 April 2008, by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Subsection (5) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by omitting the words in writing.
-- Section 22(5): amended, on 1 April 2005, by section 211(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(6): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(6): amended, on 1 April 2005, by section 211(8)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(6): amended, on 1 April 2005, by section 211(8)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(6)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(7)(c): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 22(7)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 22(7)(c): amended, on 1 October 2006, by section 211(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(7)(d): inserted, on 1 October 2006, by section 211(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(7)(d)(iii)(C): amended, on 19 December 2007, by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 22(7)(e: added, on 19 December 2007, by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(l): amended, on 1 April 2008, by section 17 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 22(2)(l): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)(l): amended, on 1 April 2005, by section 211(2)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2)(lb): inserted (with effect from 1 April 2007), on 19 December 2007, by section 189(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(2)(m): inserted, on 1 April 2005, by section 211(2)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2B): inserted, on 1 April 2005, by section 211(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2C): inserted, on 1 October 2006, by section 211(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(3): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(3): amended, on 1 July 1996, by section 3(1) of the Tax Administration Amendment Act 1996 (1996 No 19).
+- Section 22(3): substituted, on ???, by section 432(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(3): amended, on 1 April 2005, by section 211(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(4)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(4)(b): amended, on 1 April 2008, by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 22(4)(c): added, on 1 April 2008, by section 28(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 22(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(5): amended, on 1 April 2005, by section 211(7) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(6): amended, on 1 April 2005, by section 211(8)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(6): amended, on 1 April 2005, by section 211(8)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(6)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(7)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 22(7)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 22(7)(c): amended, on 1 October 2006, by section 211(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(7)(d): inserted, on 1 October 2006, by section 211(9) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(7)(d)(iii)(C): amended, on 19 December 2007, by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 22(7)(e): added, on 19 December 2007, by section 189(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

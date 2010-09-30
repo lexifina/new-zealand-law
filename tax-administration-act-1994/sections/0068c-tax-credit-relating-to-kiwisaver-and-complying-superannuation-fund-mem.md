@@ -6,7 +6,7 @@
 
   - **(a)** is the person's fund provider on—
 
-    - **(i)** 30 June of the member credit year; or
+    - **(i)** 30 June of the member credit year; or
 
     - **(ii)** the day in the member credit year that is before the person ceases to be a member of the fund provider's fund or scheme due to permitted withdrawals other than transfers; and
 
@@ -26,11 +26,11 @@
 
 ## History
 
-- Section 68C: inserted, on 1 July 2007, by section 56 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 68C(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 630(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 68C(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 630(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 68C(2)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 630(1)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 68C(3)(a): amended (with effect from 1 July 2007), on 19 December 2007, by section 18(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 68C(3)(b): repealed, on 6 October 2009, by section 630(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 68C(4): substituted (with effect from 1 July 2007), on 19 December 2007, by section 18(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 68C(4) was amended, as from 1 April 2008, by section 18(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 68C: inserted, on 1 July 2007, by section 56 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 68C(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 630(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 68C(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 630(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 68C(2)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 630(1)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 68C(3)(a): amended (with effect from 1 July 2007), on 19 December 2007, by section 18(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 68C(3)(b): repealed, on 6 October 2009, by section 630(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 68C(4): substituted (with effect from 1 July 2007), on 19 December 2007, by section 18(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 68C(4) was amended, as from 1 April 2008, by section 18(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 141EC: inserted, by section 128(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to arrangements entered into as from 26 March 2003.
+- Section 141EC: inserted, on 26 March 2003 (applies to arrangements entered into on and after 26 March 2003), by section 128(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141EC(1): amended, on 7 September 2010, by section 172 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

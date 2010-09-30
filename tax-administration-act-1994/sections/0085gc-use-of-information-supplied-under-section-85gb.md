@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 85GC: inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 85GC heading: amended, on 19 December 2007, by section 225 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85GC: inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 85GC heading: amended, on 19 December 2007, by section 225 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -2,11 +2,11 @@
 
 In this Part—
 
-**Competent authority** has the meaning provided in a double tax agreement or in a tax recovery agreement and includes the Commissioner
+**competent authority** has the meaning provided in a double tax agreement or in a tax recovery agreement and includes the Commissioner
 
-**Contested act of assistance** means an act of or on behalf of a competent authority that a person affected by the act considers is inconsistent with a tax recovery agreement or this Part
+**contested act of assistance** means an act of or on behalf of a competent authority that a person affected by the act considers is inconsistent with a tax recovery agreement or this Part
 
-**Tax recovery agreement** means—
+**tax recovery agreement** means—
 
 - **(a)** a convention or an agreement negotiated to assist in the recovery of unpaid tax due to either or both of the Governments that are parties to the convention or the agreement that has—
 
@@ -18,5 +18,5 @@ In this Part—
 
 ## History
 
-- Section 173B: inserted, on 20 May 1999, by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 173B: inserted, on 20 May 1999 (applies on and after the 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 173B *contested tax*: repealed, on 8 December 2009, by section 142 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 177B: inserted, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002.
+- Section 177B: inserted, on , by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002.
 - Section 177B(7): added (with effect on 1 April 2008), on 6 October 2009, by section 693(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

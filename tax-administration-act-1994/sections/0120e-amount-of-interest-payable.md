@@ -8,10 +8,6 @@
 
   is calculated for each day in the interest period in accordance with the following formula:
 
-|  |  | t × r |  |  |
-| --- | --- | --- | --- | --- |
-| 365 |  |  |  |  |
-
   where—
 
   - **(t)** is the unpaid tax or overpaid tax on which the interest is payable; and
@@ -30,5 +26,5 @@
 
 ## History
 
-- Section 120E: substituted, by a new Part 7 (comprising sections 120A to 120U) by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120E(4): inserted, by section 461 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 120E: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 120E(4): added, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 461 of the Taxation (Core Provisions) Act 1996 (1996 No 67).

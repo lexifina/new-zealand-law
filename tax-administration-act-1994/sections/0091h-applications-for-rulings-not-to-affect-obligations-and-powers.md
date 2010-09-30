@@ -4,4 +4,4 @@ The fact that there has been an application for a private ruling or a product ru
 
 ## History
 
-- Part 5A section 91H: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91H: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).

@@ -38,17 +38,17 @@
 
 ## History
 
-- Section 142A: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 142A(1): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142A(1)(b): substituted, by section 97 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 142A(1) was substituted, by section 228(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Section 142A(1): substituted, by section 138(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002–03 income year.
-- Section 142A(1B): repealed, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142A(1B): inserted, by section 138(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application as from the 2002–03 income year.
-- Section 142A(2): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142A(2): amended, by section 228(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 142A(3): amended, on 1 April 2008, by section 261(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142A(3)(ab): inserted, on 6 October 2009, by section 685 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 142A(3)(b): amended, on 1 April 2008, by section 261(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142A(4): repealed, on 1 April 2008, by section 261(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142A(4): amended, by section 228(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 142A: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 142A(1): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(1)(b): substituted (with effect on 1 April 1997), on 23 September 1997, by section 97 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 142A(1): substituted, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 228(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 142A(1): substituted, on 26 March 2003 (applies for the 2002–03 and subsequent income years), by section 138(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 142A(1B): repealed, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(1B): inserted, on 26 March 2003 (applies for the 2002–03 and subsequent income years), by section 138(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 142A(2): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(2): amended, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 228(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 142A(3): amended, on 1 April 2008, by section 261(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(3)(ab): inserted, on 6 October 2009, by section 685 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 142A(3)(b): amended, on 1 April 2008, by section 261(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(4): repealed, on 1 April 2008, by section 261(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142A(4): amended, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 228(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

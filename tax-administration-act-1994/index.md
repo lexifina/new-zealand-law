@@ -35,24 +35,24 @@
 
 ### Part 2A: Taxpayer's tax obligations
 
-> Part 2A: inserted by section 6 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 2A: inserted, on 1 April 1997, by section 6 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 15A: Purpose of this Part](sections/0015a-purpose-of-this-part.md)
 - [Section 15B: Taxpayer's tax obligations](sections/0015b-taxpayer-s-tax-obligations.md)
 
 ### Part 2B: Intermediaries for PAYE, provisional tax, and resident passive income
 
-> Part 2B: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Part 2B: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *PAYE intermediaries*
@@ -93,23 +93,23 @@
 
 ### Part 3: Information, record-keeping, and returns
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: inserted, on 7 January 2010, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 
 *Commissioner's powers to obtain information*
@@ -312,7 +312,7 @@
 
 ### Part 3A: Income statements
 
-> Part 3A (comprising sections 80A to 80M): inserted, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+> Part 3A: inserted, on 7 October 1998, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 - [Section 80A: Application](sections/0080a-application.md)
 - [Section 80B: Notification required that taxpayer not subject to this Part](sections/0080b-notification-required-that-taxpayer-not-subject-to-this-part.md)
@@ -326,17 +326,17 @@
 
 ### Part 3B: Credits of Tax
 
-> Part 3B: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 
 *Applying for payment by instalment*
@@ -408,7 +408,7 @@
 
 ### Part 4A: Disputes procedures
 
-> Part 4A (comprising sections 89A to 89M): inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 4A: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 89A: Purpose of this Part](sections/0089a-purpose-of-this-part.md)
 - [Section 89AB: Response periods](sections/0089ab-response-periods.md)
@@ -436,19 +436,19 @@
 
 ### Part 5: Determinations
 
-> This heading: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35)
+> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
-> This heading was inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35)
+> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
-> This heading: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35)
+> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
-> Heading: inserted, on 21 June 2005, by section 140 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+> Heading: inserted, on 21 June 2005, by section 140 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
-> Heading: inserted, on 1 April 2007, by section 193 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Heading: inserted, on 1 April 2007, by section 193 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
-> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 6 October 2009, by section 653 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 6 October 2009, by section 653 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 - [Section 90: Determinations in relation to financial arrangements](sections/0090-determinations-in-relation-to-financial-arrangements.md)
 - [Section 90AA: Application of determinations made under section 90](sections/0090aa-application-of-determinations-made-under-section-90.md)
@@ -501,13 +501,13 @@
 
 ### Part 5A: Binding rulings
 
-> Part 5A (comprising sections 91A to 91I): inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Part 5A: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Part 5A comprising sections 91A to 91I was inserted, as from 1 April 1995, by section 10 Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Part 5A comprising sections 91A to 91I: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Part 5A comprising sections 91A to 91I: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 - [Section 91A: Purpose of this Part](sections/0091a-purpose-of-this-part.md)
 - [Section 91B: Interpretation](sections/0091b-interpretation.md)
@@ -619,11 +619,13 @@
 - [Section 117: Foreign tax credit determination deemed correct except in proceedings on objection](sections/0117-foreign-tax-credit-determination-deemed-correct-except-in-proceedings.md) *(repealed)*
 - [Section 118: Evidence of foreign tax credit determination](sections/0118-evidence-of-foreign-tax-credit-determination.md) *(repealed)*
 - [Section 119: Commissioner may determine amount of provisional tax](sections/0119-commissioner-may-determine-amount-of-provisional-tax.md)
-- [Section 119A: Amount of provisional tax based on 1997-98 or earlier income year](sections/0119a-amount-of-provisional-tax-based-on-1997-98-or-earlier-income-year.md) *(repealed)*
+- [Section 119A: Amount of provisional tax based on 1997–98 or earlier income year](sections/0119a-amount-of-provisional-tax-based-on-199798-or-earlier-income-year.md) *(repealed)*
 
 ### Part 7: Interest
 
-> Part 7 (comprising sections 120 to 124): substituted, by a new Part 7 (comprising sections 120A to 120U) by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 7: substituted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 120: Commissioner to pay interest on certain excess tax](sections/0120-commissioner-to-pay-interest-on-certain-excess-tax.md) *(repealed)*
 - [Section 120A: Purpose of this Part and nature of interest](sections/0120a-purpose-of-this-part-and-nature-of-interest.md)
@@ -695,7 +697,7 @@
 
 ### Part 8A: Challenges
 
-> Part 8A (comprising sections 138A to 138S): inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 8A: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 138A: Application of this Part](sections/0138a-application-of-this-part.md)
 - [Section 138B: When disputant entitled to challenge assessment](sections/0138b-when-disputant-entitled-to-challenge-assessment.md)
@@ -719,7 +721,9 @@
 
 ### Part 9: Penalties
 
-> Part 9 (comprising sections 139 to 152): substituted, for the previous Part 9 (comprising sections 139 to 155) by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 9: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: repealed, on 26 July 1996, pursuant to section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 139: Purposes of this Part](sections/0139-purposes-of-this-part.md)
 - [Section 139A: Late filing penalty for certain returns](sections/0139a-late-filing-penalty-for-certain-returns.md)
@@ -731,8 +735,8 @@
 - [Section 140: Where another person withholds RWT](sections/0140-where-another-person-withholds-rwt.md)
 - [Section 140A: Underestimation penalty where income tax underestimated as at final instalment date](sections/0140a-underestimation-penalty-where-income-tax-underestimated-as-at-final-in.md) *(repealed)*
 - [Section 140B: Imputation penalty tax payable where end of year debit balance](sections/0140b-imputation-penalty-tax-payable-where-end-of-year-debit-balance.md)
-- [Section 140BB: Transitional imputation penalty tax payable in some circumstances](sections/0140bb-transitional-imputation-penalty-tax-payable-in-some-circumstances.md)
-- [Section 140C: FDP penalty tax payable where end of year debit balance](sections/0140c-fdp-penalty-tax-payable-where-end-of-year-debit-balance.md) *(repealed)*
+- [Section 140BB: Transitional imputation penalty tax payable in some circumstances](sections/0140bb-transitional-imputation-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
+- [Section 140C: Transitional imputation penalty tax payable in some circumstances](sections/0140c-transitional-imputation-penalty-tax-payable-in-some-circumstances.md)
 - [Section 140CA: Transitional FDP penalty tax payable in some circumstances](sections/0140ca-transitional-fdp-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
 - [Section 140CB: Maori authority distribution penalty tax payable where end of year debit balance](sections/0140cb-maori-authority-distribution-penalty-tax-payable-where-end-of-year-deb.md)
 - [Section 140D: Application of other provisions of Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0140d-application-of-other-provisions-of-act-to-imputation-penalty-tax-and-d.md) *(repealed)*
@@ -817,7 +821,7 @@
 - [Section 156: Mode of recovery of unpaid tax](sections/0156-mode-of-recovery-of-unpaid-tax.md)
 - [Section 156A: Recovery of civil penalties](sections/0156a-recovery-of-civil-penalties.md)
 - [Section 157: Deduction of tax from payments due to defaulters](sections/0157-deduction-of-tax-from-payments-due-to-defaulters.md)
-- [Section 157A: Application of Parts VII and IX to defaulters](sections/0157a-application-of-parts-vii-and-ix-to-defaulters.md)
+- [Section 157A: Application of Parts 7 and 9 to defaulters](sections/0157a-application-of-parts-7-and-9-to-defaulters.md)
 - [Section 158: Procedure in High Court where defendant absent from New Zealand](sections/0158-procedure-in-high-court-where-defendant-absent-from-new-zealand.md)
 - [Section 159: Procedure in District Court where defendant absent from New Zealand](sections/0159-procedure-in-district-court-where-defendant-absent-from-new-zealand.md)
 - [Section 160: Commissioner may appear in legal proceedings by officer of Public Service](sections/0160-commissioner-may-appear-in-legal-proceedings-by-officer-of-public-serv.md)
@@ -844,7 +848,7 @@
 
 ### Part 10A: Tax recovery agreements
 
-> Part 10A (comprising sections 173A to 173J): inserted, on 20 May 1999, by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+> Part 10A: inserted, on 20 May 1999 (applies on and after the 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 - [Section 173A: Application of Part](sections/0173a-application-of-part.md)
 - [Section 173B: Definitions](sections/0173b-definitions.md)
@@ -859,7 +863,7 @@
 
 ### Part 10B: Transfers of excess tax
 
-> Part 10B (comprising sections 173K to 173U): inserted, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+> Part 10B : inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 
 - [Section 173K: Application](sections/0173k-application.md)
 
@@ -905,6 +909,7 @@
 - [Section 181D: Remission of late payment penalties and interest incurred due to obligation by Maori authority to pay further income tax](sections/0181d-remission-of-late-payment-penalties-and-interest-incurred-due-to-oblig.md)
 - [Section 182: Relief from additional tax incurred due to default in payment of tax](sections/0182-relief-from-additional-tax-incurred-due-to-default-in-payment-of-tax.md) *(repealed)*
 - [Section 183: Obligation to pay tax on foreign investment income able to be suspended](sections/0183-obligation-to-pay-tax-on-foreign-investment-income-able-to-be-suspende.md) *(repealed)*
+- [Section 183AA: Remission for GST transitional taxable periods](sections/0183aa-remission-for-gst-transitional-taxable-periods.md)
 - [Section 183A: Remission for reasonable cause](sections/0183a-remission-for-reasonable-cause.md)
 - [Section 183ABA: Remission in circumstances of emergency event](sections/0183aba-remission-in-circumstances-of-emergency-event.md)
 - [Section 183AB: Cancellation of late payment penalties imposed before 1 April 2002](sections/0183ab-cancellation-of-late-payment-penalties-imposed-before-1-april-2002.md)

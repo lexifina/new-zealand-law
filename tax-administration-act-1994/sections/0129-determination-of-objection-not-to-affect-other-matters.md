@@ -4,4 +4,4 @@ The determination of an objection under this Part shall relate solely to the mat
 
 ## History
 
-- Section 129: substituted, by section 470 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
+- Section 129: substituted, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 470 of the Taxation (Core Provisions) Act 1996 (1996 No 67).

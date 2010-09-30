@@ -4,7 +4,7 @@
 
 - **(2)** The chief executive must, for each month in which a payment is made, give the Commissioner details of the payment in an employer monthly schedule.
 
-- **(3)** The chief executive must, not later than 20 April next following the last day of the tax year in which the payment is made, give the person—
+- **(3)** The chief executive must, not later than 20 April next following the last day of the tax year in which the payment is made, give the person—
 
   - **(a)** a summary—
 
@@ -16,7 +16,7 @@
 
   - **(b)** any other information required by the Commissioner.
 
-- **(4)** The chief executive must, not later than 31 May in the tax year in which the summary is provided under subsection (3), give the Commissioner—
+- **(4)** The chief executive must, not later than 31 May in the tax year in which the summary is provided under subsection (3), give the Commissioner—
 
   - **(a)** a copy of every summary given by the chief executive under subsection (3)(a); and
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 80KT: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KT: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

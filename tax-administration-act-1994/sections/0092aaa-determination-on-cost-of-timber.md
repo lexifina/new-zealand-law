@@ -1,6 +1,6 @@
 # Section 92AAA: Determination on cost of timber
 
-- **(1)** When the Commissioner receives from a person a return of income showing that they have incurred, in the 1987-88 tax year or a later tax year, an expenditure or loss that may be a cost of timber, the Commissioner—
+- **(1)** When the Commissioner receives from a person a return of income showing that they have incurred, in the 1987–88 tax year or a later tax year, an expenditure or loss that may be a cost of timber, the Commissioner—
 
   - **(a)** determines the amount to be deducted for the expenditure or loss; and
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 92AAA: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 92AAA: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

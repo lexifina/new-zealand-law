@@ -4,7 +4,7 @@
 
   - **(a)** for a GST return period; or
 
-  - **(b)** for more than one GST return period, if the return periods are the subject of one notice of proposed adjustment,—
+  - **(b)** for more than 1 GST return period, if the return periods are the subject of one notice of proposed adjustment,—
 
   even if other GST liabilities of the person in respect of the GST return period or periods remain the subject of a notice of proposed adjustment or an outstanding assessment or assessments.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 174A: inserted, by section 53 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 174A: inserted, on 26 July 1996, by section 53 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 173H: inserted, on 20 May 1999, by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 173H: inserted, on 20 May 1999 (applies on and after the 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

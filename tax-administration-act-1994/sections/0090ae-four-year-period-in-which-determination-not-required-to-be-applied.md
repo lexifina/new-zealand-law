@@ -4,5 +4,4 @@ A person who enters into a financial arrangement before the date of notification
 
 ## History
 
-- Section 90AE: inserted, on 20 May 1999, by section 74(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 90AE: substituted, on 21 December 2004, by section 107 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AE: substituted, on 21 December 2004, by section 107 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

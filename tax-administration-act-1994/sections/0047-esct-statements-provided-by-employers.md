@@ -12,12 +12,12 @@
 
 ## History
 
-- Section 47: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 47(1): amended, by section 20(1)(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 47(1): amended, by section 110(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 47(1)(a): amended, by section 110(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 47(1)(b): amended, by section 110(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 47(1)(c): amended, by section 20(1)(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 47(1)(c): amended, by section 110(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 47(1)(c): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 47(2): repealed, by section 20(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 47: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 47(1): amended, on 7 October 1998, by section 20(1)(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 47(1): amended (with effect on 1 April 2003), on 25 November 2003, by section 110(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 47(1)(a): amended (with effect on 1 April 2003), on 25 November 2003, by section 110(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 47(1)(b): amended (with effect on 1 April 2003), on 25 November 2003, by section 110(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 47(1)(c): amended, on 7 October 1998, by section 20(1)(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 47(1)(c): amended (with effect on 1 April 2003), on 25 November 2003, by section 110(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 47(1)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 47(2): repealed, on 7 October 1998, by section 20(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

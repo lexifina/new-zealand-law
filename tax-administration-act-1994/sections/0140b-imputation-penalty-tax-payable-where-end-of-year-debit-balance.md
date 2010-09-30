@@ -8,15 +8,15 @@
 
   - **(b)** imputation additional tax that gives rise to the liability for further imputation penalty tax.
 
-- **(3)** The amount given by subsection (2) for the year ending 31 March 2010 is reduced by the amount of imputation penalty tax payable under section 140BB.
+- **(3)** The amount given by subsection (2) for the year ending 31 March 2010 is reduced by the amount of imputation penalty tax payable under section 140BB.
 
 ## History
 
-- Section 140B: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 140B(1): amended (with effect on 30 June 2009), on 6 October 2009, by section 674(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 140B(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 140B(1): amended, on 16 November 2004, by section 146(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 140B(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 140B(2): substituted, on 16 November 2004, by section 146(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 140(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 140B(3): added (with effect from 1 October 2007), on 19 December 2007, by section 246 (1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 140B: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 140B(1): amended (with effect on 30 June 2009), on 6 October 2009 (applies for all income years beginning on or after 1 July 2009), by section 674(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 140B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 140B(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 140B(1): amended, on 16 November 2004, by section 146(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 140B(2): substituted, on 16 November 2004, by section 146(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 140(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 140B(3): added (with effect from 1 October 2007), on 19 December 2007 (applies for the 2008–09 and later income years), by section 246 (1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

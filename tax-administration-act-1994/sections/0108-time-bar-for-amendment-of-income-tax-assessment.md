@@ -38,29 +38,28 @@
 
 - **(3B)**
 
-- **(4)** Subsection (1) applies to all returns filed on or after 1 April 1997.
+- **(4)** Subsection (1) applies to all returns filed on or after 1 April 1997.
 
 ## History
 
-- Section 108: substituted, on 1 October 1996, by section 29 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 108: amended, by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Heading to section 108: substituted, by section 213(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Heading to section 108: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 108(1)(a): substituted, by section 458 of the Taxation (Core Provisions) Act 1996 (1996 No 67) with application as from the 1997-98 income year.
-- Section 108(1)(a): substituted, by section 213(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Section 108(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 108(1A): inserted, by section 28(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to income statements issued as from the 1999-2000 income year.
-- Section 108(1A): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 108 first subsection (1B): inserted, on 19 December 2007, by section 232(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 108(1B)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 659(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 108 first subsection (1B)(b): amended (with effect from 19 December 2007), on 15 December 2008, by section 27 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 108 first subsection (1B)(b): amended, on 19 December 2007, by section 232(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 108(1B)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 659(2)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 108 second subsection (1B): inserted, by section 213(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the 2002-03 income year.
-- Section 108 second subsection (1B): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 108 second subsection (1B): repealed, on 1 October 2005, by section 144(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.
-- Section 108(2)(b): amended by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 108(2)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- First section 108(3B): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 108 second subsection (3B): inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 108 second subsection (3B): repealed, on 1 April 2005, by section 144(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 tax year.
+- Section 108: substituted, on 1 October 1996, by section 29 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 108 heading: substituted, on 24 October 2001, by section 213(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 108 heading: amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108(1): amended, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 108(1)(a): substituted, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 213(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 108(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108(1A): inserted, on 7 October 1998 (applies to income statements issued in the 1999–2000 and subsequent income years), by section 28(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 108(1A): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108 first subsection (1B): inserted, on 19 December 2007, by section 232(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 108(1B)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 659(1)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 108 first subsection (1B)(b): amended (with effect from 19 December 2007), on 15 December 2008, by section 27 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 108 first subsection (1B)(b): amended, on 19 December 2007, by section 232(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 108(1B)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 659(2)of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 108 second subsection (1B): inserted, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 213(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 108 second subsection (1B): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108 second subsection (1B): repealed, on 1 October 2005 (apply for the 2005–06 and later tax years), by section 144(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 108(2)(b): amended, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 108(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- First section 108(3B): inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 108 second subsection (3B): inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108 second subsection (3B): repealed, on 1 April 2005 (apply for the 2005-06 and later tax years), by section 144(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 138B: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 138B(3)(b): amended, on 21 December 2004, by section 121 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 138B(3)(c): inserted, on 21 December 2004, by section 121 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 138B: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138B(3)(b): amended, on 21 December 2004, by section 121 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 138B(3)(c): added, on 21 December 2004, by section 121 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

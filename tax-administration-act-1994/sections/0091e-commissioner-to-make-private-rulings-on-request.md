@@ -42,37 +42,34 @@
 
 - **(4A)** Subsection (4)(a) does not apply if the application for the ruling relates to how either sections GC 6 to GC 14 or YD 5 of the Income Tax Act 2007 applies, or would apply, to the person applying for the ruling and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
 
-- **(5)** The Commissioner may not, before 1 April 1996 or such other date as may be specified by the Governor-General by Order in Council for the purposes of this subsection, make a private ruling on an arrangement if that arrangement was entered into before the date on which the Commissioner received the application for the ruling.
+- **(5)** The Commissioner may not, before 1 April 1996 or such other date as may be specified by the Governor-General by Order in Council for the purposes of this subsection, make a private ruling on an arrangement if that arrangement was entered into before the date on which the Commissioner received the application for the ruling.
 
 - **(6)**
 
 ## History
 
-- Part 5A section 91E: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91E(1): substituted, on 20 May 1999, by section 82(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91E(1): substituted, on 20 May 1999, by section 82(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)(b): amended, on 7 September 2010, by section 154(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91E(3)(b): amended, on 1 October 1996, by section 75(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 91E(3)(b): amended, on 20 May 1999, by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(3)(c): inserted, on 20 May 1999, by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3)(b): amended, on 1 October 1996, by section 75(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91E(3)(b): amended, on 20 May 1999, by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(3)(c): inserted, on 20 May 1999, by section 82(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(a): amended, on 7 September 2010, by section 154(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91E(4)(b): substituted, on 20 May 1999, by section 82(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(d)(i): substituted, on 20 May 1999, by section 82(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(d)(ii): substituted, on 23 September 1997, by section 75(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74)
-- Section 91E(4)(e): amended, on 20 May 1999, by section 82(5) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91E(4)(f): substituted, on 20 May 1999, by section 82(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(f): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91E(4)(g): substituted, inserted, on 20 May 1999, by section 82(7) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4)(g): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(b): substituted, on 20 May 1999, by section 82(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(d)(i): substituted, on 20 May 1999, by section 82(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(d)(ii): substituted, on 23 September 1997, by section 75(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74)
+- Section 91E(4)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(e): amended, on 20 May 1999, by section 82(5) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(f): substituted, on 20 May 1999, by section 82(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(4)(g): substituted, inserted, on 20 May 1999, by section 82(7) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4)(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91E(4)(ga): substituted, on 7 September 2010, by section 154(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91E(4)(i): amended, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 91E(4)(j): inserted, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91E(4)(i): amended, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91E(4)(j): added, on 26 November 1998, by section 29 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)(j): amended, on 7 September 2010, by section 154(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91E(4)(j): amended, on 25 November 2003, by section 121 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 91E(4A): inserted, by section 3(1) of the Tax Administration Amendment Act (No 2) 1995 (1995 No 72).
-- Section 91E(4A): substituted, on 20 May 1999, by section 82(8) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91E(4A): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 91E(4A): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91E(6)(d): repealed, on 1 April 2005, by section 111 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 91E(6)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91E(6): repealed, on 21 June 2005, by section 141 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 91E(4)(j): amended, on 25 November 2003, by section 121 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 91E(4A): substituted, on 20 May 1999, by section 82(8) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91E(4A): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91E(4A): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91E(6): repealed, on 21 June 2005, by section 141 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

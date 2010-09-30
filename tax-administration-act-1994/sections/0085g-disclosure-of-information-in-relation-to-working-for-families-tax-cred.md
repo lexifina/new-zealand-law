@@ -34,27 +34,27 @@
 
   **qualifying person** means a person who meets the requirements in sections MC 3 to MC 6(a) of the Income Tax Act 2007, and includes a person entitled to a tax credit under section MD 10 or ME 1 of that Act
 
-  **WFF tax credit** means an interim instalment of WFF tax credit
+  **WFF tax credit** means an interim instalment of WFF tax credit.
 
 ## History
 
-- Section 85Ginserted, on 1 April 2005, by section 27(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 85G heading: amended (with effect from 1 April 2007), on 19 December 2007, by section 224(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(1)(a): amended, on 1 April 2008, by section 224(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(1)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 224(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(1)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 640(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85G(1)(b)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(1)(c): amended, (with effect on 1 April 2008): on 6 October 2009, by section 640(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85G(1)(c): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(4)(a): amended, on 1 April 2008, by section 224(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(4)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(4)(b): amended, on 1 April 2008, by section 224(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(4)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(6) *family assistance credit*: repealed, on 1 April 2008, by section 224(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 85G(6) *family assistance credit*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(6) *qualifying person*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(6) *specified benefit*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(6) *subpart KD credit*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 85G(6) *WFF tax credit*: inserted, on 1 April 2008, by section 224(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85Ginserted, on 1 April 2005, by section 27(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 85G heading: amended (with effect from 1 April 2007), on 19 December 2007, by section 224(1)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(1)(a): amended, on 1 April 2008, by section 224(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(1)(a): amended (with effect from 1 April 2007), on 19 December 2007, by section 224(1)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(1)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 640(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 85G(1)(b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(1)(c): amended, (with effect on 1 April 2008): on 6 October 2009, by section 640(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 85G(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(4): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(4)(a): amended, on 1 April 2008, by section 224(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(4)(b): amended, on 1 April 2008, by section 224(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(4)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(6) *family assistance credit*: repealed, on 1 April 2008, by section 224(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 85G(6) *family assistance credit*: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(6) *qualifying person*: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(6) *specified benefit*: repealed, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(6) *subpart KD credit*: repealed, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85G(6) *WFF tax credit*: inserted, on 1 April 2008, by section 224(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

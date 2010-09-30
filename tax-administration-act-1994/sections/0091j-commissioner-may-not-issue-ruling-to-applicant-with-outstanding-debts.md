@@ -4,8 +4,8 @@
 
 - **(2)** An applicant has an outstanding debt if she or he has not paid, on or before 60 days after the date stated in an invoice sent by Inland Revenue, the amount stated in the invoice.
 
-- **(3)** This section applies only to an outstanding debt that first arises on or after 1 June 1999.
+- **(3)** This section applies only to an outstanding debt that first arises on or after 1 June 1999.
 
 ## History
 
-- Section 91J: inserted, on 20 May 1999, by section 99(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91J: inserted, on 20 May 1999, by section 99(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

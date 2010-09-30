@@ -19,17 +19,13 @@
 
   **Commissioner-set instalment date** means a date specified by the Commissioner under section 119(4)(a)
 
-  **Provisional tax paid**, in respect of an instalment date or a Commissioner-set instalment date, means the amount of provisional tax paid by the provisional taxpayer on or before the instalment date or Commissioner-set instalment date, in relation to that instalment date or Commissioner-set instalment date; and includes any amount of provisional tax—
+  **provisional tax paid**, in respect of an instalment date or a Commissioner-set instalment date, means the amount of provisional tax paid by the provisional taxpayer on or before the instalment date or Commissioner-set instalment date, in relation to that instalment date or Commissioner-set instalment date; and includes any amount of provisional tax—
 
   - **(a)** paid in excess of the amount of provisional tax payable on any earlier instalment date or Commissioner-set instalment date for that tax year; and
 
   - **(b)** not credited to the amount of provisional tax payable on any earlier instalment date or Commissioner set instalment date for that tax year:
 
-> Section 139C *Provisional tax paid* paragraph (a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-
-> Section 139C *Provisional tax paid* paragraph (b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-
-  **Provisional tax payable**—
+  **provisional tax payable**—
 
   - **(a)** in respect of an instalment date and a taxpayer to whom section RC 10 of the Income Tax Act 2007 applies, means the lesser of:
 
@@ -53,32 +49,33 @@
 
 ## History
 
-- Section 139C: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 139C(1): amended, on 1 October 2007, by section 247(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C(1B): inserted, on 1 October 2007, by section 247(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C(1B)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139C(1C): inserted, on 1 October 2007, by section 247(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C *provisional tax payable* paragraph (a): substituted, by section 73(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from the 1998-99 income year.
-- Section 139C(2) *provisional tax payable* paragraph (a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139C(2) *provisional tax payable* paragraph (a): amended, on 1 October 2007, by section 247(3)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C *provisional tax payable* paragraph (a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139C(2) *provisional tax payable* paragraph (a)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139C(2) *provisional tax payable* paragraph (a)(i): amended, on 1 October 2007, by section 247(3)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C *provisional tax payable* paragraph (a)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139C(2) *provisional tax payable* paragraph (a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139C(2) *provisional tax payable* paragraph (a)(ii): amended, on 1 October 2007, by section 247(3)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C(2) *provisional tax payable* paragraph (a)(ii): amended, on 1 October 2007, by section 247(3)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C *provisional tax payable* paragraph (a)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139C *provisional tax payable* paragraph (a)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139C *provisional tax payable* paragraph (aa): inserted, by section 73(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from the 1998-99 income year.
-- Section 139C(2) *provisional tax payable* paragraph (aa): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139C(2) *provisional tax payable* paragraph (aa): amended, on 1 October 2007, by section 247(3)(d) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C *provisional tax payable* paragraph (aa): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139C(2) *provisional tax payable* paragraph (aa)(i): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139C(2) *provisional tax payable* paragraph (aa)(i): amended, on 1 October 2007, by section 247(3)(d) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C *provisional tax payable* paragraph (aa)(i): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139C(2) *provisional tax payable* paragraph (aa)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139C(2) *provisional tax payable* paragraph (aa)(ii): amended, on 1 October 2007, by section 247(3)(d) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C(2) *provisional tax payable* paragraph (aa)(ii): amended, on 1 October 2007, by section 247(3)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 139C *provisional tax payable* paragraph (aa)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139C(2) *provisional tax payable* paragraph (ab): inserted (with effect from 1 October 2007), on 19 December 2007, by section 245(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139C: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 139C(1): amended, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(1B): inserted, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(1B)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139C(1C): inserted, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) *provisional tax paid* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139C(2) *provisional tax paid* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139C(2) *provisional tax payable* paragraph (a): substituted, on 10 October 2000 (applies to the 1998–99 and subsequent income years), by section 73(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 139C(2) *provisional tax payable* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139C(2) *provisional tax payable* paragraph (a): amended, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(3)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) *provisional tax payable* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139C(2) *provisional tax payable* paragraph (a)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139C(2) *provisional tax payable* paragraph (a)(i): amended, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(3)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) *provisional tax payable* paragraph (a)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139C(2) *provisional tax payable* paragraph (a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139C(2) *provisional tax payable* paragraph (a)(ii): amended, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(3)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) *provisional tax payable* paragraph (a)(ii): amended, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(3)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) *provisional tax payable* paragraph (a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139C(2) *provisional tax payable* paragraph (aa): inserted, on 10 October 2000 (applies to the 1998–99 and subsequent income years), by section 73(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 139C(2) *provisional tax payable* paragraph (aa): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139C(2) *provisional tax payable* paragraph (aa): amended, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(3)(d) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) *provisional tax payable* paragraph (aa): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139C(2) *provisional tax payable* paragraph (aa)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139C(2) *provisional tax payable* paragraph (aa)(i): amended, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(3)(d) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) *provisional tax payable* paragraph (aa)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139C(2) *provisional tax payable* paragraph (aa)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139C(2) *provisional tax payable* paragraph (aa)(ii): amended, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(3)(c) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) *provisional tax payable* paragraph (aa)(ii): amended, on 1 October 2007 (apply for income years corresponding to the 2008–09 and subsequent tax years), by section 247(3)(d) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 139C(2) *provisional tax payable* paragraph (aa)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139C(2) *provisional tax payable* paragraph (ab): inserted (with effect from 1 October 2007), on 19 December 2007 (applies for the 2008–09 and later income years), by section 245(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

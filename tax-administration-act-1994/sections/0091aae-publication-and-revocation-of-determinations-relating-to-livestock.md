@@ -6,9 +6,9 @@
 
 ## History
 
-- Section 91AAE: inserted, on 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Section 91AAE: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 Income Tax Act 2004 (2004 No 35).
 - Section 91AAE(1): amended, on 7 September 2010, by section 144(1)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AAE(1): amended, on 7 September 2010, by section 144(1)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAE(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAE(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAE(2): amended, on 7 September 2010, by section 144(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91AAE(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

@@ -58,23 +58,23 @@
 
 ## History
 
-- Section 48B: inserted, on 19 December 2007, by section 206(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(a): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(b): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(c): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(d): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(e): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(f): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(h): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(j): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(k): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(l): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(m): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(n): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(o): amended, on 1 April 2008, by section 206(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(2)(p): amended, on 1 April 2008, by section 206(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(3)(a): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(3)(b): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(3)(c): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(3)(d): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 48B(3)(e): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B: inserted, on 19 December 2007, by section 206(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(a): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(b): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(c): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(d): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(e): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(f): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(h): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(j): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(k): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(l): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(m): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(n): amended, on 1 April 2008, by section 206(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(o): amended, on 1 April 2008, by section 206(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(2)(p): amended, on 1 April 2008, by section 206(2)(c) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(3)(a): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(3)(b): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(3)(c): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(3)(d): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48B(3)(e): amended, on 1 April 2008, by section 206(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

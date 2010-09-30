@@ -38,7 +38,7 @@
 
   - **(a)** give notice to the taxpayer that a late filing penalty will be payable for a further failure to file an employer monthly schedule on time, if the taxpayer has filed on time all employer monthly schedules due for filing in the period—
 
-    - **(i)** beginning with the later of 1 April 1999 and the day 12 months before the due date; and
+    - **(i)** beginning with the later of 1 April 1999 and the day 12 months before the due date; and
 
     - **(ii)** ending before the due date; or
 
@@ -46,25 +46,23 @@
 
 ## History
 
-- Section 139A: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 139A heading: amended (with effect from 1 April 1999), on 19 December 2007, by section 241(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139A(1): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 139A(1): substituted, by section 32(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999-2000 and subsequent income years.
-- Section 139A(1): amended, on 1 April 2003, by section 128(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 139A(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139A(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139A(2)(a): substituted, by section 32(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999-2000 and subsequent income years.
-- Section 139A(2)(a): substituted, on 1 April 2003, by section 128(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 139(2)(a)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139A(2)(a)(iiib): inserted, on 1 October 2007, by section 198 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 139A(4): substituted, by section 32(3) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999-2000 and subsequent income years.
-- Section 139(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 139A(4): amended, by section 128(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 139A(5): inserted, on 23 September 1997, by section 89 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 139A(5): amended, on 1 April 2008, by section 241(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139A(5): amended, by section 32(4) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 139A(5): amended, by section 128(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 139A(5): amended, on 21 December 2004, by section 124 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 139A(5)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 139A(6): added (with effect from 1 April 1999), on 19 December 2007, by section 241(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139A: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 139A heading: amended (with effect from 1 April 1999), on 19 December 2007, by section 241(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139A(1): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 139A(1): substituted, on 7 October 1998 (apply to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999-2000 and subsequent income years), by section 32(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 139A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139A(1): amended (with effect on 1 April 2003), on 26 November 2003 , by section 128(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 139A(2)(a): substituted (with effect on 1 April 2003), on 26 November 2003, by section 128(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 139(2)(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139A(2)(a)(iiib): inserted (with effect on 1 October 2007), on 18 December 2006, by section 198 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 139A(4): substituted, on 7 October 1998 (apply to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999–2000 and subsequent income years), by section 32(3) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) .
+- Section 139(4): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139A(4): amended (with effect on 1 April 2003), on 25 November 2003, by section 128(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 139A(5): added, on 23 September 1997, by section 89 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 139A(5): amended, on 1 April 2008 (applies for a tax return required to be furnished under sections 16 to 18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 241(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139A(5)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 139A(5): amended (with effect on 1 April 2003), on 21 December 2004, by section 124 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 139A(5): amended (with effect on 1 April 2003), on 25 November 2003, by section 128(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 139A(5): amended, on 7 October 1998 (apply to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for the 1999–2000 and subsequent income years), by section 32(4) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 139A(6): added (with effect from 1 April 1999), on 19 December 2007 (apply for employer monthly schedules due on or after 1 April 1999), by section 241(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

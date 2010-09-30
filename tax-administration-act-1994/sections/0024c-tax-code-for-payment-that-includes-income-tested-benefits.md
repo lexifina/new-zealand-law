@@ -1,6 +1,6 @@
 # Section 24C: Tax code for payment that includes income-tested benefits
 
-An employee who receives a PAYE income payment of an income-tested benefit and a PAYE income payment that does not consist of an income-tested benefit may choose, for their non-benefit income, a tax code set out in section 24B(3)(bb), (c), (d), or (e) that is relevant to their circumstances.
+An employee who receives a PAYE income payment of an income-tested benefit and a PAYE income payment that does not consist of an income-tested benefit may choose, for their non-benefit income, a tax code set out in section 24B(3)(bb), (c), (d), or (e)that is relevant to their circumstances.
 
 ## History
 

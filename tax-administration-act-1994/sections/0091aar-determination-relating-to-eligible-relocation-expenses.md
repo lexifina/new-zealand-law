@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 91AAR: inserted, on 6 October 2009, by section 653 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAR: inserted, on 6 October 2009, by section 653 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAR(6): amended, on 7 September 2010, by section 151 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

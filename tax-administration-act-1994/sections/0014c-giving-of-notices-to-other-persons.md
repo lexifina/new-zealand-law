@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 14C: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 14C(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 14C(8): substituted, on 1 April 2005, by section 172 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 14C: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 14C(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 14C(8): substituted, on 1 April 2005, by section 172 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

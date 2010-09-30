@@ -26,9 +26,9 @@
 
 ## History
 
-- Part 5A comprising sections 91DA: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91DA(1): substituted, on 20 May 1999, by section 77(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91DA(1)(e): substituted, by section 82(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 91DA(1)(e): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91DA: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91DA(1): substituted, on 20 May 1999, by section 77(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DA(1)(e): substituted, on 17 October 2002, by section 82(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 91DA(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91DA(2): amended, on 7 September 2010, by section 152 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91DA(3): inserted, on 20 May 1999, by section 77(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91DA(3): inserted, on 20 May 1999, by section 77(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

@@ -8,7 +8,7 @@
 
   - **(b)** the registered person has failed to file on time a GST return due in the period—
 
-    - **(i)** beginning with the later of 1 April 2008 and the day 12 months before the due date; and
+    - **(i)** beginning with the later of 1 April 2008 and the day 12 months before the due date; and
 
     - **(ii)** ending before the due date; and
 
@@ -24,7 +24,7 @@
 
   - **(a)** give notice to the registered person that a late filing penalty will be payable for a further failure to file a GST return on time, if the registered person has filed on time all GST returns due for filing in the period—
 
-    - **(i)** beginning with the later of 1 April 2008 and the day 12 months before the due date; and
+    - **(i)** beginning with the later of 1 April 2008 and the day 12 months before the due date; and
 
     - **(ii)** ending before the due date; or
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 139AAA: inserted, on 1 April 2008, by section 242(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139AAA: inserted, on 1 April 2008 (applies for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 242(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

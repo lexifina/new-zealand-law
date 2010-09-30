@@ -1,16 +1,16 @@
-# Section 157A: Application of Parts VII and IX to defaulters
+# Section 157A: Application of Parts 7 and 9 to defaulters
 
 - **(1)** A person, not being an employer, who—
 
   - **(a)** receives a notice requiring the person to deduct or extract an amount from payments to a taxpayer from the Commissioner under—
 
-    - **(i)** Section 157 of this Act; or
+    - **(i)** section 157 of this Act; or
 
-    - **(ii)** Section 43 of the Goods and Services Tax Act 1985; or
+    - **(ii)** section 43 of the Goods and Services Tax Act 1985; or
 
-    - **(iii)** Section 154 of the Child Support Act 1991; or
+    - **(iii)** section 154 of the Child Support Act 1991; or
 
-    - **(iv)** Section 46 of the Student Loan Scheme Act 1992; or
+    - **(iv)** section 46 of the Student Loan Scheme Act 1992; or
 
     - **(v)** another tax law specifying obligations in relation to withholdings or deductions of tax that operates by incorporating, or by reference to, section 157 of this Act; and
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 157A: inserted, by section 46 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 157A: inserted, on 26 July 1996, by section 46 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

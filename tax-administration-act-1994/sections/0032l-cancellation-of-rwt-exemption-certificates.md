@@ -27,7 +27,7 @@
 
 - **(5)** The Commissioner must publish in the *Gazette*—
 
-  - **(a)** on or before 30 June in each tax year—
+  - **(a)** on or before 30 June in each tax year—
 
     - **(i)** a list of all certificates cancelled in the previous tax year, other than a certificate held by a person before cancellation that was later reissued to the person; and
 
@@ -48,4 +48,4 @@
 
 ## History
 
-- Section 32L: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 32L: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

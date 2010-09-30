@@ -34,22 +34,22 @@
 
 ## History
 
-- Section 119(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 119(1)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 119(1)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 119(1)(d): substituted, by section 80(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-- Section 119(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 119(1)(d): amended, on 1 October 2007, by section 241(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 119(1)(d): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 119(1)(d)(ii): amended, on 1 October 2007, by section 241(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 119(1)(e): added, on 1 October 2007, by section 241(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 119(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 119(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 119(2)(a): repealed, by section 80(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-- Section 119(2)(b): amended, by section 459 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 119(2)(b): substituted, on 23 September 1997, by section 81 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 119(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 119(2)(b): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 119(3): substituted, by section 80(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74) with application to the 1998-99 and subsequent income years.
-- Section 119(4): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 119(5): amended, on 1 October 1996, by section 34 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 119(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(1)(d): substituted, on 23 September 1997 , by section 80(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 119(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 119(1)(d): amended, on 1 October 2007 (applies for income years corresponding to the 2008–09 and subsequent tax years), by section 241(1)(a) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 119(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(1)(d)(ii): amended, on 1 October 2007 (applies for income years corresponding to the 2008–09 and subsequent tax years), by section 241(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 119(1)(e): added, on 1 October 2007 (applies for income years corresponding to the 2008–09 and subsequent tax years), by section 241(1)(b) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 119(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 119(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(2)(a): repealed, on 23 September 1997, by section 80(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 119(2)(b): amended, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 459 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 119(2)(b): substituted, on 23 September 1997, by section 81 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 119(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 119(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(3): substituted, on 23 September 1997, by section 80(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 119(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 119(5): amended, on 1 October 1996 , by section 34 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

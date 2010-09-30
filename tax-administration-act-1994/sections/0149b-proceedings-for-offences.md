@@ -2,9 +2,9 @@
 
 - **(1)** The offences specified in—
 
-  - **(a)** Sections 143A(1)(d) and 143B(1) and (2); and
+  - **(a)** sections 143A(1)(d) and 143B(1) and (2); and
 
-  - **(b)** Sections 147(1) and 148(1), where the principal offence is triable on indictment,—
+  - **(b)** sections 147(1) and 148(1), where the principal offence is triable on indictment,—
 
   are triable on indictment on the information of the Commissioner.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 149B: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 149B: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

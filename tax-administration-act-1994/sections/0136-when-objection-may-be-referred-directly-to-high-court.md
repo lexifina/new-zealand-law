@@ -12,17 +12,17 @@
 
 - **(2)** Where an objection relates to a question of law only,—
 
-  - **(a)** the objector may, within 2 months after the date on which notice of the disallowance is given to the objector by or on behalf of the Commissioner, by notice to the Commissioner require the Commissioner to state a case for the opinion of the High Court, and shall specify in the notice the registry of that Court in which the objector requires the case to be filed:
+  - **(a)** the objector may, within 2 months after the date on which notice of the disallowance is given to the objector by or on behalf of the Commissioner, by notice to the Commissioner require the Commissioner to state a case for the opinion of the High Court, and shall specify in the notice the registry of that court in which the objector requires the case to be filed:
 
   - **(b)** the Commissioner, in any case where under section 134 the objector has required the objection to be heard and determined by a Taxation Review Authority, may, instead of referring the objection to a Taxation Review Authority, state a case for the opinion of the High Court, and shall notify the objector accordingly.
 
 - **(3)** Where an objection relates to a question of fact (whether or not it also relates to a question of law),—
 
-  - **(a)** the objector may, within 2 months after the date on which notice of the disallowance is given to the objector by or on behalf of the Commissioner, give notice to the Commissioner that the objector desires the Commissioner to state a case for the opinion of the High Court, specifying in the notice the registry of that Court in which the objector desires the case to be filed:
+  - **(a)** the objector may, within 2 months after the date on which notice of the disallowance is given to the objector by or on behalf of the Commissioner, give notice to the Commissioner that the objector desires the Commissioner to state a case for the opinion of the High Court, specifying in the notice the registry of that court in which the objector desires the case to be filed:
 
   - **(b)** the Commissioner may, in any case where the objector has under section 134 required the objection to be heard and determined by a Taxation Review Authority, notify the objector that the Commissioner desires the objection to be referred directly to the High Court.
 
-- **(4)** Where any notice is given by the objector or the Commissioner under subsection (3), the objection shall be referred directly to the High Court if both the Commissioner and the objector consent, or with the leave of that Court granted on the application of the objector or the Commissioner upon the ground that in the opinion of the Court, by reason of the amount of the tax in dispute between the parties or of the general or public importance of the matter or of its extraordinary difficulty or for any other reason, it is desirable that the objection be heard and determined by the High Court instead of by a Taxation Review Authority.
+- **(4)** Where any notice is given by the objector or the Commissioner under subsection (3), the objection shall be referred directly to the High Court if both the Commissioner and the objector consent, or with the leave of that court granted on the application of the objector or the Commissioner upon the ground that in the opinion of the court, by reason of the amount of the tax in dispute between the parties or of the general or public importance of the matter or of its extraordinary difficulty or for any other reason, it is desirable that the objection be heard and determined by the High Court instead of by a Taxation Review Authority.
 
 - **(5)** Within 3 months after—
 
@@ -42,7 +42,7 @@
 
 - **(7)** The objector shall annex to the points of objection copies of any documents upon which the objector intends to rely in support of the objection:
 
-  Provided that where the documents upon which the objector intends to rely are numerous, the objector may annex a list of those documents instead of copies of the actual documents.
+  provided that where the documents upon which the objector intends to rely are numerous, the objector may annex a list of those documents instead of copies of the actual documents.
 
 - **(8)** If the objector fails to serve on the Commissioner the points of objection within the period referred to in subsection (5), or within such further period as may be allowed under subsection (12), the objection shall be deemed to be withdrawn and the Commissioner shall not be required to take any further steps in relation to the objection.
 
@@ -105,9 +105,9 @@
 
   - **(b)** make any assessment which the Commissioner was empowered to make at the time the Commissioner made the assessment to which the objection relates, or direct the Commissioner to make such an assessment, in which case an assessment shall be made by the Commissioner so as to conform to that direction.
 
-- **(18)** Notwithstanding subsection (17), where the objection relates to a determination made under section 90(1) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the High Court shall not make a determination or alter the determination under subsection (17)(a) or subsection (17)(b), but may direct the Commissioner to alter the determination to such extent as may be necessary to conform to the decision of the High Court and with such effect as provided in section 90(6) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
+- **(18)** Notwithstanding subsection (17), where the objection relates to a determination made under section 90(1) of this Act, or under section 64E of the Income Tax Act 1976, or under section 245S of that Act as in force before its repeal by section 49 of the Income Tax Amendment Act (No 2) 1993, the High Court shall not make a determination or alter the determination under subsection (17)(a) or subsection (17)(b), but may direct the Commissioner to alter the determination to such extent as may be necessary to conform to the decision of the High Court and with such effect as provided in section 90(6) of this Act or, where appropriate, section 245S of the Income Tax Act 1976 as so previously in force:
 
-  Provided that no such fresh determination shall be made by the Commissioner before the resolution of the appeal procedures.
+  provided that no such fresh determination shall be made by the Commissioner before the resolution of the appeal procedures.
 
 - **(19)** The time bar shall not apply with respect to—
 
@@ -117,7 +117,7 @@
 
 - **(20)** Where any notice is given by the objector to the Commissioner under subsection (3)(a) and the Commissioner gives notice to the objector that the Commissioner does not consent to the objection being referred directly to the High Court under this section, then—
 
-  - **(a)** if within one month after the last-mentioned notice is given to the objector by the Commissioner no application is made by the objector to the High Court for the leave of the Court to refer the objection directly to that Court; or
+  - **(a)** if within 1 month after the last-mentioned notice is given to the objector by the Commissioner no application is made by the objector to the High Court for the leave of the court to refer the objection directly to that Court; or
 
   - **(b)** if on any such application the High Court refuses to grant such leave,—
 
@@ -125,10 +125,10 @@
 
 ## History
 
-- Section 136(2)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(3)(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(5): amended, by section 471 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 136(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(11): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(17)(a): amended, by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 136(19)(a): amended, by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 136(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(5): amended, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 471 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 136(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(17)(a): amended, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 136(19)(a): amended, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

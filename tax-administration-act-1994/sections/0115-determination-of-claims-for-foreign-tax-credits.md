@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 115 was repealed, by section 217 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
+- Section 115: repealed, on 24 October 2001 (applies on the first day of the 2002–03 income year), by section 217 Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

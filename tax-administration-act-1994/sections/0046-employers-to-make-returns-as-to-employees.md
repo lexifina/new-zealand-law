@@ -26,7 +26,7 @@
 
   - **(f)** a credit of tax paid under subparts MA to MF and MZ of the Income Tax Act 2007.
 
-- **(5A)** The employer must furnish the Commissioner with the consolidated employer monthly schedule on or before 5 April 2000.
+- **(5A)** The employer must furnish the Commissioner with the consolidated employer monthly schedule on or before 5 April 2000.
 
 - **(5B)** The particulars required under subsection (4) do not include the name, tax file number, or any other particular relating to child support or student loan deductions made.
 
@@ -50,13 +50,18 @@
 
 ## History
 
-- Section 46(1): substituted, by section 19(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Sections 46(2) to (5): substituted, and subsection (5A) and (5B) were inserted by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(5)(da): inserted, by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 46(5)(db): inserted, by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 46(5)(f): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 46(5)(f): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 46(6): amended, by section 19(3)(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(6)(c): repealed, by section 19(3)(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 46(7): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46(1): substituted, on 7 October 1998, by section 19(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(2): substituted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(3): substituted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(4): substituted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(5): substituted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(5A): inserted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(5B): inserted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(5)(da): inserted, on 20 May 1999, by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 46(5)(db): inserted, on 20 May 1999, by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 46(5)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 46(5)(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46(6): amended, on 7 October 1998, by section 19(3)(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(6)(c): repealed, on 7 October 1998, by section 19(3)(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 46(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

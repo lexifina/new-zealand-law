@@ -36,11 +36,11 @@
 
 ## History
 
-- Section 141D: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 141D(1): amended, by section 127(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141D(3B): inserted, by section 127(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to arrangements entered into as from 26 March 2003.
+- Section 141D: substituted, on 12 December 1995, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 141D(1): amended, on 26 March 2003 (apply to a tax position that a taxpayer takes on or after 1 April 2003), by section 127(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141D(3B): inserted, on 26 March 2003 (apply to a tax position that a taxpayer takes on or after 1 April 2003), by section 127(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141D(3B)(b): substituted, on 1 April 2010, by section 681 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 141D(4): substituted, on 1 April 2008, by section 253(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141D(4): substituted, by section 127(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
-- Section 141D(7): amended, by section 90(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 141D(7)(a): substituted, by section 127(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application to a tax position that a taxpayer takes as from 1 April 2003.
+- Section 141D(4): substituted, on 1 April 2008 (applies for tax positions taken on or after 1 April 2008), by section 253(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141D(4): substituted, on 23 March 2003 (apply to a tax position that a taxpayer takes on or after 1 April 2003), by section 127(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141D(7): amended, on 17 October 2002 (applies on and after 1 December 2002), by section 90(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 141D(7)(a): substituted, on 26 March 2003 (apply to a tax position that a taxpayer takes on or after 1 April 2003), by section 127(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

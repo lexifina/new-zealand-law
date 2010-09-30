@@ -24,9 +24,9 @@
 
 - **(6)** In this section, unless the context otherwise requires,—
 
-  **Authorised officer**, in relation to the Department for Courts, means any officer, employee, or agent of that Department who is authorised by the chief executive to supply information to or receive information from the Commissioner under this section
+  **authorised officer**, in relation to the Department for Courts, means any officer, employee, or agent of that Department who is authorised by the chief executive to supply information to or receive information from the Commissioner under this section
 
-  **Chief executive** means the chief executive of the Department for Courts
+  **chief executive** means the chief executive of the Department for Courts
 
   **fines defaulter** means any person who is in default in the payment of—
 
@@ -50,12 +50,13 @@
 
     - **(ii)** the name, address, and telephone number of the employer of the fines defaulter.
 
-> fines defaulter information: this definition was substituted, as from 10 April 2006, by section 4(2) Tax Administration Amendment Act 2006 (2006 No 14).
-
 ## History
 
-- Section 85A: inserted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 85A(4)(c): substituted, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
-- Section 85A(4)(d) to (f): inserted, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
-- fines defaulter: this definition was substituted, as from 10 April 2006, by section 4(2) Tax Administration Amendment Act 2006 (2006 No 14).
-- Section 85A(6) *fines defaulter* paragraph (e): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 85A: inserted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 85A(4)(c): substituted, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(4)(d): added, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(4)(e): added, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(4)(f): added, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(6) *fines defaulter*: substituted, on 10 April 2006, by section 4(2) Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(6) *fines defaulter* paragraph (e): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 85A(6) *fines defaulter information*: substituted, on 10 April 2006, by section 4(2) of the Tax Administration Amendment Act 2006 (2006 No 14).

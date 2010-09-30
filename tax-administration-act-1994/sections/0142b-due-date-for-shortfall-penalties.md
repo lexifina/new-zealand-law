@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 142B: substituted, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 142B(2): inserted, on 3 April 2006, by section 253(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application for a tax position taken by a taxpayer after 1 April 2003.
+- Section 142B: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 142B(2): inserted, on 3 April 2006 (applies for a tax position taken by a taxpayer after 1 April 2003), by section 253(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

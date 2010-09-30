@@ -12,6 +12,6 @@
 
 ## History
 
-- Part 3A section 80G: inserted, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 80G(2): amended, by section 69(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 80G(2): amended, by section 199 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 80G: inserted, on 7 October 1998, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80G(2): amended, on 8 September 1999, by section 69(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80G(2): amended, on 24 October 2001, by section 199 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
