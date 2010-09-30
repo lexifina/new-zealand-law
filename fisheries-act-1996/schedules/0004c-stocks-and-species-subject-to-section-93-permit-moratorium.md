@@ -38,13 +38,15 @@
 | whelks (*Thais orbita, Lepsiella scobina scobina, Haustrum haustorium, Cominella adspersa, Cominella maculosa, Cominella glandiformis, Penion dilatatus, Struthiolaria papulosa*) | 1 to 10 |  |
 | *Seaweeds*: |  |  |
 | agar weed (*Pterocladia lucida*, *Pterocladia capillacea*) | 1 to 10 |  |
-| bladder kelp (*Macrocystis pyrifera*) | 1 to 10 |  |
+| bladder kelp (*Macrocystis pyrifera*) | 1, 2, 5 to 10 |  |
 | brown kelp (*Ecklonia radiata*) | 1 to 10 |  |
 | bull kelp (*Durvillea* spp.) | 1 to 10 |  |
 | gracilaria weed (*Gracilaria chilensis*) | 1 to 10 |  |
 | lessonia (*Lessonia variegata*) | 1 to 10 |  |
 | porphyra (*Porphyra* spp.) | 1 to 10 |  |
 | sea lettuce (*Ulva* spp.) | 1 to 10 |  |
+
+> Schedule 4C: amended, on 1 October 2010, by clause 8 of the Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325).
 
 > Schedule 4C: amended, on 1 October 2006, by clause 7(1) of the Fisheries (Declaration of New Stocks Subject to Quota Management System) Notice (No 2) 2005 (SR 2005/347).
 

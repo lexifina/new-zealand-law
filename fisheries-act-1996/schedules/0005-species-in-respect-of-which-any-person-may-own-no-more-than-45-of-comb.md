@@ -56,6 +56,8 @@ Packhorse rock lobster (*Jasus verreauxi*)
 
 Pale ghost shark (*Hydrolagus bemisi*)
 
+Patagonian toothfish (*Dissostichus eleginoides*)
+
 Pilchard (*Sardinops sagax*)
 
 Queen scallop (*Zygochlamys delicatula*)
@@ -92,6 +94,8 @@ Triangle shell (*Spisula aequilatera*)
 Trough shell (*Mactra discors*)
 
 White warehou (*Seriolella caerulea*)
+
+> Schedule 5: amended, on 1 October 2010, by clause 3 of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 
 > Schedule 5: amended, on 1 October 2009, by clause 3 of the Fisheries (Schedule 5) Order 2009 (SR 2009/248).
 
