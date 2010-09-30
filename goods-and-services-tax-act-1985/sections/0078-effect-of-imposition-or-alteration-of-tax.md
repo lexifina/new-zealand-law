@@ -6,7 +6,7 @@
 
   - **(b)** the rate of tax in relation to a supply of goods and services is increased or reduced.
 
-- **(2)** Where an alteration in the law is made and a supplier has, at any time entered into any agreement or contract in respect of the supply of goods and services with a recipient, unless express provision for the exclusion of any such alteration in the law is contained in the agreement or contract, or where the alteration in the law has been taken into account, every such agreement or contract shall be deemed to be modified as follows:
+- **(2)** Where an alteration in the law is made and a supplier has, at any time entered into any agreement or contract in respect of the supply of goods and services with a recipient, unless express provision for the exclusion of any such alteration in the law is contained in the agreement or contract, every such agreement or contract shall be deemed to be modified as follows:
 
   - **(a)** where the alteration in the law renders that supply liable to be charged with tax or increases the amount of any tax charged or chargeable in relation to that supply, the supplier may add to the agreed price in the said agreement or contract the amount of that tax or the increase of that tax; or
 
@@ -34,6 +34,7 @@
 
 ## History
 
+- Section 78(2): amended, on 1 October 2010, by section 52 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Subsection (2) was amended, as from 3 December 1985, by section 34(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words has, at any time for the words , being a registered person, has.
 - Subsection (2) was amended, as from 3 December 1985, by section 34(1)(b) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the word where for the words it is clear from the terms of the agreement or contract that.
 - Subsection (2) proviso was inserted, as from 3 December 1985, by section 34(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).

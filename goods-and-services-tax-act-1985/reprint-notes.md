@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Goods and Services Tax Act 1985.
-The eprint incorporates all the amendments to the Act as at 7 September 2010.
+The eprint incorporates all the amendments to the Act as at 1 October 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -29,6 +29,8 @@ Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedia
 
 Affordable Housing:
 Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101): section 5
+
+Taxation (Budget Measures) Act 2010 (2010 No 27): sections 45–53
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 145–147
 

@@ -62,6 +62,7 @@
 - [Section 21A: Methods of allocating between taxable and other supplies](sections/0021a-methods-of-allocating-between-taxable-and-other-supplies.md)
 - [Section 21B: Methods of allocation for new or replacement goods and services](sections/0021b-methods-of-allocation-for-new-or-replacement-goods-and-services.md)
 - [Section 21C: Attribution of output tax](sections/0021c-attribution-of-output-tax.md)
+- [Section 21CB: Rate for change of use before 1 October 2010](sections/0021cb-rate-for-change-of-use-before-1-october-2010.md)
 - [Section 21D: Attribution of output tax in contemplation of sale of goods and services](sections/0021d-attribution-of-output-tax-in-contemplation-of-sale-of-goods-and-servic.md)
 - [Section 21E: Application of section 21F](sections/0021e-application-of-section-21f.md)
 - [Section 21F: Deductions from output tax for goods and services applied for making taxable supplies](sections/0021f-deductions-from-output-tax-for-goods-and-services-applied-for-making-t.md)

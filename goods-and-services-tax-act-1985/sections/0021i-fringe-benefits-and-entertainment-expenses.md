@@ -18,11 +18,17 @@
 
   - **(a)** the registered person is treated as having supplied entertainment for a consideration in money equal to the amount of the deduction prevented by sections DD 1 and DD 2 of that Act; and
 
-  - **(b)** the time of the supply is treated as being the earlier of—
+  - **(b)** unless subsection (4B) applies, the time of the supply is treated as being the earlier of—
 
     - **(i)** the date on which the person furnishes a return of income under section 37 of the Tax Administration Act 1994 for the tax year for which the deduction is allowed; and
 
     - **(ii)** the date by which the person must furnish a return of income under section 37 of the Tax Administration Act 1994 for the tax year for which the deduction is allowed.
+
+- **(4B)** Despite subsection (4)(b), for a registered person who is treated as supplying entertainment as described in subsection (4), the time of supply for that entertainment is treated as being 30 September 2010 if––
+
+  - **(a)** the relevant expenditure or loss for the entertainment is incurred before 1 October 2010; and
+
+  - **(b)** the registered person chooses to apply this section.
 
 - **(5)** For the purpose of subsection (4), expenditure does not include an entertainment allowance to an employee or a reimbursing payment that is exempt income under section CW 17, CW 17B, CW 17C, or CW 18 of the Income Tax Act 2007.
 
@@ -35,6 +41,8 @@
 - Section 21I(3): substituted, by section 68(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 21I(4): substituted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 21I(4): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 21I(4)(b): amended, on 1 October 2010, by section 50(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 21I(4B): inserted, on 1 October 2010, by section 50(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 21I(5): amended (with effect on 1 April 2005), on 6 October 2009, by section 712 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 21I(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 21I(5): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

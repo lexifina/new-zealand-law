@@ -82,9 +82,9 @@
 
 - **(5C)** Despite subsection (5A), a person who is a party to an arrangement that is not a credit contract but is a credit contract under section 7 of the Credit Contracts and Consumer Finance Act 2003 may elect that the arrangement be treated under this section as being a credit contract in relation to the person.
 
-- **(6)** Where and to the extent that any supply of goods and services consists of the supply, to any individual, of domestic goods and services in a commercial dwelling, the value attributable to that part of that supply of domestic goods and services that is for a period in excess of 4 weeks shall be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that part of that supply were chargeable with tax at the rate of 7.5 percent, be the value of that part of that supply of domestic goods and services:
+- **(6)** Where and to the extent that any supply of goods and services consists of the supply, to any individual, of domestic goods and services in a commercial dwelling, the value attributable to that part of that supply of domestic goods and services that is for a period in excess of 4 weeks shall be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that part of that supply were chargeable with tax at the rate of 9 percent, be the value of that part of that supply of domestic goods and services:
 
-  Provided that to the extent that any supply is a supply of domestic goods and services, and where that commercial dwelling is a residential establishment, and where the supplier and the recipient have agreed that that supply shall be for a period of or in excess of 4 weeks, or for a number of periods which in the aggregate will exceed 4 weeks, the value attributable to that supply of domestic goods and services shall, from the commencement of that supply, be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that supply were chargeable with tax at the rate of 7.5 percent, be the value of that supply of domestic goods and services.
+  Provided that to the extent that any supply is a supply of domestic goods and services, and where that commercial dwelling is a residential establishment, and where the supplier and the recipient have agreed that that supply shall be for a period of or in excess of 4 weeks, or for a number of periods which in the aggregate will exceed 4 weeks, the value attributable to that supply of domestic goods and services shall, from the commencement of that supply, be deemed to be reduced to an amount equal to 60 percent of the amount that would, if that supply were chargeable with tax at the rate of 9 percent, be the value of that supply of domestic goods and services.
 
 - **(7)** If goods and services are treated by section 21I(1) as being supplied by a person, the consideration in money for the supply is—
 
@@ -189,7 +189,9 @@
 - Section 10(5B): inserted, on 1 April 2005, by section 287(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(5C): inserted, on 1 April 2005, by section 287(5) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 10(6): substituted, on 3 December 1985, by section 8(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 10(6): amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by section 46(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 10(6): amended, on 1 July 1989, by section 16(1) of the Finance Act 1989 (1989 No 13).
+- Section 10(6) proviso: amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by section 46(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 10(7): substituted, on 18 December 2006, by section 213(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 10(7)(a): amended, on 1 April 2008, by section 272(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 10(7)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

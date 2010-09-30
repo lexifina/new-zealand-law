@@ -42,7 +42,7 @@
 
   within 15 working days following the day on which the return is received by the Commissioner.
 
-- **(6)** If, but for this subsection, a registered person would be entitled to an amount as a refund under section 19C(8) or 20(5) or 45 or under the Tax Administration Act 1994, or as a payment of interest under Part 7 of the Tax Administration Act 1994, the Commissioner may apply the amount, in accordance with a request under section 173T of the Tax Administration Act 1994 or in the absence of a request in such order or manner as the Commissioner may determine, in payment of—
+- **(6)** If, but for this subsection, a registered person would be entitled to an amount as a refund under section 19C(8) or 20(5) or 45 or 78B(5)(c) or under the Tax Administration Act 1994, or as a payment of interest under Part 7 of the Tax Administration Act 1994, the Commissioner may apply the amount, in accordance with a request under section 173T of the Tax Administration Act 1994 or in the absence of a request in such order or manner as the Commissioner may determine, in payment of—
 
   - **(a)** tax that is payable by the person:
 
@@ -70,10 +70,11 @@
 - Subsection (4A) of the original section 46 was inserted, as from 1 August 1990, by section 12(4) Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - In subsection (5) of the original section 46 the words subject to subsections … this section, were substituted, as from 1 August 1990, for the words Subject to the proviso to subsection (1) and to subsections (2) and (3) of this section (as inserted, as from 3 December 1985, by section 25(1)(d) Goods and Services Tax Amendment Act 1986 (1986 No 43)) by section 12(5)(a) Goods and Services Tax Amendment Act 1990 (1990 No 64). A proviso was omitted, as from 1 August 1990, by section 12(5)(b) of that Act.
 - Subsection (5A) of the original section 46 was inserted, as from 1 August 1990, by section 12(6) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- In subsection (6) of the original section 46 item x was amended from 3 December 1985 by section 25(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 46(6): amended, on 1 October 2010, by section 51 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - In subsection (6) of the original section 46 item x was substituted, as from 1 August 1990, for the original item x by section 12(7) Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Subsection (6) proviso (as inserted from 3 December 1985 by section 25(2) Goods and Services Tax Amendment Act 1986 (1986 No 43)) was omitted, as from 1 August 1990, by section 12(8) Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- In subsection (6) of the original section 46 item x was amended from 3 December 1985 by section 25(1)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (6) item z, the expression subsection (9) was substituted, as from 3 December 1985, for the expression subsection (8) by section 25(1)(e) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Subsection (6) proviso (as inserted from 3 December 1985 by section 25(2) Goods and Services Tax Amendment Act 1986 (1986 No 43)) was omitted, as from 1 August 1990, by section 12(8) Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Subsection (6A) of the original section 46 was inserted, as from 1 August 1990, by section 12(9) Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - In subsection (8) of the original section 46 the reference to the Crown Bank Account was substituted, as from 1 July 1989, for a reference to the Consolidated Account by section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Subsection (9) of the original section 46 was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section 120(5) of the Tax Administration Act 1994, and that rate shall have application for the same period as specified for the purposes of section 120 of that Act for the words subsection (8) of section 34A of the Income Tax Act 1976, and that rate shall have application for the same period as specified for the purposes of the said section 34A.

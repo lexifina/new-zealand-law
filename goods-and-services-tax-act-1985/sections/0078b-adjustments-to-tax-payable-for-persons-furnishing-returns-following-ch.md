@@ -18,11 +18,7 @@
 
   - **(a)** the calculation of the adjustment shall be recorded in a form prescribed by the Commissioner; and
 
-  - **(b)** the registered person shall furnish that prescribed form to the Commissioner together with—
-
-    - **(i)** that person's Part 1 return furnished under section 78A of this Act; or
-
-    - **(ii)** if the person is not required to furnish a Part 1 return, the return for the taxable period ending with the day preceding the date on which the new rate of tax comes into force.
+  - **(b)**
 
 - **(2A)** For the purposes of this section, the term **qualifying supply** means—
 
@@ -94,7 +90,11 @@
 
   - **(c)** multiply the resulting total by an amount equal to the old tax fraction subtracted from the new tax fraction (as respectively calculated in accordance with section 2 of this Act immediately before and immediately after the new rate of tax comes into force).
 
-- **(4)** Where the amount of any adjustment calculated in accordance with this section is a positive amount, that amount shall, in relation to the registered person, be deemed to be output tax attributable to the taxable period for the return referred to in subsection (2)(b) of this section.
+- **(4)** Where the amount of any adjustment calculated in accordance with this section is a positive amount, that amount shall, in relation to the registered person, be deemed to be output tax attributable to the taxable period for,––
+
+  - **(a)** the person's part 1 return furnished under section 78A of this Act; or
+
+  - **(b)** the return for the taxable period ending with the day preceding the date on which the new rate of tax comes into force, if the person is not required to furnish a part 1 return.
 
 - **(5)** Where the amount so calculated is a negative amount, that amount shall be a credit to the registered person, and—
 
@@ -102,9 +102,7 @@
 
   - **(b)** to the extent that it cannot be so set off, shall be set off against any amount of tax payable by the registered person in respect of the taxable period in which the new rate comes into force; and
 
-  - **(c)** to the extent that it cannot be so set off, shall be carried forward to the next taxable period and set off against any amount of tax payable by the registered person in respect of that next taxable period, and so on,—
-
-  but no such credit shall be refunded by the Commissioner.
+  - **(c)** to the extent that it cannot be so set off, refunded to the person, subject to section 46(6).
 
 - **(6)** Subject to subsections (6A) and (6B) of this section, where a registered person who has made an adjustment pursuant to this section subsequently writes off as a bad debt any amount that was consideration for a qualifying supply,—
 
@@ -146,6 +144,7 @@
 - Subsection (1)(a) was amended, as from 1 April 1991, by section 6(1)(a) Goods and Services Tax Amendment Act 1991 (1991 No 11) by substituting the words basis; or for the word basis,—
 - Subsection (1)(a)(iii) was inserted, , as from 1 April 1991, by section 6(1)(b) Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Subsection (2) was substituted, as from 13 July 1989, by section 22(1) Finance Act 1989 (1989 No 13).
+- Section 78B(2)(b): repealed, on 1 October 2010, by section 53(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Subsection (2A) was inserted, as from 13 July 1989, by section 22(1) Finance Act 1989 (1989 No 51).
 - Subsection (2A)(aa) was inserted, as from 1 April 1991, by section 6(2) Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 78B(2A)(aa)(ia): inserted, on 7 September 2010, by section 194(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -153,7 +152,12 @@
 - Section 78B(2A)(b): substituted, on 7 September 2010, by section 194(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2A)(e): substituted, on 7 September 2010, by section 194(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78B(2B): inserted, on 7 September 2010, by section 194(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78B(4): amended, on 1 October 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Subsection (4) was amended, as from 13 July 1989, by section 22(2) Finance Act 1989 (1989 No 51) by substituting the expression subsection (2)(b) for the expression subsection (1)(c).
+- Section 78B(4)(a): added, on 1 October 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(4)(b): added, on 1 October 2010, by section 53(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(5): amended, on 1 October 2010, by section 53(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 78B(5)(c): substituted, on 1 October 2010, by section 53(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Subsection (6) was amended, as from 1 July 1989, by section 16(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words subject to … this section.
 - Subsections (6A) and (6B) were inserted, as from 1 July 1989, by section 16(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Subsection (6A) was amended, as from 1 April 1991, by section 6(3)(a) and (b) Goods and Services Tax Amendment Act 1991 (1991 No 11) by inserting the words or section 19A and or a hybrid basis.
