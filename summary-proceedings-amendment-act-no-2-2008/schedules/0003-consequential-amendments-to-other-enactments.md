@@ -38,10 +38,6 @@ Section 54(2): omit section 171(1) and substitute section 184T(2).
 
 Section 272(2) and (4): omit the preliminary hearing of the charge and substitute in each case the committal process for the charge.
 
-Section 274(2)(a): omit preliminary hearing shall take place in accordance with Part 5 of the Summary Proceedings Act 1957, except that the hearing and substitute committal proceedings must take place in accordance with Part 5 of the Summary Proceedings Act 1957, except that the committal proceedings, (including the standard committal, or committal hearing (if required)).
-
-Section 274(2)(a): add or, in the case of a standard committal, by a Registrar.
-
 Section 275(1): repeal and substitute:
 
 - **(1)** Where section 274 applies and the offence is not murder or manslaughter, if the Youth Court proposes to, or is to, commit the young person for trial for the offence, the Youth Court may give the young person an opportunity of forgoing the right to trial by jury and of electing to have the information heard and determined in a Youth Court by a Youth Court Judge.
@@ -193,6 +189,8 @@ Section 74(7)(a)(ii): omit section 147 and substitute section 150.
 ### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
 
 Definition of **special patient** in section 2: omit section 171(2) and substitute section 184T(3).
+
+> Schedule 3 Part 1: amended, on 1 October 2010, by section 16(2)(b) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 
 ### Part 2: Regulations amended
 

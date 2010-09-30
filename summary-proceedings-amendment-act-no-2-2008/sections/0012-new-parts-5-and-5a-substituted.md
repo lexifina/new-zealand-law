@@ -32,7 +32,7 @@ In this Part and Part 5A,—
 
 - **(1)** This Part applies if the defendant is to be proceeded against by indictment.
 
-- **(2)** All proceedings to which this Part applies must be commenced by information in form 2 of Schedule 2 and substantiated on oath before a District Court Judge, Justice, Community Magistrate, or any Registrar (not being a member of the police).
+- **(2)** All proceedings to which this Part applies must be commenced by information in form 2 of Schedule 2 and substantiated on oath before a District Court Judge, Justice, Community Magistrate, or any Registrar (not being a constable).
 
 - **(3)** Subsection (2) is subject to sections 44 and 66.
 
@@ -92,7 +92,7 @@ If you do not apply for an oral evidence order or provide any written evidence a
 
 ## 150: Issue of summons or warrant
 
-- **(1)** When an information has been laid, any District Court Judge, Justice, or Community Magistrate, or the Registrar (not being a member of the police),—
+- **(1)** When an information has been laid, any District Court Judge, Justice, or Community Magistrate, or the Registrar (not being a constable),—
 
   - **(a)** may issue a summons to the defendant in the prescribed form; or
 
@@ -114,7 +114,7 @@ If any person who has been served with a summons issued against him or her in ac
 
 ## 153: Service of summons on defendant
 
-Every summons to a defendant must be served on him or her by a member of the police, by—
+Every summons to a defendant must be served on him or her by a constable, by—
 
 - **(a)** delivering the summons to the defendant personally; or
 
@@ -576,11 +576,11 @@ If the defendant wishes to apply, under section 109(1)(d) of the Evidence Act 20
 
 ## 182: Oral evidence of witness who resides at distance, is ill, or is departing New Zealand may be taken at any Court
 
-- **(1)** If an oral evidence order is made, that order may permit or require the evidence of a witness to be taken before any District Court or District Court Registrar (not being a member of the police) if it is desirable to do so.
+- **(1)** If an oral evidence order is made, that order may permit or require the evidence of a witness to be taken before any District Court or District Court Registrar (not being a constable) if it is desirable to do so.
 
 - **(2)** The provisions of this Part as to the taking of the evidence of witnesses at a committal hearing, as far as they are applicable and with the necessary modifications, apply with respect to any evidence taken under this section.
 
-- **(3)** The oral evidence of any witness taken under this section —
+- **(3)** The oral evidence of any witness taken under this section—
 
   - **(a)** must be forwarded to the Registrar of the Court in which the committal hearing is to take place; and
 
@@ -935,7 +935,7 @@ No objection on any ground whatever may be taken to any information to which the
 
   - **(b)** has effect as if it were a summons to a witness issued out of the High Court or District Court, as the case may be; and
 
-  - **(c)** must be served personally, by an officer of the District Court or by any member of the police, on the person to whom it is addressed.
+  - **(c)** must be served personally, by an officer of the District Court or by any constable, on the person to whom it is addressed.
 
 - **(4)** The service of a notice under subsection (1) may be proved in the High Court or District Court, as the case may be,—
 
@@ -1103,7 +1103,7 @@ Every Court that hears the oral evidence of a complainant at a committal hearing
 
   - **(f)** any person who is for the time being responsible for recording the proceedings:
 
-  - **(g)** the member of the police in charge of the case:
+  - **(g)** the constable in charge of the case:
 
   - **(h)** any accredited news media reporter:
 
@@ -1155,3 +1155,4 @@ Nothing in section 185C(2) or 185D or 185E limits or affects the powers of the C
 
 - Section 12 (substituted section 158(2)(b)): amended, on 29 June 2009, pursuant to section 215 of the Evidence Act 2006 (2006 No 69).
 - Section 12 (inserted section 184Q): amended, on 29 June 2009, pursuant to section 215 of the Evidence Act 2006 (2006 No 69).
+- Section 12: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
