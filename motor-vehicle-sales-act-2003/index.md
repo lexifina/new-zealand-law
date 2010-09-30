@@ -85,6 +85,8 @@
 
 #### Subpart 1: Procedure for registration of motor vehicle traders
 
+> Heading: inserted, on 1 October 2010, by section 10 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
 
 *Application*
 
@@ -106,7 +108,11 @@
 *Renewal of registration*
 
 - [Section 39: Renewal of registration](sections/0039-renewal-of-registration.md)
+
+*Obligation to notify Registrar of changes*
+
 - [Section 40: Obligation to notify Registrar of change in circumstances](sections/0040-obligation-to-notify-registrar-of-change-in-circumstances.md)
+- [Section 40A: Obligation to notify Registrar if new person concerned in management of company](sections/0040a-obligation-to-notify-registrar-if-new-person-concerned-in-management-o.md)
 
 #### Subpart 2: Removal from register
 
@@ -199,6 +205,8 @@
 
 #### Subpart 2: Motor Vehicle Disputes Tribunals
 
+> Heading: substituted, on 1 October 2010, by section 18 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+
 
 *Constitution*
 
@@ -224,11 +232,13 @@
 - [Section 92: Jurisdictions of other courts not limited](sections/0092-jurisdictions-of-other-courts-not-limited.md)
 - [Section 93: Transfer of proceedings](sections/0093-transfer-of-proceedings.md)
 
-*Privileged statements*
+*Notice of decisions*
 
-- [Section 94: Disputes Tribunal must direct publication of privileged statements in certain cases](sections/0094-disputes-tribunal-must-direct-publication-of-privileged-statements-in.md)
+- [Section 94: Decisions to be publicly available](sections/0094-decisions-to-be-publicly-available.md)
 
 #### Subpart 3: Offences
+
+> Heading: substituted, on 1 October 2010, by section 20 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 
 
 *Offences relating to requirement to be registered*
@@ -249,7 +259,7 @@
 *Offences relating to disclosure requirements*
 
 - [Section 101: Failure to display particulars about used motor vehicle offence under Fair Trading Act 1986](sections/0101-failure-to-display-particulars-about-used-motor-vehicle-offence-under.md)
-- [Section 102: Failure to take reasonable steps to ensure compliance with section 14(2) an offence](sections/0102-failure-to-take-reasonable-steps-to-ensure-compliance-with-section-14.md)
+- [Section 102: Failure by car market operator to comply with section 14(2) an offence](sections/0102-failure-by-car-market-operator-to-comply-with-section-14-2-an-offence.md)
 
 *Offences relating to other requirements for motor vehicle trading*
 
@@ -258,10 +268,11 @@
 - [Section 105: Offence to falsify record of contracts for sale](sections/0105-offence-to-falsify-record-of-contracts-for-sale.md)
 - [Section 106: Duty to produce certificate of registration](sections/0106-duty-to-produce-certificate-of-registration.md)
 
-*Offences relating to application for registration*
+*Offences relating to registration and notification to Registrar*
 
-- [Section 107: Offence to provide false or misleading information](sections/0107-offence-to-provide-false-or-misleading-information.md)
+- [Section 107: Offence of providing false declarations, etc](sections/0107-offence-of-providing-false-declarations-etc.md)
 - [Section 108: Offence to fail to notify change in circumstances](sections/0108-offence-to-fail-to-notify-change-in-circumstances.md)
+- [Section 108A: Offence to fail to notify Registrar when new person concerned in management of company](sections/0108a-offence-to-fail-to-notify-registrar-when-new-person-concerned-in-manag.md)
 
 *Offences relating to inspection and search*
 

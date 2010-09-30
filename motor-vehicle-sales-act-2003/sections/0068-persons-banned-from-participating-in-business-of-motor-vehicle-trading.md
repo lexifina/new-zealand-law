@@ -14,7 +14,9 @@
 
     - **(v)** falsifying any matter recorded in a record of contracts for sale, as set out in section 105(1)(b):
 
-    - **(vi)** making a false statutory declaration or providing false information to the Registrar, as set out in section 107:
+    - **(vi)** making a false statutory declaration, giving a false certificate, or providing false or misleading information, as set out in section 107:
+
+    - **(vii)** failing to notify the Registrar when a new person becomes concerned in the management of a company, as set out in section 108A:
 
   - **(b)** a person who has, more than once within a period of 10 consecutive years, done any of the following things:
 
@@ -28,7 +30,7 @@
 
     - **(v)** been concerned in the management of a company that has failed to comply with an order of the Disputes Tribunal:
 
-  - **(c)** a person who, while registered as a motor vehicle trader under this Act,—
+  - **(c)** a motor vehicle trader, or a person who has at any time within the previous 5 years been a motor vehicle trader, who—
 
     - **(i)** is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the Companies Act 1993, or the Securities Act 1978, or the Securities Markets Act 1988, or the Takeovers Act 1993; or
 
@@ -46,4 +48,7 @@
 
 ## History
 
+- Section 68(1)(a)(vi): substituted, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)(a)(vii): added, on 1 October 2010, by section 14(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 68(1)(c): amended, on 1 October 2010, by section 14(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 68(1)(c)(i): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).

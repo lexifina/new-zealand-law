@@ -90,6 +90,8 @@
 
   **Institute** means the Motor Vehicle Dealers Institute Incorporated referred to in the former Act
 
+  **licensed car wrecker** means a person who is a licensed secondhand dealer (under the Secondhand Dealers and Pawnbrokers Act 2004) who buys, in the course of that person's business as a secondhand dealer, any motor vehicle for wrecking or dismantling by that person
+
   **licensee** has the corresponding meaning to the definition of licence set out in section 2(1) of the former Act
 
   **licensee company** has the meaning given to it by section 2(1) of the former Act
@@ -274,6 +276,7 @@
 
 - Section 6(1) *hire purchase agreement*: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) *invalid carriage*: repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *licensed car wrecker*: inserted, on 1 October 2010, by section 4 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 6(1) *mobility device*: inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor cycle* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 6(1) *motor vehicle* paragraph (b)(i): repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).

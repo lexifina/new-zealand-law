@@ -13,3 +13,13 @@
   - **(b)** keep a copy of that notice and acknowledgment for a period of not less than 6 years after the date of the acknowledgment; and
 
   - **(c)** make a copy of that notice and acknowledgment available for inspection at all reasonable times by the Registrar, or any person authorised by the Registrar, who asks to see it in accordance with section 125.
+
+- **(3)** Subsection (2) does not apply if the sale of the used motor vehicle is to—
+
+  - **(a)** a motor vehicle trader registered under this Act; or
+
+  - **(b)** a licensed car wrecker.
+
+## History
+
+- Section 16(3): added, on 1 October 2010, by section 8 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

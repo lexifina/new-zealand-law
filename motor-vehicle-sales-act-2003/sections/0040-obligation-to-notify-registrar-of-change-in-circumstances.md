@@ -12,8 +12,12 @@
 
   - **(a)** means—
 
-    - **(i)** any change in the information that a person referred to in subsection (1) has provided under sections 31 and 32:
+    - **(i)** any change in the information that a person referred to in subsection (1) has provided under section 31, 32, or 39:
 
     - **(ii)** any matter that results in that person becoming disqualified for registration under this Act; and
 
   - **(b)** includes any change that may be prescribed (if any).
+
+## History
+
+- Section 40(2)(a)(i): amended, on 1 October 2010, by section 11 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

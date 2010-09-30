@@ -18,7 +18,9 @@
 
     - **(iii)** any person who is or has been employed by the manufacturer; or
 
-  - **(f)** a licensed secondhand dealer under the Secondhand Dealers and Pawnbrokers Act 2004 who buys, in the course of that person's business as a secondhand dealer, any motor vehicle for wrecking or dismantling by that person; or
+  - **(ea)** a car market operator; or
+
+  - **(f)** a licensed car wrecker; or
 
   - **(g)** a finance company selling any motor vehicle under a transaction in which a motor vehicle trader acts as an intermediary between the finance company and the buyer (whether or not the motor vehicle trader acts as an agent of the finance company); or
 
@@ -30,8 +32,10 @@
 
     - **(ii)** resells the vehicle after using it in connection with that business.
 
-- **(2)** Subsection (1)(d), (h), and (i) applies only if the person sells motor vehicles through a motor vehicle trader registered under this Act who is not a car market operator.
+- **(2)** Subsection (1)(d), (h), and (i) applies only if the person sells motor vehicles through a motor vehicle trader registered under this Act.
 
 ## History
 
-- Section 9(1)(f): amended, on 1 April 2005, by section 89 of the Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70).
+- Section 9(1)(ea): inserted, on 1 October 2010, by section 6(1) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 9(1)(f): substituted, on 1 October 2010, by section 6(2) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
+- Section 9(2): amended, on 1 October 2010, by section 6(3) of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).

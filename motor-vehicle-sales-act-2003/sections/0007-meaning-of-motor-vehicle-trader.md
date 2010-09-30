@@ -6,7 +6,7 @@ In this Act, **motor vehicle trader**—
 
 - **(b)** includes—
 
-  - **(i)** a car market operator:
+  - **(i)**
 
   - **(ii)** an importer:
 
@@ -15,3 +15,7 @@ In this Act, **motor vehicle trader**—
   - **(iv)** a car auctioneer:
 
   - **(v)** a car consultant.
+
+## History
+
+- Section 7(b)(i): repealed, on 1 October 2010, by section 5 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
