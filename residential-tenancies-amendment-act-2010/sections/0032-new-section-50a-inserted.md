@@ -14,6 +14,4 @@ The following section is inserted after section 50:
 
   - **(d)** the date determined as the termination date of the tenancy agreement by the Tribunal on the application of the landlord under subsection (2).
 
-- **(2)** If a landlord is unable to give notice to vacate under subsection (1)(b), the landlord may apply, without notice, to the Tribunal for an order to terminate the tenancy.
-
-.
+- **(2)** If a landlord is unable to give notice to vacate under subsection (1)﻿(b), the landlord may apply, without notice, to the Tribunal for an order to terminate the tenancy.

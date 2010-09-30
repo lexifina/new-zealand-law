@@ -2,7 +2,7 @@
 
 - **(1)** Section 19(1) is amended by inserting (whether the amount is for the whole or part of the bond) after any amount by way of bond.
 
-- **(2)** Section 19(1)(b) is amended by omitting prescribed and substituting approved.
+- **(2)** Section 19(1)﻿(b) is amended by omitting prescribed and substituting approved.
 
 - **(3)** Section 19 is amended by inserting the following subsection after subsection (1):
 

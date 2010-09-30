@@ -4,4 +4,4 @@
 
 - **(2)** Section 67(4) (which imposes an age restriction on appointees) is repealed.
 
-- **(3)** Section 67(6)(a) is repealed (consequentially on the repeal of Schedule 1).
+- **(3)** Section 67(6)﻿(a) is repealed (consequentially on the repeal of Schedule 1).

@@ -12,8 +12,6 @@
 
   - **(c)** at the premises to which any address for service given by the tenant relates, by giving it to any person appearing to have attained the age of 16 years and to be residing at those premises; or
 
-  .
-
 - **(3)** Section 136 is amended by inserting the following subsection after subsection (2):
 
   - **(2A)** Section 91A overrides subsections (1) and (2) in relation to service on tenants in the circumstances set out in that section.

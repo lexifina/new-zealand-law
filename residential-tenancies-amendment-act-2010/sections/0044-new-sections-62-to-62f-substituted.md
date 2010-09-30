@@ -42,7 +42,7 @@ Section 62 is repealed and the following sections are substituted:
 
     - **(ii)** sell the other goods by public auction or by private contract at a reasonable market price.
 
-- **(6)** If the landlord has sold the goods under subsection (5)(b)(ii), the landlord may apply to the Tribunal for an order specifying the amount (if any) owing to the landlord out of the proceeds of sale.
+- **(6)** If the landlord has sold the goods under subsection (5)﻿(b)﻿(ii), the landlord may apply to the Tribunal for an order specifying the amount (if any) owing to the landlord out of the proceeds of sale.
 
 ## 62B: Disposal of abandoned goods in accordance with Tribunal order
 
@@ -62,11 +62,11 @@ Section 62 is repealed and the following sections are substituted:
 
 - **(1)** In this section, **amount owing** means—
 
-  - **(a)** where the landlord has sold the goods under section 62A(5)(b)(ii) but there is no order under section 62A(6), the cost of storage, transport, and sale reasonably incurred by the landlord:
+  - **(a)** where the landlord has sold the goods under section 62A(5)﻿(b)﻿(ii) but there is no order under section 62A(6), the cost of storage, transport, and sale reasonably incurred by the landlord:
 
   - **(b)** where there is an order by the Tribunal under section 62A(6) or 62B(4) specifying the amount owing to the landlord out of the proceeds of sale, that amount.
 
-- **(2)** The landlord may deduct any amount owing from the proceeds of any sale under section 62A(5)(b)(ii) or under an order made under section 62B(2)(b).
+- **(2)** The landlord may deduct any amount owing from the proceeds of any sale under section 62A(5)﻿(b)﻿(ii) or under an order made under section 62B(2)﻿(b).
 
 - **(3)** The landlord must pay the proceeds of any sale, less any deduction made under subsection (2), to the chief executive, and the chief executive must pay those proceeds into the Residential Tenancies Trust Account.
 
@@ -76,14 +76,14 @@ Section 62 is repealed and the following sections are substituted:
 
 ## 62D: Tenant may claim proceeds of sale
 
-At any time within 1 year after the date of a sale under section 62A(5)(b)(ii) or under an order made under section 62B(2)(b), the tenant may apply to the chief executive for the payment to the tenant of the proceeds of sale in the Residential Tenancies Trust Account, and the chief executive must either make that payment to the tenant or, if there are reasonable grounds to do so, refer the matter to the Tribunal for determination.
+At any time within 1 year after the date of a sale under section 62A(5)﻿(b)﻿(ii) or under an order made under section 62B(2)﻿(b), the tenant may apply to the chief executive for the payment to the tenant of the proceeds of sale in the Residential Tenancies Trust Account, and the chief executive must either make that payment to the tenant or, if there are reasonable grounds to do so, refer the matter to the Tribunal for determination.
 
 ## 62E: Responsibility of tenant unaffected
 
-Sections 62A to 62D do not absolve the tenant from any responsibility imposed on the tenant by the tenancy agreement or by section 40(1)(e) or by any rule of law to remove from the premises on the termination of the tenancy all goods owned by the tenant that the tenant is entitled to possess.
+Sections 62A to 62D do not absolve the tenant from any responsibility imposed on the tenant by the tenancy agreement or by section 40(1)﻿(e) or by any rule of law to remove from the premises on the termination of the tenancy all goods owned by the tenant that the tenant is entitled to possess.
 
 ## 62F: Protection from liability
 
 - **(1)** The landlord is not liable in respect of goods sold or disposed of under section 62 or 62A, or under an order made under section 62B, unless it is shown that, at the time of the sale or disposition, the landlord had reason to believe that the goods were not owned by the tenant.
 
-- **(2)** Any goods sold under section 62A(5)(b)(ii) or under an order made under section 62B(2)(b) are not recoverable from the purchaser unless it is shown that the purchaser acted otherwise than in good faith.
+- **(2)** Any goods sold under section 62A(5)﻿(b)﻿(ii) or under an order made under section 62B(2)﻿(b) are not recoverable from the purchaser unless it is shown that the purchaser acted otherwise than in good faith.

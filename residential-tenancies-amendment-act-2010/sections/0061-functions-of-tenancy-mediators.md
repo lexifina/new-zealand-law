@@ -7,5 +7,3 @@
 - **(3)** Section 88(6) is amended by repealing paragraph (a) and substituting the following paragraph:
 
   - **(a)** decline to seal the order, and direct the chief executive to refer the matter to a Tenancy Mediator for further consideration in accordance with any directions given by the Tenancy Adjudicator; or
-
-  .

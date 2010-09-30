@@ -4,7 +4,7 @@ The following section is inserted after section 5A:
 
 ## 5B: Exempt student accommodation
 
-- **(1)** For the purposes of section 5(1)(h)(ii), this Act does not apply to premises if—
+- **(1)** For the purposes of section 5(1)﻿(h)﻿(ii), this Act does not apply to premises if—
 
   - **(a)** the premises are used to provide accommodation exclusively for students of 1 or more tertiary education providers; and
 
@@ -22,7 +22,7 @@ The following section is inserted after section 5A:
 
 - **(4)** The accommodation provider must take all reasonable steps to ensure that prospective and current student tenants are made aware of, and have access to copies of, the house rules.
 
-- **(5)** An agreement referred to in subsection (1)(b) is one that sets out—
+- **(5)** An agreement referred to in subsection (1)﻿(b) is one that sets out—
 
   - **(a)** the rights and obligations of the accommodation provider and the tertiary education provider; and
 

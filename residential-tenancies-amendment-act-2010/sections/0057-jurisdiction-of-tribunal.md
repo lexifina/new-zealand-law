@@ -12,13 +12,9 @@
 
   - **(ab)** to determine whether any premises are or are not, or were or were not at any material time, a boarding house as defined in section 66B:
 
-  .
-
 - **(3)** Section 77(2) is amended by inserting the following paragraph after paragraph (k):
 
   - **(ka)** to determine whether, and the extent to which, the guarantor of a tenant is liable to the landlord under the guarantee, and to order the guarantor to pay to the landlord any sum found to be payable under the guarantee:
-
-  .
 
 - **(4)** Section 77(2) is amended by inserting the following paragraphs after paragraph (m):
 
@@ -28,9 +24,7 @@
 
   - **(mc)** to make orders under section 62B concerning goods left on the premises on the termination of a tenancy:
 
-  .
-
-- **(5)** Section 77(2)(p) is amended by omitting whole of the tenant’s interest and substituting rights of the tenant.
+- **(5)** Section 77(2)﻿(p) is amended by omitting whole of the tenant’s interest and substituting rights of the tenant.
 
 - **(6)** Section 77 is amended by inserting the following subsection after subsection (4):
 

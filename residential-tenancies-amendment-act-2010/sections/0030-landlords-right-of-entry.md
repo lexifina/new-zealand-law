@@ -1,12 +1,10 @@
 # Section 30: Landlord’s right of entry
 
-- **(1)** Section 48(1)(a) is amended by inserting freely after tenant.
+- **(1)** Section 48(1)﻿(a) is amended by inserting freely after tenant.
 
 - **(2)** Section 48(2) is amended by inserting the following paragraph after paragraph (d):
 
   - **(da)** for the purpose of providing services agreed to under the tenancy agreement, but only if the entry complies with any conditions specified in the tenancy agreement; or
-
-  .
 
 - **(3)** Section 48 is amended by repealing subsection (3) and substituting the following subsections:
 

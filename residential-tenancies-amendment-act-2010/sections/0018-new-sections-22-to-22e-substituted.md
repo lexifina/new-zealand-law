@@ -62,7 +62,7 @@ The chief executive must make any payments of a bond under section 22, 22A, or 2
 
 - **(2)** The steps that the chief executive takes under subsection (1) may include the publication of 1 or more of the following:
 
-  - **(a)** the name of the person to whom the bond is to be refunded if the circumstances described in subsection (1)(b) apply:
+  - **(a)** the name of the person to whom the bond is to be refunded if the circumstances described in subsection (1)﻿(b) apply:
 
   - **(b)** the name of the tenant in whose name the bond is held:
 

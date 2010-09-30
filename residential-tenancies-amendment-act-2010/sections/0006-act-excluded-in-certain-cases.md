@@ -8,8 +8,6 @@
 
     - **(ii)** in accordance with the requirements of section 5B:
 
-  .
-
 - **(2)** Section 5 is amended by repealing paragraphs (k) and (l) and substituting the following paragraphs:
 
   - **(k)** where the premises—
@@ -20,13 +18,9 @@
 
   - **(l)** where the tenant occupies the premises under an occupation right agreement within the meaning of the Retirement Villages Act 2003:
 
-  .
-
 - **(3)** Section 5 is amended by repealing paragraph (n) and substituting the following paragraph:
 
   - **(n)** where the premises, not being a boarding house, continue to be used, during the tenancy, principally as a place of residence by the landlord or the owner of the premises or by any member of the landlord’s or owner’s family:
-
-  .
 
 - **(4)** Section 5 is amended by repealing paragraph (s) and substituting the following paragraph:
 
@@ -38,8 +32,6 @@
 
     - **(iii)** expressly provides that the sublandlord will not personally occupy the premises:
 
-  .
-
 - **(5)** Section 5 is amended by inserting the following paragraphs after paragraph (t):
 
   - **(ta)** where the tenant occupies, under a tenancy agreement, a cabin, caravan, vehicle, tent, or other building or structure that—
@@ -50,11 +42,9 @@
 
   - **(tb)** where temporary or transient accommodation is provided in a relocatable home under a tenancy agreement that has been entered into for the purpose of providing accommodation of that kind and that continues to be provided under the agreement:
 
-  .
-
 - **(6)** Section 5 is amended by adding the following subsections as subsections (2) and (3):
 
-  - **(2)** In subsection (1)(s)(i), *social housing* means housing for—
+  - **(2)** In subsection (1)﻿(s)﻿(i), *social housing* means housing for—
 
     - **(a)** persons on low incomes:
 
@@ -62,7 +52,7 @@
 
     - **(c)** persons whose disabilities mean that they need support or supervision in their housing.
 
-  - **(3)** In subsection (1)(tb), **relocatable home** means a structure (other than a tent) that—
+  - **(3)** In subsection (1)﻿(tb), **relocatable home** means a structure (other than a tent) that—
 
     - **(a)** is located in a camping-ground subject to regulations under the Health Act 1956; and
 

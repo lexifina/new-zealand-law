@@ -4,13 +4,9 @@
 
   - **(ca)** if the premises do not have a reticulated water supply, provide adequate means for the collection and storage of water; and
 
-  .
-
-- **(2)** Section 45(1)(d) is amended by repealing subparagraph (ii) and substituting the following subparagraph:
+- **(2)** Section 45(1)﻿(d) is amended by repealing subparagraph (ii) and substituting the following subparagraph:
 
   - **(ii)** the tenant has given the landlord notice of the state of disrepair or made a reasonable attempt to do so; and
-
-  .
 
 - **(3)** Section 45 is amended by inserting the following subsection after subsection (1):
 

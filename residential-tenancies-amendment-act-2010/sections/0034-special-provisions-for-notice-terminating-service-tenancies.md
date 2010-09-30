@@ -4,7 +4,7 @@
 
   - **(1)** The landlord or the tenant must give a minimum period of notice of 14 days to terminate a service tenancy if the contract of service or, as the case requires, the contract for services has been terminated or either party has given notice to terminate that contract (subject to subsections (2) to (7)).
 
-- **(2)** Section 53 is amended by omitting contract of service in subsections (2), (3), and (7)(a) and substituting in each case contract of service or, as the case requires, contract for services.
+- **(2)** Section 53 is amended by omitting contract of service in subsections (2), (3), and (7)﻿(a) and substituting in each case contract of service or, as the case requires, contract for services.
 
 - **(3)** Section 53 is amended by inserting the following subsection after subsection (5):
 

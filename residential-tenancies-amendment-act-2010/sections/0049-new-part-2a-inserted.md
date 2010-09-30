@@ -102,11 +102,11 @@ In this Part, unless the context otherwise requires,—
 
   - **(a)** the bond need not be lodged with the chief executive, and sections 19 to 22D do not apply; and
 
-  - **(b)** the landlord must immediately give the tenant a receipt for the bond, and the receipt must comply with section 19(1)(a); and
+  - **(b)** the landlord must immediately give the tenant a receipt for the bond, and the receipt must comply with section 19(1)﻿(a); and
 
   - **(c)** the landlord must refund the bond to the tenant when the tenancy terminates.
 
-- **(2)** Despite subsection (1)(c), the landlord may retain out of a bond—
+- **(2)** Despite subsection (1)﻿(c), the landlord may retain out of a bond—
 
   - **(a)** any unpaid rent owing under the tenancy; and
 
@@ -244,11 +244,11 @@ A boarding house tenancy is not assignable by a tenant.
 
 - **(4)** The following are declared to be unlawful acts:
 
-  - **(a)** a contravention of subsection (2)(b):
+  - **(a)** a contravention of subsection (2)﻿(b):
 
-  - **(b)** a contravention of subsection (2)(c):
+  - **(b)** a contravention of subsection (2)﻿(c):
 
-  - **(c)** a contravention of subsection (2)(d) in circumstances that amount to harassment of a neighbour of the tenant.
+  - **(c)** a contravention of subsection (2)﻿(d) in circumstances that amount to harassment of a neighbour of the tenant.
 
 ## 66L: Tenant’s liability for damage caused by others
 
@@ -402,11 +402,11 @@ If a landlord or tenant breaches any provision of the tenancy agreement, the oth
 
   - **(a)** entry into a tenant’s room by a landlord otherwise than in accordance with section 66R:
 
-  - **(b)** the use or threat of force by the landlord to enter or attempt to enter a tenant’s room (other than as provided for in section 66R(1)(b) or (c)):
+  - **(b)** the use or threat of force by the landlord to enter or attempt to enter a tenant’s room (other than as provided for in section 66R(1)﻿(b) or (c)):
 
   - **(c)** failure by a tenant of a boarding room (or any person occupying the tenant’s room with the tenant’s permission) to permit the entry by the landlord into the tenant’s room when the person entering is exercising a right of entry in accordance with section 66R.
 
-- **(2)** A landlord who uses or threatens to use force to gain entry into a tenant’s room in breach of subsection (1)(b) commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000.
+- **(2)** A landlord who uses or threatens to use force to gain entry into a tenant’s room in breach of subsection (1)﻿(b) commits an offence and is liable to imprisonment for a term not exceeding 3 months or to a fine not exceeding $2,000.
 
 - **(3)** If a landlord enters a tenant’s room under section 66R(2), but does not comply with sections 66R(3) and 66S, the tenant may apply to the Tribunal for an order prohibiting the landlord from exercising the right to enter under section 66R(2) for a period specified in the order.
 

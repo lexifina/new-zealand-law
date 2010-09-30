@@ -14,13 +14,9 @@
 
   **letting agent**, in relation to a tenancy, means a person who, in the ordinary course of business, acts, or who holds himself or herself out to the public as ready to act, for reward as an agent in respect of the grant or assignment of tenancies, whether or not that person carries on any other business
 
-  .
-
 - **(2)** Section 2(1) is amended by inserting the following definitions in their appropriate alphabetical order:
 
   **boarding house**, **boarding house tenancy**, **boarding house tenancy agreement**, and **boarding room** have the meanings given to them in section 66B
-
-  .
 
 - **(3)** Section 2(1) is amended by repealing the definitions of **address for service**, **chief executive**, **member of the landlord’s family**, **Minister**, **Officer of the Tribunal**, and **service tenancy** and substituting the following definitions in their appropriate alphabetical order:
 
@@ -53,8 +49,6 @@
   - **(b)** any tenancy of that kind granted by a company to an employee or contractor of an associated company (within the meaning of subsection (2)); and
 
   - **(c)** any tenancy granted by the Armed Forces to any person subject to the Armed Forces Discipline Act 1971
-
-  .
 
 - **(4)** The definitions of **bailiff**, **ethnic or national origins**, **Ministry**, and **Tenancy Officer** in section 2(1) are repealed.
 
