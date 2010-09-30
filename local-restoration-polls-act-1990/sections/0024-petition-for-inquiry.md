@@ -4,11 +4,11 @@
 
 - **(2)** If the petition complains of the conduct of any Returning Officer or Registrar of Electors, the person complained of shall be a respondent to the petition.
 
-- **(3)** The petition shall allege the specific grounds on which the complaint is founded, and no other grounds than those stated shall be investigated, except by leave of the Court and upon reasonable notice being given, which leave may be given upon such terms and conditions as the Court considers just:
+- **(3)** The petition shall allege the specific grounds on which the complaint is founded, and no other grounds than those stated shall be investigated, except by leave of the court and upon reasonable notice being given, which leave may be given upon such terms and conditions as the court considers just:
 
-  Provided that evidence may be given to prove that any proposal other than that declared to be carried was carried and not rejected, or was rejected and not carried.
+  provided that evidence may be given to prove that any proposal other than that declared to be carried was carried and not rejected, or was rejected and not carried.
 
-- **(4)** Such petition shall be in form 6 in the Schedule to this Act, or to the like effect, and shall be filed in the registry of the High Court nearest to the place where the poll was held.
-  The Registrar of the Court shall forthwith send a copy of the petition to the Returning Officer for the no-licence district.
+- **(4)** Such petition shall be in form 6 of the Schedule, or to the like effect, and shall be filed in the registry of the High Court nearest to the place where the poll was held.
+  The Registrar of the court shall forthwith send a copy of the petition to the Returning Officer for the no-licence district.
 
-- **(5)** The petition shall be served as nearly as may be in the manner in which a statement of claim is served, or in such other manner as may be prescribed by rules of Court.
+- **(5)** The petition shall be served as nearly as may be in the manner in which a statement of claim is served, or in such other manner as may be prescribed by rules of court.
