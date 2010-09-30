@@ -4,7 +4,21 @@
 
   - **(a)** there is good cause to suspect that the respondent (being a person who is under the age of 17 years) has committed the relevant offence to which the application relates; and
 
-  - **(b)** the respondent may lawfully be prosecuted for that offence (being an offence of murder or manslaughter in the case of a suspect who is a child or was a child at the time the offence was committed); and
+  - **(b)** the respondent may lawfully be prosecuted for that offence (being, in the case of a suspect who is a child or was a child at the time the offence is alleged to have been committed,—
+
+    - **(i)** the offence of murder or manslaughter; or
+
+    - **(ii)** an offence (other than murder or manslaughter)—
+
+      - **(A)** that is alleged to have been committed when the respondent was aged 12 or 13 years; and
+
+      - **(B)** for which the maximum penalty available is or includes imprisonment for life or for at least 14 years; or
+
+    - **(iii)** an offence (other than murder or manslaughter)—
+
+      - **(A)** that is alleged to have been committed when the respondent was aged 12 or 13 years, and was for the purposes of section 272(1)﻿(c) of the Children, Young Persons, and Their Families Act 1989 a previous offender under section 272(1A) or (1B) of that Act; and
+
+      - **(B)** for which the maximum penalty available is or includes imprisonment for at least 10 years but less than 14 years); and
 
   - **(c)** where the respondent was of or over the age of 14 years at the time the offence in relation to which the application is made was committed,—
 
@@ -60,7 +74,7 @@
 
 - Section 23 heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
-- Section 23(1)﻿(b): amended, on 15 April 2004, by section 16(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 23(1)﻿(b): substituted, on 1 October 2010, by section 55(4) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
 - Section 23(1)﻿(c): amended, on 15 April 2004, by section 16(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)﻿(c)﻿(ii): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 23(1)﻿(d): substituted, on 15 April 2004, by section 16(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
