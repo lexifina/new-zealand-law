@@ -104,7 +104,7 @@
 
   **vehicle type number**, in relation to a motor vehicle, means the number prescribed, in Schedule 2 (in the case of an off-road motor vehicle) or Schedule 1 (in the case of any other motor vehicle), as the vehicle type number for the class of motor vehicle to which the motor vehicle belongs
 
-  **weight**, in relation to an axle, a group of axles, or a motor vehicle, means the weight, or (as the case may be), the sum of the weights, recorded on a weighing device of a type approved by the Minister of Police for the purposes of the definition of the term *weight* in the Land Transport Act 1998, and used in a manner prescribed by the Minister of Police by notice in the Gazette for the purposes of that term under that Act
+  **weight**, in relation to an axle, a group of axles, or a motor vehicle, means the weight, or (as the case may be), the sum of the weights, recorded on a weighing device of a type approved by the Minister of Police for the purposes of the definition of the term **weight** in the Land Transport Act 1998, and used in a manner prescribed by the Minister of Police by notice in the Gazette for the purposes of that term under that Act
 
   **year** means a period of 12 months ending with the last day of June.
 
@@ -145,6 +145,6 @@
 - Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) *weight*: substituted, on 28 October 1986, by section 2(2) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 2(1) *weight*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 2(1) *weight*: amended, on 30 April 1997, by section2(2) of the Road User Charges Amendment Act 1997 (1997 No 7).
+- Section 2(1) *weight*: amended, on 30 April 1997, by section 2(2) of the Road User Charges Amendment Act 1997 (1997 No 7).
 - Section 2(1) *year*: amended, on 1 October 1989, by section 2 of the Road User Charges Amendment Act 1989 (1989 No 79).
 - Section 2(3): repealed, on 1 October 1989, by section 3(1) of the Road User Charges Amendment Act 1989 (1989 No 79).

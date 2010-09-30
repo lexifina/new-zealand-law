@@ -22,7 +22,7 @@
 
   - **(f)** makes any application under this Act that he knows or ought to know is incorrect in a material particular; or
 
-  - **(fa)** contravenes section 22A or section section 22B; or
+  - **(fa)** contravenes section 22A or section 22B; or
 
   - **(faa)** operates a motor vehicle to which this Act applies with a hubodometer purchased on or after the commencement of this paragraph, unless the hubodometer is sealed in accordance with section 22B(4); or
 

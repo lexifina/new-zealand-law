@@ -6,7 +6,7 @@ Definitions—In this Schedule,—
 
 **axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and in particular—
 
-**oscillating axle** means any axle which complies with the following provisions
+**oscillating axle** means any axle which complies with the following provisions:
 
 - **(a)** the axle has 4 wheels attached thereto, consisting of 2 pairs of wheels; and
 
