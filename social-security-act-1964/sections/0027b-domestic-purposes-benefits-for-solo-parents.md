@@ -1,6 +1,6 @@
 # Section 27B: Domestic purposes benefits for solo parents
 
-- **(1)** In this section the term **applicant** means
+- **(1)** In this section the term **applicant** means—
 
   - **(a)** a woman who is the mother of one or more dependent children and who is living apart from, and has lost the support of or is being inadequately maintained by, her spouse or partner:
 
@@ -10,7 +10,7 @@
 
   - **(d)**
 
-  - **(e)** a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of imprisonment and is
+  - **(e)** a woman who is the mother of 1 or more dependent children and who has lost the regular support of her spouse or partner because he or she is subject to a sentence of imprisonment and is—
 
     - **(i)** serving the sentence in a penal institution; or
 
@@ -22,11 +22,11 @@
 
   - **(f)** a man who is the father of 1 or more dependent children whose mother is dead or who for any other reason are not being cared for by their mother.
 
-- **(2)** Subject to the provisions of this Act, an applicant shall be entitled to receive a domestic purposes benefit if the chief executive is satisfied that
+- **(2)** Subject to the provisions of this Act, an applicant shall be entitled to receive a domestic purposes benefit if the chief executive is satisfied that—
 
   - **(aa)** the applicant meets the residential requirements in section 74AA; and
 
-  - **(a)** the applicant either
+  - **(a)** the applicant either—
 
     - **(i)** is or has been legally married or in a civil union; or
 
@@ -36,9 +36,9 @@
 
   - **(c)** the applicant is not living together with his or her spouse or partner or with the other parent of the child, as the case may be.
 
-- **(2A)** A person who receives a benefit under this section must
+- **(2A)** A person who receives a benefit under this section must—
 
-  - **(a)** comply with
+  - **(a)** comply with—
 
     - **(i)** a requirement under section 60Q; and
 
@@ -77,7 +77,7 @@
 - Section 27B(2)(aa): inserted, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 27B(2)(a)(i): substituted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27B(2)(c): substituted, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27B(2A): substituted, on 27September 2010, by section5 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 27B(2A): substituted, on 27 September 2010, by section 5 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 27B(2B): repealed, on 10 March 2003, by section 7 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 27B(2C): repealed, on 10 March 2003, by section 7 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 27B(3): repealed, on 9 February 1977, by section 5(3) of the Social Security Amendment Act 1976 (1976 No 40).

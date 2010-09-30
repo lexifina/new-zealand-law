@@ -1,14 +1,14 @@
 # Section 61E: Interpretation
 
-- **(1)** In this section and sections 61EA, 61EB and 61EC, of, and in Schedule 18 to, this Act, unless the context otherwise requires,
+- **(1)** In this section and sections 61EA, 61EB and 61EC, of, and in Schedule 18 to, this Act, unless the context otherwise requires,—
 
-  **accommodation costs**, in relation to any person for any given period, means,
+  **accommodation costs**, in relation to any person for any given period, means,—
 
   - **(a)** in relation to premises rented by the person, the amount payable by the person for rent of the premises, excluding any service costs included in that rent and any arrears:
 
   - **(aa)**
 
-  - **(b)** in relation to premises that are owned by the person, the total amount of all payments (including essential repairs and maintenance, local authority rates, and house insurance premiums, but excluding any service costs and any arrears) that
+  - **(b)** in relation to premises that are owned by the person, the total amount of all payments (including essential repairs and maintenance, local authority rates, and house insurance premiums, but excluding any service costs and any arrears) that—
 
     - **(i)** subject to section 68A, are required to be made under any mortgage security for money advanced under that security to acquire the premises, or to repay advances similarly secured; or
 
@@ -18,15 +18,15 @@
 
     provided that, where a person is a joint tenant or owner in common of any premises with another person or other persons living in the premises, that applicant's accommodation costs shall be the share of the total accommodation costs of the premises that the chief executive is satisfied the person is paying
 
-  **beneficiary** means any person who is being paid
+  **beneficiary** means any person who is being paid—
 
   - **(a)** an unemployment benefit or a sickness benefit, a widow's benefit, a domestic purposes benefit, an invalid's benefit, an independent youth benefit, or an emergency benefit; or
 
-  - **(b)** New Zealand superannuation or a veteran's pension:
+  - **(b)** New Zealand superannuation or a veteran's pension
 
-  **cash assets**
+  **cash assets**—
 
-  - **(a)** means
+  - **(a)** means—
 
     - **(i)** money saved with a bank or other institution, money invested with a bank or other institution, or money banked with a bank or other institution:
 
@@ -42,7 +42,7 @@
 
   **deferred payment disposition** means a contract under which a person sells or agrees to sell property or provides or agrees to provide services (whether or not possession of the property is given, or the services are provided, before all money payable under the contract has been paid) in consideration of a promise by another person to pay, or to procure the payment of, in the future and in respect of the sale or provision, a sum or sums of money exceeding in aggregate the cash price of the property or services
 
-  **mortgage security** includes
+  **mortgage security** includes—
 
   - **(a)** a deferred payment disposition; and, in any such case, the balance of the purchase price required to be paid to the vendor of the premises under any such disposition shall, for the purposes of paragraph (b) of the definition of the term **accommodation costs**, be treated as money advanced under a mortgage security:
 
@@ -52,7 +52,7 @@
 
   **non-beneficiary** means a person who is not a beneficiary
 
-  **owner** includes a person legally entitled to occupy the premises under
+  **owner** includes a person legally entitled to occupy the premises under—
 
   - **(a)** a deferred payment disposition; or
 
@@ -62,13 +62,13 @@
 
   - **(c)** a licence to occupy under Part 7A of the Land Transfer Act 1952; or
 
-  - **(d)** a deferred payment licence under the Land Act 1948
+  - **(d)** a deferred payment licence under the Land Act 1948—
 
   and **owned** has a corresponding meaning
 
   **premises**, in relation to any person, means the place that he or she occupies as a home; and includes, in relation to a person who is a boarder or lodger, any room or other accommodation occupied as a home by that person
 
-  **service costs**, in relation to any premises,
+  **service costs**, in relation to any premises,—
 
   - **(a)** means the cost as reasonably determined by the chief executive of any services (for example, electricity supply, gas supply, telephone network connection, or broadband Internet connection) provided to or in connection with the premises for consumption or use by the occupants of the premises; but
 
@@ -76,13 +76,13 @@
 
   **tenant**, in relation to any rented premises, includes a person who pays rent, whether or not he or she is a party to the tenancy agreement or lease of the premises
 
-  **weekly accommodation costs** means the greater of
+  **weekly accommodation costs** means the greater of—
 
   - **(a)** the total amount of a person's accommodation costs for a 12-month period divided by 52; or
 
   - **(b)** the amount which, at the time of application or any subsequent review, the person is required to pay weekly for accommodation costs or may reasonably be required to set aside weekly to pay accommodation costs.
 
-- **(2)** While a person is not entitled to an accommodation supplement under section 80C, the accommodation costs of that person shall be considered to be the accommodation costs of that person's spouse or partner for the purposes of
+- **(2)** While a person is not entitled to an accommodation supplement under section 80C, the accommodation costs of that person shall be considered to be the accommodation costs of that person's spouse or partner for the purposes of—
 
   - **(a)** this section; and
 
@@ -95,9 +95,9 @@
 ## History
 
 - Section 61E: substituted, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61E(1): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22) .
-- Section 61E(1) *accommodation costs* paragraph (a): substituted, on 24August 2010, by section 14(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 61E(1) *accommodation costs* paragraph (b): amended, on 24August 2010, by section 14(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 61E(1): amended, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 61E(1) *accommodation costs* paragraph (a): substituted, on 24 August 2010, by section 14(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 61E(1) *accommodation costs* paragraph (b): amended, on 24 August 2010, by section 14(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 61E(1) *accommodation costs* paragraph (c): amended, on 1 July 1997, by section 2 of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61E*beneficiary*paragraph (a): substituted, on 1 October 1998, by section 42 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 61E*beneficiary*paragraph (a): amended, on 1 July 2001, by section 15(3)(b) of the Social Security Amendment Act 2001 (2001 No 1).
@@ -109,8 +109,8 @@
 - Section 61E(1) *cash assets* paragraph (ab): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 61E(1) *deferred payment disposition*: substituted, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 61E(1) *owner*paragraph (ba): inserted, on 1 July 2005, by section 4(3) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 61E(1) *service costs*: inserted, on 24August 2010, by section 14(3) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 61E(1) *weekly accommodation costs* paragraph (b): amended, on 7July 2010, by section 6 of the Social Security Amendment Act (No2)2010 (2010 No85).
+- Section 61E(1) *service costs*: inserted, on 24 August 2010, by section 14(3) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 61E(1) *weekly accommodation costs* paragraph (b): amended, on 7 July 2010, by section 6 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 61E(2): inserted, on 1 October 1995, by section 29(1) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 61E(2): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61E(3): inserted, on 1 October 1995, by section 29(1) of the Social Security Amendment Act 1996 (1996 No 20).

@@ -1,6 +1,6 @@
 # Section 124: Money payable out of Crown Bank Account
 
-- **(1)** There shall from time to time be paid out of the Crown Bank Account, from money appropriated by Parliament for the purpose,
+- **(1)** There shall from time to time be paid out of the Crown Bank Account, from money appropriated by Parliament for the purpose,—
 
   - **(a)** all money required to be expended in providing benefits and making other payments under this Act:
 
@@ -18,17 +18,17 @@
 
   - **(e)** all other money that may be appropriated by Parliament for the purposes of this Act, or that may be appropriated for any purpose incidental or related to the purposes of this Act.
 
-- **(1A)** Every welfare programme approved by the Minister under subsection (1)(d)
+- **(1A)** Every welfare programme approved by the Minister under subsection (1)(d)—
 
   - **(a)** shall be administered by the chief executive:
 
-  - **(b)** may provide for any specified provision of this Act to apply to and in respect of
+  - **(b)** may provide for any specified provision of this Act to apply to and in respect of—
 
     - **(i)** the programme; and
 
     - **(ii)** any applicant for assistance under the programme; and
 
-    - **(iii)** any other specified class or classes of person
+    - **(iii)** any other specified class or classes of person—
 
     as if the special assistance authorised by the programme were a benefit under this Act.
 
@@ -36,9 +36,9 @@
 
 - **(1C)** There must from time to time be paid out of the Crown Bank Account, without further appropriation than this subsection, all money necessary for granting special assistance under section 61CF.
 
-- **(2)** This subsection applies to a payment made to a person out of the Crown Bank Account by way of special assistance pursuant to subsection (1)(d) or subsection (1C) if
+- **(2)** This subsection applies to a payment made to a person out of the Crown Bank Account by way of special assistance pursuant to subsection (1)(d) or subsection (1C) if—
 
-  - **(a)** either
+  - **(a)** either—
 
     - **(i)** it was obtained by fraud; or
 
@@ -46,11 +46,11 @@
 
   - **(b)** as a result, it exceeded the amount (if any) that, in the chief executive's opinion, would otherwise have been paid.
 
-- **(2A)** Sections 81 and 86, as far as they are applicable and with any necessary modifications, apply to a payment to which subsection (2) applies
+- **(2A)** Sections 81 and 86, as far as they are applicable and with any necessary modifications, apply to a payment to which subsection (2) applies—
 
   - **(a)** as if it were made by way of benefit under Part 1; and
 
-  - **(b)** as if the person to whom it was made were a beneficiary entitled to a benefit of the amount (if any) that, in the chief executive's opinion, would have been payable if (as the case may be)
+  - **(b)** as if the person to whom it was made were a beneficiary entitled to a benefit of the amount (if any) that, in the chief executive's opinion, would have been payable if (as the case may be)—
 
     - **(i)** the fraud had not occurred; or
 
@@ -66,7 +66,7 @@
 
 - Section 124: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96) .
 - Section 124(1)(a): amended, on 1 April 2005, by section 16(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Subsection (1)(aa): repealed, on 1 October 1986, by section 17(1)(e) of the Social Security Amendment Act 1986 (1986 No 39).
+- Section 124(1)(aa): repealed, on 1 October 1986, by section 17(1)(e) of the Social Security Amendment Act 1986 (1986 No 39).
 - Section 124(1)(b): substituted, on 1 April 1972, by section 18(3) of the Department of Social Welfare Act 1971 (1971 No 60).
 - Section 124(1)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 124(1)(d): substituted, on 17 September 1997, by Social Security Amendment Act (No 4) 1997 (1997 No 63).

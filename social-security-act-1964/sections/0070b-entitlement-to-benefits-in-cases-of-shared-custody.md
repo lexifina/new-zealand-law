@@ -1,12 +1,12 @@
 # Section 70B: Entitlement to benefits in cases of shared custody
 
-- **(1)** If the parents of a dependent child
+- **(1)** If the parents of a dependent child—
 
   - **(a)** are living apart; and
 
   - **(b)** are both beneficiaries; and
 
-  - **(c)** each has the primary responsibility for the care of that child for at least 40% of the time
+  - **(c)** each has the primary responsibility for the care of that child for at least 40% of the time—
 
   only the parent whom the chief executive is satisfied has the greater responsibility for the child shall be entitled to have that child taken into account by the chief executive in assessing that parent's entitlement to a benefit and the rate of benefit payable at any one time.
 

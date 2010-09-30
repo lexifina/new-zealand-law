@@ -1,12 +1,12 @@
 # Section 80: Commencement of benefits
 
-- **(1)** Except as otherwise provided in this section or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, a benefit shall commence on the later of
+- **(1)** Except as otherwise provided in this section or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, a benefit shall commence on the later of—
 
   - **(a)** the date the applicant became entitled to receive it; or
 
   - **(b)** the date the application for it was received.
 
-- **(2)** A benefit is subject to a stand down, and commences on a date calculated in accordance with section 80BA, if
+- **(2)** A benefit is subject to a stand down, and commences on a date calculated in accordance with section 80BA, if—
 
   - **(a)** the benefit is a work-tested benefit or an independent youth benefit (other than an independent youth benefit granted to a person undertaking employment-related training or who is enrolled in a course of secondary instruction) and the applicant is not subject to a non-entitlement period; or
 
@@ -14,39 +14,39 @@
 
 - **(3)** Subsection (2) is subject to subsections (5) to (10) (which relate to exemptions from the benefit stand down).
 
-- **(4)** If the applicant is subject to a non-entitlement period,
+- **(4)** If the applicant is subject to a non-entitlement period,—
 
-  - **(a)** a work-tested benefit granted conditionally under section 123B is subject to a stand down and commences on a date calculated in accordance with section 80BA if
+  - **(a)** a work-tested benefit granted conditionally under section 123B is subject to a stand down and commences on a date calculated in accordance with section 80BA if—
 
     - **(i)** the applicant is subject to the non-entitlement period because of the application of section 60H; and
 
     - **(ii)** that section applies to the applicant because he or she is a person described in section 60H(2)(a):
 
-  - **(b)** any other work-tested benefit commences on the later of
+  - **(b)** any other work-tested benefit commences on the later of—
 
     - **(i)** the date the applicant became entitled to receive it; or
 
     - **(ii)** the date the application for it was received.
 
-- **(5)** A benefit shall commence on the latest of the date the person became entitled to receive it, or the day after the date the person's employment ceased, or the date the application for it was received, if
+- **(5)** A benefit shall commence on the latest of the date the person became entitled to receive it, or the day after the date the person's employment ceased, or the date the application for it was received, if—
 
   - **(a)** the benefit is an unemployment benefit and the person is participating in a training course approved by the chief executive; or
 
   - **(b)** the benefit is a domestic purposes benefit, an independent youth benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit applied for by a person who has entered a refuge following the breakdown of the person's marriage, civil union, or de facto relationship; or
 
-  - **(c)** the benefit is a sickness benefit, and the applicant
+  - **(c)** the benefit is a sickness benefit, and the applicant—
 
     - **(i)** is suffering from a chronic illness; and
 
     - **(ii)** has applied for a sickness benefit, or a community wage on the grounds of sickness, injury, or disability, for that illness on a prior occasion; or
 
-  - **(ca)** the benefit is an invalid's benefit, and the applicant
+  - **(ca)** the benefit is an invalid's benefit, and the applicant—
 
     - **(i)** is sick or is suffering from an injury or disability from accident or congenital defect; and
 
     - **(ii)** has applied for an invalid's benefit on the grounds of that sickness, injury, or disability on a prior occasion; or
 
-  - **(d)** the applicant for the benefit
+  - **(d)** the applicant for the benefit—
 
     - **(i)** previously received a benefit which was cancelled because he or she was imprisoned or detained for less than 31 days in a prison (as defined in the Corrections Act 2004); and
 
@@ -56,13 +56,13 @@
 
 - **(7)**
 
-- **(8)** A benefit shall commence on the later of the day after the date a person's employment ceased or the date of the application for the benefit, if
+- **(8)** A benefit shall commence on the later of the day after the date a person's employment ceased or the date of the application for the benefit, if—
 
   - **(a)** the person received a benefit before accepting the offer of the employment; and
 
   - **(b)** the benefit was cancelled or suspended because of the employment; and
 
-  - **(c)** the employment
+  - **(c)** the employment—
 
     - **(i)** was temporary employment, whether or not the person was aware it would be temporary employment when accepting the offer; or
 
@@ -72,7 +72,7 @@
 
 - **(9)**
 
-- **(10)** If a person is required to pay all or a part of a benefit towards the cost of the person's treatment or care in a residential programme, the chief executive may commence the benefit on any date but not earlier than the later of
+- **(10)** If a person is required to pay all or a part of a benefit towards the cost of the person's treatment or care in a residential programme, the chief executive may commence the benefit on any date but not earlier than the later of—
 
   - **(a)** the date the person became entitled to the benefit; or
 
@@ -82,13 +82,13 @@
 
 - **(12)**
 
-- **(13)** A benefit shall commence on the day on which it was granted if
+- **(13)** A benefit shall commence on the day on which it was granted if—
 
   - **(a)** the person has become eligible for the benefit while receiving another benefit; and
 
   - **(b)** the benefit is granted instead of that other benefit.
 
-- **(14)** A disability allowance shall commence on the same day that a benefit commences if that allowance was applied for at the same time as the benefit and the benefit is
+- **(14)** A disability allowance shall commence on the same day that a benefit commences if that allowance was applied for at the same time as the benefit and the benefit is—
 
   - **(a)** a widow's benefit, a domestic purposes benefit, or a sickness benefit; or
 
@@ -96,7 +96,7 @@
 
 ## History
 
-- Section Section 80: substituted, on 1 April 1997, by section 34 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80: substituted, on 1 April 1997, by section 34 of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80(1): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
 - Section 80(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 80(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -120,7 +120,7 @@
 - Section 80(7): repealed, on 1 July 2001, by section 43(2)(b) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80(8): amended, on 3 June 1998, by section 8(3) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80(8)(b): amended, on 1 July 2001, by section 43(2)(c) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 80(8)(c): substituted, on 7July 2010, by section 13 of the Social Security Amendment Act (No2)2010 (2010 No85).
+- Section 80(8)(c): substituted, on 7 July 2010, by section 13 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 80(9): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(11): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80(12): repealed, on 2 July 2007, by section 11(4) of the Social Security Amendment Act 2007 (2007 No 20).

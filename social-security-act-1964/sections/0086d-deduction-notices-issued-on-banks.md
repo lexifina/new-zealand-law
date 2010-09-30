@@ -4,7 +4,7 @@
 
 - **(2)** For the purposes of this section, **bank** means a bank within the meaning of the Banking Act 1982, a credit union within the meaning of the Friendly Societies and Credit Unions Act 1982, and a building society within the meaning of the Building Societies Act 1965; but does not include the Reserve Bank of New Zealand established under the Reserve Bank of New Zealand Act 1989 (except in relation to an account maintained by that bank for an employee of the bank).
 
-- **(3)** For the purposes of this section, **money held by the bank to the credit of the debtor** includes interest on any money that is on deposit or deposited with a bank to the credit of the debtor, whether or not
+- **(3)** For the purposes of this section, **money held by the bank to the credit of the debtor** includes interest on any money that is on deposit or deposited with a bank to the credit of the debtor, whether or not—
 
   - **(a)** the deposit or depositing is on current account:
 
@@ -12,11 +12,11 @@
 
   - **(c)** the debtor has made any application to withdraw or uplift the money.
 
-- **(4)** For the purposes of this section, money
+- **(4)** For the purposes of this section, money—
 
   - **(a)** that is held in a joint bank account in the name of the debtor and one or more other persons; and
 
-  - **(b)** that can be withdrawn from the account by or on behalf of the debtor without a signature being required at the time of that withdrawal from, or on behalf of, the other person or persons
+  - **(b)** that can be withdrawn from the account by or on behalf of the debtor without a signature being required at the time of that withdrawal from, or on behalf of, the other person or persons—
 
   is deemed to be money that is on deposit with a bank to the credit of the debtor.
 

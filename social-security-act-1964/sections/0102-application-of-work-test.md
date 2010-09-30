@@ -4,7 +4,7 @@
 
 - **(2)** The work test does not apply to a work-tested beneficiary if the chief executive is satisfied that the beneficiary is undertaking employment of the kind required to satisfy the work test for that beneficiary.
 
-- **(3)** A work test obligation set out in section 102A applies on
+- **(3)** A work test obligation set out in section 102A applies on—
 
   - **(a)** a day that is a day between Monday and Friday (inclusive); or
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 102: substituted, on 27September 2010, by section20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 102: substituted, on 27 September 2010, by section 20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

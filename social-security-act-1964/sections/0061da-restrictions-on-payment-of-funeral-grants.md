@@ -1,6 +1,6 @@
 # Section 61DA: Restrictions on payment of funeral grants
 
-Funeral grants shall not be payable under section 61DB or section 61DC or section 61DD of this Act if
+Funeral grants shall not be payable under section 61DB or section 61DC or section 61DD of this Act if—
 
 - **(a)** clause 64 of Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies in respect of the deceased; or
 

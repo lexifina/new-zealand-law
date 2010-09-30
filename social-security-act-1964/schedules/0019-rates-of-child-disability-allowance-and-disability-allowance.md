@@ -2,24 +2,28 @@
 
 *Made under Section 39B, 69C*
 
-| 1. Rate of child disability allowance | $42.94 a week. |
+| 1. Rate of child disability allowance | $43.81 a week. |
 | --- | --- |
-| 2. Maximum rate of disability allowance under section 69C(1) | $56.98 a week. |
+| 2. Maximum rate of disability allowance under section 69C(1) | $58.13 a week. |
 | 3. Rate of special disability allowance under section 69C(5) | $35.55 a week. |
 
-> Schedule 19 clause 1: amended, on 1April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+> Schedule 19 clause 1: amended, on 1 October 2010 (with effect from, and in accordance with section 61H(2) of the Social Security Act 1964 applying to allowances payable in respect of the period commencing on, 1 October 2010), by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order (No 2) 2010 (SR 2010/289).
+
+> Schedule 19 clause 1: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 19 clause 1: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 19 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 19 clause 2: amended, on 1April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+> Schedule 19 clause 2: amended, on 1 October 2010 (with effect from, and in accordance with section 61H(2) of the Social Security Act 1964 applying to allowances payable in respect of the period commencing on, 1 October 2010), by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order (No 2) 2010 (SR 2010/289).
+
+> Schedule 19 clause 2: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 19 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 19 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 19 clause 3: amended, on 1April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+> Schedule 19 clause 3: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 19 clause 3: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 

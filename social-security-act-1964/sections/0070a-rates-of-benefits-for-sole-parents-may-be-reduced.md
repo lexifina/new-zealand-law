@@ -1,6 +1,6 @@
 # Section 70A: Rates of benefits for sole parents may be reduced
 
-- **(1)** This section applies to any beneficiary
+- **(1)** This section applies to any beneficiary—
 
   - **(a)** who is a sole parent; and
 
@@ -22,7 +22,7 @@
 
     - **(vi)** an emergency benefit granted, on an application made after 31 July 1991, under section 61; and
 
-  - **(c)** who, in respect of any dependent child in the care of the beneficiary, fails or refuses
+  - **(c)** who, in respect of any dependent child in the care of the beneficiary, fails or refuses—
 
     - **(i)** to identify who is in law the other parent of that child; or
 
@@ -30,17 +30,17 @@
 
     - **(iii)** to attend and give in evidence all information that is required of the beneficiary during a hearing of a proceeding under the Child Support Act 1991, as required under section 122 of that Act.
 
-- **(2)** The rate of benefit payable to any beneficiary to whom this section applies shall be reduced in respect of each dependent child in the care of the beneficiary
+- **(2)** The rate of benefit payable to any beneficiary to whom this section applies shall be reduced in respect of each dependent child in the care of the beneficiary—
 
   - **(a)** whose other parent has not been identified in law; or
 
   - **(b)** whose other parent has not been named in an application for formula assessment of child support under the Child Support Act 1991 as a liable parent from whom child support is sought; or
 
-  - **(c)** whose other parent the beneficiary has failed or refused to testify against as required under section 122 of the Child Support Act 1991,
+  - **(c)** whose other parent the beneficiary has failed or refused to testify against as required under section 122 of the Child Support Act 1991,—
 
   by an amount equal to $22.
 
-- **(3)** Subsection (2) shall not apply if the chief executive is satisfied that
+- **(3)** Subsection (2) shall not apply if the chief executive is satisfied that—
 
   - **(a)** there is insufficient evidence available to establish who is in law the other parent; or
 
@@ -56,7 +56,7 @@
 
 - **(5)** If a beneficiary's rate of benefit has been reduced under subsection (2), it must be reduced by a further $6 if the circumstances in subsection (6) exist.
 
-- **(6)** The circumstances are that
+- **(6)** The circumstances are that—
 
   - **(a)** a period of not less than 13 weeks has elapsed after the date on which the beneficiary's rate of benefit was reduced under subsection (2); and
 
@@ -66,7 +66,7 @@
 
 - **(8)** A reduction of the rate of benefit under subsection (5) ceases to apply where the rate of benefit has ceased to be reduced under subsection (2).
 
-- **(9)** For the purposes of this section
+- **(9)** For the purposes of this section—
 
   **violence** has the same meaning as in section 3 of the Domestic Violence Act 1995.
 

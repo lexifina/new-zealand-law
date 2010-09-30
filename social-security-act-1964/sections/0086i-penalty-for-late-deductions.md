@@ -1,10 +1,10 @@
 # Section 86I: Penalty for late deductions
 
-- **(1)** Where any person to whom a deduction notice has been issued fails wholly or in part to
+- **(1)** Where any person to whom a deduction notice has been issued fails wholly or in part to—
 
   - **(a)** make any deduction required to be made by the notice; or
 
-  - **(b)** pay any amount deducted pursuant to the notice to the Department by the time specified in the notice,
+  - **(b)** pay any amount deducted pursuant to the notice to the Department by the time specified in the notice,—
 
   that person shall be liable to pay to the Department a penalty calculated as follows:
 

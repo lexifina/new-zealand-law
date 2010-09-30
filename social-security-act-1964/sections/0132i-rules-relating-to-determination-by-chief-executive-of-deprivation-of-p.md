@@ -1,6 +1,6 @@
 # Section 132I: Rules relating to determination by chief executive of deprivation of property or income
 
-- **(1)** The Governor-General may, by Order in Council, for the purposes of section 74(1)(d) make rules
+- **(1)** The Governor-General may, by Order in Council, for the purposes of section 74(1)(d) make rules—
 
   - **(a)** relating to the deprivation of property, income, or both; and
 

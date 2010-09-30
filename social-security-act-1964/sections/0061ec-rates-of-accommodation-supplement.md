@@ -2,21 +2,21 @@
 
 - **(1)** The rate of accommodation supplement granted under section 61EA shall, in each case, be paid at the appropriate rate specified in Schedule 18.
 
-- **(2)** For the purposes of Schedule 18,
+- **(2)** For the purposes of Schedule 18,—
 
-  - **(a)** every $100 of cash assets over $5,400 held by
+  - **(a)** every $100 of cash assets over $5,400 held by—
 
     - **(i)** a person who is married or in a civil union or in a de facto relationship; or
 
     - **(ii)** a single person who has a dependent child or children; and
 
-  - **(b)** every $100 of cash assets over $2,700 held by any other person
+  - **(b)** every $100 of cash assets over $2,700 held by any other person—
 
   shall be deemed to be $1 a week of income.
 
-- **(3)** Notwithstanding anything to the contrary in this Act, an accommodation supplement shall not be paid to any person who has cash assets exceeding
+- **(3)** Notwithstanding anything to the contrary in this Act, an accommodation supplement shall not be paid to any person who has cash assets exceeding—
 
-  - **(a)** $16,200 in the case of
+  - **(a)** $16,200 in the case of—
 
     - **(i)** a person who is married or in a civil union or in a de facto relationship; or
 
@@ -24,9 +24,9 @@
 
   - **(b)** $8,100 in any other case.
 
-- **(3A)** If, on or after the date this subsection comes into force, a person receives an impairment lump sum under Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 or a lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, then, for the period of 12 months following the receipt of that lump sum payment, the applicable amount in subsection (3) is considered to be increased by the amount of that payment.
+- **(3A)** If, on or after the date this subsection comes into force, a person receives an impairment lump sum under Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 or a lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, then, for the period of 12 months following the receipt of that lump sum payment, the applicable amount in subsection (3) is considered to be increased by the amount of that payment.
 
-- **(4)** Notwithstanding the provisions of this section or of section 61EA, the chief executive may, if he or she is satisfied that the applicant or the applicant's spouse or partner has not realised any assets available for the applicant's personal use,
+- **(4)** Notwithstanding the provisions of this section or of section 61EA, the chief executive may, if he or she is satisfied that the applicant or the applicant's spouse or partner has not realised any assets available for the applicant's personal use,—
 
   - **(a)** refuse to grant an accommodation supplement; or
 
@@ -34,7 +34,7 @@
 
   - **(c)** terminate any accommodation supplement already granted.
 
-- **(4A)** For the period of 12 months referred to in subsection (3A), subsection (4) does not apply to any lump sum payment referred to in subsection (3A) received by the applicant or the applicant's spouse or partner.
+- **(4A)** For the period of 12 months referred to in subsection (3A), subsection (4) does not apply to any lump sum payment referred to in subsection (3A) received by the applicant or the applicant's spouse or partner.
 
 - **(5)** For the purposes of this section and Schedule 18, the income and assets of a person who is married or in a civil union or in a de facto relationship include the income and assets of that person's spouse or partner, except in the circumstances specified in section 61EA(4)(c).
 

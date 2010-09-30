@@ -1,6 +1,6 @@
 # Section 80C: Effect of sections 60H to 60M and section 80BA on entitlement to supplementary benefits and on spouses or partners
 
-- **(1)** A person is not entitled to receive an emergency benefit under section 61 of this Act, or an accommodation supplement under section 61EA of this Act, or temporary additional support under section 61G or a special benefit continued under section 23 of the Social Security (Working for Families) Amendment Act 2004, while
+- **(1)** A person is not entitled to receive an emergency benefit under section 61 of this Act, or an accommodation supplement under section 61EA of this Act, or temporary additional support under section 61G or a special benefit continued under section 23 of the Social Security (Working for Families) Amendment Act 2004, while—
 
   - **(a)** the person is subject to a non-entitlement period; or
 

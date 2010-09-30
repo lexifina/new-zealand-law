@@ -1,6 +1,6 @@
 # Section 136AA: Purpose of this Part
 
-The purpose of this Part is to
+The purpose of this Part is to—
 
 - **(a)** specify the circumstances in which certain older persons are required to pay for their own long-term residential care; and
 

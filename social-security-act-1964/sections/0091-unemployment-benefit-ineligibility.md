@@ -1,6 +1,6 @@
 # Section 91: Unemployment benefit: ineligibility
 
-- **(1)** No person is eligible to be granted an unemployment benefit if he or she
+- **(1)** No person is eligible to be granted an unemployment benefit if he or she—
 
   - **(a)** is a full-time student (other than in the situation described in section 90(2) or (3)); or
 

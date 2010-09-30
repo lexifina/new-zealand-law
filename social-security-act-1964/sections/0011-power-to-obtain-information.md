@@ -1,16 +1,16 @@
 # Section 11: Power to obtain information
 
-- **(1)** Subject to this section and to the code of conduct established under section 11B, the chief executive, for any purpose specified in subsection (2) of this section, may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a Government department or public body (other than as an officer of a Court), in his or her official capacity,)
+- **(1)** Subject to this section and to the code of conduct established under section 11B, the chief executive, for any purpose specified in subsection (2), may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a Government department or public body (other than as an officer of a Court), in his or her official capacity,)—
 
   - **(a)** to provide the Department or a specified employee of the Department with such information as the chief executive requires; or
 
   - **(b)** to produce to the Department or to a specified employee of the Department any document in the custody of or under the control of that person, and to allow copies of or extracts from any such document to be made or taken; or
 
-  - **(c)** to furnish to the Department or to a specified employee of the Department any copies or extracts from any document or record in the custody or under the control of that person
+  - **(c)** to furnish to the Department or to a specified employee of the Department any copies or extracts from any document or record in the custody or under the control of that person—
 
   within a period (being not less than 5 working days after the notice is given) and in the manner specified in the notice, and without charge.
 
-- **(2)** The purposes specified in subsection (1) are
+- **(2)** The purposes specified in subsection (1) are—
 
   - **(a)** determining whether a person who is receiving, or has received, or made a claim for, a benefit or payment under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001 or under a welfare programme approved by the Minister under section 124(1)(d) of this Act is or was entitled to receive that benefit or that payment; or
 
@@ -22,7 +22,7 @@
 
   - **(da)** determining, pursuant to section 69FA, the amount that any person is required to pay towards the cost of the home-based disability support services supplied to that person, and whether a person who has been so assessed is entitled to that assessment; or
 
-  - **(e)** ascertaining the financial circumstances or whereabouts of any person who is indebted to the Crown under
+  - **(e)** ascertaining the financial circumstances or whereabouts of any person who is indebted to the Crown under—
 
     - **(i)** this Act; or
 
@@ -32,11 +32,11 @@
 
   - **(f)** discharging the chief executive's functions under this Act or under any regulations in force under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001 or under any welfare programme approved by the Minister under section 124(1)(d) of this Act.
 
-- **(3)** A person who
+- **(3)** A person who—
 
   - **(a)** refuses or fails without reasonable excuse to comply with a notice under this section to the extent that the person is capable of complying with it; or
 
-  - **(b)** in purported compliance with such a notice knowingly or recklessly furnishes information which is false or misleading in any material particular, or attempts to do so,
+  - **(b)** in purported compliance with such a notice knowingly or recklessly furnishes information which is false or misleading in any material particular, or attempts to do so,—
 
   commits an offence and is liable on summary conviction to a fine not exceeding $2,000.
 
@@ -44,11 +44,11 @@
 
 - **(5)** Nothing in subsection (1) of this section shall require any person to provide any information or to produce any document that is legally professionally privileged:
 
-  provided that this subsection shall not apply to information or any document that consists wholly or partly of, or relates wholly or partly to,
+  provided that this subsection shall not apply to information or any document that consists wholly or partly of, or relates wholly or partly to,—
 
   - **(a)** the receipts, payments, income, expenditure, or financial transactions of a specified person (whether a law practitioner, his or her client, or any other person); or
 
-  - **(b)** investment receipts (being receipts arising or accruing from any money lodged at any time with a law practitioner for investment) of any person or persons (whether the law practitioner, his or her clients, or any other person or persons)
+  - **(b)** investment receipts (being receipts arising or accruing from any money lodged at any time with a law practitioner for investment) of any person or persons (whether the law practitioner, his or her clients, or any other person or persons)—
 
   and is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared by or kept in connection with a trust account of the law practitioner.
 
@@ -56,7 +56,7 @@
 
 - **(7)**
 
-- **(8)** In this section
+- **(8)** In this section—
 
   **law practitioner** means a barrister or solicitor of the High Court, and includes a firm or an incorporated law firm (within the meaning of the Lawyers and Conveyancers Act 2006) in which the law practitioner is, or is held out to be, a partner, director, or shareholder
 

@@ -1,6 +1,6 @@
 # Section 138: Effect of being assessed as requiring long-term residential care in hospital or rest home indefinitely
 
-- **(1)** An eligible person who has been needs assessed as requiring long-term residential care in a hospital or rest home indefinitely
+- **(1)** An eligible person who has been needs assessed as requiring long-term residential care in a hospital or rest home indefinitely—
 
   - **(a)** receives contracted care services if he or she is receiving long-term residential care from a contracted care provider, irrespective of whether a funder has any liability to pay for any of the cost of his or her care; and
 
@@ -8,7 +8,7 @@
 
   - **(c)** is entitled, under section 144, to apply for a means assessment in accordance with Schedule 27.
 
-- **(2)** When a person is notified of the results of a needs assessment, the DHB must advise the person to whom it relates
+- **(2)** When a person is notified of the results of a needs assessment, the DHB must advise the person to whom it relates—
 
   - **(a)** of the amount of the maximum contribution; and
 

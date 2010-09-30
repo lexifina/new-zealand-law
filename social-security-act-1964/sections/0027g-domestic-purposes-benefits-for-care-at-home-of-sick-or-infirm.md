@@ -2,7 +2,7 @@
 
 - **(1)** In this section, **patient** means any sick or infirm person receiving the full time care and attention of an applicant for a domestic purposes benefit.
 
-- **(2)** Subject to the provisions of this Act, an applicant who has attained the age of 16 years and meets the residential requirements in section 74AA is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive
+- **(2)** Subject to the provisions of this Act, an applicant who has attained the age of 16 years and meets the residential requirements in section 74AA is entitled to receive a domestic purposes benefit under this section if the chief executive is satisfied that the applicant is required to give full time care and attention at home to some other person (other than the applicant's spouse or partner) who would otherwise have to receive—
 
   - **(a)** hospital care, rest home care, or residential disability care, within the meaning of the Health and Disability Services (Safety) Act 2001; or
 

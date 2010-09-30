@@ -1,6 +1,6 @@
 # Section 39F: Purpose of invalid's benefit
 
-- **(1)** The purpose of the invalid's benefit is to provide income support to people who
+- **(1)** The purpose of the invalid's benefit is to provide income support to people who—
 
   - **(a)** have, and are likely to have in the future, a severely restricted capacity to support themselves through open employment because of sickness, injury, or disability; or
 

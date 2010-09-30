@@ -1,6 +1,6 @@
 # Section 80BC: Seasonal workers made redundant after benefit commences
 
-- **(1)** This section applies to a person who is a seasonal worker if
+- **(1)** This section applies to a person who is a seasonal worker if—
 
   - **(a)** the person applies for a benefit to which section 80(2) or (12) applies following a seasonal layoff; and
 
@@ -8,7 +8,7 @@
 
   - **(c)** the person receives the whole or any part of the redundancy payment within 52 weeks after the date the person's seasonal employment ceased.
 
-- **(2)** The chief executive may, under section 86(1), recover from a person referred to in subsection (1) any payment of the benefit
+- **(2)** The chief executive may, under section 86(1), recover from a person referred to in subsection (1) any payment of the benefit—
 
   - **(a)** which the person has received; and
 

@@ -4,9 +4,9 @@
 
 - **(2)**
 
-- **(3)** For the purposes of sections 27B to 27D and Schedule 16, the chief executive may, in the chief executive's discretion, regard a dependent child as being a child of an applicant, and the applicant as being the mother or father of the child, if
+- **(3)** For the purposes of sections 27B to 27D and Schedule 16, the chief executive may, in the chief executive's discretion, regard a dependent child as being a child of an applicant, and the applicant as being the mother or father of the child, if—
 
-  - **(a)** the child
+  - **(a)** the child—
 
     - **(i)** is being maintained by the applicant; and
 

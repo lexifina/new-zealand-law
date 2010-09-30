@@ -6,7 +6,7 @@
 
 - **(2)** Every benefit to which this section applies shall be subject to a stand down period calculated in accordance with Schedule 28.
 
-- **(3)** A stand down period under this section commences on the later of
+- **(3)** A stand down period under this section commences on the later of—
 
   - **(a)** the date the person became entitled to the benefit; or
 
@@ -14,17 +14,17 @@
 
 - **(4)** If a stand down period applies under this section, benefits commence as follows:
 
-  - **(a)** benefits except those described in paragraph (b) commence on the later of
+  - **(a)** benefits except those described in paragraph (b) commence on the later of—
 
     - **(i)** the day on which the stand down period ends; or
 
     - **(ii)** the day on which the application for the benefit is received:
 
-  - **(b)** a benefit
+  - **(b)** a benefit—
 
     - **(i)** that is a widow's benefit, a domestic purposes benefit, an invalid's benefit, or a sickness benefit; and
 
-    - **(ii)** for which the application is received within 28 days after the date on which the person becomes entitled to the benefit
+    - **(ii)** for which the application is received within 28 days after the date on which the person becomes entitled to the benefit—
 
     commences on the day on which the stand down period ends.
 

@@ -1,6 +1,6 @@
 # Section 21: Widows' benefits
 
-- **(1)** Subject to the provisions of this Act,
+- **(1)** Subject to the provisions of this Act,—
 
   - **(a)** every widow who is the mother of one or more dependent children; and
 
@@ -20,13 +20,13 @@
 
     - **(iii)** that the duration of her marriage (or, if she was married more than once, the aggregate of the periods of the duration of her marriages) was not less than 10 years; and
 
-    - **(iv)** that not less than 15 years has elapsed since the date of her marriage or, if she was married more than once, the date of her first marriage,
+    - **(iv)** that not less than 15 years has elapsed since the date of her marriage or, if she was married more than once, the date of her first marriage,—
 
   shall be entitled to receive a widow's benefit under this Act.
 
 - **(2)** An applicant for a widow's benefit must meet the residential requirements in section 74AA.
 
-- **(2A)** A woman who receives a benefit under this section must
+- **(2A)** A woman who receives a benefit under this section must—
 
   - **(a)** comply with a requirement under section 60Q; and
 
@@ -44,9 +44,9 @@
 
 - **(5)**
 
-- **(6)** For the purposes of this section, the chief executive may, in the chief executive's discretion, regard a dependent child as being a child of an applicant, and the applicant as being the mother of the child, if
+- **(6)** For the purposes of this section, the chief executive may, in the chief executive's discretion, regard a dependent child as being a child of an applicant, and the applicant as being the mother of the child, if—
 
-  - **(a)** the child
+  - **(a)** the child—
 
     - **(i)** is being maintained by the applicant; and
 
@@ -58,7 +58,7 @@
 
 - **(7)** For the purpose of determining eligibility for a benefit under this section, a woman whose civil union partner or de facto partner has died is treated in the same way as a widow is treated, and her civil union partner or de facto partner is treated in the same way as a husband of a widow is treated.
 
-- **(8)** For the purpose of this section,
+- **(8)** For the purpose of this section,—
 
   - **(a)** a reference in this section to a marriage must be read as a reference to a marriage or civil union or de facto relationship; and
 

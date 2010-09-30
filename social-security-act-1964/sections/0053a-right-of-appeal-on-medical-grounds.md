@@ -1,6 +1,6 @@
 # Section 53A: Right of appeal on medical grounds
 
-- **(1)** If
+- **(1)** If—
 
   - **(a)** any claim for a child disability allowance is declined on the grounds that the child is not a child with a **serious disability** within the meaning of subsections (1) and (2) of section 39A, or if any such allowance is cancelled on those grounds; or
 
@@ -16,7 +16,7 @@
 
   - **(da)** under section 60Q(7), the chief executive refuses to exempt a person receiving an invalid's benefit from the application of section 60Q; or
 
-  - **(e)** any claim for a veteran's pension under section 70 of the War Pensions Act 1954, on the grounds of the applicant's mental or physical infirmity, is declined, or any such pension is cancelled on those grounds
+  - **(e)** any claim for a veteran's pension under section 70 of the War Pensions Act 1954, on the grounds of the applicant's mental or physical infirmity, is declined, or any such pension is cancelled on those grounds—
 
   the applicant or beneficiary shall, at any time within 3 months after the decision of the chief executive has been communicated to that person or (if the Board considers there is good reason for the delay) within such further period as the Board may allow on application made either before or after the expiration of that period of 3 months, have a right of appeal to a Board.
 
@@ -24,7 +24,7 @@
 
 - **(2)** On any appeal heard pursuant to subsection (1), the chief executive shall be bound by the decision of the Appeal Board.
 
-- **(3)** In this section, **rehabilitation professional** means
+- **(3)** In this section, **rehabilitation professional** means—
 
   - **(a)** a person professionally engaged in the rehabilitation of persons from sickness or accident or with disabilities; and
 
@@ -45,8 +45,8 @@
 - Section 53A(1): amended, on 1 September 1998, by section 16(2) of the Social Security Amendment Act 1998.
 - Section 53A(1)(a): amended, on 1 September 1998, by section 12(4)(a) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 53A(1)(a): amended, on 1 September 1998, by section 12(4)(b) of the Social Security Amendment Act 1998 (1998 No 19).
-- (1)(ba): substituted, on 1 October 1998, by section 23 Social Security Amendment Act 1998 (1998 No 19).
-- Subsection Section 53A(1)(ba): amended, on 1 July 2001, by section 15(1)(b) and (2) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 53A (1)(ba): substituted, on 1 October 1998, by section 23 Social Security Amendment Act 1998 (1998 No 19).
+- Section 53A(1)(ba): amended, on 1 July 2001, by section 15(1)(b) and (2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 53A(1)(bb): repealed, on 8 March 2001, by section 4(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 53A(1)(c): repealed, on 30 June 1993, by section 5(3)(b) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 53A(1)(d): repealed, on 17 November 2000, by section 7(2) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).

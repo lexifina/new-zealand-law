@@ -4,17 +4,17 @@
 
 | 1. To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of a benefit (other than New Zealand superannuation, a veteran's pension, an orphan's benefit, or an unsupported child's benefit) | $35.55 a week. |
 | --- | --- |
-| 2. To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of New Zealand superannuation under Part 1 of the Social Welfare (Transitional Provisions) Act 1990 | An amount which, after income tax is withheld pursuant to tax code M (as specified in section 24B(3) of the Tax Administration Act 1994) is equal to the amount specified in clause 1. |
+| 2. To a person without dependent children who is married or in a civil union or in a de facto relationship, or a single person, who is in receipt of New Zealand superannuation under Part 1 of the Social Welfare (Transitional Provisions) Act 1990 | An amount which, after income tax is withheld pursuant to tax code “M” (as specified in section 24B(3) of the Tax Administration Act 1994) is equal to the amount specified in clause 1. |
 
-> Schedule 22 clause 1: amended, on 1April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+> Schedule 22 clause 1: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 22 clause 1: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 22 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 22 clause 2: amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+> Schedule 22 clause 2: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
-> Schedule 22 clause 2: amended, on 1April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
+> Schedule 22 clause 2: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 22 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 

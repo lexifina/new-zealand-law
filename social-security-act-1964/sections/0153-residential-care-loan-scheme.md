@@ -1,6 +1,6 @@
 # Section 153: Residential care loan scheme
 
-A person who has been means assessed as to assets may apply for a loan under the residential care loan scheme operated by the Ministry of Health if
+A person who has been means assessed as to assets may apply for a loan under the residential care loan scheme operated by the Ministry of Health if—
 
 - **(a)** the person's assets are above the applicable asset threshold; and
 

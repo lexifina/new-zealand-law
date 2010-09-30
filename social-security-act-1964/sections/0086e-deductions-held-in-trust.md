@@ -1,6 +1,6 @@
 # Section 86E: Deductions held in trust
 
-Any person who makes a deduction pursuant to a deduction notice shall be deemed to be acting
+Any person who makes a deduction pursuant to a deduction notice shall be deemed to be acting—
 
 - **(a)** on the authority of the debtor and any other person concerned; and neither the debtor nor that person shall have any claim against the person making the deduction, or the Crown, in respect of that deduction; and
 

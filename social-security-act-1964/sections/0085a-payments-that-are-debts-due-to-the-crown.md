@@ -8,7 +8,7 @@ The following payments or other sums are debts due to the Crown:
 
 - **(c)** any advance payment of a benefit made to a person under section 82(6):
 
-- **(d)** any money paid to or for the credit of a person as a grant of special assistance under a welfare programme approved under section 124(1)(d) that is
+- **(d)** any money paid to or for the credit of a person as a grant of special assistance under a welfare programme approved under section 124(1)(d) that is—
 
   - **(i)** paid as a recoverable grant of assistance; or
 
@@ -16,7 +16,7 @@ The following payments or other sums are debts due to the Crown:
 
 - **(e)** any amount described by this Act as a debt due to the Crown from the person:
 
-- **(f)** a sum (an **overpayment**), paid or advanced under this Act or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or Part 1 of the New Zealand Superannuation and Retirement Income Act 2001 to or for the credit of a person
+- **(f)** a sum (an **overpayment**), paid or advanced under this Act or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or Part 1 of the New Zealand Superannuation and Retirement Income Act 2001 to or for the credit of a person—
 
   - **(i)** that is in excess of the amount to which the person is entitled; or
 

@@ -1,6 +1,6 @@
 # Section 61C: Special powers of Director-General in respect of maintenance
 
-In respect of any period in which a benefit is payable, any officer of the department, without special appointment, may, as if he or she were the beneficiary, institute or appear personally or by agent in any proceedings under the Family Proceedings Act 1980 or the Child Support Act 1991 for or relating to
+In respect of any period in which a benefit is payable, any officer of the department, without special appointment, may, as if he or she were the beneficiary, institute or appear personally or by agent in any proceedings under the Family Proceedings Act 1980 or the Child Support Act 1991 for or relating to—
 
 - **(a)** the maintenance of the beneficiary; or
 

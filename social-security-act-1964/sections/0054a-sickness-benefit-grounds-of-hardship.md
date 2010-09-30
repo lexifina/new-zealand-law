@@ -1,6 +1,6 @@
 # Section 54A: Sickness benefit: grounds of hardship
 
-- **(1)** The chief executive may grant a sickness benefit under section 54 to a person who meets the criteria in subsections (1) and (2) of that section, but who does not meet the other criteria set out in that section, if
+- **(1)** The chief executive may grant a sickness benefit under section 54 to a person who meets the criteria in subsections (1) and (2) of that section, but who does not meet the other criteria set out in that section, if—
 
   - **(a)** the person is suffering hardship; and
 
@@ -8,7 +8,7 @@
 
   - **(c)** the person is unable to earn sufficient income to support the person and his or her spouse or partner and any dependent children.
 
-- **(2)** The chief executive may grant a sickness benefit under section 54 to a person who, if the person met the criteria in section 54(2), would be eligible under subsection (1) to be granted a sickness benefit, but only if the person
+- **(2)** The chief executive may grant a sickness benefit under section 54 to a person who, if the person met the criteria in section 54(2), would be eligible under subsection (1) to be granted a sickness benefit, but only if the person—
 
   - **(a)** is single and aged 16 or 17; and
 

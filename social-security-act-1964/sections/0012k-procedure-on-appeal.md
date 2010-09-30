@@ -2,19 +2,19 @@
 
 - **(1)** An appeal under section 12J is begun by a written notice of appeal.
 
-- **(1A)** If the appeal is against a decision or determination of the chief executive confirmed or varied by a benefits review committee, the notice of appeal must be lodged with the Secretary of the Appeal Authority within
+- **(1A)** If the appeal is against a decision or determination of the chief executive confirmed or varied by a benefits review committee, the notice of appeal must be lodged with the Secretary of the Appeal Authority within—
 
   - **(a)** three months after the applicant is notified of the confirmation or variation under section 10A(9); or
 
   - **(b)** an additional time allowed by the Appeal Authority, on an application made to it before or after the end of that period of 3 months.
 
-- **(1B)** If the appeal is against a decision or determination of the chief executive made other than pursuant to a delegation, the notice of appeal must be lodged with the Secretary of the Appeal Authority within
+- **(1B)** If the appeal is against a decision or determination of the chief executive made other than pursuant to a delegation, the notice of appeal must be lodged with the Secretary of the Appeal Authority within—
 
   - **(a)** three months after the applicant is notified of the decision or determination; or
 
   - **(b)** an additional time allowed by the Appeal Authority, on an application made to it before or after the end of that period of 3 months.
 
-- **(1C)** The parties to an appeal are
+- **(1C)** The parties to an appeal are—
 
   - **(a)** the applicant or beneficiary affected by the decision or determination; and
 
@@ -24,7 +24,7 @@
 
 - **(3)** Either before or immediately after the lodging of the notice of appeal, a copy of it shall be left with or sent to the chief executive.
 
-- **(4)** As soon as possible after the receipt of the copy of the notice of appeal by the chief executive, he or she shall send to the Secretary of the Appeal Authority
+- **(4)** As soon as possible after the receipt of the copy of the notice of appeal by the chief executive, he or she shall send to the Secretary of the Appeal Authority—
 
   - **(a)** any application, documents, written submissions, statements, reports, and other papers lodged with, received by, or prepared for, the chief executive and relating to the decision or determination appealed against;
 
@@ -34,7 +34,7 @@
 
   - **(d)** a copy of the decision or determination appealed against; and
 
-  - **(e)** A report setting out the considerations to which regard was had in making the decision or determination.
+  - **(e)** a report setting out the considerations to which regard was had in making the decision or determination.
 
 - **(5)** The Authority may direct that a further report be lodged by the chief executive, in addition to the report sent to the Authority under paragraph (e) of subsection (4).
 

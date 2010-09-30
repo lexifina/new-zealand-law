@@ -1,12 +1,12 @@
 # Section 136AB: Overview of this Part
 
-- **(1)** This Part sets out the regime for determining liability in respect of the cost of providing long-term residential care to an eligible person who
+- **(1)** This Part sets out the regime for determining liability in respect of the cost of providing long-term residential care to an eligible person who—
 
   - **(a)** has been needs assessed as requiring long-term residential care in a hospital or rest home indefinitely; and
 
   - **(b)** receives that care in a hospital or rest home that is a hospital or rest home funded under the New Zealand Public Health and Disability Act 2000 to provide such care.
 
-- **(2)** This Part provides
+- **(2)** This Part provides—
 
   - **(a)** for the needs assessment of an eligible person to determine whether the person requires long-term residential care in a hospital or rest home indefinitely; and
 

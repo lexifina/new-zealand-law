@@ -1,6 +1,6 @@
 # Section 132AA: Regulations exempting items from treatment as income or cash assets may have retrospective effect
 
-- **(1)** This section applies to regulations made under section 132 that
+- **(1)** This section applies to regulations made under section 132 that—
 
   - **(a)** declare items or amounts of income or income from a specified source not to be income; or
 

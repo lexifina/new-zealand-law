@@ -1,6 +1,6 @@
 # Section 61EB: Special rules for joint tenants who are married, in civil union, or de facto relationship
 
-- **(1)** The rules in subsection (3) apply if
+- **(1)** The rules in subsection (3) apply if—
 
   - **(a)** premises are occupied by 2 or more joint tenants; and
 
@@ -8,7 +8,7 @@
 
 - **(2)** The rules in subsection (3) do not apply to the application of the proviso to the definition of accommodation costs in section 61E.
 
-- **(3)** The rules are
+- **(3)** The rules are—
 
   - **(a)** each couple that is married or in a civil union or in a de facto relationship is treated as 1 joint tenant; and
 

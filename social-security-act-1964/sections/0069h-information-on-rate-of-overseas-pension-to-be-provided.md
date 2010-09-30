@@ -18,11 +18,11 @@
 
   - **(c)** any dependant of the beneficiary.
 
-- **(4)** Where a beneficiary does not comply with subsection (3) within 10 working days after the notice has been given, the chief executive may suspend, from such date as the chief executive determines, the benefit granted to the beneficiary until either
+- **(4)** Where a beneficiary does not comply with subsection (3) within 10 working days after the notice has been given, the chief executive may suspend, from such date as the chief executive determines, the benefit granted to the beneficiary until either—
 
   - **(a)** the beneficiary provides information establishing, to the satisfaction of the chief executive, the rate of any overseas pension granted to the beneficiary or the beneficiary's spouse or partner or any dependant of the beneficiary; or
 
-  - **(b)** the benefit is terminated under subsection (5),
+  - **(b)** the benefit is terminated under subsection (5),—
 
   whichever occurs first.
 
@@ -40,5 +40,5 @@
 - Sections 69H(3): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Sections 69H(3): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Sections 69H(3): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 69H(3)(b) : amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 69H(3)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69H(4)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

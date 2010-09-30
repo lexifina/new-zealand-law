@@ -2,9 +2,9 @@
 
 - **(1)** A person granted an unemployment benefit is subject to the work test from the time that payment of the unemployment benefit commences.
 
-- **(2)** From the time that payment of an unemployment benefit commences, the spouse or partner of a person granted an unemployment benefit at a work-tested married rate
+- **(2)** From the time that payment of an unemployment benefit commences, the spouse or partner of a person granted an unemployment benefit at a work-tested married rate—
 
-  - **(a)** must comply with
+  - **(a)** must comply with—
 
     - **(i)** a requirement under section 60Q; and
 

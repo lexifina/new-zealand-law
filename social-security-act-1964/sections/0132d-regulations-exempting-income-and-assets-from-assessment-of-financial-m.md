@@ -1,6 +1,6 @@
 # Section 132D: Regulations exempting income and assets from assessment of financial means of people requiring certain disability services
 
-Without limiting the general power to make regulations conferred by section 132, the Governor-General may from time to time, by Order in Council, make regulations
+Without limiting the general power to make regulations conferred by section 132, the Governor-General may from time to time, by Order in Council, make regulations—
 
 - **(a)** defining terms to be excluded as cash assets for the purpose of section 69FA; and
 

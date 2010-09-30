@@ -2,7 +2,7 @@
 
 - **(1)** In the case of an exempt person, the funder must pay the amount determined in accordance with the following formula:
 
-> p = c (b a)
+> p = c − (b − a)
 
   - **(where)**
 
@@ -18,7 +18,7 @@
 
 - **(2)** In the case of an elderly victim of crime, the funder must pay the full cost of contracted care services provided to the person.
 
-- **(3)** The funder's liability under subsection (1) or subsection (2) arises
+- **(3)** The funder's liability under subsection (1) or subsection (2) arises—
 
   - **(a)** on the date on which the person, being a resident assessed as requiring care, is confirmed under regulations made under section 155 as being an exempt person or elderly victim of crime, as the case requires; or
 

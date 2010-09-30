@@ -1,6 +1,6 @@
 # Section 74: Limitation in certain other cases
 
-- **(1)** Notwithstanding anything to the contrary in this Act or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, the chief executive may, in the chief executive's discretion, refuse to grant any benefit or may terminate or reduce any benefit already granted or may grant a benefit at a reduced rate in any case where the chief executive is satisfied
+- **(1)** Notwithstanding anything to the contrary in this Act or the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or the New Zealand Superannuation and Retirement Income Act 2001, the chief executive may, in the chief executive's discretion, refuse to grant any benefit or may terminate or reduce any benefit already granted or may grant a benefit at a reduced rate in any case where the chief executive is satisfied—
 
   - **(a)** that the applicant, or the spouse or partner of the applicant or any person in respect of whom the benefit or any part of the benefit is or would be payable, is not ordinarily resident in New Zealand; or
 
@@ -14,11 +14,11 @@
 
 - **(1A)** Subsection (1)(d) is subject to any rules prescribed by rules under section 132I.
 
-- **(2)** In this section,
+- **(2)** In this section,—
 
-  **income** does not include any amount that a person might be considered to derive from any impairment lump sum under Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001, or from any lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, received by the person on or after the date on which this subsection comes into force for the period of 12 months following the receipt of that payment
+  **income** does not include any amount that a person might be considered to derive from any impairment lump sum under Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001, or from any lump sum payment of an independence allowance under Part 13 or Part 4 of Schedule 1 of the Accident Insurance Act 1998, received by the person on or after the date on which this subsection comes into force for the period of 12 months following the receipt of that payment
 
-  **property** does not include any such impairment lump sum or lump sum payment of an independence allowance received by a person for the period of 12 months following the receipt of that payment.
+  **property** does not include any such impairment lump sum or lump sum payment of an independence allowance received by a person for the period of 12 months following the receipt of that payment.
 
 ## History
 

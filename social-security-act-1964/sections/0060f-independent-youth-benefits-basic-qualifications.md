@@ -4,7 +4,7 @@
   The qualifications for a single person are in section 60FA.
   The qualifications for a person who is married or in a civil union or in a de facto relationship are in section 60FB.
 
-- **(2)** The basic qualifications for entitlement to an independent youth benefit are that a person
+- **(2)** The basic qualifications for entitlement to an independent youth benefit are that a person—
 
   - **(a)** is 16 years or 17 years; and
 
@@ -14,7 +14,7 @@
 
   - **(d)** is in 1 of the situations described in subsections (3) to (6).
 
-- **(3)** The first situation is that the person
+- **(3)** The first situation is that the person—
 
   - **(a)** is unemployed (other than because of a strike either by the person or by fellow members of the same union at the same place of employment); and
 
@@ -24,7 +24,7 @@
 
   - **(d)** is not a full-time student.
 
-- **(4)** The second situation is that the person
+- **(4)** The second situation is that the person—
 
   - **(a)** is unemployed (other than because of a strike either by the person or by fellow members of the same union at the same place of employment); and
 
@@ -43,5 +43,5 @@
 - Section 60F(3): substituted, on 1 October 1998, by section 26(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60F(3)(a): amended, on 1 July 2001, by section 16 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 60F(3)(c): repealed, on 24 September 2007, by section 28(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60F(5): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60F(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60F(6): substituted, on 1 October 1998, by section 26(2) of the Social Security Amendment Act 1998 (1998 No 19).

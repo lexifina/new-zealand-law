@@ -1,6 +1,6 @@
 # Section 60FA: Independent youth benefits: single persons
 
-- **(1)** A single person is entitled to an independent youth benefit if
+- **(1)** A single person is entitled to an independent youth benefit if—
 
   - **(a)** section 60F(2) applies to him or her; and
 
@@ -12,13 +12,13 @@
 
     - **(iii)** he or she cannot reasonably be expected to be financially dependent on his or her parents or any other person for a reason described in subsection (2).
 
-- **(2)** The reasons are
+- **(2)** The reasons are—
 
   - **(a)** because there has been a breakdown in the person's relationship with his or her parents; or
 
   - **(b)** because the person's parents are absent and are unable to support the person financially; or
 
-  - **(ba)** because the person has ceased to be subject to
+  - **(ba)** because the person has ceased to be subject to—
 
     - **(i)** an agreement made under section 140 of the Children, Young Persons, and Their Families Act 1989; or
 
@@ -28,7 +28,7 @@
 
   - **(c)** any other good and sufficient reason.
 
-- **(3)** In this section, **parents**
+- **(3)** In this section, **parents**—
 
   - **(a)** means the parents or guardian or other person who had the care of the person most recently before the person turned 16 years; but
 

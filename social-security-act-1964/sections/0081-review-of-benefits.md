@@ -1,10 +1,10 @@
 # Section 81: Review of benefits
 
-- **(1)** The chief executive may from time to time review any benefit in order to ascertain
+- **(1)** The chief executive may from time to time review any benefit in order to ascertain—
 
   - **(a)** whether the beneficiary remains entitled to receive it; or
 
-  - **(b)** whether the beneficiary may not be, or may not have been, entitled to receive that benefit or the rate of benefit that is or was payable to the beneficiary
+  - **(b)** whether the beneficiary may not be, or may not have been, entitled to receive that benefit or the rate of benefit that is or was payable to the beneficiary—
 
   and for that purpose may require the beneficiary or his or her spouse or partner to provide any information or to answer any relevant question orally or in writing, and in the manner specified by the chief executive.
   If the beneficiary or his or her spouse or partner fails to comply with such a requirement within such reasonable period as the chief executive specifies, the chief executive may suspend, terminate, or vary the rate of benefit from such date as the chief executive determines.

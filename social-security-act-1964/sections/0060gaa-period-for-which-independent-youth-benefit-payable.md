@@ -2,7 +2,7 @@
 
 - **(1)** An independent youth benefit is paid in respect of a 5-day working week.
 
-- **(2)** The days of the week to be included in the working week of a person granted an independent youth benefit are determined by the chief executive after consultation with the beneficiary, but must not include
+- **(2)** The days of the week to be included in the working week of a person granted an independent youth benefit are determined by the chief executive after consultation with the beneficiary, but must not include—
 
   - **(a)** a Saturday except with the agreement of the beneficiary; or
 

@@ -4,7 +4,7 @@
 
 - **(2)** On request from the Registrar-General, the chief executive, or a person authorised by the chief executive, may supply to the Registrar-General, or a person authorised by the Registrar-General, the postal address and residential address (if different from the postal address) of a person in respect of whom that information is held for the purposes of this Act and who the Registrar-General has grounds to believe may be the mother of a child whose birth is unregistered.
 
-- **(3)** No request may be made unless
+- **(3)** No request may be made unless—
 
   - **(a)** there is an agreement between the department and the Registrar-General in accordance with section 99 of the Privacy Act 1993; and
 

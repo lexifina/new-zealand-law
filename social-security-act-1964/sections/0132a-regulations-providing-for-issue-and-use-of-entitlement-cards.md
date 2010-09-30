@@ -8,7 +8,7 @@
 
   - **(ba)** providing for cardholders' photographs to be affixed to or imaged into a category of entitlement cards and prescribing procedures, requirements, and other matters in relation to those photographs:
 
-  - **(c)** prescribing and regulating the use of entitlement cards, including (but not limited to)
+  - **(c)** prescribing and regulating the use of entitlement cards, including (but not limited to)—
 
     - **(i)** their use to obtain payment of any benefit, allowance, or payment under this Act:
 
@@ -40,7 +40,7 @@
 
 - **(3)** An Order in Council providing for the embedding of microchips in entitlement cards may not be made under this section except on the recommendation of the Minister.
 
-- **(4)** The Minister must not recommend the making of an Order in Council referred to in subsection (3) unless, to ensure privacy and personal information are fully protected, adequate consultation concerning the privacy and security of the information to be contained in the microchip has taken place with
+- **(4)** The Minister must not recommend the making of an Order in Council referred to in subsection (3) unless, to ensure privacy and personal information are fully protected, adequate consultation concerning the privacy and security of the information to be contained in the microchip has taken place with—
 
   - **(a)** the State Services Commission; and
 

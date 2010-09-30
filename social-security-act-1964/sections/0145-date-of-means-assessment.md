@@ -1,6 +1,6 @@
 # Section 145: Date of means assessment
 
-In this Part, **date of means assessment** means,
+In this Part, **date of means assessment** means,—
 
 - **(a)** in the case of a first means assessment conducted under this Part, the date on which the application for the means assessment is received:
 
@@ -12,7 +12,7 @@ In this Part, **date of means assessment** means,
 
 - **(e)** in the case of a review under section 150(2), the date on which the chief executive initiated the review.
 
-- **(f)** in the case of a review under section 150(2A)
+- **(f)** in the case of a review under section 150(2A)—
 
   - **(i)** conducted by the chief executive in the event of a general adjustment of rates of benefits or allowances, the date of that general adjustment; or
 

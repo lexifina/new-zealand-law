@@ -1,6 +1,6 @@
 # Section 86: Recovery of payments made in excess of authorised rates
 
-- **(1)** The chief executive, in order to recover a debt referred to in section 85A, may
+- **(1)** The chief executive, in order to recover a debt referred to in section 85A, may—
 
   - **(a)** bring proceedings in the name of the chief executive; or
 
@@ -24,9 +24,9 @@
   Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her.
   Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under section 124(1)(d) of this Act or under the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001 ; and may be recovered as a debt due to the Crown at the suit of the chief executive.
 
-- **(2A)** The chief executive shall not impose any penalty on any person under subsection (2)
+- **(2A)** The chief executive shall not impose any penalty on any person under subsection (2)—
 
-  - **(a)** unless the chief executive has given to the person written notice
+  - **(a)** unless the chief executive has given to the person written notice—
 
     - **(i)** specifying the intention to impose a penalty under that subsection and the amount proposed to be imposed by way of penalty; and
 
@@ -64,9 +64,9 @@
 
 - **(9)** In determining any such application, the Court may either confirm or cancel the assessment or increase or reduce the amount thereof or make such order as it considers just and equitable in the circumstances.
 
-- **(9A)** The chief executive may not recover any sum comprising that part of a debt that was caused wholly or partly by an error to which the debtor did not intentionally contribute if
+- **(9A)** The chief executive may not recover any sum comprising that part of a debt that was caused wholly or partly by an error to which the debtor did not intentionally contribute if—
 
-  - **(a)** the debtor
+  - **(a)** the debtor—
 
     - **(i)** received that sum in good faith; and
 
@@ -74,9 +74,9 @@
 
   - **(b)** it would be inequitable in all the circumstances, including the debtor's financial circumstances, to permit recovery.
 
-- **(9B)** In subsection (9A), **error**
+- **(9B)** In subsection (9A), **error**—
 
-  - **(a)** means
+  - **(a)** means—
 
     - **(i)** the provision of incorrect information by an officer of the department:
 

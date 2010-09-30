@@ -1,10 +1,10 @@
 # Section 74A: Persons unlawfully resident or present in New Zealand
 
-- **(1)** A person who is
+- **(1)** A person who is—
 
   - **(a)** unlawfully resident or present in New Zealand; or
 
-  - **(b)** lawfully resident or present in New Zealand but only by virtue of
+  - **(b)** lawfully resident or present in New Zealand but only by virtue of—
 
     - **(i)** a visitor's permit; or
 
@@ -12,9 +12,9 @@
 
     - **(ii)** a temporary work permit; or
 
-    - **(iii)** a permit to be in New Zealand for the purposes of study at a New Zealand school or university or other tertiary educational establishment
+    - **(iii)** a permit to be in New Zealand for the purposes of study at a New Zealand school or university or other tertiary educational establishment—
 
-  shall not be entitled to receive a benefit, but the chief executive may grant an emergency benefit under section 61 of this Act or temporary additional support under section 61G, or may continue, under section 23 of the Social Security (Working for Families) Amendment Act 2004, a special benefit already granted to any such person if the chief executive is satisfied that the person is either
+  shall not be entitled to receive a benefit, but the chief executive may grant an emergency benefit under section 61 of this Act or temporary additional support under section 61G, or may continue, under section 23 of the Social Security (Working for Families) Amendment Act 2004, a special benefit already granted to any such person if the chief executive is satisfied that the person is either—
 
   - **(c)** a person lawfully present in New Zealand who is awaiting the outcome of his or her application for refugee status in New Zealand; or
 
@@ -22,17 +22,17 @@
 
   - **(e)** a person applying for a residence permit under the Immigration Act 1987 who is compelled to remain in New Zealand through some unforeseen circumstances.
 
-- **(2)** If subsection (3) applies to a person,
+- **(2)** If subsection (3) applies to a person,—
 
   - **(a)** the rate of benefit payable to the person is the appropriate rate for a single person (and not the rate for a person who is married or in a civil union or in a de facto relationship); and
 
   - **(b)** the income and assets of both the person and the person's spouse or partner must be taken into account as the person's income and assets in determining the rate of benefit payable to the person.
 
-- **(3)** Subsection (2) applies to
+- **(3)** Subsection (2) applies to—
 
   - **(a)** a person who applies for a benefit before the commencement of this subsection, and who is married to, or in a civil union or in a de facto relationship with, a person who is unlawfully resident or present in New Zealand; and
 
-  - **(b)** a person, other than a person who is already in receipt of a benefit applied for before the commencement of this subsection that is being paid at the rate for a person who is married or in a civil union or in a de facto relationship, who applies for a benefit on or after that date, and who is married to, or in a civil union or in a de facto relationship with, a person who is
+  - **(b)** a person, other than a person who is already in receipt of a benefit applied for before the commencement of this subsection that is being paid at the rate for a person who is married or in a civil union or in a de facto relationship, who applies for a benefit on or after that date, and who is married to, or in a civil union or in a de facto relationship with, a person who is—
 
     - **(i)** unlawfully resident or present in New Zealand; or
 

@@ -2,7 +2,7 @@
 
 - **(1)** Without limiting the general power to make regulations conferred by section 132, the Governor-General may from time to time, by Order in Council, make regulations to provide for persons participating in activities under this Act to receive allowances of the nature and kind set out in the regulations.
 
-- **(2)** Without limiting subsection (1), the regulations may
+- **(2)** Without limiting subsection (1), the regulations may—
 
   - **(a)** provide for different allowances, and different rates of allowances, to be paid in respect of different activities and categories of person:
 

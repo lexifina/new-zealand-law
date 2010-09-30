@@ -1,6 +1,6 @@
 # Section 102A: Work test obligations
 
-- **(1)** The work test obligations are
+- **(1)** The work test obligations are—
 
   - **(a)** to be available for, and take reasonable steps to obtain, suitable employment; and
 
@@ -26,7 +26,7 @@
 
   - **(g)** to report to the department on his or her compliance with his or her work test obligations as often, and in the manner, as the chief executive from time to time reasonably requires; and
 
-  - **(h)** in the case of a person in respect of whom a job seeker agreement was in force immediately before the commencement of section 23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010, and until directed otherwise by the chief executive,
+  - **(h)** in the case of a person in respect of whom a job seeker agreement was in force immediately before the commencement of section 23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010, and until directed otherwise by the chief executive,—
 
     - **(i)** to undertake the job-search activities set out in the agreement; and
 
@@ -44,4 +44,4 @@
 
 ## History
 
-- Section 102A: substituted, on 27September 2010, by section20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 102A: substituted, on 27 September 2010, by section 20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

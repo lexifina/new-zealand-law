@@ -26,7 +26,7 @@
 
 > Heading: inserted, on 1 October 1986, by section 13 of the Social Security Amendment Act 1986 (1986 No 39).
 
-> Heading : inserted, on 1 January 1998, by section 4 of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+> Heading: inserted, on 1 January 1998, by section 4 of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 
 > Heading: inserted, on 1 April 1997, by section 16 of the Social Security Amendment Act 1996 (1996 No 20).
 
@@ -209,7 +209,7 @@
 - [Section 54C: Sickness benefit: payment](sections/0054c-sickness-benefit-payment.md) *(repealed)*
 - [Section 54D: Rates of sickness benefit](sections/0054d-rates-of-sickness-benefit.md)
 - [Section 54E: Obligations of spouse or partner of sickness beneficiary](sections/0054e-obligations-of-spouse-or-partner-of-sickness-beneficiary.md)
-- [Section 54F: Transfer from community wage to sickness benefit on 1 July 2001](sections/0054f-transfer-from-community-wage-to-sickness-benefit-on-1-july-2001.md)
+- [Section 54F: Transfer from community wage to sickness benefit on 1 July 2001](sections/0054f-transfer-from-community-wage-to-sickness-benefit-on-1-july-2001.md)
 - [Section 55: Rates of sickness benefits](sections/0055-rates-of-sickness-benefits.md) *(repealed)*
 - [Section 56: Medical examination of applicants for sickness benefits](sections/0056-medical-examination-of-applicants-for-sickness-benefits.md) *(repealed)*
 - [Section 57: Period for which sickness benefit payable](sections/0057-period-for-which-sickness-benefit-payable.md) *(repealed)*
@@ -438,11 +438,11 @@
 
 > Heading : inserted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
 
-> Heading: repealed, on 27September 2010, by section23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+> Heading: repealed, on 27 September 2010, by section 23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 > Heading: repealed, on 1 July 2001, by section 34 of the Social Security Amendment Act 2001 (2001 No 1).
 
-> Heading: repealed, on 27September 2010, by section24 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+> Heading: repealed, on 27 September 2010, by section 24 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
 - [Section 87: Purposes of this Part](sections/0087-purposes-of-this-part.md) *(repealed)*
 - [Section 88: Overview of this Part](sections/0088-overview-of-this-part.md) *(repealed)*
@@ -527,7 +527,7 @@
 ### Part 3: General provisions
 
 - [Section 124: Money payable out of Crown Bank Account](sections/0124-money-payable-out-of-crown-bank-account.md)
-- [Section 124A](sections/0124a.md) *(repealed)*
+- [Section 124A: Payment of supplementary assistance may be deemed an advance](sections/0124a-payment-of-supplementary-assistance-may-be-deemed-an-advance.md) *(repealed)*
 - [Section 125: Advances to beneficiaries and war pensioners for repair or maintenance of home, etc](sections/0125-advances-to-beneficiaries-and-war-pensioners-for-repair-or-maintenance.md) *(repealed)*
 - [Section 126: Cost of repair and replacement of artificial limbs](sections/0126-cost-of-repair-and-replacement-of-artificial-limbs.md)
 - [Section 126A: Information on beneficiaries and former beneficiaries may be disclosed to Department for Courts for fines enforcement purposes](sections/0126a-information-on-beneficiaries-and-former-beneficiaries-may-be-disclosed.md)

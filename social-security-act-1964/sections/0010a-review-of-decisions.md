@@ -1,6 +1,6 @@
 # Section 10A: Review of decisions
 
-- **(1)** This section applies to
+- **(1)** This section applies to—
 
   - **(a)** an applicant or beneficiary affected by a decision made by any person in the exercise of any power, function, or discretion conferred on the person by delegation , against which the applicant or beneficiary has a right of appeal under section 12J; or
 
@@ -8,7 +8,7 @@
 
 - **(1A)** A person to whom this section applies may apply in writing for a review of the decision to the appropriate benefits review committee established under this section.
 
-- **(1B)** The application must be made
+- **(1B)** The application must be made—
 
   - **(a)** within 3 months after receiving notification of the decision; or
 
@@ -18,19 +18,19 @@
 
 - **(2)** The Minister shall establish at least 1 benefits review committee for every office of the Department where decisions or recommendations in relation to the matter or matters to which the Act applies are being made or was taken or made.
 
-- **(3)** Every benefits review committee shall consist of
+- **(3)** Every benefits review committee shall consist of—
 
   - **(a)** a person resident in or closely connected with the office of the Department where decisions or recommendations in relation to the matter or matters to which the Act applies are being made or was taken or made appointed by the Minister to represent the interests of the community on the committee:
 
   - **(b)**
 
-  - **(c)** two officers of the Department appointed by the chief executive
+  - **(c)** two officers of the Department appointed by the chief executive—
 
     - **(i)** from time to time; or
 
     - **(ii)** in respect of the particular review.
 
-- **(4)** The member of the benefits review committee appointed under subsection (3)(a)
+- **(4)** The member of the benefits review committee appointed under subsection (3)(a)—
 
   - **(a)** shall hold office during the Minister's pleasure:
 
@@ -46,7 +46,7 @@
 
 - **(8)** As soon as practicable after receiving an application for review the review committee shall review the decision and may, in accordance with this Act, confirm, vary, or revoke the decision.
 
-- **(9)** On reaching a decision on any review, the review committee shall give written notification of its decision to the applicant for review and shall include in the notification
+- **(9)** On reaching a decision on any review, the review committee shall give written notification of its decision to the applicant for review and shall include in the notification—
 
   - **(a)** the reasons for the review committee's decision; and
 
@@ -60,7 +60,7 @@
 - Section 10A(1)(b): amended, on 26 September 2002, by section 5(b) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 10A(1)(c): inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 10A(1A): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 10A(1A): amended, on 7July 2010, by section 4 of the Social Security Amendment Act (No2)2010 (2010 No85).
+- Section 10A(1A): amended, on 7 July 2010, by section 4 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 10A(1B): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 10A(2): substituted, on 1 August 1991, by section 3 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 10A(2): amended, on 1 April 1992, by section 4(e) of the Social Security Amendment Act 1992 (1992 No 15).

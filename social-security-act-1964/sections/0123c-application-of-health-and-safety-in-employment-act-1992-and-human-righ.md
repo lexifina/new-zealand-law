@@ -1,6 +1,6 @@
 # Section 123C: Application of Health and Safety in Employment Act 1992 and Human Rights Act 1993
 
-- **(1)** In this section, **person A** is a person
+- **(1)** In this section, **person A** is a person—
 
   - **(a)** who, in accordance with his or her work test obligations or under section 122 or section 123B, is doing work as part of a job search activity; or
 
@@ -14,8 +14,8 @@
 
 - Section 123C: substituted, on 1 July 2001, by section 41 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 123C(1): substituted, on 26 September 2002, by section 27 of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 123C(1)(a): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 123C(1)(a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 123C(1)(a): amended, on 2 July 2007, by section 14(2)(a) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 123C(1)(b): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 123C(1)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 123C(1)(b): amended, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 123C(1)(b): amended, on 2 July 2007, by section 14(2)(b) of the Social Security Amendment Act 2007 (2007 No 20).

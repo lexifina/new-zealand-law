@@ -1,6 +1,6 @@
 # Section 69: Power to increase rates of benefits payable to parents of deceased members of the forces or mercantile marine
 
-- **(1)** Notwithstanding anything to the contrary in this Act, the chief executive may, in the chief executive's discretion, increase by an amount not exceeding the amount specified in Schedule 12 the rate of any benefit payable to any beneficiary where the chief executive is satisfied that he or she was one of the parents of
+- **(1)** Notwithstanding anything to the contrary in this Act, the chief executive may, in the chief executive's discretion, increase by an amount not exceeding the amount specified in Schedule 12 the rate of any benefit payable to any beneficiary where the chief executive is satisfied that he or she was one of the parents of—
 
   - **(a)** a deceased member of any of Her Majesty's forces established in New Zealand whose death was attributable to his service as a member of any such force:
 

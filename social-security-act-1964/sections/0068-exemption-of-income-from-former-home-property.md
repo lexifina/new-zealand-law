@@ -1,6 +1,6 @@
 # Section 68: Exemption of income from former home property
 
-Notwithstanding anything to the contrary in this Act, where any person has let his home or sold it on terms providing for the payment of the purchase money or any part thereof by instalments or by which the purchase money or any part thereof is secured by mortgage thereon, the chief executive may, in the chief executive's discretion, in computing the income of that person, set off against the rent or interest derived or received by him in respect of that letting or sale the whole or any part of
+Notwithstanding anything to the contrary in this Act, where any person has let his home or sold it on terms providing for the payment of the purchase money or any part thereof by instalments or by which the purchase money or any part thereof is secured by mortgage thereon, the chief executive may, in the chief executive's discretion, in computing the income of that person, set off against the rent or interest derived or received by him in respect of that letting or sale the whole or any part of—
 
 - **(a)** any rent payable by him in respect of the tenancy of another home:
 

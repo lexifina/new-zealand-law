@@ -1,6 +1,6 @@
 # Section 132H: Rules providing for determination of incomes of certain people by chief executive
 
-- **(1)** The Governor-General may, by Order in Council, make rules
+- **(1)** The Governor-General may, by Order in Council, make rules—
 
   - **(a)** prescribing how the chief executive is to assess and determine for the purposes of this Act the income of any or all of the following:
 
@@ -12,7 +12,7 @@
 
     - **(iv)** directors of a company:
 
-    - **(v)** people carrying on business or trade through a company of which they are
+    - **(v)** people carrying on business or trade through a company of which they are—
 
       - **(A)** a director and a shareholder; or
 
@@ -26,7 +26,7 @@
 
 - **(2)** Rules under subsection (1) may prescribe for the purposes of this Act any or all of the following:
 
-  - **(a)** the kinds of deduction from income allowed under the Income Tax Act 2004 that are to be disregarded in determining income, and
+  - **(a)** the kinds of deduction from income allowed under the Income Tax Act 2004 that are to be disregarded in determining income, and—
 
     - **(i)** the circumstances in which the deductions are to be disregarded; and
 
@@ -50,7 +50,7 @@
 
   - **(f)** how a person's income is to be determined where he or she has used assets of a business or trade for no consideration or inadequate consideration:
 
-  - **(g)** the extent (if any) to which depreciation or other provision for replacement of capital assets is to be
+  - **(g)** the extent (if any) to which depreciation or other provision for replacement of capital assets is to be—
 
     - **(i)** allowed as a deduction from income; or
 

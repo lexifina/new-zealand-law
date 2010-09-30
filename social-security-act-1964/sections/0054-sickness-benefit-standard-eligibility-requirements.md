@@ -1,12 +1,12 @@
 # Section 54: Sickness benefit: standard eligibility requirements
 
-- **(1)** A person is entitled to a sickness benefit if he or she satisfies the criteria in subsections (2), (3), and (4), and
+- **(1)** A person is entitled to a sickness benefit if he or she satisfies the criteria in subsections (2), (3), and (4), and—
 
   - **(a)** is not in full-time employment, is willing to undertake it, but because of sickness, injury, or disability is limited in his or her capacity to seek, undertake, or be available for full-time employment; or
 
   - **(b)** is in employment, but is losing earnings because, through sickness or injury, he or she is not actually working, or is working only at a reduced level.
 
-- **(2)** An applicant for a sickness benefit must be
+- **(2)** An applicant for a sickness benefit must be—
 
   - **(a)** aged 18 years or over; or
 
@@ -14,7 +14,7 @@
 
 - **(3)** An applicant for a sickness benefit must meet the residential requirements in section 74AA.
 
-- **(4)** An applicant for a sickness benefit must have
+- **(4)** An applicant for a sickness benefit must have—
 
   - **(a)** no income; or
 
@@ -24,7 +24,7 @@
 
 - **(6)** For the purposes of subsection (1)(b), any payment made by a person to any other person who acts as his or her substitute during a period of sickness or injury may be treated as a loss of earnings by the first-mentioned person.
 
-- **(7)** A person who is granted a benefit under this section must
+- **(7)** A person who is granted a benefit under this section must—
 
   - **(a)** comply with a requirement under section 60Q; and
 

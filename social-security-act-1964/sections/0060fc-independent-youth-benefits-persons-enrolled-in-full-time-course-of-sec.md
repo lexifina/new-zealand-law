@@ -1,20 +1,20 @@
 # Section 60FC: Independent youth benefits: persons enrolled in full-time course of secondary instruction
 
-- **(1)** A person enrolled in a full-time course of secondary instruction is not entitled to an independent youth benefit if
+- **(1)** A person enrolled in a full-time course of secondary instruction is not entitled to an independent youth benefit if—
 
   - **(a)** he or she has moved from his or her parents' home in order to better his or her educational prospects; and
 
   - **(b)** there is no breakdown in his or her relationship with his or her parents.
 
-- **(2)** A person
+- **(2)** A person—
 
   - **(a)** entitled to receive an independent youth benefit; and
 
-  - **(b)** enrolled in a full-time course of secondary instruction during the year in which he or she turns 18 years
+  - **(b)** enrolled in a full-time course of secondary instruction during the year in which he or she turns 18 years—
 
   continues to be entitled to receive the benefit until 31 December of the year in which he or she turns 18 years.
 
-- **(3)** In this section, **parents**
+- **(3)** In this section, **parents**—
 
   - **(a)** means the parents or guardian or other person who had the care of the person most recently before he or she turned 16 years; but
 

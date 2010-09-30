@@ -1,6 +1,6 @@
 # Section 61I: Areas for accommodation supplement purposes may be altered by Order in Council
 
-- **(1)** The Governor-General may by Order in Council, amend the definitions of the terms *Area 1*, *Area 2*, and *Area 3*
+- **(1)** The Governor-General may by Order in Council, amend the definitions of the terms *Area 1*, *Area 2*, and *Area 3* —
 
   - **(a)** by adding to any 1 of those definitions any urban area, urban zone, or area unit of New Zealand (as those terms are from time to time defined by the Government Statistician) that is in *Area 4* ; or
 

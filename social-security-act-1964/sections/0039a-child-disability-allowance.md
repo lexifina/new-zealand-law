@@ -1,14 +1,14 @@
 # Section 39A: Child disability allowance
 
-- **(1)** For the purposes of this section and of sections 39B to 39F, **child with a serious disability** means a dependent child who
+- **(1)** For the purposes of this section and of sections 39B to 39F, **child with a serious disability** means a dependent child who—
 
   - **(a)** has a physical or mental disability;
 
   - **(b)** because of that disability needs constant care and attention; and
 
-  - **(c)** is likely to need such care and attention permanently or for a period exceeding 12 months.
+  - **(c)** is likely to need such care and attention permanently or for a period exceeding 12 months.
 
-- **(2)** in determining for the purposes of subsection (1)(b) whether a child with a serious disability needs constant care and attention the chief executive shall consider whether the child requires
+- **(2)** in determining for the purposes of subsection (1)(b) whether a child with a serious disability needs constant care and attention the chief executive shall consider whether the child requires—
 
   - **(a)** from another person, frequent attention in connection with his bodily functions; or
 
@@ -16,7 +16,7 @@
 
   - **(c)** regular supervision from another person in order to avoid substantial danger to himself or others.
 
-- **(3)** Subject to the provisions of this section and of sections 39B to 39E, the chief executive may grant a child disability allowance in respect of a child with a serious disability being cared for
+- **(3)** Subject to the provisions of this section and of sections 39B to 39E, the chief executive may grant a child disability allowance in respect of a child with a serious disability being cared for—
 
   - **(a)** in a private home that is the residence of the person caring for that child; or
 

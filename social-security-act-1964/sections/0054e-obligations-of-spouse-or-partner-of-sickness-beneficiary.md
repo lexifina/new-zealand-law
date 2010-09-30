@@ -1,8 +1,8 @@
 # Section 54E: Obligations of spouse or partner of sickness beneficiary
 
-From the time that payment of the sickness benefit commences, the spouse or partner of a person granted a sickness benefit at a work-test married rate
+From the time that payment of the sickness benefit commences, the spouse or partner of a person granted a sickness benefit at a work-test married rate—
 
-- **(a)** must comply with
+- **(a)** must comply with—
 
   - **(i)** a requirement under section 60Q; and
 

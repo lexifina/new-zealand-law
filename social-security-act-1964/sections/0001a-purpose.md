@@ -1,8 +1,8 @@
 # Section 1A: Purpose
 
-The purpose of this Act is
+The purpose of this Act is—
 
-- **(a)** to enable the provision of financial and other support as appropriate
+- **(a)** to enable the provision of financial and other support as appropriate—
 
   - **(i)** to help people to support themselves and their dependants while not in paid employment; and
 
@@ -12,7 +12,7 @@ The purpose of this Act is
 
 - **(b)** to enable in certain circumstances the provision of financial support to people to help alleviate hardship:
 
-- **(c)** to ensure that the financial support referred to in paragraphs (a) and (b) is provided to people taking into account
+- **(c)** to ensure that the financial support referred to in paragraphs (a) and (b) is provided to people taking into account—
 
   - **(i)** that where appropriate they should use the resources available to them before seeking financial support under this Act; and
 

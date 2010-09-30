@@ -1,6 +1,6 @@
 # Section 86F: Offences in relation to deduction notices
 
-Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $2,000 who
+Every person commits an offence and shall be liable on summary conviction to a fine not exceeding $2,000 who—
 
 - **(a)** fails to make any deduction required by a deduction notice; or
 

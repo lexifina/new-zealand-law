@@ -1,6 +1,6 @@
 # Section 28: Orphans' benefits
 
-A person who is a principal caregiver in respect of a dependent child shall be entitled to receive an orphan's benefit in respect of that child if
+A person who is a principal caregiver in respect of a dependent child shall be entitled to receive an orphan's benefit in respect of that child if—
 
 - **(a)** each of the child's natural or adoptive parents is dead, or cannot be found, or suffers a serious long-term disablement which renders him or her unable to care for the child; and
 
@@ -8,11 +8,11 @@ A person who is a principal caregiver in respect of a dependent child shall be e
 
 - **(c)** the applicant is aged 18 years or over; and
 
-- **(d)** either
+- **(d)** either—
 
   - **(i)** the child is both resident and present in New Zealand; or
 
-  - **(ii)** the applicant has been both resident and present in New Zealand for a continuous period of 12 months at any time.
+  - **(ii)** the applicant has been both resident and present in New Zealand for a continuous period of 12 months at any time.
 
 ## History
 

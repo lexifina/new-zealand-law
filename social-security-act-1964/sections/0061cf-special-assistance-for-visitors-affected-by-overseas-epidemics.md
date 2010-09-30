@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may, in respect of any period for which an overseas epidemic management notice is in force, by notice in the *Gazette* establish programmes of special assistance for visitors to New Zealand prevented or hindered from returning promptly to places stated in the notice by the outbreak outside New Zealand of the disease stated in the notice.
 
-- **(2)** The notice must state
+- **(2)** The notice must state—
 
   - **(a)** the criteria by which it is to be determined which people are given assistance; and
 

@@ -1,8 +1,8 @@
 # Section 126A: Information on beneficiaries and former beneficiaries may be disclosed to Department for Courts for fines enforcement purposes
 
-- **(1)** In this section, unless the context otherwise requires,
+- **(1)** In this section, unless the context otherwise requires,—
 
-  **beneficiary** means a person who has been granted a benefit; and includes a person in respect of whom a benefit or part of a benefit has been granted; and also includes
+  **beneficiary** means a person who has been granted a benefit; and includes a person in respect of whom a benefit or part of a benefit has been granted; and also includes—
 
   - **(a)** a person who was formerly in receipt of a benefit:
 
@@ -10,13 +10,13 @@
 
   - **(c)** a person from whom any maintenance payment to which section 259(1) of the Child Support Act 1991 applies may be recovered
 
-  **benefit** has the meaning given to it in section 3(1); except that the term also includes
+  **benefit** has the meaning given to it in section 3(1); except that the term also includes—
 
   - **(a)** a lump sum payable under section 61DB or section 61DC or section 61DD:
 
   - **(b)** any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section 124(1)(d):
 
-  **fine** means
+  **fine** means—
 
   - **(a)** a fine within the meaning of Part 3 of the Summary Proceedings Act 1957, or an amount of reparation as defined in section 145D of the Sentencing Act 2002:
 
@@ -39,9 +39,9 @@
 - Section 126A: inserted, on 3 September 1996, by section 2 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 - Section 126A(3): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Sections126A: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Fine: paragraph (a) of this definition: amended, on 9 October 2006, by section 37(1) Summary Proceedings Amendment Act 2006 (2006 No 13) by adding the words , or an amount of reparation as defined in section 145D of the Sentencing Act 2002.
-- Sections126A(1)*fine* paragraph (ab): inserted, on 9 October 2006, by 3section 7(2) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 126A(1) *fine* paragraph (c): added, on 1July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 126A(1)*fine* paragraph (a): amended, on 9 October 2006, by section 37(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Sections126A(1)*fine* paragraph (ab): inserted, on 9 October 2006, by section 37(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 126A(1) *fine* paragraph (c): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 - Section 126A(1) *chief executive*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - 
 - Section 126A(3): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

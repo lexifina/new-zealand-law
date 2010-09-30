@@ -1,8 +1,8 @@
 # Section 86J: Notices
 
-- **(1)** Every notice given to any person under this Act may be given by delivering it to that person
+- **(1)** Every notice given to any person under this Act may be given by delivering it to that person—
 
-  - **(a)** in the case of a natural person (other than an officer or employee in the service of the Crown in his or her official capacity)
+  - **(a)** in the case of a natural person (other than an officer or employee in the service of the Crown in his or her official capacity)—
 
     - **(i)** personally; or
 
@@ -10,7 +10,7 @@
 
     - **(iii)** by posting it in a letter addressed to that person at that place of residence or business or at that address:
 
-  - **(b)** in the case of any other person, including an officer or employee in the service of the Crown in his or her official capacity,
+  - **(b)** in the case of any other person, including an officer or employee in the service of the Crown in his or her official capacity,—
 
     - **(i)** where applicable, personally; or
 

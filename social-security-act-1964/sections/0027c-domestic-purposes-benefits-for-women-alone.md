@@ -1,6 +1,6 @@
 # Section 27C: Domestic purposes benefits for women alone
 
-- **(1)** In this section
+- **(1)** In this section—
 
   **marriage** includes a relationship in the nature of marriage although the 2 parties to the relationship are not legally married
 
@@ -22,15 +22,15 @@
 
   **woman alone** means a woman who has never been married, in a civil union, or in a de facto relationship, or who has lost the support of her spouse or partner.
 
-- **(2)** The Minister may from time to time, by notice in the *Gazette*, amend the definition of the term **relative** in subsection (1) by
+- **(2)** The Minister may from time to time, by notice in the *Gazette*, amend the definition of the term **relative** in subsection (1) by—
 
   - **(a)** inserting any other class of relative:
 
-  - **(b)** omitting any class of relative
+  - **(b)** omitting any class of relative—
 
   and every such notice shall have effect according to its tenor.
 
-- **(3)** Subject to the provisions of this Act, a woman alone with no dependent children shall be entitled to receive a domestic purposes benefit if
+- **(3)** Subject to the provisions of this Act, a woman alone with no dependent children shall be entitled to receive a domestic purposes benefit if—
 
   - **(a)** she has had the care and control of one or more dependent children for not less than 15 years and ceased to have the care and control of such child or children after she had attained the age of 50 years; or
 
@@ -40,7 +40,7 @@
 
   - **(d)** she had the responsibility for the full-time care and attention of an incapacitated relative for not less than 5 years and ceased to have responsibility for the said relative after she had attained the age of 50 years.
 
-- **(4)** A woman who receives a benefit under this section must
+- **(4)** A woman who receives a benefit under this section must—
 
   - **(a)** comply with a requirement under 6section 0Q:
 

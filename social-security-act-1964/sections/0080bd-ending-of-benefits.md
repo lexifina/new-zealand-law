@@ -1,6 +1,6 @@
 # Section 80BD: Ending of benefits
 
-- **(1)** Every benefit shall end on a date the chief executive sets, to be
+- **(1)** Every benefit shall end on a date the chief executive sets, to be—
 
   - **(a)** a date no earlier than the pay day before the date on which entitlement to the benefit ceased; and
 
@@ -10,17 +10,17 @@
 
 - **(3)** Subsection (4) applies to a person receiving New Zealand superannuation, a veteran's pension, a widow's, domestic purposes, invalid's, or independent youth benefit, or an unemployment benefit or a sickness benefit, or a related emergency benefit.
 
-- **(4)** If a person referred to in subsection (3) dies, the benefit ends 4 weeks following the death if
+- **(4)** If a person referred to in subsection (3) dies, the benefit ends 4 weeks following the death if—
 
   - **(a)** the person leaves a spouse or partner or a child; and
 
   - **(b)** the spouse or partner or child are not entitled to a lump sum payment under section 56 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 444 of the Accident Insurance Act 1998 or section 382 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
-- **(5)** In all other cases
+- **(5)** In all other cases—
 
   - **(a)**
 
-  - **(b)** every benefit ends
+  - **(b)** every benefit ends—
 
     - **(i)** on the date of the beneficiary's death; or
 
@@ -30,7 +30,7 @@
 
 - **(6A)** A domestic purposes benefit under section 27G or a rate of that benefit ends 8 weeks after the beneficiary stops caring for the sick or infirm person concerned if the beneficiary stops caring for the sick or infirm person because the person dies, or is admitted to hospital, or enters residential care.
 
-- **(7)** An orphan's benefit or unsupported child's benefit ends
+- **(7)** An orphan's benefit or unsupported child's benefit ends—
 
   - **(a)** on the date the child ceases to be entitled to the benefit; or
 

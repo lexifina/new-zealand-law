@@ -1,6 +1,6 @@
 # Section 105C: Department to explain to beneficiaries their rights and obligations
 
-The chief executive must take reasonable and appropriate steps to make every work-tested beneficiary aware, before he or she signs a job seeker agreement, of
+The chief executive must take reasonable and appropriate steps to make every work-tested beneficiary aware, before he or she signs a job seeker agreement, of—
 
 - **(a)** his or her obligations arising from payment of a work-tested benefit; and
 

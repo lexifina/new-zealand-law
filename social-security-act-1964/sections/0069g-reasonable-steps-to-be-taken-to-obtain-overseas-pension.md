@@ -1,12 +1,12 @@
 # Section 69G: Reasonable steps to be taken to obtain overseas pension
 
-- **(1)** Every applicant for a benefit under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001 shall provide to the chief executive information establishing, to the satisfaction of the chief executive,
+- **(1)** Every applicant for a benefit under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001 shall provide to the chief executive information establishing, to the satisfaction of the chief executive,—
 
   - **(a)** that the applicant and the spouse or partner of the applicant have taken all reasonable steps to obtain any overseas pension to which either or both of them may be entitled or that may be granted to either or both of them; and
 
   - **(b)** that the applicant has taken all reasonable steps to obtain any overseas pension to which any dependant of the applicant may be entitled or that may be granted to any dependant of the applicant.
 
-- **(2)** The chief executive may give to
+- **(2)** The chief executive may give to—
 
   - **(a)** an applicant for a benefit under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001; or
 
@@ -14,27 +14,27 @@
 
   - **(c)** the spouse or partner of an applicant for a benefit under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001; or
 
-  - **(d)** the spouse or partner of a beneficiary under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001
+  - **(d)** the spouse or partner of a beneficiary under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001—
 
   a written notice requiring that person to take all reasonable steps, within a period specified by the chief executive, to obtain any overseas pension to which that person may be entitled or that may be granted to that person.
 
-- **(3)** The chief executive may give to
+- **(3)** The chief executive may give to—
 
   - **(a)** an applicant for a benefit under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001; or
 
-  - **(b)** a beneficiary under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001
+  - **(b)** a beneficiary under this Act or under the Social Welfare (Transitional Provisions) Act 1990 or under Part 6 of the War Pensions Act 1954 or under the New Zealand Superannuation and Retirement Income Act 2001—
 
   a written notice requiring that person to take all reasonable steps, within a period specified by the chief executive, to obtain any overseas pension to which any dependant of that person may be entitled or that may be granted to any dependant of that person.
 
-- **(4)** Where a person does not comply with a notice given by the chief executive under subsection (2) or subsection (3), the chief executive may
+- **(4)** Where a person does not comply with a notice given by the chief executive under subsection (2) or subsection (3), the chief executive may—
 
   - **(a)** refuse to grant the benefit applied for by the applicant:
 
-  - **(b)** suspend, from such date as the chief executive determines, the benefit granted to the beneficiary until either
+  - **(b)** suspend, from such date as the chief executive determines, the benefit granted to the beneficiary until either—
 
     - **(i)** the beneficiary provides information establishing, to the satisfaction of the chief executive, that the beneficiary and the spouse or partner of the beneficiary have taken all reasonable steps to obtain any overseas pension to which either or both of them may be entitled or that may be granted to either or both of them or, as the case requires, that the beneficiary has taken all reasonable steps to obtain any overseas pension to which any dependant of the beneficiary may be entitled or that may be granted to any dependant of the beneficiary; or
 
-    - **(ii)** the benefit is terminated under subsection (5),
+    - **(ii)** the benefit is terminated under subsection (5),—
 
     whichever occurs first.
 

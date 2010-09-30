@@ -1,6 +1,6 @@
 # Section 121: Effect of sanctions on benefit of sole parent
 
-Where under section 60H or section 117 the payment of a benefit of a person who is a sole parent is to be suspended or cancelled,
+Where under section 60H or section 117 the payment of a benefit of a person who is a sole parent is to be suspended or cancelled,—
 
 - **(a)** the suspension or cancellation applies only to 50% of the applicable rate of the benefit before any abatement on account of income; and
 

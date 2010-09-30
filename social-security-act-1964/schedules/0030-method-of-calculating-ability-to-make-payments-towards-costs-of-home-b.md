@@ -4,7 +4,7 @@
 
 ## 1
 
-In this Schedule, **specified outgoings**, in relation to any person, means the annual total of
+In this Schedule, **specified outgoings**, in relation to any person, means the annual total of—
 
 - **(a)** The maximum rate for the time being of an invalid's benefit that would be payable to the person if he or she was qualified to receive such a benefit:
 

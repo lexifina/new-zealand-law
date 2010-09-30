@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to the spouse or partner of a person granted an invalid's benefit at a work-test married rate.
 
-- **(2)** A person to whom this section applies
+- **(2)** A person to whom this section applies—
 
-  - **(a)** must comply with
+  - **(a)** must comply with—
 
     - **(i)** a requirement under section 60Q; and
 

@@ -1,6 +1,6 @@
 # Section 101: Purpose of sections 102 to 123D
 
-The purpose of sections 102 to 123D is
+The purpose of sections 102 to 123D is—
 
 - **(a)** to ensure that work-tested beneficiaries maintain an unrelenting focus on entering, or returning to, employment:
 
@@ -12,4 +12,4 @@ The purpose of sections 102 to 123D is
 
 ## History
 
-- Section 101: substituted, on 27September 2010, by section19 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 101: substituted, on 27 September 2010, by section 19 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

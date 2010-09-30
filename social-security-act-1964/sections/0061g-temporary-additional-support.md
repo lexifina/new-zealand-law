@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of temporary additional support is to provide temporary financial assistance within the prescribed limits as a last resort to alleviate the financial hardship of people whose essential costs cannot be met from their chargeable income and other resources, while ensuring that people seeking or granted that assistance take reasonable steps to reduce their costs or increase their chargeable incomes.
 
-- **(2)** An applicant is eligible for temporary additional support if
+- **(2)** An applicant is eligible for temporary additional support if—
 
   - **(a)** his or her chargeable income is less than his or her essential costs; and
 
@@ -10,19 +10,19 @@
 
   - **(c)** he or she meets any prescribed criteria and any other requirements set out in regulations made under section 132AB.
 
-- **(3)** Temporary additional support granted to an applicant in accordance with this section and regulations made under section 132AB must be granted
+- **(3)** Temporary additional support granted to an applicant in accordance with this section and regulations made under section 132AB must be granted—
 
   - **(a)** in the prescribed amount; and
 
   - **(b)** for the prescribed period.
 
-- **(4)** Despite subsection (2), temporary additional support must not be granted in respect of the costs of residential care services supplied to a person who has a psychiatric, intellectual, physical, or sensory disability if
+- **(4)** Despite subsection (2), temporary additional support must not be granted in respect of the costs of residential care services supplied to a person who has a psychiatric, intellectual, physical, or sensory disability if—
 
   - **(a)** the person's accommodation costs (as that term is defined in section 61E(1)) are wholly or partly funded under the New Zealand Public Health and Disability Act 2000; or
 
   - **(b)** the person's care (other than care in his or her own home) is wholly or partly funded under the New Zealand Public Health and Disability Act 2000.
 
-- **(5)** Subsection (6) applies in respect of an applicant for temporary additional support if the chief executive is satisfied, at any time after that applicant has applied for temporary additional support or while he or she is receiving that support, that
+- **(5)** Subsection (6) applies in respect of an applicant for temporary additional support if the chief executive is satisfied, at any time after that applicant has applied for temporary additional support or while he or she is receiving that support, that—
 
   - **(a)** the applicant or the applicant's spouse has arranged, or rearranged, his or her financial affairs in order to qualify for temporary additional support; or
 
@@ -30,7 +30,7 @@
 
   - **(c)** the applicant or the applicant's spouse has failed to take all necessary steps to obtain any assistance towards his or her essential costs from any other source from which he or she may be entitled to assistance.
 
-- **(6)** If this subsection applies, the chief executive may
+- **(6)** If this subsection applies, the chief executive may—
 
   - **(a)** refuse to grant temporary additional support; or
 
@@ -40,7 +40,7 @@
 
   - **(d)** terminate any temporary additional support already granted.
 
-- **(7)** In this section and section 132AB
+- **(7)** In this section and section 132AB—
 
   **allowable costs** has the meaning prescribed in regulations made under section 132AB; but does not include standard costs
 

@@ -1,6 +1,6 @@
 # Section 29: Unsupported child's benefit
 
-A person who is a principal caregiver in respect of a dependent child shall be entitled to receive an unsupported child's benefit in respect of the child if
+A person who is a principal caregiver in respect of a dependent child shall be entitled to receive an unsupported child's benefit in respect of the child if—
 
 - **(a)** that person is not the natural parent, adoptive parent, or step-parent of the child; and
 
@@ -10,11 +10,11 @@ A person who is a principal caregiver in respect of a dependent child shall be e
 
 - **(d)** the applicant is aged 18 years or over; and
 
-- **(e)** either
+- **(e)** either—
 
   - **(i)** the child is both resident and present in New Zealand; or
 
-  - **(ii)** the applicant has been both resident and present in New Zealand for a continuous period of 12 months at any time.
+  - **(ii)** the applicant has been both resident and present in New Zealand for a continuous period of 12 months at any time.
 
 ## History
 

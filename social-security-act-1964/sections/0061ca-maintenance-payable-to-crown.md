@@ -1,6 +1,6 @@
 # Section 61CA: Maintenance payable to Crown
 
-- **(1)** In this section,
+- **(1)** In this section,—
 
   **beneficiary** means a person who was granted the benefit in respect of which a maintenance debt was incurred
 
@@ -10,7 +10,7 @@
 
   **maintenance order** has the same meaning as it had in section 2 of the Family Proceedings Act 1980 immediately before the amendment of that definition by the Family Proceedings Amendment Act 1991.
 
-- **(2)** In respect of any maintenance debt
+- **(2)** In respect of any maintenance debt—
 
   - **(a)** the chief executive shall, for the purposes of the Family Proceedings Act 1980 or any other enactment, be deemed to be the person to whom and for whose benefit the money is payable pursuant to the maintenance order, and may take any proceedings accordingly:
 

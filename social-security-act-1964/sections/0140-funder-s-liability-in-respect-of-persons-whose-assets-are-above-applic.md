@@ -1,6 +1,6 @@
 # Section 140: Funder's liability in respect of persons whose assets are above applicable asset threshold or who have not been means assessed
 
-- **(1)** This section applies to
+- **(1)** This section applies to—
 
   - **(a)** a resident assessed as requiring care who has been means assessed and found to have assets above the applicable asset threshold; and
 
@@ -8,7 +8,7 @@
 
 - **(2)** If the cost of contracted care services provided to a person to whom this section applies exceeds the maximum contribution, the funder must pay the difference between the maximum contribution and the cost of contracted care services provided to the person.
 
-- **(3)** The funder's liability under subsection (2) arises on the later of
+- **(3)** The funder's liability under subsection (2) arises on the later of—
 
   - **(a)** the date on which the person is needs assessed as requiring long-term residential care in a hospital or rest home indefinitely; or
 

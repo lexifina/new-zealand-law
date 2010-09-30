@@ -1,6 +1,6 @@
 # Section 60T: Department must explain rights and obligations in relation to employment plans
 
-The chief executive must take reasonable and appropriate steps to make every beneficiary aware, before the beneficiary signs an employment plan, of
+The chief executive must take reasonable and appropriate steps to make every beneficiary aware, before the beneficiary signs an employment plan, of—
 
 - **(a)** the beneficiary's obligations that arise from payment of a benefit and the beneficiary's right to assistance to develop or review an employment plan; and
 
@@ -15,10 +15,10 @@ The chief executive must take reasonable and appropriate steps to make every ben
 ## History
 
 - Section 60T: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 60T heading: amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 60T: amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 60T(a): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 60T(b): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 60T(c): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 60T(d): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 60T(e): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60T heading: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60T: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60T(a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60T(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60T(c): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60T(d): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60T(e): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

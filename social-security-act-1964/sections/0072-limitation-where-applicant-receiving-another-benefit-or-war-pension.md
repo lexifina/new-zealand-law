@@ -1,10 +1,10 @@
 # Section 72: Limitation where applicant receiving another benefit or war pension
 
-Notwithstanding anything to the contrary in this Act,
+Notwithstanding anything to the contrary in this Act,—
 
 - **(a)** no person is entitled to receive more than 1 benefit in his or her own right, except as provided in sections 39D, 61EA,, 61G, 61GA, and 69C, and section 23 of the Social Security (Working for Families) Amendment Act 2004:
 
-- **(b)** no person who is granted a pension or allowance under the War Pensions Act 1954 or in respect of whom such a pension or allowance is payable, other than
+- **(b)** no person who is granted a pension or allowance under the War Pensions Act 1954 or in respect of whom such a pension or allowance is payable, other than—
 
   - **(i)** a pension or allowance granted to that person by reason of his own disablement; or
 
@@ -12,7 +12,7 @@ Notwithstanding anything to the contrary in this Act,
 
   - **(ii)** a pension or a mother's allowance granted to that person as the widow of a deceased member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine; or
 
-  - **(iii)** an allowance in respect of services rendered as an attendant on a disabled member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine,
+  - **(iii)** an allowance in respect of services rendered as an attendant on a disabled member of the New Zealand or any other Commonwealth forces or of the Emergency Reserve Corps or of the New Zealand mercantile marine,—
 
   shall be granted any benefit:
 
@@ -26,7 +26,7 @@ Notwithstanding anything to the contrary in this Act,
 
 - Section 72: amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19) .
 - Section 72(a): substituted, on 3 June 1998, by section 7 of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 72(a): amended, on 7July 2010, by section 9 of the Social Security Amendment Act (No2)2010 (2010 No85).
+- Section 72(a): amended, on 7 July 2010, by section 9 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 72(a): amended, on 17 November 2000, by section 7(1)of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 72(b)(i): amended, on 1 April 1990, by section 14(11)(a) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 72(b)(ia): inserted, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).

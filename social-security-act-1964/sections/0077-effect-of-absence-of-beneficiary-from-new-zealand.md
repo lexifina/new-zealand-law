@@ -4,7 +4,7 @@
 
 - **(2)** A benefit (other than an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or an independent youth benefit) that would otherwise be payable to a beneficiary shall be payable in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied that the absence does not affect the beneficiary's eligibility for the benefit.
 
-- **(3)** The chief executive may, in the chief executive's discretion, pay an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or an independent youth benefit that would otherwise be payable to a beneficiary in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied
+- **(3)** The chief executive may, in the chief executive's discretion, pay an unemployment benefit or a sickness benefit, an emergency benefit, or an invalid's benefit, for a work-tested beneficiary, or an independent youth benefit that would otherwise be payable to a beneficiary in respect of the first 4 weeks of any absence from New Zealand if the chief executive is satisfied—
 
   - **(a)** that the requirements set out in subsection (2) have been met; or
 
@@ -12,11 +12,11 @@
 
 - **(3A)** The chief executive may, in the chief executive's discretion, pay an invalid's benefit for a period (not exceeding 6 weeks) in which a beneficiary (not being a work-tested spouse or partner of an invalid's beneficiary) is absent from New Zealand, where the chief executive is satisfied that the beneficiary would, but for his or her absence from New Zealand, continue to be eligible for the invalid's benefit.
 
-- **(4)** The chief executive may, in the chief executive's discretion, pay a benefit to any person who would otherwise be entitled to receive it, but who is absent from New Zealand for any period or periods not exceeding 2 years in total because
+- **(4)** The chief executive may, in the chief executive's discretion, pay a benefit to any person who would otherwise be entitled to receive it, but who is absent from New Zealand for any period or periods not exceeding 2 years in total because—
 
   - **(a)** that person or his or her spouse or partner, dependent child, or sibling is receiving medical treatment overseas for which the Ministry of Health is granting assistance; or
 
-  - **(b)** the person is in receipt of an invalid's benefit granted on the grounds of his or her sickness, injury, disability, or total blindness, and is absent from New Zealand in order to receive vocational training or disability assistance-dog training; and the chief executive is satisfied that
+  - **(b)** the person is in receipt of an invalid's benefit granted on the grounds of his or her sickness, injury, disability, or total blindness, and is absent from New Zealand in order to receive vocational training or disability assistance-dog training; and the chief executive is satisfied that—
 
     - **(i)** the training is an activity, or is linked to a goal, included in the person's employment plan; and
 
@@ -50,4 +50,4 @@
 - Section 77(3A): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21) .
 - Section 77(4)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 77(4)(b): substituted, on 24 September 2007, by section 35 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 77(4)(b)(i): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 77(4)(b)(i): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

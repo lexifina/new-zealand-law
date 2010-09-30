@@ -1,12 +1,12 @@
 # Section 60H: Voluntary unemployment or loss of employment through misconduct, etc
 
-- **(1)** In this section, unless the context otherwise requires,
+- **(1)** In this section, unless the context otherwise requires,—
 
   **benefit** means a work-tested benefit
 
-  **employment** means,
+  **employment** means,—
 
-  - **(a)** in the case of an applicant for a work-tested benefit,
+  - **(a)** in the case of an applicant for a work-tested benefit,—
 
     - **(i)** full-time employment; or
 
@@ -20,7 +20,7 @@
 
   **unemployed** means resigning from or otherwise leaving employment, other than by dismissal.
 
-- **(2)** This section applies to a person who is
+- **(2)** This section applies to a person who is—
 
   - **(a)** a person who is an applicant for a benefit if, on the grant of the benefit, he or she would be a work-tested beneficiary; or
 
@@ -28,7 +28,7 @@
 
   - **(c)** a work-tested beneficiary.
 
-- **(3)** This section applies if the chief executive is satisfied that a person referred to in subsection (2)
+- **(3)** This section applies if the chief executive is satisfied that a person referred to in subsection (2)—
 
   - **(a)** has voluntarily become unemployed without good and sufficient reason; or
 
@@ -38,7 +38,7 @@
 
   - **(d)** has ceased to be part of a scheme by reason of any misconduct.
 
-- **(4)** If this section applies, the chief executive must cancel the benefit (if granted), and the person is not entitled to the cancelled benefit or a work-tested benefit during the period of 13 weeks commencing on
+- **(4)** If this section applies, the chief executive must cancel the benefit (if granted), and the person is not entitled to the cancelled benefit or a work-tested benefit during the period of 13 weeks commencing on—
 
   - **(a)** the date the person's employment ceased; or
 
@@ -46,11 +46,11 @@
 
 - **(5)** Subsection (4) is subject to subsection (6) and to sections 120, 121, 123, 123A, and 123B.
 
-- **(6)** If this section applies because of misconduct
+- **(6)** If this section applies because of misconduct—
 
   - **(a)** the chief executive may, in his or her discretion, decide not to apply subsection (4) of this section to the person; or
 
-  - **(b)** the chief executive may pay the benefit, or the benefit without the reduction, on the condition that the person will repay the amount to which he or she would not be entitled but for this paragraph, if
+  - **(b)** the chief executive may pay the benefit, or the benefit without the reduction, on the condition that the person will repay the amount to which he or she would not be entitled but for this paragraph, if—
 
     - **(i)** a Court, person, or body authorised by law to determine the matter determines the misconduct to be proved; and
 
@@ -68,5 +68,5 @@
 - Section 60H(2): substituted, on 1 October 1998, by section 29(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60H(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 60H(4) and (5): substituted, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Section 60H(5): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60H(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60H(7): amended, on 26 September 2002, by section 10 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

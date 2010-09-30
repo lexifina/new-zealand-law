@@ -1,6 +1,6 @@
 # Section 12J: Right of appeal
 
-- **(1)** Any applicant or beneficiary affected may appeal to the Appeal Authority against any decision or determination of the chief executive under
+- **(1)** Any applicant or beneficiary affected may appeal to the Appeal Authority against any decision or determination of the chief executive under—
 
   - **(a)** any of the provisions of Part 1, Part 2, or Part 4; or
 
@@ -12,11 +12,11 @@
 
   - **(d)** the Family Benefits (Home Ownership) Act 1964; or
 
-  - **(e)** any regulations in force under section 132A or section 155
+  - **(e)** any regulations in force under section 132A or section 155—
 
   that has been confirmed or varied by a benefits review committee under section 10A, or that was made by the chief executive other than pursuant to a delegation.
 
-- **(1A)** An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision
+- **(1A)** An applicant or beneficiary or other person may appeal to the Appeal Authority against a decision—
 
   - **(a)** that was made in relation to that person by the chief executive under the power conferred by section 19D(1)(a) of the Social Welfare (Transitional Provisions) Act 1990; and
 
@@ -24,7 +24,7 @@
 
 - **(1B)** Subsection (1) applies to a person in respect of whom a decision or determination is made under Part 4 or under regulations made under section 155 as if the person were a beneficiary.
 
-- **(2)** The Appeal Authority shall not have the authority to hear and determine any appeal on medical grounds or on grounds relating to incapacity, or capacity for work against any decision or determination of the chief executive in respect of
+- **(2)** The Appeal Authority shall not have the authority to hear and determine any appeal on medical grounds or on grounds relating to incapacity, or capacity for work against any decision or determination of the chief executive in respect of—
 
   - **(a)** an invalid's benefit; or
 
@@ -44,7 +44,7 @@
 
 - Section 12J: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 12J(1): substituted, on 17 September 1997, by section 6(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 12J(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12J(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12J(1)(a): amended, on 1 October 1998, by section 19(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(1)(a): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 12J(1)(c): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
@@ -65,4 +65,4 @@
 - Section 12J(2)(e): substituted, on 1 October 1998, by section 19(2)(b) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(2)(e): amended, on 1 July 2001, by section 15(1)(a) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 12J(3): repealed, on 8 March 2001, by section 4(2) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 12J(4): repealed, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 12J(4): repealed, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

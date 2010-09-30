@@ -1,16 +1,16 @@
 # Section 27BA: Split custody
 
-- **(1)** If the parents of 2 or more dependent children
+- **(1)** If the parents of 2 or more dependent children—
 
   - **(a)** are living apart; and
 
   - **(b)** each parent is the principal caregiver of 1 or more of the children; and
 
-  - **(c)** both parents are otherwise entitled to a domestic purposes benefit
+  - **(c)** both parents are otherwise entitled to a domestic purposes benefit—
 
   only 1 parent shall be entitled to a domestic purposes benefit in respect of the children.
 
-- **(2)** The parent entitled to a domestic purposes benefit under subsection (1) shall be
+- **(2)** The parent entitled to a domestic purposes benefit under subsection (1) shall be—
 
   - **(a)** the parent already receiving a domestic purposes benefit in respect of any of the children; or
 
@@ -22,7 +22,7 @@
 
 - **(4)** This section shall apply only to a person who applies for a domestic purposes benefit on or after 1 October 1991, or where the Department was not notified before 1 October 1991 that each parent was the principal caregiver in respect of 1 or more of the children.
 
-- **(5)** In this section, **child** means a dependent child of the parents
+- **(5)** In this section, **child** means a dependent child of the parents—
 
   - **(a)** born of their relationship; or
 

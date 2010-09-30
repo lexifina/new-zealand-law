@@ -6,7 +6,7 @@
 
 - **(2A)** Where, in relation to the rate of any benefit or additional benefit, reference is made in this Act or in any Schedule to this Act or in the Social Welfare (Transitional Provisions) Act 1990 or Part 6 of the War Pensions Act 1954 or in the New Zealand Superannuation and Retirement Income Act 2001 to the weekly income of a person, such income shall, unless the context otherwise requires, be determined by dividing the person's total income over the appropriate number of weeks specified in regulations made under this Act (not exceeding 52 weeks) by the number of weeks in that period.
 
-- **(2B)** For the purposes of determining a person's weekly income under subsection (2A), the chief executive may determine the period or periods to which any income relates, having regard to
+- **(2B)** For the purposes of determining a person's weekly income under subsection (2A), the chief executive may determine the period or periods to which any income relates, having regard to—
 
   - **(a)** the extent to which it was earned in that period or those periods; or
 

@@ -1,6 +1,6 @@
 # Section 80BB: Delayed redundancy and retirement payments
 
-- **(1)** This section applies to a person who has applied for a benefit to which section 80(2) or (12) applies if
+- **(1)** This section applies to a person who has applied for a benefit to which section 80(2) or (12) applies if—
 
   - **(a)** the person is entitled to receive a redundancy payment or a retirement payment; and
 
@@ -10,7 +10,7 @@
 
 - **(3)** Subsection (4) applies if the person subsequently receives the whole or any part of the redundancy payment or retirement payment within 52 weeks after the date the person's employment ceased.
 
-- **(4)** The chief executive may recover from the person, under section 86(1), any payment of the benefit
+- **(4)** The chief executive may recover from the person, under section 86(1), any payment of the benefit—
 
   - **(a)** which the person has received; and
 

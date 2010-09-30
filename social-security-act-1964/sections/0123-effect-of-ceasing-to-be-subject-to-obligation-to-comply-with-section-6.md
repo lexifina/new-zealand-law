@@ -1,10 +1,10 @@
 # Section 123: Effect of ceasing to be subject to obligation to comply with section 60HA or obligations under section 60GAB or work test
 
-- **(1)** This section applies to a person
+- **(1)** This section applies to a person—
 
   - **(a)** whose benefit has been suspended, or who is not entitled to a benefit for 13 weeks, under section 60H or section 117; and
 
-  - **(b)** who either
+  - **(b)** who either—
 
     - **(i)** ceases to be a work-tested beneficiary (other than because of the imposition of that suspension or 13-week period); or
 
@@ -12,7 +12,7 @@
 
     - **(ii)** obtains, under section 105, an exemption from the work test or an exemption from complying with section 60HA.
 
-- **(2)** From the date the chief executive decides he or she is satisfied this section applies to a person,
+- **(2)** From the date the chief executive decides he or she is satisfied this section applies to a person,—
 
   - **(a)** the period of suspension of the benefit ends; or
 

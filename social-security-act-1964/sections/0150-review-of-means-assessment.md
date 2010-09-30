@@ -6,7 +6,7 @@
 
   - **(b)** the chief executive has reason to believe that there was a mistake in the earlier assessment, whether as a result of wrong information being supplied or otherwise:
 
-  - **(c)** in the case of a person who has a spouse or partner, the circumstances of the person have changed as a result of
+  - **(c)** in the case of a person who has a spouse or partner, the circumstances of the person have changed as a result of—
 
     - **(i)** the spouse or partner becoming a resident assessed as requiring care; or
 
@@ -16,7 +16,7 @@
 
 - **(2)** In the case only of a person who has been means assessed and been found to have assets above the applicable threshold, the chief executive may review the person's means assessment at any time if the chief executive considers that the person's assets have fallen, or are about to fall, to a level where they are equal to or less than the applicable asset threshold.
 
-- **(2A)** In the case only of a person who has been means assessed and been found to have assets equal to or less than the applicable asset threshold, the chief executive
+- **(2A)** In the case only of a person who has been means assessed and been found to have assets equal to or less than the applicable asset threshold, the chief executive—
 
   - **(a)** may review the person's means assessment annually; and
 
@@ -26,7 +26,7 @@
 
 - **(4)** A review must review the person's means assessment as to assets and, if necessary, the person's means assessment as to income unless subsection (4A) applies.
 
-- **(4A)** A review must review the person's means assessment as to income only (and not the person's means assessment as to assets) if the review is conducted under
+- **(4A)** A review must review the person's means assessment as to income only (and not the person's means assessment as to assets) if the review is conducted under—
 
   - **(a)** subsection (1)(a) and the person has been means assessed and found to have assets equal to or less than the applicable asset threshold; or
 
@@ -41,5 +41,5 @@
 - Section 150: inserted , on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 150(2A): inserted, on 22 November 2006, by section 16(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 150(3): amended, on 22 November 2006, by section 16(2) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Section 150(4): substituted, on 22 November 2006, by section 16(3) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 150(4): substituted, on 22 November 2006, by section 16(3) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 150(4A): inserted, on 22 November 2006, by section 16(3) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

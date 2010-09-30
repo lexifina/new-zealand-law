@@ -1,4 +1,4 @@
-# Section 124A
+# Section 124A: Payment of supplementary assistance may be deemed an advance
 
 *[repealed]*
 

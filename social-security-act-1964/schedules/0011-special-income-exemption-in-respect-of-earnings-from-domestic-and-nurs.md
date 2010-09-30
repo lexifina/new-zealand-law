@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 67*
+*Made under s 67*
 
 ## History
 
-- Schedule 11: repealed, on 14 May 1969, by section 5(1) Social Security Amendment Act 1969 (1969 No 46).
+- Schedule 11: repealed, on 14 May 1969, by section 5(1) of the Social Security Amendment Act 1969 (1969 No 46).

@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this section is to encourage persons who are receiving an invalid's benefit to undertake open employment in order to establish whether they can sustain that employment and cease receiving that benefit.
 
-- **(2)** This section applies to a person who
+- **(2)** This section applies to a person who—
 
   - **(a)** is receiving an invalid's benefit granted on the ground of permanent and severe restriction of capacity for work; and
 

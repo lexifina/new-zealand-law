@@ -8,9 +8,9 @@
 
 - **(1)** The table set out in subclause (2) lists the applicable asset thresholds that apply annually from 1 July 2005.
 
-- **(2)** In the table
+- **(2)** In the table—
 
-  - **(a)** Column A applies to every resident assessed as requiring care
+  - **(a)** Column A applies to every resident assessed as requiring care—
 
     - **(i)** who has no spouse or partner; or
 
@@ -18,7 +18,7 @@
 
     - **(iii)** whose spouse or partner is not a resident assessed as requiring care but who has elected, under clause 2, to have Column A apply to him or her rather than Column B ; and
 
-  - **(b)** Column B applies to every resident assessed as requiring care
+  - **(b)** Column B applies to every resident assessed as requiring care—
 
     - **(i)** whose spouse or partner is not a resident assessed as requiring care; and
 
@@ -61,9 +61,9 @@ The effect of making an election under clause 2 is that the person's applicable 
 
 ## 4: Definitions
 
-For the purpose of a means assessment as to assets conducted under section 146,
+For the purpose of a means assessment as to assets conducted under section 146,—
 
-**assets**, in relation to the person being means assessed, means the assets of the person and his or her spouse or partner (if any) that are capable of being realised by the person or his or her spouse or partner; and includes
+**assets**, in relation to the person being means assessed, means the assets of the person and his or her spouse or partner (if any) that are capable of being realised by the person or his or her spouse or partner; and includes—
 
 - **(a)** the value of any right, under a contract or arrangement with any person, to be paid or repaid money on termination of a licence to occupy part of any property, building, or premises, adjusted to take into account any conditions or restrictions on that right:
 
@@ -75,7 +75,7 @@ For the purpose of a means assessment as to assets conducted under section 146,
 
 > assets: paragraph (c) of this definition: repealed, on 22 November 2006, by section 20 Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
-**exempt assets**, in relation to the person being means tested, means
+**exempt assets**, in relation to the person being means tested, means—
 
 - **(a)** any interest in a residential dwelling that is the principal residence of the person's spouse or partner or a dependent child of the person; but this exemption does not apply to a person who has made an election under clause 2:
 
@@ -85,7 +85,7 @@ For the purpose of a means assessment as to assets conducted under section 146,
 
 - **(d)** the value of any pre-paid funeral of the person or of the person's spouse or partner, up to a value of $10,000 (or such other amount as may be prescribed by regulations made under section 155) for each:
 
-- **(e)** a lump sum paid to the person under Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001, or a lump sum payment of an independence allowance under Part 13 of the Accident Insurance Act 1998 or Part 4 of Schedule 1 of that Act; but this exemption applies only in the first 12 months after the payment is made:
+- **(e)** a lump sum paid to the person under Schedule 1 of the Injury Prevention, Rehabilitation, and Compensation Act 2001, or a lump sum payment of an independence allowance under Part 13 of the Accident Insurance Act 1998 or Part 4 of Schedule 1 of that Act; but this exemption applies only in the first 12 months after the payment is made:
 
 - **(ea)** any contributions to, or any member's interest in, any KiwiSaver scheme that is registered under the KiwiSaver Act 2006, except the following:
 
@@ -103,7 +103,7 @@ For the purpose of a means assessment as to assets conducted under section 146,
 
 ## 5: Definitions
 
-For the purpose of a person's means assessment as to income under section 147,
+For the purpose of a person's means assessment as to income under section 147,—
 
 **income** means the following, and in every case is the income after deduction of income tax
 
@@ -111,7 +111,7 @@ For the purpose of a person's means assessment as to income under section 147,
 
 - **(b)** any benefit received by the person:
 
-- **(c)** 50% of any amount received by the person or by his or her spouse or partner by way of a pension that
+- **(c)** 50% of any amount received by the person or by his or her spouse or partner by way of a pension that—
 
   - **(i)** is from any superannuation scheme, whether or not that scheme is constituted in New Zealand; and
 
@@ -161,15 +161,15 @@ but does not include the following
 
 > income-from-assets exemption: this definition: substituted, on 22 November 2006, by section 19(1) Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
-> Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1July 2010, by regulation 3(a) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
+> Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2010, by regulation 3(a) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
 
 > Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2009, by regulation 3(a) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
 
-> Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1July 2010, by regulation 3(b) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
+> Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2010, by regulation 3(b) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
 
 > Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2009, by regulation 3(b) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
 
-> Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1July 2010, by regulation 3(c) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
+> Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2010, by regulation 3(c) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010 (SR 2010/125).
 
 > Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2009, by regulation 3(c) of the Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009 (SR 2009/145).
 

@@ -20,7 +20,7 @@
 
   - **(f)** providing that a determination made under paragraph (a), and made in accordance with regulations made under paragraphs (b) to (e), shall be conclusive:
 
-  - **(g)** regulating the making, implementation, and variation of arrangements under section 70(3)(a), including (without limitation)
+  - **(g)** regulating the making, implementation, and variation of arrangements under section 70(3)(a), including (without limitation)—
 
     - **(i)** prescribing the categories of overseas pensioners with whom the chief executive may make such arrangements:
 
@@ -40,7 +40,7 @@
 
   - **(j)**
 
-- **(2)** Unless regulations made under paragraph (g) of subsection (1) provide otherwise, any regulations made under that paragraph apply to arrangements under section 70(3)(a) that are in force when the regulations are made and, in that case,
+- **(2)** Unless regulations made under paragraph (g) of subsection (1) provide otherwise, any regulations made under that paragraph apply to arrangements under section 70(3)(a) that are in force when the regulations are made and, in that case,—
 
   - **(a)** the regulations prevail over the arrangements to the extent that there is any inconsistency between the regulations and the arrangements; and
 

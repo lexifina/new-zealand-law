@@ -1,20 +1,20 @@
 # Section 11A: Power to obtain information for matching purposes
 
-- **(1)** Where the chief executive has reason to suspect that there is, or may have been, any person or persons in the employ of any employer
+- **(1)** Where the chief executive has reason to suspect that there is, or may have been, any person or persons in the employ of any employer—
 
   - **(a)** to whom benefits or payments under this Act have been paid; or
 
   - **(b)** to whom entitlement cards have been issued; or
 
-  - **(c)** in respect of whom or whose spouse or partner, a means assessment under Part 4 has been conducted
+  - **(c)** in respect of whom or whose spouse or partner, a means assessment under Part 4 has been conducted—
 
-  that should not have been, the chief executive may, subject to this section, issue a notice under section 11(1) requiring that employer to provide the following information within a specified period:
+    that should not have been, the chief executive may, subject to this section, issue a notice under section 11(1) requiring that employer to provide the following information within a specified period:
 
   - **(d)** the names and addresses of that employer's employees or a specified class of employees (including any former employees who were employed by that employer within a specified period); and
 
   - **(e)** the tax file numbers of those employees or former employees.
 
-- **(2)** The chief executive may issue a notice to an employer pursuant to subsection (1) whether or not the chief executive is able to identify any employees or former employees of that employer as being individuals who
+- **(2)** The chief executive may issue a notice to an employer pursuant to subsection (1) whether or not the chief executive is able to identify any employees or former employees of that employer as being individuals who—
 
   - **(a)** are or have been receiving a benefit or payment under this Act; or
 
@@ -24,9 +24,9 @@
 
 - **(3)** The chief executive shall not issue a notice to any employer pursuant to subsection (1) more than once in any 12-month period.
 
-- **(4)** Where the chief executive obtains information pursuant to a notice issued under subsection (1), and that information, when used in an information-matching programme, produces a discrepancy, the chief executive shall not take adverse action against any individual in relation to that discrepancy
+- **(4)** Where the chief executive obtains information pursuant to a notice issued under subsection (1), and that information, when used in an information-matching programme, produces a discrepancy, the chief executive shall not take adverse action against any individual in relation to that discrepancy—
 
-  - **(a)** unless the chief executive has given that individual written notice
+  - **(a)** unless the chief executive has given that individual written notice—
 
     - **(i)** specifying particulars of the discrepancy and of the adverse action the chief executive proposes to take; and
 
@@ -36,7 +36,7 @@
 
 - **(5)** Nothing in subsection (4) prevents the chief executive from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
-- **(6)** The provisions of sections 100 to 102 and 104 to 106 of the Privacy Act 1993, and of the information matching rules specified in Schedule 4 to that Act, shall apply, with all necessary modifications, to any information obtained by the chief executive pursuant to subsection (1) of this section and to any information matching programme using that information; but, notwithstanding anything in rule 4 of those rules,
+- **(6)** The provisions of sections 100 to 102 and 104 to 106 of the Privacy Act 1993, and of the information matching rules specified in Schedule 4 to that Act, shall apply, with all necessary modifications, to any information obtained by the chief executive pursuant to subsection (1) of this section and to any information matching programme using that information; but, notwithstanding anything in rule 4 of those rules,—
 
   - **(a)** the chief executive shall not be required to prepare more than one technical standards report in respect of information received from any employer or employers pursuant to subsection (1) where the standards in that report are to apply to information so obtained from any employers generally; and
 

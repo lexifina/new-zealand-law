@@ -1,6 +1,6 @@
 # Section 71A: Deduction of weekly compensation from income-tested benefits
 
-- **(1)** Subject to subsection (4), this section applies to a person who is qualified to receive an income-tested benefit (other than New Zealand superannuation or a veteran's pension unless the veteran's pension would be subject to abatement under section 74D of the War Pensions Act 1954) where
+- **(1)** Subject to subsection (4), this section applies to a person who is qualified to receive an income-tested benefit (other than New Zealand superannuation or a veteran's pension unless the veteran's pension would be subject to abatement under section 74D of the War Pensions Act 1954) where—
 
   - **(a)** the person is entitled to receive or receives weekly compensation in respect of the person or his or her spouse or partner or a dependent child; or
 
@@ -10,7 +10,7 @@
 
 - **(3)** In this section, **weekly compensation** means weekly compensation for loss of earnings or loss of potential earning capacity payable to the person by the Corporation under the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
-- **(4)** Subsection (2) does not apply where the person
+- **(4)** Subsection (2) does not apply where the person—
 
   - **(a)** was receiving the income-tested benefit immediately before 1 July 1999 and continues to receive that benefit; and
 

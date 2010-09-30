@@ -6,13 +6,13 @@
 
 - **(3)** If a person to whom subsection (2) applies (other than a person in receipt of, or entitled to receive, a veteran's pension or a person who is a resident assessed as requiring care (as defined in section 136) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142) is a patient in a hospital for more than 13 weeks, the rate of benefit payable on and after the commencement of the 14th week of hospitalisation, subject to subsection (4) , shall be the rate specified in Schedule 22.
 
-- **(4)** Notwithstanding the provisions of subsection (3), the chief executive may in the chief executive's discretion
+- **(4)** Notwithstanding the provisions of subsection (3), the chief executive may in the chief executive's discretion—
 
   - **(a)** pay to any patient to whom that subsection applies a higher rate than the rate specified in Schedule 22 after having regard to the patient's personal financial circumstances.
 
   - **(b)**
 
-- **(5)** If, after 13 weeks' hospitalisation, the benefit of a person who is married or in a civil union or in a de facto relationship is reduced under subsection (3) or subsection (4), and that person's spouse or partner either is not in hospital or has been in hospital for less than 13 weeks, any benefit payable to or in respect of the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between
+- **(5)** If, after 13 weeks' hospitalisation, the benefit of a person who is married or in a civil union or in a de facto relationship is reduced under subsection (3) or subsection (4), and that person's spouse or partner either is not in hospital or has been in hospital for less than 13 weeks, any benefit payable to or in respect of the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
 
   - **(a)** the maximum rate of benefit payable to a single person; and
 

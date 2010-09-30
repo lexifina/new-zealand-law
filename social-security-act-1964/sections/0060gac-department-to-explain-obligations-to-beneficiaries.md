@@ -1,6 +1,6 @@
 # Section 60GAC: Department to explain obligations to beneficiaries
 
-The chief executive must take reasonable and appropriate steps to make every person granted an independent youth benefit aware, as soon as is practicable after the benefit is granted, of
+The chief executive must take reasonable and appropriate steps to make every person granted an independent youth benefit aware, as soon as is practicable after the benefit is granted, of—
 
 - **(a)** his or her obligations under section 60GAB; and
 

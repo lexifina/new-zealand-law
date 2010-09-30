@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 12S: inserted, on 7July 2010, by section 5 of the Social Security Amendment Act (No2)2010 (2010 No85).
+- Section 12S: inserted, on 7 July 2010, by section 5 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).

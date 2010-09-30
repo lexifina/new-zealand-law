@@ -1,472 +1,452 @@
 # Schedule 18: Accommodation supplement
 
-*Made under Sections 61E, 61EA, 61FC, 61FD*
+*Made under ss 61E, 61EA, 61FC, 61FD*
 
 ### Part 1: Preliminary
 
-## 1
+- **(1)** For the purposes of this schedule—
 
-For the purposes of this Schedule
+  **Area 1** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
 
-**Area 1** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
+  Central Auckland urban zone
 
-Central Auckland urban zone
+  Northern Auckland urban zone
 
-Northern Auckland urban zone
+  **Area 2** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
 
-> Area 1: this definition: inserted, on 1 October 1996, by section 3(1) Social Security Amendment Act (No 5) 1996 (1996 No 155).
+  Algies Bay—Mahurangi area unit
 
-> Area 1: this definition: substituted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+  Arrowtown urban area
 
-**Area 2** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
+  Awhitu area unit
 
-Algies BayMahurangi area unit
+  Bombay area unit
 
-Arrowtown urban area
+  Brightwater urban area
 
-Awhitu area unit
+  Cape Rodney area unit
 
-Bombay area unit
+  Clevedon area unit
 
-Brightwater urban area
+  Glenbrook area unit
 
-Cape Rodney area unit
+  Great Barrier Island area unit
 
-Clevedon area unit
+  Helensville urban area
 
-Glenbrook area unit
+  Hunua area unit
 
-Great Barrier Island area unit
+  Islands—Motutapu, Rangitoto, Rakino area unit
 
-Helensville urban area
+  Karekare area unit
 
-Hunua area unit
+  Kaukapakapa area unit
 
-IslandsMotutapu, Rangitoto, Rakino area unit
+  Kawau area unit
 
-Karekare area unit
+  Kingseat area unit
 
-Kaukapakapa area unit
+  Leigh area unit
 
-Kawau area unit
+  Little Barrier Island area unit
 
-Kingseat area unit
+  Mangatawhiri area unit
 
-Leigh area unit
+  Maramarua area unit
 
-Little Barrier Island area unit
+  Matheson Bay area unit
 
-Mangatawhiri area unit
+  Meremere area unit
 
-Maramarua area unit
+  Muriwai Beach area unit
 
-Matheson Bay area unit
+  Nelson urban are
 
-Meremere area unit
+  Onewhero area unit
 
-Muriwai Beach area unit
+  Otaua area unit
 
-Nelson urban are
+  Parakai area unit
 
-Onewhero area unit
+  Patumahoe area unit
 
-Otaua area unit
+  Pokeno area unit
 
-Parakai area unit
+  Pukekohe urban area
 
-Patumahoe area unit
+  Queenstown urban area
 
-Pokeno area unit
+  Rewiti area unit
 
-Pukekohe urban area
+  Riverhead area unit
 
-Queenstown urban area
+  Snells Beach urban area
 
-Rewiti area unit
+  South Head area unit
 
-Riverhead area unit
+  Southern Auckland urban zone
 
-Snells Beach urban area
+  Tahekeroa area unit
 
-South Head area unit
+  Tauhoa-Puhoi area unit
 
-Southern Auckland urban zone
+  Tauranga urban area
 
-Tahekeroa area unit
+  Waiheke Island urban area
 
-Tauhoa-Puhoi area unit
+  Waiuku urban area
 
-Tauranga urban area
+  Wakefield urban area
 
-Waiheke Island urban area
+  Wanaka urban area
 
-Waiuku urban area
+  Warkworth urban area
 
-Wakefield urban area
+  Wellington urban zone
 
-Wanaka urban area
+  Wellsford urban area
 
-Warkworth urban area
+  Western Auckland urban zone
 
-Wellington urban zone
+  **Area 3** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
 
-Wellsford urban area
+  Alexandra urban area
 
-Western Auckland urban zone
+  Blenheim urban area
 
-> Area 2: this definition: inserted, on 1 October 1996, by section 3(1) Social Security Amendment Act (No 5) 1996 (1996 No 155).
+  Cambridge urban zone
 
-> Area 2: this definition: substituted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+  Christchurch urban area
 
-**Area 3** means the following parts of New Zealand (as from time to time defined by the Government Statistician)
+  Cloustonville area unit
 
-Alexandra urban area
+  Cromwell urban area
 
-Blenheim urban area
+  Darfield urban area
 
-Cambridge urban zone
+  Dunedin urban area
 
-Christchurch urban area
+  Feilding urban area
 
-Cloustonville area unit
+  Hamilton urban zone
 
-Cromwell urban area
+  Hanmer Springs urban area
 
-Darfield urban area
+  Hastings urban zone
 
-Dunedin urban area
+  Kaitaia urban area
 
-Feilding urban area
+  Kapiti Island area unit
 
-Hamilton urban zone
+  Kapiti urban area
 
-Hanmer Springs urban area
+  Katikati Community urban area
 
-Hastings urban zone
+  Kerikeri urban area
 
-Kaitaia urban area
+  Leeston urban area
 
-Kapiti Island area unit
+  Lincoln urban area
 
-Kapiti urban area
+  Lower Hutt urban zone
 
-Katikati Community urban area
+  Makara-Ohariu area unit
 
-Kerikeri urban area
+  Mana Island area unit
 
-Leeston urban area
+  Mangaroa area unit
 
-Lincoln urban area
+  Matamata urban area
 
-Lower Hutt urban zone
+  Maungakotukutuku area unit
 
-Makara-Ohariu area unit
+  Motueka urban area
 
-Mana Island area unit
+  Nabhra area unit
 
-Mangaroa area unit
+  Napier urban zone
 
-Matamata urban area
+  New Plymouth urban area
 
-Maungakotukutuku area unit
+  Opiki area unit
 
-Motueka urban area
+  Otaki urban area
 
-Nabhra area unit
+  Paekakariki Hill area unit
 
-Napier urban zone
+  Paihia urban area
 
-New Plymouth urban area
+  Palmerston North urban area
 
-Opiki area unit
+  Pencarrow area unit
 
-Otaki urban area
+  Porirua urban zone
 
-Paekakariki Hill area unit
+  Raglan urban area
 
-Paihia urban area
+  Rangiora urban area
 
-Palmerston North urban area
+  Rolleston urban area
 
-Pencarrow area unit
+  Rotorua urban area
 
-Porirua urban zone
+  Russell urban area
 
-Raglan urban area
+  Taipa Bay-Mangonui urban area
 
-Rangiora urban area
+  Tairua urban area
 
-Rolleston urban area
+  Takaka urban area
 
-Rotorua urban area
+  Taupo urban area
 
-Russell urban area
+  Te Awamutu urban zone
 
-Taipa Bay-Mangonui urban area
+  Te Puke Community urban area
 
-Tairua urban area
+  Thames urban area
 
-Takaka urban area
+  Tokomaru area unit
 
-Taupo urban area
+  Upper Hutt urban zone
 
-Te Awamutu urban zone
+  Waihi Beach urban area
 
-Te Puke Community urban area
+  Whakatane urban area
 
-Thames urban area
+  Whangamata urban area
 
-Tokomaru area unit
+  Whangarei urban area
 
-Upper Hutt urban zone
+  Whitianga urban area
 
-Waihi Beach urban area
+  Woodend urban area
 
-Whakatane urban area
+  **Area 4** means any part of New Zealand not included in Area 1, Area 2, or Area 3.
 
-Whangamata urban area
+  **base rate** means, subject to clause 4A,—
 
-Whangarei urban area
+  - **(a)** in relation to a single beneficiary under the age of 25 years, the maximum weekly rate of benefit he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
 
-Whitianga urban area
+  - **(b)** in relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 child under subparts MA to MF and MZ of the Income Tax Act 2007:
 
-Woodend urban area
+  - **(c)** in relation to any other single beneficiary, the maximum weekly rate of benefit he or she would be entitled to receive before any abatement or deduction:
 
-> Area 3: this definition: inserted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+  - **(d)** in relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) of this definition applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under subparts MA to MF and MZ of the Income Tax Act 2007, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
 
-**Area 4** means any part of New Zealand not included in Area 1, Area 2, or Area 3.
+  - **(da)** in relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner in not entitled to an accommodation supplement under section 80C, the rate specified in paragraph (d) as if a rate of benefit were paid in respect of that spouse or partner:
 
-> Area 4: this definition: inserted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+  - **(e)** in relation to a single non-beneficiary with 1 or more dependent children,—
 
-**Auckland**
+    - **(i)** the appropriate maximum weekly rate of unemployment benefit; plus
 
-> Auckland: this definition: repealed, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+    - **(ii)** the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
 
-**base rate** means,subject to clause 4A,
+  - **(f)** in relation to any other single non-beneficiary, the weekly rate of unemployment benefit at the rate in clause 1(b) of Schedule 9 before any abatement or deduction:
 
-- **(a)** In relation to a single beneficiary under the age of 25 years, the maximum weekly rate of benefit he or she would have been entitled to receive, before any abatement or deduction, if he or she had attained the age of 25 years:
+  - **(g)** in relation to a non-beneficiary who is married or in a civil union or in a de facto relationship,—
 
-- **(b)** In relation to a single beneficiary with a dependent child or dependent children, the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus the maximum annual rate of family tax credit (divided by 52) that is payable in respect of an eldest dependent child who is under 16 child under subparts MA to MF and MZ of the Income Tax Act 2007:
+    - **(i)** the appropriate maximum weekly rate of unemployment benefit; plus
 
-- **(c)** In relation to any other single beneficiary, the maximum weekly rate of benefit he or she would be entitled to receive before any abatement or deduction:
+    - **(ii)** (if he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
 
-- **(d)** In relation to a beneficiary who is married or in a civil union or in a de facto relationship (not being a beneficiary to whom paragraph (da) of this definition applies), the maximum weekly rate of benefit he or she is entitled to receive, before any abatement or deduction, plus (where he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is paid in respect of an eldest dependent child who is under 16 (if any) under subparts MA to MF and MZ of the Income Tax Act 2007, plus the maximum weekly rate of benefit paid in respect of his or her spouse or partner:
+    - **(iii)** the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her, spouse or partner
 
-- **(da)** In relation to a beneficiary who is married or in a civil union or in a de facto relationship whose spouse or partner in not entitled to an accommodation supplement under section 80C of this Act, the rate specified in paragraph (d) of this definition as if a rate of benefit were paid in respect of that spouse or partner:
+> Schedule 18 Part 1 clause 1 *Area 1*: inserted, on 1 October 1996, by section 3(1) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
-- **(e)** in relation to a single non-beneficiary with 1 or more dependent children,
+> Schedule 18 Part 1 clause 1 *Area 1*: substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-  - **(i)** the appropriate maximum weekly rate of unemployment benefit; plus
+> Schedule 18 Part 1 clause 1 *Area 2*: inserted, on 1 October 1996, by section 3(1) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
-  - **(ii)** the annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable):
+> Schedule 18 Part 1 clause 1 *Area 2*: substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-- **(f)** in relation to any other single non-beneficiary, the weekly rate of unemployment benefit at the rate in clause 1(b) of the Schedule 9 before any abatement or deduction:
+> Schedule 18 Part 1 clause 1 *Area 3*: inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-- **(g)** in relation to a non-beneficiary who is married or in a civil union or in a de facto relationship,
+> Schedule 18 Part 1 clause 1*Area 4*: inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-  - **(i)** the appropriate maximum weekly rate of unemployment benefit; plus
+> Schedule 18 Part 1 clause 1 *base rate*: amended (with effect on 20 May 2010), on 28 May 2010, by section 3(1) of the Social Security Amendment Act 2010 (2010 No 30).
 
-  - **(ii)** (if he or she has 1 or more dependent children) the maximum annual rate of family tax credit (divided by 52) that is payable in respect of a first dependent child who is under 16 years under subparts MA to MF and MZ of the Income Tax Act 2007 or subpart KD of the Income Tax Act 2004 or subpart KD of the Income Tax Act 1994 (whichever is applicable); plus
-
-  - **(iii)** the maximum weekly rate of unemployment benefit that would have been payable in respect of his or her, spouse or partner
-
-**Wellington**
-
-> Wellington: this definition: repealed, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
-
-> Schedule 18 Part 1 clause 1 *base rate*: amended (with effect on 20 May 2010), on 28May 2010, by section 3(1) of the Social Security Amendment Act 2010 (2010 No30).
-
-> base rate: this definition: amended, on 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting subpart KD of the Income Tax Act 2004 for Part KD of the Income Tax Act 1994 in both places they appear.
+> Schedule 18 Part 1 clause 1 *base rate*: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (b): amended (with effect from 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> base rate: paragraph (b) of this definition: amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting an eldest dependent child who is under 16 for a first dependent child.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (b):amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23) .
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended (with effect from 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> base rate: paragraph (d) of this definition: amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> base rate: paragraph (d) of this definition: amended, on 1 October 1995, by section 40(2) Social Security Amendment Act 1996 (1996 No 20) by inserting (not being a beneficiary to whom paragraph (da) of this definition applies).
+> Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended, on 1 October 1995, by section 40(2) of the Social Security Amendment Act 1996 (1996 No 20).
 
-> base rate: paragraph (d) of this definition: amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting an eldest dependent child who is under 16 for a first dependent child.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 
-> base rate: paragraph (d) of this definition: amended, on 1 October 2004, by section 19 Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by inserting (where he or she has 1 or more dependent children) after abatement or deduction, plus. *See* sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> base rate: paragraph (d) of this definition: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting beneficiary who is married or in a civil union for married beneficiary.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> base rate: paragraph (d) of this definition: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> base rate: paragraph (da) of this definition: inserted, on 1 October 1995, by section 40(2) Social Security Amendment Act 1996 (1996 No 20).
+> Schedule 18 part 1 clause 1 *base rate* paragraph (da): inserted, on 1 October 1995, by section 40(2) of the Social Security Amendment Act 1996 (1996 No 20).
 
-> base rate: paragraph (da) of this definition: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting beneficiary who is married or in a civil union for married beneficiary.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (da): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> base rate: paragraph (da) of this definition: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse in both places it appears.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (da): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> base rate: paragraph (da) of this definition: amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (da): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> base rate: paragraph (e) of this definition: amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting a first dependent child, and substituting the words an eldest dependent child who is under 16 for a first dependent child.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (e): amended, on 1 January 1998, by section10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 
-> base rate: paragraphs (e) and (f) of this definition were substituted, on 1 October 2004, by section 19 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (e): substituted, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+
+> Schedule 18 part 1 clause 1 *base rate* paragraph (f): substituted, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (e)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (e)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> base rate: paragraph (g) of this definition: amended, on 1 January 1998, by section 10(1) Social Security Amendment Act (No 3) 1997 (1997 No 23) by substituting a first dependent child, and substituting the words an eldest dependent child who is under 16 for a first dependent child.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (g): substituted, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Base rate: paragraph (g) of this definition: substituted, on 1 October 2004, by section 19 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (g): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Base rate: paragraph (g) of this definition: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting non-beneficiary who is married or in a civil union for married non-beneficiary.
-
-> base rate: paragraph (g) of this definition: amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (g): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (g)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (g)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Base rate: paragraph (g)(iii) of this definition: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting or partner after spouse.
+> Schedule 18 part 1 clause 1 *base rate* paragraph (g)(iii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-## 2
+> Schedule 18 Part 1 clause 1 *Wellington*: repealed, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-The amount of accommodation supplement assessed under this Schedule shall be reduced
+- **(2)** The amount of accommodation supplement assessed under this schedule shall be reduced—
 
-- **(a)**
+  - **(a)**
 
-- **(b)** in the case of a non-beneficiary, by 25 cents for every $1 of the combined weekly income of the applicant and any spouse or partner of the applicant in excess of the amount of income that would prevent payment of an unemployment benefit
+  - **(b)** in the case of a non-beneficiary, by 25 cents for every $1 of the combined weekly income of the applicant and any spouse or partner of the applicant in excess of the amount of income that would prevent payment of an unemployment benefit—
 
-  - **(i)** in the case of a single applicant without dependent children, at the maximum rate in clause 1(b) of Schedule 9; or
+    - **(i)** in the case of a single applicant without dependent children, at the maximum rate in clause 1(b) of Schedule 9; or
 
-  - **(ii)** in the case of any other applicant, at the appropriate maximum rate in Schedule 9.
+    - **(ii)** in the case of any other applicant, at the appropriate maximum rate in Schedule 9.
 
-> Clause 2(a): amended, on 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the fourth proviso to section NC 6(1) of the Income Tax Act 1994 for the fourth proviso to section 343(1) of the Income Tax Act 1976.
-
-> Clause 2(a): repealed, on 1 October 2004, by section 19 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
-
-> Clause 2(b): amended, on 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the fourth proviso to section NC 6(1) of the Income Tax Act 1994 for the fourth proviso to section 343(1) of the Income Tax Act 1976.
-
-> Clause 2(b): amended, on 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting Part KD of the Income Tax Act 1994 for Part 11A of the Income Tax Act 1976.
+> Schedule 18 part 1 clause 2(a): repealed, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Clause 2(b): substituted, on 1 July 1996, by section 41(1) Social Security Amendment Act 1996 (1996 No 20).
 
-> Clause 2(b)(iii): amended, on 1 July 1998, by clause 2 Social Security (Rates of Benefits and Allowances) Order 1998 (SR 1998/34) by substituting $17.92 for $10.35.
+> Schedule 18 part 1 clause 2(b): substituted, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 2(b): substituted, on 1 October 2004, by section 19 Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 part 1 clause 2(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Clause 2(b): amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by inserting the words or partner after the word spouse.
+> Schedule 18 part 1 clause 2(d): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
-> Clause 2(d), (e) and (g): amended, on 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting Part KD of the Income Tax Act 1994 for Part 11A of the Income Tax Act 1976.
+> Schedule 18 part 1 clause 2(e): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
-## 3
+> Schedule 18 part 1 clause 2(g): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 
-In assessing the income of a person in receipt of a widow's benefit or a domestic purposes benefit for the purposes of section 61EC of this Act and of this Schedule, the chief executive, in his or her discretion, may disregard an amount of up to $20 a week of that person's earnings which are used to meet the cost of placing his or her dependent child or dependent children in a day-care centre registered under the Child Care Centre Regulations 1985 or in any other day-care facility approved by the chief executive.
+- **(3)** In assessing the income of a person in receipt of a widow's benefit or a domestic purposes benefit for the purposes of section 61EC of this Act and of this Schedule, the chief executive, in his or her discretion, may disregard an amount of up to $20 a week of that person's earnings which are used to meet the cost of placing his or her dependent child or dependent children in a day-care centre registered under the Child Care Centre Regulations 1985 or in any other day-care facility approved by the chief executive.
 
-## 4
+- **(4)** Every accommodation supplement assessed under this schedule shall be rounded up to the complete dollar.
 
-Every accommodation supplement assessed under this Schedule shall be rounded up to the complete dollar.
+- **(4A)** In determining the base rate in relation to a person in respect of any period that is wholly or partly within the period commencing on 1 October 2010 and ending on the close of 31 March 2011, the chief executive must, under paragraph (b) or (d) or (e)(ii) or (g)(ii) of the definition of base rate in clause 1, use the applicable annual rate, or as the case requires, the maximum annual rate of family tax credit in force immediately before 1 October 2010 as if sections 61 to 63 of the Taxation (Budget Measures) Act 2010 had not been enacted.
 
-## 4A
-
-In determining the base rate in relation to a person in respect of any period that is wholly or partly within the period commencing on 1October 2010 and ending on the close of 31March 2011, the chief executive must, under paragraph (b) or (d) or (e)(ii) or (g)(ii) of the definition of base rate in clause 1, use the applicable annual rate, or as the case requires, the maximum annual rate of family tax credit in force immediately before 1October 2010 as if sections 61 to 63 of the Taxation (Budget Measures) Act 2010 had not been enacted.
-
-> Schedule 18 Part 1 clause 4A: added (with effect on 20 May 2010), on 28May 2010, by section 3(2) of the Social Security Amendment Act 2010 (2010 No30).
+> Schedule 18 Part 1 clause 4A: added (with effect on 20 May 2010), on 28 May 2010, by section 3(2) of the Social Security Amendment Act 2010 (2010 No 30).
 
 ### Part 2: Rates of accommodation supplement
 
-| 1. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent or payments for board and lodgings | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 25 percent of the base rate, but not more than- a $225 a week, if the applicant resides in Area 1: b $165 a week, if the applicant resides in Area 2: c $120 a week, if the applicant resides in Area 3: d $75 a week, if the applicant resides in Area 4. |
+| 1. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than-a$225 a week, if the applicant resides in Area 1:b$165 a week, if the applicant resides in Area 2:c$120 a week, if the applicant resides in Area 3:d$75 a week, if the applicant resides in Area 4. |
 | --- | --- | --- |
-| 2. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent or payments for board and lodgings | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 25 percent of the base rate, but not more than a $160 a week, if the applicant resides in Area 1: b $125 a week, if the applicant resides in Area 2: c $75 a week, if the applicant resides in Area 3: d $55 a week, if the applicant resides in Area 4. |
-| 3. | To any other person whose accommodation costs are rent or payments for board and lodgings | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 25 percent of the base rate, but not more than a $145 a week, if the applicant resides in Area 1: b $100 a week, if the applicant resides in Area 2: c $65 a week, if the applicant resides in Area 3: d $45 a week, if the applicant resides in Area 4. |
-| 4. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 30 percent of the base rate, but not more than a $225 a week, if the applicant resides in Area 1: b $165 a week, if the applicant resides in Area 2: c $120 a week, if the applicant resides in Area 3: d $75 a week, if the applicant resides in Area 4. |
-| 5. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 30 percent of the base rate, but not more than- a $160 a week, if the applicant resides in Area 1: b $125 a week, if the applicant resides in Area 2: c $75 a week, if the applicant resides in Area 3: d $55 a week, if the applicant resides in Area 4. |
-| 6. | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70 percent of the amount by which an applicant's weekly accommodation costs exceeds 30 percent of the base rate, but not more than a $145 a week, if the applicant resides in Area 1: b $100 a week, if the applicant resides in Area 2: c $65 a week, if the applicant resides in Area 3: d $45 a week, if the applicant resides in Area 4. |
+| 2. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—a$160 a week, if the applicant resides in Area 1:b$125 a week, if the applicant resides in Area 2:c$75 a week, if the applicant resides in Area 3:d$55 a week, if the applicant resides in Area 4. |
+| 3. | To any other person whose accommodation costs are rent or payments for board and lodgings | 70% of the amount by which an applicant's weekly accommodation costs exceeds 25% of the base rate, but not more than—a$145 a week, if the applicant resides in Area 1:b$100 a week, if the applicant resides in Area 2:c$65 a week, if the applicant resides in Area 3:d$45 a week, if the applicant resides in Area 4. |
+| 4. | To a person who has 1 or more dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 2 or more dependent children, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—a$225 a week, if the applicant resides in Area 1:b$165 a week, if the applicant resides in Area 2:c$120 a week, if the applicant resides in Area 3:d$75 a week, if the applicant resides in Area 4. |
+| 5. | To a person who has no dependent children and who is married or in a civil union or in a de facto relationship, or a sole parent with 1 dependent child, whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—a$160 a week, if the applicant resides in Area 1:b$125 a week, if the applicant resides in Area 2:c$75 a week, if the applicant resides in Area 3:d$55 a week, if the applicant resides in Area 4. |
+| 6. | To any other person whose accommodation costs are the sum of payments required under any mortgage security, and other payments that the chief executive is satisfied are reasonably required to be made in respect of the person's home | 70% of the amount by which an applicant's weekly accommodation costs exceeds 30% of the base rate, but not more than—a$145 a week, if the applicant resides in Area 1:b$100 a week, if the applicant resides in Area 2:c$65 a week, if the applicant resides in Area 3:d$45 a week, if the applicant resides in Area 4. |
 
-> Part 2 of this Schedule: amended, on 1 July 1995, by regulation 2 Social Security (Rates of Accommodation Supplement) Order 1995 (SR 1995/116) by substituting $115, $85, $70, $85, $65, $70, $60, $45, $115, $85, $70, $85, $65, $70, $60, and $45 for $100, $65, $55, $75, $60, $60, $50, $42, $100, $65, $55, $75, $60, $60, $50, and $42 respectively.
+> Schedule 18 Part 2: amended, on 1 July 1995, by regulation 2 of the Social Security (Rates of Accommodation Supplement) Order 1995 (SR 1995/116).
 
-> Part 2: amended, on 1 July 1996, by clause 2 Social Security (Rates of Accommodation Supplement) Order 1996 (SR 1996/129) by substituting 125, 95, 75, 100, 75, 55, 80, 60, 45, 125, 95, 75, 100, 75, 55, 80, 60, and 45 for 115, 85, 70, 85, 65, 50, 70, 60, 45, 115, 85, 70, 85, 65, 50, 70, 60, and 45.
+> Schedule 18 Part 2: amended, on 1 July 1996, by clause 2 of the Social Security (Rates of Accommodation Supplement) Order 1996 (SR 1996/129).
 
-> Part 2: amended, on 1 October 1996, by section 3 Social Security Amendment Act (No 5) 1996 (1996 No 155) by substituting Area 1 for Auckland, and Area 2 for Wellington.
+> Schedule 18 Part 2: amended, on 1 October 1996, by section 3 of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
-> Clause 1: amended, on 1 July 1997, by section 3 Social Security Amendment Act 1997 (1997 No 21) by substituting 70, $150, and $100 for 65, $125, and $95 respectively.
+> Schedule 18 Part 2 clause 1: amended, on 1 July 1997, by section 3 of the Social Security Amendment Act 1997 (1997 No 21).
 
-> Clause 1(a): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $225 for the expression $150. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 1(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 1(b): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $165 for the expression $100. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 1(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 1(c): substituted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 1(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 1(d): inserted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 1(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 1: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who has 1 or more dependent children and who is married or in a civil union for married person with dependent children.
+> Schedule 18 Part 2 clause 1: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Clause 1: amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+> Schedule 18 Part 2 clause 1: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Clause 2: amended, on 1 July 1997, by section 3 Social Security Amendment Act 1997 (1997 No 21) by substituting 70 and $115 for 65, $100 respectively.
+> Schedule 18 Part 2 clause 2: amended, on 1 July 1997, by section 3 of the Social Security Amendment Act 1997 (1997 No 21).
 
-> Clause 2: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who has no dependent children and who is married or in a civil union for married person without dependent children.
+> Schedule 18 Part 2 clause 2: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Clause 2: amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+> Schedule 18 Part 2 clause 2: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Clause 2(a): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $160 for the expression $115. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 2(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 2(b): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $125 for the expression $75. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 2(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 2(c): substituted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 2(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 2(d): inserted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 2(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 3: amended, on 1 July 1997, by section 3 Social Security Amendment Act 1997 (1997 No 21) by substituting 70, $100, and $65 for 65, $80, and $60 respectively.
+> Schedule 18 Part 2 clause 3: amended, on 1 July 1997, by section 3 of the Social Security Amendment Act 1997 (1997 No 21).
 
-> Clause 3(a): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $145 for the expression $100. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 3(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 3(b): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $100 for the expression $65. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 3(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 3(b): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $100 for the expression $65. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 3(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 3(c): substituted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 3(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 3(d): inserted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 3(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 4: amended, on 1 July 1997, by section 3 Social Security Amendment Act 1997 (1997 No 21) by substituting 70, $150, and $100 for 65, $125, and $95 respectively.
+> Schedule 18 Part 2 clause 4: amended, on 1 July 1997, by section 3 of the Social Security Amendment Act 1997 (1997 No 21).
 
-> Clause 4: amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+> Schedule 18 Part 2 clause 4: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Clause 4(a): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $225 for the expression $150. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 4(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 4(b): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $165 for the expression $100. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 4(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 4(c): substituted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 4(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 4(d): inserted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 4(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 4: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who has 1 or more dependent children and who is married or in a civil union for married person with dependent children.
+> Schedule 18 Part 2 clause 4: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Clause 5: amended, on 1 July 1997, by section 3 Social Security Amendment Act 1997 (1997 No 21) by substituting 70, and $115 for 65, and $100 respectively.
+> Schedule 18 Part 2 clause 5: amended, on 1 July 1997, by section 3 of the Social Security Amendment Act 1997 (1997 No 21).
 
-> Clause 5(a): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $160 for the expression $115. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 5(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 5: amended, on 1 April 2007, by section 5 Social Security Amendment Act 2005 (2005 No 21) by inserting or in a de facto relationship after union.
+> Schedule 18 Part 2 clause 5: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Clause 5(b): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $125 for the expression $75. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 5(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 5(c): substituted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 5(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 5(d): inserted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 5(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 5: amended, on 26 April 2005, by section 3 Social Security Amendment Act 2005 (2005 No 21) by substituting person who has no dependent children and who is married or in a civil union for married person without dependent children.
+> Schedule 18 Part 2 clause 5: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
-> Clause 6: amended, on 1 July 1997, by section 3 Social Security Amendment Act 1997 (1997 No 21) by substituting 70, $100 and $65 for 65, $80, and $60 respectively.
+> Schedule 18 Part 2 clause 6: amended, on 1 July 1997, by section 3 of the Social Security Amendment Act 1997 (1997 No 21).
 
-> Clause 6(a): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $145 for the expression $100. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 6(a): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 6(b): amended, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51) by substituting $100 for the expression $65. *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 6(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 6(c): substituted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 6(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 6(d): inserted, on 1 April 2005, by section 20(1) Social Security (Working for Families) Amendment Act 2004 (2004 No 51). *See* section 20(2) of that Act as to the amending provision being subject to any Order in Council made under section 61H of this Act amending 1 or more of the schedules referred to in subsection (1) of that Act that comes into force on 1 April 2005. See sections 23 to 25 of that Act as to the transitional provisions.
+> Schedule 18 Part 2 clause 6(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 ### Part 3: Average regional rental
 
@@ -492,10 +472,4 @@ In determining the base rate in relation to a person in respect of any period th
 
 ## History
 
-- Schedule 18: substituted, on 14 October 1981, by section 8(3) Social Security Amendment Act 1981 (1981 No 46).
-- Schedule 18: substituted, on 28 September 1982, by section 20(1) Social Security Amendment Act 1982 (1982 No 16).
-- The words Director-General were substituted for Commission, on 23 June 1987, pursuant to section 2(4) Social Security Amendment Act 1987 (1987 No 106).
-- The words in the Director-General's discretion were substituted for in its discretion, on 23 June 1987, pursuant to section 2(3)(d) Social Security Amendment Act 1987 (1987 No 106).
-- Schedule 18: substituted, on 1 April 1991, by section 41(1) Social Security Amendment Act 1991 (1991 No 1).
-- Schedule 18: substituted, on 1 July 1993, by section 34(1) Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- on 1 October 1998, references to Director-General were replaced by references to chief executive, pursuant to section 11 Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Schedule 18: substituted, on 1 July 1993, by section 34(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).

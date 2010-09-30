@@ -1,6 +1,6 @@
 # Section 86A: Deduction of benefit debts
 
-- **(1)** Where any amount of money may be recovered from any person as a debt due to the Crown under this Act (including, subject to section 86(2B), any penalty under section 86(2) ) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether
+- **(1)** Where any amount of money may be recovered from any person as a debt due to the Crown under this Act (including, subject to section 86(2B), any penalty under section 86(2) ) is not paid by the expiration of the tenth day after the day on which notice of the debt is delivered or posted to that person (whether or not the notice is received by that person), the chief executive may issue, in writing, a deduction notice requiring any other person to deduct the amount due from any sum that is payable or becomes payable, until the deduction notice is revoked, by that other person whether—
 
   - **(a)** on his or her or its own account; or
 
@@ -8,7 +8,7 @@
 
   - **(c)** as a trustee; or
 
-  - **(d)** for any other reason
+  - **(d)** for any other reason—
 
   to the person from whom that money may be recovered as a debt due to the Crown (in this section and in sections 86C to 86I referred to as the debtor).
 
@@ -16,7 +16,7 @@
 
 - **(1B)** A deduction notice may be issued under subsection (1) to the Accident Compensation Corporation requiring the Corporation to deduct the amount due from any weekly compensation in respect of loss of earnings or loss of potential earning capacity that is payable, or becomes payable, to the debtor by the Corporation under the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
-- **(1C)** A deduction notice under subsection (1) may be issued to recover
+- **(1C)** A deduction notice under subsection (1) may be issued to recover—
 
   - **(a)** any amount that may be recovered as a debt due to the Crown under section 27X (as saved by section 256(1) of the Child Support Act 1991):
 
@@ -24,7 +24,7 @@
 
 - **(2)** The chief executive shall not issue a deduction notice under subsection (1) unless the chief executive has taken all reasonable steps to recover the debt, but nothing in this subsection shall require the chief executive to take proceedings in any Court to recover the debt before issuing a deduction notice.
 
-- **(3)** The chief executive shall specify in the deduction notice
+- **(3)** The chief executive shall specify in the deduction notice—
 
   - **(a)** whether the deduction is to be made as a lump sum or by instalments; and
 

@@ -1,6 +1,6 @@
 # Section 115: Failure to comply with work test
 
-- **(1)** The sanctions in section 117 may be imposed on a beneficiary if the chief executive considers that the beneficiary has, without a good and sufficient reason,
+- **(1)** The sanctions in section 117 may be imposed on a beneficiary if the chief executive considers that the beneficiary has, without a good and sufficient reason,—
 
   - **(a)** in the case of a work-tested beneficiary, failed to comply with any of the work test obligations as set out in section 102; or
 
@@ -8,7 +8,7 @@
 
 - **(2)**
 
-- **(3)** A beneficiary has a good and sufficient reason for not undertaking or completing an activity if
+- **(3)** A beneficiary has a good and sufficient reason for not undertaking or completing an activity if—
 
   - **(a)** doing so was dependent upon the provision by the department of any assistance specified by the department; and
 
@@ -25,8 +25,8 @@
 ## History
 
 - Section 115: substituted, on 1 July 2001, by section 36 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 115(2): repealed, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 115(3): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 115(3)(a): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 115(3)(b): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 115(4): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 115(2): repealed, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 115(3): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 115(3)(a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 115(3)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 115(4): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

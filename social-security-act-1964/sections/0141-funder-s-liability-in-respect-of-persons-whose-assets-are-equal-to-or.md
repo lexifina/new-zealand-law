@@ -1,6 +1,6 @@
 # Section 141: Funder's liability in respect of persons whose assets are equal to or below applicable asset threshold
 
-- **(1)** This section applies to a resident assessed as requiring care who
+- **(1)** This section applies to a resident assessed as requiring care who—
 
   - **(a)** has been means assessed as to assets under Part 2 of Schedule 27 and been found to have assets equal to or less than the applicable asset threshold; and
 

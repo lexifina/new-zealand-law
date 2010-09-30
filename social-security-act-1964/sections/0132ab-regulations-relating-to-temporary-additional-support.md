@@ -1,10 +1,10 @@
 # Section 132AB: Regulations relating to temporary additional support
 
-- **(1)** Without limiting the general power to make regulations under section 132, the Governor-General may, by Order in Council, make regulations for the purposes of section 61G (which relates to temporary additional support) including, without limitation, provisions that
+- **(1)** Without limiting the general power to make regulations under section 132, the Governor-General may, by Order in Council, make regulations for the purposes of section 61G (which relates to temporary additional support) including, without limitation, provisions that—
 
   - **(a)** prescribe or provide for the setting of eligibility criteria for receiving temporary additional support:
 
-  - **(b)** prescribe amounts allowed for standard living costs that ought to be met from chargeable income (**standard costs**), or 1 or more means of calculating amounts of standard. costs, which may differ depending on
+  - **(b)** prescribe amounts allowed for standard living costs that ought to be met from chargeable income (**standard costs**), or 1 or more means of calculating amounts of standard. costs, which may differ depending on—
 
     - **(i)** whether the applicant or the applicant's spouse or partner, or both of them, is or are receiving a benefit or tax credit:
 
@@ -20,7 +20,7 @@
 
   - **(d)** define the kinds of income, benefits, credits, and receipts that are chargeable income, including any limits on the extent to which any income, benefit, credit, or receipt of that kind is chargeable income:
 
-  - **(e)** prescribe amounts of temporary additional support that may be granted or 1 or more means for calculating the amount of temporary additional support to be granted, which may differ depending on whether the applicant
+  - **(e)** prescribe amounts of temporary additional support that may be granted or 1 or more means for calculating the amount of temporary additional support to be granted, which may differ depending on whether the applicant—
 
     - **(i)** has a dependent spouse or partner; or
 
@@ -28,7 +28,7 @@
 
     - **(iii)** is in any other prescribed circumstances:
 
-  - **(f)** define the kinds of assets that are cash assets, including any limits on the extent to which any such assets are cash assets, and prescribe 1 or more cash asset limits, which may differ depending on whether the applicant
+  - **(f)** define the kinds of assets that are cash assets, including any limits on the extent to which any such assets are cash assets, and prescribe 1 or more cash asset limits, which may differ depending on whether the applicant—
 
     - **(i)** has a dependent spouse or partner; or
 

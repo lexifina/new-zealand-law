@@ -1,6 +1,6 @@
 # Section 39D: Child disability allowance not payable with other benefit or pension
 
-A child disability allowance shall not be payable under this Act in addition to
+A child disability allowance shall not be payable under this Act in addition to—
 
 - **(a)** any benefit which is granted to the child under this Act, apart from an unsupported child's benefit or an orphan's benefit or a disability allowance:
 

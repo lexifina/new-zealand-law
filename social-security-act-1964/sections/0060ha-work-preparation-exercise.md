@@ -1,6 +1,6 @@
 # Section 60HA: Work preparation exercise
 
-- **(1)** The chief executive may request a person to whom this section applies
+- **(1)** The chief executive may request a person to whom this section applies—
 
   - **(a)** to participate in one mandatory interview each year until the person is required to comply with the work test; and
 
@@ -8,7 +8,7 @@
 
 - **(2)** A work preparation exercise is either or both of the following:
 
-  - **(a)** A mandatory interview by or on behalf of the chief executive:
+  - **(a)** a mandatory interview by or on behalf of the chief executive:
 
   - **(b)** an activity, set by the chief executive, for the purpose of preparing a person for employment.
 

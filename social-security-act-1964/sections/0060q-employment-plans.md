@@ -1,6 +1,6 @@
 # Section 60Q: Employment plans
 
-- **(1)** The chief executive may, from time to time, require a person to whom this section applies
+- **(1)** The chief executive may, from time to time, require a person to whom this section applies—
 
   - **(a)** to attend and participate in one or more interviews with the chief executive for any or all of the following purposes:
 
@@ -22,7 +22,7 @@
 
   - **(d)** to develop, in co-operation with and with the assistance of the chief executive, a new employment plan for the person, if the chief executive considers that, because of a substantial change to the person's circumstances, the person's existing employment plan is inappropriate and the person requires a new employment plan.
 
-- **(2)** The matters referred to in subsection (1) are
+- **(2)** The matters referred to in subsection (1) are—
 
   - **(a)** any features of the person's individual circumstances or parenting responsibilities that may affect the ability of the person to obtain employment; and
 
@@ -32,7 +32,7 @@
 
   - **(d)** the person's skills and experience (including those developed through unpaid work) that are relevant to facilitating the most effective path to enable the person to obtain employment.
 
-- **(3)** For the purposes of this section and sections 60R to 60Z, unless the context otherwise requires,
+- **(3)** For the purposes of this section and sections 60R to 60Z, unless the context otherwise requires,—
 
   - **(a)** a person who is required to develop an employment plan does not complete his or her development of the employment plan unless the person signs it:
 
@@ -40,7 +40,7 @@
 
   - **(c)** an employment plan developed in accordance with section 60W(3) or section 60Y(4)(b) is, unless the context otherwise requires, to be treated as an employment plan developed under subsection (1)(d).
 
-- **(3A)** A person
+- **(3A)** A person—
 
   - **(a)** cannot be required to include in his or her employment plan provisions relating to his or her undertaking activity in the community; and
 
@@ -52,9 +52,9 @@
 
 - **(5)** Nothing in subsection (4) affects section 10A or sections 12J to 12R.
 
-- **(6)** This section applies to every person (other than a person for the time being exempted under subsection (7)) who
+- **(6)** This section applies to every person (other than a person for the time being exempted under subsection (7)) who—
 
-  - **(a)** is the recipient of
+  - **(a)** is the recipient of—
 
     - **(i)** a benefit under section 21 (the widow's benefit); or
 
@@ -66,7 +66,7 @@
 
     - **(v)** a benefit under section 54 (the sickness benefit); or
 
-  - **(b)** is the spouse or partner of a person who
+  - **(b)** is the spouse or partner of a person who—
 
     - **(i)** is the recipient of an emergency benefit, an invalid's benefit, a sickness benefit, or an unemployment benefit; and
 
@@ -77,25 +77,25 @@
 ## History
 
 - Section 60Q: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 60Q heading: amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60Q heading: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(1)(a): substituted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(1)(ab): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Q(1)(ab): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60Q(1)(ab): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(1)(b): substituted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Q(1)(b): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60Q(1)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(1)(c): substituted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Q(1)(c): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60Q(1)(c): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(1)(ca): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Q(ca): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60Q(ca): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(1)(cb): inserted, on 24 September 2007, by section 30(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Q(1)(d): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 60Q(3)(a): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60Q(1)(d): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(3)(a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(3A): inserted, on 24 September 2007, by section 30(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Q(3A)(a): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 60Q(3A)(b): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60Q(3A)(a): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(3A)(b): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(3B): inserted, on 24 September 2007, by section 30(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Q(3B): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
-- Section 60Q(4): amended, on 27September 2010, by section35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60Q(3B): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(4): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(6): substituted, on 24 September 2007, by section 30(3) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60Q(6)(a)(ii): substituted, on 27September 2010, by section12 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Section 60Q(6)(a)(ii): substituted, on 27 September 2010, by section 12 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(7): added, on 24 September 2007, by section 30(3) of the Social Security Amendment Act 2007 (2007 No 20).

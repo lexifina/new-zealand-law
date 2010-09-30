@@ -1,6 +1,6 @@
 # Section 69C: Disability allowance
 
-- **(1)** Subject to subsections (2) to (4), the chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in Schedule 19, to or on account of
+- **(1)** Subject to subsections (2) to (4), the chief executive may, in the chief executive's discretion, grant a disability allowance at a rate not exceeding the amount specified in Schedule 19, to or on account of—
 
   - **(a)** any person who is in receipt of a an invalid's benefit, a widow's benefit, a domestic purposes benefit, an unemployment benefit or a sickness benefit, or an independent youth benefit , or a related emergency benefit payable under section 61; or
 
@@ -10,27 +10,27 @@
 
   - **(d)** the dependent spouse or partner or dependent child of any person referred to in paragraphs (a) to (c).
 
-- **(2)** A disability allowance is not payable to or on account of any such person unless the chief executive is satisfied that the disability of the person
+- **(2)** A disability allowance is not payable to or on account of any such person unless the chief executive is satisfied that the disability of the person—
 
   - **(a)** is likely to continue for not less than 6 months; and
 
-  - **(b)** has resulted in a reduction of the person's independent function to the extent that the person requires
+  - **(b)** has resulted in a reduction of the person's independent function to the extent that the person requires—
 
     - **(i)** ongoing support to undertake the normal functions of life; or
 
     - **(ii)** ongoing supervision or treatment by a health practitioner.
 
-- **(2A)** A disability allowance is not payable to or on account of any person except to the extent that
+- **(2A)** A disability allowance is not payable to or on account of any person except to the extent that—
 
   - **(a)** the person has additional expenses of an ongoing kind arising from the person's disability (subject to section 68A); and
 
   - **(b)** the assistance towards those expenses available under this Act or any other enactment is insufficient to meet them.
 
-- **(2B)** A disability allowance is not payable under this section in respect of
+- **(2B)** A disability allowance is not payable under this section in respect of—
 
   - **(a)** expenses arising from the disability of a person who is a resident assessed as requiring care (as defined in section 136) in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or section 142; or
 
-  - **(b)** expenses arising from the disability of a person that are costs of residential care services supplied to the person if
+  - **(b)** expenses arising from the disability of a person that are costs of residential care services supplied to the person if—
 
     - **(i)** the person has a psychiatric, intellectual, physical, or sensory disability; and
 
@@ -42,43 +42,43 @@
 
 - **(4)** Despite anything to the contrary in this section, the chief executive may, in the chief executive's discretion, refuse to grant a disability allowance or may terminate a disability allowance already granted or may grant a disability allowance at a reduced rate, if the applicant is in receipt of a war disablement pension under the War Pensions Act 1954, or an entitlement under the Injury Prevention, Rehabilitation, and Compensation Act 2001, or an overseas pension or periodical allowance which the chief executive deems to be analogous to such war disablement pension or entitlement, in respect of a disability which gives rise to an application for a disability allowance under this section.
 
-- **(5)** Notwithstanding anything in this section but subject to section 68A, if
+- **(5)** Notwithstanding anything in this section but subject to section 68A, if—
 
   - **(a)** a person who is married or in a civil union or in a de facto relationship (the **recipient**) is in receipt of New Zealand superannuation or a veteran's pension, or of an invalid's benefit, or an unemployment benefit or a sickness benefit, or a related emergency benefit; and
 
-  - **(b)** the recipient's spouse or partner is either
+  - **(b)** the recipient's spouse or partner is either—
 
     - **(i)** a patient in a hospital (as defined in section 75(1)) who is in receipt of a reduced benefit under section 75(3) or (4); or
 
-    - **(ii)** a resident assessed as requiring care (as defined in section 136), and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or 142,
+    - **(ii)** a resident assessed as requiring care (as defined in section 136), and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in that section) under section 141 or 142,—
 
   - **(c)**
 
   the chief executive shall grant a special disability allowance at the rate specified in Schedule 19 to the recipient for the purpose of defraying expenses arising from the hospitalisation of the spouse or partner.
 
-- **(6)** Despite subsection (2)(a), the chief executive may grant a disability allowance under this section to any person who would otherwise qualify for it and
+- **(6)** Despite subsection (2)(a), the chief executive may grant a disability allowance under this section to any person who would otherwise qualify for it and—
 
   - **(a)** whose life expectancy is less than 6 months; or
 
   - **(b)** it is not possible to determine whether the disability is likely to continue for not less than 6 months but that is a reasonably possible prognosis.
 
-- **(7)** Where any person, whose application for a disability allowance has been declined only on the grounds that the disability is likely to last less than 6 months, subsequently shows to the satisfaction of the chief executive that the disability in respect of which that application was made
+- **(7)** Where any person, whose application for a disability allowance has been declined only on the grounds that the disability is likely to last less than 6 months, subsequently shows to the satisfaction of the chief executive that the disability in respect of which that application was made—
 
   - **(a)** is likely to last for 6 months or more; or
 
-  - **(b)** has continued for 6 months or more,
+  - **(b)** has continued for 6 months or more,—
 
   and that the person would otherwise have been entitled to receive a disability allowance since the date of the original application, the chief executive must grant a disability allowance to that person commencing on the date of the original application.
 
-- **(8)** In this section,
+- **(8)** In this section,—
 
   **disability** has the meaning ascribed to it by section 21(1)(h) of the Human Rights Act 1993
 
-  **health practitioner**
+  **health practitioner**—
 
   - **(a)** has the same meaning as in section 5(1) of the Health Practitioners Competence Assurance Act 2003; and
 
-  - **(b)** includes
+  - **(b)** includes—
 
     - **(i)** a former health practitioner within the meaning of that section; and
 
@@ -107,7 +107,7 @@
 - Section 69C(2): substituted, on 1 July 1995, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(2)(b)(ii): substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 69C(2A): inserted, on 1 July 1995, by section 18(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 69C(2B): substituted, on 22 November 2006, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 69C(2B): substituted, on 22 November 2006, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 69C(2C): inserted, on 22 November 2006, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 69C(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(4): substituted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
@@ -125,8 +125,8 @@
 - Section 69C(5)(a): amended, on 15 April 2005, by section 6(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 69C(5)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 69C(5)(a): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 69C(5)(b): substituted, on 7July 2010, by section 8 of the Social Security Amendment Act (No2)2010 (2010 No85).
-- Section 69C(5)(c): repealed, on 7July 2010, by section 8 of the Social Security Amendment Act (No2)2010 (2010 No85).
+- Section 69C(5)(b): substituted, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 69C(5)(c): repealed, on 7 July 2010, by section 8 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 69C(6): inserted, on 1 July 1995, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(7): inserted, on 1 July 1995, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 69C(8): inserted, on 1 July 1995, by section 18(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

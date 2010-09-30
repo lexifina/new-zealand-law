@@ -6,7 +6,7 @@
 
 - **(3)** The means assessment as to income must assess the annual income of the person as at the date of means assessment and must determine a weekly contribution, up to the maximum contribution, that the person must pay from income towards the cost of contracted care services provided to the person.
 
-- **(4)** A means assessment as to income must also determine
+- **(4)** A means assessment as to income must also determine—
 
   - **(a)** whether the assets of the person became equal to or less than the applicable asset threshold more than 90 days before the date of means assessment; or
 

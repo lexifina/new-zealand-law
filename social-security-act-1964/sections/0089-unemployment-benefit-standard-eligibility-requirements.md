@@ -1,8 +1,8 @@
 # Section 89: Unemployment benefit: standard eligibility requirements
 
-- **(1)** A person is entitled to an unemployment benefit if he or she satisfies the criteria in subsections (2), (3), and (4), and
+- **(1)** A person is entitled to an unemployment benefit if he or she satisfies the criteria in subsections (2), (3), and (4), and—
 
-  - **(a)** is not in full-time employment, but
+  - **(a)** is not in full-time employment, but—
 
     - **(i)** is seeking it; and
 
@@ -16,7 +16,7 @@
 
   - **(c)**
 
-- **(2)** An applicant for an unemployment benefit must be
+- **(2)** An applicant for an unemployment benefit must be—
 
   - **(a)** aged 18 years or over; or
 
@@ -24,7 +24,7 @@
 
 - **(3)** An applicant for an unemployment benefit must meet the residential requirements in section 74AA.
 
-- **(4)** An applicant for an unemployment benefit must have
+- **(4)** An applicant for an unemployment benefit must have—
 
   - **(a)** no income; or
 

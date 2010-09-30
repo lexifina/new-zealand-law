@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 55(3)*
+*Made under s 55(3)*
 
 ## History
 
-- Schedule 8: repealed, on 27September 2010, by section33 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No105).
+- Schedule 8: repealed, on 27 September 2010, by section 33 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to the provisions of this Act, the chief executive may grant to an applicant, from such date and for such period as the chief executive determines, an accommodation supplement to assist in meeting the applicant's accommodation costs.
 
-- **(2)** No person is eligible for an accommodation supplement whose accommodation costs include
+- **(2)** No person is eligible for an accommodation supplement whose accommodation costs include—
 
   - **(a)** payments, required to be made under a mortgage security to the Housing Corporation of New Zealand or the Crown in right of the Ministry of Maori Development, that in the chief executive's opinion are required to be made at a concessionary rate; or
 
@@ -12,7 +12,7 @@
 
 - **(3)** Notwithstanding anything to the contrary in this Act, a beneficiary being paid New Zealand superannuation or a veteran's pension shall not be entitled to be paid an accommodation supplement under this section unless the income of that beneficiary or the combined income of that beneficiary and his or her spouse or partner, as the case may be, is less than the appropriate amount in Part 2 of Schedule 31.
 
-- **(4)** No person shall be granted an accommodation supplement if that person
+- **(4)** No person shall be granted an accommodation supplement if that person—
 
   - **(a)** is receiving a basic grant or an independent circumstances grant under the Student Allowances Regulations 1991; or
 
@@ -22,7 +22,7 @@
 
   - **(d)** is the spouse or partner of a person who is already receiving an accommodation supplement under this section, except as provided in section 61EB of this Act; or
 
-  - **(e)** has a psychiatric, intellectual, physical, or sensory disability, and
+  - **(e)** has a psychiatric, intellectual, physical, or sensory disability, and—
 
     - **(i)** his or her accommodation costs are wholly or partly funded under the New Zealand Public Health and Disability Act 2000; or
 
@@ -41,7 +41,7 @@
 - Section 61EA(3): amended, on 1 April 2005, by section 9(b) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61EA(3): amended, on 15 April 2005, by section 5 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61EA(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EA(4)(b): amended, on October 1998, by regulation 49 of the Student Allowances Regulations 1998.
+- Section 61EA(4)(b): amended, on 1 October 1998, by regulation 49 of the Student Allowances Regulations 1998.
 - Section 61EA(4)(c): substituted, on 1 July 2005, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61EA(4)(d): amended, on 1 July 1995, by section 14(1)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 61EA(4)(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

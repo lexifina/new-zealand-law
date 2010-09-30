@@ -4,7 +4,7 @@
 
 - **(2)** Every person to whom this section applies must be treated for the purposes of Part 4 as if the person were a resident assessed as requiring care who has been means assessed and found to have assets equal to or less than the applicable asset threshold.
 
-- **(3)** By way of explanation, the effect of subsection (2) is that a person to whom this section applies
+- **(3)** By way of explanation, the effect of subsection (2) is that a person to whom this section applies—
 
   - **(a)** may not be means tested as to assets, and, if the person has already been means tested as to assets, the result of that test is to be disregarded; and
 

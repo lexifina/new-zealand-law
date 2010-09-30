@@ -1,6 +1,6 @@
 # Section 61DE: Method of making payments
 
-- **(1)** Any payment under section 61DB or section 61DC or section 61DD shall be made, in the chief executive's discretion,
+- **(1)** Any payment under section 61DB or section 61DC or section 61DD shall be made, in the chief executive's discretion,—
 
   - **(a)** to the spouse or partner or any child of the deceased; or
 

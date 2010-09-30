@@ -1,6 +1,6 @@
 # Section 84A: Payment of benefit not to restrict right to maintenance
 
-The payment of a benefit under this Act shall not operate
+The payment of a benefit under this Act shall not operate—
 
 - **(a)** to take away or restrict any liability imposed by the Family Proceedings Act 1980, the Child Support Act 1991, or any other Act on any person for the maintenance or support of any other person; or
 
