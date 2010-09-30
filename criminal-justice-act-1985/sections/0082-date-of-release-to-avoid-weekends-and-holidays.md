@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 82 was repealed, as from 1 September 1993, by section 41 Criminal Justice Amendment Act 1993 (1993 No 43).
+- Section 82: repealed, on 1 September 1993, by section 41 of the Criminal Justice Amendment Act 1993 (1993 No 43).

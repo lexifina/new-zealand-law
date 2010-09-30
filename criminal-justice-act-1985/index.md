@@ -10,7 +10,7 @@
 
 ### Part 1: Sentencing generally
 
-> Part 1 (comprising sections 4 to 18) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+> Part 1: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
 - [Section 4: Penal enactments not to have retrospective effect to disadvantage of offender](sections/0004-penal-enactments-not-to-have-retrospective-effect-to-disadvantage-of-o.md) *(repealed)*
 - [Section 5: Violent offenders to be imprisoned except in special circumstances](sections/0005-violent-offenders-to-be-imprisoned-except-in-special-circumstances.md) *(repealed)*
@@ -34,9 +34,17 @@
 
 ### Part 2: Discharge, deferment, reparation, and fines
 
-> Part 2 (comprising sections 19 to 28) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+> Part 2: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
-> The heading Home detention was inserted, as from 1 October 1999, by section 3 Criminal Justice Amendment Act 1999 (1999 No 9). *See* section 22 of that Act as to the transitional provisions relating to home detention. *See* clause 2 Criminal Justice Amendment Act 1999 Commencement Order 1999 (SR 1999/282).
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
 
 *Discharge*
@@ -73,9 +81,7 @@
 
 ### Part 2A: Non-association orders
 
-> Part 2A (comprising sections 28A to 28J) was inserted, as from 5 June 1989, by section 2 Criminal Justice Amendment Act 1989 (1989 No 20).
-
-> Part 2A (comprising sections 28A to 28J) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+> Part 2A: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
 - [Section 28A: Non-association order](sections/0028a-non-association-order.md) *(repealed)*
 - [Section 28B: Cumulative orders and sentences](sections/0028b-cumulative-orders-and-sentences.md) *(repealed)*
@@ -90,9 +96,19 @@
 
 ### Part 3: Community-based sentences
 
-> Part 3 (comprising sections 29 to 67) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+> Part 3: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
-> This heading was substituted for the heading Community care, as from 1 September 1993, by section 25(1) Criminal Justice Amendment Act 1993 (1993 No 43).
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
 
 *Community service*
@@ -130,11 +146,11 @@
 
 *Community programme*
 
-- [Section 53: Sentence of community care](sections/0053-sentence-of-community-care.md) *(repealed)*
+- [Section 53: Sentence of community programme](sections/0053-sentence-of-community-programme.md) *(repealed)*
 - [Section 54: Sentence not to be imposed until report made on available programme](sections/0054-sentence-not-to-be-imposed-until-report-made-on-available-programme.md) *(repealed)*
 - [Section 55: Cumulative sentences](sections/0055-cumulative-sentences.md) *(repealed)*
 - [Section 56: Consent to imposition of sentence not necessarily consent to medical treatment, etc](sections/0056-consent-to-imposition-of-sentence-not-necessarily-consent-to-medical-t.md) *(repealed)*
-- [Section 57: Variation or cancellation of sentence of a community programme](sections/0057-variation-or-cancellation-of-sentence-of-a-community-programme.md) *(repealed)*
+- [Section 57: Variation or cancellation of sentence of community programme](sections/0057-variation-or-cancellation-of-sentence-of-community-programme.md) *(repealed)*
 
 *General provisions*
 
@@ -155,9 +171,17 @@
 
 ### Part 4: Full-time custodial sentences
 
-> Part 4 (comprising sections 68 to 82) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+> Part 4: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
-> The heading Conditions of parole was inserted, as from 1 August 1987, by section 7(1) Criminal Justice Amendment Act (No 3) 1987 (1987 No 168).
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
 
 *Corrective training*
@@ -193,12 +217,11 @@
 - [Section 80: Minimum periods of imprisonment](sections/0080-minimum-periods-of-imprisonment.md) *(repealed)*
 - [Section 81: Period on remand to be taken as time served](sections/0081-period-on-remand-to-be-taken-as-time-served.md) *(repealed)*
 - [Section 81A: Period in custody awaiting extradition to New Zealand to be taken as time served](sections/0081a-period-in-custody-awaiting-extradition-to-new-zealand-to-be-taken-as-t.md) *(repealed)*
-- [Section 81B: Period in custody in relation to ICC request to be taken as time served](sections/0081b-period-in-custody-in-relation-to-icc-request-to-be-taken-as-time-serve.md) *(repealed)*
 - [Section 82: Date of release to avoid weekends and holidays](sections/0082-date-of-release-to-avoid-weekends-and-holidays.md) *(repealed)*
 
 ### Part 5: Disqualification from driving and confiscation of motor vehicles
 
-> Part 5 (comprising sections 83 to 88) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+> Part 5: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
 - [Section 83: Power of court to disqualify offenders from driving motor vehicles](sections/0083-power-of-court-to-disqualify-offenders-from-driving-motor-vehicles.md) *(repealed)*
 - [Section 84: Court may order confiscation of motor vehicles](sections/0084-court-may-order-confiscation-of-motor-vehicles.md) *(repealed)*
@@ -209,9 +232,11 @@
 
 ### Part 6: Administration of full-time custodial sentences
 
-> Part 6 (comprising sections 89 to 107N) was substituted for the original Part 6 (comprising sections 89 to 107A), as from 1 September 1993, by section 43(1) Criminal Justice Amendment Act 1993 (1993 No 43).
+> Part 6: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
-> Part 6 (comprising sections 89 to 107N) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
+
+> Heading: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
 
 *Release*
@@ -259,7 +284,7 @@
 
 ### Part 7: Mentally disordered persons
 
-> Part 7 (comprising sections 108 to 123) was repealed, as from 1 September 2004, by section 48 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115). *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+> Part 7: repealed, on 1 September 2004, by section 48 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 
 - [Section 108: Interpretation](sections/0108-interpretation.md) *(repealed)*
 - [Section 109: When finding of disability may be made](sections/0109-when-finding-of-disability-may-be-made.md) *(repealed)*
@@ -306,7 +331,7 @@
 - [Section 140: Court may prohibit publication of names](sections/0140-court-may-prohibit-publication-of-names.md)
 - [Section 141: Publication by or at request of Police, etc](sections/0141-publication-by-or-at-request-of-police-etc.md)
 - [Section 142: Special provisions as to young persons remanded or committed for trial or sentence](sections/0142-special-provisions-as-to-young-persons-remanded-or-committed-for-trial.md)
-- [Section 142AA: Special provisions until 1 July 2004 as to young persons remanded or committed for trial or sentence](sections/0142aa-special-provisions-until-1-july-2004-as-to-young-persons-remanded-or-c.md)
+- [Section 142AA: Special provisions until 1 July 2004 as to young persons remanded or committed for trial or sentence](sections/0142aa-special-provisions-until-1-july-2004-as-to-young-persons-remanded-or-c.md) *(repealed)*
 - [Section 142AB: Expiry of section 142AA](sections/0142ab-expiry-of-section-142aa.md)
 - [Section 142A: Detention of children or young persons serving sentence of imprisonment](sections/0142a-detention-of-children-or-young-persons-serving-sentence-of-imprisonmen.md)
 - [Section 143: Warrant of commitment for full-time custodial sentence](sections/0143-warrant-of-commitment-for-full-time-custodial-sentence.md) *(repealed)*
@@ -320,7 +345,7 @@
 
 ### Part 10: Transitional provisions
 
-> Part 10 (comprising sections 151 to 162) was repealed, as from 30 June 2002, by section 166(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+> Part 10: repealed, on 30 June 2002, by section 166(a) of the Sentencing Act 2002 (2002 No 9).
 
 - [Section 151: Offenders liable to come up for sentence if called upon](sections/0151-offenders-liable-to-come-up-for-sentence-if-called-upon.md) *(repealed)*
 - [Section 152: Reparation](sections/0152-reparation.md) *(repealed)*

@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 119 and 120 were repealed, as from 1 November 1992, by section 139(1) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 119: repealed, on 1 November 1992, by section 139(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
