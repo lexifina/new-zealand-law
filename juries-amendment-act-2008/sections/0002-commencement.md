@@ -7,3 +7,4 @@
 ## History
 
 - Section 2(2): section 19 brought into force, on 29 June 2009, by the Juries Amendment Act 2008 Commencement Order 2009 (SR 2009/129).
+- Section 2(2): sections 4, 11, and 12 brought into force, on 4 October 2010, by the Juries Amendment Act 2008 Commencement Order 2010 (SR 2010/229).
