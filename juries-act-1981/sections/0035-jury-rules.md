@@ -26,7 +26,13 @@
 
     - **(iii)** the minimum period of notice that must be given in a summons:
 
-  - **(d)** prescribing the method or methods by which a person who has been summoned can apply to be excused from attendance:
+  - **(d)** prescribing the method or methods by which either or both of the following applications can be made:
+
+    - **(i)** an application under section 14B for deferral of jury service:
+
+    - **(ii)** an application under section 15 or 16 to be excused from jury service:
+
+  - **(da)** prescribing the method or methods of service for a written notice under section 14C(1)(d):
 
   - **(e)** requiring a record to be kept of all jurors who are summoned to attend the court; and prescribing the form and manner in which that record is to be compiled:
 
@@ -61,7 +67,8 @@
 - Section 35(1)(a): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(b): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(c): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 35(1)(d): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 35(1)(d): substituted, on 4 October 2010, by section 11(5) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 35(1)(da): inserted, on 4 October 2010, by section 11(5) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 35(1)(e): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(f): substituted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).
 - Section 35(1)(fa): inserted, on 30 July 2000, by section 15(1) of the Juries Amendment Act 2000 (2000 No 2).

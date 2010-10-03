@@ -26,6 +26,8 @@
 - [Section 13: Summoning of jurors](sections/0013-summoning-of-jurors.md)
 - [Section 14: Inspection of jury panel](sections/0014-inspection-of-jury-panel.md)
 - [Section 14A: Restrictions on use of jury panel](sections/0014a-restrictions-on-use-of-jury-panel.md)
+- [Section 14B: Deferral of jury service](sections/0014b-deferral-of-jury-service.md)
+- [Section 14C: Further provisions relating to deferral of jury service](sections/0014c-further-provisions-relating-to-deferral-of-jury-service.md)
 - [Section 15: Registrar may excuse from jury service](sections/0015-registrar-may-excuse-from-jury-service.md)
 - [Section 16: Judge may excuse from jury service](sections/0016-judge-may-excuse-from-jury-service.md)
 - [Section 16AA: Judge may discharge summons of person with disability or language difficulty](sections/0016aa-judge-may-discharge-summons-of-person-with-disability-or-language-diff.md)

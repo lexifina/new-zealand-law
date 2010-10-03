@@ -4,13 +4,9 @@
 
 - **(2)** Where, in any case to which subsection (1) applies, the jurors have already been summoned, the Registrar shall issue fresh summonses unless the Judge considers that it would be impracticable to do so and instructs the Registrar accordingly.
 
-- **(3)** No person is required to attend for jury service at the new venue if that venue is outside the jury district and is,—
-
-  - **(a)** in the case of the District Court jury district for Kaikohe, more than 45 kilometres by the most practicable route from that person’s place of residence; or
-
-  - **(b)** in the case of any other jury district, more than 30 kilometres by the most practicable route from that person’s place of residence.
+- **(3)** No person is required to attend for jury service at the new venue if that venue is outside the jury district and is more than 45 km by the most practicable route from that person's place of residence.
 
 ## History
 
 - Section 16A: inserted, on 17 December 1982, by section 2 of the Juries Amendment Act 1982 (1982 No 174).
-- Section 16A(3): substituted, on 1 January 2002, by section 4 of the Juries Amendment Act 2001 (2001 No 69).
+- Section 16A(3): substituted, on 4 October 2010, by section 4(4) of the Juries Amendment Act 2008 (2008 No 40).

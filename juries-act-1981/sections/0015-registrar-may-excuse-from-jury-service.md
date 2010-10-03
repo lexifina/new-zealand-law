@@ -1,14 +1,16 @@
 # Section 15: Registrar may excuse from jury service
 
-- **(1)** If the Registrar is satisfied, on written application made to him by or on behalf of any person summoned to attend as a juror on any occasion, that, because of—
+- **(1)** The Registrar may excuse a person summoned to attend as a juror on an occasion from attending on that occasion.
 
-  - **(a)** the nature of that person’s occupation or business, or of any special and pressing commitment arising in the course of that person’s occupation or business; or
+- **(1A)** However, the Registrar may exercise that power only if satisfied, on a written application for the purpose made by or on behalf of that person, that,—
 
-  - **(aa)** that person’s disability; or
+  - **(a)** because of 1 or more matters specified in section 14B(3), attendance on that occasion would cause or result in undue hardship or serious inconvenience to that person, any other person, or the general public; and
 
-  - **(b)** that person’s state of health, or family commitments, or other personal circumstances,—
+  - **(b)** in the circumstances, a deferral of jury service under section 14B is not reasonably practicable; and
 
-  attendance on that occasion would cause or result in undue hardship or serious inconvenience to that person, or to any other person, or to the general public, the Registrar may excuse that person from attending on that occasion.
+  - **(c)** because of 1 or more matters specified in section 14B(3), that person would not, if required to attend as a juror on that occasion, be able to perform a juror's duties satisfactorily.
+
+- **(1B)** The Registrar may, if the Registrar thinks fit, treat an application under this section as if it were an application for deferral under section 14B and, if the Registrar does so, the application must be determined accordingly.
 
 - **(2)** A person summoned to attend as a juror on any occasion shall, on application to the Registrar, be excused by the Registrar from attending on that occasion if that person—
 
@@ -20,12 +22,15 @@
 
   - **(c)** has been excused from jury service for a period that has not yet expired.
 
-- **(3)** In respect of any application under this section, the Registrar may require such evidence in support as he may reasonably think necessary to determine the application.
+- **(3)** In respect of any application under this section, the Registrar may require such evidence in support as the Registrar may reasonably think necessary to determine the application.
 
-- **(4)** If the Registrar declines an application under this section, the applicant may, in accordance with the jury rules, appeal against that decision to the court before which he is summoned to appear.
+- **(4)** If the Registrar declines an application under this section, the applicant may, in accordance with the jury rules, appeal against that decision to the court before which the applicant is summoned to appear.
 
 ## History
 
-- Section 15(1)(aa): inserted, on 30 July 2000, by section 9(1) of the Juries Amendment Act 2000 (2000 No 2).
-- Section 15(1)(aa): amended, on 10 September 2008, by section 5(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 15(1): substituted, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(1A): inserted, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(1B): inserted, on 4 October 2010, by section 12(1) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 15(2)(aa): inserted, on 30 July 2000, by section 9(2) of the Juries Amendment Act 2000 (2000 No 2).
+- Section 15(3): amended, on 4 October 2010, by section 12(3) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 15(4): amended, on 4 October 2010, by section 12(4) of the Juries Amendment Act 2008 (2008 No 40).
