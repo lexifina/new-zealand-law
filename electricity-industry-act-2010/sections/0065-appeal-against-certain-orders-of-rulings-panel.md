@@ -1,0 +1,23 @@
+# Section 65: Appeal against certain orders of Rulings Panel
+
+- **(1)** The Authority or an industry participant may appeal to the High Court against the following orders made by the Rulings Panel:
+
+  - **(a)** an order requiring a public warning or reprimand to be issued (section 54(1)(b)):
+
+  - **(b)** a pecuniary penalty order, or the amount payable under a pecuniary penalty order (section 54(1)(d)):
+
+  - **(c)** a compensation order, or the amount payable under a compensation order (section 54(1)(e)):
+
+  - **(d)** a compliance order (section 54(1)(f)):
+
+  - **(e)** a costs order (section 54(1)(g)):
+
+  - **(f)** an order by the Rulings Panel, in relation to a particular kind of appeal or dispute, that is identified in the regulations or the Code as an order that may be appealed to the High Court under this section.
+
+- **(2)** An industry participant may appeal to the High Court against a suspension order or termination order made by the Rulings Panel.
+
+- **(3)** An industry participant may exercise a right of appeal under this section only if the participant is—
+
+  - **(a)** an industry participant in whose favour or against whom the order of the Rulings Panel is made; or
+
+  - **(b)** an industry participant who joined or was joined as a party to the proceeding that is the subject of the appeal.

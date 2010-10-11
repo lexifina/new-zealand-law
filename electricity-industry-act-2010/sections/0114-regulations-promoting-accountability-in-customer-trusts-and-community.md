@@ -1,0 +1,15 @@
+# Section 114: Regulations promoting accountability in customer trusts and community trusts
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations for the purpose of promoting the accountability of customer trusts and community trusts.
+
+- **(2)** Regulations made under this section may, without limitation, do any of the following:
+
+  - **(a)** require trustees to disclose specified information to beneficiaries of the trust:
+
+  - **(b)** specify procedures concerning requests by beneficiaries for information from trusts and trustees, responses to such requests, and rights to review responses:
+
+  - **(c)** require trustees to hold meetings for beneficiaries, and regulate the practices and procedures associated with those meetings.
+
+- **(3)** Regulations made under this section may include provisions necessary or desirable for monitoring and enforcing compliance with the regulations, including making it an offence, punishable by a fine not exceeding $10,000, to fail to comply with a requirement of the regulations.
+
+- **(4)** If any material is incorporated by reference in the regulations, Schedule 1 applies.
