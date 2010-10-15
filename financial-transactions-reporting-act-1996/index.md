@@ -73,13 +73,15 @@
 
 ### Part 5: Obligation to report imports and exports of cash
 
-- [Section 37: Persons arriving in or leaving New Zealand must report cash](sections/0037-persons-arriving-in-or-leaving-new-zealand-must-report-cash.md)
-- [Section 38: Power to search persons](sections/0038-power-to-search-persons.md)
-- [Section 39: Power to search accompanying baggage](sections/0039-power-to-search-accompanying-baggage.md)
-- [Section 40: Offences](sections/0040-offences.md)
-- [Section 41: Chief executive of New Zealand Customs Service may deal with cash reporting offences](sections/0041-chief-executive-of-new-zealand-customs-service-may-deal-with-cash-repo.md)
-- [Section 42: Information to be forwarded to Commissioner](sections/0042-information-to-be-forwarded-to-commissioner.md)
-- [Section 43: Application of Privacy Act 1993](sections/0043-application-of-privacy-act-1993.md)
+> Part 5: repealed, on 16 October 2010, by section 163 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+
+- [Section 37: Persons arriving in or leaving New Zealand must report cash](sections/0037-persons-arriving-in-or-leaving-new-zealand-must-report-cash.md) *(repealed)*
+- [Section 38: Power to search persons](sections/0038-power-to-search-persons.md) *(repealed)*
+- [Section 39: Power to search accompanying baggage](sections/0039-power-to-search-accompanying-baggage.md) *(repealed)*
+- [Section 40: Offences](sections/0040-offences.md) *(repealed)*
+- [Section 41: Chief executive of New Zealand Customs Service may deal with cash reporting offences](sections/0041-chief-executive-of-new-zealand-customs-service-may-deal-with-cash-repo.md) *(repealed)*
+- [Section 42: Information to be forwarded to Commissioner](sections/0042-information-to-be-forwarded-to-commissioner.md) *(repealed)*
+- [Section 43: Application of Privacy Act 1993](sections/0043-application-of-privacy-act-1993.md) *(repealed)*
 
 ### Part 6: Miscellaneous provisions
 
