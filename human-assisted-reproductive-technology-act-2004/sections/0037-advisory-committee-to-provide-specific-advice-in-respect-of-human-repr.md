@@ -14,6 +14,6 @@
 
   - **(f)** requirements for informed consent:
 
-  - **(g)** the import into, or export from, New Zealand of in vitro human gametes or in vitro human embryos.
+  - **(g)** the import into, or export from, New Zealand of *in vitro* human gametes or *in vitro* human embryos.
 
 - **(2)** In subsection (1)(e), *hybrid embryo* does not include a mixture of animal and human gametes that has been prepared for any diagnostic test.

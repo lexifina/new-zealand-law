@@ -21,8 +21,12 @@
 #### Subpart 1: Prohibited actions
 
 - [Section 8: Prohibited actions](sections/0008-prohibited-actions.md)
-- [Section 9: Duty to stop development of in vitro human or hybrid embryos](sections/0009-duty-to-stop-development-of-in-vitro-human-or-hybrid-embryos.md)
-- [Section 10: Human in vitro embryos and human in vitro gametes not to be stored for more than 10 years](sections/0010-human-in-vitro-embryos-and-human-in-vitro-gametes-not-to-be-stored-for.md)
+- [Section 9: Duty to stop development of *in vitro* human or hybrid embryos](sections/0009-duty-to-stop-development-of-in-vitro-human-or-hybrid-embryos.md)
+- [Section 10: Restriction and prohibition on further storage of human *in vitro* embryos and human *in vitro* gametes stored for applicable period (10 years and extensions)](sections/0010-restriction-and-prohibition-on-further-storage-of-human-in-vitro-embry.md)
+- [Section 10A: Ethics committee may approve extensions](sections/0010a-ethics-committee-may-approve-extensions.md)
+- [Section 10B: Giving of approval under section 10A](sections/0010b-giving-of-approval-under-section-10a.md)
+- [Section 10C: Changing of approval under section 10A](sections/0010c-changing-of-approval-under-section-10a.md)
+- [Section 10D: Cancellation of approval under section 10A](sections/0010d-cancellation-of-approval-under-section-10a.md)
 - [Section 11: Restrictions on sex selection of human embryos](sections/0011-restrictions-on-sex-selection-of-human-embryos.md)
 - [Section 12: Restriction on obtaining gametes from minors](sections/0012-restriction-on-obtaining-gametes-from-minors.md)
 - [Section 13: Commercial supply of human embryos or human gametes prohibited](sections/0013-commercial-supply-of-human-embryos-or-human-gametes-prohibited.md)
@@ -160,7 +164,7 @@
 
 *Transitional provisions*
 
-- [Section 79: Director-General of Health to be advisory committee pending its establishment](sections/0079-director-general-of-health-to-be-advisory-committee-pending-its-establ.md)
+- [Section 79: Director-General of Health to be advisory committee pending its establishment](sections/0079-director-general-of-health-to-be-advisory-committee-pending-its-establ.md) *(repealed)*
 - [Section 80: Health and Disability Services (Safety) Act 2001 applies to fertility services](sections/0080-health-and-disability-services-safety-act-2001-applies-to-fertility-se.md)
 - [Section 81: Compliance with Health and Disability Services (Safety) Act 2001 by providers of fertility services during interim period](sections/0081-compliance-with-health-and-disability-services-safety-act-2001-by-prov.md)
 - [Section 82: Approval of standards during interim period](sections/0082-approval-of-standards-during-interim-period.md)

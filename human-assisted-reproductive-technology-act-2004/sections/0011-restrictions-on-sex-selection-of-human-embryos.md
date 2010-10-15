@@ -2,7 +2,7 @@
 
 - **(1)** No person may, for reproductive purposes,—
 
-  - **(a)** select an in vitro human embryo for implantation into a human being on the basis of the sex of the embryo; or
+  - **(a)** select an *in vitro* human embryo for implantation into a human being on the basis of the sex of the embryo; or
 
   - **(b)** perform any procedure, or provide, prescribe, or administer any thing in order to ensure, or in order to increase the probability, that a human embryo will be of a particular sex.
 

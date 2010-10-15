@@ -12,4 +12,4 @@ The advisory committee must, within time frames agreed with the Minister, provid
 
 - **(e)** selection of embryos using pre-implantation genetic analysis:
 
-- **(f)** the import into, or export from, New Zealand of in vitro donated cells or in vitro donated embryos.
+- **(f)** the import into, or export from, New Zealand of *in vitro* donated cells or *in vitro* donated embryos.

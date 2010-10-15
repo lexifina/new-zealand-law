@@ -4,11 +4,11 @@
 
 - **(2)** In this section and in sections 81 and 82, **fertility services** means services performed for the purpose of assisting human reproduction that involve—
 
-  - **(a)** the creation of an in vitro human embryo; or
+  - **(a)** the creation of an *in vitro* human embryo; or
 
-  - **(b)** the storage, manipulation, or use of an in vitro human gamete or an in vitro human embryo; or
+  - **(b)** the storage, manipulation, or use of an *in vitro* human gamete or an *in vitro* human embryo; or
 
-  - **(c)** the use of cells derived from an in vitro human embryo; or
+  - **(c)** the use of cells derived from an *in vitro* human embryo; or
 
   - **(d)** the implantation in a human being of human gametes or human embryos.
 

@@ -6,7 +6,7 @@
 
   - **(b)** that the activity undertaken, or purportedly undertaken, under the approval—
 
-    - **(i)** is inconsistent with any relevant guidelines and advice issued by the advisory committee on or before or after the date on which the approval was given; or
+    - **(i)** is inconsistent with any relevant guidelines issued or relevant advice given by the advisory committee on or before or after the date on which the approval was given; or
 
     - **(ii)** is inconsistent with the description set out in the application in which the approval was sought; or
 
@@ -26,7 +26,7 @@
 
 - **(5)** If the ethics committee cancels an approval, it may give directions on how the activity affected by the cancellation is to be stopped.
 
-- **(6)** Directions under subsection (5) may, without limitation, relate to the preservation, custody, or disposal of in vitro human gametes, in vitro human embryos, or in vitro hybrid embryos.
+- **(6)** Directions under subsection (5) may, without limitation, relate to the preservation, custody, or disposal of *in vitro* human gametes, *in vitro* human embryos, or *in vitro* hybrid embryos.
 
 - **(7)** The ethics committee cancels an approval under this section by written notice given or sent to the person responsible for the activity to which the approval relates or to any other person who appears to be in charge of the activity.
 
@@ -35,3 +35,7 @@
   - **(a)** state the date on which it takes effect (not being a date earlier than the date of the notice); and
 
   - **(b)** if the cancellation relates to only part of the approval, identify the part to which it relates.
+
+## History
+
+- Section 22(1)(b)(i): amended, on 16 October 2010, by section 7 of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).

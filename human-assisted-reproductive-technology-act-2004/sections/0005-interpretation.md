@@ -10,11 +10,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a procedure performed for the purpose of assisting human reproduction that involves—
 
-  - **(i)** the creation of an in vitro human embryo; or
+  - **(i)** the creation of an *in vitro* human embryo; or
 
-  - **(ii)** the storage, manipulation, or use of an in vitro human gamete or an in vitro human embryo; or
+  - **(ii)** the storage, manipulation, or use of an *in vitro* human gamete or an *in vitro* human embryo; or
 
-  - **(iii)** the use of cells derived from an in vitro human embryo; or
+  - **(iii)** the use of cells derived from an *in vitro* human embryo; or
 
   - **(iv)** the implantation into a human being of human gametes or human embryos; but
 
@@ -30,9 +30,9 @@ In this Act, unless the context otherwise requires,—
 
 **Customs officer** has the same meaning as in section 2(1) of the Customs and Excise Act 1996
 
-**donated cell** means the whole or part of an in vitro human gamete or other in vitro human cell that is donated for reproductive purposes
+**donated cell** means the whole or part of an *in vitro* human gamete or other *in vitro* human cell that is donated for reproductive purposes
 
-**donated embryo** means an in vitro human embryo that is donated for reproductive purposes
+**donated embryo** means an *in vitro* human embryo that is donated for reproductive purposes
 
 **donor** means a person from whose cells a donated embryo is formed or from whose body a donated cell is derived; and,—
 
@@ -84,7 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 **implant** includes insert into and inject into
 
-**in vitro**, in relation to an embryo, a foetus, gamete, or cell means an embryo, a foetus, gamete, or cell that is outside a living organism
+***in vitro***, in relation to an embryo, a foetus, gamete, or cell means an embryo, a foetus, gamete, or cell that is outside a living organism
 
 **Minister** means the Minister of Health
 

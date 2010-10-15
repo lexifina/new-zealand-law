@@ -6,9 +6,9 @@
 
     - **(i)** prescribing requirements for informed consent in relation to the performance of assisted reproductive procedures or the conduct of human reproductive research, not being requirements that are inconsistent with this Act or the Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996:
 
-    - **(ii)** providing for the use or destruction of in vitro gametes or in vitro embryos, in particular, without limitation, in cases where one party from whom such a gamete or embryo has been obtained or formed withdraws his or her consent to any course of action:
+    - **(ii)** providing for the use or destruction of *in vitro* gametes or *in vitro* embryos, in particular, without limitation, in cases where one party from whom such a gamete or embryo has been obtained or formed withdraws his or her consent to any course of action:
 
-    - **(iii)** prescribing requirements or conditions for, or imposing restrictions on, the import into, or the export from, New Zealand of in vitro gametes or in vitro embryos, including, without limitation, requirements for the giving of informed consent (not being requirements that are inconsistent with this Act or the Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996) by persons from whom gametes are obtained overseas:
+    - **(iii)** prescribing requirements or conditions for, or imposing restrictions on, the import into, or the export from, New Zealand of *in vitro* gametes or *in vitro* embryos, including, without limitation, requirements for the giving of informed consent (not being requirements that are inconsistent with this Act or the Health and Disability Commissioner (Code of Health and Disability Services Consumers' Rights) Regulations 1996) by persons from whom gametes are obtained overseas:
 
     - **(iv)** requiring any person approved under section 20 as the person responsible for an activity to keep records of information of a kind provided for by the regulations (not being identifying information) in relation to that activity, and requiring that person to disclose, in the manner provided for by the regulations, that information to the advisory committee or any duly authorised representative of that committee or the Director-General of Health:
 

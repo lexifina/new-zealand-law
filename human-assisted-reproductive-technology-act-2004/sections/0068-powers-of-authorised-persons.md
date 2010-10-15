@@ -20,9 +20,9 @@
 
     - **(i)** any equipment or device referred to in paragraph (b)(i):
 
-    - **(ii)** an in vitro gamete:
+    - **(ii)** an *in vitro* gamete:
 
-    - **(iii)** an in vitro embryo or an in vitro foetus:
+    - **(iii)** an *in vitro* embryo or an *in vitro* foetus:
 
     - **(iv)** a document or record (whether in electronic or other form):
 

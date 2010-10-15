@@ -14,7 +14,7 @@
 
     - **(ii)** counselling 1 or more parties in relation to the surrogacy agreement:
 
-    - **(iii)** insemination or in vitro fertilisation:
+    - **(iii)** insemination or *in vitro* fertilisation:
 
     - **(iv)** ovulation or pregnancy tests; or
 

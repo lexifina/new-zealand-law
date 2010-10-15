@@ -1,6 +1,6 @@
-# Section 9: Duty to stop development of in vitro human or hybrid embryos
+# Section 9: Duty to stop development of *in vitro* human or hybrid embryos
 
-- **(1)** This section applies to an in vitro human embryo or an in vitro hybrid embryo that has been artificially formed (whether in New Zealand or elsewhere).
+- **(1)** This section applies to an *in vitro* human embryo or an *in vitro* hybrid embryo that has been artificially formed (whether in New Zealand or elsewhere).
 
 - **(2)** Every person commits an offence who, knowing that the embryo has been developing after the specified day, intentionally—
 

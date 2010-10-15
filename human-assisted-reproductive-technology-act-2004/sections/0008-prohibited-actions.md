@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence who takes an action described in Schedule 1.
 
-- **(2)** Every person commits an offence who, knowing that an in vitro gamete, an in vitro embryo or an in vitro foetus, or an in vitro being has been formed by an action described in Schedule 1, imports into, or exports from, New Zealand that in vitro gamete, in vitro embryo, in vitro foetus, or in vitro being.
+- **(2)** Every person commits an offence who, knowing that an *in vitro* gamete, an *in vitro* embryo or an *in vitro* foetus, or an *in vitro* being has been formed by an action described in Schedule 1, imports into, or exports from, New Zealand that *in vitro* gamete, *in vitro* embryo, *in vitro* foetus, or *in vitro* being.
 
 - **(3)** Every person commits an offence who, knowing that a gamete, an embryo or foetus, or a being has been formed by an action described in Schedule 1, possesses, without reasonable excuse, that gamete, embryo, foetus, or being.
 
