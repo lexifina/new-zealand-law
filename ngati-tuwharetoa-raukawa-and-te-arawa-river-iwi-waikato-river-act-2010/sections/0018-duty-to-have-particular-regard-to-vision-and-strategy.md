@@ -1,0 +1,67 @@
+# Section 18: Duty to have particular regard to vision and strategy
+
+- **(1)** Subsections (2) and (5) have effect to the extent to which the content of the vision and strategy relates to the carrying out of functions or the exercise of powers under the Acts referred to in subsections (4) and (7).
+
+- **(2)** Subsection (3) applies to a person carrying out functions or exercising powers under an enactment specified in subsection (4) if the functions or powers—
+
+  - **(a)** relate to—
+
+    - **(i)** the Waikato River; or
+
+    - **(ii)** activities in the catchment that affect the Waikato River; and
+
+  - **(b)** are not covered by sections 12 to 17.
+
+- **(3)** The person must have particular regard to the vision and strategy in addition to any requirement specified in the enactment for the carrying out of the functions or the exercise of the powers.
+
+- **(4)** The enactments are the—
+
+  - **(a)** Conservation Act 1987:
+
+  - **(b)** National Parks Act 1980:
+
+  - **(c)** Reserves Act 1977:
+
+  - **(d)** Resource Management Act 1991:
+
+  - **(e)** Wild Animal Control Act 1977:
+
+  - **(f)** Wildlife Act 1953.
+
+- **(5)** Subsection (6) applies to a person carrying out functions or exercising powers under an enactment specified in subsection (7) if the functions or powers relate to—
+
+  - **(a)** the Waikato River; or
+
+  - **(b)** activities in the catchment that affect the Waikato River.
+
+- **(6)** The person must have particular regard to the vision and strategy in addition to any requirement specified in the enactment for the carrying out of the functions or the exercise of the powers.
+
+- **(7)** The enactments are the—
+
+  - **(a)** Biosecurity Act 1993:
+
+  - **(b)** Fisheries Act 1996:
+
+  - **(c)** Forests Act 1949:
+
+  - **(d)** Health Act 1956:
+
+  - **(e)** Historic Places Act 1993:
+
+  - **(f)** Land Drainage Act 1908:
+
+  - **(g)** Local Government Act 1974:
+
+  - **(h)** Local Government Act 2002:
+
+  - **(i)** Native Plants Protection Act 1934:
+
+  - **(j)** New Zealand Geographic Board (Ngā Pou Taunaha o Aotearoa) Act 2008:
+
+  - **(k)** Queen Elizabeth the Second National Trust Act 1977:
+
+  - **(l)** River Boards Act 1908:
+
+  - **(m)** Soil Conservation and Rivers Control Act 1941:
+
+  - **(n)** Walking Access Act 2008.
