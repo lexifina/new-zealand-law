@@ -79,9 +79,9 @@
 | 216I | Prohibition on possessing intimate visual recording in certain circumstances |
 | 216J | Prohibition on publishing, importing, exporting, or selling intimate visual recording |
 | *Part 10—Crimes against rights of property* |  |
-| 219, 223(a) to (c) | Theft or stealing |
-| 220, 223(a) to (c) | Theft by person in special relationship |
-| 221, 223(a) to (c) | Theft of animals |
+| 219, 223(a) to (d) | Theft or stealing |
+| 220, 223(a) to (d) | Theft by person in special relationship |
+| 221, 223(a) to (d) | Theft of animals |
 | 226 | Conversion of vehicle or other conveyance |
 | 227 | Being in possession of instrument for conversion |
 | 228 | Dishonestly taking or using document |
@@ -93,10 +93,10 @@
 | 234 | Robbery |
 | 236(2) | Assault with intent to rob |
 | 239(2) | Demanding with intent to steal, etc |
-| 240, 241(a) and (b) | Obtaining by deception |
+| 240, 241(a) to (c) | Obtaining by deception |
 | 242 | False statement by promoter, etc |
 | 243 | Money laundering |
-| 246, 247(a) and (b) | Receiving |
+| 246, 247(a) to (c) | Receiving |
 | 249 | Accessing computer system for dishonest purpose |
 | 250 | Damaging or interfering with computer system |
 | 251 | Making, selling, or distributing, or possessing software for committing crime |
@@ -122,6 +122,12 @@
 | 307 | Threatening to destroy property |
 | 308 | Threatening acts |
 | 309 | Conspiring to prevent collection of rates or taxes |
+
+> Schedule 1 Part 1 section 223: item amended, on 30 October 2010, by section 4(a) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
+
+> Schedule 1 Part 1 section 241: item amended, on 30 October 2010, by section 4(b) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
+
+> Schedule 1 Part 1 section 247: item amended, on 30 October 2010, by section 4(c) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
 
 > Schedule 1 Part 1 section 98A: item inserted, on 26 June 2008, by section 14(1) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
