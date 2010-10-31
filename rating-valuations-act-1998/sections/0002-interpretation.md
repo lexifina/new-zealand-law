@@ -98,25 +98,25 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 2 *annual value*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *annual value* paragraph (a): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *annual value* paragraph (b): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *district*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *equalisation adjustment*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *equalisation certificate*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *general revaluation*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *improvements*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *improvements* paragraph (a): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *local authority*: substituted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *occupier*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *owner*: amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *ratepayer*: inserted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *rates*: substituted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *rates-postponement value*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *rating unit*: inserted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *annual value*: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *annual value* paragraph (a): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *annual value* paragraph (b): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *district*: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *equalisation adjustment*: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *equalisation certificate*: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *general revaluation*: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *improvements*: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *improvements* paragraph (a): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *local authority*: substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *occupier*: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *owner*: amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *ratepayer*: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *rates*: substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *rates-postponement value*: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *rating unit*: inserted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *special purpose authority*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *special rateable value*: repealed, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *special purpose authority*: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *special rateable value*: repealed (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2 *valuation services* paragraph (a)(i): amended, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 2 *valuation services* paragraph (a)(iii): substituted, on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *valuation services* paragraph (a)(i): amended (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 2 *valuation services* paragraph (a)(iii): substituted (but only for the purpose of rating in a financial year that begins on or after 1 July 2003), on 31 March 2002, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

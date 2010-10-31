@@ -8,8 +8,12 @@
 
 - **(2)** Subsection (1) does not apply to—
 
-  - **(a)** any territorial authority if and to the extent that it is exempted from that subsection by the Valuer-General by notice in the *Gazette* made under section 61:
+  - **(a)** any territorial authority if and to the extent that it is exempted from that subsection by the Valuer-General by notice in the *Gazette* made under section 61.
 
-  - **(b)** the Auckland City Council.
+  - **(b)**
 
 - **(3)** For such time as a territorial authority is required to use the valuation services of Valuation New Zealand Limited under subsection (1), the date as at which a general revaluation of its district valuation roll must be undertaken is 1 September or such other date as the Valuer-General determines.
+
+## History
+
+- Section 60(2)(b): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

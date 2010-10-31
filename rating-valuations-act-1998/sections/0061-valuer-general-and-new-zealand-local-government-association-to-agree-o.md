@@ -2,11 +2,7 @@
 
 - **(1)** The Valuer-General and the New Zealand Local Government Association Incorporated may from time to time consult with each other and agree on how many and which territorial authorities are to be exempt from the requirements of section 60(1).
 
-- **(2)** The number of such exemptions—
-
-  - **(a)** is to be not fewer than 2 (in addition to the Auckland City Council), for territorial authorities whose next general revaluation is required to involve revaluations as at 1 September 1999:
-
-  - **(b)** is to be not fewer than 6 (in addition to the Auckland City Council), for territorial authorities whose next general revaluation is required to involve revaluations as at 1 September 2000.
+- **(2)**
 
 - **(3)** If the Valuer-General and the Association cannot agree by 1 July in the relevant year as to the number and identity of territorial authorities to be exempt from section 60(1), those questions are to be decided by the Valuer-General.
 
@@ -19,3 +15,7 @@
   - **(c)** any other details relating to the exemption.
 
 - **(5)** Any exemption under this section may exclude from its ambit matters (including the undertaking and completion of objections) relating to valuation services that relate back to valuations made pursuant to an earlier contract between Valuation New Zealand Limited and the relevant territorial authority.
+
+## History
+
+- Section 61(2): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
