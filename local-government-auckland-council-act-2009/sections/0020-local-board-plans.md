@@ -2,7 +2,7 @@
 
 - **(1)** Each local board must adopt a local board plan—
 
-  - **(a)** no later than 30 April in the year immediately after the year of each triennial general election; and
+  - **(a)** no later than 31 October in the year immediately after the year of each triennial general election; and
 
   - **(b)** using the special consultative procedure.
 
@@ -22,17 +22,17 @@
 
 - **(3)** A local board plan must include—
 
-  - **(a)** a statement of the standard levels of service for local activities; and
+  - **(a)** a statement of the default levels of service for local activities; and
 
-  - **(b)** an explanation of each variation from the standard levels of service proposed for the local board area, if any; and
+  - **(b)** an explanation of each variation from the default levels of services proposed for the local board area, if any; and
 
   - **(c)** an estimate of the additional cost or the saving associated with each variation, if any; and
 
   - **(d)** an indicative local board budget, incorporating the estimates referred to in paragraph (c), that either—
 
-    - **(i)** does not exceed the estimated budget referred to in subsection (4)(b)(iii); or
+    - **(i)** does not exceed the estimated funding allocation referred to in subsection (4)(b)(iii); or
 
-    - **(ii)** exceeds the estimated budget referred to in subsection (4)(b)(iii), but identifies how the expenses in excess of that budget are proposed to be met (for example, by a targeted rate for all or a part of the local board area).
+    - **(ii)** exceeds the estimated funding allocation referred to in subsection (4)(b)(iii), but identifies how the expenses in excess of that allocation are proposed to be met from 1 or more local revenue sources.
 
 - **(4)** For the purposes of adopting a plan under subsection (1), section 83 of the Local Government Act 2002 applies as if—
 
@@ -46,14 +46,36 @@
 
       - **(B)** for the following year; and
 
-    - **(ii)** a description of any variation from the standard levels of service provided for in the local board agreement for the current year; and
+    - **(ii)** a description of any variation from the default levels of service provided for in the local board agreement for the current year; and
 
-    - **(iii)** the estimated budget for the local board for the following year; and
+    - **(iii)** the estimated funding allocation for the local board for the following year included in the LTCCP under section 19A; and
 
     - **(iv)** the draft local board plan.
 
 - **(5)** In this section,—
 
-  **following year** means the year commencing on the next 1 July
+  **default levels of service** means the levels of service provision for local activities across Auckland that are—
 
-  **standard levels of service** means the levels of service provision for local activities specified in the LTCCP in accordance with clause 2(2)(a) of Schedule 10 of the Local Government Act 2002.
+  - **(a)** funded in each local board funding allocation; and
+
+  - **(b)** specified in the LTCCP (in accordance with clause 2(2)(a) of Schedule 10 of the Local Government Act 2002)
+
+  **following year** means the year commencing on the next 1 July.
+
+- **(6)** In subsection (3)(d)(ii), **local revenue source** includes—
+
+  - **(a)** a targeted rate for all or part of the local board area; and
+
+  - **(b)** a fee or charge relating to a local activity; and
+
+  - **(c)** any other revenue connected with a local activity.
+
+## History
+
+- Section 20(1)(a): amended, on 1 November 2010, by section 21(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(3): substituted, on 1 November 2010, by section 21(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(4)(b)(ii): amended, on 1 November 2010, by section 21(3) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(4)(b)(iii): substituted, on 1 November 2010, by section 21(4) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(5) *standard levels of service*: repealed, on 1 November 2010, by section 21(5) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(5) *default levels of service*: inserted, on 1 November 2010, by section 21(5) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(6): added, on 1 November 2010, by section 21(6) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

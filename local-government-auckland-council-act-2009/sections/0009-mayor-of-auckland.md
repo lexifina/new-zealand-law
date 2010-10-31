@@ -10,7 +10,7 @@
 
   - **(a)** lead the development of Council plans (including the LTCCP and the annual plan), policies, and budgets for consideration by the governing body; and
 
-  - **(b)** ensure there is effective engagement between the Auckland Council and the people of Auckland.
+  - **(b)** ensure there is effective engagement between the Auckland Council and the people of Auckland, including those too young to vote.
 
 - **(3)** For the purposes of subsections (1) and (2), the mayor has the following powers:
 
@@ -40,8 +40,13 @@
 
 - **(7)** To avoid doubt,—
 
-  - **(a)** clause 17(1) of Schedule 7 of the Local Government Act 2002 does not apply to the election of the deputy mayor of the Auckland Council (unless the mayor declines to exercise the power under subsection (3)(b)) of this section; and
+  - **(a)** clause 17(1) of Schedule 7 of the Local Government Act 2002 does not apply to the election of the deputy mayor of the Auckland Council (unless the mayor declines to exercise the power under subsection (3)(b) of this section); and
 
   - **(b)** clause 25 of Schedule 7 of the Local Government Act 2002 does not apply to the election of the chairperson of a committee of a governing body, if the mayor exercises the power in subsection (3)(d) of this section in respect of that committee; and
 
   - **(c)** clause 30 of Schedule 7 of the Local Government Act 2002 applies to the Auckland Council, except to the extent that the mayor exercises the power in subsection (3)(c) of this section.
+
+## History
+
+- Section 9(2)(b): amended, on 1 November 2010, by section 11(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 9(7)(a): amended, on 1 November 2010, by section 11(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

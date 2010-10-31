@@ -10,8 +10,13 @@
 
   - **(c)** must communicate with community organisations and special interest groups within its local board area; and
 
-  - **(d)** must undertake any responsibilities or duties that are delegated to it by the governing body under section 31; and
+  - **(d)** must undertake any responsibilities or duties that are delegated to it by the governing body under section 31 or Auckland Transport under section 54; and
 
   - **(e)** may consider and report on any matter of interest or concern to the local board, whether or not the matter is referred to it by the governing body; and
 
-  - **(f)** may exercise any powers that are delegated to it by the governing body under section 31.
+  - **(f)** may exercise any powers that are delegated to it by the governing body under section 31 or Auckland Transport under section 54.
+
+## History
+
+- Section 13(2)(d): amended, on 1 November 2010, by section 14(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 13(2)(f): amended, on 1 November 2010, by section 14(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

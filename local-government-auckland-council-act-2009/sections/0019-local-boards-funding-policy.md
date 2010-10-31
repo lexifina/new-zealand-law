@@ -36,4 +36,4 @@
 
   .
 
-- **(7)** The Auckland Council must adopt its first policy under this section no later than the date that the LTCCP for the period commencing 1 July 2012 is adopted.
+- **(7)** The Auckland Council must adopt its first policy under this section no later than the date that the LTCCP for the period commencing 1 July 2012 is adopted.

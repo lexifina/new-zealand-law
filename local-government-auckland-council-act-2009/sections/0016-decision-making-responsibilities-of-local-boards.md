@@ -11,3 +11,9 @@
   - **(d)** the agreement reached with the governing body (as set out in the local board agreement) in respect of local activities for its local board area.
 
 - **(2)** In carrying out the responsibilities described in this section, a local board must comply with the requirements of sections 76 to 82 of the Local Government Act 2002 as if every reference in those sections to a local authority were a reference to a local board.
+
+- **(3)** In carrying out the responsibilities described in this section, a local board should collaborate and co-operate with 1 or more other local boards in the situations where the interests and preferences of communities within each local board area will be better served by doing so.
+
+## History
+
+- Section 16(3): added, on 1 November 2010, by section 17 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

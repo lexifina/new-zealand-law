@@ -4,7 +4,7 @@
 
   - **(a)** is given effect to by Order in Council; and
 
-  - **(b)** has effect on and from 1 November 2010.
+  - **(b)** has effect on and from 1 November 2010.
 
 - **(2)** A determination amended under section 33(5)—
 

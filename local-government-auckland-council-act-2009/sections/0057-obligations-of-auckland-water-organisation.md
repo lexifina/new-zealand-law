@@ -1,0 +1,17 @@
+# Section 57: Obligations of Auckland water organisation
+
+- **(1)** An Auckland water organisation—
+
+  - **(a)** must manage its operations efficiently with a view to keeping the overall costs of water supply and waste-water services to its customers (collectively) at the minimum levels consistent with the effective conduct of its undertakings and the maintenance of the long-term integrity of its assets; and
+
+  - **(b)** must not pay any dividend or distribute any surplus in any way, directly or indirectly, to any owner or shareholder; and
+
+  - **(c)** is not required to comply with section 68(b) of the Local Government Act 2002; and
+
+  - **(d)** must have regard for public safety (for example, the safety of children in urban areas) in relation to its structures.
+
+- **(2)** However, subsection (1)(b) does not prevent an Auckland water organisation from making a taxable bonus issue (as defined in section YA 1 of the Income Tax Act 2007).
+
+## History
+
+- Section 57: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

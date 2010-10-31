@@ -10,9 +10,9 @@
 
   **Auckland water organisation**,—
 
-  - **(a)** until 1 July 2015, means Watercare Services Limited; and
+  - **(a)** until 1 July 2015, means Watercare Services Limited; and
 
-  - **(b)** on and after 1 July 2015, means—
+  - **(b)** on and after 1 July 2015, means—
 
     - **(i)** the Auckland Council (except in section 61); and
 
