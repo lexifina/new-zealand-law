@@ -83,7 +83,7 @@
 - [Section 74](sections/0074.md) *(repealed)*
 - [Section 75](sections/0075.md) *(repealed)*
 - [Section 76](sections/0076.md) *(repealed)*
-- [Section 77: Auckland Centennial Memorial Park](sections/0077-auckland-centennial-memorial-park.md)
+- [Section 77: Auckland Centennial Memorial Park](sections/0077-auckland-centennial-memorial-park.md) *(repealed)*
 - [Section 78](sections/0078.md)
 - [Section 79](sections/0079.md) *(repealed)*
 
@@ -104,7 +104,7 @@
 
 *Transitional provisions and savings*
 
-- [Section 89: Regional roads and motorways in Auckland](sections/0089-regional-roads-and-motorways-in-auckland.md)
+- [Section 89: Regional roads and motorways in Auckland](sections/0089-regional-roads-and-motorways-in-auckland.md) *(repealed)*
 - [Section 90: Forestry in Manawatu-Wanganui region](sections/0090-forestry-in-manawatu-wanganui-region.md)
 - [Section 91: Compensation to be paid to Manawatu-Wanganui Regional Council](sections/0091-compensation-to-be-paid-to-manawatu-wanganui-regional-council.md)
 - [Section 92: Appointment of assessors and arbitrator](sections/0092-appointment-of-assessors-and-arbitrator.md)
