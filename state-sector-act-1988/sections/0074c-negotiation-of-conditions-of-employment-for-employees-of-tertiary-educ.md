@@ -1,9 +1,9 @@
 # Section 74C: Negotiation of conditions of employment for employees of tertiary education institutions
 
-- **(1)** For the period beginning with the commencement of this section and ending with the close of the 31st day of December 1991, the Commissioner shall be responsible for negotiating under the Employment Contracts Act 1991 collective employment contracts that cover or that are proposed to cover any group of employees in any tertiary education institution.
+- **(1)** For the period beginning with the commencement of this section and ending with the close of 31 December 1991, the Commissioner shall be responsible for negotiating under the Employment Contracts Act 1991 collective employment contracts that cover or that are proposed to cover any group of employees in any tertiary education institution.
   The negotiations conducted by the Commissioner under this subsection shall be conducted in consultation with the representatives of the employer or employers who will be bound by the proposed collective employment contracts, which representatives shall be employers, or organisations of employers, of persons employed in a tertiary education institution.
 
-- **(2)** On and after the 1st day of January 1992, the chief executive of each tertiary education institution shall be responsible either—
+- **(2)** On and after 1 January 1992, the chief executive of each tertiary education institution shall be responsible either—
 
   - **(a)** individually; or
 

@@ -1,8 +1,8 @@
 # Section 108: Appeal rights of employees of Public Service
 
-- **(1)** Notwithstanding anything in this Act if, immediately before the 1st day of July 1988, an appeal under section 57 or section 64 of the State Services Act 1962 is pending or if there is a right to such an appeal, either to the State Services Commission or to the Public Service Appeal Board, the provisions of that Act, so far as they are applicable, shall continue to apply to that appeal as if the State Services Act 1962 had not been repealed.
+- **(1)** Notwithstanding anything in this Act if, immediately before 1 July 1988, an appeal under section 57 or section 64 of the State Services Act 1962 is pending or if there is a right to such an appeal, either to the State Services Commission or to the Public Service Appeal Board, the provisions of that Act, so far as they are applicable, shall continue to apply to that appeal as if the State Services Act 1962 had not been repealed.
 
-- **(2)** Notwithstanding anything in this Act, if, immediately before the 1st day of April 1988,—
+- **(2)** Notwithstanding anything in this Act, if, immediately before 1 April 1988,—
 
   - **(a)** an appeal under section 64(1)(a) of the State Services Act 1962 is pending; or
 

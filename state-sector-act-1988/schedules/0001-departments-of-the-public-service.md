@@ -1,6 +1,6 @@
 # Schedule 1: Departments of the Public Service
 
-*Made under Sections 2(1), 27*
+*Made under ss 2(1), 27*
 
 Ministry of Agriculture and Forestry.
 
@@ -56,6 +56,8 @@ Department of the Prime Minister and Cabinet.
 
 Ministry of Research, Science, and Technology.
 
+Ministry of Science and Innovation
+
 Serious Fraud Office.
 
 Ministry of Social Development.
@@ -69,6 +71,8 @@ Ministry of Transport.
 The Treasury.
 
 Ministry of Women's Affairs.
+
+> Schedule 1: amended, on 1 November 2010, by clause 3 of the State Sector (Ministry of Science and Innovation) Order 2010 (SR 2010/247).
 
 > Schedule 1: amended, on 1 July 2010, by clause 3 of the State Sector (New Zealand Food Safety Authority) Order 2010 (SR 2010/93).
 
@@ -94,7 +98,7 @@ Ministry of Women's Affairs.
 
 > Schedule 1 National Library of New Zealand Te Puna Matauranga o Aotearoa: inserted, on 6 May 2003, by section 47 of the National Library of New Zealand (Te Puna Matauranga o Aotearoa) Act 2003 (2003 No 19).
 
-> Schedule 1 Government Communiciations Security Bureau: inserted, on 2 April 2003, by section 33(3) of the Government Communications Security Bureau Act 2003 (2003 No 9).
+> Schedule 1 Government Communications Security Bureau: inserted, on 2 April 2003, by section 33(3) of the Government Communications Security Bureau Act 2003 (2003 No 9).
 
 > Schedule 1 Department of Social Welfare: repealed, on 1 October 2001, by section 7(1)(c) of the State Sector Amendment Act 2003 (2003 No 41).
 

@@ -16,7 +16,7 @@ For the purposes of sections 84A and 84B,—
 
   - **(ii)** a free kindergarten within the meaning of section 120 of that Act; and
 
-- **(c)** includes any person or organisation whose officers or employees were, immediately before 1 July 1992, entitled to elect or required to become contributors to the Government Superannuation Fund established under the Government Superannuation Fund Act 1956
+- **(c)** includes any person or organisation whose officers or employees were, immediately before 1 July 1992, entitled to elect or required to become contributors to the Government Superannuation Fund established under the Government Superannuation Fund Act 1956
 
 **State services** includes—
 

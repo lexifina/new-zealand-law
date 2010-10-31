@@ -21,5 +21,5 @@
 - Section 77B: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
 - Section 77B(3)(c): substituted, on 25 January 2005, by section 14 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 77B(5): added, on 19 December 1989, by section 19 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 77B(5): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77B(5): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 77B(5): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).

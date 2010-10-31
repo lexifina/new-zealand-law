@@ -1,6 +1,6 @@
 # Schedule 5: Enactments amended
 
-*Made under Section 87*
+*Made under s 87*
 
 > Schedule 5 *Adult Education Act 1963*: repealed, on 23 July 1990, by section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 
@@ -14,7 +14,7 @@
 
 > Schedule 5 *Industrial Design Act 1966*: repealed, on 1 January 1989, by sections 15 and 17 of the Testing Laboratory Registration Amendment Act 1988 (1988 No 167).
 
-> Schedule 5 *Local Government Act 1974*: amended, on 1 April 1990, by section 4(1) of the Local Government Amendment Act 1989 (1989 No 29).
+> Schedule 5 *Local Government Act 1974*: amended, on 1 April 1990, by section 4(1) of the Local Government Amendment Act 1989 (1989 No 29).
 
 > Schedule 5 *Medical Research Council Act 1950*: repealed, on 1 October 1990, by section 59 of the Health Research Council Act 1990 (1990 No 68).
 

@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under Section 69*
+*Made under s 69*
 
 ## History
 

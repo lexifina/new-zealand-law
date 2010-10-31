@@ -1,6 +1,6 @@
 # Schedule 7: Regulations and orders revoked
 
-*Made under Section 89*
+*Made under s 89*
 
 ### Health Medical Officers' Advisory Committee Regulations 1984 (SR 1984/271)
 

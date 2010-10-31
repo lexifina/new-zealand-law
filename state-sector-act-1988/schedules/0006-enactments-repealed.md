@@ -1,6 +1,6 @@
 # Schedule 6: Enactments repealed
 
-*Made under Section 88(1)*
+*Made under s 88(1)*
 
 ### Armed Forces Canteens Amendment Act 1956 (1956 No 45)
 
