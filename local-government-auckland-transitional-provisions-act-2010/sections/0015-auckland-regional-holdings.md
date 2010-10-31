@@ -1,13 +1,7 @@
 # Section 15: Auckland Regional Holdings
 
-- **(1)** This section applies only if Auckland Regional Holdings (*ARH*) is not dissolved under section 38 or 43 of the Reorganisation Act.
+*[spent]*
 
-- **(2)** ARH continues its existence, on and from 1 November 2010,—
+## History
 
-  - **(a)** as a body corporate; and
-
-  - **(b)** as a council-controlled organisation of the Auckland Council.
-
-- **(3)** Any rules made under section 23(4) of the Local Government (Auckland) Amendment Act 2004 in relation to ARH must be treated, on and from 1 November 2010, as part of the constitution of ARH until the rule or rules are amended or replaced by the Auckland Council.
-
-- **(4)** Subsection (3) applies despite the repeal of the Local Government (Auckland) Amendment Act 2004 (which established Auckland Regional Holdings) by section 113(1) of this Act.
+- Section 15: spent, on 1 November 2010, pursuant to section 43(2) of the Local Government (Tamaki Makaurau Reorganisation) Act 2009 (2009 No 13) and the Local Government (Tamaki Makaurau Reorganisation) Terminating Organisations Order 2010 (SR 2010/359).

@@ -42,7 +42,7 @@
 *Council-controlled organisations*
 
 - [Section 14: Half-yearly report replaced with 4-month report](sections/0014-half-yearly-report-replaced-with-4-month-report.md)
-- [Section 15: Auckland Regional Holdings](sections/0015-auckland-regional-holdings.md)
+- [Section 15: Auckland Regional Holdings](sections/0015-auckland-regional-holdings.md) *(repealed)*
 - [Section 16: Council dealings with directors of council-controlled organisations appointed under Reorganisation Act](sections/0016-council-dealings-with-directors-of-council-controlled-organisations-ap.md)
 
 *Watercare Services Limited*
