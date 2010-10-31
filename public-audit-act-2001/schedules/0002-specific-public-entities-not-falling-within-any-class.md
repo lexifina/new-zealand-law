@@ -86,6 +86,8 @@ Taranaki Scholarships Trust Board
 
 Taratahi Training Centre (Wairarapa) Trust Board
 
+The board established under Part 7 of the Local Government (Auckland Council) Act 2009
+
 The New Zealand Police
 
 Tokelau Administration
@@ -99,6 +101,8 @@ War Pensions Advisory Board
 West Coast Development Trust
 
 Winston Churchill Memorial Trust
+
+> Schedule 2: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 > Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by section 85(c) of the Registered Architects Act 2005 (2005 No 38).
 
