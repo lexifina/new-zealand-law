@@ -452,6 +452,21 @@
 - [Section 102: Transitional provisions](sections/0102-transitional-provisions.md)
 - [Section 103: Effect of Act on Civil Aviation Regulations](sections/0103-effect-of-act-on-civil-aviation-regulations.md) *(repealed)*
 
+### Part 12: Cape Town Convention and Aircraft Protocol
+
+> Part 12: added, on 1 November 2010, by section 12 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+
+- [Section 104: Interpretation](sections/0104-interpretation.md)
+- [Section 105: Cape Town Convention and Aircraft Protocol to have force of law](sections/0105-cape-town-convention-and-aircraft-protocol-to-have-force-of-law.md)
+- [Section 106: Cape Town Convention and Aircraft Protocol to have effect in place of New Zealand law in certain circumstances](sections/0106-cape-town-convention-and-aircraft-protocol-to-have-effect-in-place-of.md)
+- [Section 107: Governor-General may issue copies of declarations](sections/0107-governor-general-may-issue-copies-of-declarations.md)
+- [Section 108: Certificates about Contracting States](sections/0108-certificates-about-contracting-states.md)
+- [Section 109: Irrevocable de-registration and export request authorisations](sections/0109-irrevocable-de-registration-and-export-request-authorisations.md)
+- [Section 110: De-registration requests](sections/0110-de-registration-requests.md)
+- [Section 111: Removal requests](sections/0111-removal-requests.md)
+- [Section 112: Director must prescribe and publish forms for de-registration requests](sections/0112-director-must-prescribe-and-publish-forms-for-de-registration-requests.md)
+- [Section 113: Director may not exercise certain powers](sections/0113-director-may-not-exercise-certain-powers.md)
+
 ### Schedules
 
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
@@ -460,3 +475,5 @@
 - [Schedule 4: The Warsaw Convention as amended by the Hague Protocol of 1955 and the Montreal Additional Protocols Nos 1 and 2 and Protocol No 4 of 1975](schedules/0004-the-warsaw-convention-as-amended-by-the-hague-protocol-of-1955-and-the.md)
 - [Schedule 5: The Guadalajara Convention](schedules/0005-the-guadalajara-convention.md)
 - [Schedule 6: The Montreal Convention](schedules/0006-the-montreal-convention.md)
+- [Schedule 7: Convention on International Interests in Mobile Equipment](schedules/0007-convention-on-international-interests-in-mobile-equipment.md)
+- [Schedule 8: Protocol to the Convention on International Interests in Mobile Equipment on Matters Specific to Aircraft Equipment](schedules/0008-protocol-to-the-convention-on-international-interests-in-mobile-equipm.md)

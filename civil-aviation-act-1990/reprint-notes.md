@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Civil Aviation Act 1990.
-It incorporates all the amendments to the Act as at 1 August 2010.
+It incorporates all the amendments to the Act as at 1 November 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 14 September 2007.
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
 
