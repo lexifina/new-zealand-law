@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 27 was repealed, as from 16 December 1987, by section 15 Auckland Domain Act 1987 (1987 No 7(L)).
+- Section 27: repealed, on 16 December 1987, by section 15 of the Auckland Domain Act 1987 (1987 No 7 (L)).
