@@ -90,6 +90,8 @@
 
 > Part 1A (comprising sections 37J to 37T) was inserted, as from 1 November 1989, by section 5(1) Local Government Amendment Act (No 2) 1989 (1989 No 29).
 
+> Heading: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+
 - [Section 37J: Commencement](sections/0037j-commencement.md) *(repealed)*
 - [Section 37K: Purposes of local government](sections/0037k-purposes-of-local-government.md) *(repealed)*
 - [Section 37L: Structure of local government](sections/0037l-structure-of-local-government.md) *(repealed)*
@@ -108,10 +110,10 @@
 
 *Auckland regional growth strategy*
 
-- [Section 37SE: Auckland regional growth strategy](sections/0037se-auckland-regional-growth-strategy.md)
-- [Section 37SF: Copies of regional growth strategy](sections/0037sf-copies-of-regional-growth-strategy.md)
-- [Section 37SG: Regional growth forum](sections/0037sg-regional-growth-forum.md)
-- [Section 37SH: Consultation](sections/0037sh-consultation.md)
+- [Section 37SE: Auckland regional growth strategy](sections/0037se-auckland-regional-growth-strategy.md) *(repealed)*
+- [Section 37SF: Copies of regional growth strategy](sections/0037sf-copies-of-regional-growth-strategy.md) *(repealed)*
+- [Section 37SG: Regional growth forum](sections/0037sg-regional-growth-forum.md) *(repealed)*
+- [Section 37SH: Consultation](sections/0037sh-consultation.md) *(repealed)*
 - [Section 37T: Functions of territorial authorities](sections/0037t-functions-of-territorial-authorities.md) *(repealed)*
 
 ### Part 2A: Local Government Commission
@@ -2215,9 +2217,9 @@
 
 ### Part 44A: Special provisions applying to Auckland Regional Authority
 
-> Part 44A (comprising sections 707A to 707M) was inserted, as from 9 November 1986, by section 3(1) Local Government Amendment Act (No 2) 1986 (1986 No 24).
+> Part 44A: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
-- [Section 707A: Application of provisions to Auckland Regional Council](sections/0707a-application-of-provisions-to-auckland-regional-council.md)
+- [Section 707A: Application of provisions to Auckland Regional Council](sections/0707a-application-of-provisions-to-auckland-regional-council.md) *(repealed)*
 - [Section 707AA: Residual powers of Auckland Regional Council](sections/0707aa-residual-powers-of-auckland-regional-council.md) *(repealed)*
 - [Section 707B: Interpretation](sections/0707b-interpretation.md) *(repealed)*
 - [Section 707C: Membership of Auckland Regional Authority](sections/0707c-membership-of-auckland-regional-authority.md) *(repealed)*
@@ -2386,10 +2388,10 @@
 - [Section 707ZZZO: Obligation to lodge caveat](sections/0707zzzo-obligation-to-lodge-caveat.md) *(repealed)*
 - [Section 707ZZZP: Employees](sections/0707zzzp-employees.md) *(repealed)*
 - [Section 707ZZZQ: Final accounts of Auckland Regional Services Trust](sections/0707zzzq-final-accounts-of-auckland-regional-services-trust.md) *(repealed)*
-- [Section 707ZZZR: Vesting of shares in Watercare Services Limited](sections/0707zzzr-vesting-of-shares-in-watercare-services-limited.md)
-- [Section 707ZZZS: Water services](sections/0707zzzs-water-services.md)
+- [Section 707ZZZR: Vesting of shares in Watercare Services Limited](sections/0707zzzr-vesting-of-shares-in-watercare-services-limited.md) *(repealed)*
+- [Section 707ZZZS: Water services](sections/0707zzzs-water-services.md) *(repealed)*
 - [Section 707ZZZT: Auckland Regional Council allowed certain deductions for tax purposes](sections/0707zzzt-auckland-regional-council-allowed-certain-deductions-for-tax-purposes.md) *(repealed)*
-- [Section 707ZZZU: Expiry](sections/0707zzzu-expiry.md)
+- [Section 707ZZZU: Expiry](sections/0707zzzu-expiry.md) *(repealed)*
 
 *Dissolution of regional treasury management limited*
 

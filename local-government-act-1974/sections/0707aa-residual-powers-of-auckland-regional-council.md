@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 707AA was amended, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84).
+- Section 707AA: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
