@@ -4,10 +4,10 @@
 
 - **(2)** Every member of the public so inspecting any such minutes who requests a copy of any part thereof and tenders the prescribed amount (if any) shall be given such a copy.
 
-- **(3)** Where any person requests a copy of the minutes of any meeting or part of a meeting from which the public was excluded pursuant to this Part of this Act, the request shall,—
+- **(3)** Where any person requests a copy of the minutes of any meeting or part of a meeting from which the public was excluded pursuant to this Part, the request shall,—
 
-  - **(a)** Where the local authority concerned is named or specified in Schedule 1 to this Act, be deemed to be a request for access to official information made under this Act; and
+  - **(a)** where the local authority concerned is named or specified in Schedule 1, be deemed to be a request for access to official information made under this Act; and
 
-  - **(b)** Where the local authority concerned is named or specified in Schedule 2 to this Act, be deemed to be a request for access to official information made under the Official Information Act 1982,—
+  - **(b)** where the local authority concerned is named or specified in Schedule 2, be deemed to be a request for access to official information made under the Official Information Act 1982,—
 
   and shall be dealt with by that local authority accordingly.

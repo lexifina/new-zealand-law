@@ -10,6 +10,4 @@
 
 ## History
 
-- Section 51A was inserted, as from 1 November 1989, by section 4 Local Government Official Information and Meetings Amendment Act 1989 (1989 No 39).
-- Section 51A was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84).
-- Section 51A was substituted, as from 7 July 2004, by section 4 Local Government Official Information and Meetings Amendment Act 2004 (2004 No 65).
+- Section 51A: substituted, on 7 July 2004, by section 4 of the Local Government Official Information and Meetings Amendment Act 2004 (2004 No 65).

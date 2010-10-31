@@ -2,4 +2,4 @@
 
 - **(1)** This Act may be cited as the Local Government Official Information and Meetings Act 1987.
 
-- **(2)** This Act shall come into force on the 1st day of March 1988.
+- **(2)** This Act shall come into force on 1 March 1988.

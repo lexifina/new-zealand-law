@@ -48,7 +48,7 @@
 ### Part 5: Review of decisions
 
 
-*Decisions under Part 2 and section 8 of this Act*
+*Decisions under Part 2 and section 8*
 
 - [Section 27: Functions of Ombudsmen](sections/0027-functions-of-ombudsmen.md)
 - [Section 28: Application of Ombudsmen Act 1975](sections/0028-application-of-ombudsmen-act-1975.md)
@@ -63,7 +63,7 @@
 - [Section 36: Complainant to be informed of result of investigation](sections/0036-complainant-to-be-informed-of-result-of-investigation.md)
 - [Section 37: Restriction on application for review](sections/0037-restriction-on-application-for-review.md)
 
-*Decisions under Part 3 or Part 4 of this Act*
+*Decisions under Part 3 or Part 4*
 
 - [Section 38: Application of Ombudsmen Act 1975](sections/0038-application-of-ombudsmen-act-1975.md)
 - [Section 39: Ombudsman may require publication of summary of report](sections/0039-ombudsman-may-require-publication-of-summary-of-report.md)
@@ -74,7 +74,7 @@
 
 ### Part 6: Miscellaneous provisions relating to access to official information
 
-> Section 44A and heading Land information memoranda were inserted, as from 1 December 1992, by section 2 Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
+> Heading: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
 
 - [Section 41: Protection against certain actions](sections/0041-protection-against-certain-actions.md)
 - [Section 42: Delegation of powers by local authority](sections/0042-delegation-of-powers-by-local-authority.md)
@@ -98,7 +98,7 @@
 - [Section 51A: Public notification of resolution at extraordinary meeting](sections/0051a-public-notification-of-resolution-at-extraordinary-meeting.md)
 - [Section 52: Defamatory matter in copy of agenda or additional particulars supplied to public or in minutes of meeting](sections/0052-defamatory-matter-in-copy-of-agenda-or-additional-particulars-supplied.md)
 - [Section 53: Oral statements at local authority meetings privileged](sections/0053-oral-statements-at-local-authority-meetings-privileged.md)
-- [Section 54: This Part of this Act to prevail over other enactments](sections/0054-this-part-of-this-act-to-prevail-over-other-enactments.md)
+- [Section 54: This Part to prevail over other enactments](sections/0054-this-part-to-prevail-over-other-enactments.md)
 
 ### Part 8: Miscellaneous provisions
 
@@ -109,8 +109,8 @@
 
 ### Schedules
 
-- [Schedule 1: Local authorities to which Parts 1 to 7 of this Act apply](schedules/0001-local-authorities-to-which-parts-1-to-7-of-this-act-apply.md)
-- [Schedule 2: Local authorities (additional to those named in Schedule 1 to this Act) to which Part 7 of this Act applies](schedules/0002-local-authorities-additional-to-those-named-in-schedule-1-to-this-act.md)
+- [Schedule 1: Local authorities to which Parts 1 to 7 apply](schedules/0001-local-authorities-to-which-parts-1-to-7-apply.md)
+- [Schedule 2: Local authorities (additional to those named in Schedule 1) to which Part 7 applies](schedules/0002-local-authorities-additional-to-those-named-in-schedule-1-to-which-par.md)
 - [Schedule 2A: Resolution to exclude the public](schedules/0002a-resolution-to-exclude-the-public.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
 - [Schedule 4: Enactments repealed](schedules/0004-enactments-repealed.md)

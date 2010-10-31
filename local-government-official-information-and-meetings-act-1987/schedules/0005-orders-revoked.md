@@ -1,9 +1,9 @@
 # Schedule 5: Orders revoked
 
-*Made under Section 58(2)*
+*Made under s 58(2)*
 
-| Title | Statutory Regulations Serial Number |
-| --- | --- |
-| The Public Bodies Meetings Order 1971 | 1971/113 |
-| The Public Bodies Meetings Order 1976 | 1976/94 |
-| The Public Bodies Meetings Order 1979 | 1979/215 |
+### Public Bodies Meetings Order 1971 (SR 1971/113)
+
+### Public Bodies Meetings Order 1976 (SR 1976/94)
+
+### Public Bodies Meetings Order 1979 (SR 1979/215)

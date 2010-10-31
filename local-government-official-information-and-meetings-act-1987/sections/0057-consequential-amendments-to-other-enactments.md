@@ -1,5 +1,5 @@
 # Section 57: Consequential amendments to other enactments
 
-- **(1)** The enactments specified in Schedule 3 to this Act are hereby amended in the manner indicated in that Schedule.
+- **(1)** The enactments specified in Schedule 3 are hereby amended in the manner indicated in that schedule.
 
-- **(2)** Section 7(1) of the Official Information Amendment Act 1987 is hereby consequentially repealed.
+- **(2)** *Amendment(s) incorporated in the Act(s)*.

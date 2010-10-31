@@ -1,6 +1,6 @@
 # Section 42: Delegation of powers by local authority
 
-- **(1)** A local authority may from time to time, either generally or particularly, delegate to any officer or employee of the local authority all or any of the powers of the local authority under Parts 2 to 5 of this Act, except any powers specified in section 32 of this Act.
+- **(1)** A local authority may from time to time, either generally or particularly, delegate to any officer or employee of the local authority all or any of the powers of the local authority under Parts 2 to 5, except any powers specified in section 32.
 
 - **(2)** Subject to any general or special directions given or conditions attached by the local authority, the officer or employee to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on that officer or employee directly by this section and not by delegation.
 

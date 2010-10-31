@@ -1,0 +1,39 @@
+# Schedule 2: Local authorities (additional to those named in Schedule 1) to which Part 7 applies
+
+*Made under s 2*
+
+### Part 1: Classes of local authorities
+
+Boards of Trustees constituted under Part 9 of the Education Act 1989
+
+Conservation boards
+
+Councils of institutions established under Part 14 of the Education Act 1989
+
+Fish and game councils
+
+Provincial Patriotic Councils
+
+Regional Co-ordinating Committees established under section 22 of the Noxious Plants Act 1978
+
+> Schedule 2 Part 1: amended, on 1 April 2000, by section 7 of the Children's Health Camps Board Dissolution Act 1999 (1999 No 141).
+
+> Schedule 2 Part 1: amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+
+> Schedule 2 Part 1: amended, on 1 October 1991, by section 34(a) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+
+### Part 2: Particular local authorities
+
+National Animal Ethics Advisory Committee
+
+National Animal Welfare Advisory Committee
+
+The New Zealand Conservation Authority
+
+The New Zealand Fish and Game Council
+
+> Schedule 2 Part 2: amended, on 1 January 2000, by section 196(2) of the Animal Welfare Act 1999 (1999 No 142).
+
+## History
+
+- Schedule 2: substituted, on 1 October 1991, by section 7(1) of the Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54).

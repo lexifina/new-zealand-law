@@ -1,96 +1,111 @@
 # Schedule 4: Enactments repealed
 
-*Made under Section 58(1)*
+*Made under s 58(1)*
 
-1962, No 113—The Public Bodies Meetings Act 1962.
-(Reprinted 1975, Vol 3, p 2269.)
+### Agricultural Pests Destruction Act 1967 (1967 No 147)
 
-1963, No 18 (Local)—The Auckland Regional Authority Act 1963:
-Section 4(5).
-(Reprinted 1970, Vol 3, p 1779.)
+*Amendment(s) incorporated in the Act(s).*
 
-1963, No 8—The University of Waikato Act 1963:
-Section 56(3).
-(RS Vol 14, p 849.)
+### Agricultural Pests Destruction Amendment Act 1971 (1971 No 74)
 
-1963, No 109—The Public Bodies Meetings Amendment Act 1963.
-(Reprinted 1975, Vol 3, p 2280.)
+*Amendment(s) incorporated in the Act(s).*
 
-1963, No 138—The Local Legislation Act 1963:
-Section 37(5)(d).
+### Area Health Boards Act 1983 (1983 No 134)
 
-1965, No 122—The Local Legislation Act 1965:
-Section 35(2)(d).
+*Amendment(s) incorporated in the Act(s).*
 
-1966, No 10—The Massey University Amendment Act 1966:
-Section 2(5).
-(RS Vol 14, p 476.)
+### Auckland Aotea Centre Empowering Act 1985 (1985 No 9 (L))
 
-1967, No 53—The Milk Act 1967:
-So much of the Schedule as relates to the Public Bodies Meetings Act 1962.
+*Amendment(s) incorporated in the Act(s).*
 
-1967, No 147—The Agricultural Pests Destruction Act 1967:
-Section 126(4).
+### Auckland Electric Power Board Act 1978 (1978 No 11 (L))
 
-1971, No 24—The Water and Soil Conservation Amendment Act 1971:
-Section 43(1).
-(RS Vol 17, p 783.)
+*Amendment(s) incorporated in the Act(s).*
 
-1971, No 74—The Agricultural Pests Destruction Amendment Act 1971:
-Section 5(2).
+### Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153)
 
-1972, No 3 (Local)—The Wellington Regional Water Board Act 1972:
-Section 123(2) and so much of Schedule 4 as relates to the Public Bodies Meetings Act 1962.
+*Amendment(s) incorporated in the Act(s).*
 
-1972, No 30—The University of Albany Act 1972:
-So much of the Schedule (as substituted by section 8(1) of the University of Albany Amendment Act 1973) as relates to the Public Bodies Meetings Act 1962.
-(RS Vol 14, p 777).
+### Auckland Regional Authority Act 1963 (1963 No 18 (L)) (Reprinted 1970, Vol 3, p 1779)
 
-1973, No 24—The Water and Soil Conservation Amendment Act 1973:
-So much of Schedule 2 as relates to the Public Bodies Meetings Act 1962.
-(RS Vol 17, p 877.)
+*Amendment(s) incorporated in the Act(s).*
 
-1974, No 66—The Local Government Act 1974:
-Section 112(3), section 204(2), and so much of Schedule 18 as relates to the Public Bodies Meetings Act 1962.
-(RS Vol 5, p 77.)
+### Christchurch Town Hall Board of Management Act 1976 (1976 No 2 (L))
 
-1974, No 113—The Public Bodies Meetings Amendment Act 1974.
-(Reprinted 1975 Vol 3, p 2281.)
+*Amendment(s) incorporated in the Act(s).*
 
-1974, No 136—The Education Amendment Act (No 2) 1974:
-Section 10(3).
-(Reprinted 1975, Vol 3, p 1888.)
+### Dog Control and Hydatids Act 1982 (1982 No 42)
 
-1975, No 125—The Public Bodies Meetings Amendment Act 1975.
-(Reprinted 1975, Vol 3, p 2281.)
+*Amendment(s) incorporated in the Act(s).*
 
-1976, No 2 (Local)—The Christchurch Town Hall Board of Management Act 1974:
-Section 21(2).
+### Education Amendment Act (No 2) 1974 (1974 No 136) (Reprinted 1975, Vol 3, p 1888)
 
-1977, No 66—The Reserves Act 1977:
-So much of Schedule 2 as relates to the Public Bodies Meetings Act 1962.
+*Amendment(s) incorporated in the Act(s).*
 
-1978, No 15—The Noxious Plants Act 1978:
-Section 120(3).
+### Lakes District Waterways Authority (Shotover River) Empowering Act 1985 (1985 No 2 (L))
 
-1980, No 66—The National Parks Act 1980:
-Sections 28 and 39.
+*Amendment(s) incorporated in the Act(s).*
 
-1982, No 42—The Dog Control and Hydatids Act 1982:
-So much of Schedule 1 as relates to the Public Bodies Meetings Act 1962.
+### Local Government Act 1974 (1974 No 66) (RS Vol 5, p 77)
 
-1983, No 134—The Area Health Boards Act 1983:
-So much of the Schedule as relates to the Public Bodies Meetings Act 1962.
+*Amendment(s) incorporated in the Act(s).*
 
-1983, No 153—The Auckland Harbour Bridge Authority Dissolution Act 1983:
-Section 18(h).
+### Local Legislation Act 1963 (1963 No 138)
 
-1985, No 2 (Local)—The Lakes District Waterways Authority (Shotover River) Empowering Act 1985:
-Section 7.
+*Amendment(s) incorporated in the Act(s).*
 
-1985, No 9 (Local)—The Auckland Aotea Centre Empowering Act 1985:
-Section 19(2).
+### Local Legislation Act 1965 (1965 No 122)
 
-> This Schedule was amended, as from 1 October 1993, by section 95(2) Energy Companies Act 1992 (1992 No 56) by omitting the item relating to the Auckland Electric Power Board Act 1978.
+*Amendment(s) incorporated in the Act(s).*
 
-> This Schedule was further amended, as from 1 July 1996, by section 11(2) Marlborough Forestry Corporation Act Repeal Act 1996 (1996 No 2 (L)) by omitting so much as relates to the Marlborough Forestry Corporation Act 1970.
+### Marlborough Forestry Corporation Act 1970 (1970 No 17 (L))
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Massey University Amendment Act 1966 (1966 No 10) (RS Vol 14, p 476)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Milk Act 1967 (1967 No 53)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### National Parks Act 1980 (1980 No 66)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Noxious Plants Act 1978 (1978 No 15)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Public Bodies Meetings Act 1962 (1962 No 113) (Reprinted 1975, Vol 3, p 2269)
+
+### Public Bodies Meetings Amendment Act 1963 (1963 No 109) (Reprinted 1975, Vol 3, p 2280)
+
+### Public Bodies Meetings Amendment Act 1974 (1974 No 113) (Reprinted 1975, Vol 3, p 2281)
+
+### Public Bodies Meetings Amendment Act 1975 (1975 No 125) (Reprinted 1975, Vol 3, p 2281)
+
+### Reserves Act 1977 (1977 No 66)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### University of Albany Act 1972 (1972 No 30) (RS Vol 14, p 777)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### University of Waikato Act 1963 (1963 No 8) (RS Vol 14, p 849)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Water and Soil Conservation Amendment Act 1971 (1971 No 24) (RS Vol 17, p 783)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Water and Soil Conservation Amendment Act 1973 (1973 No 24) (RS Vol 17, p 877)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Wellington Regional Water Board Act 1972 (1972 No 3 (L))
+
+*Amendment(s) incorporated in the Act(s).*

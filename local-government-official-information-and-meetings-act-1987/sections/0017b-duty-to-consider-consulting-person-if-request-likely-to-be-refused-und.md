@@ -4,4 +4,4 @@ If a request is likely to be refused under section 17(e) or (f), the local autho
 
 ## History
 
-- Sections 17A and 17B were inserted, as from 22 October 2003, by section 3 Local Government Official Information and Meetings Amendment Act 2003 (2003 No 82).
+- Section 17B: inserted, on 22 October 2003, by section 3 of the Local Government Official Information and Meetings Amendment Act 2003 (2003 No 82).
