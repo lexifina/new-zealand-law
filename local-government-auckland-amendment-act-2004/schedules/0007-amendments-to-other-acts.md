@@ -4,7 +4,7 @@
 
 ### Goods and Services Tax Act 1985 (1985 No 141)
 
-Omit subparagraph (vii) of paragraph (b) of the definition of local authority in section 2(1) and substitute:
+Omit subparagraph (vii) of paragraph (b) of the definition of **local authority** in section 2(1) and substitute:
 
 - **(vii)** the Auckland Regional Transport Authority established by section 7 of the Local Government (Auckland) Amendment Act 2004:
 
@@ -43,6 +43,8 @@ Omit subparagraph (vii) of paragraph (b) of the definition of *local authority* 
 - **(vii)** the Auckland Regional Transport Authority established by section 7 of the Local Government (Auckland) Amendment Act 2004:
 
 - **(viii)** other than for the purposes of section CW 32(4)(c), Auckland Regional Holdings as established by section 18 of the Local Government (Auckland) Amendment Act 2004
+
+.
 
 ### Land Transport Act 1998 (1998 No 110)
 

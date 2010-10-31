@@ -38,13 +38,15 @@ Insert in section 23(4), after the word Board, the words and ARTA.
 
 Insert in section 26, after paragraph (d):
 
-- **(da)** made from ARTA's land transport disbursement account if the payment is made to the land transport disbursement account of another approved organisation; or.
+- **(da)** made from ARTA's land transport disbursement account if the payment is made to the land transport disbursement account of another approved organisation; or
+
+.
 
 Repeal section 39 and the heading Infrastructure Auckland before that section, and substitute:
 
 ## 39: Special provisions relating to Auckland Region
 
-- **(1)** Immediately after 1 January 2005, the Auckland Regional Council must transfer to ARTA any part of the funds received by it from Transfund in relation to the Auckland Regional Council's land transport programme for the year ending 30 June 2005 (other than funding that relates to the Auckland Regional Council's Regional Land Transport Strategy) that remains in the Auckland Regional Council's land transport disbursement account at that date.
+- **(1)** Immediately after 1 January 2005, the Auckland Regional Council must transfer to ARTA any part of the funds received by it from Transfund in relation to the Auckland Regional Council's land transport programme for the year ending 30 June 2005 (other than funding that relates to the Auckland Regional Council's Regional Land Transport Strategy) that remains in the Auckland Regional Council's land transport disbursement account at that date.
 
 - **(2)** From 1 January 2005, all grants to be made by Transfund in relation to the programme referred to in subsection (1) must be made to ARTA rather than the Auckland Regional Council.
 
@@ -58,7 +60,7 @@ Repeal section 39 and the heading Infrastructure Auckland before that section, a
 
 - **(4)** However, on and from 1 January 2005 the Auckland Regional Council may make a recommendation of a kind referred to in section 12(1) or receive funds directly from the national land transport account and prepare a land transport programme only if it does so for the purpose of exercising its powers under sections 175 to 182 of the Land Transport Act 1998.
 
-- **(5)** Despite an Auckland territorial authority being an approved organisation for the purposes of this Act, it may not after 1 July 2005—
+- **(5)** Despite an Auckland territorial authority being an approved organisation for the purposes of this Act, it may not after 1 July 2005—
 
   - **(a)** make any recommendation of a kind referred to in section 12(1); or
 

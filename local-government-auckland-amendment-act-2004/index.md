@@ -85,7 +85,7 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions relating to ARTA and ARH](schedules/0001-provisions-relating-to-arta-and-arh.md)
+- [Schedule 1: Provisions relating to ARTA and ARH](schedules/0001-provisions-relating-to-arta-and-arh/index.md)
 - [Schedule 2: Appointments panel](schedules/0002-appointments-panel.md)
 - [Schedule 3: Dissolution of Infrastructure Auckland](schedules/0003-dissolution-of-infrastructure-auckland.md)
 - [Schedule 4: Vesting of public transport service assets and liabilities](schedules/0004-vesting-of-public-transport-service-assets-and-liabilities.md)

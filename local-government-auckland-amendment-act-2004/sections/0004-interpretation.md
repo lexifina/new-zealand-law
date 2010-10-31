@@ -38,7 +38,7 @@
 
   **Auckland local authority** means ARC or an Auckland territorial authority
 
-  **Auckland Region** —
+  **Auckland Region**—
 
   - **(a)** means the region of ARC; and
 
