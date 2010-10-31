@@ -1031,7 +1031,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(viii)** Watercare Services Limited and any subsidiaries it has: but
 
-- **(b)** does not include the Auckland Regional Transport Authority (as established by section 7 of the Local Government (Auckland) Amendment Act 2004) or Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004
+- **(b)** does not include Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009) or Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004
 
 **counted associate** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
@@ -3135,7 +3135,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(vi)** the Otago Museum Trust Board continued in existence by section 5(1) of the Otago Museum Trust Board Act 1996:
 
-  - **(vii)** the Auckland Regional Transport Authority established by section 7 of the Local Government (Auckland) Amendment Act 2004:
+  - **(vii)** Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
 
   - **(viii)** other than for the purposes of section CW 39(4) (Local authorities), Auckland Regional Holdings as established by section 18 of the Local Government (Auckland) Amendment Act 2004
 
@@ -6063,6 +6063,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *convert*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 557(32) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *convert*: inserted, on 26 September 2008, by section 76(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 *cost of timber*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *council-controlled organisation* paragraph (b): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 *cover review period*: inserted, on 1 July 2010, by section 557(33) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *credit account continuity provisions* paragraph (c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 557(34) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *credit card repayment insurance*: inserted, on 1 July 2010, by section 557(35) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6235,6 +6236,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *listed PIE*: inserted, on 1 April 2010, by section 557(116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *listed research provider*: repealed, on 1 October 2009, by section 20(4) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *loan* paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by section 557(117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *local authority* paragraph (b)(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 *loss balance*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(13) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *market value circumstance* paragraph (a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(118) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *member credit contribution*: inserted, on 1 April 2008, by section 135(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
