@@ -44,12 +44,11 @@
 
 - Section 36 heading: amended, on 20 September 2007, by section 9(1) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
 - Section 36(1): substituted, on 1 October 2008, by section 12(1) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 36(1): amended, on 20 September 2007, by section 9(2) of the Energy (Fuels, Levies, and References) Amendment Act 2007 (2007 No 54).
-- Section 36(1)(b): repealed, on 23 December 2008, by section 8(1) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 36(1)(d): repealed, on 23 December 2008, by section 8(1) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 36(1)(e): repealed, on 23 December 2008, by section 8(1) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 36(1)(b): repealed, on 23 December 2008, by section 8(1) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 36(1)(d): repealed, on 23 December 2008, by section 8(1) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 36(1)(e): repealed, on 23 December 2008, by section 8(1) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 36(1A): inserted, on 1 October 2008, by section 12(1) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 36(1A): amended, on 23 December 2008, by section 8(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 36(1A): amended, on 23 December 2008, by section 8(2) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 36(1B): inserted, on 1 October 2008, by section 12(1) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 36(1B)(a): repealed, on 23 December 2008, by section 8(3) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 - Section 36(1B)(b): repealed, on 23 December 2008, by section 8(3) of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).

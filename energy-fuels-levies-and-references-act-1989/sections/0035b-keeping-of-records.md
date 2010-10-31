@@ -17,6 +17,6 @@
 ## History
 
 - Section 35B: inserted, on 1 October 2008, by section 11 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 35B(2)(a): repealed, on 23 December 2008, by section 6 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35B(2)(b): repealed, on 23 December 2008, by section 6 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
-- Section 35B(2)(c): repealed, on 23 December 2008, by section 6 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35B(2)(a): repealed, on 23 December 2008, by section 6 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35B(2)(b): repealed, on 23 December 2008, by section 6 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 35B(2)(c): repealed, on 23 December 2008, by section 6 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).

@@ -6,9 +6,9 @@ A search warrant must—
 
 - **(b)** be directed to—
 
-  - **(i)** a member of the police by name; or
+  - **(i)** a constable by name; or
 
-  - **(ii)** any member of the police; or
+  - **(ii)** any constable; or
 
   - **(iii)** any Ministry employee authorised by the Secretary; and
 
@@ -29,4 +29,6 @@ A search warrant must—
 ## History
 
 - Section 37C: inserted, on 1 October 2008, by section 14 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 37C(c)(ii): amended, on 23 December 2008, by section 11 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
+- Section 37C(b)(i): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 37C(b)(ii): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 37C(c)(ii): amended, on 23 December 2008, by section 11 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).

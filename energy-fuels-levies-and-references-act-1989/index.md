@@ -26,8 +26,10 @@
 
 ### Part 2: Function of Minister in relation to price control
 
+> Part 2: repealed, on 1 November 2010, by section 158 of the Electricity Industry Act 2010 (2010 No 116).
+
 - [Section 12: Interpretation](sections/0012-interpretation.md) *(repealed)*
-- [Section 13: Control of goods or services](sections/0013-control-of-goods-or-services.md)
+- [Section 13: Control of goods or services](sections/0013-control-of-goods-or-services.md) *(repealed)*
 
 ### Part 3: Levies
 
@@ -62,39 +64,39 @@
 
 > Heading: repealed, on 23 December 2008, by section 4 of the Energy (Fuels, Levies, and References) Biofuel Obligation Repeal Act 2008 (2008 No 110).
 
-- [Section 34A: Purpose of this Part](sections/0034a-purpose-of-this-part.md)
-- [Section 34B: Outline of this Part](sections/0034b-outline-of-this-part.md)
-- [Section 34C: Status of examples](sections/0034c-status-of-examples.md)
-- [Section 34D: Interpretation](sections/0034d-interpretation.md)
-- [Section 34E: Definition of obliged person](sections/0034e-definition-of-obliged-person.md)
-- [Section 34F: Definition of obligation engine fuel](sections/0034f-definition-of-obligation-engine-fuel.md)
-- [Section 34G: Definition of qualifying biofuel](sections/0034g-definition-of-qualifying-biofuel.md)
-- [Section 34H: Minister must recommend Order in Council under section 34G(2) providing qualifying biofuels must be sustainable biofuels](sections/0034h-minister-must-recommend-order-in-council-under-section-34g-2-providing.md)
-- [Section 34I: Definition of trigger point](sections/0034i-definition-of-trigger-point.md)
-- [Section 34J: Governor-General may revise biofuel percentage](sections/0034j-governor-general-may-revise-biofuel-percentage.md)
-- [Section 34K: Consultation and confirmation requirements for Orders in Council under section 34F, 34G, 34I, or 34J](sections/0034k-consultation-and-confirmation-requirements-for-orders-in-council-under.md)
-- [Section 34L: Obliged person’s required amount of qualifying biofuel](sections/0034l-obliged-persons-required-amount-of-qualifying-biofuel.md)
-- [Section 34M: Calculating required amount of qualifying biofuel and actual amount of qualifying biofuel](sections/0034m-calculating-required-amount-of-qualifying-biofuel-and-actual-amount-of.md)
-- [Section 34N: Required amount of qualifying biofuels may be divided into proportions or amounts by Order in Council](sections/0034n-required-amount-of-qualifying-biofuels-may-be-divided-into-proportions.md)
-- [Section 34O: Energy content values](sections/0034o-energy-content-values.md)
-- [Section 34P: Exclusion for engine fuel exported from New Zealand](sections/0034p-exclusion-for-engine-fuel-exported-from-new-zealand.md)
-- [Section 34Q: Deferring required amount of qualifying biofuel](sections/0034q-deferring-required-amount-of-qualifying-biofuel.md)
-- [Section 34R: Surplus and shortfall](sections/0034r-surplus-and-shortfall.md)
-- [Section 34S: Entitlement agreements: general rules](sections/0034s-entitlement-agreements-general-rules.md)
-- [Section 34T: Entitlement agreements with biofuel owner who is not obliged person](sections/0034t-entitlement-agreements-with-biofuel-owner-who-is-not-obliged-person.md)
-- [Section 34U: Entitlement agreements with biofuel owner who is obliged person](sections/0034u-entitlement-agreements-with-biofuel-owner-who-is-obliged-person.md)
+- [Section 34A: Purpose of this Part](sections/0034a-purpose-of-this-part.md) *(repealed)*
+- [Section 34B: Outline of this Part](sections/0034b-outline-of-this-part.md) *(repealed)*
+- [Section 34C: Status of examples](sections/0034c-status-of-examples.md) *(repealed)*
+- [Section 34D: Interpretation](sections/0034d-interpretation.md) *(repealed)*
+- [Section 34E: Definition of obliged person](sections/0034e-definition-of-obliged-person.md) *(repealed)*
+- [Section 34F: Definition of obligation engine fuel](sections/0034f-definition-of-obligation-engine-fuel.md) *(repealed)*
+- [Section 34G: Definition of qualifying biofuel](sections/0034g-definition-of-qualifying-biofuel.md) *(repealed)*
+- [Section 34H: Minister must recommend Order in Council under section 34G(2) providing qualifying biofuels must be sustainable biofuels](sections/0034h-minister-must-recommend-order-in-council-under-section-34g-2-providing.md) *(repealed)*
+- [Section 34I: Definition of trigger point](sections/0034i-definition-of-trigger-point.md) *(repealed)*
+- [Section 34J: Governor-General may revise biofuel percentage](sections/0034j-governor-general-may-revise-biofuel-percentage.md) *(repealed)*
+- [Section 34K: Consultation and confirmation requirements for Orders in Council under section 34F, 34G, 34I, or 34J](sections/0034k-consultation-and-confirmation-requirements-for-orders-in-council-under.md) *(repealed)*
+- [Section 34L: Obliged person’s required amount of qualifying biofuel](sections/0034l-obliged-persons-required-amount-of-qualifying-biofuel.md) *(repealed)*
+- [Section 34M: Calculating required amount of qualifying biofuel and actual amount of qualifying biofuel](sections/0034m-calculating-required-amount-of-qualifying-biofuel-and-actual-amount-of.md) *(repealed)*
+- [Section 34N: Required amount of qualifying biofuels may be divided into proportions or amounts by Order in Council](sections/0034n-required-amount-of-qualifying-biofuels-may-be-divided-into-proportions.md) *(repealed)*
+- [Section 34O: Energy content values](sections/0034o-energy-content-values.md) *(repealed)*
+- [Section 34P: Exclusion for engine fuel exported from New Zealand](sections/0034p-exclusion-for-engine-fuel-exported-from-new-zealand.md) *(repealed)*
+- [Section 34Q: Deferring required amount of qualifying biofuel](sections/0034q-deferring-required-amount-of-qualifying-biofuel.md) *(repealed)*
+- [Section 34R: Surplus and shortfall](sections/0034r-surplus-and-shortfall.md) *(repealed)*
+- [Section 34S: Entitlement agreements: general rules](sections/0034s-entitlement-agreements-general-rules.md) *(repealed)*
+- [Section 34T: Entitlement agreements with biofuel owner who is not obliged person](sections/0034t-entitlement-agreements-with-biofuel-owner-who-is-not-obliged-person.md) *(repealed)*
+- [Section 34U: Entitlement agreements with biofuel owner who is obliged person](sections/0034u-entitlement-agreements-with-biofuel-owner-who-is-obliged-person.md) *(repealed)*
 
 *Annual returns*
 
-- [Section 34V: Annual returns](sections/0034v-annual-returns.md)
-- [Section 34W: Auditing of annual returns](sections/0034w-auditing-of-annual-returns.md)
+- [Section 34V: Annual returns](sections/0034v-annual-returns.md) *(repealed)*
+- [Section 34W: Auditing of annual returns](sections/0034w-auditing-of-annual-returns.md) *(repealed)*
 
 *Civil penalty*
 
-- [Section 34X: Civil penalty for breaching section 34L](sections/0034x-civil-penalty-for-breaching-section-34l.md)
-- [Section 34Y: Civil penalty for breaching section 34N(2)](sections/0034y-civil-penalty-for-breaching-section-34n-2.md)
-- [Section 34Z: Definition of force majeure event](sections/0034z-definition-of-force-majeure-event.md)
-- [Section 34ZA: Applicable rules, procedure, and standard of proof](sections/0034za-applicable-rules-procedure-and-standard-of-proof.md)
+- [Section 34X: Civil penalty for breaching section 34L](sections/0034x-civil-penalty-for-breaching-section-34l.md) *(repealed)*
+- [Section 34Y: Civil penalty for breaching section 34N(2)](sections/0034y-civil-penalty-for-breaching-section-34n-2.md) *(repealed)*
+- [Section 34Z: Definition of *force majeure* event](sections/0034z-definition-of-force-majeure-event.md) *(repealed)*
+- [Section 34ZA: Applicable rules, procedure, and standard of proof](sections/0034za-applicable-rules-procedure-and-standard-of-proof.md) *(repealed)*
 
 ### Part 4: Miscellaneous provisions
 

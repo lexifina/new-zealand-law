@@ -2,8 +2,10 @@
 
 - **(1)** The Ministry of Energy is hereby abolished.
 
-- **(2)** The State Sector Act 1988 is hereby amended by omitting from Schedule 1 (as substituted by section 28(1) of the State Sector Amendment Act (No 2) 1989) the words Ministry of Energy.
-
-- **(3)** The Ombudsmen Act 1975 is hereby amended by omitting from Schedule 1 the words Ministry of Energy.
+- **(2), (3)** *Amendment(s) incorporated in the Act(s)*.
 
 - **(4)** This section shall come into force on a date to be appointed for the commencement thereof by the Governor-General by Order in Council.
+
+## History
+
+- Section 3(4): this section brought into force, on 31 December 1990, by the Ministry of Energy (Abolition) Act Commencement Order 1990 (SR 1990/355).

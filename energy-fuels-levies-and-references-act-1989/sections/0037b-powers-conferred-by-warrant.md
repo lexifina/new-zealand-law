@@ -14,7 +14,7 @@
 
   - **(f)** if necessary, to require a person to reproduce, or assist any person executing the warrant to reproduce in usable form, information recorded or stored in a document.
 
-- **(2)** The powers in subsection (1) to enter and search the land, building, or place must not be exercised by a Ministry employee unless, when exercising the power, that employee is accompanied by a member of the police.
+- **(2)** The powers in subsection (1) to enter and search the land, building, or place must not be exercised by a Ministry employee unless, when exercising the power, that employee is accompanied by a constable.
 
 - **(3)** The person executing the search warrant may also seize any thing that he or she, or any person assisting him or her, finds in the course of executing the warrant, if the person executing the warrant has reasonable grounds to believe that a search warrant could be obtained to search for that thing.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 37B: inserted, on 1 October 2008, by section 14 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 37B(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

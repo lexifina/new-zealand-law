@@ -33,5 +33,3 @@
 - Section 24: substituted, on 1 October 2008, by section 7 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 24(1)(a): substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 24(1)(b): substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Subsection (3) was amended, as from 1 July 1998, by section 4 Ministry of Energy (Abolition) Amendment Act 1998 (1998 No 68) by inserting the words or such lesser amount for each complete litre as may be prescribed.
-- Subsections (2) and (3) were substituted, and subsection (3A) was inserted, as from 1 January 2001, and with application in respect of the levy payable on petrol or diesel sold on or after that date, by section 4 Ministry of Energy (Abolition) Amendment Act 2000 (2000 No 72).

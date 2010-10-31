@@ -2,7 +2,7 @@
 
 - **(1)** This Act is the Energy (Fuels, Levies, and References) Act 1989.
 
-- **(2)** Except as provided in section 3(4) of this Act, this Act shall come into force on the 2nd day of January 1990.
+- **(2)** Except as provided in section 3(4), this Act shall come into force on 2 January 1990.
 
 ## History
 

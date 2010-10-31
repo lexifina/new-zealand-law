@@ -1,4 +1,6 @@
-# Section 34Z: Definition of force majeure event
+# Section 34Z: Definition of *force majeure* event
+
+*[repealed]*
 
 ## History
 
