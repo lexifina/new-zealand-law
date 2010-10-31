@@ -18,7 +18,7 @@
 
     - **(ii)** a security interest over all or any of those assets, that has been perfected under the Personal Property Securities Act 1999 at the time of the receiver's appointment and that arises from the transfer of an account receivable for which new value is provided by the transferee for the acquisition of that account receivable (whether or not the transfer of the account receivable secures payment or performance of an obligation); and
 
-  - **(c)** thirdly, to pay preferential claims to the extent and in the order of priority specified in Schedule 7 (except clauses 1(1) and 2(1)(b)) of the Companies Act 1993.
+  - **(c)** thirdly, to pay preferential claims to the extent and in the order of priority specified in Schedule 7 (except clauses 1(1) and 2(1)(b)) of the Companies Act 1993.
 
 - **(2A)** The receiver must apply the accounts receivable and inventory as set out in subsection (2) before paying the claims of any person under a security interest, other than a security interest referred to in subsection (2)(b).
 
@@ -36,21 +36,21 @@
 
   - **(c)** is not payable in relation to any particular property, only a fair and equitable proportion of the amount must be taken into account.
 
-- **(3)** In the application of Schedule 7 to the Companies Act 1993 in accordance with subsection (2) of this section,—
+- **(3)** In the application of Schedule 7 of the Companies Act 1993 in accordance with subsection (2),—
 
-  - **(a)** References to a liquidator are to be read as references to a receiver:
+  - **(a)** references to a liquidator are to be read as references to a receiver:
 
-  - **(b)** References to the commencement of the liquidation are to be read as references to the appointment of the receiver:
+  - **(b)** references to the commencement of the liquidation are to be read as references to the appointment of the receiver:
 
-  - **(c)** References to a company being put into or being in liquidation are to be read as references to the company being put into or being in receivership.
+  - **(c)** references to a company being put into or being in liquidation are to be read as references to the company being put into or being in receivership:
 
-  - **(d)** the reference to a period of 4 months before the commencement of the liquidation in clause 1(2)(a) is to be read as a reference to a period beginning 4 months before the date of appointment of the receiver and ending either—
+  - **(d)** the reference to a period of 4 months before the commencement of the liquidation in clause 1(2)(a) is to be read as a reference to a period beginning 4 months before the date of appointment of the receiver and ending either—
 
-    - **(i)** 14 days after the date of appointment of the receiver; or
+    - **(i)** 14 days after the date of appointment of the receiver; or
 
-    - **(ii)** if notice of the termination of that employee's employment is lawfully given to the employee within 14 days after the date of appointment of the receiver or by any later date to which the period for giving notice is extended under section 32(3) of the Receiverships Act 1993, on the day on which the contract of employment is terminated:
+    - **(ii)** if notice of the termination of that employee's employment is lawfully given to the employee within 14 days after the date of appointment of the receiver or by any later date to which the period for giving notice is extended under section 32(3) of the Receiverships Act 1993, on the day on which the contract of employment is terminated:
 
-  - **(e)** the reference to before, or because of, the commencement of the liquidation in clause 1(2)(b) and (c) is to be read as a reference to before the expiry of 14 days after the date of appointment of the receiver, or because notice of the termination of that employee's employment is lawfully given to the employee within 14 days after the date of appointment of the receiver or by any later date to which the period for giving notice is extended under section 32(3) of the Receiverships Act 1993.
+  - **(e)** the reference to before, or because of, the commencement of the liquidation in clause 1(2)(b) and (c) is to be read as a reference to before the expiry of 14 days after the date of appointment of the receiver, or because notice of the termination of that employee's employment is lawfully given to the employee within 14 days after the date of appointment of the receiver or by any later date to which the period for giving notice is extended under section 32(3) of the Receiverships Act 1993.
 
 - **(4)** Nothing in this section applies in relation to a grantor in respect of whose property a receiver was appointed before the commencement of this Act and the provisions of section 101 of the Companies Act 1955 shall continue to apply in relation to that grantor notwithstanding the repeal of that section by this Act.
 
@@ -66,4 +66,4 @@
 - Section 30(2B): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
 - Section 30(3)(d): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
 - Section 30(3)(e): added, on 1 November 2007, by section 41 of the Companies Amendment Act 2006 (2006 No 56).
-- Section 30(5): inserted, on 1 May 2002, by section 5(3) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 30(5): added, on 1 May 2002, by section 5(3) of the Receiverships Amendment Act 2001 (2001 No 24).

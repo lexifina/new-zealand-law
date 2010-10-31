@@ -8,4 +8,4 @@
 
 - **(4)** Notwithstanding any other enactment or rule of law, or any memorandum or articles of association or other document defining the constitution of a grantor that is a body corporate, where the instrument under which a receiver is appointed empowers the receiver to execute documents and to use the grantor's common seal for that purpose, the receiver may execute the documents in the name and on behalf of the grantor by affixing the grantor's common seal to the documents and attesting the affixing of the common seal.
 
-- **(5)** A document executed in the manner prescribed by subsection (4) of this section is deemed to have been properly executed by the grantor.
+- **(5)** A document executed in the manner prescribed by subsection (4) is deemed to have been properly executed by the grantor.

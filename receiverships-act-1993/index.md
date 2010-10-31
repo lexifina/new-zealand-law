@@ -43,7 +43,7 @@
 - [Section 33: Relief from liability](sections/0033-relief-from-liability.md)
 - [Section 34: Court supervision of receivers](sections/0034-court-supervision-of-receivers.md)
 - [Section 35: Court may terminate or limit receivership](sections/0035-court-may-terminate-or-limit-receivership.md)
-- [Section 36: Meaning of *failure to comply*](sections/0036-meaning-of-failure-to-comply.md)
+- [Section 36: Meaning of failure to comply](sections/0036-meaning-of-failure-to-comply.md)
 - [Section 37: Orders to enforce receiver's duties](sections/0037-orders-to-enforce-receiver-s-duties.md)
 - [Section 38: Special provisions relating to evidence](sections/0038-special-provisions-relating-to-evidence.md)
 - [Section 39: Orders protecting property in receivership](sections/0039-orders-protecting-property-in-receivership.md)
@@ -52,12 +52,13 @@
 *Local authorities*
 
 - [Section 40A: Instrument may provide for appointment of receiver](sections/0040a-instrument-may-provide-for-appointment-of-receiver.md)
-- [Section 40B: Power of Court to appoint receiver](sections/0040b-power-of-court-to-appoint-receiver.md)
+- [Section 40B: Power of court to appoint receiver](sections/0040b-power-of-court-to-appoint-receiver.md)
 - [Section 40C: Powers and duties of receivers](sections/0040c-powers-and-duties-of-receivers.md)
 - [Section 40D: Constraints on receiver](sections/0040d-constraints-on-receiver.md)
 - [Section 40E: Protection for receiver](sections/0040e-protection-for-receiver.md)
 - [Section 41: Repeals](sections/0041-repeals.md)
+- [Section 42: Act subject to application of Cape Town Convention and Aircraft Protocol](sections/0042-act-subject-to-application-of-cape-town-convention-and-aircraft-protoc.md)
 
 ### Schedules
 
-- [Schedule 1: Modifications and exceptions that apply in relation to receivers of assets of local authorities](schedules/0001-modifications-and-exceptions-that-apply-in-relation-to-receivers-of-as.md)
+- [Schedule: Modifications and exceptions that apply in relation to receivers of assets of local authorities](schedules/schedule-modifications-and-exceptions-that-apply-in-relation-to-receivers-of-as.md)

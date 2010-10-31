@@ -2,23 +2,23 @@
 
 - **(1)** A receiver of a grantor that is a company and who considers that the grantor or any director of the grantor has committed an offence that is material to the receivership against—
 
-  - **(a)** The Companies Act 1955; or
+  - **(a)** the Companies Act 1955; or
 
-  - **(aa)** The Crimes Act 1961; or
+  - **(aa)** the Crimes Act 1961; or
 
-  - **(b)** The Securities Act 1978; or
+  - **(b)** the Securities Act 1978; or
 
-  - **(c)** The Companies Act 1993; or
+  - **(c)** the Companies Act 1993; or
 
-  - **(d)** The Financial Reporting Act 1993; or
+  - **(d)** the Financial Reporting Act 1993; or
 
-  - **(e)** The Takeovers Act 1993—
+  - **(e)** the Takeovers Act 1993—
 
   must report that fact to the Registrar.
 
 - **(1A)** A report made under subsection (1), and any communications between the receiver and Registrar relating to that report, are protected by absolute privilege.
 
-- **(2)** A receiver who fails to comply with subsection (1) of this section commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+- **(2)** A receiver who fails to comply with subsection (1) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
 
 ## History
 

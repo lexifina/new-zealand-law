@@ -18,17 +18,17 @@
 
   - **(b)** second, any amounts payable in respect of claims by law to be preferred to claims under any charge over those assets:
 
-  - **(c)** third, any amounts required to be paid out of the proceeds of collection of the money and assets to enable the receiver to provide the services specified in subsection (1):
+  - **(c)** third, any amounts required to be paid out of the proceeds of collection of the money and assets to enable the receiver to provide the services specified in subsection (1):
 
   - **(d)** fourth, the amounts secured by any charges over those assets in the order of priority accorded those charges, so as to preserve the respective entitlements of the holders of those charges:
 
-  - **(e)** fifth, if the receiver was appointed on the application of an unsecured creditor or unsecured creditors, to those creditors or, as the Court may direct, any amounts payable to them,—
+  - **(e)** fifth, if the receiver was appointed on the application of an unsecured creditor or unsecured creditors, to those creditors or, as the court may direct, any amounts payable to them,—
 
   and any residue must be paid to, or applied for the benefit of, the local authority, as it may direct.
 
 - **(4)** A receiver appointed under section 40A or section 40B(1), in exercising any powers (including those of a manager), is not entitled to control, dispose of, or otherwise interfere with the local authority's ability to exercise or perform its rights, powers, and duties in relation to assets not charged in favour of the appointor of a receiver.
 
-- **(5)** Subject to subsection (6), if any land vested in a local authority is—
+- **(5)** Subject to subsection (6), if any land vested in a local authority is—
 
   - **(a)** a reserve under the Reserves Act 1977; or
 
@@ -36,9 +36,9 @@
 
   - **(c)** land in respect of which the local authority's power of disposition is conditional,—
 
-  the power of disposition that a receiver of that local authority has in respect of that land is limited to a power of disposition by way of lease or licence for a term or terms not exceeding in the aggregate 9 years.
+  the power of disposition that a receiver of that local authority has in respect of that land is limited to a power of disposition by way of lease or licence for a term or terms not exceeding in the aggregate 9 years.
 
-- **(6)** The powers of disposition that a receiver has in respect of any land of the kind described in subsection (5)(c) comprise, in addition to the power specified in subsection (5), the same conditional power of disposition as the local authority.
+- **(6)** The powers of disposition that a receiver has in respect of any land of the kind described in subsection (5)(c) comprise, in addition to the power specified in subsection (5), the same conditional power of disposition as the local authority.
 
 ## History
 

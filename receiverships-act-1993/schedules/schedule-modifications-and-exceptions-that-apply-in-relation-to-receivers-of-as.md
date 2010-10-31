@@ -1,10 +1,10 @@
-# Schedule 1: Modifications and exceptions that apply in relation to receivers of assets of local authorities
+# Schedule: Modifications and exceptions that apply in relation to receivers of assets of local authorities
 
 *Made under s 40C(2)*
 
 ## 1: Application of modifications and exceptions
 
-The modifications and exceptions to the provisions of this Act that are set out in this schedule are the modifications and exceptions referred to in section 40C(2).
+The modifications and exceptions to the provisions of this Act that are set out in this schedule are the modifications and exceptions referred to in section 40C(2).
 
 ## 2: References to directors
 
@@ -24,19 +24,19 @@ Every reference to the Registrar must be read as if it were a reference to the R
 
 ## 6: Persons disqualified for appointment
 
-Unless the Court orders otherwise, none of the following persons may be appointed or act as a receiver:
+Unless the court orders otherwise, none of the following persons may be appointed or act as a receiver:
 
-- **(a)** any person specified in section 5(1):
+- **(a)** any person specified in section 5(1):
 
-- **(b)** any person disqualified by section 3 of the Local Authorities (Members' Interests) Act 1968 or clause 1 of Schedule 7 of the Local Government Act 2002 from holding office as a member of the local authority.
+- **(b)** any person disqualified by section 3 of the Local Authorities (Members' Interests) Act 1968 or clause 1 of Schedule 7 of the Local Government Act 2002 from holding office as a member of the local authority.
 
 ## 7: Exception in relation to obligations of grantor
 
-The obligation of a local authority to comply with section 12 is subject to section 40D(4), in that a local authority may only be required to comply with section 12 to the extent that any such compliance will not, in the reasonable opinion of the local authority, interfere with the local authority's ability to exercise or perform its rights, powers, and duties in relation to those assets not charged in favour of the appointor of the receiver or not the subject of the receivership.
+The obligation of a local authority to comply with section 12 is subject to section 40D(4), in that a local authority may only be required to comply with section 12 to the extent that any such compliance will not, in the reasonable opinion of the local authority, interfere with the local authority's ability to exercise or perform its rights, powers, and duties in relation to those assets not charged in favour of the appointor of the receiver or not the subject of the receivership.
 
 ## 8: Exception in relation to execution of documents
 
-Section 13 is subject to section 40D(4), in that the power of the receiver to execute documents in the name of and on behalf of a local authority, and to use any common seal of a local authority, may be exercised only in relation to assets charged in favour of the appointor of the receiver.
+Section 13 is subject to section 40D(4), in that the power of the receiver to execute documents in the name of and on behalf of a local authority, and to use any common seal of a local authority, may be exercised only in relation to assets charged in favour of the appointor of the receiver.
 
 ## 9: Section 15 (which relates to power to make calls on shares) not to apply
 
@@ -86,4 +86,4 @@ Copies of the documents required by sections 8(3), 11(4), 28(1), and 29(1) to be
 
 ## History
 
-- Schedule 1: inserted, on 1 July 2003, by section 265 of the Local Government Act 2002 (2002 No 84).
+- Schedule: added, on 1 July 2003, by section 265 of the Local Government Act 2002 (2002 No 84).

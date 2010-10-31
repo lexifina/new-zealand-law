@@ -1,10 +1,10 @@
-# Section 40B: Power of Court to appoint receiver
+# Section 40B: Power of court to appoint receiver
 
-- **(1)** Subject to sections 40D and 40E and to subsections (2) and (3), the High Court may, on the application of any creditor of the local authority, appoint a receiver of any asset of a local authority or appoint a receiver for the purposes of section 115 of the Local Government Act 2002.
+- **(1)** Subject to sections 40D and 40E and to subsections (2) and (3), the High Court may, on the application of any creditor of the local authority, appoint a receiver of any asset of a local authority or appoint a receiver for the purposes of section 115 of the Local Government Act 2002.
 
-- **(2)** An appointment under subsection (1) must be for such period, with such rights, powers, and duties, and on such terms and conditions, including as to security and remuneration, as the Court considers appropriate in all the circumstances.
+- **(2)** An appointment under subsection (1) must be for such period, with such rights, powers, and duties, and on such terms and conditions, including as to security and remuneration, as the court considers appropriate in all the circumstances.
 
-- **(3)** When considering, in accordance with subsection (2), the terms and conditions upon which a receiver can be appointed by a Court pursuant to subsection (1), the Court must—
+- **(3)** When considering, in accordance with subsection (2), the terms and conditions upon which a receiver can be appointed by a court pursuant to subsection (1), the court must—
 
   - **(a)** take account of the interests of both the secured and non-secured creditors of the local authority, as against—
 

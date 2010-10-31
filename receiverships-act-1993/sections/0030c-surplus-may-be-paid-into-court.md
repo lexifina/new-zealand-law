@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 30C: inserted, on 15 December 2005, by section 4 of the Receiverships Amendment Act 2005 (2005 No 112).
+- Section 30C: inserted, on 15 December 2005 (applying to any surplus referred to in this provision that has not been distributed on that date), by section 4 of the Receiverships Amendment Act 2005 (2005 No 112).
