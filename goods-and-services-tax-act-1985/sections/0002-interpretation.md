@@ -138,7 +138,7 @@
 
     - **(vi)** the Otago Museum Trust Board continued in existence by section 5(1) of the Otago Museum Trust Board Act 1996:
 
-    - **(vii)** the Auckland Regional Transport Authority established by section 7 of the Local Government (Auckland) Amendment Act 2004:
+    - **(vii)** Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
 
     - **(viii)** Auckland Regional Holdings established by section 18 of the Local Government (Auckland) Amendment Act 2004
 
@@ -335,7 +335,7 @@
 - Section 2(1) *late payment penalty*: inserted, by section 2(3) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *licence to occupy*: inserted, on 1 August 1990, by section 2(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *local authority* paragraph (b)(vii): substituted, on 1 July 2004, by section 47 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 2(1) *local authority* paragraph (b)(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 2(1) *loyalty programme*: inserted, on 6 October 2009, by section 704(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No  4).
 - Section 2(1) *member*: inserted, by section 82(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *name*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
