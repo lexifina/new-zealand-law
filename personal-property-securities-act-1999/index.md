@@ -41,6 +41,7 @@
 
 - [Section 22: Act to bind the Crown](sections/0022-act-to-bind-the-crown.md)
 - [Section 23: When Act does not apply](sections/0023-when-act-does-not-apply.md)
+- [Section 23A: Act subject to application of Cape Town Convention and Aircraft Protocol](sections/0023a-act-subject-to-application-of-cape-town-convention-and-aircraft-protoc.md)
 - [Section 24: Application of Act not affected by secured party having title to collateral](sections/0024-application-of-act-not-affected-by-secured-party-having-title-to-colla.md)
 - [Section 25: Rights or duties that apply to be exercised in good faith and in accordance with reasonable standards of commercial practice](sections/0025-rights-or-duties-that-apply-to-be-exercised-in-good-faith-and-in-accor.md)
 

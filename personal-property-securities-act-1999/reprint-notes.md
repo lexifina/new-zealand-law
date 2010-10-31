@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Personal Properties Securities Act 1999.
-The reprint incorporates all the amendments to the Act as at 24 November 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
 
@@ -78,6 +78,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42): section 14(1)
 
 Personal Property Securities Amendment Act 2009
 
