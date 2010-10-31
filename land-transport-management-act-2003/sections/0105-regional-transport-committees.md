@@ -62,20 +62,19 @@
 
 - **(10)** If a regional transport committee is established under subsection (9), any reference in Part 2 to a regional council is to be read as a reference to each of the regional councils that have established the committee.
 
-- **(11)** If the area of a territorial authority (other than a territorial authority in the Auckland Region) falls into the regions of more than 1 regional council, the territorial authority must decide (after consulting the relevant regional councils) which regional transport committee to join.
+- **(11)** If the area of a territorial authority falls into the regions of more than 1 regional council, the territorial authority must decide (after consulting the relevant regional councils) which regional transport committee to join.
 
 - **(12)** If subsection (11) applies, and a territorial authority fails to decide to join a regional transport committee, the Minister must direct the territorial authority to be represented by a particular regional transport committee.
 
 - **(13)** If subsection (11) applies, the regional land transport programme and regional land transport strategy prepared by the regional transport committee that it joins applies to the entire area of the territorial authority.
 
-- **(14)** For the purposes of subsection (11), **region**—
+- **(14)** For the purposes of subsection (11), **region** has the same meaning as in section 5(1) of the Local Government Act 2002.
 
-  - **(a)** has the same meaning as in the Local Government Act 2002; but
-
-  - **(b)** means, in relation to Auckland, the Auckland Region as defined in the Local Government (Auckland) Amendment Act 2004.
-
-- **(15)** Nothing in this section or in sections 106 and 107 applies to the Auckland Regional Council or to Auckland's regional transport committee.
+- **(15)** Nothing in this section applies to the Auckland Council or Auckland.
 
 ## History
 
 - Section 105: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(11): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 105(14): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 105(15): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

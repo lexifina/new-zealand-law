@@ -12,8 +12,9 @@
 
 - **(6)** If the Agency approves a variation under subsection (4), the relevant regional land transport programme is to be read as if the approved variation had been included in the approved programme.
 
-- **(7)** This section does not apply to approved organisations in the Auckland Region.
+- **(7)** This section does not apply to approved organisations in Auckland.
 
 ## History
 
 - Section 18E: inserted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18E(7): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

@@ -1,6 +1,6 @@
 # Section 76: Other matters that must be taken into account
 
-When preparing a regional land transport strategy on behalf of a regional council, a regional transport committee must also take into account—
+When a regional transport committee or the Auckland Council prepares a regional land transport strategy, it must also take into account—
 
 - **(a)** any guidelines issued by the Minister for regional land transport strategies; and
 
@@ -19,3 +19,4 @@ When preparing a regional land transport strategy on behalf of a regional counci
 ## History
 
 - Section 76: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 76: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

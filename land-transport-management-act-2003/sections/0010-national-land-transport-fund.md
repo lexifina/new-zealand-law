@@ -38,12 +38,15 @@
 
   - **(g)** expenses resulting from, and repayment of, any borrowing in accordance with subsection (1)(b).
 
-- **(4)** A local authority whose activities or combinations of activities are included in a regional land transport programme approved by ARTA is not entitled to receive funds directly from the Agency.
+- **(4)**
 
-- **(5)** ARTA must, as soon as practicable and at no cost to the local authority, pay to an Auckland local authority the funds received by ARTA from the Agency for approved activities or combinations of activities to be carried out by the local authority.
+- **(5)**
 
-- **(6)** Despite subsection (4), the Auckland Regional Council may receive funds directly from the Agency in respect of activities or combinations of activities approved under section 20 in respect of the preparation (including consultation) and approval of a regional land transport strategy for the Auckland Region.
+- **(6)** The Auckland Council may receive funds from the Agency only in respect of activities or combinations of activities approved under section 20 in respect of the preparation (including consultation) and approval of a regional land transport strategy for Auckland.
 
 ## History
 
 - Section 10: substituted, on 1 August 2008, by section 14 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 10(4): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 10(5): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 10(6): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

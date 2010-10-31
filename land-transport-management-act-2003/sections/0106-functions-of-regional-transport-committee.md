@@ -10,8 +10,9 @@
 
   - **(d)** to provide the regional council with any advice and assistance the regional council may request in relation to its transport responsibilities.
 
-- **(2)** Each regional transport committee and ARTA must adopt a policy that determines significance in respect of variations made to regional land transport programmes and regional land transport strategies under sections 18D and 81 (as the case may require).
+- **(2)** Each regional transport committee and, in the case of Auckland, the Auckland Council and Auckland Transport must adopt a policy that determines significance in respect of variations made to regional land transport programmes and regional land transport strategies under sections 18D and 81 (as the case may require).
 
 ## History
 
 - Section 106: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 106(2): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

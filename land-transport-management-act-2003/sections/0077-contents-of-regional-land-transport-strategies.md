@@ -24,11 +24,13 @@ A regional land transport strategy must contain the following matters:
 
 - **(k)** measurable targets to be achieved to meet the outcomes of the regional land transport strategy; and
 
-- **(l)** a statement provided by an independent auditor of how the process followed by the regional transport committee complied with the requirements of this Act; and
+- **(l)** a statement provided by an independent auditor of how the process followed by the regional transport committee or the Auckland Council complied with the requirements of this Act; and
 
-- **(m)** a summary of the policy relating to significance adopted by the regional transport committee under section 106.
+- **(m)** a summary of the policy relating to significance adopted by the regional transport committee or the Auckland Council under section 106.
 
 ## History
 
 - Section 77: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 77(h): repealed, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 77(l): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 77(m): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

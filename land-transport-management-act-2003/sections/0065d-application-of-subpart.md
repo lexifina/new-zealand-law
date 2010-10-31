@@ -8,14 +8,12 @@
 
   - **(a)** has the same meaning as in the Local Government Act 2002; but
 
-  - **(b)** means, in relation to Auckland, the Auckland Region as defined in the Local Government (Auckland) Amendment Act 2004.
+  - **(b)** in relation to Auckland, means Auckland (as defined in section 4(1) of the Local Government (Auckland Council) Act 2009.
 
-- **(4)** To avoid doubt, all of the district of the Franklin District Council is—
-
-  - **(a)** included in the Auckland Region; and
-
-  - **(b)** excluded from the Waikato region.
+- **(4)**
 
 ## History
 
 - Section 65D: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65D(3)(b): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65D(4): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

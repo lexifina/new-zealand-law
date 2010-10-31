@@ -54,13 +54,13 @@
 - [Section 12A: Authority's land transport programme](sections/0012a-authority-s-land-transport-programme.md) *(repealed)*
 - [Section 13: Responsibility for preparing and approving regional land transport programmes](sections/0013-responsibility-for-preparing-and-approving-regional-land-transport-pro.md)
 - [Section 14: Core requirements of regional land transport programmes prepared by regional transport committees](sections/0014-core-requirements-of-regional-land-transport-programmes-prepared-by-re.md)
-- [Section 15: Core requirements of regional land transport programmes prepared by ARTA](sections/0015-core-requirements-of-regional-land-transport-programmes-prepared-by-ar.md)
-- [Section 16: Form and content of regional land transport programmes (for regions other than Auckland Region)](sections/0016-form-and-content-of-regional-land-transport-programmes-for-regions-oth.md)
-- [Section 17: Form and content of ARTA's regional land transport programmes](sections/0017-form-and-content-of-arta-s-regional-land-transport-programmes.md)
+- [Section 15: Core requirements of regional land transport programmes prepared by Auckland Transport](sections/0015-core-requirements-of-regional-land-transport-programmes-prepared-by-au.md)
+- [Section 16: Form and content of regional land transport programmes (for regions other than Auckland)](sections/0016-form-and-content-of-regional-land-transport-programmes-for-regions-oth.md)
+- [Section 17: Form and content of Auckland Transport's regional land transport programmes](sections/0017-form-and-content-of-auckland-transport-s-regional-land-transport-progr.md)
 - [Section 18: Consultation requirements](sections/0018-consultation-requirements.md)
 - [Section 18A: Consultation principles](sections/0018a-consultation-principles.md)
 - [Section 18B: Process for approving regional land transport programmes prepared by regional transport committees](sections/0018b-process-for-approving-regional-land-transport-programmes-prepared-by-r.md)
-- [Section 18C: ARTA must give Agency reasons for not including in its regional land transport programme activities or combinations of activities proposed by Agency](sections/0018c-arta-must-give-agency-reasons-for-not-including-in-its-regional-land-t.md)
+- [Section 18C: Auckland Transport must give Agency reasons for not including in its regional land transport programme activities or combinations of activities proposed by Agency](sections/0018c-auckland-transport-must-give-agency-reasons-for-not-including-in-its-r.md)
 - [Section 18D: Variation of regional land transport programmes](sections/0018d-variation-of-regional-land-transport-programmes.md)
 - [Section 18E: Changes to certain activities or combinations of activities](sections/0018e-changes-to-certain-activities-or-combinations-of-activities.md)
 - [Section 18F: Availability of regional land transport programmes](sections/0018f-availability-of-regional-land-transport-programmes.md)
@@ -129,6 +129,7 @@
 - [Section 36: Agency may reduce, refuse, or withhold payments in certain cases](sections/0036-agency-may-reduce-refuse-or-withhold-payments-in-certain-cases.md)
 - [Section 37: Disputes](sections/0037-disputes.md)
 - [Section 38: Provision of information](sections/0038-provision-of-information.md)
+- [Section 38AA: Duty to co-operate](sections/0038aa-duty-to-co-operate.md)
 - [Section 38A: Good reasons for refusing to supply requested information](sections/0038a-good-reasons-for-refusing-to-supply-requested-information.md)
 
 *Infrastructure Auckland*
@@ -212,7 +213,7 @@
 - [Section 65J: Proposed regional fuel tax scheme to be lodged with relevant regional council](sections/0065j-proposed-regional-fuel-tax-scheme-to-be-lodged-with-relevant-regional.md)
 - [Section 65K: Relevant regional council’s decision concerning proposed regional fuel tax scheme](sections/0065k-relevant-regional-councils-decision-concerning-proposed-regional-fuel.md)
 - [Section 65L: Functions of Agency under this subpart](sections/0065l-functions-of-agency-under-this-subpart.md)
-- [Section 65M: Additional capital projects may be included in proposed regional fuel tax scheme for Auckland Region](sections/0065m-additional-capital-projects-may-be-included-in-proposed-regional-fuel.md)
+- [Section 65M: Additional capital projects may be included in proposed regional fuel tax scheme for Auckland](sections/0065m-additional-capital-projects-may-be-included-in-proposed-regional-fuel.md)
 - [Section 65N: Decisions of Ministers concerning proposed regional fuel tax scheme](sections/0065n-decisions-of-ministers-concerning-proposed-regional-fuel-tax-scheme.md)
 - [Section 65O: Order in Council establishing regional fuel tax scheme](sections/0065o-order-in-council-establishing-regional-fuel-tax-scheme.md)
 - [Section 65P: Procedure for recommending making of Order in Council under section 65O(1)](sections/0065p-procedure-for-recommending-making-of-order-in-council-under-section-65.md)
@@ -363,4 +364,4 @@
 - [Schedule 4: Provisions relating to Authority and Transit](schedules/0004-provisions-relating-to-authority-and-transit.md) *(repealed)*
 - [Schedule 5: Matters to be included in statement of intent](schedules/0005-matters-to-be-included-in-statement-of-intent.md) *(repealed)*
 - [Schedule 6: Consequential amendments to other Acts](schedules/0006-consequential-amendments-to-other-acts.md) *(repealed)*
-- [Schedule 7: Auckland regional land transport strategy and regional transport committee](schedules/0007-auckland-regional-land-transport-strategy-and-regional-transport-commi/index.md)
+- [Schedule 7: Auckland regional land transport strategy and regional transport committee](schedules/0007-auckland-regional-land-transport-strategy-and-regional-transport-commi.md) *(repealed)*

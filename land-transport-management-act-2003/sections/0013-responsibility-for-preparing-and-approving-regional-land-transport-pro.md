@@ -1,22 +1,18 @@
 # Section 13: Responsibility for preparing and approving regional land transport programmes
 
-- **(1)** Every 3 financial years, each regional council, in the case of every region except the Auckland Region, must—
+- **(1)** Every 3 financial years, each regional council, in the case of every region except Auckland, must—
 
   - **(a)** ensure that the relevant regional transport committee prepares, on the regional council’s behalf, a regional land transport programme; and
 
   - **(b)** approve the regional land transport programme by a date appointed by the Agency.
 
-- **(2)** Every 3 financial years, ARTA (in the case of the Auckland Region) must—
+- **(2)** Every 3 financial years, Auckland Transport, in the case of Auckland, must—
 
   - **(a)** prepare an Auckland regional land transport programme; and
 
   - **(b)** approve the Auckland regional land transport programme by a date appointed by the Agency.
 
-- **(3)** Before ARTA prepares an Auckland regional land transport programme, ARTA must consult with the Auckland regional transport committee about—
-
-  - **(a)** ARTA's proposed areas of focus for the programme; and
-
-  - **(b)** the process ARTA intends to use in preparing the programme.
+- **(3)**
 
 - **(4)** A regional council or regional transport committee may—
 
@@ -29,3 +25,6 @@
 ## History
 
 - Section 13: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 13(1): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 13(2): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 13(3): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

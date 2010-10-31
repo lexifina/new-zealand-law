@@ -8,20 +8,15 @@
 
 - **(2)** If this section applies, a proposed regional fuel tax scheme may be prepared by the relevant regional transport committee on behalf of the relevant regional council.
 
-- **(3)** The Auckland Regional Council may, having regard to the views of the Auckland regional transport committee, prepare a proposed regional fuel tax scheme for the Auckland Region if the Auckland Regional Council considers that—
+- **(3)**
 
-  - **(a)** its region needs funding for 1 or more capital projects that it considers are a priority for the region, which may include capital projects located in another region; and
+- **(4)**
 
-  - **(b)** full funding for those capital projects from any other source is not reasonably available within the time frame desired by the regional council.
-
-- **(4)** The Auckland regional transport committee is responsible for reviewing, varying, or replacing a regional fuel tax scheme prepared under subsection (3), and for preparing any subsequent scheme.
-
-- **(5)** If subsection (3) applies,—
-
-  - **(a)** all references to a regional transport committee in sections 65E to 65P are to be treated as references to the Auckland Regional Council, with all necessary modifications; and
-
-  - **(b)** sections 65K(1)(b) and (3)and 65N(2) do not apply.
+- **(5)**
 
 ## History
 
 - Section 65E: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65E(3): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65E(4): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65E(5): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

@@ -18,9 +18,9 @@
 
   - **(b)** grant an approval subject to conditions specified in the order.
 
-- **(4)** The Department of Conservation and the Waitangi National Trust Board and ARTA are deemed to be approved public organisations under this section.
+- **(4)** The Department of Conservation and the Waitangi National Trust Board and Auckland Transport are deemed to be approved public organisations under this section.
 
 ## History
 
 - Section 23(1)(a): amended, on 1 August 2008, by section 21 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 23(4): amended, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 23(4): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

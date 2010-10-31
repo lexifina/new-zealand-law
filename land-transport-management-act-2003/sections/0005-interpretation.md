@@ -26,15 +26,11 @@
 
   **approved public organisation** means a public organisation approved under section 23
 
-  **ARTA** means the Auckland Regional Transport Authority established by section 7 of the Local Government (Auckland) Amendment Act 2004
+  **Auckland** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
-  **Auckland local authority** has the same meaning as in section 4(1) of the Local Government (Auckland) Amendment Act 2004
+  **Auckland Council** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
-  **Auckland Region** has the same meaning as in section 4(1) of the Local Government (Auckland) Amendment Act 2004
-
-  **Auckland Regional Council** means the Auckland Regional Council referred to in Part 1 of Schedule 2 of the Local Government Act 2002
-
-  **Auckland territorial authority** has the same meaning as in section 4(1) of the Local Government (Auckland) Amendment Act 2004
+  **Auckland Transport** means the entity established under section 38 of the Local Government (Auckland Council) Act 2009
 
   **capital project**—
 
@@ -176,7 +172,13 @@
 
   - **(f)** a council-controlled organisation
 
-  **public road controlling authority**, in relation to a concession road or a toll road, means the Agency or a territorial authority, regardless of whether any other person is also a controlling authority for the road
+  **public road controlling authority**, in relation to a concession road or a toll road, means the following persons, regardless of whether any other person is also a controlling authority for the road:
+
+  - **(a)** the Agency; or
+
+  - **(b)** a territorial authority; or
+
+  - **(c)** Auckland Transport
 
   **public transport service** means the carriage of passengers for hire or reward by means of—
 
@@ -194,17 +196,13 @@
 
   **regional council**—
 
-  - **(a)** means a regional council within the meaning of the Local Government Act 2002; and
+  - **(a)** means a regional council within the meaning of section 5(1) of the Local Government Act 2002; but
 
   - **(b)** when used in—
 
-    - **(i)** Part 2 or 3, includes a unitary authority; and
+    - **(i)** subparts 1 and 2 of Part 2, includes a unitary authority except the Auckland Council:
 
-    - **(ii)** Part 2, excludes—
-
-      - **(A)** the Auckland Regional Council; and
-
-      - **(B)** the Waikato Regional Council in relation to that part of its region within the district of the Franklin District Council
+    - **(ii)** subpart 3 of Part 2 and Part 3, includes a unitary authority
 
   **regional land transport programme** means a regional land transport programme prepared under Part 2, as from time to time amended or varied
 
@@ -212,7 +210,7 @@
 
   **regional public transport plan** has the same meaning as in section 4 of the Public Transport Management Act 2008
 
-  **regional transport committee** means a regional transport committee established under section 105 or clause 11 of Schedule 7
+  **regional transport committee** means a regional transport committee established under section 105
 
   **registered owner**, in relation to a motor vehicle, means the person registered under the Transport (Vehicle and Driver Registration and Licensing) Act 1986 as the owner of the vehicle
 
@@ -228,7 +226,11 @@
 
   **road** includes a motorway
 
-  **road controlling authority**, in relation to a road, means the Minister, Department of State, Crown entity, State enterprise, or territorial authority that controls the road
+  **road controlling authority**,—
+
+  - **(a)** in relation to a road, means the Minister, department of State, Crown entity, State enterprise, or territorial authority that controls the road; but
+
+  - **(b)** in relation to a road within Auckland that is controlled by Auckland Transport, means Auckland Transport
 
   **road tolling scheme** means a road tolling scheme established by Order in Council under section 46
 
@@ -274,11 +276,14 @@
 - Section 5(1) *Agency*: inserted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *approved organisation* paragraph (a): repealed, on 1 August 2008, by section 6(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *approved safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *ARTA*: inserted, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 5(1) *Auckland local authority*: inserted, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 5(1) *Auckland Region*: inserted, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 5(1) *Auckland Regional Council*: inserted, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
-- Section 5(1) *Auckland territorial authority*: inserted, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
+- Section 5(1) *ARTA*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland Council*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland local authority*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland Region*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland Regional Council*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland territorial authority*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland Transport*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *Authority*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *board*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *board member*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -305,17 +310,19 @@
 - Section 5(1) *Police*: amended, on 1 October 2008, pursuant to section 130(4) of the Policing Act 2008 (2008 No 72).
 - Section 5(1) *public organisation* paragraph (c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *public organisation* paragraph (ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *public road controlling authority*: amended, on 1 August 2008, by section 6(7) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *public road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *public transport service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) *regional council*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *regional council*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *regional land transport committee*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *regional land transport programme*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *regional land transport strategy*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *regional public transport plan*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 5(1) *regional transport committee*: inserted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *regional transport committee*: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *registered service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 5(1) *road* first definition paragraph (a): amended, on 1 August 2008, by section 6(8) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *road* second definition: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *safety administration*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *State highway*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).

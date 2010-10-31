@@ -1,6 +1,6 @@
-# Section 15: Core requirements of regional land transport programmes prepared by ARTA
+# Section 15: Core requirements of regional land transport programmes prepared by Auckland Transport
 
-ARTA must, in preparing an Auckland regional land transport programme,—
+Auckland Transport must, in preparing an Auckland regional land transport programme,—
 
 - **(a)** be satisfied that the Auckland regional land transport programme—
 
@@ -18,9 +18,9 @@ ARTA must, in preparing an Auckland regional land transport programme,—
 
     - **(E)** ensuring environmental sustainability; and
 
-  - **(iii)** is consistent with the relevant GPS; and
+  - **(iii)** is consistent with the relevant GPS and the Auckland regional land transport strategy; and
 
-- **(b)** give effect to the matters in the Auckland regional land transport strategy, unless it is required to do otherwise by operational considerations that affect the sequencing and timing of activities, the funding available to it, or its statutory functions, duties, or powers; and
+- **(b)**
 
 - **(c)** take into account any—
 
@@ -37,5 +37,9 @@ ARTA must, in preparing an Auckland regional land transport programme,—
 ## History
 
 - Section 15: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 15 heading: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 15: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 15(a)(iii): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 15(b): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 15(c)(iv): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 15(c)(v): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

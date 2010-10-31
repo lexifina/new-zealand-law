@@ -36,13 +36,15 @@ In this subpart, unless the context otherwise requires,—
 
 - **(b)** in the case of a capital project for railway infrastructure (within the meaning of section 4(1) of the Railways Act 2005), the New Zealand Railways Corporation:
 
-- **(c)** in the case of a capital project for a State highway, the Agency:
+- **(c)** in the case of a capital project for a State highway, the Agency
 
-- **(d)** in the case of Auckland, and despite sections 9(1)(d) and 32(1)(a) of the Local Government (Auckland) Amendment Act 2004, includes the Auckland Regional Council
+- **(d)**
 
 **regional fuel tax** means the regional fuel tax that is payable under this subpart exclusive of goods and services tax payable under the Goods and Services Tax Act 1985
 
 **regional fuel tax scheme** or **scheme** means a regional fuel tax scheme established by Order in Council made under section 65O(1)
+
+**regional transport committee**, in relation to Auckland, means the Auckland Council
 
 **responsible Ministers** means the Minister of Finance and the Minister responsible for this Act
 
@@ -51,3 +53,5 @@ In this subpart, unless the context otherwise requires,—
 ## History
 
 - Section 65C: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65C *project agency* paragraph (d): repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 65C *regional transport committee*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

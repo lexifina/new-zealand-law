@@ -32,7 +32,7 @@
 
 - **(7)** Subsection (6) does not limit the ability of the Agency to take similar action in respect of any other population group.
 
-- **(8)** Before making a recommendation under subsection (1), the Agency must consult with any regional council or territorial authority that may be affected by the proposed declaration or revocation.
+- **(8)** Before making a recommendation under subsection (1), the Agency must consult with any regional council or territorial authority that may be affected by the proposed declaration or revocation and, if the road concerned is within Auckland, the Agency must also consult Auckland Transport.
 
 - **(9)** A declaration, variation, or revocation made under this section comes into force on a date to be specified in the relevant *Gazette* notice.
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 103: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 103(8): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

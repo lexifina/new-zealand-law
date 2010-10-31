@@ -6,8 +6,9 @@
 
   - **(b)** a decision to include an activity or a combination of activities in the national land transport programme, but at a different level of priority to that accorded to the activity or combination of activities in the relevant regional land transport programme.
 
-- **(2)** If this section applies, the Agency must give the relevant regional transport committee or ARTA (as the case may require) written advice of the Agency’s decision and its reasons for making that decision.
+- **(2)** If this section applies, the Agency must give the relevant regional transport committee or Auckland Transport (as the case may require) written advice of the Agency’s decision and its reasons for making that decision.
 
 ## History
 
 - Section 19D: inserted, on 1 August 2008, by section 17 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 19D(2): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

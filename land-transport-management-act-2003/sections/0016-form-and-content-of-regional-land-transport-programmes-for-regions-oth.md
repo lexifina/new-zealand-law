@@ -1,6 +1,6 @@
-# Section 16: Form and content of regional land transport programmes (for regions other than Auckland Region)
+# Section 16: Form and content of regional land transport programmes (for regions other than Auckland)
 
-- **(1)** For the purpose of seeking payment from the national land transport fund, a regional land transport programme (for regions other than the Auckland Region) must contain, for the 3 financial years to which the programme relates,—
+- **(1)** For the purpose of seeking payment from the national land transport fund, a regional land transport programme (for regions other than Auckland) must contain, for the 3 financial years to which the programme relates,—
 
   - **(a)** activities or combinations of activities, identified by approved organisations in the region, relating to local road maintenance, local road renewals and local road minor capital works, and existing public transport services; and
 
@@ -65,3 +65,5 @@
 ## History
 
 - Section 16: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 16 heading: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 16(1): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

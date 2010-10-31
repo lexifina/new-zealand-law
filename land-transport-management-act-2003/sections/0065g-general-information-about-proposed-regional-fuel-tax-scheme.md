@@ -16,7 +16,7 @@
 
   - **(d)** state the rate or rates of regional fuel tax that are required under the proposed scheme, which,—
 
-    - **(i)** in the case of the Auckland Region, may not exceed 5 cents per litre of fuel for all of the capital projects that have been identified by the Auckland Region as priorities for that region, subject to section 65M; and
+    - **(i)** in the case of Auckland, may not exceed 5 cents per litre of fuel for all of the capital projects that have been identified by Auckland as priorities for that region, subject to section 65M; and
 
     - **(ii)** in every other case, may not exceed 10 cents per litre of fuel for all of the capital projects that have been identified by any other region as priorities for that region; and
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 65G: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65G(1)(d)(i): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
