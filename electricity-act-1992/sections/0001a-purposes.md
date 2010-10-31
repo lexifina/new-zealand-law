@@ -4,7 +4,7 @@ The purposes of this Act are—
 
 - **(a)** to provide for the regulation, supply, and use of electricity in New Zealand; and
 
-- **(b)** to provide for the regulation of the electricity industry in New Zealand; and
+- **(b)**
 
 - **(c)** to protect the health and safety of members of the public in connection with the supply and use of electricity in New Zealand; and
 
@@ -17,4 +17,4 @@ The purposes of this Act are—
 ## History
 
 - Section 1A: inserted, on 1 April 2010, by section 5 of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 1A(da): inserted, on 29 July 2008, by section 6 of the Electricity Amendment Act 2008 (2008 No 53).
+- Section 1A(b): repealed, on 1 November 2010, by section 161 of the Electricity Industry Act 2010 (2010 No 116).

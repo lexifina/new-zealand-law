@@ -10,4 +10,4 @@ In any case to which section 147M applies, the Board may order the person concer
 
 ## History
 
-- Section 147N: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147N: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

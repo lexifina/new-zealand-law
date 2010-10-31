@@ -1,4 +1,4 @@
-# Section 84: Board not to decline application without giving applicant opportunity to be heard
+# Section 84: Classes of registration may be designated by Board
 
 - **(1)** The Board may, by notice in the *Gazette*,—
 

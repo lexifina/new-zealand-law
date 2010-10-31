@@ -6,7 +6,7 @@
 
   - **(b)** the action is contrary to a provision of this Act; and
 
-  - **(c)** the person fails to take all practicable steps to prevent the serious halm or significant property damage.
+  - **(c)** the person fails to take all practicable steps to prevent the serious harm or significant property damage.
 
 - **(2)** Every person commits an offence if—
 

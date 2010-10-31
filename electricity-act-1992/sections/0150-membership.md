@@ -10,7 +10,7 @@
 
 - **(3)** A person who is acting as an investigator under Part 11 is not eligible to hold office as a member of the Board.
 
-- **(4)** Subject to subsection (3) of this section, any person appointed as a member of the Board may hold that office concurrently with any other office.
+- **(4)** Subject to subsection (3), any person appointed as a member of the Board may hold that office concurrently with any other office.
 
 - **(5)**
 

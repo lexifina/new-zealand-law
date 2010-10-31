@@ -26,7 +26,7 @@
 
   - **(c)** a parent or step-parent of that person's spouse, civil union partner, or de facto partner:
 
-  - **(d)** a brother or sister of that person, including a halfbrother or half-sister:
+  - **(d)** a brother or sister of that person, including a half-brother or half-sister:
 
   - **(e)** that person's spouse, civil union partner, or de facto partner:
 

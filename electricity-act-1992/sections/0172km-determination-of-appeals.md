@@ -1,11 +1,7 @@
 # Section 172KM: Determination of appeals
 
-In its determination of any appeal (other than an appeal to the High Court by way of case stated for the opinion of the Court on a question of law only), the High Court may do any 1 or more of the following things:
-
-- **(a)** confirm, modify, or reverse the decision or any part of it:
-
-- **(b)** exercise any of the powers that could have been exercised by the Commission or the Rulings Panel in relation to the matter to which the appeal relates.
+*[repealed]*
 
 ## History
 
-- Section 172KM: inserted, on 18 October 2004, by section 12(1) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172KM: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).

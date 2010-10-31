@@ -4,4 +4,4 @@ At a hearing held by the Board under this Part, the person to whom the hearing r
 
 ## History
 
-- Section 147S: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147S: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

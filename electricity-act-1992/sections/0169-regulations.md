@@ -44,7 +44,7 @@
 
     - **(b)** to notify such persons as are prescribed in the regulations of the intention to construct the works:
 
-    - **(c)** to inform such persons as are prescribed in the regulations of the rights and obligations that will be conferred or imposed on those persons, by any regulations made under subparagraph (g) of paragraph (2) of this subsection, in relation to those trees, if the works are constructed:
+    - **(c)** to inform such persons as are prescribed in the regulations of the rights and obligations that will be conferred or imposed on those persons, by any regulations made under subparagraph (g) of paragraph (2), in relation to those trees, if the works are constructed:
 
     - **(d)** to consider any submissions made to that person by such persons as are prescribed in the regulations:
 
@@ -60,8 +60,6 @@
 
     - **(b)** the levels of electrical or technical qualifications necessary for the carrying out of any specified class or classes of electrical work or for the holding of positions of electrical responsibility in any branch of the electrical industry or in any specified undertakings concerned with the particular application of electricity:
 
-      :
-
   - **(7)** prescribing the requirements for standardisation of systems of supply and the preservation of the quality of electricity supplied in New Zealand:
 
   - **(7A)** providing that fittings or electrical appliances that are, or may be, exported from New Zealand pursuant to the Conformity Cooperation Agreement must comply with requirements relating to the preservation of the quality of electricity supplied in China:
@@ -74,7 +72,7 @@
 
     - **(aa)** in cases of urgency, to issue, in such manner as may be prescribed, instructions, orders, or requirements for securing the protection of persons from injuries caused, directly or indirectly, by electricity to the extent that such injuries are caused by fittings or electrical appliances that are, or may be, exported pursuant to the Conformity Cooperation Agreement:
 
-      provided that any such instruction, order, or requirement must remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
+      provided that any such instruction, order, or requirement must remain in force for such period, not exceeding 6 months, as may be determined by the Secretary or until its earlier revocation by the Secretary:
 
     - **(b)**
 
@@ -176,7 +174,7 @@
 
   - **(32)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-- **(2)** Any regulations made under any of paragraphs (2) to (6) of subsection (1) of this section may—
+- **(2)** Any regulations made under any of paragraphs (2) to (6) of subsection (1) may—
 
   - **(a)** require compliance with the whole or any part of any electrical code of practice or any official standard:
 
@@ -202,9 +200,9 @@
 
   - **(b)** to set any standard.
 
-- **(4)** Notwithstanding section 1(3) of this Act, and without limiting section 12 of the Acts Interpretation Act 1924, no regulations made under this section may be expressed to come into force before the 1st day of April 1993.
+- **(4)** Notwithstanding section 1(3), and without limiting section 12 of the Acts Interpretation Act 1924, no regulations made under this section may be expressed to come into force before 1 April 1993.
 
-- **(5)** In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
+- **(5)** In this section, **Conformity Cooperation Agreement** means the Agreement between the Government of New Zealand and the Government of the People's Republic of China on Cooperation in the Field of Conformity Assessment in Relation to Electrical and Electronic Equipment and Components, which is Annex 14 of the Free Trade Agreement between the Government of New Zealand and the Government of the People's Republic of China done at Beijing on 7 April 2008.
 
 ## History
 
@@ -243,11 +241,10 @@
 - Section 169(1)﻿(26D): inserted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(26E): inserted, on 1 April 2010, by section 26(7) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(1)﻿(30): amended, on 23 December 2008, by section 5(3) of the Electricity (Renewable Preference) Repeal Act 2008 (2008 No 111).
-- Section 169(1)﻿(30): amended, on 26 September 2008, by section 5(3) of the Electricity (Renewable Preference) Amendment Act 2008 (2008 No 86).
 - Section 169(1)﻿(31): amended, on 1 April 2010, by section 26(8) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 169(2)﻿(a): amended, on 27 September 2001, by section 4 of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
-- Section 169(2)﻿(b)﻿(ia): inserted, on 27 September 2001, by section 4 of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
-- Section 169(2A): inserted, on 27 September 2001, by section 4 of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
-- Section 169(2B): inserted, on 27 September 2001, by section 4 of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2)﻿(a): amended, on 27 September 2001, by section 4(1) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2)﻿(b)﻿(ia): inserted, on 27 September 2001, by section 4(2) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2A): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
+- Section 169(2B): inserted, on 27 September 2001, by section 4(3) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2C): inserted, on 29 July 2008, by section 7(6) of the Electricity Amendment Act 2008 (2008 No 53).
 - Section 169(5): added, on 29 July 2008, by section 7(7) of the Electricity Amendment Act 2008 (2008 No 53).

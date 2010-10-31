@@ -1,13 +1,7 @@
 # Section 172ZJ: Interpretation
 
-In this subpart, unless the context otherwise requires,—
-
-**financial year** has the same meaning as in section 136 of the Crown Entities Act 2004.
-
-**GPS objectives and outcomes** means the objectives and outcomes that apply to the Commission under section 172ZK
-
-**performance standards** means the performance targets and measures referred to in section 172ZL.
+*[repealed]*
 
 ## History
 
-- Section 172ZJ: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 172ZJ: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).

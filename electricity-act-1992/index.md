@@ -76,12 +76,15 @@
 - [Section 41: Citation of code](sections/0041-citation-of-code.md)
 - [Section 42: Proof of code](sections/0042-proof-of-code.md)
 - [Section 43: Codes promulgated under Electricity Act 1968](sections/0043-codes-promulgated-under-electricity-act-1968.md)
+- [Section 43A: Different Ministries responsible for different codes](sections/0043a-different-ministries-responsible-for-different-codes.md)
 
 ### Part 5: Rural electrical reticulation
 
+> Part 5: repealed, on 1 November 2010, by section 164(2) of the Electricity Industry Act 2010 (2010 No 116).
+
 - [Section 44: Rural Electrical Reticulation Council](sections/0044-rural-electrical-reticulation-council.md) *(repealed)*
 - [Section 45: Functions of Council](sections/0045-functions-of-council.md) *(repealed)*
-- [Section 46: Council to comply with Government policies](sections/0046-council-to-comply-with-government-policies.md) *(repealed)*
+- [Section 46: Council to comply with government policies](sections/0046-council-to-comply-with-government-policies.md) *(repealed)*
 - [Section 47: Further provisions applying to Council](sections/0047-further-provisions-applying-to-council.md) *(repealed)*
 - [Section 48: Levies](sections/0048-levies.md) *(repealed)*
 - [Section 49: Interest on levies](sections/0049-interest-on-levies.md) *(repealed)*
@@ -89,9 +92,9 @@
 - [Section 51: Transitional provision relating to subsidies](sections/0051-transitional-provision-relating-to-subsidies.md) *(repealed)*
 - [Section 52: Transitional provision relating to membership of Council](sections/0052-transitional-provision-relating-to-membership-of-council.md) *(repealed)*
 - [Section 53: Council to wind up operations before dissolution](sections/0053-council-to-wind-up-operations-before-dissolution.md) *(repealed)*
-- [Section 54: Dissolution of Council](sections/0054-dissolution-of-council.md)
-- [Section 55: Expiration of provisions relating to Council](sections/0055-expiration-of-provisions-relating-to-council.md)
-- [Section 56: Consequential amendment to Official Information Act 1982](sections/0056-consequential-amendment-to-official-information-act-1982.md)
+- [Section 54: Dissolution of Council](sections/0054-dissolution-of-council.md) *(repealed)*
+- [Section 55: Expiration of provisions relating to Council](sections/0055-expiration-of-provisions-relating-to-council.md) *(repealed)*
+- [Section 56: Consequential amendment to Official Information Act 1982](sections/0056-consequential-amendment-to-official-information-act-1982.md) *(repealed)*
 
 ### Part 6: Miscellaneous provisions relating to supply of electricity
 
@@ -101,7 +104,7 @@
 - [Section 60: Standards for electricity supply](sections/0060-standards-for-electricity-supply.md)
 - [Section 61: Safety requirements](sections/0061-safety-requirements.md)
 - [Section 61A: Electricity generators and electricity distributors must have safety management systems](sections/0061a-electricity-generators-and-electricity-distributors-must-have-safety-m.md)
-- [Section 62: Continuance of supply](sections/0062-continuance-of-supply.md)
+- [Section 62: Continuance of supply](sections/0062-continuance-of-supply.md) *(repealed)*
 
 ### Part 6A: Restriction on new fossil-fuelled thermal electricity generating capacity
 
@@ -155,7 +158,7 @@
 
 ### Part 7: Price restraint
 
-> Part 7: repealed, on 1 April 1997, by section 67 of the Electricity Act 1992 (1992 No 122).
+> Part 7: repealed, on 1 April 1997, by section 67(a).
 
 - [Section 63: Regulations relating to price of electricity](sections/0063-regulations-relating-to-price-of-electricity.md) *(repealed)*
 - [Section 64: Definition of domestic premises](sections/0064-definition-of-domestic-premises.md) *(repealed)*
@@ -167,7 +170,7 @@
 
 > Part 8: repealed, on 1 April 1994, by section 73.
 
-- [Section 68: Definition of *consumer* for purposes of this Part](sections/0068-definition-of-consumer-for-purposes-of-this-part.md) *(repealed)*
+- [Section 68: Definition of consumer for purposes of this Part](sections/0068-definition-of-consumer-for-purposes-of-this-part.md) *(repealed)*
 - [Section 69: Licence to supply electricity](sections/0069-licence-to-supply-electricity.md) *(repealed)*
 - [Section 70: Offence](sections/0070-offence.md) *(repealed)*
 - [Section 71: Supply of electricity to consumers outside supply area](sections/0071-supply-of-electricity-to-consumers-outside-supply-area.md) *(repealed)*
@@ -211,7 +214,7 @@
 
 #### Subpart 1: Electrical worker registration and licensing
 
-> Subpart 1: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Subpart 1 heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 > Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
@@ -232,7 +235,7 @@
 
 *Classes of registration*
 
-- [Section 84: Board not to decline application without giving applicant opportunity to be heard](sections/0084-board-not-to-decline-application-without-giving-applicant-opportunity.md)
+- [Section 84: Classes of registration may be designated by Board](sections/0084-classes-of-registration-may-be-designated-by-board.md)
 - [Section 85: Board may prescribe other registration and licensing matters](sections/0085-board-may-prescribe-other-registration-and-licensing-matters.md)
 - [Section 86: Minimum standards for registration](sections/0086-minimum-standards-for-registration.md)
 - [Section 87: Principles guiding prescribing of registration and licensing matters](sections/0087-principles-guiding-prescribing-of-registration-and-licensing-matters.md)
@@ -287,7 +290,7 @@
 
 #### Subpart 2: Employer licences
 
-> Subpart 2: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Subpart 2 heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 - [Section 115: Employer licence](sections/0115-employer-licence.md)
 - [Section 116: Requirements treated as satisfied if person obtains certification from approved person](sections/0116-requirements-treated-as-satisfied-if-person-obtains-certification-from.md)
@@ -301,7 +304,7 @@
 
 #### Subpart 3: Register of electrical workers
 
-> Subpart 3: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Subpart 3 heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 - [Section 124: Register of electrical workers](sections/0124-register-of-electrical-workers.md)
 - [Section 125: Registrar must enter matters in register](sections/0125-registrar-must-enter-matters-in-register.md)
@@ -322,7 +325,7 @@
 - [Section 140: Search purposes](sections/0140-search-purposes.md)
 - [Section 141: When search constitutes interference with privacy of individual](sections/0141-when-search-constitutes-interference-with-privacy-of-individual.md)
 
-### Part 11: Discipline
+### Part 11: Disciplinary provisions
 
 > Part 11: substituted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
@@ -332,13 +335,13 @@
 
 > Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
-> Heading: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+> Heading: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
 
 
 *Preliminary provisions*
@@ -403,7 +406,7 @@
 - [Section 147ZC: Procedure on appeal](sections/0147zc-procedure-on-appeal.md)
 - [Section 147ZD: Court may refer appeals back for reconsideration](sections/0147zd-court-may-refer-appeals-back-for-reconsideration.md)
 - [Section 147ZE: Costs](sections/0147ze-costs.md)
-- [Section 147ZF: Power of Court to prohibit publication of person's name or affairs](sections/0147zf-power-of-court-to-prohibit-publication-of-person-s-name-or-affairs.md)
+- [Section 147ZF: Power of court to prohibit publication of person's name or affairs](sections/0147zf-power-of-court-to-prohibit-publication-of-person-s-name-or-affairs.md)
 - [Section 147ZG: Decision to continue in force pending appeal](sections/0147zg-decision-to-continue-in-force-pending-appeal.md)
 - [Section 147ZH: Appeal on question of law](sections/0147zh-appeal-on-question-of-law.md)
 
@@ -439,29 +442,31 @@
 
 #### Subpart 1: General electricity matters
 
-> Heading: inserted, on 8 August 2001, by section 13(1) of this Electricity Amendment Act 2001 (2001 No 40).
+> Subpart 1 heading: inserted, on 8 August 2001, by section 13(1) of the Electricity Amendment Act 2001 (2001 No 40).
 
-> Heading: inserted, on 18 October 2004, by section 5 of the Electricity Amendment Act 2004 (2004 No 80).
+> Heading: repealed, on 1 November 2010, by section 164(4) of the Electricity Industry Act 2010 (2010 No 116).
+
+> Heading: repealed, on 1 November 2010, by section 164(4) of the Electricity Industry Act 2010 (2010 No 116).
 
 > Heading: inserted, on 1 April 2010, by section 24 of the Electricity Amendment Act 2006 (2006 No 70).
 
 > Heading: repealed, on 8 August 2001, by section 14(1) of the Electricity Amendment Act 2001 (2001 No 40).
 
-> Heading: repealed, on 8 August 2001, by section 15 of the Electricity Amendment Act 2001 (2001 No 40).
+> Heading: repealed, on 8 August 2001, pursuant to section 15 of the Electricity Amendment Act 2001 (2001 No 40).
 
 
 *Financial statements of customer and community trusts*
 
-- [Section 158A: Community and customer trusts to prepare audited financial statements](sections/0158a-community-and-customer-trusts-to-prepare-audited-financial-statements.md)
-- [Section 158B: Publication of audited financial statements](sections/0158b-publication-of-audited-financial-statements.md)
-- [Section 158C: Auditor of trusts](sections/0158c-auditor-of-trusts.md)
-- [Section 158D: Procedures for annual meeting to appoint auditor](sections/0158d-procedures-for-annual-meeting-to-appoint-auditor.md)
-- [Section 158E: Auditor-General to be auditor if no other auditor appointed](sections/0158e-auditor-general-to-be-auditor-if-no-other-auditor-appointed.md)
-- [Section 158F: Application of sections 158A to 158E](sections/0158f-application-of-sections-158a-to-158e.md)
+- [Section 158A: Community and customer trusts to prepare audited financial statements](sections/0158a-community-and-customer-trusts-to-prepare-audited-financial-statements.md) *(repealed)*
+- [Section 158B: Publication of audited financial statements](sections/0158b-publication-of-audited-financial-statements.md) *(repealed)*
+- [Section 158C: Auditor of trusts](sections/0158c-auditor-of-trusts.md) *(repealed)*
+- [Section 158D: Procedures for annual meeting to appoint auditor](sections/0158d-procedures-for-annual-meeting-to-appoint-auditor.md) *(repealed)*
+- [Section 158E: Auditor-General to be auditor if no other auditor appointed](sections/0158e-auditor-general-to-be-auditor-if-no-other-auditor-appointed.md) *(repealed)*
+- [Section 158F: Application of sections 158A to 158E](sections/0158f-application-of-sections-158a-to-158e.md) *(repealed)*
 
 *Complaints resolution system*
 
-- [Section 158G: Complaints resolution system](sections/0158g-complaints-resolution-system.md)
+- [Section 158G: Complaints resolution system](sections/0158g-complaints-resolution-system.md) *(repealed)*
 
 *Powers of entry*
 
@@ -494,7 +499,7 @@
 - [Section 167: Certificate by Registrar to be evidence of various matters](sections/0167-certificate-by-registrar-to-be-evidence-of-various-matters.md)
 - [Section 168: Notices in relation to Maori land](sections/0168-notices-in-relation-to-maori-land.md)
 
-*Regulations—general*
+*Regulations—General*
 
 - [Section 169: Regulations](sections/0169-regulations.md)
 - [Section 169A: Regulations that prescribe requirements for safety management systems](sections/0169a-regulations-that-prescribe-requirements-for-safety-management-systems.md)
@@ -513,98 +518,118 @@
 
 #### Subpart 2: Electricity industry regulation-making powers
 
-> Subpart 2: inserted, on 8 August 2001, by section 16 of the Electricity Amendment Act 2001 (2001 No 40).
+> Subpart 2: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).
 
-> Heading: inserted, on 18 October 2004, by section 8 of the Electricity Amendment Act 2004 (2004 No 80).
+> Heading: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).
 
-> Heading: inserted, on 18 October 2004, by section 12(1) of the Electricity Amendment Act 2004 (2004 No 80).
+> Heading: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).
 
-> Heading: inserted, on 18 October 2004, by section 12(1) of the Electricity Amendment Act 2004 (2004 No 80).
+> Heading: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).
 
-- [Section 172A: Outline of subpart](sections/0172a-outline-of-subpart.md)
+> Heading: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).
+
+> Heading: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).
+
+> Heading: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).
+
+> Heading: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).
+
+- [Section 172A: Outline of subpart](sections/0172a-outline-of-subpart.md) *(repealed)*
 
 *Regulations—Low fixed charge tariff option for domestic consumers*
 
-- [Section 172B: Low fixed charge tariff option for domestic consumers](sections/0172b-low-fixed-charge-tariff-option-for-domestic-consumers.md)
+- [Section 172B: Low fixed charge tariff option for domestic consumers](sections/0172b-low-fixed-charge-tariff-option-for-domestic-consumers.md) *(repealed)*
 
 *Regulations—Code on access for beneficiaries of community and customer trusts*
 
-- [Section 172C: Regulations for code on access for beneficiaries of customer and community trusts](sections/0172c-regulations-for-code-on-access-for-beneficiaries-of-customer-and-commu.md)
+- [Section 172C: Regulations for code on access for beneficiaries of customer and community trusts](sections/0172c-regulations-for-code-on-access-for-beneficiaries-of-customer-and-commu.md) *(repealed)*
 
 *Regulations—Reserve energy*
 
-- [Section 172CA: Reserve energy](sections/0172ca-reserve-energy.md)
+- [Section 172CA: Reserve energy](sections/0172ca-reserve-energy.md) *(repealed)*
 
 *Electricity governance regulations*
 
-- [Section 172D: Electricity governance regulations](sections/0172d-electricity-governance-regulations.md)
-- [Section 172E: Conditions and process for recommendations on electricity governance regulations](sections/0172e-conditions-and-process-for-recommendations-on-electricity-governance-r.md)
-- [Section 172F: Assessment of proposed electricity governance regulations](sections/0172f-assessment-of-proposed-electricity-governance-regulations.md)
+- [Section 172D: Electricity governance regulations](sections/0172d-electricity-governance-regulations.md) *(repealed)*
+- [Section 172E: Conditions and process for recommendations on electricity governance regulations](sections/0172e-conditions-and-process-for-recommendations-on-electricity-governance-r.md) *(repealed)*
+- [Section 172F: Assessment of proposed electricity governance regulations](sections/0172f-assessment-of-proposed-electricity-governance-regulations.md) *(repealed)*
 - [Section 172G: Process for recommendations on other electricity governance regulations](sections/0172g-process-for-recommendations-on-other-electricity-governance-regulation.md) *(repealed)*
-- [Section 172H: Electricity governance rules](sections/0172h-electricity-governance-rules.md)
-- [Section 172I: Method of making electricity governance rules](sections/0172i-method-of-making-electricity-governance-rules.md)
+- [Section 172H: Electricity governance rules](sections/0172h-electricity-governance-rules.md) *(repealed)*
+- [Section 172I: Method of making electricity governance rules](sections/0172i-method-of-making-electricity-governance-rules.md) *(repealed)*
 
 *Supplementary provisions*
 
-- [Section 172J: Supplementary empowering provision for regulations and rules](sections/0172j-supplementary-empowering-provision-for-regulations-and-rules.md)
-- [Section 172K: Supplementary empowering provision for regulations](sections/0172k-supplementary-empowering-provision-for-regulations.md)
+- [Section 172J: Supplementary empowering provision for regulations and rules](sections/0172j-supplementary-empowering-provision-for-regulations-and-rules.md) *(repealed)*
+- [Section 172K: Supplementary empowering provision for regulations](sections/0172k-supplementary-empowering-provision-for-regulations.md) *(repealed)*
 
 *Provisions that apply if electricity governance regulations or rules are in force*
 
-- [Section 172KA: Transmission agreements](sections/0172ka-transmission-agreements.md)
-- [Section 172KB: Party must co-operate with investigations](sections/0172kb-party-must-co-operate-with-investigations.md)
-- [Section 172KC: Privileges protected](sections/0172kc-privileges-protected.md)
-- [Section 172KD: Limits on investigation powers](sections/0172kd-limits-on-investigation-powers.md)
-- [Section 172KE: Rulings Panel may make certain orders](sections/0172ke-rulings-panel-may-make-certain-orders.md)
-- [Section 172KF: Restriction of remedies](sections/0172kf-restriction-of-remedies.md)
-- [Section 172KG: Limit on tort claims against service providers](sections/0172kg-limit-on-tort-claims-against-service-providers.md)
+- [Section 172KA: Transmission agreements](sections/0172ka-transmission-agreements.md) *(repealed)*
+- [Section 172KB: Party must co-operate with investigations](sections/0172kb-party-must-co-operate-with-investigations.md) *(repealed)*
+- [Section 172KC: Privileges protected](sections/0172kc-privileges-protected.md) *(repealed)*
+- [Section 172KD: Limits on investigation powers](sections/0172kd-limits-on-investigation-powers.md) *(repealed)*
+- [Section 172KE: Rulings Panel may make certain orders](sections/0172ke-rulings-panel-may-make-certain-orders.md) *(repealed)*
+- [Section 172KF: Restriction of remedies](sections/0172kf-restriction-of-remedies.md) *(repealed)*
+- [Section 172KG: Limit on tort claims against service providers](sections/0172kg-limit-on-tort-claims-against-service-providers.md) *(repealed)*
 
 *Appeals*
 
-- [Section 172KH: Appeals on ground of lack of jurisdiction](sections/0172kh-appeals-on-ground-of-lack-of-jurisdiction.md)
-- [Section 172KI: Judicial review not precluded](sections/0172ki-judicial-review-not-precluded.md)
-- [Section 172KJ: Appeals on question of law in relation to decisions by Commission or Rulings Panel](sections/0172kj-appeals-on-question-of-law-in-relation-to-decisions-by-commission-or-r.md)
-- [Section 172KK: Right of appeal against suspension or termination orders](sections/0172kk-right-of-appeal-against-suspension-or-termination-orders.md)
-- [Section 172KL: Persons entitled to appeal](sections/0172kl-persons-entitled-to-appeal.md)
-- [Section 172KM: Determination of appeals](sections/0172km-determination-of-appeals.md)
-- [Section 172KN: High Court may refer appeals back to Commission or Rulings Panel for reconsideration](sections/0172kn-high-court-may-refer-appeals-back-to-commission-or-rulings-panel-for-r.md)
-- [Section 172KO: Provisions pending determination of appeal](sections/0172ko-provisions-pending-determination-of-appeal.md)
-- [Section 172KP: High Court may order proceedings be heard in private](sections/0172kp-high-court-may-order-proceedings-be-heard-in-private.md)
-- [Section 172KQ: Appeal to Court of Appeal in certain cases](sections/0172kq-appeal-to-court-of-appeal-in-certain-cases.md)
+- [Section 172KH: Appeals on ground of lack of jurisdiction](sections/0172kh-appeals-on-ground-of-lack-of-jurisdiction.md) *(repealed)*
+- [Section 172KI: Judicial review not precluded](sections/0172ki-judicial-review-not-precluded.md) *(repealed)*
+- [Section 172KJ: Appeals on question of law in relation to decisions by Commission or Rulings Panel](sections/0172kj-appeals-on-question-of-law-in-relation-to-decisions-by-commission-or-r.md) *(repealed)*
+- [Section 172KK: Right of appeal against suspension or termination orders](sections/0172kk-right-of-appeal-against-suspension-or-termination-orders.md) *(repealed)*
+- [Section 172KL: Persons entitled to appeal](sections/0172kl-persons-entitled-to-appeal.md) *(repealed)*
+- [Section 172KM: Determination of appeals](sections/0172km-determination-of-appeals.md) *(repealed)*
+- [Section 172KN: High Court may refer appeals back to Commission or Rulings Panel for reconsideration](sections/0172kn-high-court-may-refer-appeals-back-to-commission-or-rulings-panel-for-r.md) *(repealed)*
+- [Section 172KO: Provisions pending determination of appeal](sections/0172ko-provisions-pending-determination-of-appeal.md) *(repealed)*
+- [Section 172KP: High Court may order proceedings be heard in private](sections/0172kp-high-court-may-order-proceedings-be-heard-in-private.md) *(repealed)*
+- [Section 172KQ: Appeal to Court of Appeal in certain cases](sections/0172kq-appeal-to-court-of-appeal-in-certain-cases.md) *(repealed)*
 
 ### Part 15: Governance of electricity industry
+
+> Part 15: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
+
+> Heading: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
 
 
 *Preliminary provisions*
 
-- [Section 172L: Purpose](sections/0172l-purpose.md)
+- [Section 172L: Purpose](sections/0172l-purpose.md) *(repealed)*
 
 #### Subpart 1: Electricity Governance Board
 
-> Subpart 1: inserted, on 15 September 2003, by section 16 of the Electricity Amendment Act 2001 (2001 No 40)..
+> Subpart 1: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
+
+> Heading: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
+
+> Heading: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
 
 > Heading: repealed, on 18 October 2004, by section 21 of the Electricity Amendment Act 2004 (2004 No 80).
 
-- [Section 172M: Continuation of Commission](sections/0172m-continuation-of-commission.md)
-- [Section 172N: Principal objectives and specific outcomes](sections/0172n-principal-objectives-and-specific-outcomes.md)
-- [Section 172O: Functions of Commission](sections/0172o-functions-of-commission.md)
+> Heading: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
+
+> Heading: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
+
+- [Section 172M: Continuation of Commission](sections/0172m-continuation-of-commission.md) *(repealed)*
+- [Section 172N: Principal objectives and specific outcomes](sections/0172n-principal-objectives-and-specific-outcomes.md) *(repealed)*
+- [Section 172O: Functions of Commission](sections/0172o-functions-of-commission.md) *(repealed)*
 - [Section 172P: Body corporate status and powers](sections/0172p-body-corporate-status-and-powers.md) *(repealed)*
 - [Section 172Q: Role of board of the Commission](sections/0172q-role-of-board-of-the-commission.md) *(repealed)*
-- [Section 172R: Membership of the Commission's board](sections/0172r-membership-of-the-commission-s-board.md)
+- [Section 172R: Membership of the Commission's board](sections/0172r-membership-of-the-commission-s-board.md) *(repealed)*
 
 *Duties of members*
 
-- [Section 172S: Duties of members](sections/0172s-duties-of-members.md)
+- [Section 172S: Duties of members](sections/0172s-duties-of-members.md) *(repealed)*
 - [Section 172T: Collective duties of the Commission's board](sections/0172t-collective-duties-of-the-commission-s-board.md) *(repealed)*
 - [Section 172U: Members accountable to Minister](sections/0172u-members-accountable-to-minister.md) *(repealed)*
-- [Section 172V: Notice of special meetings of Commission's board](sections/0172v-notice-of-special-meetings-of-commission-s-board.md)
+- [Section 172V: Notice of special meetings of Commission's board](sections/0172v-notice-of-special-meetings-of-commission-s-board.md) *(repealed)*
 
 *Role of the Commission in relation to electricity governance regulations and rules*
 
 - [Section 172W: EGB to make recommendations concerning electricity governance regulations and rules](sections/0172w-egb-to-make-recommendations-concerning-electricity-governance-regulati.md) *(repealed)*
-- [Section 172X: Objectives of recommendations](sections/0172x-objectives-of-recommendations.md)
+- [Section 172X: Objectives of recommendations](sections/0172x-objectives-of-recommendations.md) *(repealed)*
 - [Section 172Y: Obligation to consult](sections/0172y-obligation-to-consult.md) *(repealed)*
-- [Section 172Z: Minister must have regard to recommendations](sections/0172z-minister-must-have-regard-to-recommendations.md)
+- [Section 172Z: Minister must have regard to recommendations](sections/0172z-minister-must-have-regard-to-recommendations.md) *(repealed)*
 
 *Power to direct EGB*
 
@@ -613,40 +638,40 @@
 
 *Levy of industry participants*
 
-- [Section 172ZC: Levy of industry participants](sections/0172zc-levy-of-industry-participants.md)
-- [Section 172ZCA: Commission must consult about request for appropriation](sections/0172zca-commission-must-consult-about-request-for-appropriation.md)
+- [Section 172ZC: Levy of industry participants](sections/0172zc-levy-of-industry-participants.md) *(repealed)*
+- [Section 172ZCA: Commission must consult about request for appropriation](sections/0172zca-commission-must-consult-about-request-for-appropriation.md) *(repealed)*
 
 *Miscellaneous*
 
 - [Section 172ZD: Accountability of the Commission](sections/0172zd-accountability-of-the-commission.md) *(repealed)*
-- [Section 172ZE: Regulations](sections/0172ze-regulations.md)
+- [Section 172ZE: Regulations](sections/0172ze-regulations.md) *(repealed)*
 - [Section 172ZF: The Commission is public authority](sections/0172zf-the-commission-is-public-authority.md) *(repealed)*
 - [Section 172ZG: Amendment to Ombudsmen Act 1975](sections/0172zg-amendment-to-ombudsmen-act-1975.md) *(repealed)*
 - [Section 172ZH: Amendment to Public Finance Act 1989](sections/0172zh-amendment-to-public-finance-act-1989.md) *(repealed)*
 
 #### Subpart 2: Accountability of Electricity Commission
 
-> Subpart 2: substituted, on 18 October 2004, by section 25 of the Electricity Amendment Act 2004 (2004 No 80).
+> Subpart 2: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
 
 - [Section 172ZI: Application of subpart](sections/0172zi-application-of-subpart.md) *(repealed)*
-- [Section 172ZJ: Interpretation](sections/0172zj-interpretation.md)
-- [Section 172ZK: Setting of GPS objectives and outcomes](sections/0172zk-setting-of-gps-objectives-and-outcomes.md)
-- [Section 172ZL: Annual performance standards](sections/0172zl-annual-performance-standards.md)
-- [Section 172ZM: Additional information to be included in annual report](sections/0172zm-additional-information-to-be-included-in-annual-report.md)
+- [Section 172ZJ: Interpretation](sections/0172zj-interpretation.md) *(repealed)*
+- [Section 172ZK: Setting of GPS objectives and outcomes](sections/0172zk-setting-of-gps-objectives-and-outcomes.md) *(repealed)*
+- [Section 172ZL: Annual performance standards](sections/0172zl-annual-performance-standards.md) *(repealed)*
+- [Section 172ZM: Additional information to be included in annual report](sections/0172zm-additional-information-to-be-included-in-annual-report.md) *(repealed)*
 - [Section 172ZN: Minister must present annual performance report to House of Representatives](sections/0172zn-minister-must-present-annual-performance-report-to-house-of-representa.md) *(repealed)*
-- [Section 172ZO: Assurance audit by Auditor-General](sections/0172zo-assurance-audit-by-auditor-general.md)
-- [Section 172ZP: Report by Parliamentary Commissioner for Environment](sections/0172zp-report-by-parliamentary-commissioner-for-environment.md)
-- [Section 172ZQ: Functions under this subpart](sections/0172zq-functions-under-this-subpart.md)
+- [Section 172ZO: Assurance audit by Auditor-General](sections/0172zo-assurance-audit-by-auditor-general.md) *(repealed)*
+- [Section 172ZP: Report by Parliamentary Commissioner for Environment](sections/0172zp-report-by-parliamentary-commissioner-for-environment.md) *(repealed)*
+- [Section 172ZQ: Functions under this subpart](sections/0172zq-functions-under-this-subpart.md) *(repealed)*
 
 #### Subpart 3: Miscellaneous provisions
 
-> Subpart 3: inserted, on 18 October 2004, by section 25 of the Electricity Amendment Act 2004 (2004 No 80).
+> Subpart 3: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).
 
-- [Section 172ZR: Specific authorisation for purposes of restrictive trade practices rules](sections/0172zr-specific-authorisation-for-purposes-of-restrictive-trade-practices-rul.md)
+- [Section 172ZR: Specific authorisation for purposes of restrictive trade practices rules](sections/0172zr-specific-authorisation-for-purposes-of-restrictive-trade-practices-rul.md) *(repealed)*
 
 ### Part 16: Repeals, etc, and transitional provisions
 
-> Heading: inserted, on 8 August 2001, by section 17 of the Electricity Amendment Act 2001 (2001 No 40).
+> Part 16 heading: inserted, on 8 August 2001, by section 17 of the Electricity Amendment Act 2001 (2001 No 40).
 
 
 *Repeals, revocations, amendments, and savings*
@@ -655,7 +680,7 @@
 - [Section 174: Regulations deemed to have been made under this Act](sections/0174-regulations-deemed-to-have-been-made-under-this-act.md)
 - [Section 175: Savings](sections/0175-savings.md)
 - [Section 176: Application of Clutha Development (Clyde Dam) Empowering Act 1982](sections/0176-application-of-clutha-development-clyde-dam-empowering-act-1982.md) *(repealed)*
-- [Section 177: Middle line Proclamation relating to Hairini-Mount Maunganui transmission line](sections/0177-middle-line-proclamation-relating-to-hairini-mount-maunganui-transmiss.md)
+- [Section 177: Middle line Proclamation relating to Hairini-Mount Maunganui transmission line](sections/0177-middle-line-proclamation-relating-to-hairini-mount-maunganui-transmiss.md) *(repealed)*
 
 *Amendment to Electricity Act 1968*
 
@@ -675,8 +700,8 @@
 
 - [Schedule 1: Provisions applying in respect of Rural Electrical Reticulation Council](schedules/0001-provisions-applying-in-respect-of-rural-electrical-reticulation-counci.md) *(repealed)*
 - [Schedule 2: Provisions applying in respect of Electrical Workers Registration Board](schedules/0002-provisions-applying-in-respect-of-electrical-workers-registration-boar.md)
-- [Schedule 2A: Further Provisions for the Commission and the Commission's Board](schedules/0002a-further-provisions-for-the-commission-and-the-commission-s-board.md) *(repealed)*
+- [Schedule 2A: Further provisions for the Commission and the Commission's Board](schedules/0002a-further-provisions-for-the-commission-and-the-commission-s-board.md) *(repealed)*
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)
 - [Schedule 5: Regulations and orders revoked](schedules/0005-regulations-and-orders-revoked.md)
-- [Schedule 6: Regulations deemed to have been made pursuant to section 169 of this Act](schedules/0006-regulations-deemed-to-have-been-made-pursuant-to-section-169-of-this-a.md)
+- [Schedule 6: Regulations deemed to have been made pursuant to section 169](schedules/0006-regulations-deemed-to-have-been-made-pursuant-to-section-169.md)

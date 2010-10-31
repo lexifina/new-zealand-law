@@ -1,9 +1,7 @@
 # Section 172ZCA: Commission must consult about request for appropriation
 
-- **(1)** The Commission must, before submitting a request to the Minister seeking an appropriation of public money for the following year, or any change to an appropriation for the current year, consult with those industry participants who are liable to pay a levy under section 172ZC about that request.
-
-- **(2)** The Commission must, at the time when the request is submitted, report to the Minister on the outcome of that consultation.
+*[repealed]*
 
 ## History
 
-- Section 172ZCA: inserted, on 18 October 2004, by section 23 of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172ZCA: repealed, on 1 November 2010, by section 164(6) of the Electricity Industry Act 2010 (2010 No 116).

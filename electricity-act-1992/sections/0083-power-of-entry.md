@@ -10,7 +10,7 @@
 
 - **(3)** Every person must give reasonable notice of that person's intention to enter any premises under subsection (1) to both the owner and the occupier of the premises.
 
-- **(4)** Every person must, on entering any premises under subsection (1), and when requested at any subsequent time, produce to the person in charge of the premise—
+- **(4)** Every person must, on entering any premises under subsection (1), and when requested at any subsequent time, produce to the person in charge of the premises—
 
   - **(a)** evidence of that person's authority to enter the premises; and
 

@@ -18,13 +18,13 @@
 
     - **(ii)** any other person.
 
-- **(4)** Every application to the Board under subsection (3) of this section shall be heard in private, but the other parties to the proceedings shall be entitled to be present and to make submissions with regard to the application.
+- **(4)** Every application to the Board under subsection (3) shall be heard in private, but the other parties to the proceedings shall be entitled to be present and to make submissions with regard to the application.
 
 - **(5)** In any case where a hearing of the Board is held in private, the Board may allow any particular person to attend the private hearing if it is satisfied that the person has a special and proper interest in the matter to be heard.
 
-- **(6)** Unless reversed or modified in respect of its currency by the Court on an appeal under Part 12 of this Act, an order made under any of paragraphs (b) to (d) of subsection (3) of this section shall continue in force until such time as may be specified in the order, or, if no time is specified, until the Board, in its discretion, revokes it on the application of any party to the proceedings in which the order was made.
+- **(6)** Unless reversed or modified in respect of its currency by the court on an appeal under Part 12, an order made under any of paragraphs (b) to (d) of subsection (3) shall continue in force until such time as may be specified in the order, or, if no time is specified, until the Board, in its discretion, revokes it on the application of any party to the proceedings in which the order was made.
 
-- **(7)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, without lawful excuse, acts in contravention of any order made by the Board under any of paragraphs (b) to (d) of subsection (3) of this section.
+- **(7)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $5,000 who, without lawful excuse, acts in contravention of any order made by the Board under any of paragraphs (b) to (d) of subsection (3).
 
 ## History
 

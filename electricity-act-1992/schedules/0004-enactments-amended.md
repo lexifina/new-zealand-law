@@ -22,11 +22,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Local Government Act 1974 (1974 No 66)
+### Local Government Act 1974 (1974 No 66) (RS Vol 25, p 1)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Mining Act 1971 (1971 No 25)
+### Mining Act 1971 (1971 No 25) (RS Vol 17, p 355)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -38,7 +38,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Public Bodies Contracts Act 1959 (1959 No 98)
+### Public Bodies Contracts Act 1959 (1959 No 98) (RS Vol 27, p 795)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -50,16 +50,18 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Radio-communications Act 1989 (1989 No 148)
+### Radiocommunications Act 1989 (1989 No 148)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### State Owned Enterprises Act 1986 (1986 No 124)
+### Resource Management Act 1991 (1991 No 69)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### State-Owned Enterprises Act 1986 (1986 No 124)
 
 *Amendment(s) incorporated in the Act(s).*
 
-> Schedule 4: amended, on 7 July 1993, by section 83(3) of the Resource Management Amendment Act 1993 (1993 No 65).
+### Submarine Cables and Pipelines Protection Act 1966 (1966 No 5) (RS Vol 13, p 629)
 
-> Schedule 4: amended, on 16 May 1996, by section 37(1) of the Submarine Cables and Pipelines Protection Act 1996 (1996 No 22).
-
-> An item amending the Mining Act 1971 was impliedly repealed by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).
+*Amendment(s) incorporated in the Act(s).*

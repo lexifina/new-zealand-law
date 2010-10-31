@@ -8,7 +8,7 @@
 
     - **(ii)** order that the person's provisional licence be cancelled:
 
-    - **(iii)** order that the person may not apply to be reregistered or re-licensed before the expiry of a specified period:
+    - **(iii)** order that the person may not apply to be re-registered or re-licensed before the expiry of a specified period:
 
   - **(b)** order that the person's registration or practising licence (or both), or the person's provisional licence, be suspended—
 
@@ -58,4 +58,4 @@
 
 ## History
 
-- Section 147M: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147M: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

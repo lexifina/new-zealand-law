@@ -1,6 +1,6 @@
 # Section 34: Government Roading Powers Act 1989 not to apply
 
-Sections 32 and 33 of this Act shall apply notwithstanding anything to the contrary in section 54 of the Government Roading Powers Act 1989.
+Sections 32 and 33 shall apply notwithstanding anything to the contrary in section 54 of the Government Roading Powers Act 1989.
 
 ## History
 

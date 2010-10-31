@@ -6,7 +6,7 @@
 
   - **(b)** prescribe for each class of registration the terms and conditions subject to which persons are registered as registered persons; and
 
-  - **(c)** prescribe for each class of registration the telins and conditions subject to which practising licences are issued; and
+  - **(c)** prescribe for each class of registration the terms and conditions subject to which practising licences are issued; and
 
   - **(d)** prescribe requirements relating to the completion of competence programmes in respect of persons who—
 

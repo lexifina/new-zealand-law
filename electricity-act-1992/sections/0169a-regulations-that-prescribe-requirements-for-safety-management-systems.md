@@ -40,7 +40,7 @@
 
 - **(4)** Subsections (2) and (3) do not limit subsection (1).
 
-- **(5)** In this section, **hazard** —
+- **(5)** In this section, **hazard**—
 
   - **(a)** means an activity, arrangement, circumstance, event, occurrence, phenomenon, process, situation, or substance (whether arising or caused within or outside the electricity supply system) that presents or may present a significant risk of—
 

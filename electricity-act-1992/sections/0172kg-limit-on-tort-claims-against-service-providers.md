@@ -1,9 +1,7 @@
 # Section 172KG: Limit on tort claims against service providers
 
-- **(1)** No industry participant may bring an action in tort against a service provider that arises out of, or relates to, any act, matter, or thing done, or required or omitted to be done, by the service provider in its role as service provider, provided that the act or omission is not a fraudulent act or omission by the service provider.
-
-- **(2)** **Service provider** means a service provider appointed under the electricity governance regulations.
+*[repealed]*
 
 ## History
 
-- Section 172KG: inserted, on 18 October 2004, by section 12(1) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172KG: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).

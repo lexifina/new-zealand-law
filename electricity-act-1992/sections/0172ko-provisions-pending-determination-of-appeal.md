@@ -1,7 +1,7 @@
 # Section 172KO: Provisions pending determination of appeal
 
-If an appeal is brought against any decision of the Commission or the Rulings Panel, the decision to which the appeal relates remains in full force pending the determination of the appeal, unless the High Court orders to the contrary.
+*[repealed]*
 
 ## History
 
-- Section 172KO: inserted, on 18 October 2004, by section 12(1) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172KO: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).

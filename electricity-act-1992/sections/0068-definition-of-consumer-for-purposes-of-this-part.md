@@ -1,4 +1,4 @@
-# Section 68: Definition of *consumer* for purposes of this Part
+# Section 68: Definition of consumer for purposes of this Part
 
 *[repealed]*
 

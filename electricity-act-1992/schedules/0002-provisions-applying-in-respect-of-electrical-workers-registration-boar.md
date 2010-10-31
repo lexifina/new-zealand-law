@@ -4,7 +4,7 @@
 
 ## 1: Presiding Member and Deputy Presiding Member
 
-- **(1)** At its first meeting in each year beginning with the 1st day of January, the Board shall elect one of its members to be its Presiding Member, and another to be its Deputy Presiding Member.
+- **(1)** At its first meeting in each year beginning with 1 January, the Board shall elect one of its members to be its Presiding Member, and another to be its Deputy Presiding Member.
 
 - **(2)** Every person elected as Presiding Member or Deputy Presiding Member, unless he or she sooner resigns or vacates office as a member of the Board, shall hold office until his or her successor is elected under this clause, and shall be eligible for re-election.
 
@@ -28,7 +28,7 @@ Every member of the Board—
 
 ## 3: Continuation in office after term expires
 
-Notwithstanding clause 2 of this Schedule, every member of the Board whose term of office has expired shall, unless sooner vacating office under clause 4 of this Schedule, continue to hold office, by virtue of the appointment for the term that has expired, until—
+Notwithstanding clause 2, every member of the Board whose term of office has expired shall, unless sooner vacating office under clause 4, continue to hold office, by virtue of the appointment for the term that has expired, until—
 
 - **(a)** that member is reappointed; or
 
@@ -42,15 +42,15 @@ Notwithstanding clause 2 of this Schedule, every member of the Board whose term 
 
 - **(2)** Any member of the Board may at any time resign his or her office by giving written notice to that effect to the Minister.
 
-- **(3)** Every member of the Board who becomes ineligible for appointment to the Board under the provision of section 150 of this Act under which the member was appointed shall cease to be a member of the Board.
+- **(3)** Every member of the Board who becomes ineligible for appointment to the Board under the provision of section 150 under which the member was appointed shall cease to be a member of the Board.
 
-- **(4)** If a member dies, resigns, is removed from office, or ceases to be a member in accordance with subclause (3) of this clause, the vacancy so created shall be deemed to be an extraordinary vacancy.
+- **(4)** If a member dies, resigns, is removed from office, or ceases to be a member in accordance with subclause (3), the vacancy so created shall be deemed to be an extraordinary vacancy.
 
 - **(5)** An extraordinary vacancy may be filled by the appointment of a person by the Minister.
 
 - **(6)** Every person appointed to fill an extraordinary vacancy shall be appointed for the residue of the term for which the vacating member was appointed.
 
-> Subclause (1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+> Schedule 2 clause 4(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 ## 5: Proceedings not invalidated through vacancy in membership
 
@@ -64,7 +64,7 @@ No act or proceeding of the Board, or of any person acting as a member of the Bo
 
 - **(1)** The Minister may appoint any person to be the deputy of the Presiding Member of the Board or of any other member of the Board.
 
-- **(2)** No person shall be appointed under subclause (1) of this clause as the deputy of any member of the Board unless that person is eligible to be appointed as a member of the Board.
+- **(2)** No person shall be appointed under subclause (1) as the deputy of any member of the Board unless that person is eligible to be appointed as a member of the Board.
 
 - **(3)** Where a member of the Board is appointed as the deputy of the Presiding Member of the Board and acts as the Presiding Member, the Minister may appoint some other qualified person in that person's place as a member of the Board.
 
@@ -150,7 +150,7 @@ Except as expressly provided in this Act, the Board may regulate its procedure i
 
 - **(1)** There may be paid to the members of the Board and the members of any committee appointed by the Board, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
 
-- **(2)** For the purposes of subclause (1) of this clause, the Board and every committee appointed by the Board is declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
+- **(2)** For the purposes of subclause (1), the Board and every committee appointed by the Board is declared to be a statutory board within the meaning of the Fees and Travelling Allowances Act 1951.
 
 > Schedule 2 clause 13(1): amended, on 1 April 2010, by section 28(f) of the Electricity Amendment Act 2006 (2006 No 70).
 

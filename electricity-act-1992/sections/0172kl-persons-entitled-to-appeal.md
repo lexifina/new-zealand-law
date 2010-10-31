@@ -1,13 +1,7 @@
 # Section 172KL: Persons entitled to appeal
 
-The Commission, and the following industry participants, may exercise a right of appeal under this Part:
-
-- **(a)** an industry participant in whose favour or against whom a decision or order of the Commission or the Rulings Panel is made:
-
-- **(b)** an industry participant who was a party to a dispute that was determined by the Commission or the Rulings Panel:
-
-- **(c)** any industry participant who joined as a party to the investigation of the matter that is subject to the appeal.
+*[repealed]*
 
 ## History
 
-- Section 172KL: inserted, on 18 October 2004, by section 12(1) of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172KL: repealed, on 1 November 2010, by section 164(5) of the Electricity Industry Act 2010 (2010 No 116).

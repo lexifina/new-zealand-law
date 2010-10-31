@@ -8,7 +8,7 @@ The functions of the Board are—
 
 - **(c)** to prescribe the minimum standards for registration for each of those classes that persons must meet in order to be registered as registered persons and to be issued with practising licences:
 
-- **(d)** to prescribe the temis and conditions subject to which persons are registered and licences are issued:
+- **(d)** to prescribe the terms and conditions subject to which persons are registered and licences are issued:
 
 - **(e)** to prescribe standards or requirements relating to competent and safe work practices and the testing of those practices:
 

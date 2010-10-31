@@ -1,4 +1,4 @@
-# Schedule 6: Regulations deemed to have been made pursuant to section 169 of this Act
+# Schedule 6: Regulations deemed to have been made pursuant to section 169
 
 *Made under s 174(1)*
 

@@ -16,7 +16,7 @@
 
   - **(a)** the investigator determines that the complaint should not be considered by the Board; or
 
-  - **(b)** the Board detemiines that it should not exercise its disciplinary powers under section 147M; or
+  - **(b)** the Board determines that it should not exercise its disciplinary powers under section 147M; or
 
   - **(c)** the Board does any of the things authorised by section 147M.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 147I: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147I: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

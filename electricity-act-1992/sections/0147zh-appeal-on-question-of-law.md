@@ -1,6 +1,6 @@
 # Section 147ZH: Appeal on question of law
 
-- **(1)** If, in respect of any appeal under section 147ZA, the Board or the appellant is dissatisfied with any decision of the District Court as being erroneous in point of law, the Board or the appellant may appeal to the High Court by way of case stated for the opinion of that Court on the question of law only.
+- **(1)** If, in respect of any appeal under section 147ZA, the Board or the appellant is dissatisfied with any decision of the District Court as being erroneous in point of law, the Board or the appellant may appeal to the High Court by way of case stated for the opinion of that court on the question of law only.
 
 - **(2)** Every appeal under this section must be heard and determined in accordance with rules of court.
 
@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 147ZH: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147ZH: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

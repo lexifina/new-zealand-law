@@ -14,13 +14,11 @@
 
 - **(3)** Where any accident to which this section applies occurs in any place, the appropriate person shall notify the Secretary of the particulars of the accident forthwith on becoming aware of the accident.
 
-- **(4)** For the purposes of subsection (3) of this section, the appropriate person is as follows:
+- **(4)** For the purposes of subsection (3), the **appropriate person** is as follows:
 
   - **(a)** in the case of an accident involving or affecting any works or electrical installation, the person who has control of those works or that installation:
 
   - **(b)** if the accident is discovered by any person who is authorised to do prescribed electrical work under Part 10, that person:
-
-  that person:
 
   - **(c)** in all other cases, the occupier of the place where the accident occurred.
 
@@ -38,4 +36,4 @@
 - Section 16(1): substituted, on 5 December 2006, by section 9(2) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 16(2): repealed, on 5 December 2006, by section 9(2) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 16(4)﻿(b): substituted, on 1 April 2010, by section 9(3) of the Electricity Amendment Act 2006 (2006 No 70).
-- Section 16(6): inserted, on 5 December 2006, by section 9(4) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 16(6): added, on 5 December 2006, by section 9(4) of the Electricity Amendment Act 2006 (2006 No 70).

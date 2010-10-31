@@ -1,4 +1,4 @@
-# Schedule 2A: Further Provisions for the Commission and the Commission's Board
+# Schedule 2A: Further provisions for the Commission and the Commission's Board
 
 *[repealed]*
 

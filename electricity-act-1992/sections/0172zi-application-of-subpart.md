@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 172ZI: substituted, on 18 October 2004, by section 25 of the Electricity Amendment Act 2004 (2004 No 80).
+- Section 172ZI: repealed, on 18 October 2004, by section 25 of the Electricity Amendment Act 2004 (2004 No 80).

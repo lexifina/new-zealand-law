@@ -12,7 +12,7 @@
 
   - **(e)** the person has satisfied the requirements of a competence programme that the person is required to complete under subsection (5).
 
-- **(2)** If the Board is satisfied that the registered person is entitled to a renewal of his or her practising licence, the Board must direct the Registrar to
+- **(2)** If the Board is satisfied that the registered person is entitled to a renewal of his or her practising licence, the Board must direct the Registrar to—
 
   - **(a)** renew the licence for the period (not exceeding 5 years) that the Board thinks fit; and
 

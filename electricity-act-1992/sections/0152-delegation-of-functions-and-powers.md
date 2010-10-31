@@ -6,7 +6,7 @@
 
   - **(a)** the power to delegate under this section:
 
-  - **(b)** any function or power conferred or imposed on the Board by or under Part 11 of this Act.
+  - **(b)** any function or power conferred or imposed on the Board by or under Part 11.
 
 - **(3)** Subject to any general or special directions given or conditions imposed by the Board, the Registrar may, without confirmation by the Board, exercise or perform the delegated powers or functions in the same manner and with the same effect as the Board could itself have exercised or performed them.
 

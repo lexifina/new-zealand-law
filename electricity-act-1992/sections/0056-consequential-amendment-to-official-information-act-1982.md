@@ -1,5 +1,7 @@
 # Section 56: Consequential amendment to Official Information Act 1982
 
-- **(1)** The Official Information Act 1982 is hereby amended by omitting from Schedule 1 (as substituted by section 23(1) of the Official Information Amendment Act 1987) the item relating to the Rural Electrical Reticulation Council.
+*[repealed]*
 
-- **(2)** This section shall come into force on the date on which section 54 of this Act comes into force.
+## History
+
+- Section 56: repealed, on 1 November 2010, by section 164(2) of the Electricity Industry Act 2010 (2010 No 116).

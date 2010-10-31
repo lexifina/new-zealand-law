@@ -2,7 +2,7 @@
 
 - **(1)** If the Board is required to hold a hearing in respect of any person, the Presiding Member of the Board must serve on the person concerned a notice—
 
-  - **(a)** that contains a statement to the effect that the investigator the Board to exercise its powers under section 147M; and
+  - **(a)** that contains a statement to the effect that the investigator has reason to believe that a ground exists entitling the Board to exercise its powers under section 147M; and
 
   - **(b)** that contains the particulars that are reasonably necessary to clearly inform the person of the substance of the grounds believed to exist; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 147H: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147H: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

@@ -16,7 +16,7 @@ Every person commits an offence and is liable on summary conviction to a fine no
 
 - **(c)** intentionally damages or interferes with any property used by, or supplied for the use or in the possession of, the Secretary for the purposes of this Act:
 
-- **(d)** fails without reasonable excuse to notify any accident to which section 16 of this Act applies when required to do so by subsection (3) of that section, or interferes in any way with the scene of any such accident otherwise than in accordance with section 17(1) of this Act, or, having interfered in any such scene in accordance with section 17(1) of this Act, fails without reasonable excuse to notify the Secretary of the steps he or she has taken as required by section 17(2) of this Act.
+- **(d)** fails without reasonable excuse to notify any accident to which section 16 applies when required to do so by subsection (3) of that section, or interferes in any way with the scene of any such accident otherwise than in accordance with section 17(1), or, having interfered in any such scene in accordance with section 17(1), fails without reasonable excuse to notify the Secretary of the steps he or she has taken as required by section 17(2).
 
 ## History
 

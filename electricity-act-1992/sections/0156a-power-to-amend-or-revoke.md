@@ -6,7 +6,7 @@
 
   - **(b)** revoke it and replace it with another.
 
-- **(2)** The Board's power to impose any terms or conditions includes the power to
+- **(2)** The Board's power to impose any terms or conditions includes the power to—
 
   - **(a)** amend or revoke those terms or conditions:
 

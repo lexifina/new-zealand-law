@@ -1,16 +1,16 @@
 # Section 90: Other provisions relating to notices under sections 84 and 85
 
-The Board may direct the Registrar to remove the name of any person from any register, or may cancel the provisional licence of any person, if it is proved to the satisfaction of the Board that—
+- **(1)** The Board must ensure that an up-to-date version of each notice that the Board has published under section 84 or 85 is—
 
-- **(a)** the person has died; or
+  - **(a)** available at all reasonable times on an Internet website maintained by or on behalf of the Board; and
 
-- **(b)** the person has been registered or granted a provisional licence by reason of any false or fraudulent representation or declaration, made either orally or in writing; or
+  - **(b)** available at the office of the Board during business hours, so that members of the public may—
 
-- **(c)** the person is not entitled to be registered or, as the case may be, granted a provisional licence; or
+    - **(i)** inspect the notice free of charge; or
 
-- **(d)** the person is no longer employed in the situation to which his or her registration applies; or
+    - **(ii)** obtain a copy of the notice for a reasonable fee.
 
-- **(e)** his or her name is transferred to any other such register on becoming entitled to the transfer.
+- **(2)** Each notice published under section 84 or 85 is a regulation for the purposes of the Regulations (Disallowance) Act 1989 but is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
 
 ## History
 

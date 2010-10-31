@@ -12,4 +12,4 @@
 
   - **(c)** report the Board's findings to the Minister.
 
-- **(2)** As soon as practicable after receiving a report from the Board under subsection (1)﻿(c) of this section, the Minister shall lay a copy of that report before the House of Representatives.
+- **(2)** As soon as practicable after receiving a report from the Board under subsection (1)﻿(c), the Minister shall lay a copy of that report before the House of Representatives.

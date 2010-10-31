@@ -1,6 +1,6 @@
 # Section 76: Exemption for work done under supervision
 
-A person (the supervised person) may do any prescribed electrical work, or assist in doing any prescribed electrical work, if—
+A person (the *supervised person*) may do any prescribed electrical work, or assist in doing any prescribed electrical work, if—
 
 - **(a)** that work is within the limits prescribed in regulations made for the purposes of this section; and
 

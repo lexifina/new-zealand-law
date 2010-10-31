@@ -1,6 +1,6 @@
 # Section 36: Issue of electrical code of practice
 
-- **(1)** The Secretary may from time to time issue any instrument (in this Act referred to as an electrical code of practice) for the purposes of, or relating to,—
+- **(1)** The Secretary may from time to time issue any instrument (in this Act referred to as an *electrical code of practice*) for the purposes of, or relating to,—
 
   - **(a)** the setting or endorsing of standards or specifications concerning the design, construction, installation, importation, or manufacture of works, electrical installations, fittings, electrical appliances, or associated equipment:
 

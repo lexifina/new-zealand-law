@@ -12,15 +12,15 @@
 
     - **(ii)** any person (being registered under the Electrical Registration Act 1979 or being the holder of a provisional licence issued under that Act or being a qualified engineer) has engaged in conduct that would, in the opinion of the Board, have justified the taking of proceedings of a disciplinary nature under section 29 or section 40 of that Act; and
 
-  - **(b)** disciplinary proceedings could have been taken against that person under Part 11 of this Act if that conduct had been engaged in by that person after the commencement of this section; and
+  - **(b)** disciplinary proceedings could have been taken against that person under Part 11 if that conduct had been engaged in by that person after the commencement of this section; and
 
   - **(c)** no proceedings of a disciplinary nature have been taken against that person in respect of that conduct under the Electric Linemen Act 1959 or the Electrical Registration Act 1979,—
 
   the following provisions shall apply:
 
-  - **(d)** disciplinary proceedings may be taken against that person under Part 11 of this Act as if that conduct had been engaged in by that person after the commencement of this section:
+  - **(d)** disciplinary proceedings may be taken against that person under Part 11 as if that conduct had been engaged in by that person after the commencement of this section:
 
-  - **(e)** if the person is found guilty of a disciplinary offence under Part 11 of this Act in respect of that conduct,—
+  - **(e)** if the person is found guilty of a disciplinary offence under Part 11 in respect of that conduct,—
 
     - **(i)** that person may be dealt with under this Act; but
 

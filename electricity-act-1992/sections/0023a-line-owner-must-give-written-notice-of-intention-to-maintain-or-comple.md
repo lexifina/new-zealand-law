@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 23A : inserted, on 8 August 2001, by section 11(1) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 23A: inserted, on 8 August 2001, by section 11(1) of the Electricity Amendment Act 2001 (2001 No 40).

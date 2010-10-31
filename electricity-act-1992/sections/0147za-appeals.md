@@ -8,7 +8,7 @@
 
   - **(c)** any decision of the Board to suspend or cancel the person's registration or licence:
 
-  - **(d)** any decision of the Board to impose any term or condition in relation to the person's registration or licence or to vary any of those teaks or conditions:
+  - **(d)** any decision of the Board to impose any term or condition in relation to the person's registration or licence or to vary any of those terms or conditions:
 
   - **(e)** any decision, direction, or order under any of sections 108, 109, 120, 133, 137, and 153 or Part 11 (except section 147C).
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 147ZA: added, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 147ZA: inserted, on 1 April 2010, by section 13 of the Electricity Amendment Act 2006 (2006 No 70).

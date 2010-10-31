@@ -4,4 +4,4 @@ Sections 23A to 23D do not limit or override any new or existing agreement that 
 
 ## History
 
-- Section 23E : inserted, on 8 August 2001, by section 11(1) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 23E: inserted, on 8 August 2001, by section 11(1) of the Electricity Amendment Act 2001 (2001 No 40).

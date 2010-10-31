@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 1: repealed, on 1 April 1997, by section 55of this Act.
+- Schedule 1: repealed, on 1 April 1997, by section 55.
