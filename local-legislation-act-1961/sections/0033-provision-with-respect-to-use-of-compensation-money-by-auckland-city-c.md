@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 33 was repealed, as from 12 November 1971, by section 12(1) Auckland Improvement Trust Act 1971 (1971 No 9(L)).
+- Section 33: repealed, on 12 November 1971, by section 12(1) of the Auckland Improvement Trust Act 1971 (1971 No 9 (L)).

@@ -1,11 +1,14 @@
 # Section 28: Authorising resubdivision and improvement of part of reclamation area by Wellington City Council
 
-Whereas by a Proclamation dated the thirtieth day of January, nineteen hundred and forty-seven, and published in the *Gazette* of the sixth day of February, nineteen hundred and forty-seven, at page 160, an area in the City of Wellington as defined in the Schedule thereto was proclaimed a reclamation area under Part 2 of the Housing Improvement Act 1945:
+Whereas by a Proclamation dated 30 January 1947, and published in the *Gazette* of 6 February 1947 at page 160, an area in the City of Wellington as defined in the Schedule thereto was proclaimed a reclamation area under Part 2 of the Housing Improvement Act 1945:
+
 And whereas the district scheme under the Town and Country Planning Act 1953 for the City of Wellington is not yet operative:
+
 And whereas it is desirable to authorise and empower the Wellington City Council to carry out resubdivision and improvement of certain land within the said reclamation area:
+
 Be it therefore enacted as follows:
 
-- **(1)** Notwithstanding anything contained in the Housing Improvement Act 1945 or in any other Act or rule of law, the Wellington City Council is hereby authorised and empowered to carry out resubdivision and improvement for light industrial purposes in respect of that portion of the said reclamation area known as the King Street Area, being that area of land described in subsection (2) of this section.
+- **(1)** Notwithstanding anything contained in the Housing Improvement Act 1945 or in any other Act or rule of law, the Wellington City Council is hereby authorised and empowered to carry out resubdivision and improvement for light industrial purposes in respect of that portion of the said reclamation area known as the King Street Area, being that area of land described in subsection (2).
 
 - **(2)** The King Street Area is particularly described as follows:
 
