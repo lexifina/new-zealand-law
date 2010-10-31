@@ -47,7 +47,7 @@
 
 ### Part 4: Energy companies
 
-> Section 46A and heading were inserted, as from 1 July 1992, by section 4 Energy Companies Amendment Act 1992 (1992 No 123).
+> Heading: inserted (with effect on 1 July 1992), on 17 December 1992, by section 4 of the Energy Companies Amendment Act 1992 (1992 No 123).
 
 
 *Formation of energy companies*

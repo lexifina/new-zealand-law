@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 92 was repealed, as from 26 October 1993, by section 79(1)(e) of this Act and pursuant to regulation 2 Energy Companies Act Commencement Order 1993 (SR 1993/322).
+- Section 92: repealed, on 26 October 1993, by section 79(1)(e).

@@ -2,9 +2,9 @@
 
 - **(1)** On the appointed day in relation to a Board,—
 
-  - **(a)** All investments made by the Board pursuant to section 23 of the Electric Power Boards Amendment Act 1927, and all interest accrued on those investments; and
+  - **(a)** all investments made by the Board pursuant to section 23 of the Electric Power Boards Amendment Act 1927, and all interest accrued on those investments; and
 
-  - **(b)** All money held, pursuant to section 24 of that Act, by Depreciation Fund Commissioners, or by the Public Trustee as a sole Depreciation Fund Commissioner, upon trust for the Board,—
+  - **(b)** all money held, pursuant to section 24 of that Act, by Depreciation Fund Commissioners, or by the Public Trustee as a sole Depreciation Fund Commissioner, upon trust for the Board,—
 
   shall, notwithstanding anything in sections 23A to 28 of that Act, vest in the Board's successor company freed and discharged from all trusts and restrictions affecting those investments or, as the case may be, that money.
 

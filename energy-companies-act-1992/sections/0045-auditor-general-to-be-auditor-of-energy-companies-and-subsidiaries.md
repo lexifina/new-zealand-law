@@ -1,6 +1,6 @@
 # Section 45: Auditor-General to be auditor of energy companies and subsidiaries
 
-- **(1)** Despite sections 196 to 203 of the Companies Act 1993, and subject to subsection (3), every energy company and every subsidiary of every energy company is a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
+- **(1)** Despite sections 196 to 203 of the Companies Act 1993 and subject to subsection (3), every energy company and every subsidiary of every energy company is a public entity as defined in section 4 of the Public Audit Act 2001 and, in accordance with that Act, the Auditor-General is its auditor.
 
 - **(2)** Without limiting the provisions of this section, the directors of an energy company may, after consultation with the Auditor-General, appoint a person or firm that is qualified for appointment as an auditor of a company to be an additional auditor of the energy company or any subsidiary of it.
 
@@ -18,7 +18,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or sections 196 to 201 of the Companies Act 1993.
-- Subsection (1)(a) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by substituting the words the Companies Act the case may be, for the words that Act.
-- Subsection (4)(b) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or section 196(4) of, as the case may be.
-- Section 45 was substituted, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10).
+- Section 45: substituted, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).

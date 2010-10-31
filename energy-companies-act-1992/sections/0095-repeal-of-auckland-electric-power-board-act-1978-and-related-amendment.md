@@ -2,24 +2,24 @@
 
 - **(1)** The following enactments are hereby repealed, namely,—
 
-  - **(a)** The Auckland Electric Power Board Act 1978:
+  - **(a)** the Auckland Electric Power Board Act 1978:
 
-  - **(b)** The Auckland Electric Power Board Amendment Act 1979:
+  - **(b)** the Auckland Electric Power Board Amendment Act 1979:
 
-  - **(c)** The Auckland Electric Power Board Amendment Act 1981:
+  - **(c)** the Auckland Electric Power Board Amendment Act 1981:
 
-  - **(d)** So much of Part 3 of the Third Schedule to the Local Government Amendment Act 1985 as relates to—
+  - **(d)** so much of Part 3 of Schedule 3 of the Local Government Amendment Act 1985 as relates to—
 
-    - **(i)** The Auckland Electric Power Board Act 1978:
+    - **(i)** the Auckland Electric Power Board Act 1978:
 
-    - **(ii)** The Auckland Electric Power Board Amendment Act 1979:
+    - **(ii)** the Auckland Electric Power Board Amendment Act 1979:
 
-    - **(iii)** The Auckland Electric Power Board Amendment Act 1981:
+    - **(iii)** the Auckland Electric Power Board Amendment Act 1981:
 
-  - **(e)** So much of Schedule 1 to the Local Government Amendment Act 1986 as relates to the Auckland Electric Power Board Act 1978:
+  - **(e)** so much of Schedule 1 of the Local Government Amendment Act 1986 as relates to the Auckland Electric Power Board Act 1978:
 
-  - **(f)** Sections 7 to 10 of the Electric Power Boards Amendment Act 1989:
+  - **(f)** sections 7 to 10 of the Electric Power Boards Amendment Act 1989:
 
-  - **(g)** Sections 17 to 21 of the Electric Power Boards Amendment Act 1990.
+  - **(g)** sections 17 to 21 of the Electric Power Boards Amendment Act 1990.
 
-- **(2)** The enactments specified in Schedule 2 to this Act are hereby consequentially amended in the manner indicated in that Schedule.
+- **(2)** The enactments specified in Schedule 2 are hereby consequentially amended in the manner indicated in that schedule.

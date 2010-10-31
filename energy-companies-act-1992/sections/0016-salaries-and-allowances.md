@@ -1,6 +1,6 @@
 # Section 16: Salaries and allowances
 
-- **(1)** Subject to section 17 of this Act, there shall be paid to interim trustees holding office in respect of a Board salaries and meeting allowances.
+- **(1)** Subject to section 17, there shall be paid to interim trustees holding office in respect of a Board salaries and meeting allowances.
 
 - **(2)** There shall be paid to interim trustees travelling allowances and expenses in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly as if interim trustees were members of a statutory Board within the meaning of that Act.
 

@@ -1,73 +1,73 @@
 # Schedule 4: Enactments repealed
 
-*Made under Section 96(2)*
+*Made under s 96(2)*
 
-### (Which repeals take effect on the commencement of section 96 of this Act)
+### (Which repeals take effect on the commencement of section 96)
 
-1925, No 38—The Electric Power Boards Act 1925 (Reprinted 1976, Vol 4, p 3465.)
+### Central Canterbury Electric Power Board Empowering Act 1962 (1962 No 6 (L))
 
-1927, No 76—The Electric Power Boards Amendment Act 1927 (Reprinted 1979, Vol 4, p 3536.)
+### Electric Power Boards Act 1925 (1925 No 38) (Reprinted 1976, Vol 4, p 3465)
 
-1928, No 41—The Electric Power Boards Amendment Act 1928 (Reprinted 1976, Vol 4, p 3547.)
+### Electric Power Boards Amendment Act 1927 (1927 No 76) (Reprinted 1976, Vol 4, p 3536)
 
-1933, No 41—The Finance Act 1933 (No 2):
-Section 46 (Reprinted 1976, Vol 4, p 3549.)
+### Electric Power Boards Amendment Act 1928 (1928 No 41) (Reprinted 1976, Vol 4, p 3547)
 
-1938, No 20—The Statutes Amendment Act 1938:
-Sections 11 and 15 (Reprinted 1976, Vol 4, p 3550.)
+### Electric Power Boards Amendment Act 1947 (1947 No 20) (Reprinted 1976, Vol 4, p 3554)
 
-1941, No 26—The Statutes Amendment Act 1941:
-Section 19 (Reprinted 1976, Vol 4, p 3552.)
+### Electric Power Boards Amendment Act 1952 (1952 No 74) (Reprinted 1976, Vol 4, p 3558)
 
-1947, No 20—The Electric Power Boards Amendment Act 1947 (Reprinted 976, Vol 4, p 3554.)
+### Electric Power Boards Amendment Act 1953 (1953 No 39) (Reprinted 1976, Vol 4, p 3559)
 
-1952, No 74—The Electric Power Boards Amendment Act 1952 (Reprinted 1976, Vol 4, p 3558.
+### Electric Power Boards Amendment Act 1955 (1955 No 41) (Reprinted 1976, Vol 4, p 3559)
 
-1953, No 39—The Electric Power Boards Amendment Act 1953 (Reprinted 1976, Vol 4, p 3559.)
+### Electric Power Boards Amendment Act 1958 (1958 No 25) (Reprinted 1976, Vol 4, p 3560)
 
-1955, No 41—The Electric Power Boards Amendment Act 1955 (Reprinted 1976, Vol 4, p 3559.)
+### Electric Power Boards Amendment Act 1961 (1961 No 30) (Reprinted 1976, Vol 4, p 3561)
 
-1958, No 25—The Electric Power Boards Amendment Act 1958 (Reprinted 1976, Vol 4, p 3560.)
+### Electric Power Boards Amendment Act 1963 (1963 No 40) (Reprinted 1976, Vol 4, p 3561)
 
-1959, No 15(Local)—The Otago Central Electric Power Board Empowering Act 1959.
+### Electric Power Boards Amendment Act 1964 (1964 No 85) (Reprinted 1976, Vol 4, p 3562)
 
-1961, No 30—The Electric Power Boards Amendment Act 1961 (Reprinted 1976, Vol 4, p 3561.)
+### Electric Power Boards Amendment Act 1965 (1965 No 81) (Reprinted 1976, Vol 4, p 3563)
 
-1962, No 6(Local)—The Central Canterbury Electric Power Board Empowering Act 1962.
+### Electric Power Boards Amendment Act 1969 (1969 No 61) (Reprinted 1976, Vol 4, p 3563)
 
-1963, No 40—The Electric Power Boards Amendment Act 1963 (Reprinted 1976, Vol 4, p 3561.)
+### Electric Power Boards Amendment Act 1972 (1972 No 128) (Reprinted 1976, Vol 4, p 3565)
 
-1964, No 85—The Electric Power Boards Amendment Act 1964 (Reprinted 1976, Vol 4, p 3562.)
+### Electric Power Boards Amendment Act 1979 (1979 No 60)
 
-1965, No 81—The Electric Power Boards Amendment Act 1965 (Reprinted 1976, Vol 4, p 3563.)
+### Electric Power Boards Amendment Act 1980 (1980 No 57)
 
-1969, No 61—The Electric Power Boards Amendment Act 1969 (Reprinted 1976, Vol 4, p 3563.)
+### Electric Power Boards Amendment Act 1988 (1988 No 59)
 
-1972, No 128—The Electric Power Boards Amendment Act 1972 (Reprinted 1976, Vol 4, p 3565.)
+### Electric Power Boards Amendment Act 1989 (1989 No 34)
 
-1974, No 36—The Stamp and Cheque Duties Amendment Act 1974.
+### Electric Power Boards Amendment Act 1990 (1990 No 94)
 
-1979, No 59—The Local Government Amendment Act 1979:
-So much of Part 3 of Schedule 3 as relates to the Electric Power Boards Act 1925, and so much of Schedule 4 as relates to the Electric Power Boards Amendment Act 1953 (RS Vol 25, p 609.)
+### Finance Act (No 2) 1933 (1933 No 41) (Reprinted 1976, Vol 4, p 3549)
 
-1979, No 60—The Electric Power Boards Amendment Act 1979.
+*Amendment(s) incorporated in the Act(s)*.
 
-1980, No 57—The Electric Power Boards Amendment Act 1980.
+### Local Government Amendment Act 1979 (1979 No 59) (RS Vol 25, p 609)
 
-1985, No 60—The Local Government Amendment Act 1985:
-So much of Part 3 of Schedule 3 as relates to—
+*Amendment(s) incorporated in the Act(s)*.
 
-The Electric Power Boards Act 1925:
+### Local Government Amendment Act 1985 (1985 No 60)
 
-The Electric Power Boards Amendment Act 1978:
+*Amendment(s) incorporated in the Act(s)*.
 
-The Electric Power Boards Amendment Act 1980:
+### Local Government Amendment Act 1986 (1986 No 21) (RS Vol 25, p 659)
 
-1986, No 21—The Local Government Amendment Act 1986:
-So much of Schedule 1 as relates to the Electric Power Boards Act 1925, and so much of Part 2 of Schedule 2 as relates to the Electric Power Boards Amendment Act 1975 (RS Vol 25, p 659.)
+*Amendment(s) incorporated in the Act(s)*.
 
-1988, No 59—The Electric Power Boards Amendment Act 1988.
+### Otago Central Electric Power Board Empowering Act 1959 (1959 No 15 (L))
 
-1989, No 34—The Electric Power Boards Amendment Act 1989.
+### Stamp and Cheque Duties Amendment Act 1974 (1974 No 36)
 
-1990, No 94—The Electric Power Boards Amendment Act 1990.
+### Statutes Amendment Act 1938 (1938 No 20) (Reprinted 1976, Vol 4, p 3550)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1941 (1941 No 26) (Reprinted 1976, Vol 4, p 3552)
+
+*Amendment(s) incorporated in the Act(s)*.

@@ -2,13 +2,13 @@
 
 - **(1)** The office of an interim trustee shall become vacant, and the vacancy shall be deemed to be a casual vacancy, if the trustee—
 
-  - **(a)** Dies; or
+  - **(a)** dies; or
 
-  - **(b)** Resigns from office by written notice delivered to the Minister; or
+  - **(b)** resigns from office by written notice delivered to the Minister; or
 
-  - **(c)** Becomes incapable of continuing to hold office under section 6 of this Act; or
+  - **(c)** becomes incapable of continuing to hold office under section 6; or
 
-  - **(d)** Is removed from office under section 7 of this Act.
+  - **(d)** is removed from office under section 7.
 
 - **(2)** In the event of a casual vacancy in the office of an interim trustee, the Minister may appoint some other qualified person to fill that vacancy.
 

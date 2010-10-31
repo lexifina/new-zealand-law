@@ -4,6 +4,6 @@
 
 - **(2)** Those recommendations shall indicate—
 
-  - **(a)** The kind, number, nominal value, and terms of those voting equity securities; and
+  - **(a)** the kind, number, nominal value, and terms of those voting equity securities; and
 
-  - **(b)** The person or persons, or the class or classes of persons, to whom those equity securities should be allocated.
+  - **(b)** the person or persons, or the class or classes of persons, to whom those equity securities should be allocated.

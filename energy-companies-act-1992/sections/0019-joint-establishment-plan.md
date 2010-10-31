@@ -1,12 +1,12 @@
 # Section 19: Joint establishment plan
 
-- **(1)** Notwithstanding anything in section 18 of this Act, but subject to subsection (2) of this section, an establishment plan may be prepared and submitted jointly by 2 or more establishing authorities, and the provisions of this Act shall apply accordingly with all necessary modifications.
+- **(1)** Notwithstanding anything in section 18, but subject to subsection (2), an establishment plan may be prepared and submitted jointly by 2 or more establishing authorities, and the provisions of this Act shall apply accordingly with all necessary modifications.
 
 - **(2)** Where—
 
-  - **(a)** Two or more Boards; or
+  - **(a)** 2 or more Boards; or
 
-  - **(b)** One or more local authorities and 1 or more Boards—
+  - **(b)** 1 or more local authorities and 1 or more Boards—
 
   wish to submit a joint establishment plan to the Minister, they may do so only if the share allocation plan included in that establishment plan is endorsed by the interim trustees for each such Board.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (3) was inserted, as from 1 July 1992, by section 2 Energy Companies Amendment Act 1992 (1992 No 123).
+- Section 19(3): added (with effect on 1 July 1992), on 17 December 1992, by section 2 of the Energy Companies Amendment Act 1992 (1992 No 123).
