@@ -6,8 +6,8 @@
 
   - **(a)** consult with the industry body; and
 
-  - **(b)** be satisfied either that a Commission has been, or is to be, established or that the industry body ,has ceased to be a body that meets the criteria in section 43ZL.
+  - **(b)** be satisfied either that a Commission has been, or is to be, established or that the industry body has ceased to be a body that meets the criteria in section 43ZL.
 
 ## History
 
-- Section 43ZM: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZM: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

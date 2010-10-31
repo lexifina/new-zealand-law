@@ -16,7 +16,7 @@
 
   the Secretary may do all such things, and require any person to do or refrain from doing all such things, as the Secretary considers necessary to remove or minimise the danger or potential danger.
 
-- **(3A)** The Secretary's power to require a person to do a thing under subsection (3) includes the power to require, by notice in writing, that the person—
+- **(3A)** The Secretary’s power to require a person to do a thing under subsection (3) includes the power to require, by notice in writing, that the person—
 
   - **(a)** produce for inspection, within any reasonable period that the Secretary may specify, any document or class of document in the possession or under the control of the person that the Secretary considers would assist the Secretary to remove or minimise a danger or potential danger:
 
@@ -32,4 +32,4 @@
 - Section 9(3): amended, on 4 May 2010, by section 7(1)(b) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 9(3A): inserted, on 4 May 2010, by section 7(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 9(3B): inserted, on 4 May 2010, by section 7(2) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 9(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

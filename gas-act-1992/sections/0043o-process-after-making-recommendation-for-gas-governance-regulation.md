@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 43O: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43O: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

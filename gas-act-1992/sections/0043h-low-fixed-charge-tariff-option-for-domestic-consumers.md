@@ -38,7 +38,7 @@
 
   - **(b)** regulating the terms and conditions under which gas distributors supply their services in relation to domestic consumers to ensure that they are not, in the opinion of the Minister, unreasonably detrimental to the interests of low-use consumers:
 
-  - **(c)** setting rules as to the offering, availability, supply, and unbundling of gas distributors' services:
+  - **(c)** setting rules as to the offering, availability, supply, and unbundling of gas distributors’ services:
 
   - **(d)** regulating the charging, offering, supply, and availability of delivered gas by other gas providers.
 
@@ -50,4 +50,4 @@
 
 ## History
 
-- Section 43H: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43H: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

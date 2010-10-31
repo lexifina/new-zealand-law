@@ -1,6 +1,6 @@
 # Section 50: Conditions relating to power to enter land or premises
 
-- **(1)** Subject to subsections (2) and (3) of this section and to sections 32 and 48 of this Act, but notwithstanding any other provision of this Act, any provision in this Act or in any regulations made under section 54 of this Act giving any person the power to enter any land or premises without the consent of the owner or occupier shall be subject to the following conditions:
+- **(1)** Subject to subsections (2) and (3) and to sections 32 and 48, but notwithstanding any other provision of this Act, any provision in this Act or in any regulations made under section 54 giving any person the power to enter any land or premises without the consent of the owner or occupier shall be subject to the following conditions:
 
   - **(a)** entry to the land or premises shall only be made by the person specified in the relevant provision or any other person that the person so specified authorises in writing, either specifically or as a member of a class so authorised:
 
@@ -10,14 +10,14 @@
 
   - **(d)** the person entering shall carry a warrant of authority or be working under the immediate control of a person holding such authority, which shall be produced on initial entry and, if requested, at any subsequent time:
 
-  - **(e)** entry into a dwellinghouse shall be authorised by a warrant from a District Court Judge, Justice, or Community Magistrate, or any Court Registrar (not being a constable), by written application on oath.
+  - **(e)** entry into a dwellinghouse shall be authorised by a warrant from a District Court Judge, Justice, or Community Magistrate, or any court Registrar (not being a constable), by written application on oath.
 
-- **(2)** The conditions specified in subsection (1) of this section shall not apply where the entry is necessary in circumstances of probable danger to life or property or where entry is necessary to maintain the continuity or safety of the supply and distribution of gas.
+- **(2)** The conditions specified in subsection (1) shall not apply where the entry is necessary in circumstances of probable danger to life or property or where entry is necessary to maintain the continuity or safety of the supply and distribution of gas.
 
 - **(3)** Nothing in this section shall restrict rights of access in order to obtain consent to enter the land or premises for the authorised purpose in respect of which entry is required.
 
-- **(4)** Notwithstanding any other provision of this Act, no provision in this Act or in any regulations made under section 54 of this Act giving any person the power to enter any land or premises without the consent of the owner or occupier shall authorise any person to enter or search any restricted area within a defence area (within the meaning of the Defence Act 1990) unless the person entering has a security clearance approved by the person in charge of the area.
+- **(4)** Notwithstanding any other provision of this Act, no provision in this Act or in any regulations made under section 54 giving any person the power to enter any land or premises without the consent of the owner or occupier shall authorise any person to enter or search any restricted area within a defence area (within the meaning of the Defence Act 1990) unless the person entering has a security clearance approved by the person in charge of the area.
 
 ## History
 
-- Section 50(1)(e): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 50(1)(e): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).

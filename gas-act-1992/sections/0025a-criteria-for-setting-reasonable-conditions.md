@@ -18,7 +18,7 @@
 
   - **(h)** the need of the gas operator to establish a gas network in a timely manner.
 
-- **(2)** Nothing in subsection (1) limits a local authority's or other body's or person's ability to impose reasonable conditions under section 25(2).
+- **(2)** Nothing in subsection (1) limits a local authority’s or other body’s or person’s ability to impose reasonable conditions under section 25(2).
 
 - **(3)** However, a condition requiring a network operator to increase amenity values (rather than to merely maintain them) must not be imposed unless the work to be done is in an area identified in a district plan as an area in relation to which, under the district plan, there are particular considerations, or rules or requirements, relating to amenity values.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 25A: inserted, on 6 August 2010, by section 19 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 25A: inserted, on 6 August 2010, by section 19 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).

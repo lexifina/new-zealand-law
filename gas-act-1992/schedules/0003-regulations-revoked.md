@@ -4,4 +4,4 @@
 
 ### Gas Industry Regulations 1984 (SR 1984/246)
 
-### Gas Industry Regulations 1984, Amendment No 2 (SR 1987/347)
+### Gas Industry Regulations 1984, Amendment No 2 (SR 1987/347)

@@ -28,7 +28,7 @@
 
   **container** does not include a pipe
 
-  **corporation** means the Natural Gas Corporation of New Zealand Limited
+  **Corporation** means the Natural Gas Corporation of New Zealand Limited
 
   **distribution system**—
 
@@ -44,9 +44,9 @@
 
   **dwellinghouse** means any building or part of a building occupied as a separate dwelling; but does not include a meter box or gas measurement system located on the exterior of the building or the part of the building
 
-  **electric works** means any *works* within the meaning of the Electricity Act 1992
+  **electric works** means any works within the meaning of the Electricity Act 1992
 
-  **existing fittings** means any fittings installed before the 1st day of January 1993; and includes any fittings that were partly installed, or work on the installation of which commenced, before the 1st day of January 1993
+  **existing fittings** means any fittings installed before 1 January 1993; and includes any fittings that were partly installed, or work on the installation of which commenced, before 1 January 1993
 
   **fire brigade** has the same meaning as in section 2 of the Fire Service Act 1975; and includes a defence fire brigade and an industrial fire brigade within the meaning of that Act
 
@@ -62,7 +62,7 @@
 
   **gas appliance** means any appliance that uses, or is designed or intended to use, gas, whether or not it also uses, or is designed or intended to use, any other form of energy
 
-  **gas code of practice** or **code** means a gas code of practice issued pursuant to section 37 of this Act
+  **gas code of practice** or **code** means a gas code of practice issued pursuant to section 37
 
   **gas distributor** means any person who supplies line function services to any other person or persons
 
@@ -72,9 +72,9 @@
 
   **gas operator** means—
 
-  - **(a)** any person that, immediately before the 1st day of April 1993, was the holder, or was deemed to be the holder, of a franchise granted under Part 2 of the Gas Act 1982; and
+  - **(a)** any person that, immediately before 1 April 1993, was the holder, or was deemed to be the holder, of a franchise granted under Part 2 of the Gas Act 1982; and
 
-  - **(b)** any person declared under section 5 of this Act to be a gas operator for the purposes of this Act or any provision or provisions of this Act
+  - **(b)** any person declared under section 5 to be a gas operator for the purposes of this Act or any provision or provisions of this Act
 
   **gas refueller** means a gas retailer that supplies gas in containers, or directly into containers
 
@@ -154,7 +154,7 @@
 
   - **(b)** a motorway within the meaning of the Government Roading Powers Act 1989; or
 
-  - **(c)** any roadway laid out by order of the Maori Land Court under Part 27 of the Maori Affairs Act 1953 or under any former Act, except where that order has been cancelled, or where the roadway has been declared under section 421 of that Act to be a road; or
+  - **(c)** any roadway laid out by order of the Maori Land Court under sections 315 to 327 of Te Ture Whenua Maori Act 1993 or under any former Act, except where that order has been cancelled, or where the roadway has been declared under section 320 of that Act to be a road; or
 
   - **(d)** any level crossing
 
@@ -172,45 +172,44 @@
 
   - **(d)** harm of the kinds and descriptions that are serious harm under the Health and Safety in Employment Act 1992
 
-  **subsidiary**
-
   **telecommunications line** means any line within the meaning of the Telecommunications Act 2001
 
   **worker** means any person who is employed or engaged (whether under a contract of service or a contract for services) to do any work for hire or reward
 
   **working day** means any day of the week other than—
 
-  - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
+  - **(a)** Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
 
-  - **(b)** a day in the period commencing with the 25th day of December in any year and ending with the 15th day of January in the following year.
+  - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 - **(2)**
 
-- **(3)** Any notice required or authorised by this Act to be served on any person shall be delivered to that person, and may be delivered either personally or by posting it to that person at the person's last known place of abode or business in New Zealand.
+- **(3)** Any notice required or authorised by this Act to be served on any person shall be delivered to that person, and may be delivered either personally or by posting it to that person at the person’s last known place of abode or business in New Zealand.
   A notice so posted shall be deemed to have been served at the time when the letter would in the ordinary course of post be delivered.
 
 ## History
 
-- Section 2 *all practicable steps*: inserted, on 5 December 2006, by section 6(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *all practicable steps*: inserted, on 5 December 2006, by section 6(1) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *Board*: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)(a) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)(b) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)(a) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 31(2)(b) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *distribution system*: substituted, on 4 May 2010, by section 6(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *gas inspector*: repealed, on 4 May 2010, by section 6(3) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 2(1) *gas operator*: amended, on 22 October 2003, by section 3 of the Gas Amendment Act 2003 (2003 No 74).
+- Section 2(1) *gas operator* paragraph (b): amended, on 22 October 2003, by section 3 of the Gas Amendment Act 2003 (2003 No 74).
 - Section 2(1) *gasfitting*: substituted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 - Section 2(1) *infringement fee*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *infringement notice*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *infringement offence*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 2(1) *level crossing*: substituted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *level crossing*: substituted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *place* paragraph (a): substituted, on 4 May 2010, by section 6(4) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *point of supply*: inserted, on 4 May 2010, by section 6(5) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 2(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) *road*: amended, on 28 July 1997, by section 2(1) of the Gas Amendment Act 1997 (1997 No 46).
-- Section 2(1) *road* paragraph (a): substituted, on 28 July 1997, by section 2(2) of the Gas Amendment Act 1997 (1997 No 46).
-- Section 2(1) *road* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) *serious harm*: inserted, on 5 December 2006, by section 6(1) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 2(1) *subsidiary*: repealed, on 28 September 1993, by section 2(1) of the Gas Amendment Act 1993 (1993 No 144).
-- Section 2(1) *telecommunications line*: amended, on 20 December 2001, by section 158 of the Telecommunications Act 2001 (2001 No 103).
-- Section 2(2): repealed, on 28 September 1993, by section 2(2) of the Gas Amendment Act 1993 (1993 No 144).
+- Section 2(1) *road*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *road*: amended, on 28 July 1997, by section 2(1) of the Gas Amendment Act 1997 (1997 No 46).
+- Section 2(1) *road* paragraph (a): substituted, on 28 July 1997, by section 2(2) of the Gas Amendment Act 1997 (1997 No 46).
+- Section 2(1) *road* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *road* paragraph (c): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *serious harm*: inserted, on 5 December 2006, by section 6(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 2(1) *subsidiary*: repealed, on 28 September 1993, by section 2(1) of the Gas Amendment Act 1993 (1993 No 144).
+- Section 2(1) *telecommunications line*: amended, on 20 December 2001, by section 158 of the Telecommunications Act 2001 (2001 No 103).
+- Section 2(2): repealed, on 28 September 1993, by section 2(2) of the Gas Amendment Act 1993 (1993 No 144).

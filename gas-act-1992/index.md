@@ -26,7 +26,7 @@
 - [Section 7: Inspection of distribution systems, etc](sections/0007-inspection-of-distribution-systems-etc.md)
 - [Section 8: Report to be compiled](sections/0008-report-to-be-compiled.md)
 - [Section 9: Special powers of Secretary](sections/0009-special-powers-of-secretary.md)
-- [Section 10: Objections to Secretary's requirements](sections/0010-objections-to-secretary-s-requirements.md)
+- [Section 10: Objections to Secretary’s requirements](sections/0010-objections-to-secretarys-requirements.md)
 - [Section 11: Effect of notice or requirement pending hearing](sections/0011-effect-of-notice-or-requirement-pending-hearing.md)
 - [Section 12: Procedure on hearing of objection](sections/0012-procedure-on-hearing-of-objection.md)
 - [Section 13: Appeal on question of law](sections/0013-appeal-on-question-of-law.md)
@@ -69,12 +69,30 @@
 - [Section 42: Citation of code](sections/0042-citation-of-code.md)
 - [Section 43: Proof of code](sections/0043-proof-of-code.md)
 
-### Part 4A: Governance of Gas Industry
+### Part 4A: Governance of gas industry
+
+> Part 4A: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
 
 #### Subpart 1: General and regulation-making powers
 
-> Subpart 1: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+> Subpart 1: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: substituted, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
 
 *Preliminary provisions*
@@ -84,9 +102,12 @@
 - [Section 43C: Outline of regulation-making powers](sections/0043c-outline-of-regulation-making-powers.md)
 - [Section 43D: Interpretation](sections/0043d-interpretation.md)
 
-*Complaints resolution system*
+*Dispute resolution*
 
-- [Section 43E: Complaints resolution system](sections/0043e-complaints-resolution-system.md)
+- [Section 43E: Access to dispute resolution scheme](sections/0043e-access-to-dispute-resolution-scheme.md)
+- [Section 43EA: Membership of dispute resolution scheme](sections/0043ea-membership-of-dispute-resolution-scheme.md)
+- [Section 43EB: Compliance with rules and binding settlements](sections/0043eb-compliance-with-rules-and-binding-settlements.md)
+- [Section 43EC: Offence to fail to comply with District Court order](sections/0043ec-offence-to-fail-to-comply-with-district-court-order.md)
 
 *Gas industry regulation-making powers*
 
@@ -139,7 +160,21 @@
 
 #### Subpart 2: Co-regulation of gas industry
 
-> Subpart 2: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+> Subpart 2: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
 - [Section 43ZK: Purpose of subpart](sections/0043zk-purpose-of-subpart.md)
 
@@ -185,9 +220,40 @@
 - [Section 43ZZE: Levy regulations that may be made](sections/0043zze-levy-regulations-that-may-be-made.md)
 - [Section 43ZZF: Expiry of subpart](sections/0043zzf-expiry-of-subpart.md)
 
+#### Subpart 3: Governance of gas industry by Energy Commission
+
+> Subpart 3: inserted (but not yet in force), on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted (but not yet in force), on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted (but not yet in force), on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+> Heading: inserted (but not yet in force), on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+
+
+*Preliminary provisions*
+
+- [Section 43ZZG: Purpose](sections/0043zzg-purpose.md)
+
+*Energy Commission*
+
+- [Section 43ZZH: Commission to govern gas industry established](sections/0043zzh-commission-to-govern-gas-industry-established.md)
+- [Section 43ZZI: Continuation of Commission's functions, objectives, etc](sections/0043zzi-continuation-of-commission-s-functions-objectives-etc.md)
+- [Section 43ZZJ: Additional principal objective of Energy Commission](sections/0043zzj-additional-principal-objective-of-energy-commission.md)
+- [Section 43ZZK: Additional specific outcomes in relation to gas](sections/0043zzk-additional-specific-outcomes-in-relation-to-gas.md)
+- [Section 43ZZL: Additional functions](sections/0043zzl-additional-functions.md)
+- [Section 43ZZM: Additional members and their duties](sections/0043zzm-additional-members-and-their-duties.md)
+
+*Role of Energy Commission in relation to gas governance regulations and rules*
+
+- [Section 43ZZN: Objectives of recommendations](sections/0043zzn-objectives-of-recommendations.md)
+- [Section 43ZZO: Consultation and accountability sections apply](sections/0043zzo-consultation-and-accountability-sections-apply.md)
+- [Section 43ZZP: Levy of industry participants](sections/0043zzp-levy-of-industry-participants.md)
+- [Section 43ZZQ: Amendments to Ombudsmen Act 1975 and Public Finance Act 1989](sections/0043zzq-amendments-to-ombudsmen-act-1975-and-public-finance-act-1989.md)
+
 #### Subpart 4: Exemptions from restrictive trade practice provisions of Commerce Act 1986
 
-> Subpart 4: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+> Subpart 4: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
 
 - [Section 43ZZR: Authorisations for purposes of Commerce Act 1986](sections/0043zzr-authorisations-for-purposes-of-commerce-act-1986.md)
 
@@ -215,7 +281,7 @@
 - [Section 54A: Regulations that prescribe requirements for safety management systems](sections/0054a-regulations-that-prescribe-requirements-for-safety-management-systems.md)
 - [Section 54B: Miscellaneous provisions relating to regulations that prescribe requirements for safety management systems](sections/0054b-miscellaneous-provisions-relating-to-regulations-that-prescribe-requir.md)
 
-*Regulations—information disclosure*
+*Regulations—Information disclosure*
 
 - [Section 55: Regulations relating to information disclosure](sections/0055-regulations-relating-to-information-disclosure.md)
 - [Section 56: Information to be supplied to Secretary](sections/0056-information-to-be-supplied-to-secretary.md)

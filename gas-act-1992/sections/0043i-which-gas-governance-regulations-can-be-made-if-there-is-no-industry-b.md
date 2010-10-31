@@ -8,4 +8,4 @@ If there is no industry body and no Commission, the Minister may recommend only�
 
 ## History
 
-- Section 43I: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43I: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

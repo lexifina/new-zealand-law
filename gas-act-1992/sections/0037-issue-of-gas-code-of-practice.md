@@ -8,7 +8,7 @@
 
   - **(c)** the operation or use of distribution systems, gas installations, fittings, or gas appliances:
 
-  - **(d)** The inspection or maintenance of distribution systems, gas installations, fittings, or gas appliances:
+  - **(d)** the inspection or maintenance of distribution systems, gas installations, fittings, or gas appliances:
 
   - **(e)** the safety of persons or property associated with or using distribution systems, gas installations, fittings, or gas appliances:
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 37(4): inserted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 37(4): added, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).

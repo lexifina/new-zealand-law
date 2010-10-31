@@ -6,7 +6,7 @@
 
   - **(a)** key background information about the industry body and its operating environment:
 
-  - **(b)** the nature and scope of the industry body's intended operations:
+  - **(b)** the nature and scope of the industry body’s intended operations:
 
   - **(c)** the specific impacts, outcomes, or objectives that the industry body seeks to achieve or contribute to and how those objectives might relate to any outcomes or objectives referred to in this subpart or in any GPS objectives and outcomes:
 
@@ -18,7 +18,7 @@
 
   - **(g)** other matters the industry body is required to include in the industry body strategic plan under this Act or another Act:
 
-  - **(h)** any other matters that are reasonably necessary to achieve an understanding of the industry body's intentions and direction.
+  - **(h)** any other matters that are reasonably necessary to achieve an understanding of the industry body’s intentions and direction.
 
 - **(3)** The plan must also contain the information required by section 43ZR for the first financial year to which it relates.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 43ZQ: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZQ: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

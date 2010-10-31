@@ -4,7 +4,7 @@ Every industry participant must co-operate fully with any investigation carried 
 
 - **(a)** by providing, within any reasonable time specified by the industry body, Commission, or investigator, all information, papers, recordings, and documents concerning the matter that are in the possession, or under the control, of the industry participant and that are requested for the purpose of the investigation; and
 
-- **(b)** by permitting its officers or other employees to be inter-viewed (which interview may be recorded) and by ensuring as far as possible that they are made available for interview and answer truthfully and fully any questions put to them; and
+- **(b)** by permitting its officers or other employees to be interviewed (which interview may be recorded) and by ensuring as far as possible that they are made available for interview and answer truthfully and fully any questions put to them; and
 
 - **(c)** by giving to the industry body or the Commission, or any person authorised by the industry body or the Commission, at all reasonable times, full access to any premises (subject to complying with any safety requirements that apply to visitors to those premises) at which the industry participant carries on business or maintains records; and
 
@@ -12,4 +12,4 @@ Every industry participant must co-operate fully with any investigation carried 
 
 ## History
 
-- Section 43U: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43U: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

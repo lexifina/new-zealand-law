@@ -10,7 +10,7 @@
 
     - **(i)** any change in the law; or
 
-    - **(ii)** any other change in the industry body's operating environment.
+    - **(ii)** any other change in the industry body’s operating environment.
 
 - **(3)** The industry body must make the amendment required under subsection (2) as soon as practicable after the industry body becomes aware of the facts that give rise to the obligation to amend under that subsection.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 43ZU: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZU: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

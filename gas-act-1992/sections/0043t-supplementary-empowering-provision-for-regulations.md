@@ -4,4 +4,4 @@ Any regulations made under this subpart may provide for offences that are punish
 
 ## History
 
-- Section 43T: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43T: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

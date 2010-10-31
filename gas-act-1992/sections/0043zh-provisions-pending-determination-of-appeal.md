@@ -4,4 +4,4 @@ If an appeal is brought under this Part against any decision of the industry bod
 
 ## History
 
-- Section 43ZH: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZH: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

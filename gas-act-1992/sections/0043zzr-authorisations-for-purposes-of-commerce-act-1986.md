@@ -4,7 +4,7 @@ The following are specifically authorised for the purpose of section 43 of the C
 
 - **(a)** any act, matter, or thing done, or omitted to be done, by the industry body or an industry participant in the course of, or for the purpose of,—
 
-  - **(i)** determining the form of the industry body's constitution and strategic plan, including any amendments to those documents:
+  - **(i)** determining the form of the industry body’s constitution and strategic plan, including any amendments to those documents:
 
   - **(ii)** complying with the constitution of the industry body, including any amendments to that constitution:
 
@@ -14,8 +14,8 @@ The following are specifically authorised for the purpose of section 43 of the C
 
 - **(b)** anything done, or omitted to be done, by the industry body, the Energy Commission, the Rulings Panel, or an industry participant, that is reasonably necessary to comply with, enforce, or otherwise administer any gas governance regulations or rules:
 
-- **(c)** the industry body's constitution and strategic plan and any amendments to those documents.
+- **(c)** the industry body’s constitution and strategic plan and any amendments to those documents.
 
 ## History
 
-- Section 43ZZR: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZZR: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

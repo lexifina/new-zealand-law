@@ -1,14 +1,14 @@
 # Section 43: Proof of code
 
-- **(1)** Without affecting any other method of proof, the production in any proceedings of a copy of any gas code of practice or amendment or revocation of a gas code of practice, purporting to have been issued by the Secretary and to have been approved by the Minister shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of section 37 of this Act and approved by the Minister, on the date shown on it as the date of approval, under section 39 of this Act.
+- **(1)** Without affecting any other method of proof, the production in any proceedings of a copy of any gas code of practice or amendment or revocation of a gas code of practice, purporting to have been issued by the Secretary and to have been approved by the Minister shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of section 37 and approved by the Minister, on the date shown on it as the date of approval, under section 39.
 
 - **(2)** Without affecting any other method of proof, the production in any proceedings of—
 
-  - **(a)** a copy of an emergency amendment of a gas code of practice purporting to have been issued by the Secretary shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of section 41 of this Act on the date shown on it as the date of issue:
+  - **(a)** a copy of an emergency amendment of a gas code of practice purporting to have been issued by the Secretary shall, in the absence of proof to the contrary, be sufficient evidence that it has been issued under the authority of section 41 on the date shown on it as the date of issue:
 
-  - **(b)** a certificate under the hand of the Minister that the Minister has continued such an amendment in force until a date specified in the certificate shall, in the absence of proof to the contrary, be sufficient evidence that the amendment has been continued in force until that date under section 41(3) of this Act.
+  - **(b)** a certificate under the hand of the Minister that the Minister has continued such an amendment in force until a date specified in the certificate shall, in the absence of proof to the contrary, be sufficient evidence that the amendment has been continued in force until that date under section 41(3).
 
-- **(3)** In any proceedings for an offence against this Act or against any regulations made under section 54 of this Act,—
+- **(3)** In any proceedings for an offence against this Act or against any regulations made under section 54,—
 
   - **(a)** any requirement or standard prescribed in any gas code of practice by reference to any official standard (not being a New Zealand Standard) may be proved by the production of a copy of such official standard certified to be correct by the Secretary:
 

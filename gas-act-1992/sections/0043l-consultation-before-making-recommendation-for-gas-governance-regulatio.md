@@ -10,7 +10,7 @@
 
   - **(d)** consider those submissions.
 
-- **(2)** However, subsection (1) does not apply to the Minister if the Minister's recommendation—
+- **(2)** However, subsection (1) does not apply to the Minister if the Minister’s recommendation—
 
   - **(a)** implements the effect of a recommendation of the industry body or the Commission; and
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 43L: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43L: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

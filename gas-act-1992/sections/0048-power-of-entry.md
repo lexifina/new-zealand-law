@@ -1,17 +1,17 @@
 # Section 48: Power of entry
 
-- **(1)** For the purpose of ensuring that the requirements of section 47 of this Act are complied with in relation to any gasfitting, any person authorised by the Board for the purpose may, at any reasonable time, enter any premises (including a dwellinghouse) and—
+- **(1)** For the purpose of ensuring that the requirements of section 47 are complied with in relation to any gasfitting, any person authorised by the Board for the purpose may, at any reasonable time, enter any premises (including a dwellinghouse) and—
 
   - **(a)** inspect and test any gas installation or gas appliance on those premises that is, or is intended to be, connected to a gas supply:
 
   - **(b)** make such inquiries as are necessary to determine whether or not any gasfitting on those premises has been properly certified.
 
-- **(2)** The power of entry conferred by subsection (1) of this section may be exercised whether or not there are any grounds to believe that any gasfitting has not been properly carried out.
+- **(2)** The power of entry conferred by subsection (1) may be exercised whether or not there are any grounds to believe that any gasfitting has not been properly carried out.
 
-- **(3)** Every person shall give reasonable notice of that person's intention to enter any premises pursuant to subsection (1) of this section to both the owner and the occupier of the premises.
+- **(3)** Every person shall give reasonable notice of that person’s intention to enter any premises pursuant to subsection (1) to both the owner and the occupier of the premises.
 
-- **(4)** Every person shall, on entering any premises pursuant to subsection (1) of this section, and when requested at any subsequent time, produce to the person in charge of the premises—
+- **(4)** Every person shall, on entering any premises pursuant to subsection (1), and when requested at any subsequent time, produce to the person in charge of the premises—
 
-  - **(a)** evidence of that person's authority to enter the premises; and
+  - **(a)** evidence of that person’s authority to enter the premises; and
 
-  - **(b)** evidence of that person's identity.
+  - **(b)** evidence of that person’s identity.

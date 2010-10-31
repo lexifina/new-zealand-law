@@ -4,4 +4,4 @@ For the purposes of the audit of any financial statements referred to in section
 
 ## History
 
-- Section 43ZZA: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZZA: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

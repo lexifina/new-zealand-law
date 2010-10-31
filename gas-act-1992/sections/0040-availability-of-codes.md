@@ -6,4 +6,4 @@
 
   - **(b)** for purchase by members of the public at a reasonable price.
 
-- **(2)** The notice of approval published in the *Gazette* pursuant to section 39(4)(a) of this Act shall show, in relation to the code, or the amendment to a code, to which it relates, a place at which copies of the code or, as the case requires, the amendment are available for inspection free of charge and for purchase.
+- **(2)** The notice of approval published in the *Gazette* pursuant to section 39(4)(a) shall show, in relation to the code, or the amendment to a code, to which it relates, a place at which copies of the code or, as the case requires, the amendment are available for inspection free of charge and for purchase.

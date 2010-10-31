@@ -4,4 +4,4 @@ The industry body must publicise a final strategic plan or a final amended strat
 
 ## History
 
-- Section 43ZV: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZV: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

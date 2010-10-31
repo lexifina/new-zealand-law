@@ -64,7 +64,7 @@
 
   - **(o)** authorising the Secretary or the chief executive of the department of State responsible for the administration of the Building Act 2004, or both, to exempt specific gas installations, gas appliances, fittings, persons, or things from requirements imposed by regulations made under this section, subject to any conditions that the Secretary or, as the case requires, the chief executive thinks fit:
 
-  - **(p)** exempting or providing for the exemption of distribution systems, gas installations, fittings, and gas appliances from the provisions of section 46 of this Act:
+  - **(p)** exempting or providing for the exemption of distribution systems, gas installations, fittings, and gas appliances from the provisions of section 46:
 
   - **(q)** prescribing the matters in respect of which fees are payable under this Act; prescribing the amount of the fees or the method by which they are to be assessed; and providing for the remission or refund of any such fees:
 
@@ -86,7 +86,7 @@
 
   - **(t)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
-- **(2)** Any regulations made under any of paragraphs (b) to (m) of subsection (1) of this section may—
+- **(2)** Any regulations made under any of paragraphs (b) to (m) of subsection (1) may—
 
   - **(a)** require compliance with the whole or any part of any gas code of practice or any official standard:
 
@@ -104,26 +104,33 @@
 
 - **(2B)** That official standard (or the specified part), as it existed on the date of the inclusion (but with any specified additions or variations) is then deemed to form part of the regulations.
 
-- **(3)** Without limiting paragraph (b) of subsection (1) of this section, regulations made under subparagraph (iv) of that paragraph may require types or categories of gas measurement systems to be approved by the Secretary before being offered for sale in New Zealand, notwithstanding that such approval is not required for the purposes of securing the protection of persons and property from injury or damage caused through gas, either directly or indirectly.
+- **(3)** Without limiting paragraph (b) of subsection (1), regulations made under subparagraph (iv) of that paragraph may require types or categories of gas measurement systems to be approved by the Secretary before being offered for sale in New Zealand, notwithstanding that such approval is not required for the purposes of securing the protection of persons and property from injury or damage caused through gas, either directly or indirectly.
 
-- **(4)** Without limiting the Acts Interpretation Act 1924, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person, or because it authorises the Secretary or any other person—
+- **(4)** Without limiting the Interpretation Act 1999, no regulation made under this section shall be invalid because it leaves any matter to the discretion of the Secretary or any other person, or because it authorises the Secretary or any other person—
 
   - **(a)** to give any consent or approval on or subject to conditions to be imposed or approved by the Secretary or any other person; or
 
   - **(b)** to set any standard.
 
-- **(5)** Notwithstanding section 1(3) of this Act, and without limiting section 12 of the Acts Interpretation Act 1924, no regulation made under this section may be expressed to come into force before the 1st day of April 1993.
+- **(5)** Notwithstanding section 1(3), and without limiting section 11 of the Interpretation Act 1999, no regulation made under this section may be expressed to come into force before 1 April 1993.
 
 - **(6)** The Minister, before recommending the making of any regulations under this section, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of such regulations and shall take into account any submissions made by that Authority.
 
 ## History
 
-- Section 54(1)(bb) and (bc): inserted, on 5 December 2006, by section 13(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 54(1)(bb): inserted, on 5 December 2006, by section 13(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 54(1)(bc): inserted, on 5 December 2006, by section 13(1) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 54(1)(e) proviso: repealed, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Section 54(1)(o): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 54(1)(s): amended, on 5 December 2006, by section 13(2) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 54(1)(sb) to (sc): inserted, on 5 December 2006, by section 13(3) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 54(2)(a): amended, on 27 September 2001, by section 4 of the Gas Amendment Act 2001 (2001 No 67).
-- Section 54(2)(b): amended, on 27 September 2001, by section 4 of the Gas Amendment Act 2001 (2001 No 67).
-- Section 54(2A) and (2B): inserted, on 27 September 2001, by section 4 of the Gas Amendment Act 2001 (2001 No 67).
-- Section 54(6): inserted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 54(1)(o): substituted, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
+- Section 54(1)(s): amended, on 5 December 2006, by section 13(2) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 54(1)(sb): inserted, on 5 December 2006, by section 13(3) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 54(1)(sc): inserted, on 5 December 2006, by section 13(3) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 54(1)(sd): inserted, on 5 December 2006, by section 13(3) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 54(1)(se): inserted, on 5 December 2006, by section 13(3) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 54(2)(a): amended, on 27 September 2001, by section 4(1) of the Gas Amendment Act 2001 (2001 No 67).
+- Section 54(2)(b)(ia): inserted, on 27 September 2001, by section 4(2) of the Gas Amendment Act 2001 (2001 No 67).
+- Section 54(2A): inserted, on 27 September 2001, by section 4(3) of the Gas Amendment Act 2001 (2001 No 67).
+- Section 54(2B): inserted, on 27 September 2001, by section 4(3) of the Gas Amendment Act 2001 (2001 No 67).
+- Section 54(4): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
+- Section 54(5): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
+- Section 54(6): added, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).

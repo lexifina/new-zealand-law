@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 17A: inserted, on 5 December 2006, by section 9 of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17A: inserted, on 5 December 2006, by section 9 of the Gas Amendment Act 2006 (2006 No 71).

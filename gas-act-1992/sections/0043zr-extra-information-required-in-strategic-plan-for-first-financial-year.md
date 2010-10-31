@@ -1,10 +1,10 @@
 # Section 43ZR: Extra information required in strategic plan for first financial year
 
-The industry body's strategic plan must contain the following information for the first financial year to which it relates:
+The industry body’s strategic plan must contain the following information for the first financial year to which it relates:
 
 - **(a)** forecast financial statements for the industry body that have been prepared in accordance with the Financial Reporting Act 1993 as if the industry body were a reporting entity under that Act; and
 
-- **(b)** other measures and standards necessary to judge the industry body's performance at the end of the financial year; and
+- **(b)** other measures and standards necessary to judge the industry body’s performance at the end of the financial year; and
 
 - **(c)** a statement of all significant assumptions underlying the forecast financial statements; and
 
@@ -12,4 +12,4 @@ The industry body's strategic plan must contain the following information for th
 
 ## History
 
-- Section 43ZR: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43ZR: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

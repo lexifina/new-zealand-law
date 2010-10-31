@@ -6,9 +6,9 @@
 
   - **(b)** after taking all reasonable steps to do so, the gas operator has been unable to negotiate an agreement for entry,—
 
-  the gas operator may, upon giving the owner and occupier of the level crossing not less than 10 working days' notice of its intention to do so, apply to a District Court for an order under this section.
+  the gas operator may, upon giving the owner and occupier of the level crossing not less than 10 working days’ notice of its intention to do so, apply to a District Court for an order under this section.
 
-- **(2)** On being satisfied that the construction, placing, or maintenance of any fittings is necessary for the purposes of distributing gas, and that the gas operator has taken all reasonable steps to negotiate an agreement for entry, and that, in relation to the construction or placing of any fittings, no practical alternative route or site exists, the Court may make an order authorising the gas operator to—
+- **(2)** On being satisfied that the construction, placing, or maintenance of any fittings is necessary for the purposes of distributing gas, and that the gas operator has taken all reasonable steps to negotiate an agreement for entry, and that, in relation to the construction or placing of any fittings, no practical alternative route or site exists, the court may make an order authorising the gas operator to—
 
   - **(a)** enter and re-enter the level crossing at reasonable times, with or without such assistants, aircraft, boats, vehicles, appliances, machinery, and equipment as are reasonably necessary for the construction, placing, or maintenance of any fittings:
 
@@ -20,7 +20,7 @@
 
   - **(b)** the specific powers intended to be exercised; and
 
-  - **(c)** such other conditions (including conditions relating to the payment of compensation) as the Court thinks fit to impose.
+  - **(c)** such other conditions (including conditions relating to the payment of compensation) as the court thinks fit to impose.
 
 - **(4)** Before exercising any powers authorised by an order made under this section, the gas operator shall serve the order on the owner and occupier of the level crossing to which the order relates.
 

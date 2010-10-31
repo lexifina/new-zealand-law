@@ -14,7 +14,7 @@
 
 - **(3)** Where any accident to which this section applies occurs in any place, the appropriate person shall notify the Secretary of the particulars of the accident forthwith on becoming aware of the accident.
 
-- **(4)** For the purposes of subsection (3) of this section, the appropriate person is as follows:
+- **(4)** For the purposes of subsection (3), the appropriate person is as follows:
 
   - **(a)** in the case of an accident involving gas supplied by a gas distributor or gas retailer, that gas distributor or gas retailer:
 
@@ -32,8 +32,8 @@
 
 ## History
 
-- Heading to section 17: amended, on 5 December 2006, by section 8(1) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 17(1): substituted, on 5 December 2006, by section 8(2) of the Gas Amendment Act 2006 (2006 No 71).
-- Section 17(2): repealed, on 5 December 2006, by section 8(2) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17 heading: amended, on 5 December 2006, by section 8(1) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17(1): substituted, on 5 December 2006, by section 8(2) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17(2): repealed, on 5 December 2006, by section 8(2) of the Gas Amendment Act 2006 (2006 No 71).
 - Section 17(4)(b): substituted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
-- Section 17(6): inserted, on 5 December 2006, by section 8(3) of the Gas Amendment Act 2006 (2006 No 71).
+- Section 17(6): added, on 5 December 2006, by section 8(3) of the Gas Amendment Act 2006 (2006 No 71).

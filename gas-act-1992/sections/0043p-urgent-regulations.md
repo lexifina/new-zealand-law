@@ -16,4 +16,4 @@ and then, within a further 6 months, the Minister must make that recommendation.
 
 ## History
 
-- Section 43P: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).
+- Section 43P: inserted, on 18 October 2004, by section 5 of the Gas Amendment Act 2004 (2004 No 83).

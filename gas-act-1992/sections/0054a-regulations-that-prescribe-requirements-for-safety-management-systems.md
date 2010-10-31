@@ -50,10 +50,10 @@
 
   - **(b)** includes—
 
-    - **(i)** a situation where a person's behaviour may present a significant risk of the matters referred to in paragraph (a)(i) or (ii); and
+    - **(i)** a situation where a person’s behaviour may present a significant risk of the matters referred to in paragraph (a)(i) or (ii); and
 
-    - **(ii)** without limitation, a situation described in subparagraph (i) resulting from physical or mental fatigue, drugs, alcohol, traumatic shock, or another temporary condition that affects a person's behaviour.
+    - **(ii)** without limitation, a situation described in subparagraph (i) resulting from physical or mental fatigue, drugs, alcohol, traumatic shock, or another temporary condition that affects a person’s behaviour.
 
 ## History
 
-- Section 54A: inserted, on 5 December 2006, by section 14 of the Gas Amendment Act 2006 (2006 No 71).
+- Section 54A: inserted, on 5 December 2006, by section 14 of the Gas Amendment Act 2006 (2006 No 71).

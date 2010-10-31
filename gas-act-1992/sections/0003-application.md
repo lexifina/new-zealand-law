@@ -1,6 +1,6 @@
 # Section 3: Application
 
-- **(1)** Subject to subsection (2) of this section, and except as expressly provided elsewhere in this Act, or in any other Act, this Act shall apply to every gas distributor, every gas retailer, and every consumer.
+- **(1)** Subject to subsection (2), and except as expressly provided elsewhere in this Act, or in any other Act, this Act shall apply to every gas distributor, every gas retailer, and every consumer.
 
 - **(2)** Nothing in this Act (other than sections 54(1)(n)(ii) and 55) applies to—
 
@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 3(2)(a)(iii): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 3(2): amended, on 27 September 2001, by section 3 of the Gas Amendment Act 2001 (2001 No 67).
+- Section 3(2): amended, on 27 September 2001, by section 3 of the Gas Amendment Act 2001 (2001 No 67).
+- Section 3(2)(a)(iii): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 3(3): added, on 20 April 2010, by section 4 of the Gas Amendment Act 2010 (2010 No 17).
