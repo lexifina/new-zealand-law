@@ -4,6 +4,6 @@
 
 - **(2)** Every corporation and every associated person commits an offence against this Act if, without lawful justification or excuse, it—
 
-  - **(a)** Fails to comply in any respect with any of the provisions of this section, or with any of the requirements of the Registrar under this section or section 10 of this Act; or
+  - **(a)** fails to comply in any respect with any of the provisions of this section, or with any of the requirements of the Registrar under this section or section 10; or
 
-  - **(b)** Supplies any information which it is required to supply under this section which is false or misleading in a material particular.
+  - **(b)** supplies any information which it is required to supply under this section which is false or misleading in a material particular.

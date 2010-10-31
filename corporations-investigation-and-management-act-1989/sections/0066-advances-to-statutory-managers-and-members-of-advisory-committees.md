@@ -7,4 +7,5 @@
 
 ## History
 
-- The references to the Crown Bank Account replaced, as from 1 July 1989, references to the Consolidated Account pursuant to section 83(7) Public Finance Act 1989 (1989 No 44).
+- Section 66(1): amended, on 1 July 1989, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 66(2): amended, on 1 July 1989, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).

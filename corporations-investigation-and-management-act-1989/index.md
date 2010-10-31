@@ -9,7 +9,7 @@
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Application of Act](sections/0004-application-of-act.md)
 - [Section 5: General objects of Act](sections/0005-general-objects-of-act.md)
-- [Section 6: Meaning of **operating fraudulently or recklessly**](sections/0006-meaning-of-operating-fraudulently-or-recklessly.md)
+- [Section 6: Meaning of operating fraudulently or recklessly](sections/0006-meaning-of-operating-fraudulently-or-recklessly.md)
 - [Section 7: No obligation on Registrar to supervise](sections/0007-no-obligation-on-registrar-to-supervise.md)
 - [Section 8: Consultation with Reserve Bank](sections/0008-consultation-with-reserve-bank.md)
 
@@ -111,6 +111,7 @@
 - [Section 73: Repeal of Companies Special Investigations Act 1958](sections/0073-repeal-of-companies-special-investigations-act-1958.md)
 - [Section 74: Savings](sections/0074-savings.md)
 - [Section 75: Procedure for applying this Act to company to which Companies Special Investigations Act 1958 applies](sections/0075-procedure-for-applying-this-act-to-company-to-which-companies-special.md)
+- [Section 76: Act subject to application of Cape Town Convention and Aircraft Protocol](sections/0076-act-subject-to-application-of-cape-town-convention-and-aircraft-protoc.md)
 
 ### Schedules
 

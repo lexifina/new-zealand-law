@@ -1,12 +1,12 @@
 # Section 60: Advisory committees
 
-- **(1)** Where an Order in Council is made under section 38 of this Act, the Minister may, by notice in the *Gazette*, appoint an advisory committee in relation to the statutory management of any corporation to which the order relates.
+- **(1)** Where an Order in Council is made under section 38, the Minister may, by notice in the *Gazette*, appoint an advisory committee in relation to the statutory management of any corporation to which the order relates.
 
 - **(2)** The functions of any such advisory committee shall be—
 
-  - **(a)** To advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part of this Act:
+  - **(a)** to advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part of this Act:
 
-  - **(b)** To do all such other things as may be specified by the Minister from time to time by notice in the *Gazette*.
+  - **(b)** to do all such other things as may be specified by the Minister from time to time by notice in the *Gazette*.
 
 - **(3)** The members of an advisory committee shall be appointed for such period as may be specified in the notice of appointment.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (6) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
+- Section 60(6): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).

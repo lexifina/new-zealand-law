@@ -4,8 +4,8 @@
 
 - **(2)** Any person who, after a corporation is declared to be subject to statutory management, except with the consent of the statutory manager, transfers, or removes from New Zealand, any property or assets of the corporation, commits an offence and is liable on conviction on indictment,—
 
-  - **(a)** In the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $50,000:
+  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $50,000:
 
-  - **(b)** In the case of a corporation, to a fine not exceeding $250,000.
+  - **(b)** in the case of a corporation, to a fine not exceeding $250,000.
 
-- **(3)** Nothing in subsection (2) of this section shall prevent the issue of an injunction or the making of any order to prevent such property or assets being removed from New Zealand.
+- **(3)** Nothing in subsection (2) shall prevent the issue of an injunction or the making of any order to prevent such property or assets being removed from New Zealand.
