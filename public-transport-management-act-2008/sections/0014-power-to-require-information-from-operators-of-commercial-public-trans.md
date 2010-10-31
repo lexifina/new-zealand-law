@@ -30,7 +30,7 @@
 
   - **(c)** to the Agency, in accordance with section 22; or
 
-  - **(d)** in the case of the Auckland region, to the Auckland Regional Council, in accordance with section 22; or
+  - **(d)** in the case of Auckland, to the Auckland Council, in accordance with section 22; or
 
   - **(e)** subject to subsection (4), in response to a request made under the Local Government Official Information and Meetings Act 1987; or
 
@@ -49,3 +49,7 @@
   - **(b)** the person must, within 10 working days after receiving the notice, advise the regional council whether that person believes that the information should be withheld under section 7(2)(b) of that Act and give reasons for that belief; and
 
   - **(c)** the regional council may release the information after the expiry of the period specified in paragraph (b) if, having complied with its obligations under this subsection and having regard to the person's response (if any), the regional council cannot identify any reason that would permit it to refuse the request under that Act.
+
+## History
+
+- Section 14(3)(d): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

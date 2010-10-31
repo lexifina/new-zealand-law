@@ -22,4 +22,8 @@
 
 - **(5)** A regional council (or a territorial authority to which the responsibility is transferred under the Local Government Act 2002) may not delegate the responsibility for adopting, varying, or renewing a regional public transport plan to a committee or other subordinate decision-making body, or a member or an officer of the council (or territorial authority, as the case may be), or any other person.
 
-- **(6)** If a territorial authority (other than a territorial authority in the Auckland region) has joined a regional transport committee under section 105(11) of the Land Transport Management Act 2003, the plan applying in the region of the regional transport committee applies to the entire area of the territorial authority.
+- **(6)** If a territorial authority has joined a regional transport committee under section 105(11) of the Land Transport Management Act 2003, the plan applying in the region of the regional transport committee applies to the entire area of the territorial authority.
+
+## History
+
+- Section 9(6): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

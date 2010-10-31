@@ -24,15 +24,11 @@ For the purposes of this Act, unless the context otherwise requires,—
 
 **approved public organisation** has the same meaning as in section 5 of the Land Transport Management Act 2003
 
-**ARTA** has the same meaning as in section 5 of the Land Transport Management Act 2003
+**Auckland** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
-**Auckland region**—
+**Auckland Council** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
-- **(a)** means the Auckland region as defined in the Local Government (Auckland) Amendment Act 2004; and
-
-- **(b)** to avoid doubt, includes all the district of the Franklin District Council
-
-**Auckland Regional Council** has the same meaning as in section 5 of the Land Transport Management Act 2003
+**Auckland Transport** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
 **commercial public transport service**—
 
@@ -215,17 +211,13 @@ Operator Licensing 2007
 
 - **(a)** includes—
 
-  - **(i)** ARTA, in relation to the Auckland region; and
+  - **(i)** Auckland Transport, in relation to Auckland; and
 
   - **(ii)** any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under this Act; and
 
   - **(iii)** a unitary authority; but
 
-- **(b)** does not include—
-
-  - **(i)** the Auckland Regional Council; and
-
-  - **(ii)** the Waikato Regional Council in relation to that part of its region that is within the district of the Franklin District Council
+- **(b)** does not include the Auckland Council
 
 **regional transport committee** has the same meaning as in section 5 of the Land Transport Management Act 2003
 
@@ -284,3 +276,14 @@ Operator Licensing 2007
 **unitary authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
 **working day** has the same meaning as in section 5(1) of the Local Government Act 2002.
+
+## History
+
+- Section 4 *ARTA*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 *Auckland*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 *Auckland Council*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 *Auckland region*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 *Auckland Regional Council*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 *Auckland Transport*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 *regional council* paragraph (a)(i): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 4 *regional council* paragraph (b): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

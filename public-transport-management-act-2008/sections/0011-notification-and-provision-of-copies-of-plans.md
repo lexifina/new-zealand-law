@@ -24,7 +24,7 @@
 
       - **(E)** the relevant regional transport committee:
 
-      - **(F)** in the case of a plan, a variation, or transitional arrangements adopted by ARTA, the Auckland Regional Council; and
+      - **(F)** in the case of a plan, a variation, or transitional arrangements adopted by Auckland Transport, the Auckland Council; and
 
     - **(ii)** ensure that—
 
@@ -32,6 +32,12 @@
 
       - **(B)** a copy of the plan, variation, or transitional arrangements is made available on the regional council’s Internet site.
 
-- **(2)** A regional council (except ARTA) may publish any of a regional public transport plan, a regional land transport programme and a regional land transport strategy as a single document.
+- **(2)** A regional council (except Auckland Transport) may publish any of a regional public transport plan, a regional land transport programme and a regional land transport strategy as a single document.
 
-- **(3)** ARTA may publish a regional public transport plan and a regional land transport programme as a single document.
+- **(3)** Auckland Transport may publish a regional public transport plan and a regional land transport programme as a single document.
+
+## History
+
+- Section 11(1)(c)(i)(F): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 11(2): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 11(3): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

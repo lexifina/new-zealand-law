@@ -2,7 +2,7 @@
 
 - **(1)** When preparing a statement of proposal under section 83 of the Local Government Act 2002 to adopt a regional public transport plan, a regional council must consult—
 
-  - **(a)** the relevant regional transport committee (and, in the case of ARTA, the Auckland Regional Council); and
+  - **(a)** the relevant regional transport committee (or, in the case of Auckland Transport, the Auckland Council); and
 
   - **(b)** the Agency; and
 
@@ -52,7 +52,7 @@
 
   - **(c)** to the Agency, in accordance with section 22; or
 
-  - **(d)** in the case of the Auckland region, to the Auckland Regional Council, in accordance with section 22; or
+  - **(d)** in the case of Auckland, to the Auckland Council, in accordance with section 22; or
 
   - **(e)** subject to subsection (4), in response to a request made under the Local Government Official Information and Meetings Act 1987; or
 
@@ -74,12 +74,22 @@
 
 - **(5)** A regional council that is preparing a regional public transport plan may request any information from any territorial authority within its region that the regional council considers necessary to perform its functions under this Act in relation to that plan, and the territorial authority must promptly comply with that request.
 
-- **(6)** For the purposes of this section, Part 7 of the Local Government Official Information and Meetings Act 1987 applies to ARTA as if it were a local authority.
+- **(6)** For the purposes of this section, Part 7 of the Local Government Official Information and Meetings Act 1987 applies to Auckland Transport as if it were a local authority.
 
-- **(7)** Except in the Auckland region, a regional council may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with the relevant regional transport committee’s consultation on its regional land transport programme or regional land transport strategy under the Land Transport Management Act 2003.
+- **(7)** Except in Auckland, a regional council may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with the relevant regional transport committee’s consultation on its regional land transport programme or regional land transport strategy under the Land Transport Management Act 2003.
 
-- **(8)** In the Auckland region, ARTA may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with—
+- **(8)** In Auckland, Auckland Transport may carry out consultation on a proposal to adopt a regional public transport plan in conjunction with—
 
-  - **(a)** ARTA’s consultation on its regional land transport programme under the Land Transport Management Act 2003:
+  - **(a)** Auckland Transport's consultation on its regional land transport programme under the Land Transport Management Act 2003:
 
-  - **(b)** the Auckland Regional Council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+  - **(b)** the Auckland Council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+
+## History
+
+- Section 20(1)(a): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(3)(d): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(6): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(7): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(8): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(8)(a): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(8)(b): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

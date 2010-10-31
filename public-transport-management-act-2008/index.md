@@ -15,7 +15,7 @@
 
 ### Part 2: Regulation of public transport
 
-- [Section 6: Application of certain provisions of Local Government Act 2002 to ARTA](sections/0006-application-of-certain-provisions-of-local-government-act-2002-to-arta.md)
+- [Section 6: Application of certain provisions of Local Government Act 2002 to Auckland Transport](sections/0006-application-of-certain-provisions-of-local-government-act-2002-to-auck.md)
 
 #### Subpart 1: Regional public transport plan
 
@@ -125,7 +125,7 @@
 - [Section 65: Transitional provision for notifications received but not processed before commencement of Act](sections/0065-transitional-provision-for-notifications-received-but-not-processed-be.md)
 - [Section 66: Transitional provision for existing regional passenger transport plans](sections/0066-transitional-provision-for-existing-regional-passenger-transport-plans.md)
 - [Section 67: Transitional provisions for register of services](sections/0067-transitional-provisions-for-register-of-services.md)
-- [Section 68: Transitional provisions for regional councils and ARTA](sections/0068-transitional-provisions-for-regional-councils-and-arta.md)
+- [Section 68: Transitional provisions for regional councils and ARTA](sections/0068-transitional-provisions-for-regional-councils-and-arta.md) *(repealed)*
 
 ### Schedules
 
