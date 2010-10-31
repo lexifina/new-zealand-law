@@ -56,6 +56,8 @@ The Ministry of Pacific Island Affairs.
 
 The Ministry of Research, Science, and Technology.
 
+Ministry of Science and Innovation
+
 The Ministry of Transport.
 
 The Ministry of Women's Affairs.
@@ -79,6 +81,8 @@ The Ministry of Social Development.
 Statistics New Zealand.
 
 The Treasury.
+
+> Schedule 1 Part 1: amended, on 1 November 2010, by clause 3 of the Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010 (SR 2010/246).
 
 > Schedule 1 Part 1: amended, on 1 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—New Zealand Food Safety Authority) Order 2010 (SR 2010/92).
 
@@ -330,7 +334,7 @@ The Earthquake Commission
 
 The Electoral Commission
 
-Electricity Commission and every subsidiary of the Electricity Commission
+Electricity Authority
 
 The Electricity Corporation of New Zealand
 
@@ -533,6 +537,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
 > Schedule 1 Part 2: amended, on 30 July 2010, by clause 3 of the Ombudsmen Act (Schedule 1—Health Benefits Limited) Order 2010 (SR 2010/211).
 
@@ -1152,6 +1158,8 @@ Airport Authorities.
 
 Area Welfare Executive Committees established under section 7K of the Social Security Act 1964.
 
+Auckland Council
+
 Catchment Boards.
 
 Chatham Islands Council.
@@ -1206,8 +1214,6 @@ Transitional Fish and Game Councils.
 
 The Aotea Centre Board of Management.
 
-The Auckland Regional Authority.
-
 The Canterbury Museum Trust Board.
 
 The Christchurch Drainage Board.
@@ -1243,6 +1249,8 @@ The Waimakariri-Ashley Water Supply Board.
 The Wairarapa Cadet Training Farm Trust Board.
 
 The Wellington Regional Water Board.
+
+> Schedule 1 Part 3: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 > America's Cup Planning Authority: this item was omitted, as from 1 August 1990, by section 2(2) America's Cup (Planning) Act Repeal Act 1990 (1990 No 76).
 
