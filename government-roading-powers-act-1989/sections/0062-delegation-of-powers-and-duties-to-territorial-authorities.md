@@ -12,8 +12,11 @@
 
 - **(6)**
 
+- **(7)** In this section, **territorial authority** includes Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009).
+
 ## History
 
 - Section 62(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 62(2): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 62(4)–(6): repealed, on 29 July 1995, by section 9 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 62(7): added, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

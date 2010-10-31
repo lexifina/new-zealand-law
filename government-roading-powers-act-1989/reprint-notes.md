@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Government Roading Powers Act 1989.
-The eprint incorporates all the amendments to the Act as at 6 August 2010.
+The eprint incorporates all the amendments to the Act as at 1 November 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -26,5 +26,7 @@ For more information about eprints and officialisation, please *see* http://www.
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): sections 22–25
+
+Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
 Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
