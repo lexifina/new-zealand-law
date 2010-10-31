@@ -18,9 +18,9 @@
 
   Robert James Scarlett—
 
-  shall be deemed to have been validly appointed to be members of the Board on the 1st day of April 1971 by the new Ministry under subsection (2) of section 23 of that Act, and shall be deemed accordingly, under subsection (3) of section 23 of that Act, to be the first elective members of the Board.
+  shall be deemed to have been validly appointed to be members of the Board on 1 April 1971 by the new Ministry under subsection (2) of section 23 of that Act, and shall be deemed accordingly, under subsection (3) of section 23 of that Act, to be the first elective members of the Board.
 
-- **(2)** Notwithstanding subsection (1) of section 5 of this Act, the following persons, namely—
+- **(2)** Notwithstanding subsection (1) of section 5, the following persons, namely—
 
   - **(a)** Edward Keith Davies;
 
@@ -28,7 +28,7 @@
 
   - **(c)** Colin William Mercer—
 
-  shall be deemed to have been validly appointed to be members of the Board on the 1st day of April 1971 by the Minister of Agriculture and Fisheries under subsection (1) of section 4 of this Act on the nomination of the Manukau City Council, and shall hold and be deemed at all times since their appointments to have held office in accordance with and subject to section 6 of this Act.
+  shall be deemed to have been validly appointed to be members of the Board on 1 April 1971 by the Minister of Agriculture and Fisheries under subsection (1) of section 4 on the nomination of the Manukau City Council, and shall hold and be deemed at all times since their appointments to have held office in accordance with and subject to section 6.
 
 ## History
 
