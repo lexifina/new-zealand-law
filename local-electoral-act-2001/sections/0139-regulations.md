@@ -18,6 +18,8 @@
 
   - **(h)** prescribing standards, performance measures, procedures, and forms for the conduct of elections or polls, or any specified class of election or poll, or any specified election or poll, and regulating the conduct of those elections or polls:
 
+  - **(ha)** prescribing the amount for each elector for the purposes of section 111(1A)(a):
+
   - **(i)** regulating the conduct of electoral officers, deputy electoral officers, other electoral officials, scrutineers, candidates, voters, electors, and any other person, at elections or polls, or at any specified class of election or poll, or at any specified election or poll:
 
   - **(j)** prescribing forms required for the purposes of this Act or in connection with the enrolment of electors or in connection with any election or poll:
@@ -36,4 +38,5 @@
 
 ## History
 
+- Section 139(1)(ha): inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 139(1)(la): inserted, on 25 December 2002, by section 45 of the Local Electoral Amendment Act 2002 (2002 No 85).
