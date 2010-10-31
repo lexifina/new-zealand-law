@@ -16,7 +16,7 @@
 - [Section 7: Roads](sections/0007-roads.md)
 - [Section 8: Whenua rangatira](sections/0008-whenua-rangatira.md)
 
-### Part 2: Ngati Whatua O Orakei Maori Trust Board
+### Part 2: Ngati Whatua o Orakei Maori Trust Board
 
 - [Section 9: Ngati Whatua o Orakei Maori Trust Board](sections/0009-ngati-whatua-o-orakei-maori-trust-board.md)
 - [Section 10: Beneficiaries](sections/0010-beneficiaries.md)
@@ -30,7 +30,7 @@
 - [Section 18: Naming of whenua rangatira](sections/0018-naming-of-whenua-rangatira.md)
 - [Section 19: Power of Trust Board to negotiate outstanding claims](sections/0019-power-of-trust-board-to-negotiate-outstanding-claims.md)
 
-### Part 3: Ngati Whatua O Orakei Reserves Board
+### Part 3: Ngati Whatua o Orakei Reserves Board
 
 - [Section 20: Ngati Whatua o Orakei Reserves Board established](sections/0020-ngati-whatua-o-orakei-reserves-board-established.md)
 - [Section 21: Duties and powers of Reserves Board](sections/0021-duties-and-powers-of-reserves-board.md)
@@ -63,4 +63,4 @@
 
 - [Schedule 1: Papakainga](schedules/0001-papakainga.md)
 - [Schedule 2: Roads](schedules/0002-roads.md)
-- [Schedule 3: Whenua Rangatira](schedules/0003-whenua-rangatira.md)
+- [Schedule 3: Whenua rangatira](schedules/0003-whenua-rangatira.md)

@@ -4,8 +4,9 @@ The whenua rangatira, the hapu reservation, and, to the extent that it remains u
 
 - **(a)** not be rateable under the Local Government (Rating) Act 2002; and
 
-- **(b)** Be exempt from all other taxes and charges from time to time imposed by the Auckland City Council or the Auckland Regional Council.
+- **(b)** be exempt from all other taxes and charges from time to time imposed by the Auckland Council.
 
 ## History
 
-- Paragraph (a) was substituted, as from 1 July 2003, by section 137(1) Local Government (Rating) Act 2002 (2002 No 6). *See* section 137(2) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Section 34(a): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 34(b): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

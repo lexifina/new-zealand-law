@@ -6,8 +6,8 @@
 
 - **(3)** In relation to the whenua rangatira, the Reserves Board shall have, to the extent that they do not conflict with the provisions of this Act,—
 
-  - **(a)** The powers conferred by the Reserves Act 1977 on the administering body of a recreation reserve; and
+  - **(a)** the powers conferred by the Reserves Act 1977 on the administering body of a recreation reserve; and
 
-  - **(b)** The powers that, by regulations made from time to time under section 439(10) of the Maori Affairs Act 1953, are conferred on the trustees in whom a Maori reservation is for the time being vested and by whom it is administered.
+  - **(b)** the powers that, by regulations made from time to time under section 439(10) of the Maori Affairs Act 1953, are conferred on the trustees in whom a Maori reservation is for the time being vested and by whom it is administered.
 
 - **(4)** The Reserves Board shall have such additional and incidental powers as may from time to time be conferred on it by regulations made under this Act or by any other enactment.

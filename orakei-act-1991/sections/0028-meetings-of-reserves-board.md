@@ -1,16 +1,16 @@
 # Section 28: Meetings of Reserves Board
 
-- **(1)** The first meeting of the Reserves Board shall be held in the city of Auckland within 6 months from the date of commencement of this Act, at a time and place to be appointed by the Auckland City Council.
+- **(1)** The first meeting of the Reserves Board shall be held in the City of Auckland within 6 months from the date of commencement of this Act, at a time and place to be appointed by the Auckland City Council.
 
-- **(2)** Subject to subsections (1) and (3) of this section, every meeting of the Reserves Board shall be held at a time and place to be fixed by the Reserves Board.
+- **(2)** Subject to subsections (1) and (3), every meeting of the Reserves Board shall be held at a time and place to be fixed by the Reserves Board.
 
 - **(3)** The Reserves Board shall hold meetings at successive intervals of not more than 6 months.
 
 - **(4)** At all meetings of the Reserves Board a quorum shall consist of one half of the number of members, but no meeting of the Reserves Board shall be held or continue unless—
 
-  - **(a)** The presiding member or the deputy presiding member is present; and
+  - **(a)** the presiding member or the deputy presiding member is present; and
 
-  - **(b)** At least one member appointed by the Trust Board and one member appointed by the Auckland City Council are present.
+  - **(b)** at least 1 member appointed by the Trust Board and 1 member appointed by the Auckland Council are present.
 
 - **(5)** The presiding member shall chair all meetings of the Reserves Board at which he or she is present.
 
@@ -23,3 +23,7 @@
 - **(9)** The proceedings and resolutions of every meeting of the Reserves Board shall be recorded in a minute book to be kept for the purpose.
 
 - **(10)** Subject to the provisions of this Act and of any regulations made under this Act, the Reserves Board shall regulate its own procedure.
+
+## History
+
+- Section 28(4)(b): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
