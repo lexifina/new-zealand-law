@@ -36,7 +36,7 @@
 - [Section 24: Term of representatives](sections/0024-term-of-representatives.md)
 - [Section 25: Appointment of chairperson](sections/0025-appointment-of-chairperson.md)
 - [Section 26: Powers and obligations of constituent parties](sections/0026-powers-and-obligations-of-constituent-parties.md)
-- [Section 27: Powers and obligations of Auckland Regional Council](sections/0027-powers-and-obligations-of-auckland-regional-council.md)
+- [Section 27: Powers and obligations of Auckland Council](sections/0027-powers-and-obligations-of-auckland-council.md)
 - [Section 28: Appointment and functions of administering authority](sections/0028-appointment-and-functions-of-administering-authority.md)
 - [Section 29: Payment of tangata whenua](sections/0029-payment-of-tangata-whenua.md)
 - [Section 30: Liability of representatives](sections/0030-liability-of-representatives.md)
