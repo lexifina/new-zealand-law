@@ -4,4 +4,4 @@ Every person commits an offence, and is liable to imprisonment for a term not ex
 
 ## History
 
-- Section 16 was amended, as from 28 June 2006, by section 9 Litter Amendment Act 2006 (2006 No 24) by substituting the expression $7,500 for the expression $750.
+- Section 16: amended, on 28 June 2006, by section 9 of the Litter Amendment Act 2006 (2006 No 24).

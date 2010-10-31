@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 19A and 19B were inserted, as from 28 June 2006, by section 11 Litter Amendment Act 2006 (2006 No 24).
+- Section 19B: inserted, on 28 June 2006, by section 11 of the Litter Amendment Act 2006 (2006 No 24).

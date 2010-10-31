@@ -4,4 +4,4 @@ Keep New Zealand Beautiful Incorporated shall be the body primarily responsible 
 
 ## History
 
-- Section 4 was substituted, as from 17 December 1985, by section 2(1) Litter Amendment Act 1985 (1985 No 185).
+- Section 4: substituted, on 17 December 1985, by section 2(1) of the Litter Amendment Act 1985 (1985 No 185).
