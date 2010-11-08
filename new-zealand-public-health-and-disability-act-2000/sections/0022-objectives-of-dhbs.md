@@ -6,6 +6,8 @@
 
   - **(b)** to promote the integration of health services, especially primary and secondary health services:
 
+  - **(ba)** to seek the optimum arrangement for the most effective and efficient delivery of health services in order to meet local, regional, and national needs:
+
   - **(c)** to promote effective care or support for those in need of personal health services or disability support services:
 
   - **(d)** to promote the inclusion and participation in society and independence of people with disabilities:
@@ -28,5 +30,6 @@
 
 ## History
 
+- Section 22(1)(ba): inserted, on 9 November 2010, by section 8(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 22(1)(k): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 22(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

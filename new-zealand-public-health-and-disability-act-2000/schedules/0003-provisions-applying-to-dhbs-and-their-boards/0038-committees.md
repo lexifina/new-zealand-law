@@ -2,7 +2,7 @@
 
 - **(1)** A board of a DHB may—
 
-  - **(a)** establish 1 or more committees of the board for a particular purpose or purposes:
+  - **(a)** after first obtaining the Minister's approval establish 1 or more committees of the board for a particular purpose or purposes:
 
   - **(b)** appoint, as members of a committee of the board, or as the chairperson or deputy chairperson of any such committee, either members of the board, or other persons, or both:
 
@@ -27,3 +27,7 @@
 - **(7)** Nothing in this clause applies in respect of the community and public health advisory committee, or disability support advisory committee, or hospital advisory committee, of the board of any DHB.
 
 - **(8)** Clauses 38 and 39 of Schedule 4 apply to every committee established under this clause.
+
+## History
+
+- Schedule 3 clause 38(1)(a): amended, on 9 November 2010, by section 24(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

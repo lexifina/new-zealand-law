@@ -62,6 +62,8 @@
 
   **hospital advisory committee** means a committee established under section 36
 
+  **HQSC** means the Health Quality and Safety Commission established by section 59A(1)
+
   **inquiry board** has the meaning specified in section 72(1)
 
   **Maori**, in sections 29(4), 34, 35, and 36, and clause 38(2) of Schedule 3, means a person of the Maori race of New Zealand, and includes any descendant of such a person
@@ -112,7 +114,7 @@
 
   **publicly available**, in relation to a document, means that the document is promptly provided on request by any person on payment of a charge, if any, that is reasonable
 
-  **publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, and CHFA
+  **publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, CHFA, and HQSC
 
   **resident population**, in relation to a DHB, means the eligible people residing in the geographical area of the DHB (as specified in Schedule 1)
 
@@ -169,8 +171,9 @@
 - Section 6(1) *good employer*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *health practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) *health professional body*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 6(1) *HQSC*: inserted, on 9 November 2010, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 6(1) *publicly-owned health and disability organisation*: amended, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 6(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 5(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *RHMU*: repealed, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 6(1) *sitting day*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *spouse*: repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

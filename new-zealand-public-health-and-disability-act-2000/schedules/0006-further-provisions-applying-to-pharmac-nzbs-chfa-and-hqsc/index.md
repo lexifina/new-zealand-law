@@ -1,4 +1,4 @@
-# Schedule 6: Further provisions applying to Pharmac, NZBS, and CHFA
+# Schedule 6: Further provisions applying to Pharmac, NZBS, CHFA, and HQSC
 
 *Made under s 70*
 
@@ -92,4 +92,4 @@
 
 ## History
 
-- Schedule 6 heading: amended, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Schedule 6 heading: amended, on 9 November 2010, by section 26(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

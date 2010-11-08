@@ -1,6 +1,6 @@
 # Schedule 5: Provisions applying to mortality review committees
 
-*Made under s 18(5)*
+*Made under s 59E*
 
 ## Contents
 
@@ -23,3 +23,7 @@
 *Supplementary procedure*
 
 - [Clause 7: Supplementary procedure](0007-supplementary-procedure.md)
+
+## History
+
+- Schedule 5 heading: amended, on 9 November 2010, by section 25 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

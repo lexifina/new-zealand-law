@@ -39,6 +39,8 @@
 
 - **(7)** A statutory entity called the Crown Health Financing Agency (*CHFA*) is continued (Part 4—sections 57 to 59, and sections 61 to 69, and Schedule 6), and continues to have functions (including the management of certain public health and disability sector assets and liabilities) given to it under any enactment or by the Minister of Health.
 
+- **(7A)** A statutory entity called the Health Quality and Safety Commission (*HQSC*) is established (Part 4—sections 59A to 59E, 60, 61, 66, 67, and 69 and Schedule 6), and has functions that relate to the improvement of the quality and safety of health and disability support services.
+
 - **(8)** Inquiry boards may be appointed by the Minister of Health to conduct an inquiry into, and report to the Minister on, matters like the funding or provision of health services or disability support services, or the management of any publicly-owned health and disability organisation (Part 5—sections 72 to 86).
 
 - **(9)** The Health Funding Authority (*HFA*) is dissolved, and its functions, employees, and assets and liabilities transferred to the Crown, acting through the Ministry of Health (Part 7).
@@ -54,3 +56,4 @@
 - Section 5(6): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(7): amended, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 5(7): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(7A): inserted, on 9 November 2010, by section 4(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

@@ -6,6 +6,8 @@
 
   - **(b)** to actively investigate, facilitate, sponsor, and develop co-operative and collaborative arrangements with persons in the health and disability sector or in any other sector to improve, promote, and protect the health of people, and to promote the inclusion and participation in society and independence of people with disabilities:
 
+  - **(ba)** to collaborate with relevant organisations to plan and co-ordinate at local, regional, and national levels for the most effective and efficient delivery of health services:
+
   - **(c)** to issue relevant information to the resident population, persons in the health and disability sector, and persons in any other sector working to improve, promote, and protect the health of people for the purposes of paragraphs (a) and (b):
 
   - **(d)** to establish and maintain processes to enable Maori to participate in, and contribute to, strategies for Maori health improvement:
@@ -42,7 +44,11 @@
 
 - **(7)** In performing any of its functions in relation to the supply of pharmaceuticals, a DHB must not act inconsistently with the pharmaceutical schedule.
 
+- **(8)** In subsection (1)(ba), **relevant organisations** means 1 or more organisations that a DHB considers relevant to the provision of health services at a local, regional, or national level (for example, a DHB, the Ministry of Health, or an organisation that provides services under a service agreement).
+
 ## History
 
+- Section 23(1)(ba): inserted, on 9 November 2010, by section 9(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 23(1)(j): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(1)(l): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23(8): added, on 9 November 2010, by section 9(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

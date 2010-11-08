@@ -78,6 +78,8 @@
 
 > Heading: substituted, on 17 May 2005, by section 3 of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
+> Heading: inserted, on 9 November 2010, by section 17 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
 
 *Pharmaceutical Management Agency*
 
@@ -102,6 +104,14 @@
 - [Section 58: Functions of CHFA](sections/0058-functions-of-chfa.md)
 - [Section 59: Membership of board](sections/0059-membership-of-board.md)
 
+*Health Quality and Safety Commission*
+
+- [Section 59A: Health Quality and Safety Commission](sections/0059a-health-quality-and-safety-commission.md)
+- [Section 59B: Objectives of HQSC](sections/0059b-objectives-of-hqsc.md)
+- [Section 59C: Functions of HQSC](sections/0059c-functions-of-hqsc.md)
+- [Section 59D: Membership of board](sections/0059d-membership-of-board.md)
+- [Section 59E: HQSC may appoint mortality review committees](sections/0059e-hqsc-may-appoint-mortality-review-committees.md)
+
 *Other provisions*
 
 - [Section 60: Interpretation](sections/0060-interpretation.md)
@@ -110,7 +120,7 @@
 - [Section 63: Shares in bodies corporate or interests in associations](sections/0063-shares-in-bodies-corporate-or-interests-in-associations.md) *(repealed)*
 - [Section 64: Annual plans](sections/0064-annual-plans.md) *(repealed)*
 - [Section 65: Restrictions on directions by Minister](sections/0065-restrictions-on-directions-by-minister.md)
-- [Section 66: Pharmac, NZBS, and CHFA to operate in financially responsible manner](sections/0066-pharmac-nzbs-and-chfa-to-operate-in-financially-responsible-manner.md)
+- [Section 66: Pharmac, NZBS, CHFA to operate in financially responsible manner](sections/0066-pharmac-nzbs-chfa-to-operate-in-financially-responsible-manner.md)
 - [Section 67: Accountability documents under Crown Entities Act 2004](sections/0067-accountability-documents-under-crown-entities-act-2004.md)
 - [Section 68: Auditor](sections/0068-auditor.md) *(repealed)*
 - [Section 69: Provision of information](sections/0069-provision-of-information.md)
@@ -203,7 +213,7 @@
 - [Schedule 3: Provisions applying to DHBs and their boards](schedules/0003-provisions-applying-to-dhbs-and-their-boards/index.md)
 - [Schedule 4: Provisions applying to community and public health advisory committees, disability support advisory committees, and hospital advisory committees](schedules/0004-provisions-applying-to-community-and-public-health-advisory-committees/index.md)
 - [Schedule 5: Provisions applying to mortality review committees](schedules/0005-provisions-applying-to-mortality-review-committees/index.md)
-- [Schedule 6: Further provisions applying to Pharmac, NZBS, and CHFA](schedules/0006-further-provisions-applying-to-pharmac-nzbs-and-chfa/index.md)
+- [Schedule 6: Further provisions applying to Pharmac, NZBS, CHFA, and HQSC](schedules/0006-further-provisions-applying-to-pharmac-nzbs-chfa-and-hqsc/index.md)
 - [Schedule 7: Vesting of assets and liabilities of hospital and health services in DHBs](schedules/0007-vesting-of-assets-and-liabilities-of-hospital-and-health-services-in-d.md)
 - [Schedule 8: Consequential revocations of instruments](schedules/0008-consequential-revocations-of-instruments.md)
 - [Schedule 9: Consequential amendments to Acts](schedules/0009-consequential-amendments-to-acts.md)
