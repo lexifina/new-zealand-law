@@ -18,6 +18,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Earthquake Commission |  |  |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |  |  |
 | Foundation for Research, Science, and Technology |  |  |  |  |  |  |  |
+| Health Quality and Safety Commission |  |  |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |  |  |
 | Health Sponsorship Council |  |  |  |  |  |  |  |
 | Housing New Zealand Corporation |  |  |  |  |  |  |  |
@@ -40,6 +41,8 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 > Schedule 1 Part 1 Crown Health Financing Agency: inserted, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 
 > Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
+
+> Schedule 1 Part 1 Health Quality and Safety Commission: inserted, on 9 November 2010, by section 28 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 > Schedule 1 Part 1 Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
