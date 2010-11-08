@@ -360,6 +360,8 @@ The Health and Disability Commissioner
 
 Health Benefits Limited
 
+Health Quality and Safety Commission
+
 Health Research Council of New Zealand
 
 The Health Sponsorship Council
@@ -537,6 +539,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 9 November 2010, by section 30 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 > Schedule 1 Part 2: amended, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
