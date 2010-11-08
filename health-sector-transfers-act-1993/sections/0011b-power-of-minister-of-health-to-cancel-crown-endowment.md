@@ -8,7 +8,7 @@
 
   - **(b)** subject to clause 43 of Schedule 3 of the New Zealand Public Health and Disability Act 2000, may be sold, exchanged, mortgaged, charged, or otherwise dealt with by the DHB free from the terms of the Crown endowment.
 
-- **(3)** The Attorney-General may declare any land vested in a DHB to be Crown endowment land for the purposes of subsection (1) even if either or both of the following applies:
+- **(3)** The Attorney-General may declare any land vested in a DHB to be Crown endowment land for the purposes of subsection (1) even if either or both of the following applies:
 
   - **(a)** the purpose of the Crown endowment can no longer be attained or ascertained:
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 11A to 11H were inserted, as from 1 January 2001, by section 10 Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11B: inserted, on 1 January 2001, by section 10 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).

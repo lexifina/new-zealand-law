@@ -1,5 +1,5 @@
 # Health Sector (Transfers) Act 1993: long title
 
-An Act to enact provisions that are consequential upon the enactment of the Health and Disability Services Act 1993
+Title
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+> Title: repealed, on 1 January 2001, by section 3 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).

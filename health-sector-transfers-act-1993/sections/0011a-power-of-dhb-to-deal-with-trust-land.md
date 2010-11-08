@@ -1,6 +1,6 @@
 # Section 11A: Power of DHB to deal with trust land
 
-- **(1)** Subject to subsections (2) to (6) and to clause 43 of Schedule 3 of the New Zealand Public Health and Disability Act 2000, the powers of a DHB to sell, exchange, mortgage, or charge land may be exercised by that DHB in respect of land held in trust for any purpose, despite the terms of that trust.
+- **(1)** Subject to subsections (2) to (6) and to clause 43 of Schedule 3 of the New Zealand Public Health and Disability Act 2000, the powers of a DHB to sell, exchange, mortgage, or charge land may be exercised by that DHB in respect of land held in trust for any purpose, despite the terms of that trust.
 
 - **(2)** The proceeds of any sale effected pursuant to subsection (1), and the land or money obtained by any exchange effected pursuant to subsection (1), are to be subject, so far as may be practicable, to the same trusts as the land so disposed of, or to any similar trusts that the Attorney-General may approve.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 11A to 11H were inserted, as from 1 January 2001, by section 10 Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11A: inserted, on 1 January 2001, by section 10 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).

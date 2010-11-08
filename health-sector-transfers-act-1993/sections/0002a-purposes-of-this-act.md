@@ -14,4 +14,4 @@ The purposes of this Act are as follows:
 
 ## History
 
-- Section 2A was inserted, as from 1 January 2001, by section 6 Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2A: inserted, on 1 January 2001, by section 6 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).

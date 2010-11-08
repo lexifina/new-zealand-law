@@ -6,7 +6,7 @@
 
 - **(3)** Every health sector reserve may be transferred under this Act to any transferee, whether or not the transferee is in the health and disability sector.
 
-- **(4)** Every transferee to whom a health sector reserve is transferred under this Act is an administering body under the Reserves Act 1977 in respect of that reserve, except that neither section 25(3) of that Act nor Part 4 of that Act applies to the transferee or to the reserve.
+- **(4)** Every transferee to whom a health sector reserve is transferred under this Act is an administering body under the Reserves Act 1977 in respect of that reserve, except that neither section 25(3) of that Act nor Part 4 of that Act applies to the transferee or to the reserve.
 
 - **(5)** A transferee outside the health and disability sector to whom a health sector reserve is transferred under this Act must, as soon as practicable, promote either of the following:
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Sections 11A to 11H were inserted, as from 1 January 2001, by section 10 Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11E: inserted, on 1 January 2001, by section 10 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).

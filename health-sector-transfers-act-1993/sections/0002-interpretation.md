@@ -2,25 +2,27 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Agreement** includes a deed, a contract, an agreement, an arrangement, and an understanding, whether oral or written, express or implied, and whether or not enforceable at law; and, without limitation, includes a contract of service and a deed, contract, agreement, or arrangement creating or evidencing a trust
+  **agreement** includes a deed, a contract, an agreement, an arrangement, and an understanding, whether oral or written, express or implied, and whether or not enforceable at law; and, without limitation, includes a contract of service and a deed, contract, agreement, or arrangement creating or evidencing a trust
 
-  **Area health board** means an area health board established under section 6 of the Area Health Boards Act 1983
+  **area health board** means an area health board established under section 6 of the Area Health Boards Act 1983
 
-  **Assets** means any real or personal property of any kind, whether or not subject to rights; and, without limitation, includes—
+  **assets** means any real or personal property of any kind, whether or not subject to rights; and, without limitation, includes—
 
-  - **(a)** Any estate or interest in any land, including all rights of occupation of land or buildings:
+  - **(a)** any estate or interest in any land, including all rights of occupation of land or buildings:
 
-  - **(b)** All buildings, vehicles, plant, equipment, and machinery, and any rights therein:
+  - **(b)** all buildings, vehicles, plant, equipment, and machinery, and any rights therein:
 
-  - **(c)** All securities within the meaning of the Securities Act 1978:
+  - **(c)** all securities within the meaning of the Securities Act 1978:
 
-  - **(d)** All rights of any kind, including rights under Acts and agreements, and all applications, objections, submissions, and appeals in respect of such rights:
+  - **(d)** all rights of any kind, including rights under Acts and agreements, and all applications, objections, submissions, and appeals in respect of such rights:
 
-  - **(e)** All patents, trade marks, designs, copyright, plant variety rights, and other intellectual property rights of any kind whether enforceable by Act or rule of law:
+  - **(e)** all patents, trade marks, designs, copyright, plant variety rights, and other intellectual property rights of any kind whether enforceable by Act or rule of law:
 
-  - **(f)** Goodwill, and any business undertaking:
+  - **(f)** goodwill, and any business undertaking:
 
-  - **(g)** Interests of any kind in any of the foregoing:
+  - **(g)** interests of any kind in any of the foregoing
+
+  **CHFA** means the Crown Health Financing Agency continued by section 57 of the New Zealand Public Health and Disability Act 2000
 
   **Crown endowment** means, in relation to land held by a DHB, a trust settled by the Crown or by or pursuant to any Act, Provincial Ordinance, grant, or Order in Council in respect of that land, whether before or after it came to be held by the DHB, being a trust—
 
@@ -36,9 +38,7 @@
 
   - **(d)** for the purposes of any health services or disability support services or both; or
 
-  - **(e)** for any or all of the purposes described in paragraphs (a) to (d)
-
-> Crown endowment: this definition was inserted, as from 1 January 2001, by section 5(2) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+  - **(e)** for any or all of the purposes described in paragraphs (a) to (d)
 
   **Crown endowment land** means, in relation to a DHB, land that—
 
@@ -58,79 +58,51 @@
 
   - **(f)** is not, except for being held as a Crown endowment, land in respect of which special provision is made by any Act or Provincial Ordinance
 
-> Crown endowment land: this definition was inserted, as from 1 January 2001, by section 5(2) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
-
   **Crown entity** has the same meaning as in section 2(1) of the Public Finance Act 1989
 
-> Crown entity: this definition was inserted, as from 1 January 2001, by section 5(2) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
-
-  **CHFA** means the Crown Health Financing Agency continued by section 57 of the New Zealand Public Health and Disability Act 2000
-
-> CHFA: this definition was inserted, as from 17 May 2005, by section 5(2) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-
-  **Employee** has the same meaning as in section 6 of the Employment Relations Act 2000.
-
-> Employee: this definition was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
+  **employee** has the same meaning as in section 6 of the Employment Relations Act 2000
 
   **Health Benefits Limited** means the company incorporated under the Companies Act 1993 with the name Health Benefits Limited
 
-> Health Benefits Limited: this definition was inserted, as from 1 January 2001, by section 5(2) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+  **hospital board** means a hospital board constituted by section 25 of the Hospitals Act 1957
 
-  **Hospital board** means a hospital board constituted by section 25 of the Hospitals Act 1957
+  **HQSC** means the Health Quality and Safety Commission established under section 59A of the New Zealand Public Health and Disability Act 2000
 
-  **Liabilities** includes—
+  **liabilities** includes—
 
-  - **(a)** Liabilities and obligations under any Act or agreement; and
+  - **(a)** liabilities and obligations under any Act or agreement; and
 
-  - **(b)** Debt securities within the meaning of the Securities Act 1978; and
+  - **(b)** debt securities within the meaning of the Securities Act 1978; and
 
-  - **(c)** Contingent liabilities; and
+  - **(c)** contingent liabilities; and
 
-  - **(d)** Interests of any kind in any of the foregoing:
+  - **(d)** interests of any kind in any of the foregoing
 
   **predecessor in title**, in relation to a DHB, means any of its predecessors in title that was an area health board or a hospital board or a Crown health enterprise or a hospital and health service or a similar body established under an enactment relating to the management of public hospitals and charitable institutions
 
-> predecessor in title: this definition was inserted, as from 1 January 2001, by section 5(2) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+  **publicly-owned health and disability organisation** means any DHB, the CHFA, the NZBS, Pharmac, and HQSC
 
-  **publicly-owned health and disability organisation** means any DHB, the CHFA, the NZBS, and Pharmac
+  **rights** includes powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
 
-> publicly-owned health and disability organisation: this definition was inserted, as from 1 January 2001, by section 5(2) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+  **transfer** includes—
 
-> publicly-owned health and disability organisation: this definition was amended, as from 17 May 2005, by section 5(2) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63) by substituting the expression CHFA for the expression RHMU.
+  - **(a)** assign and convey; and
 
-  **Residual Health Management Unit**
+  - **(b)** confer estates in fee simple of land held by the Crown, whether in allodium or otherwise; and
 
-> Residual Health Management Unit: this definition was repealed, as from 1 January 2001, by section 5(1) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+  - **(c)** grant rights in respect of any assets or liabilities; and
 
-  **RHMU**
+  - **(d)** in the case of a liability, the assumption thereof by a transferee; and
 
-> RHMU: this definition was inserted, as from 1 January 2001, by section 5(1) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+  - **(e)** in all provisions of this Act other than section 4, vest under section 5; and
 
-> RHMU: this definition was repealed, as from 17 May 2005, by section 5(2) New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
-
-  **Rights** includes powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
-
-  **Transfer** includes—
-
-  - **(a)** Assign and convey; and
-
-  - **(b)** Confer estates in fee simple of land held by the Crown, whether in allodium or otherwise; and
-
-  - **(c)** Grant rights in respect of any assets or liabilities; and
-
-  - **(d)** In the case of a liability, the assumption thereof by a transferee; and
-
-  - **(e)** In all provisions of this Act other than section 4, vest under section 5 of this Act; and
-
-  - **(f)** Vest under clause 10 of Schedule 1 to, this Act;—
+  - **(f)** vest under clause 10 of Schedule 1;—
 
   and the word **transferred** has a corresponding meaning
 
-> Transfer: paragraph (f) of this definition was amended, as from 1 January 2001, by section 5(3) Health Sector (Transfers) Amendment Act 2000 (2000 No 92) by omitting the expression section 22 of, or.
+  **transfer date** means, in relation to an agreement entered into under section 4 or a proposal approved under section 5, the date specified in the agreement or proposal as the date upon which the transfer of assets or liabilities, or both, referred to in the agreement or proposal takes effect (whether or not all formalities required to complete the transfer are completed by that date)
 
-  **Transfer date** means, in relation to an agreement entered into under section 4 of this Act or a proposal approved under section 5 of this Act, the date specified in the agreement or proposal as the date upon which the transfer of assets or liabilities, or both, referred to in the agreement or proposal takes effect (whether or not all formalities required to complete the transfer are completed by that date)
-
-  **transferee** means any of the following
+  **transferee** means any of the following:
 
   - **(a)** the Crown (whether or not acting through a Government department):
 
@@ -140,13 +112,7 @@
 
   - **(d)** a person declared under subsection (6) to be a transferee for the purposes of this Act
 
-> Transferee: this definition was amended, as from 22 January 1996, by section 3(3) Health and Disability Services Amendment Act 1995 (1995 No 84) by omitting the words the Public health Commission. *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-
-> Transferee: this definition was amended, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74) by substituting the words the Health Funding Authority, a hospital and health service for the words a regional health authority, a Crown health enterprise.
-
-> transferee: this definition was substituted, as from 1 January 2001, by section 5(1) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
-
-  **transferor** means any of the following
+  **transferor** means any of the following:
 
   - **(a)** the Crown (whether or not acting through a Government department):
 
@@ -156,23 +122,17 @@
 
   - **(d)** Health Benefits Limited:
 
-  - **(e)** in relation to any assets or liabilities that are transferred for a second or subsequent time, includes the transferee to whom those assets or liabilities have previously been transferred:
+  - **(e)** in relation to any assets or liabilities that are transferred for a second or subsequent time, includes the transferee to whom those assets or liabilities have previously been transferred
 
-> Transferor: this definition was amended, as from 22 January 1996, by section 3(3) Health and Disability Services Amendment Act 1995 (1995 No 84) by omitting the words the Public health Commission.
-
-> Transferor: this definition was further amended, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74) by substituting the words the Health Funding Authority, a hospital and health service for the words a regional health authority, a Crown health enterprise.
-
-> transferor: this definition was substituted, as from 1 January 2001, by section 5(1) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
-
-  **Transferring Ministers** means the Minister of Finance and the Minister of Health.
+  **transferring Ministers** means the Minister of Finance and the Minister of Health.
 
 - **(2)** Unless the context otherwise requires, terms defined in section 6(1) of the New Zealand Public Health and Disability Act 2000 have the same meanings in this Act.
 
 - **(3)** Unless the context otherwise requires, in this Act,—
 
-  - **(a)** A reference to **transfer** or **authorise** includes entering into an agreement to transfer or authorise, as the case may be; and
+  - **(a)** a reference to **transfer** or **authorise** includes entering into an agreement to transfer or authorise, as the case may be; and
 
-  - **(b)** A reference to any agreement or proposal includes any amendments to that agreement or proposal.
+  - **(b)** a reference to any agreement or proposal includes any amendments to that agreement or proposal.
 
 - **(4)** Unless a written agreement entered into by the Crown states that any restriction, prohibition, or other provision is to apply despite the provisions of this subsection, this Act shall have effect, and assets and liabilities may be transferred under this Act, notwithstanding any restriction, prohibition, or other provision contained in any Act, rule of law, or agreement that would otherwise apply.
 
@@ -182,5 +142,20 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 1 January 2001, by section 5(4) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
-- Subsection (6) was inserted, as from 1 January 2001, by section 5(5) Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *CHFA*: inserted, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 2(1) *Crown endowment*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *Crown endowment land*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *Crown entity*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *employee*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) *Health Benefits Limited*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *HQSC*: inserted, on 9 November 2010, by section 29(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 2(1) *predecessor in title*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *publicly-owned health and disability organisation*: inserted, on 1 January 2001, by section 5(2) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *publicly-owned health and disability organisation*: amended, on 9 November 2010, by section 29(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 2(1) *publicly-owned health and disability organisation*: amended, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 2(1) *RHMU*: repealed, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+- Section 2(1) *transfer* paragraph (f): amended, on 1 January 2001, by section 5(3) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *transferee*: substituted, on 1 January 2001, by section 5(1) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) *transferor*: substituted, on 1 January 2001, by section 5(1) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(2): substituted, on 1 January 2001, by section 5(4) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(6): added, on 1 January 2001, by section 5(5) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).

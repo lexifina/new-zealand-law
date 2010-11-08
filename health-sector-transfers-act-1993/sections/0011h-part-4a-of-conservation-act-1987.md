@@ -34,4 +34,4 @@
 
 ## History
 
-- Sections 11A to 11H were inserted, as from 1 January 2001, by section 10 Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 11H: inserted, on 1 January 2001, by section 10 of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
