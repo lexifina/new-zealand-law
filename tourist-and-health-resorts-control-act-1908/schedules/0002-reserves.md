@@ -10,7 +10,9 @@
 | Pukeroa Domain, Rotorua. |  |
 | Kuirua Domain, Rotorua. | Aorangi Domain. |
 | Medical Officer's Reserve, Rotorua. | Te Ana Domain. |
-| Whakarewarewa Thermal Springs Reserve. |  |
+|  |  |
+
+> Schedule 2: amended, on 18 November 2010, by section 108(3) of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 
 > The words Piha Domain were omitted by section 13(10) Reserves and Other Lands Disposal and Public Bodies Empowering Act 1916.
 
