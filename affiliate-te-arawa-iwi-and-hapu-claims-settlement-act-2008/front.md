@@ -33,4 +33,4 @@ In the twentieth century, land was taken for internal communications, electricit
 Compensation was generally paid for the taking of lands.
 However, some Affiliate lands were used for roading purposes without compensation.
 Over time, through purchases and public works takings, the Affiliate lost ownership of some important geothermal lands and wahi tapu.
-The loss of these lands has impeded the ability of the Affiliate to exercise control over its taonga and wahi tapu and maintain and foster spiritual connections with those ancestral lands:
+The loss of these lands has impeded the ability of the Affiliate to exercise control over its taonga and wahi tapu and maintain and foster spiritual connections with those ancestral lands.

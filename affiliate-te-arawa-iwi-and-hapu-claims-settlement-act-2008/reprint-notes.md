@@ -17,9 +17,10 @@
 ### 1: General
 
 This is a reprint of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008.
-The reprint incorporates all the amendments to the Act as at 4 June 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 18 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
+For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2: Status of reprints
 
@@ -78,5 +79,7 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2010
 
 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act Commencement Order 2009
