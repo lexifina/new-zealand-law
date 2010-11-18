@@ -43,5 +43,5 @@ Part *Gazette* 1904 page 2119.
 
 ### Whakarewarewa Thermal Springs Reserve
 
-43.4200 hectares, more or less, being Section 1 SO 390094.
+43.4200 hectares, more or less, being Section 1 SO 390094.
 Part *Gazette* 1904 page 2119.
