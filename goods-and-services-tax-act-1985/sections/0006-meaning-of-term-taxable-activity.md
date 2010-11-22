@@ -20,7 +20,7 @@
 
   - **(c)** any engagement, occupation, or employment—
 
-    - **(i)** pursuant to the Civil List Act 1979:
+    - **(i)** pursuant to the Civil List Act 1979 or the Governor-General Act 2010:
 
     - **(ii)** as a Judge, Solicitor-General, Controller and Auditor-General, or Ombudsman:
 
@@ -36,4 +36,5 @@
 - Section 6(2): substituted, by section 87(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 6(3)(a): amended, on 3 December 1985, by section 5(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 6(3)(aa) and (c)(iia): inserted, on 3 December 1985, by section 5 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 6(3)(c)(i): amended, on 23 November 2010, by section 21(2) of the Governor-General Act 2010 (2010 No 122).
 - Section 6(3)(c)(iia): inserted, on 3 December 1985, by section 5 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
