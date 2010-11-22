@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 1 November 2010.
+The eprint incorporates all the amendments to the Act as at 23 November 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -24,6 +24,8 @@ This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Governor-General Act 2010 (2010 No 122): sections 22–25
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 5–11, 14, 15, 17–67, 69–87, 89–93, 95, 97–113, 115, 116, 117(2), (4)-(15), (18)-(26), (28), (29), (31), (33)-(35), 118–124
 

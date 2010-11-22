@@ -26,7 +26,7 @@
 
   - **(c)** is not present in New Zealand on more than 365 days in any 2-year period that starts on or after 28 May 2002; and
 
-  - **(d)** is not in New Zealand unlawfully under the Immigration Act 1987
+  - **(d)** is not in New Zealand unlawfully under the Immigration Act 2007
 
   **pleasure craft** is defined in section 2 of the Maritime Transport Act 1994.
 

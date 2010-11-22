@@ -1511,7 +1511,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **employment** has a meaning corresponding to the meaning of**employee** , and—
 
-- **(a)** includes the activities performed by a member of Parliament or a judicial officer that give rise to an entitlement to receive a PAYE income payment for the activities:
+- **(a)** includes the activities performed by the Governor-General, a member of Parliament, or a judicial officer that give rise to an entitlement to receive a PAYE income payment for the activities:
 
 - **(b)** is defined in section ME 2(1) (Meaning of employment for this subpart) for the purposes of subpart ME (Minimum family tax credit) and the definition of **full-time earner**
 
@@ -6109,6 +6109,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *employer sponsored group policy*: inserted, on 1 July 2010, by section 557(56) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer's superannuation cash contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer's superannuation contribution*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *employment*: amended, on 23 November 2010, by section 25 of the Governor-General Act 2010 (2010 No 122).
 - Section YA 1 *employment* paragraph (b): amended, on 1 April 2008, by section 550(13) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *entering partner*: inserted, on 1 April 2008, by section 23(5) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *equity instrument*: inserted, on 1 April 2008, by section 550(14) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

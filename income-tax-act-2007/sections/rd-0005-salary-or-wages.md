@@ -42,13 +42,17 @@
 
 - **(4)** A periodic payment of a pension, allowance, or annuity made to a person or their spouse, civil union partner, de facto partner, child, or dependant in connection with the past employment of the person is included in their salary or wages.
 
-### Payments to members of Parliament and judicial officers
+### Payments to Governor-General, members of Parliament, and judicial officers
 
 - **(5)** The following payments made under a determination of the Remuneration Authority are included in salary or wages
+
+  - **(aa)** salary made to the Governor-General:
 
   - **(a)** salary or allowances made to a member of Parliament:
 
   - **(b)** salary and principal allowances made to a judicial officer.
+
+- **(5B)** A payment to a person made under section 7 of the Governor-General Act 2010 is included in the salary and wages of that person.
 
 ### Certain benefits and grants
 
@@ -86,6 +90,9 @@
 - Section RD 5(1)(c)(v): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(1)(c)(vi): amended, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section RD 5(1)(d): added, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section RD 5(5) heading: amended, on 23 November 2010, by section 24(1) of the Governor-General Act 2010 (2010 No 122).
+- Section RD 5(5)(aa): inserted, on 23 November 2010, by section 24(2) of the Governor-General Act 2010 (2010 No 122).
+- Section RD 5(5B): inserted, on 23 November 2010, by section 24(3) of the Governor-General Act 2010 (2010 No 122).
 - Section RD 5(6)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(6)(b): substituted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 5(6)(bb): inserted, on 5 January 2010, by section 102 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

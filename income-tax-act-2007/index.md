@@ -548,7 +548,7 @@
 
 *Employee or contractor income*
 
-- [Section CW 16: Income of Governor-General](sections/cw-0016-income-of-governor-general.md)
+- [Section CW 16: Allowance of Governor-General and other benefits and privileges](sections/cw-0016-allowance-of-governor-general-and-other-benefits-and-privileges.md)
 - [Section CW 17: Expenditure on account, and reimbursement, of employees](sections/cw-0017-expenditure-on-account-and-reimbursement-of-employees.md)
 - [Section CW 17B: Relocation payments](sections/cw-0017b-relocation-payments.md)
 - [Section CW 17C: Payments for overtime meals and certain other allowances](sections/cw-0017c-payments-for-overtime-meals-and-certain-other-allowances.md)
