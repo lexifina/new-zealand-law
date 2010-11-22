@@ -12,7 +12,7 @@
 
     - **(ii)** any funding entitlements for parliamentary purposes to be provided under that Act:
 
-    - **(iii)** any matters referred to in section 25 of this Act.
+    - **(iii)** any matters referred to in section 25.
 
 - **(2)** Material incorporated into the determination by reference under subsection (1)(c) (as it existed on the date of the inclusion but with any additions or variations (if any) as are specified in the determination) forms part of the determination for all purposes.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Sections 20A and 20B were inserted, as from 1 April 2003, by section 4(1) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54). *See* sections 5 to 7 of that Act as to a review of services in respect of members of Parliament, a review of services in respect of the Executive, and a related transitional provision.
+- Section 20B: inserted, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

@@ -16,16 +16,16 @@
 
 - **(6)** A determination under this section may be made jointly by the Speaker and the Minister, or may be a separate determination made by one of those persons for services for which that person has jurisdiction.
 
-- **(7)** Travel, accommodation, attendance, and communications services, in this section, include—
+- **(7)** **Travel, accommodation, attendance, and communications services**, in this section, include—
 
   - **(a)** the payment of money or allowances for those things; and
 
   - **(b)** provision for any member of the family (as referred to in section 25(1)(f)) of a member of Parliament for those things; and
 
-  - **(c)** any other means of meeting the travel, accommodation, attendance,and communications needs or obligations of members of Parliament.
+  - **(c)** any other means of meeting the travel, accommodation, attendance, and communications needs or obligations of members of Parliament.
 
 - **(8)** A determination under this section is deemed to be a regulation for the purposes of the Acts and Regulations Publication Act 1989 but not for the purposes of the Regulations (Disallowance) Act 1989.
 
 ## History
 
-- Sections 20A and 20B were inserted, as from 1 April 2003, by section 4(1) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54). *See* sections 5 to 7 of that Act as to a review of services in respect of members of Parliament, a review of services in respect of the Executive, and a related transitional provision.
+- Section 20A: inserted, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

@@ -8,23 +8,29 @@
 - [Section 2: Grants for civil purposes](sections/0002-grants-for-civil-purposes.md)
 - [Section 2A: Meaning of partner](sections/0002a-meaning-of-partner.md)
 
-### Part 1: Governor-general
+### Part 1: Governor-General
 
-- [Section 3: Salary and allowance of Governor-General](sections/0003-salary-and-allowance-of-governor-general.md)
-- [Section 4: Annuity for former Governor-General and spouse or partner of former Governor-General](sections/0004-annuity-for-former-governor-general-and-spouse-or-partner-of-former-go.md)
-- [Section 5: Compensation for lost or adversely affected superannuation rights](sections/0005-compensation-for-lost-or-adversely-affected-superannuation-rights.md)
-- [Section 6: Travelling expenses](sections/0006-travelling-expenses.md)
-- [Section 7: Power to grant exemptions from taxation](sections/0007-power-to-grant-exemptions-from-taxation.md)
-- [Section 8: Salary of Administrator](sections/0008-salary-of-administrator.md)
+> Part 1: repealed, on 23 November 2010, by section 19 of the Governor-General Act 2010 (2010 No 122).
+
+- [Section 3: Salary and allowance of Governor-General](sections/0003-salary-and-allowance-of-governor-general.md) *(repealed)*
+- [Section 4: Annuity for former Governor-General and spouse or partner of former Governor-General](sections/0004-annuity-for-former-governor-general-and-spouse-or-partner-of-former-go.md) *(repealed)*
+- [Section 5: Compensation for lost or adversely affected superannuation rights](sections/0005-compensation-for-lost-or-adversely-affected-superannuation-rights.md) *(repealed)*
+- [Section 6: Travelling expenses](sections/0006-travelling-expenses.md) *(repealed)*
+- [Section 7: Power to grant exemptions from taxation](sections/0007-power-to-grant-exemptions-from-taxation.md) *(repealed)*
+- [Section 8: Salary of Administrator](sections/0008-salary-of-administrator.md) *(repealed)*
 
 ### Part 2: Ministers of the Crown and Parliamentary Under-Secretaries
 
-> The heading Parliamentary Under-Secretaries was repealed, as from 1 January 1987, by section 27 Constitution Act 1986 (1986 No 114).
+> Part 2: repealed, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+
+> Heading: repealed, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
+
+> Heading: repealed, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
 
 
 *Ministers of the Crown*
 
-- [Section 9: Minister to be members of Parliament](sections/0009-minister-to-be-members-of-parliament.md) *(repealed)*
+- [Section 9: Ministers to be members of Parliament](sections/0009-ministers-to-be-members-of-parliament.md) *(repealed)*
 - [Section 10: Order of precedence of Ministers](sections/0010-order-of-precedence-of-ministers.md) *(repealed)*
 
 *Parliamentary Under-Secretaries*
@@ -59,4 +65,4 @@
 ### Schedules
 
 - [Schedule 1: Enactments repealed](schedules/0001-enactments-repealed.md)
-- [Schedule 2: Orders in council revoked](schedules/0002-orders-in-council-revoked.md)
+- [Schedule 2: Orders in Council revoked](schedules/0002-orders-in-council-revoked.md)

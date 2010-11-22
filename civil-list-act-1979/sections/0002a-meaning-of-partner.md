@@ -4,4 +4,4 @@ In this Act, **partner**, in the phrase spouse or partner and in related context
 
 ## History
 
-- Section 2A was inserted, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2A: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

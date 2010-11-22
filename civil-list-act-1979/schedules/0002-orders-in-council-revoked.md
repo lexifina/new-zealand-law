@@ -1,9 +1,9 @@
-# Schedule 2: Orders in council revoked
+# Schedule 2: Orders in Council revoked
 
-*Made under Section 26(2)*
+*Made under s 26(2)*
 
-| Title | Statutory Regulation Serial Number |
-| --- | --- |
-| The Parliamentary Salaries and Allowances Order 1970 | 1970/182 |
-| The Parliamentary Salaries and Allowances Order 1970, Amendment No 3 | 1973/280 |
-| The Parliamentary Salaries and Allowances Order 1970, Amendment No 4 | 1974/57 |
+### Parliamentary Salaries and Allowances Order 1970 (SR 1970/182)
+
+### Parliamentary Salaries and Allowances Order 1970, Amendment No 3 (SR 1973/280)
+
+### Parliamentary Salaries and Allowances Order 1970, Amendment No 4 (SR 1974/57)
