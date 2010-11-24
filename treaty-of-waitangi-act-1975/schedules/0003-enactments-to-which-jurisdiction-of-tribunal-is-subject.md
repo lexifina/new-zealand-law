@@ -34,6 +34,10 @@ Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4).
 
 Waikato Raupatu Claims Settlement Act 1995, section 9(2).
 
+Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2).
+
+> Schedule 3 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010: added, on 25 November 2010, by section 96 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
+
 > Schedule 3 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by section 15 of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 
 > Schedule 3 Central North Island Forests Land Collective Settlement Act 2008: inserted, on 30 September 2008, by section 33(2) of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).

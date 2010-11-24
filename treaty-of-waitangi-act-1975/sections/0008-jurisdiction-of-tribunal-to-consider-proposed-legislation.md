@@ -4,15 +4,15 @@
 
 - **(2)** Proposed legislation may be referred to the Tribunal—
 
-  - **(a)** In the case of a Bill before the House of Representatives, by resolution of the House:
+  - **(a)** in the case of a Bill before the House of Representatives, by resolution of the House:
 
-  - **(b)** In the case of any proposed regulations or Order in Council, by any Minister of the Crown.
+  - **(b)** in the case of any proposed regulations or Order in Council, by any Minister of the Crown.
 
 - **(3)** The Tribunal's report shall be given—
 
-  - **(a)** In the case of a Bill, to the Speaker of the House:
+  - **(a)** in the case of a Bill, to the Speaker of the House:
 
-  - **(b)** In every other case, to the person or body who referred the proposed regulations or Order in Council to the Tribunal.
+  - **(b)** in every other case, to the person or body who referred the proposed regulations or Order in Council to the Tribunal.
 
 - **(4)** A copy of every report made by the Tribunal under this section shall be given by the Tribunal to the Minister of Maori Affairs and shall be laid before the House of Representatives as soon as practicable.
 

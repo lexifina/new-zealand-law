@@ -25,7 +25,7 @@
 - [Section 8G: Public notice](sections/0008g-public-notice.md)
 - [Section 8H: Service of decision](sections/0008h-service-of-decision.md)
 
-### Part : Recommendations in relation to Crown forest land
+*Recommendations in relation to Crown forest land*
 
 - [Section 8HA: Interpretation of certain terms](sections/0008ha-interpretation-of-certain-terms.md)
 - [Section 8HB: Recommendations of Tribunal in respect of Crown forest land](sections/0008hb-recommendations-of-tribunal-in-respect-of-crown-forest-land.md)
@@ -37,7 +37,7 @@
 - [Section 8HH: Public notice](sections/0008hh-public-notice.md)
 - [Section 8HI: Service of decision](sections/0008hi-service-of-decision.md)
 
-### Part : Recommendations in relation to land vested under New Zealand Railways Corporation Restructuring Act 1990
+*Recommendations in relation to land vested under New Zealand Railways Corporation Restructuring Act 1990*
 
 - [Section 8HJ: Claims relating to land vested under New Zealand Railways Corporation Restructuring Act 1990](sections/0008hj-claims-relating-to-land-vested-under-new-zealand-railways-corporation.md)
 - [Section 8I: Annual report on implementation of recommendations](sections/0008i-annual-report-on-implementation-of-recommendations.md)

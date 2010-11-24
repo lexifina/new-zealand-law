@@ -8,11 +8,11 @@
 
 - **(4)** Where—
 
-  - **(a)** The land is not subject to the Land Transfer Act 1952 ; and
+  - **(a)** the land is not subject to the Land Transfer Act 1952; and
 
-  - **(b)** A copy of the Crown forestry licence has not been registered pursuant to section 30 of the Crown Forest Assets Act 1989 ; and
+  - **(b)** a copy of the Crown forestry licence has not been registered pursuant to section 30 of the Crown Forest Assets Act 1989; and
 
-  - **(c)** Instruments relating to the land are not registrable under the Deeds Registration Act 1908,—
+  - **(c)** instruments relating to the land are not registrable under the Deeds Registration Act 1908,—
 
   the Minister of Survey and Land Information shall cause a copy of the certificate to be lodged in the office of the Chief Surveyor for the district in which the land is situated, and the Chief Surveyor shall note the certificate on the plans and records relating to the land.
 

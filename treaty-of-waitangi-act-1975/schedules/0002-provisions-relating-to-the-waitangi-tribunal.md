@@ -1,6 +1,6 @@
 # Schedule 2: Provisions relating to the Waitangi Tribunal
 
-*Made under Section 4(6)*
+*Made under s 4(6)*
 
 ## 1: Member to continue in office to complete proceedings
 
@@ -47,15 +47,15 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 - **(1)** The persons to constitute the Tribunal for the purposes of any sitting of the Tribunal shall comprise—
 
-  - **(a)** As presiding officer—
+  - **(a)** as presiding officer—
 
-    - **(i)** The Chairperson; or
+    - **(i)** the Chairperson; or
 
-    - **(ii)** A Judge of the Maori Land Court appointed by the Chairperson to act as presiding officer; or
+    - **(ii)** a Judge of the Maori Land Court appointed by the Chairperson to act as presiding officer; or
 
-    - **(iii)** A member of the Tribunal appointed by the Chairperson to act as presiding officer; and
+    - **(iii)** a member of the Tribunal appointed by the Chairperson to act as presiding officer; and
 
-  - **(b)** Such other members of the Tribunal (being not less than 2 and not more than 6) as are appointed by the Chairperson.
+  - **(b)** such other members of the Tribunal (being not less than 2 and not more than 6) as are appointed by the Chairperson.
 
 - **(2)** Only a member of the Tribunal who is a barrister or solicitor of the High Court of at least 7 years' standing, shall be qualified for appointment as presiding officer under subclause (1)(a)(iii) of this clause.
 
@@ -67,11 +67,11 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 - **(6)** The powers conferred on the Tribunal are exercisable notwithstanding the absence from any sitting of the Tribunal of any of the persons constituting the Tribunal for the purposes of the sitting so long as—
 
-  - **(a)** The presiding officer is present; and
+  - **(a)** the presiding officer is present; and
 
-  - **(b)** At least 2 of the other members constituting the Tribunal for the purposes of the sitting are present; and
+  - **(b)** at least 2 of the other members constituting the Tribunal for the purposes of the sitting are present; and
 
-  - **(c)** At least one of the members present is Maori.
+  - **(c)** at least one of the members present is Maori.
 
 - **(7)** In the event of disagreement in respect of any matter, the decision of the majority of the members dealing with the matter shall be the decision of the Tribunal, and, where those members are equally divided, the decision of the presiding officer shall be the decision of the Tribunal.
 
@@ -106,9 +106,9 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(1)** An appointment made under clause 5AA or clause 5AB may be made before or after the Tribunal has begun to inquire into a particular claim or other matter under section 5(1).
 
-- **(2)** The power conferred on the Chairperson by clauses 5AA and 5AB may be exercised only if-
+- **(2)** The power conferred on the Chairperson by clauses 5AA and 5AB may be exercised only if—
 
-  - **(a)** the presiding officer or member holding office under clause 5(1) has ceased to hold office-
+  - **(a)** the presiding officer or member holding office under clause 5(1) has ceased to hold office—
 
     - **(i)** as provided for in clause 2; or
 
@@ -118,7 +118,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
   - **(c)** it would be unreasonable to expect the presiding officer or member holding office under clause 5(1) to continue to participate in the inquiry into the particular claim or other matter because of his or her personal circumstances.
 
-- **(3)** If the Tribunal has commenced its inquiry into the particular claim or other matter, the Chairperson must not exercise the power conferred by clause 5AA or clause 5AB unless-
+- **(3)** If the Tribunal has commenced its inquiry into the particular claim or other matter, the Chairperson must not exercise the power conferred by clause 5AA or clause 5AB unless—
 
   - **(a)** there is an adequate record of the inquiry that has already been heard by the Tribunal; and
 
@@ -130,7 +130,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 ## 5AD: Chairperson may appoint acting presiding officer
 
-- **(1)** The Chairperson may appoint an acting presiding officer if the presiding officer appointed under clause 5(1)(a) for the purposes of the particular claim or other matter under section 5(1) is temporarily unable to be present for the whole or part of a sitting because of-
+- **(1)** The Chairperson may appoint an acting presiding officer if the presiding officer appointed under clause 5(1)(a) for the purposes of the particular claim or other matter under section 5(1) is temporarily unable to be present for the whole or part of a sitting because of—
 
   - **(a)** his or her illness; or
 
@@ -152,25 +152,25 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 ## 5A: Power of Tribunal to commission research and receive report in evidence
 
-- **(1)** The Tribunal may commission, or authorise a claimant to commission at the expense of the Tribunal, any person (whether or not a member of its staff appointed under clause 9 of this Schedule )—
+- **(1)** The Tribunal may commission, or authorise a claimant to commission at the expense of the Tribunal, any person (whether or not a member of its staff appointed under clause 9 of this Schedule)—
 
-  - **(a)** To investigate—
+  - **(a)** to investigate—
 
-    - **(i)** Any matter relating to a claim under section 6 of this Act ; or
+    - **(i)** any matter relating to a claim under section 6 of this Act; or
 
-    - **(ii)** Any matter relating to an application under section 8D or section 8HE of this Act ; or
+    - **(ii)** any matter relating to an application under section 8D or section 8HE of this Act; or
 
-    - **(iii)** Any other matter relating to the functions of the Tribunal; and
+    - **(iii)** any other matter relating to the functions of the Tribunal; and
 
-  - **(b)** To prepare a report on any matter investigated under paragraph (a) of this subsection and to submit that report for consideration by the Tribunal.
+  - **(b)** to prepare a report on any matter investigated under paragraph (a) of this subsection and to submit that report for consideration by the Tribunal.
 
 - **(2)** The Tribunal may receive any such report in evidence.
 
 - **(3)** Every party to the proceedings shall be entitled—
 
-  - **(a)** To receive a copy of the report; and
+  - **(a)** to receive a copy of the report; and
 
-  - **(b)** To make submissions on it to the Tribunal.
+  - **(b)** to make submissions on it to the Tribunal.
 
 - **(4)** Any party to the proceedings may, with the leave of the Tribunal, cross-examine the person by whom the report was made.
 
@@ -192,9 +192,9 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(1)** Any claimant or other person entitled to appear before the Tribunal may appear either personally or, with the leave of the Tribunal, by—
 
-  - **(a)** A barrister or solicitor of the High Court ; or
+  - **(a)** a barrister or solicitor of the High Court; or
 
-  - **(b)** Any other agent or representative authorised in writing.
+  - **(b)** any other agent or representative authorised in writing.
 
 - **(2)** Any such leave may be given on such terms as the Tribunal thinks fit, and may at any time be withdrawn.
 
@@ -216,11 +216,11 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(2)** The Chairperson of the Tribunal, or any other person, being the presiding officer at a sitting of the Tribunal or a member of the Tribunal purporting to act by direction or with the authority of the Chairperson,—
 
-  - **(a)** May issue directions or conduct conferences; or
+  - **(a)** may issue directions or conduct conferences; or
 
-  - **(b)** May issue summonses requiring the attendance of witnesses before the Tribunal, or the production of documents; or
+  - **(b)** may issue summonses requiring the attendance of witnesses before the Tribunal, or the production of documents; or
 
-  - **(c)** May do any other act preliminary or incidental to the hearing of any matter by the Tribunal.
+  - **(c)** may do any other act preliminary or incidental to the hearing of any matter by the Tribunal.
 
 > Clause 8(2) was substituted, as from 1 January 1989, by section 8 Treaty of Waitangi Amendment Act 1988 (1988 No 233).
 
@@ -262,15 +262,15 @@ The person to whom a claim is referred under clause 9A of this Schedule shall us
 
 - **(1)** If a claim that has been referred under clause 9A of this Schedule has not been settled, the person to whom the claim was referred shall refer the claim back to the Tribunal if—
 
-  - **(a)** That person considers the claim unlikely to be settled; or
+  - **(a)** that person considers the claim unlikely to be settled; or
 
-  - **(b)** The Tribunal requires that person to do so.
+  - **(b)** the Tribunal requires that person to do so.
 
 - **(2)** Where a claim is referred back to the Tribunal under subsection (1) of this section, the person to whom the claim was referred shall deliver to the Tribunal a written record showing separately—
 
-  - **(a)** Those matters on which agreement is reached between the parties; and
+  - **(a)** those matters on which agreement is reached between the parties; and
 
-  - **(b)** Those matters on which no agreement is reached between the parties.
+  - **(b)** those matters on which no agreement is reached between the parties.
 
 > Clauses 9A to 9D were inserted, as from 9 December 1987, by section 7 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 

@@ -8,13 +8,13 @@
 
 - **(4)** Where any party to the inquiry is served with a copy of any interim recommendations that include a recommendation made under section 8HB(1)(a) or section 8HB(1)(b) of this Act, that party—
 
-  - **(a)** May, within 90 days after the date of the making of the interim recommendations, offer to enter into negotiations with the other party for the settlement of the claim; and
+  - **(a)** may, within 90 days after the date of the making of the interim recommendations, offer to enter into negotiations with the other party for the settlement of the claim; and
 
-  - **(b)** Shall, within 90 days after the date of the making of the interim recommendations, inform the Tribunal—
+  - **(b)** shall, within 90 days after the date of the making of the interim recommendations, inform the Tribunal—
 
-    - **(i)** Whether the party accepts or has implemented the interim recommendations; and
+    - **(i)** whether the party accepts or has implemented the interim recommendations; and
 
-    - **(ii)** If the party has made an offer under paragraph (a) of this subsection, the result of that offer.
+    - **(ii)** if the party has made an offer under paragraph (a) of this subsection, the result of that offer.
 
 - **(5)** If, before the confirmation of any interim recommendations that include a recommendation made under section 8HB(1)(a) or section 8HB(1)(b) of this Act, the claimant and the Minister of Maori Affairs settle the claim, the Tribunal shall, as the case may require, cancel or modify the interim recommendations and may make, if necessary, a final recommendation under section 8HB(1)(a) or section 8HB(1)(b) of this Act.
 
@@ -24,9 +24,9 @@
 
 - **(8)** Where the interim recommendations are corrected under subsection (7) of this section,—
 
-  - **(a)** The Tribunal shall cause copies of the corrected interim recommendations to be served on the parties to the inquiry as soon as practicable; and
+  - **(a)** the Tribunal shall cause copies of the corrected interim recommendations to be served on the parties to the inquiry as soon as practicable; and
 
-  - **(b)** The period that applies for the purposes of subsections (3), (4), and (6) of this section shall expire on the 90th day after the date of the making of the corrected interim recommendations.
+  - **(b)** the period that applies for the purposes of subsections (3), (4), and (6) of this section shall expire on the 90th day after the date of the making of the corrected interim recommendations.
 
 ## History
 

@@ -4,15 +4,15 @@
 
 - **(2)** The Tribunal shall consist of—
 
-  - **(a)** A Judge or retired Judge of the High Court or the Chief Judge of the Maori Land Court; and the Judge is both a member of the Tribunal and its Chairperson, and is appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice:
+  - **(a)** a Judge or retired Judge of the High Court or the Chief Judge of the Maori Land Court; and the Judge is both a member of the Tribunal and its Chairperson, and is appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice:
 
-  - **(b)** Not less than 2 other members and not more than 20 other members to be appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice.
+  - **(b)** not less than 2 other members and not more than 20 other members to be appointed by the Governor-General on the recommendation of the Minister of Maori Affairs made after consultation with the Minister of Justice.
 
 - **(2A)** In considering the suitability of persons for appointment to the Tribunal, the Minister of Maori Affairs—
 
-  - **(a)** Shall have regard to the partnership between the 2 parties to the Treaty; and
+  - **(a)** shall have regard to the partnership between the 2 parties to the Treaty; and
 
-  - **(b)** Shall have regard not only to a person's personal attributes but also to a person's knowledge of and experience in the different aspects of matters likely to come before the Tribunal.
+  - **(b)** shall have regard not only to a person's personal attributes but also to a person's knowledge of and experience in the different aspects of matters likely to come before the Tribunal.
 
 - **(2B)** The Chairperson of the Tribunal appointed under subsection (2)(a) holds office for such term not exceeding 5 years as the Governor-General specifies in the instrument appointing that Chairperson, and the Chairperson may from time to time be reappointed.
 

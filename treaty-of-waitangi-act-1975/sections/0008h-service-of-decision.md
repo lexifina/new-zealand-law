@@ -2,13 +2,13 @@
 
 The Tribunal shall cause a sealed copy of its decision and recommendation (if any) with regard to any application under section 8D of this Act to be served on—
 
-- **(a)** The applicant; and
+- **(a)** the applicant; and
 
-- **(b)** The Minister within the meaning of section 2 of the Survey Act 1986 ; and
+- **(b)** the Minister within the meaning of section 2 of the Survey Act 1986; and
 
-- **(c)** The Minister of Maori Affairs; and
+- **(c)** the Minister of Maori Affairs; and
 
-- **(d)** Such other persons as the Tribunal thinks fit.
+- **(d)** such other persons as the Tribunal thinks fit.
 
 ## History
 

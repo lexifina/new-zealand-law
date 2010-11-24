@@ -2,21 +2,21 @@
 
 - **(1)** The Tribunal may, in its discretion, on the application of a State enterprise or other owner of any land or interest in land to which section 8A of this Act applies, recommend to the Minister within the meaning of section 2 of the Survey Act 1986 that the whole or part of that land or that that interest in land be no longer subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989 if—
 
-  - **(a)** Public notice has been given, in accordance with section 8G of this Act, of the making of an application under this section in respect of that land or interest in land; and
+  - **(a)** public notice has been given, in accordance with section 8G of this Act, of the making of an application under this section in respect of that land or interest in land; and
 
-  - **(b)** Either—
+  - **(b)** either—
 
-    - **(i)** No claim in relation to that land or interest in land has been submitted to the Tribunal under section 6 of this Act before the date specified in the notice; or
+    - **(i)** no claim in relation to that land or interest in land has been submitted to the Tribunal under section 6 of this Act before the date specified in the notice; or
 
-    - **(ii)** All the parties to any claim submitted to the Tribunal under section 6 of this Act in relation to that land or interest in land have informed the Tribunal in writing that they consent to the making of the recommendation.
+    - **(ii)** all the parties to any claim submitted to the Tribunal under section 6 of this Act in relation to that land or interest in land have informed the Tribunal in writing that they consent to the making of the recommendation.
 
 - **(2)** The Tribunal may make a recommendation pursuant to subsection (1)(b)(ii) of this section without being obliged to determine first whether or not the claim is well-founded.
 
 - **(3)** The Tribunal may, where it considers it appropriate, consult with a Judge of the Maori Land Court about—
 
-  - **(a)** The directions to be given under section 8F of this Act ; or
+  - **(a)** the directions to be given under section 8F of this Act; or
 
-  - **(b)** The public notice to be given under section 8G of this Act,—
+  - **(b)** the public notice to be given under section 8G of this Act,—
 
   in relation to any application under this section.
 

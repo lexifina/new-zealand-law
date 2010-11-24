@@ -4,19 +4,19 @@
 
 - **(2)** The applicant shall furnish with the application under this section a description of the land or interest in land to which the application under section 8D of this Act relates, which description—
 
-  - **(a)** Shall include a full legal description of the land or interest in land; and
+  - **(a)** shall include a full legal description of the land or interest in land; and
 
-  - **(b)** Shall be sufficient to enable the Tribunal to decide which persons may be adversely affected by the making, under section 8D of this Act, of the recommendation sought.
+  - **(b)** shall be sufficient to enable the Tribunal to decide which persons may be adversely affected by the making, under section 8D of this Act, of the recommendation sought.
 
 - **(3)** The application under this section—
 
-  - **(a)** Shall specify the directions considered appropriate; and
+  - **(a)** shall specify the directions considered appropriate; and
 
-  - **(b)** Shall be accompanied by a memorandum—
+  - **(b)** shall be accompanied by a memorandum—
 
-    - **(i)** By the applicant's solicitor or counsel; or
+    - **(i)** by the applicant's solicitor or counsel; or
 
-    - **(ii)** By any other agent or representative authorised in writing by the applicant,—
+    - **(ii)** by any other agent or representative authorised in writing by the applicant,—
 
   giving the reasons for the directions considered appropriate.
 

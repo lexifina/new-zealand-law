@@ -2,13 +2,13 @@
 
 - **(1)** Where any Maori claims that he or she, or any group of Maoris of which he or she is a member, is or is likely to be prejudicially affected—
 
-  - **(a)** By any ordinance of the General Legislative Council of New Zealand, or any ordinance of the Provincial Legislative Council of New Munster, or any provincial ordinance, or any Act (whether or not still in force), passed at any time on or after the 6th day of February 1840; or
+  - **(a)** by any ordinance of the General Legislative Council of New Zealand, or any ordinance of the Provincial Legislative Council of New Munster, or any provincial ordinance, or any Act (whether or not still in force), passed at any time on or after the 6th day of February 1840; or
 
-  - **(b)** By any regulations, order, proclamation, notice, or other statutory instrument made, issued, or given at any time on or after the 6th day of February 1840 under any ordinance or Act referred to in paragraph (a) of this subsection ; or
+  - **(b)** by any regulations, order, proclamation, notice, or other statutory instrument made, issued, or given at any time on or after the 6th day of February 1840 under any ordinance or Act referred to in paragraph (a) of this subsection; or
 
-  - **(c)** By any policy or practice (whether or not still in force) adopted by or on behalf of the Crown, or by any policy or practice proposed to be adopted by or on behalf of the Crown; or
+  - **(c)** by any policy or practice (whether or not still in force) adopted by or on behalf of the Crown, or by any policy or practice proposed to be adopted by or on behalf of the Crown; or
 
-  - **(d)** By any act done or omitted at any time on or after the 6th day of February 1840, or proposed to be done or omitted, by or on behalf of the Crown,—
+  - **(d)** by any act done or omitted at any time on or after the 6th day of February 1840, or proposed to be done or omitted, by or on behalf of the Crown,—
 
   and that the ordinance or Act, or the regulations, order, proclamation, notice, or other statutory instrument, or the policy or practice, or the act or omission, was or is inconsistent with the principles of the Treaty, he or she may submit that claim to the Tribunal under this section.
 
@@ -24,27 +24,27 @@
 
 - **(4A)** Subject to sections 8A to 8I of this Act, the Tribunal shall not recommend under subsection (3) of this section,—
 
-  - **(a)** The return to Maori ownership of any private land; or
+  - **(a)** the return to Maori ownership of any private land; or
 
-  - **(b)** The acquisition by the Crown of any private land.
+  - **(b)** the acquisition by the Crown of any private land.
 
 - **(5)** The Tribunal shall cause a sealed copy of its findings and recommendation (if any) with regard to any claim to be served on—
 
-  - **(a)** The claimant:
+  - **(a)** the claimant:
 
-  - **(b)** The Minister of Maori Affairs and such other Ministers of the Crown as in the opinion of the Tribunal have an interest in the claim:
+  - **(b)** the Minister of Maori Affairs and such other Ministers of the Crown as in the opinion of the Tribunal have an interest in the claim:
 
-  - **(c)** Such other persons as the Tribunal thinks fit.
+  - **(c)** such other persons as the Tribunal thinks fit.
 
 - **(6)** Nothing in this section shall confer any jurisdiction on the Tribunal in respect of any Bill that has been introduced into the House of Representatives unless the Bill has been referred to the Tribunal pursuant to section 8 of this Act.
 
 - **(7)** Notwithstanding anything in this Act or any other Act or rule of law, on and from the commencement of this subsection the Tribunal shall not have jurisdiction to inquire or further inquire into, or to make any finding or recommendation in respect of,—
 
-  - **(a)** Commercial fishing or commercial fisheries (within the meaning of the Fisheries Act 1983 ); or
+  - **(a)** commercial fishing or commercial fisheries (within the meaning of the Fisheries Act 1983); or
 
-  - **(b)** The Deed of Settlement between the Crown and Maori dated the 23rd day of September 1992; or
+  - **(b)** the Deed of Settlement between the Crown and Maori dated the 23rd day of September 1992; or
 
-  - **(c)** Any enactment, to the extent that it relates to such commercial fishing or commercial fisheries.
+  - **(c)** any enactment, to the extent that it relates to such commercial fishing or commercial fisheries.
 
 - **(8)** Despite anything in this Act or in any other Act or rule of law,—
 

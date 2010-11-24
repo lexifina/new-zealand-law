@@ -2,35 +2,35 @@
 
 - **(1)** This section applies in relation to—
 
-  - **(a)** Any land or interest in land transferred to a State enterprise under section 23 of the State-Owned Enterprises Act 1986 or vested in a State enterprise by a notice in the *Gazette* under section 24 of that Act or by an Order in Council made under section 28 of that Act, whether or not the land or interest in land is still vested in a State enterprise:
+  - **(a)** any land or interest in land transferred to a State enterprise under section 23 of the State-Owned Enterprises Act 1986 or vested in a State enterprise by a notice in the *Gazette* under section 24 of that Act or by an Order in Council made under section 28 of that Act, whether or not the land or interest in land is still vested in a State enterprise:
 
-  - **(b)** Any land or interest in land transferred to an institution within the meaning of section 159 of the Education Act 1989 under section 207 of that Act or vested in such an institution by an Order in Council made under section 215 of that Act, whether or not the land or interest in land is still vested in that institution.
+  - **(b)** any land or interest in land transferred to an institution within the meaning of section 159 of the Education Act 1989 under section 207 of that Act or vested in such an institution by an Order in Council made under section 215 of that Act, whether or not the land or interest in land is still vested in that institution.
 
 - **(2)** Subject to section 8B of this Act, where a claim submitted to the Tribunal under section 6 of this Act relates in whole or in part to land or an interest in land to which this section applies, the Tribunal may—
 
-  - **(a)** If it finds—
+  - **(a)** if it finds—
 
-    - **(i)** That the claim is well-founded; and
+    - **(i)** that the claim is well-founded; and
 
-    - **(ii)** That the action to be taken under section 6(3) of this Act to compensate for or remove the prejudice caused by the ordinance or Act, or the regulations, order, proclamation, notice, or other statutory instrument, or the policy or practice, or the act or omission that was inconsistent with the principles of the Treaty, should include the return to Maori ownership of the whole or part of that land or of that interest in land,—
+    - **(ii)** that the action to be taken under section 6(3) of this Act to compensate for or remove the prejudice caused by the ordinance or Act, or the regulations, order, proclamation, notice, or other statutory instrument, or the policy or practice, or the act or omission that was inconsistent with the principles of the Treaty, should include the return to Maori ownership of the whole or part of that land or of that interest in land,—
 
     include in its recommendation under section 6(3) of this Act, a recommendation that that land or that part of that land or that interest in land be returned to Maori ownership (which recommendation shall be on such terms and conditions as the Tribunal considers appropriate and shall identify the Maori or group of Maori to whom that land or that part of that land or that interest in land is to be returned); or
 
-  - **(b)** If it finds—
+  - **(b)** if it finds—
 
-    - **(i)** That the claim is well-founded; but
+    - **(i)** that the claim is well-founded; but
 
-    - **(ii)** That a recommendation for return to Maori ownership is not required, in respect of that land or any part of that land or that interest in land, by paragraph (a)(ii) of this subsection,—
+    - **(ii)** that a recommendation for return to Maori ownership is not required, in respect of that land or any part of that land or that interest in land, by paragraph (a)(ii) of this subsection,—
 
-    recommend to the Minister within the meaning of section 2 of the Survey Act 1986 that that land or that part of that land or that interest in land be no longer subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989 ; or
+    recommend to the Minister within the meaning of section 2 of the Survey Act 1986 that that land or that part of that land or that interest in land be no longer subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989; or
 
-  - **(c)** If it finds that the claim is not well-founded, recommend to the Minister within the meaning of section 2 of the Survey Act 1986 that that land or that part of that land or that interest in land be no longer subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989.
+  - **(c)** if it finds that the claim is not well-founded, recommend to the Minister within the meaning of section 2 of the Survey Act 1986 that that land or that part of that land or that interest in land be no longer subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989.
 
 - **(3)** In deciding whether to recommend the return to Maori ownership of any land or interest in land to which this section applies, the Tribunal shall not have regard to any changes that, since immediately before the date of the transfer of the land or interest in land from the Crown to a State enterprise, or an institution within the meaning of section 159 of the Education Act 1989, have taken place in—
 
-  - **(a)** The condition of the land or of the land in which the interest exists and any improvements to it; or
+  - **(a)** the condition of the land or of the land in which the interest exists and any improvements to it; or
 
-  - **(b)** Its ownership or possession or any other interests in it.
+  - **(b)** its ownership or possession or any other interests in it.
 
 - **(4)** Nothing in subsection (2) of this section prevents the Tribunal making in respect of any claim that relates in whole or in part to any land or interest in land to which this section applies any other recommendation under subsection (3) or subsection (4) of section 6 of this Act.
 
@@ -38,9 +38,9 @@
 
 - **(6)** Where any interest in land exists in respect of any land to which this section applies being—
 
-  - **(a)** An interest in land which was in existence immediately before the land was transferred to the State enterprise under section 23 of the State-Owned Enterprises Act 1986 or vested in the State enterprise by a notice in the *Gazette* under section 24 of that Act or by an Order in Council made under section 28 of that Act but which was not so transferred to or vested in the State enterprise; or
+  - **(a)** an interest in land which was in existence immediately before the land was transferred to the State enterprise under section 23 of the State-Owned Enterprises Act 1986 or vested in the State enterprise by a notice in the *Gazette* under section 24 of that Act or by an Order in Council made under section 28 of that Act but which was not so transferred to or vested in the State enterprise; or
 
-  - **(b)** An interest in land which was in existence immediately before the land was transferred to an institution within the meaning of section 159 of the Education Act 1989 under section 207 of that Act or vested in such an institution by an Order in Council made under section 215 of that Act but which was not so transferred to or vested in the institution,—
+  - **(b)** an interest in land which was in existence immediately before the land was transferred to an institution within the meaning of section 159 of the Education Act 1989 under section 207 of that Act or vested in such an institution by an Order in Council made under section 215 of that Act but which was not so transferred to or vested in the institution,—
 
   as the case may be, no recommendation under this section shall relate to that interest in land.
 

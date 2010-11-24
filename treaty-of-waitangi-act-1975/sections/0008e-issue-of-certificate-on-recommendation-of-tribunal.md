@@ -2,9 +2,9 @@
 
 - **(1)** The Minister within the meaning of section 2 of the Survey Act 1986 shall, on receiving in respect of any land or interest in land a recommendation under—
 
-  - **(a)** Section 8A(2)(a) or section 8A(2)(b) or section 8A(2)(c) of this Act ; or
+  - **(a)** section 8A(2)(a) or section 8A(2)(b) or section 8A(2)(c) of this Act; or
 
-  - **(b)** Section 8D(1) of this Act,—
+  - **(b)** section 8D(1) of this Act,—
 
   issue a certificate to the effect that the land or interest in land is no longer subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989.
 
@@ -12,15 +12,15 @@
 
 - **(3)** The District Land Registrar shall, without fee,—
 
-  - **(a)** Register the certificate against the certificate of title to the land or interest in land; and
+  - **(a)** register the certificate against the certificate of title to the land or interest in land; and
 
-  - **(b)** Take all steps necessary to discharge or cancel any memorials or entries showing that the land or interest in land is subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989.
+  - **(b)** take all steps necessary to discharge or cancel any memorials or entries showing that the land or interest in land is subject to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989.
 
 - **(4)** Where—
 
-  - **(a)** The land or the land in which the interest in land exists is not subject to the Land Transfer Act 1952 ; and
+  - **(a)** the land or the land in which the interest in land exists is not subject to the Land Transfer Act 1952; and
 
-  - **(b)** Instruments relating to the land or the interest in land are not registerable under the Deeds Registration Act 1908,—
+  - **(b)** instruments relating to the land or the interest in land are not registerable under the Deeds Registration Act 1908,—
 
   the Minister within the meaning of section 2 of the Survey Act 1986 shall cause a copy of the certificate to be lodged in the office of the Chief Surveyor, and the Chief Surveyor shall note the certificate upon the proper plans and records of the district affected.
 

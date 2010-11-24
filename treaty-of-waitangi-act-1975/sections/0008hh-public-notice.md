@@ -4,25 +4,25 @@
 
 - **(2)** The public notice shall be published both—
 
-  - **(a)** In the *Gazette* ; and
+  - **(a)** in the *Gazette*; and
 
-  - **(b)** In such newspapers circulating in the district in which the land is situated as the Tribunal directs.
+  - **(b)** in such newspapers circulating in the district in which the land is situated as the Tribunal directs.
 
 - **(3)** The public notice shall—
 
-  - **(a)** Describe the land and its location; and
+  - **(a)** describe the land and its location; and
 
-  - **(b)** State that an application has been made under section 8HE of this Act in respect of the land; and
+  - **(b)** state that an application has been made under section 8HE of this Act in respect of the land; and
 
-  - **(c)** Indicate the land is Crown forest land that is subject to a Crown forestry licence; and
+  - **(c)** indicate the land is Crown forest land that is subject to a Crown forestry licence; and
 
-  - **(d)** Invite any Maori who considers that he or she, or any group of Maori of which he or she is a member, has grounds for a claim under section 6 of this Act in relation to the land, to submit that claim to the Tribunal before a date specified in the notice (which date shall be not less than 90 days after the first or only publication of the notice in the *Gazette* ); and
+  - **(d)** invite any Maori who considers that he or she, or any group of Maori of which he or she is a member, has grounds for a claim under section 6 of this Act in relation to the land, to submit that claim to the Tribunal before a date specified in the notice (which date shall be not less than 90 days after the first or only publication of the notice in the *Gazette* ); and
 
-  - **(e)** Describe briefly any claims already submitted under section 6 of this Act in respect of the land; and
+  - **(e)** describe briefly any claims already submitted under section 6 of this Act in respect of the land; and
 
-  - **(f)** Where no claim has been submitted under section 6 of this Act in respect of the land, state that if no claim in relation to the land is submitted to the Tribunal under that section before the date specified in the notice, the Tribunal may recommend that the land not be liable to be returned to Maori ownership and the effect of any such recommendation; and
+  - **(f)** where no claim has been submitted under section 6 of this Act in respect of the land, state that if no claim in relation to the land is submitted to the Tribunal under that section before the date specified in the notice, the Tribunal may recommend that the land not be liable to be returned to Maori ownership and the effect of any such recommendation; and
 
-  - **(g)** Contain such other information as the Tribunal directs.
+  - **(g)** contain such other information as the Tribunal directs.
 
 ## History
 
