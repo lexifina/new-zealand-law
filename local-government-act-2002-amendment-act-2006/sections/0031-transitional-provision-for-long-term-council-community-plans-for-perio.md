@@ -1,7 +1,7 @@
 # Section 31: Transitional provision for long-term council community plans for period beginning on 1 July 2006
 
-Any amendments made by this Act that have the effect of requiring an amendment to a long-term council community plan (to ensure that it complies with the requirements of the principal Act, as amended by this Act)
+*[repealed]*
 
-- **(a)** do not apply to a long-term council community plan to which section 280 of the principal Act applies, whether it is adopted before or after the commencement of this Act; but
+## History
 
-- **(b)** do apply to any amendment made to a long-term council community plan to which section 280 of the principal Act applies that is adopted after the commencement of this Act.
+- Section 31: repealed, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
