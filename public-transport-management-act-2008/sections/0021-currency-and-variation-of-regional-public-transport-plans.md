@@ -4,7 +4,7 @@
 
   - **(a)** must, at all times, be kept current for a period of not less than 3 years in advance, but not more than 10 years in advance; and
 
-  - **(b)** may be reviewed by the regional council from time to time, but must be reviewed and, if necessary, renewed or varied at the same time as, or as soon as practicable after, a GPS, relevant regional land transport strategy, regional land transport programme, or long-term council community plan is prepared and issued, approved, adopted, varied, or amended (as appropriate).
+  - **(b)** may be reviewed by the regional council from time to time, but must be reviewed and, if necessary, renewed or varied at the same time as, or as soon as practicable after, a GPS, relevant regional land transport strategy, regional land transport programme, or long-term plan is prepared and issued, approved, adopted, varied, or amended (as appropriate).
 
 - **(2)** The purpose of a review of a regional public transport plan is to consider whether the plan will continue to give effect to the public transport service components of the relevant regional land transport strategy, properly takes into account the GPS and the public transport funding likely to be available, and meets the needs of the community.
 
@@ -33,3 +33,7 @@
   - **(c)** alter the policy that the regional council applies in determining whether a proposed variation to a regional public transport plan is significant.
 
 - **(8)** A regional council may, by resolution publicly notified, correct minor errors in a regional public transport plan but only if the correction does not affect an existing right, interest, or duty of any person or organisation that is affected by or has an interest in the regional public transport plan.
+
+## History
+
+- Section 21(1)(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

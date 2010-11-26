@@ -82,7 +82,7 @@
 
   - **(a)** Auckland Transport's consultation on its regional land transport programme under the Land Transport Management Act 2003:
 
-  - **(b)** the Auckland Council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002.
+  - **(b)** the Auckland Council’s consultation on its long-term plan or its annual plan under the Local Government Act 2002.
 
 ## History
 
@@ -92,4 +92,5 @@
 - Section 20(7): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 20(8): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 20(8)(a): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 20(8)(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 20(8)(b): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
