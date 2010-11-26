@@ -1,6 +1,6 @@
 # Section 41: Council may have rates transition management policy for 3-year period commencing 1 July 2012
 
-- **(1)** The Council may include in its long-term council community plan for the period commencing 1 July 2012 a rates transition management policy.
+- **(1)** The Council may include in its long-term plan for the period commencing 1 July 2012 a rates transition management policy.
 
 - **(2)** The policy must identify the change limit for each rating year, being the maximum change in rating liability permitted under the policy in relation to an unchanged rating unit in a rating year.
 
@@ -20,4 +20,12 @@
 
   - **(c)** the expected net impact of the policy on the Council's rates revenue.
 
-- **(6)** Section 102 of the Local Government Act 2002 applies to the policy as if it were a policy listed in subsection (5) of that section.
+- **(5A)** Sections 84(4) and 94 of the Local Government Act 2002 do not apply to an amendment to the policy.
+
+- **(6)** Section 102 of the Local Government Act 2002 applies to the policy as if it were a policy listed in subsection (3) of that section.
+
+## History
+
+- Section 41(1): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 41(5A): inserted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 41(6): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

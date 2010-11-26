@@ -14,8 +14,12 @@
 
   - **(a)** adopted by the Franklin District Council under section 102(4)(d) of the Local Government Act 2002; and
 
-  - **(b)** included in its current long-term council community plan as at 1 July 2010
+  - **(b)** included in its current long-term plan as at 1 July 2010
 
   **the territory of its district gained from the former Franklin****District** means the territory gained by the Hauraki District or the Waikato District, as the case may be, in accordance with the boundary adjustment Order.
 
 - **(6)** This section expires on the close of 30 June 2012.
+
+## History
+
+- Section 96(5) *development contributions policy* paragraph (b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

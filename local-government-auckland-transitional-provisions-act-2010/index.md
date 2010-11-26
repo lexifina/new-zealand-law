@@ -212,7 +212,7 @@
 
 #### Subpart 3: Savings and transitional provisions relating to local authorities other than Auckland Council
 
-- [Section 89: Long-term council community plans](sections/0089-long-term-council-community-plans.md)
+- [Section 89: Long-term plans](sections/0089-long-term-plans.md)
 - [Section 90: Annual plans for 2011/2012 financial year](sections/0090-annual-plans-for-2011-2012-financial-year.md)
 - [Section 91: Regional land transport programme](sections/0091-regional-land-transport-programme.md)
 - [Section 92: Solid waste](sections/0092-solid-waste.md)

@@ -22,6 +22,12 @@
 
   - **(c)** the policies of the existing local authorities in relation to rates postponement under section 110 of the Local Government Act 2002.
 
+- **(5A)** The Auckland Council must use the special consultative procedure in adopting the single integrated policy described in subsection (5).
+
 - **(6)** A single integrated policy formulated under subsection (4) or (5) may contain different conditions and criteria to be met based on the former districts of the existing local authorities.
 
 - **(7)** Subsection (6) is for the avoidance of doubt.
+
+## History
+
+- Section 47(5A): inserted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

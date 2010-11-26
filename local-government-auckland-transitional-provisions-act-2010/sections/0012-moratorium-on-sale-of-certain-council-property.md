@@ -18,7 +18,7 @@
 
     - **(iii)** from a council-controlled organisation of the Council or a subsidiary of a council-controlled organisation of the Council to a council-controlled organisation of the Council or a subsidiary of a council-controlled organisation of the Council; or
 
-  - **(b)** the disposal of the property was contemplated in the current long-term council community plan of an existing local authority; or
+  - **(b)** the disposal of the property was contemplated in the current long-term plan of an existing local authority; or
 
   - **(c)** the disposal of the property is—
 
@@ -43,3 +43,7 @@
   - **(b)** a subsidiary of a council-controlled organisation of the Auckland Council
 
   **moratorium** means the period beginning on 1 November 2010 and ending at the close of 30 July 2012.
+
+## History
+
+- Section 12(2)(b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
