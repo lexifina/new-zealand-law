@@ -18,4 +18,4 @@ The purpose of this Act is—
 
 ## History
 
-- Section 3: substituted, on 15 June 2010, by section 6 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 3: substituted, on 15 June 2010, by section 6 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

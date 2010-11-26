@@ -14,7 +14,7 @@
 
   - **(c)** to provide a basis for developing the local board agreement for each of the next 3 years; and
 
-  - **(d)** to inform the development of the next LTCCP, particularly in relation to the identification of the non-regulatory activities of the Council for which decision-making responsibility should be allocated to the local board; and
+  - **(d)** to inform the development of the next LTP, particularly in relation to the identification of the non-regulatory activities of the Council for which decision-making responsibility should be allocated to the local board; and
 
   - **(e)** to provide a basis for accountability of the local board to the communities in the local board area; and
 
@@ -40,7 +40,7 @@
 
   - **(b)** the statement of proposal referred to in subsection (1)(a) of that section required the inclusion of—
 
-    - **(i)** the information that is required by clause 2(2) of Schedule 10 of that Act to be included in the LTCPP—
+    - **(i)** the information that is required by clauses 4 and 5 of Schedule 10 of that Act to be included in the LTP—
 
       - **(A)** in relation to local activities; and
 
@@ -48,7 +48,7 @@
 
     - **(ii)** a description of any variation from the default levels of service provided for in the local board agreement for the current year; and
 
-    - **(iii)** the estimated funding allocation for the local board for the following year included in the LTCCP under section 19A; and
+    - **(iii)** the estimated funding allocation for the local board for the following year included in the LTP under section 19A; and
 
     - **(iv)** the draft local board plan.
 
@@ -58,7 +58,7 @@
 
   - **(a)** funded in each local board funding allocation; and
 
-  - **(b)** specified in the LTCCP (in accordance with clause 2(2)(a) of Schedule 10 of the Local Government Act 2002)
+  - **(b)** specified in the LTP (in accordance with clause 4 of Schedule 10 of the Local Government Act 2002).
 
   **following year** means the year commencing on the next 1 July.
 
@@ -73,9 +73,12 @@
 ## History
 
 - Section 20(1)(a): amended, on 1 November 2010, by section 21(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(2)(d): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 20(3): substituted, on 1 November 2010, by section 21(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(4)(b)(i): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 20(4)(b)(ii): amended, on 1 November 2010, by section 21(3) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 20(4)(b)(iii): substituted, on 1 November 2010, by section 21(4) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 20(4)(b)(iii): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 20(5) *default levels of service*: substituted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 20(5) *standard levels of service*: repealed, on 1 November 2010, by section 21(5) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 20(5) *default levels of service*: inserted, on 1 November 2010, by section 21(5) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 20(6): added, on 1 November 2010, by section 21(6) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

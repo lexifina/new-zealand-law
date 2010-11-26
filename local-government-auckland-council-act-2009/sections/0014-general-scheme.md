@@ -11,8 +11,12 @@
   Section 16 sets out the classes of decisions that local boards must make.
   Both sections include a class of decisions in respect of non-regulatory activities of the Council.
   The governing body allocates responsibility for any particular decision in this class of decisions to either itself or the local boards by applying the principles set out in section 17.
-  The results of the allocation must then be set out in the LTCCP and annual plans of the Council so that the people of Auckland, and any other persons, can easily determine whether the governing body or a local board is responsible for any particular decision of the Council.
+  The results of the allocation must then be set out in the LTP and annual plans of the Council so that the people of Auckland, and any other persons, can easily determine whether the governing body or a local board is responsible for any particular decision of the Council.
 
 - **(4)** To determine local wishes and priorities in relation to the non-regulatory activities for which a local board is allocated responsibility, the board must consult its communities.
   The local board does this by preparing a local board plan under section 20.
   This plan is used as a basis for the board to develop an annual local board agreement with the governing body under section 21 in which the nature, levels, and funding of the activities are set out.
+
+## History
+
+- Section 14(3): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

@@ -38,7 +38,7 @@
 
   **Local Government Commission** means the Local Government Commission continued under section 28 of the Local Government Act 2002
 
-  **LTCCP** means the Auckland Council long-term council community plan
+  **LTP** means the Auckland Council long-term plan
 
   **mana whenua group** means an iwi or hapu that—
 
@@ -90,11 +90,13 @@
 
 ## History
 
-- Section 4(1) *Auckland Transport*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 4(1) *Auckland water organisation*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 4(1) *local board plan*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 4(1) *mana whenua group*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 4(1) *mataawaka*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 4(1) *selection body*: added, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 4(1) *substantive council-controlled organisation*: added, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 4(1) *water supply and wastewater services*: added, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *Auckland Transport*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *Auckland water organisation*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *local board plan*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *LTCCP*: repealed, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 4(1) *LTP*: inserted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 4(1) *mana whenua group*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *mataawaka*: inserted, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *selection body*: added, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *substantive council-controlled organisation*: added, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 4(1) *water supply and wastewater services*: added, on 15 June 2010, by section 7 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

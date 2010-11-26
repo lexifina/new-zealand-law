@@ -8,7 +8,7 @@
 
 - **(2)** Without limiting subsection (1), it is the role of the mayor to—
 
-  - **(a)** lead the development of Council plans (including the LTCCP and the annual plan), policies, and budgets for consideration by the governing body; and
+  - **(a)** lead the development of Council plans (including the LTP and the annual plan), policies, and budgets for consideration by the governing body; and
 
   - **(b)** ensure there is effective engagement between the Auckland Council and the people of Auckland, including those too young to vote.
 
@@ -48,5 +48,6 @@
 
 ## History
 
+- Section 9(2)(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 9(2)(b): amended, on 1 November 2010, by section 11(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 9(7)(a): amended, on 1 November 2010, by section 11(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

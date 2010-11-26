@@ -4,5 +4,5 @@ If there is any inconsistency between this Act and the Local Government Act 2002
 
 ## History
 
-- Section 5 heading: amended, on 15 June 2010, by section 8(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 5: amended, on 15 June 2010, by section 8(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 5 heading: amended, on 15 June 2010, by section 8(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 5: amended, on 15 June 2010, by section 8(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

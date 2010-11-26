@@ -2,10 +2,16 @@
 
 - **(1)** Each local board must monitor the implementation of the local board agreement for its local board area.
 
-- **(2)** Each annual report of the Auckland Council must include, in respect of local activities for each local board area,—
+- **(2)** Each annual report of the Auckland Council must include, in respect of local activities for each local board area, an audited statement that—
 
-  - **(a)** a comparison between the actual levels of service provision of the activities and the intended levels of service provision of the activities (as stated in the local board agreement for that year); and
+  - **(a)** compares the level of service achieved in relation to the activities with the performance target or targets for the activities (as stated in the local board agreement for that year); and
 
-  - **(b)** the reasons for any significant variance between the actual and the expected service provision.
+  - **(b)** specifies whether any intended changes to the level of service have been achieved; and
+
+  - **(c)** gives the reasons for any significant variation between the level of service achieved and the intended level of service.
 
 - **(3)** Each local board must comment on the matters included in the annual report under subsection (2) in respect of its local board area and the Council must include those comments in the annual report.
+
+## History
+
+- Section 23(2): substituted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

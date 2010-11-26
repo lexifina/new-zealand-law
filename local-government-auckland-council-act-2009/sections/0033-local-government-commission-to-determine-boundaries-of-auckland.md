@@ -44,5 +44,5 @@
 
 ## History
 
-- Section 33(2)(c): amended, on 15 June 2010, by section 29(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-- Section 33(7): amended, on 15 June 2010, by section 29(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 33(2)(c): amended, on 15 June 2010, by section 29(1) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 33(7): amended, on 15 June 2010, by section 29(2) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).

@@ -50,18 +50,18 @@
 
 *Identification of local activities and allocation of funding*
 
-- [Section 18: Local activities must be identified in LTCCP and annual plan](sections/0018-local-activities-must-be-identified-in-ltccp-and-annual-plan.md)
+- [Section 18: Local activities must be identified in LTP and annual plan](sections/0018-local-activities-must-be-identified-in-ltp-and-annual-plan.md)
 
 *Local boards funding policy*
 
 - [Section 19: Local boards funding policy](sections/0019-local-boards-funding-policy.md)
-- [Section 19A: Estimated local board funding allocation must be included in LTCCP and annual plan](sections/0019a-estimated-local-board-funding-allocation-must-be-included-in-ltccp-and.md)
+- [Section 19A: Estimated local board funding allocation must be included in LTP and annual plan](sections/0019a-estimated-local-board-funding-allocation-must-be-included-in-ltp-and-a.md)
 
 *Local board plans and agreements*
 
 - [Section 20: Local board plans](sections/0020-local-board-plans.md)
 - [Section 21: Local board agreements](sections/0021-local-board-agreements.md)
-- [Section 22: Local board agreements must be included in LTCCP and annual plan](sections/0022-local-board-agreements-must-be-included-in-ltccp-and-annual-plan.md)
+- [Section 22: Local board agreements must be included in LTP and annual plan](sections/0022-local-board-agreements-must-be-included-in-ltp-and-annual-plan.md)
 - [Section 23: Monitoring and reporting](sections/0023-monitoring-and-reporting.md)
 
 *Bylaws*
@@ -162,7 +162,7 @@
 > Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
 - [Section 57: Obligations of Auckland water organisation](sections/0057-obligations-of-auckland-water-organisation.md)
-- [Section 58: Auckland water organisation must give effect to LTCCP and act consistently with other specified plans and strategies of Council](sections/0058-auckland-water-organisation-must-give-effect-to-ltccp-and-act-consiste.md)
+- [Section 58: Auckland water organisation must give effect to LTP and act consistently with other specified plans and strategies of Council](sections/0058-auckland-water-organisation-must-give-effect-to-ltp-and-act-consistent.md)
 - [Section 59: Auckland water organisation may occupy certain Crown land without charge](sections/0059-auckland-water-organisation-may-occupy-certain-crown-land-without-char.md)
 - [Section 60: Status of Auckland water organisation under Public Works Act 1981](sections/0060-status-of-auckland-water-organisation-under-public-works-act-1981.md)
 
@@ -250,7 +250,7 @@
 
 - [Section 90: Council must have accountability policy for substantive council-controlled organisations](sections/0090-council-must-have-accountability-policy-for-substantive-council-contro.md)
 - [Section 91: Council may impose additional accountability requirements on substantive council-controlled organisations](sections/0091-council-may-impose-additional-accountability-requirements-on-substanti.md)
-- [Section 92: Substantive council-controlled organisations must give effect to LTCCP and act consistently with other specified plans and strategies of Council](sections/0092-substantive-council-controlled-organisations-must-give-effect-to-ltccp.md)
+- [Section 92: Substantive council-controlled organisations must give effect to LTP and act consistently with other specified plans and strategies of Council](sections/0092-substantive-council-controlled-organisations-must-give-effect-to-ltp-a.md)
 - [Section 93: Councillors and local board members prohibited from appointment as directors of substantive council-controlled organisations](sections/0093-councillors-and-local-board-members-prohibited-from-appointment-as-dir.md)
 - [Section 94: Director of substantive council-controlled organisation elected to Council or local board must resign before taking up position](sections/0094-director-of-substantive-council-controlled-organisation-elected-to-cou.md)
 - [Section 95: Council may appoint chairperson and deputy chairperson of substantive council-controlled organisation](sections/0095-council-may-appoint-chairperson-and-deputy-chairperson-of-substantive.md)

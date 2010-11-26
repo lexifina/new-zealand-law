@@ -20,14 +20,23 @@
 
 - **(4)** A local board agreement must not be inconsistent with the adopted strategies, plans, policies, and objectives of the governing body.
 
-- **(5)** For the purposes of subsection (2)(a), a local board agreement must state, in relation to the local activities to be provided in the local board area in the year to which the agreement relates,—
+- **(5)** For the purposes of subsection (2)(a), a local board agreement must, in respect of the local activities to be provided in the local board area in the year to which the agreement relates, include—
 
-  - **(a)** the intended levels of service provision for each activity, including the performance targets and other measures by which the actual levels of service provision may meaningfully be assessed; and
+  - **(a)** a statement of the intended levels of service provision that specifies—
 
-  - **(b)** the estimated expenses of achieving and maintaining the intended levels of service provision, including the estimated expenses associated with maintaining the service capacity and the integrity of assets; and
+    - **(i)** any performance measures specified in a rule made under section 261B of the Local Government Act 2002 for each activity described in clause 2(2) of Schedule 10 of that Act; and
 
-  - **(c)** how any expenses in excess of the local board's estimated funding allocation under section 19A are to be met (including the estimated revenue levels, the other sources of funds, and the rationale for their selection in terms of section 101(3) of the Local Government Act 2002).
+    - **(ii)** the performance measures that the Auckland Council considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified under paragraph (a); and
+
+    - **(iii)** the performance target or targets set by the Auckland Council for each performance measure; and
+
+    - **(iv)** any intended changes to the level of service that was provided in the year before the year to which the agreement relates and the reasons for the change; and
+
+  - **(b)** a funding impact statement in the form prescribed under the Local Government Act 2002 for inclusion in an annual plan under clause 20(2) of Schedule 10; and
+
+  - **(c)** a statement of how any expenses in excess of the local board's estimated funding allocation under section 19A of this Act are to be met (including estimated revenue levels and the other sources of funding).
 
 ## History
 
 - Section 21: substituted, on 1 November 2010, by section 22 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 21(5): substituted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
