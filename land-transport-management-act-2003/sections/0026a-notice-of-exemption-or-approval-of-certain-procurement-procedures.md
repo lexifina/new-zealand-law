@@ -4,4 +4,4 @@ If the Agency grants itself an exemption under section 26(a) or approves a procu
 
 ## History
 
-- Section 26A: inserted, on 1 August 2008, by section 25 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26A: inserted, on 1 August 2008, by section 25 of the Land Transport Management Amendment Act 2008 (2008 No 47).

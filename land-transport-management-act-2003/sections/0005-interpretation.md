@@ -270,70 +270,70 @@
 
 ## History
 
-- Section 5(1) *activity class*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *administration*: amended, on 1 August 2008, by section 6(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *administration*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *Agency*: inserted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *approved organisation* paragraph (a): repealed, on 1 August 2008, by section 6(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *approved safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *ARTA*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *Auckland*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *Auckland Council*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *Auckland local authority*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *Auckland Region*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *Auckland Regional Council*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *Auckland territorial authority*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *Auckland Transport*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *Authority*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *board*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *board member*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *collecting body*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *combination of activities*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *entity*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *financial year*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *GPS*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *impact*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *interested*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *land transport*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *land transport programme*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *Minister*or*responsible Minister*: substituted, on 1 December 2004, by section 3 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *minor and ancillary works* paragraph (a): amended, on 1 August 2008, by section 6(6) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *minor and ancillary works*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *activity class*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *administration*: amended, on 1 August 2008, by section 6(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *administration*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *Agency*: inserted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *approved organisation* paragraph (a): repealed, on 1 August 2008, by section 6(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *approved safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *ARTA*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland Council*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland local authority*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland Region*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland Regional Council*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland territorial authority*: repealed, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Auckland Transport*: inserted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *Authority*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *board*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *board member*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *collecting body*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *combination of activities*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *entity*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *financial year*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *GPS*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *impact*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *interested*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *land transport*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *land transport programme*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *Minister*or*responsible Minister*: substituted, on 1 December 2004, by section 3 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *minor and ancillary works* paragraph (a): amended, on 1 August 2008, by section 6(6) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *minor and ancillary works*: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *motor spirits*: substituted, on 1 January 2010, by section 11(4) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 5(1) *national energy efficiency and conservation strategy*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *national land transport account*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *national land transport fund* or *fund*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *national land transport strategy*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *outcome*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *performance agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *Police*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *Police*: amended, on 1 October 2008, pursuant to section 130(4) of the Policing Act 2008 (2008 No 72).
-- Section 5(1) *public organisation* paragraph (c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *public organisation* paragraph (ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *public road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *public transport service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) *regional council*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *regional land transport committee*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *regional land transport programme*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *regional land transport strategy*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *regional public transport plan*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) *regional transport committee*: inserted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *regional transport committee*: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *registered service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) *road* first definition paragraph (a): amended, on 1 August 2008, by section 6(8) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *road* second definition: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 5(1) *safety administration*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *State highway*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)(a) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)(b) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *statutorily independent function* paragraph (b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(1) *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(1) *Transit*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *unitary authority*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(2): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(3): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(4): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(5): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *national energy efficiency and conservation strategy*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *national land transport account*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *national land transport fund* or *fund*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *national land transport strategy*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *outcome*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *performance agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *Police*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *Police*: amended, on 1 October 2008, pursuant to section 130(4) of the Policing Act 2008 (2008 No 72).
+- Section 5(1) *public organisation* paragraph (c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *public organisation* paragraph (ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *public road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *public transport service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 5(1) *regional council*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *regional land transport committee*: repealed, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *regional land transport programme*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *regional land transport strategy*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *regional public transport plan*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 5(1) *regional transport committee*: inserted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *regional transport committee*: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *registered service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 5(1) *road* first definition paragraph (a): amended, on 1 August 2008, by section 6(8) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *road* second definition: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *safety administration*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *State highway*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)(a) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 August 2008, by section 6(9)(b) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *statutorily independent function* paragraph (a): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *statutorily independent function* paragraph (b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) *Transit*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *unitary authority*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(2): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(3): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(4): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(5): added, on 1 August 2008, by section 6(10) of the Land Transport Management Amendment Act 2008 (2008 No 47).

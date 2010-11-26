@@ -54,7 +54,7 @@
 
 ## History
 
-- Section 48(1)(c)(i): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 48(1)(c)(i): amended, on 1 August 2008, by section 36(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 48(3): amended, on 1 August 2008, by section 36(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 48(3): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 48(1)(c)(i): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 48(1)(c)(i): amended, on 1 August 2008, by section 36(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 48(3): amended, on 1 August 2008, by section 36(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 48(3): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).

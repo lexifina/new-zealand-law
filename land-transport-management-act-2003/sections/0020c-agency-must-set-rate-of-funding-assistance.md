@@ -4,4 +4,4 @@ The Agency must set the rate of funding assistance from the national land transp
 
 ## History
 
-- Section 20C: inserted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 20C: inserted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).

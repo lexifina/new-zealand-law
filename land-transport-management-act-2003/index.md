@@ -18,22 +18,22 @@
 
 ### Part 2: Planning and funding of land transport system
 
-> Part 2 heading: amended, on 1 August 2008, by section 9 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Part 2 heading: amended, on 1 August 2008, by section 9 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 #### Subpart 1: Planning and funding system
 
-> Subpart 1 heading: amended, on 1 August 2008, by section 10 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 1 heading: amended, on 1 August 2008, by section 10 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 13 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 13 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: substituted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 December 2004, by section 17(a) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+> Heading: repealed, on 1 December 2004, by section 17(a) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 
 > Heading: repealed, on 1 December 2004, by section 45 of the Local Government (Auckland) Amendment Act 2004 (2004 No 57).
 
@@ -179,21 +179,21 @@
 
 #### Subpart 3: Regional fuel tax
 
-> Subpart 3: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 3: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 *Preliminary provisions*
@@ -250,19 +250,19 @@
 
 ### Part 3: Land transport strategic documents
 
-> Part 3: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Part 3: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 *National land transport strategy*
@@ -311,14 +311,14 @@
 
 ### Part 4: New Zealand Transport Agency, regional transport committees, and miscellaneous provisions
 
-> Part 4 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Part 4 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 #### Subpart 1: New Zealand Transport Agency
 
-> Subpart 1 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 1 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
-> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Heading: repealed, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 
 *Savings provisions*
@@ -339,7 +339,7 @@
 
 #### Subpart 2: Regional transport committees
 
-> Subpart 2 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 2 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 - [Section 105: Regional transport committees](sections/0105-regional-transport-committees.md)
 - [Section 106: Functions of regional transport committee](sections/0106-functions-of-regional-transport-committee.md)
@@ -347,7 +347,7 @@
 
 #### Subpart 3: Miscellaneous
 
-> Subpart 3 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+> Subpart 3 heading: inserted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 - [Section 108: Public availability of documents](sections/0108-public-availability-of-documents.md)
 - [Section 109: Regulations](sections/0109-regulations.md)

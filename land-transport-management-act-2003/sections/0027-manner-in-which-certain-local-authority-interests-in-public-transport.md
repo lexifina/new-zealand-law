@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 27(2): amended, on 1 August 2008, by section 26 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 27(2): amended, on 1 August 2008, by section 26 of the Land Transport Management Amendment Act 2008 (2008 No 47).

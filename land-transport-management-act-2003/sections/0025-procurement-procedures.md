@@ -18,12 +18,12 @@
 
 ## History
 
-- Section 25(1): amended, on 1 August 2008, by section 23(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 25(1): amended, on 1 August 2008, by section 23(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 25(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 25(2): amended, on 1 August 2008, by section 23(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 25(2): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 25(3): amended, on 1 August 2008, by section 23(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 25(4): substituted, on 1 August 2008, by section 23(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 25(5): amended, on 1 August 2008, by section 23(6) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 25(5): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 25(1): amended, on 1 August 2008, by section 23(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 25(1): amended, on 1 August 2008, by section 23(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 25(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 25(2): amended, on 1 August 2008, by section 23(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 25(2): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 25(3): amended, on 1 August 2008, by section 23(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 25(4): substituted, on 1 August 2008, by section 23(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 25(5): amended, on 1 August 2008, by section 23(6) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 25(5): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).

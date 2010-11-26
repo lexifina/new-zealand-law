@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 6: repealed, on 1 August 2008, by section 45 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Schedule 6: repealed, on 1 August 2008, by section 45 of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 3(1): amended, on 1 August 2008, by section 4(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 3(2)(c): substituted, on 1 August 2008, by section 4(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 3(2)(d): amended, on 1 August 2008, by section 4(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 3(2)(f): substituted, on 1 August 2008, by section 4(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 3(2)(g): repealed, on 1 August 2008, by section 4(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 3(1): amended, on 1 August 2008, by section 4(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 3(2)(c): substituted, on 1 August 2008, by section 4(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 3(2)(d): amended, on 1 August 2008, by section 4(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 3(2)(f): substituted, on 1 August 2008, by section 4(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 3(2)(g): repealed, on 1 August 2008, by section 4(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).

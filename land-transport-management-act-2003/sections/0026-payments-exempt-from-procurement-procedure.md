@@ -28,13 +28,13 @@ Section 25 does not apply in relation to any payment—
 
 ## History
 
-- Section 26(a): amended, on 1 August 2008, by section 24(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(a): amended, on 1 August 2008, by section 24(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(a): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 26(b): amended, on 1 August 2008, by section 24(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(b): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 26(c)(i): amended, on 1 August 2008, by section 24(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(c)(i): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 26(c)(ii): substituted, on 1 August 2008, by section 24(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 26(da): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 26(e): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 26(a): amended, on 1 August 2008, by section 24(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(a): amended, on 1 August 2008, by section 24(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(a): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 26(b): amended, on 1 August 2008, by section 24(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(b): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 26(c)(i): amended, on 1 August 2008, by section 24(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(c)(i): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 26(c)(ii): substituted, on 1 August 2008, by section 24(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 26(da): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 26(e): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 18J: inserted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 18J(2)(c)(iv): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 18J(2)(c)(v): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 18J: inserted, on 1 August 2008, by section 16 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 18J(2)(c)(iv): amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
+- Section 18J(2)(c)(v): added, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).

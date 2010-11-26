@@ -4,6 +4,6 @@ In preparing any programme under this Part, the Agency, the Commissioner, the Se
 
 ## History
 
-- Section 35: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 35: amended, on 1 August 2008, by section 28(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 35: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 35: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 35: amended, on 1 August 2008, by section 28(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 35: amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).

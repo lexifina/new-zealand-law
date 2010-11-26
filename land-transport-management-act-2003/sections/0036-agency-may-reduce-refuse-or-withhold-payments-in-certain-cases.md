@@ -26,12 +26,12 @@
 
 ## History
 
-- Section 36 heading: amended, on 1 August 2008, by section 29(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 36(1): amended, on 1 August 2008, by section 29(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 36(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 36(2): amended, on 1 August 2008, by section 29(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 36(2): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 36(3): amended, on 1 August 2008, by section 29(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 36(3): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 36(4): amended, on 1 August 2008, by section 29(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 36(4): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 36 heading: amended, on 1 August 2008, by section 29(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(1): amended, on 1 August 2008, by section 29(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 36(2): amended, on 1 August 2008, by section 29(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(2): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 36(3): amended, on 1 August 2008, by section 29(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(3): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 36(4): amended, on 1 August 2008, by section 29(5) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 36(4): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).

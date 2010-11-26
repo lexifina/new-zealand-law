@@ -18,4 +18,4 @@ As soon as practicable after issuing a GPS, the Minister must—
 
 ## History
 
-- Section 91: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 91: substituted, on 1 August 2008, by section 43 of the Land Transport Management Amendment Act 2008 (2008 No 47).

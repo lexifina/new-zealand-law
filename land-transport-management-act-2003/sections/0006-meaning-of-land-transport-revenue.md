@@ -14,4 +14,4 @@ In this Act, unless the context otherwise requires, **land transport revenue** m
 
 ## History
 
-- Section 6: substituted, on 1 August 2008, by section 7 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 6: substituted, on 1 August 2008, by section 7 of the Land Transport Management Amendment Act 2008 (2008 No 47).

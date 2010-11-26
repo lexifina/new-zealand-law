@@ -8,10 +8,11 @@
 
 - **(2)** A regional transport committee complies with subsection (1) if the required consultation on its proposed regional fuel tax scheme is carried out in conjunction with—
 
-  - **(a)** the relevant regional council’s consultation on its long-term council community plan or its annual plan under the Local Government Act 2002; or
+  - **(a)** the relevant regional council’s consultation on its long-term plan or its annual plan under the Local Government Act 2002; or
 
   - **(b)** any other consultation under this Act.
 
 ## History
 
-- Section 65I: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65I: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65I(2)(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

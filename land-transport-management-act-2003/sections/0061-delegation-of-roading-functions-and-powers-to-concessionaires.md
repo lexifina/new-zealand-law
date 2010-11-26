@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 61(1)(b): amended, on 1 August 2008, by section 41(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(4): repealed, on 1 August 2008, by section 41(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(1)(b): amended, on 1 August 2008, by section 41(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(4): repealed, on 1 August 2008, by section 41(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).

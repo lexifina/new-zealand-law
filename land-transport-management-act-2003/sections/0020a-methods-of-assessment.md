@@ -4,4 +4,4 @@ The Agency may apply different methods of assessment for the purpose of approvin
 
 ## History
 
-- Section 20A: substituted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 20A: substituted, on 1 August 2008, by section 18 of the Land Transport Management Amendment Act 2008 (2008 No 47).

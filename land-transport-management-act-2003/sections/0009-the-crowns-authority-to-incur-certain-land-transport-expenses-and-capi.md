@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 9: substituted, on 1 August 2008, by section 12 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9: substituted, on 1 August 2008, by section 12 of the Land Transport Management Amendment Act 2008 (2008 No 47).

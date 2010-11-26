@@ -20,4 +20,4 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
-- Section 65ZE: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 65ZE: inserted, on 1 August 2008, by section 42 of the Land Transport Management Amendment Act 2008 (2008 No 47).

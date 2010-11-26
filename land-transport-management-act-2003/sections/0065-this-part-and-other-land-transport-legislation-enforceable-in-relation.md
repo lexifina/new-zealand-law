@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 65(2)(a): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
-- Section 65(2)(a): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
+- Section 65(2)(a): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 65(2)(a): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).

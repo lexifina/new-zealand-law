@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 59(1): amended, on 1 August 2008, by section 39 of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 59(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 59(1): amended, on 1 August 2008, by section 39 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 59(1): amended, on 1 December 2004, by section 16 of the Land Transport Management Amendment Act 2004 (2004 No 97).
