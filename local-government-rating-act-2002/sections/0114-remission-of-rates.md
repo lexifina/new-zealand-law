@@ -2,7 +2,7 @@
 
 - **(1)** A local authority may remit all or part of the rates (including penalties for unpaid rates) on Māori freehold land if—
 
-  - **(a)** its policy on the remission and postponement of rates on Māori freehold land adopted under section 102(4)(f) of the Local Government Act 2002 includes provision for the remission of the rates; and
+  - **(a)** its policy on the remission and postponement of rates on Māori freehold land adopted under section 102(1) of the Local Government Act 2002 includes provision for the remission of the rates; and
 
   - **(b)** the local authority is satisfied that the conditions and criteria in the policy are met.
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 114(1)(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 114(1)(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).

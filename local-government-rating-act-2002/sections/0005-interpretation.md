@@ -28,9 +28,9 @@ In this Act, unless the context otherwise requires,—
 
 **funding impact statement** means,—
 
-- **(a)** in relation to the first financial year to which a long-term council community plan relates, the funding impact statement included in the plan under clause 10 of Schedule 10 of the Local Government Act 2002; and
+- **(a)** in relation to the first financial year to which a long-term plan relates, the funding impact statement included in the plan under clause 15 of Schedule 10 of the Local Government Act 2002; and
 
-- **(b)** in relation to any other year, means the funding impact statement included, under clause 13 of Schedule 10 of the Local Government Act 2002, in the annual plan adopted for that year under section 95 of that Act
+- **(b)** in relation to any other year, means the funding impact statement included, under clause 20 of Schedule 10 of the Local Government Act 2002, in the annual plan adopted for that year under section 95 of that Act
 
 **general rate** means a rate set under section 13
 
@@ -42,7 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority** means a territorial authority or a regional council
 
-**long-term council community plan** means a long-term council community plan under section 93 of the Local Government Act 2002
+**long-term plan** means a long-term plan under section 93 of the Local Government Act 2002
 
 **lump sum contribution** has the meaning set out in section 117A
 
@@ -112,7 +112,10 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *capital project*: inserted, on 28 June 2006, by section 4(1) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *funding impact statement*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5 *long-term council community plan*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5 *funding impact statement* paragraph (a): substituted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5 *funding impact statement* paragraph (b): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5 *long-term council community plan*: repealed, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 5 *long-term plan*: inserted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5 *lump sum contribution*: inserted, on 28 June 2006, by section 4(1) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 5 *postponement policy*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *rate* paragraph (b): amended, on 28 June 2006, by section 4(2) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).

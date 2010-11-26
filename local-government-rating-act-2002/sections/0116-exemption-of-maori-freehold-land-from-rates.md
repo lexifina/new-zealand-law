@@ -6,11 +6,12 @@
 
 - **(3)** In determining whether to consent to an order under subsection (1) or whether to seek an order under subsection (2), the local authority must consider—
 
-  - **(a)** the provisions of the policy on the remission and postponement of rates on Māori freehold land adopted by the local authority under section 102(4)(f) of the Local Government Act 2002; and
+  - **(a)** the provisions of the policy on the remission and postponement of rates on Māori freehold land adopted by the local authority under section 102(1) of the Local Government Act 2002; and
 
   - **(b)** the objectives set out in Schedule 11 of the Local Government Act 2002.
 
 ## History
 
 - Section 116(3)(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 116(3)(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 116(3)(b): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

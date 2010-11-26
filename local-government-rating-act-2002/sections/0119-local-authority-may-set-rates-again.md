@@ -22,7 +22,7 @@
 
 - **(4)** Notice under subsection (3) must include—
 
-  - **(a)** the information in relation to the rate that was, or would otherwise have been, required to be included in the local authority’s long-term council community plan or annual plan; and
+  - **(a)** the information in relation to the rate that was, or would otherwise have been, required to be included in the local authority’s long-term plan or annual plan; and
 
   - **(b)** a statement of the reason why the local authority has determined that it is desirable to set the rate again.
 
@@ -34,4 +34,5 @@
 
 ## History
 
+- Section 119(4)(a): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 119(4)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

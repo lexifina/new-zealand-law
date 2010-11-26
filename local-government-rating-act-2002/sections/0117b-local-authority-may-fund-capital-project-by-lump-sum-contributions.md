@@ -14,7 +14,7 @@
 
     - **(i)** annual plan; or
 
-    - **(ii)** long-term council community plan (or as an amendment to its long-term council community plan).
+    - **(ii)** long-term plan (or as an amendment to its long-term plan).
 
 - **(4)** In developing a funding plan, a local authority must give equal weight to the financial interests of those ratepayers who may elect to make a lump sum contribution and those who may decide not to do so.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 117B: inserted, on 28 June 2006, by section 10 of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 117B(3)(c)(ii): amended, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
