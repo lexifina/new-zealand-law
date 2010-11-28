@@ -1,4 +1,4 @@
-# Schedule: Writ of habeas corpus
+# Schedule : Writ of habeas corpus
 
 *Made under s 14(5)*
 

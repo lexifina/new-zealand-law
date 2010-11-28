@@ -41,4 +41,4 @@
 
 ### Schedules
 
-- [Schedule: Writ of habeas corpus](schedules/schedule-writ-of-habeas-corpus.md)
+- [Schedule : Writ of habeas corpus](schedules/9999-writ-of-habeas-corpus.md)

@@ -17,9 +17,10 @@
 ### 1: General
 
 This is a reprint of the Habeas Corpus Act 2001.
-The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
+For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2: Status of reprints
 
@@ -79,9 +80,11 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Court Martial Act 2007 (2007 No 101): section 87
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Policing Act 2008 (2008 No 72): section 116(a)(ii)
+
+Court Martial Act 2007 (2007 No 101): section 87
 
 Care of Children Act 2004 (2004 No 90): section 151
 
