@@ -4,4 +4,4 @@ For the purposes of this Act, the Director may from time to time, by notice in t
 
 ## History
 
-- Section 85 was amended, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104) by substituting the word Director for the word Minister. *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+- Section 85: amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

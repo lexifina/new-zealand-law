@@ -1,14 +1,12 @@
 # Section 71: Detention of ships
 
-- **(1)** A ship may be detained under section 6(4) or section 59(3) of this Act by any of the following officers:
+- **(1)** A ship may be detained under section 6(4) or section 59(3) by any of the following officers:
 
-  - **(a)** The Director:
+  - **(a)** the Director:
 
-  - **(b)** Any member of the New Zealand Police:
+  - **(b)** any constable:
 
-  - **(c)** Any proper officer of Customs.
-
-  - **(d)** Any Customs officer.
+  - **(c)** any Customs officer.
 
 - **(2)** A Customs officer shall not grant a certificate of clearance in respect of a ship that is detained under this Act.
 
@@ -18,7 +16,8 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
-- Subsection (1)(d) was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27). Refer to editorial note below.
-- Subsection (2) was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27), by substituting the words Customs officer for the words proper officer of Customs.
-- Subsection (4) was substituted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+- Section 71(1): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 71(1)(b): amended, on 1 October 2008, pursuant to section 116(a)(iii) of the Policing Act 2008 (2008 No 72).
+- Section 71(1)(c): substituted, on 1 October 1996, pursuant to section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 71(2): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 71(4): substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

@@ -6,8 +6,8 @@
 
 - **(3)** As soon as practicable after the lodgment of a mortgage instrument so made, the Registrar shall—
 
-  - **(a)** Register the mortgage by entering in the Register particulars of the mortgage; and
+  - **(a)** register the mortgage by entering in the Register particulars of the mortgage; and
 
-  - **(b)** Endorse on the instrument the fact of the entry having been made, together with the date and time of the making of the entry.
+  - **(b)** endorse on the instrument the fact of the entry having been made, together with the date and time of the making of the entry.
 
 - **(4)** Mortgage instruments lodged under this section shall be registered in the order of their lodgment.

@@ -8,9 +8,9 @@
 
 - **(4)** The power of the Minister to delegate under this section—
 
-  - **(a)** Is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
+  - **(a)** is subject to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
 
-  - **(b)** Does not limit the power of delegation conferred on the Minister by any other Act.
+  - **(b)** does not limit the power of delegation conferred on the Minister by any other Act.
 
 - **(5)** Subject to any general or special directions given or conditions imposed by the Minister, the Director may exercise any functions or powers so delegated to the Director in the same manner and with the same effect as if they had been conferred on the Director directly by this section and not by delegation.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 85A was inserted, as from 20 August 1993, by section 20 Maritime Transport Act 1993 (1993 No 89).
+- Section 85A: inserted, on 20 August 1993, by section 20(1) of the Maritime Transport Act 1993 (1993 No 89).

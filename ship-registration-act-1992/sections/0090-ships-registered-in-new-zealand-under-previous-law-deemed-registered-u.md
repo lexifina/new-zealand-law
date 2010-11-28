@@ -2,9 +2,9 @@
 
 - **(1)** Every ship that—
 
-  - **(a)** Is required or entitled to be registered under this Act; and
+  - **(a)** is required or entitled to be registered under this Act; and
 
-  - **(b)** Was, immediately before the commencement of this Act, registered under the provisions of Part 12 of the Shipping and Seamen Act 1952 at a port of registry in New Zealand—
+  - **(b)** was, immediately before the commencement of this Act, registered under the provisions of Part 12 of the Shipping and Seamen Act 1952 at a port of registry in New Zealand—
 
   is deemed to be registered in Part A of the Register.
 
@@ -12,4 +12,4 @@
 
 - **(3)** Each register book kept at a port in New Zealand under the provisions of Part 12 of the Shipping and Seamen Act 1952 is deemed to be part of Part A of the Register established under this Act.
 
-- **(4)** Every ship that is deemed by subsection (1) of this section to be registered in Part A of the Register is deemed always to have been lawfully registered under Part 12 of the Shipping and Seamen Act 1952.
+- **(4)** Every ship that is deemed by subsection (1) to be registered in Part A of the Register is deemed always to have been lawfully registered under Part 12 of the Shipping and Seamen Act 1952.

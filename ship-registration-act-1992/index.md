@@ -43,7 +43,7 @@
 - [Section 28: Duration of provisional certificates of registry or registration](sections/0028-duration-of-provisional-certificates-of-registry-or-registration.md)
 - [Section 29: Temporary passes](sections/0029-temporary-passes.md)
 
-*Alterations to ships, changes in ownership, etc, to be notified to registrar*
+*Alterations to ships, changes in ownership, etc, to be notified to Registrar*
 
 - [Section 30: Alterations to ships](sections/0030-alterations-to-ships.md)
 - [Section 31: Change of name or address or nationality of owner or mortgagee](sections/0031-change-of-name-or-address-or-nationality-of-owner-or-mortgagee.md)
@@ -93,7 +93,7 @@
 - [Section 57: Certain ships to have New Zealand nationality](sections/0057-certain-ships-to-have-new-zealand-nationality.md)
 - [Section 58: National colours and other flags](sections/0058-national-colours-and-other-flags.md)
 - [Section 58A: Flags authorised under prerogative](sections/0058a-flags-authorised-under-prerogative.md)
-- [Section 59: Declaration of ship's nationality before customs clearance](sections/0059-declaration-of-ship-s-nationality-before-customs-clearance.md)
+- [Section 59: Declaration of ship's nationality before Customs clearance](sections/0059-declaration-of-ship-s-nationality-before-customs-clearance.md)
 - [Section 60: Improperly assuming or concealing New Zealand nationality](sections/0060-improperly-assuming-or-concealing-new-zealand-nationality.md)
 
 ### Part 5: Administration
@@ -103,12 +103,12 @@
 - [Section 63: Seal of Registrar](sections/0063-seal-of-registrar.md)
 - [Section 64: Protection of Registrar and Deputies](sections/0064-protection-of-registrar-and-deputies.md)
 
-*New Zealand register of ships*
+*New Zealand Register of Ships*
 
 - [Section 65: New Zealand Register of Ships](sections/0065-new-zealand-register-of-ships.md)
 - [Section 66: Power to appoint suitable organisation to maintain any Part of Register](sections/0066-power-to-appoint-suitable-organisation-to-maintain-any-part-of-registe.md)
 
-*Corrections and rectification of register*
+*Corrections and rectification of Register*
 
 - [Section 67: Correction of clerical errors](sections/0067-correction-of-clerical-errors.md)
 - [Section 68: Power to give directions in respect of obsolete or incorrect entries](sections/0068-power-to-give-directions-in-respect-of-obsolete-or-incorrect-entries.md)

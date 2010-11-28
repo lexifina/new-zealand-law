@@ -2,182 +2,162 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Barge** means any barge, lighter, or like vessel that does not have any means of self-propulsion
+  **barge** means any barge, lighter, or like vessel that does not have any means of self-propulsion
 
-  **Beneficial interests** includes interests arising under contract, and other equitable interests
+  **beneficial interests** includes interests arising under contract, and other equitable interests
 
-  **Certificate of clearance** means a certificate of clearance issued under the Customs and Excise Act 1996
+  **certificate of clearance** means a certificate of clearance issued under the Customs and Excise Act 1996
 
-> Certificate of clearance: this definition was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words Customs and Excise Act 1996 for the words Customs Act 1966.
+  **certificate of registration** means a certificate of registration granted under section 23(2); but does not include a provisional certificate of registration
 
-  **Certificate of registration** means a certificate of registration granted under section 23(2) of this Act; but does not include a provisional certificate of registration
+  **certificate of registry** means a certificate of registry granted under section 23(1); but does not include a provisional certificate of registry
 
-  **Certificate of registry** means a certificate of registry granted under section 23(1) of this Act; but does not include a provisional certificate of registry
+  **coastal waters** means—
 
-  **Coastal waters** means—
+  - **(a)** all waters within the exclusive economic zone of New Zealand; and
 
-  - **(a)** All waters within the exclusive economic zone of New Zealand; and
+  - **(b)** the territorial sea of New Zealand; and
 
-  - **(b)** The territorial sea of New Zealand; and
-
-  - **(c)** The internal waters of New Zealand:
-
-  **Collector of Customs**
-
-> Collector of Customs: this definition was repealed, as from 1 October 1996, by section 289 (1) Customs and Excise Act 1996 (1996 No 27).
+  - **(c)** the internal waters of New Zealand
 
   **Customs officer** has the meaning given to it by section 2(1) of the Customs and Excise Act 1996
 
-> Customs officer: this definition was substituted for definition of Proper officer of Customs, as from 1 October 1996, by section 289 (1) Customs and Excise Act 1996 (1996 No 27).
+  **demise charter**, in relation to a ship, means the demise, letting, hire, or delivery of the ship to the charterer, by virtue of which the charterer has whole possession and control of the ship, including the right to appoint its master and crew
 
-  **Demise charter**, in relation to a ship, means the demise, letting, hire, or delivery of the ship to the charterer, by virtue of which the charterer has whole possession and control of the ship, including the right to appoint its master and crew
-
-  **Deputy Registrar** means a Deputy Registrar of Ships appointed under section 62 of this Act
+  **Deputy Registrar** means a Deputy Registrar of Ships appointed under section 62
 
   **Director** means the person who is for the time being the Director of Maritime New Zealand under the Maritime Transport Act 1994
 
-> Director: this definition was substituted, as from 20 August 1993, by section 20(1) Maritime Transport Act 1993 (1993 No 89).
+  **enemy** means any country, or any armed force, or any authority or government controlling any such force, with which New Zealand, or any force acting in co-operation with any part of the Armed Forces of New Zealand, is at war or is engaged in armed combat operations; and includes—
 
-> Director: this definition was substituted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+  - **(a)** any member of any such armed force or any member of that authority or government, as the case may be:
 
-> Director: this definition was amended, as from 1 July 2005, by section 11(3) Maritime Transport Amendment Act 2004 (2004 No 98) by substituting the words Maritime New Zealand for the words Maritime Safety.
+  - **(b)** any person materially assisting that country, force, authority, or government in its war effort or armed combat operations:
 
-  **Enemy** means any country, or any armed force, or any authority or government controlling any such force, with which New Zealand, or any force acting in co-operation with any part of the Armed Forces of New Zealand, is at war or is engaged in armed combat operations; and includes—
+  - **(c)** any ally of that country, force, authority, or government:
 
-  - **(a)** Any member of any such armed force or any member of that authority or government, as the case may be:
+  - **(d)** all pirates:
 
-  - **(b)** Any person materially assisting that country, force, authority, or government in its war effort or armed combat operations:
+  - **(e)** all armed persons who are engaged in any mutiny, rebellion, or riot against New Zealand or against any Service authority of the Armed Forces of New Zealand or against any ally of New Zealand
 
-  - **(c)** Any ally of that country, force, authority, or government:
+  **foreign country** means a country other than New Zealand
 
-  - **(d)** All pirates:
+  **foreign port** means a port outside New Zealand
 
-  - **(e)** All armed persons who are engaged in any mutiny, rebellion, or riot against New Zealand or against any Service authority of the Armed Forces of New Zealand or against any ally of New Zealand:
+  **gross tonnage**, in relation to any ship, means—
 
-  **Foreign country** means a country other than New Zealand
+  - **(a)** the gross tonnage of that ship determined or recognised in accordance with the provisions of the Maritime Transport Act 1994; or
 
-  **Foreign port** means a port outside New Zealand
+  - **(b)** where a ship has been assigned alternative gross tonnages, the higher of those gross tonnages
 
-  **Gross tonnage**, in relation to any ship, means—
-
-  - **(a)** The gross tonnage of that ship determined or recognised in accordance with the provisions of the Maritime Transport Act 1994; or
-
-  - **(b)** Where a ship has been assigned alternative gross tonnages, the higher of those gross tonnages:
-
-> Gross tonnage: paragraph (a) of this definition was amended, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104) by substituting the words Maritime Transport Act 1994 for the words Shipping and Seamen Act 1952. *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
-
-  **Marine flag of New Zealand** means the red ensign usually worn by merchant ships registered in the United Kingdom, with the addition on the fly of the Southern Cross as represented by 4 5-pointed white stars
+  **marine flag of New Zealand** means the red ensign usually worn by merchant ships registered in the United Kingdom, with the addition on the fly of the Southern Cross as represented by 4 5-pointed white stars
 
   **Minister** means the Minister of Transport
 
-  **Net tonnage**, in relation to any ship, means—
+  **net tonnage**, in relation to any ship, means—
 
-  - **(a)** The net tonnage of that ship determined or recognised in accordance with the provisions of the Maritime Transport Act 1994; or
+  - **(a)** the net tonnage of that ship determined or recognised in accordance with the provisions of the Maritime Transport Act 1994; or
 
-  - **(b)** Where a ship has been assigned alternative net tonnages, the higher of those net tonnages:
+  - **(b)** where a ship has been assigned alternative net tonnages, the higher of those net tonnages
 
-> Net tonnage: paragraph (a) of this definition was amended, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104) by substituting the words Maritime Transport Act 1994 for the words Shipping and Seamen Act 1952. *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
-
-  **New Zealand Flag** means the New Zealand Flag as depicted in Schedule 1 to the Flags, Emblems, and Names Protection Act 1981
+  **New Zealand Flag** means the New Zealand Flag as depicted in Schedule 1 of the Flags, Emblems, and Names Protection Act 1981
 
   **New Zealand Government ship** means a ship that belongs to Her Majesty or is held by any person on behalf of or for the benefit of Her Majesty; but does not include a ship that is set aside for or used by the Armed Forces of New Zealand
 
   **New Zealand national** means—
 
-  - **(a)** A New Zealand citizen:
+  - **(a)** a New Zealand citizen:
 
-  - **(b)** A body corporate established by or under the law of New Zealand:
+  - **(b)** a body corporate established by or under the law of New Zealand:
 
-  - **(c)** The Executive Government of New Zealand:
+  - **(c)** the Executive Government of New Zealand
 
-  **New Zealand national colours** means the national colours specified in subsection (1) or subsection (2) of section 58 of this Act
+  **New Zealand national colours** means the national colours specified in subsection (1) or subsection (2) of section 58
 
-  **New Zealand-owned ship** has the meaning ascribed to that term by section 3 of this Act
+  **New Zealand-owned ship** has the meaning ascribed to that term by section 3
 
   **New Zealand ship** means a ship that is registered under this Act; and includes a ship that is not registered but is required or entitled to be registered
 
   **New Zealand waters** means—
 
-  - **(a)** The territorial sea of New Zealand; and
+  - **(a)** the territorial sea of New Zealand; and
 
-  - **(b)** The internal waters of New Zealand; and
+  - **(b)** the internal waters of New Zealand; and
 
-  - **(c)** All rivers and other inland waters of New Zealand:
+  - **(c)** all rivers and other inland waters of New Zealand
 
-  **Office copy**, in relation to any document, means a copy of the document that appears to have been certified by the person who made or issued the document or by a person who appears to have power to make or issue the document
+  **office copy**, in relation to any document, means a copy of the document that appears to have been certified by the person who made or issued the document or by a person who appears to have power to make or issue the document
 
-  **Overall length**, in relation to a ship, means the length of the ship measured from the foreside of the head of the stem to the aftermost part of the transom or stern of the ship
+  **overall length**, in relation to a ship, means the length of the ship measured from the foreside of the head of the stem to the aftermost part of the transom or stern of the ship
 
-  **Owner** means,—
+  **owner** means,—
 
-  - **(a)** In relation to a ship registered under this Act or under the laws of a foreign country, the registered owner:
+  - **(a)** in relation to a ship registered under this Act or under the laws of a foreign country, the registered owner:
 
-  - **(b)** In relation to any other ship, the person or persons having the right to manage the ship:
+  - **(b)** in relation to any other ship, the person or persons having the right to manage the ship
 
-  **Pleasure vessel** means a ship that is used exclusively for the owner's pleasure or as the owner's residence, and is not offered or used for hire or reward; but does not include—
+  **pleasure vessel** means a ship that is used exclusively for the owner's pleasure or as the owner's residence, and is not offered or used for hire or reward; but does not include—
 
-  - **(a)** A ship that is provided for transport or sport or recreation by or on behalf of any institution, hotel, motel, place of entertainment, or other establishment; or
+  - **(a)** a ship that is provided for transport or sport or recreation by or on behalf of any institution, hotel, motel, place of entertainment, or other establishment; or
 
-  - **(b)** A ship that is used on any voyage for pleasure if it is normally used or intended to be normally used as a fishing vessel or for the carriage of passengers or cargo or for hire or reward; or
+  - **(b)** a ship that is used on any voyage for pleasure if it is normally used or intended to be normally used as a fishing vessel or for the carriage of passengers or cargo or for hire or reward; or
 
-  - **(c)** A ship that is operated or provided by any club, incorporated society, trust, or business under any time share, charter, or similar arrangement:
+  - **(c)** a ship that is operated or provided by any club, incorporated society, trust, or business under any time share, charter, or similar arrangement
 
-  **Port of registry**, in relation to a ship, means the port that is for the time being entered in the Register as the port of registry of that ship
+  **port of registry**, in relation to a ship, means the port that is for the time being entered in the Register as the port of registry of that ship
 
-  **Prescribed form** means a form prescribed by the Director under section 84 of this Act
+  **prescribed form** means a form prescribed by the Director under section 84
 
-> Prescribed form: this definition was amended, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104) by substituting the word Director for the word Minister. *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+  **proper officer**, in relation to a port in a foreign country, means the person who—
 
-  **Proper officer**, in relation to a port in a foreign country, means the person who—
+  - **(a)** is a person recognised by Her Majesty as a consular officer of that country; or
 
-  - **(a)** Is a person recognised by Her Majesty as a consular officer of that country; or
+  - **(b)** is by the law of that country authorised or required to do or perform the act or duty to which reference is made in the provisions of this Act in which the expression occurs; or
 
-  - **(b)** Is by the law of that country authorised or required to do or perform the act or duty to which reference is made in the provisions of this Act in which the expression occurs; or
+  - **(c)** is by the law of that country authorised or required to do or perform, in relation to any ship registered in or belonging to that country, any act or duty of the same nature as the act or duty to which reference is made in the provisions of this Act in which the expression occurs; or
 
-  - **(c)** Is by the law of that country authorised or required to do or perform, in relation to any ship registered in or belonging to that country, any act or duty of the same nature as the act or duty to which reference is made in the provisions of this Act in which the expression occurs; or
+  - **(d)** is appointed or recognised under section 85 as a proper officer for the purposes of this Act
 
-  - **(d)** Is appointed or recognised under section 85 of this Act as a proper officer for the purposes of this Act:
+  **provisional certificate of registration** means a provisional certificate of registration granted under section 27
 
-  **Proper officer of Customs**
+  **provisional certificate of registry** means a provisional certificate of registry granted under section 27
 
-> Proper officer of Customs: this definition was omitted and replaced by definition of Customs officer, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
+  **Register** means the New Zealand Register of Ships established under section 65; and includes any part of the Register
 
-  **Provisional certificate of registration** means a provisional certificate of registration granted under section 27 of this Act
+  **register length**, in relation to any ship, means the length of the ship measured from the foreside of the head of the stem to the aft side of the head of the stern post or, in the case of a ship not having a stern post, to the foreside of the rudder stock:
 
-  **Provisional certificate of registry** means a provisional certificate of registry granted under section 27 of this Act
+  provided that, in the case of a ship not having a stern post or rudder stock, the after terminal point shall be taken to be the aftermost part of the transom or stern of the ship
 
-  **Register** means the New Zealand Register of Ships established under section 65 of this Act; and includes any part of the Register
+  **registered** means registered under this Act; and **unregistered** has a corresponding meaning
 
-  **Registered** means registered under this Act; and **unregistered** has a corresponding meaning
+  **Registrar** means the Registrar of Ships appointed under section 61
 
-  **Register length**, in relation to any ship, means the length of the ship measured from the foreside of the head of the stem to the aft side of the head of the stern post or, in the case of a ship not having a stern post, to the foreside of the rudder stock
+  **ship** means every description of boat or craft used in navigation, whether or not it has any means of propulsion; and includes—
 
-  Provided that, in the case of a ship not having a stern post or rudder stock, the after terminal point shall be taken to be the aftermost part of the transom or stern of the ship:
+  - **(a)** a barge, lighter, or other like vessel:
 
-  **Registrar** means the Registrar of Ships appointed under section 61 of this Act
+  - **(b)** a hovercraft or other thing deriving full or partial support in the atmosphere from the reaction of air against the surface of the water over which it operates:
 
-  **Ship** means every description of boat or craft used in navigation, whether or not it has any means of propulsion; and includes—
+  - **(c)** a submarine or other submersible
 
-  - **(a)** A barge, lighter, or other like vessel:
+  **temporary pass** means a temporary pass granted under section 29
 
-  - **(b)** A hovercraft or other thing deriving full or partial support in the atmosphere from the reaction of air against the surface of the water over which it operates:
+  **the tonnage regulations** means any rules or regulations for the time being in force under the Maritime Transport Act 1994 in relation to tonnage.
 
-  - **(c)** A submarine or other submersible:
+- **(2)** In this Act, unless the context otherwise requires, a reference to the owner of a ship shall, if there is more than 1 owner of the ship, be read as a reference to each of the owners.
 
-> Ship: this definition was substituted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+## History
 
-  **Superintendent of mercantile marine**
-
-> Superintendent of Mercantile Marine: this definition was omitted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
-
-  **Surveyor of ships**
-
-> Surveyor of ships: this definition was omitted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
-
-  **Temporary pass** means a temporary pass granted under section 29 of this Act
-
-  **The tonnage regulations** means any rules or regulations for the time being in force under the Maritime Transport Act 1994 in relation to tonnage.
-
-> The tonnage regulations: this definition was substituted, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104). *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
-
-- **(2)** In this Act, unless the context otherwise requires, a reference to the owner of a ship shall, if there is more than one owner of the ship, be read as a reference to each of the owners.
+- Section 2(1) *certificate of clearance*: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Collector of Customs*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Customs officer*: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *Director*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *Director*: amended, on 1 July 2005, by section 11(3) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) *gross tonnage* paragraph (a): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *net tonnage* paragraph (a): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *prescribed form*: amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *proper officer of Customs*: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) *ship*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *Superintendent of Mercantile Marine*: repealed, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *surveyor of ships*: repealed, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *the tonnage regulations*: substituted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

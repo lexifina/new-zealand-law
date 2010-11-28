@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 February 1995, by section 203 Maritime Transport Act 1994 (1994 No 104) by substituting the words The Director may for the words The Minister may, by notice in the *Gazette*,. *See* regulation 2 Maritime Transport Act Commencement Order 1994 (SR 1994/272).
+- Section 66(1): amended, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).

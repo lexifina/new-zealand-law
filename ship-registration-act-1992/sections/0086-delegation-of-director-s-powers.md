@@ -1,6 +1,6 @@
 # Section 86: Delegation of Director's powers
 
-- **(1)** The Director may from time to time, either generally or in any particular case, delegate to such officer or officers or employee or employees of the Authority as the Director thinks fit all or any of the powers of the Director under sections 19(7) and 82(1) of this Act.
+- **(1)** The Director may from time to time, either generally or in any particular case, delegate to such officer or officers or employee or employees of the Authority as the Director thinks fit all or any of the powers of the Director under sections 19(7) and 82(1).
 
 - **(2)** Subject to any general or special directions given or conditions attached by the Director, the officer or employee to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred upon that officer or employee directly by this section and not by delegation.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 20 August 1993, by section 20 Maritime Transport Act 1993 (1993 No 89) by substituting the word Authority for the words Ministry of Transport.
+- Section 86(1): amended, on 20 August 1993, by section 20(1) of the Maritime Transport Act 1993 (1993 No 89).

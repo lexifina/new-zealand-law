@@ -6,6 +6,6 @@
 
 - **(3)** For the purposes of the application of this section in relation to a body corporate, but without prejudice to the liability of any person other than the body corporate,—
 
-  - **(a)** A statement made, presented, or otherwise used by a person acting on behalf of the body corporate shall be deemed to have been made, presented, or otherwise used by the body corporate; and
+  - **(a)** a statement made, presented, or otherwise used by a person acting on behalf of the body corporate shall be deemed to have been made, presented, or otherwise used by the body corporate; and
 
-  - **(b)** The knowledge of any person employed by or concerned in the management of the body corporate shall be deemed to be knowledge of the body corporate.
+  - **(b)** the knowledge of any person employed by or concerned in the management of the body corporate shall be deemed to be knowledge of the body corporate.

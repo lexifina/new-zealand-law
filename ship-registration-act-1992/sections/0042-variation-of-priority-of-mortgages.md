@@ -1,6 +1,6 @@
 # Section 42: Variation of priority of mortgages
 
-- **(1)** Notwithstanding anything in section 40 of this Act, the parties to mortgages registered under this Act may from time to time, by a memorandum of priority in the prescribed form and registered under this Act, vary the priority between themselves of such mortgages.
+- **(1)** Notwithstanding anything in section 40, the parties to mortgages registered under this Act may from time to time, by a memorandum of priority in the prescribed form and registered under this Act, vary the priority between themselves of such mortgages.
 
 - **(2)** The memorandum of priority shall be executed by the mortgagor and also by the mortgagee under every mortgage that, by the memorandum, is postponed to any mortgage over which it previously had priority.
 
