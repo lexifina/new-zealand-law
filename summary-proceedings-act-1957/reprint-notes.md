@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-It incorporates all the amendments to the Act as at 30 October 2010.
+It incorporates all the amendments to the Act as at 29 November 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -30,6 +30,8 @@ Summary Proceedings Amendment Act (No 2) 2010
 Animal Welfare Amendment Act 2010 (2010 No 93): section 10(1)
 
 Summary Proceedings Amendment Act 2010
+
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): section 10
 
