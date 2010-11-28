@@ -2,11 +2,11 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** There is a vacancy in the office of Commissioner; or
+  - **(a)** there is a vacancy in the office of Commissioner; or
 
-  - **(b)** The Commissioner is absent from New Zealand; or
+  - **(b)** the Commissioner is absent from New Zealand; or
 
-  - **(c)** The Commissioner is unable, for any reason, to perform the functions of the Commissioner.
+  - **(c)** the Commissioner is unable, for any reason, to perform the functions of the Commissioner.
 
 - **(2)** When this section applies, the references to the Commissioner in sections 4A and 4F must be read as references to the Attorney-General (but not to the Solicitor-General).
 

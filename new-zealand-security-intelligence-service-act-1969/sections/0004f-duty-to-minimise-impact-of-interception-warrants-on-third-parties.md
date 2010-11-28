@@ -4,15 +4,15 @@
 
 - **(2)** A person acting under an interception warrant may not exercise a power to enter a place without the prior approval of the Director (or the person for the time being acting as the Director), if that place is neither—
 
-  - **(a)** Owned or occupied by a person identified in the warrant under section 4B(1)(b) or (1)(c); nor
+  - **(a)** owned or occupied by a person identified in the warrant under section 4B(1)(b) or (1)(c); nor
 
-  - **(b)** Specified in the interception warrant.
+  - **(b)** specified in the interception warrant.
 
 - **(3)** As soon as an approval is given under subsection (2), the Director (or the person for the time being acting as the Director) must—
 
-  - **(a)** Advise the Minister of the approval; and
+  - **(a)** advise the Minister of the approval; and
 
-  - **(b)** If the interception warrant concerned is a domestic interception warrant, also advise the Commissioner of the approval.
+  - **(b)** if the interception warrant concerned is a domestic interception warrant, also advise the Commissioner of the approval.
 
 - **(4)** When the Minister is advised under subsection (3)(a) of an approval, the Minister may direct every person acting under the warrant concerned not to proceed with, or to discontinue, interceptions or seizures of communications or documents or things at the place to which the approval relates.
 

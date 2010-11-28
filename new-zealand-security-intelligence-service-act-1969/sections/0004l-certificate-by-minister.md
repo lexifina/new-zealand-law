@@ -2,15 +2,15 @@
 
 - **(1)** The Minister must—
 
-  - **(a)** Certify that the information set out in the statement on warrants prepared under section 4K is correct; and
+  - **(a)** certify that the information set out in the statement on warrants prepared under section 4K is correct; and
 
-  - **(b)** Endorse the certificate on the annual report in which the statement is set out.
+  - **(b)** endorse the certificate on the annual report in which the statement is set out.
 
 - **(2)** Before giving the certificate under subsection (1), the Minister must review—
 
-  - **(a)** All interception warrants that were in force at any time during the period to which the annual report relates; and
+  - **(a)** all interception warrants that were in force at any time during the period to which the annual report relates; and
 
-  - **(b)** All warrants issued under section 4I that were in force at any time during the period to which the annual report relates.
+  - **(b)** all warrants issued under section 4I that were in force at any time during the period to which the annual report relates.
 
 ## History
 

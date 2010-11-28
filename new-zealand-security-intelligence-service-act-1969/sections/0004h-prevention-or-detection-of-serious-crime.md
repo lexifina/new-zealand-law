@@ -4,9 +4,9 @@
 
 - **(2)** In subsection (1), **serious crime** means,—
 
-  - **(a)** In relation to New Zealand, any indictable offence; and
+  - **(a)** in relation to New Zealand, any indictable offence; and
 
-  - **(b)** In relation to an overseas country, any offence that, if it occurred in New Zealand, would be an indictable offence.
+  - **(b)** in relation to an overseas country, any offence that, if it occurred in New Zealand, would be an indictable offence.
 
 ## History
 

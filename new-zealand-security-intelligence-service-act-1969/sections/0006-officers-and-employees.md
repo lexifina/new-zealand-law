@@ -2,9 +2,9 @@
 
 - **(1)** Subject to the provisions of this Act, the Director may, on behalf of the Government of New Zealand,—
 
-  - **(a)** Employ, under agreements in writing, such officers of the Security Intelligence Service as he thinks necessary for the purposes of this Act; and
+  - **(a)** employ, under agreements in writing, such officers of the Security Intelligence Service as he thinks necessary for the purposes of this Act; and
 
-  - **(b)** Engage such employees as he thinks necessary for those purposes.
+  - **(b)** engage such employees as he thinks necessary for those purposes.
 
 - **(2)**
 

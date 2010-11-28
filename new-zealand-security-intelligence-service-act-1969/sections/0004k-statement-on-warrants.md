@@ -4,23 +4,23 @@
 
 - **(2)** The statement must include the following information on the domestic interception warrants that were in force at any time during the reporting period:
 
-  - **(a)** The number of those domestic interception warrants:
+  - **(a)** the number of those domestic interception warrants:
 
-  - **(b)** The average length (expressed in days) for which those domestic interception warrants were in force during the reporting period:
+  - **(b)** the average length (expressed in days) for which those domestic interception warrants were in force during the reporting period:
 
-  - **(c)** Whether those domestic interception warrants included any warrants under which no action was taken during the reporting period, and, if so, the number of such warrants:
+  - **(c)** whether those domestic interception warrants included any warrants under which no action was taken during the reporting period, and, if so, the number of such warrants:
 
-  - **(d)** The number of any amendments, made by the Minister under section 4D, to any of those domestic interception warrants:
+  - **(d)** the number of any amendments, made by the Minister under section 4D, to any of those domestic interception warrants:
 
-  - **(e)** The methods of interception and seizure used under those domestic interception warrants:
+  - **(e)** the methods of interception and seizure used under those domestic interception warrants:
 
-  - **(f)** A general assessment of the importance of those domestic interception warrants.
+  - **(f)** a general assessment of the importance of those domestic interception warrants.
 
 - **(3)** The statement must include the following information on warrants (**removal warrants**) that were in force at any time during the reporting period, and that were issued under section 4I to remove devices or equipment installed under a domestic interception warrant:
 
-  - **(a)** The number of those removal warrants:
+  - **(a)** the number of those removal warrants:
 
-  - **(b)** The average length (expressed in days) for which those removal warrants were in force during the reporting period.
+  - **(b)** the average length (expressed in days) for which those removal warrants were in force during the reporting period.
 
 - **(4)** The statement must indicate whether any foreign interception warrants were in force during the reporting period.
 

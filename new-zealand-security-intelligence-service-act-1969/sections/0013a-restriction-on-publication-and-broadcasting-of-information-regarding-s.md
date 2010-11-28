@@ -2,9 +2,9 @@
 
 - **(1)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000, who (except with the written consent of the Minister) publishes or causes or allows to be published in a newspaper or other document, or broadcasts or causes or allows to be broadcast by radio or television or otherwise, the fact that any person is—
 
-  - **(a)** A member of the New Zealand Security Intelligence Service other than the Director; or
+  - **(a)** a member of the New Zealand Security Intelligence Service other than the Director; or
 
-  - **(b)** Is connected in any way with a member of the New Zealand Security Intelligence Service.
+  - **(b)** is connected in any way with a member of the New Zealand Security Intelligence Service.
 
 - **(2)** Nothing in this section shall restrict the broadcasting or reporting of proceedings in Parliament.
 

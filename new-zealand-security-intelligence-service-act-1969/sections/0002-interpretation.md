@@ -10,63 +10,63 @@
 
 > Commissioner: a new definition was inserted, as from 1 September 1999, by section 2(1) New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
 
-  **Copy** includes to copy by any electronic, optical, photographic, or other process
+  **copy** includes to copy by any electronic, optical, photographic, or other process
 
 > Copy: this definition was inserted, as from 1 April 1999, by section 2(1) New Zealand Security Intelligence Service Amendment Act 1999 (1999 No 14).
 
   **Director** means the Director of Security holding office under this Act
 
-  **Document** has the meaning given to it by section 2(1) of the Official Information Act 1982
+  **document** has the meaning given to it by section 2(1) of the Official Information Act 1982
 
 > Document: this definition was inserted, as from 1 April 1999, by section 2(1) New Zealand Security Intelligence Service Amendment Act 1999 (1999 No 14).
 
-  **Domestic interception warrant** means a warrant issued under section 4A(1)
+  **domestic interception warrant** means a warrant issued under section 4A(1)
 
 > Domestic interception warrant: this definition was inserted, as from 1 September 1999, by section 2(1) New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
 
-  **Employee**, in relation to the Security Intelligence Service, means a person employed as an employee of the Service under paragraph (b) of subsection (1) of section 6 of this Act; and includes a person to whom paragraph (b) of section 9 of this Act applies
+  **employee**, in relation to the Security Intelligence Service, means a person employed as an employee of the Service under paragraph (b) of subsection (1) of section 6 of this Act; and includes a person to whom paragraph (b) of section 9 of this Act applies
 
-  **Espionage** means any offence against section 78 of the Crimes Act 1961
+  **espionage** means any offence against section 78 of the Crimes Act 1961
 
 > Espionage: this definition was substituted, as from 1 July 1983, by section 50 Official Information Act 1982 (1982 No 156).
 
-  **Foreign**,—
+  **foreign**,—
 
-  - **(a)** In relation to capabilities, intentions, or activities, means controlled, entertained, or undertaken by 1 or more foreign organisations or foreign persons:
+  - **(a)** in relation to capabilities, intentions, or activities, means controlled, entertained, or undertaken by 1 or more foreign organisations or foreign persons:
 
-  - **(b)** In relation to intelligence, means intelligence relating to 1 or more foreign organisations or foreign persons:
+  - **(b)** in relation to intelligence, means intelligence relating to 1 or more foreign organisations or foreign persons:
 
 > Foreign: this definition was inserted, as from 1 September 1999, by section 2(1) New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
 
-  **Foreign interception warrant** means a warrant issued under section 4A(2)
+  **foreign interception warrant** means a warrant issued under section 4A(2)
 
 > Foreign interception warrant: this definition was inserted, as from 1 September 1999, by section 2(1) New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
 
-  **Foreign organisation** means—
+  **foreign organisation** means—
 
-  - **(a)** A government of any country other than New Zealand:
+  - **(a)** a government of any country other than New Zealand:
 
-  - **(b)** An entity controlled by the government of any country other than New Zealand:
+  - **(b)** an entity controlled by the government of any country other than New Zealand:
 
-  - **(c)** A company or body corporate that is incorporated outside New Zealand, or any company within the meaning of the Companies Act 1993 that is, for the purposes of the Companies Act 1993, a subsidiary of any company or body corporate incorporated outside New Zealand:
+  - **(c)** a company or body corporate that is incorporated outside New Zealand, or any company within the meaning of the Companies Act 1993 that is, for the purposes of the Companies Act 1993, a subsidiary of any company or body corporate incorporated outside New Zealand:
 
-  - **(d)** An unincorporated body of persons—
+  - **(d)** an unincorporated body of persons—
 
-    - **(i)** That is not a body 50% or more of whose members are New Zealand citizens or permanent residents; and
+    - **(i)** that is not a body 50% or more of whose members are New Zealand citizens or permanent residents; and
 
-    - **(ii)** That carries on activities wholly or in part outside New Zealand:
+    - **(ii)** that carries on activities wholly or in part outside New Zealand:
 
 > Foreign organisation: this definition was inserted, as from 1 September 1999, by section 2(1) New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
 
-  **Foreign person** means an individual who is neither a New Zealand citizen nor a permanent resident
+  **foreign person** means an individual who is neither a New Zealand citizen nor a permanent resident
 
 > Foreign person: this definition was inserted, as from 1 September 1999, by section 2(1) New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
 
-  **Intercept**, in relation to any communication not otherwise lawfully obtainable by the person making the interception, includes hear, listen to, record, monitor, or acquire the communication, or acquire the substance, meaning, or purport thereof; and **interception** has a corresponding meaning
+  **intercept**, in relation to any communication not otherwise lawfully obtainable by the person making the interception, includes hear, listen to, record, monitor, or acquire the communication, or acquire the substance, meaning, or purport thereof; and **interception** has a corresponding meaning
 
 > Intercept: this definition was inserted, as from 16 November 1977, by section 2(1) New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
 
-  **Interception warrant** means a domestic interception warrant or a foreign interception warrant
+  **interception warrant** means a domestic interception warrant or a foreign interception warrant
 
 > Interception warrant: this definition was inserted, as from 16 November 1977, by section 2(1) New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
 
@@ -82,35 +82,33 @@
 
 > New Zealand Intelligence Council: this definition was repealed, as from 2 July 1996, by section 2(1)(b) New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
 
-  **Officer**, in relation to the Security Intelligence Service, means a person employed as an officer of the Service under paragraph (a) of subsection (1) of section 6 of this Act; and includes a person to whom paragraph (a) of section 9 of this Act applies
+  **officer**, in relation to the Security Intelligence Service, means a person employed as an officer of the Service under paragraph (a) of subsection (1) of section 6 of this Act; and includes a person to whom paragraph (a) of section 9 of this Act applies
 
   **Officials Committee for Domestic and External Security Coordination** means the committee established by the Cabinet on the 23rd day of August 1993
 
 > Officials Committee for Domestic and External Security Coordination: this definition was inserted, as from 2 July 1996, by section 2(2) New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
 
-  **Permanent resident** means a person who is, or who is deemed to be, the holder of a residence permit under the Immigration Act 1987
+  **permanent resident** means a person who is in New Zealand and who is the holder, or is deemed to be the holder, of a residence class visa under the Immigration Act 2009
 
-> Permanent resident: this definition was inserted, as from 1 September 1999, by section 2(1) New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
-
-  **Place** includes any land, building, premises, dwellinghouse, vehicle, vessel, or aircraft
+  **place** includes any land, building, premises, dwellinghouse, vehicle, vessel, or aircraft
 
 > Place: this definition was inserted, as from 1 April 1999, by section 2(1) New Zealand Security Intelligence Service Amendment Act 1999 (1999 No 14).
 
-  **Sabotage** means any offence against section 79 of the Crimes Act 1961
+  **sabotage** means any offence against section 79 of the Crimes Act 1961
 
-  **Security** means—
+  **security** means—
 
-  - **(a)** The protection of New Zealand from acts of espionage, sabotage, and subversion, whether or not they are directed from or intended to be committed within New Zealand:
+  - **(a)** the protection of New Zealand from acts of espionage, sabotage, and subversion, whether or not they are directed from or intended to be committed within New Zealand:
 
-  - **(b)** The identification of foreign capabilities, intentions, or activities within or relating to New Zealand that impact on New Zealand's international well-being or economic well-being:
+  - **(b)** the identification of foreign capabilities, intentions, or activities within or relating to New Zealand that impact on New Zealand's international well-being or economic well-being:
 
-  - **(c)** The protection of New Zealand from activities within or relating to New Zealand that—
+  - **(c)** the protection of New Zealand from activities within or relating to New Zealand that—
 
-    - **(i)** Are influenced by any foreign organisation or any foreign person; and
+    - **(i)** are influenced by any foreign organisation or any foreign person; and
 
-    - **(ii)** Are clandestine or deceptive, or threaten the safety of any person; and
+    - **(ii)** are clandestine or deceptive, or threaten the safety of any person; and
 
-    - **(iii)** Impact adversely on New Zealand's international well-being or economic well-being:
+    - **(iii)** impact adversely on New Zealand's international well-being or economic well-being:
 
   - **(d)** the prevention of any terrorist act and of any activity relating to the carrying out or facilitating of any terrorist act.
 
@@ -124,7 +122,7 @@
 
 > Security: paragraph (d) of this definition was inserted, as from 31 October 2003, by section 3(1)(b) New Zealand Security Intelligence Service Amendment Act 2003 (2003 No 108).
 
-  **Seize**, in relation to any communication, document, or thing not otherwise lawfully obtainable by the person making the seizure, includes the taking, removal, or copying of the communication, document, or thing; and **seizure** has a corresponding meaning
+  **seize**, in relation to any communication, document, or thing not otherwise lawfully obtainable by the person making the seizure, includes the taking, removal, or copying of the communication, document, or thing; and **seizure** has a corresponding meaning
 
 > Seize: this definition was inserted, as from 1 April 1999, by section 2(1) New Zealand Security Intelligence Service Amendment Act 1999 (1999 No 14).
 
@@ -134,11 +132,11 @@
 
 > State Services: this definition was substituted, as from 2 July 1996, by section 2(4) New Zealand Security intelligence Service Amendment Act 1996 (1996 No 48).
 
-  **Subversion** means attempting, inciting, counselling, advocating, or encouraging—
+  **subversion** means attempting, inciting, counselling, advocating, or encouraging—
 
-  - **(a)** The overthrow by force of the Government of New Zealand; or
+  - **(a)** the overthrow by force of the Government of New Zealand; or
 
-  - **(b)** The undermining by unlawful means of the authority of the State in New Zealand:
+  - **(b)** the undermining by unlawful means of the authority of the State in New Zealand:
 
   **Terrorism**
 
@@ -146,14 +144,15 @@
 
 > Terrorism: this definition was repealed, as from 31 October 2003, by section 3(2) New Zealand Security Intelligence Service Amendment Act 2003 (2003 No 108).
 
-  **terrorist act** has the same meaning as in of the section 5(1)Terrorism Suppression Act 2002.
+  **terrorist act** has the same meaning as in of the section 5(1)Terrorism Suppression Act 2002
 
 > terrorist act: this definition was inserted, as from 31 October 2003, by section 3(2) New Zealand Security Intelligence Service Amendment Act 2003 (2003 No 108).
 
-  **The Security Intelligence Service** or **the Service** means the New Zealand Security Intelligence Service.
+  **the Security Intelligence Service** or **the Service** means the New Zealand Security Intelligence Service.
 
 - **(2)** Nothing in this Act limits the right of persons to engage in lawful advocacy, protest, or dissent in respect of any matter, and, accordingly, the exercise of that right does not, of itself, justify the Security Intelligence Service in instituting surveillance of any person or entity or any class of person or entity within New Zealand.
 
 ## History
 
 - Subsection 2 was inserted, as from 1 September 1999, by section 2(3) New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
+- Section 2(1) *permanent resident*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

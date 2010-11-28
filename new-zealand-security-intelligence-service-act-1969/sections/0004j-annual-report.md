@@ -6,23 +6,23 @@
 
 - **(3)** Within 30 sitting days after receiving the report under subsection (1), the Minister must present to the House of Representatives a copy of the report that—
 
-  - **(a)** Accords with any directions given under subsection (4); and
+  - **(a)** accords with any directions given under subsection (4); and
 
-  - **(b)** Includes the statement on warrants required by section 4K; and
+  - **(b)** includes the statement on warrants required by section 4K; and
 
   - **(c)**
 
 - **(4)** Before presenting a copy of the report to the House of Representatives under subsection (3), the Minister may direct that any material (other than the statements referred to in subsection (3)(b) and section 45E(1)(c)(i) of the Public Finance Act 1989) be deleted from the report, if the Minister considers that the material is likely—
 
-  - **(a)** To prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
+  - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 
-  - **(b)** To prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the government of any other country or any agency of such a government; or
+  - **(b)** to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the government of any other country or any agency of such a government; or
 
-  - **(c)** To prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by any international organisation; or
+  - **(c)** to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by any international organisation; or
 
-  - **(d)** To endanger the safety of any person; or
+  - **(d)** to endanger the safety of any person; or
 
-  - **(e)** To prejudice the privacy of an individual.
+  - **(e)** to prejudice the privacy of an individual.
 
 - **(5)**
 

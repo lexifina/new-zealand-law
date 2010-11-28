@@ -10,17 +10,17 @@
 
 - **(5)** The functions of the Commissioner are—
 
-  - **(a)** To advise the Minister on applications for domestic interception warrants:
+  - **(a)** to advise the Minister on applications for domestic interception warrants:
 
-  - **(b)** To consider with the Minister applications for domestic interception warrants:
+  - **(b)** to consider with the Minister applications for domestic interception warrants:
 
-  - **(c)** To deliberate with the Minister on applications for domestic interception warrants:
+  - **(c)** to deliberate with the Minister on applications for domestic interception warrants:
 
-  - **(d)** To issue domestic interception warrants jointly with the Minister in accordance with section 4A:
+  - **(d)** to issue domestic interception warrants jointly with the Minister in accordance with section 4A:
 
-  - **(e)** To consider advice, given to the Commissioner under section 4F(3), concerning approvals to enter certain places:
+  - **(e)** to consider advice, given to the Commissioner under section 4F(3), concerning approvals to enter certain places:
 
-  - **(f)** After consulting the Minister, to give directions under section 4F(5) (which relates to directions not to proceed with, or to discontinue, interceptions or seizures of communications at certain places).
+  - **(f)** after consulting the Minister, to give directions under section 4F(5) (which relates to directions not to proceed with, or to discontinue, interceptions or seizures of communications at certain places).
 
 ## History
 

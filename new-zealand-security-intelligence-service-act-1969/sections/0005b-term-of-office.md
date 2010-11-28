@@ -4,9 +4,9 @@
 
 - **(2)** When a person's term as Commissioner expires, the person, unless sooner vacating office by death or by resignation, or by removal from office under section 5C, continues to hold office until—
 
-  - **(a)** The person is reappointed as Commissioner; or
+  - **(a)** the person is reappointed as Commissioner; or
 
-  - **(b)** The person's successor comes into office.
+  - **(b)** the person's successor comes into office.
 
 - **(3)** The person appointed as Commissioner may at any time resign his or her office by written notice given to the Minister.
 

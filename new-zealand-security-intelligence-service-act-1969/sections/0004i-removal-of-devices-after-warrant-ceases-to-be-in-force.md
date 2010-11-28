@@ -8,13 +8,13 @@
 
 - **(4)** A warrant issued under subsection (1) authorises the person specified, under subsection (1), or requested, under subsection (2), to enter the place concerned for the purpose of removing the device or equipment, and to do in that place any of the following acts that are necessary to achieve that purpose:
 
-  - **(a)** Search the place:
+  - **(a)** search the place:
 
-  - **(b)** Open any container, box, or receptacle that is in the place:
+  - **(b)** open any container, box, or receptacle that is in the place:
 
-  - **(c)** Obtain access to any document or thing that is in the place:
+  - **(c)** obtain access to any document or thing that is in the place:
 
-  - **(d)** Any other act that is reasonable in the circumstances and reasonably required to achieve the purpose for which the warrant was issued.
+  - **(d)** any other act that is reasonable in the circumstances and reasonably required to achieve the purpose for which the warrant was issued.
 
 - **(5)** A warrant issued under subsection (1) must specify a period not exceeding 12 months for which the warrant is valid.
 

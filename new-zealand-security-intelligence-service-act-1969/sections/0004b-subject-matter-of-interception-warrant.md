@@ -2,15 +2,15 @@
 
 - **(1)** Every interception warrant must—
 
-  - **(a)** Specify the type of communication, document, or thing to be intercepted or seized; and
+  - **(a)** specify the type of communication, document, or thing to be intercepted or seized; and
 
-  - **(b)** State the identity of the persons, if known, whose communications are sought to be intercepted, or (if the identity of the persons is not known) the place in respect of which communications may be intercepted; and
+  - **(b)** state the identity of the persons, if known, whose communications are sought to be intercepted, or (if the identity of the persons is not known) the place in respect of which communications may be intercepted; and
 
-  - **(c)** If documents or things are to be seized, state either or both of the following:
+  - **(c)** if documents or things are to be seized, state either or both of the following:
 
-    - **(i)** The place where the documents or things to be seized are located:
+    - **(i)** the place where the documents or things to be seized are located:
 
-    - **(ii)** The identity of the person in whose possession or control the documents or things are likely to be.
+    - **(ii)** the identity of the person in whose possession or control the documents or things are likely to be.
 
 - **(2)** A domestic interception warrant may contain any terms and conditions that the Minister and the Commissioner both consider advisable in the public interest.
 
