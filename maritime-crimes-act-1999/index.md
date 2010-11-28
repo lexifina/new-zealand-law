@@ -37,4 +37,4 @@
 
 - [Section 17: Attorney-General's consent required for prosecutions](sections/0017-attorney-general-s-consent-required-for-prosecutions.md)
 - [Section 18: Certification of ships in military service](sections/0018-certification-of-ships-in-military-service.md)
-- [Section 19: Immigration Act 1987 not limited](sections/0019-immigration-act-1987-not-limited.md)
+- [Section 19: Immigration Act 2009 not limited](sections/0019-immigration-act-2009-not-limited.md)
