@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Fisheries Act 1996.
-The reprint incorporates all the amendments to the Act as at 1 October 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -85,6 +85,8 @@ Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297)
 Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19): section 6
 
 Fisheries Amendment Act 2010
+
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325): clause 8
 

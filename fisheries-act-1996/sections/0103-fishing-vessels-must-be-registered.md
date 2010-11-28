@@ -28,7 +28,7 @@
 
 - **(5)** If the chief executive consents under subsection (4) to the registration of any vessel, or if a vessel is owned or operated by an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent, the following provisions apply while the vessel is in New Zealand fisheries waters:
 
-  - **(a)** for the purposes of the Minimum Wage Act 1983, the Wages Protection Act 1983, and such provisions of any other enactments as are necessary to give full effect to those Acts, a person engaged or employed to do work on the vessel who holds a work permit under the Immigration Act 1987 shall be deemed to be an employee:
+  - **(a)** for the purposes of the Minimum Wage Act 1983, the Wages Protection Act 1983, and such provisions of any other enactments as are necessary to give full effect to those Acts, a person engaged or employed to do work on the vessel who holds a temporary entry class visa with conditions that allow the person to work under the Immigration Act 2009 shall be deemed to be an employee:
 
   - **(b)** for the purposes of the Minimum Wage Act 1983, the Wages Protection Act 1983, and such provisions of any other enactments as are necessary to give full effect to those Acts, the employer of a person referred to in paragraph (a) shall be deemed to be,—
 
@@ -65,6 +65,7 @@
 - Section 103(4): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 103(5): amended, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 103(5): amended, on 1 October 2001, by section 38(1) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 103(5)(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 103(5)(d): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 103(5)(g): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 - Section 103(6)(a): substituted, on 1 October 2001, by section 12 of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).

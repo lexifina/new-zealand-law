@@ -10,7 +10,7 @@
 
   - **(d)** all the individuals with control of the relevant overseas person are of good character:
 
-  - **(e)** none of the individuals with control of the relevant overseas person are individuals of the kind referred to in section 7(1) of the Immigration Act 1987 (which lists certain persons not eligible for exemptions or permits under that Act):
+  - **(e)** none of the individuals with control of the relevant overseas person are individuals of the kind referred to in section 15 or 16 of the Immigration Act 2009 (which list certain persons not eligible for visas or entry permission under that Act):
 
   - **(f)** the interest in fishing quota is capable of being registered in the Quota Register or the Annual Catch Entitlement Register:
 
@@ -20,4 +20,5 @@
 
 ## History
 
-- Section 57G: inserted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57G: inserted, on 25 August 2005, by section 73 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 57G(1)(e): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
