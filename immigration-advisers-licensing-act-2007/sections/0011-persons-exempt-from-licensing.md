@@ -20,6 +20,14 @@ The following persons are exempt from the requirement to be licensed:
 
 - **(g)** persons employed by or working as volunteers for citizens advice bureaux:
 
-- **(h)** persons who provide immigration advice offshore in relation to applications or potential applications for student visas or student permits only, but subject to any regulations made under section 12(1)(b):
+- **(h)** persons who provide—
+
+  - **(i)** immigration advice offshore; and
+
+  - **(ii)** advice only in respect of applications for temporary entry class visas with conditions authorising study in New Zealand:
 
 - **(i)** persons exempted by regulations made under section 12.
+
+## History
+
+- Section 11(h): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

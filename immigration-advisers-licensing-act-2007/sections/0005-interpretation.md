@@ -32,21 +32,21 @@ In this Act, unless the context otherwise requires,—
 
 **immigration adviser** means a person who provides immigration advice
 
-**immigration application or request** means the putting forward of any application, request, claim, appeal, or other approach seeking to have the Minister, the Department, an appeals body, or a visa, immigration, or refugee status officer deal with an immigration matter
+**immigration application or request** means the putting forward of any application, request, claim, appeal, or other approach seeking to have the Minister, the Department, the Immigration and Protection Tribunal, or an immigration officer or a refugee and protection officer deal with an immigration matter
 
-**immigration matter** means any matter arising under or concerning the application of the Immigration Act 1987 (including any regulations or policy or instructions made under that Act); and includes—
+**immigration matter** means any matter arising under or concerning the application of the Immigration Act 2009 (including any regulations or instructions made under that Act); and includes—
 
-- **(a)** applications and potential applications for temporary entry or limited purpose entry to, or transit through or residence in, New Zealand:
+- **(a)** an application or potential application for a residence class visa, temporary entry class visa, or transit visa:
 
-- **(b)** requests and potential requests for special directions:
+- **(b)** a request or potential request for a special direction:
 
-- **(c)** refugee status claims and appeals:
+- **(c)** a claim for recognition as a refugee or a protected person, and any related appeal or matter:
 
-- **(d)** immigration sponsorship:
+- **(d)** a matter relating to immigration sponsorship:
 
-- **(e)** immigration obligations:
+- **(e)** a matter relating to an immigration obligation:
 
-- **(f)** appeals in relation to immigration matters
+- **(f)** an appeal in relation to an immigration matter
 
 **lawyer** has the meaning given to it by section 6 of the Lawyers and Conveyancers Act 2006
 
@@ -60,22 +60,28 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** is not unlawfully in New Zealand
 
-**permit** means a permit granted under the Immigration Act 1987
-
 **register** means the register of immigration advisers established and maintained under section 77
 
 **Registrar** means the officer appointed under section 34(2)(a)
 
-**settlement services** means all or any of a range of targeted support services provided for migrants, refugees, and their families, including services for the purposes of enabling migrants, refugees, and their families to settle into the community, learn the language, and find out how to access essential community services
+**settlement services** means all or any of a range of targeted support services provided for migrants, refugees, protected persons, and their families, including services for the purposes of enabling migrants, refugees, protected persons, and their families to settle into the community, learn the language, and find out how to access essential community services
 
 **Tribunal** means the Immigration Advisers Complaints and Disciplinary Tribunal established by section 40
 
-**visa** means a visa issued under the Immigration Act 1987
+**visa** means a visa granted under the Immigration Act 2009
 
 **working day** means any day other than—
 
-- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's Birthday, and Labour Day; and
+- **(a)** a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, and Labour Day; and
 
 - **(b)** the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
 
 - **(c)** a day in the period commencing with 25 December in any year and ending with the close of 15 January in the following year.
+
+## History
+
+- Section 5 *immigration application or request*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 5 *immigration matter*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 5 *permit*: repealed, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 5 *settlement services*: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 5 *visa*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

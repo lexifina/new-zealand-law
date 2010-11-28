@@ -152,4 +152,4 @@
 
 ### Schedules
 
-- [Schedule: Provisions applying in relation to Tribunal](schedules/schedule-provisions-applying-in-relation-to-tribunal.md)
+- [Schedule : Provisions applying in relation to Tribunal](schedules/9999-provisions-applying-in-relation-to-tribunal/index.md)
