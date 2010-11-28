@@ -11,7 +11,7 @@
 | Department of Internal Affairs |  | Birth information, marriage information, civil union information, name change information, and death information |  | To verify whether a person is eligible—ato hold a New Zealand passport:bfor New Zealand citizenship |
 | Department of Labour |  | Birth information and name change information |  | To—averify a person's citizenship status:bverify a person's entitlement to reside in New Zealand:cupdate and verify immigration records |
 |  |  | Marriage information and civil union information |  | To verify the marriage or civil union of a person to a New Zealand citizen |
-|  |  | Death information |  | To identify deceased holders of limited term permits or visas |
+|  |  | Death information |  | To identify deceased holders of temporary entry class visas |
 | Government Superannuation Fund Authority |  | Birth information, marriage information, civil union information, name change information, and death information |  | To verify the identity of a member or beneficiary of the Government Superannuation Fund, and the eligibility or continuing eligibility of a member or beneficiary for payments under the Fund |
 | Inland Revenue Department |  | Birth information, marriage information, civil union information, and name change information |  | To verify the identity of a person to establish—athe tax file number of the person:bthe details of an applicant for child support |
 |  |  | Death information |  | To identify deceased taxpayers and verify their details |
@@ -26,7 +26,9 @@
 |  |  | Marriage information and civil union information |  | To verify the name change of the holder of a driver licence |
 |  |  | Death information |  | To identify deceased holders of driver licences |
 
-> Schedule 1A: amended, pursuant to 24 January 2009, by section 50(1) of the Transport Management Amendment Act 2008 (2008 No 47).
+> Schedule 1A: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+
+> Schedule 1A: amended, on 24 January 2009, pursuant to section 50(1) of the Transport Management Amendment Act 2008 (2008 No 47).
 
 ## History
 

@@ -6,7 +6,7 @@ In sections 21A and 21B,—
 
 - **(a)** whose birth is registered; or
 
-- **(b)** who is a New Zealand citizen or is entitled, under the Immigration Act 1987, to be in New Zealand indefinitely
+- **(b)** who is a New Zealand citizen or is entitled, under the Immigration Act 2009, to be in New Zealand indefinitely
 
 **guardian** means—
 
@@ -21,3 +21,4 @@ In sections 21A and 21B,—
 ## History
 
 - Section 21: substituted, on 24 January 2009, by section 13 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 21*eligible person* paragraph (b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -10,7 +10,7 @@ In sections 28 and 29,—
 
   - **(ii)** a person whose birth is registrable under this Act but is not yet registered:
 
-  - **(iii)** a person who is a New Zealand citizen or is entitled, under the Immigration Act 1987, to be in New Zealand indefinitely; and
+  - **(iii)** a person who is a New Zealand citizen or is entitled, under the Immigration Act 2009, to be in New Zealand indefinitely; and
 
 - **(b)** who—
 
@@ -26,7 +26,7 @@ In sections 28 and 29,—
 
   - **(ii)** a person whose birth is registrable under this Act but is not yet registered:
 
-  - **(iii)** a person who is a New Zealand citizen or is entitled, under the Immigration Act 1987, to be in New Zealand indefinitely; and
+  - **(iii)** a person who is a New Zealand citizen or is entitled, under the Immigration Act 2009, to be in New Zealand indefinitely; and
 
 - **(b)** who—
 
@@ -37,3 +37,5 @@ In sections 28 and 29,—
 ## History
 
 - Section 27A: inserted, on 24 January 2009, by section 15 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 27A *eligible adult* paragraph (a)(iii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 27A *eligible child* paragraph (a)(iii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
