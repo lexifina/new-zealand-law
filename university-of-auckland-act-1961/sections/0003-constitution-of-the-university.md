@@ -10,4 +10,5 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+- Section 3(1): amended, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 3(2): amended, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
