@@ -58,7 +58,7 @@ In this Act, unless the context otherwise requires,—
 
 **network** has the same meaning as in section 5 of the Telecommunications Act 2001; but does not include a line (within the meaning of that Act) that is used exclusively by the Bureau
 
-**permanent resident** means a person who is, or who is deemed to be, the holder of a residence permit under the Immigration Act 1987
+**permanent resident** means a person who is, or who is deemed to be, the holder of a residence class visa under the Immigration Act 2009
 
 **private communication**—
 
@@ -71,3 +71,7 @@ In this Act, unless the context otherwise requires,—
 - **(a)** in relation to New Zealand, any indictable offence; and
 
 - **(b)** in relation to an overseas country, any offence that, if it occurred in New Zealand, would be an indictable offence.
+
+## History
+
+- Section 4 *permanent resident*: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
