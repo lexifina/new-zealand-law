@@ -12,7 +12,7 @@
 
   - **(d)** for the purposes of the former section 8(2)(a) and (4), the time during which a person is **ordinarily resident in New Zealand—**
 
-    - **(i)** includes time spent in New Zealand while holding a valid immigration permit or being exempt from the requirement to hold a permit; but
+    - **(i)** includes time spent in New Zealand before the commencement of the Immigration Act 2009 while holding a valid immigration permit or being exempt from the requirement to hold a permit, and time spent in New Zealand after the commencement of that Act while holding a valid visa; but
 
     - **(ii)** does not include any time during which the person was unlawfully in New Zealand.
 
@@ -20,10 +20,15 @@
 
   - **(a)** before the date of commencement of this Act was entitled in terms of the Immigration Act 1987 to be in New Zealand indefinitely, or was entitled to reside indefinitely in the Cook Islands, Niue, or Tokelau; or
 
-  - **(b)** became so entitled on or after the date of commencement of this Act pursuant to an application made before that date.
+  - **(b)** became so entitled on or after the date of commencement of this Act pursuant to an application made under the Immigration Act 1987 or the Immigration Act 2009.
 
 - **(4)** In this section,—
 
   **former**, in relation to any section or provision, means the relevant section or provision of the principal Act as in force before the commencement of this Act
 
   **new**, in relation to any section or provision, means the relevant section or provision of the principal Act as substituted by section 7 of this Act.
+
+## History
+
+- Section 17(2)(d)(i): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 17(3)(b): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
