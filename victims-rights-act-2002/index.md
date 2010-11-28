@@ -86,7 +86,7 @@
 - [Section 36: Notice of convictions for breaching release or detention conditions and of decisions on recall orders](sections/0036-notice-of-convictions-for-breaching-release-or-detention-conditions-an.md)
 - [Section 37: Notice of discharge, leave of absence, or escape or death of accused or offender who is compulsorily detained in hospital or facility](sections/0037-notice-of-discharge-leave-of-absence-or-escape-or-death-of-accused-or.md)
 - [Section 38: Exception to section 37 once certain offenders no longer liable to detention for sentence imposed for offence](sections/0038-exception-to-section-37-once-certain-offenders-no-longer-liable-to-det.md)
-- [Section 39: Notice of proposal to consider making deportation order and of hearing of appeal against deportation order](sections/0039-notice-of-proposal-to-consider-making-deportation-order-and-of-hearing.md)
+- [Section 39: Notice of proposal to cancel or suspend liability for deportation](sections/0039-notice-of-proposal-to-cancel-or-suspend-liability-for-deportation.md)
 
 *Representatives for notice*
 
@@ -107,7 +107,7 @@
 
 *Submissions on deportation of offender*
 
-- [Section 48: Victim may make submissions on making of deportation order or offender's appeal against deportation order](sections/0048-victim-may-make-submissions-on-making-of-deportation-order-or-offender.md)
+- [Section 48: Victim may make submission on consideration of cancellation or suspension of liability for deportation, or offender’s appeal against deportation](sections/0048-victim-may-make-submission-on-consideration-of-cancellation-or-suspens.md)
 
 ### Part 4: Miscellaneous provisions
 
