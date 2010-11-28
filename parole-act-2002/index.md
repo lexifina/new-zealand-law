@@ -107,7 +107,9 @@
 - [Section 52: Release of offenders released at statutory release date](sections/0052-release-of-offenders-released-at-statutory-release-date.md)
 - [Section 53: Licence issued on release](sections/0053-licence-issued-on-release.md)
 - [Section 54: Police must be advised](sections/0054-police-must-be-advised.md)
-- [Section 55: Release for purpose of deportation](sections/0055-release-for-purpose-of-deportation.md)
+- [Section 55: Offenders may be released early for deportation](sections/0055-offenders-may-be-released-early-for-deportation.md)
+- [Section 55A: Implementation of early release for deportation](sections/0055a-implementation-of-early-release-for-deportation.md)
+- [Section 55B: Offenders released early remain offenders under New Zealand law](sections/0055b-offenders-released-early-remain-offenders-under-new-zealand-law.md)
 
 *Variation and discharge of conditions*
 
