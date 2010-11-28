@@ -22,4 +22,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 9 September 2003, by section 12(3) Immigration Amendment Act (No 2) 2003 (2003 No 47) by inserting the words the Board, after the words an Authority,.
+- Section 5(2): amended, on 9 September 2003, by section 12(3) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
