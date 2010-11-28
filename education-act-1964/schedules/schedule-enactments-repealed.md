@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under Section 204*
+*Made under s 204*
 
 ## History
 

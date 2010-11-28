@@ -2,9 +2,9 @@
 
 Except to the extent that—
 
-- **(a)** A school term commences on any day other than a Monday or ends with any day other than a Friday; or
+- **(a)** a school term commences on any day other than a Monday or ends with any day other than a Friday; or
 
-- **(b)** A school is lawfully closed pursuant to section 129C of this Act,—
+- **(b)** a school is lawfully closed pursuant to section 129C,—
 
 every State primary school shall be kept open 5 days in each week for at least 4 hours each day, of which hours 2 in the morning and 2 in the afternoon shall be and the teaching shall be entirely of a secular character.
 

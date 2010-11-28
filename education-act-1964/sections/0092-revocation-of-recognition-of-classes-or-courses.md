@@ -8,5 +8,4 @@
 
 ## History
 
-- In subsection (1) the word continuing was substituted for the word further, in both place where it occurs, by section 14(2) of the Education Amendment Act (No 2) 1974.
 - In subsection (2) the word continuing was substituted for the word further by section 14(2) of the Education Amendment Act (No 2) 1974.

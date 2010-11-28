@@ -1,12 +1,12 @@
 # Section 187: Exemptions from taxation
 
-- **(1)** Every Education Board and Secondary Schools Council, and every governing body of a secondary school, college of education, technical institute, or community college, being a school, college, or institute established or deemed to have been established under Part 3 of this Act, and every education centre council, shall be deemed to be the agent of the Crown in respect of its property and the exercise of its functions, and shall be entitled accordingly to all the privileges which the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
+- **(1)** Every Education Board and Secondary Schools Council, and every governing body of a secondary school, college of education, technical institute, or community college, being a school, college, or institute established or deemed to have been established under Part 3, and every education centre council, shall be deemed to be the agent of the Crown in respect of its property and the exercise of its functions, and shall be entitled accordingly to all the privileges which the Crown enjoys in respect of exemption from taxation and the payment of fees or charges, and from other obligations.
 
-- **(2)** Nothing in subsection (1) of this section exempts an Education Board, a Secondary Schools Council, the governing body of a secondary school, college of education, technical institute, or community college, or an education centre council, from—
+- **(2)** Nothing in subsection (1) exempts an Education Board, a Secondary Schools Council, the governing body of a secondary school, college of education, technical institute, or community college, or an education centre council, from—
 
-  - **(a)** The payment of goods and services tax under the Goods and Services Tax Act 1985; or
+  - **(a)** the payment of goods and services tax under the Goods and Services Tax Act 1985; or
 
-  - **(b)** Any obligation imposed by that Act.
+  - **(b)** any obligation imposed by that Act.
 
 ## History
 
