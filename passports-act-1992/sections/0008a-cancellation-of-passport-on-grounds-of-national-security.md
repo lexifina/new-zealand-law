@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 8A was inserted, as from 21 April 2005, by section 11 Passports Amendment Act 2005 (2005 No 44).
+- Section 8A: inserted, on 21 April 2005, by section 11 of the Passports Amendment Act 2005 (2005 No 44).

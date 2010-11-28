@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 30 was substituted, as from 18 June 2002, by section 9 Passports Amendment Act 2002 (2002 No 24).
+- Section 30: substituted, on 18 June 2002, by section 9 of the Passports Amendment Act 2002 (2002 No 24).

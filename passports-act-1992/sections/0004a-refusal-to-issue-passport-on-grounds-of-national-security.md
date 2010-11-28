@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 4A was inserted, as from 21 April 2005, by section 7 Passports Amendment Act 2005 (2005 No 44).
+- Section 4A: inserted, on 21 April 2005, by section 7 of the Passports Amendment Act 2005 (2005 No 44).

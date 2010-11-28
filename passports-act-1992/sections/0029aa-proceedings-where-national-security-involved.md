@@ -14,7 +14,7 @@
 
     - **(iii)** the refusal to issue the certificate of identity or emergency travel document would prevent or effectively impede the ability of the person to carry out the intended action.
 
-- **(2)** In hearing an appeal to which this section applies, the Court must determine whether—
+- **(2)** In hearing an appeal to which this section applies, the court must determine whether—
 
   - **(a)** the information that led to the decision is credible, having regard to its source or sources; and
 
@@ -26,7 +26,7 @@
 
     - **(iii)** the danger to the security of New Zealand cannot be effectively averted by other means.
 
-- **(3)** Where the appeal relates to a matter within the discretion of the Minister, the Court may substitute its own discretion for that of the Minister.
+- **(3)** Where the appeal relates to a matter within the discretion of the Minister, the court may substitute its own discretion for that of the Minister.
 
 - **(4)** If information presented or proposed to be presented in proceedings to which this section applies includes classified security information, then section 29AB applies.
 
@@ -50,17 +50,17 @@
 
 - **(6)** Information falls within subsection (5)(c)(i) if it—
 
-  - **(a)** might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the agency or the police; or
+  - **(a)** might lead to the identification of, or provide details of, the source of the information, the nature, content, or scope of the information, or the nature or type of the assistance or operational methods available to the agency or the Police; or
 
-  - **(b)** is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in pursuance of any of the functions of the agency or the police; or
+  - **(b)** is about particular operations that have been undertaken, or are being or are proposed to be undertaken, in pursuance of any of the functions of the agency or the Police; or
 
-  - **(c)** has been provided to the agency or the police by the government of another country or by an agency of a government of another country or by an international organisation, and is information that cannot be disclosed by the agency or the police because the government or agency or organisation by which the information has been provided will not consent to the disclosure.
+  - **(c)** has been provided to the agency or the Police by the Government of another country or by an agency of a Government of another country or by an international organisation, and is information that cannot be disclosed by the agency or the Police because the Government or agency or organisation by which the information has been provided will not consent to the disclosure.
 
 - **(7)** Disclosure of information falls within subsection (5)(c)(ii) if the disclosure would be likely—
 
   - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 
-  - **(b)** to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the government of another country or any agency of such a government, or by any international organisation; or
+  - **(b)** to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by the Government of another country or any agency of such a Government, or by any international organisation; or
 
   - **(c)** to prejudice the maintenance of the law, including the prevention, investigation, and detection of offences, and the right to a fair trial; or
 
@@ -68,4 +68,4 @@
 
 ## History
 
-- Sections 29AA to 29AC were inserted, as from 21 April 2005, by section 24 Passports Amendment Act 2005 (2005 No 44).
+- Section 29AA: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).

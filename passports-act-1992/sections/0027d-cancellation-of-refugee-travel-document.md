@@ -12,7 +12,7 @@
 
   - **(e)** there is reasonable cause to believe that the document has been obtained by means of a false representation or a statement that is false in a material particular; or
 
-  - **(f)** two or more valid New Zealand refugee travel documents are in existence in respect of the holder and there is no longer any sufficient reason why that should continue to be the case; or
+  - **(f)** 2 or more valid New Zealand refugee travel documents are in existence in respect of the holder and there is no longer any sufficient reason why that should continue to be the case; or
 
   - **(g)** a New Zealand passport has been issued to the person; or
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Sections 27A to 27G were inserted, as from 21 April 2005, by section 21 Passports Amendment Act 2005 (2005 No 44).
+- Section 27D: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).

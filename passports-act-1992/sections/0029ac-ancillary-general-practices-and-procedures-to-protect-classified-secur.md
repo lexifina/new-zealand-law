@@ -6,10 +6,10 @@
 
   - **(a)** measures relating to the physical protection of the information during all proceedings to which section 29AB relates:
 
-  - **(b)** the manner in which the information may be provided to the Court:
+  - **(b)** the manner in which the information may be provided to the court:
 
   - **(c)** measures to preserve the integrity of the information until any appeals are withdrawn or finally determined.
 
 ## History
 
-- Sections 29AA to 29AC were inserted, as from 21 April 2005, by section 24 Passports Amendment Act 2005 (2005 No 44).
+- Section 29AC: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).

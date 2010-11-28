@@ -2,19 +2,19 @@
 
 - **(1)** The Minister may, on application to the Minister in the form provided by the Secretary, issue an emergency travel document to any person where—
 
-  - **(a)** There is reasonable cause to believe that the person is or may be a New Zealand citizen; and
+  - **(a)** there is reasonable cause to believe that the person is or may be a New Zealand citizen; and
 
-  - **(b)** There is reasonable cause to believe that—
+  - **(b)** there is reasonable cause to believe that—
 
-    - **(i)** The person's passport has been lost or stolen or destroyed or is temporarily unavailable; or
+    - **(i)** the person's passport has been lost or stolen or destroyed or is temporarily unavailable; or
 
     - **(ia)** the person does not hold a valid travel document; or
 
-    - **(ii)** The person has applied for the issue of a passport and cannot supply sufficient evidence of New Zealand citizenship; or
+    - **(ii)** the person has applied for the issue of a passport and cannot supply sufficient evidence of New Zealand citizenship; or
 
-    - **(iii)** An emergency has affected the availability of the information necessary to ascertain whether or not that person is already the holder of a New Zealand passport; and
+    - **(iii)** an emergency has affected the availability of the information necessary to ascertain whether or not that person is already the holder of a New Zealand passport; and
 
-  - **(c)** The person wishes to travel immediately, but, for reasons of passport security and integrity, the Minister considers that it is not desirable to issue that person with a passport.
+  - **(c)** the person wishes to travel immediately, but, for reasons of passport security and integrity, the Minister considers that it is not desirable to issue that person with a passport.
 
 - **(2)** The Minister may, on application to the Minister in the form provided by the Secretary, issue an emergency travel document to a person—
 
@@ -32,6 +32,6 @@
 
 ## History
 
-- Subsection (1)(b)(ia) was inserted, as from 21 April 2005, by section 17(1) Passports Amendment Act 2005 (2005 No 44).
-- Subsection (2) was inserted, as from 18 June 2002, by section 8 Passports Amendment Act 2002 (2002 No 24).
-- Subsection (3) was inserted, as from 21 April 2005, by section 17(2) Passports Amendment Act 2005 (2005 No 44).
+- Section 23(1)(b)(ia): inserted, on 21 April 2005, by section 17(1) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 23(2): added, on 18 June 2002, by section 8 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 23(3): added, on 21 April 2005, by section 17(2) of the Passports Amendment Act 2005 (2005 No 44).

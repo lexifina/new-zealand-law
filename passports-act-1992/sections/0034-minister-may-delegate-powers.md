@@ -1,6 +1,6 @@
 # Section 34: Minister may delegate powers
 
-- **(1)** The Minister may delegate to a specified person or to persons of a specified class, or to the holder or holders for the time being of a specified office or specified class of offices, any of the powers conferred on the Minister by Part 1 or section 42 of this Act.
+- **(1)** The Minister may delegate to a specified person or to persons of a specified class, or to the holder or holders for the time being of a specified office or specified class of offices, any of the powers conferred on the Minister by Part 1 or section 42.
 
 - **(2)** The delegation of a power under this section may be made generally, or in respect of a particular case or class of cases.
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 15 December 1994, by section 2 Passports Amendment Act 1994 (1994 No 156) by inserting or section 42. *See* also section 3 of that Act relating to the validation of cancellation of endorsements.
+- Section 34(1): amended, on 15 December 1994, by section 2 of the Passports Amendment Act 1994 (1994 No 156).

@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 25A was inserted, as from 21 April 2005, by section 19 Passports Amendment Act 2005 (2005 No 44).
+- Section 25A: inserted, on 21 April 2005, by section 19 of the Passports Amendment Act 2005 (2005 No 44).

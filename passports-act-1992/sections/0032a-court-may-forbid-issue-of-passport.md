@@ -24,12 +24,13 @@
 
     - **(iv)** the Terrorism Suppression Act 2002:
 
-  - **(b)** an offence where terrorism (whether described in similar terms as, or by reference to, the definition of *terrorist act* in section 5 of the Terrorism Suppression Act 2002) is an aggravating factor.
+  - **(b)** an offence where terrorism (whether described in similar terms as, or by reference to, the definition of terrorist act in section 5 of the Terrorism Suppression Act 2002) is an aggravating factor.
 
 - **(4)** An order under subsection (1) or subsection (2) expires at the end of the relevant specified period after the date of the person's conviction of the offence.
 
 ## History
 
-- Section 32A was inserted, as from 18 June 2002, by section 11 Passports Amendment Act 2002 (2002 No 24).
-- Subsection (2) was substituted, as from 21 April 2005, by section 27 Passports Amendment Act 2005 (2005 No 44).
-- Subsections (3) and (4) were inserted, as from 21 April 2005, by section 27 Passports Amendment Act 2005 (2005 No 44).
+- Section 32A: inserted, on 18 June 2002, by section 11 of the Passports Amendment Act 2002 (2002 No 24).
+- Section 32A(2): substituted, on 21 April 2005, by section 27 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 32A(3): added, on 21 April 2005, by section 27 of the Passports Amendment Act 2005 (2005 No 44).
+- Section 32A(4): added, on 21 April 2005, by section 27 of the Passports Amendment Act 2005 (2005 No 44).

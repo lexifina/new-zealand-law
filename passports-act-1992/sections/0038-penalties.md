@@ -2,9 +2,9 @@
 
 - **(1)** Every person who commits an offence under this Act in respect of which either—
 
-  - **(a)** No penalty is provided elsewhere than in this section; or
+  - **(a)** no penalty is provided elsewhere than in this section; or
 
-  - **(b)** Proceedings in respect of that offence have been taken in a summary way in accordance with the Summary Proceedings Act 1957,—
+  - **(b)** proceedings in respect of that offence have been taken in a summary way in accordance with the Summary Proceedings Act 1957,—
 
   is liable on summary conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Subsection (3) was inserted, as from 21 April 2005, by section 31 Passports Amendment Act 2005 (2005 No 44).
+- Section 38(3): added, on 21 April 2005, by section 31 of the Passports Amendment Act 2005 (2005 No 44).

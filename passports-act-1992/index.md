@@ -9,9 +9,9 @@
 
 ### Part 1: Issue, renewal, and cancellation of New Zealand travel documents
 
-> This heading was amended, as from 21 April 2005, by section 5 Passports Amendment Act 2005 (2005 No 44) by substituting New Zealand travel documents for passports, certificates of identity, and emergency travel documents.
+> Part 1 heading: amended, on 21 April 2005, by section 5 of the Passports Amendment Act 2005 (2005 No 44).
 
-> This heading was inserted, as from 21 April 2005, by section 21 Passports Amendment Act 2005 (2005 No 44).
+> Heading: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).
 
 
 *Issue, renewal, and endorsement of passports*
@@ -74,7 +74,7 @@
 
 ### Part 2: Miscellaneous provisions
 
-> This heading was inserted, as from 21 April 2005, by section 24 Passports Amendment Act 2005 (2005 No 44).
+> Heading: inserted, on 21 April 2005, by section 24 of the Passports Amendment Act 2005 (2005 No 44).
 
 
 *Appeals*
@@ -102,7 +102,7 @@
 
 - [Section 33: Passports, etc, are property of New Zealand Government](sections/0033-passports-etc-are-property-of-new-zealand-government.md)
 - [Section 34: Minister may delegate powers](sections/0034-minister-may-delegate-powers.md)
-- [Section 35: Disclosure of information to Chief Executive of New Zealand Customs Service](sections/0035-disclosure-of-information-to-chief-executive-of-new-zealand-customs-se.md) *(repealed)*
+- [Section 35: Disclosure of information to chief executive of New Zealand Customs Service](sections/0035-disclosure-of-information-to-chief-executive-of-new-zealand-customs-se.md) *(repealed)*
 - [Section 36: Disclosure of travel document and related information](sections/0036-disclosure-of-travel-document-and-related-information.md)
 - [Section 37: Information that may be disclosed](sections/0037-information-that-may-be-disclosed.md)
 - [Section 38: Penalties](sections/0038-penalties.md)

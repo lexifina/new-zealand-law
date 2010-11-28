@@ -32,4 +32,4 @@
 
 ## History
 
-- Sections 27A to 27G were inserted, as from 21 April 2005, by section 21 Passports Amendment Act 2005 (2005 No 44).
+- Section 27E: inserted, on 21 April 2005, by section 21 of the Passports Amendment Act 2005 (2005 No 44).

@@ -4,4 +4,4 @@ Proceedings may be brought for an offence against section 29A(1), section 30(1),
 
 ## History
 
-- Section 31A was inserted, as from 18 June 2002, by section 11 Passports Amendment Act 2002 (2002 No 24).
+- Section 31A: inserted, on 18 June 2002, by section 11 of the Passports Amendment Act 2002 (2002 No 24).
