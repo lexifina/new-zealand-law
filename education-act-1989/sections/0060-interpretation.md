@@ -24,7 +24,13 @@ In this Part, Part 7A, and Part 8, unless the context otherwise requires,—
 
 - **(b)** is for the time being exempted under section 4C
 
-**foreign student** has the same meaning as in section 2(1)
+**foreign student** means a person who is not a New Zealand citizen and is—
+
+- **(a)** a person to whom section 15 or 16 of the Immigration Act 2009 applies; or
+
+- **(b)** a person obliged by or under that Act or any other enactment to leave New Zealand immediately by or within a specified time; or
+
+- **(c)** treated for the purposes of that Act as being unlawfully in New Zealand
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
@@ -59,7 +65,7 @@ In this Part, Part 7A, and Part 8, unless the context otherwise requires,—
 - Section 60 *domestic student*: substituted, on 20 May 2010, by section 16(3) of the Education Amendment Act 2010 (2010 No 25).
 - Section 60 *exempt student*: inserted, on 1 January 1990, by section 5(3) of the Education Amendment Act 1989 (1989 No 156).
 - Section 60 *exempt student* paragraph (b): amended, on 1 January 1992, by section 3(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 60 *foreign student*: substituted, on 20 May 2010, by section 16(4) of the Education Amendment Act 2010 (2010 No 25).
+- Section 60 *foreign student*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 60 *Minister*: inserted, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 *Ministry*: inserted, on 1 January 1992, by section 2(3) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 *national curriculum objective*: repealed, on 1 January 1992, by section 9(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).

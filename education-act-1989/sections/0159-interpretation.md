@@ -38,13 +38,9 @@
 
   - **(a)** a New Zealand citizen; or
 
-  - **(b)** the holder of a residence permit under the Immigration Act 1987 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
+  - **(b)** the holder of a residence class visa granted under the Immigration Act 2009 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
 
-  - **(c)** by virtue of paragraph (a), paragraph (b), or paragraph (f) of section 11(1) of that Act, exempt from the requirement to hold a permit granted under that Act; or
-
-  - **(d)** exempted under section 12 of that Act from the requirement to hold a permit granted under that Act; or
-
-  - **(e)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
+  - **(c)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
   **enrol** includes admit and **enrolment** and **enrolled** have corresponding meanings
 
@@ -180,7 +176,7 @@
 
 - **(3)** The definitions of the terms college of education, polytechnic, specialist college, university and wananga do not apply for the purposes of subsections (1), (2), and (4) of section 162.
 
-- **(4)** The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence permit under the Immigration Act 1987 must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
+- **(4)** The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence class visa granted under the Immigration Act 2009 must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
 
 - **(5)** Regulations made under subsection (4),—
 
@@ -203,7 +199,7 @@
 - Section 159(1) *Commission*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *constitutents*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *designated polytechnic*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
-- Section 159(1) *domestic student* paragraph (b): substituted, on 1 January 2003, by section 7(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) *domestic student*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 159(1) *funding approval*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *give public notice*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *government training establishment*: substituted, on 25 June 1993, by section 13(1) of the Education Amendment Act 1993 (1993 No 51).
@@ -226,5 +222,6 @@
 - Section 159(2)(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 159(3): amended, on 1 January 2003, by section 7(6) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(4): added, on 1 January 2003, by section 7(7) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 159(5): added, on 1 January 2003, by section 7(7) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(6): added, on 1 January 2003, by section 7(7) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

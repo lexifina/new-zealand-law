@@ -26,11 +26,11 @@
 
   - **(e)** is not a New Zealand citizen, and is—
 
-    - **(i)** a person to whom section 7 of the Immigration Act 1987 applies; or
+    - **(i)** a person to whom section 15 or 16 of the Immigration Act 2009 applies; or
 
-    - **(ii)** a person obliged, by or pursuant to that Act or any other enactment, to leave New Zealand immediately or within a specified time (being a time that, when specified, was less than 12 months); or
+    - **(ii)** a person obliged by or under that Act or any other enactment to leave New Zealand immediately by or within a specified time (being a time that, when specified, was less than 12 months); or
 
-    - **(iii)** deemed for the purposes of that Act to be in New Zealand unlawfully,—
+    - **(iii)** treated for the purposes of that Act as being unlawfully in New Zealand—
 
   may not become an elected, appointed, or co-opted trustee.
 
@@ -55,7 +55,7 @@
 - Section 103(1)(dc): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(dd): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 103(1)(de): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(e)(ii): amended, on 1 January 1992, by section 19(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 103(1)(e): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 103(2): repealed, on 8 July 2000, by section 17 of the Education Amendment Act 2000 (2000 No 21).
 - Section 103(2A): repealed, on 17 May 2006, by section 14(2) of the Education Amendment Act 2006 (2006 No 19).
 - Section 103(3): substituted, on 17 May 2006, by section 14(2) of the Education Amendment Act 2006 (2006 No 19).

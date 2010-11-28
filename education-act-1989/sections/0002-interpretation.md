@@ -22,13 +22,9 @@
 
   - **(a)** a New Zealand citizen; or
 
-  - **(b)** the holder of a residence permit under the Immigration Act 1987 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
+  - **(b)** the holder of a residence class visa granted under the Immigration Act 2009 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
 
-  - **(c)** by virtue of paragraph (a) or paragraph (b) or paragraph (f) of section 11(1) of that Act, exempt from the requirement to hold a permit granted under that Act; or
-
-  - **(d)** exempted under section 12 of that Act from the requirement to hold a permit granted under that Act; or
-
-  - **(e)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
+  - **(c)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
 
   **enrolment scheme** means a scheme adopted (and not since abandoned) under section 11H; and includes any amendments to the scheme that have been adopted under section 11M
 
@@ -90,7 +86,7 @@
 
   is, for the purposes of subsection (1), conclusive evidence of the matter certified; and judicial notice shall be taken of the signature on any such certificate of the chief executive or (as the case may be) the Secretary.
 
-- **(4)** The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence permit under the Immigration Act 1987 must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
+- **(4)** The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence class visa granted under the Immigration Act 2009 must satisfy in order to fulfil the requirements of paragraph (b) of the definition of domestic student in subsection (1).
 
 - **(5)** Regulations made under subsection (4),—
 
@@ -106,8 +102,7 @@
 - Section 2(1) *composite school*: inserted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *correspondence school*: substituted, on 1 January 1990, by section 15(1) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(1) *doctor*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *domestic student*: substituted, on 23 July 1990, by section 2(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2(1) *domestic student* paragraph (b): substituted, on 1 January 2003, by section 4(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(1) *domestic student*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) *enrolment scheme*: substituted, on 19 December 1998, by section 2 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 2(1) *enrolment scheme*: amended, on 8 July 2000, by section 26(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 2(1) *exempt student*: inserted, on 1 January 1990, by section 3(1) of the Education Amendment Act 1989 (1989 No 156).
@@ -126,5 +121,6 @@
 - Section 2(3): added, on 1 January 1990, by section 3(2) of the Education Amendment Act 1989 (1989 No 156).
 - Section 2(3)(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2(4): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 2(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 2(5): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 2(6): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

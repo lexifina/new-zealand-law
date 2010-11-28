@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Education Act 1989.
-The reprint incorporates all the amendments to the Act as at 27 September 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -85,6 +85,8 @@ Education Amendment Act (No 2) 2010
 Education Amendment Act 2010
 
 Education (Polytechnics) Amendment Act 2009
+
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Education (Extension of Application Period) Order 2009 (SR 2009/232): clause 3
 
