@@ -13,8 +13,8 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 23 November 2010.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 1 November 2007.
+The eprint incorporates all the amendments to the Act as at 29 November 2010.
+The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
 
@@ -40,6 +40,8 @@ Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 4–72, 74–76, 78(1), 80(1), 83–117, 118(2)–(20), (22)-(29), (31)–(34), (36), 120, 121, 122(1),(2), (4)-(6), 123–126
 
 Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367): clause 3
+
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 4–594
 

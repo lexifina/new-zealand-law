@@ -26,8 +26,12 @@
 
   - **(c)** is not present in New Zealand on more than 365 days in any 2-year period that starts on or after 28 May 2002; and
 
-  - **(d)** is not in New Zealand unlawfully under the Immigration Act 2007
+  - **(d)** is not in New Zealand unlawfully under the Immigration Act 2009
 
   **pleasure craft** is defined in section 2 of the Maritime Transport Act 1994.
 
 *Defined in this Act: amount, controlled foreign company, exempt income, income, New Zealand, non-resident, non-resident crew member, pleasure craft, resident in New Zealand, year*
+
+## History
+
+- Section CW 21(2) *non-resident crew member*: amended, on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

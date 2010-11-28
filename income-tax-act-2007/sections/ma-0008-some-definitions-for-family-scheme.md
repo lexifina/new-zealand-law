@@ -26,13 +26,7 @@ In subparts MB to MF and MZ,—
 
 - **(b)** does not include being unlawfully resident in New Zealand; and
 
-- **(c)** does not include being lawfully resident in New Zealand only through having—
-
-  - **(i)** a visitor’s permit; or
-
-  - **(ii)** a temporary work permit; or
-
-  - **(iii)** a permit to be in New Zealand for the purposes of study at a New Zealand school or university or other tertiary educational establishment
+- **(c)** does not include being lawfully resident in New Zealand only because of holding a temporary entry class visa
 
 **parental tax credit** means the component of the abating WFF tax credit calculated using the formula in section MD 12
 
@@ -69,6 +63,7 @@ In subparts MB to MF and MZ,—
 - Section MA 8 *in-work tax credit*: inserted, on 1 April 2008, by section 455(1)(h) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 *minimum family tax credit*: inserted, on 1 April 2008, by section 455(1)(i) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 *net family scheme income*: repealed, on 1 April 2008, by section 455(1)(j) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MA 8 *New Zealand resident*: substituted, on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section MA 8 *parental tax credit*: amended, on 1 April 2008, by section 455(1)(k) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 *WFF tax credit*: added, on 1 April 2008, by section 455(1)(l) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MA 8 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 455(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
