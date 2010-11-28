@@ -18,7 +18,11 @@
 
 - **(3)** For the purposes of this section, the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 may from time to time, in accordance with arrangements made from time to time between that chief executive and the chief executive of the Customs, request the supply, in respect of persons who depart from New Zealand or persons who arrive in New Zealand from another country, or both, of the information specified in subsection (5).
 
-- **(4)** Nothing in subsection (3) applies in respect of persons who are exempted, by regulations made under the Immigration Act 1987 or by virtue of any special direction under that Act, from the requirement to surrender an arrival card pursuant to section 126(1)(a) of that Act, or, as the case may be, a departure card pursuant to section 126(2) of that Act.
+- **(4)** Nothing in subsection (3) applies in respect of persons who are exempted by regulations or a special direction made under the Immigration Act 2009 from, as the case may require, the requirement to—
+
+  - **(a)** apply for a visa or entry permission in the prescribed manner under section 103(1)(b), (c), and (d) of that Act; or
+
+  - **(b)** complete documentation on departure from New Zealand under section 119(1)(c) of that Act.
 
 - **(5)** The information referred to in subsection (3) is as follows:
 
@@ -49,3 +53,4 @@
 - Section 280(1)(b): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 280(1)(c): added, on 6 March 2007, by section 22 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 280(2): substituted, on 9 April 2008, by section 5(2) of the Customs and Excise (Social Assistance) Amendment Act 2008 (2008 No 25).
+- Section 280(4): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -85,7 +85,7 @@
 *Further requirements relating to persons arriving in or departing from New Zealand*
 
 - [Section 32A: Use of electronic communication devices prohibited in certain places](sections/0032a-use-of-electronic-communication-devices-prohibited-in-certain-places.md)
-- [Section 32B: Completion of processing under Immigration Act 1987 and Biosecurity Act 1993](sections/0032b-completion-of-processing-under-immigration-act-1987-and-biosecurity-ac.md)
+- [Section 32B: Completion of processing under Immigration Act 2009 and Biosecurity Act 1993](sections/0032b-completion-of-processing-under-immigration-act-2009-and-biosecurity-ac.md)
 - [Section 32C: Cases requiring investigation for public health or law enforcement purposes](sections/0032c-cases-requiring-investigation-for-public-health-or-law-enforcement-pur.md)
 
 *Departure of craft*

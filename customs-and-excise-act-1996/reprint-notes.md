@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Customs and Excise Act 1996.
-The reprint incorporates all the amendments to the Act as at 1 July 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -87,6 +87,8 @@ Accident Compensation Amendment Act 2010 (2010 No 1): section 5(1)(b)
 Tariff Amendment Act 2009 (2009 No 62): section 9(6)
 
 Customs and Excise Amendment Act 2009
+
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): section 10
 

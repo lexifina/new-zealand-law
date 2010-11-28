@@ -12,7 +12,7 @@
 
     - **(iii)** section 232 or 233 of the Fisheries Act 1996:
 
-    - **(iv)** section 126(4) or 142(1)(d) of the Immigration Act 1987:
+    - **(iv)** section 342(1)(c) or 345(1) of the Immigration Act 2009:
 
     - **(v)** section 37 or 43 of the Medicines Act 1981:
 
@@ -33,4 +33,5 @@
 ## History
 
 - Section 175C: inserted, on 6 March 2007, by section 16 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 175C(1)(b)(iv): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 175C(4)(a): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
