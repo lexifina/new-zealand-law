@@ -34,12 +34,12 @@ KiwiSaver Act 2006
 
 Income Tax Act 2007
 
-> Schedule Stamp Duty Abolition Act 1999: inserted, on 20 May 1999, by section 10 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+> Schedule: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Schedule Estate Duty Repeal Act 1999: inserted, on 24 May 1999, by section 17 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Schedule: amended, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 
-> Schedule Income Tax Act 2004: inserted, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+> Schedule: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 
-> Schedule KiwiSaver Act 2006: inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+> Schedule: amended, on 24 May 1999, by section 17 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
-> Schedule Income Tax Act 2007: added, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Schedule: amended, on 20 May 1999, by section 10 of the Stamp Duty Abolition Act 1999 (1999 No 61).

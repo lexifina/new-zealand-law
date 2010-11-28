@@ -51,5 +51,5 @@
 ## History
 
 - Section 141G: inserted, on 12 December 1995, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 141G(1): amended, on 26 March 2003 (applies to an arrangement that a taxpayer enters into on or after 26 March 2003), by section 130(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141G(3)(a): substituted (with effect from 17 May 2007), on 19 December 2007 (applies for voluntary disclosures made on or after 17 May 2007), by section 256(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141G(1): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by section 130(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141G(3)(a): substituted (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by section 256(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

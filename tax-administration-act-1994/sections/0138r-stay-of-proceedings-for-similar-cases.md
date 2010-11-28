@@ -10,7 +10,7 @@
 
 - **(3)** When a disputant receives a notice staying proceedings, the disputant may issue a notice requiring that there be no stay of proceedings that notifies the Commissioner that the disputant requires the challenge to be heard even though a test case is to be heard.
 
-- **(4)** Within 14 days after the Commissioner receives a notice requiring that there be no stay of proceedings, the Commissioner may apply to the High Court for an order that the challenge be stayed pending the determination of the test case or the further order of the Court.
+- **(4)** Within 14 days after the Commissioner receives a notice requiring that there be no stay of proceedings, the Commissioner may apply to the High Court for an order that the challenge be stayed pending the determination of the test case or the further order of the court.
 
 - **(5)** If a challenge is stayed, the disputant or the Commissioner may apply to the High Court for an order that the challenge cease to be stayed.
 

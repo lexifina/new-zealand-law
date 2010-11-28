@@ -30,9 +30,8 @@
 
 ## History
 
-- Section 183C: inserted, by section 62 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 183C: substituted, on 1 April 1997, by section 104(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 183C(2): repealed, on 1 April 2003, by section 149 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 183C(4): amended, by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 183C(5): amended, by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 183C(5) substituted, and subsection (6): inserted, by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to interest cancellations made as from 27 March 2001.
+- Section 183C: substituted, on 1 April 1997, by section 104(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 183C(2): repealed, on 1 April 2003, by section 149 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 183C(4): amended, on 10 October 2000 (applying to statements of account issued on or after 1 April 2001), by section 79(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 183C(5): substituted on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 183C(6): added on 27 March 2001 (applying to interest cancellations made on and after 27 March 2001), by section 55(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

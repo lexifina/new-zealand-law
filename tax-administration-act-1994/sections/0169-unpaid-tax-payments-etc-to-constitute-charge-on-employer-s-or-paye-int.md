@@ -39,24 +39,23 @@
 
 ## History
 
-- Section 169 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 169 heading: amended, on 26 March 2003 (apply for pay periods beginning on and after 1 April 2004), by section 144(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 169(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 169 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 169 heading: amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 144(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 169(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 169(1): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 169(1): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 169(1): amended, on 26 July 1996, by section 50 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 169(1B): inserted, on 26 March 2003 (apply for pay periods beginning on and after 1 April 2004), by section 144(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 169B(1B)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 169(1B)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 169(1B)(a): amended, on 21 December 2004 (apply for pay periods beginning on or after 1 April 2004), by section 133(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 169(1B)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 169(1B)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 169(1B)(b): amended, on 21 December 2004 (apply for pay periods beginning on or after 1 April 2004), by section 133(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 169(1C): inserted, on 26 March 2003 (apply for pay periods beginning on and after 1 April 2004), by section 144(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 169(1C)(3): substituted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 169(1C)(4): substituted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(1B): inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 144(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 169(1B)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 169(1B)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 169(1B)(a): amended, on 21 December 2004 (applying for pay periods beginning on or after 1 April 2004), by section 133(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 169(1B)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 169(1B)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 169(1B)(b): amended, on 21 December 2004 (applying for pay periods beginning on or after 1 April 2004), by section 133(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 169(1C): inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 144(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 169(3): substituted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 169(4): substituted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 169(4B): inserted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 169(5): substituted, on 25 November 2003, by section 137(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 169(9): amended, on 25 November 2003, by section 137(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 169(11): substituted, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 169(11): substituted, on 25 November 2003, by section 137(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

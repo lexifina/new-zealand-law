@@ -10,9 +10,6 @@
 
 ## History
 
-- Section 38(1): substituted, 26 July 1996 (applies to 1997–98 and subsequent income years), by section 436 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 38(1): amended, on 7 October 1998, by section 15(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 38(1): amended, on 8 September 1999, by section 63(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 38(1): substituted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 38(1): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 38(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 622(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 38 (2): repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 38(2): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

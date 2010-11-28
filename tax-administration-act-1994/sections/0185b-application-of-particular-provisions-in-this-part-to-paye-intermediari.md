@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 185B: inserted, by section 150(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5) with application for pay periods beginning as from 1 April 2004.
+- Section 185B: inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 150(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

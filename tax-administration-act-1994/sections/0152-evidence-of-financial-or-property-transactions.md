@@ -8,13 +8,13 @@
 
 - **(4)** Where the original of a record is in the custody or control of the record holder, a copy of the record or of an entry in the record shall be admissible in evidence under this section, if it is first proved—
 
-  - **(a)** that the record is in the custody or control of the record holder; which proof may be given, either orally or by affidavit, by the record holder or by any of the record holder's officers or employees or by such other person as the Court thinks fit; and
+  - **(a)** that the record is in the custody or control of the record holder; which proof may be given, either orally or by affidavit, by the record holder or by any of the record holder's officers or employees or by such other person as the court thinks fit; and
 
   - **(b)** that the copy has been examined with the original record or entry, as the case may be, and is a correct copy; which proof shall be given, either orally or by affidavit, by some person who has examined the copy with the original record.
 
 - **(5)** Where the original of a record is not in the custody or control of the record holder, but a copy (whether a counterpart, a carbon copy, or other copy) purporting to be a copy of the original record and appearing to have been made in the regular course of business is in the custody or control of the record holder, that purported copy or a copy of it or of any entry in it shall be admissible in evidence under this section, if it is first proved—
 
-  - **(a)** that the original of the record is not in the custody or control of the record holder, and that the purported copy of the original record is in the custody or control of the record holder and in the belief of the witness or deponent, as the case may be, would have been made in the regular course of business at or about the same time as the original record would have been made; which proof may be given, either orally or by affidavit, by the record holder or by any of the record holder's officers or employees or by such other person as the Court thinks fit; and
+  - **(a)** that the original of the record is not in the custody or control of the record holder, and that the purported copy of the original record is in the custody or control of the record holder and in the belief of the witness or deponent, as the case may be, would have been made in the regular course of business at or about the same time as the original record would have been made; which proof may be given, either orally or by affidavit, by the record holder or by any of the record holder's officers or employees or by such other person as the court thinks fit; and
 
   - **(b)** that, in the case of a copy of the purported copy of the original record or a copy of an entry in that purported copy, the copy has been examined with the purported copy or the entry in it, as the case may be, and is a correct copy; which proof shall be given, either orally or by affidavit, by some person who has examined the copy with the purported copy.
 
@@ -22,9 +22,9 @@
 
 - **(7)** The death of a person by whom an affidavit has been made for the purposes of this section shall not affect the admissibility of the affidavit.
 
-- **(8)** Where an affidavit sworn for the purposes of this section is filed in a Court, the Court may, of its own motion or on the application of the defendant in the proceedings, order that the deponent attend for cross-examination before the Court at the hearing; and, unless the deponent attends accordingly, the deponent's affidavit is not to be admissible in evidence under this section except where the Court in any special case otherwise orders.
+- **(8)** Where an affidavit sworn for the purposes of this section is filed in a court, the court may, of its own motion or on the application of the defendant in the proceedings, order that the deponent attend for cross-examination before the court at the hearing; and, unless the deponent attends accordingly, the deponent's affidavit is not to be admissible in evidence under this section except where the court in any special case otherwise orders.
 
-- **(9)** Where, in any specified proceedings, a record or copy of a record or entry in a record or in a copy of any record that is admissible in evidence under this section is tendered in evidence, the Court may require the production by a person of a record or copy of a record in the person's possession or under the person's control that the Court considers is or may be relevant.
+- **(9)** Where, in any specified proceedings, a record or copy of a record or entry in a record or in a copy of any record that is admissible in evidence under this section is tendered in evidence, the court may require the production by a person of a record or copy of a record in the person's possession or under the person's control that the court considers is or may be relevant.
 
 - **(10)** In any specified proceedings, the following provisions of this subsection shall apply for the purposes of section 5 of the Evidence Amendment Act 1952 (which relates to proof of photographic copies of documents), namely:
 
@@ -34,13 +34,13 @@
 
 - **(11)** Where, in any specified proceedings, the Commissioner intends to tender in evidence under this section a record or copy of a record or entry in a record or in a copy of a record, the Commissioner shall give to the other party or parties, as the case may be, notice of that intention not less than 7 days before the hearing, specifying the record or copy or entry intended to be tendered in evidence.
 
-- **(12)** Where a notice is given by the Commissioner under subsection (11), the other party or parties, as the case may be, may at any time before the hearing apply to the Court for an order that a record or copy or entry specified in the notice is not to be admitted in evidence upon the ground that it is or is likely to be false or fraudulent or that for any other reason it is inexpedient in the interests of justice that the record or copy or entry should be admitted, and if the Court is satisfied as to the grounds of the application it shall order accordingly.
+- **(12)** Where a notice is given by the Commissioner under subsection (11), the other party or parties, as the case may be, may at any time before the hearing apply to the court for an order that a record or copy or entry specified in the notice is not to be admitted in evidence upon the ground that it is or is likely to be false or fraudulent or that for any other reason it is inexpedient in the interests of justice that the record or copy or entry should be admitted, and if the court is satisfied as to the grounds of the application it shall order accordingly.
 
 - **(13)** Subsections (9) and (10), and also subsection (8) where an affidavit has been filed, shall, with the necessary modifications, apply with respect to the hearing of an application under subsection (12) as if it were the hearing of the information for the offence and as if the record or copy or entry had been tendered in evidence.
 
 - **(14)** Nothing in this section affects the provisions of section 5 of the Banking Act 1982, and that section shall apply to all specified proceedings.
 
-- **(15)** For the purposes of this section, where it appears to the Court that a record or a copy of a record is part of the records kept or held in relation to a business, the court may infer that the record or copy and entries in the record or copy were made in the regular course of business by a person in carrying on that business.
+- **(15)** For the purposes of this section, where it appears to the court that a record or a copy of a record is part of the records kept or held in relation to a business, the court may infer that the record or copy and entries in the record or copy were made in the regular course of business by a person in carrying on that business.
 
 - **(16)** This section applies with respect to the following:
 
@@ -81,4 +81,4 @@
 ## History
 
 - Section 152: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 152(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 152(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

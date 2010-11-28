@@ -6,7 +6,7 @@
 
 - **(3)** No variation made by the Commissioner under subsection (2) may impose a more onerous requirement on an employer than is imposed by the employer monthly schedule.
 
-- **(4)** An employer must consolidate into one employer monthly schedule the particulars that must be included in an employer monthly schedule for an employee who receives, between 1 April 1999 and 31 March 2000, a payment listed under subsection (5).
+- **(4)** An employer must consolidate into one employer monthly schedule the particulars that must be included in an employer monthly schedule for an employee who receives, between 1 April 1999 and 31 March 2000, a payment listed under subsection (5).
 
 - **(5)** Subsection (4) applies to a payment of—
 
@@ -55,13 +55,13 @@
 - Section 46(3): substituted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(4): substituted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(5): substituted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(5A): inserted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(5B): inserted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(5)(da): inserted, on 20 May 1999, by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 46(5)(db): inserted, on 20 May 1999, by section 68(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 46(5)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 46(5)(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46(5)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 46(5)(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46(5A): inserted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(5B): inserted, on 7 October 1998, by section 19(2) Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6): amended, on 7 October 1998, by section 19(3)(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6)(c): repealed, on 7 October 1998, by section 19(3)(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 46(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 46(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

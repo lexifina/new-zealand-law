@@ -16,10 +16,11 @@
 
   - **(b)** the first day of the pay period following that to which the payment relates if the notification or certificate changes an earlier tax code for the employee and is provided after the date on which the employer calculates their payroll for the period.
 
-- **(4)** A tax code notification must provide for an employee’s statement of their entitlement under the Immigration Act 1987 to work for their employer.
+- **(4)** A tax code notification must provide for an employee’s statement of their entitlement under the Immigration Act 2009 to work for their employer.
 
 - **(5)** A tax code notification or tax code certificate delivered to an employer before the start of the tax year but expressed to relate to the tax year, is treated as if it is delivered on 1 April in the tax year.
 
 ## History
 
-- Section 24I: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 24I: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 24I(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

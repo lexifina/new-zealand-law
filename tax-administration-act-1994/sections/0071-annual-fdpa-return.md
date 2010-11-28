@@ -18,4 +18,4 @@ A foreign dividend payment (FDPA) company must, not later than the time allowed 
 
 ## History
 
-- Section 71: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 71: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

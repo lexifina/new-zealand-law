@@ -35,7 +35,5 @@
 - Section 41B: inserted, on 19 December 2007, by section 203(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 41B heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 624(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41B(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 624(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 41B(1): amended, on 1 April 2008, by section 203(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 41B(2)(a)(i): amended, on 1 April 2008, by section 203(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 41B(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 624(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 41B(4): amended, on 1 April 2008, by section 203(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

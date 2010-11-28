@@ -36,9 +36,9 @@
 
     provided that no communication under this paragraph shall be made in respect of any person to whom any such money was payable, or by, or for, or on behalf of, whom any such money was entrusted, unless that person or that person's legal personal representative, or, where that person is a company, the authorised officer of that company, consents to the communication:
 
-  - **(b)** divulging or communicating any matter or thing or producing in any Court any book or document, that the Commissioner considers desirable for the purposes of any investigation into any suspected offence or prosecution under the Crimes Act 1961, where the investigation or prosecution is in relation to any tax imposed or payable or any refund made or claimed under the Goods and Services Tax Act 1985, and any such matter or thing shall be deemed to be divulged or communicated and any such book or document shall be deemed to be produced for the purpose of carrying into effect the Goods and Services Tax Act 1985:
+  - **(b)** divulging or communicating any matter or thing or producing in any court any book or document, that the Commissioner considers desirable for the purposes of any investigation into any suspected offence or prosecution under the Crimes Act 1961, where the investigation or prosecution is in relation to any tax imposed or payable or any refund made or claimed under the Goods and Services Tax Act 1985, and any such matter or thing shall be deemed to be divulged or communicated and any such book or document shall be deemed to be produced for the purpose of carrying into effect the Goods and Services Tax Act 1985:
 
-  - **(c)** divulging or communicating any matter or thing to the Director of the Serious Fraud Office, or producing in any Court any book or document, that the Commissioner considers desirable for the purposes of any investigation or prosecution in relation to any suspected inland revenue offence, and any such matter or thing shall be deemed to be divulged or communicated, and any such book or document shall be deemed to be produced, for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) of subsection (1)(a) or any other enactment imposing taxes or duties payable to the Crown:
+  - **(c)** divulging or communicating any matter or thing to the Director of the Serious Fraud Office, or producing in any court any book or document, that the Commissioner considers desirable for the purposes of any investigation or prosecution in relation to any suspected inland revenue offence, and any such matter or thing shall be deemed to be divulged or communicated, and any such book or document shall be deemed to be produced, for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) of subsection (1)(a) or any other enactment imposing taxes or duties payable to the Crown:
 
   - **(d)** communicating to any officer, being an employee of the Department of Statistics, any information, being information—
 
@@ -128,7 +128,7 @@
 
   - **(mc)** publishing the name of a company that has given the Commissioner a notice under section EX 33B(1)(b) or (2)(b) of the Income Tax Act 2004:
 
-  - **(n)** Communicating to any Registrar, in accordance with section 104A of the Summary Proceedings Act 1957, any information required under subsection (1) of that section.
+  - **(n)** communicating to any Registrar, in accordance with section 104A of the Summary Proceedings Act 1957, any information required under subsection (1) of that section.
 
   - **(n)**
 
@@ -171,46 +171,35 @@
 - Section 81(1)(a)(iia): inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(1)(a)(iia): amended, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 81(1)(b): amended, on 1 April 1995, by section 44(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 81(3)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(3)(a)(ii): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(3)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(4)(eb): inserted, on 25 November 2003, by section 117(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)(f): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 81(4)(f): substituted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 81(4)(f): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(f): amended, on 21 December 2004, by section 91(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 81(4)(f): substituted, on 21 December 2004, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 81(4)(f)(i): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 81(4)(f)(ii): amended, on 10 April 1995, by section 9(1) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 81(4)(f)(ii): amended, on 26 September 2006, by section 51(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(fb): inserted, on 1 November 2006, by section 71 Charities Act 2005 (2005 No 39).
 - Section 81(4)(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81(4)(g): amended, on 7 March 2010, by section 29 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 81(4)(g): amended, on 15 December 2000, by section 16 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
 - Section 81(4)(g): amended, on 26 November 1998, by section 27 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 81(4)(g): amended, on 15 December 2000, by section 16 of the Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96).
 - Section 81(4)(gb): inserted, on 28 March 2007, by section 44(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 81(4)(gc): inserted, on 1 December 2009, by section 216 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 81(4)(l): amended, on 7 October 1998, by section 23(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 81(4)(lb): inserted, on 26 March 2003, by section 106 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 81(4)(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 81(4)(lb): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 81(4)(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 81(4)(lb): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 81(4)(lc): inserted, on 19 December 2007, by section 220(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81(4)(m): inserted, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 81(4)(m): added, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 81(4)(mb): inserted, on 1 October 2006, by section 230(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)(mc): inserted, on 1 April 2007, by section 189 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 81(4)(n): inserted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 81 a new subsection (4)(n): inserted, after subsection (4)(m), on 7 October 1998, by section 23(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 81(4)(n): inserted, on 7 October 1998, (as inserted by section 23(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).repealed, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)(o): inserted, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)(o): amended, on 21 December 2004, by section 91(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(4)(n): repealed, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)(o): added, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)(o): amended, on 21 December 2004, by section 91(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 81(4)(p): substituted, on 6 October 2009, by section 638(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(p): inserted, on 25 November 2003, by section 117(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)(p): amended, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79)
-- Section 81(4)(q): inserted, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 81(4)(r): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 81(4)(s): inserted, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 81(4)(q): added, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 81(4)(r): added, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 81(4)(s): added, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(t): added (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(7): inserted, on 23 September 1997, by section 71 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 81(7): added, on 23 September 1997, by section 71 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).

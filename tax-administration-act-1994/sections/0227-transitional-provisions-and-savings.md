@@ -2,7 +2,7 @@
 
 - **(1)** The continuity of the operation of the law relating to income tax and every other tax imposed under the enactments repealed by section YB 3 of the Income Tax Act 1994 (in this section referred to as the **repealed enactments**) shall not be affected by the substitution of this Act, the Income Tax Act 1994, and the Taxation Review Authorities Act 1994 for the repealed enactments.
 
-- **(2)** For all purposes in respect of any tax which at the commencement of this Act has been already assessed or paid or is still assessable or payable in or for the 1994-95 tax year or any previous tax year in accordance with the provisions of the repealed enactments, all the provisions of those enactments, including their penal provisions, and all regulations, warrants, and other acts of authority originating under them, shall, notwithstanding the repeal of those enactments, be deemed to remain in full force and effect; and all proceedings under any of those enactments, including proceedings for the recovery of any fine or penalty in respect of any offence committed, whether before or after the commencement of this Act, may be instituted or continued accordingly as if the enactment concerned had not been repealed.
+- **(2)** For all purposes in respect of any tax which at the commencement of this Act has been already assessed or paid or is still assessable or payable in or for the 1994–95 tax year or any previous tax year in accordance with the provisions of the repealed enactments, all the provisions of those enactments, including their penal provisions, and all regulations, warrants, and other acts of authority originating under them, shall, notwithstanding the repeal of those enactments, be deemed to remain in full force and effect; and all proceedings under any of those enactments, including proceedings for the recovery of any fine or penalty in respect of any offence committed, whether before or after the commencement of this Act, may be instituted or continued accordingly as if the enactment concerned had not been repealed.
 
 - **(3)** All proceedings in respect of offences committed or alleged to have been committed, whether before or after the commencement of this Act, against any of the repealed enactments may be instituted or continued as if this Act had not been passed.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 227(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 227(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

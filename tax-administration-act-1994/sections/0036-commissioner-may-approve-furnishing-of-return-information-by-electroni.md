@@ -20,12 +20,12 @@
 
   - **(c)** the information transmitted to the Commissioner shall be treated for the purposes of this Act and the Goods and Services Tax Act 1985 as if it were a return furnished under such provisions of this Act or the Goods and Services Tax Act 1985 as relate to the kind of return in question.
 
-- **(4)** In this section, registered person has the same meaning as in section 2(1) of the Goods and Services Tax Act 1985.
+- **(4)** In this section, **registered person** has the same meaning as in section 2(1) of the Goods and Services Tax Act 1985.
 
 ## History
 
 - Section 36: substituted, on 12 December 1995, by section 4 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
-- Section 36(1): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 36(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 36(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 36(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 36(3)(ba): inserted, 7 October 1998, by section 11(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 36(3)(ba): amended, on 1 October 2007, by section 54 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).

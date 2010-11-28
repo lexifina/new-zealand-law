@@ -26,19 +26,19 @@
 
 - **(5)** Within 3 months after—
 
-  - **(a)** The date of the objector's giving notice under subsection (2)(a) or subsection (3)(a), where it is the objector who requires or desires the Commissioner to state a case for the opinion of the High Court; or
+  - **(a)** the date of the objector's giving notice under subsection (2)(a) or subsection (3)(a), where it is the objector who requires or desires the Commissioner to state a case for the opinion of the High Court; or
 
-  - **(b)** The date of the objector's giving notice in relation to the objection under section 134, where it is the Commissioner who determines or desires under subsection (2)(b) or subsection (3)(b) of this section to state a case for the opinion of the High Court,—
+  - **(b)** the date of the objector's giving notice in relation to the objection under section 134, where it is the Commissioner who determines or desires under subsection (2)(b) or subsection (3)(b) of this section to state a case for the opinion of the High Court,—
 
   the objector shall serve on the Commissioner, by delivery to the National Office of the Inland Revenue Department at Wellington or to such other address as the Commissioner has given notice of to the objector for the purpose, a notice in the prescribed form of the objector's points of objection.
 
-- **(6)** The points of objection shall state, with sufficient particularity so as to fairly inform the Commissioner and the Court,—
+- **(6)** The points of objection shall state, with sufficient particularity so as to fairly inform the Commissioner and the court,—
 
   - **(a)** the facts upon which the objector relies in support of the objection; and
 
   - **(b)** the propositions of law (if any) on which the objector relies in support of the objection; and
 
-  - **(c)** the issues which the objector considers require to be determined by the Court.
+  - **(c)** the issues which the objector considers require to be determined by the court.
 
 - **(7)** The objector shall annex to the points of objection copies of any documents upon which the objector intends to rely in support of the objection:
 
@@ -54,19 +54,19 @@
 
     - **(ii)** the grounds of objection given by the objector; and
 
-    - **(iii)** the question for the determination of the Court; and
+    - **(iii)** the question for the determination of the court; and
 
   - **(b)** the points of objection served by the objector; and
 
   - **(c)** a notice in the prescribed form stating—
 
-    - **(i)** any further facts which the Commissioner considers are relevant to the issues to be determined by the Court; and
+    - **(i)** any further facts which the Commissioner considers are relevant to the issues to be determined by the court; and
 
-    - **(ii)** the issues which the Commissioner claims require to be determined by the Court.
+    - **(ii)** the issues which the Commissioner claims require to be determined by the court.
 
 - **(10)** The case so stated and signed, together with one copy, shall be filed by the Commissioner—
 
-  - **(a)** In the registry of the High Court specified by the objector in the notice under subsection (2)(a) or subsection (3)(a), where such a notice has been given by the objector; or
+  - **(a)** in the registry of the High Court specified by the objector in the notice under subsection (2)(a) or subsection (3)(a), where such a notice has been given by the objector; or
 
   - **(b)** in such registry of the High Court as the Commissioner thinks fit in any other case, having due regard to the convenience of the objector.
 
@@ -78,7 +78,7 @@
 
   - **(b)** extend the time for the filing of the case by the Commissioner—
 
-  until such time as the Court thinks fit, whether the application is made before or after the expiry of the time limit:
+  until such time as the court thinks fit, whether the application is made before or after the expiry of the time limit:
 
   provided that when application is made for an extension of time more than 2 months after the date for service of the points of objection or the date for filing the case, as the case may be, an order for extension of time shall be made only in exceptional circumstances.
 
@@ -111,13 +111,13 @@
 
 - **(19)** The time bar shall not apply with respect to—
 
-  - **(a)** any determination of the Court under subsection (17)(a) or any amendment made by the Commissioner to an assessment for the purpose of conforming to any such determination; or
+  - **(a)** any determination of the court under subsection (17)(a) or any amendment made by the Commissioner to an assessment for the purpose of conforming to any such determination; or
 
-  - **(b)** any assessment made by the Court or the Commissioner under subsection (17)(b).
+  - **(b)** any assessment made by the court or the Commissioner under subsection (17)(b).
 
 - **(20)** Where any notice is given by the objector to the Commissioner under subsection (3)(a) and the Commissioner gives notice to the objector that the Commissioner does not consent to the objection being referred directly to the High Court under this section, then—
 
-  - **(a)** if within 1 month after the last-mentioned notice is given to the objector by the Commissioner no application is made by the objector to the High Court for the leave of the court to refer the objection directly to that Court; or
+  - **(a)** if within 1 month after the last-mentioned notice is given to the objector by the Commissioner no application is made by the objector to the High Court for the leave of the court to refer the objection directly to that court; or
 
   - **(b)** if on any such application the High Court refuses to grant such leave,—
 
@@ -125,10 +125,10 @@
 
 ## History
 
-- Section 136(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(5): amended, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 471 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 136(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(17)(a): amended, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 136(19)(a): amended, on 24 October 2001 (apply to the 2002–03 and subsequent income years), by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 136(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(5): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 471 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 136(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 136(17)(a): amended, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 136(19)(a): amended, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

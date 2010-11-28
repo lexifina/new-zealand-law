@@ -52,12 +52,12 @@
 
 ## History
 
-- Section 89K: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89K: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89K(1)(a): substituted, on 21 December 2004, by section 234(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89K(1)(a)(ii): amended, on 21 December 2004, by section 101(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(a)(ii): amended, on 21 December 2004, by section 101(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(a)(iii): inserted, on 21 December 2004, by section 101(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)(a)(iii): added, on 21 December 2004, by section 101(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(a)(iii): inserted, on 21 December 2004, by section 101(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(a): substituted, on 21 December 2004, by section 234(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89K(1)(b)(ii)(A): amended, on 21 December 2004, by section 101(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(b)(ii)(B): amended, on 21 December 2004, by section 101(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89K(1)(d): amended, on 21 December 2004, by section 101(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -36,7 +36,7 @@
 
   **authorised officer of the police** means a Police employee who is authorised by the Commissioner of Police to provide information under this section
 
-  **Ministry** means the Ministry of Justice
+  **ministry** means the Ministry of Justice
 
   **sex offence** means an offence under any of sections 127 to 144C of the Crimes Act 1961
 

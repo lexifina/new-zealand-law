@@ -56,13 +56,13 @@
 
 - **(11)** Compliance with this section is not a breach of any enactment, rule, or obligation referred to in subsection (10).
 
-- **(12)** No person is excused from producing information that is the subject of a Court order—
+- **(12)** No person is excused from producing information that is the subject of a court order—
 
   - **(a)** on the ground that production of the information could or might prove a breach of a tax obligation or subject the taxpayer to a fine, penalty, or conviction; or
 
   - **(b)** on the ground that another privilege could otherwise be claimed by the taxpayer in relation to production of the information in proceedings in a court.
 
-- **(13)** Information produced to the Commissioner for review as a result of a Court order under this section—
+- **(13)** Information produced to the Commissioner for review as a result of a court order under this section—
 
   - **(a)** may be removed and retained by the Commissioner for so long as is necessary to undertake a full review:
 
@@ -80,5 +80,5 @@
 
 - Section 17A: inserted, on 1 October 1996, by section 7(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 17A(7)(b)(ii): amended, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iii): inserted, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iv): inserted, on 21 June 2005, by section 121 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)(b)(iii): added, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)(b)(iv): added, on 21 June 2005, by section 121 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

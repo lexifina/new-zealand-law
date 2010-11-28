@@ -12,10 +12,10 @@
 
 - **(2)** If subsection (1) applies, the Commissioner must apply, as appropriate—
 
-  - **(a)** Sections 120 or 139 as they applied immediately before their repeal by sections 36 and 43 respectively of the Tax Administration Amendment Act (No 2) 1996; or
+  - **(a)** sections 120 or 139 as they applied immediately before their repeal by sections 36 and 43 respectively of the Tax Administration Amendment Act (No 2) 1996; or
 
   - **(b)** sections 34A or 398 of the Income Tax Act 1976 as they applied immediately before the enactment of this Act.
 
 ## History
 
-- Section 120AA: inserted, on 20 May 1999 (applies on and after 1 April 1997), by section 102(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 120AA: inserted, on 20 May 1999 (applying on and after 1 April 1997), by section 102(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

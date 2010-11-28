@@ -39,5 +39,4 @@
 ## History
 
 - Section 85B: inserted, on 23 November 2000, by section 9 of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 85B(4)(a)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 85B(4)(a)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 85B(4)(a)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

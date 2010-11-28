@@ -35,6 +35,6 @@
 ## History
 
 - Section 85E: inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 85E(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 85E(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 85E(2)(g): added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 85E(2)(h): added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).

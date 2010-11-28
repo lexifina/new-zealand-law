@@ -30,10 +30,10 @@
 ## History
 
 - Section 20(1): amended, on 1 April 1997, by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 20(2): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 20(2): amended, on 1 April 1997, by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 20(3): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 20(3): amended, on 1 April 1997, by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 20(4): amended, on 1 April 1997, by section 8 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 20(2): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
-- Section 20(3): amended, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 20(5): amended, on 1 April 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
 - Section 20(7): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).

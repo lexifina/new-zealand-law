@@ -6,7 +6,7 @@
 
   - **(b)** prescribing the procedure to be followed in applying for a determination and making any provision which may be desirable in relation to the issuing or the publication of the determination or to enable the Commissioner to set fees for dealing with applications for determinations:
 
-  - **(c)** providing for the appointment and prescribing the powers and procedure of one or more co-operative marketing company appeal authorities, any such authority to consist of not less than 2 members, one of whom shall be an officer of the new Ministry:
+  - **(c)** providing for the appointment and prescribing the powers and procedure of 1 or more co-operative marketing company appeal authorities, any such authority to consist of not less than 2 members, one of whom shall be an officer of the new Ministry:
 
   - **(d)** conferring such rights of objection or challenge and rights of appeal to any such appeal authority from decisions made by the Commissioner under regulations made under section 225AA or Goods and Services Tax Act 1985 as may be deemed necessary or desirable:
 
@@ -18,14 +18,14 @@
 
 ## History
 
-- Heading to section 225: amended, on 21 December 2004, by section 141(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 225(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225(1): amended, on 21 December 2004, by section 141(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 225(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 225(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225(1)(c): amended, on 1 July 1995, pursuant to section 6(1)(b) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
-- Section 225(1)(c): amended, on 1 March 1998, pursuant to section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
-- Section 225(1)(d): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225(1)(d): amended, on 1 October 1996, by section 65 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 225(1)(e): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225(1)(f): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225 heading: amended, on 21 December 2004, by section 141(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 225(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 225(1): amended, on 21 December 2004, by section 141(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 225(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225(1)(c): amended, on 1 March 1998, pursuant to section 5(1)(c) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 225(1)(c): amended, on 1 July 1995, pursuant to section 6(1)(b) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
+- Section 225(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225(1)(d): amended, on 1 October 1996, by section 65 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 225(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225(1)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

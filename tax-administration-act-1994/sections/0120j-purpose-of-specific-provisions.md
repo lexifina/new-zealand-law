@@ -7,4 +7,4 @@
 ## History
 
 - Section 120J: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 120J: amended, on 23 September 1997 (with effect on 1 April 1997), by section 82 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 120J: amended (with effect on 1 April 1997), on 23 September 1997, by section 82 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).

@@ -24,6 +24,6 @@
 - Section 156A(1)(a): substituted, on 6 October 2009, by section 689 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 156A(1)(b): substituted, on 6 October 2009, by section 689 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 156A(1)(c): added, on 6 October 2009, by section 689 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 156A(2): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 156A(2): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 156A(4): added, on 26 March 2003 (applies for pay periods beginning on and after 1 April 2004), by section 139(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 156A(2): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 156A(4): added, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 139(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

@@ -56,7 +56,7 @@
 
     - **(ii)** the date that would be given by paragraph (a) if subsection (3) did not apply.
 
-- **(7)** If there are more than one resident foreign trustee of a foreign trust, the resident foreign trustees may appoint one of themselves as an agent for the purposes of making disclosure under this section.
+- **(7)** If there are more than 1 resident foreign trustee of a foreign trust, the resident foreign trustees may appoint one of themselves as an agent for the purposes of making disclosure under this section.
 
 ## History
 

@@ -14,7 +14,7 @@
 
   - **(b)** having regard to the provisions of section 89A and the conduct of the parties, the hearing authority considers that the admission of those facts or evidence or the raising of those propositions of law or issues is necessary to avoid manifest injustice to the Commissioner or the disputant.
 
-- **(3)** For the purposes of subsection (1), a statement of position includes any additional information that the Commissioner and the disputant agree (under section 89M(13)) to add to the statement of position.
+- **(3)** For the purposes of subsection (1), a **statement of position** includes any additional information that the Commissioner and the disputant agree (under section 89M(13)) to add to the statement of position.
 
 ## History
 

@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 135(2): amended, on 20 May 1999 (applies on or after 20 May 1999), by section 107(a) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 135(2): amended, on 20 May 1999 (applies on or after 20 May 1999, by section 107(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 135(2): amended, on 20 May 1999 (applying on or after 20 May 1999), by section 107(a) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 135(2): amended, on 20 May 1999 (applying on or after 20 May 1999, by section 107(b) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 135(3)(a): amended, on 24 October 2001, by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

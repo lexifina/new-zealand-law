@@ -18,13 +18,12 @@
 
 ## History
 
-- Section 39(1): substituted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 39(1): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 39(1): amended, on 1 October 2007, by section 217(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 39(2): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 437 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 39(2): amended, on 1 October 2007, by section 217(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 39(2): substituted, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 437 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 39(3): substituted, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 437 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 39(3): substituted, on 24 October 2001, by section 194 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 39(4): amended, on 24 October 2001, by section 194 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 39(4): amended, on 26 March 2003, by section 94(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 39(5): added, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 39(6): added, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 39(4): amended, on 24 October 2001, by section 194 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 39(5): added, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 39(6): added, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

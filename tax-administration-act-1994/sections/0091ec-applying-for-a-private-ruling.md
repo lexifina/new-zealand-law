@@ -6,7 +6,7 @@
 
   - **(b)** an arrangement, whether a single or a recurring arrangement.
 
-- **(2)** Two or more persons may jointly apply, or a person on behalf of two or more persons who are yet to come into legal existence, may apply to the Commissioner for a private ruling on how a taxation law applies, or would apply, to each person and to an arrangement, whether a single or a recurring arrangement.
+- **(2)** Two or more persons may jointly apply, or a person on behalf of 2 or more persons who are yet to come into legal existence, may apply to the Commissioner for a private ruling on how a taxation law applies, or would apply, to each person and to an arrangement, whether a single or a recurring arrangement.
 
 - **(3)** An application for a private ruling—
 

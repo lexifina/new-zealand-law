@@ -88,10 +88,9 @@
 
 ## History
 
-- Section 141FB: inserted, on 26 March 2003 applies to a tax position that a taxpayer takes on or after 1 April 2000 unless the taxpayer is liable, before 26 March 2003, to pay a shortfall penalty for taking the tax position, by section 129(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141FB(2)(b)(i): repealed (with effect on 26 March 2003), on 26 March 2003, by section 130 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 141FB: substituted, on 21 December 2004, by section 127 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 141FB(4)(a)(ii): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FB(4)(a)(iii): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FB(4)(a)(iv): substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(2)(b)(i): repealed (with effect on 26 March 2003), on 26 March 2003, by section 130 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 141FB(4)(a)(ii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(4)(a)(iii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 141FB(4)(a)(iv): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141FB(5): amended (with effect on 21 December 2004), on 21 December 2004 , by section 148 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

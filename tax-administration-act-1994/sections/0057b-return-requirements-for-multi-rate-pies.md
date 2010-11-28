@@ -40,13 +40,13 @@
 
     - **(ii)** the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
 
-  - **(b)** by the end of the 2nd month after that in which the PIE’s corresponding income year ends, if—
+  - **(b)** by the end of the second month after that in which the PIE’s corresponding income year ends, if—
 
     - **(i)** the PIE has a corresponding income year that ends after the end of the tax year; and
 
     - **(ii)** the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
 
-  - **(c)** by the end of the 3rd month after that in which the PIE loses PIE status, if the cessation occurs in the corresponding income year.
+  - **(c)** by the end of the third month after that in which the PIE loses PIE status, if the cessation occurs in the corresponding income year.
 
 ## History
 

@@ -17,11 +17,11 @@
 ## History
 
 - Section 106(1): amended, on 1 October 1996, by section 28 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 106(1): amended, on 26 July 1996 (applies to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 106(1A): inserted, on 7 October 1998 (applies to the 1999–2000 and subsequent income years), by section 27(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 106(1B): inserted, on 7 October 1998 (applies to the 1999–2000 and subsequent income years), by section 27(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 106(1B): amended, on 25 November 2003 (applies for the 1999–2000 to 2001–02 income years), by section 125(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 106(1B): substituted, on 25 November 2003 (applies for the 2002–03 and subsequent income years), by section 125(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 106(1C): inserted, on 7 October 1998 (applies to the 1999–2000 and subsequent income years), by section 27(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 106(1D): inserted, on 21 December 2004 (applies for GST return periods beginning on or after 1 April 2005), by section 114(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 106(1E): inserted, on 21 December 2004 applies for GST return periods beginning on or after 1 April 2005, by section 114(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 106(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 106(1A): inserted, on 7 October 1998 (applying to the 1999–2000 and subsequent income years), by section 27(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 106(1B): inserted, on 7 October 1998 (applying to the 1999–2000 and subsequent income years), by section 27(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 106(1B): substituted, on 25 November 2003 (applying for the 2002–03 and subsequent income years), by section 125(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 106(1B): amended, on 25 November 2003 (applying for the 1999–2000 to 2001–02 income years), by section 125(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 106(1C): inserted, on 7 October 1998 (applying to the 1999–2000 and subsequent income years), by section 27(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 106(1D): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 114(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 106(1E): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 114(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

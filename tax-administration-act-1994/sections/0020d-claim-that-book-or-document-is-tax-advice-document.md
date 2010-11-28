@@ -36,7 +36,7 @@
 
     - **(ii)** the date that is 28 days after the date of the request by the Commissioner for disclosure of the information:
 
-  - **(c)** if the requirement to disclose information is under section 17A or section 18, by the date on which the Court requires the production of information:
+  - **(c)** if the requirement to disclose information is under section 17A or section 18, by the date on which the court requires the production of information:
 
   - **(d)** if the requirement to disclose information is under section 19, by the date on which the Commissioner requires the production of information:
 

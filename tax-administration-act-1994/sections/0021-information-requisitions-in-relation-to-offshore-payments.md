@@ -18,9 +18,9 @@
 
 - **(2)** Where the Commissioner gives an information requisition to any person and the requisition concerns, either wholly or in part, a deduction claimed by a taxpayer in respect of any offshore payment and the person responds to the requisition, any evidence concerning the offshore payment that relates to any information or material sought by the Commissioner in the requisition shall not be admissible in any proceedings under Part 8 or Part 8A in which any deduction in respect of the offshore payment is in issue, except to the extent to which—
 
-  - **(a)** Such evidence is provided or is referred to or is otherwise identified in the person's response to the requisition or in any other material in the possession of the Commissioner when the Commissioner gave the requisition to the person and is able to be verified by the Commissioner; or
+  - **(a)** such evidence is provided or is referred to or is otherwise identified in the person's response to the requisition or in any other material in the possession of the Commissioner when the Commissioner gave the requisition to the person and is able to be verified by the Commissioner; or
 
-  - **(b)** Such evidence is provided to the Commissioner by the taxpayer, if the requisition was given to a person other than the taxpayer, within 90 days of the date of the mailing of the copy of the requisition required to be given to the taxpayer under subsection (6) and is able to be verified by the Commissioner.
+  - **(b)** such evidence is provided to the Commissioner by the taxpayer, if the requisition was given to a person other than the taxpayer, within 90 days of the date of the mailing of the copy of the requisition required to be given to the taxpayer under subsection (6) and is able to be verified by the Commissioner.
 
 - **(3)** Nothing in subsection (2) shall prevent the Commissioner from adducing any evidence in any proceedings.
 
@@ -56,7 +56,7 @@
 
   - **(a)** given by the Commissioner to the person giving notice of the exercise by the Commissioner of any power under section 17; and
 
-  - **(b)** requiring the person to furnish any information or produce for inspection any books or documents or verify by statutory declaration or otherwise any information or particulars as specified in the notice:
+  - **(b)** requiring the person to furnish any information or produce for inspection any books or documents or verify by statutory declaration or otherwise any information or particulars as specified in the notice
 
   **offshore payment**, in relation to a taxpayer, means an amount of expenditure or loss incurred or purportedly incurred by the taxpayer on or after 1 August 1986 to—
 
@@ -72,21 +72,18 @@
 
 ## History
 
+- Section 21(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 21(1): amended, on 1 October 1996, by section 9(1)(a) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(1): amended, on 1 October 1996, by section 9(1)(b) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(1): amended, on 1 October 1996, by section 9(1)(c) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(1): amended, on 1 October 1996, by section 9(1)(d) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(1): amended, on ???, by section 431(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 21(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 21(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 21(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 21(1): amended, on 26 July 1996, by section 431(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 21(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 Income Tax Act 2004 (2004 No 35).
 - Section 21(2): amended, on 1 October 1996, by section 9(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(2): amended, on ???, by section 431(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 21(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 Income Tax Act 2004 (2004 No 35).
-- Section 21(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 21(4): amended, on ???, by section 431(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 21(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 21(6): substituted, on ???, by section 431(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 21(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 21(2): amended, on 26 July 1996, by section 431(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 21(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 21(4): amended, on 26 July 1996, by section 431(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 21(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 21(6): substituted, on 26 July 1996, by section 431(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 21(8): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 21(8): amended, on 1 October 1996, by section 9(3) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(8): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

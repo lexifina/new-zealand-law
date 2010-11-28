@@ -8,5 +8,5 @@
 
 - Section 36C: inserted, on 7 October 1998, by section 12(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 36C(1): amended (with effect on 1 October 2007), on 7 September 2010, by section 134 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 36C(1): amended, on 26 March 2003, by section 93(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 36C(1): amended, on 21 June 2005, by section 128 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 36C(1): amended, on 26 March 2003, by section 93(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

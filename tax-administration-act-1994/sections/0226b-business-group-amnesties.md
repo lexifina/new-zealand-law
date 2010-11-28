@@ -66,4 +66,4 @@
 
 ## History
 
-- Section 226B: inserted, on 19 December 2007, by section 268 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 226B: inserted, on 19 December 2007, by section 268 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

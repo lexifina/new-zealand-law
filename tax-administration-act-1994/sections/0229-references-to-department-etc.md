@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 229(4): amended, on 1 April 1995, by section 44(4) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 229(5): amended, on 1 April 1995, by section 44(4) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 229(6): amended, on 1 April 1995, by section 44(5) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 229(4): amended, on 1 April 1995, by section 44(4) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 229(5): amended, on 1 April 1995, by section 44(4) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 229(6): amended, on 1 April 1995, by section 44(5) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).

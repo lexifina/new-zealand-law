@@ -93,23 +93,23 @@
 
 ### Part 3: Information, record-keeping, and returns
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: inserted, on 7 January 2010, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 
 *Commissioner's powers to obtain information*
@@ -326,17 +326,17 @@
 
 ### Part 3B: Credits of Tax
 
-> Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 
 *Applying for payment by instalment*
@@ -436,11 +436,11 @@
 
 ### Part 5: Determinations
 
-> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
+> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
-> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
+> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
-> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
+> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
 
 > Heading: inserted, on 21 June 2005, by section 140 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
@@ -491,7 +491,7 @@
 
 - [Section 91AAO: Determination on type of interest in FIF and use of fair dividend rate method](sections/0091aao-determination-on-type-of-interest-in-fif-and-use-of-fair-dividend-rate.md)
 
-**Determinations relating to non-attributing active CFCs**
+*Determinations relating to non-attributing active CFCs*
 
 - [Section 91AAQ: Determination on insurer as non-attributing active CFC](sections/0091aaq-determination-on-insurer-as-non-attributing-active-cfc.md)
 
@@ -736,7 +736,7 @@
 - [Section 140A: Underestimation penalty where income tax underestimated as at final instalment date](sections/0140a-underestimation-penalty-where-income-tax-underestimated-as-at-final-in.md) *(repealed)*
 - [Section 140B: Imputation penalty tax payable where end of year debit balance](sections/0140b-imputation-penalty-tax-payable-where-end-of-year-debit-balance.md)
 - [Section 140BB: Transitional imputation penalty tax payable in some circumstances](sections/0140bb-transitional-imputation-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
-- [Section 140C: Transitional imputation penalty tax payable in some circumstances](sections/0140c-transitional-imputation-penalty-tax-payable-in-some-circumstances.md)
+- [Section 140C: Transitional imputation penalty tax payable in some circumstances](sections/0140c-transitional-imputation-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
 - [Section 140CA: Transitional FDP penalty tax payable in some circumstances](sections/0140ca-transitional-fdp-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
 - [Section 140CB: Maori authority distribution penalty tax payable where end of year debit balance](sections/0140cb-maori-authority-distribution-penalty-tax-payable-where-end-of-year-deb.md)
 - [Section 140D: Application of other provisions of Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0140d-application-of-other-provisions-of-act-to-imputation-penalty-tax-and-d.md) *(repealed)*
@@ -848,7 +848,7 @@
 
 ### Part 10A: Tax recovery agreements
 
-> Part 10A: inserted, on 20 May 1999 (applies on and after the 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+> Part 10A: inserted, on 20 May 1999 (applying on and after the 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 - [Section 173A: Application of Part](sections/0173a-application-of-part.md)
 - [Section 173B: Definitions](sections/0173b-definitions.md)
@@ -863,7 +863,11 @@
 
 ### Part 10B: Transfers of excess tax
 
-> Part 10B : inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+> Part 10B: inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+
+> Heading: inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+
+> Heading: inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 
 - [Section 173K: Application](sections/0173k-application.md)
 
@@ -932,7 +936,15 @@
 
 ### Part 12: Offences and penalties
 
-> Part 12 (comprising sections 186 to 223): repealed, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 12: repealed, on 26 July 1996, pursuant to section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56)
+
+> Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56)
+
+> Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 
 *Penal tax*

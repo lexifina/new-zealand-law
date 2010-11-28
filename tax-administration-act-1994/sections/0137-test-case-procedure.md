@@ -4,7 +4,7 @@
 
   - **(a)** an objector has given notice under section 134 or section 136(2)(a) or section 136(3)(a) requiring or requesting that an objection be heard and determined by a Taxation Review Authority, or that a case be stated for the opinion of the High Court in respect of an objection; and
 
-  - **(b)** the Commissioner considers that determination of the objection, whether on a question of law only or on both a question of fact and a question of law, is likely to be determinative of all or a substantial number of the issues involved in one or more other objections,—
+  - **(b)** the Commissioner considers that determination of the objection, whether on a question of law only or on both a question of fact and a question of law, is likely to be determinative of all or a substantial number of the issues involved in 1 or more other objections,—
 
   the Commissioner may designate that objection as a test case, and shall notify the objector accordingly.
 
@@ -23,7 +23,7 @@
 - **(5)** Upon receipt by an objector of the notice by the Commissioner referred to in subsection (3), the objector may notify the Commissioner that the objector requires that the objection be heard and determined notwithstanding the stating of a test case for the opinion of the High Court.
   That notice shall be given at such address as may be specified by the Commissioner in the notice given under subsection (3).
 
-- **(6)** Within 14 days after the receipt by the Commissioner of the notice from the objector referred to in subsection (5), the Commissioner may apply to the High Court by originating application for an order that the objection be stayed pending the determination of the test case or the further order of the Court.
+- **(6)** Within 14 days after the receipt by the Commissioner of the notice from the objector referred to in subsection (5), the Commissioner may apply to the High Court by originating application for an order that the objection be stayed pending the determination of the test case or the further order of the court.
 
 - **(7)** An application by the Commissioner under subsection (6) shall be made on notice to the objector whose objection the Commissioner seeks to have stayed.
 
@@ -57,9 +57,9 @@
 
 ## History
 
+- Section 137(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 137(3): amended, on 1 October 1996, by section 41 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 137(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 137(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 137(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 137(9)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 137(10)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(9)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(10)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

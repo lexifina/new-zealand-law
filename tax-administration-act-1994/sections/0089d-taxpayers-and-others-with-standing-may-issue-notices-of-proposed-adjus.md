@@ -34,13 +34,12 @@
 
 ## History
 
-- Section 89D: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89D(2): substituted, on 7 October 1998, by section 26(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 89D: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 89D(2): substituted, on 24 October 2001, by section 203 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2A): inserted, on 24 October 2001, by section 203 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2B): inserted, on 24 October 2001, by section 203 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 89D(2C): inserted, on 21 December 2004 (applies for GST return periods that begin on or after 1 April 2005), by section 96(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89D(2C): inserted, on 21 December 2004 (applying for GST return periods that begin on or after 1 April 2005), by section 96(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89D(2D): inserted, on 3 April 2006, by section 233 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89D(2D): amended, on 31 March 2007, by section 191(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 89D(2E): added (with effect on 1 April 2008), on 6 October 2009, by section 643(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 89D(2E): inserted (with effect on 1 April 2008), on 6 October 2009, by section 643(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 89D(4): repealed, on 21 December 2004, by section 96(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

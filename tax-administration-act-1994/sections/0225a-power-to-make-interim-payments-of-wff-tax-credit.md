@@ -10,7 +10,7 @@
 
   - **(a)** provide that the chief executive of that department may make payments, or must stop making payments, under section 80KP to all persons receiving an income-tested benefit; or
 
-  - **(b)** specify a class of persons being paid an income-tested benefit to whom the chief executive of that department may make payments, or must stop making payments, under section 80KP, by reference to one or more of the following:
+  - **(b)** specify a class of persons being paid an income-tested benefit to whom the chief executive of that department may make payments, or must stop making payments, under section 80KP, by reference to 1 or more of the following:
 
     - **(i)** the type of income-tested benefit received by the person:
 
@@ -24,21 +24,19 @@
 
 ## History
 
-- Section 225A: inserted, on 1 July 1996, by section 16 of the Tax Administration Amendment Act 1996 (1996 No 19).
-- Section 225A: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 225A: substituted, by section 21 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62) with application as from 1 October 1999.
-- Section 225A heading: amended, on 1 April 2008, by section 267(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 225A heading: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225A: amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 225A(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225A(1)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225A(2)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225A(2)(b): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225A(2)(b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 702(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 225(2)(b)(iii): amended, on 1 April 2008, by section 267(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 225(2)(b)(iii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225(2)(b)(iii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 225A(2)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by section 702(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 225(2)(b)(iv): amended, on 1 April 2008, by section 267(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 225(2)(b)(iv): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 225(2)(b)(iv): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 225A: substituted, on 24 May 1999 (applying on and after 1 October 1999), by section 21 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
+- Section 225A heading: amended, on 1 April 2008, by section 267(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 225A heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225A: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 225A(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225A(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225A(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225A(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225A(2)(b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 702(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 225(2)(b)(iii): amended, on 1 April 2008, by section 267(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 225(2)(b)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225(2)(b)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 225A(2)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by section 702(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 225(2)(b)(iv): amended, on 1 April 2008, by section 267(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 225(2)(b)(iv): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225(2)(b)(iv): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -42,7 +42,7 @@
 
   - **(a)** the date of the Commissioner's notice, if the penalty is the first penalty in relation to the returned amount; or
 
-  - **(b)** one month after the penalty date for the preceding penalty, if paragraph (a) does not apply.
+  - **(b)** 1 month after the penalty date for the preceding penalty, if paragraph (a) does not apply.
 
 - **(5)** The amount of the penalty for not paying employer monthly schedule amount in relation to an unpaid amount is—
 
@@ -76,7 +76,7 @@
 
 ## History
 
-- Section 141ED: inserted, on 1 April 2008 (applies for tax positions taken on or after 1 April 2008), by section 255(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141ED(3)(ab): inserted (with effect on 1 April 2008), on 6 October 2009 (apply for a tax position taken on or after 1 April 2008), by section 683(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 141ED(5B): inserted (with effect on 1 April 2008), on 6 October 2009 (apply for a tax position taken on or after 1 April 2008), by section 683(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 141ED(5C): inserted (with effect on 1 April 2008), on 6 October 2009 (apply for a tax position taken on or after 1 April 2008), by section 683(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141ED: inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 255(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141ED(3)(ab): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 683(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141ED(5B): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 683(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141ED(5C): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 683(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

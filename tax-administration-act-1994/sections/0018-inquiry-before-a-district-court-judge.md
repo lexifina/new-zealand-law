@@ -12,7 +12,7 @@
 
 - **(5)** Every examination under this section shall take place in chambers.
 
-- **(6)** The statement of every person so examined shall be taken down in writing, and signed by the person in the presence of the District Court Judge, and delivered to the Commissioner, and shall not form part of the records of the Court.
+- **(6)** The statement of every person so examined shall be taken down in writing, and signed by the person in the presence of the District Court Judge, and delivered to the Commissioner, and shall not form part of the records of the court.
 
 - **(7)** No person summoned or examined under this section shall be excused from answering any question on the ground that the answer may incriminate the person or render the person liable to any penalty or forfeiture.
 

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 120OC: inserted, on 26 March 2003 (applies for pay periods beginning on and after 1 April 2004), by section 110(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 120OC: inserted, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by section 110(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

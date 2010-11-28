@@ -58,14 +58,12 @@
 
 ## History
 
-- Section 177C: inserted, by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to tax that is outstanding on and after 1 December 2002.
-- Section 177C(1B): inserted (with effect from 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 177C(1C): inserted (with effect from 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 177C: inserted, on 17 October 2002 (applying to tax that is outstanding on and after 1 December 2002), by section 92(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 177C(1B): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 28 May 2010, by section 100 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 177C(5): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 177C(5B): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 177C(5C): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 177C(5B): inserted, on 1 October 2005, by section 151(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
-- Section 177C(5C): inserted, on 1 October 2005, by section 151(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) with application as from the 2005–06 income year.
-- Section 177C(6): substituted, on 21 December 2004, by section 135(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application to tax that is written off on and after the date on which this Act receives the Royal assent.
-- Section 177C(6): amended, on 1 April 2008, by section ZA 2(1)of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5C): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(6): substituted, on 21 December 2004 (applying to tax that is written off on and after the date 21 December 2004), by section 135(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 177C(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1)of the Income Tax Act 2007 (2007 No 97).

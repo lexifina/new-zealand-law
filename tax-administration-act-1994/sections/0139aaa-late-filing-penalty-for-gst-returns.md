@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 139AAA: inserted, on 1 April 2008 (applies for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 242(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139AAA: inserted, on 1 April 2008 (applying for a tax return required to be furnished under sections 16–18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 242(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

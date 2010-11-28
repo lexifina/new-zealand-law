@@ -4,4 +4,4 @@ The Governor-General may, by Order in Council, specify the date from which a typ
 
 ## History
 
-- Section 184B: inserted, by section 76(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98) with application as from 8 September 1999.
+- Section 184B: inserted, ??? (applying on 8 September 1999), by section 76(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).

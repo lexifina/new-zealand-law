@@ -10,6 +10,4 @@ If a CTR company attaches a CTR credit to a dividend, the company must include t
 
 ## History
 
-- Section 68A: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 68A: inserted, on 27 March 1998, by section 44(1) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 68 paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 68A: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

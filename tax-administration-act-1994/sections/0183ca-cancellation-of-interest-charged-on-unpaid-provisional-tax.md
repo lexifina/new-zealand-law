@@ -1,6 +1,6 @@
 # Section 183CA: Cancellation of interest charged on unpaid provisional tax
 
-- **(1)** If interest has been charged on unpaid provisional tax under Part 7 and it is more than the interest that would have been charged if section 120L(2) and (3) had applied to the 1997-98 tax year, the taxpayer may apply to the Commissioner to—
+- **(1)** If interest has been charged on unpaid provisional tax under Part 7 and it is more than the interest that would have been charged if section 120L(2) and (3) had applied to the 1997–98 tax year, the taxpayer may apply to the Commissioner to—
 
   - **(a)** have their liability to pay the excess interest cancelled; and
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 183CA: inserted, by section 114(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59) with application to the 1997-98 income year.
-- Section 183CA(1): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 183CA: inserted, on 20 May 1999 (applying to the 1997–98 income year), by section 114(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 183CA(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

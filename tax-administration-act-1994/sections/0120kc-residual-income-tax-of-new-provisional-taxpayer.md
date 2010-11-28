@@ -55,11 +55,11 @@
 
 ## History
 
-- Section 120KC: inserted, on 1 October 2007 (applies for income years corresponding to the 2008–09 and subsequent tax years), by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 120KC(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 120KC(1)(b): substituted (with effect from 1 October 2007), on 19 December 2007, by section 236(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 120KC(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 120KC(2): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KC: inserted, on 1 October 2007 (applying for income years corresponding to the 2008–09 and subsequent tax years), by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KC(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KC(1)(b): substituted (with effect on 1 October 2007), on 19 December 2007, by section 236(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KC(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 120KC(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KC example: substituted, on 1 October 2007, by section 196(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 120KC example heading: substituted (with effect from 1 October 2007), on 19 December 2007, by section 237 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KC example heading: substituted (with effect on 1 October 2007), on 19 December 2007, by section 237 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KC example: amended (with effect on 1 April 2008), on 6 October 2009, by section 664(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

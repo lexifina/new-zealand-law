@@ -4,7 +4,7 @@
 
 - **(2)** The type of company to which this section applies is a company that—
 
-  - **(a)** is 1 of the following:
+  - **(a)** is one of the following:
 
     - **(i)** a co-operative dairy company:
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 225AA: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 225AA: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

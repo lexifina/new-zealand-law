@@ -10,7 +10,7 @@
 
   - **(a)** the tax to pay in respect of which the taxpayer would otherwise have had the liability is—
 
-    - **(i)** tax payable in one or more payments under an arrangement with the Commissioner; or
+    - **(i)** tax payable in 1 or more payments under an arrangement with the Commissioner; or
 
     - **(ii)** tax in respect of which deductions are to be made and paid to the Commissioner under section 157 of this Act or section 43 of the Goods and Services Tax Act 1985 or any other similar tax law; and
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 183AB: inserted, by section 94(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32) with application to arrangements entered into before 1 April 2002.
+- Section 183AB: inserted, on 17 October 2002 (applying to arrangements entered into before 1 April 2002), by section 94(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

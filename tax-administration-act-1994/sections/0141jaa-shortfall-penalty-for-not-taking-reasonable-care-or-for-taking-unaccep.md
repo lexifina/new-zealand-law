@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 141JAA: inserted, on 26 March 2003 (applies to a tax position that a taxpayer takes on or after 1 April 2003), by section 133(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141JAA: inserted, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by section 133(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

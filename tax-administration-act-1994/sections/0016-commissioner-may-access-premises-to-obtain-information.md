@@ -28,13 +28,13 @@
 
 - **(6)** Every person exercising the power of entry conferred by a warrant issued under subsection (4) shall produce the warrant of authority and evidence of identity—
 
-  - **(a)** On first entering the private dwelling; and
+  - **(a)** on first entering the private dwelling; and
 
-  - **(b)** Whenever subsequently reasonably required to do so.
+  - **(b)** whenever subsequently reasonably required to do so.
 
 - **(7)** In this section—
 
-  **judicial officer** means any District Court Judge, justice, Community Magistrate, or Registrar of a District Court; but does not include any person who is an officer or employee of the Department
+  **judicial officer** means any District Court Judge, Justice, Community Magistrate, or Registrar of a District Court; but does not include any person who is an officer or employee of the Department
 
   **private dwelling** means any building or part of a building occupied as residential accommodation (including any garage, shed, and other building used in connection therewith); and includes any business premises that are or are within a private dwelling.
 
@@ -47,4 +47,4 @@
 - Section 16(4): amended, on 26 March 2003, by section 83(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(5)(b): substituted, on 26 March 2003, by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(5)(ba): inserted, on 26 March 2003, by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(7) *Judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 16(7) *judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).

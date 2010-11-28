@@ -31,24 +31,22 @@
 ## History
 
 - Section 142: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 142(1): amended, on 1 April 2008 (apply for a tax return required to be furnished under sections 16 to 18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 260(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142(1): amended, on 7 October 1998 (applies on and after 1 April 1999), by section 34(1)(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 142(1)(a): substituted, on 7 October 1998 (applies to an annual tax return required to be furnished by an employee for the 1997–98 and subsequent income years), by section 34(1)(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 142(1)(a) substituted, on 26 March 2003 (applies for the 2002–03 and subsequent income years), by section 137(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 142(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 142(1)(b): repealed, on 26 March 2003 (applies for the 2002–03 and subsequent income years), by section 137(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 142(1)(c): substituted, on 7 October 1998 (applies to an annual tax return and reconciliation statements required to be furnished for the 1999–2000 and subsequent income years), by section 34(1)(c) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 142(1)(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 142(1): amended, on 1 April 2008 (applying for a tax return required to be furnished under sections 16 to 18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 260(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142(1): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 34(1)(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 142(1)(a) substituted, on 26 March 2003 (applying for the 2002–03 and subsequent income years), by section 137(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 142(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 142(1)(b): repealed, on 26 March 2003 (applying for the 2002–03 and subsequent income years), by section 137(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 142(1)(c): substituted, on 7 October 1998 (applying to an annual tax return and reconciliation statements required to be furnished for the 1999–2000 and subsequent income years), by section 34(1)(c) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 142(1)(c): amended (with effect on 1 April 2003), on 25 November 2003 , by section 132 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 142(1)(d): repealed, on 7 October 1998 (applies to an annual tax return and reconciliation statements required to be furnished for the 1999–2000 and subsequent income years), by section 34(1)(c) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 142(1)(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 142(1)(d): inserted (with effect on 1 April 2003), on 25 November 2003, by section 132 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 142(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 142(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 142(1)(e): repealed, on 7 October 1998 (applies to an annual tax return and reconciliation statements required to be furnished for the 1999–2000 and subsequent income years), by section 34(1)(c) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 142(1A): inserted, on 7 October 1998 (apply on and after 1 April 1999), by section 34(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 142(1A)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 142(1A)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 142(1A)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 142(1A)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 142(1B): inserted, on 1 April 2008 (apply for a tax return required to be furnished under sections 16 to 18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 260(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 142(2): amended, on 7 October 1998 (apply on and after 1 April 1999), by section 34(3) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 142(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 142(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 142(1)(e): repealed, on 7 October 1998 (applying to an annual tax return and reconciliation statements required to be furnished for the 1999–2000 and subsequent income years), by section 34(1)(c) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 142(1A): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 34(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 142(1A)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 142(1A)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 142(1A)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 142(1A)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 142(1B): inserted, on 1 April 2008 (applying for a tax return required to be furnished under sections 16 to 18 of the Goods and Services Tax Act 1985 and due on or after 1 April 2008), by section 260(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 142(2): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 34(3) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
