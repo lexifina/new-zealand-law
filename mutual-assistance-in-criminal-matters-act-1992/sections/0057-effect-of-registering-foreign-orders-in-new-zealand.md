@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 57: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 57: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).

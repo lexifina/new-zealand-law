@@ -2,6 +2,6 @@
 
 Nothing in this Act authorises—
 
-- **(a)** The extradition or rendition of any person; or
+- **(a)** the extradition or rendition of any person; or
 
-- **(b)** The arrest or detention, with a view to extradition or rendition, of any person.
+- **(b)** the arrest or detention, with a view to extradition or rendition, of any person.

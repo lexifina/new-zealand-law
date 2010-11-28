@@ -1,6 +1,6 @@
 # Section 41B: Information about time remand prisoner spent in custody overseas pursuant to request under section 38
 
-- **(1)** If a prisoner who is charged with or convicted of an offence against the law of New Zealand (**the New Zealand offence**) is transferred to a foreign country pursuant to a request by that country under section 38 before sentence is imposed for the New Zealand offence, the Attorney-General may request the foreign country to provide a certificate recording the total period during which the prisoner was detained outside New Zealand in connection with the request until sentence was imposed for the New Zealand offence.
+- **(1)** If a prisoner who is charged with or convicted of an offence against the law of New Zealand (the **New Zealand offence**) is transferred to a foreign country pursuant to a request by that country under section 38 before sentence is imposed for the New Zealand offence, the Attorney-General may request the foreign country to provide a certificate recording the total period during which the prisoner was detained outside New Zealand in connection with the request until sentence was imposed for the New Zealand offence.
 
 - **(2)** A certificate obtained under subsection (1) is presumed to be accurate, unless the contrary is proved.
 
@@ -16,10 +16,10 @@
 
   - **(a)** a certificate requested under subsection (1) is obtained from the foreign country; and
 
-  - **(b)** the period specified in that certificate is different from that specified in the Attorney-General's certificate.
+  - **(b)** the period specified in that certificate is different from that specified in the Attorney-General’s certificate.
 
 - **(6)** If this subsection applies, the new certificate is a substitute certificate for the purposes of section 91(4A) of the Parole Act 2002.
 
 ## History
 
-- Sections 41A and 41B were inserted, as from 18 June 2002, by section 10 Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).
+- Section 41B: inserted, on 18 June 2002, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2002 (2002 No 23).

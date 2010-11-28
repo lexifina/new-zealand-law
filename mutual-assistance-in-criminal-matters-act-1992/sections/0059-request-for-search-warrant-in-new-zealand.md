@@ -12,7 +12,7 @@
 
 - **(2)** After a request is made, the Attorney-General may, if satisfied of the matters in subsection (3), do any of the following:
 
-  - **(a)** authorise a member of the police to apply under section 124 of the Criminal Proceeds (Recovery) Act 2009 for a search warrant under section 101 of that Act in relation to that property:
+  - **(a)** authorise a constable to apply under section 124 of the Criminal Proceeds (Recovery) Act 2009 for a search warrant under section 101 of that Act in relation to that property:
 
   - **(b)** authorise the Commissioner to apply under section 125 of the Criminal Proceeds (Recovery) Act 2009 for a search warrant under section 102 of that Act in relation to that property:
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 59: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 59: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).

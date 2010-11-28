@@ -2,17 +2,17 @@
 
 The object of this Act is to facilitate the provision and obtaining, by New Zealand, of international assistance in criminal matters, including—
 
-- **(a)** The identification and location of persons:
+- **(a)** the identification and location of persons:
 
-- **(b)** The obtaining of evidence, documents, or other articles:
+- **(b)** the obtaining of evidence, documents, or other articles:
 
-- **(c)** The production of documents and other articles:
+- **(c)** the production of documents and other articles:
 
-- **(d)** The making of arrangements for persons to give evidence or assist investigations:
+- **(d)** the making of arrangements for persons to give evidence or assist investigations:
 
-- **(e)** The service of documents:
+- **(e)** the service of documents:
 
-- **(f)** The execution of requests for search and seizure:
+- **(f)** the execution of requests for search and seizure:
 
 - **(g)** the forfeiture of—
 
@@ -32,7 +32,7 @@ The object of this Act is to facilitate the provision and obtaining, by New Zeal
 
 ## History
 
-- Section 4(g): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 4(h): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 4(i): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
-- Section 4(j): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(g): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(h): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(i): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 4(j): substituted, on 1 December 2009, by section 7 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).

@@ -14,8 +14,8 @@
 
 - **(6)** An exact copy of a sealed or authenticated copy of a foreign order or an amendment must for the purposes of this Act be treated as if it is the sealed or authenticated copy.
 
-- **(7)** However, registration of an exact copy ceases to have effect on the expiry of the period of 21 days commencing on the date of registration unless, before the expiry of that period, the sealed or authenticated copy is registered.
+- **(7)** However, registration of an exact copy ceases to have effect on the expiry of the period of 21 days commencing on the date of registration unless, before the expiry of that period, the sealed or authenticated copy is registered.
 
 ## History
 
-- Section 56: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 56: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).

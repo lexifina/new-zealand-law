@@ -18,9 +18,9 @@
 
 ### Part 2: Requests by New Zealand
 
-> Heading: substituted, on 1 December 2009, by section 8 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+> Heading: substituted, on 1 December 2009, by section 8 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
-> Heading: substituted, on 1 December 2009, by section 8 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+> Heading: substituted, on 1 December 2009, by section 8 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 
 *Preliminary provisions*
@@ -69,9 +69,9 @@
 
 ### Part 3: Requests to New Zealand
 
-> Heading: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+> Heading: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
-> Heading: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+> Heading: substituted, on 1 December 2009, by section 10 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
 
 
 *Preliminary provisions*
@@ -105,8 +105,8 @@
 - [Section 38: Assistance in arranging attendance of prisoner in foreign country for specified purposes](sections/0038-assistance-in-arranging-attendance-of-prisoner-in-foreign-country-for.md)
 - [Section 39: Undertakings required from foreign country](sections/0039-undertakings-required-from-foreign-country.md)
 - [Section 40: Penalty not to be imposed for refusal to consent](sections/0040-penalty-not-to-be-imposed-for-refusal-to-consent.md)
-- [Section 41: Effect of removal to foreign country on prisoner's term of imprisonment](sections/0041-effect-of-removal-to-foreign-country-on-prisoner-s-term-of-imprisonmen.md)
-- [Section 41A: Effect of transfer to foreign country pursuant to request under section 38 on remand prisoner's sentence](sections/0041a-effect-of-transfer-to-foreign-country-pursuant-to-request-under-sectio.md)
+- [Section 41: Effect of removal to foreign country on prisoner’s term of imprisonment](sections/0041-effect-of-removal-to-foreign-country-on-prisoners-term-of-imprisonment.md)
+- [Section 41A: Effect of transfer to foreign country pursuant to request under section 38 on remand prisoner’s sentence](sections/0041a-effect-of-transfer-to-foreign-country-pursuant-to-request-under-sectio.md)
 - [Section 41B: Information about time remand prisoner spent in custody overseas pursuant to request under section 38](sections/0041b-information-about-time-remand-prisoner-spent-in-custody-overseas-pursu.md)
 - [Section 42: Custody of persons in transit](sections/0042-custody-of-persons-in-transit.md)
 
@@ -153,6 +153,5 @@
 
 ### Schedules
 
-- [Schedule: Limitations on requests by convention countries](schedules/schedule-limitations-on-requests-by-convention-countries.md)
-- [Schedule 1: Conventions](schedules/0001-conventions.md) *(repealed)*
-- [Schedule 2](schedules/0002.md)
+- [Schedule 1: Limitations on requests by convention countries](schedules/0001-limitations-on-requests-by-convention-countries.md)
+- [Schedule 2](schedules/0002.md) *(repealed)*

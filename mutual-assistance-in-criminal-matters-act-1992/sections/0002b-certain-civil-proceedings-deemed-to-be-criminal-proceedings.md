@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 2B: inserted, on 1 December 2009, by section 6 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
+- Section 2B: inserted, on 1 December 2009, by section 6 of the Mutual Assistance in Criminal Matters Amendment Act 2009 (2009 No 9).
