@@ -190,7 +190,7 @@
 ### Part 11: Provisions relating to presence of persons in New Zealand and removal of persons from New Zealand
 
 - [Section 90: Transit](sections/0090-transit.md)
-- [Section 91: Immigration permit not required](sections/0091-immigration-permit-not-required.md)
+- [Section 91: Immigration visa not required](sections/0091-immigration-visa-not-required.md)
 - [Section 92: Return of person](sections/0092-return-of-person.md)
 - [Section 93: Minister must make removal order or issue certificate](sections/0093-minister-must-make-removal-order-or-issue-certificate.md)
 - [Section 94: Certificate giving temporary authority for person to remain in New Zealand](sections/0094-certificate-giving-temporary-authority-for-person-to-remain-in-new-zea.md)
@@ -220,7 +220,7 @@
 - [Section 104: Orders in Council in effect on commencement of Act](sections/0104-orders-in-council-in-effect-on-commencement-of-act.md)
 - [Section 105: Certain conditions in Extradition Act 1965 continue to apply](sections/0105-certain-conditions-in-extradition-act-1965-continue-to-apply.md)
 - [Section 106: Warrants, orders, and proceedings under Fugitive Offenders Act 1881 (Imp) or Extradition Act 1965](sections/0106-warrants-orders-and-proceedings-under-fugitive-offenders-act-1881-imp.md)
-- [Section 107: Immigration Act 1987 not affected](sections/0107-immigration-act-1987-not-affected.md)
+- [Section 107: Immigration Act 2009 not affected](sections/0107-immigration-act-2009-not-affected.md)
 - [Section 108: Citizenship Act 1977 not affected](sections/0108-citizenship-act-1977-not-affected.md)
 - [Section 109: Arrest of deserters from other armed forces](sections/0109-arrest-of-deserters-from-other-armed-forces.md)
 

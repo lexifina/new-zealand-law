@@ -32,7 +32,7 @@
 
 - **(7)** A removal order made under this section continues in force until it is executed or is cancelled.
 
-- **(8)** Nothing in the Immigration Act 1987 applies to the person named in the removal order while the order is in force.
+- **(8)** Nothing in the Immigration Act 2009 applies to the person named in the removal order while the order is in force.
 
 ## History
 
@@ -41,3 +41,4 @@
 - Section 96(1)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 96(3)(a): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 96(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 96(8): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
