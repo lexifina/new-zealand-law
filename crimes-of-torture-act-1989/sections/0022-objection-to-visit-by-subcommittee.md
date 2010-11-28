@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may, by notice in writing to the Subcommittee, object to the Subcommittee having access to any place of detention for a temporary period if the Minister believes—
 
-  - **(a)** there is an urgent and compelling reason on 1 of the following grounds:
+  - **(a)** there is an urgent and compelling reason on one of the following grounds:
 
     - **(i)** national defence; or
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Part 2 (comprising sections 15 to 37) was inserted, as from 5 December 2006, by section 7 Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 22: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).

@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 6 and 7 were repealed, as from 1 September 1999, by section 111 Extradition Act 1999 (1999 No 55).
+- Section 6: repealed, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).

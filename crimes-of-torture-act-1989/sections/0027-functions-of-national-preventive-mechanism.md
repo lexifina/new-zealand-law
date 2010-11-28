@@ -16,7 +16,7 @@ A National Preventive Mechanism has the following functions under this Act in re
 
   - **(iii)** for preventing torture and other cruel, inhuman or degrading treatment or punishment in places of detention:
 
-- **(c)** to prepare at least 1 written report each year on the exercise of its functions under the Act during the year to which the report relates and provide that report to—
+- **(c)** to prepare at least 1 written report each year on the exercise of its functions under the Act during the year to which the report relates and provide that report to—
 
   - **(i)** the House of Representatives, if the National Preventive Mechanism is an Officer of Parliament; or
 
@@ -26,4 +26,4 @@ A National Preventive Mechanism has the following functions under this Act in re
 
 ## History
 
-- Part 2 (comprising sections 15 to 37) was inserted, as from 5 December 2006, by section 7 Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 27: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).

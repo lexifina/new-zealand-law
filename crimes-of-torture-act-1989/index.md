@@ -7,9 +7,9 @@
 - [Section 1: Short Title](sections/0001-short-title.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part 1: Prosecution of Crimes of Torture
+### Part 1: Prosecution of crimes of torture
 
-> This heading was inserted, as from 5 December 2006, by section 6 Crimes of Torture Amendment Act 2006 (2006 No 68).
+> Part 1 heading: inserted, on 5 December 2006, by section 6 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
 - [Section 2A: Purpose of this Part](sections/0002a-purpose-of-this-part.md)
 - [Section 3: Acts of torture](sections/0003-acts-of-torture.md)
@@ -25,9 +25,19 @@
 - [Section 13: Evidence](sections/0013-evidence.md)
 - [Section 14: Application of certain provisions of Crimes Act 1961](sections/0014-application-of-certain-provisions-of-crimes-act-1961.md)
 
-### Part 2: Prevention of Crimes of Torture
+### Part 2: Prevention of crimes of torture
 
-> Part 2 (comprising sections 15 to 37) was inserted, as from 5 December 2006, by section 7 Crimes of Torture Amendment Act 2006 (2006 No 68).
+> Part 2: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
+
+> Heading: added, on 5 December 2006, by section 7 of the Crimes of Torture Amendment Act 2006 (2006 No 68).
 
 
 *Preliminary provisions*
