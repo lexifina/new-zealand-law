@@ -1,12 +1,12 @@
 # Section 66: Work and earnings
 
-- **(1)** Every prisoner (other than a prisoner who is only awaiting trial or on remand or who is detained under the Immigration Act 1987) may, while in custody,—
+- **(1)** Every prisoner (other than a prisoner who is only awaiting trial or on remand or who is detained under the Immigration Act 2009) may, while in custody,—
 
   - **(a)** be employed in any work that is directed or provided by the prison manager; and
 
   - **(b)** be employed in that work outside the prison in which he or she is detained.
 
-- **(2)** A prisoner who is detained only because he or she is awaiting trial or on remand or who is detained under the Immigration Act 1987 may be employed under this section if he or she asks to be employed.
+- **(2)** A prisoner who is detained only because he or she is awaiting trial or on remand or who is detained under the Immigration Act 2009 may be employed under this section if he or she asks to be employed.
 
 - **(3)** Earnings at a rate or rates approved by the Minister may be—
 
@@ -31,3 +31,8 @@
   - **(b)** intended to reduce the costs of keeping prisoners in custody (for example, cooking, cleaning, and maintenance within the prison or any other prison).
 
 - **(7)** Any work in which a prisoner is employed under this section must be carried out in accordance with any prescribed requirements.
+
+## History
+
+- Section 66(1): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 66(2): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

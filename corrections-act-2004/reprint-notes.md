@@ -17,9 +17,10 @@
 ### 1: General
 
 This is a reprint of the Corrections Act 2004.
-The reprint incorporates all the amendments to the Act as at 8 December 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
+For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2: Status of reprints
 
@@ -32,7 +33,7 @@ This presumption may be rebutted by producing the official volumes of statutes o
 
 A number of editorial conventions are followed in the preparation of reprints.
 For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted.
-For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
+For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
 
 ### 4: Changes made under section 17C of the Acts and Regulations Publication Act 1989
 
@@ -83,6 +84,8 @@ Corrections (Use of Court Cells) Amendment Act 2009
 
 Corrections (Contract Management of Prisons) Amendment Act 2009
 
+Immigration Act 2009 (2009 No 51): section 406(1)
+
 Corrections Amendment Act 2009
 
 Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
@@ -104,6 +107,8 @@ Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 Corrections Amendment Act 2005
 
 Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+
+Corrections Act Commencement Order 2005
 
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 

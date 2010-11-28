@@ -194,7 +194,7 @@
 
     - **(i)** a person who is under control or supervision by reason only that the person is in custody awaiting trial; or
 
-    - **(ii)** a person who is detained solely as a consequence of a warrant or other order issued under the Immigration Act 1987
+    - **(ii)** a person who is detained solely as a consequence of a warrant or other order issued under the Immigration Act 2009
 
   **officer**—
 
@@ -429,6 +429,7 @@
 - Section 3(1) *legal adviser* paragraph (a): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1) *legal adviser* paragraph (b): amended, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 3(1) *monitor*: amended, on 8 December 2009, by section 8(1) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 3(1) *offender* paragraph (c)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(2) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)(v): amended, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) *officer* paragraph (a)(vi): added, on 3 April 2009, by section 4(3) of the Corrections Amendment Act 2009 (2009 No 3).
