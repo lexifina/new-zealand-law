@@ -1,105 +1,68 @@
 # Section 2: Interpretation
 
-In this Act, unless the context otherwise requires,—
+- **(1)** In this Act, unless the context otherwise requires,—
 
-**Academic Board**
+  **assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
 
-> Academic Board: this definition was repealed, as from 1 January 1991, by section 50(4) of Education Amendment Act 1990 (No 60).
+  **the Council** means the Council of the University of Waikato constituted in accordance with Part 15 of the Education Act 1989
 
-**Academic staff**
+  **domestic student** means a person who is not a foreign student
 
-> Academic Staff: this definition was repealed, as from 1 January 1991, by section 50(4) of Education Amendment Act 1990 (No 60).
+  **exempt student** means a foreign student who—
 
-**Assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
+  - **(a)** is in New Zealand to study under an exchange programme approved by the New Zealand Government; or
 
-> Assisted student: this definition was inserted by section 31(2) of 1989 No 156.
+  - **(b)** is for the time being exempted under section 47B(2)
 
-**Board of Studies**
+  **foreign student** means a person who is not a New Zealand citizen and is—
 
-> Board of Studies: this definition was repealed, as from 1 January 1991, by section 50(4) of Education Amendment Act 1990 (No 60).
+  - **(a)** a person to whom section 15 or 16 of the Immigration Act 2009 applies; or
 
-**The Chancellor**
+  - **(b)** a person obliged by or under that Act or any other enactment to leave New Zealand immediately or within a specified time; or
 
-> The Chancellor: this definition was repealed, as from 1 January 1991, by section 50(4) of Education Amendment Act 1990 (No 60).
+  - **(c)** treated for the purposes of that Act as being unlawfully in New Zealand
 
-**The Council** means the Council of the University of Waikato constituted in accordance with Part 15 of the Education Act 1989
+  **lecturer** means a member of the staff of the University of Waikato who is in terms of his appointment an associate professor, a reader, a senior lecturer, or a lecturer of the university; and includes such other persons and classes of persons as the Council from time to time determines
 
-> The Council: this definition was amended by section 50(4) Education Amendment Act 1990 (1990 No 60) by inserting the words constituted in accordance with Part 15 of the Education Act 1989.
+  **Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
 
-**Dean**
+  **professor** means a professor of the University of Waikato; but does not include an associate professor
 
-> Dean: this definition was repealed, as from 1 January 1991, by section 50(4) of Education Amendment Act 1990 (No 60).
+  **the Registrar** means the Registrar of the University of Waikato
 
-**Domestic student** means a person who is not a foreign student
+  **Secretary** means the chief executive of the Ministry of Education
 
-> Domestic student: this definition was inserted by section 31(2) of 1989 No 156.
+  **the university** means the University of Waikato constituted under this Act.
 
-**Exempt student** means a foreign student who—
+- **(2)** In the absence of proof to the contrary,—
 
-- **(a)** Is in New Zealand to study under an exchange programme approved by the New Zealand Government; or
+  - **(a)** a certificate signed by the chief executive of the Ministry of Foreign Affairs and Trade that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an assistance programme administered by the New Zealand Government; or
 
-- **(b)** Is for the time being exempted under section 47B(2) of this Act:
+  - **(b)** a certificate signed by the Secretary that on a specified day, or for a specified period, a specified person was or was not, or will or will not be in New Zealand to study under an exchange programme approved by the New Zealand Government,—
 
-> Exempt student: this definition was inserted by section 31(2) of 1989 No 156.
-
-**Financial year**
-
-> Financial year: this definition was repealed, as from 1 January 1991, by section 50(4) of Education Amendment Act 1990 (No 60).
-
-**Foreign student** means a person who is not a New Zealand citizen, and is—
-
-- **(a)** A person to whom section 7 of the Immigration Act 1987 applies; or
-
-- **(b)** A person obliged by or pursuant to that Act or any other enactment to leave New Zealand immediately or within a specified time; or
-
-- **(c)** Deemed for the purposes of that Act to be in New Zealand illegally:
-
-> Foreign student: this definition was inserted by section 31(2) of 1989 No 156.
-
-**General course of study**
-
-> General course of study: this definition was repealed, as from 1 January 1991, by section 50(4) of Education Amendment Act 1990 (No 60).
-
-**Lecturer** means a member of the staff of the University of Waikato who is in terms of his appointment an associate professor, a reader, a senior lecturer, or a lecturer of the University; and includes such other persons and classes of persons as the Council from time to time determines
-
-**Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
-
-> Minister: this definition was inserted, as from 1 January 1990, by section 31(2) of Education Amendment Act 1989 (1989 No 156).
-
-**Personal course of study**
-
-> Personal course of study: this definition was repealed, as from 1 January 1991, section 50(4) Education Amendment Act 1990 (1990 No 60).
-
-**The Pro-Chancellor**
-
-> The Pro-Chancellor: this definition was repealed, as from 1 January 1991, section 50(4) Education Amendment Act 1990 (1990 No 60).
-
-**Professor** means a professor of the University of Waikato; but does not include an associate professor
-
-**The Professorial Board**
-
-> The Professorial Board: this definition was repealed by section 2(1) of the University of Waikato Amendment Act 1977.
-
-**The Registrar** means the Registrar of the University of Waikato
-
-**School of Studies**
-
-> School of Studies: this definition was repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
-
-**Secretary** means the chief executive of the Ministry of Education
-
-> Secretary: this definition was inserted, as from 1 January 1990, by section 31(2) Education Amendment Act 1989 (1989 No 156).
-
-**Sub-professorial staff**
-
-> Sub-professorial staff: this definition was repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
-
-**The University** means the University of Waikato constituted under this Act
-
-**The Vice Chancellor**
-
-> The Vice-Chancellor: this definition was repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+  is, for the purposes of subsection (1), conclusive evidence of the matter certified; and judicial notice shall be taken of the signature on any such certificate of the chief executive or (as the case may be) the Secretary.
 
 ## History
 
-- Subsection (2) was inserted, as from 1 January 1990, by section 31(3) Education Amendment Act 1989 (1989 No 156), and repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *Academic Board*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *academic staff*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *assisted student*: inserted, on 1 January 1990, by section 31(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *Board of Studies*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *the Chancellor*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *the Council*: amended, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *Dean*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *domestic student*: inserted, on 1 January 1990, by section 31(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *exempt student*: inserted, on 1 January 1990, by section 31(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *financial year*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *foreign student*: replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 2(1) *general course of study*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *Minister*: inserted, on 1 January 1990, by section 31(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *personal course of study*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *the Pro-Chancellor*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *the Professorial Board*: repealed, on 12 October 1977, by section 2(1) of the University of Waikato Amendment Act 1977 (1977 No 37).
+- Section 2(1) *School of Studies*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *Secretary*: inserted, on 1 January 1990, by section 31(2) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) *sub-professorial staff*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(1) *the Vice-Chancellor*: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2(2): inserted, on 1 January 1990, by section 31(3) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(2)(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).

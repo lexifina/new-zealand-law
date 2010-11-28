@@ -1,7 +1,7 @@
-# Section 23: Seal of the University
+# Section 23: Seal of the university
 
 *[repealed]*
 
 ## History
 
-- Sections 22-56 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+- Section 23: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).

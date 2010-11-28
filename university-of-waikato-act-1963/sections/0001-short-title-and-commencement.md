@@ -2,6 +2,6 @@
 
 - **(1)** This Act may be cited as the University of Waikato Act 1963.
 
-- **(2)** This Act shall come into force on the 1st day of January 1964:
+- **(2)** This Act shall come into force on 1 January 1964:
 
-  Provided that subsection (4) of section 28 of this Act shall come into force on the passing of this Act.
+  provided that subsection (4) of section 28 shall come into force on the passing of this Act.

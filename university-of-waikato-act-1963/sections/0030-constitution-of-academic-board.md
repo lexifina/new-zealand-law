@@ -4,5 +4,4 @@
 
 ## History
 
-- Section 30 was substituted, as from 12 October 1977, by section 7 University of Waikato Amendment Act 1977.
-- Sections 22-56 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+- Section 30: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
