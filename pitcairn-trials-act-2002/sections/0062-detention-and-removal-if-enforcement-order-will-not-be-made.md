@@ -16,7 +16,7 @@
 
   - **(a)** a member of the New Zealand Police or an **authorised person** (being a person who is authorised by the Governor to take custody of the person), for the purpose of removing the detained person from New Zealand; or
 
-  - **(b)** a person who is exercising powers under the Immigration Act 1987 or any other enactment.
+  - **(b)** a person who is exercising powers under the Immigration Act 2009 or any other enactment.
 
 - **(6)** An order under this section also authorises any member of the New Zealand Police or any authorised person to do all or any of the following in respect of a person who is subject to an order under this section:
 
@@ -26,4 +26,9 @@
 
   - **(c)** escort the person out of New Zealand.
 
-- **(7)** Without limiting subsections (2) to (6), the Minister must make any arrangements that may be necessary to facilitate the removal from New Zealand (other than under the Immigration Act 1987) of a person whose Pitcairn sentence or hospital order is not to be enforced in New Zealand.
+- **(7)** Without limiting subsections (2) to (6), the Minister must make any arrangements that may be necessary to facilitate the removal from New Zealand (other than under the Immigration Act 2009) of a person whose Pitcairn sentence or hospital order is not to be enforced in New Zealand.
+
+## History
+
+- Section 62(5)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 62(7): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
