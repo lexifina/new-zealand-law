@@ -2,10 +2,10 @@
 
 If a person has, before the commencement of this Act,—
 
-- **(a)** Applied for registration as a New Zealand citizen; or
+- **(a)** applied for registration as a New Zealand citizen; or
 
-- **(b)** Given notice of his intention to apply for a certificate of naturalisation; or
+- **(b)** given notice of his intention to apply for a certificate of naturalisation; or
 
-- **(c)** Applied for a certificate of naturalisation—
+- **(c)** applied for a certificate of naturalisation—
 
 in accordance with the provisions of the British Nationality and New Zealand Citizenship Act 1948, the application (if it has not been finally determined under that Act) or notice may be dealt with in accordance with this Act as if it were an application for the grant of New Zealand citizenship under this Act.

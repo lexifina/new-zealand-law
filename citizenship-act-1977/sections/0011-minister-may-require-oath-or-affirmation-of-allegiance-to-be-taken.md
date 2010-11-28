@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 11 was substituted, as from 21 April 2005, by section 8 Citizenship Amendment Act 2005 (2005 No 43).
+- Section 11: substituted, on 21 April 2005, by section 8 of the Citizenship Amendment Act 2005 (2005 No 43).

@@ -1,6 +1,6 @@
 # Section 24: General provisions as to certificates and other documents
 
-- **(1)** For the purposes of this section the term **document** means a certificate or other document issued under this Act; and includes a certificate or other document issued under any enactment referred to in section 25(1) of this Act; and also includes a duplicate of any such certificate or other document.
+- **(1)** For the purposes of this section the term **document** means a certificate or other document issued under this Act; and includes a certificate or other document issued under any enactment referred to in section 25(1); and also includes a duplicate of any such certificate or other document.
 
 - **(2)** No person shall alter or deface a document otherwise than pursuant to this Act.
 

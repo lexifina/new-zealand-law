@@ -18,7 +18,4 @@
 
 ## History
 
-- Subsection (1)(b) was repealed, as from 18 November 1992, by section 8(1) Citizenship Amendment Act 1992 (1992 No 104).
-- Subsection (2) was amended, as from 18 November 1992, by section 8(2) Citizenship Amendment Act 1992 (1992 No 104) by inserting the words or of section 8A.
-- Subsection (3) was amended, as from 18 November 1992, by section 8(3) Citizenship Amendment Act 1992 (1992 No 104) by omitting the words except subsection (1)(b).
-- Section 9 was substituted, as from 21 April 2005, by section 7 Citizenship Amendment Act 2005 (2005 No 43). *See* section 17 of that Act for the transitional provisions relating to applications for citizenship.
+- Section 9: substituted, on 21 April 2005, by section 7 of the Citizenship Amendment Act 2005 (2005 No 43).

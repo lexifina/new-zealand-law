@@ -16,12 +16,11 @@
 
   **citizenship information** means information held by the Secretary that relates to the acquisition or loss of citizenship by, or the citizenship status of, any person; and includes information as to any change of identity or gender
 
-> citizenship information: this definition was amended, as from 21 April 2005, by section 12(1) Citizenship Amendment Act 2005 (2005 No 43) by adding the words ; and includes information as to any change of identity or gender.
-
   **specified agency** has the meaning given to it by section 97 of the Privacy Act 1993.
 
 ## History
 
-- Section 26A was inserted, as from 27 September 2001, by section 3 Citizenship Amendment Act 2001 (2001 No 58).
-- Subsection (5A) was inserted, as from 21 April 2005, by section 12(2) Citizenship Amendment Act 2005 (2005 No 43).
-- Section 26A(5A): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 26A: inserted, 27 September 2001, by section 3 of the Citizenship Amendment Act 2001 (2001 No 58).
+- Section 26A(5A): inserted, on 21 April 2005, by section 12(2) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 26A(5A): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 26A(6) *citizenship information*: amended, on 21 April 2005, by section 12(1) of the Citizenship Amendment Act 2005 (2005 No 43).

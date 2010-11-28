@@ -1,6 +1,6 @@
 # Section 7: Citizenship by descent
 
-- **(1)** Every person born outside New Zealand on or after 1 January 1978 is a New Zealand citizen by descent if, at the time of the person's birth,—
+- **(1)** Every person born outside New Zealand on or after 1 January 1978 is a New Zealand citizen by descent if, at the time of the person's birth,—
 
   - **(a)** his or her mother or father was a New Zealand citizen otherwise than by descent; or
 
@@ -14,9 +14,7 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 21 April 2005, by section 6 Citizenship Amendment Act 2005 (2005 No 43).
-- Subsection (2) was substituted, and subsection (3) was inserted, as from 18 November 1992, by section 5 Citizenship Amendment Act 1992 (1992 No 104).
-- Subsection (2) was amended, as from 8 April 2000, by section 3(1) Citizenship Amendment Act 2000 (2000 No 9) by substituting the figure 4 for the figure 2.
-- Subsection (2) was substituted, as from 10 December 2001, by section 5 Citizenship Amendment Act (No 2) 2001 (2001 No 95).
-- Subsection (3) was inserted, as from 18 November 1992, by section 5 Citizenship Amendment Act 1992 (1992 No 104).
-- Subsection (4) was inserted, as from 8 April 2000, by section 3(2) Citizenship Amendment Act 2000 (2000 No 9).
+- Section 7(1): substituted, on 21 April 2005, by section 6 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 7(2): substituted, on 10 December 2001, by section 5 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 7(3): added, on 18 November 1992, by section 5 of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 7(4): added, on 8 April 2000, by section 3(2) of the Citizenship Amendment Act 2000 (2000 No 9).

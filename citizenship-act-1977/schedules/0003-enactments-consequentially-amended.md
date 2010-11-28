@@ -1,12 +1,27 @@
 # Schedule 3: Enactments consequentially amended
 
-*Made under Section 30(2)*
+*Made under s 30(2)*
 
-| Enactment | Amendment |
-| --- | --- |
-| 1955, No 93-The Adoption Act 1955 | By repealing section 16(2)(e), and substituting the following paragraph:eSubject to the Citizenship Act 1977, the adoption order shall not affect the race, nationality, or citizenship of the adopted child. |
-| 1961, No 68-The Western Samoa Act 1961 | By omitting so much of Schedule 2 as relates to the British Nationality and New Zealand Citizenship Act 1948. |
-| 1968, No 36-The Diplomatic Privileges and Immunities Act 1968 | By omitting from section 7(2) the words paragraph (a) of the British Nationality and New Zealand Citizenship Act 1948, and substituting the words paragraph (a) of subsection (2) of section 6 of the Citizenship Act 1977. |
-| 1969, No 18-The Status of Children Act 1969 | By omitting so much of the Schedule as relates to the British Nationality and New Zealand Citizenship Act 1948. |
-| 1970, No 137-The Age of Majority Act 1970 | By omitting so much of Schedule 1 as relates to the British Nationality and New Zealand Citizenship Act 1948. |
-| 1971, No 11-The Consular Privileges and Immunities Act 1971 | By omitting so much of Schedule 1 as relates to the British Nationality and New Zealand Citizenship Act 1948. |
+### Adoption Act 1955 (1955 No 93)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Age of Majority Act 1970 (1970 No 137)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Consular Privileges and Immunities Act 1971 (1971 No 11)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Diplomatic Privileges and Immunities Act 1968 (1968 No 36)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Status of Children Act 1969 (1969 No 18)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Western Samoa Act 1961 (1961 No 68)
+
+*Amendment(s) incorporated in the Act(s).*

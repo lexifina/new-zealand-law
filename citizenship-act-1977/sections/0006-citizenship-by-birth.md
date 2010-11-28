@@ -2,45 +2,45 @@
 
 - **(1)** Subject to subsection (2), a person is a New Zealand citizen by birth if—
 
-  - **(a)** the person was born in New Zealand on or after l January 1949 and before 1 January 2006; or
+  - **(a)** the person was born in New Zealand on or after l January 1949 and before 1 January 2006; or
 
-  - **(b)** the person was born in New Zealand on or after 1 January 2006, and, at the time of the person's birth, at least one of the person's parents was—
+  - **(b)** the person was born in New Zealand on or after 1 January 2006, and, at the time of the person's birth, at least 1 of the person's parents was—
 
     - **(i)** a New Zealand citizen; or
 
-    - **(ii)** entitled in terms of the Immigration Act 1987 to be in New Zealand indefinitely, or entitled to reside indefinitely in the Cook Islands, Niue, or Tokelau.
+    - **(ii)** entitled in terms of the Immigration Act 2009 to be in New Zealand indefinitely, or entitled to reside indefinitely in the Cook Islands, Niue, or Tokelau.
 
 - **(2)** A person shall not be a New Zealand citizen by virtue of this section if, at the time of his birth,—
 
-  - **(a)** His father or mother was a person upon whom any immunity from jurisdiction was conferred by or under the Diplomatic Privileges and Immunities Act 1968 or the Consular Privileges and Immunities Act 1971 or in any other way, and neither of his parents was a New Zealand citizen; or
+  - **(a)** his father or mother was a person upon whom any immunity from jurisdiction was conferred by or under the Diplomatic Privileges and Immunities Act 1968 or the Consular Privileges and Immunities Act 1971 or in any other way, and neither of his parents was a New Zealand citizen; or
 
-  - **(b)** His father and mother were enemy aliens and the birth occurred in a place then under occupation by the enemy.
+  - **(b)** his father and mother were enemy aliens and the birth occurred in a place then under occupation by the enemy.
 
 - **(3)** Despite subsections (1) and (2),—
 
-  - **(a)** every person born in New Zealand on or after 1 January 1978 is a New Zealand citizen by birth if the person would otherwise be stateless:
+  - **(a)** every person born in New Zealand on or after 1 January 1978 is a New Zealand citizen by birth if the person would otherwise be stateless:
 
   - **(b)** a person is deemed to be a New Zealand citizen by birth if—
 
     - **(i)** the person, having recently been born, has been found abandoned in New Zealand; and
 
-    - **(ii)** investigations have failed to establish the identity of at least one of the person's parents.
+    - **(ii)** investigations have failed to establish the identity of at least 1 of the person's parents.
 
-- **(4)** Notwithstanding section 7 of this Act, a person born outside New Zealand shall be deemed to be a New Zealand citizen otherwise than by descent if that person's father or mother is then—
+- **(4)** Notwithstanding section 7, a person born outside New Zealand shall be deemed to be a New Zealand citizen otherwise than by descent if that person's father or mother is then—
 
-  - **(a)** A New Zealand citizen, or a New Zealand citizen by descent, pursuant to this Act; and
+  - **(a)** a New Zealand citizen, or a New Zealand citizen by descent, pursuant to this Act; and
 
-  - **(b)** Either—
+  - **(b)** either—
 
-    - **(i)** A head of mission or head of post within the meaning of the Foreign Affairs Act 1988; or
+    - **(i)** a head of mission or head of post within the meaning of the Foreign Affairs Act 1988; or
 
-    - **(ii)** An employee in any part of the State services, or a member of the Armed Forces, on service overseas; or
+    - **(ii)** an employee in any part of the State services, or a member of the Armed Forces, on service overseas; or
 
     - **(iia)** a person working overseas for the public service of Niue, Tokelau, or the Cook Islands; or
 
     - **(iii)** an officer or employee of New Zealand Trade and Enterprise (as established by the New Zealand Trade and Enterprise Act 2003) on service overseas; or
 
-    - **(iv)** An officer or employee of the New Zealand Tourism Board (as established by the New Zealand Tourism Board Act 1991) on service overseas.
+    - **(iv)** an officer or employee of the New Zealand Tourism Board (as established by the New Zealand Tourism Board Act 1991) on service overseas.
 
 - **(5)** Despite section 7, a person is a New Zealand citizen by birth if—
 
@@ -54,13 +54,17 @@
 
   - **(a)** New Zealand citizens; nor
 
-  - **(b)** persons entitled to reside indefinitely in New Zealand in terms of the Immigration Act 1987 or entitled to reside indefinitely in the Cook Islands, Niue, or Tokelau.
+  - **(b)** persons entitled to reside indefinitely in New Zealand in terms of the Immigration Act 2009 or entitled to reside indefinitely in the Cook Islands, Niue, or Tokelau.
 
 ## History
 
-- Subsection (1) was substituted, as from 21 April 2005, by section 5(1) Citizenship Amendment Act 2005 (2005 No 43).
-- Subsection (3) was substituted, as from 21 April 2005, by section 5(2) Citizenship Amendment Act 2005 (2005 No 43).
-- Subsection (4) was inserted, as from 18 November 1992, by section 4(1) Citizenship Amendment Act 1992 (1992 No 104).
-- Subsection (4)(b)(i) was further amended, as from 1 July 1993, by section 2(3) Foreign Affairs Amendment Act 1993 (1993 No 48) by substituting the words Foreign Affairs for the words External Relations.
-- Subsection (4)(b)(iii) was substituted, as from 1 July 2003, by section 84 New Zealand Trade and Enterprise Act 2003 (2003 No 27).
-- Subsections (5) and (6) were inserted, as from 21 April 2005, by section 5(3) Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(1): substituted, on 21 April 2005, by section 5(1) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(1)(b)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 6(3): substituted, on 21 April 2005, by section 5(2) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(4): substituted, on 18 November 1992, by section 4(1) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 6(4)(b)(i): amended, on 1 July 1993, pursuant to section 2(3) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 6(4)(b)(iia): inserted, on 10 December 2001, by section 4 of the Citizenship Amendment Act (No 2) 2001 (2001 No 95).
+- Section 6(4)(b)(iii): substituted, on 1 July 2003, by section 84 of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
+- Sections 6(5): added, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Sections 6(6): added, on 21 April 2005, by section 5(3) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 6(6)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -30,6 +30,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 18 November 1992, by section 11(1) Citizenship Amendment Act 1992 (1992 No 104) by substituting the expression $3,000 for the expression $1,000.
-- Subsection (2) was amended, as from 18 November 1992, by section 11(2) Citizenship Amendment Act 1992 (1992 No 104) by substituting the expression $500 for the expression $200.
-- Section 27 was substituted, as from 21 April 2005, by section 14 Citizenship Amendment Act 2005 (2005 No 43).
+- Section 27: substituted, on 21 April 2005, by section 14 of the Citizenship Amendment Act 2005 (2005 No 43).

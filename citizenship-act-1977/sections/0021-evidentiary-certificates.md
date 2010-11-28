@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 21 was substituted, as from 18 November 1992, by section 10 Citizenship Amendment Act 1992 (1992 No 104).
+- Section 21: substituted, on 18 November 1992, by section 10 of the Citizenship Amendment Act 1992 (1992 No 104).

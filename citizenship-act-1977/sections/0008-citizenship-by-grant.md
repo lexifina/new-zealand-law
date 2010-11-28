@@ -12,15 +12,15 @@
 
 - **(2)** The requirements referred to in subsection (1)(d) are as follows:
 
-  - **(a)** that the applicant is entitled in terms of the Immigration Act 1987 to be in New Zealand indefinitely:
+  - **(a)** that the applicant is entitled in terms of the Immigration Act 2009 to be in New Zealand indefinitely:
 
   - **(b)** that the applicant was present in New Zealand—
 
-    - **(i)** for a minimum of 1 350 days during the 5 years immediately preceding the date of the application; and
+    - **(i)** for a minimum of 1 350 days during the 5 years immediately preceding the date of the application; and
 
     - **(ii)** for at least 240 days in each of those 5 years,—
 
-      being days during which the applicant was entitled in terms of the Immigration Act 1987 to be in New Zealand indefinitely:
+    being days during which the applicant was entitled in terms of the Immigration Act 2009 to be in New Zealand indefinitely:
 
   - **(c)** that the applicant is of good character:
 
@@ -36,9 +36,9 @@
 
 - **(3)** For the purposes of subsection (2)(a), a person will not be treated as entitled to be in New Zealand indefinitely if—
 
-  - **(a)** requirements have been imposed under the Immigration Act 1987 on the person's entitlement to reside in New Zealand indefinitely; and
+  - **(a)** conditions have been imposed under the Immigration Act 2009 on the person’s entitlement to reside in New Zealand indefinitely; and
 
-  - **(b)** those requirements have not been met in full or cancelled at the time of the person's application for citizenship.
+  - **(b)** those conditions have not been met in full or cancelled at the time of the person's application for citizenship.
 
 - **(4)** The Minister may, after consultation with the Minister of Immigration,—
 
@@ -46,7 +46,7 @@
 
   - **(b)** waive the requirement in subsection (2)(b) if satisfied that an applicant was present in the Cook Islands, Niue, or Tokelau—
 
-    - **(i)** for a minimum of 1 350 days during the 5 years immediately preceding the date of the application; and
+    - **(i)** for a minimum of 1 350 days during the 5 years immediately preceding the date of the application; and
 
     - **(ii)** for at least 240 days in each of those 5 years,—
 
@@ -70,7 +70,7 @@
 
     - **(i)** was physically present in New Zealand for not less than 450 days during the 20-month period immediately preceding the date of the application for citizenship; and
 
-    - **(ii)** was entitled in terms of the Immigration Act 1987 to be in New Zealand indefinitely during each of those 450 days:
+    - **(ii)** was entitled in terms of the Immigration Act 2009 to be in New Zealand indefinitely during each of those 450 days:
 
   - **(b)** the requirements of subsection (4)(b), so long as the applicant—
 
@@ -88,8 +88,11 @@
 
 ## History
 
-- Subsection (2)(b) was substituted, as from 1 November 1987, by section 151(1) Immigration Act 1987 (1987 No 74).
-- Subsection (2)(f)(i) was substituted, as from 18 November 1992, by section 6 Citizenship Amendment Act 1992 (1992 No 104).
-- Subsection (4A) was inserted, as from 10 December 2001, by section 6(1) Citizenship Amendment Act (No 2) 2001 (2001 No 95).
-- Subsection (6) was inserted, as from 10 December 2001, by section 6(2) Citizenship Amendment Act (No 2) 2001 (2001 No 95).
-- Section 8 was substituted, as from 21 April 2005, by section 7 Citizenship Amendment Act 2005 (2005 No 43). *See* section 17 of that Act for the transitional provisions relating to applications for citizenship.
+- Section 8: substituted, on 21 April 2005, by section 7 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 8(2)(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- 
+- Section 8(2)(b)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- 
+- Section 8(3)(a): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 8(3)(b): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 8(7)(a)(ii): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 4A was inserted, as from 17 December 1985, by section 2 Citizenship Amendment Act 1985 (1985 No 169).
+- Section 4A: inserted, on 17 December 1985, by section 2 of the Citizenship Amendment Act 1985 (1985 No 169).

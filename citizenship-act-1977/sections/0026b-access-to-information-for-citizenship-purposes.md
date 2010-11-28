@@ -1,6 +1,6 @@
 # Section 26B: Access to information for citizenship purposes
 
-- **(1)** The Secretary and the chief executive of the Department of Labour (the **chief executive**) may enter into an agreement for access by the Secretary, or officers of the Department of Internal Affairs designated by the Secretary for the purpose, to information held by the chief executive by virtue of being responsible for the administration of the Immigration Act 1987 that is needed for or relevant to—
+- **(1)** The Secretary and the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Immigration Act 2009 (the **chief executive**) may enter into an agreement for access by the Secretary, or officers of the Department of Internal Affairs designated by the Secretary for the purpose, to information held by the chief executive by virtue of being responsible for the administration of the Immigration Act 2009 that is needed for or relevant to—
 
   - **(a)** citizenship investigations and the accurate assessment of applications for a grant of citizenship; or
 
@@ -16,4 +16,5 @@
 
 ## History
 
-- Section 26B was inserted, as from 21 April 2005, by section 13 Citizenship Amendment Act 2005 (2005 No 43).
+- Section 26B: inserted, on 21 April 2005, by section 13 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 26B(1): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

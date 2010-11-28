@@ -4,4 +4,4 @@ Notwithstanding that the Minister may have authorised a grant of citizenship und
 
 ## History
 
-- Sections 9A and 9B were inserted, as from 21 April 2005, by section 7 Citizenship Amendment Act 2005 (2005 No 43). *See* section 17 of that Act for the transitional provisions relating to applications for citizenship.
+- Section 9B: inserted, on 21 April 2005, by section 7 of the Citizenship Amendment Act 2005 (2005 No 43).
