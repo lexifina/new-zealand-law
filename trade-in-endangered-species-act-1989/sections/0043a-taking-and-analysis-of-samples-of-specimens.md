@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 43A was inserted, as from 14 May 1998, by section 11 Trade in Endangered Species Amendment Act 1998 (1998 No 17).
+- Section 43A: inserted, on 14 May 1998, by section 11 of the Trade in Endangered Species Amendment Act 1998 (1998 No 17).

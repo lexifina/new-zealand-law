@@ -1,13 +1,13 @@
 # Section 46: Failure to comply with conditions of permit or certificate
 
-- **(1)** Every person commits an offence who fails to comply with any of the conditions specified by the Director-General in respect of any permit or certificate granted to him or her under Part 1 of this Act.
+- **(1)** Every person commits an offence who fails to comply with any of the conditions specified by the Director-General in respect of any permit or certificate granted to him or her under Part 1.
 
-- **(2)** Every person who commits an offence against subsection (1) of this section is liable on summary conviction,—
+- **(2)** Every person who commits an offence against subsection (1) is liable on summary conviction,—
 
-  - **(a)** In the case of a natural person, to a fine not exceeding $10,000:
+  - **(a)** in the case of a natural person, to a fine not exceeding $10,000:
 
-  - **(b)** In the case of a body corporate, to a fine not exceeding $20,000.
+  - **(b)** in the case of a body corporate, to a fine not exceeding $20,000.
 
 ## History
 
-- Sections 44 to 47 were substituted, as from 12 August 1991, by section 9 Trade in Endangered Species Amendment Act 1991 (1991 No 100).
+- Section 46: substituted, on 12 August 1991, by section 9 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).

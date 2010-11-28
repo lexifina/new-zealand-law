@@ -8,7 +8,7 @@
 | *Order* |  | *Family* |  | *Genus, species, or subspecies* |  | *Common name* |  | *Exceptions/limitations* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | *MAMMALIA—MAMMALS* |  |  |  |  |  |  |  |  |
-| Artiodactyla—Even-toed ungulates |  | Antilocapridae—Pronghorn |  | *Antilocapra americana* |  | pronghorn |  | only population of Mexico; no other population is included in the Schedules |
+| Artiodactyla—Even-toed ungulates |  | Antilocapridae—Pronghorn |  | *Antilocapra americana* |  | pronghorn |  | only population of Mexico; no other population is included in the schedules |
 |  |  | Bovidae—Antelopes, cattle, duikers, gazelles, goats, sheep, etc |  | *Addax nasomaculatus* |  | addax |  |  |
 |  |  |  |  | *Bos gaurus* |  | gaur |  | excludes domesticated form, referenced as *Bos frontalis* |
 |  |  |  |  | *Bos mutus* |  | wild yak |  | excludes domesticated form, referenced as *Bos grunniens* |
@@ -346,7 +346,7 @@
 |  |  |  |  | *Amazona barbadensis* |  | yellow-shouldered amazon parrot |  |  |
 |  |  |  |  | *Amazona brasiliensis* |  | red-tailed amazon parrot |  |  |
 |  |  |  |  | *Amazona finschi* |  | lilac-crowned amazon |  |  |
-|  |  |  |  | *Amazona guildingii* |  | St. Vincent amazon, St. Vincent parrot |  |  |
+|  |  |  |  | *Amazona guildingii* |  | St. Vincent amazon, St. Vincent parrot |  |  |
 |  |  |  |  | *Amazona imperialis* |  | imperial amazon, imperial parrot |  |  |
 |  |  |  |  | *Amazona leucocephala* |  | Cuban amazon, Cuban parrot |  |  |
 |  |  |  |  | *Amazona oratrix* |  | yellow-headed amazon, yellow-headed parrot |  |  |
@@ -390,7 +390,7 @@
 |  |  |  |  | *Ninox natalis* |  | Christmas Island hawk-owl |  |  |
 |  |  |  |  | *Ninox novaeseelandiae undulata* |  | Norfolk Island boobook owl |  |  |
 |  |  | Tytonidae—Barn owls |  | *Tyto soumagnei* |  | Madagascar owl |  |  |
-| Struthioniformes—Ostriches, emus, cassowaries, kiwis |  | Struthionidae—Ostrich |  | *Struthio camelus* |  | ostrich |  | only populations of Algeria, Burkina Faso, Cameroon, the Central African Republic, Chad, Mali, Mauritania, Morocco, the Niger, Nigeria, Senegal, and the Sudan. All other populations are not included in the Schedules |
+| Struthioniformes—Ostriches, emus, cassowaries, kiwis |  | Struthionidae—Ostrich |  | *Struthio camelus* |  | ostrich |  | only populations of Algeria, Burkina Faso, Cameroon, the Central African Republic, Chad, Mali, Mauritania, Morocco, the Niger, Nigeria, Senegal, and the Sudan. All other populations are not included in the schedules |
 | Tinamiformes—Paleognath birds |  | Tinamidae—Tinamous |  | *Tinamus solitarius* |  | solitary tinamou |  |  |
 | Trogoniformes—Trogons |  | Trogonidae—Quetzals |  | *Pharomachrus mocinno* |  | resplendent quetzal |  |  |
 | *REPTILIA—REPTILES* |  |  |  |  |  |  |  |  |
@@ -398,7 +398,7 @@
 |  |  |  |  | *Caiman crocodilus apaporiensis* |  | Rio Apaporis spectacled caiman |  |  |
 |  |  |  |  | *Caiman latirostris* |  | broad-snouted caiman |  | except the population of Argentina, which is included in Schedule 2 |
 |  |  |  |  | *Melanosuchus niger* |  | black caiman |  | except the population of Brazil, which is included in Schedule 2, and the population of Ecuador, which is included in Schedule 2 and is subject to a zero annual export quota until an annual export quota has been approved by the CITES Secretariat and the IUCN/SSC Crocodile Specialist Group |
-|  |  | Crocodylidae—Crocodiles |  | *Crocodylus acutus* |  | American crocodile |  | except the population of Cuba, which is included in Schedule 2 |
+|  |  | Crocodylidae—Crocodiles |  | *Crocodylus acutus* |  | American crocodile |  | except the population of Cuba, which is included in Schedule 2 |
 |  |  |  |  | *Crocodylus cataphractus* |  | African slender-snouted crocodile |  |  |
 |  |  |  |  | *Crocodylus intermedius* |  | Orinoco crocodile |  |  |
 |  |  |  |  | *Crocodylus mindorensis* |  | Mindoro crocodile |  |  |
@@ -432,7 +432,7 @@
 |  |  | Bolyeriidae—Round Island boas |  | *Bolyeria multocarinata* |  | Round Island burrowing boa |  |  |
 |  |  |  |  | *Casarea dussumieri* |  | Round Island keel-scaled boa |  |  |
 |  |  | Pythonidae—Pythons |  | *Python molurus molurus* |  | Indian python, rock python |  |  |
-|  |  | Viperidae—Vipers |  | *Vipera ursinii* |  | Orsini's viper |  | only the population of Europe, except the area that formerly constituted the USSR; these latter populations are not included in the Schedules |
+|  |  | Viperidae—Vipers |  | *Vipera ursinii* |  | Orsini's viper |  | only the population of Europe, except the area that formerly constituted the USSR; these latter populations are not included in the schedules |
 | Testudines—Turtles, tortoises |  | Chelidae—Austro-American side-necked turtles |  | *Pseudemydura umbrina* |  | western swamp turtle |  |  |
 |  |  | Cheloniidae—Marine turtles |  | Cheloniidae spp. |  | sea turtles |  |  |
 |  |  | Dermochelyidae—Leatherback turtle |  | *Dermochelys coriacea* |  | leatherback turtle |  |  |
@@ -592,14 +592,14 @@
 |  |  |  |  | *Aloe vossii* |  |  |  |  |
 |  |  | Nepenthaceae—Pitcher plants (Old World) |  | *Nepenthes khasiana* |  | Indian pitcher plant |  |  |
 |  |  |  |  | *Nepenthes rajah* |  | giant tropical pitcher plant |  |  |
-|  |  | Orchidaceae—Orchids |  | *Aerangis ellisii* |  |  |  | Seedling or tissue cultures obtained in vitro, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
-|  |  |  |  | *Dendrobium cruentum* |  |  |  | Seedling or tissue cultures obtained in vitro, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
-|  |  |  |  | *Laelia jongheana* |  |  |  | Seedling or tissue cultures obtained in vitro, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
-|  |  |  |  | *Laelia lobata* |  |  |  | Seedling or tissue cultures obtained in vitro, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
-|  |  |  |  | *Paphiopedilum* spp. |  | slipper orchids, Asian slipper orchids |  | Seedling or tissue cultures obtained in vitro, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
-|  |  |  |  | *Peristeria elata* |  | dove orchid or holy ghost orchid |  | Seedling or tissue cultures obtained in vitro, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
-|  |  |  |  | *Phragmipedium* spp. |  | slipper orchids, South American slipper orchids |  | Seedling or tissue cultures obtained in vitro, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
-|  |  |  |  | *Renanthera imschootiana* |  | red vanda |  | Seedling or tissue cultures obtained in vitro, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
+|  |  | Orchidaceae—Orchids |  | *Aerangis ellisii* |  |  |  | Seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
+|  |  |  |  | *Dendrobium cruentum* |  |  |  | Seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
+|  |  |  |  | *Laelia jongheana* |  |  |  | Seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
+|  |  |  |  | *Laelia lobata* |  |  |  | Seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
+|  |  |  |  | *Paphiopedilum* spp. |  | slipper orchids, Asian slipper orchids |  | Seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
+|  |  |  |  | *Peristeria elata* |  | dove orchid or holy ghost orchid |  | Seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
+|  |  |  |  | *Phragmipedium* spp. |  | slipper orchids, South American slipper orchids |  | Seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
+|  |  |  |  | *Renanthera imschootiana* |  | red vanda |  | Seedling or tissue cultures obtained *in vitro*, in solid or liquid media, transported in sterile containers are not subject to the provisions of the Act |
 |  |  | Palmae (Arecaceae)—Palms |  | *Chrysalidocarpus decipiens* |  | butterfly palm |  |  |
 |  |  | Pinaceae—Guatemala fir |  | *Abies guatemalensis* |  | Guatemala fir or pinabete |  |  |
 |  |  | Podocarpaceae—Podocarps |  | *Podocarpus parlatorei* |  | Parlatore's podocarp |  |  |
@@ -616,10 +616,3 @@
 ## History
 
 - Schedule 1: substituted, on 27 March 2008, by clause 3 of the Trade in Endangered Species Order 2008 (SR 2008/39).
-- Schedule 1 was amended, as from 22 August 1991, by clause 3(1) Trade in Endangered Species Order 1991 (SR 1991/135).
-- This Schedule was further amended, as from 23 August 1993, by clause 3(1) Trade in Endangered Species Order 1993 (SR 1993/268).
-- Schedule 1 was amended, as from 7 August 1997, by clause 3(1) and (2) Trade in Endangered Species Order 1997 (SR 1997/129).
-- Schedule 1 was substituted, as from 1 June 2000, by clause 3 Trade in Endangered Species Order 2000 (SR 2000/64).
-- Schedule 1 was substituted, as from 3 May 2001, by clause 3 Trade in Endangered Species Order 2001 (SR 2001/55).
-- Schedule 1 was substituted, as from 15 January 2004, by clause 3 Trade in Endangered Species Order 2003 (SR 2003/390).
-- Schedule 1 was substituted, as from 12 May 2005, by clause 3 Trade in Endangered Species Order 2005 (SR 2005/93).

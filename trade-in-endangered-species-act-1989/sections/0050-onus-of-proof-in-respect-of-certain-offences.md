@@ -4,4 +4,4 @@ Where any person is charged with an offence against this Act arising out of his 
 
 ## History
 
-- Section 50 was amended, as from 12 August 1991, by section 10 Trade in Endangered Species Amendment Act 1991 (1991 No 100) by substituting the words against this Act for the words under this Act.
+- Section 50: amended, on 12 August 1991, by section 10 of the Trade in Endangered Species Amendment Act 1991 (1991 No 100).

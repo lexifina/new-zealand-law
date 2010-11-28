@@ -2,17 +2,17 @@
 
 - **(1)** Where an officer finds, in or on any ship or aircraft or at any port, aerodrome, transitional facility, or Customs controlled area, any specimen of an endangered, threatened, or exploited species that—
 
-  - **(a)** Is being traded otherwise than in accordance with this Act; or
+  - **(a)** is being traded otherwise than in accordance with this Act; or
 
-  - **(b)** Is not listed on the inward or outward report in respect of that ship or aircraft,—
+  - **(b)** is not listed on the inward or outward report in respect of that ship or aircraft,—
 
-  that specimen shall be forfeit to the Crown, and shall be seized by the officer who shall dispose of it in accordance with section 42 of this Act.
+  that specimen shall be forfeit to the Crown, and shall be seized by the officer who shall dispose of it in accordance with section 42.
 
 - **(2)** Any officer who has reasonable cause to believe that any specimen of an endangered, threatened, or exploited species has been imported or introduced from the sea into New Zealand otherwise than in accordance with this Act, may seize that specimen and,—
 
-  - **(a)** In the case of an animal, any descendant of that specimen; or
+  - **(a)** in the case of an animal, any descendant of that specimen; or
 
-  - **(b)** In the case of a plant, any propagation of that specimen,—
+  - **(b)** in the case of a plant, any propagation of that specimen,—
 
   and shall deliver it into the custody of the Director-General.
 
@@ -20,19 +20,19 @@
 
 - **(4)** Any officer seizing any specimen under this section may also seize—
 
-  - **(a)** Any container, packing case, crate, box, or any other form of receptacle (not being a bulk cargo container or a pallet) holding that specimen; and
+  - **(a)** any container, packing case, crate, box, or any other form of receptacle (not being a bulk cargo container or a pallet) holding that specimen; and
 
-  - **(b)** Any thing which the officer has reason to believe will be evidence of a breach of the provisions of this Act or of any regulation made under it,—
+  - **(b)** any thing which the officer has reason to believe will be evidence of a breach of the provisions of this Act or of any regulation made under it,—
 
   and shall deliver it into the custody of the Director-General:
 
-  Provided that the owner or the person entitled to the possession of the items seized under this subsection may apply to the District Court at any time for the return of those items, not being items that are required for evidential purposes in a hearing of any Court, and the Court may order the retention of those items or their return on such conditions as the Court thinks fit.
+  provided that the owner or the person entitled to the possession of the items seized under this subsection may apply to the District Court at any time for the return of those items, not being items that are required for evidential purposes in a hearing of any court, and the court may order the retention of those items or their return on such conditions as the court thinks fit.
 
-- **(5)** No compensation shall be payable in respect of any specimen seized under subsection (1) of this section.
+- **(5)** No compensation shall be payable in respect of any specimen seized under subsection (1).
 
 - **(6)** For the purposes of subsection (1),—
 
-  **Customs controlled area** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
+  **Customs controlled area** has the meaning given to it in section 2(1) of the Customs and Excise Act 1996
 
   **transitional facility** has the meaning given to it in section 2(1) of the Biosecurity Act 1993.
 

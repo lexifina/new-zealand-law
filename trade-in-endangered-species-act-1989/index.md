@@ -10,7 +10,7 @@
 - [Section 4: Act to bind the Crown](sections/0004-act-to-bind-the-crown.md)
 - [Section 5: No derogation from other enactments](sections/0005-no-derogation-from-other-enactments.md)
 
-### Part : Administration
+*Administration*
 
 - [Section 6: Administration of Act](sections/0006-administration-of-act.md)
 - [Section 7: Scientific authorities](sections/0007-scientific-authorities.md)
@@ -73,7 +73,7 @@
 - [Section 39B: Director-General to retain seized vehicles and containers](sections/0039b-director-general-to-retain-seized-vehicles-and-containers.md)
 - [Section 39C: Proceedings to be prosecuted promptly and diligently](sections/0039c-proceedings-to-be-prosecuted-promptly-and-diligently.md)
 - [Section 39D: Forfeiture of seized vehicles and containers](sections/0039d-forfeiture-of-seized-vehicles-and-containers.md)
-- [Section 39E: Power of Court to order return of seized vehicle or container](sections/0039e-power-of-court-to-order-return-of-seized-vehicle-or-container.md)
+- [Section 39E: Power of court to order return of seized vehicle or container](sections/0039e-power-of-court-to-order-return-of-seized-vehicle-or-container.md)
 - [Section 39F: Effect of order for release of seized vehicle or container](sections/0039f-effect-of-order-for-release-of-seized-vehicle-or-container.md)
 - [Section 40: Custody of seized specimens](sections/0040-custody-of-seized-specimens.md)
 - [Section 41: Release of seized specimens](sections/0041-release-of-seized-specimens.md)
