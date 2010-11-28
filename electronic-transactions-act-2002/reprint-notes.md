@@ -17,9 +17,10 @@
 ### 1: General
 
 This is a reprint of the Electronic Transactions Act 2002.
-The reprint incorporates all the amendments to the Act as at 1 April 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
+For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2: Status of reprints
 
@@ -79,22 +80,22 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Immigration Act 2009 (2009 No 51): section 406(1)
+
 Electronic Transactions (Amendments to Schedule) Order 2008
 
-Court Martial Act 2007 (2007 No 101): section 87
+Court Martial Act 2007 (2007 No 101): section 87
 
-Court Martial Appeals Amendment Act 2007 (2007 No 99): section 35
+Court Martial Appeals Amendment Act 2007 (2007 No 99): section 35
 
-Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): section 81
+Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98): section 81
 
 Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74): section 185
 
-Public Records Act 2005 (2005 No 40): section 67(1)
+Public Records Act 2005 (2005 No 40): section 67(1)
 
-Supreme Court Act 2003 (2003 No 53): section 48(1)
+Supreme Court Act 2003 (2003 No 53): section 48(1)
 
 Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003
 
 Electronic Transactions Act Commencement Order 2003
-
-Immigration Amendment Act (No 2) 2003 (2003 No 47): section 12(3)

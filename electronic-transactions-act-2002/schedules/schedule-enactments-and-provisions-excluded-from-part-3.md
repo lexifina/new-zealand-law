@@ -170,7 +170,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 - **(13)** Motor Vehicle Disputes Tribunals established under the Motor Vehicle Sales Act 2003:
 
-- **(14)** the Refugee Status Appeals Authority and the Removal Review Authority continued by, and the Residence Review Board established under, the Immigration Act 1987:
+- **(14)** the Refugee Status Appeals Authority, the Removal Review Authority, and the Residence Review Board continued by, and the Immigration and Protection Tribunal established under, the Immigration Act 2009:
 
 - **(15)** the Social Security Appeal Authority and the Benefits Review Committees established under the Social Security Act 1964, and any Appeal Board appointed under section 53A of that Act:
 
@@ -216,7 +216,7 @@ Provisions of enactments relating to the practice or procedure of any of the fol
 
 > Schedule Part 4 item (13): substituted, on 6 June 2008, by clause 6(1) of the Electronic Transactions (Amendments to Schedule) Order 2008 (SR 2008/113).
 
-> Schedule Part 4 item (14): amended, on 9 September 2003, by section 12(3) of the Immigration Amendment Act (No 2) 2003 (2003 No 47).
+> Schedule Part 4 item (14): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 
 > Schedule Part 4 item (17): repealed, on 21 November 2003, by clause 3(2) of the Electronic Transactions (Exclusion of Enactments and Provisions) Order 2003 (SR 2003/290).
 
