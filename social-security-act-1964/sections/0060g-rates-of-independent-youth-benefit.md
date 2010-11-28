@@ -4,4 +4,4 @@ The rate of independent youth benefit payable to any beneficiary shall be the ap
 
 ## History
 
-- Sections 60D: inserted, on 1 October 1989, by section 17(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+- Sections 60D: inserted, on 1 October 1989, by section 17(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).

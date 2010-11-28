@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 125: repealed, on 1 July 1996, by section 3(1) of the Social Security Amendment Act 1996 (1996 No 49).
+- Section 125: repealed, on 1 July 1996, by section 3(1) of the Social Security Amendment Act 1996 (1996 No 49).

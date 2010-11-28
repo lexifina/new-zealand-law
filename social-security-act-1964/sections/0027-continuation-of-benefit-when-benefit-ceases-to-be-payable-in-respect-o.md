@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 27: repealed, on 1 April 1990, by section 37(2) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 27: repealed, on 1 April 1990, by section 37(2) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).

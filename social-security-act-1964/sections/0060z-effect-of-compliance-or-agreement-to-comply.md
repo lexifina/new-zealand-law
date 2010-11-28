@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 60Z: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60Z: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

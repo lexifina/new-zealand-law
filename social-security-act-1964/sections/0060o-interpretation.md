@@ -26,6 +26,6 @@ In sections 60P to 60Z, unless the context otherwise requires,—
 
 ## History
 
-- Section 60O: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60O: inserted, on 10 March 2003, by section 11 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 60O *employment plan*: inserted, on 27 September 2010, by section 10(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60O *personal development and employment plan*: repealed, on 27 September 2010, by section 10(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

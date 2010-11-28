@@ -36,15 +36,15 @@
 
 ## History
 
-- Section 126A: inserted, on 3 September 1996, by section 2 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
-- Section 126A(3): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Sections126A: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 126A(1)*fine* paragraph (a): amended, on 9 October 2006, by section 37(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Sections126A(1)*fine* paragraph (ab): inserted, on 9 October 2006, by section 37(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 126A(1) *fine* paragraph (c): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
-- Section 126A(1) *chief executive*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A: inserted, on 3 September 1996, by section 2 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
+- Section 126A(3): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Sections126A: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A(1)*fine* paragraph (a): amended, on 9 October 2006, by section 37(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Sections126A(1)*fine* paragraph (ab): inserted, on 9 October 2006, by section 37(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 126A(1) *fine* paragraph (c): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 126A(1) *chief executive*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - 
-- Section 126A(3): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 126A(3): amended, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 126A(4): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 126A(5): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A(3): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A(3): amended, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 126A(4): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 126A(5): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

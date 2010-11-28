@@ -44,7 +44,7 @@
 
     - **(i)** the Post Office Bank Limited, a private savings bank, a trustee savings bank, or the Public Service Investment Society Limited; or
 
-    - **(ii)** a registered bank which, on 31 March 1987, was a trading bank; or
+    - **(ii)** a registered bank which, on 31 March 1987, was a trading bank; or
 
     - **(iii)** any other registered bank or a building society (being a registered bank or a building society approved for the purposes of this subsection by the Minister after consultation with the Minister of Finance); or
 
@@ -56,20 +56,20 @@
 
 ## History
 
-- Section 82: substituted, on 11 October 1978, by section 23(1) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 82(1): amended, on 17 September 1997, by section 21(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 82(2A): inserted, on 2 July 2007, by section 13(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 82(3): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 82(3)(b)(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 82(4): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 82(6): inserted, on 24 August 1979, by section 11 of the Social Security Amendment Act 1979 (1979 No 14).
-- Section 82(6): amended, on 17 September 1997, by section 21(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 82(6): amended, on 26 September 2002, by section 19 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 82: substituted, on 11 October 1978, by section 23(1) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 82(1): amended, on 17 September 1997, by section 21(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 82(2A): inserted, on 2 July 2007, by section 13(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 82(3): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 82(3)(b)(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 82(4): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 82(6): inserted, on 24 August 1979, by section 11 of the Social Security Amendment Act 1979 (1979 No 14).
+- Section 82(6): amended, on 17 September 1997, by section 21(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 82(6): amended, on 26 September 2002, by section 19 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 82(6A): inserted, on 27 September 2010, by section 16 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(6B): inserted, on 27 September 2010, by section 16 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(6C): inserted, on 27 September 2010, by section 16 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 82(6D): inserted, on 27 September 2010, by section 16 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 82(7): substituted, on 26 October 1988, by section 21(1) of the Social Security Amendment Act (No 2) 1988 (1988 No 147).
-- Section 82(7): amended, on 1 April 1990, by section 14(16) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Section 82(7)(a)(iii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 82(7)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 82(7): substituted, on 26 October 1988, by section 21(1) of the Social Security Amendment Act (No 2) 1988 (1988 No 147).
+- Section 82(7): amended, on 1 April 1990, by section 14(16) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 82(7)(a)(iii): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 82(7)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

@@ -12,7 +12,7 @@
 
   - **(b)** enrolled in a full-time course of secondary instruction during the year in which he or she turns 18 years—
 
-  continues to be entitled to receive the benefit until 31 December of the year in which he or she turns 18 years.
+  continues to be entitled to receive the benefit until 31 December of the year in which he or she turns 18 years.
 
 - **(3)** In this section, **parents**—
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 60FC: inserted, on 1 January 1998, by section 13(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 60FC(3)(b): amended, on 1 July 2001, by section 18 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 60FC: inserted, on 1 January 1998, by section 13(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 60FC(3)(b): amended, on 1 July 2001, by section 18 of the Social Security Amendment Act 2001 (2001 No 1).

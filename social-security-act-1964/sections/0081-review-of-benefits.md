@@ -15,8 +15,8 @@
 
 ## History
 
-- Section 81: substituted, on 1 April 1990, by section 37(8) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Section 81(1): substituted, on 30 June 1993, by section 23 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 81(1): amended, on 26 April 2005, by section 3of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 81(2): substituted, on 30 June 1993, by section 23 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 81(3): inserted, on 1 March 1991, by section 34 of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 81: substituted, on 1 April 1990, by section 37(8) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 81(1): substituted, on 30 June 1993, by section 23 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 81(1): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 81(2): substituted, on 30 June 1993, by section 23 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 81(3): inserted, on 1 March 1991, by section 34 of the Social Security Amendment Act 1991 (1991 No 1).

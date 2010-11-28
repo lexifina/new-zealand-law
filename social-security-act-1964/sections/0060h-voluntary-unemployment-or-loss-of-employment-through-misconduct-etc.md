@@ -10,7 +10,7 @@
 
     - **(i)** full-time employment; or
 
-    - **(ii)** part-time employment if the chief executive is satisfied that, for a period of not less than 13 weeks preceding the termination of the employment, the income from that employment was sufficient to maintain the person; or
+    - **(ii)** part-time employment if the chief executive is satisfied that, for a period of not less than 13 weeks preceding the termination of the employment, the income from that employment was sufficient to maintain the person; or
 
   - **(b)** in the case of a part-time work-tested beneficiary, regular part-time work; and
 
@@ -38,7 +38,7 @@
 
   - **(d)** has ceased to be part of a scheme by reason of any misconduct.
 
-- **(4)** If this section applies, the chief executive must cancel the benefit (if granted), and the person is not entitled to the cancelled benefit or a work-tested benefit during the period of 13 weeks commencing on—
+- **(4)** If this section applies, the chief executive must cancel the benefit (if granted), and the person is not entitled to the cancelled benefit or a work-tested benefit during the period of 13 weeks commencing on—
 
   - **(a)** the date the person's employment ceased; or
 
@@ -60,13 +60,13 @@
 
 ## History
 
-- Section 60H: substituted, on 1 April 1997, by section 17 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 60H(1) *employment*: substituted, on 1 October 1998, by section 29(1)(a) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 60H(1) *employment* paragraph (c): substituted, on 1 July 2001, by section 15(6) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 60H(1) *rate of the benefit*: repealed, on 1 October 1998, by section 4(1) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Section 60H(1) *regular*: repealed, on 1 October 1998, by section 29(1)(b) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 60H(2): substituted, on 1 October 1998, by section 29(2) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 60H(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 60H(4) and (5): substituted, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60H: substituted, on 1 April 1997, by section 17 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 60H(1) *employment*: substituted, on 1 October 1998, by section 29(1)(a) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(1) *employment* paragraph (c): substituted, on 1 July 2001, by section 15(6) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 60H(1) *rate of the benefit*: repealed, on 1 October 1998, by section 4(1) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 60H(1) *regular*: repealed, on 1 October 1998, by section 29(1)(b) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(2): substituted, on 1 October 1998, by section 29(2) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 60H(4) and (5): substituted, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 60H(7): amended, on 26 September 2002, by section 10 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60H(7): amended, on 26 September 2002, by section 10 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

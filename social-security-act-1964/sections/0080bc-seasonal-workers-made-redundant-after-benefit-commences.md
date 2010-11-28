@@ -16,6 +16,6 @@
 
 ## History
 
-- Section 80BC: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 80BC(2): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 80BC(2): amended, on 26 September 2002, by section 17 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 80BC: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80BC(2): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 80BC(2): amended, on 26 September 2002, by section 17 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

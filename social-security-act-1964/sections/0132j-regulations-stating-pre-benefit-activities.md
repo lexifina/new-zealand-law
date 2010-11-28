@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 132J: inserted, on 24 September 2007, by section 44 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 132J: inserted, on 24 September 2007, by section 44 of the Social Security Amendment Act 2007 (2007 No 20).

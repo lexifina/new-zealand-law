@@ -6,4 +6,4 @@ provided that an allowance shall not be granted under this section of such an am
 
 ## History
 
-- Section 43 proviso: amended, on 1 April 1991, by section 11(1) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 43 proviso: amended, on 1 April 1991, by section 11(1) of the Social Security Amendment Act 1991 (1991 No 1).

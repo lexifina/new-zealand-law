@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 61CC: inserted, on 19 December 2006, by section 5 of the Social Security Amendment Act 2006 (2006 No 90).
+- Section 61CC: inserted, on 19 December 2006, by section 5 of the Social Security Amendment Act 2006 (2006 No 90).

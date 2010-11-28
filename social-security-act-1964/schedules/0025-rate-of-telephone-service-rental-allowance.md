@@ -2,9 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 69A*
+*Made under s 69A*
 
 ## History
 
-- Schedule 25: inserted, on 1 April 1989, by section 34(2) Finance Act 1989 (1989 No 13).
-- Schedule 25: repealed, on 1 April 1991, by section 24(1) Social Security Amendment Act 1991 (1991 No 1).
+- Schedule 25: repealed, on 1 April 1991, by section 24(1) of the Social Security Amendment Act 1991 (1991 No 1).

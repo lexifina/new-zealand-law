@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 27A: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27A(1): repealed, on 2 July 2007, by section 6 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27A(2): repealed, on 2 July 2007, by section 6 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27A(3): substituted, on 2 July 2007, by section 6 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27A: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 27A(1): repealed, on 2 July 2007, by section 6 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27A(2): repealed, on 2 July 2007, by section 6 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27A(3): substituted, on 2 July 2007, by section 6 of the Social Security Amendment Act 2007 (2007 No 20).

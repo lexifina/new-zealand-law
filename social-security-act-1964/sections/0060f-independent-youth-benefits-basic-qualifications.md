@@ -36,12 +36,12 @@
 
 ## History
 
-- Section 60F: substituted, on 1 January 1998, by section 13(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 60F(1): substituted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 60F(1): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 60F(2)(c): substituted, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 60F(3): substituted, on 1 October 1998, by section 26(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 60F(3)(a): amended, on 1 July 2001, by section 16 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 60F(3)(c): repealed, on 24 September 2007, by section 28(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60F: substituted, on 1 January 1998, by section 13(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 60F(1): substituted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 60F(1): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 60F(2)(c): substituted, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60F(3): substituted, on 1 October 1998, by section 26(1) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60F(3)(a): amended, on 1 July 2001, by section 16 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 60F(3)(c): repealed, on 24 September 2007, by section 28(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60F(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 60F(6): substituted, on 1 October 1998, by section 26(2) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60F(6): substituted, on 1 October 1998, by section 26(2) of the Social Security Amendment Act 1998 (1998 No 19).

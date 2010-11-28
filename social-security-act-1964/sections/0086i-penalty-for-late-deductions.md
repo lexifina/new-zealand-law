@@ -8,9 +8,9 @@
 
   that person shall be liable to pay to the Department a penalty calculated as follows:
 
-  - **(c)** on the amount in default, the greater of 10 percent of that amount or $5:
+  - **(c)** on the amount in default, the greater of 10% of that amount or $5:
 
-  - **(d)** for each additional month or part of a month the amount in default or any part thereof that has not been deducted or, as the case may be, has not been paid to the Department, a further penalty of the greater of 2 percent of that amount or part thereof or $1.
+  - **(d)** for each additional month or part of a month the amount in default or any part thereof that has not been deducted or, as the case may be, has not been paid to the Department, a further penalty of the greater of 2% of that amount or part thereof or $1.
 
 - **(2)** Where any penalty is payable by any person under subsection (1), the chief executive, in his or her discretion, may remit the whole or part of that penalty where he or she is satisfied that the failure to make the deduction or make the payment was due to circumstances reasonably beyond the person's control, or that in all circumstances, the imposition of that penalty would be inequitable; and, where the debtor has already paid any penalty under this section, the chief executive may refund any excess.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 86I: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86I: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).

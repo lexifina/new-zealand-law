@@ -10,4 +10,4 @@ Every person commits an offence and shall be liable on summary conviction to a f
 
 ## History
 
-- Section 86F: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86F: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).

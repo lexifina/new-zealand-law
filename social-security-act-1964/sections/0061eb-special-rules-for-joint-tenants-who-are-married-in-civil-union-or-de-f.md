@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 61EB: substituted, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61EB: substituted, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).

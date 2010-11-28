@@ -52,10 +52,10 @@
 
 ## History
 
-- Section 11A: substituted, on 30 June 1993, by section 3 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Subsection Section 11A(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 11A(1)(c): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 11A(2)(c): substituted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 11A(10): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 11A(10): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 11A(10): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 11A: substituted, on 30 June 1993, by section 3 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Subsection Section 11A(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 11A(1)(c): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 11A(2)(c): substituted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 11A(10): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 11A(10): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 11A(10): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

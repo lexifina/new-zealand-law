@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 128(2): repealed, on 30 June 1993, by section 30 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 128(2): repealed, on 30 June 1993, by section 30 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).

@@ -2,10 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 10(1A)*
+*Made under s 10(1A)*
 
 ## History
 
-- Schedule 29: inserted, on 1 July 1997, by section 43 Social Security Amendment Act 1996 (1996 No 20).
-- The item relating to section 60HCA: inserted, on 1 July 1997, by section 5 Social Security Amendment Act (No 2) 1997 (1997 No 22).
-- Schedule 29: repealed, on 1 October 1998, by section 11 Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).
+- Schedule 29: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (integrated Administration) Act 1998 (1998 No 96).

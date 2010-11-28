@@ -4,4 +4,4 @@ The purpose of sections 61E to 61EC and Schedule 18 is to provide targeted finan
 
 ## History
 
-- Section 61DH: inserted, on 4 June 2004, by section 8 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61DH: inserted, on 4 June 2004, by section 8 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).

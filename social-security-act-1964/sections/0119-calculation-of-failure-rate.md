@@ -24,14 +24,14 @@
 
 ## History
 
-- Section 119: substituted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
-- Section 119(1): amended, on 1 July 2001, by section 37(1) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 119(1)(a): substituted, on 1 July 2001, by section 37(2) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 119: substituted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 119(1): amended, on 1 July 2001, by section 37(1) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 119(1)(a): substituted, on 1 July 2001, by section 37(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 119(1)(a): amended, on 27 September 2010, by section 26(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 119(1)(ab): inserted, on 27 September 2010, by section 26(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 119(2): amended, on 1 July 2001, by section 37(3) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 119(2): amended, on 24 September 2007, by section 42(3)(a) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 119(2): amended, on 24 September 2007, by section 42(3)(b) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 119(2): amended, on 1 July 2001, by section 37(3) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 119(2): amended, on 24 September 2007, by section 42(3)(a) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 119(2): amended, on 24 September 2007, by section 42(3)(b) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(3A): inserted, on 27 September 2010, by section 26(3) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 119(4): amended, on 24 September 2007, by section 42(4) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 119(4): amended, on 24 September 2007, by section 42(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 119(5): amended, on 27 September 2010, by section 26(4) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

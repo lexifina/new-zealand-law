@@ -8,9 +8,9 @@
 
 ## History
 
-- Section 84(1): amended, on 11 October 1978, by section 24(a) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 84(1): amended, on 11 October 1978, by section 24(b) of the Social Security Amendment Act 1978 (1978 No 58) by repealing the proviso.
-- Section 84(1): amended, on 1 April 1992, by section 89 of the Student Loan Scheme Act 1992 (1992 No 141).
-- Section 84(1): amended, on 1 July 1992, by section 11 of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
-- Section 84(2): amended, on 7 June 1967, by section 3 Social Security Amendment Act 1967 (1967 No 4).
-- Section 84(3): repealed, on 1 April 1991, by section 35 of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 84(1): amended, on 11 October 1978, by section 24(a) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 84(1): amended, on 11 October 1978, by section 24(b) of the Social Security Amendment Act 1978 (1978 No 58) by repealing the proviso.
+- Section 84(1): amended, on 1 April 1992, by section 89 of the Student Loan Scheme Act 1992 (1992 No 141).
+- Section 84(1): amended, on 1 July 1992, by section 11 of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+- Section 84(2): amended, on 7 June 1967, by section 3 Social Security Amendment Act 1967 (1967 No 4).
+- Section 84(3): repealed, on 1 April 1991, by section 35 of the Social Security Amendment Act 1991 (1991 No 1).

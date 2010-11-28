@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 141: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 141(4): amended, on 22 November 2006, by section 9 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 141: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 141(4): amended, on 22 November 2006, by section 9 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

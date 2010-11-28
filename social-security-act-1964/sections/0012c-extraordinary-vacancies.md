@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 12C: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12C(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 12C: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12C(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).

@@ -36,15 +36,15 @@
 
 ## History
 
-- Section 89: substituted, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 89 heading : amended, on 1 July 2001, by section 20(6) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89: amended, on 1 July 2001, by section 20(5) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(1)(b): repealed, on 1 July 2001, by section 20(1) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(1)(c): repealed, on 1 July 2001, by section 20(1) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 89(2)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 89(3): amended, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 89(4)(b): amended, on 1 July 2001, by section 20(2) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(5): amended, on 1 July 2001, by section 20(3)(a) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(5): amended, on 1 July 2001, by section 20(3)(b) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 89(6): repealed, on 1 July 2001, by section 20(6) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89: substituted, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 89 heading : amended, on 1 July 2001, by section 20(6) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89: amended, on 1 July 2001, by section 20(5) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(1)(b): repealed, on 1 July 2001, by section 20(1) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(1)(c): repealed, on 1 July 2001, by section 20(1) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 89(2)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 89(3): amended, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 89(4)(b): amended, on 1 July 2001, by section 20(2) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(5): amended, on 1 July 2001, by section 20(3)(a) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(5): amended, on 1 July 2001, by section 20(3)(b) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 89(6): repealed, on 1 July 2001, by section 20(6) of the Social Security Amendment Act 2001 (2001 No 1).

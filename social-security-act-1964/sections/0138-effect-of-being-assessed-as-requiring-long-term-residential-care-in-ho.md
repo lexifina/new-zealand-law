@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 138: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 138(1)(a): substituted, on 22 November 2006, by section 7 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Section 138(1)(b): substituted, on 22 November 2006, by section 7 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Section 138(1)(c): inserted, on 22 November 2006, by section 7 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 138: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 138(1)(a): substituted, on 22 November 2006, by section 7 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 138(1)(b): substituted, on 22 November 2006, by section 7 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 138(1)(c): inserted, on 22 November 2006, by section 7 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

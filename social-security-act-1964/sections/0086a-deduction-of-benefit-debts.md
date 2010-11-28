@@ -42,8 +42,8 @@
 
 ## History
 
-- Section 86A: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 86A(1): amended, on 17 September 1997, by section 23(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 86A(1A): inserted, on 17 September 1997, by section 23(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 86A(1B): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 86A(1C): inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86A: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86A(1): amended, on 17 September 1997, by section 23(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 86A(1A): inserted, on 17 September 1997, by section 23(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 86A(1B): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 86A(1C): inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).

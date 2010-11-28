@@ -14,4 +14,4 @@ The chief executive must take reasonable and appropriate steps to make every wor
 
 ## History
 
-- Section 105C: inserted, on 1 July 2001, by section 33 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 105C: inserted, on 1 July 2001, by section 33 of the Social Security Amendment Act 2001 (2001 No 1).

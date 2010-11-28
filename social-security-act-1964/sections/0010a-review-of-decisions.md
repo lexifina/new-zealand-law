@@ -54,19 +54,19 @@
 
 ## History
 
-- Section 10A: inserted, on 23 June 1987, by section 4 of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 10A(1): substituted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 10A(1)(a) amended, on 26 September 2002, by section 5(a) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 10A(1)(b): amended, on 26 September 2002, by section 5(b) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 10A(1)(c): inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 10A(1A): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 10A: inserted, on 23 June 1987, by section 4 of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 10A(1): substituted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 10A(1)(a) amended, on 26 September 2002, by section 5(a) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 10A(1)(b): amended, on 26 September 2002, by section 5(b) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 10A(1)(c): inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 10A(1A): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 10A(1A): amended, on 7 July 2010, by section 4 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
-- Section 10A(1B): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
-- Section 10A(2): substituted, on 1 August 1991, by section 3 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
-- Section 10A(2): amended, on 1 April 1992, by section 4(e) of the Social Security Amendment Act 1992 (1992 No 15).
-- Section 10A(3)(a): substituted, on 1 April 1991, by section 3 of the Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).
-- Section 10A(3)(a): amended, on 1 April 1992, by section 4(e) of the Social Security Amendment Act 1992 (1992 No 15).
-- Section 10A(3)(b): repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 10A(3)(c): inserted, on 1 April 1997, by section 4 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 10A(3)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 10A(4): substituted, on 1 April 1991, by section 3 of the Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).
+- Section 10A(1B): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 10A(2): substituted, on 1 August 1991, by section 3 of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 10A(2): amended, on 1 April 1992, by section 4(e) of the Social Security Amendment Act 1992 (1992 No 15).
+- Section 10A(3)(a): substituted, on 1 April 1991, by section 3 of the Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).
+- Section 10A(3)(a): amended, on 1 April 1992, by section 4(e) of the Social Security Amendment Act 1992 (1992 No 15).
+- Section 10A(3)(b): repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 10A(3)(c): inserted, on 1 April 1997, by section 4 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 10A(3)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 10A(4): substituted, on 1 April 1991, by section 3 of the Social Welfare (Transitional Provisions) Amendment Act 1991 (1991 No 4).

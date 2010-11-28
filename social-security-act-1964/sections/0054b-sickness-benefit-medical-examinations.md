@@ -25,8 +25,8 @@
 
 ## History
 
-- Section 54B: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 54B(1)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 54B: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 54B(1)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 54B(1)(c): amended, on 27 September 2010, by section 6 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 54B(1)(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 54B(1)(c): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 54B(1)(d): added, on 27 September 2010, by section 6 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

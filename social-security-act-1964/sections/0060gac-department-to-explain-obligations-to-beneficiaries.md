@@ -8,4 +8,4 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 ## History
 
-- Section 60GAC: inserted, on 24 September 2007, by section 28(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60GAC: inserted, on 24 September 2007, by section 28(1) of the Social Security Amendment Act 2007 (2007 No 20).

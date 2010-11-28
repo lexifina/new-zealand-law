@@ -16,7 +16,7 @@
 
 ## History
 
-- Section 54A: repealed, on 1 January 1984, by section 8(1) of the Social Security Amendment Act 1983 (1983 No 138).
-- New section 54A: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 54A(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 54A(2)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 54A: repealed, on 1 January 1984, by section 8(1) of the Social Security Amendment Act 1983 (1983 No 138).
+- New section 54A: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 54A(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 54A(2)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

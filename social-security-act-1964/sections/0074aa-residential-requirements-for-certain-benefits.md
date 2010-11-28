@@ -2,15 +2,11 @@
 
 - **(1)** A person who applies for a benefit of a kind stated in subsection (2) after 27 May 2007 is not eligible for it unless he or she—
 
-  - **(a)** is a New Zealand citizen, or is a person who—
-
-    - **(i)** holds or is deemed to hold a residence permit under the Immigration Act 1987; or
-
-    - **(ii)** is exempt from holding a residence permit under section 12 of that Act; and
+  - **(a)** is a New Zealand citizen, or is a person who holds a residence class visa under the Immigration Act 2009; and
 
   - **(b)** is ordinarily resident in New Zealand when he or she first applies for the benefit; and
 
-  - **(c)** except in the case of a person who has refugee status under the Immigration Act 1987, has resided continuously in New Zealand for a period of at least 2 years at any one time after the day on which paragraph (a) first applied to him or her.
+  - **(c)** except in the case of a person who is recognised as a refugee or a protected person in New Zealand under the Immigration Act 2009, has resided continuously in New Zealand for a period of at least 2 years at any one time after the day on which paragraph (a) first applied to him or her.
 
 - **(1A)** Subsection (1) does not apply to a person at a time when—
 
@@ -22,5 +18,6 @@
 
 ## History
 
-- Section 74AA: inserted, on 2 July 2007, by section 10(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 74AA: inserted, on 2 July 2007, by section 10(1) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 74AA(1): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 74AA(1A): inserted, on 7 July 2010, by section 11 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).

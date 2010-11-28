@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 11D: inserted, on 24 September 2007, by section 24 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 11D: inserted, on 24 September 2007, by section 24 of the Social Security Amendment Act 2007 (2007 No 20).

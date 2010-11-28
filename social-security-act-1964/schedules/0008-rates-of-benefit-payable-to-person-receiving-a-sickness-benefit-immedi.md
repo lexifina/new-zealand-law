@@ -1,4 +1,4 @@
-# Schedule 8: Rates of benefit payable to person receiving a sickness benefit immediately before 1 July 1998
+# Schedule 8: Rates of benefit payable to person receiving a sickness benefit immediately before 1 July 1998
 
 *[repealed]*
 

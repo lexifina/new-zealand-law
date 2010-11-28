@@ -18,22 +18,22 @@
 
 ## History
 
-- Section 64 heading: amended, on 26 September 2002, by section 13(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 64(1): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 64(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 64(1): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 64(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 64(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 64(2): amended, on 11 October 1978, by section 18(1) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 64(2A): inserted, on 11 October 1978, by section 18(2) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 64(2A): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
-- Section 64(2A): amended, on 1 July 1996, by section 31 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 64(2A): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 64(2A): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 64(2A): amended, on 26 September 2002, by section 13(2)(a) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 64(2A): amended, on 26 September 2002, by section 13(2)(b) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 64(2A): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Section 64(2A): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 64(2B): inserted, on 26 October 2002, by section 13(3) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 64(3): amended, on 11 October 1978, by section 18(3) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 64(3): amended, on 11 October 1978, by section 18(3) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 64 heading: amended, on 26 September 2002, by section 13(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 64(1): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 64(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 64(1): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 64(1): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 64(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 64(2): amended, on 11 October 1978, by section 18(1) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 64(2A): inserted, on 11 October 1978, by section 18(2) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 64(2A): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 64(2A): amended, on 1 July 1996, by section 31 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 64(2A): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 64(2A): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 64(2A): amended, on 26 September 2002, by section 13(2)(a) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 64(2A): amended, on 26 September 2002, by section 13(2)(b) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 64(2A): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 64(2A): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 64(2B): inserted, on 26 October 2002, by section 13(3) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 64(3): amended, on 11 October 1978, by section 18(3) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 64(3): amended, on 11 October 1978, by section 18(3) of the Social Security Amendment Act 1978 (1978 No 58).

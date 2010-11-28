@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 8: repealed by section 17(2) of the Department of Social Welfare Act 1971 (1971 No 60).
+- Section 8: repealed by section 17(2) of the Department of Social Welfare Act 1971 (1971 No 60).

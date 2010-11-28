@@ -52,9 +52,9 @@
 
 ## History
 
-- Section 132AC: inserted, on 4 June 2004, by section 18 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 132AC(1)(a)(i): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 132AC(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 132AC(2): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 132AC(3): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 132AC(4): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC: inserted, on 4 June 2004, by section 18 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 132AC(1)(a)(i): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AC(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 132AC(2): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC(3): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 132AC(4): repealed, on 24 August 2010, by section 30 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

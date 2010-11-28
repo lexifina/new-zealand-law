@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 42A: inserted, on 1 February 1999, by section 64 of the Social Security Amendment Act 1998 (1998 No 19).
-- Heading to section 42: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 42A(1): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 42A(2): substituted, on 24 September 2007, by section 26 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 42A: inserted, on 1 February 1999, by section 64 of the Social Security Amendment Act 1998 (1998 No 19).
+- Heading to section 42: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 42A(1): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 42A(2): substituted, on 24 September 2007, by section 26 of the Social Security Amendment Act 2007 (2007 No 20).

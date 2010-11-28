@@ -14,7 +14,7 @@
 
 - **(2)** A person whose benefit is cancelled under subsection (1)(c)—
 
-  - **(a)** is not entitled to receive any benefit for 13 weeks from the date of cancellation; and
+  - **(a)** is not entitled to receive any benefit for 13 weeks from the date of cancellation; and
 
   - **(b)** if the person wishes to again become entitled to a benefit, must apply for the benefit and establish his or her eligibility for it.
 
@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 117: substituted, on 1 July 2001, by section 36 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 117(1): amended, on 24 September 2007, by section 42(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 117: substituted, on 1 July 2001, by section 36 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 117(1): amended, on 24 September 2007, by section 42(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 117(1)(a): substituted, on 27 September 2010, by section 25(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 117(4): added, on 27 September 2010, by section 25(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

@@ -22,11 +22,11 @@
 
 ## History
 
-- Section 27G: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27G(2): substituted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27G(2A): inserted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 27G(3): amended, on 23 June 1987, pursuant to section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 27G(3): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 27G(3): amended, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Section 27G(4A): inserted, on 1 April 1997, by section 8 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 27G(5): repealed, on 1 April 1990, by section 37(2) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 27G: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 27G(2): substituted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27G(2A): inserted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27G(3): amended, on 23 June 1987, pursuant to section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 27G(3): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 27G(3): amended, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 27G(4A): inserted, on 1 April 1997, by section 8 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 27G(5): repealed, on 1 April 1990, by section 37(2) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).

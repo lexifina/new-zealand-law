@@ -16,13 +16,13 @@
 
 ## History
 
-- Section 12(1AA): inserted, on 24 September 2007, by section 25 of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 12(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12(1A): inserted, on 24 August 1979, by section 3(1) of the Social Security Amendment Act 1979 (1979 No 14).
-- Section 12(2): amended, on 1 January 1970, by section 3(1) of the Social Security Amendment Act 1969 (1969 No 46).
-- Section 12(2): amended, on 20 October 1972, by section 3 of the Social Security Amendment Act 1972 (1972 No 133).
-- Section 12(2): amended, on 1 October 1981, by section 189(1) of the Family Proceedings Act 1980 (1980 No 94).
-- Section 12(2): amended, on 11 October 1978, by section 3 of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 12(2): amended, on 24 August 1979, by section (2)(a) and (b) of the Social Security Amendment Act 1979 (1979 No 14).
-- Section 12(2): amended, on by section 3 of the Social Security Amendment Act 1980 (1980 No 157).
-- Section 12(2): amended, on 1 July 1992, by section 4(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+- Section 12(1AA): inserted, on 24 September 2007, by section 25 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 12(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12(1A): inserted, on 24 August 1979, by section 3(1) of the Social Security Amendment Act 1979 (1979 No 14).
+- Section 12(2): amended, on 1 January 1970, by section 3(1) of the Social Security Amendment Act 1969 (1969 No 46).
+- Section 12(2): amended, on 20 October 1972, by section 3 of the Social Security Amendment Act 1972 (1972 No 133).
+- Section 12(2): amended, on 1 October 1981, by section 189(1) of the Family Proceedings Act 1980 (1980 No 94).
+- Section 12(2): amended, on 11 October 1978, by section 3 of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 12(2): amended, on 24 August 1979, by section (2)(a) and (b) of the Social Security Amendment Act 1979 (1979 No 14).
+- Section 12(2): amended, on by section 3 of the Social Security Amendment Act 1980 (1980 No 157).
+- Section 12(2): amended, on 1 July 1992, by section 4(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).

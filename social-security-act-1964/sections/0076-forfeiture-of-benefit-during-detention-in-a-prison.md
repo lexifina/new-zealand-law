@@ -14,15 +14,15 @@
 
 ## History
 
-- Section 76: substituted, on 28 September 1982, by section 13(1) of the Social Security Amendment Act 1982 (1982 No 16).
-- Section 76 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 76(1): amended, on 30 June 1993, by section 19(1) of the Social Security Amendment Act 1993 (1993 No 57).
-- Section 76(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 76(2): amended, on 1 April 1990, by section 14(15) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
-- Section 76(3): amended, on 30 June 1993, by section 19(2) of the Social Security Amendment Act 1993 (1993 No 57).
-- Section 76(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 76(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 76(6): repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
-- New Section 76(6): inserted, on 30 June 1993, by section 19(3) of the Social Security Amendment Act 1993 (1993 No 57).
-- Section 76(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Section 76(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 76: substituted, on 28 September 1982, by section 13(1) of the Social Security Amendment Act 1982 (1982 No 16).
+- Section 76 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 76(1): amended, on 30 June 1993, by section 19(1) of the Social Security Amendment Act 1993 (1993 No 57).
+- Section 76(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 76(2): amended, on 1 April 1990, by section 14(15) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 76(3): amended, on 30 June 1993, by section 19(2) of the Social Security Amendment Act 1993 (1993 No 57).
+- Section 76(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 76(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 76(6): repealed, on 30 June 2002, by section 125 of the Parole Act 2002 (2002 No 10).
+- New Section 76(6): inserted, on 30 June 1993, by section 19(3) of the Social Security Amendment Act 1993 (1993 No 57).
+- Section 76(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 76(6): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

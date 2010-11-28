@@ -22,5 +22,5 @@ In this Part, **date of means assessment** means,—
 
 ## History
 
-- Section 145: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 145(f): inserted, on 22 November 2006, by section 12 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 145: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 145(f): inserted, on 22 November 2006, by section 12 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

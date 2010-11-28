@@ -18,14 +18,14 @@
 
 ## History
 
-- Section 61(1): amended, on 6 September 1971, by section 2(1) of the Social Security Amendment Act 1971 (1971 No 8) .
-- Section 61(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 61(1): amended, on 1 July 2001, by section 15(3)(a) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 61(1)(b): amended, on 1 April 1991, by section 17(a) of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 61(1) first proviso : amended, on 1 April 1991, by section 17(b) of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 61(1) second proviso: further amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23) .
-- Section 61(1) first proviso: further amended, on 1 October 1998, by section 41(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 61(1) second proviso: further amended, on 1 October 1998, by section 41(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 61(1A): inserted, on 1 October 1998, by section 41(2) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 61(1A): amended, on 1 July 2001, by section 15(7) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 61(3): amended, on 6 September 1971, by section 2(2) of the Social Security Amendment Act 1971 (1971 No 8) .
+- Section 61(1): amended, on 6 September 1971, by section 2(1) of the Social Security Amendment Act 1971 (1971 No 8).
+- Section 61(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61(1): amended, on 1 July 2001, by section 15(3)(a) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 61(1)(b): amended, on 1 April 1991, by section 17(a) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 61(1) first proviso : amended, on 1 April 1991, by section 17(b) of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 61(1) second proviso: further amended, on 1 January 1998, by section 10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+- Section 61(1) first proviso: further amended, on 1 October 1998, by section 41(1) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61(1) second proviso: further amended, on 1 October 1998, by section 41(1) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61(1A): inserted, on 1 October 1998, by section 41(2) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 61(1A): amended, on 1 July 2001, by section 15(7) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 61(3): amended, on 6 September 1971, by section 2(2) of the Social Security Amendment Act 1971 (1971 No 8).

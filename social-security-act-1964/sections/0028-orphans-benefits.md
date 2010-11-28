@@ -16,4 +16,4 @@ A person who is a principal caregiver in respect of a dependent child shall be e
 
 ## History
 
-- Section 28: substituted, on 1 April 1991, by section 5 of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 28: substituted, on 1 April 1991, by section 5 of the Social Security Amendment Act 1991 (1991 No 1).

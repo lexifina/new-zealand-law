@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 60GAA: inserted, on 26 September 2002, by section 9 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 60GAA: inserted, on 26 September 2002, by section 9 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

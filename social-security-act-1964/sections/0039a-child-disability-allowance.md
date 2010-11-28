@@ -24,9 +24,9 @@
 
 ## History
 
-- Section 39A: inserted, on 18 October 1978, by section 9(1) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 39A(1): amended, on 1 April 1991, by section 8 of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 39A(1): amended, on 1 September 1998, by section 12(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 39A(2): amended, on 1 September 1998, by section 12(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 39A(3): amended, on 1 September 1998, by section 12(1) of the Social Security Amendment Act 1998 (1998 No 19).
-- Subsection Section 39A(3): amended, on 1 September 1998, by section 12(2) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39A: inserted, on 18 October 1978, by section 9(1) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 39A(1): amended, on 1 April 1991, by section 8 of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 39A(1): amended, on 1 September 1998, by section 12(1) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39A(2): amended, on 1 September 1998, by section 12(1) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39A(3): amended, on 1 September 1998, by section 12(1) of the Social Security Amendment Act 1998 (1998 No 19).
+- Subsection Section 39A(3): amended, on 1 September 1998, by section 12(2) of the Social Security Amendment Act 1998 (1998 No 19).

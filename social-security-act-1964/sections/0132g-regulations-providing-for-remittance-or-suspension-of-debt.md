@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, from time to time, by Order in Council, make regulations requiring or permitting—
 
-  - **(a)** the recovery of amounts recoverable under 8section 6(1) to (1B) and (3) to (5) to be suspended; or
+  - **(a)** the recovery of amounts recoverable under section 86(1) to (1B) and (3) to (5) to be suspended; or
 
   - **(b)** those amounts to be remitted.
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 132G: inserted, on 26 September 2002, by section 29 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 132G: inserted, on 26 September 2002, by section 29 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

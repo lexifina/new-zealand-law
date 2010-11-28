@@ -12,4 +12,4 @@ The purpose of this Part is to—
 
 ## History
 
-- Section 136AA: inserted, on 22 November 2006, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 136AA: inserted, on 22 November 2006, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

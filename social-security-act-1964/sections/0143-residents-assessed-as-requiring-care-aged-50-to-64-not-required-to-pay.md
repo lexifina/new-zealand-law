@@ -12,5 +12,5 @@
 
 ## History
 
-- Section 143: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 143(2): amended, on 22 November 2006, by section 11 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 143: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 143(2): amended, on 22 November 2006, by section 11 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

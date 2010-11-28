@@ -4,6 +4,6 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 
 ## History
 
-- Section 39E: inserted, on 18 October 1978, by section 9(1) of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 39E: substituted, on 1 April 1991, by section 10 of the Social Security Amendment Act 1991 (1991 No 1).
-- Section 39E: amended, on 1 September 1998, by section 12(4)(a) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 39E: inserted, on 18 October 1978, by section 9(1) of the Social Security Amendment Act 1978 (1978 No 58).
+- Section 39E: substituted, on 1 April 1991, by section 10 of the Social Security Amendment Act 1991 (1991 No 1).
+- Section 39E: amended, on 1 September 1998, by section 12(4)(a) of the Social Security Amendment Act 1998 (1998 No 19).

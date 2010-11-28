@@ -4,4 +4,4 @@ A person who is married, in a civil union, or in a de facto relationship is enti
 
 ## History
 
-- Section 60FB: substituted, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 60FB: substituted, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).

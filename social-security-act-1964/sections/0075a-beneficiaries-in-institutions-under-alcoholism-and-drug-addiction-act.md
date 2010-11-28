@@ -4,5 +4,5 @@ Notwithstanding anything to the contrary in this Act, where a beneficiary, or an
 
 ## History
 
-- Section 75A: inserted, on 14 October 1981, by section 12 of the Social Security Amendment Act 1981 (1981 No 46).
-- Section 75A: amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 75A: inserted, on 14 October 1981, by section 12 of the Social Security Amendment Act 1981 (1981 No 46).
+- Section 75A: amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).

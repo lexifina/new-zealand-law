@@ -8,4 +8,4 @@ A person who has been means assessed as to assets may apply for a loan under the
 
 ## History
 
-- Section 153: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 153: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).

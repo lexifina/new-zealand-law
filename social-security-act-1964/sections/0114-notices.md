@@ -16,4 +16,4 @@ A notice may be given under section 113 to a person—
 
 ## History
 
-- Sections 114: substituted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Sections 114: substituted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).

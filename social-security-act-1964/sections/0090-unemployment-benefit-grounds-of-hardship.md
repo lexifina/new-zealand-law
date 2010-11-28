@@ -18,11 +18,11 @@
 
 ## History
 
-- Section 90: substituted, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 90 heading: amended, on 1 July 2001, by section 21(4) of the Social Security Amendment Act 2001 (2001 No 1) .
-- Section 90: amended, on 1 July 2001, by section 21(2) of the Social Security Amendment Act 2001 (2001 No 1) .
-- Section 90(1): amended, on 1 July 2001, by section 21(1) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 90(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 90(3): inserted, on 1 July 2001, by section21(3) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 90(3)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 90(3)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 90: substituted, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 90 heading: amended, on 1 July 2001, by section 21(4) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 90: amended, on 1 July 2001, by section 21(2) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 90(1): amended, on 1 July 2001, by section 21(1) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 90(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 90(3): inserted, on 1 July 2001, by section 21(3) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 90(3)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 90(3)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).

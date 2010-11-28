@@ -4,4 +4,4 @@ The provisions of section 144 of the Summary Proceedings Act 1957 shall apply in
 
 ## History
 
-- Section 12R: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12R: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).

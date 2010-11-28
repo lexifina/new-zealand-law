@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 60HA: substituted, on 1 February 1999, by section 65(1) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60HA: substituted, on 1 February 1999, by section 65(1) of the Social Security Amendment Act 1998 (1998 No 19).

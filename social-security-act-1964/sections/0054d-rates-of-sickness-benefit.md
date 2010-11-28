@@ -14,8 +14,8 @@
 
 ## History
 
-- Section 54D: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 54D: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 54D(1): amended, on 27 September 2010, by section 7(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 54D(2): repealed, on 27 September 2010, by section 7(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 54D(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 54D(4): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 54D(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 54D(4): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

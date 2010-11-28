@@ -4,4 +4,4 @@ Where an appeal is allowed in whole or in part the Authority, if it considers it
 
 ## History
 
-- Section 12OA: inserted, on 23 March 1989, by section 3 of the Finance Act 1989 (1989 No 13).
+- Section 12OA: inserted, on 23 March 1989, by section 3 of the Finance Act 1989 (1989 No 13).

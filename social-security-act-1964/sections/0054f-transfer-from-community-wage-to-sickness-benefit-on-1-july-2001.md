@@ -10,7 +10,7 @@
 
     - **(ii)** was eligible to be granted a community wage on that ground under former section 90.
 
-- **(2)** On 1 July 2001, in relation to a person to whom this section applies,—
+- **(2)** On 1 July 2001, in relation to a person to whom this section applies,—
 
   - **(a)** the community wage becomes a sickness benefit as if it were granted under section 54; and
 
@@ -30,8 +30,8 @@
 
     - **(iii)** a sanction under any of former sections 115 to 118 applying to the spouse.
 
-- **(4)** In this section, **former section** means a section of this Act as it was before 1 July 2001.
+- **(4)** In this section, **former section** means a section of this Act as it was before 1 July 2001.
 
 ## History
 
-- Section 54F: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 54F: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).

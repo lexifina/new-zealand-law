@@ -10,35 +10,35 @@
 
 ### Part 1: Monetary benefits
 
-> Heading: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
+> Heading: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
 
-> Heading : inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
+> Heading : inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
 
-> Heading : inserted, on 1 April 1981, by section 7 of the Social Security Amendment Act 1980 (1980 No 157).
+> Heading : inserted, on 1 April 1981, by section 7 of the Social Security Amendment Act 1980 (1980 No 157).
 
-> Heading : repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
+> Heading : repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
 
-> Heading: substituted, on 1 September 1998, by section 12(5) of the Social Security Amendment Act 1998 (1998 No 19).
+> Heading: substituted, on 1 September 1998, by section 12(5) of the Social Security Amendment Act 1998 (1998 No 19).
 
-> Heading: inserted, on 1 September 1998, by section 13 of the Social Security Amendment Act 1998 (1998 No 19).
+> Heading: inserted, on 1 September 1998, by section 13 of the Social Security Amendment Act 1998 (1998 No 19).
 
-> Heading: repealed, on 8 March 2001, by section 4(1) of the Social Security Amendment Act 2001 (2001 No 1).
+> Heading: repealed, on 8 March 2001, by section 4(1) of the Social Security Amendment Act 2001 (2001 No 1).
 
-> Heading: inserted, on 1 October 1986, by section 13 of the Social Security Amendment Act 1986 (1986 No 39).
+> Heading: inserted, on 1 October 1986, by section 13 of the Social Security Amendment Act 1986 (1986 No 39).
 
-> Heading: inserted, on 1 January 1998, by section 4 of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
+> Heading: inserted, on 1 January 1998, by section 4 of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 
-> Heading: inserted, on 1 April 1997, by section 16 of the Social Security Amendment Act 1996 (1996 No 20).
+> Heading: inserted, on 1 April 1997, by section 16 of the Social Security Amendment Act 1996 (1996 No 20).
 
-> Heading: inserted, on 19 December 2006, by section 5 of the Social Security Amendment Act 2006 (2006 No 90).
+> Heading: inserted, on 19 December 2006, by section 5 of the Social Security Amendment Act 2006 (2006 No 90).
 
-> Heading: inserted, on 2 July 1975, by section 10(1) of the Social Security Amendment Act 1975 (1975 No 123).
+> Heading: inserted, on 2 July 1975, by section 10(1) of the Social Security Amendment Act 1975 (1975 No 123).
 
-> Heading: substituted, on 1 April 2006, by section 10 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Heading: substituted, on 1 April 2006, by section 10 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Heading: inserted, on 4 October 2004, by section 11(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Heading: inserted, on 4 October 2004, by section 11(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Heading: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
+> Heading: inserted, on 2 October 1996, by section 3 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 
 - [Section 2: Administration](sections/0002-administration.md) *(repealed)*
 - [Section 3: Interpretation](sections/0003-interpretation.md)
@@ -411,7 +411,7 @@
 
 ### Part 1A: Family care grants
 
-> Part 1A: repealed, on 1 October 1986, by section 17(1)(a) of the Social Security Amendment Act 1986 (1986 No 39).
+> Part 1A: repealed, on 1 October 1986, by section 17(1)(a) of the Social Security Amendment Act 1986 (1986 No 39).
 
 - [Section 86A: Interpretation](sections/0086a-interpretation.md) *(repealed)*
 - [Section 86B: Family care grants](sections/0086b-family-care-grants.md) *(repealed)*
@@ -432,15 +432,15 @@
 
 ### Part 2: Unemployment benefit and work testing
 
-> Part 2: substituted, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
+> Part 2: substituted, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
 
-> Part 2 heading: substituted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
+> Part 2 heading: substituted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
 
-> Heading : inserted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
+> Heading : inserted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
 
 > Heading: repealed, on 27 September 2010, by section 23 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
-> Heading: repealed, on 1 July 2001, by section 34 of the Social Security Amendment Act 2001 (2001 No 1).
+> Heading: repealed, on 1 July 2001, by section 34 of the Social Security Amendment Act 2001 (2001 No 1).
 
 > Heading: repealed, on 27 September 2010, by section 24 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 
@@ -468,7 +468,7 @@
 - [Section 99: Unemployment benefit: rates](sections/0099-unemployment-benefit-rates.md)
 - [Section 99AA: Unemployment benefit: expiry](sections/0099aa-unemployment-benefit-expiry.md)
 - [Section 99AB: Unemployment benefit: requirements for re-grant](sections/0099ab-unemployment-benefit-requirements-for-re-grant.md)
-- [Section 99A: Transfer from community wage to unemployment benefit on 1 July 2001](sections/0099a-transfer-from-community-wage-to-unemployment-benefit-on-1-july-2001.md)
+- [Section 99A: Transfer from community wage to unemployment benefit on 1 July 2001](sections/0099a-transfer-from-community-wage-to-unemployment-benefit-on-1-july-2001.md)
 - [Section 100: Department's obligations in respect of work testing and community wage](sections/0100-department-s-obligations-in-respect-of-work-testing-and-community-wage.md) *(repealed)*
 - [Section 100A: Extension of power of use by Crown of patented invention](sections/0100a-extension-of-power-of-use-by-crown-of-patented-invention.md) *(repealed)*
 
@@ -566,7 +566,7 @@
 
 ### Part 4: Long-term residential care in hospital or rest home
 
-> Part 4: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+> Part 4: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 
 - [Section 136AA: Purpose of this Part](sections/0136aa-purpose-of-this-part.md)
 - [Section 136AB: Overview of this Part](sections/0136ab-overview-of-this-part.md)
@@ -613,9 +613,9 @@
 - [Schedule 5: Rates of family benefits](schedules/0005-rates-of-family-benefits.md) *(repealed)*
 - [Schedule 6: Rates of invalids' benefits](schedules/0006-rates-of-invalids-benefits.md)
 - [Schedule 7: Rates of miners' benefits and miners' widows' benefits](schedules/0007-rates-of-miners-benefits-and-miners-widows-benefits.md) *(repealed)*
-- [Schedule 8: Rates of benefit payable to person receiving a sickness benefit immediately before 1 July 1998](schedules/0008-rates-of-benefit-payable-to-person-receiving-a-sickness-benefit-immedi.md) *(repealed)*
+- [Schedule 8: Rates of benefit payable to person receiving a sickness benefit immediately before 1 July 1998](schedules/0008-rates-of-benefit-payable-to-person-receiving-a-sickness-benefit-immedi.md) *(repealed)*
 - [Schedule 9: Rates of unemployment benefits and sickness benefits](schedules/0009-rates-of-unemployment-benefits-and-sickness-benefits.md)
-- [Schedule 10: Special income exemption in respect of sick benefits from friendly or like society (New Zealand Superannuation payable under section 16 of this Act, invalids', widows', domestic purposes, and sickness benefits only)](schedules/0010-special-income-exemption-in-respect-of-sick-benefits-from-friendly-or.md)
+- [Schedule 10: Special income exemption in respect of sick benefits from friendly or like society (New Zealand Superannuation payable under section 16, invalids', widows', domestic purposes, and sickness benefits only)](schedules/0010-special-income-exemption-in-respect-of-sick-benefits-from-friendly-or.md)
 - [Schedule 11: Special income exemption in respect of earnings from domestic and nursing service](schedules/0011-special-income-exemption-in-respect-of-earnings-from-domestic-and-nurs.md) *(repealed)*
 - [Schedule 12: Maximum increase in rate of benefit payable to parent of deceased member of forces or mercantile marine](schedules/0012-maximum-increase-in-rate-of-benefit-payable-to-parent-of-deceased-memb.md)
 - [Schedule 13: Enactments repealed](schedules/0013-enactments-repealed.md)
@@ -626,14 +626,14 @@
 - [Schedule 18: Accommodation supplement](schedules/0018-accommodation-supplement.md)
 - [Schedule 19: Rates of child disability allowance and disability allowance](schedules/0019-rates-of-child-disability-allowance-and-disability-allowance.md)
 - [Schedule 20: Rates of contribution by liable parents to cost of domestic purposes benefit](schedules/0020-rates-of-contribution-by-liable-parents-to-cost-of-domestic-purposes-b.md) *(repealed)*
-- [Schedule 21](schedules/0021.md) *(repealed)*
+- [Schedule 21: Rates of family care grants](schedules/0021-rates-of-family-care-grants.md) *(repealed)*
 - [Schedule 22: Rates of benefits payable to long-term hospital patients](schedules/0022-rates-of-benefits-payable-to-long-term-hospital-patients.md)
 - [Schedule 23: Transition to work allowance](schedules/0023-transition-to-work-allowance.md) *(repealed)*
-- [Schedule 24](schedules/0024.md) *(repealed)*
+- [Schedule 24: Rates of national superannuation](schedules/0024-rates-of-national-superannuation.md) *(repealed)*
 - [Schedule 25: Rate of telephone-service-rental allowance](schedules/0025-rate-of-telephone-service-rental-allowance.md) *(repealed)*
 - [Schedule 26: Rates of independent youth benefits](schedules/0026-rates-of-independent-youth-benefits.md)
-- [Schedule 27: Means assessment under Part 4](schedules/0027-means-assessment-under-part-4.md)
+- [Schedule 27: Means assessment under Part 4](schedules/0027-means-assessment-under-part-4/index.md)
 - [Schedule 28: Period of benefit stand down](schedules/0028-period-of-benefit-stand-down.md)
 - [Schedule 29: Powers, functions, and discretions of the Director-General that may be delegated to the chief executive of the Department of Labour](schedules/0029-powers-functions-and-discretions-of-the-director-general-that-may-be-d.md) *(repealed)*
-- [Schedule 30: Method of calculating ability to make payments towards costs of home-based disability support services under section 69fa](schedules/0030-method-of-calculating-ability-to-make-payments-towards-costs-of-home-b.md)
+- [Schedule 30: Method of calculating ability to make payments towards costs of home-based disability support services under section 69FA](schedules/0030-method-of-calculating-ability-to-make-payments-towards-costs-of-home-b.md)
 - [Schedule 31: Asset and income limits that may be applied to certain assistance](schedules/0031-asset-and-income-limits-that-may-be-applied-to-certain-assistance.md)

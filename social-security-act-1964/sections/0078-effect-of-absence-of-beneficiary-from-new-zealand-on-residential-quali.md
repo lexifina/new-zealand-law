@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 78(2): substituted, on 9 February 1977, by section 26 of the Social Security Amendment Act 1976 (1976 No 40).
+- Section 78(2): substituted, on 9 February 1977, by section 26 of the Social Security Amendment Act 1976 (1976 No 40).

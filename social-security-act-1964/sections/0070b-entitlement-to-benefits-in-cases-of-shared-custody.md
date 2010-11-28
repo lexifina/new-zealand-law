@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 70B: inserted, on 1 October 1991, by section 18(1) of the Social Security Amendment (No 2) Act 1991 (1991 No 78).
+- Section 70B: inserted, on 1 October 1991, by section 18(1) of the Social Security Amendment (No 2) Act 1991 (1991 No 78).

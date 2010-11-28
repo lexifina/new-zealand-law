@@ -58,5 +58,5 @@
 
 ## History
 
-- Section 96A: inserted, on 24 September 2007, by section 38 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 96A: inserted, on 24 September 2007, by section 38 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 96A(8): amended, on 7 July 2010, by section 14 of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
