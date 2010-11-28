@@ -10,18 +10,18 @@
 
 - **(5)** For the purposes of this section,—
 
-  **Country** includes any territory for whose international relations the Government of a country is responsible and to which the extradition treaty and the Hague Convention or, as the case may be, the Montreal Convention, extends
+  **country** includes any territory for whose international relations the Government of a country is responsible and to which the extradition treaty and the Hague Convention or, as the case may be, the Montreal Convention, extends
 
-  **Crime** includes—
+  **crime** includes—
 
-  - **(a)** Aiding, abetting, inciting, counselling, or procuring any person to commit that crime; and
+  - **(a)** aiding, abetting, inciting, counselling, or procuring any person to commit that crime; and
 
-  - **(b)** Inciting, counselling, or attempting to procure any person to commit that crime when it is not in fact committed; and
+  - **(b)** inciting, counselling, or attempting to procure any person to commit that crime when it is not in fact committed; and
 
-  - **(c)** Being an accessory after the fact to that crime.
+  - **(c)** being an accessory after the fact to that crime.
 
 - **(6)** A certificate given by the Minister of Foreign Affairs and Trade that a country is a party to the Hague Convention or the Montreal Convention, as the case may be, is sufficient evidence of that fact.
 
 ## History
 
-- Section 7 was substituted, and section 8 was repealed, as from 1 September 1999, by section 111 Extradition Act 1999 (1999 No 55).
+- Section 7: replaced, on 1 September 1999, by section 111 of the Extradition Act 1999 (1999 No 55).

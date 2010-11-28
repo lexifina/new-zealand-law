@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 14 was amended, as from 1 June 1977, by substituting the words The Misuse of Drugs Act 1975 for the words Narcotics Act 1965 pursuant to section 39(1) Misuse of Drugs Act 1975 (1975 No 116).
 - Section 14(1): amended, on 11 April 2008, by section 8 of the Aviation Crimes Amendment Act 2007 (2007 No 88).
-- Subsection (2) was inserted, as from 1 June 2002, by section 43 Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 14(1): amended, on 1 June 1977, pursuant to section 39(1) of the Misuse of Drugs Act 1975 (1975 No 116).
+- Section 14(2): inserted, on 1 June 2002, by section 43 of the Civil Aviation Amendment Act 2002 (2002 No 15).
