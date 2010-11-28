@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 22 to 53 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+- Section 48: repealed, on 1 January 1990, by section 43(1) of the Education Amendment Act 1989 (1989 No 156).
