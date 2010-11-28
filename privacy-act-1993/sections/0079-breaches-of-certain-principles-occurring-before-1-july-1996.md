@@ -2,11 +2,11 @@
 
 - **(1)** This section applies to any interference with the privacy of an individual involving a breach of any of principles 1, 2, 3, 4, 8, 9, 10, and 11, in any case where the action that constitutes the breach occurs before the 1st day of July 1996.
 
-- **(2)** Notwithstanding anything in this Part of this Act, but subject to subsection (3) of this section, where
+- **(2)** Notwithstanding anything in this Part of this Act, but subject to subsection (3) of this section, where—
 
   - **(a)** any complaint is made under this Part of this Act; or
 
-  - **(b)** any investigation is commenced under this Part of this Act,
+  - **(b)** any investigation is commenced under this Part of this Act,—
 
   then, in so far as the complaint or investigation relates to an interference with the privacy of an individual (being an interference to which this section applies), the following provisions shall apply:
 

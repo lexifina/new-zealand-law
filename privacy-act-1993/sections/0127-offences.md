@@ -1,6 +1,6 @@
 # Section 127: Offences
 
-Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $2,000 who,
+Every person commits an offence against this Act and is liable on summary conviction to a fine not exceeding $2,000 who,—
 
 - **(a)** without reasonable excuse, obstructs, hinders, or resists the Commissioner or any other person in the exercise of their powers under this Act:
 

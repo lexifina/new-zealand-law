@@ -1,10 +1,10 @@
 # Section 27: Security, defence, international relations, etc
 
-- **(1)** An agency may refuse to disclose any information requested pursuant to principle 6 if the disclosure of the information would be likely
+- **(1)** An agency may refuse to disclose any information requested pursuant to principle 6 if the disclosure of the information would be likely—
 
   - **(a)** to prejudice the security or defence of New Zealand or the international relations of the Government of New Zealand; or
 
-  - **(b)** to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by
+  - **(b)** to prejudice the entrusting of information to the Government of New Zealand on a basis of confidence by—
 
     - **(i)** the government of any other country or any agency of such a government; or
 
@@ -14,9 +14,9 @@
 
   - **(d)** to endanger the safety of any individual.
 
-- **(2)** An agency may refuse to disclose any information requested pursuant to principle 6 if the disclosure of the information would be likely
+- **(2)** An agency may refuse to disclose any information requested pursuant to principle 6 if the disclosure of the information would be likely—
 
-  - **(a)** to prejudice the security or defence of
+  - **(a)** to prejudice the security or defence of—
 
     - **(i)** the self-governing state of the Cook Islands; or
 
@@ -26,7 +26,7 @@
 
     - **(iv)** the Ross Dependency; or
 
-  - **(b)** to prejudice relations between any of the Governments of
+  - **(b)** to prejudice relations between any of the Governments of—
 
     - **(i)** New Zealand:
 
@@ -34,7 +34,7 @@
 
     - **(iii)** the self-governing state of Niue; or
 
-  - **(c)** to prejudice the international relations of the Governments of
+  - **(c)** to prejudice the international relations of the Governments of—
 
     - **(i)** the self-governing state of the Cook Islands; or
 

@@ -4,7 +4,7 @@
 
 - **(2)** On completing any inquiry conducted pursuant to subsection (1) of this section, the Commissioner shall report the Commissioner's findings to the Minister responsible for the administration of the enactment that was the subject of the inquiry, and any such report may include recommendations on the need for, or desirability of, taking any legislative, administrative, or other action to ensure adherence or greater adherence to the information privacy principles or the public register privacy principles, or both.
 
-- **(3)** The Commissioner may, on complaint made to the Commissioner by any person or on the Commissioner's own initiative, investigate
+- **(3)** The Commissioner may, on complaint made to the Commissioner by any person or on the Commissioner's own initiative, investigate—
 
   - **(a)** the actions of any agency that is responsible for administering any public register if it appears that the agency is not, in the administration of that register, complying with the information privacy principles, or the public register privacy principles, or both:
 

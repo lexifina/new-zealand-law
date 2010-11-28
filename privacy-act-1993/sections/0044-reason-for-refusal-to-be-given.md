@@ -1,8 +1,8 @@
 # Section 44: Reason for refusal to be given
 
-Where an information privacy request made by an individual is refused, the agency shall,
+Where an information privacy request made by an individual is refused, the agency shall,—
 
-- **(a)** subject to section 32 of this Act, give to the individual
+- **(a)** subject to section 32 of this Act, give to the individual—
 
   - **(i)** the reason for its refusal; and
 

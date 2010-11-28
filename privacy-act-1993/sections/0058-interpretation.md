@@ -1,8 +1,8 @@
 # Section 58: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,
+In this Part of this Act, unless the context otherwise requires,—
 
-**public register** means
+**public register** means—
 
 - **(a)** any register, roll, list, or other document maintained pursuant to a public register provision:
 

@@ -1,6 +1,6 @@
 # Section 115: Protection against certain actions
 
-- **(1)** Where any personal information is made available in good faith pursuant to principle 6,
+- **(1)** Where any personal information is made available in good faith pursuant to principle 6,—
 
   - **(a)** no proceedings, civil or criminal, shall lie against the Crown or any other person in respect of the making available of that information, or for any consequences that follow from the making available of that information; and
 

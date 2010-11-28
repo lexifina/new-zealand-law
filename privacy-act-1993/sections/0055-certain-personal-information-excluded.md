@@ -1,14 +1,14 @@
 # Section 55: Certain personal information excluded
 
-Nothing in principle 6 or principle 7 applies in respect of
+Nothing in principle 6 or principle 7 applies in respect of—
 
 - **(a)** personal information in the course of transmission by post, telegram, cable, telex, facsimile transmission, electronic mail, or other similar means of communication; or
 
-- **(b)** evidence given or submissions made to
+- **(b)** evidence given or submissions made to—
 
   - **(i)** a Royal Commission; or
 
-  - **(ii)** a commission of inquiry appointed by an Order in Council made under the Commissions of Inquiry Act 1908,
+  - **(ii)** a commission of inquiry appointed by an Order in Council made under the Commissions of Inquiry Act 1908,—
 
   at any time before the report of the Royal Commission or commission of inquiry has been published or, in the case of evidence or submissions given or made in the course of a sitting open to the public, at any time before the Royal Commission or commission of inquiry has reported to the Governor-General; or
 

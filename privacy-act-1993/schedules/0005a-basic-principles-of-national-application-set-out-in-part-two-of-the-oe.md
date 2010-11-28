@@ -57,4 +57,4 @@ A data controller should be accountable for complying with measures which give e
 
 ## History
 
-- Schedule 5A: inserted, on 8September 2010, by section 10 of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+- Schedule 5A: inserted, on 8 September 2010, by section 10 of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).

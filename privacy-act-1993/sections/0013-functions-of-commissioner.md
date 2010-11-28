@@ -1,6 +1,6 @@
 # Section 13: Functions of Commissioner
 
-- **(1)** The functions of the Commissioner shall be
+- **(1)** The functions of the Commissioner shall be—
 
   - **(a)** to promote, by education and publicity, an understanding and acceptance of the information privacy principles and of the objects of those principles:
 
@@ -12,11 +12,11 @@
 
   - **(e)** to monitor compliance with the public register privacy principles, to review those principles from time to time with particular regard to the Council of Europe Recommendations on Communication to Third Parties of Personal Data Held by Public Bodies (Recommendation R(91) 10), and to report to the responsible Minister from time to time on the need for or desirability of amending those principles:
 
-  - **(f)** to examine any proposed legislation that makes provision for
+  - **(f)** to examine any proposed legislation that makes provision for—
 
     - **(i)** the collection of personal information by any public sector agency; or
 
-    - **(ii)** the disclosure of personal information by one public sector agency to any other public sector agency,
+    - **(ii)** the disclosure of personal information by one public sector agency to any other public sector agency,—
 
     or both; to have particular regard, in the course of that examination, to the matters set out in section 98 of this Act, in any case where the Commissioner considers that the information might be used for the purposes of an information matching programme; and to report to the responsible Minister the results of that examination:
 
@@ -50,7 +50,7 @@
 
   - **(u)** to exercise and perform such other functions, powers, and duties as are conferred or imposed on the Commissioner by or under this Act or any other enactment.
 
-- **(1A)** Except as expressly provided otherwise in this or another Act, the Commissioner must act independently in performing his or her statutory functions and duties, and exercising his or her statutory powers, under
+- **(1A)** Except as expressly provided otherwise in this or another Act, the Commissioner must act independently in performing his or her statutory functions and duties, and exercising his or her statutory powers, under—
 
   - **(a)** this Act; and
 

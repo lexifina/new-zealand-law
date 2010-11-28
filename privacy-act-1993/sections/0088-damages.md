@@ -12,7 +12,7 @@
 
 - **(2)** Damages recovered by the Director of Human Rights Proceedings under this section shall be paid to the aggrieved individual on whose behalf the proceedings were brought or, if that individual is a minor who is not married or in a civil union or lacks the capacity to manage his or her own financial affairs, in the discretion of the Director of Human Rights Proceedings to Public Trust.
 
-- **(3)** Where money is paid to Public Trust under subsection (2) of this section,
+- **(3)** Where money is paid to Public Trust under subsection (2) of this section,—
 
   - **(a)** section 12 of the Minors' Contracts Act 1969 shall apply in the case of a minor who is not married or in a civil union; and
 
@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 88(1A): inserted, on 4 June 2005, by section 74 of the Prisoners and Victims Claims Act 2005 (2005 No 74).
+- Section 88(1A): inserted, on 4 June 2005, by section 74 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
 - Section 88(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 88(2): amended, on 22 October 2003, by section 4 of the Privacy Amendment Act 2003 (2003 No 94).
 - Section 88(2): amended, on 19 December 2002, by section 3(1) of the Privacy Amendment Act 2002 (2002 No 73).

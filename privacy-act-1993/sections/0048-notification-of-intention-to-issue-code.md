@@ -1,8 +1,8 @@
 # Section 48: Notification of intention to issue code
 
-- **(1)** Subject to section 52 of this Act, the Commissioner shall not issue a code of practice under section 46 of this Act unless
+- **(1)** Subject to section 52 of this Act, the Commissioner shall not issue a code of practice under section 46 of this Act unless—
 
-  - **(a)** the Commissioner has given public notice of the Commissioner's intention to issue the code, which notice shall contain a statement that
+  - **(a)** the Commissioner has given public notice of the Commissioner's intention to issue the code, which notice shall contain a statement that—
 
     - **(i)** the details of the proposed code, including a draft of the proposed code, may be obtained from the Commissioner; and
 

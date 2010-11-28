@@ -1,8 +1,8 @@
 # Section 66: Interference with privacy
 
-- **(1)** For the purposes of this Part of this Act, an action is an interference with the privacy of an individual if, and only if,
+- **(1)** For the purposes of this Part of this Act, an action is an interference with the privacy of an individual if, and only if,—
 
-  - **(a)** in relation to that individual,
+  - **(a)** in relation to that individual,—
 
     - **(i)** the action breaches an information privacy principle; or
 
@@ -10,7 +10,7 @@
 
     - **(iii)** the provisions of Part 10 of this Act (which relates to information matching) have not been complied with; and
 
-  - **(b)** in the opinion of the Commissioner or, as the case may be, the Tribunal, the action
+  - **(b)** in the opinion of the Commissioner or, as the case may be, the Tribunal, the action—
 
     - **(i)** has caused, or may cause, loss, detriment, damage, or injury to that individual; or
 
@@ -18,9 +18,9 @@
 
     - **(iii)** has resulted in, or may result in, significant humiliation, significant loss of dignity, or significant injury to the feelings of that individual.
 
-- **(2)** Without limiting subsection (1) of this section, an action is an interference with the privacy of an individual if, in relation to an information privacy request made by the individual,
+- **(2)** Without limiting subsection (1) of this section, an action is an interference with the privacy of an individual if, in relation to an information privacy request made by the individual,—
 
-  - **(a)** the action consists of a decision made under Part 4 or Part 5 of this Act in relation to the request, including
+  - **(a)** the action consists of a decision made under Part 4 or Part 5 of this Act in relation to the request, including—
 
     - **(i)** a refusal to make information available in response to the request; or
 

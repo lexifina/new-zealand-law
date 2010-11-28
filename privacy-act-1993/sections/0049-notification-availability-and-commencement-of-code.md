@@ -1,14 +1,14 @@
 # Section 49: Notification, availability, and commencement of code
 
-- **(1)** Where a code of practice is issued under section 46 of this Act,
+- **(1)** Where a code of practice is issued under section 46 of this Act,—
 
-  - **(a)** the Commissioner shall ensure that there is published in the *Gazette*, as soon as practicable after the code is issued, a notice
+  - **(a)** the Commissioner shall ensure that there is published in the *Gazette*, as soon as practicable after the code is issued, a notice—
 
     - **(i)** indicating that the code has been issued; and
 
     - **(ii)** showing a place at which copies of the code are available for inspection free of charge and for purchase; and
 
-  - **(b)** the Commissioner shall ensure that so long as the code remains in force, copies of the code are available
+  - **(b)** the Commissioner shall ensure that so long as the code remains in force, copies of the code are available—
 
     - **(i)** for inspection by members of the public free of charge; and
 

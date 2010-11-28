@@ -1,18 +1,18 @@
 # Section 96: Proceedings privileged
 
-- **(1)** This section applies to
+- **(1)** This section applies to—
 
   - **(a)** the Commissioner; and
 
   - **(b)** every person engaged or employed in connection with the work of the Commissioner.
 
-- **(2)** Subject to subsection (3) of this section,
+- **(2)** Subject to subsection (3) of this section,—
 
   - **(a)**
 
   - **(b)** no person to whom this section applies shall be required to give evidence in any court, or in any proceedings of a judicial nature, in respect of anything coming to his or her knowledge in the exercise of his or her functions.
 
-- **(3)** Nothing in subsection (2) of this section applies in respect of proceedings for
+- **(3)** Nothing in subsection (2) of this section applies in respect of proceedings for—
 
   - **(a)** an offence against section 78 or section 78A(1) or section 105 or section 105A or section 105B of the Crimes Act 1961; or
 

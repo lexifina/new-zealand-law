@@ -1,6 +1,6 @@
 # Section 114A: Interpretation
 
-In this Part, unless the context otherwise requires,
+In this Part, unless the context otherwise requires,—
 
 **OECD Guidelines** means the Organisation for Economic Co-operation and Development Guidelines Governing the Protection of Privacy and Transborder Flows of Personal Data
 
@@ -10,4 +10,4 @@ In this Part, unless the context otherwise requires,
 
 ## History
 
-- Section 114A: inserted, on 8September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+- Section 114A: inserted, on 8 September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).

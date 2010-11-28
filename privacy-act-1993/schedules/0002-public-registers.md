@@ -75,9 +75,9 @@
 | Veterinarians Act 2005 | Section 22 |
 | Wine Act 2003 | Sections 17, 47, and 73 |
 
-> Schedule 2 Part 1: amended, on 1April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No74).
+> Schedule 2 Part 1: amended, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).
 
-> Schedule 2 Part 1: amended, on 1April 2010, by section 43 of the Electricity Amendment Act 2006 (2006 No70).
+> Schedule 2 Part 1: amended, on 1 April 2010, by section 43 of the Electricity Amendment Act 2006 (2006 No 70).
 
 > Schedule 2 Part 1 Animal Products Act 1999: inserted, on 1 November 1999, by section 8(1) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 
@@ -135,7 +135,7 @@
 
 > Schedule 2 Part 1 Insolvency Act 2006: inserted, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
-> Schedule 2 Part 1 Insolvency Act 2006: amended, on 17November 2009, by section 21(2) of the Insolvency Amendment Act 2009 (2009 No52).
+> Schedule 2 Part 1 Insolvency Act 2006: amended, on 17 November 2009, by section 21(2) of the Insolvency Amendment Act 2009 (2009 No 52).
 
 > Schedule 2 Part 1 Land Transfer Regulations 1966: inserted, on 19 November 1998, by clause 2(2) of the Privacy (Second Schedule) Order 1998 (SR 1998/327).
 
@@ -187,7 +187,7 @@
 
 > Schedule 2 Part 1 Rating Valuations Act 1998: inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 
-> Schedule 2 Part 1 Real Estate Agents Act 2008: inserted, on 16November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No66).
+> Schedule 2 Part 1 Real Estate Agents Act 2008: inserted, on 16 November 2009, by section 173 of the Real Estate Agents Act 2008 (2008 No 66).
 
 > Schedule 2 Part 1 Registered Architects Act 2005: inserted, on 1 July 2006, by section 83 of the Registered Architects Act 2005 (2005 No 38).
 

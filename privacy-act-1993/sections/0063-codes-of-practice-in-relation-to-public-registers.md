@@ -2,9 +2,9 @@
 
 - **(1)** The Commissioner may from time to time issue, in relation to any public register, a code of practice.
 
-- **(2)** A code of practice issued under this section may
+- **(2)** A code of practice issued under this section may—
 
-  - **(a)** modify the application, in relation to a public register, of any one or more of the public register privacy principles, or any one or more of the information privacy principles, or both, by
+  - **(a)** modify the application, in relation to a public register, of any one or more of the public register privacy principles, or any one or more of the information privacy principles, or both, by—
 
     - **(i)** prescribing standards that are more stringent or less stringent than the standards that are prescribed by any such principle:
 
@@ -14,7 +14,7 @@
 
   - **(c)** impose requirements that are not prescribed by any public register privacy principle.
 
-- **(3)** A code of practice issued under this section may also contain provisions
+- **(3)** A code of practice issued under this section may also contain provisions—
 
   - **(a)** providing for the review of the code by the Commissioner:
 

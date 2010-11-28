@@ -1,6 +1,6 @@
 # Section 35: Charges
 
-- **(1)** Subject to section 36 of this Act, a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of
+- **(1)** Subject to section 36 of this Act, a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
 
   - **(a)** the provision of assistance in accordance with section 38 of this Act; or
 
@@ -12,13 +12,13 @@
 
   - **(e)** the making available of information in compliance, in whole or in part, with the request; or
 
-  - **(f)** in the case of a request made pursuant to subclause (1) of principle 7,
+  - **(f)** in the case of a request made pursuant to subclause (1) of principle 7,—
 
     - **(i)** the correction of any information in compliance, in whole or in part, with the request; or
 
     - **(ii)** the attaching, to any information, of a statement of any correction sought but not made.
 
-- **(2)** Subject to subsection (4) of this section, an agency that is not a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of
+- **(2)** Subject to subsection (4) of this section, an agency that is not a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
 
   - **(a)** the provision of assistance in accordance with section 38 of this Act; or
 
@@ -28,11 +28,11 @@
 
   - **(d)** the processing of the request, including deciding whether or not the request is to be granted and, if so, in what manner.
 
-- **(3)** An agency that is not a public sector agency may require the payment, by or on behalf of any individual who wishes to make a request pursuant to subclause (1)(a) or subclause (1)(b) of principle 6 or pursuant to principle 7, of a charge in respect of
+- **(3)** An agency that is not a public sector agency may require the payment, by or on behalf of any individual who wishes to make a request pursuant to subclause (1)(a) or subclause (1)(b) of principle 6 or pursuant to principle 7, of a charge in respect of—
 
   - **(a)** the making available of information in compliance, in whole or in part, with the request; or
 
-  - **(b)** in the case of a request made pursuant to subclause (1) of principle 7,
+  - **(b)** in the case of a request made pursuant to subclause (1) of principle 7,—
 
     - **(i)** the correction of any information in compliance, in whole or in part, with the request; or
 

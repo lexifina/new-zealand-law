@@ -1,6 +1,6 @@
 # Section 69: Investigation of interference with privacy of individual
 
-- **(1)** The functions of the Commissioner under this Part of this Act shall be
+- **(1)** The functions of the Commissioner under this Part of this Act shall be—
 
   - **(a)** to investigate any action that is or appears to be an interference with the privacy of an individual:
 

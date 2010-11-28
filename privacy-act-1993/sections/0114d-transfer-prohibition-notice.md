@@ -2,13 +2,13 @@
 
 - **(1)** A prohibition under section 114B(1) is to be effected by the service of a transfer prohibition notice on the agency proposing to transfer the personal information concerned.
 
-- **(2)** A transfer prohibition notice must
+- **(2)** A transfer prohibition notice must—
 
   - **(a)** state the name of the agency to whom it relates; and
 
   - **(b)** describe the personal information concerned; and
 
-  - **(c)** state that the transfer of the personal information concerned from New Zealand to a specified State is prohibited either
+  - **(c)** state that the transfer of the personal information concerned from New Zealand to a specified State is prohibited either—
 
     - **(i)** absolutely; or
 
@@ -24,13 +24,13 @@
 
 - **(4)** If an appeal is brought, the notice does not take effect pending the determination or withdrawal of the appeal.
 
-- **(5)** If the Commissioner, by reason of special circumstances, considers that the prohibition should take effect as a matter of urgency in relation to all or any part of the notice,
+- **(5)** If the Commissioner, by reason of special circumstances, considers that the prohibition should take effect as a matter of urgency in relation to all or any part of the notice,—
 
   - **(a)** subsections (3) and (4) do not apply; and
 
   - **(b)** the notice takes effect on the sixth working day after the date on which the notice is served; and
 
-  - **(c)** the notice must include
+  - **(c)** the notice must include—
 
     - **(i)** a statement that the Commissioner considers that the prohibition must take effect as a matter of urgency; and
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 114D: inserted, on 8September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+- Section 114D: inserted, on 8 September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).

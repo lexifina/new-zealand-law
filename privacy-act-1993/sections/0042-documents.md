@@ -14,7 +14,7 @@
 
   - **(f)** by furnishing oral information about its contents.
 
-- **(2)** Subject to section 43 of this Act, the agency shall make the information available in the way preferred by the individual requesting it unless to do so would
+- **(2)** Subject to section 43 of this Act, the agency shall make the information available in the way preferred by the individual requesting it unless to do so would—
 
   - **(a)** impair efficient administration; or
 
@@ -22,7 +22,7 @@
 
   - **(c)** prejudice the interests protected by section 27 or section 28 or section 29 of this Act and (in the case of the interests protected by section 28 of this Act) there is no countervailing public interest.
 
-- **(3)** Where the information is not provided in the way preferred by the individual requesting it, the agency shall, subject to section 32 of this Act, give to that individual
+- **(3)** Where the information is not provided in the way preferred by the individual requesting it, the agency shall, subject to section 32 of this Act, give to that individual—
 
   - **(a)** the reason for not providing the information in that way; and
 

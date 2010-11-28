@@ -1,6 +1,6 @@
 # Section 41: Extension of time limits
 
-- **(1)** Where an information privacy request is made or transferred to an agency, the agency may extend the time limit set out in section 39 or section 40(1) of this Act in respect of the request if
+- **(1)** Where an information privacy request is made or transferred to an agency, the agency may extend the time limit set out in section 39 or section 40(1) of this Act in respect of the request if—
 
   - **(a)** the request is for a large quantity of information or necessitates a search through a large quantity of information, and meeting the original time limit would unreasonably interfere with the operations of the agency; or
 
@@ -10,7 +10,7 @@
 
 - **(3)** The extension shall be effected by giving or posting notice of the extension to the individual who made the request within 20 working days after the day on which the request is received.
 
-- **(4)** The notice effecting the extension shall
+- **(4)** The notice effecting the extension shall—
 
   - **(a)** specify the period of the extension; and
 

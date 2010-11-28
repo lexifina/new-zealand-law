@@ -12,7 +12,7 @@
 | Education Act 1989 | Sections 128A, 226A, 238B, and 307D |
 | Electoral Act 1993 | Section 263A and 263B |
 | Housing Restructuring and Tenancy Matters Act 1992 | Section 68 |
-| Immigration Act 1987 | Sections 141AC and 141A, 141AD, and 141AE |
+| Immigration Act 2009 | Sections 294, 295, 298, 299, and 300 |
 | Injury Prevention, Rehabilitation, and Compensation Act 2001 | Sections 246, 280, and 281 |
 | Motor Vehicle Sales Act 2003 | Sections 120 to 123 |
 | Penal Institutions Act 1954 |  |
@@ -21,7 +21,9 @@
 | Student Loan Scheme Act 1992 | Section 62A |
 | Tax Administration Act 1994 | Sections 46A, 82, 83, 84, 85, 85A, and 85B, 85E and, 85G, and 85H |
 
-> Schedule 3: amended, on 20May 2010, by section78(3) of the Education Amendment Act 2010 (2010 No25).
+> Schedule 3: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+
+> Schedule 3: amended, on 20 May 2010, by section 78(3) of the Education Amendment Act 2010 (2010 No 25).
 
 > Schedule 3: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
@@ -57,7 +59,7 @@
 
 > Schedule 3: amended, on 19 December 2002, by section 4 of the Citizenship Amendment Act 2002 (2002 No 62).
 
-> Schedule 3: amended, on 27 April 2002, by section 9 of the Social Welfare (Transitional ProvisionsOverseas Pensions) Amendment Act 2002 (2002 No 8).
+> Schedule 3: amended, on 27 April 2002, by section 9 of the Social Welfare (Transitional Provisions—Overseas Pensions) Amendment Act 2002 (2002 No 8).
 
 > Schedule 3: amended, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
 

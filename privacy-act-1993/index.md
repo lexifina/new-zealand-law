@@ -197,7 +197,7 @@
 
 ### Part 11A: Transfer of personal information outside New Zealand
 
-> Part 11A: inserted, on 8September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act2010 (2010 No 113).
+> Part 11A: inserted, on 8 September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
 
 - [Section 114A: Interpretation](sections/0114a-interpretation.md)
 - [Section 114B: Prohibition on transfer of personal information outside New Zealand](sections/0114b-prohibition-on-transfer-of-personal-information-outside-new-zealand.md)

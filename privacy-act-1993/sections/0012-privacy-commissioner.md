@@ -2,7 +2,7 @@
 
 - **(1)** There shall be a Commissioner called the Privacy Commissioner.
 
-- **(2)** The Commissioner is
+- **(2)** The Commissioner is—
 
   - **(a)** a corporation sole; and
 

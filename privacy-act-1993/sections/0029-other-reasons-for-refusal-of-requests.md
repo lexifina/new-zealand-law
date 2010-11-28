@@ -1,16 +1,16 @@
 # Section 29: Other reasons for refusal of requests
 
-- **(1)** An agency may refuse to disclose any information requested pursuant to principle 6 if
+- **(1)** An agency may refuse to disclose any information requested pursuant to principle 6 if—
 
   - **(a)** the disclosure of the information would involve the unwarranted disclosure of the affairs of another individual or of a deceased individual; or
 
-  - **(b)** the disclosure of the information or of information identifying the person who supplied it, being evaluative material, would breach an express or implied promise
+  - **(b)** the disclosure of the information or of information identifying the person who supplied it, being evaluative material, would breach an express or implied promise—
 
     - **(i)** which was made to the person who supplied the information; and
 
     - **(ii)** which was to the effect that the information or the identity of the person who supplied it or both would be held in confidence; or
 
-  - **(c)** after consultation undertaken (where practicable) by or on behalf of the agency with an individual's medical practitioner, the agency is satisfied that
+  - **(c)** after consultation undertaken (where practicable) by or on behalf of the agency with an individual's medical practitioner, the agency is satisfied that—
 
     - **(i)** the information relates to that individual; and
 
@@ -22,7 +22,7 @@
 
   - **(f)** the disclosure of the information would breach legal professional privilege; or
 
-  - **(g)** in the case of a request made to Radio New Zealand Limited or Television New Zealand Limited, the disclosure of the information would be likely to reveal the source of information of a bona fide news media journalist and either
+  - **(g)** in the case of a request made to Radio New Zealand Limited or Television New Zealand Limited, the disclosure of the information would be likely to reveal the source of information of a bona fide news media journalist and either—
 
     - **(i)** the information is subject to an obligation of confidence; or
 
@@ -32,7 +32,7 @@
 
   - **(i)** the disclosure of the information would constitute contempt of Court or of the House of Representatives; or
 
-  - **(ia)** the request is made by a defendant or a defendant's agent and is
+  - **(ia)** the request is made by a defendant or a defendant's agent and is—
 
     - **(i)** for information that could be sought by the defendant under the Criminal Disclosure Act 2008; or
 
@@ -40,21 +40,21 @@
 
   - **(j)** the request is frivolous or vexatious, or the information requested is trivial.
 
-- **(2)** An agency may refuse a request made pursuant to principle 6 if
+- **(2)** An agency may refuse a request made pursuant to principle 6 if—
 
   - **(a)** the information requested is not readily retrievable; or
 
   - **(b)** the information requested does not exist or cannot be found; or
 
-  - **(c)** the information requested is not held by the agency and the person dealing with the request has no grounds for believing that the information is either
+  - **(c)** the information requested is not held by the agency and the person dealing with the request has no grounds for believing that the information is either—
 
     - **(i)** held by another agency; or
 
     - **(ii)** connected more closely with the functions or activities of another agency.
 
-- **(3)** For the purposes of subsection (1)(b) of this section, the term **evaluative material** means evaluative or opinion material compiled solely
+- **(3)** For the purposes of subsection (1)(b) of this section, the term **evaluative material** means evaluative or opinion material compiled solely—
 
-  - **(a)** for the purpose of determining the suitability, eligibility, or qualifications of the individual to whom the material relates
+  - **(a)** for the purpose of determining the suitability, eligibility, or qualifications of the individual to whom the material relates—
 
     - **(i)** for employment or for appointment to office; or
 
