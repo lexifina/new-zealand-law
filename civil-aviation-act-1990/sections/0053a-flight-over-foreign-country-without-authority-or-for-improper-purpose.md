@@ -4,7 +4,7 @@
 
   - **(a)** any aircraft that is registered or required to be registered in New Zealand under this Act:
 
-  - **(b)** any other aircraft operated by a person who is a permanent resident of New Zealand or whose principal place of business is in New Zealand.
+  - **(b)** any other aircraft operated by a person who is a normally resident in New Zealand or whose principal place of business is in New Zealand.
 
 - **(2)** Every person commits an offence who, being the operator or pilot-in-command of an aircraft to which this section applies that is being flown over a foreign country or territory, knowingly allows that aircraft to be used for a purpose that is prejudicial to the security of, public order or public health of, or the safety of air navigation in relation to, that country or territory.
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 53A: inserted, on 13 August 1996, by section 21 of the Civil Aviation Amendment Act 1996 (1996 No 91)
+- Section 53A(1)(b): amended, on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
