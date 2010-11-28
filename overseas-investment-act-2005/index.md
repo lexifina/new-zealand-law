@@ -43,7 +43,7 @@
 - [Section 16: Criteria for consent for overseas investments in sensitive land](sections/0016-criteria-for-consent-for-overseas-investments-in-sensitive-land.md)
 - [Section 17: Factors for assessing benefit of overseas investments in sensitive land](sections/0017-factors-for-assessing-benefit-of-overseas-investments-in-sensitive-lan.md)
 - [Section 18: Criteria for overseas investments in significant business assets](sections/0018-criteria-for-overseas-investments-in-significant-business-assets.md)
-- [Section 19: Applying good character and Immigration Act 1987 criteria](sections/0019-applying-good-character-and-immigration-act-1987-criteria.md)
+- [Section 19: Applying good character and Immigration Act 2009 criteria](sections/0019-applying-good-character-and-immigration-act-2009-criteria.md)
 - [Section 20: Exemptions from farm land offer criterion](sections/0020-exemptions-from-farm-land-offer-criterion.md)
 
 #### Subpart 2: Procedure for making an application for consent and for granting consent

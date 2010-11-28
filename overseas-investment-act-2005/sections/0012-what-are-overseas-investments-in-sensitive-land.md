@@ -1,6 +1,6 @@
 # Section 12: What are overseas investments in sensitive land
 
-An *overseas investment in sensitive land* is the acquisition by an overseas person, or an associate of an overseas person, of—
+An **overseas investment in sensitive land** is the acquisition by an overseas person, or an associate of an overseas person, of—
 
 - **(a)** an interest in land if—
 

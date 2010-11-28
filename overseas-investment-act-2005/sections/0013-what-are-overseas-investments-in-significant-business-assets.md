@@ -1,6 +1,6 @@
 # Section 13: What are overseas investments in significant business assets
 
-- **(1)** An *overseas investment in significant business assets* is—
+- **(1)** An **overseas investment in significant business assets** is—
 
   - **(a)** the acquisition by an overseas person, or an associate of an overseas person, of rights or interests in securities of a person (**A**) if—
 

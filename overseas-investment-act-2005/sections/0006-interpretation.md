@@ -224,7 +224,7 @@
 
 - **(2)** In this Act, a person is **ordinarily resident in New Zealand** if the person—
 
-  - **(a)** holds a residence permit granted under the Immigration Act 1987 (or is exempt under that Act from holding that permit); and
+  - **(a)** holds a residence class visa granted under the Immigration Act 2009; and
 
   - **(b)** is in one of the following categories:
 
@@ -242,7 +242,7 @@
 
   - **(c)** the right to exercise or control the exercise of 25% or more of the voting power at a meeting of B.
 
-- **(5)** In this Act, a body corporate (*B*) is a **25% or more subsidiary** of another body corporate (*A*) if—
+- **(5)** In this Act, a body corporate (**B**) is a **25% or more subsidiary** of another body corporate (**A**) if—
 
   - **(a)** B is a subsidiary of A under sections 5 to 7 of the Companies Act 1993; or
 
@@ -251,3 +251,7 @@
   - **(c)** A is in a position to exercise, or control the exercise of, 25% or more of the voting power at a meeting of B.
 
 - **(6)** Section 7 of the Companies Act 1993 applies for the purposes of determining under this Act whether a person controls the composition of the governing body of another person as if references in that section to a company, a board, and directors were to a person, a governing body, and members of the governing body, respectively.
+
+## History
+
+- Section 6(2)(a): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

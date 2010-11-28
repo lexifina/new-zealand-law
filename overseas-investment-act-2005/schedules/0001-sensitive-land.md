@@ -6,7 +6,7 @@
 
 *What land is sensitive*
 
-Land is *sensitive* under this Act if—
+Land is **sensitive** under this Act if—
 
 - **(a)** the land is or includes land of a type listed in table 1 and the area of that type of land exceeds the corresponding area threshold (either alone or together with any associated land of that type), if any; or
 
@@ -28,7 +28,7 @@ Land is *sensitive* under this Act if—
 
 ### Table 2
 
-| *Land A is sensitive if it adjoins land of this type* |  | *... and land A exceeds this area threshold (if any)* |
+| *Land A is sensitive if it adjoins land of this type* |  | *… and land A exceeds this area threshold (if any)* |
 | --- | --- | --- |
 | foreshore |  | 0.2 hectares |
 | bed of a lake |  | 0.4 hectares |
