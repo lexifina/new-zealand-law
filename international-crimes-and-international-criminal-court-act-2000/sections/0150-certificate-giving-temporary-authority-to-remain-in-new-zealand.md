@@ -10,6 +10,11 @@
 
 - **(2)** The certificate is, while it remains in force, sufficient authority for the person named in the certificate to remain in New Zealand.
 
-- **(3)** If the Minister issues a certificate, the Minister may refer the person’s case to the Minister of Immigration for consideration under section 35A of the Immigration Act 1987 and, in that case, that section applies for the purposes of this section as if the person were a person required to hold a permit under the Immigration Act 1987 to be in New Zealand.
+- **(3)** If the Minister issues a certificate, the Minister may refer the person’s case to the Minister of Immigration for consideration under section 61 of the Immigration Act 2009, and, in that case, that section applies for the purposes of this section as if the person were a person required to hold a visa under that Act to be in New Zealand.
 
-- **(4)** Except as provided in subsection (3), nothing in the Immigration Act 1987 applies to the person named in the certificate while the certificate is in force.
+- **(4)** Except as provided in subsection (3), nothing in the Immigration Act 2009 applies to the person named in the certificate while the certificate is in force.
+
+## History
+
+- Section 150(3): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 150(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

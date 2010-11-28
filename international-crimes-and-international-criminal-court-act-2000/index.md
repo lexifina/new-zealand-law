@@ -296,7 +296,7 @@
 - [Section 152: Further provisions relating to certificate](sections/0152-further-provisions-relating-to-certificate.md)
 - [Section 153: Removal order](sections/0153-removal-order.md)
 - [Section 154: Delay in removal](sections/0154-delay-in-removal.md)
-- [Section 155: Immigration permit not required](sections/0155-immigration-permit-not-required.md)
+- [Section 155: Immigration visa not required](sections/0155-immigration-visa-not-required.md)
 - [Section 156: New Zealand citizens](sections/0156-new-zealand-citizens.md)
 
 ### Part 8: Protection of national security or third party information
