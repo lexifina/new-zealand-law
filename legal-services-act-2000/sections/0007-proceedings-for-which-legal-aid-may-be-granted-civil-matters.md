@@ -34,13 +34,15 @@
 
   - **(i)** proceedings before a body established under section 63(1)(a)(i) of the Housing Restructuring and Tenancy Matters Act 1992 to hear appeals under section 62 of that Act:
 
-  - **(j)** proceedings before the Refugee Status Appeals Authority (whether as established by the Government of New Zealand or as continued under section 129N of the Immigration Act 1987) in respect of any claim for refugee status made before 1 April 1999 (being the date on which the Immigration Amendment Act 1999 received the Royal assent), or any other matter relating to refugee status that arose before that date:
+  - **(j)** proceedings before the Immigration and Protection Tribunal, as established by the Immigration Act 2009, in respect of appeals against decisions to decline to grant recognition as a refugee or a protected person, or decisions to cease to recognise a person as a refugee or a protected person, as provided in sections 194(1) and 195 of that Act, or against liability for deportation arising under section 162 of that Act:
 
-  - **(k)** the processing, under Part 6A of the Immigration Act 1987, of any claim for refugee status first made on or after 1 April 1999 (including proceedings on any appeal in relation to such a claim), and the processing of any other matter arising under section 129L or section 129R of the Immigration Act 1987 that first arose on or after that date (including proceedings on any appeal in relation to such a matter):
+  - **(k)** the processing, under Part 5 of the Immigration Act 2009, of any claim for recognition as a refugee or a protected person:
 
-  - **(l)** any judicial review proceedings (as defined in section 2 of the Immigration Act 1987) in respect of proceedings or matters to which paragraph (j) or paragraph (k) applies:
+  - **(l)** any proceedings before the District Court or High Court following an application made under section 316 or 324 of the Immigration Act 2009:
 
-  - **(m)** any application under section 114I of the Immigration Act 1987 for a review by the Inspector-General of Intelligence and Security of a decision of the Director of Security to make a security risk certificate:
+  - **(m)** any appeal or review proceedings (as defined in section 4 of the Immigration Act 2009) in respect of proceedings or matters to which paragraph (j) or (k) applies:
+
+  - **(ma)** any proceedings or application under or in relation to the Immigration Act 1987 for which legal aid could have been granted under any of paragraphs (j), (k), (l), and (m) of this subsection as in force before their repeal by the Immigration Act 2009:
 
   - **(n)** all applications, submissions, and appeals under the Resource Management Act 1991 or to the Environment Court under any other Act:
 
@@ -76,9 +78,9 @@
 
   - **(e)** proceedings under section 37 of the Family Proceedings Act 1980 (which relates to dissolutions of marriage), or appeals in proceedings under that section:
 
-  - **(f)** any appeal to the Residence Review Board under section 18C of the Immigration Act 1987:
+  - **(f)** any appeal to the Immigration and Protection Tribunal against a decision concerning a residence class visa under section 187 of the Immigration Act 2009 (or any appeal to the Residence Appeal Authority under section 18C of the Immigration Act 1987):
 
-  - **(g)** any appeal to the Removal Review Authority under Part 2 of the Immigration Act 1987:
+  - **(g)** any appeal to the Immigration and Protection Tribunal on humanitarian grounds against liability for deportation by a person liable for deportation under section 154 of the Immigration Act 2009 (or any appeal to the Removal Review Authority under Part 2 of the Immigration Act 1987):
 
   - **(h)** proceedings before a Commission of Inquiry under the Commissions of Inquiry Act 1908 (other than a Commission of Inquiry established or appointed by or under another enactment but deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908).
 
@@ -86,11 +88,17 @@
 
 - Section 7(1)(b): amended, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
 - Section 7(1)(i): amended, on 1 July 2006, by section 5(2)(e) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 7(1)(j): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 7(1)(k): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 7(1)(l): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 7(1)(m): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 7(1)(ma): inserted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 7(1)(p): added, on 27 November 2002, by section 64(2) of the Weathertight Homes Resolution Services Act 2002 (2002 No 47).
 - Section 7(1)(p): amended, on 1 April 2007, by section 127(4)(b) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
 - Section 7(1)(p): amended, on 1 April 2007, by section 127(4)(c) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
 - Section 7(1)(q): added, on 4 June 2005, by section 67 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
 - Section 7(1A): inserted, on 17 February 2010, by section 5 of the Legal Services Amendment Act 2009 (2009 No 69).
 - Section 7(4)(c): amended, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).
-- Section 7(4)(f): amended, on 20 September 2007, by section 4 of the Legal Services Amendment Act 2007 (2007 No 68).
+- Section 7(4)(f): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 7(4)(g): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 7(4)(h): added, on 1 March 2007, by section 5(2) of the Legal Services Amendment Act 2006 (2006 No 5).

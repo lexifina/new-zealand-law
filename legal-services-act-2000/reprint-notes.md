@@ -17,9 +17,10 @@
 ### 1: General
 
 This is a reprint of the Legal Services Act 2000.
-The reprint incorporates all the amendments to the Act as at 17 February 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 29 November 2010, as specified in the list of amendments at the end of these notes.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
+For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 
 ### 2: Status of reprints
 
@@ -80,6 +81,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
 Legal Services Amendment Act 2009
+
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 209, 210
 

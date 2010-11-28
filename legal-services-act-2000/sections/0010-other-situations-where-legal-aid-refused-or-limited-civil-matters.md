@@ -1,22 +1,30 @@
 # Section 10: Other situations where legal aid refused or limited: civil matters
 
-- **(1)** Subject to subsection (2), the Agency may not grant legal aid in respect of proceedings involving a decision or matter under the Immigration Act 1987 to a person who—
+- **(1)** Subject to subsection (2), the Agency may not grant legal aid in respect of—
 
-  - **(a)** is unlawfully in New Zealand in terms of the Immigration Act 1987; or
+  - **(a)** proceedings involving a decision under the Immigration Act 2009 in relation to a person who—
 
-  - **(b)** is lawfully in New Zealand only by virtue of being the holder of a temporary permit or a limited purpose permit; or
+    - **(i)** is unlawfully in New Zealand in terms of that Act; or
 
-  - **(c)** is not in New Zealand and—
+    - **(ii)** is lawfully in New Zealand only by being the holder of a temporary entry class visa granted under that Act; or
 
-    - **(i)** is not a New Zealand citizen; or
+    - **(iii)** is not in New Zealand and—
 
-    - **(ii)** does not hold a current returning resident's visa under section 14C of the Immigration Act 1987.
+      - **(A)** is not a New Zealand citizen; or
+
+      - **(B)** does not hold a residence class visa granted under that Act:
+
+  - **(b)** proceedings involving a decision or matter under the Immigration Act 1987 in relation to a person who—
+
+    - **(i)** was unlawfully in New Zealand in terms of that Act; or
+
+    - **(ii)** not having been granted legal aid for the purpose of any particular proceedings in New Zealand before the person arrived in New Zealand, was lawfully in New Zealand only by virtue of being the holder of a temporary permit or a limited purposes permit.
 
 - **(2)** Subsection (1) does not apply in respect of—
 
-  - **(a)** proceedings referred to in that subsection for which a person was granted legal aid before 1 October 1999; or
+  - **(a)** proceedings referred to in subsection (1)(b) for which a person was granted legal aid before the date fixed under section 2(1) of the Immigration Act 2009 for the coming into force of that Act; or
 
-  - **(b)** proceedings specified in section 7(1)(j) to (m).
+  - **(b)** proceedings specified in section 7(1)(j) to (ma) of this Act.
 
 - **(3)** The Agency must refuse to grant legal aid to an applicant who applies for legal aid in connection with a civil proceeding in which he or she is concerned in a representative, fiduciary, or official capacity, unless it appears to the Agency that,—
 
@@ -36,7 +44,5 @@
 
 ## History
 
-- Section 10(1)(b): substituted, on 1 March 2007, by section 7 of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 10(1)(b): amended, on 20 September 2007, by section 5 of the Legal Services Amendment Act 2007 (2007 No 68).
-- Section 10(1)(c): added, on 1 March 2007, by section 7 of the Legal Services Amendment Act 2006 (2006 No 5).
-- Section 10(2): substituted, on 22 October 2003, by section 3 of the Legal Services Amendment Act 2003 (2003 No 81).
+- Section 10(1): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 10(2): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
