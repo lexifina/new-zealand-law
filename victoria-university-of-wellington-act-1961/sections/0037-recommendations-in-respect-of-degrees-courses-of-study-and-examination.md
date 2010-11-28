@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 37 was repealed by section 57(3) of the Massey University Act 1963.
+- Section 37: repealed, on 1 January 1964, by section 57(3) of the Massey University Act 1963 (1963 No 7).

@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 22 to 55 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+- Section 54: repealed, on 30 April 1985, by section 4(12) of the Reserves and Other Lands Disposal Act 1985 (1985 No 70).

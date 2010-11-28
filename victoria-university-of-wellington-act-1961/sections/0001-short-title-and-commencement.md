@@ -2,4 +2,4 @@
 
 - **(1)** This Act may be cited as the Victoria University of Wellington Act 1961.
 
-- **(2)** This Act shall come into force on the 1st day of January 1962.
+- **(2)** This Act shall come into force on 1 January 1962.

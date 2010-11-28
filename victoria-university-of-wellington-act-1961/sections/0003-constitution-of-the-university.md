@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60) by omitting the words in the Wellington University District.
-- Subsection (2) was amended, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60) by substituting the word University for the words Wellington University District.
+- Section 3(1): amended, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 3(2): amended, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
