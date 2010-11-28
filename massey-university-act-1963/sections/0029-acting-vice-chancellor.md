@@ -4,5 +4,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 2 September 1966, pursuant to section 2(9) Massey University Amendment Act 1966 (1966 No 10) by substituting the words Massey University for the words the Massey University of Manawatu.
-- Sections 22 to 54 were repealed, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60).
+- Section 29: repealed, on 19 December 1989, by section 30(1) of the State Sector Amendment (No 2) Act 1989 (1989 No 136).

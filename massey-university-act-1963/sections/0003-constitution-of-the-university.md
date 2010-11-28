@@ -12,4 +12,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 1991, by section 50(4) Education Amendment Act 1990 (1990 No 60) by omitting the words in the Provincial District of Wellington.
+- Section 3(1): amended, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 3(1): amended, on 2 September 1966, by section 2(3) of the Massey University Amendment Act 1966 (1966 No 10).
+- Section 3(5): amended, on 2 September 1966, by section 2(3) of the Massey University Amendment Act 1966 (1966 No 10).

@@ -2,4 +2,4 @@
 
 An Act to constitute Massey University
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+> Title: amended, on 2 September 1966, by section 2(3) of the Massey University Amendment Act 1966 (1966 No 10).
