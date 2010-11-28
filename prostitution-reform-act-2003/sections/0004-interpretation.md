@@ -38,4 +38,4 @@
 
   **territorial authority** has the same meaning as in section 5(1) of the Local Government Act 2002.
 
-- **(2)** In this Act, a reference to *providing* or *receiving* commercial sexual services means to provide or receive those services personally (rather than arranging another person to provide the services or arranging for the services to be received by another person).
+- **(2)** In this Act, a reference to **providing** or **receiving** commercial sexual services means to provide or receive those services personally (rather than arranging another person to provide the services or arranging for the services to be received by another person).

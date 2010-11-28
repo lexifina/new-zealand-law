@@ -52,7 +52,7 @@
 
 *Application of Immigration Act 1987*
 
-- [Section 19: Application of Immigration Act 1987](sections/0019-application-of-immigration-act-1987.md)
+- [Section 19: Application of Immigration Act 2009](sections/0019-application-of-immigration-act-2009.md)
 
 *Prohibitions on use in prostitution of persons under 18 years*
 
@@ -112,4 +112,4 @@
 
 ### Schedules
 
-- [Schedule: Consequential amendments to enactments](schedules/schedule-consequential-amendments-to-enactments.md)
+- [Schedule : Consequential amendments to enactments](schedules/9999-consequential-amendments-to-enactments.md)

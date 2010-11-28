@@ -1,4 +1,4 @@
-# Schedule: Consequential amendments to enactments
+# Schedule : Consequential amendments to enactments
 
 *Made under s 50*
 

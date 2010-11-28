@@ -14,4 +14,4 @@
 
   - **(b)** in any other case, a fine not exceeding $10,000.
 
-- **(3)** In this section, *advertisement* means any words, or any pictorial or other representation, used to notify the availability of, or promote the sale of, commercial sexual services, either generally or specifically.
+- **(3)** In this section, **advertisement** means any words, or any pictorial or other representation, used to notify the availability of, or promote the sale of, commercial sexual services, either generally or specifically.

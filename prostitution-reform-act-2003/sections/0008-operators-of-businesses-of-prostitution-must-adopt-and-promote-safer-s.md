@@ -16,4 +16,4 @@
 
 - **(3)** The obligations in this section apply only in relation to commercial sexual services provided for the business and to sex workers and clients in connection with those services.
 
-- **(4)** In this section, *health information* means information on safer sex practices and on services for the prevention and treatment of sexually transmissible infections.
+- **(4)** In this section, **health information** means information on safer sex practices and on services for the prevention and treatment of sexually transmissible infections.
