@@ -24,6 +24,8 @@
 
 #### Subpart 1: No holding out or being in business of providing financial service unless registered
 
+> Subpart 1: brought into force, on 1 December 2010 (in respect of financial services other than financial adviser services), by clause 3 of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+
 - [Section 11: No being in business of providing financial service unless registered](sections/0011-no-being-in-business-of-providing-financial-service-unless-registered.md)
 - [Section 12: No holding out that in business of providing financial service unless registered](sections/0012-no-holding-out-that-in-business-of-providing-financial-service-unless.md)
 

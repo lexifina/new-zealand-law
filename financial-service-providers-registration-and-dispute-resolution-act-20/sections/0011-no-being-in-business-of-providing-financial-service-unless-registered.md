@@ -10,4 +10,5 @@
 
 ## History
 
+- Section 11: brought into force, on 1 December 2010 (in respect of financial services other than financial adviser services), by clause 3 of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 11(1): amended, on 1 July 2010, by section 11 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
