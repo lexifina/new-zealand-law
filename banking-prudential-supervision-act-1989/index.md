@@ -460,6 +460,8 @@
 
 > Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
+> Heading: inserted, on 1 December 2010, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+
 > Heading: inserted, on 1 September 2009, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
 
 > Heading: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
@@ -499,6 +501,10 @@
 - [Section 157I: Deposit taker must have current credit rating](sections/0157i-deposit-taker-must-have-current-credit-rating.md)
 - [Section 157J: Bank may approve rating agencies](sections/0157j-bank-may-approve-rating-agencies.md)
 - [Section 157K: Regulations relating to credit ratings](sections/0157k-regulations-relating-to-credit-ratings.md)
+
+*Governance requirements*
+
+- [Section 157L: Governance requirements](sections/0157l-governance-requirements.md)
 
 *Risk management*
 
