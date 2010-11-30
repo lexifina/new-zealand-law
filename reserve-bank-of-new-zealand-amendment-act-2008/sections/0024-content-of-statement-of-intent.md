@@ -8,8 +8,6 @@
 
   - **(da)** if a direction has been given under section 68B, how the Bank has had regard to the direction:
 
-  .
-
 - **(2)** Section 162B(1) is amended by adding the following paragraphs:
 
   - **(g)** a statement of the principles in accordance with which the Bank must determine the amount it recommends to the Minister as appropriately payable by the Bank to the Crown as an annual dividend:

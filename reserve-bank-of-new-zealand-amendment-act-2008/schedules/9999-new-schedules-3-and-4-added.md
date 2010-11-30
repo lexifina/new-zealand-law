@@ -1,6 +1,6 @@
 # Schedule : New Schedules 3 and 4 added
 
-*Made under s 21*
+*Made under s 30*
 
 ### 3: General provisions relating to material incorporated by reference
 
@@ -164,7 +164,7 @@ Clauses 3 to 13 apply to every search warrant applied for and issued under Part 
 
   - **(d)** the period during which the warrant may be executed, being a period not exceeding 14 days from the date of issue:
 
-  - **(e)** any conditions specified by the Judge under subclause (2)(b):
+  - **(e)** any conditions specified by the Judge under subclause (2)﻿(b):
 
   - **(f)** if the warrant may be executed on more than 1 occasion, the number of times, or the period of time over which, the warrant may be executed.
 
@@ -222,7 +222,7 @@ A search warrant is executed when the person executing the warrant—
 
   - **(b)** exclude any person from the place searched, or from any area within the place or thing, if the person executing the warrant has reasonable grounds to believe that the person to be excluded will obstruct or hinder the execution of the warrant.
 
-- **(4)** The powers conferred by this clause are subject to any conditions imposed under clause 5(2)(b).
+- **(4)** The powers conferred by this clause are subject to any conditions imposed under clause 5(2)﻿(b).
 
 - **(5)** Section 198B of the Summary Proceedings Act 1957 applies in respect of every search warrant as if for each reference to a constable there were substituted a reference to a person authorised to execute the search warrant.
 
@@ -252,7 +252,7 @@ A search warrant is executed when the person executing the warrant—
 
   - **(b)** provide such other supervision of any assistant as is reasonable in the circumstances.
 
-- **(4)** The powers conferred by this clause are subject to any conditions imposed under clause 5(2)(b).
+- **(4)** The powers conferred by this clause are subject to any conditions imposed under clause 5(2)﻿(b).
 
 ## 11: Person executing warrant to produce evidence of authority
 
@@ -276,7 +276,7 @@ A search warrant is executed when the person executing the warrant—
 
     - **(ii)** evidence of his or her identity.
 
-- **(2)** The person executing the search warrant is not required to comply with subclause (1)(a) and (b) if he or she believes on reasonable grounds that no person is lawfully present in or on the place to be searched.
+- **(2)** The person executing the search warrant is not required to comply with subclause (1)﻿(a) and (b) if he or she believes on reasonable grounds that no person is lawfully present in or on the place to be searched.
 
 - **(3)** The person executing the search warrant may use reasonable force in order to effect entry into or onto the place if—
 
@@ -296,7 +296,7 @@ A search warrant is executed when the person executing the warrant—
 
   - **(e)** if anything was seized, the fact that seizure occurred and that an inventory of the things seized will be provided to the occupier not later than 7 days after the seizure.
 
-- **(5)** If the occupier is not present at any time during the execution of the warrant, or if it is not reasonably practicable to comply with subclause (1)(c), the person executing the warrant must on completion of execution leave a copy of the warrant and the notice required by subclause (4) in a prominent position on the place, except where this is not reasonably practicable.
+- **(5)** If the occupier is not present at any time during the execution of the warrant, or if it is not reasonably practicable to comply with subclause (1)﻿(c), the person executing the warrant must on completion of execution leave a copy of the warrant and the notice required by subclause (4) in a prominent position on the place, except where this is not reasonably practicable.
 
 - **(6)** This clause is subject to clause 13.
 

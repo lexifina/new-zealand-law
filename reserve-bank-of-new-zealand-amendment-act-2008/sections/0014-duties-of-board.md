@@ -10,6 +10,4 @@
 
     - **(iii)** its other functions under this Act or any other enactment:
 
-  .
-
-- **(2)** Section 53(3)(f)(iii) is amended by inserting or a deposit taker as defined in section 157C after a registered bank.
+- **(2)** Section 53(3)﻿(f)﻿(iii) is amended by inserting or a deposit taker as defined in section 157C after a registered bank.

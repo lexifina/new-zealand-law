@@ -23,5 +23,3 @@ The following section is inserted after section 68A:
 - **(5)** The Minister may not give a direction that requires the performance or non-performance of a particular act by the Bank, or any employee or office holder of the Bank, or the bringing about of a particular result, in respect of a particular person.
 
 - **(6)** A direction may be amended, revoked, or replaced in the same way as it may be given.
-
-.

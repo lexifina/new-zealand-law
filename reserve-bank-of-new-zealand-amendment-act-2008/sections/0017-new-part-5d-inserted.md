@@ -102,7 +102,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
   **subsidiary** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993
 
-  **trust deed**, in relation to a deposit taker, means a trust deed required by section 33(2)(a) of the Securities Act 1978 in respect of any debt security offered to the public by the deposit taker
+  **trust deed**, in relation to a deposit taker, means a trust deed required by section 33(2)﻿(a) of the Securities Act 1978 in respect of any debt security offered to the public by the deposit taker
 
   **trustee**, in relation to a deposit taker, means a person appointed as trustee in accordance with the Securities Act 1978 in respect of any debt security offered to the public by the deposit taker.
 
@@ -144,7 +144,7 @@ The powers conferred on the Governor-General, the Minister, and the Bank by this
 
 - **(2)** For the purposes of this Part, a reference to an offer of debt securities to the public has the same meaning as an offer of securities to the public as set out in section 3 of the Securities Act 1978.
 
-- **(3)** If a person has, before this section comes into force, offered debt securities to the public in New Zealand and any of those securities remain unpaid, the person must be treated as satisfying the requirement in subsection (1)(a)(i).
+- **(3)** If a person has, before this section comes into force, offered debt securities to the public in New Zealand and any of those securities remain unpaid, the person must be treated as satisfying the requirement in subsection (1)﻿(a)﻿(i).
 
 - **(4)** A person remains a deposit taker until all debt securities offered to the public in New Zealand by the person are repaid.
 
@@ -356,7 +356,7 @@ The Governor-General may, by Order in Council, on the advice of the Minister giv
 
   - **(e)** be appropriate to the operations of the deposit taker, having regard to the factors relevant to the risks referred to in paragraph (b) (for example, the size of the deposit taker, its funding structure, the market sector in which it operates, its business strategy, and its relationship with its borrowing group).
 
-- **(3)** The Bank may issue, in the manner that the Governor thinks fit, guidelines for the purpose of interpreting the risk categories referred to in subsection (2)(b) that must be covered by the risk management programme.
+- **(3)** The Bank may issue, in the manner that the Governor thinks fit, guidelines for the purpose of interpreting the risk categories referred to in subsection (2)﻿(b) that must be covered by the risk management programme.
 
 ## 157N: Risk management programme must be provided to trustee and must be amended if required by trustee
 
@@ -458,7 +458,7 @@ A deposit taker must maintain any capital ratio that is required to be included 
 
   - **(d)** require every deposit taker and trustee to ensure that the trust deed includes a maximum limit on exposures to related parties that is fixed by agreement between the deposit taker and the trustee (*see* section 157ZD for provisions that apply if there is no agreement).
 
-- **(3)** If subsection (2)(d) applies, the regulations must specify the framework (for example, covering matters as to the identification and measurement of credit exposures) in accordance with which the deposit taker and the trustee must fix the maximum agreed limit.
+- **(3)** If subsection (2)﻿(d) applies, the regulations must specify the framework (for example, covering matters as to the identification and measurement of credit exposures) in accordance with which the deposit taker and the trustee must fix the maximum agreed limit.
 
 ## 157W: Regulations may incorporate by reference framework for calculation of maximum limit on exposures to related parties
 
@@ -618,11 +618,11 @@ Nothing in section 157ZI(2) or 157ZJ(2) requires a person to produce any informa
 
 ## 157ZL: Limitations on entering and searching place
 
-A person appointed under section 157ZJ(2)(b) must not enter and search any place, or inspect, remove, or take copies of any information, papers, documents, records, or things in the possession, or under the control, of any person unless that person is authorised by search warrant issued under section 157ZM.
+A person appointed under section 157ZJ(2)﻿(b) must not enter and search any place, or inspect, remove, or take copies of any information, papers, documents, records, or things in the possession, or under the control, of any person unless that person is authorised by search warrant issued under section 157ZM.
 
 ## 157ZM: Search warrant may be issued
 
-- **(1)** A Judge of the High Court or a District Court Judge may issue a search warrant in terms of clause 5 of Schedule 4 to a person appointed under section 157ZJ(2)(b) if the Judge is satisfied that there is reasonable cause to believe that a deposit taker has committed an offence under this Part.
+- **(1)** A Judge of the High Court or a District Court Judge may issue a search warrant in terms of clause 5 of Schedule 4 to a person appointed under section 157ZJ(2)﻿(b) if the Judge is satisfied that there is reasonable cause to believe that a deposit taker has committed an offence under this Part.
 
 - **(2)** The provisions of Schedule 4 apply to a search warrant issued under this section.
 
@@ -632,7 +632,7 @@ A person appointed under section 157ZJ(2)(b) must not enter and search any place
 
   - **(a)** a request to supply access to accounting and other records of the deposit taker or provide information relating to those records under section 157ZI(2); and
 
-  - **(b)** a notice under section 157ZJ(2)(a); and
+  - **(b)** a notice under section 157ZJ(2)﻿(a); and
 
   - **(c)** a search warrant issued under section 157ZM.
 
@@ -640,11 +640,11 @@ A person appointed under section 157ZJ(2)(b) must not enter and search any place
 
 - **(3)** The application by subsection (1) of section 54 of the Evidence Act 2006 (which relates to the privilege for communications with legal advisers) does not prevent, limit, or affect—
 
-  - **(a)** the issue of, or the obligation to comply with, a notice under section 157ZJ(2)(a) in respect of a document to which this subsection applies; or
+  - **(a)** the issue of, or the obligation to comply with, a notice under section 157ZJ(2)﻿(a) in respect of a document to which this subsection applies; or
 
   - **(b)** the issue or execution of a search warrant under section 157ZM in respect of a document to which this subsection applies; or
 
-  - **(c)** the admissibility, in a criminal proceeding under this Part, of any evidence that relates to the contents of a document obtained as a result of a notice under section 157ZJ(2)(a) or a search warrant issued under section 157ZM.
+  - **(c)** the admissibility, in a criminal proceeding under this Part, of any evidence that relates to the contents of a document obtained as a result of a notice under section 157ZJ(2)﻿(a) or a search warrant issued under section 157ZM.
 
 - **(4)** A person who has a privilege under this section has the right—
 
@@ -672,13 +672,13 @@ A person appointed under section 157ZJ(2)(b) must not enter and search any place
 
     - **(i)** the Bank, under or for the purposes of, or in connection with, the exercise of powers conferred by this Part:
 
-    - **(ii)** a person appointed by the Bank under section 157ZJ(2)(b):
+    - **(ii)** a person appointed by the Bank under section 157ZJ(2)﻿(b):
 
   - **(b)** information derived from, or based on, information referred to in paragraph (a):
 
   - **(c)** information relating to the exercise, or possible exercise, of the powers conferred by this Part.
 
-- **(2)** The Bank, and any person appointed by the Bank under section 157ZJ(2)(b), must not publish or disclose information to which this section applies except—
+- **(2)** The Bank, and any person appointed by the Bank under section 157ZJ(2)﻿(b), must not publish or disclose information to which this section applies except—
 
   - **(a)** with the consent of the person to whom the information relates; or
 
@@ -694,15 +694,15 @@ A person appointed under section 157ZJ(2)(b) must not enter and search any place
 
   - **(g)** to any person who the Bank is satisfied has a proper interest in receiving the information.
 
-- **(3)** Information to which this section applies must not be published or disclosed under subsection (2)(f) or (g) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of the information published or disclosed.
+- **(3)** Information to which this section applies must not be published or disclosed under subsection (2)﻿(f) or (g) unless the Bank is satisfied that satisfactory provision exists to protect the confidentiality of the information published or disclosed.
 
-- **(4)** A person to whom information to which this section applies is published or disclosed under subsection (2)(c) must not publish, disclose, or use the information except—
+- **(4)** A person to whom information to which this section applies is published or disclosed under subsection (2)﻿(c) must not publish, disclose, or use the information except—
 
   - **(a)** for the purposes of this Part or in connection with the exercise of powers conferred by this Part; or
 
   - **(b)** in accordance with any conditions that may be specified by the Bank.
 
-- **(5)** A person to whom information to which this section applies is disclosed under subsection (2)(e), (f), or (g) must not publish, disclose, or use the information unless the publication, disclosure, or use is—
+- **(5)** A person to whom information to which this section applies is disclosed under subsection (2)﻿(e), (f), or (g) must not publish, disclose, or use the information unless the publication, disclosure, or use is—
 
   - **(a)** authorised by the Bank; or
 
@@ -780,9 +780,9 @@ Every deposit taker commits an offence who—
 
   - **(b)** the deposit taker took reasonable precautions and exercised due diligence to avoid the contravention.
 
-- **(2)** For the purposes of subsection (1)(a), the term **another person** does not include a director, employee, or agent of the deposit taker.
+- **(2)** For the purposes of subsection (1)﻿(a), the term **another person** does not include a director, employee, or agent of the deposit taker.
 
-- **(3)** A deposit taker is not, without the leave of the court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)(a) unless the deposit taker has, not later than 7 working days before the date on which the hearing of the proceedings commences, served on the prosecution a notice in writing identifying the act, omission, or cause relied on by the deposit taker.
+- **(3)** A deposit taker is not, without the leave of the court, entitled as part of a defence provided by this section to rely on any of the matters specified in subsection (1)﻿(a) unless the deposit taker has, not later than 7 working days before the date on which the hearing of the proceedings commences, served on the prosecution a notice in writing identifying the act, omission, or cause relied on by the deposit taker.
 
 ## 157ZU: Power of court to discharge deposit taker
 
