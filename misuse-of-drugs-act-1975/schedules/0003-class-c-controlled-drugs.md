@@ -142,6 +142,8 @@ Preparations of pseudoephedrine, its salts, isomers, esters, and ethers (if any)
 
 **Glutethimide** (2-ethyl-2-phenylglutarimide)
 
+**Ketamine** (2-(2-chlorophenyl)-2-(methylamino)-cyclohexanone)
+
 **Nealbarbitone** (5-allyl-5-neopentylbarbituric acid)
 
 **Pentobarbital** (5-ethyl-5-(1-methylbutyl) barbituric acid)
@@ -157,6 +159,8 @@ Preparations of pseudoephedrine, its salts, isomers, esters, and ethers (if any)
 > Schedule 3 Part 4 clause 1 *Buprenorphine*: substituted, on 26 April 1984, by clause 2 of the Misuse of Drugs Order 1984 (SR 1984/101).
 
 > Schedule 3 Part 4 clause 1 *Butalbital*: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 3 Part 4 clause 1 *Ketamine*: inserted, on 1 December 2010, by clause 3 of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256)
 
 > Schedule 3 Part 4 clause 1 *Secbutabarbital*: inserted, on 2 September 1996, by section 8(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 

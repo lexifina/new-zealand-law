@@ -9,6 +9,7 @@
 | Morphine |  | 5 grams, whether or not contained in a substance, preparation, or mixture |
 | Cocaine |  | half a gram, whether or not contained in a substance, preparation, or mixture |
 | Heroin |  | half a gram, whether or not contained in a substance, preparation, or mixture |
+| Ketamine (2-(2-chlorophenyl)-2-(methylamino)-cyclohexanone) |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
 | Lysergide |  | two and a half milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | DOB (2-amino-1-(4-bromo-2,5-dimethoxyphenyl)propane) (also known as bromo-DMA) |  | 100 milligrams or 25 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | MDMA (2-methylamino-1-(3,4-methylenedioxyphenyl)propane) |  | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
@@ -28,6 +29,8 @@
 > Schedule 5 clause 1 Amphetamine: inserted, on 9  September 2005, by clause 4 of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
 
 > Schedule 5 clause 1 BZP: inserted, on 1 April 2008, by section 5 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
+
+> Schedule 5 clause 1 Ketamine: inserted, on 1 December 2010, by clause 3 of the Misuse of Drugs (Presumption of Supply—Ketamine) Order 2009 (SR 2009/256)
 
 > Schedule 5 clause 1 TFMPP: inserted, on 1 April 2008, by section 5 of the Misuse of Drugs (Classification of BZP) Amendment Act 2008 (2008 No 5).
 
