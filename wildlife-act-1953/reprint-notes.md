@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Wildlife Act 1953.
-The eprint incorporates all the amendments to the Act as at 8 July 2010.
+The eprint incorporates all the amendments to the Act as at 16 December 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 18 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -24,6 +24,8 @@ This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Wildlife (Basking Shark) Order 2010 (SR 2010/411): clause 3
 
 Wildlife Order 2010 (SR 2010/159): clause 3
 

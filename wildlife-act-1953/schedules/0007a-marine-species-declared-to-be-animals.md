@@ -28,6 +28,8 @@ Chondrichthyes (cartilaginous fishes)—
 
 Lamniformes (mackerel sharks)—
 
+Basking shark (*Cetorhinus maximus*)
+
 Deepwater nurse shark (*Odontaspis ferox*)
 
 White pointer shark (*Carcharodon carcharias*)
@@ -49,6 +51,8 @@ Perciformes (perch-like fishes)—
 Giant grouper (Queensland grouper) (*Epinephelus lanceolatus*)
 
 Spotted black grouper (*Epinephelus daemelii*)
+
+> Schedule 7A: amended, on 16 December 2010, by clause 3 of the Wildlife (Basking Shark) Order 2010 (SR 2010/411).
 
 > Schedule 7A: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
