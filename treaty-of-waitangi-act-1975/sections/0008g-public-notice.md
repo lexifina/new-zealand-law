@@ -1,6 +1,6 @@
 # Section 8G: Public notice
 
-- **(1)** Where an application is made under section 8D of this Act, the applicant shall, in addition to complying with the directions given under section 8F(4) of this Act, give, in accordance with the directions of the Tribunal, public notice of the application.
+- **(1)** Where an application is made under section 8D, the applicant shall, in addition to complying with the directions given under section 8F(4), give, in accordance with the directions of the Tribunal, public notice of the application.
 
 - **(2)** The public notice shall be published both—
 
@@ -12,7 +12,7 @@
 
   - **(a)** describe the land or interest in land and its location; and
 
-  - **(b)** state that an application has been made under section 8D of this Act in respect of the land or interest in land; and
+  - **(b)** state that an application has been made under section 8D in respect of the land or interest in land; and
 
   - **(c)** indicate that—
 
@@ -22,16 +22,16 @@
 
     as the case may be.
 
-  - **(d)** invite any Maori who considers that he or she, or any group of Maori of which he or she is a member, has grounds for a claim under section 6 of this Act in relation to the land or interest in land, to submit that claim to the Tribunal before a date specified in the notice (which date shall be not less than 90 days after the first or only publication of the notice in the *Gazette* ); and
+  - **(d)** invite any Maori who considers that he or she, or any group of Maori of which he or she is a member, has grounds for a claim under section 6 in relation to the land or interest in land, to submit that claim to the Tribunal before a date specified in the notice (which date shall be not less than 90 days after the first or only publication of the notice in the *Gazette* ); and
 
-  - **(e)** describe briefly any claims already submitted under section 6 of this Act in respect of the land or interest in land; and
+  - **(e)** describe briefly any claims already submitted under section 6 in respect of the land or interest in land; and
 
-  - **(f)** where no claim has been submitted under section 6 of this Act in respect of the land or interest in land, state that if no claim in relation to the land or interest in land is submitted to the Tribunal under section 6 of this Act before the date specified in the notice, the Tribunal may recommend that the land or interest in land be no longer liable to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989; and
+  - **(f)** where no claim has been submitted under section 6 in respect of the land or interest in land, state that if no claim in relation to the land or interest in land is submitted to the Tribunal under section 6 before the date specified in the notice, the Tribunal may recommend that the land or interest in land be no longer liable to resumption under section 27B of the State-Owned Enterprises Act 1986 or section 212 of the Education Act 1989; and
 
   - **(g)** contain such other information as the Tribunal directs.
 
 ## History
 
-- Sections 8A to 8I were inserted, as from 9 December 1987, by section 4 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
-- Subsection (3)(c) was substituted, as from 10 April 1992, by section 12(3) State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Subsection (3)(f) was amended, as from 23 July 1990, by section 50(1) Education Amendment Act 1990 (1990 No 60) by inserting the words or section 212 of the Education Act 1989. The amendment refers to s 8G(2)(f) apparently in error.
+- Section 8G: inserted (with effect on 9 December 1987), on 30 June 1988, by section 4 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 8G(3)(c): replaced, on 10 April 1992, by section 12(3) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 8G(3)(f): amended, on 23 July 1990, pursuant to section 50(1) of the Education Amendment Act 1990 (1990 No 60).

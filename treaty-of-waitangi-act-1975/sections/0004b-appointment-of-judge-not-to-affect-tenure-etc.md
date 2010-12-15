@@ -4,5 +4,4 @@ The appointment of a Judge as Chairperson, the deputy of the Chairperson, or as 
 
 ## History
 
-- Sections 4A and 4B were inserted, as from 1 January 1989, by section 3 Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-- Section 4B was substituted, as from 11 December 1998, by section 4 Treaty of Waitangi Amendment Act 1998 (1998 No 113).
+- Section 4B: replaced, on 11 December 1998, by section 4 of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).

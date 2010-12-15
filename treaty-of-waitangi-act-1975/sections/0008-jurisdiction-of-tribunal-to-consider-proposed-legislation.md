@@ -1,6 +1,6 @@
 # Section 8: Jurisdiction of Tribunal to consider proposed legislation
 
-- **(1)** The Tribunal shall examine any proposed legislation referred to it under subsection (2) of this section and shall report whether, in its opinion, the provisions of the proposed legislation or any of them are contrary to the principles of the Treaty.
+- **(1)** The Tribunal shall examine any proposed legislation referred to it under subsection (2) and shall report whether, in its opinion, the provisions of the proposed legislation or any of them are contrary to the principles of the Treaty.
 
 - **(2)** Proposed legislation may be referred to the Tribunal—
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (4) was amended, as from 1 January 1987, by section 27 Constitution Act 1986 (1986 No 114) by substituting the words the House of Representatives for the word Parliament.
+- Section 8(4): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).

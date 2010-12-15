@@ -1,10 +1,10 @@
 # Section 8HI: Service of decision
 
-The Tribunal shall cause a sealed copy of its decision and recommendations (if any) with regard to any application under section 8HE of this Act to be served on—
+The Tribunal shall cause a sealed copy of its decision and recommendations (if any) with regard to any application under section 8HE to be served on—
 
 - **(a)** the applicant; and
 
-- **(b)** the Minister within the meaning of section 2 of the Survey Act 1986; and
+- **(b)** the Minister within the meaning of section 4 of the Cadastral Survey Act 2002; and
 
 - **(c)** the Minister of Maori Affairs; and
 
@@ -14,6 +14,6 @@ The Tribunal shall cause a sealed copy of its decision and recommendations (if a
 
 ## History
 
-- Sections 8A to 8I were inserted, as from 9 December 1987, by section 4 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
-- Sections 8HA to 8HI and the preceding heading were inserted, as from 25 October 1989, by section 40 Crown Forest Assets Act 1989 (1989 No 99).
-- Paragraph (b) was amended, as from 1 July 1996, by section 5 Survey Amendment Act 1996 (1996 No 55) by substituting the words Minister within the meaning of section 2 of the Survey Act 1986 for the words Minister of Survey and Land Information.
+- Section 8HI: inserted, on 25 October 1989, by section 40 of the Crown Forest Assets Act 1989 (1989 No 99).
+- Section 8HI(b): amended, on 1 June 2002, pursuant to section 68(2) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 8HI(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 6AA was inserted, as from 13 December 2006, by section 6 Treaty of Waitangi Amendment Act 2006 (2006 No 77).
+- Section 6AA: inserted, on 13 December 2006, by section 6 of the Treaty of Waitangi Amendment Act 2006 (2006 No 77).

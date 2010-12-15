@@ -6,42 +6,42 @@
 
 Any member of the Tribunal whose term of office has expired or who has resigned from office shall, whether or not that member's successor has come into office, continue in office for the purpose of completing any proceedings heard by the Tribunal before the expiry of the member's term of office or the member's resignation.
 
-> Clauses 1 to 3 were substituted, as from 1 January 1989, by section 6(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+> Schedule 2 clause 1: replaced, on 1 January 1989, by section 6(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
 
 ## 2: Vacation of office
 
-- **(1)** Any member of the Tribunal appointed under section 4(2)(b) of this Act may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
+- **(1)** Any member of the Tribunal appointed under section 4(2)(b) may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
 
-- **(2)** A member of the Tribunal appointed under section 4(2)(b) of this Act shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
+- **(2)** A member of the Tribunal appointed under section 4(2)(b) shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
 
-- **(3)** Any member of the Tribunal appointed under section 4(2)(b) of this Act may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
+- **(3)** Any member of the Tribunal appointed under section 4(2)(b) may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
 - **(4)** The powers and functions of the Tribunal shall not be affected by any vacancy in its membership.
 
-> Clauses 1 to 3 were substituted, as from 1 January 1989, by section 6(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+> Schedule 2 clause 2: replaced, on 1 January 1989, by section 6(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
 
-> Schedule 2 clause 2(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+> Schedule 2 clause 2(2): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
 
-> Subclause (3) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
+> Schedule 2 clause 2(3): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 ## 3: Remuneration, allowances, and expenses of members of Tribunal
 
 - **(1)** There shall be paid to the members of the Tribunal such remuneration by way of fees, salary, wages, or allowances as may from time to time be fixed, whether generally or in respect of any particular member or members of the Tribunal, by the Remuneration Authority.
 
-- **(2)** Any decision under subclause (1) of this clause shall take effect on such date (whether the date thereof or any earlier or later date) as may be specified therein.
+- **(2)** Any decision under subclause (1) shall take effect on such date (whether the date thereof or any earlier or later date) as may be specified therein.
   If no such date is specified, the decision shall take effect on the date thereof.
 
 - **(3)** The Tribunal is hereby declared to be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951.
 
 - **(4)** There shall be paid to the members of the Tribunal travelling allowances and travelling expenses, in accordance with the Fees and Travelling Allowances Act 1951, and the provisions of that Act shall apply accordingly.
 
-> Clauses 1 to 3 were substituted, as from 1 January 1989, by section 6(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+> Schedule 2 clause 3: replaced, on 1 January 1989, by section 6(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
 
-> Subclause (1) was amended, as from 1 April 2003, by section 4(1) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words Remuneration Authority for the words Higher Salaries Commission.
+> Schedule 2 clause 3(1): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 
 ## 4: Deputy members
 
-> Clause 4 was repealed, as from 1 January 1989, by section 6(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+> Schedule 2 clause 4: repealed, on 1 January 1989, by section 6(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
 
 ## 5: Sittings of Tribunal
 
@@ -57,9 +57,9 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
   - **(b)** such other members of the Tribunal (being not less than 2 and not more than 6) as are appointed by the Chairperson.
 
-- **(2)** Only a member of the Tribunal who is a barrister or solicitor of the High Court of at least 7 years' standing, shall be qualified for appointment as presiding officer under subclause (1)(a)(iii) of this clause.
+- **(2)** Only a member of the Tribunal who is a barrister or solicitor of the High Court of at least 7 years' standing, shall be qualified for appointment as presiding officer under subclause (1)(a)(iii).
 
-- **(3)** Where a Judge of the Maori Land Court acts as presiding officer pursuant to subclause (1)(a)(ii) of this clause, that Judge shall, while he or she holds office as presiding officer, be deemed to be a member of the Tribunal.
+- **(3)** Where a Judge of the Maori Land Court acts as presiding officer pursuant to subclause (1)(a)(ii), that Judge shall, while he or she holds office as presiding officer, be deemed to be a member of the Tribunal.
 
 - **(4)** Sittings of the Tribunal shall be held at such times and places as the Tribunal or the presiding officer from time to time appoints.
 
@@ -82,11 +82,9 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 - **(10)** After consulting whoever, in his or her opinion, is appropriate, the Chairperson of the Tribunal may issue practice notes as to the practice and procedure of the Tribunal.
 
-> Clause 5 was amended by section 6(2) Treaty of Waitangi Amendment Act 1985 (1985 No 148
+> Schedule 2 clause 5: replaced, on 1 January 1989, by section 7(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
 
-> Clause 5 was substituted by section 7(1) Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-
-> Subclause (10) was inserted, as from 13 December 2006, by section 7 Treaty of Waitangi Amendment Act 2006 (2006 No 77).
+> Schedule 2 clause 5(10): inserted, on 13 December 2006, by section 7 of the Treaty of Waitangi Amendment Act 2006 (2006 No 77).
 
 ## 5AA: Chairperson may appoint replacement presiding officer
 
@@ -94,13 +92,13 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 - **(2)** Clause 5(2) and (3) applies to a replacement appointment under subclause (1).
 
-> Clauses 5AA to 5AE were inserted, as from 10 April 2003, by section 4 Treaty of Waitangi Amendment Act 2003 (2003 No 13).
+> Schedule 2 clause 5AA: inserted, on 10 April 2003, by section 4 of the Treaty of Waitangi Amendment Act 2003 (2003 No 13).
 
 ## 5AB: Chairperson may appoint replacement member
 
 For the purposes of an inquiry into a particular claim or other matter under section 5(1), the Chairperson may appoint another member of the Tribunal to replace a member or former member holding office under clause 5(1)(b).
 
-> Clauses 5AA to 5AE were inserted, as from 10 April 2003, by section 4 Treaty of Waitangi Amendment Act 2003 (2003 No 13).
+> Schedule 2 clause 5AB: inserted, on 10 April 2003, by section 4 of the Treaty of Waitangi Amendment Act 2003 (2003 No 13).
 
 ## 5AC: Conditions applying to replacement appointments
 
@@ -126,7 +124,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(4)** For the avoidance of doubt, the power conferred by clauses 5AA and 5AB may be exercised even if the relevant circumstance under subclause (2) arose before the commencement of the Treaty of Waitangi Amendment Act 2003.
 
-> Clauses 5AA to 5AE were inserted, as from 10 April 2003, by section 4 Treaty of Waitangi Amendment Act 2003 (2003 No 13).
+> Schedule 2 clause 5AC: inserted, on 10 April 2003, by section 4 of the Treaty of Waitangi Amendment Act 2003 (2003 No 13).
 
 ## 5AD: Chairperson may appoint acting presiding officer
 
@@ -140,7 +138,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(3)** In making an appointment under this clause, the Chairperson must fix and state the period for which the acting presiding officer is appointed.
 
-> Clauses 5AA to 5AE were inserted, as from 10 April 2003, by section 4 Treaty of Waitangi Amendment Act 2003 (2003 No 13).
+> Schedule 2 clause 5AD: inserted, on 10 April 2003, by section 4 of the Treaty of Waitangi Amendment Act 2003 (2003 No 13).
 
 ## 5AE: Conditions applying to appointment of acting presiding officer
 
@@ -148,21 +146,21 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(2)** A person appointed to be an acting presiding officer under clause 5AD has, while that person is the acting presiding officer, the powers of a presiding officer under this Act.
 
-> Clauses 5AA to 5AE were inserted, as from 10 April 2003, by section 4 Treaty of Waitangi Amendment Act 2003 (2003 No 13).
+> Schedule 2 clause 5AE: inserted, on 10 April 2003, by section 4 of the Treaty of Waitangi Amendment Act 2003 (2003 No 13).
 
 ## 5A: Power of Tribunal to commission research and receive report in evidence
 
-- **(1)** The Tribunal may commission, or authorise a claimant to commission at the expense of the Tribunal, any person (whether or not a member of its staff appointed under clause 9 of this Schedule)—
+- **(1)** The Tribunal may commission, or authorise a claimant to commission at the expense of the Tribunal, any person (whether or not a member of its staff appointed under clause 9)—
 
   - **(a)** to investigate—
 
-    - **(i)** any matter relating to a claim under section 6 of this Act; or
+    - **(i)** any matter relating to a claim under section 6; or
 
-    - **(ii)** any matter relating to an application under section 8D or section 8HE of this Act; or
+    - **(ii)** any matter relating to an application under section 8D or section 8HE; or
 
     - **(iii)** any other matter relating to the functions of the Tribunal; and
 
-  - **(b)** to prepare a report on any matter investigated under paragraph (a) of this subsection and to submit that report for consideration by the Tribunal.
+  - **(b)** to prepare a report on any matter investigated under paragraph (a) and to submit that report for consideration by the Tribunal.
 
 - **(2)** The Tribunal may receive any such report in evidence.
 
@@ -174,11 +172,9 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(4)** Any party to the proceedings may, with the leave of the Tribunal, cross-examine the person by whom the report was made.
 
-> Clause 5A, as inserted, as from 6 January 1986, by section 7 Treaty of Waitangi Amendment Act 1985 (1985 No 148).
+> Schedule 2 clause 5A: replaced (with effect on 9 December 1987), on 30 June 1988, by section 5 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
-> Clause 5A was substituted as from 9 December 1987 by section 5 Treaty of Waitangi (State Enterprises) Act 1987 (1988 No 105).
-
-> Clause 5A was amended, as from 25 October 1989, by section 41 Crown Forest Assets Act 1989 (1989 No 99) by inserting the words or section 8HE.
+> Schedule 2 clause 5A(1)(a)(ii): amended, on 25 October 1989, by section 41 of the Crown Forest Assets Act 1989 (1989 No 99).
 
 ## 6: Evidence in proceedings before Tribunal
 
@@ -186,7 +182,9 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(2)** Witnesses appearing before the Tribunal may give their evidence in the Maori language.
 
-- **(3)** Subject to subclause (1) of this clause, the Evidence Act 1908 shall apply to the Tribunal in the same manner as if the Tribunal were a Court within the meaning of that Act.
+- **(3)** Subject to subclause (1), the Evidence Act 2006 shall apply to the Tribunal in the same manner as if the Tribunal were a court within the meaning of that Act.
+
+> Schedule 2 clause 6(3): amended, on 1 August 2007, by section 216 of the Evidence Act 2006 (2006 No 69).
 
 ## 7: Right to appear
 
@@ -198,6 +196,8 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(2)** Any such leave may be given on such terms as the Tribunal thinks fit, and may at any time be withdrawn.
 
+> Schedule 2 clause 7(1)(a): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+
 ## 7A: Appointment of counsel
 
 - **(1)** The Tribunal may appoint counsel to assist it in respect of any proceedings or any part of any proceedings before the Tribunal.
@@ -206,9 +206,7 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
 - **(3)** Every counsel appointed under this clause shall be paid out of money appropriated by Parliament for the purpose such fee as may be agreed between the Tribunal and the counsel appointed.
 
-> In clause 7 the reference to the High Court was substituted for a reference to the Supreme Court pursuant to section 12 Judicature Amendment Act 1979 (1979 No 124).
-
-> Clause 7A was inserted by section 8 Treaty of Waitangi Amendment Act 1985 (1985 No 148).
+> Schedule 2 clause 7A: inserted, on 6 January 1986, by section 8 of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).
 
 ## 8: Tribunal to be a Commission of Inquiry
 
@@ -222,57 +220,59 @@ For the purposes of an inquiry into a particular claim or other matter under sec
 
   - **(c)** may do any other act preliminary or incidental to the hearing of any matter by the Tribunal.
 
-> Clause 8(2) was substituted, as from 1 January 1989, by section 8 Treaty of Waitangi Amendment Act 1988 (1988 No 233).
+> Schedule 2 clause 8(2): replaced, on 1 January 1989, by section 8 of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
 
 ## 9: Staff of Tribunal
 
 - **(1)** There may from time to time be appointed under the State Sector Act 1988 a Director of the Tribunal, a Registrar of the Tribunal, and such research officer or officers or other staff as may be necessary for the efficient operation of the Tribunal.
 
-- **(2)** Any person appointed to any position under subclause (1) of this clause may hold that position either separately or in conjunction with any other position in the Public Service.
+- **(2)** Any person appointed to any position under subclause (1) may hold that position either separately or in conjunction with any other position in the Public Service.
 
-> Clause 9 was substituted, as from 6 January 1986, by section 9 Treaty of Waitangi Amendment Act 1985 (1985 No 148).
+> Schedule 2 clause 9: replaced, on 6 January 1986, by section 9 of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).
 
-> Clause 9 was amended, as from 9 December 1987, by section 6 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105) by inserting the words a Director of the Tribunal,. The reference to the State Sector Act 1988 has been substituted for a reference to the State Services Act 1962 pursuant to section 90(a) State Sector Act 1988 (1988 No 20).
+> Schedule 2 clause 9(1): amended (with effect on 9 December 1987), on 30 June 1988, by section 6 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+
+> Schedule 2 clause 9(1): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
 
 ## 9A: Power of Tribunal to refer claim for mediation
 
-- **(1)** The Tribunal may from time to time refer to any member of the Tribunal or the Director of the Tribunal or any other person any claim submitted to the Tribunal under section 6 of this Act.
+- **(1)** The Tribunal may from time to time refer to any member of the Tribunal or the Director of the Tribunal or any other person any claim submitted to the Tribunal under section 6.
 
-- **(2)** Where a claim is referred to a member of the Tribunal under subsection (1) of this section, that member shall not sit as a member of the Tribunal for the purposes of the inquiry into that claim.
+- **(2)** Where a claim is referred to a member of the Tribunal under subsection (1), that member shall not sit as a member of the Tribunal for the purposes of the inquiry into that claim.
 
-> Clauses 9A to 9D were inserted, as from 9 December 1987, by section 7 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+> Schedule 2 clause 9A: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
 ## 9B: Duties in relation to claim referred for mediation
 
-The person to whom a claim is referred under clause 9A of this Schedule shall use his or her best endeavours to bring about a settlement of that claim.
+The person to whom a claim is referred under clause 9A shall use his or her best endeavours to bring about a settlement of that claim.
 
-> Clauses 9A to 9D were inserted, as from 9 December 1987, by section 7 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+> Schedule 2 clause 9B: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
 ## 9C: Settlement of claim referred for mediation
 
-- **(1)** Where a claim referred under clause 9A of this Schedule is settled, the person to whom the claim was referred shall record in writing the terms of the settlement, which shall be signed and dated by the representatives of the parties.
+- **(1)** Where a claim referred under clause 9A is settled, the person to whom the claim was referred shall record in writing the terms of the settlement, which shall be signed and dated by the representatives of the parties.
 
 - **(2)** The terms of settlement shall be given to the Tribunal by the person to whom the claim was referred.
 
-- **(3)** When the Tribunal has received the terms of settlement, the Tribunal may include those terms in a recommendation under section 6(3) of this Act.
+- **(3)** When the Tribunal has received the terms of settlement, the Tribunal may include those terms in a recommendation under section 6(3).
 
-> Clauses 9A to 9D were inserted, as from 9 December 1987, by section 7 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+> Schedule 2 clause 9C: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
 ## 9D: Reference back to Tribunal of unsettled claim
 
-- **(1)** If a claim that has been referred under clause 9A of this Schedule has not been settled, the person to whom the claim was referred shall refer the claim back to the Tribunal if—
+- **(1)** If a claim that has been referred under clause 9A has not been settled, the person to whom the claim was referred shall refer the claim back to the Tribunal if—
 
   - **(a)** that person considers the claim unlikely to be settled; or
 
   - **(b)** the Tribunal requires that person to do so.
 
-- **(2)** Where a claim is referred back to the Tribunal under subsection (1) of this section, the person to whom the claim was referred shall deliver to the Tribunal a written record showing separately—
+- **(2)** Where a claim is referred back to the Tribunal under subsection (1), the person to whom the claim was referred shall deliver to the Tribunal a written record showing separately—
 
   - **(a)** those matters on which agreement is reached between the parties; and
 
   - **(b)** those matters on which no agreement is reached between the parties.
 
-> Clauses 9A to 9D were inserted, as from 9 December 1987, by section 7 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+> Schedule 2 clause 9D: inserted (with effect on 9 December 1987), on 30 June 1988, by section 7 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
 
 ## 10: Seal of Tribunal
 

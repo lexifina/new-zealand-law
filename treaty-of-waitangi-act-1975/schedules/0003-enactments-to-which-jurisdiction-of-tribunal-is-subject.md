@@ -2,50 +2,54 @@
 
 *Made under s 6(8)(a)*
 
-Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, section 13(3) and (4).
+Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, section 13(3) and (4)
 
-Central North Island Forests Land Collective Settlement Act 2008, section 7.
+Central North Island Forests Land Collective Settlement Act 2008, section 7
 
-Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4).
+Ngaa Rauru Kiitahi Claims Settlement Act 2005, section 15(3) and (4)
 
-Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4).
+Ngāi Tahu Claims Settlement Act 1998, section 461(3) and (4)
 
-Ngāti Awa Claims Settlement Act 2005, section 15(3) and (4).
+Ngāti Apa (North Island) Claims Settlement Act 2010, section 13(3) and (4)
 
-Ngāti Mutunga Claims Settlement Act 2006, section 15(2) and (3).
+Ngāti Awa Claims Settlement Act 2005, section 15(3) and (4)
 
-Ngati Ruanui Claims Settlement Act 2003, section 15(3) and (4).
+Ngāti Mutunga Claims Settlement Act 2006, section 15(2) and (3)
 
-Ngati Tama Claims Settlement Act 2003, section 12(3) and (4).
+Ngati Ruanui Claims Settlement Act 2003, section 15(3) and (4)
 
-Ngāti Tūrangitukua Claims Settlement Act 1999, section 9(3) and (4).
+Ngati Tama Claims Settlement Act 2003, section 12(3) and (4)
 
-Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, section 15(3) and (4).
+Ngāti Tūrangitukua Claims Settlement Act 1999, section 9(3) and (4)
+
+Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, section 15(3) and (4)
 
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009, section 10(4) and (5)
 
-Pouakani Claims Settlement Act 2000, section 12(3) and (4).
+Pouakani Claims Settlement Act 2000, section 12(3) and (4)
 
-Te Arawa Lakes Settlement Act 2006, section 15(4) and (5).
+Te Arawa Lakes Settlement Act 2006, section 15(4) and (5)
 
 Te Roroa Claims Settlement Act 2008, section 13(2) and (3)
 
-Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4).
+Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4)
 
-Waikato Raupatu Claims Settlement Act 1995, section 9(2).
+Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 
-Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2).
+Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
 
-> Schedule 3 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010: added, on 25 November 2010, by section 96 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
+> Schedule 3: amended, on 16 December 2010, by section 14(2) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 
-> Schedule 3 Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008: inserted, on 4 June 2009, by section 15 of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
+> Schedule 3: amended, on 25 November 2010, by section 96 of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24).
 
-> Schedule 3 Central North Island Forests Land Collective Settlement Act 2008: inserted, on 30 September 2008, by section 33(2) of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
+> Schedule 3: amended, on 5 August 2009, by section 11(2) of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
 
-> Schedule 3 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009: inserted, on 5 August 2009, by section 11 of the Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009 (2009 No 26).
+> Schedule 3: amended, on 4 June 2009, by section 15 of the Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008 (2008 No 98).
 
-> Schedule 3 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by section 14 of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
+> Schedule 3: amended, on 30 September 2008, by section 14 of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
+
+> Schedule 3: amended, on 30 September 2008, by section 33(2) of the Central North Island Forests Land Collective Settlement Act 2008 (2008 No 99).
 
 ## History
 
-- Schedule 3: added, on 23 May 2008, by section 6 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).
+- Schedule 3: inserted, on 23 May 2008, by section 6 of the Treaty of Waitangi Amendment Act 2008 (2008 No 34).

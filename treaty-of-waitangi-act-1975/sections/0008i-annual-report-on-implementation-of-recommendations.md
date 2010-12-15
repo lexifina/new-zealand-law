@@ -4,4 +4,4 @@ The Minister of Maori Affairs shall in each year prepare and lay before the Hous
 
 ## History
 
-- Sections 8A to 8I were inserted, as from 9 December 1987, by section 4 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 8I: inserted (with effect on 9 December 1987), on 30 June 1988, by section 4 of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
