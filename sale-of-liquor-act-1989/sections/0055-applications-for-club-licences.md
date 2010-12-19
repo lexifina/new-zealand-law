@@ -2,18 +2,17 @@
 
 - **(1)** Every application for a club licence shall—
 
-  - **(a)** Be made in the name of the club that will hold the licence if the application is granted; and
+  - **(a)** be made in the name of the club that will hold the licence if the application is granted; and
 
-  - **(b)** Be made in the prescribed form and manner; and
+  - **(b)** be made in the prescribed form and manner; and
 
-  - **(c)** Contain the prescribed particulars; and
+  - **(c)** contain the prescribed particulars; and
 
-  - **(d)** Be accompanied by the prescribed fee; and
+  - **(d)** be accompanied by the prescribed fee; and
 
-  - **(e)** Be accompanied by a certificate by the local authority that the proposed use of the premises meets requirements of the Resource Management Act 1991 and of the building code.
+  - **(e)** be accompanied by a certificate by the local authority that the proposed use of the premises meets requirements of the Resource Management Act 1991 and of the building code.
 
-- **(2)** Every application shall be filed with the District Licencing sic:
-  Licensing Agency for the district in which the premises are situated.
+- **(2)** Every application shall be filed with the District Licencing Agency for the district in which the premises are situated.
 
 - **(3)** Within 20 working days after filing the application, the applicant shall give public notice of the application in the prescribed form.
 
@@ -23,5 +22,6 @@
 
 ## History
 
-- Subsection (1)(e) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by substituting the words requirements of the Resource Management Act 1991 and of the building code for the words town planning requirements.
-- Subsections (4) and (5) were inserted, as from 1 April 2000, by section 40 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 55(1)(e): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 55(4): added, on 1 April 2000, by section 40 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 55(5): added, on 1 April 2000, by section 40 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

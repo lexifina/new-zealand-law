@@ -4,4 +4,4 @@ Every person commits an offence and is liable to a fine not exceeding $5,000 who
 
 ## History
 
-- Section 154A and the preceding heading were inserted, as from 1 December 1999, by section 82 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 154A: inserted, on 1 December 1999, by section 82 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

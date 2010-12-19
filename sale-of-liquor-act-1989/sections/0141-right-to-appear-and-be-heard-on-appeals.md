@@ -4,10 +4,10 @@
 
 - **(2)** Any party who gives a notice of intention to appear and be heard and the appellant shall be parties to the appeal and shall be entitled—
 
-  - **(a)** To be served with every document thereafter filed or lodged with the Registrar relating to the appeal; and
+  - **(a)** to be served with every document thereafter filed or lodged with the Registrar relating to the appeal; and
 
-  - **(b)** To receive a notice of the date set down for the hearing of the appeal.
+  - **(b)** to receive a notice of the date set down for the hearing of the appeal.
 
 ## History
 
-- Subsection (1) was amended, as from 2 September 1996, by section 5 Sale of Liquor Amendment Act 1996 (1996 No 143) by omitting the words in Wellington.
+- Section 141(1): amended, on 2 September 1996, by section 5 of the Sale of Liquor Amendment Act 1996 (1996 No 143).

@@ -11,5 +11,4 @@
 
 ## History
 
-- Subsections (2), (3), and (4) were substituted, as from 1 July 1991, by section 2 Sale of Liquor Amendment Act 1991 (1991 No 52).
-- Section 194 was substituted, as from 2 July 2001, by section 151 Local Electoral Act 2001 (2001 No 35). *See* sections 153 to 157 of that Act as to the transitional provisions. *See* clause 2 Local Electoral Act Commencement Order 2001 (SR 2001/144).
+- Section 194: substituted, on 1 July 2001, by section 151 of the Local Electoral Act 2001 (2001 No 35).

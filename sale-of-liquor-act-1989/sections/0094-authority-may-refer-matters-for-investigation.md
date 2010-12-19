@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 December 1999, by section 62 Sale of Liquor Amendment Act 1999 (1999 No 92) by substituting the expression $2,000 for the expression $1,000.
+- Section 94(2): amended, on 1 December 1999, by section 62 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

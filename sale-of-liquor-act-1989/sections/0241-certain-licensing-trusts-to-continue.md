@@ -1,6 +1,6 @@
 # Section 241: Certain licensing trusts to continue
 
-- **(1)** The licensing trusts specified in Schedule 3 to this Act shall continue to exist with the same names as they had immediately before the commencement of this Act.
+- **(1)** The licensing trusts specified in Schedule 3 shall continue to exist with the same names as they had immediately before the commencement of this Act.
 
 - **(2)** The district or area of each of those licensing trusts as defined immediately before the commencement of this Act shall be the district of that trust for the purposes of this Act.
 

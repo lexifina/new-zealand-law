@@ -12,15 +12,16 @@
 
 - **(4)** Every objection shall be in writing, and shall be filed with the District Licensing Agency within 10 working days after the first publication of the notice of the making of the application.
 
-- **(5)** No objection may be made in relation to any matter other than one specified in section 35(1) of this Act and relevant to the application.
+- **(5)** No objection may be made in relation to any matter other than one specified in section 35(1) and relevant to the application.
 
-- **(6)** Sections 33 and 34 of this Act shall apply, with any necessary modifications, in respect of applications made under this section.
+- **(6)** Sections 33 and 34 shall apply, with any necessary modifications, in respect of applications made under this section.
 
-- **(7)** In considering the application, the Licensing Authority or District Licensing Agency, as the case may be, must have regard to such of the matters specified in section 35(1) of this Act as are relevant to the application.
+- **(7)** In considering the application, the Licensing Authority or District Licensing Agency, as the case may be, must have regard to such of the matters specified in section 35(1) as are relevant to the application.
 
 ## History
 
-- Subsection (1) was substituted, as from 1 April 2000, by section 31(1) Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Subsections (2A) and (2B) were inserted, as from 1 April 2000, by section 31(2) Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Subsection (3) was amended, as from 1 April 2000, by section 31(3) Sale of Liquor Amendment Act 1999 (1999 No 92) by omitting the words who has attained the age of 18 years and.
-- Subsection (7) was amended, as from 1 April 2000, by section 31(4) Sale of Liquor Amendment Act 1999 (1999 No 92) by substituting the words Licensing Authority or District Licensing Agency, as the case may be, must for the words Licensing Authority shall.
+- Section 39(1): substituted, on 1 April 2000, by section 31(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 39(2A): inserted, on 1 April 2000, by section 31(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 39(2B): inserted, on 1 April 2000, by section 31(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 39(3): amended, on 1 April 2000, by section 31(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 39(7): amended, on 1 April 2000, by section 31(4) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

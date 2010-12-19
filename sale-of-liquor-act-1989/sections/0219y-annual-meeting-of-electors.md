@@ -2,7 +2,7 @@
 
 - **(1)** A community trust must call a meeting of electors of the community trust to be held in each calendar year.
 
-- **(2)** A meeting of electors must be held after, but not later than 2 months after, the yearly balance sheet, profit and loss account, and statements have been audited under section 219X.
+- **(2)** A meeting of electors must be held after, but not later than 2 months after, the yearly balance sheet, profit and loss account, and statements have been audited under section 219X.
 
 - **(3)** Not less than 10 working days' public notice of a meeting of electors must be given to electors.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Part 9A (comprising sections 219A to 219ZF) was inserted, as from 1 October 2004, by section 8(1) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219Y: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).

@@ -8,11 +8,14 @@
 
 - **(4)**
 
-- **(5)** Subsection (1) does not apply to a person who purchases liquor on or from licensed premises at the request of a member of the police acting in the course of his or her duties.
+- **(5)** Subsection (1) does not apply to a person who purchases liquor on or from licensed premises at the request of a constable acting in the course of his or her duties.
 
 ## History
 
-- Subsection (1) was amended, as from 1 December 1999, by section 90(1) Sale of Liquor Amendment Act 1999 (1999 No 92) by substituting the expression 18 for the expression 20.
-- Subsection (1) was amended by section 90(2) of that Act by substituting the expression $2,000 for the expression $1,000.
-- Subsections (2) to (4) were repealed, as from 1 December 1999, by section 90(3) Sale of Liquor Amendment Act 1999 (1999 No 92).
-- Subsection (5) was inserted, as from 6 April 2004, by section 25 Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 162(1): amended, on 1 December 1999, by section 90(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 162(1): amended, on 1 December 1999 by section 90(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 162(2): repealed, on 1 December 1999, by section 90(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 162(3): repealed, on 1 December 1999, by section 90(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 162(4): repealed, on 1 December 1999, by section 90(3) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 162(5): added, on 6 April 2004, by section 25 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 162(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

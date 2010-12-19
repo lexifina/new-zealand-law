@@ -2,15 +2,15 @@
 
 - **(1)** On receiving an application for an on-licence, the Secretary must send a copy of it, and of each document filed with it, to—
 
-  - **(a)** The member of the Police in charge of the police station nearest to—
+  - **(a)** the constable in charge of the Police station nearest to—
 
-    - **(i)** The premises in respect of which the licence is sought; or
+    - **(i)** the premises in respect of which the licence is sought; or
 
-    - **(ii)** The Secretary's office, where the licence is sought in respect of a conveyance; and
+    - **(ii)** the Secretary's office, where the licence is sought in respect of a conveyance; and
 
-  - **(b)** An inspector; and
+  - **(b)** an inspector; and
 
-  - **(c)** Where the licence is sought in respect of any premises, the Medical Officer of Health in whose district the premises are situated.
+  - **(c)** where the licence is sought in respect of any premises, the Medical Officer of Health in whose district the premises are situated.
 
 - **(2)** The inspector must inquire into and file with the District Licensing Agency a report on the application.
 
@@ -22,6 +22,5 @@
 
 ## History
 
-- Subsection (1)(c) of the original section 11 was originally repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Subsection (2) of the original section 11 was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words the member of the fire service,.
-- Section 11 was substituted, as from 1 April 2000, by section 10 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 11: substituted, on 1 April 2000, by section 10 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 11(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -4,12 +4,12 @@
 
 - **(2)** The following kinds of licence may be granted under this Act:
 
-  - **(a)** On-licences (Part 1 of this Act):
+  - **(a)** on-licences (Part 1):
 
-  - **(b)** Off-licences (Part 2 of this Act):
+  - **(b)** off-licences (Part 2):
 
-  - **(c)** Club licences (Part 3 of this Act):
+  - **(c)** club licences (Part 3):
 
-  - **(d)** Special licences (Part 4 of this Act).
+  - **(d)** special licences (Part 4).
 
 - **(3)** Nothing in this Act shall prevent the issue of 2 or more licences of different kinds in respect of the same premises.

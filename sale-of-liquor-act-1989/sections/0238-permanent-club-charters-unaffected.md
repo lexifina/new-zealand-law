@@ -4,13 +4,13 @@
 
 - **(2)** The provisions of this Act relating to—
 
-  - **(a)** The appointment of managers and the management of licensed premises; and
+  - **(a)** the appointment of managers and the management of licensed premises; and
 
-  - **(b)** The keeping of records and the filing of returns; and
+  - **(b)** the keeping of records and the filing of returns; and
 
-  - **(c)** The payment of annual or other fees; and
+  - **(c)** the payment of annual or other fees; and
 
-  - **(d)** Offences—
+  - **(d)** offences—
 
   shall apply to the holder of a permanent club charter and to the club premises as if the club were the holder of a club licence.
 

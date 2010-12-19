@@ -2,18 +2,19 @@
 
 In any proceedings before the Licensing Authority or a District Licensing Agency the following persons may appear and be heard:
 
-- **(a)** Any inspector under this Act:
+- **(a)** any inspector under this Act:
 
-- **(b)** Any member of the Police:
+- **(b)** any constable:
 
-- **(c)** Any Medical Officer of Health within the meaning of the Health Act 1956:
+- **(c)** any Medical Officer of Health within the meaning of the Health Act 1956:
 
-- **(d)** Any member of the fire service established under the Fire Service Act 1975 authorised to undertake fire safety inspections:
+- **(d)** any member of the fire service established under the Fire Service Act 1975 authorised to undertake fire safety inspections:
 
-- **(e)** Any person authorised in that behalf by any local authority:
+- **(e)** any person authorised in that behalf by any local authority:
 
-- **(f)** Any other person who satisfies the Authority or the Agency that he or she has an interest in the proceedings, apart from any interest in common with the public.
+- **(f)** any other person who satisfies the Authority or the Agency that he or she has an interest in the proceedings, apart from any interest in common with the public.
 
 ## History
 
-- Section 108 was amended, as from 1 April 2000, by section 66 Sale of Liquor Amendment Act 1999 (1999 No 92) by omitting the words Except in a case to which section 106(1) of this Act applies,.
+- Section 108: amended, on 1 April 2000, by section 66 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 108(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

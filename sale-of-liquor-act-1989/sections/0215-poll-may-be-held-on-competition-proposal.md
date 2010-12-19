@@ -6,9 +6,9 @@
 
 - **(3)** Subject to the succeeding provisions of this section, a poll shall be held under this section if—
 
-  - **(a)** The licensing trust so resolves; or
+  - **(a)** the licensing trust so resolves; or
 
-  - **(b)** At least 15 percent of the electors of the trust so request in writing.
+  - **(b)** at least 15% of the electors of the trust so request in writing.
 
 - **(4)** The competition proposal shall be deemed to be carried if the number of valid votes recorded for that proposal exceeds the number of valid votes recorded against it.
 

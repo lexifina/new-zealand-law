@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the words clause 30 of Schedule 7 of the Local Government Act 2002 for the words sections 114P and 114Q of the Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 104(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

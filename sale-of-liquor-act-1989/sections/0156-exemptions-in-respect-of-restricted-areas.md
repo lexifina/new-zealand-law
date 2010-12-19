@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 156 was repealed, as from 1 December 1999, by section 84 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 156: repealed, on 1 December 1999, by section 84 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

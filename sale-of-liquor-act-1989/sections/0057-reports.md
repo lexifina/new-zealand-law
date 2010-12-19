@@ -2,11 +2,11 @@
 
 - **(1)** On receiving an application for a club licence, the Secretary must send a copy of it, and of each document filed with it, to—
 
-  - **(a)** The member of the Police in charge of the police station nearest to the premises in respect of which the licence is sought; and
+  - **(a)** the constable in charge of the Police station nearest to the premises in respect of which the licence is sought; and
 
-  - **(b)** An inspector; and
+  - **(b)** an inspector; and
 
-  - **(c)** The Medical Officer of Health in whose district the premises are situated.
+  - **(c)** the Medical Officer of Health in whose district the premises are situated.
 
 - **(2)** The inspector must inquire into and file with the District Licensing Agency a report on the application.
 
@@ -18,6 +18,5 @@
 
 ## History
 
-- Subsection (1)(c) of the original section 57 was repealed, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Subsection (2) of the original section 57 was originally amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by omitting the words the member of the fire service,.
-- Section 57 was substituted, as from 1 April 2000, by section 42 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 57: substituted, on 1 April 2000, by section 42 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 57(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

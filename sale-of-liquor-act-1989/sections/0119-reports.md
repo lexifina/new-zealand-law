@@ -2,15 +2,15 @@
 
 - **(1)** On receiving an application for a manager's certificate, the Secretary shall send a copy of it, and of each document filed with it, to—
 
-  - **(a)** The member of the Police in charge of the police station nearest to—
+  - **(a)** the constable in charge of the Police station nearest to—
 
-    - **(i)** The premises, where the applicant intends to be the manager of any particular premises; or
+    - **(i)** the premises, where the applicant intends to be the manager of any particular premises; or
 
-    - **(ii)** The Secretary's office, where the applicant intends to be the manager of any particular conveyance; or
+    - **(ii)** the Secretary's office, where the applicant intends to be the manager of any particular conveyance; or
 
-    - **(iii)** The applicant's place of residence in any other case; and
+    - **(iii)** the applicant's place of residence in any other case; and
 
-  - **(b)** An inspector.
+  - **(b)** an inspector.
 
 - **(2)** The inspector must inquire into and file with the District Licensing Agency a report on the application.
 
@@ -22,4 +22,8 @@
 
 ## History
 
-- Subsections (2) and (3) were substituted, and subsections (4) and (5) were inserted, as from 1 April 2000, by section 68 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 119(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 119(2): substituted, on 1 April 2000, by section 68 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 119(3): substituted, on 1 April 2000, by section 68 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 119(4): added, on 1 April 2000, by section 68 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 119(5): added, on 1 April 2000, by section 68 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

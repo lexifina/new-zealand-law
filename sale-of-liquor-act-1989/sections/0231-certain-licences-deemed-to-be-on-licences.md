@@ -4,22 +4,22 @@
 
 - **(2)** This section applies to licences under the Sale of Liquor Act 1962 of the following kinds:
 
-  - **(a)** Hotelkeepers' licences:
+  - **(a)** hotelkeepers' licences:
 
-  - **(b)** Special hotelkeepers' licences:
+  - **(b)** special hotelkeepers' licences:
 
-  - **(c)** Extended hotelkeepers' licences:
+  - **(c)** extended hotelkeepers' licences:
 
-  - **(d)** Tourist-house keepers' licences:
+  - **(d)** tourist-house keepers' licences:
 
-  - **(e)** Tavernkeepers' licences:
+  - **(e)** tavernkeepers' licences:
 
-  - **(f)** Airport licences:
+  - **(f)** airport licences:
 
-  - **(g)** Food and entertainment licences:
+  - **(g)** food and entertainment licences:
 
-  - **(h)** Ship licences:
+  - **(h)** ship licences:
 
-  - **(i)** Works canteen licences:
+  - **(i)** works canteen licences:
 
-  - **(j)** Winebar licences.
+  - **(j)** winebar licences.

@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was substituted, as from 1 April 2000, by section 63 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 96(3): substituted, on 1 April 2000, by section 63 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

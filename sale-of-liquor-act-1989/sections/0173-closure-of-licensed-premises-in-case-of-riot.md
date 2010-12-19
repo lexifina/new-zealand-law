@@ -1,8 +1,8 @@
 # Section 173: Closure of licensed premises in case of riot
 
-- **(1)** Where a riot occurs, or there is reasonable ground for believing that a riot may occur, in any place, any District Court Judge or any 2 or more Justices or any one or more Community Magistrates may, at the request of the senior member of the Police for the time being acting in that place, order every licensee in or within a specified distance of that place to close his or her licensed premises for the sale of liquor during such time as may be specified in the order.
+- **(1)** Where a riot occurs, or there is reasonable ground for believing that a riot may occur, in any place, any District Court Judge or any 2 or more Justices or any 1 or more Community Magistrates may, at the request of the senior constable for the time being acting in that place, order every licensee in or within a specified distance of that place to close his or her licensed premises for the sale of liquor during such time as may be specified in the order.
 
-- **(2)** Any member of the Police may use such force as may be necessary for the purpose of closing any licensed premises to which the order applies.
+- **(2)** Any constable may use such force as may be necessary for the purpose of closing any licensed premises to which the order applies.
 
 - **(3)** No order made under this section shall have any effect beyond the expiry of the day on which it is made.
 
@@ -12,6 +12,8 @@
 
 ## History
 
-- Subsection (1) was amended, as from 30 June 1998, by section 7 District Courts Amendment Act 1998 (1998 No 76), by inserting the words or any one or more Community Magistrates.
-- Subsection (4) was amended, as from 1 December 1999, by section 103(1) Sale of Liquor Amendment Act 1999 (1999 No 92) by substituting the expression $10,000 for the expression $5,000.
-- Subsection (5) was amended, as from 1 December 1999, by section 103(2) Sale of Liquor Amendment Act 1999 (1999 No 92) by substituting the expression $2,000 for the expression $1,000.
+- Section 173(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 173(1): amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
+- Section 173(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 173(4): amended, on 1 December 1999, by section 103(1) of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 173(5): amended, on 1 December 1999, by section 103(2) of the Sale of Liquor Amendment Act 1999 (1999 No 92).

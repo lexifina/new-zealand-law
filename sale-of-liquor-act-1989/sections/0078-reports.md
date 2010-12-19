@@ -2,13 +2,13 @@
 
 - **(1)** On receiving an application for a special licence, the Secretary shall send a copy of it, and of each document filed with it, to—
 
-  - **(a)** The member of the Police in charge of the police station nearest to—
+  - **(a)** the constable in charge of the Police station nearest to—
 
-    - **(i)** The premises in respect of which the licence is sought; or
+    - **(i)** the premises in respect of which the licence is sought; or
 
-    - **(ii)** The Secretary's office, where the licence is sought in respect of a conveyance; and
+    - **(ii)** the Secretary's office, where the licence is sought in respect of a conveyance; and
 
-  - **(b)** An inspector.
+  - **(b)** an inspector.
 
 - **(2)** The inspector must inquire into and file with the District Licensing Agency a report on the application.
 
@@ -20,4 +20,8 @@
 
 ## History
 
-- Subsections (2) to (4) were substituted, and subsection (5) was inserted, as from 1 April 2000, by section 57 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 78(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 78(2): substituted, on 1 April 2000, by section 57 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 78(3): substituted, on 1 April 2000, by section 57 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 78(4): substituted, on 1 April 2000, by section 57 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 78(5): added, on 1 April 2000, by section 57 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

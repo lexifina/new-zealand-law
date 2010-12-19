@@ -1,7 +1,7 @@
 # Section 143: Dismissal of appeal
 
-The High Court may dismiss any appeal under section 139 of this Act—
+The High Court may dismiss any appeal under section 139—
 
-- **(a)** If the appellant does not appear at the time appointed for the hearing of the appeal; or
+- **(a)** if the appellant does not appear at the time appointed for the hearing of the appeal; or
 
-- **(b)** If the appellant does not prosecute the appeal with all due diligence and any party applies to the Court for the dismissal of the appeal.
+- **(b)** if the appellant does not prosecute the appeal with all due diligence and any party applies to the court for the dismissal of the appeal.

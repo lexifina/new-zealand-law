@@ -2,9 +2,9 @@
 
 - **(1)** On receiving an application for an off-licence, the Secretary shall send a copy of it, and of each document filed with it, to—
 
-  - **(a)** The member of the Police in charge of the police station nearest to the premises in respect of which the licence is sought; and
+  - **(a)** the constable in charge of the Police station nearest to the premises in respect of which the licence is sought; and
 
-  - **(b)** An inspector.
+  - **(b)** an inspector.
 
 - **(2)** The inspector must inquire into and file with the District Licensing Agency a report on the application.
 
@@ -16,4 +16,8 @@
 
 ## History
 
-- Subsections (2) and (3) were substituted, and subsections (4) and (5) were inserted, as from 1 April 2000, by section 26 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 33(1)(a): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 33(2): substituted, on 1 April 2000, by section 26 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 33(3): substituted, on 1 April 2000, by section 26 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 33(4): added, on 1 April 2000, by section 26 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 33(5): added, on 1 April 2000, by section 26 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

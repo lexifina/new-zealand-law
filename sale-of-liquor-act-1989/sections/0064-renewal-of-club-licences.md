@@ -4,21 +4,21 @@
 
 - **(2)** Every application for the renewal of a club licence shall—
 
-  - **(a)** Be filed with the District Licensing Agency with which the application for the licence was filed; and
+  - **(a)** be filed with the District Licensing Agency with which the application for the licence was filed; and
 
-  - **(b)** Be made no later than 20 working days before the expiry of the licence, or by such later date (not being later than the date of the expiry of the licence) as the District Licensing Agency may allow; and
+  - **(b)** be made no later than 20 working days before the expiry of the licence, or by such later date (not being later than the date of the expiry of the licence) as the District Licensing Agency may allow; and
 
-  - **(c)** Be made in the prescribed form and manner; and
+  - **(c)** be made in the prescribed form and manner; and
 
-  - **(d)** Contain the prescribed particulars; and
+  - **(d)** contain the prescribed particulars; and
 
-  - **(da)** Where the application relates to any premises, be accompanied by a statement by the applicant that—
+  - **(da)** where the application relates to any premises, be accompanied by a statement by the applicant that—
 
-    - **(i)** The building in which the premises are situated has an evacuation scheme for public safety which meets the requirements of section 21A of the Fire Service Act 1975; or
+    - **(i)** the building in which the premises are situated has an evacuation scheme for public safety which meets the requirements of section 21A of the Fire Service Act 1975; or
 
-    - **(ii)** The building, by reason of its current use, does not require such a scheme, or that the building is exempt from having to meet the requirements for such a scheme; and
+    - **(ii)** the building, by reason of its current use, does not require such a scheme, or that the building is exempt from having to meet the requirements for such a scheme; and
 
-  - **(e)** Be accompanied by the prescribed fee.
+  - **(e)** be accompanied by the prescribed fee.
 
 - **(3)** Within 10 working days after filing the application, the applicant shall give public notice of the application in the prescribed form.
 
@@ -28,5 +28,6 @@
 
 ## History
 
-- Subsection (2)(da) was inserted, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150).
-- Subsections (4) and (5) were inserted, as from 1 April 2000, by section 47 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 64(2)(da): inserted, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 64(4): added, on 1 April 2000, by section 47 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 64(5): added, on 1 April 2000, by section 47 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

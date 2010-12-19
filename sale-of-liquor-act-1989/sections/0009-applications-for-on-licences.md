@@ -2,15 +2,15 @@
 
 - **(1)** Every application for an on-licence shall—
 
-  - **(a)** Be made in the name of the person who will hold the licence if the application is granted; and
+  - **(a)** be made in the name of the person who will hold the licence if the application is granted; and
 
-  - **(b)** Be made in the prescribed form and manner; and
+  - **(b)** be made in the prescribed form and manner; and
 
-  - **(c)** Contain the prescribed particulars; and
+  - **(c)** contain the prescribed particulars; and
 
-  - **(d)** Be accompanied by the prescribed fee; and
+  - **(d)** be accompanied by the prescribed fee; and
 
-  - **(e)** Where the application relates to any premises, be accompanied by a certificate by the local authority that the proposed use of the premises meets requirements of the Resource Management Act 1991 and of the building code.
+  - **(e)** where the application relates to any premises, be accompanied by a certificate by the local authority that the proposed use of the premises meets requirements of the Resource Management Act 1991 and of the building code.
 
 - **(2)** An application in respect of any premises shall be filed with the District Licensing Agency for the district in which the premises are situated.
 
@@ -24,5 +24,6 @@
 
 ## History
 
-- Subsection (1)(e) was amended, as from 1 July 1992, by section 92(1) Building Act 1991 (1991 No 150) by substituting the words requirements of the Resource Management Act 1991 and of the building code for the words town planning requirements.
-- Subsections (5) and (6) were inserted, as from 1 April 2000, by section 8 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 9(1)(e): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
+- Section 9(5): added, on 1 April 2000, by section 8 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 9(6): added, on 1 April 2000, by section 8 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

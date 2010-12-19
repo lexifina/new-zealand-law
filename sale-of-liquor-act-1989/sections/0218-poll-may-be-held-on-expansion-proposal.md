@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 217 to 219 were repealed, as from 6 April 2004, by section 7(1) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 218: repealed, on 6 April 2004, by section 7(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).

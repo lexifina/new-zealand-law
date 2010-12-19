@@ -2,20 +2,20 @@
 
 - **(1)** Every person who, immediately before the commencement of this Act,—
 
-  - **(a)** Held any licence of a kind to which this section applies; and
+  - **(a)** held any licence of a kind to which this section applies; and
 
-  - **(b)** Sold liquor pursuant to that licence for consumption off (as well as on) the premises described in the licence,—
+  - **(b)** sold liquor pursuant to that licence for consumption off (as well as on) the premises described in the licence,—
 
   shall be deemed for the purposes of this Act to be the holder of an off-licence.
 
 - **(2)** This section applies to licences under the Sale of Liquor Act 1962 of the following kinds:
 
-  - **(a)** Hotelkeepers' licences:
+  - **(a)** hotelkeepers' licences:
 
-  - **(b)** Special hotelkeepers' licences:
+  - **(b)** special hotelkeepers' licences:
 
-  - **(c)** Extended hotelkeepers' licences:
+  - **(c)** extended hotelkeepers' licences:
 
-  - **(d)** Tavernkeepers' licences:
+  - **(d)** tavernkeepers' licences:
 
-  - **(e)** Winebar licences.
+  - **(e)** winebar licences.

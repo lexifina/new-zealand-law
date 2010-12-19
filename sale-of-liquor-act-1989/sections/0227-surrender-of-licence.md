@@ -8,10 +8,10 @@
 
 - **(4)** The surrender of a licence shall not affect the licensee's liability—
 
-  - **(a)** To perform any obligation required to be performed by the licensee by or under this Act before the date on which the licence ceases to have effect; or
+  - **(a)** to perform any obligation required to be performed by the licensee by or under this Act before the date on which the licence ceases to have effect; or
 
-  - **(b)** For any act done or default made before that date.
+  - **(b)** for any act done or default made before that date.
 
 ## History
 
-- Subsection (3) was amended, as from 1 April 2000, by section 113 Sale of Liquor Amendment Act 1999 (1999 No 92) by inserting, after the word fee, the words (including, but not limited to, an application fee).
+- Section 227(3): amended, on 1 April 2000, by section 113 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

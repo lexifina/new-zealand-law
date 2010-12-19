@@ -1,6 +1,6 @@
 # Section 204: Meetings of trust
 
-- **(1)** The first meeting of a licensing trust established under section 185 of this Act shall be held at a place and time to be appointed by the Returning Officer.
+- **(1)** The first meeting of a licensing trust established under section 185 shall be held at a place and time to be appointed by the Returning Officer.
 
 - **(2)** Thereafter meetings of the licensing trust shall be held at such places and times as the licensing trust shall determine.
 

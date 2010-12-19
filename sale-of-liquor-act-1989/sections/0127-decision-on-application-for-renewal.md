@@ -14,4 +14,5 @@
 
 ## History
 
-- Subsections (3) and (4) were inserted, as from 6 April 2004, by section 23 Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 127(3): added, on 6 April 2004, by section 23 of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 127(4): added, on 6 April 2004, by section 23 of the Sale of Liquor Amendment Act 2004 (2004 No 21).

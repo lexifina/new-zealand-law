@@ -2,7 +2,7 @@
 
 - **(1)** A licensing trust must call a meeting of electors to be held in each calendar year, beginning in the year 2004.
 
-- **(2)** A meeting of electors must be held after, but not later than 2 months after, the yearly balance sheet, profit and loss account, and statements have been audited under section 207.
+- **(2)** A meeting of electors must be held after, but not later than 2 months after, the yearly balance sheet, profit and loss account, and statements have been audited under section 207.
 
 - **(3)** Not less than 10 working days' public notice of a meeting of electors must be given to electors.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 207A was inserted, as from 6 April 2004, by section 6 Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 207A: inserted, on 6 April 2004, by section 6 of the Sale of Liquor Amendment Act 2004 (2004 No 21).

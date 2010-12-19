@@ -6,10 +6,10 @@
 
 - **(3)** For the purposes of this section, the **complete file** means—
 
-  - **(a)** The application and any papers filed in support of the application; and
+  - **(a)** the application and any papers filed in support of the application; and
 
-  - **(b)** Any reports made under section 119.
+  - **(b)** any reports made under section 119.
 
 ## History
 
-- Section 120 was substituted, as from 1 April 2000, by section 69 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 120: substituted, on 1 April 2000, by section 69 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

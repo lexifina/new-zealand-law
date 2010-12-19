@@ -4,4 +4,4 @@ A licensing trust has the power to enter into any compromise or arrangement with
 
 ## History
 
-- Section 208 was substituted, as from 1 July 1994, by section 2 Sale of Liquor Amendment Act 1993 (1993 No 119). *See* section 3 of that Act as to the transitional provisions.
+- Section 208: substituted, on 1 July 1994, by section 2 of the Sale of Liquor Amendment Act 1993 (1993 No 119).

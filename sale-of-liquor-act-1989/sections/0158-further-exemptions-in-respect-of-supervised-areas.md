@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 158 was repealed, as from 1 December 1999, by section 86 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 158: repealed, on 1 December 1999, by section 86 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

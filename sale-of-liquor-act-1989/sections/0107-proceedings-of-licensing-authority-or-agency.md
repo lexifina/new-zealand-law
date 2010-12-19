@@ -1,6 +1,6 @@
 # Section 107: Proceedings of Licensing Authority or Agency
 
-- **(1)** Whenever the Licensing Authority meets for the purpose of hearing any appeal, or the Authority or any District Licensing Agency meets for the purposes of exercising any power or function that it is authorised or required by this Act to exercise at a public sitting, the meeting shall, except in a case to which section 106(1) of this Act applies and subject to the provisions of subsections (3) and (4) of this section, be held in public.
+- **(1)** Whenever the Licensing Authority meets for the purpose of hearing any appeal, or the Authority or any District Licensing Agency meets for the purposes of exercising any power or function that it is authorised or required by this Act to exercise at a public sitting, the meeting shall, except in a case to which section 106(1) applies and subject to the provisions of subsections (3) and (4), be held in public.
 
 - **(2)** Any other meeting of the Authority or of any District Licensing Agency may, in the discretion of the Authority or Agency, be held in public or in private.
 

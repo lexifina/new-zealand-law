@@ -8,5 +8,5 @@
 
 ## History
 
-- Sections 116 and 117 were substituted, as from 1 April 2006, by section 121 Sale of Liquor Amendment Act 1999 (1999 No 92). *See* clause 2 Sale of Liquor Amendment Act 1999 Commencement Order 2005 (SR 2005/26).
-- Subsection (3) was amended, as from 1 April 2006, by section 20 Sale of Liquor Amendment Act 2004 (2004 No 21) by inserting the words or a special licence after the words club licence. *See* clause 2 Sale of Liquor Amendment Act 1999 Commencement Order 2005 (SR 2005/26).
+- Section 117: substituted, on 1 April 2006, by section 121 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 117(3): amended, on 1 April 2006, by section 20 of the Sale of Liquor Amendment Act 2004 (2004 No 21).

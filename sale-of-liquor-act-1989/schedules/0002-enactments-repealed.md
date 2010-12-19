@@ -1,188 +1,197 @@
 # Schedule 2: Enactments repealed
 
-*Made under Section 230(2)*
+*Made under s 230(2)*
 
-1908, No 104—The Licensing Act 1908 (RS Vol 3 p 207)
+### Beer Act 1977 (1977 No 71)
 
-1910, No 46—The Licensing Amendment Act 1910, except sections 1, 2, 8, and 9, form 1 in Schedule 2, and form 1 in Schedule 3 (RS Vol 3, p 232)
+### Beer Amendment Act 1986 (1986 No 46)
 
-1910, No 59—The Legislature Amendment Act 1910 (RS Vol 6 p 763)
+### Customs Acts Amendment Act 1974 (1974 No 4) (RS Vol 2, p 250)
 
-1911, No 19—The Legislature Amendment Act 1911 (RS Vol 6, p 763)
+*Amendment(s) incorporated in the Act(s).*
 
-1914, No 27—The Licensing Amendment Act 1914 (RS Vol 3, p 247)
+### Customs Acts Amendment Act (No 2) 1976 (1976 No 142) (RS Vol 2, p 259)
 
-1918, No 11—The Licensing Amendment Act 1918 (RS Vol 3, p 249)
+*Amendment(s) incorporated in the Act(s).*
 
-1947, No 35—The Masterton Licensing Trust Act 1947 (RS Vol 3, p 445)
+### Customs Acts Amendment Act (No 2) 1979 (1979 No 137)
 
-1949, No 31—The Licensing Amendment Act 1949 (RS Vol 3, p 264)
+*Amendment(s) incorporated in the Act(s).*
 
-1949, No 43—The Licensing Trusts Act 1949 (RS Vol 3, p 292)
+### Customs Acts Amendment Act (No 2) 1980 (1980 No 33)
 
-1950, No 33—The Invercargill Licensing Trust Act 1950 (RS Vol 3, p 19)
+*Amendment(s) incorporated in the Act(s).*
 
-1950, No 90—The Licensing Trusts Amendment Act 1950 (RS Vol 3, p 360)
+### Customs Acts Amendment Act 1981 (1981 No 2)
 
-1951, No 70—The Licensing Trusts Amendment Act 1951 (RS Vol 3, p 361)
+*Amendment(s) incorporated in the Act(s).*
 
-1952, No 79—The Licensing Amendment Act 1952 (RS Vol 3, p 265)
+### Customs Acts Amendment Act (No 2) 1982 (1982 No 112)
 
-1953, No 90—The Licensing Amendment Act (No 2) 1953 (RS Vol 3, p 266)
+*Amendment(s) incorporated in the Act(s).*
 
-1953, No 103—The Licensing Trusts Amendment Act 1953 (RS Vol 3, p 362)
+### Customs Acts Amendment Act 1985 (1985 No 145)
 
-1955, No 48—The Licensing Trusts Amendment Act 1955 (RS Vol 3, p 363)
+*Amendment(s) incorporated in the Act(s).*
 
-1956, No 108—The Licensing Amendment Act 1956 (RS Vol 3, p 282)
+### Distillation Act 1971 (1971 No 38)
 
-1957, No 105—The Licensing Amendment Act 1957 (RS Vol 3, p 283)
+### Distillation Amendment Act 1986 (1986 No 45)
 
-1959, No 39—The Licensing Trusts Amendment Act 1959 (RS Vol 3, p 364)
+### Invercargill Licensing Trust Act 1950 (1950 No 33) (RS Vol 3, p 19)
 
-1961, No 136—The Licensing Trusts Amendment Act 1961 (RS Vol 3, p 365)
+### Invercargill Licensing Trust Amendment Act 1967 (1967 No 84) (RS Vol 3, p 64)
 
-1962, No 139—The Sale of Liquor Act 1962 (RS Vol 9, p 201)
+### Invercargill Licensing Trust Amendment Act 1969 (1969 No 85) (RS Vol 3, p 64)
 
-1962, No 141—The Licensing Trusts Amendment Act 1962 (RS Vol 3, p 366)
+### Invercargill Licensing Trust Amendment Act 1971 (1971 No 103) (RS Vol 3, p 65)
 
-1962, No 114—The Sale of Liquor Amendment Act 1963 (RS Vol 9, p 503)
+### Invercargill Licensing Trust Amendment Act 1974 (1974 No 90) (RS Vol 3, p 66)
 
-1963, No 143—The Licensing Amendment Act 1963 (RS Vol 3, p 285)
+### Invercargill Licensing Trust Amendment Act 1985 (1985 No 179)
 
-1964, No 44—The Licensing Trusts Amendment Act 1964 (RS Vol 3, p 370)
+### Invercargill Licensing Trust Amendment Act 1986 (1986 No 92)
 
-1964, No 55—The Sale of Liquor Amendment Act 1964 (RS Vol 9, p 504)
+### Legislature Amendment Act 1910 (1910 No 59) (RS Vol 6, p 763)
 
-1965, No 70—The Sale of Liquor Amendment Act 1965 (RS Vol 9, p 506)
+### Legislature Amendment Act 1911 (1911 No 19) (RS Vol 6, p 763)
 
-1967, No 6—The Sale of Liquor Amendment Act 1967 (RS Vol 9, p 508)
+### Licensing Act 1908 (1908 No 104) (RS Vol 3, p 207)
 
-1967, No 34—The Sale of Liquor Amendment Act (No 2) 1967 (RS Vol 9, p 509)
+### Licensing Amendment Act 1910 (1910 No 46) (RS Vol 3, p 232)
 
-1967, No 36—The Licensing Trusts Amendment Act 1967 (RS Vol 3, p 371)
+*Amendment(s) incorporated in the Act(s).*
 
-1967, No 84—The Invercargill Licensing Trust Amendment Act 1967 (RS Vol 3, p 64)
+### Licensing Amendment Act 1914 (1914 No 27) (RS Vol 3, p 247)
 
-1967, No 89—The Licensing Trusts Amendment Act (No 2) 1967 (RS Vol 3, p 372)
+### Licensing Amendment Act 1918 (1918 No 11) (RS Vol 3, p 249)
 
-1967, No 92—The Masterton Licensing Trust Amendment Act 1967 (RS Vol 3, p 486)
+### Licensing Amendment Act 1949 (1949 No 31) (RS Vol 3, p 264)
 
-1968, No 89—The Licensing Trusts Amendment Act 1968 (RS Vol 3, p 372)
+### Licensing Amendment Act 1952 (1952 No 79) (RS Vol 3, p 265)
 
-1968, No 106—The Sale of Liquor Amendment Act 1968 (RS Vol 9, p 510)
+### Licensing Amendment Act (No 2) 1953 (1953 No 90) (RS Vol 3, p 266)
 
-1969, No 85—The Invercargill Licensing Trust Amendment Act 1969 (RS Vol 3, p 64)
+### Licensing Amendment Act 1956 (1956 No 108) (RS Vol 3, p 282)
 
-1969, No 89—The Licensing Trusts Amendment Act 1969 (RS Vol 3, p 373)
+### Licensing Amendment Act 1957 (1957 No 105) (RS Vol 3, p 283)
 
-1969, No 94—The Masterton Licensing Trust Amendment Act 1969 (RS Vol 3, p 486)
+### Licensing Amendment Act 1963 (1963 No 143) (RS Vol 3, p 285)
 
-1969, No 129—The Sale of Liquor Amendment Act 1969 (RS Vol 9, p 511)
+### Licensing Amendment Act 1974 (1974 No 11) (RS Vol 3, p 286)
 
-1969, No 130—The Sale of Liquor Amendment Act (No 2) 1969 (RS Vol 9, p 512)
+### Licensing Amendment Act 1980 (1980 No 119)
 
-1970, No 35—The Sale of Liquor Amendment Act 1970 (RS Vol 9, p 514)
+### Licensing Amendment Act 1981 (1981 No 39)
 
-1970, No 76—The Licensing Trusts Amendment Act 1970 (RS Vol 3, p 373)
+### Licensing Trusts Act 1949 (1949 No 43) (RS Vol 3, p 292)
 
-1971, No 2—The Sale of Liquor Amendment Act 1971 (RS Vol 9, p 517)
+### Licensing Trusts Amendment Act 1950 (1950 No 90) (RS Vol 3, p 360)
 
-1971, No 38—The Distillation Act 1971
+### Licensing Trusts Amendment Act 1951 (1951 No 70) (RS Vol 3, p 361)
 
-1971, No 77—The Sale of Liquor Amendment Act (No 2) 1971 (RS Vol 9, p 518)
+### Licensing Trusts Amendment Act 1953 (1953 No 103) (RS Vol 3, p 362)
 
-1971, No 103—The Invercargill Licensing Trust Amendment Act 1971 (RS Vol 3, p 65)
+### Licensing Trusts Amendment Act 1955 (1955 No 48) (RS Vol 3, p 363)
 
-1971, No 107—The Licensing Trusts Amendment Act 1971 (RS Vol 3, p 373)
+### Licensing Trusts Amendment Act 1959 (1959 No 39) (RS Vol 3, p 364)
 
-1971, No 110—The Masterton Licensing Trust Amendment Act 1971 (RS Vol 3, p 487)
+### Licensing Trusts Amendment Act 1961 (1961 No 136) (RS Vol 3, p 365)
 
-1972, No 101—The Sale of Liquor Amendment Act 1972 (RS Vol 9, p 524)
+### Licensing Trusts Amendment Act 1962 (1962 No 141) (RS Vol 3, p 366)
 
-1974, No 4—The Customs Acts Amendment Act 1974:
-Part 3 (RS Vol 2, p 250)
+### Licensing Trusts Amendment Act 1964 (1964 No 44) (RS Vol 3, p 370)
 
-1974, No 11—The Licensing Amendment Act 1974 (RS Vol 3, p 286)
+### Licensing Trusts Amendment Act 1967 (1967 No 36) (RS Vol 3, p 371)
 
-1974, No 12—The Licensing Trusts Amendment Act 1974 (RS Vol 3, p 374)
+### Licensing Trusts Amendment Act (No 2) 1967 (1967 No 89) (RS Vol 3, p 372)
 
-1974, No 13—The Sale of Liquor Amendment Act 1974 (RS Vol 9, p 525)
+### Licensing Trusts Amendment Act 1968 (1968 No 89) (RS Vol 3, p 372)
 
-1974, No 90—The Invercargill Licensing Trust Amendment Act 1974 (RS Vol 3, p 66)
+### Licensing Trusts Amendment Act 1969 (1969 No 89) (RS Vol 3, p 373)
 
-1974, No 95—The Licensing Trusts Amendment Act (No 2) 1974 (RS Vol 3, p 375)
+### Licensing Trusts Amendment Act 1970 (1970 No 76) (RS Vol 3, p 373)
 
-1974, No 102—The Masterton Licensing Trust Amendment Act 1974 (RS Vol 3, p 488)
+### Licensing Trusts Amendment Act 1971 (1971 No 107) (RS Vol 3, p 373)
 
-1975, No 7—The Sale of Liquor Amendment Act 1975 (RS Vol 9, p 526)
+### Licensing Trusts Amendment Act 1974 (1974 No 12) (RS Vol 3, p 374)
 
-1975, No 139—The Licensing Trusts Amendment Act 1975 (RS Vol 3, p 376)
+### Licensing Trusts Amendment Act (No 2) 1974 (1974 No 95) (RS Vol 3, p 375)
 
-1976, No 53—The Sale of Liquor Amendment Act 1976 (RS Vol 9, p 527)
+### Licensing Trusts Amendment Act 1975 (1975 No 139) (RS Vol 3, p 376)
 
-1976, No 142—The Customs Acts Amendment Act (No 2) 1976:
-Part 4 (RS Vol 2, p 259)
+### Licensing Trusts Amendment Act 1976 (1976 No 167) (RS Vol 3, p 380)
 
-1976, No 167—The Licensing Trusts Amendment Act 1976 (RS Vol 3, p 380)
+### Licensing Trusts Amendment Act 1977 (1977 No 90) (RS Vol 3, p 390)
 
-1977, No 71—The Beer Act 1977
+### Licensing Trusts Amendment Act 1985 (1985 No 183)
 
-1977, No 88—The Sale of Liquor Amendment Act 1977 (RS Vol 9, p 538)
+### Licensing Trusts Amendment Act 1986 (1986 No 96)
 
-1977, No 90—The Licensing Trusts Amendment Act 1977 (RS Vol 3, p 390)
+### Masterton Licensing Trust Act 1947 (1947 No 35) (RS Vol 3, p 445)
 
-1979, No 67—The Sale of Liquor Amendment Act 1979 (RS Vol 9, p 539)
+### Masterton Licensing Trust Amendment Act 1967 (1967 No 92) (RS Vol 3, p 486)
 
-1979, No 137—The Customs Acts Amendment Act (No 2) 1979:
-Part 4
+### Masterton Licensing Trust Amendment Act 1969 (1969 No 94) (RS Vol 3, p 486)
 
-1980, No 33—The Customs Acts Amendment Act (No 2) 1980:
-Part 3
+### Masterton Licensing Trust Amendment Act 1971 (1971 No 110) (RS Vol 3, p 487)
 
-1980, No 119—The Licensing Amendment Act 1980
+### Masterton Licensing Trust Amendment Act 1974 (1974 No 102) (RS Vol 3, p 488)
 
-1980, No 168—The Sale of Liquor Amendment Act 1980 (RS Vol 9, p 540)
+### Masterton Licensing Trust Amendment Act 1985 (1985 No 186)
 
-1981, No 2—The Customs Acts Amendment Act 1981:
-Parts 3 and 4
+### Masterton Licensing Trust Amendment Act 1986 (1986 No 98)
 
-1981, No 39—The Licensing Amendment Act 1981
+### Sale of Liquor Act 1962 (1962 No 139) (RS Vol 9, p 201)
 
-1981, No 121—The Winton Holdings Licensing Act 1981
+### Sale of Liquor Amendment Act 1963 (1963 No 114) (RS Vol 9, p 503)
 
-1981, No 126—The Sale of Liquor Amendment Act 1981 (RS Vol 9, p 556)
+### Sale of Liquor Amendment Act 1964 (1964 No 55) (RS Vol 9, p 504)
 
-1982, No 98—The Sale of Liquor Amendment Act 1982
+### Sale of Liquor Amendment Act 1965 (1965 No 70) (RS Vol 9, p 506)
 
-1982, No 112—The Customs Acts Amendment Act (No 2) 1982:
-Parts 3 and 4
+### Sale of Liquor Amendment Act 1967 (1967 No 6) (RS Vol 9, p 508)
 
-1982, No 113—The Sale of Liquor Amendment Act (No 2) 1982
+### Sale of Liquor Amendment Act (No 2) 1967 (1967 No 34) (RS Vol 9, p 509)
 
-1983, No 30—The Sale of Liquor Amendment Act 1983
+### Sale of Liquor Amendment Act 1968 (1968 No 106) (RS Vol 9, p 510)
 
-1985, No 145—The Customs Acts Amendment Act 1985:
-Part 3
+### Sale of Liquor Amendment Act 1969 (1969 No 129) (RS Vol 9, p 511)
 
-1985, No 179—The Invercargill Licensing Trust Amendment Act 1985
+### Sale of Liquor Amendment Act (No 2) 1969 (1969 No 130) (RS Vol 9, p 512)
 
-1985, No 183—The Licensing Trusts Amendment Act 1985
+### Sale of Liquor Amendment Act 1970 (1970 No 35) (RS Vol 9, p 514)
 
-1985, No 186—The Masterton Licensing Trust Amendment Act 1985
+### Sale of Liquor Amendment Act 1971 (1971 No 2) (RS Vol 9, p 517)
 
-1985, No 190—The Sale of Liquor Amendment Act 1985
+### Sale of Liquor Amendment Act (No 2) 1971 (1971 No 77) (RS Vol 9, p 518)
 
-1986, No 45—The Distillation Amendment Act 1986
+### Sale of Liquor Amendment Act 1972 (1972 No 101) (RS Vol 9, p 524)
 
-1986, No 46—The Beer Amendment Act 1986
+### Sale of Liquor Amendment Act 1974 (1974 No 13) (RS Vol 9, p 525)
 
-1986, No 92—The Invercargill Licensing Trust Amendment Act 1986
+### Sale of Liquor Amendment Act 1975 (1975 No 7) (RS Vol 9, p 526)
 
-1986, No 96—The Licensing Trusts Amendment Act 1986
+### Sale of Liquor Amendment Act 1976 (1976 No 53) (RS Vol 9, p 527)
 
-1986, No 98—The Masterton Licensing Trust Application Act 1986
+### Sale of Liquor Amendment Act 1977 (1977 No 88) (RS Vol 9, p 538)
 
-1986, No 108—The Sale of Liquor Amendment Act 1986
+### Sale of Liquor Amendment Act 1979 (1979 No 67) (RS Vol 9, p 539)
 
-1988, No 81—The Sale of Liquor Amendment Act 1988
+### Sale of Liquor Amendment Act 1980 (1980 No 168) (RS Vol 9, p 540)
+
+### Sale of Liquor Amendment Act 1981 (1981 No 126) (RS Vol 9, p 556)
+
+### Sale of Liquor Amendment Act 1982 (1982 No 98)
+
+### Sale of Liquor Amendment Act (No 2) 1982 (1982 No 113)
+
+### Sale of Liquor Amendment Act 1983 (1983 No 30)
+
+### Sale of Liquor Amendment Act 1985 (1985 No 190)
+
+### Sale of Liquor Amendment Act 1986 (1986 No 108)
+
+### Sale of Liquor Amendment Act 1988 (1988 No 81)
+
+### Winton Holdings Licensing Act 1981 (1981 No 121)

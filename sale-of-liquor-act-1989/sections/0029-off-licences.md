@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (3) was inserted, as from 1 April 2000, by section 22 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 29(3): added, on 1 April 2000, by section 22 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

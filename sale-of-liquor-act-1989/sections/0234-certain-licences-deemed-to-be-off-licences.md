@@ -4,16 +4,12 @@
 
 - **(2)** This section applies to licences of the following kinds:
 
-  - **(a)** Wholesale licences and wine resellers' licences under the Sale of Liquor Act 1962:
+  - **(a)** wholesale licences and wine resellers' licences under the Sale of Liquor Act 1962:
 
-  - **(b)** Limited wholesale licences under Schedule 2 to that Act:
+  - **(b)** limited wholesale licences under Schedule 2 of that Act:
 
-  - **(c)** Wine makers' licences under the Wine Makers Act 1981:
+  - **(c)** wine makers' licences under the Wine Makers Act 1981:
 
-  - **(d)** Brewers' licences under the Beer Act 1977:
+  - **(d)** brewers' licences under the Beer Act 1977:
 
-  - **(e)** Spirit makers' licences, rectifiers' and compounders' licences, and vignerons' licences under the Distillation Act 1971.
-
-## History
-
-- The Beer Duty Act 1977 was renamed the Beer Act 1977, as from 1 October 1986, pursuant to section 2(3) Beer Amendment Act 1986 (1986 No 43).
+  - **(e)** spirit makers' licences, rectifiers' and compounders' licences, and vignerons' licences under the Distillation Act 1971.

@@ -20,5 +20,5 @@ The following persons are not capable of being elected or of holding office as a
 
 ## History
 
-- Part 9A (comprising sections 219A to 219ZF) was inserted, as from 1 October 2004, by section 8(1) Sale of Liquor Amendment Act 2004 (2004 No 21).
-- Section 219W(e): repealed, on 10 September 2008, by section 17(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 219W: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219W(e): repealed, on 10 September 2008, by section 17(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

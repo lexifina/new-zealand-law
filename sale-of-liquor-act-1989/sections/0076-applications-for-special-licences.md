@@ -2,13 +2,13 @@
 
 - **(1)** Every application for a special licence shall—
 
-  - **(a)** Be made in the name of the person who will hold the licence if the application is granted; and
+  - **(a)** be made in the name of the person who will hold the licence if the application is granted; and
 
-  - **(b)** Be made in the prescribed form and manner; and
+  - **(b)** be made in the prescribed form and manner; and
 
-  - **(c)** Contain the prescribed particulars; and
+  - **(c)** contain the prescribed particulars; and
 
-  - **(d)** Be accompanied by the prescribed fee.
+  - **(d)** be accompanied by the prescribed fee.
 
 - **(2)** An application in respect of any premises shall be made to the District Licensing Agency for the district in which the premises are situated.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (4) was substituted, as from 1 April 2000, by section 55 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 76(4): substituted, on 1 April 2000, by section 55 of the Sale of Liquor Amendment Act 1999 (1999 No 92).

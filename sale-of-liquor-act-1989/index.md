@@ -6,7 +6,7 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 2A: Meaning of term **evidence of age document**](sections/0002a-meaning-of-term-evidence-of-age-document.md)
+- [Section 2A: Meaning of term evidence of age document](sections/0002a-meaning-of-term-evidence-of-age-document.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
 - [Section 4: Object of Act](sections/0004-object-of-act.md)
 - [Section 5: Application of Act](sections/0005-application-of-act.md)
@@ -139,7 +139,7 @@
 - [Section 107: Proceedings of Licensing Authority or Agency](sections/0107-proceedings-of-licensing-authority-or-agency.md)
 - [Section 108: Right of certain persons to appear](sections/0108-right-of-certain-persons-to-appear.md)
 - [Section 109: Evidence in proceedings before Authority or Agency](sections/0109-evidence-in-proceedings-before-authority-or-agency.md)
-- [Section 110: Authority and Agencies deemed to be Commissions of Inquiry](sections/0110-authority-and-agencies-deemed-to-be-commissions-of-inquiry.md)
+- [Section 110: Authority and Agencies deemed to be commissions of inquiry](sections/0110-authority-and-agencies-deemed-to-be-commissions-of-inquiry.md)
 - [Section 111: Authority or Agency may waive certain omissions](sections/0111-authority-or-agency-may-waive-certain-omissions.md)
 - [Section 112: Authority or Agency may state case for opinion of High Court](sections/0112-authority-or-agency-may-state-case-for-opinion-of-high-court.md)
 - [Section 113: Decisions to be given in writing](sections/0113-decisions-to-be-given-in-writing.md)
@@ -181,6 +181,7 @@
 - [Section 134: Suspension of licence for non-compliance with public health or fire precaution requirements](sections/0134-suspension-of-licence-for-non-compliance-with-public-health-or-fire-pr.md)
 - [Section 135: Suspension or cancellation of managers' certificates](sections/0135-suspension-or-cancellation-of-managers-certificates.md)
 - [Section 136: Restraining continuing breaches of conditions of licence](sections/0136-restraining-continuing-breaches-of-conditions-of-licence.md) *(repealed)*
+- [Section 136A: Offences under Part 5 of Rugby World Cup 2011 (Empowering) Act 2010](sections/0136a-offences-under-part-5-of-rugby-world-cup-2011-empowering-act-2010.md)
 
 ### Part 7: Appeals
 
@@ -197,10 +198,12 @@
 - [Section 147: Effect of appeal against decision by Licensing Authority to grant licence or manager's certificate](sections/0147-effect-of-appeal-against-decision-by-licensing-authority-to-grant-lice.md)
 - [Section 147A: Effect of appeal against other decisions by Licensing Authority](sections/0147a-effect-of-appeal-against-other-decisions-by-licensing-authority.md)
 - [Section 148: No review until right of appeal exercised](sections/0148-no-review-until-right-of-appeal-exercised.md)
-- [Section 149](sections/0149.md) *(repealed)*
+- [Section 149: Appeals to High Court to be heard by Administrative Division](sections/0149-appeals-to-high-court-to-be-heard-by-administrative-division.md) *(repealed)*
 - [Section 150: Further appeal to Court of Appeal](sections/0150-further-appeal-to-court-of-appeal.md)
 
 ### Part 8: Offences and enforcement
+
+> Heading: inserted, on 1 December 1999, by section 82 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
 
 
 *Unlicensed persons and unlicensed premises*
@@ -270,6 +273,8 @@
 
 ### Part 9: Licensing trusts
 
+> Heading: repealed, on 6 April 2004, pursuant to section 7(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+
 
 *Constitution*
 
@@ -333,7 +338,21 @@
 
 ### Part 9A: Community trusts
 
-> Part 9A (comprising sections 219A to 219ZF) was inserted, as from 1 October 2004, by section 8(1) Sale of Liquor Amendment Act 2004 (2004 No 21).
+> Part 9A: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+
+> Heading: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+
+> Heading: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+
+> Heading: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+
+> Heading: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+
+> Heading: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+
+> Heading: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
+
+> Heading: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).
 
 
 *Reconstitution of licensing trust as community trust*

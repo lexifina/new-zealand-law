@@ -4,4 +4,4 @@ If, on the day appointed for the election of trustees of a community trust, no p
 
 ## History
 
-- Part 9A (comprising sections 219A to 219ZF) was inserted, as from 1 October 2004, by section 8(1) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219U: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).

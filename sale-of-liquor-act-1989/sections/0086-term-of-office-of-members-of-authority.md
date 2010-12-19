@@ -15,8 +15,10 @@
 
   - **(b)** only 1 member is appointed at that time.
 
-- **(2)** Notwithstanding anything in subsection (1) of this section, every member of the Authority, unless that member sooner vacates office under section 87 of this Act, shall continue in office until his or her successor comes into office.
+- **(2)** Notwithstanding anything in subsection (1), every member of the Authority, unless that member sooner vacates office under section 87, shall continue in office until his or her successor comes into office.
 
 ## History
 
-- Subsection (1) was substituted and subsection (1A) and (1B) were inserted, as from 27 September 2001, by section 3 Sale of Liquor Amendment Act 2001 (2001 No 79).
+- Section 86(1): substituted, on 27 September 2001, by section 3(1) of the Sale of Liquor Amendment Act 2001 (2001 No 79).
+- Section 86(1A): inserted, on 27 September 2001, by section 3(1) of the Sale of Liquor Amendment Act 2001 (2001 No 79).
+- Section 86(1B): inserted, on 27 September 2001, by section 3(1) of the Sale of Liquor Amendment Act 2001 (2001 No 79).

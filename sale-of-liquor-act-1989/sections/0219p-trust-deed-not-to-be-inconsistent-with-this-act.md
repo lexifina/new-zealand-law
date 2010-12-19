@@ -4,8 +4,8 @@
 
 - **(2)** A provision in a trust deed of a community trust that is inconsistent with this Act is unenforceable and of no effect.
 
-- **(3)** In this section, trust deed includes a variation of the trust deed.
+- **(3)** In this section, **trust deed** includes a variation of the trust deed.
 
 ## History
 
-- Part 9A (comprising sections 219A to 219ZF) was inserted, as from 1 October 2004, by section 8(1) Sale of Liquor Amendment Act 2004 (2004 No 21).
+- Section 219P: inserted, on 1 October 2004, by section 8(1) of the Sale of Liquor Amendment Act 2004 (2004 No 21).

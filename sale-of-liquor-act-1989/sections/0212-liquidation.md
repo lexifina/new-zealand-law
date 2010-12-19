@@ -4,4 +4,4 @@ Parts 16 and 17 of the Companies Act 1993 shall apply, with any necessary modifi
 
 ## History
 
-- Sections 212 and 213 were substituted, as from 1 July 1994, by section 4 Sale of Liquor Amendment Act 1993 (1993 No 119). *See* section 5 of that Act as to the transitional provisions.
+- Section 212: substituted, on 1 July 1994, by section 4 of the Sale of Liquor Amendment Act 1993 (1993 No 119).

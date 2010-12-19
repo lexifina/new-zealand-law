@@ -1,65 +1,121 @@
 # Schedule 3: Existing licensing trusts
 
-*Made under Section 241*
+*Made under s 241*
 
-### 1: District and suburban licensing trusts
+### Part 1: District and suburban licensing trusts
 
-The Ashburton Licensing Trust, established by section 49(1) of the Licensing Trusts Act 1949 (RS Vol 3, p 342).
+### Ashburton Licensing Trust
 
-The Birkenhead Licensing Trust, constituted by clause 2 of the Birkenhead Licensing Trust Constitution Notice 1967 (*Gazette*, 1967, p 521).
+Established by section 49(1) of the Licensing Trusts Act 1949 (RS Vol 3, p 342).
 
-The Clutha Licensing Trust, constituted by clause 3 of the Clutha Licensing Trust Order 1955 (SR 1955/186).
+### Birkenhead Licensing Trust
 
-The Geraldine Licensing Trust, established by section 49(2) of the Licensing Trusts Act 1949 (RS Vol 3, p 342).
+Constituted by clause 2 of the Birkenhead Licensing Trust Constitution Notice 1967 (*Gazette* 1967, p 521).
 
-The Invercargill Licensing Trust, established by section 4 of the Invercargill Licensing Trust Act 1950 (RS Vol 3, p 22).
+### Clutha Licensing Trust
 
-The Johnsonville Licensing Trust, constituted by the Johnsonville Licensing Trust Constitution Notice 1969 (*Gazette*, 1970, p 10).
+Constituted by clause 3 of the Clutha Licensing Trust Order 1955 (SR 1955/186).
 
-The Masterton Licensing Trust, established by section 4 of the Masterton Licensing Trust Act 1947 (RS Vol 3, p 447).
+### Geraldine Licensing Trust
 
-The Mataura Licensing Trust, constituted by clause 3 of the Mataura Licensing Trust Order 1955 (SR 1955/187).
+Established by section 49(2) of the Licensing Trusts Act 1949 (RS Vol 3, p 342).
 
-The Oamaru Licensing Trust, constituted by clause 3 of the Oamaru Licensing Trust Order 1961 (SR 1961/145).
+### Invercargill Licensing Trust
 
-The Porirua Licensing Trust, established by virtue of section 4 of the Licensing Trusts Act 1949 (RS Vol 3, p 293) for the Porirua Licensing Trust District declared by the Porirua Licensing Trust District Order 1955 (SR 1955/18).
+Established by section 4 of the Invercargill Licensing Trust Act 1950 (RS Vol 3, p 22).
 
-The Portage Licensing Trust, constituted by clause 2 of the Portage Licensing Trust Constitution Notice 1972 (*Gazette*, 1972, p 1916).
+### Johnsonville Licensing Trust
 
-The Terawhiti Licensing Trust, constituted by clause 2 of the Terawhiti Licensing Trust Constitution Notice 1975 (*Gazette*, 1975, p 1297).
+Constituted by the Johnsonville Licensing Trust Constitution Notice 1969 (*Gazette* 1970, p 10).
 
-The Waitakere Licensing Trust, constituted by clause 2 of the Waitakere Licensing Trust Constitution Notice 1972 (*Gazette*, 1972, p 1916).
+### Masterton Licensing Trust
 
-The Wellington South Licensing Trust, constituted by clause 2 of the Wellington South Licensing Trust Constitution Notice 1972 (*Gazette*, 1972, p 1656).
+Established by section 4 of the Masterton Licensing Trust Act 1947 (RS Vol 3, p 447).
 
-### 2: Local licensing trusts
+### Mataura Licensing Trust
 
-The Cheviot Licensing Trust, constituted by clause 2 of the Cheviot Licensing Trust Constitution Order 1954 (*Gazette*, 1954, p 345).
+Constituted by clause 3 of the Mataura Licensing Trust Order 1955 (SR 1955/187).
 
-The Flaxmere Licensing Trust, constituted by clause 2 of the Flaxmere Licensing Trust Constitution Notice 1975 (*Gazette*, 1975, p 881).
+### Oamaru Licensing Trust
 
-The Hawarden Licensing Trust, constituted by clause 2 of the Hawarden Licensing Trust Constitution Notice 1970 (*Gazette*, 1970, p 930).
+Constituted by clause 3 of the Oamaru Licensing Trust Order 1961 (SR 1961/145).
 
-The Hornby Licensing Trust, constituted by the Hornby Licensing Trust Constitution Notice 1958 (*Gazette*, 1958, p 1855).
+### Porirua Licensing Trust
 
-The Mount Wellington Licensing Trust, constituted by clause 2 of the Mount Wellington Licensing Trust Constitution Notice 1952 (*Gazette*, 1952, p 1849).
+Established by virtue of section 4 of the Licensing Trusts Act 1949 (RS Vol 3, p 293) for the Porirua Licensing Trust District declared by the Porirua Licensing Trust District Order 1955 (SR 1955/18).
 
-The Orewa Licensing Trust, constituted by clause 2 of the Orewa Licensing Trust Constitution Notice 1970 (*Gazette*, 1970, p 294).
+### Portage Licensing Trust
 
-The Otara Licensing Trust constituted by clause 2 of the Otara Licensing Trust Constitution Notice 1969 (*Gazette*, 1969, p 1278).
+Constituted by clause 2 of the Portage Licensing Trust Constitution Notice 1972 (*Gazette* 1972, p 1916).
 
-The Otumoetai Licensing Trust, constituted by clause 2 of the Otumoetai Licensing Trust Constitution Notice 1971 (*Gazette*, 1971, p 1805).
+### Terawhiti Licensing Trust
 
-The Papatoetoe Licensing Trust, constituted by clause 2 of the Papatoetoe Licensing Trust Constitution Notice 1968 (*Gazette*, 1968, p 467).
+Constituted by clause 2 of the Terawhiti Licensing Trust Constitution Notice 1975 (*Gazette* 1975, p 1297).
 
-The Parakai Licensing Trust, constituted by clause 2 of the Parakai Licensing Trust Constitution Notice 1969 (*Gazette*, 1969, p 1838).
+### Waitakere Licensing Trust
 
-> An item relating to the Pokeno Licensing Trust was omitted, as from 1 July 1994, by section 4(2) Sale of Liquor Amendment Act 1994 (1994 No 61).
+Constituted by clause 2 of the Waitakere Licensing Trust Constitution Notice 1972 (*Gazette* 1972, p 1916).
 
-The Rimutaka Licensing Trust, constituted by clause 2 of the Rimutaka Licensing Trust Constitution Notice 1970 (*Gazette*, 1970, p 107).
+### Wellington South Licensing Trust
 
-The Te Kauwhata Licensing Trust, constituted by clause 2 of the Te Kauwhata Licensing Trust Constitution Notice 1968 (*Gazette*, 1968, p 2241).
+Constituted by clause 2 of the Wellington South Licensing Trust Constitution Notice 1972 (*Gazette* 1972, p 1656).
 
-The Wainuiomata Licensing Trust, constituted by clause 2 of the Wainuiomata Licensing Trust Constitution Notice 1968 (*Gazette*, 1968, p 2074).
+### Part 2: Local licensing trusts
 
-The Wiri Licensing Trust, constituted by clause 2 of the Wiri Licensing Trust Constitution Notice 1969 (*Gazette*, 1969, p 1278).
+### Cheviot Licensing Trust
+
+Constituted by clause 2 of the Cheviot Licensing Trust Constitution Order 1954 (*Gazette* 1954, p 345).
+
+### Flaxmere Licensing Trust
+
+Constituted by clause 2 of the Flaxmere Licensing Trust Constitution Notice 1975 (*Gazette* 1975, p 881).
+
+### Hawarden Licensing Trust
+
+Constituted by clause 2 of the Hawarden Licensing Trust Constitution Notice 1970 (*Gazette* 1970, p 930).
+
+### Hornby Licensing Trust
+
+Constituted by the Hornby Licensing Trust Constitution Notice 1958 (*Gazette* 1958, p 1855).
+
+### Mount Wellington Licensing Trust
+
+Constituted by clause 2 of the Mount Wellington Licensing Trust Constitution Notice 1952 (*Gazette* 1952, p 1849).
+
+### Orewa Licensing Trust
+
+Constituted by clause 2 of the Orewa Licensing Trust Constitution Notice 1970 (*Gazette* 1970, p 294).
+
+### Otara Licensing Trust
+
+Constituted by clause 2 of the Otara Licensing Trust Constitution Notice 1969 (*Gazette* 1969, p 1278).
+
+### Otumoetai Licensing Trust
+
+Constituted by clause 2 of the Otumoetai Licensing Trust Constitution Notice 1971 (*Gazette* 1971, p 1805).
+
+### Papatoetoe Licensing Trust
+
+Constituted by clause 2 of the Papatoetoe Licensing Trust Constitution Notice 1968 (*Gazette* 1968, p 467).
+
+### Parakai Licensing Trust
+
+Constituted by clause 2 of the Parakai Licensing Trust Constitution Notice 1969 (*Gazette* 1969, p 1838).
+
+### Rimutaka Licensing Trust
+
+Constituted by clause 2 of the Rimutaka Licensing Trust Constitution Notice 1970 (*Gazette* 1970, p 107).
+
+### Te Kauwhata Licensing Trust
+
+Constituted by clause 2 of the Te Kauwhata Licensing Trust Constitution Notice 1968 (*Gazette* 1968, p 2241).
+
+### Wainuiomata Licensing Trust
+
+Constituted by clause 2 of the Wainuiomata Licensing Trust Constitution Notice 1968 (*Gazette* 1968, p 2074).
+
+### Wiri Licensing Trust
+
+Constituted by clause 2 of the Wiri Licensing Trust Constitution Notice 1969 (*Gazette* 1969, p 1278).
+
+> Schedule 3 Part 2: amended, on 1 July 1994, by section 4(2) of the Sale of Liquor Amendment Act 1994 (1994 No 61).

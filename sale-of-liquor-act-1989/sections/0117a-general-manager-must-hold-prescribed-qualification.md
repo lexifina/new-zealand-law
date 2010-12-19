@@ -10,5 +10,4 @@
 
 ## History
 
-- Section 117A was inserted, as from 1 April 2006, by section 121 Sale of Liquor Amendment Act 1999 (1999 No 92). *See* clause 2 Sale of Liquor Amendment Act 1999 Commencement Order 2005 (SR 2005/26).
-- Section 117A was substituted, as from 1 April 2006, by section 21 Sale of Liquor Amendment Act 2004 (2004 No 21). *See* clause 2 Sale of Liquor Amendment Act 1999 Commencement Order 2005 (SR 2005/26).
+- Section 117A: substituted, on 1 April 2006, by section 21 of the Sale of Liquor Amendment Act 2004 (2004 No 21).

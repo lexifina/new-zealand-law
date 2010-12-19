@@ -4,22 +4,23 @@
 
 - **(2)** Where an objection is filed within the prescribed time, the Licensing Authority or the District Licensing Agency must convene a public hearing to consider the application, unless—
 
-  - **(a)** The application is withdrawn; or
+  - **(a)** the application is withdrawn; or
 
-  - **(b)** Having considered the application, the Licensing Authority or District Licensing Agency believes that the objection is vexatious or based on grounds outside the scope of this Act; or
+  - **(b)** having considered the application, the Licensing Authority or District Licensing Agency believes that the objection is vexatious or based on grounds outside the scope of this Act; or
 
-  - **(c)** The objector does not require a public hearing.
+  - **(c)** the objector does not require a public hearing.
 
 - **(3)** The Licensing Authority or the District Licensing Agency shall give at least 10 working days' notice of the public hearing to—
 
-  - **(a)** The applicant; and
+  - **(a)** the applicant; and
 
-  - **(b)** Each objector; and
+  - **(b)** each objector; and
 
-  - **(c)** The member of the Police, the inspector, the member of the fire service, and the Medical Officer of Health, to whom a copy of the application has been sent in accordance with this Act.
+  - **(c)** the constable, the inspector, the member of the fire service, and the Medical Officer of Health, to whom a copy of the application has been sent in accordance with this Act.
 
-- **(4)** Each of the persons referred to in subsection (3) of this section shall be entitled to appear and be heard at the hearing, whether personally or by counsel, and to call, examine, and cross-examine witnesses.
+- **(4)** Each of the persons referred to in subsection (3) shall be entitled to appear and be heard at the hearing, whether personally or by counsel, and to call, examine, and cross-examine witnesses.
 
 ## History
 
-- Subsection (2) was substituted, as from 1 April 2000, by section 65 Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 106(2): substituted, on 1 April 2000, by section 65 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
+- Section 106(3)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

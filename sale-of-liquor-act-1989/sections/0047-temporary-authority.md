@@ -2,7 +2,7 @@
 
 - **(1)** The District Licensing Agency may from time to time, on the application of any person who appears to the District Licensing Agency to have any right, title, estate, or interest in any premises, or any business conducted in any premises, in respect of which an off-licence is in force, make an order authorising the applicant, or some suitable person nominated by the applicant, to carry on the sale and delivery of liquor for such period, not exceeding 3 months, as the District Licensing Agency may specify in the order.
 
-- **(2)** The District Licensing Agency may hear and determine an application for an order under this section ex parte, or direct that notice of the application and of the time and place fixed for any hearing shall be served on such persons and in such manner as the District Licensing Agency may specify.
+- **(2)** The District Licensing Agency may hear and determine an application for an order under this section *ex parte*, or direct that notice of the application and of the time and place fixed for any hearing shall be served on such persons and in such manner as the District Licensing Agency may specify.
 
 - **(3)** On granting any application for an order under this section, the District Licensing Agency may impose such reasonable conditions as it thinks fit.
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 2000, by section 36 Sale of Liquor Amendment Act 1999 (1999 No 92) by inserting, after the word premises, the words , or any business conducted in any premises,.
+- Section 47(1): amended, on 1 April 2000, by section 36 of the Sale of Liquor Amendment Act 1999 (1999 No 92).
