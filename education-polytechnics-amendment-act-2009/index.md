@@ -10,6 +10,8 @@
 
 ### Part 1: Substantive provisions
 
+> Heading: repealed, on 21 December 2010, by section 36(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
 
 *Amendments to existing provisions of principal Act relating to tertiary education*
 
@@ -32,7 +34,7 @@
 
 *Enabling school students to attend tertiary high school at Manukau Institute of Technology*
 
-- [Section 17: Enabling school students to attend tertiary high school at Manukau Institute of Technology](sections/0017-enabling-school-students-to-attend-tertiary-high-school-at-manukau-ins.md)
+- [Section 17: Enabling school students to attend tertiary high school at Manukau Institute of Technology](sections/0017-enabling-school-students-to-attend-tertiary-high-school-at-manukau-ins.md) *(repealed)*
 
 ### Part 2: Transitional matters
 
