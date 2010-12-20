@@ -1,6 +1,6 @@
 # Section 16B: Power to remove and copy documents
 
-- **(1)** The Commissioner, or an officer of the Department authorised by the Commissioner, may remove books or documents accessed under section 16 to make copies.
+- **(1)** The Commissioner, or an officer of the department authorised by the Commissioner, may remove books or documents accessed under section 16 to make copies.
 
 - **(2)** Any copies of the books or documents removed must be made, and the books or documents returned, as soon as practicable.
 

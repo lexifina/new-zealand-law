@@ -26,7 +26,7 @@
 
   - **(a)** if the requirement to disclose information is under section 16 or under section 16 and either of sections 16B and 16C—
 
-    - **(i)** on the day on which the Commissioner or an officer of the Department exercises the right of inspection or removal that leads to the claim:
+    - **(i)** on the day on which the Commissioner or an officer of the department exercises the right of inspection or removal that leads to the claim:
 
     - **(ii)** by a later date to which the Commissioner agrees:
 

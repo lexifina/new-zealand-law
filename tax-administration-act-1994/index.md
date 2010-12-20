@@ -14,7 +14,7 @@
 - [Section 4A: Construction of certain provisions](sections/0004a-construction-of-certain-provisions.md)
 - [Section 4B: Application of Act in relation to Australian wine producer rebate](sections/0004b-application-of-act-in-relation-to-australian-wine-producer-rebate.md)
 
-### Part 2: Commissioner and Department
+### Part 2: Commissioner and department
 
 - [Section 5: Inland Revenue Department](sections/0005-inland-revenue-department.md)
 - [Section 6: Responsibility on Ministers and officials to protect integrity of tax system](sections/0006-responsibility-on-ministers-and-officials-to-protect-integrity-of-tax.md)

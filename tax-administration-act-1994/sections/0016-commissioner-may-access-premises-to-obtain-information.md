@@ -1,6 +1,6 @@
 # Section 16: Commissioner may access premises to obtain information
 
-- **(1)** Notwithstanding anything in any other Act, the Commissioner or any officer of the Department authorised by the Commissioner in that behalf shall at all times have full and free access to all lands, buildings, and places, and to all books and documents, whether in the custody or under the control of a public officer or a body corporate or any other person whatever, for the purpose of inspecting any books and documents and any property, process, or matter which the Commissioner or officer considers necessary or relevant for the purpose of collecting any tax or duty under any of the Inland Revenue Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, or considers likely to provide any information otherwise required for the purposes of any of those Acts or any of those functions, and may, without fee or reward, make extracts from or copies of any such books or documents.
+- **(1)** Notwithstanding anything in any other Act, the Commissioner or any officer of the department authorised by the Commissioner in that behalf shall at all times have full and free access to all lands, buildings, and places, and to all books and documents, whether in the custody or under the control of a public officer or a body corporate or any other person whatever, for the purpose of inspecting any books and documents and any property, process, or matter which the Commissioner or officer considers necessary or relevant for the purpose of collecting any tax or duty under any of the Inland Revenue Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, or considers likely to provide any information otherwise required for the purposes of any of those Acts or any of those functions, and may, without fee or reward, make extracts from or copies of any such books or documents.
 
 - **(2)** The occupier of land, or a building or place, that is entered or proposed to be entered by the Commissioner, or by an authorised officer, must—
 
@@ -18,7 +18,7 @@
 
   - **(a)** shall be in a form prescribed by regulations made under this Act; and
 
-  - **(b)** shall specify an authorised officer of the Department, whether by name or in general, who may act under the warrant; and
+  - **(b)** shall specify an authorised officer of the department, whether by name or in general, who may act under the warrant; and
 
   - **(ba)** shall specify whether other persons may accompany the officer acting under the warrant; and
 
@@ -34,7 +34,7 @@
 
 - **(7)** In this section—
 
-  **judicial officer** means any District Court Judge, Justice, Community Magistrate, or Registrar of a District Court; but does not include any person who is an officer or employee of the Department
+  **judicial officer** means any District Court Judge, Justice, Community Magistrate, or Registrar of a District Court; but does not include any person who is an officer or employee of the department
 
   **private dwelling** means any building or part of a building occupied as residential accommodation (including any garage, shed, and other building used in connection therewith); and includes any business premises that are or are within a private dwelling.
 

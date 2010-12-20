@@ -1,6 +1,6 @@
 # Section 17: Information to be furnished on request of Commissioner
 
-- **(1)** Every person (including any officer employed in or in connection with any Department of the Government or by any public authority, and any other public officer) shall, when required by the Commissioner, furnish in writing any information and produce for inspection any books and documents which the Commissioner considers necessary or relevant for any purpose relating to the administration or enforcement of any of the Inland Revenue Acts or for any purpose relating to the administration or enforcement of any matter arising from or connected with any other function lawfully conferred on the Commissioner.
+- **(1)** Every person (including any officer employed in or in connection with any department of the Government or by any public authority, and any other public officer) shall, when required by the Commissioner, furnish in writing any information and produce for inspection any books and documents which the Commissioner considers necessary or relevant for any purpose relating to the administration or enforcement of any of the Inland Revenue Acts or for any purpose relating to the administration or enforcement of any matter arising from or connected with any other function lawfully conferred on the Commissioner.
 
 - **(1B)** For the purpose of subsection (1), information or a book or document is treated as being in the knowledge, possession or control of a New Zealand resident if—
 
@@ -14,7 +14,7 @@
 
   - **(b)** a law of a foreign country that relates to the secrecy of information must be ignored.
 
-- **(1D)** If information in writing is required, or books and documents must be produced, the Commissioner may require that the information be furnished, or the books and documents be produced, to a particular office of the Department.
+- **(1D)** If information in writing is required, or books and documents must be produced, the Commissioner may require that the information be furnished, or the books and documents be produced, to a particular office of the department.
 
 - **(2)** Without limiting subsection (1), the information in writing which may be required under this section shall include lists of shareholders of companies, with the amount of capital contributed by and dividends paid to each shareholder, copies of balance sheets and of profit and loss accounts and other accounts, and statements of assets and liabilities.
 

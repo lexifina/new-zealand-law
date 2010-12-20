@@ -24,7 +24,7 @@
 
 - **(6)** Books or documents retained under this section may be retained for so long as is necessary for a full and complete inspection.
 
-- **(7)** The Commissioner or an officer of the Department authorised by the Commissioner may make copies of books or documents retained under this section, and a copy of a book or document certified by or on behalf of the Commissioner is admissible in evidence in court as if it were the original.
+- **(7)** The Commissioner or an officer of the department authorised by the Commissioner may make copies of books or documents retained under this section, and a copy of a book or document certified by or on behalf of the Commissioner is admissible in evidence in court as if it were the original.
 
 - **(8)** In this section, *judicial officer* means a judicial officer as defined in section 16(7).
 

@@ -44,7 +44,7 @@
 
   - **(a)** deductions of premiums payable under the Accident Rehabilitation and Compensation Insurance Act 1992 or regulations made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act; or
 
-  - **(aa)** deductions of levies under the Injury Prevention, Rehabilitation, and Compensation Act 2001 or a regulation made under that Act; or
+  - **(aa)** deductions of levies under the Accident Compensation Act 2001 or a regulation made under that Act; or
 
   - **(b)** deductions under the Child Support Act 1991; or
 
@@ -97,6 +97,7 @@
 - Section 4A(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4A(3)(a): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 4A(3)(aa): inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 4A(3)(aa): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4A(3)(bb): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 4A(3)(bc): inserted, on 1 April 2008, by section 16 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4A(4): substituted, on 1 April 1997, by section 69(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).

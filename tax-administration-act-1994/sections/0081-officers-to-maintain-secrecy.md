@@ -1,30 +1,30 @@
 # Section 81: Officers to maintain secrecy
 
-- **(1)** Every officer of the Department—
+- **(1)** Every officer of the department—
 
   - **(a)** shall maintain and aid in maintaining the secrecy of all matters relating to—
 
-    - **(i)** the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the Department; and
+    - **(i)** the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department; and
 
     - **(ii)** the Accident Compensation Act 1982 or Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998; and
 
-    - **(iia)** the Injury Prevention, Rehabilitation, and Compensation Act 2001 where the Commissioner is acting as agent for the collection of levies under section 219 and earner levies from employees under section 219 of that Act; and
+    - **(iia)** the Accident Compensation Act 2001 where the Commissioner is acting as agent for the collection of levies under section 219 and earner levies from employees under section 219 of that Act; and
 
     - **(iii)** the New Zealand Superannuation Act 1974,—
 
-    which come to the officer's knowledge, and shall not, either while the officer is or after the officer ceases to be an officer of the Department, communicate any such matters to any person except for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) or any other enactment imposing taxes or duties payable to the Crown, or of carrying into effect the powers, duties, and functions of the Commissioner under the New Zealand Superannuation Act 1974; and
+    which come to the officer's knowledge, and shall not, either while the officer is or after the officer ceases to be an officer of the department, communicate any such matters to any person except for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) or any other enactment imposing taxes or duties payable to the Crown, or of carrying into effect the powers, duties, and functions of the Commissioner under the New Zealand Superannuation Act 1974; and
 
-  - **(b)** shall, before the officer begins to perform any official duty as an officer of the Department, make a declaration of fidelity and secrecy in the form prescribed by the Commissioner to maintain secrecy in conformity with this section, which declaration may be made before the Commissioner, or an officer of the Department, or any other person authorised by or under the Oaths and Declarations Act 1957 to take statutory declarations.
+  - **(b)** shall, before the officer begins to perform any official duty as an officer of the department, make a declaration of fidelity and secrecy in the form prescribed by the Commissioner to maintain secrecy in conformity with this section, which declaration may be made before the Commissioner, or an officer of the department, or any other person authorised by or under the Oaths and Declarations Act 1957 to take statutory declarations.
 
-- **(2)** Where, before the commencement of this Act, any officer of the Department has made a declaration of fidelity or secrecy under subsection (1)(b) of section 13 of the Inland Revenue Department Act 1974, or was deemed by subsection (2) or subsection (2A) of that section to have made the declaration under that subsection (1)(b), that declaration shall, in either case, be deemed to be a declaration to maintain secrecy, as from the commencement of this Act, in accordance with this section.
+- **(2)** Where, before the commencement of this Act, any officer of the department has made a declaration of fidelity or secrecy under subsection (1)(b) of section 13 of the Inland Revenue Department Act 1974, or was deemed by subsection (2) or subsection (2A) of that section to have made the declaration under that subsection (1)(b), that declaration shall, in either case, be deemed to be a declaration to maintain secrecy, as from the commencement of this Act, in accordance with this section.
 
-- **(3)** Without limiting the generality of subsection (1), no officer of the Department shall be required to produce in any court or tribunal any book or document or to divulge or communicate to any court or tribunal any matter or thing coming under the officer's notice in the performance of the officer's duties as an officer of the Department, except when it is necessary to do so for the purpose of—
+- **(3)** Without limiting the generality of subsection (1), no officer of the department shall be required to produce in any court or tribunal any book or document or to divulge or communicate to any court or tribunal any matter or thing coming under the officer's notice in the performance of the officer's duties as an officer of the department, except when it is necessary to do so for the purpose of—
 
   - **(a)** carrying into effect—
 
-    - **(i)** the Inland Revenue Acts, including all Acts, whether repealed or not, at any time administered by the Department; or
+    - **(i)** the Inland Revenue Acts, including all Acts, whether repealed or not, at any time administered by the department; or
 
-    - **(ii)** the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998or the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
+    - **(ii)** the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the Accident Compensation Act 2001; or
 
     - **(iii)** any other enactment imposing taxes or duties payable to the Crown; or
 
@@ -32,7 +32,7 @@
 
 - **(4)** Nothing in subsection (1) or subsection (3) shall be deemed to prohibit the Commissioner from—
 
-  - **(a)** communicating such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected indictable or summary offence, being a prosecution or an investigation in relation to any misappropriation or attempted misappropriation by any person in respect of money payable by the Department to another person or by any person in respect of money entrusted to that person by, for, or on behalf of, another person for payment to the Department:
+  - **(a)** communicating such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected indictable or summary offence, being a prosecution or an investigation in relation to any misappropriation or attempted misappropriation by any person in respect of money payable by the department to another person or by any person in respect of money entrusted to that person by, for, or on behalf of, another person for payment to the department:
 
     provided that no communication under this paragraph shall be made in respect of any person to whom any such money was payable, or by, or for, or on behalf of, whom any such money was entrusted, unless that person or that person's legal personal representative, or, where that person is a company, the authorised officer of that company, consents to the communication:
 
@@ -40,9 +40,9 @@
 
   - **(c)** divulging or communicating any matter or thing to the Director of the Serious Fraud Office, or producing in any court any book or document, that the Commissioner considers desirable for the purposes of any investigation or prosecution in relation to any suspected inland revenue offence, and any such matter or thing shall be deemed to be divulged or communicated, and any such book or document shall be deemed to be produced, for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) of subsection (1)(a) or any other enactment imposing taxes or duties payable to the Crown:
 
-  - **(d)** communicating to any officer, being an employee of the Department of Statistics, any information, being information—
+  - **(d)** communicating to any officer, being an employee of the department of Statistics, any information, being information—
 
-    - **(i)** which that officer is authorised by that Department to receive; and
+    - **(i)** which that officer is authorised by that department to receive; and
 
     - **(ii)** which the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable that officer to carry out any official duty lawfully imposed on the officer by the Statistics Act 1975:
 
@@ -54,9 +54,9 @@
 
   - **(ea)**
 
-  - **(eb)** communicating to a person who is an employee of the Department of Internal Affairs or the Ministry of Health information that—
+  - **(eb)** communicating to a person who is an employee of the department of Internal Affairs or the Ministry of Health information that—
 
-    - **(i)** the person is authorised by the Department or Ministry to receive; and
+    - **(i)** the person is authorised by the department or Ministry to receive; and
 
     - **(ii)** the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate:
 
@@ -150,7 +150,9 @@
 
     - **(ii)** that is communicated to that person for the purposes of section 85K:
 
-  - **(t)** communicating to any person who is an employee of the Treasury (as defined in section 2 of the Public Finance Act 1989), any information communicated to that person for the purposes of section LH 15 of the Income Tax Act 2007.
+  - **(t)** communicating to any person who is an employee of the Treasury (as defined in section 2 of the Public Finance Act 1989), any information communicated to that person for the purposes of section LH 15 of the Income Tax Act 2007:
+
+  - **(u)** communicating to a person's fund provider under section 220B of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
 
 - **(5)** For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -169,8 +171,10 @@
 - Section 81(1)(a): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(1)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(1)(a)(iia): inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(1)(a)(iia): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(1)(a)(iia): amended, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 81(1)(b): amended, on 1 April 1995, by section 44(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 81(3)(a)(ii): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(3)(a)(ii): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(3)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -202,4 +206,5 @@
 - Section 81(4)(s): added, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(t): added (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)(u): added, on 21 December 2010, by section 150 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(7): added, on 23 September 1997, by section 71 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).

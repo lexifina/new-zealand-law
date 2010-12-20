@@ -1,6 +1,6 @@
 # Section 7: Delegation of powers by Commissioner
 
-- **(1)** The Commissioner may from time to time, either generally or particularly, by writing under the Commissioner's hand, delegate to such officer or officers of the Department as the Commissioner thinks fit all or any of the powers of the Commissioner, except this power of delegation.
+- **(1)** The Commissioner may from time to time, either generally or particularly, by writing under the Commissioner's hand, delegate to such officer or officers of the department as the Commissioner thinks fit all or any of the powers of the Commissioner, except this power of delegation.
 
 - **(2)** Subject to any general or special directions given or conditions imposed from time to time by the Commissioner, the officer to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on the officer directly by this section and not by delegation.
 

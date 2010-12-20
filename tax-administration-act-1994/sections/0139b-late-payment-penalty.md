@@ -4,13 +4,13 @@
 
   - **(a)** the unpaid tax is provisional tax or a penalty relating to a failure to pay provisional tax:
 
-  - **(b)** ignoring any failure to pay for which a penalty is remitted under section 183AA, the taxpayer has failed to pay on time an amount of tax due for payment in the period—
+  - **(b)** ignoring any failure to pay for which a penalty or interest is remitted under section 183AA, the taxpayer has failed to pay on time an amount of tax due for payment in the period—
 
     - **(i)** beginning with the later of 1 April 2008 and the day 2 years before the default date; and
 
     - **(ii)** ending before the default date:
 
-  - **(c)** ignoring any failure to pay for which a penalty is remitted under section 183AA, the taxpayer has paid on time all amounts of tax due for payment in the period referred to in paragraph (b) and—
+  - **(c)** ignoring any failure to pay for which a penalty or interest is remitted under section 183AA, the taxpayer has paid on time all amounts of tax due for payment in the period referred to in paragraph (b) and—
 
     - **(i)** the Commissioner gives the taxpayer a notice setting a further date for payment of the unpaid tax; and
 
@@ -76,7 +76,9 @@
 
 - Section 139B: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139B(1): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(1)(b): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)(b): amended, on 1 October 2010, by section 55(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 139B(1)(c): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)(c): amended, on 1 October 2010, by section 55(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 139B(2): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

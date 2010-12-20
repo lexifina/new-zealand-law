@@ -12,7 +12,7 @@
 
     - **(iiib)** a taxable Maori authority distribution; or
 
-    - **(iiic)** a personal service rehabilitation payment for a claimant under the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
+    - **(iiic)** a personal service rehabilitation payment for a claimant under the Accident Compensation Act 2001; or
 
     - **(iv)** a source or sources other than those listed in subparagraphs (i) to (iiic) and the total amount derived is $200 or less; and
 
@@ -74,9 +74,9 @@
 
     - **(ixa)** salary or wages from employment as a casual agricultural employee, if the employee has used the CAE tax code; and
 
-    - **(ixb)** salary or wages from employment as a non-resident seasonal worker if the employee has used the NSW tax code; and
+    - **(ixb)**
 
-    - **(ixc)** salary or wages from employment as a non-resident seasonal worker; and
+    - **(ixc)**
 
     - **(x)** interest or a dividend that—
 
@@ -84,7 +84,7 @@
 
       - **(B)** was not resident passive income to which section RE 3(1)(c) of the Income Tax Act 2007 applies; and
 
-    - **(xi)** portfolio investor allocated income that is not excluded income; and
+    - **(xi)** attributed PIE income that is not excluded income; and
 
   - **(c)** does not receive income from employment from which an amount of tax is withheld or deducted and the amount is determined in whole or in part by a special tax code certificate issued under section 24F; and
 
@@ -94,17 +94,19 @@
 
   - **(f)** or the person with whom the natural person lives in a marriage, civil union, or de facto relationship, is not paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero; and
 
-  - **(g)** is a person who has a nil IRD loan balance on the last day of the tax year
+  - **(g)** is a person who has a nil IRD loan balance on the last day of the tax year.
 
   - **(h)**
 
   - **(i)**
 
-  - **(j)** is a non-resident seasonal worker.
+  - **(j)**
+
+- **(1B)** A natural person is not required to furnish a return of income for a tax year and will not receive an income statement from the Commissioner for the year if, in the corresponding income year, the person is a non-resident seasonal worker employed under the recognised seasonal employment scheme.
 
 - **(2)** Subsection (1) does not apply to a natural person who, in the tax year—
 
-  - **(a)** is a non-resident other than a non-resident seasonal worker employed under the recognised seasonal employment scheme; or
+  - **(a)** is a non-resident; or
 
   - **(b)** is a provisional taxpayer; or
 
@@ -118,7 +120,7 @@
 
       - **(A)** an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
 
-      - **(B)** income that is a personal service rehabilitation payment for a claimant under the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+      - **(B)** income that is a personal service rehabilitation payment for a claimant under the Accident Compensation Act 2001:
 
     - **(ii)** beneficiary income; or
 
@@ -183,6 +185,7 @@
 - Section 33A(1)(a)(iii): amended, on 17 October 2002, by section 75(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(1)(a)(iiib): inserted (with effect on 26 March 2003), on 25 November 2003, by section 107(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 33A(1)(a)(iiic): inserted, on 1 July 2008, by section 197(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33A(1)(a)(iiic): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)(a)(iv): added, on 17 October 2002 (with application as from the 2002–03 income year), by section 75(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(1)(a)(iv): amended, on 1 July 2008, by section 197(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(1)(a)(iv): added, on 17 October 2002, by section 75(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002.
@@ -242,11 +245,12 @@
 - Section 33A(1)(b)(viii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(viii): amended, on 26 March 2003, by section 90(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33A(1)(b)(ixa): inserted, on 10 October 2000, by section 61(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 33A(1)(b)(ixb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 619(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 33A(1)(b)(ixc): inserted (with effect on 1 April 2008), on 6 October 2009, by section 619(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(1)(b)(ixb): repealed (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by section 146(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 33A(1)(b)(ixc): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)(b)(x): repealed, on 20 May 1999, by section 65(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 33A(1)(b)(x)(B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(xi): added, on 1 October 2007, by section 53 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section 33A(1)(b)(xi): amended (with effect on 1 April 2010), on 21 December 2010 (applying for 2010–11 and later income years), by section 146(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -263,11 +267,12 @@
 - Section 33A(1)(g): amended, on 7 March 2010, by section 28(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(h): repealed, on 7 March 2010, by section 28(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(i): repealed, on 7 March 2010, by section 28(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 33A(1)(j): added, on 27 March 1998, by section 42(1) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 33A(1)(j): substituted (with effect on 1 April 2008), on 6 October 2009, by section 619(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(1)(j): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 33A(1)(j): repealed (with effect on 1 April 2008), on 6 October 2009, by section 619(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(1B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 61(1) Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 33A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(2)(a): substituted (with effect on 1 April 2009), on 6 October 2009, by section 619(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33A(2)(a): substituted (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by section 146(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)(c): substituted, on 20 May 1999, by section 65(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 33A(2)(cb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - First section 33A(2)(d): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
@@ -275,6 +280,7 @@
 - Second section 33A(2)(d): repealed, on 25 November 2003, by section 107(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 33A(2)(d): substituted, on 17 October 2002, by section 75(3) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(2)(d)(i): substituted, on 1 July 2008, by section 197(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33A(2)(d)(i)(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)(db): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - First section 33A(2)(e): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Second section 33A(2)(e): repealed, on 25 November 2003, by section 107(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

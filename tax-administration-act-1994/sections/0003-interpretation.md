@@ -48,7 +48,7 @@
 
   - **(e)** an amendment by the Commissioner of an assessment
 
-  **Authorised officer**—
+  **authorised officer**—
 
   - **(a)** is defined in section 82(9) for the purposes of that section:
 
@@ -60,9 +60,9 @@
 
   **authorised savings institution**, in section 56 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **Award** is defined in section 130(6) for the purposes of that section
+  **award** is defined in section 130(6) for the purposes of that section
 
-  **Bank** is defined in section 157(10) for the purposes of that section
+  **bank** is defined in section 157(10) for the purposes of that section
 
   **base amount** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -158,12 +158,6 @@
 
   **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under section 89M(8) or section 89M(11)
 
-  **company**—
-
-  - **(a)** in sections 26 and 172 of this Act, has the same meaning as in paragraph (b)(ii) of the definition of that term in section OB 1 of the Income Tax Act 1994:
-
-  - **(b)** in sections 22, 29, 30, 67 to 74, 77, 94, 97, 101 to 104, 120M, 140B, 140C, 143B(3), 180, and 181 of this Act, has the same meaning as in paragraph (b)(iii) of the definition of that term in section OB 1 of the Income Tax Act 1994
-
   **competent authority** is defined in section 173B
 
   **competent objection**, for the purposes of Part 8 and in relation to a person, being a taxpayer, and to any assessment, means an objection made by the person, to the assessment, in accordance with section 126; but does not include any non-qualifying objection
@@ -208,7 +202,7 @@
 
   - **(b)** for the purposes of Part 8A, means—
 
-    - **(i)** the day on which the Commissioner is notified in writing by the disputant that the disputant is discontinuing a challenge:
+    - **(i)** the day on which the Commissioner is notified by the disputant that the disputant is discontinuing a challenge:
 
     - **(ii)** the day on which a Taxation Review Authority, in its small claims jurisdiction, determines a challenge:
 
@@ -222,7 +216,7 @@
 
   **debtor information** is defined in section 85(6) for the purposes of that section
 
-  **decision**, for the purposes of the definition of **disputable decision**, includes the making, giving, or exercising of a discretion, judgment, direction, opinion, approval, consent, or determination by the Commissioner
+  **decision**, for the purposes of the definition of disputable decision, includes the making, giving, or exercising of a discretion, judgment, direction, opinion, approval, consent, or determination by the Commissioner
 
   **deferrable tax** means—
 
@@ -232,15 +226,15 @@
 
   in relation to which the taxpayer makes a competent objection under Part 8, or that the disputant challenges as payable under Part 8A
 
-  **Department** means the Inland Revenue Department
+  **department** means the Inland Revenue Department
 
-  **disclosure notice** means a disclosure notice issued by the Commissioner to a disputant under section89M
+  **disclosure notice** means a disclosure notice issued by the Commissioner to a disputant under section 89M
 
   **discovery obligation** means an order of a court or Taxation Review Authority, or notice of discovery in proceedings before a court or Authority, requiring the disclosure of information to the Commissioner in relation to proceedings before the court or Authority
 
   **discretion** is defined in section 91B for the purposes of Part 5A
 
-  **disposition**, in section 65, has a meaning corresponding to paragraph (e) of the definition of *dispose* in section YA 1 of the Income Tax Act 2007
+  **disposition**, in section 65, has a meaning corresponding to paragraph (e) of the definition of dispose in section YA 1 of the Income Tax Act 2007
 
   **disputable decision** means—
 
@@ -252,7 +246,7 @@
 
     - **(ii)** that cannot be the subject of an objection under Part 8; or
 
-    - **(iii)** that cannot be challenged under Part 8A; or:
+    - **(iii)** that cannot be challenged under Part 8A; or
 
     - **(iv)** that is left to the Commissioner's discretion under sections 89K, 89L, 89M(8) and (10) and 89N(3)
 
@@ -262,7 +256,7 @@
 
   - **(b)** to whom the Commissioner issues a notice of proposed adjustment or an assessment; or
 
-  - **(c)** who may challenge a disputable decision,—
+  - **(c)** who may challenge a disputable decision—
 
   under a tax law
 
@@ -282,7 +276,7 @@
 
   - **(c)** to provide a tax form; or
 
-  - **(d)** to do any other thing under a tax law,—
+  - **(d)** to do any other thing under a tax law—
 
   before being liable to pay a penalty or (in the case of paragraph (a)) interest under Part 7
 
@@ -344,7 +338,7 @@
 
   **GST** means goods and services tax
 
-  **GST payable** has the meaning given to *tax payable* by section 2 of the Goods and Services Tax Act 1985
+  **GST payable** has the meaning given to tax payable by section 2 of the Goods and Services Tax Act 1985
 
   **GST ratio** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -366,7 +360,7 @@
 
   **initial late payment penalty** means a late payment penalty imposed under section 139B(2)(a)
 
-  **Inland Revenue Acts** means the Acts specified in the Schedule to this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 to the Inland Revenue Department Act 1974
+  **Inland Revenue Acts** means the Acts specified in the Schedule of this Act, and includes any Acts (whether repealed or not) that before the commencement of this Act were specified in Schedule 1 of the Inland Revenue Department Act 1974
 
   **instalment date**, in sections 120KB to 120KE of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
@@ -388,7 +382,7 @@
 
   - **(a)** a civil penalty imposed under section 139B for not paying a tax calculated or assessed as payable under a tax law on time; and
 
-  - **(b)** for sections 157, 183A,, and 183D includes:
+  - **(b)** for sections 157, 183A, and 183D includes:
 
     - **(i)** additional tax imposed on unpaid tax under section 139:
 
@@ -396,13 +390,7 @@
 
     - **(iii)** interest on gift duty imposed under section 84 of the Estate and Gift Duties Act 1968 for gifts made:
 
-    - **(iv)** a penalty imposed for unpaid stamp duty under section 58 of the or any interest imposed under section 86E on unpaid credit card duty for—
-
-      - **(A)** an instrument of conveyance executed; and
-
-      - **(B)** a bill of exchange made, drawn, or prepaid under sections 81 to 83 of that Act; and
-
-      - **(C)** a liable transaction entered into:
+    - **(iv)**
 
     - **(v)** interest on unpaid totalisator duty under section 8 of the Gaming Duties Act 1971 for all betting profits that must be calculated under section 4 of that Act:
 
@@ -442,7 +430,7 @@
 
   - **(b)** issued by a disputant to the Commissioner under either section 89D or section 89DA
 
-  **Officer**, in for the purposes of sections 89C, 141F, 141G, 142C, and 147 and the definition of *taxpayer* in section 157(10), in relation to a corporate body, includes—
+  **officer**, in for the purposes of sections 89C, 141F, 141G, 142C, and 147 and the definition of taxpayer in section 157(10), in relation to a corporate body, includes—
 
   - **(a)** a director or secretary or other statutory officer of the corporate body:
 
@@ -450,7 +438,7 @@
 
   - **(c)** a liquidator of the corporate body
 
-  **Officer of the Department** includes any person employed in the service of the Department and any person employed in the service of the Government of any overseas country or territory who is for the time being attached or seconded to the Department
+  **officer of the department** includes any person employed in the service of the department and any person employed in the service of the Government of any overseas country or territory who is for the time being attached or seconded to the department
 
   **offshore payment** is defined in section 21(8) for the purposes of that section
 
@@ -464,7 +452,7 @@
 
   **PAYE period** means *first payment period* or *second payment period*, as applicable
 
-  **payment**, in sections 67 and section 120U of this Act, has a corresponding meaning to paragraph (a) of the definition of *pay* in section YA 1 of the Income Tax Act 2007
+  **payment**, in sections 67 and 120U of this Act, has a corresponding meaning to paragraph (a) of the definition of pay in section YA 1 of the Income Tax Act 2007
 
   **period of deferral**, in respect of deferrable tax, means the period that starts on the later of—
 
@@ -498,6 +486,8 @@
 
   - **(c)** the payment is derived in the pay period and is of the same amount as another payment that the employee chooses, if the employee derives payments in the period from 2 or more employers and 2 or more of the payments are of the same amount
 
+  **private dwelling** is defined in section 16(7) for the purposes of that section
+
   **proceedings** means proceedings commenced before a hearing authority under Part 8 or Part 8A; and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
   **promoter** is defined in section 141EC
@@ -528,8 +518,6 @@
 
   **provisional taxpayer** means a person who is liable to pay provisional tax under section RC 3 of the Income Tax Act 2007
 
-  **private dwelling** is defined in section 16(7) for the purposes of that section
-
   **qualifying person** is defined in sections 83(7), 84(6), and 85G(6) for the purposes of those sections
 
   **qualifying resident foreign trustee** means a person who is a resident foreign trustee and who,—
@@ -556,7 +544,7 @@
 
   **registered person** is defined in section 36(4) for the purposes of that section
 
-  **Registration Act** is defined in section 169(11) for the purposes of that section
+  **registration Act** is defined in section 169(11) for the purposes of that section
 
   **reject**, for the purposes of Parts 4A and 8A, means to reject something in whole or in part
 
@@ -584,7 +572,7 @@
 
   - **(b)** in relation to a student allowance, the department for the time being responsible for administration of Part 25 of the Education Act 1989
 
-  **restricted information**, in sections 87 and 205, means any information that the Commissioner has obtained under the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the Department, or arising out of such other functions as may from time to time have been lawfully conferred on the Commissioner
+  **restricted information**, in sections 87 and 205, means any information that the Commissioner has obtained under the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department, or arising out of such other functions as may from time to time have been lawfully conferred on the Commissioner
 
   **return period** means—
 
@@ -666,15 +654,13 @@
 
     - **(viii)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
 
-    - **(viii)**
-
     - **(ix)** financial support (as defined in section 2(1) of the Child Support Act 1991):
 
     - **(x)** a repayment obligation (as defined in section 2 of the Student Loan Scheme Act 1992):
 
     - **(xi)** a tax credit under section 41A:
 
-    - **(xii)** is a tax prescribed in section173D:
+    - **(xii)** is a tax prescribed in section 173D:
 
     - **(xiii)** the amount of a subsidy payable under section RP 4 of the Income Tax Act 2007 to a listed PAYE intermediary:
 
@@ -766,9 +752,11 @@
 
   - **(c)** a non-disputable decision:
 
-  - **(d)** in relation to an obligation to provide a tax return or a tax form, also includes a provision of the Accident Rehabilitation and Compensation Insurance Act 1992 or a regulation made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act or the Injury Prevention, Rehabilitation, and Compensation Act 2001 or a regulation made under that Act
+  - **(d)** in relation to an obligation to provide a tax return or a tax form, also includes a provision of the Accident Rehabilitation and Compensation Insurance Act 1992 or a regulation made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act or the Accident Compensation Act 2001 or a regulation made under that Act
 
   **tax paid** is defined in section 120C for the purposes of Part 7
+
+  **tax payable** is defined in section 120C for the purposes of Part 7
 
   **tax position** means a position or approach with regard to tax under 1 or more tax laws, including without limitation a position or approach with regard to—
 
@@ -801,8 +789,6 @@
   - **(n)** a right to a tax credit:
 
   - **(o)** the amount of a subsidy claimed under section RP 4 of the Income Tax Act 2007 to a listed PAYE intermediary
-
-  **tax payable** is defined in section 120C for the purposes of Part 7
 
   **tax recovery agreement** is defined in section 173B
 
@@ -1034,9 +1020,10 @@
 - Section 3(1) *judicial officer*: amended, on 18 December 2006, by section 169(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) *late filing penalty*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 596(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *late payment penalty*: substituted, on 1 April 1997, by section 68(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 3(1) *late payment penalty*: substituted, on ???, by section 62(1)(d) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 3(1) *late payment penalty*: substituted, on 20 May 1999 (applying on and after 1 April 1997), by section 62(1)(d) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) *late payment penalty*: inserted, on 1 April 1997, by section 3(33) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *late payment penalty* paragraph (b): amended, on 1 April 2002, by section 44(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 3(1) *late payment penalty* paragraph (b)(iv): repealed, on 21 December 2010, by section 143(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) *late payment penalty* paragraph (b)(viii): amended, on 21 December 2004, by section 88(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 3(1) *life insurer*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *life insurer*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
@@ -1176,6 +1163,7 @@
 - Section 3(1) *tax contextual information*: inserted, on 21 June 2005, by section 120(6) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *tax deduction*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax form*: inserted, on 1 April 1997, by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) *tax law* paragraph (d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) *tax law* paragraph (d): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 3(1) *tax law*: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 3(1) *tax law*: inserted, on 1 April 1997, by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1185,7 +1173,7 @@
 - Section 3(1) *tax position*: inserted, on 1 April 1997, by section 3(61) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) *tax position*: amended, on 26 March 2003, by section 82(9)(a) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) *tax position*: amended, on 26 March 2003, by section 82(9)(b) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 3(1) *tax position:* paragraph (f): substituted, on ???, by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 3(1) *tax position* paragraph (f): substituted, on ???, by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) *tax position* paragraph (f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) *tax position* paragraph (g): substituted, on ???, by section 430(h) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) *tax position* paragraph (g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

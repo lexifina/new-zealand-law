@@ -96,7 +96,7 @@
 
   - **(a)** income tax payable under the Income Tax Act 2007 and the Income Tax Act 2004 and the Income Tax Act 1994 and the Income Tax Act 1976:
 
-  - **(b)** an amount of tax withheld, or combined tax and earner-related payment, to which section RD 4(1) of the Income Tax Act 2007 applies, or a tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction to which section NC 15 of the Income Tax Act 2004 or of the Income Tax Act 1994 and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or section 221 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 applies or a tax deduction to which section 353 of the Income Tax Act 1976 applied:
+  - **(b)** an amount of tax withheld, or combined tax and earner-related payment, to which section RD 4(1) of the Income Tax Act 2007 applies, or a tax deduction or combined tax and earner premium deduction or combined tax and earner levy deduction to which section NC 15 of the Income Tax Act 2004 or of the Income Tax Act 1994 and, where applicable, section 115 of the Accident Rehabilitation and Compensation Insurance Act 1992 or section 285 of the Accident Insurance Act 1998 or section 221 of the Accident Compensation Act 2001 applies or a tax deduction to which section 353 of the Income Tax Act 1976 applied:
 
   - **(bb)** amounts paid to an intermediary in accordance with sections RP 17 to RP 21 of the Income Tax Act 2007 or subpart MBA of the Income Tax Act 2004:
 
@@ -120,6 +120,14 @@
 
   - **(b)** in relation to income tax within the meaning of paragraph (e) of the definition of *income tax* in this subsection, includes an employer.
 
+- **(11)** For the purposes of the definition of *amount payable* in subsection (10), money that is on deposit or is deposited to the credit of a taxpayer includes money that—
+
+  - **(a)** is held in a joint bank account in the name of the taxpayer and 1 or more other persons; and
+
+  - **(b)** can be withdrawn from the account by or on behalf of the taxpayer without a signature or other authorisation being required at the time of the withdrawal from, or on behalf of, the other person or persons.
+
+- **(12)** Subsection (11) does not apply when the joint bank account is an account of a partnership that files a return of income under section 33(1).
+
 ## History
 
 - Section 157(1): substituted, on 1 April 1997, by section 99(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
@@ -135,6 +143,7 @@
 - Section 157(10) *income tax* paragraph (a): substituted (with effect on 1 April 1995), on 1 April 1995, by section 99(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(10) *income tax* paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) *income tax* paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 157(10) *income tax* paragraph (b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2001 (2001 No 130).
 - Section 157(10) *income tax* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) *income tax* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) *income tax* paragraph (b): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -152,3 +161,5 @@
 - Section 157(10) *income tax* paragraph (i): added, on 1 April 2008, by section 22 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 157(10) *penalty*: repealed, on 26 July 1996, by section 45(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 157(10) *taxpayer*: substituted, on 26 March 2003 applies for pay periods beginning on and after 1 April 2004, by section 140(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 157(11): added, on 21 December 2010, by section 161 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 157(12): added, on 21 December 2010, by section 161 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -1,6 +1,6 @@
 # Section 35: Power of Commissioner to prescribe forms
 
-- **(1)** For the purposes of the Inland Revenue Acts and any other Acts administered by the Department, the Commissioner may from time to time prescribe any forms and any electronic formats that are not otherwise specifically prescribed.
+- **(1)** For the purposes of the Inland Revenue Acts and any other Acts administered by the department, the Commissioner may from time to time prescribe any forms and any electronic formats that are not otherwise specifically prescribed.
 
 - **(2)**
 

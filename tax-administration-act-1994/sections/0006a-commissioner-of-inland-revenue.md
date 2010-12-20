@@ -1,6 +1,6 @@
 # Section 6A: Commissioner of Inland Revenue
 
-- **(1)** The person appointed as chief executive of the Department under the State Sector Act 1988 is designated the Commissioner of Inland Revenue.
+- **(1)** The person appointed as chief executive of the department under the State Sector Act 1988 is designated the Commissioner of Inland Revenue.
 
 - **(2)** The Commissioner is charged with the care and management of the taxes covered by the Inland Revenue Acts and with such other functions as may be conferred on the Commissioner.
 

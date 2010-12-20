@@ -1,6 +1,6 @@
 # Section 46A: Accident Rehabilitation and Compensation Insurance Corporation to provide information as to recipients of weekly compensation
 
-- **(1)** The purpose of this section is to facilitate the exchange of information between the Corporation and the Department for the purpose of verifying entitlement to the child tax credit.
+- **(1)** The purpose of this section is to facilitate the exchange of information between the Corporation and the department for the purpose of verifying entitlement to the child tax credit.
 
 - **(2)** For the purpose of this section, the Corporation or any authorised officer of the Corporation shall, on request, on notice, of the Commissioner, provide the following information:
 

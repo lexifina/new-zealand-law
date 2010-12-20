@@ -1,6 +1,6 @@
 # Section 85E: Disclosure of information for assessment of levies
 
-- **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Accident Compensation Corporation for the purpose of establishing an information matching programme to enable the Corporation to assess levies for employers, self-employed persons, private domestic workers, and shareholder-employees in accordance with the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+- **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Accident Compensation Corporation for the purpose of establishing an information matching programme to enable the Corporation to assess levies for employers, self-employed persons, private domestic workers, and shareholder-employees in accordance with the Accident Compensation Act 2001.
 
 - **(2)** For the purposes of subsection (1), for the year commencing on 1 April 2002 and every subsequent year, on request, by notice, from the chief executive of the Corporation, the Commissioner may, at any time, supply to any authorised officer of the Corporation all of the following information that is held by the Department:
 
@@ -26,15 +26,19 @@
 
 - **(3)** In this section,—
 
-  **earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person** have the meanings given to them by section 6 of the Injury Prevention, Compensation, and Rehabilitation Act 2001
+  **earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person** have the meanings given to them by section 6 of the Accident Compensation Act 2001
 
-  **earnings as a self-employed person** has the meaning given to it by section 6 of the Injury Prevention, Compensation, and Rehabilitation Act 2001
+  **earnings as a self-employed person** has the meaning given to it by section 6 of the Accident Compensation Act 2001
 
-  **earnings as a shareholder-employee** has the meaning given to it by section 15 of the Injury Prevention, Compensation, and Rehabilitation Act 2001.
+  **earnings as a shareholder-employee** has the meaning given to it by section 15 of the Accident Compensation Act 2001.
 
 ## History
 
 - Section 85E: inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 85E(1): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85E(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 85E(2)(g): added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 85E(2)(h): added, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 85E(3) *earnings as an employee, employer, private domestic worker*, and *self-employed person*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 85E(3) *earnings as a self-employed person*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 85E(3) *earnings as a shareholder-employee*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
