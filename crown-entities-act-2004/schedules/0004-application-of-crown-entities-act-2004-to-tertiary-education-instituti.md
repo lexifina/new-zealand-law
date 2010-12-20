@@ -1,4 +1,4 @@
-# Schedule 4: Application of Crown Entities Act 2004 to Tertiary Education Institutions
+# Schedule 4: Application of Crown Entities Act 2004 to tertiary education institutions
 
 *Made under s 6*
 

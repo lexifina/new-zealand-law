@@ -354,7 +354,7 @@
 
 - [Schedule 1: Statutory entities](schedules/0001-statutory-entities.md)
 - [Schedule 2: Crown entity companies](schedules/0002-crown-entity-companies.md)
-- [Schedule 3: Application of Crown Entities Act 2004 to School Boards of Trustees](schedules/0003-application-of-crown-entities-act-2004-to-school-boards-of-trustees.md)
-- [Schedule 4: Application of Crown Entities Act 2004 to Tertiary Education Institutions](schedules/0004-application-of-crown-entities-act-2004-to-tertiary-education-instituti.md)
+- [Schedule 3: Application of Crown Entities Act 2004 to school boards of trustees](schedules/0003-application-of-crown-entities-act-2004-to-school-boards-of-trustees.md)
+- [Schedule 4: Application of Crown Entities Act 2004 to tertiary education institutions](schedules/0004-application-of-crown-entities-act-2004-to-tertiary-education-instituti.md)
 - [Schedule 5: Board procedure for statutory entities (other than corporations sole)](schedules/0005-board-procedure-for-statutory-entities-other-than-corporations-sole/index.md)
 - [Schedule 6: Amendments to other Acts arising from Crown entity reforms](schedules/0006-amendments-to-other-acts-arising-from-crown-entity-reforms.md)

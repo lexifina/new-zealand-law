@@ -1,4 +1,4 @@
-# Schedule 3: Application of Crown Entities Act 2004 to School Boards of Trustees
+# Schedule 3: Application of Crown Entities Act 2004 to school boards of trustees
 
 *Made under s 5*
 
