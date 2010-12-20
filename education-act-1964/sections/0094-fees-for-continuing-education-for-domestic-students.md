@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 94 was repealed, as from 1 January 1991 by section 50(4) Education Amendment Act 1990 (1990 No 60).
+- Section 94: repealed, on 1 January 1991, by section 50(4) of the Education Amendment Act 1990 (1990 No 60).

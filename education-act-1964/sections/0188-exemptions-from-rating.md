@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 188 was repealed, as from 1 April 1968, by section 177(1) Rating Act 1967 (1967 No 123).
+- Section 188: repealed, on 1 April 1968, by section 177(1) of the Rating Act 1967 (1967 No 123).

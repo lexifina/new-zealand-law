@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 203A was repealed, as from 1 July 1992, by section 22(1) Building Act 1991 (1991 No 150) (as amended by section 22(1) Building Amendment Act 1993 (1993 No 99)).
+- Section 203A: repealed (with effect on 1 July 1992), on 15 September 1993, pursuant to section 22(1) of the Building Amendment Act 1993 (1993 No 99).

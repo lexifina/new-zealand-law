@@ -4,4 +4,4 @@ Having regard to the provision of continuing education, the Minister may establi
 
 ## History
 
-- Section 96 was substituted by section 19(1) of the Education Amendment Act (No 2) 1974.
+- Section 96: substituted, on 8 November 1974, by section 19(1) of the Education Amendment Act (No 2) 1974 (1974 No 136).

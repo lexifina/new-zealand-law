@@ -1,7 +1,7 @@
-# Section 190: Vesting of assets of school placed under control of Board
+# Section 190: Vesting of assets of school placed under control of board
 
 *[repealed]*
 
 ## History
 
-- Sections 189 to 204 were repealed, as from 17 May 2006, by section 61(3)(d) Education Amendment Act 2006 (2006 No 19).
+- Section 190: repealed, on 17 May 2006, by section 61(3)(d) of the Education Amendment Act 2006 (2006 No 19).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 97A was inserted by section 13 of 1976 No 42.
+- Section 97A: inserted, on 1 November 1976, by section 13 of the Education Amendment Act 1976 (1976 No 42).

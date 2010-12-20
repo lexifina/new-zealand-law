@@ -4,4 +4,4 @@
 
 ## History
 
-- Sections 107A-129B were repealed, as from 1 October 1989 by section 142(3) Education Act 1989 (1989 No 80).
+- Section 128: repealed, on 3 September 1979, by section 2(3) of the Education Amendment Act 1977 (1977 No 91).

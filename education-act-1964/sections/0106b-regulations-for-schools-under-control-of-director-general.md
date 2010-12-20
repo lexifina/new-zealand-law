@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 106B was repealed, as from 17 May 2006, by section 61(3)(b) Education Amendment Act 2006 (2006 No 19).
+- Section 106B: repealed, on 17 May 2006, by section 61(3)(b) of the Education Amendment Act 2006 (2006 No 19).

@@ -4,4 +4,4 @@ Within 4 months after the date of the close of the instruction in any year, the 
 
 ## History
 
-- Section 95 was substituted by section 18 Education Amendment Act (No 2) 1974.
+- Section 95: substituted, on 8 November 1974, by section 18 of the Education Amendment Act (No 2) 1974 (1974 No 136).

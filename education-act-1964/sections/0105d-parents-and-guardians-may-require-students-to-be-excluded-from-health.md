@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 105C was repealed, as from 25 October 2001, by section 11(2) Education Standards Act 2001 (2001 No 88).
+- Section 105D: repealed, on 25 October 2001, by section 11(2) of the Education Standards Act 2001 (2001 No 88).

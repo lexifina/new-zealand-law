@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 7 was repealed, as from 1 October 1989 by section 142(3) of 1989 No 80.
+- Section 7: repealed, on 1 October 1989, by section 142(3) of the Education Act 1989 (1989 No 80).

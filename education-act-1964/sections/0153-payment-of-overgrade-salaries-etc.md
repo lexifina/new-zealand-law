@@ -1,7 +1,7 @@
-# Section 153: Payment of overgrade salaries, etc.
+# Section 153: Payment of overgrade salaries, etc
 
 *[repealed]*
 
 ## History
 
-- Sections 150-155 were repealed, as from 1 October 1989 by section 8(1) State Sector Amendment Act 1989 (1989 No 67).
+- Section 153: repealed, on 1 October 1989, by section 8(1) of the State Sector Amendment Act 1989 (1989 No 67).

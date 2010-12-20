@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 91 was substituted by section 15 Education Amendment Act (No 2) 1974.
+- Section 91: substituted, on 8 November 1974, by section 15 of the Education Amendment Act (No 2) 1974 (1974 No 136).

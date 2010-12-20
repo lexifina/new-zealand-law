@@ -4,4 +4,4 @@
 
 ## History
 
-- Subsection (3) was repealed, as from 1 January 1990, by section 18(2)(a) Education Amendment Act 1989 (1989 No 156).
+- Section 85: repealed, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
