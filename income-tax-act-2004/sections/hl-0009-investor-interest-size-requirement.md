@@ -24,11 +24,7 @@
 
 ### Exception for certain investors
 
-- **(3)** An entity with an investor holding more than 20% of the total portfolio investor interests in a class does not breach the investor interest size requirement if—
-
-  - **(a)** the entity is not a portfolio listed company and the investor is listed in subsection (4):
-
-  - **(b)** the entity is a portfolio listed company and the investor is listed in subsection (4) and holds less than 40% of the total portfolio investor interests in the class.
+- **(3)** An entity with an investor holding of more than 20% of the total portfolio investor interests in a class does not breach the investor interest size requirement if the investor is listed in subsection (4).
 
 ### Investors to which exception applies
 
@@ -92,6 +88,7 @@
 - Section HL 9(2): amended (with effect from 1 October 2007), on 19 December 2007, by section 112(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 9(2)(c): amended (with effect from 1 October 2007), on 19 December 2007, by section 112(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section HL 9(2)(d): added (with effect from 1 October 2007), on 19 December 2007, by section 112(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section HL 9(3): substituted (with effect from 1 October 2007), on 21 December 2010, by section 166 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HL 9(4)(c): repealed, on 1 October 2007, by section 19 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 9(4)(ib): inserted (with effect on 1 October 2007), on 6 October 2009, by section 813(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HL 9(4)(ic): inserted (with effect on 1 October 2007), on 6 October 2009, by section 813(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2570,6 +2570,7 @@
 
 - [Section HL 18: Portfolio class net income and portfolio class net loss for portfolio allocation period](sections/hl-0018-portfolio-class-net-income-and-portfolio-class-net-loss-for-portfolio.md)
 - [Section HL 19: Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period](sections/hl-0019-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-po.md)
+- [Section HL 19B: Treatment of certain provisions made by portfolio tax rate entity](sections/hl-0019b-treatment-of-certain-provisions-made-by-portfolio-tax-rate-entity.md)
 - [Section HL 20: Portfolio entity tax liability and rebates of portfolio tax rate entity for period](sections/hl-0020-portfolio-entity-tax-liability-and-rebates-of-portfolio-tax-rate-entit.md)
 
 *Payment by portfolio tax rate entity of tax for tax year*

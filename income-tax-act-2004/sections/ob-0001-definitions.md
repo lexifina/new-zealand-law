@@ -4382,7 +4382,7 @@ where—
 
 - **(b)** in section FC 8C (Termination of finance lease), includes principal, interest, and penalties that are owing by the lessee to the lessor on the date that the lease is terminated
 
-**outstanding claims reserve** means the amount of an insurer’s outstanding claims liability for general insurance contracts, excluding contracts having premiums to which section FC 14 (Non-resident general insurers' income) applies, as that liability is measured under Appendix D, paragraphs 5.1 to 5.2.12 of IFRS 4 for the insurer's financial statements
+**outstanding claims reserve** means the amount of an insurer’s outstanding claims liability for general insurance contracts, excluding contracts having premiums to which section FC 14 (Non-resident general insurers' income) applies, as that liability is measured under Appendix D, paragraphs 5.1 to 5.2.12 of IFRS 4 for the insurer's financial statements less the amount of reinsurance and non-reinsurance recoveries receivable, as measured for the financial statements
 
 **overseas company** means a company other than one incorporated in New Zealand
 
@@ -7384,6 +7384,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section OB 1 *onshore development*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 844(20) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *operating lease*: amended (with effect on 1 April 2007), on 6 October 2009, by section 844(21) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *outstanding claims reserve*: inserted (with effect on 1 April 2006), on 6 October 2009, by section 844(22) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1 *outstanding claims reserve*: amended (with effect on 1 April 2006), on 21 December 2010 (applies for the first income year for which an insurer adopts IFRSs for the purposes of financial reporting and later income years, if the person chooses to use IFRS 4 in a return of income for that first year), by section 169(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section OB 1 *overtime*: substituted (with effect on 1 April 2005), on 7 December 2009, by section 162(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 1 *overtime*: inserted (with effect on 1 April 2005), on 6 October 2009, by section 844(23) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1 *PAYE period*: substituted, on 1 April 2008, by section 12(8) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
