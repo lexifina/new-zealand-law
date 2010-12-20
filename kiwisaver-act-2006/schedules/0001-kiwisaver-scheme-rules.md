@@ -120,9 +120,11 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
 - **(4)** A member may not make a withdrawal under this clause of more than an amount equal to the member’s accumulation less the amount of the Crown contribution (disregarding any positive or negative returns for the purpose of calculating the amount of the Crown contribution) at the time of the withdrawal.
 
-- **(5)** If a person holds an estate in land in either of the following circumstances, that estate must be disregarded for the purposes of subclause (3)(b)(ii):
+- **(5)** If a person holds an estate in land in any of the following circumstances, that estate must be disregarded for the purposes of subclause (3)(b)(ii):
 
   - **(a)** the person holds the estate in land as a bare trustee:
+
+  - **(ab)** the estate in land is a leasehold estate:
 
   - **(b)** the person holds the estate in land as a trustee who—
 
@@ -130,7 +132,7 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
     - **(ii)** has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person’s family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier’s survivor.
 
-- **(6)** In this clause, **estate** means a fee simple estate or a stratum estate.
+- **(6)** In this clause, **estate** means a fee simple estate, a leasehold estate or a stratum estate.
 
 - **(7)** It is a condition of subclause (3) that—
 
@@ -148,7 +150,11 @@ A trustee may reasonably require a member who applies to make a permitted withdr
 
 > Schedule 1 clause 8(1): substituted, on 6 October 2009, by section 733(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 7 September 2010, by section 189(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Schedule 1 clause 8(5): amended (with effect on 1 July 2010), on 21 December 2010, by section 180(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+> Schedule 1 clause 8(5)(ab): inserted (with effect on 1 July 2010), on 21 December 2010, by section 180(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+> Schedule 1 clause 8(6): amended (with effect on 1 July 2010), on 21 December 2010, by section 180(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 1 clause 8(8): amended, on 1 April 2008, by section 102(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 

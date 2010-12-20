@@ -4,7 +4,9 @@
 
   - **(a)** the Commissioner has received a notice under section 58 that an employee has ceased to be eligible to be a member of an employer’s chosen scheme; or
 
-  - **(b)** the Commissioner has received a notice under section 173(1)(b) that a person is a member of a KiwiSaver scheme that is being wound up; or
+  - **(b)** the Commissioner has received notice under section 173(1)(b) that the person must transfer to another scheme on a scheme's winding up and paragraph (bb) does not apply; or
+
+  - **(bb)** a scheme winds up, if that winding up is after the Commissioner has received notice under section 173(1)(b) that the person must transfer to another scheme on the scheme's winding up; or
 
   - **(c)** the Commissioner has received a notice in respect of a member of a KiwiSaver scheme under section 210(2); or
 
@@ -25,6 +27,8 @@
 ## History
 
 - Section 57(1): amended, on 1 July 2007, by section 226(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 57(1)(b): substituted, on 21 December 2010, by section 175 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 57(1)(bb): inserted, on 21 December 2010, by section 175 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 57(1)(c): amended, on 1 July 2007, by section 226(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(d): added, on 1 July 2007, by section 226(c) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 57(1)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 719 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

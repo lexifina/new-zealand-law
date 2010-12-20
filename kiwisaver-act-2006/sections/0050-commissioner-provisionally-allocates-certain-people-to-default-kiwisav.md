@@ -24,17 +24,25 @@
 
   - **(d)** give notice to the person of what will happen if the person does not choose his or her own KiwiSaver scheme.
 
-- **(4)** Subsection (3) also applies, with necessary modifications, and as provided in section 57 in cases to which that section applies, to a person if the Commissioner receives—
+- **(4)** Subsection (3) also applies, with necessary modifications, and as provided in section 57 in cases to which that section applies, to a person when—
 
-  - **(a)** notice under section 58 of the person having ceased to be eligible to be a member of his or her employer’s chosen KiwiSaver scheme; or
+  - **(a)** the Commissioner receives notice under section 58 of the person having ceased to be eligible to be a member of his or her employer’s chosen KiwiSaver scheme; or
 
-  - **(b)** notice under section 173(1)(b) that the person must transfer to another scheme on a scheme’s winding up; or
+  - **(b)** the Commissioner receives notice under section 173(1)(b) that the person must transfer to another scheme on a scheme's winding up and paragraph (bb) does not apply; or
 
-  - **(c)** notice under section 210(2); or
+  - **(bb)** a scheme winds up, if that winding up is after the Commissioner receives notice under section 173(1)(b) that the person must transfer to another scheme on the scheme's winding up; or
 
-  - **(d)** notice of any other situation where a person is not, or is no longer, eligible to become or be a member of a certain KiwiSaver scheme and needs to be allocated to a KiwiSaver scheme under this section in order to comply with this Act.
+  - **(c)** the Commissioner receives notice under section 210(2); or
+
+  - **(d)** the Commissioner receives notice of any other situation where a person is not, or is no longer, eligible to become or be a member of a certain KiwiSaver scheme and needs to be allocated to a KiwiSaver scheme under this section in order to comply with this Act.
 
 ## History
 
 - Section 50(1): substituted (with effect on 1 July 2007), on 19 December 2007, by section 43(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 50(3): amended (with effect on 1 July 2007), on 19 December 2007, by section 43(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 50(4): amended, on 21 December 2010, by section 173(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(a): amended, on 21 December 2010, by section 173(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(b): substituted, on 21 December 2010, by section 173(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(bb): inserted, on 21 December 2010, by section 173(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(c): amended, on 21 December 2010, by section 173(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 50(4)(d): amended, on 21 December 2010, by section 173(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

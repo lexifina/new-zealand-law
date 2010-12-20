@@ -424,6 +424,7 @@
 - [Section 218: Giving of notices to other persons](sections/0218-giving-of-notices-to-other-persons.md)
 - [Section 219: Consent to electronic transactions](sections/0219-consent-to-electronic-transactions.md)
 - [Section 220: Special rules about giving of investment statements](sections/0220-special-rules-about-giving-of-investment-statements.md)
+- [Section 220B: Information sharing](sections/0220b-information-sharing.md)
 
 *Miscellaneous provisions*
 
