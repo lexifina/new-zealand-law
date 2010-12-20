@@ -1,19 +1,23 @@
-# Schedule 2: Enactments relating to lottery duty repealed (from 1 April 1971)
+# Schedule 2: Enactments relating to lottery duty repealed (from 1 April 1971)
 
-*Made under Section 17(1)*
+*Made under s17(1)*
 
-1954, No 52-The Stamp Duties Act 1954:
-Part 11.
-(Reprinted, 1964, Vol 3, p 2302)
+### Gaming Amendment Act 1962 (1962 No 114)
 
-1961, No 55-The Stamp Duties Amendment Act 1961:
-Section 12.
+*Amendment(s) incorporated in the Act(s).*
 
-1962, No 114-The Gaming Amendment Act 1962:
-Section 43.
+### Inland Revenue Department Amendment Act 1966 (1966 No 29)
 
-1965, No 21-The Stamp Duties Amendment Act 1965:
-Section 5.
+*Amendment(s) incorporated in the Act(s).*
 
-1966, No 29-The Inland Revenue Department Amendment Act 1966:
-So much of the Schedule as relates to section 172 of the Stamp Duties Act 1954.
+### Stamp Duties Act 1954 (1954 No 52) (Reprinted 1964, Vol 3, p 2302)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Stamp Duties Amendment Act 1961 (1961 No 55)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Stamp Duties Amendment Act 1965 (1965 No 21)
+
+*Amendment(s) incorporated in the Act(s).*

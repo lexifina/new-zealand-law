@@ -26,7 +26,7 @@
 
 ### Part 2A: Gaming machine duty
 
-> Part 2A (sections 12B to 12L) and Part 2B (sections 12M to 12R) were inserted, as from 20 December 1991, by section 3 Gaming Duties Amendment Act 1991 (1991 No 148). *See* section 1(2) of that Act as to gaming machine duty to apply on or after 1 March 1992 and section 1(3) of that Act as to casino duty to apply on or after 20 December 1991.
+> Part 2A: inserted, on 20 December 1991 (applying to all dutiable games played on or after 1 March 1992 by means of a gaming machine), by section 3 of the Gaming Duties Amendment Act 1991 (1991 No 148).
 
 - [Section 12B: Interpretation](sections/0012b-interpretation.md)
 - [Section 12C: Gaming machine duty](sections/0012c-gaming-machine-duty.md)
@@ -35,7 +35,7 @@
 - [Section 12F: Interest on unpaid gaming machine duty](sections/0012f-interest-on-unpaid-gaming-machine-duty.md) *(repealed)*
 - [Section 12FA: Power of Commissioner in respect of small amounts](sections/0012fa-power-of-commissioner-in-respect-of-small-amounts.md)
 - [Section 12G: Assessment of duty](sections/0012g-assessment-of-duty.md)
-- [Section 12H: Assessments deemed correct except in proceedings on objection](sections/0012h-assessments-deemed-correct-except-in-proceedings-on-objection.md)
+- [Section 12H: Assessments deemed correct except in challenge proceedings](sections/0012h-assessments-deemed-correct-except-in-challenge-proceedings.md)
 - [Section 12HA: Application of Parts 4A and 8A of Tax Administration Act 1994](sections/0012ha-application-of-parts-4a-and-8a-of-tax-administration-act-1994.md)
 - [Section 12I: Objections to assessments](sections/0012i-objections-to-assessments.md) *(repealed)*
 - [Section 12J: Commissioner may amend assessment, or objection may be submitted to Taxation Review Authority](sections/0012j-commissioner-may-amend-assessment-or-objection-may-be-submitted-to-tax.md) *(repealed)*
@@ -44,7 +44,7 @@
 
 ### Part 2B: Casino duty
 
-> Part 2A (sections 12B to 12L) and Part 2B (sections 12M to 12R) were inserted, as from 20 December 1991, by section 3 Gaming Duties Amendment Act 1991 (1991 No 148). *See* section 1(2) of that Act as to gaming machine duty to apply on or after 1 March 1992 and section 1(3) of that Act as to casino duty to apply on or after 20 December 1991.
+> Part 2B: inserted, on 20 December 1991 (applying to all casino wins arising on or after that date), by section 3 of the Gaming Duties Amendment Act 1991 (1991 No 148).
 
 - [Section 12M: Interpretation](sections/0012m-interpretation.md)
 - [Section 12N: Casino duty](sections/0012n-casino-duty.md)
@@ -60,10 +60,10 @@
 - [Section 14A: Disclosure of information](sections/0014a-disclosure-of-information.md)
 - [Section 15: Application of Part 9 of Tax Administration Act 1994](sections/0015-application-of-part-9-of-tax-administration-act-1994.md)
 - [Section 15A: Application of provisions of Tax Administration Act 1994](sections/0015a-application-of-provisions-of-tax-administration-act-1994.md)
-- [Section 16: Consequential amendments](sections/0016-consequential-amendments.md) *(repealed)*
+- [Section 16: Consequential amendments](sections/0016-consequential-amendments.md)
 - [Section 17: Repeals and savings](sections/0017-repeals-and-savings.md)
 
 ### Schedules
 
-- [Schedule 1: Enactments relating to totalisator duty repealed (from 1 August 1971)](schedules/0001-enactments-relating-to-totalisator-duty-repealed-from-1-august-1971.md)
-- [Schedule 2: Enactments relating to lottery duty repealed (from 1 April 1971)](schedules/0002-enactments-relating-to-lottery-duty-repealed-from-1-april-1971.md)
+- [Schedule 1: Enactments relating to totalisator duty repealed (from 1 August 1971)](schedules/0001-enactments-relating-to-totalisator-duty-repealed-from-1-august-1971.md)
+- [Schedule 2: Enactments relating to lottery duty repealed (from 1 April 1971)](schedules/0002-enactments-relating-to-lottery-duty-repealed-from-1-april-1971.md)

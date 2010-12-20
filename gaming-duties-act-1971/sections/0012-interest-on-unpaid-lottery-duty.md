@@ -4,4 +4,4 @@
 
 ## History
 
-- This section was repealed by section 5 Gaming Duties Amendment Act 1996 (1996 No 61) with application to tax obligations, liabilities, and rights that are to be performed under or arise in respect of all races run, all lotteries drawn, all dutiable games played by means of a gaming machine, and all casino wins arising, on or after the 1st day of April 1997. *See* section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+- Section 12: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in respect of all races run, all lotteries drawn, all dutiable games played by means of a gaming machine, and all casino wins arising, on or after 1 April 1997), by section 5 of the Gaming Duties Amendment Act 1996 (1996 No 61).
