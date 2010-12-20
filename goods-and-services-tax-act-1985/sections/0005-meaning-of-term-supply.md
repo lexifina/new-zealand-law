@@ -163,7 +163,7 @@
 
   - **(a)** the supply of that contract of insurance is not a supply charged with tax pursuant to section 8(1) of this Act; or
 
-  - **(b)** that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the Injury Prevention, Rehabilitation, and Compensation Act 2001..
+  - **(b)** that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the Accident Compensation Act 2001..
 
 - **(13A)** For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of the Crown Bank Account under section 41 of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
 
@@ -276,6 +276,7 @@
 - Section 5(13) proviso: amended, by section 86(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(13) proviso: amended, on 1 April 1992, by section 178 of the Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
 - Section 5(13) proviso: substituted, on 23 September 1987, by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1987 (1987 No 191).
+- Section 5(13) proviso (b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(13A): substituted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 5(13B): inserted by section 52(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 5(13B)(b): substituted, by section 86(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

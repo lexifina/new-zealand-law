@@ -40,6 +40,14 @@
 
   - **(e)** any person (not being a person of any of the kinds referred to in paragraphs (a) to (d) of this definition) that is a bank within the meaning of the Banking Act 1982.
 
+- **(1B)** For the purposes of the definition of *amount payable* in subsection (1), money that is on deposit or is deposited to the credit of a registered person includes money that—
+
+  - **(a)** is held in a joint bank account in the name of the registered person and 1 or more other persons; and
+
+  - **(b)** can be withdrawn from the account by or on behalf of the registered person without a signature or other authorisation being required at the time of the withdrawal from, or on behalf of, the other person or persons.
+
+- **(1C)** Subsection (1B) does not apply when the joint bank account is an account of a partnership that files a return of income under section 33(1) of the Tax Administration Act 1994.
+
 - **(2)** Where any registered person has made default in the payment to the Commissioner of any tax or interest or late payment penalty or shortfall penalty payable by the registered person under this Act or the Tax Administration Act 1994, or any part of any such interest or tax or penalty, (collectively referred to in this section as **unpaid tax**), the Commissioner may from time to time by notice in writing require any person to—
 
   - **(a)** deduct or extract, in one sum, from any amount that is, or becomes, an amount payable in relation to that registered person such sum as is equal to the lesser of—
@@ -97,6 +105,8 @@
 - In subsection (1), paragraph (a) of the definition of the term bank was substituted, as from 1 April 1987, by section 16(4) State Services Conditions of Employment Amendment Act 1987 (1987 No 17). This amendment was declared to remain in force by section 112 of the State Sector Act 1988 (1986 No 43)) notwithstanding the repeal of the said section 16(4) by section 88(1) State Sector Act 1988 (1988 No 20). In paragraph (b) of that definition, the Trustee Banks Act 1983 was repealed, as from 23 September 1988, by section 40(1) of the Trustee Banks Restructuring Act 1988 (1988 No 90).
 - Subsection (1) Bank paragraphs (a)-(c) were repealed, as from 1 July 1994, by section 6 Goods and Services Tax Amendment Act 1994 (1994 No 77)
 - In subsection (1), paragraph (d) of the definition amount payable, the Post Office Act 1959 was repealed, as from 1 January 1988, by section 2(1) of the Post Office Act Repeal Act 1987 (1987 No 115). As to paragraphs (e), (f), and (g), see section 41 of the Trustee Banks Restructuring Act 1988 (1988 No 90).
+- Section 43(1B) : inserted, on 21 December 2010, by section 18 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 43(1C) : inserted, on 21 December 2010, by section 18 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (2) was amended by section 10 Goods and Services Tax Amendment Act 1996 (1996 No 59) by substituting the words or interest or late payment penalty or shortfall penalty payable by the registered person under this Act or the Tax Administration Act 1994, or any part of any such interest or tax or penalty, (collectively referred to in this section as *unpaid tax*) for the words or additional tax or penal tax payable by the registered person under this Act, or any part of such tax with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
 - Subsections (2A) and (2B) were inserted, as from 1 April 1997, by section 114 Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Subsection (5) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section 17 of the Tax Administration Act 1994 for the words section 21C of the Inland Revenue Department Act 1974.

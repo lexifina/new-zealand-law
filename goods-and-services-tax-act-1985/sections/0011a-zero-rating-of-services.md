@@ -100,7 +100,11 @@
 
   - **(t)** the services are an emissions unit, and the supply is the surrender of the emissions unit under section 63 of the Climate Change Response Act 2002; or
 
-  - **(u)** the services are supplied as consideration for a supply that is chargeable at the rate of 0% under paragraph (s) or (t); or
+  - **(u)** the services are supplied to or by the Crown as consideration for a supply—
+
+    - **(i)** for which there is no payment of a price; and
+
+    - **(ii)** that is chargeable at the rate of 0% under paragraph (s) or (t); or
 
   - **(v)**
 
@@ -158,7 +162,7 @@
 - Section 11A(1)(s): substituted (with effect on 1 July 2010), on 7 September 2010, by section 191(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 11A(1)(s): substituted, on 6 October 2009, by section 710(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(t): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 11A(1)(u): added, on 1 January 2009, by section 80(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11A(1)(u): substituted (with effect on 1 July 2010), on 21 December 2010, by section 11 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11A(1)(v): repealed (with effect on 1 July 2010), on 7 September 2010, by section 191(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 11A(1)(v): substituted, on 6 October 2009, by section 710(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11A(1)(v): amended, on 1 April 2010, by section 710(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

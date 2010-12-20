@@ -52,7 +52,7 @@
 
     - **(iva)** does not apply if the payment is made to a person who, on the date the payment is made, is not a registered person and is a non-resident:
 
-    - **(v)** does not apply where that payment is made in respect of any entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the Injury Prevention, Rehabilitation, and Compensation Act 2001; and
+    - **(v)** does not apply where that payment is made in respect of any entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the Accident Compensation Act 2001; and
 
   - **(db)** an amount equal to the tax fraction of the payment of a recovered amount to which section 5(13B) applies; and
 
@@ -148,6 +148,7 @@
 - Subsection (3)(d) proviso paragraph (iva) was inserted by section 99(5) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 - Subsection (3)(d) proviso paragraph (iva) was amended, as from 25 November 2003, by section 154(5) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words a non-resident for the words not resident in New Zealand.
 - Subsection (3)(d) proviso paragraph (v) was substituted, as from 19 December 1998, by section 416 Accident Insurance Act 1998 (1998 No 114).
+- Section 20(3)(d) proviso (v): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (3)(d) proviso paragraph (v) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting, after the words the Accident Insurance Act 1998, the words or the Injury Prevention, Rehabilitation, and Compensation Act 2001. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
 - Subsection (3)(da) was inserted, as from 3 December 1985, by section 17(11) Goods and Services Tax Amendment Act 1986 (1986 No 43), and repealed, as from 1 August 1990, by section 8(1) Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Subsection (3)(db) was inserted, after subsection (3)(d), by section 99(4) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.

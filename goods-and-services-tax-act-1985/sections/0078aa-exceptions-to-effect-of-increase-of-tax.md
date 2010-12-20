@@ -42,7 +42,7 @@
 
   - **(g)** within 30 days after the rate change day, the registered person gives notice to the recipient of the supplies, if the recipient is a registered person, that payments by the recipient made after the rate change day include goods and services tax charged at the original rate.
 
-- **(5)** Each successive supply under the agreement that is deemed to take place after the rate change day is charged with tax at the original rate.
+- **(5)** Each successive supply under the agreement that is deemed to take place on or after the rate change day is charged with tax at the original rate.
 
 - **(6)** Despite section 5(5), subsection (7) applies to a supply of goods under an agreement that is a layby sale to which the Layby Sales Act 1971 applies if—
 
@@ -92,7 +92,7 @@
 
   - **(b)** the registered person is treated as issuing a tax invoice as required by section 24 for the supply on the day before the rate change day.
 
-- **(12)** Despite sections 25(3) and (3C) and 143A(1)(f), subsection (13) applies to a supply by a registered person who has provided a tax invoice in relation to the supply if—
+- **(12)** Despite section 25(3) and (3C), and section 143A(1)(f) of the Tax Administration Act 1994, subsection (13) applies to a supply by a registered person who has provided a tax invoice in relation to the supply if—
 
   - **(a)** the rate change day occurs after the registered person provides the tax invoice for the supply; and
 
@@ -119,3 +119,5 @@
 ## History
 
 - Section 78AA: inserted, on 7 September 2010, by section 193 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78AA(5): amended (with effect on 7 September 2010), on 21 December 2010, by section 23(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78AA(12): amended (with effect on 7 September 2010), on 21 December 2010, by section 23(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

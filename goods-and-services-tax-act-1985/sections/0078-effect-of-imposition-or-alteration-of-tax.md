@@ -24,7 +24,7 @@
 
   Provided that where any such Act or regulation prescribes or determines either a maximum or a minimum amount in respect of any supply of goods and services, that maximum or, as the case may be, minimum amount shall, for the purposes of any such Act or regulation, be deemed to be increased or, as the case may be, decreased, by the amount of tax charged or, as the case may be, tax no longer charged by virtue of this subsection:
 
-  Provided further that this subsection shall not apply to any fee, charge, or other amount prescribed or determined which is required to be paid by any public authority to any other person by virtue of that Act or regulation.
+  Provided further that this subsection shall not apply to any fee, charge, or other amount prescribed or determined which is required by virtue of that Act or regulation to be paid by any public authority to any person other than a public authority.
 
 - **(4)** Where any alteration in the law takes place so as to operate retrospectively from any date, this section shall also apply retrospectively in the same manner and from the same date, and section 94A(1) of the Judicature Act 1908 shall apply to any money paid by a recipient to a supplier in excess of the amount which by virtue of the application of this section is properly payable in respect of that agreement, contract, Act or regulation, notwithstanding section 94A(2) of the Judicature Act 1908.
 
@@ -40,5 +40,6 @@
 - Subsection (2) proviso was inserted, as from 3 December 1985, by section 34(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (2) first and second provisos were substituted, as from 23 March 1989, by section 20 Finance Act 1989 (1989 No 13).
 - In subsection (3) the Acts and Regulations Publication Act 1989 was substituted for the repealed Regulations Act 1936. In 3 places, the words , or determined pursuant to, were inserted, as from 3 December 1985, by section 34(3)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43). In paragraphs (a) and (b) the words or determined were inserted, as from 3 December 1985, by section 34(3)(b) of that Act. The provisos were inserted by section 34(4) of that Act.
+- Section 78(3) proviso: amended (with effect on 1 October 2010), on 21 December 2010, by section 22 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (5) was substituted, as from 3 December 1985, by section 34(5) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (6) was inserted, as from 25 November 2003, by section 168 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
