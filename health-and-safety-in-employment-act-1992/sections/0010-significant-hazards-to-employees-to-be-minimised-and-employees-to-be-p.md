@@ -16,7 +16,7 @@
 
     - **(ii)** all practicable steps to isolate it from the employees have been taken, but it has not been isolated,—
 
-    the employer shall take the steps set out in subsection (2) of this section.
+  the employer shall take the steps set out in subsection (2).
 
 - **(2)** The steps are—
 
@@ -34,7 +34,7 @@
 
   - **(a)** paying an employee an allowance or extra salary or wages instead of providing the protective clothing or equipment; or
 
-  - **(b)** requiring an employee to provide his or her own protective clothing or equipment as a pre-condition of employment or as a term or condition in an employment agreement.
+  - **(b)** requiring an employee to provide his or her own protective clothing or equipment as a precondition of employment or as a term or condition in an employment agreement.
 
 - **(4)** However, an employer does not have to comply with subsection (2)(b) in relation to protective clothing if—
 
@@ -48,8 +48,8 @@
 
 ## History
 
-- Section 10(2)(b): amended, on 5 May 2003, by section 8(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 10(3): inserted, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 10(4): inserted, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 10(5): inserted, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 10(6): inserted, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(2)(b): amended, on 5 May 2003, by section 8(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(3): added, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(4): added, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(5): added, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 10(6): added, on 5 May 2003, by section 8(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

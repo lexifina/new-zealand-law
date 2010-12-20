@@ -34,13 +34,13 @@
 
     - **(iii)** in another place.
 
-- **(2)** Notwithstanding subsection (1) or subsection (1A) of this section, an inspector shall not enter a place of work—
+- **(2)** Notwithstanding subsection (1) or subsection (1A), an inspector shall not enter a place of work—
 
   - **(a)** that is, or is within, a home; or
 
   - **(b)** through a home,—
 
-  except with the consent of an occupier or pursuant to a warrant issued under subsection (3) of this section.
+  except with the consent of an occupier or pursuant to a warrant issued under subsection (3).
 
 - **(3)** A District Court Judge who, on application made on oath, is satisfied that there is reasonable ground for believing that a home—
 
@@ -50,9 +50,9 @@
 
   may issue to an inspector named in it a warrant to enter any part of the home that is, or is the only practicable means through which the inspector may enter, the place of work.
 
-- **(4)** Notwithstanding subsection (1) of this section, an inspector shall not enter a defence area (within the meaning of section 2(1) of the Defence Act 1990) except in accordance with a written agreement between the Secretary and the Chief of Defence Force entered into for the purposes of this section and for the time being in force.
+- **(4)** Notwithstanding subsection (1), an inspector shall not enter a defence area (within the meaning of section 2(1) of the Defence Act 1990) except in accordance with a written agreement between the Secretary and the Chief of Defence Force entered into for the purposes of this section and for the time being in force.
 
-- **(5)** Notwithstanding subsection (1)(e) of this section, if all or any part of a document, or of any information, relates to any person's health status and identifies the person, no inspector shall, without the person's consent,—
+- **(5)** Notwithstanding subsection (1)(e), if all or any part of a document, or of any information, relates to any person's health status and identifies the person, no inspector shall, without the person's consent,—
 
   - **(a)** require any person to produce; or
 
@@ -66,5 +66,5 @@
 
 ## History
 
-- Section 31(1A): inserted, on 5 May 2003, by section 19(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 31(2): amended, on 5 May 2003, by section 19(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 31(1A): inserted, on 5 May 2003, by section 19(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 31(2): amended, on 5 May 2003, by section 19(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

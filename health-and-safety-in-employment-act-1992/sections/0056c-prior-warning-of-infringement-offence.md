@@ -18,4 +18,4 @@ A person has had prior warning of an infringement offence if the person has been
 
 ## History
 
-- Section 56C: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 56C: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

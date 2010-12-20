@@ -6,7 +6,7 @@
 
 - **(3)** An application under subsection (2) must be made within the 6-month period.
 
-- **(4)** The Court must not grant an extension unless it is satisfied that—
+- **(4)** The court must not grant an extension unless it is satisfied that—
 
   - **(a)** an inspector reasonably requires longer than the 6-month period to decide whether to lay an information; and
 
@@ -16,7 +16,7 @@
 
   - **(d)** laying the information after the 6-month period expires will not unfairly prejudice the proposed defendant in defending the charge.
 
-- **(5)** The Court must give the following persons an opportunity to be heard:
+- **(5)** The court must give the following persons an opportunity to be heard:
 
   - **(a)** the person seeking the extension:
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 54D: inserted, on 5 May 2003, by section 27 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 54D: inserted, on 5 May 2003, by section 27 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

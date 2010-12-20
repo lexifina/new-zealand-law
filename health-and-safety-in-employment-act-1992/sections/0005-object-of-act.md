@@ -24,4 +24,4 @@ The object of this Act is to promote the prevention of harm to all persons at wo
 
 ## History
 
-- Section 5: substituted, on 5 May 2003, by section 7 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 5: substituted, on 5 May 2003, by section 7 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

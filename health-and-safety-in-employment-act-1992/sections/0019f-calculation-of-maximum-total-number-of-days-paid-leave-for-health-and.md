@@ -9,16 +9,14 @@
 | 51–280 | 1 day for every 8 employees or part of that number |
 | 281 or more | 35 days plus 5 days for every 100 employees or part of that number |
 
-- **(2)**
+- **(2)** In this section, **specified date**—
 
-  In this section, **specified date** —
+  - **(a)** means 1 April; and
 
-  - **(a)** means 1 April; and
-
-  - **(b)** for the period beginning on 5 May 2003 and ending on the close of 31 March 2004, includes 5 May 2003.
+  - **(b)** for the period beginning on 5 May 2003 and ending on the close of 31 March 2004, includes 5 May 2003.
 
 - **(3)** This section is subject to section 19C(4)(b).
 
 ## History
 
-- Section 19F: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 19F: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

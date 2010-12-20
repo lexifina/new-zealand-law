@@ -8,4 +8,4 @@
 
   is harmed while doing any work (other than residential work) that the contractor was engaged to do.
 
-- **(2)** Subsection (1) of this section shall be read subject to section 2(2) of this Act.
+- **(2)** Subsection (1) shall be read subject to section 2(2).

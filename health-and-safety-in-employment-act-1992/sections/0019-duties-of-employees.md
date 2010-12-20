@@ -8,4 +8,4 @@ Every employee shall take all practicable steps to ensure—
 
 ## History
 
-- Section 19(a): amended, on 5 May 2003, by section 12 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 19(a): amended, on 5 May 2003, by section 12 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

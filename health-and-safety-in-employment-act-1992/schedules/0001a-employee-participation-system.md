@@ -1,6 +1,6 @@
 # Schedule 1A: Employee participation system
 
-*Made under ss 19C(3), 19D*
+*Made under ss 19C(3), 19D*
 
 ### Part 1: Examples of matters that may be included in agreed system for employee participation
 
@@ -104,4 +104,4 @@ The following functions of health and safety representatives are examples of fun
 
 ## History
 
-- Schedule 1A: inserted, on 5 May 2003, by section 30 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Schedule 1A: inserted, on 5 May 2003, by section 30 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

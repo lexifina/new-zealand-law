@@ -10,14 +10,14 @@
 
   - **(b)** the leave were employment relations education leave.
 
-- **(4)** In this section and section 19F, **year** —
+- **(4)** In this section and section 19F, **year**—
 
-  - **(a)** means a period of 12 months beginning on 1 April and ending on the close of 31 March; and
+  - **(a)** means a period of 12 months beginning on 1 April and ending on the close of 31 March; and
 
-  - **(b)** includes the period beginning on 5 May 2003 and ending on the close of 31 March 2004.
+  - **(b)** includes the period beginning on 5 May 2003 and ending on the close of 31 March 2004.
 
 - **(5)** Subsections (1) and (2) are subject to section 19C(4).
 
 ## History
 
-- Section 19E: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 19E: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

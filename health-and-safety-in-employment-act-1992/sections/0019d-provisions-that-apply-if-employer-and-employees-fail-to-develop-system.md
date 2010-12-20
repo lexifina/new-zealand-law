@@ -4,4 +4,4 @@ Part 3 of Schedule 1A applies if an employer is required to seek to develop a sy
 
 ## History
 
-- Section 19D: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 19D: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

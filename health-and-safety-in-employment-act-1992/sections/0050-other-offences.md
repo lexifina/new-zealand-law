@@ -12,6 +12,5 @@
 
 ## History
 
-- Section 50(1)(a): amended, on 18 March 1998, by section 4(1) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
-- Section 50(1): substituted, on 5 May 2003, by section 24 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 50(2): inserted, on 18 March 1998, by section 4(2) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
+- Section 50(1): substituted, on 5 May 2003, by section 24 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 50(2): added, on 18 March 1998, by section 4(2) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).

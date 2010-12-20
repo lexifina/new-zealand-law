@@ -12,4 +12,4 @@ The functions of an inspector are—
 
 ## History
 
-- Section 30(b): amended, on 5 May 2003, by section 18 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 30(b): amended, on 5 May 2003, by section 18 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

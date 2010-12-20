@@ -8,4 +8,4 @@ The purpose of this Part is to require the participation of employees in process
 
 ## History
 
-- Section 19A: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 19A: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

@@ -12,7 +12,7 @@ If satisfied that—
 
   - **(iii)** the extent to which the employee's health has been or may have been affected by exposure to the hazard,—
 
-  a departmental medical practitioner may, by notice in writing to the employee, require the employee—
+a departmental medical practitioner may, by notice in writing to the employee, require the employee—
 
 - **(c)** to—
 
@@ -32,5 +32,5 @@ If satisfied that—
 
 ## History
 
-- Section 36(c)(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 36(c)(ii): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 36(c)(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 36(c)(ii): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

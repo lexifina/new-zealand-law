@@ -40,11 +40,11 @@
 
 - **(1C)** Subsection (1B) does not require the occupier of a home to maintain a register or record accidents or serious harm that occur to self-employed persons at work in the home.
 
-- **(2)** Subsection (3) of this section applies to—
+- **(2)** Subsection (3) applies to—
 
   - **(a)** serious harm in respect of which an employer, self-employed person, or principal is required by this section to record particulars; and
 
-  - **(b)** accidents of a kind or description required by regulations made under section 21 of this Act to be notified to the Secretary.
+  - **(b)** accidents of a kind or description required by regulations made under section 21 to be notified to the Secretary.
 
 - **(3)** If there occurs any serious harm or accident to which this subsection applies, the employer, self-employed person, or principal concerned must,—
 
@@ -60,9 +60,9 @@
 
 ## History
 
-- Section 25(1A): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 25(1B): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 25(1C): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 25(2)(a): amended, on 5 May 2003, by section 16(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 25(3): substituted, on 5 May 2003, by section 16(3) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 25(4): inserted, as from 5 December 2006, by section 4 of the Health and Safety in Employment Amendment Act 2006 (2006 No 72).
+- Section 25(1A): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(1B): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(1C): inserted, on 5 May 2003, by section 16(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(2)(a): amended, on 5 May 2003, by section 16(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(3): substituted, on 5 May 2003, by section 16(3) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 25(4): added, on 5 December 2006, by section 4 of the Health and Safety in Employment Amendment Act 2006 (2006 No 72).

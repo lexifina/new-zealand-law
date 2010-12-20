@@ -22,6 +22,8 @@
 
 ### Part 2: Duties relating to health and safety in employment
 
+> Heading: inserted, on 21 December 2010, by section 6 of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+
 
 *General duties of employers*
 
@@ -42,6 +44,14 @@
 *Duties of employers in relation to training and supervision*
 
 - [Section 13: Training and supervision](sections/0013-training-and-supervision.md)
+
+*Duties of employers in relation to Police vetting of employees at limited child care centres*
+
+- [Section 13A: Limited child care centre employees must be suitable](sections/0013a-limited-child-care-centre-employees-must-be-suitable.md)
+- [Section 13B: Police vetting of employees at limited child care centres](sections/0013b-police-vetting-of-employees-at-limited-child-care-centres.md)
+- [Section 13C: Police vetting of contractors and their employees who work at limited child care centres](sections/0013c-police-vetting-of-contractors-and-their-employees-who-work-at-limited.md)
+- [Section 13D: Police vet must be obtained before person has unsupervised access to children](sections/0013d-police-vet-must-be-obtained-before-person-has-unsupervised-access-to-c.md)
+- [Section 13E: Procedures relating to Police vets under section 13B or 13C](sections/0013e-procedures-relating-to-police-vets-under-section-13b-or-13c.md)
 - [Section 14: Employers to involve employees in development of health and safety procedures](sections/0014-employers-to-involve-employees-in-development-of-health-and-safety-pro.md) *(repealed)*
 
 *Other duties*
@@ -55,7 +65,7 @@
 
 ### Part 2A: Employee participation
 
-> Part 2A: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Part 2A: inserted, on 5 May 2003, by section 13 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 - [Section 19A: Purpose of Part 2A](sections/0019a-purpose-of-part-2a.md)
 - [Section 19B: General duty to involve employees in health and safety matters](sections/0019b-general-duty-to-involve-employees-in-health-and-safety-matters.md)
@@ -83,15 +93,17 @@
 
 ### Part 4: General provisions
 
-> Heading: inserted, on 5 May 2003, by section 17 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: inserted, on 5 May 2003, by section 17 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: inserted, on 5 May 2003, by section 17 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: inserted, on 5 May 2003, by section 17 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: inserted, on 5 May 2003, by section 22 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: inserted, on 5 May 2003, by section 22 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
-> Heading: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+> Heading: inserted, on 5 May 2003, by section 29 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+
+> Heading: repealed, on 1 July 1999, pursuant to section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 
 
 *Accidents*

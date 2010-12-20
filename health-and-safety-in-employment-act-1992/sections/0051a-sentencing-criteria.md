@@ -1,8 +1,8 @@
 # Section 51A: Sentencing criteria
 
-- **(1)** This section applies when the Court is determining how to sentence or otherwise deal with a person convicted of an offence under this Act.
+- **(1)** This section applies when the court is determining how to sentence or otherwise deal with a person convicted of an offence under this Act.
 
-- **(2)** The Court must apply the Sentencing Act 2002 and must have particular regard to—
+- **(2)** The court must apply the Sentencing Act 2002 and must have particular regard to—
 
   - **(a)** sections 7 to 10 of that Act; and
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 51A: inserted, on 5 May 2003, by section 25 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 51A: inserted, on 5 May 2003, by section 25 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

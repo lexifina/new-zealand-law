@@ -8,4 +8,4 @@ In a matter involving an infringement notice or in a prosecution for an offence 
 
 ## History
 
-- Section 53: substituted, on 5 May 2003, by section 27 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 53: substituted, on 5 May 2003, by section 27 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

@@ -2,19 +2,19 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Accident** means an event that—
+  **accident** means an event that—
 
   - **(a)** causes any person to be harmed; or
 
-  - **(b)** in different circumstances, might have caused any person to be harmed:
+  - **(b)** in different circumstances, might have caused any person to be harmed
 
-  **approved code of practice** means a statement , for the time being approved under section 20 of this Act; but where any amendment of the statement has been approved under that section, means the statement as amended
+  **approved code of practice** means a statement, for the time being approved under section 20; but where any amendment of the statement has been approved under that section, means the statement as amended
 
-  **Armed Forces** has the same meaning as in section 2(1) of the Defence Act 1990.
+  **Armed Forces** has the same meaning as in section 2(1) of the Defence Act 1990
 
   **at work**, in relation to any person, means present, for gain or reward, in the person's place of work
 
-  **coastal cargo** has the same meaning as in section 198(6) of the Maritime Transport Act 1994.
+  **coastal cargo** has the same meaning as in section 198(6) of the Maritime Transport Act 1994
 
   **compliance order** means an order made under section 137 of the Employment Relations Act 2000
 
@@ -22,17 +22,17 @@
 
   **Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
 
-  **demise charter** has the same meaning as in section 2(1) of the Ship Registration Act 1992.
+  **demise charter** has the same meaning as in section 2(1) of the Ship Registration Act 1992
 
   **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-  **departmental medical practitioner** means a person for the time being appointed under section 34(1) of this Act
+  **departmental medical practitioner** means a person for the time being appointed under section 34(1)
 
   **employee**, subject to sections 3C to 3F, means any person of any age employed by an employer to do any work (other than residential work) for hire or reward under a contract of service and, in relation to any employer, means an employee of the employer
 
-  **employer**—
+  **employer**, subject to sections 3C to 3F,—
 
-  - **(a)** means a person who or that employs any other person to do any work for hire or reward; and, in relation to any employee, means an employer, subject to sections 3C to 3F, of the employee; and
+  - **(a)** means a person who or that employs any other person to do any work for hire or reward; and, in relation to any employee, means an employer of the employee; and
 
   - **(b)** includes, in relation to any person employed by the chief executive or other employee of a Crown organisation to do any work for the Crown organisation for hire or reward, that Crown organisation
 
@@ -50,19 +50,19 @@
 
     - **(i)** the laying of an information under this Act; or
 
-    - **(ii)** the making of an application for a compliance order.
+    - **(ii)** the making of an application for a compliance order
 
   **facility** includes amenity and equipment
 
   **fail** includes refuse; and **failure** includes refusal
 
-  **harm** —
+  **harm**—
 
   - **(a)** means illness, injury, or both; and
 
   - **(b)** includes physical or mental harm caused by work-related stress
 
-  **hazard** —
+  **hazard**—
 
   - **(a)** means an activity, arrangement, circumstance, event, occurrence, phenomenon, process, situation, or substance (whether arising or caused within or outside a place of work) that is an actual or potential cause or source of harm; and
 
@@ -82,33 +82,41 @@
 
   **home** means a place occupied as a dwellinghouse; and includes any garden, yard, garage, outhouse, or other appurtenance, of a home
 
-  **improvement notice** means a notice under subsection (1) or subsection (2) of section 39 of this Act
+  **improvement notice** means a notice under subsection (1) or subsection (2) of section 39
 
   **infringement notice** means a notice given under section 56B
 
-  **Inspector** means a health and safety inspector for the time being appointed under section 29(1) of this Act
+  **inspector** means a health and safety inspector for the time being appointed under section 29(1)
 
-  **Inspector's notice** means an improvement notice or a prohibition notice
+  **inspector's notice** means an improvement notice or a prohibition notice
+
+  **limited child care centre** means any premises used regularly for the care of 3 or more children (not being children of the persons providing the care, or children enrolled at a school being provided with care before or after school) under the age of 6, none of whom attends for any period exceeding 2 hours per day, in circumstances where the children’s parents or caregivers are—
+
+  - **(a)** in close proximity to the children and are able to be contacted; and
+
+  - **(b)** able to resume responsibility for children at short notice
+
+  **limited child care service provider** means the body, agency, or person who or that operates a limited child care centre
 
   **machinery** means an engine, motor, or other appliance that provides mechanical energy derived from compressed air, the combustion of fuel, electricity, gas, gaseous products, steam, water, wind, or any other source; and includes—
 
   - **(a)** any plant by or to which the motion of any machinery is transmitted; and
 
-  - **(b)** a lifting machine, a lifting vehicle, a machine whose motive power is wholly or partly generated by the human body, and a tractor:
-
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+  - **(b)** a lifting machine, a lifting vehicle, a machine whose motive power is wholly or partly generated by the human body, and a tractor
 
   **matter**, in sections 54, 54A, 54C, 54E, 56B, and 56C, means—
 
   - **(a)** a failure to comply with this Act or regulations made under this Act; or
 
-  - **(b)** a series of such associated failures arising out of, or relating to, the same incident, situation, or set of circumstances.
+  - **(b)** a series of such associated failures arising out of, or relating to, the same incident, situation, or set of circumstances
+
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **New Zealand** includes all airspace within the territorial limits of New Zealand
 
-  **New Zealand ship** has the same meaning as in section 2(1) of the Ship Registration Act 1992.
+  **New Zealand ship** has the same meaning as in section 2(1) of the Ship Registration Act 1992
 
   **person** includes the Crown
 
@@ -116,7 +124,7 @@
 
   - **(a)** the owner, lessee, sublessee, occupier, or person in possession, of the place or any part of it; or
 
-  - **(b)** the owner, lessee, sublessee, or bailee, of any plant in the place:
+  - **(b)** the owner, lessee, sublessee, or bailee, of any plant in the place
 
   **petroleum operations** means petroleum operations prescribed for the purposes of this Act by regulations made under this Act
 
@@ -128,17 +136,17 @@
 
   - **(b)** where the employee comes or may come as part of the employee's duties to report in or out, get instructions, or deliver goods or vehicles; or
 
-  - **(c)** through which the employee may or must pass to reach a place of work:
+  - **(c)** through which the employee may or must pass to reach a place of work
 
   **plant** includes—
 
   - **(a)** appliance, equipment, fitting, furniture, implement, machine, machinery, tool, and vehicle; and
 
-  - **(b)** part of any plant, the controls of any plant, and any thing connected to any plant:
+  - **(b)** part of any plant, the controls of any plant, and any thing connected to any plant
 
   **principal** means a person who or that engages any person (otherwise than as an employee) to do any work for gain or reward
 
-  **prohibition notice** means a notice under section 41(1) of this Act
+  **prohibition notice** means a notice under section 41(1)
 
   **residential work**, in relation to the occupier of a home, means—
 
@@ -156,9 +164,9 @@
 
   and **unsafe** and **safety** have corresponding meanings
 
-  **secretary** means the chief executive of the Department
+  **Secretary** means the chief executive of the department
 
-  **serious harm**, subject to subsection (4) of this section, means death, or harm of a kind or description declared by the Governor-General by Order in Council to be serious for the purposes of this Act; and **seriously harmed** has a corresponding meaning
+  **serious harm**, subject to subsection (4), means death, or harm of a kind or description declared by the Governor-General by Order in Council to be serious for the purposes of this Act; and **seriously harmed** has a corresponding meaning
 
   **ship** has the same meaning as in section 2(1) of the Ship Registration Act 1992
 
@@ -168,19 +176,19 @@
 
   - **(b)** harm (being harm that is more than trivial) the severity of whose effects on any person depend (entirely or among other things) on the extent or frequency of the person's exposure to the hazard; or
 
-  - **(c)** harm that does not usually occur, or usually is not easily detectable, until a significant time after exposure to the hazard:
+  - **(c)** harm that does not usually occur, or usually is not easily detectable, until a significant time after exposure to the hazard
 
   **subcontractor** means a person engaged (otherwise than as an employee) by any contractor or subcontractor to do for gain or reward any work the contractor or subcontractor has been engaged (as contractor or subcontractor) to do
 
   **substance** includes a thing that is an organic material, whether living or not
 
-  **suspension notice** means a notice under section 37(1) of this Act.
+  **suspension notice** means a notice under section 37(1)
 
   **trained health and safety representative** has the meaning set out in section 46A(1)
 
   **union** has the same meaning as in section 5 of the Employment Relations Act 2000
 
-  **volunteer** —
+  **volunteer**—
 
   - **(a)** means a person who—
 
@@ -204,37 +212,39 @@
 
   - **(b)** itself moves.
 
-- **(4)** Until the commencement of the first Order in Council made under this Act declaring harm of any kind or description to be serious for the purposes of this Act, harm of any of the kinds and descriptions specified in Schedule 1 to this Act shall be deemed to be serious harm.
+- **(4)** Until the commencement of the first Order in Council made under this Act declaring harm of any kind or description to be serious for the purposes of this Act, harm of any of the kinds and descriptions specified in Schedule 1 shall be deemed to be serious harm.
 
 ## History
 
-- Section 2 *all practicable steps*: repealed, on 5 May 2003, by section 4(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *approved code of practice*: amended, on 18 March 1998, by section 3(2)(a) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
-- Section 2 *Armed Forces*: inserted, on 5 May 2003, by section 4(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *coastal cargo*: inserted, on 5 May 2003, by section 4(3) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *compliance order*: inserted, on 5 May 2003, by section 4(4) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *crew*: repealed, on 5 May 2003, by section 4(4) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *Crown organisation*: inserted, as from 18 October 2002, by section 23(1) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 2 *demise charter*: inserted, on 5 May 2003, by section 4(4) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *employee*: substituted, on 5 May 2003, by section 4(5) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *employer*: substituted, on 18 October 2002, by section 23(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 2 *employer*: amended, on 5 May 2003, by section 4(6) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *enforcement action*: inserted, on 5 May 2003, by section 4(7) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *harm*: substituted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *hazard*: substituted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *hazard notice*: inserted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *health and safety committee*: inserted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *health and safety representative*: inserted, , on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *infringement notice*: inserted, on 5 May 2003, by section 4(9) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2 *matter*: inserted, on 5 May 2003, by section 4(10) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *New Zealand*: inserted, on 5 May 2003, by section 4(11) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *New Zealand ship*: inserted, on 5 May 2003, by section 4(11) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *petroleum operations*: inserted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
-- Section 2 *place of work*: amended, on 5 May 2003, by section 4(12) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2 *ship*: inserted, on 5 May 2003, by section 4(13) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *trained health and safety representative*: inserted, on 5 May 2003, by section 4(14) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *union*: inserted, on 5 May 2003, by section 4(14) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2 *volunteer*: inserted, on 5 May 2003, by section 4(14) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 2(3): substituted, on 5 May 2003, by section 4(15) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *all practicable steps*: repealed, on 5 May 2003, by section 4(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *approved code of practice*: amended, on 18 March 1998, by section 3(2)(a) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
+- Section 2(1) *Armed Forces*: inserted, on 5 May 2003, by section 4(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *coastal cargo*: inserted, on 5 May 2003, by section 4(3) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *compliance order*: inserted, on 5 May 2003, by section 4(4) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *crew*: repealed, on 5 May 2003, by section 4(4) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *Crown organisation*: inserted, on 18 October 2002, by section 23(1) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 2(1) *demise charter*: inserted, on 5 May 2003, by section 4(4) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *employee*: substituted, on 5 May 2003, by section 4(5) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *employer*: substituted, on 18 October 2002, by section 23(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 2(1) *employer*: amended, on 5 May 2003, by section 4(6) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *enforcement action*: inserted, on 5 May 2003, by section 4(7) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *harm*: substituted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *hazard*: substituted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *hazard notice*: inserted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *health and safety committee*: inserted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *health and safety representative*: inserted, on 5 May 2003, by section 4(8) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1)*infringement notice*: inserted, on 5 May 2003, by section 4(9) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *limited child care centre*: inserted, on 21 December 2010, by section 4 of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+- Section 2(1) *limited child care service provider*: inserted, on 21 December 2010, by section 4 of the Health and Safety in Employment Amendment Act 2010 (2010 No 135).
+- Section 2(1) *matter*: inserted, on 5 May 2003, by section 4(10) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *New Zealand*: inserted, on 5 May 2003, by section 4(11) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *New Zealand ship*: inserted, on 5 May 2003, by section 4(11) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *petroleum operations*: inserted, on 1 February 1995, by section 203 of the Maritime Transport Act 1994 (1994 No 104).
+- Section 2(1) *place of work*: amended, on 5 May 2003, by section 4(12) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *ship*: inserted, on 5 May 2003, by section 4(13) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *trained health and safety representative*: added, on 5 May 2003, by section 4(14) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *union*: added, on 5 May 2003, by section 4(14) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(1) *volunteer*: added, on 5 May 2003, by section 4(14) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 2(3): substituted, on 5 May 2003, by section 4(15) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

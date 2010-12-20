@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 45(2): inserted, on 5 May 2003, by section 21 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 45(2): added, on 5 May 2003, by section 21 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

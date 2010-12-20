@@ -1,6 +1,6 @@
 # Section 23: Other provisions relating to regulations
 
-- **(1)** Regulations made under section 21(1)(a) of this Act may provide for all or any of the following matters:
+- **(1)** Regulations made under section 21(1)(a) may provide for all or any of the following matters:
 
   - **(a)** the registration, licensing, or certification of plant, and places of work:
 
@@ -30,11 +30,11 @@
 
   - **(l)** the approval, and withdrawal of approval, of testing institutions:
 
-  - **(m)** the procedures of inquiries under section 27 of this Act:
+  - **(m)** the procedures of inquiries under section 27:
 
   - **(n)** the provision of accommodation for employees, contractors, subcontractors, or employees of contractors or subcontractors.
 
-- **(2)** Regulations made under section 21(1)(a) of this Act may incorporate by reference all or any part of any—
+- **(2)** Regulations made under section 21(1)(a) may incorporate by reference all or any part of any—
 
   - **(a)** New Zealand Standard:
 
@@ -44,10 +44,10 @@
 
 - **(3)** Any material incorporated in regulations by reference shall be deemed for all purposes to form part of the regulations; but any amendment made to the material after the commencement of the regulations shall not have effect until regulations have been made incorporating the amendment into the regulations.
 
-- **(4)** A copy of all material incorporated in regulations by reference shall be made available at the Head Office of the Department for inspection by the public free of charge.
+- **(4)** A copy of all material incorporated in regulations by reference shall be made available at the Head Office of the department for inspection by the public free of charge.
 
-- **(5)** Regulations made under section 21(1)(a) of this Act may impose prohibitions.
+- **(5)** Regulations made under section 21(1)(a) may impose prohibitions.
 
-- **(6)** Regulations made under section 21(1)(a) of this Act may apply differently to people of a differing age or health status, and may apply only to people of a particular age or health status.
+- **(6)** Regulations made under section 21(1)(a) may apply differently to people of a differing age or health status, and may apply only to people of a particular age or health status.
 
 - **(7)** The fact that any provision of any regulations made under this Act contains an example does not limit or affect the generality of any other provision of those regulations.

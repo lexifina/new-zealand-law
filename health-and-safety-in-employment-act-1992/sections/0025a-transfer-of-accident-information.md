@@ -8,4 +8,4 @@ The Secretary must, as soon as practicable after he or she is notified of an acc
 
 ## History
 
-- Section 25A: inserted, on 5 December 2006, by section 5 of the Health and Safety in Employment Amendment Act 2006 (2006 No 72).
+- Section 25A: inserted, on 5 December 2006, by section 5 of the Health and Safety in Employment Amendment Act 2006 (2006 No 72).

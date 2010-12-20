@@ -10,4 +10,4 @@ Where—
 
   - **(ii)** all practicable steps to eliminate it have been taken, but it has not been eliminated,—
 
-  the employer shall take all practicable steps to isolate it from the employees.
+the employer shall take all practicable steps to isolate it from the employees.

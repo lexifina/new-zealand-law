@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 12 heading: amended, on 5 May 2003, by section 9(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 12: amended, on 5 May 2003, by section 9(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 12(2): inserted, on 5 May 2003, by section 9(3) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 12 heading: amended, on 5 May 2003, by section 9(1) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 12(1): amended, on 5 May 2003, by section 9(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 12(2): added, on 5 May 2003, by section 9(3) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

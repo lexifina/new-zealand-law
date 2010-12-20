@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 3D: inserted, on 5 May 2003, by section 6 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 3D: inserted, on 5 May 2003, by section 6 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

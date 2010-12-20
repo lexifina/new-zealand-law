@@ -6,7 +6,7 @@
 
     - **(i)** is, has been, or may have been, exposed to a significant hazard while at work; and
 
-    - **(ii)** has failed or refused, without reasonable cause, to comply with a notice under section 36 of this Act; or
+    - **(ii)** has failed or refused, without reasonable cause, to comply with a notice under section 36; or
 
   - **(b)** an employee has been so harmed by exposure to a significant hazard while at work that the employee should not continue to be exposed to the hazard,—
 

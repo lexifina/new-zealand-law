@@ -10,7 +10,7 @@
 
 - **(3)** An application under subsection (2) must be made within 1 month after receiving notice from the Secretary under subsection (1)(b).
 
-- **(4)** The Court must not grant an extension of time unless it is satisfied—
+- **(4)** The court must not grant an extension of time unless it is satisfied—
 
   - **(a)** that another person wishes to decide whether to lay an information in respect of that matter; and
 
@@ -18,7 +18,7 @@
 
   - **(c)** an application under section 54D has not been made.
 
-- **(5)** The Court must give the following persons an opportunity to be heard:
+- **(5)** The court must give the following persons an opportunity to be heard:
 
   - **(a)** the person seeking the extension:
 
@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 54C: inserted, on 5 May 2003, by section 27 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 54C: inserted, on 5 May 2003, by section 27 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

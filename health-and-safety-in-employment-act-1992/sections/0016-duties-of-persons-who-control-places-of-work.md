@@ -58,4 +58,4 @@
 
 ## History
 
-- Section 16: substituted, on 18 March 1998, by section 2 of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
+- Section 16: substituted, on 18 March 1998, by section 2 of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).

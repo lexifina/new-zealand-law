@@ -1,6 +1,6 @@
 # Section 3: Application of Act to the Crown
 
-- **(1)** Except as expressly provided in subsections (2) and (3) of this section, this Act binds the Crown.
+- **(1)** Except as expressly provided in subsections (2) and (3), this Act binds the Crown.
 
 - **(2)** An instrument of the Crown may be prosecuted for an offence against this Act if, and only if,—
 
@@ -18,6 +18,6 @@
 
 ## History
 
-- Section 3(1): amended, on 18 October 2002, by section 24(1) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 3(2): substituted, on 18 October 2002, by section 24(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Section 3(3): inserted, on 18 October 2002, by section 24(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 3(1): amended, on 18 October 2002, by section 24(1) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 3(2): substituted, on 18 October 2002, by section 24(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 3(3): added, on 18 October 2002, by section 24(2) of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).

@@ -1,6 +1,6 @@
 # Section 22: Application of regulations
 
-Regulations under section 21(1)(a) of this Act may impose duties—
+Regulations under section 21(1)(a) may impose duties—
 
 - **(a)** on all employers or other persons who or that control places of work:
 

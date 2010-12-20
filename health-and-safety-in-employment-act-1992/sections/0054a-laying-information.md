@@ -12,10 +12,10 @@
 
 - **(3)** Despite subsection (2)(b), a person may lay an information even though an enforcement authority has taken prosecution action if—
 
-  - **(a)** the person has leave of the Court to lay the information; and
+  - **(a)** the person has leave of the court to lay the information; and
 
   - **(b)** subsection (2)(a) and (c) is complied with.
 
 ## History
 
-- Section 54A: inserted, on 5 May 2003, by section 27 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 54A: inserted, on 5 May 2003, by section 27 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

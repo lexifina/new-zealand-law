@@ -20,10 +20,10 @@
 
   - **(b)** is sold as is.
 
-- **(5)** In subsection (4)(b), as is means that the plant is sold without any representations or warranties about its quality, durability, or fitness, and with the entire risk in those respects to be borne by the buyer.
+- **(5)** In subsection (4)(b), **as is** means that the plant is sold without any representations or warranties about its quality, durability, or fitness, and with the entire risk in those respects to be borne by the buyer.
 
 - **(6)** This section does not limit the Consumer Guarantees Act 1993.
 
 ## History
 
-- Section 18A: inserted, on 5 May 2003, by section 11 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 18A: inserted, on 5 May 2003, by section 11 of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).

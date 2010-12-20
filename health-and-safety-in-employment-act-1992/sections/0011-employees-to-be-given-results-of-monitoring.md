@@ -10,7 +10,7 @@
 
     - **(ii)** the results have been given to an employer.
 
-- **(2)** Subject to subsection (3) of this section, every employer shall ensure that—
+- **(2)** Subject to subsection (3), every employer shall ensure that—
 
   - **(a)** every employee is given all results to which this section applies of monitoring of the employee (whether as an individual or as one of a number of employees) in relation to health or safety; and
 
