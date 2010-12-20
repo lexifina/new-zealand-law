@@ -74,7 +74,7 @@
 
   - **(e)** a dividend that is non-resident passive income:
 
-  - **(f)** a dividend derived by a non-resident other than a dividend derived from New Zealand:
+  - **(f)** a dividend derived by a non-resident other than a dividend that has a source in New Zealand:
 
   - **(g)** a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment:
 
@@ -92,7 +92,7 @@
 
 - **(6)** If a person derives an amount described in this section in their capacity as trustee and the amount is beneficiary income, the amount is treated as not derived by the trustee.
 
-*Defined in this Act: amount, attributed repatriation, beneficiary income, building society, combined imputation and FDP ratio, Commissioner, company, derived from New Zealand, dividend, excluded income, exempt income, exempt interest, friendly society, FDP ratio, group investment fund, group of companies, imputation ratio, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT exemption certificate, RWT proxy, share, share-lending arrangement, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share*
+*Defined in this Act: amount, attributed repatriation, beneficiary income, building society, combined imputation and FDP ratio, Commissioner, company, dividend, excluded income, exempt income, exempt interest, friendly society, FDP ratio, group investment fund, group of companies, imputation ratio, interest, New Zealand, non-cash dividend, non-resident, non-resident passive income, pay, portfolio investment entity, replacement payment, resident passive income, RWT, RWT exemption certificate, RWT proxy, share, share-lending arrangement, source in New Zealand, tax pooling account, taxable Maori authority distribution, trustee, unit trust, withdrawable share*
 
 ## History
 
@@ -100,11 +100,13 @@
 - Section RE 2(1)(c): amended, on 1 April 2008, by section 542(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(3)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 525(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 2(5)(bb): inserted (with effect from 1 April 2008), on 29 May 2008, by section 44(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RE 2(5)(f): amended, on 21 December 2010, by section 129(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RE 2(5)(g): amended, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(5)(h): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(5)(i): added, on 1 April 2008, by section 542(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2(5)(j): added (with effect on 1 April 2008), on 7 December 2009, by section 106(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RE 2 list of defined terms *combined imputation and FDP ratio*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 129(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RE 2 list of defined terms *excluded income*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *FDP ratio*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *group investment fund*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -114,4 +116,5 @@
 - Section RE 2 list of defined terms *resident in New Zealand*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 525(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RE 2 list of defined terms *RWT*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 2 list of defined terms *RWT proxy*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RE 2 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 129(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RE 2 list of defined terms *unit trust*: inserted, on 1 April 2008, by section 542(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

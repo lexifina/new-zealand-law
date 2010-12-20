@@ -6,7 +6,7 @@
 
   - **(a)** a monetary benefit under the Social Security Act 1964, except an income-tested benefit:
 
-  - **(b)** a payment under Part 5 or 13 of the Accident Insurance Act 1998, or under Part 11 of the Injury Prevention, Rehabilitation, and Compensation Act 2001, of any of the following kinds:
+  - **(b)** a payment under Part 5 or 13 of the Accident Insurance Act 1998, or under Part 11 of the Accident Compensation Act 2001, of any of the following kinds:
 
     - **(i)** a payment to an insured person for treatment or rehabilitation:
 
@@ -31,3 +31,7 @@
 - **(2)** In this section, **disabled workshop payment** means a payment to a disabled person for undertaking therapeutic activities in a sheltered workshop, as defined in the Disabled Persons Employment Promotion Act 1960, or in a similar workshop, if the average amount paid in a tax year is $50 or less per week.
 
 *Defined in this Act: amount, disabled workshop payment, exempt income, income, income-tested benefit, pay, tax year, trustee*
+
+## History
+
+- Section CW 33(1)(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

@@ -6,15 +6,19 @@
 
 ### General rule
 
-- **(2)** The employer or PAYE intermediary must provide the employer monthly schedule and PAYE income payment form referred to in subsection (1) by—
+- **(2)** The employer or PAYE intermediary must provide the PAYE income payment form referred to in subsection (1) by—
 
   - **(a)** the 20th day of the month in which they withhold an amount of tax for a PAYE income payment in a first payment period described in section RA 15(3) (Payment dates for interim and other tax payments):
 
   - **(b)** the 5th day of the month following that in which they withhold an amount of tax for a PAYE income payment in a second payment period described in section RA 15(3), or if the month is December, by the 15th day of January.
 
+### Employer monthly schedule
+
+- **(2B)** The employer or PAYE intermediary must provide the employer monthly schedule referred to in subsection (1) by the 5th day of the month following that in which they withhold an amount of tax for a PAYE income payment, or if the month is December, by the 15th day of January.
+
 ### Returns when gross amounts of tax are less than $500,000
 
-- **(3)** Despite subsection (2), an employer who meets the requirements of subsection (3B) must provide the employer monthly schedule and the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld.
+- **(3)** Despite subsections (2) and (2B), an employer who meets the requirements of subsection (3B) must provide the employer monthly schedule and the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld.
 
 ### Requirements
 
@@ -30,7 +34,7 @@
 
 ### New employers
 
-- **(4)** Despite subsection (2), an employer who is a new employer must provide the employer monthly schedule and the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld until their gross amounts of tax for PAYE income payments and employer's superannuation cash contributions payable for the tax year are more than $500,000.
+- **(4)** Despite subsections (2) and (2B), an employer who is a new employer must provide the employer monthly schedule and the PAYE income payment form by the 20th day of the month following that in which an amount of tax is withheld until their gross amounts of tax for PAYE income payments and employer's superannuation cash contributions payable for the tax year are more than $500,000.
 
 ### Thresholds
 
@@ -67,16 +71,21 @@
 - Section RD 22 heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 22(2): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 127(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RD 22(2): amended (with effect on 1 April 2008), on 6 October 2009, by section 514(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 22(2B) heading: inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 127(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section RD 22(2B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 127(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RD 22(3) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(3) heading: amended (with effect on 1 April 2009), on 6 October 2009, by section 514(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(3) heading: amended, on 1 April 2009, by section 15(a) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 22(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 22(3): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 127(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RD 22(3): amended, on 1 April 2009, by section 15(b) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 22(3B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 514(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(3B)(b): amended (with effect on 1 April 2009), on 6 October 2009, by section 514(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 22(4): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 127(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RD 22(4): amended (with effect on 1 April 2009), on 6 October 2009, by section 514(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 22(4): amended, on 1 April 2009, by section 15(c) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 22(6): substituted (with effect on 1 April 2008), on 6 October 2009, by section 514(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

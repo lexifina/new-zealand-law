@@ -16,21 +16,15 @@
 
 - **(4)** At all times in the income year, no trustee of the fund is a company carrying on the business of providing life insurance to which the Life Insurance Act 1908 applies.
 
-### Fund must be for employees or related parties
+### Nature of funds
 
 - **(5)** At all times in the income year, the fund must be 1 of the following kinds:
 
-  - **(a)** a fund established by an employer, or group of employers who are associated, to provide benefits only to persons who are employees of or related by employment to such an employer, or to another associated employer who agrees after the fund’s establishment to make contributions to it:
+  - **(a)** a fund established by an employer, or a group of employers who are associated, to provide benefits only to persons who are employees of, or related by employment to, such an employer, or to another associated employer who agrees after the fund's establishment to make contributions to it:
 
-  - **(b)** a fund constituted under the National Provident Fund Restructuring Act 1990, the National Provident Fund Act 1950 or the Government Superannuation Fund Act 1956 that provides benefits only to persons who are employees of or related by employment to an employer who agrees or is required to contribute, or on whose behalf contributions are made, to the fund:
+  - **(b)** a fund constituted under the Government Superannuation Fund Act 1956 that provides benefits only to persons who are employees of, or related by employment to, an employer who agrees or is required to contribute, or on whose behalf contributions are made, to the fund:
 
-  - **(c)** a fund different from the kind described in paragraph (b) and constituted under—
-
-    - **(i)** the National Provident Fund Restructuring Act 1990 to provide benefits to persons, and relatives and dependants of persons, who, before 1 April 1991, were members of a superannuation fund that met the requirements of paragraph (b):
-
-    - **(ii)** the National Provident Fund Act 1950 and which, but for the fact that a small number of the total employers to which the fund relates do not agree to or are not required to make contributions to the fund, would be a superannuation fund that met the requirements of paragraph (b):
-
-    - **(iii)** the National Provident Fund Restructuring Amendment Act 1997 to provide benefits to persons, and relatives, dependants, and nominated beneficiaries of persons, who immediately before becoming members of the superannuation fund, were members of a superannuation fund that met the requirements of either paragraph (b) or subparagraph (ii).
+  - **(c)** a fund constituted under the National Provident Fund Act 1950, the National Provident Fund Restructuring Act 1990, or the National Provident Fund Restructuring Amendment Act 1997 that has as its trustee the Board of Trustees of the National Provident Fund.
 
 ### Only certain fund beneficiaries allowed
 
@@ -90,6 +84,8 @@
 
 ## History
 
+- Section EY 11(5) heading: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(11) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -11,12 +11,12 @@
 
 ### Exiting investors: zero-rated
 
-- **(3)** If an investor’s interest in the PIE has reached the exit level, they are treated under section HM 61 as a zero-rated investor for the exit period which includes a grace period of 5 working days after the end of the quarter.
+- **(3)** If the investor interest of an investor in the PIE has reached the exit level, they are treated under section HM 61 as a zero-rated investor for the exit period which includes a grace period of 5 working days after the end of the quarter.
   This subsection does not apply if the PIE voluntarily chooses to pay an amount under section HM 45.
 
 ### Exiting investors: remaining value to Commissioner
 
-- **(4)** If an investor's interest at the end of an exit period is more than zero, the PIE must pay an amount equal to the value of the interest to the Commissioner at the same time as the payment referred to in subsection (2).
+- **(4)** If the investor interest of an investor at the end of an exit period is more than zero, the PIE must pay an amount equal to the value of the interest to the Commissioner at the same time as the payment referred to in subsection (2).
 
 ### Provisional tax rules
 
@@ -27,3 +27,5 @@
 ## History
 
 - Section HM 43: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 43(3): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 97(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 43(4): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 97(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

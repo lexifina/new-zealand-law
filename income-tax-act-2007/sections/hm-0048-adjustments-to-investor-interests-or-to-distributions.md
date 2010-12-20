@@ -1,11 +1,11 @@
-# Section HM 48: Adjustments to investors’ interests or to distributions
+# Section HM 48: Adjustments to investor interests or to distributions
 
 ### Adjustment
 
-- **(1)** When a multi-rate PIE pays a tax liability or receives a tax credit under section LS 1 (Tax credits for multi-rate PIEs) in relation to an investor, it must make an adjustment to an investor's interest to reflect the rate applying under section HM 60 or HM 61.
+- **(1)** When a multi-rate PIE pays a tax liability or receives a tax credit under section LS 1 (Tax credits for multi-rate PIEs) in relation to an investor, it must make an adjustment to the investor interest of the investor to reflect the rate applying under section HM 60 or HM 61.
   The PIE may choose to adjust—
 
-  - **(a)** the investor’s interest in an investor class; or
+  - **(a)** the investor interest of the investor in an investor class; or
 
   - **(b)** the amount of a distribution paid to the investor; or
 
@@ -34,3 +34,6 @@
 ## History
 
 - Section HM 48: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 48 heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 99(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 48(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 99(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 48(1)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 99(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

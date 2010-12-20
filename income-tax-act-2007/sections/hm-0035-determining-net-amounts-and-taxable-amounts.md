@@ -15,7 +15,7 @@
 
 - **(3)** In the formula in subsection (2),—
 
-  - **(a)** *assessable income* is the total amount of the PIE’s assessable income attributed to the class for the attribution period:
+  - **(a)** **assessable income** is the total amount of the PIE's assessable income attributed to the class for the attribution period in the manner referred to in subsection (8), including any tax credits received for the income:
 
   - **(b)** *deductions* is the total amount of the PIE’s expenditure or loss for which the PIE is allowed a deduction that is—
 
@@ -58,7 +58,7 @@
 
 - **(8)** Income and deductions of the multi-rate PIE are allocated to investors and investor classes for attribution periods as—
 
-  - **(a)** reflected in the PIE's valuation of investors' interests, if the PIE makes these valuations:
+  - **(a)** reflected in the PIE's valuation of investor interests, if the PIE makes these valuations:
 
   - **(b)** shown in the PIE's financial statements, if the PIE does not makes the valuations referred to in paragraph (a).
 
@@ -67,3 +67,5 @@
 ## History
 
 - Section HM 35: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 35(3)(a): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 94(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 35(8)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 94(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

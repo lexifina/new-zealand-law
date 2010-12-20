@@ -50,9 +50,9 @@
 
 ### Surrender of unit: free unit other than forest land unit
 
-- **(7)** The person is treated as selling a unit that is not a forest land unit for an amount equal to the unit's market value if—
+- **(7)** The person is treated as selling a unit that is not a forest land emissions unit for an amount equal to the unit's market value if—
 
-  - **(a)** the person surrenders the unit before the period of the emissions to which the unit relates; and
+  - **(a)** the person surrenders the unit when it has a value of zero; and
 
   - **(b)** the unit was transferred to the person under Part 4, subpart 2 of the Climate Change Response Act 2002 at a price of zero.
 
@@ -82,6 +82,7 @@
 - Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(6): substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(7): substituted (with effect on 1 July 2010), on 21 December 2010, by section 27 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section CB 36(9) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(10) heading: added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 36(10): added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

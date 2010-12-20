@@ -90,6 +90,12 @@
 
   **foreign expenditure** means expenditure that is incurred in deriving foreign source income
 
-  **foreign source income** means income that is not derived from New Zealand and that is not exempt income.
+  **foreign source income** means income that does not have a source in New Zealand and that is not exempt income.
 
-*Defined in this Act: annual income tax balance date, assessable income, attributed CFC income, attributing interest, Commissioner, company, deduction, derived from New Zealand, dividend, exempt income, FIF income, financial arrangements rules, foreign expenditure, foreign source income, income, income tax, income year, net income, pay, resident in New Zealand, return of income, tax year*
+*Defined in this Act: annual income tax balance date, assessable income, attributed CFC income, attributing interest, Commissioner, company, deduction, dividend, exempt income, FIF income, financial arrangements rules, foreign expenditure, foreign source income, income, income tax, income year, net income, pay, resident in New Zealand, return of income, source in New Zealand, tax year*
+
+## History
+
+- Section EG 1(10): amended, on 21 December 2010, by section 55(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EG 1 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 55(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EG 1 list of defined terms *source in New Zealand*: repealed, on 21 December 2010, by section 55(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

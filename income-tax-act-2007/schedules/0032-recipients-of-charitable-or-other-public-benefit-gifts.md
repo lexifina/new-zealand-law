@@ -116,6 +116,9 @@ St Stanislas Charitable Trust of New Zealand
 
 Surf Aid International Incorporated
 
+Te Tuao Tawahi:
+Volunteer Service Abroad Incorporated
+
 Tender Trust
 
 The Band Aid Box
@@ -155,8 +158,6 @@ The Sir Edmund Hillary Trust
 The Sir Walter Nash Vietnam Appeal
 
 The United Nations International Children’s Emergency Fund (UNICEF)
-
-The Volunteer Service Abroad (Incorporated)
 
 The Winston Churchill Memorial Trust
 
@@ -199,5 +200,9 @@ Zonta International District 16 (New Zealand) Charitable Trust
 > Schedule 32 *New Zealand Disaster Assistance Response Team Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 32 *Operation Restore Hope Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Te Tuao Tawahi: Volunteer Service Abroad Incorporated* : inserted, on 21 December 2010, by section 139(1)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+
+> Schedule 32 *The Volunteer Service Abroad (Incorporated)*: repealed, on 21 December 2010, by section 139(1)(e) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 
 > Schedule 32 *The World Swim for Malaria Foundation (New Zealand)*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

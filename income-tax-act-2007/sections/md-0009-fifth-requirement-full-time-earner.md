@@ -40,7 +40,7 @@
 
   - **(d)** a schedular payment that is a contract payment for a contract activity or service of a non-resident contractor:
 
-  - **(e)** an amount paid as a result of incapacity, suffered before 1 January 2006, due to personal injury by accident within the meaning of section 26 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+  - **(e)** an amount paid as a result of incapacity, suffered before 1 January 2006, due to personal injury by accident within the meaning of section 26 of the Accident Compensation Act 2001.
 
 ### Compensation payments for personal injury
 
@@ -48,9 +48,9 @@
 
   - **(a)** they receive a child tax credit for an entitlement period ending on 31 March 2006; and
 
-  - **(b)** on or after 1 January 2006, they or their spouse, civil union partner, or de facto partner suffers an incapacity due to personal injury by accident within the meaning of section 26 of the Injury Prevention, Rehabilitation, and Compensation Act 2001; and
+  - **(b)** on or after 1 January 2006, they or their spouse, civil union partner, or de facto partner suffers an incapacity due to personal injury by accident within the meaning of section 26 of the Accident Compensation Act 2001; and
 
-  - **(c)** weekly compensation within the meaning of section 6 of the Injury Prevention, Rehabilitation, and Compensation Act 2001, is or will be paid for the incapacity; and
+  - **(c)** weekly compensation within the meaning of section 6 of the Accident Compensation Act 2001, is or will be paid for the incapacity; and
 
   - **(d)** the person or their spouse, civil union partner, or de facto partner would have met the fifth requirement in deriving income as a full-time earner under subsection (1)(a) and been eligible for the tax credit calculated using the formula in section MD 10 at the time of the incapacity had this section come into force before the date of the incapacity.
 
@@ -68,5 +68,8 @@
 - Section MD 9(2)(c): amended (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)(d): added (with effect on 1 July 2008), on 6 October 2009, by section 360(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 360(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(3)(e): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section MD 9(4)(b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section MD 9(4)(c): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section MD 9 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 474(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 9 list of defined terms *in-work tax credit*: inserted, on 1 April 2008, by section 474(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

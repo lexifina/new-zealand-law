@@ -35,6 +35,10 @@
 
 - **(3C)** A non-Kyoto greenhouse gas unit is an excepted financial arrangement.
 
+### Research and development agreement
+
+- **(3D)** An agreement between a person and another person (the *provider*) that the provider will provide property or services to the person in consideration for a payment to the provider by a public authority under a technology development grant, or technology transfer voucher, for the benefit of the person is an excepted financial arrangement for the person.
+
 ### Employment contract
 
 - **(4)** An employment contract is an excepted financial arrangement.
@@ -164,7 +168,7 @@
 
 - **(25)** A variable principal debt instrument is an excepted financial arrangement, except for a party who makes an election under section EW 8, if the total value on every day in an income year of all variable principal debt instruments to which a person is a party is $50,000 or less.
 
-*Defined in this Act: agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, emissions unit, excepted financial arrangement, farm-out arrangement, finance lease, group investment fund, hire purchase agreement, income year, insurance contract, lease, life financial reinsurance, New Zealand, New Zealand resident, non-Kyoto greenhouse gas unit, non-resident, pay, property, share, share-lending arrangement, short-term agreement for sale and purchase, short-term option, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share*
+*Defined in this Act: agreement for the sale and purchase of property or services, arrangement, bloodstock, cash basis person, emissions unit, excepted financial arrangement, farm-out arrangement, finance lease, group investment fund, hire purchase agreement, income year, insurance contract, lease, life financial reinsurance, New Zealand, New Zealand resident, non-Kyoto greenhouse gas unit, non-resident, pay, property, public authority, share, share-lending arrangement, short-term agreement for sale and purchase, short-term option, superannuation scheme, transitional resident, variable principal debt instrument, withdrawable share*
 
 ## History
 
@@ -175,9 +179,12 @@
 - Section EW 5(3B): inserted, on 26 September 2008, by section 74(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EW 5(3C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5(3C): inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5(3D) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by section 56(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EW 5(3D): inserted (with effect on 1 October 2010), on 21 December 2010, by section 56(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section EW 5(8): amended, on 1 July 2010, by section 132(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 132(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *ETS unit*: inserted, on 26 September 2008, by section 74(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EW 5 list of defined terms *life financial reinsurance*: inserted, on 1 July 2010, by section 132(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 5 list of defined terms *non-Kyoto greenhouse gas unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 132(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 5 list of defined terms *public authority*: inserted (with effect on 1 October 2010), on 21 December 2010, by section 56(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

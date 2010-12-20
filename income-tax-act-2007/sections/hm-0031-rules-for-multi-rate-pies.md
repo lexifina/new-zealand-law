@@ -8,7 +8,7 @@
 
   - **(b)** calculate and pay its tax liability, choosing certain periods to do this, *see* sections HM 41 to HM 47:
 
-  - **(c)** adjust investors’ interests in the entity or distributions from the entity to reflect an amount of tax paid, *see* section HM 48:
+  - **(c)** adjust investor interests of investors in the entity or distributions from the entity to reflect an amount of tax paid, *see* section HM 48:
 
   - **(d)** use tax credits received to satisfy the entity’s tax liability, in some cases providing any surplus credits to certain investors by making an adjustment described in paragraph (c), *see* sections HM 49 to HM 55.
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section HM 31: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 31(1)(c): amended (with effect on 1 April 2010), on 21 December 2010, by section 93 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

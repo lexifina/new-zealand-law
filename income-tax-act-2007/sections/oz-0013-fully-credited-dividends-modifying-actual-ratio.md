@@ -16,3 +16,4 @@
 - Section OZ 13(1): amended, on 1 October 2010, by section 20(1)(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 13(1): amended, on 1 October 2010, by section 20(1)(b) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 13(2): amended, on 1 October 2010, by section 20(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 13 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

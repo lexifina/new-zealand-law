@@ -4,13 +4,13 @@
 
 - **(1)** Section HM 14(1) does not apply to an investor class of an entity if the class includes at least 1 investor listed in schedule 29, part A (Portfolio investment entities: listed investors).
 
-### Certain investors in non-listed PIEs
+### Certain investors
 
-- **(2)** Section HM 15 does not apply in relation to an entity other than a listed PIE in the case of an investor listed in schedule 29, parts A and B.
+- **(2)** Section HM 15 does not apply in relation to an entity in the case of an investor listed in schedule 29, parts A and B.
 
 ### Certain investors in listed PIEs
 
-- **(3)** Section HM 15 does not apply in relation to a listed PIE in the case of an investor listed in schedule 29, parts A and B that holds more than 20% but less than 40% of the total interests in the investor class.
+- **(3)**
 
 ### Transitional provision for investors in listed PIEs
 
@@ -25,3 +25,7 @@
 ## History
 
 - Section HM 21: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 21(2) heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 90(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 21(2): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 90(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 21(3) heading: repealed (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), pursuant to section 90(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 21(3): repealed (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 90(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

@@ -124,7 +124,7 @@
 
   - **(c)** in relation to a financial arrangement where—
 
-    - **(i)** the financial arrangement is held by a trustee upon trust for the management of compensation paid for personal injury where that compensation is paid under the Workers Compensation Act 1956 or the Accident Compensation Act 1972 or the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Injury Prevention, Rehabilitation, and Compensation Act 2001 or an order of court; and
+    - **(i)** the financial arrangement is held by a trustee upon trust for the management of compensation paid for personal injury where that compensation is paid under the Workers Compensation Act 1956 or the Accident Compensation Act 1972 or the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Compensation Act 2001 or an order of court; and
 
     - **(ii)** the trustee is, or if it were a natural person would be, a cash basis holder in respect of the financial arrangement.
 
@@ -137,3 +137,7 @@
   - **(c)** whether, in respect of that issuer or class of issuers and that class of financial arrangements, the application of the discretion given to the Commissioner under this subsection would result in a material difference in the amount of deductions or income allocated to any income year, in relation to the amount that would have been allocated had the discretion not been exercised.
 
 - **(11)** The Commissioner may at any time cancel any determination made in respect of any person or class of persons under subsection (10).
+
+## History
+
+- Section EZ 35(9)(c)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

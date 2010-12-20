@@ -27,7 +27,7 @@
 
   - **(d)** a Crown Research Institute; or
 
-  - **(e)** a subsidiary of the Accident Compensation Corporation affected by section 266 of the Injury Prevention, Rehabilitation, and Compensation Act 2001, or section 334(1) of the Accident Insurance Act 1998; or
+  - **(e)** a subsidiary of the Accident Compensation Corporation affected by section 266 of the Accident Compensation Act 2001, or section 334(1) of the Accident Insurance Act 1998; or
 
   - **(f)** a multi-rate PIE.
 
@@ -41,6 +41,7 @@
 
 - Section OB 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 378(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1(2)(a)(i): repealed (with effect on 1 April 2008), on 6 October 2009, by section 378(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1(2)(e): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section OB 1(2)(f): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 378(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1(3) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 378(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1(3): repealed (with effect on 1 April 2008), on 6 October 2009, by section 378(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

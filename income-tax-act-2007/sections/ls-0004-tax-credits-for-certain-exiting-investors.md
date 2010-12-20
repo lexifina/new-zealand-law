@@ -6,7 +6,7 @@
 
 ### Amount of credit
 
-- **(2)** The investor has a tax credit that may be used to satisfy their income tax liability for the tax year equal to any amount paid by the PIE under section HM 43(4) (Quarterly calculation option) to the Commissioner after the investor exits from the PIE for the residual value of the investor's interest.
+- **(2)** The investor has a tax credit that may be used to satisfy their income tax liability for the tax year equal to any amount paid by the PIE under section HM 43(4) (Quarterly calculation option) to the Commissioner after the investor exits from the PIE for the residual value of the investor interest of the investor.
 
 ### Credit for PIE's foreign tax
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section LS 4: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 348(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LS 4(2): amended (with effect on 1 April 2010), on 21 December 2010, by section 110 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

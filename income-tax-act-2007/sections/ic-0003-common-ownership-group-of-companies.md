@@ -2,7 +2,7 @@
 
 ### Meaning
 
-- **(1)** A **group of companies** means 2 or more companies, none of which is a portfolio tax rate entity, in relation to which a group of persons holds—
+- **(1)** A **group of companies** means 2 or more companies, none of which is a multi-rate PI, in relation to which a group of persons holds—
 
   - **(a)** common voting interests that add up to at least 66%; and
 
@@ -41,6 +41,7 @@
 
 ## History
 
+- Section IC 3(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 105(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section IC 3(2B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 298(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3(2B) heading: inserted, on 1 April 2008, by section 432(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section IC 3(2B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 298(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

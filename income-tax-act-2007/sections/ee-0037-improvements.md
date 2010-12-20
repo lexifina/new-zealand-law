@@ -20,7 +20,7 @@
 
   - **(ab)** a person who uses the diminishing value method or the straight-line method for the item that was improved must use subsection (3B) if––
 
-    - **(i)** the person makes the improvement, or enters into a binding contract for the purchase or construction of the improvement, after 20 May 2010; and
+    - **(i)** treating the improvement as an item, section EE 31(2A) does not apply, but section EE 31(3A) does apply; and
 
     - **(ii)** the item that was improved is a grandparented structure, or is not a building, is not a used import car, is not an international aircraft, or has not been used or held for use in New Zealand as an item of depreciable property before the date on which the person acquires it:
 
@@ -68,6 +68,7 @@
 - Section EE 37(3)(a): substituted (with effect on 30 July 2009), on 28 May 2010, by section 79(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37(3)(ab): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37(3)(ab): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 37(3)(ab)(i): substituted (with effect on 20 May 2010), on 21 December 2010, by section 50 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section EE 37(3B) heading: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37(3B): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

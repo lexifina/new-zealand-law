@@ -6,7 +6,7 @@
 
   - **(a)** a person—
 
-    - **(i)** is paid under the Injury Prevention, Rehabilitation, and Compensation Act 2001 a personal service rehabilitation payment for a period for a key aspect of social rehabilitation referred to in the definition of *personal service rehabilitation payment*; and
+    - **(i)** is paid under the Accident Compensation Act 2001 a personal service rehabilitation payment for a period for a key aspect of social rehabilitation referred to in the definition of *personal service rehabilitation payment*; and
 
     - **(ii)** pays another person (a **provider**) for providing the key aspect to them for the period; or
 
@@ -41,4 +41,5 @@
 ## History
 
 - Section LB 7: added, on 1 July 2008, by section 438(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LB 7(1)(a)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section LB 7(4)(b): substituted (with effect on 1 July 2008), on 6 October 2009, by section 315(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

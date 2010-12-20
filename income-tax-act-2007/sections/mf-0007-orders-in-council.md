@@ -6,7 +6,7 @@
 
   - **(a)** increase the amounts appearing as items in the formulas for family tax credit listed in section MD 3(3) (Calculation of family tax credit) by amounts that—
 
-    - **(i)** correspond to the movement in the New Zealand Consumers Price Index:
+    - **(i)** correspond to the movement in the New Zealand Consumer Price Index that has not yet been taken into account by an increase:
 
     - **(ii)** are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
 
@@ -66,6 +66,7 @@
 
 - Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by section 94(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by section 489(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 7(1)(a)(i): amended (with effect on 1 October 2008), on 21 December 2010, by section 114 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section MF 7(1)(a)(i): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(b): amended, on 1 April 2008, by section 489(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by section 94(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

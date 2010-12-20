@@ -22,6 +22,10 @@
 
   - **(c)** section 285 of the Accident Insurance Act 1998:
 
-  - **(d)** section 221 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+  - **(d)** section 221 of the Accident Compensation Act 2001.
 
 *Defined in this Act: amount, amount of tax, combined tax and earner-related payment, Commissioner, employer, pay, PAYE income payment, PAYE intermediary, PAYE rules*
+
+## History
+
+- Section RA 22(2)(d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

@@ -21,3 +21,4 @@
 - Section OZ 16(1)(b): amended, on 1 October 2010, by section 23(1)(b)(i) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 16(1)(b): amended, on 1 October 2010, by section 23(1)(b)(ii) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section OZ 16(2): amended, on 1 October 2010, by section 23(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OZ 16 compare note: repealed (with effect on 1 April 2008), on 21 December 2010, by section 119 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

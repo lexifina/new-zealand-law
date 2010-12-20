@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person is paid under the Injury Prevention, Rehabilitation, and Compensation Act 2001 a personal service rehabilitation payment for an income year and the amount is assessable income of the person.
+- **(1)** This section applies when a person is paid under the Accident Compensation Act 2001 a personal service rehabilitation payment for an income year and the amount is assessable income of the person.
 
 ### Deduction
 
@@ -30,4 +30,5 @@
 ## History
 
 - Section DF 4: substituted, on 1 July 2008, by section 343 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DF 4(1): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section DF 4(3)(b): amended (with effect on 1 July 2008), on 6 October 2009, by section 88 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

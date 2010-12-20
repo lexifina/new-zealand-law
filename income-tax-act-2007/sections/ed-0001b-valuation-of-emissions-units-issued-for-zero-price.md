@@ -2,84 +2,99 @@
 
 ### What this section applies to
 
-- **(1)** This section applies to emissions units, held by a person at the end of an income year, that—
+- **(1)** This section applies to emissions units held by a person in an income year that—
 
-  - **(a)** are transferred to the person under section 64, or Part 4 subpart 2, of the Climate Change Response Act 2002 for a price of zero; and
+  - **(a)** are transferred to the person at a price of zero—
 
-  - **(b)** are held continuously by the person to the end of the income year; and
+    - **(i)** under Part 4, subpart 2, of the Climate Change Response Act 2002:
 
-  - **(c)** relate to a quantity (the *unit-related quantity*) of emissions, or emissions-related costs, of the person in a period (the *emissions unit period*) that ends in or after the income year; and
+    - **(ii)** by a public authority under a supplementary agreement to a negotiated greenhouse agreement; and
+
+  - **(b)** have been held continuously by the person from the time of the transfer; and
+
+  - **(c)** have not been valued under either of subsections (4)(a) and (8)(a) before the income year; and
 
   - **(d)** are not forest land emissions units; and
 
   - **(e)** are not replacement forest land emissions units; and
 
-  - **(eb)** are not fishing quota emissions units; and
+  - **(f)** are not fishing quota emissions units.
 
-  - **(f)** are not assigned a cost under subsection (3)(a) for an earlier income year.
+### Value of units transferred to person if no earlier emissions unit shortfall year
 
-### Value at end of income year
+- **(2)** If an emissions unit is transferred to the person in the income year and there is no earlier income year that is an emissions unit shortfall year for the person under subsections (9) and (10), the emissions unit is assigned a value of zero at the time of the transfer.
 
-- **(2)** The value under section ED 1(7B) of the emissions units at the end of the income year is—
+### Value of units transferred to person in income year after emissions unit shortfall year
 
-  - **(a)** zero, if the emissions unit period begins after the end of the income year; or
+- **(3)** If an earlier income year is an emissions unit shortfall year for the person immediately before an emissions unit (the *transferred unit*) is transferred to the person in the income year, the value of the transferred unit at the time of the transfer is given by the application of the paragraphs in subsection (4) in alphabetical order to transferred units until all the transferred units are assigned a value.
 
-  - **(b)** the amount determined under subsection (3), if paragraph (a) does not apply and the emissions unit period ends after the end of the income year; or
+### Valuation method at transfer for transferred units
 
-  - **(c)** the market value of the emissions units at the end of the income year, if the emissions unit period ends in or at the end of the income year.
+- **(4)** If emissions units are transferred to the person in an income year when there is a unit shortfall under subsections (9) and (10) for an earlier emissions unit shortfall year,—
 
-### Value if emissions unit period ends after end of income year
+  - **(a)** for each emissions unit shortfall year in date order, transferred units, up to the number corresponding to the unit shortfall relating to the emissions unit shortfall year, are each assigned a value equal to the market value of an emissions unit at the end of the emissions unit shortfall year:
 
-- **(3)** The value under section ED 1(7B) of the emissions units at the end of an income year referred to in subsection (2)(b) is,—
+  - **(b)** transferred units are each assigned a value equal to zero.
 
-  - **(a)** for the number of the emissions units given by subsection (4), the market value of the emissions units at the end of the income year; or
+### Value of units with zero value immediately before end of income year
 
-  - **(b)** for the balance of the units, zero.
+- **(5)** If the value of an emissions unit (the *revalued unit*) held by the person immediately before the end of the income year is zero, the value of the revalued unit at the end of the year is given by the application of the paragraphs in subsection (8) in alphabetical order to revalued units until all the revalued units are assigned a value.
 
-### Formula based on emissions
+### Limit on application of subsection (8)(a)
 
-- **(4)** The number of units referred to in subsection (3)(a) is the number, treating negative numbers as equal to zero and ignoring fractions, calculated using the formula—
+- **(6)** The maximum number of units valued under subsection (8)(a) for the income year is the greater of zero and the number calculated using the formula—
 
-|  | held units – ﴾issued units × | remaining quantity | ﴿. |
-| --- | --- | --- | --- |
-|  | total quantity |  |  |
+| unit entitlement | – | disposals at zero value. |
+| --- | --- | --- |
 
 ### Definition of items in formula
 
-- **(5)** The items in the formula are defined in subsections (6) to (9).
+- **(7)** In the formula,—
 
-### Held units
+  - **(a)** **unit entitlement** is the total for the income year of amounts, each of which the person would have for the period of overlap between a calendar year ending 31 December and the income year if the period of overlap were treated as a year, of—
 
-- **(6)** *Held units* is the number of the issued units that have not been assigned a value under subsection (3)(a) for an earlier income year.
+    - **(i)** final allocation entitlement under section 83 of the Climate Change Response Act 2002:
 
-### Issued units
+    - **(ii)** allocation entitlement under section 85 of that Act:
 
-- **(7)** *Issued units* is the number of emissions units transferred under section 64, or Part 4 subpart 2, of the Climate Change Response Act 2002 in relation to the unit-related quantity for the emissions unit period.
+    - **(iii)** emissions units corresponding to the actual emissions amount under a supplementary agreement to a negotiated greenhouse agreement:
 
-### Remaining quantity
+  - **(b)** *disposals at zero value* is the number of emissions units disposed of by the person in the income year that had a value of zero at the disposal.
 
-- **(8)** *Remaining quantity* is—
+### Valuation method at end of income year for revalued units
 
-  - **(a)** if the total unit-related quantity for the person can be determined for each part of the emissions unit period included in an income year, the greater of the following amounts:
+- **(8)** If the person holds revalued units immediately before the end of the income year, the units are each assigned a value—
 
-    - **(i)** the part of the total expected unit-related quantity for the emissions unit period that was not emitted or incurred before the end of the income year:
+  - **(a)** equal to the market value of an emissions unit at the end of the income year:
 
-    - **(ii)** zero; or
+  - **(b)** equal to zero.
 
-  - **(b)** if paragraph (a) does not apply, the number of days in the emissions unit period after the end of the income year.
+### Emissions unit shortfall year
 
-### Total quantity
+- **(9)** If the number of units assigned a market value for an income year under subsection (8)(a) is less than the maximum number given by subsection (6) for the income year, at the end of the income year—
 
-- **(9)** *Total quantity* is,—
+  - **(a)** the income year is an **emissions unit shortfall year** and has 2 numbers (the *unit shortfall* and the *unit shortfall value*) associated with it:
 
-  - **(a)** if the total unit-related quantity for the person can be determined for each part of the emissions unit period included in an income year, the total unit-related quantity that was expected to be emitted or incurred for the emissions unit period; or
+  - **(b)** the unit shortfall relating to the emissions unit shortfall year is the difference between the maximum number given by subsection (6) for the income year and the number of zero value units assigned a market value under subsection (8)(a) for the income year:
 
-  - **(b)** if paragraph (a) does not apply, the number of days in the emissions unit period.
+  - **(c)** the unit shortfall value relating to the emissions unit shortfall year is the unit shortfall multiplied by the market value of an emissions unit at the end of the income year.
 
-*Defined in this Act: emissions unit, fishing quota emissions unit, income year*
+### Reductions in unit shortfall and unit shortfall value
+
+- **(10)** When an emissions unit held by a person is assigned a value under subsection (4)(a) in relation to a year that is an emissions unit shortfall year for the person,—
+
+  - **(a)** the unit shortfall relating to that year is reduced by the number of emissions units assigned a value in relation to that year:
+
+  - **(b)** the unit shortfall value relating to that year is reduced by an amount equal to the number of emissions units assigned a value in relation to that year multiplied by the value assigned to each of those emissions units:
+
+  - **(c)** the year ceases to be an emissions unit shortfall year, if the unit shortfall relating to the year is reduced to zero.
+
+### Unit shortfall values treated as values of additional emissions units for purposes of adjustments
+
+- **(11)** For the purposes of sections CH 1 and DB 49 (which relate to adjustments for values of excepted financial arrangements), the person is treated as holding at the end of the income year additional emissions units with a value equal to the total of the unit shortfall values relating to emissions unit shortfall years for the person.
+
+*Defined in this Act: amount, emissions unit, emissions unit shortfall year, fishing quota emissions units, forest land emissions units, income year, public authority, replacement forest land emissions units, year*
 
 ## History
 
-- Section ED 1B: inserted (with effect on 1 January 2009), on 6 October 2009, by section 116 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ED 1B(1)(eb): inserted (with effect on 1 July 2010), on 7 September 2010, by section 29(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section ED 1B list of defined terms *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 29(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section ED 1B: substituted (with effect on 1 July 2010), on 21 December 2010, by section 48 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

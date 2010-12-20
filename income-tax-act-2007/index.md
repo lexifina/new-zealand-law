@@ -3116,6 +3116,7 @@
 *Calculating portfolio entity tax liability*
 
 - [Section HL 19: Portfolio class net income and portfolio class net loss for portfolio allocation period](sections/hl-0019-portfolio-class-net-income-and-portfolio-class-net-loss-for-portfolio.md) *(repealed)*
+- [Section HL 19B: Treatment of certain provisions made by portfolio tax rate entity](sections/hl-0019b-treatment-of-certain-provisions-made-by-portfolio-tax-rate-entity.md)
 - [Section HL 20: Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period](sections/hl-0020-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-po.md) *(repealed)*
 - [Section HL 21: Portfolio entity tax liability and tax credits of portfolio tax rate entity for period](sections/hl-0021-portfolio-entity-tax-liability-and-tax-credits-of-portfolio-tax-rate-e.md) *(repealed)*
 
@@ -3205,7 +3206,7 @@
 - [Section HM 12: Income sources](sections/hm-0012-income-sources.md)
 - [Section HM 13: Maximum shareholdings in investments](sections/hm-0013-maximum-shareholdings-in-investments.md)
 - [Section HM 14: Minimum number of investors](sections/hm-0014-minimum-number-of-investors.md)
-- [Section HM 15: Maximum investors’ interests](sections/hm-0015-maximum-investors-interests.md)
+- [Section HM 15: Maximum investor interests](sections/hm-0015-maximum-investor-interests.md)
 - [Section HM 16: Associates combined](sections/hm-0016-associates-combined.md)
 - [Section HM 17: Same rights to all investment proceeds](sections/hm-0017-same-rights-to-all-investment-proceeds.md)
 - [Section HM 18: Requirements for listed PIEs: unlisted companies](sections/hm-0018-requirements-for-listed-pies-unlisted-companies.md)
@@ -3241,6 +3242,7 @@
 
 - [Section HM 34: Attribution periods](sections/hm-0034-attribution-periods.md)
 - [Section HM 35: Determining net amounts and taxable amounts](sections/hm-0035-determining-net-amounts-and-taxable-amounts.md)
+- [Section HM 35B: Treatment of certain provisions made by multi-rate PIEs](sections/hm-0035b-treatment-of-certain-provisions-made-by-multi-rate-pies.md)
 - [Section HM 36: Calculating amounts attributed to investors](sections/hm-0036-calculating-amounts-attributed-to-investors.md)
 - [Section HM 37: When income cannot be attributed](sections/hm-0037-when-income-cannot-be-attributed.md)
 - [Section HM 38: When superannuation fund investor has conditional entitlement](sections/hm-0038-when-superannuation-fund-investor-has-conditional-entitlement.md)
@@ -3260,7 +3262,7 @@
 
 *Adjusting investors’ interests*
 
-- [Section HM 48: Adjustments to investors’ interests or to distributions](sections/hm-0048-adjustments-to-investors-interests-or-to-distributions.md)
+- [Section HM 48: Adjustments to investor interests or to distributions](sections/hm-0048-adjustments-to-investor-interests-or-to-distributions.md)
 
 *Using tax credits*
 
@@ -4767,6 +4769,7 @@
 - [Section OZ 5: ASCA lost excess available subscribed capital](sections/oz-0005-asca-lost-excess-available-subscribed-capital.md)
 - [Section OZ 6: ASCA redemption of unused investments](sections/oz-0006-asca-redemption-of-unused-investments.md)
 - [Section OZ 7: Memorandum accounts in transitional period](sections/oz-0007-memorandum-accounts-in-transitional-period.md)
+- [Section OZ 7B: Maori authority credit ratios for transitional period](sections/oz-0007b-maori-authority-credit-ratios-for-transitional-period.md)
 - [Section OZ 8: Attaching imputation credits and FDP credits: maximum permitted ratio](sections/oz-0008-attaching-imputation-credits-and-fdp-credits-maximum-permitted-ratio.md)
 - [Section OZ 9: Benchmark dividends: ratio change](sections/oz-0009-benchmark-dividends-ratio-change.md)
 - [Section OZ 10: Modifying ratios for imputation credits and FDP credits](sections/oz-0010-modifying-ratios-for-imputation-credits-and-fdp-credits.md)
@@ -5295,6 +5298,7 @@
 - [Section RZ 5: Calculating amounts under standard method: 2010–11 to 2012–13 income years](sections/rz-0005-calculating-amounts-under-standard-method-201011-to-201213-income-year.md)
 - [Section RZ 5B: Standard method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005b-standard-method-new-personal-tax-rate-persons-from-1-october-2008-to-e.md) *(repealed)*
 - [Section RZ 5C: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005c-gst-ratio-method-new-personal-tax-rate-persons-from-1-october-2008-to.md) *(repealed)*
+- [Section RZ 5D: Standard method or GST method: transition for Maori authorities](sections/rz-0005d-standard-method-or-gst-method-transition-for-maori-authorities.md)
 
 *Refunds*
 

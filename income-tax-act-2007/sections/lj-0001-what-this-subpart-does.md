@@ -8,7 +8,7 @@
 
 - **(2)** The rules in this subpart apply only when—
 
-  - **(a)** a person resident in New Zealand derives assessable income that is not derived from New Zealand; and
+  - **(a)** a person resident in New Zealand derives assessable income that does not have a source in New Zealand; and
 
   - **(b)** foreign income tax is not paid in a country or territory listed in schedule 27 (Countries and types of income with unrecognised tax) to the extent to which the foreign income tax is paid on the types of income listed in the schedule.
 
@@ -28,11 +28,14 @@
 
 - **(6)** Section YD 5 (Apportionment of income derived partly in New Zealand) applies to determine how an amount is apportioned to sources outside New Zealand.
 
-*Defined in this Act: amount, assessable income, attributing interest, company, derived from New Zealand, dividend, double tax agreement, FIF, foreign income tax, foreign investment fund, foreign-sourced amount, foreign tax, income, pay, resident in New Zealand, tax credit*
+*Defined in this Act: amount, assessable income, attributing interest, company, dividend, double tax agreement, FIF, foreign income tax, foreign investment fund, foreign-sourced amount, foreign tax, income, pay, resident in New Zealand, source in New Zealand, tax credit*
 
 ## History
 
+- Section LJ 1(2)(a): amended, on 21 December 2010, by section 109(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section LJ 1(3) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 335(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 1(3): repealed (with effect on 1 April 2008), on 6 October 2009, by section 335(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 1(6) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 335(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LJ 1(6): added (with effect on 1 April 2008), on 6 October 2009, by section 335(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 1 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 109(2)(a)of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section LJ 1 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 109(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

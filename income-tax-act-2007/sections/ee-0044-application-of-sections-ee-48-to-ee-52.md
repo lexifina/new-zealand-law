@@ -2,7 +2,7 @@
 
 ### When sections apply
 
-- **(1)** Sections EE 48 to EE 52 apply when a person derives consideration from the disposal of an item or from an event involving an item, if—
+- **(1)** Sections EE 48 to EE 52 apply when a person has consideration from the disposal of an item or from an event involving an item, if—
 
   - **(a)** the consideration is consideration of a kind described in section EE 45; and
 
@@ -23,3 +23,7 @@
   - **(c)** a person’s geothermal well becomes unavailable for use under section EE 6(4) because the geothermal energy proving period has ended.
 
 *Defined in this Act: arrangement, consideration, dispose, geothermal energy proving period, geothermal well, property*
+
+## History
+
+- Section EE 44(1): amended (with effect on 1 April 2008), on 21 December 2010, by section 51 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

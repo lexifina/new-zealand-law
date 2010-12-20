@@ -1,18 +1,24 @@
 # Section DF 1: Government grants to businesses
 
+### When this section applies
+
+- **(1)** This section applies when—
+
+  - **(a)** a local authority or a public authority makes a payment to a person for a business that the person carries on; and
+
+  - **(b)** the payment—
+
+    - **(i)** is in the nature of a grant or subsidy to the person; or
+
+    - **(ii)** is a grant-related suspensory loan to the person; and
+
+  - **(c)** the payment is not in the nature of an advance or loan other than a grant-related suspensory loan; and
+
+  - **(d)** the person does not make an election that section CX 47(4) (Government grants to businesses) apply to the payment.
+
 ### When subsection (2) applies
 
-- **(1)** Subsection (2) applies when—
-
-  - **(a)** a payment is granted by a local authority or a public authority to a person for a business carried on by the person; and
-
-  - **(b)** the payment is in the nature of a grant or subsidy, or is a grant-related suspensory loan, but is not otherwise a payment in the nature of an advance or loan; and
-
-  - **(c)** the payment is made to the person for expenditure that they incur, other than in a way described in subsection (3); and
-
-  - **(d)** the person would be allowed a deduction for the expenditure in the absence of this section; and
-
-  - **(e)** the payment is excluded income under section CX 47 (Government grants to businesses).
+- **(1B)** Subsection (2) applies when, in the absence of this section, the person would be allowed a deduction for expenditure by the person to which the payment by the local or public authority corresponds.
 
 ### No deduction (with exception)
 
@@ -22,15 +28,9 @@
 
 - **(3)** Subsection (4) applies when—
 
-  - **(a)** a payment is granted by a local authority or a public authority to a person for a business carried on by the person; and
+  - **(a)** expenditure by the person in the acquisition, construction, installation, or extension of an item of depreciable property is expenditure to which the payment by the local or public authority corresponds; and
 
-  - **(b)** the payment is in the nature of a grant or subsidy, or is a grant-related suspensory loan, but is not otherwise a payment in the nature of an advance or loan; and
-
-  - **(c)** the payment is made to the person for expenditure that they incur in acquiring, constructing, installing, or extending an item of depreciable property; and
-
-  - **(d)** the person owns the item; and
-
-  - **(e)** the person is allowed a deduction for an amount of depreciation loss for the item.
+  - **(b)** in the absence of this section, the person would be allowed a deduction for an amount of depreciation loss for the item of depreciable property.
 
 ### Amount of depreciation loss
 
@@ -52,6 +52,11 @@
 
 ## History
 
+- Section DF 1(1) heading: substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section DF 1(1): substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section DF 1(1B) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section DF 1(1B): inserted (with effect on 1 October 2010), on 21 December 2010, by section 42(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section DF 1(3): substituted (with effect on 1 October 2010), on 21 December 2010, by section 42(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section DF 1(6) heading: repealed (with effect on 1 October 2009), on 6 October 2009, pursuant to section 87(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1(6): repealed (with effect on 1 October 2009), on 6 October 2009, by section 87(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1 list of defined terms *large budget screen production grant*: repealed (with effect on 1 October 2009), on 6 October 2009, by section 87(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

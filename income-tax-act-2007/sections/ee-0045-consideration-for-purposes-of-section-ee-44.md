@@ -1,23 +1,24 @@
 # Section EE 45: Consideration for purposes of section EE 44
 
-### General rule: amount derived
+### General rule
 
-- **(1)** For the purposes of section EE 44, the **consideration** is the amount that the person derives, minus any amount that they incur in deriving it.
-  Two qualifications are—
+- **(1)** For the purposes of section EE 44, the *consideration* equals the amount that a person derives excluding any GST charged if the person is a registered person, as modified by subsections (3) to (11) minus the amount (the *disposal cost*) that they incur in deriving that amount, to the extent to which the disposal cost––
 
-  - **(a)** if the person is a registered person, the amount that the person derives does not include any GST charged on a taxable supply they make:
+  - **(a)** is not allowed as a deduction to the person other than as a deduction for an amount of depreciation loss; and
 
-  - **(b)** any amount that they incur does not include an amount for which the person is allowed a deduction, other than a deduction for an amount of depreciation loss, under a provision of this Act outside this subpart.
+  - **(b)** is not counted in the amount that a person derives.
 
-  This subsection is overridden by subsections (3) to (9).
+### GST for disposal costs
 
-### Amount derived may be zero or negative
+- **(1B)** All amounts deducted or deductible by the person under section 20(3) of the Goods and Services Tax Act 1985 in relation to the disposal cost described in subsection (1) are subtracted from the disposal costs under that subsection.
 
-- **(2)** For the purposes of section EE 44, an amount that a person derives as consideration may be zero or a negative amount.
+### Consideration may be zero or negative
+
+- **(2)** For the purposes of section EE 44, the *consideration* may be zero or a negative amount.
 
 ### Other than market value
 
-- **(3)** If the person derives a consideration that is not the item’s market value, the consideration for the purposes of section EE 44 is the item’s market value.
+- **(3)** If the person has consideration that is not the item's market value, the amount that the person derives is the item’s market value.
   Three qualifications are—
 
   - **(a)** if the person makes a taxable supply, market value means the market value minus any GST that would be charged on the supply:
@@ -41,30 +42,30 @@
 
 ### Loss or theft
 
-- **(6)** The consideration that a person derives from the event described in section EE 47(3) is the amount of insurance, indemnity, or compensation they receive for the loss or theft (**amount A**).
+- **(6)** The amount that a person derives from the event described in section EE 47(3) is the amount of insurance, indemnity, or compensation they receive for the loss or theft (**amount A**).
   If the person is a registered person, amount A does not include the amount, if any, of GST charged on amount A to the extent to which amount A is treated as being consideration received for a supply of services by the registered person under section 5(13) of the Goods and Services Tax Act 1985.
 
 ### Unused geothermal well brought into use
 
-- **(7)** The consideration that a person derives from the event described in section EE 47(6) is the amount of the deduction for depreciation loss allowed under section EE 39(4).
+- **(7)** The amount that a person derives from the event described in section EE 47(6) is the amount of the deduction for depreciation loss allowed under section EE 39(4).
 
 ### Irreparable damage
 
-- **(8)** The consideration that a person derives from the event described in section EE 47(4) is the amount of insurance, indemnity, or compensation they receive for the irreparable damage (**amount A**).
+- **(8)** The amount that a person derives from the event described in section EE 47(4) is the amount of insurance, indemnity, or compensation they receive for the irreparable damage (**amount A**).
   If the person is a registered person, amount A does not include the amount, if any, of GST charged on amount A to the extent to which amount A is treated as being consideration received for a supply of services by the registered person under section 5(13) of the Goods and Services Tax Act 1985.
 
 ### Repossession
 
-- **(9)** The consideration that a person derives from the event described in section EE 47(5) is the item’s cost minus the net amount paid.
+- **(9)** The amount that a person derives from the event described in section EE 47(5) is the item’s cost minus the net amount paid.
   Two qualifications are—
 
-  - **(a)** if the person is a registered person, the consideration that the person derives does not include any GST charged on a taxable supply they make:
+  - **(a)** if the person is a registered person, the amount that a person derives does not include any GST charged on a taxable supply they make:
 
   - **(b)** net amount paid means the amount paid by the buyer to the seller for the item under the contract minus any amount refunded by the seller to the buyer.
 
 ### Other items
 
-- **(10)** The consideration that a person derives from the disposal of an item along with any other item, or from the occurrence of an event involving an item that also involves other items, is the item’s market value.
+- **(10)** The amount that a person derives from the disposal of an item along with any other item, or from the occurrence of an event involving an item that also involves other items, is the item’s market value.
   Two qualifications are—
 
   - **(a)** if the person makes a taxable supply, market value means the market value minus any GST that would be charged on the supply:
@@ -73,6 +74,23 @@
 
 ### Item leaving New Zealand permanently
 
-- **(11)** The consideration that a person derives from the event referred to in section EE 47(10) is described in section EZ 21(1) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
+- **(11)** The amount that a person derives from the event referred to in section EE 47(10) is described in section EZ 21(1) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
 
 *Defined in this Act: amount, consideration, deduction, depreciation loss, dispose, geothermal well, GST, GST charged, New Zealand, registered person, relationship agreement, services, taxable supply*
+
+## History
+
+- Section EE 45(1) heading: substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(1): substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(1B) heading: inserted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(1B): inserted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(2) heading: substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(2): substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(3): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(6): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(7): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(8): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(9): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(9)(b): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(10): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(11): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(8) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

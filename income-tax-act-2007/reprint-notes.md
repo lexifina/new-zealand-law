@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 29 November 2010.
+The eprint incorporates all the amendments to the Act as at 21 December 2010.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -24,6 +24,8 @@ This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): sections 27, 28, 30, 32–34, 35, 37(1), (4), 38, 41–44, 47–52, 55, 56(1), (3), 57–60, 64–66, 72, 75, 80, 82–95, 97–103, 105–110, 113, 114, 116–125, 126(1), 127–129, 130(2), (3), 131, 132(3), (10), (13), (17), (18), (20), (22), (29), (30)–(32), (35), (39), (43), (46), 133, 139(1)(a), (1)(e), 141, 189
 
 Governor-General Act 2010 (2010 No 122): sections 22–25
 

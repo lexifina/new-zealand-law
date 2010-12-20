@@ -26,7 +26,7 @@
 
   - **(a)** the following levy or premium:
 
-    - **(i)** a levy to fund the Work Account under section 168 of the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
+    - **(i)** a levy to fund the Work Account under section 168 of the Accident Compensation Act 2001; or
 
     - **(ii)** an employer’s premium to fund the Employers’ Account under section 281B of the Accident Insurance Act 1998:
 
@@ -34,13 +34,13 @@
 
   - **(c)** the following levy or premium:
 
-    - **(i)** a levy to fund the Work Account under section 168B or 211 of the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
+    - **(i)** a levy to fund the Work Account under section 168B or 211 of the Accident Compensation Act 2001; or
 
     - **(ii)** a premium to fund the Self-Employed Work Account under section 300 of the Accident Insurance Act 1998:
 
   - **(d)** the following levy or premium:
 
-    - **(i)** a levy to fund the Earners’ Account under section 219(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001; or
+    - **(i)** a levy to fund the Earners’ Account under section 219(1) of the Accident Compensation Act 2001; or
 
     - **(ii)** a premium to fund the Earners’ Account under section 283(1) of the Accident Insurance Act 1998:
 
@@ -58,5 +58,8 @@
 
 ## History
 
+- Section EF 3(5)(a)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section EF 3(5)(b): repealed, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section EF 3(5)(c)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EF 3(5)(d)(i): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section EF 3(5)(e): substituted, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).

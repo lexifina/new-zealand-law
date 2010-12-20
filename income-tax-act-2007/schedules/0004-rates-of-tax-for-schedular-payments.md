@@ -332,7 +332,9 @@ In this part,—
 
 ## 1
 
-A personal service rehabilitation payment for a person under the Injury Prevention, Rehabilitation, and Compensation Act 2001 has a 0.105 rate of tax for each dollar of the payment.
+A personal service rehabilitation payment for a person under the Accident Compensation Act 2001 has a 0.105 rate of tax for each dollar of the payment.
+
+> Schedule 4 Part 1 clause 1: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 
 > Schedule 4 Part I clause 1: amended, on 1 October 2010, by section 38 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 

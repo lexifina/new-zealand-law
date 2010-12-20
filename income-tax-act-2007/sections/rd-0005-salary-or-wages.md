@@ -24,7 +24,7 @@
 
     - **(iv)** an amount of income described in section RD 3(3) and (4):
 
-    - **(v)** an employer's superannuation contribution other than a contribution referred to in subsection (8):
+    - **(v)** an employer's superannuation contribution other than a contribution referred to in subsection (9):
 
     - **(vi)** a payment excluded by regulations made under this Act; and
 
@@ -88,6 +88,7 @@
 
 - Section RD 5(1)(b)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 504(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(1)(c)(v): substituted (with effect on 1 April 2008), on 6 October 2009, by section 504(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 5(1)(c)(v): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 126(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section RD 5(1)(c)(vi): amended, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section RD 5(1)(d): added, on 1 April 2008, by section 133 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section RD 5(5) heading: amended, on 23 November 2010, by section 24(1) of the Governor-General Act 2010 (2010 No 122).

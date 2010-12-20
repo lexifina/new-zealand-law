@@ -2,7 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a tax year when a person is a shareholder of a company resident in New Zealand that pays a dividend to the person with an FDP credit attached and the person is non-resident.
+- **(1)** This section applies for a tax year when a company resident in New Zealand pays a dividend with an FDP credit attached to a person as shareholder if—
+
+  - **(a)** the person is non-resident; or
+
+  - **(b)** the person is resident in New Zealand and the dividend is exempt income other than under sections CW 9 to CW 11 (which relate to dividends that are exempt income).
 
 ### Amount of tax credit
 
@@ -29,3 +33,7 @@
   - **(b)** meet the requirements of section 78D of the Tax Administration Act 1994.
 
 *Defined in this Act: amount, Commissioner, company, dividend, exempt income, FDP credit, non-resident, pay, resident in New Zealand, shareholder, tax credit, tax year*
+
+## History
+
+- Section LF 8(1): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 108(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

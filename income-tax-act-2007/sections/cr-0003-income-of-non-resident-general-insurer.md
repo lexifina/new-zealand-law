@@ -2,7 +2,7 @@
 
 ### What this section applies to
 
-- **(1)** This section applies to a premium that is treated as derived from New Zealand under section YD 8 (Apportionment of premiums derived by non-resident general insurers) if—
+- **(1)** This section applies to a premium that is treated as having a source in New Zealand under section YD 8 (Apportionment of premiums derived by non-resident general insurers) if—
 
   - **(a)** an insured person pays the premium to an insurer for insurance of any of the kinds described in subsection (3); and
 
@@ -52,4 +52,10 @@
 
     - **(iii)** the insurance contract from which the premium is derived is entered into for the purposes of a business carried on by the insured person in New Zealand through a fixed establishment in New Zealand.
 
-*Defined in this Act: amount, business, derived from New Zealand, fixed establishment, general insurance, gross, income, insurance, insurance contract, insured person, insurer, money lent, New Zealand, non-resident, offered or entered into in New Zealand, pay, premium, resident in New Zealand*
+*Defined in this Act: amount, business, fixed establishment, general insurance, gross, income, insurance, insurance contract, insured person, insurer, money lent, New Zealand, non-resident, offered or entered into in New Zealand, pay, premium, resident in New Zealand, source in New Zealand*
+
+## History
+
+- Section CR 3(1): amended, on 21 December 2010, by section 32(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section CR 3 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 32(2)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section CR 3 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 32(2)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

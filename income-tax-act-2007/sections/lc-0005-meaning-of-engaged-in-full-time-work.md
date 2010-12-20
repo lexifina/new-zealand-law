@@ -30,7 +30,7 @@
 
     - **(iii)** personal injury within the meaning of section 13 of the Accident Insurance Act 1998:
 
-    - **(iv)** personal injury within the meaning of section 6 of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+    - **(iv)** personal injury within the meaning of section 6 of the Accident Compensation Act 2001:
 
   - **(b)** **compensation** means—
 
@@ -50,12 +50,18 @@
 
     - **(viii)** compensation payable under section 445, 446, or 447 or schedule 1, clauses 67, 70, and 71 of the Accident Insurance Act 1998 that is or will be paid when the person would have been engaged in full-time work, if not for the death of another person:
 
-    - **(ix)** weekly compensation within the meaning of sections 6 and 365 and schedule 1, part 2 of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+    - **(ix)** weekly compensation within the meaning of sections 6 and 365 and schedule 1, part 2 of the Accident Compensation Act 2001:
 
-    - **(x)** compensation payable under sections 383, 384, and 385 and schedule 1, clauses 66, 70, and 71 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+    - **(x)** compensation payable under sections 383, 384, and 385 and schedule 1, clauses 66, 70, and 71 of the Accident Compensation Act 2001.
 
 ### Meaning of paid work
 
 - **(5)** **Paid work**, for a person, means work from, by, or through the performance of which the person derives assessable income.
 
 *Defined in this Act: assessable income, compensation, engaged in full-time work, paid work, pay period, personal injury by accident*
+
+## History
+
+- Section LC 5(4)(a)(iv): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section LC 5(4)(b)(ix): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section LC 5(4)(b)(x): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
