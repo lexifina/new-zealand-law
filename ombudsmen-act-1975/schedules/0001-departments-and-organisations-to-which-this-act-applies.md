@@ -448,6 +448,8 @@ The New Zealand Maori Arts and Crafts Institute
 
 New Zealand Post Limited
 
+New Zealand Productivity Commission
+
 New Zealand Qualifications Authority
 
 The New Zealand Railways Corporation
@@ -539,6 +541,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 21 December 2010, by section 16 of the New Zealand Productivity Commission Act 2010 (2010 No 136).
 
 > Schedule 1 Part 2: amended, on 9 November 2010, by section 30 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
