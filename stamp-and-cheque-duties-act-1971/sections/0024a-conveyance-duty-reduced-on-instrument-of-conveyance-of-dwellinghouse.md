@@ -1,4 +1,4 @@
-# Section 24A
+# Section 24A: Conveyance duty reduced on instrument of conveyance of dwellinghouse
 
 *[repealed]*
 

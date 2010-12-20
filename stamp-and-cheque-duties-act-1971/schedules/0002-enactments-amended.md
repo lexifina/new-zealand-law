@@ -1,15 +1,18 @@
 # Schedule 2: Enactments amended
 
-*Made under Section 100*
+*Made under s 100*
 
-| Title of Act | Amendment |
-| --- | --- |
-|  |  |
-| 1927, No 45-The Rural Intermediate Credit Act 1927. (1957 Reprint, Vol 13, p 595.) | These amendments have been incorporated in the reprinted Rural Intermediate Credit Act 1927 (1982, RS Vol 11, p 264). |
-|  |  |
-| 1952, No 34-The Land Settlement Promotion and Land Acquisition Act 1952. (Reprinted 1969, Vol 3, p 2235.) | This amendment has been incorporated in the reprinted Land Settlement Promotion and Land Acquisition Act 1952 (1979, RS Vol 3, p 179). |
-|  |  |
-| 1957, No 40-The Hospitals Act 1957 (1957 Reprint, Vol 6, p 119) | These amendments have been incorporated in the reprinted Hospitals Act 1957 (1987, RS Vol 19, p 665). |
+### Hospitals Act 1957 (1957 No 40) (1957 Reprint, Vol 6, p 119)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Land Settlement Promotion and Land Acquisition Act 1952 (1952 No 34) (Reprinted 1969, Vol 3, p 2235)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Rural Intermediate Credit Act 1927 (1927 No 45) (1957 Reprint, Vol 13, p 595)
+
+*Amendment(s) incorporated in the Act(s).*
 
 > Child Welfare Act 1925 (1925 No 22): repealed, as from 1 April 1975, by section 109 Children and Young Persons Act 1974 (No 72).
 

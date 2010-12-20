@@ -2,4 +2,4 @@
 
 An Act to consolidate and amend the law relating to stamp duties
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Be it enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:

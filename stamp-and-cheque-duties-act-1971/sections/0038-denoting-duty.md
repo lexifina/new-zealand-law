@@ -1,4 +1,4 @@
-# Section 39
+# Section 38: Denoting duty
 
 *[repealed]*
 

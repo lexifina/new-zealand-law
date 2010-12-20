@@ -1,4 +1,4 @@
-# Section 4: Instruments written together, or relating to more than one transaction
+# Section 4: Instruments written together, or relating to more than 1 transaction
 
 *[repealed]*
 

@@ -1,4 +1,4 @@
-# Section 22C
+# Section 22C: No conveyance duty payable in respect of transactions relating to certain family homes
 
 *[repealed]*
 

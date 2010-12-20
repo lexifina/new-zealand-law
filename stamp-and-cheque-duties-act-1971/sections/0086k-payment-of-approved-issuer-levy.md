@@ -2,19 +2,19 @@
 
 - **(1)** Any approved issuer or person on behalf of an approved issuer making payment of any amount of approved issuer levy in relation to any payment of interest made in respect of a registered security during any month shall make payment of such amount to the Commissioner not later than—
 
-  - **(a)** The 14th day of the following month, where the levy is paid in relation to payments of interest made before the 1st day of June 1992:
+  - **(a)** the 14th day of the following month, where the levy is paid in relation to payments of interest made before 1 June 1992:
 
-  - **(b)** The 20th day of the following month, where the levy is paid in relation to payments of interest made on or after the 1st day of June 1992.
+  - **(b)** the 20th day of the following month, where the levy is paid in relation to payments of interest made on or after 1 June 1992.
 
 - **(2)** Any payment by a person of approved issuer levy shall be accompanied by a statement in such form as the Commissioner may approve showing such particulars as the Commissioner may prescribe in relation to—
 
-  - **(a)** The payments of interest in respect of which the levy is paid:
+  - **(a)** the payments of interest in respect of which the levy is paid:
 
-  - **(b)** The approved issuer or issuers of the registered security or securities in respect of which the payments of interest were made:
+  - **(b)** the approved issuer or issuers of the registered security or securities in respect of which the payments of interest were made:
 
-  - **(c)** The registered security or securities in respect of which the payments of interest were made:
+  - **(c)** the registered security or securities in respect of which the payments of interest were made:
 
-  - **(d)** The computation of the amount of approved issuer levy.
+  - **(d)** the computation of the amount of approved issuer levy.
 
 ## History
 

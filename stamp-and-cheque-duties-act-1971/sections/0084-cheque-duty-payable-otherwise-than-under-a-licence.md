@@ -1,22 +1,22 @@
 # Section 84: Cheque duty payable otherwise than under a licence
 
-- **(1)** This section applies to all bills of exchange for which cheque duty has not been prepaid in accordance with section 81, or section 82, or section 83 of this Act.
+- **(1)** This section applies to all bills of exchange for which cheque duty has not been prepaid in accordance with section 81, or section 82, or section 83.
 
 - **(2)** In this section,—
 
-  **Duly stamped** means stamped by
+  **duly stamped** means stamped by—
 
-  - **(a)** Affixing a postage stamp or stamps on the face of the bill of exchange for the amount of the cheque duty payable on the bill; and
+  - **(a)** affixing a postage stamp or stamps on the face of the bill of exchange for the amount of the cheque duty payable on the bill; and
 
-  - **(b)** Effectively cancelling each postage stamp so as to render it incapable of being used again; and
+  - **(b)** effectively cancelling each postage stamp so as to render it incapable of being used again; and
 
-  - **(c)** Stating on the bill the true date of cancellation:
+  - **(c)** stating on the bill the true date of cancellation
 
-  **Postage stamp** has the same meaning as in section 2(1) of the Postal Services Act 1998.
+  **postage stamp** has the same meaning as in section 2(1) of the Postal Services Act 1998.
 
 - **(3)** A bill of exchange drawn or made in New Zealand shall be duly stamped by the drawer or maker of the bill before he delivers it out of his hands.
 
-- **(4)** Subject to subsection (2) of section 79 of this Act, a bill of exchange drawn or made out of New Zealand shall be duly stamped by the first holder of the bill in New Zealand before he presents it for acceptance or payment, or endorses, or transfers, or in any manner negotiates it.
+- **(4)** Subject to subsection (2) of section 79, a bill of exchange drawn or made out of New Zealand shall be duly stamped by the first holder of the bill in New Zealand before he presents it for acceptance or payment, or endorses, or transfers, or in any manner negotiates it.
 
 - **(5)** A bill of exchange which comes into the hands of any person before it has been duly stamped shall be duly stamped by that person before he presents it for payment, or endorses, or transfers, or otherwise negotiates it, or accepts it, or pays it; but no person shall thereby be relieved from liability for any offence committed by him against any provision of this Act in respect of that bill:
 
@@ -26,7 +26,7 @@
 
 - **(7)** No bill of exchange shall be noted or protested by any notary public or other person unless it appears to be duly stamped.
 
-- **(8)** For the purposes of subsection (6) of this section, notice of an omission by any person to cancel a stamp in the due manner shall not be notice of a breach of this section if the holder cancels the stamp as soon as the bill comes into his hands.
+- **(8)** For the purposes of subsection (6), notice of an omission by any person to cancel a stamp in the due manner shall not be notice of a breach of this section if the holder cancels the stamp as soon as the bill comes into his hands.
 
 - **(9)**
 

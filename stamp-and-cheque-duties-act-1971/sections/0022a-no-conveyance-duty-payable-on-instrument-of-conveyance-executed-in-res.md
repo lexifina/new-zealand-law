@@ -1,4 +1,4 @@
-# Section 22A
+# Section 22A: No conveyance duty payable on instrument of conveyance executed in respect of first home
 
 *[repealed]*
 

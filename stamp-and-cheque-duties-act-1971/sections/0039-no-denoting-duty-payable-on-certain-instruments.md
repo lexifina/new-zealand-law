@@ -1,4 +1,4 @@
-# Section 38
+# Section 39: No denoting duty payable on certain instruments
 
 *[repealed]*
 

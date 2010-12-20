@@ -9,12 +9,12 @@
 ### Part 1: Interpretation
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of the term *instrument*](sections/0003-meaning-of-the-term-instrument.md) *(repealed)*
-- [Section 4: Instruments written together, or relating to more than one transaction](sections/0004-instruments-written-together-or-relating-to-more-than-one-transaction.md) *(repealed)*
-- [Section 5: Meaning of the term *executed*](sections/0005-meaning-of-the-term-executed.md) *(repealed)*
-- [Section 6](sections/0006.md) *(repealed)*
-- [Section 7: Meaning of the expression *instrument of conveyance* extended](sections/0007-meaning-of-the-expression-instrument-of-conveyance-extended.md) *(repealed)*
-- [Section 8: Meaning of the term *lease*](sections/0008-meaning-of-the-term-lease.md) *(repealed)*
+- [Section 3: Meaning of the term instrument](sections/0003-meaning-of-the-term-instrument.md) *(repealed)*
+- [Section 4: Instruments written together, or relating to more than 1 transaction](sections/0004-instruments-written-together-or-relating-to-more-than-1-transaction.md) *(repealed)*
+- [Section 5: Meaning of the term executed](sections/0005-meaning-of-the-term-executed.md) *(repealed)*
+- [Section 6: Meaning of the term deed](sections/0006-meaning-of-the-term-deed.md) *(repealed)*
+- [Section 7: Meaning of the expression instrument of conveyance extended](sections/0007-meaning-of-the-expression-instrument-of-conveyance-extended.md) *(repealed)*
+- [Section 8: Meaning of the term lease](sections/0008-meaning-of-the-term-lease.md) *(repealed)*
 - [Section 9: Licence under Sale of Liquor Act 1989 deemed to be interest in land](sections/0009-licence-under-sale-of-liquor-act-1989-deemed-to-be-interest-in-land.md) *(repealed)*
 
 ### Part 2: Liability for stamp duty
@@ -34,25 +34,25 @@
 - [Section 17: No conveyance duty payable on certain instruments of conveyance](sections/0017-no-conveyance-duty-payable-on-certain-instruments-of-conveyance.md) *(repealed)*
 - [Section 18: No conveyance duty payable on certain surrenders of leases and conveyances to charities](sections/0018-no-conveyance-duty-payable-on-certain-surrenders-of-leases-and-conveya.md) *(repealed)*
 - [Section 19: No conveyance duty on instrument of conveyance executed pursuant to stamped agreement](sections/0019-no-conveyance-duty-on-instrument-of-conveyance-executed-pursuant-to-st.md) *(repealed)*
-- [Section 20: No conveyance duty payable on more than one agreement in respect of the same transaction](sections/0020-no-conveyance-duty-payable-on-more-than-one-agreement-in-respect-of-th.md) *(repealed)*
+- [Section 20: No conveyance duty payable on more than 1 agreement in respect of the same transaction](sections/0020-no-conveyance-duty-payable-on-more-than-1-agreement-in-respect-of-the.md) *(repealed)*
 - [Section 21: No conveyance duty on agreement to convey if the instrument of conveyance executed pursuant to it is duly stamped](sections/0021-no-conveyance-duty-on-agreement-to-convey-if-the-instrument-of-conveya.md) *(repealed)*
 - [Section 22: No conveyance duty payable on certain declarations of trust](sections/0022-no-conveyance-duty-payable-on-certain-declarations-of-trust.md) *(repealed)*
-- [Section 22A](sections/0022a.md) *(repealed)*
+- [Section 22A: No conveyance duty payable on instrument of conveyance executed in respect of first home](sections/0022a-no-conveyance-duty-payable-on-instrument-of-conveyance-executed-in-res.md) *(repealed)*
 - [Section 22B: No conveyance duty payable on instrument of conveyance executed in respect of first farm](sections/0022b-no-conveyance-duty-payable-on-instrument-of-conveyance-executed-in-res.md) *(repealed)*
-- [Section 22C](sections/0022c.md) *(repealed)*
+- [Section 22C: No conveyance duty payable in respect of transactions relating to certain family homes](sections/0022c-no-conveyance-duty-payable-in-respect-of-transactions-relating-to-cert.md) *(repealed)*
 - [Section 23: Conveyance duty reduced if gift duty paid on conveyance](sections/0023-conveyance-duty-reduced-if-gift-duty-paid-on-conveyance.md) *(repealed)*
 - [Section 24: No conveyance duty payable in respect of conveyance of residential land](sections/0024-no-conveyance-duty-payable-in-respect-of-conveyance-of-residential-lan.md) *(repealed)*
-- [Section 24A](sections/0024a.md) *(repealed)*
+- [Section 24A: Conveyance duty reduced on instrument of conveyance of dwellinghouse](sections/0024a-conveyance-duty-reduced-on-instrument-of-conveyance-of-dwellinghouse.md) *(repealed)*
 - [Section 25: Agreement to convey on behalf of company to be incorporated](sections/0025-agreement-to-convey-on-behalf-of-company-to-be-incorporated.md) *(repealed)*
 
 *Lease duty*
 
 - [Section 26: Lease duty](sections/0026-lease-duty.md) *(repealed)*
 - [Section 27: Duty on lease including chattels, timber, minerals, or other property](sections/0027-duty-on-lease-including-chattels-timber-minerals-or-other-property.md) *(repealed)*
-- [Section 28](sections/0028.md) *(repealed)*
+- [Section 28: Lease duty to be computed on goodwill](sections/0028-lease-duty-to-be-computed-on-goodwill.md) *(repealed)*
 - [Section 29: Duty on instruments increasing rent or other consideration under lease](sections/0029-duty-on-instruments-increasing-rent-or-other-consideration-under-lease.md) *(repealed)*
 - [Section 30: No lease duty payable on lease executed pursuant to stamped agreement](sections/0030-no-lease-duty-payable-on-lease-executed-pursuant-to-stamped-agreement.md) *(repealed)*
-- [Section 31: No lease duty payable on more than one agreement to lease in respect of the same transaction](sections/0031-no-lease-duty-payable-on-more-than-one-agreement-to-lease-in-respect-o.md) *(repealed)*
+- [Section 31: No lease duty payable on more than 1 agreement to lease in respect of the same transaction](sections/0031-no-lease-duty-payable-on-more-than-1-agreement-to-lease-in-respect-of.md) *(repealed)*
 - [Section 32: No lease duty payable on agreement to lease if the lease executed pursuant to it is duly stamped](sections/0032-no-lease-duty-payable-on-agreement-to-lease-if-the-lease-executed-purs.md) *(repealed)*
 - [Section 33: Duty on leases providing for re-determination of rent](sections/0033-duty-on-leases-providing-for-re-determination-of-rent.md) *(repealed)*
 - [Section 34: Lease duty reduced if gift duty payable on lease](sections/0034-lease-duty-reduced-if-gift-duty-payable-on-lease.md) *(repealed)*
@@ -60,13 +60,13 @@
 
 *Deed duty*
 
-- [Section 36](sections/0036.md) *(repealed)*
-- [Section 37](sections/0037.md) *(repealed)*
+- [Section 36: Deed duty](sections/0036-deed-duty.md) *(repealed)*
+- [Section 37: No deed duty payable on certain instruments](sections/0037-no-deed-duty-payable-on-certain-instruments.md) *(repealed)*
 
 *Denoting duty*
 
-- [Section 38](sections/0038.md) *(repealed)*
-- [Section 39](sections/0039.md) *(repealed)*
+- [Section 38: Denoting duty](sections/0038-denoting-duty.md) *(repealed)*
+- [Section 39: No denoting duty payable on certain instruments](sections/0039-no-denoting-duty-payable-on-certain-instruments.md) *(repealed)*
 
 ### Part 3: Valuation
 
@@ -84,8 +84,8 @@
 
 - [Section 49: Presentation for stamping](sections/0049-presentation-for-stamping.md) *(repealed)*
 - [Section 50: Time for presentation](sections/0050-time-for-presentation.md) *(repealed)*
-- [Section 51](sections/0051.md) *(repealed)*
-- [Section 51A](sections/0051a.md) *(repealed)*
+- [Section 51: Stamping otherwise than by presentation](sections/0051-stamping-otherwise-than-by-presentation.md) *(repealed)*
+- [Section 51A: Composition by New Zealand Stock Exchange in respect of stamp duty on shares](sections/0051a-composition-by-new-zealand-stock-exchange-in-respect-of-stamp-duty-on.md) *(repealed)*
 - [Section 52: Right of Commissioner to hold and impound instruments](sections/0052-right-of-commissioner-to-hold-and-impound-instruments.md) *(repealed)*
 - [Section 53: Requirement that instrument be presented for stamping](sections/0053-requirement-that-instrument-be-presented-for-stamping.md) *(repealed)*
 - [Section 54: Determination of liability for stamp duty](sections/0054-determination-of-liability-for-stamp-duty.md) *(repealed)*
@@ -134,9 +134,7 @@
 
 ### Part 6A: Credit card transaction duty
 
-> Part 6A (comprising sections 86A-86E) was inserted, as from 10 July 1981, by section 7(1) Stamp and Cheque Duties Amendment Act 1981 (1981 No 7). *See* also section 1(3) and (4) of that Act.
-
-> Part 6A (comprising sections 86A-86E) was repealed, as from 1 April 1998, by section 56(1) Taxation (Remedial Provisions) Act 1998 (1998 No 7). *See* also section 56(2) of that Act as to this Part continuing to apply to transactions occurring before 1 April 1998.
+> Part 6A (comprising sections 86A–86E) was repealed, as from 1 April 1998, by section 56(1) Taxation (Remedial Provisions) Act 1998 (1998 No 7). *See* also section 56(2) of that Act as to this Part continuing to apply to transactions occurring before 1 April 1998.
 
 - [Section 86A: Interpretation](sections/0086a-interpretation.md) *(repealed)*
 - [Section 86B: Credit card transaction duty payable](sections/0086b-credit-card-transaction-duty-payable.md) *(repealed)*
@@ -166,7 +164,7 @@
 - [Section 89: Offence to give false information](sections/0089-offence-to-give-false-information.md) *(repealed)*
 - [Section 90: Offence to issue certain shares unless pursuant to duly stamped instrument of nomination](sections/0090-offence-to-issue-certain-shares-unless-pursuant-to-duly-stamped-instru.md) *(repealed)*
 - [Section 91: Offence to execute instrument of conveyance of shares unless transferee's name entered in instrument](sections/0091-offence-to-execute-instrument-of-conveyance-of-shares-unless-transfere.md) *(repealed)*
-- [Section 92](sections/0092.md) *(repealed)*
+- [Section 92: Offence for sharebroker not to send particulars of shares sold without instrument of transfer](sections/0092-offence-for-sharebroker-not-to-send-particulars-of-shares-sold-without.md) *(repealed)*
 - [Section 92A: Offence to stamp instrument otherwise than by presentation except in certain cases](sections/0092a-offence-to-stamp-instrument-otherwise-than-by-presentation-except-in-c.md) *(repealed)*
 - [Section 93: Principal officers of companies committing offences](sections/0093-principal-officers-of-companies-committing-offences.md) *(repealed)*
 - [Section 94: Printing unauthorised inscriptions on bills of exchange](sections/0094-printing-unauthorised-inscriptions-on-bills-of-exchange.md) *(repealed)*
@@ -174,8 +172,8 @@
 ### Part 8: Miscellaneous provisions
 
 - [Section 95: Evidence inconsistent with instrument not admissible to reduce stamp duty](sections/0095-evidence-inconsistent-with-instrument-not-admissible-to-reduce-stamp-d.md) *(repealed)*
-- [Section 96](sections/0096.md) *(repealed)*
-- [Section 97](sections/0097.md) *(repealed)*
+- [Section 96: Sharebroker may recover duty from purchaser of shares](sections/0096-sharebroker-may-recover-duty-from-purchaser-of-shares.md) *(repealed)*
+- [Section 97: Giving notices](sections/0097-giving-notices.md) *(repealed)*
 - [Section 98: Duty recoverable by Commissioner in official name](sections/0098-duty-recoverable-by-commissioner-in-official-name.md) *(repealed)*
 - [Section 99: Duty paid under repealed Act](sections/0099-duty-paid-under-repealed-act.md) *(repealed)*
 - [Section 99A: Application of Part 9 of Tax Administration Act 1994](sections/0099a-application-of-part-9-of-tax-administration-act-1994.md)

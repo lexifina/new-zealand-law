@@ -1,4 +1,4 @@
-# Section 51
+# Section 51: Stamping otherwise than by presentation
 
 *[repealed]*
 

@@ -1,4 +1,4 @@
-# Section 31: No lease duty payable on more than one agreement to lease in respect of the same transaction
+# Section 20: No conveyance duty payable on more than 1 agreement in respect of the same transaction
 
 *[repealed]*
 

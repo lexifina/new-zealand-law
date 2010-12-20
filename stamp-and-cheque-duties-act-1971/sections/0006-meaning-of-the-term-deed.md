@@ -1,4 +1,4 @@
-# Section 6
+# Section 6: Meaning of the term deed
 
 *[repealed]*
 

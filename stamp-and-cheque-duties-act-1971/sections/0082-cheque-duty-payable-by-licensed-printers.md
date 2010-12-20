@@ -9,7 +9,7 @@
 
 - **(4)** The Commissioner may by giving 7 days' notice in writing forwarded by registered post to any printer licensed under this section cancel the licence granted to that printer, and on the expiry of the 7 days which shall commence from the date on which the notice was posted, the licence shall be cancelled and cease to have any force or effect.
 
-- **(5)** If a licence granted to any printer is cancelled, the printer shall, within 7 days after the cancellation, forward a statement to the Commissioner giving particulars of all forms prepaid with cheque duty which have been printed for the use of customers or on the printer's own behalf, and in respect of which no statement has been forwarded to the Commissioner in accordance with subsection (3) of this section, together with the amount of cheque duty payable for those prepaid forms.
+- **(5)** If a licence granted to any printer is cancelled, the printer shall, within 7 days after the cancellation, forward a statement to the Commissioner giving particulars of all forms prepaid with cheque duty which have been printed for the use of customers or on the printer's own behalf, and in respect of which no statement has been forwarded to the Commissioner in accordance with subsection (3), together with the amount of cheque duty payable for those prepaid forms.
 
 - **(6)**
 

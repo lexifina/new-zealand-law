@@ -2,11 +2,11 @@
 
 Any approved issuer may apply to the Commissioner, in writing and in such form as the Commissioner may approve, for registration of—
 
-- **(a)** Any transaction involving money lent to that approved issuer; or
+- **(a)** any transaction involving money lent to that approved issuer; or
 
-- **(b)** Any class of transactions involving money lent to that approved issuer—
+- **(b)** any class of transactions involving money lent to that approved issuer—
 
-as a registered security or registered securities for the purposes of this Part of this Act.
+as a registered security or registered securities for the purposes of this Part.
 
 ## History
 

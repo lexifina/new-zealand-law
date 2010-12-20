@@ -1,24 +1,24 @@
 # Section 86F: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
-**Approved issuer** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007
+**approved issuer** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007
 
-**Approved issuer levy** means the levy referred to in section 86J of this Act
+**approved issuer levy** means the levy referred to in section 86J
 
-**Interest** has the meaning assigned to that term by paragraphs (a) and (b) of the definition of “interest” in section YA 1 of the Income Tax Act 2007 for the purposes of the NRWT rules of that Act
+**interest** has the meaning assigned to that term by paragraphs (a) and (b) of the definition of *interest* in section YA 1 of the Income Tax Act 2007 for the purposes of the NRWT rules of that Act
 
-**Leviable value** means, in respect of any registered security at the time of any payment of interest in respect of that registered security, the amount of that payment of interest
+**leviable value** means, in respect of any registered security at the time of any payment of interest in respect of that registered security, the amount of that payment of interest
 
-**Money lent** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007; and **money lending** has a corresponding meaning
+**money lent** has the meaning assigned to that term by section YA 1 of the Income Tax Act 2007; and **money lending** has a corresponding meaning
 
 **paid** and **payment** each has the meaning corresponding to paragraph (a) of the definition of *pay* in section YA 1 of the Income Tax Act 2007
 
-**Registered security** means at any time any transaction involving money lent to an approved issuer that is—
+**registered security** means at any time any transaction involving money lent to an approved issuer that is—
 
-- **(a)** Registered by the Commissioner under section 86H of this Act on the application of the approved issuer; or
+- **(a)** registered by the Commissioner under section 86H on the application of the approved issuer; or
 
-- **(b)** One of a class of transactions so registered.
+- **(b)** one of a class of transactions so registered.
 
 ## History
 
@@ -36,4 +36,4 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 86F *paid* and *payment*: amended (with effect on 1 April 2005), on 6 October 2009, by section 858(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 86F *paid* and *payment*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Paid: this definition was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words paragraph (e) of the definition of *paid* in section OB 1 of the Income Tax Act 1994 for the words section 309(1) of the Income Tax Act 1976.
-- Paid: this definition was substituted, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35).
+- Paid: this definition was substituted, as from 1 April 2005, by Ysection A 2 Income Tax Act 2004 (2004 No 35).

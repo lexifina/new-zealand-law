@@ -1,4 +1,4 @@
-# Section 28
+# Section 28: Lease duty to be computed on goodwill
 
 *[repealed]*
 

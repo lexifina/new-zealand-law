@@ -10,7 +10,7 @@
 
   - **(d)** Housing New Zealand Corporation:
 
-  - **(e)** The Accident Compensation Corporation:
+  - **(e)** the Accident Compensation Corporation:
 
   - **(f)**
 
@@ -22,7 +22,7 @@
 
 - **(4)** Every sum payable by way of composition under this section shall constitute a debt payable to the Crown by the party to the agreement other than the Commissioner, and shall be due on such dates as shall be specified in the agreement.
 
-- **(5)** Any agreement under this section may be terminated by one month's notice in writing given by either party.
+- **(5)** Any agreement under this section may be terminated by 1 month's notice in writing given by either party.
   After termination, cheque duty shall be payable on all bills of exchange which would, were it not for the termination of the agreement, be exempt.
 
 ## History

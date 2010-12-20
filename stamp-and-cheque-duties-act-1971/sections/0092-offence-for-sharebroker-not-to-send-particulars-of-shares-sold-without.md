@@ -1,4 +1,4 @@
-# Section 92
+# Section 92: Offence for sharebroker not to send particulars of shares sold without instrument of transfer
 
 *[repealed]*
 

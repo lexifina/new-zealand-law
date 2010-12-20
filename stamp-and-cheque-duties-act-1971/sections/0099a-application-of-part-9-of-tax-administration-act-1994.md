@@ -1,6 +1,6 @@
 # Section 99A: Application of Part 9 of Tax Administration Act 1994
 
-Part 9 of the Tax Administration Act 1994 applies with respect to offences committed in relation to this Act on or after the 1st day of April 1997.
+Part 9 of the Tax Administration Act 1994 applies with respect to offences committed in relation to this Act on or after 1 April 1997.
 
 ## History
 

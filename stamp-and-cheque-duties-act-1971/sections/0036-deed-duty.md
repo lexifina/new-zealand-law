@@ -1,4 +1,4 @@
-# Section 36
+# Section 36: Deed duty
 
 *[repealed]*
 

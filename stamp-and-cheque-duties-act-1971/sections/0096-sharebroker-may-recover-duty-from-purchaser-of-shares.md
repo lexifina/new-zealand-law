@@ -1,4 +1,4 @@
-# Section 96
+# Section 96: Sharebroker may recover duty from purchaser of shares
 
 *[repealed]*
 

@@ -1,4 +1,4 @@
-# Section 51A
+# Section 51A: Composition by New Zealand Stock Exchange in respect of stamp duty on shares
 
 *[repealed]*
 

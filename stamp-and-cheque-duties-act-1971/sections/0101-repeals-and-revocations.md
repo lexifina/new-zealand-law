@@ -1,18 +1,18 @@
 # Section 101: Repeals and revocations
 
-- **(1)** The enactments specified in Schedule 3 to this Act are hereby repealed.
+- **(1)** The enactments specified in Schedule 3 are hereby repealed.
 
 - **(2)** The following regulations are hereby revoked:
 
-  - **(a)** The National Expenditure Adjustment (Stamp Duty) Regulations 1932:
+  - **(a)** the National Expenditure Adjustment (Stamp Duty) Regulations 1932:
 
   - **(b)**
 
   - **(c)**
 
-  - **(d)** The Emergency Forces Stamp Duty Regulations 1951:
+  - **(d)** the Emergency Forces Stamp Duty Regulations 1951:
 
-  - **(e)** The Stamp Duties Regulations 1967.
+  - **(e)** the Stamp Duties Regulations 1967.
 
 ## History
 

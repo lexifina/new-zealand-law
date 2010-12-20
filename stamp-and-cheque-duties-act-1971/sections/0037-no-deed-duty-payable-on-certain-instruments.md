@@ -1,4 +1,4 @@
-# Section 37
+# Section 37: No deed duty payable on certain instruments
 
 *[repealed]*
 
