@@ -46,6 +46,8 @@
 
 > Section CI 1(o)(vb): inserted (with effect on 1 October 2001), on 6 October 2009, by section 848(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Section ED 4(3): amended (with effect on 1 January 2005), on 21 December 2010, by section 184 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
 > Section EF 1(5A): amended (with effect on 1 October 2001), on 6 October 2009, by section 849 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Section EG 10(1)(b): substituted (with effect on 1 April 1995), on 6 October 2009, by section 850(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
