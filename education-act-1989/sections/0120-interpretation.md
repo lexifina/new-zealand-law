@@ -2,7 +2,7 @@
 
 In this Part and Schedule 7, unless the context otherwise requires,—
 
-**authorisation**, in relation to any person, means the entry of the person's name on the list of authorised persons; and **to authorise** has a corresponding meaning
+**authorisation**, in relation to any person, means the entry of the person's name on the list of authorised people; and **to authorise** has a corresponding meaning
 
 **early childhood education and care service** means—
 
@@ -71,6 +71,7 @@ satisfactorily completed by the person during the 5 years before that time
 ## History
 
 - Section 120 *authorisation*: inserted, on 1 January 1997, by section 10(1) of the Education Amendment Act 1996 (1996 No 98).
+- Section 120 *authorisation*: amended, on 21 December 2010, by section 13 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 120 *early childhood education and care service*: inserted, on 1 February 2002, by section 25(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 120 *early childhood education and care service* paragraph (a): substituted, on 17 May 2006, by section 17(1) of the Education Amendment Act 2006 (2006 No 19).
 - Section 120 *early childhood education and care service* paragraph (b): substituted, on 17 May 2006, by section 17(1) of the Education Amendment Act 2006 (2006 No 19).

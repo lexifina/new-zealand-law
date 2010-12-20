@@ -26,7 +26,7 @@
 
 - **(5)** A hearing under subsection (4) is a hearing before the Disciplinary Tribunal, and sections 139AX to 139AZB apply to it.
 
-- **(6)** For the purposes of this section, a matter is concluded when the latest of the following occurs in relation to the complaint:
+- **(6)** For the purposes of this section and section 139AU, a matter is concluded when the latest of the following occurs in relation to the complaint or report:
 
   - **(a)** the Complaints Assessment Committee has carried out whatever action it decides to take under section 139AT(2)(a) to (d):
 
@@ -37,3 +37,5 @@
 ## History
 
 - Section 139AUA: inserted, on 20 May 2010, by section 40 of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AUA(6): amended, on 21 December 2010, by section 23(a) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AUA(6): amended, on 21 December 2010, by section 23(b) of the Education Amendment Act (No 3) 2010 (2010 No 134).

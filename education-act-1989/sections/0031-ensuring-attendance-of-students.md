@@ -20,6 +20,8 @@
 
 - **(8)** A certificate sealed by a board showing that a person named in it is appointed for any purpose under this section is sufficient evidence of the matters specified in the certificate; and the authenticity of, and validity of the affixing of, a board's seal shall not in any proceedings under this Part be inquired into or disputed.
 
+- **(9)** This section applies to a participating student only in relation to any portion of his or her secondary-tertiary programme during which he or she is required to attend school, as notified by the provider group or lead provider under section 31J.
+
 ## History
 
 - Section 31(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
@@ -27,3 +29,4 @@
 - Section 31(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 31(5)(b): repealed, on 1 January 1992, by section 7 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 31(7): amended, on 17 December 2008, by section 6 of the Education (National Standards) Amendment Act 2008 (2008 No 108).
+- Section 31(9): added, on 21 December 2010, by section 9 of the Education Amendment Act (No 3) 2010 (2010 No 134).

@@ -14,6 +14,12 @@
 
   - **(f)** is appointed to or continues to be employed in a position, knowing that the appointment or employment is contrary to section 120A or section 120B; or
 
+  - **(fa)** being the employer of a person to whom section 120C(1) applies, fails or refuses to ensure that the person does not carry out any of the duties of the teaching position in which he or she is employed; or
+
+  - **(fb)** being the employer of a person to whom section 120C(1) applies, and the board of a State school, the managers of a school registered under section 35A, or the person or body who appoints staff at an early childhood education and care service, fails or refuses to take all reasonably practicable steps to ensure that the person does not undertake any activities that might bring him or her into contact with students enrolled at the school or, as the case may be, children who attend the service; or
+
+  - **(fc)** being a person to whom section 120C(1) applies, carries out any of the duties of the teaching position in which he or she is employed; or
+
   - **(g)**
 
   - **(h)** being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer in a teaching position after the sum of—
@@ -46,6 +52,9 @@
 - Section 137(1)(e): substituted, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
 - Section 137(1)(f): substituted, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
 - Section 137(1)(f): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)(fa): inserted, on 21 December 2010, by section 20 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 137(1)(fb): inserted, on 21 December 2010, by section 20 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 137(1)(fc): inserted, on 21 December 2010, by section 20 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 137(1)(g): repealed, on 1 February 2002, by section 34(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(1)(h): added, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
 - Section 137(1)(h): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).

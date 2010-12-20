@@ -10,8 +10,8 @@
 
   - **(b)** the student has been present for 4 hours or more when it was open for instruction.
 
-- **(4)**
+- **(4)** Nothing in subsections (1) to (3) applies to a participating student who is enrolled at a registered school for the purposes of the secondary component of his or her secondary-tertiary programme, but he or she must attend the school for any portion of the programme as notified by the provider group or lead provider under section 31J.
 
 ## History
 
-- Section 25(4): repealed, on 1 January 1992, by section 6(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 25(4): substituted, on 21 December 2010, by section 7 of the Education Amendment Act (No 3) 2010 (2010 No 134).

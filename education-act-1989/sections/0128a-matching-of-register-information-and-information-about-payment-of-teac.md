@@ -8,11 +8,11 @@
 
     - **(ii)** the person's registration status; and
 
-  - **(b)** the Ministry, in regard to regular teachers in receipt of salaries at payrolled schools, to identify their salary entitlement or eligibility, if any, for an allowance on the basis of their registration, if any.
+  - **(b)** the Ministry, in regard to regular teachers and relieving teachers in receipt of salaries at payrolled schools, to identify their salary entitlement or eligibility, if any, for an allowance on the basis of their registration, if any.
 
 - **(2)** For the purpose set out in subsection (1)(a), the Teachers Council may from time to time, in accordance with arrangements under the Privacy Act 1993 previously agreed between the Secretary and the Teachers Council,—
 
-  - **(a)** require the Secretary to supply all or any of the following information in regard to all or any regular teachers in receipt of salaries at payrolled schools:
+  - **(a)** require the Secretary to supply all or any of the following information in regard to all or any regular teachers and relieving teachers in receipt of salaries at payrolled schools:
 
     - **(i)** surname:
 
@@ -54,10 +54,14 @@
 
     - **(ix)** registration classification; and
 
-  - **(b)** compare the information supplied under paragraph (a) with the information held by the Ministry in regard to teachers.
+  - **(b)** compare the information supplied under paragraph (a) with the information held by the Ministry in regard to regular teachers and relieving teachers in receipt of salaries at payrolled schools.
 
-- **(4)** In this section, **Ministry**, **payrolled school**, **regular teacher**, **school**, and **Secretary** have the same meanings as in section 91A.
+- **(4)** In this section, **Ministry**, **payrolled school**, **regular teacher**, **relieving teacher**, **school**, and **Secretary** have the same meanings as in section 91A.
 
 ## History
 
 - Section 128A: inserted, on 20 May 2010, by section 35 of the Education Amendment Act 2010 (2010 No 25).
+- Section 128A(1)(b): amended, on 21 December 2010, by section 17(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 128A(2)(a): amended, on 21 December 2010, by section 17(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 128A(3)(b): amended, on 21 December 2010, by section 17(3) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 128A(4): amended, on 21 December 2010, by section 17(4) of the Education Amendment Act (No 3) 2010 (2010 No 134).

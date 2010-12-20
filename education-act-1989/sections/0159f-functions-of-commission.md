@@ -20,19 +20,13 @@
 
     - **(viii)** building the capability of organisations; and
 
-  - **(b)** to provide advice to the Minister on—
-
-    - **(i)** the tertiary education strategy; and
-
-    - **(ii)** the activities and performance of the tertiary education sector generally; and
-
-    - **(iii)** any policy implications arising from any research, monitoring, or evaluation conducted under paragraph (c); and
+  - **(b)** to provide advice to the Minister on the activities and performance of tertiary education organisations and the tertiary education sector generally; and
 
   - **(ba)** to develop details of how to implement funding mechanisms; and
 
   - **(bb)** to implement funding mechanisms; and
 
-  - **(c)** to conduct applied policy and programme research, monitoring, and evaluation; and
+  - **(c)** to provide advice to the Minister on the implementation of policy and on the operational implications of new policy initiatives; and
 
   - **(d)** to monitor the performance of organisations that receive funding from the Commission including by measuring performance against specified outcomes; and
 
@@ -50,10 +44,10 @@
 
 - Section 159F: inserted, on 1 January 2003, by section 9 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159F(1)(a): substituted, on 1 January 2008, by section 14(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 159F(1)(b)(i): substituted, on 1 January 2008, by section 14(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 159F(1)(b)(ii): substituted, on 1 January 2008, by section 14(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159F(1)(b): substituted, on 21 December 2010, by section 30(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)(ba): inserted, on 1 January 2008, by section 14(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(bb): inserted, on 1 January 2008, by section 14(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159F(1)(c): substituted, on 21 December 2010, by section 30(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 159F(1)(d): substituted, on 1 January 2008, by section 14(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(da): inserted, on 1 January 2008, by section 14(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159F(1)(e): amended, on 1 January 2008, by section 14(5) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

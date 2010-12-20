@@ -40,8 +40,22 @@
 
   - **(d)** has completed satisfactory professional development during the past 3 years.
 
+- **(7)** This subsection applies to a renewed practising certificate issued to a person if—
+
+  - **(a)** the practising certificate he or she already holds when the renewed certificate is issued is suspended under section 139AU; or
+
+  - **(b)** he or she does not already hold a practising certificate when the renewed certificate is issued; but—
+
+    - **(i)** the practising certificate he or she last held was suspended under section 139AU when it expired; and
+
+    - **(ii)** its suspension was not due to expire until a time after the issue of the renewed certificate.
+
+- **(8)** A renewed practising certificate to which subsection (7) applies must be treated as being suspended under section 139AU; and its suspension expires when the suspension of the previous practising certificate held by its holder would have expired.
+
 ## History
 
 - Section 130(1): substituted, on 1 February 2002, by section 30(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 130(1A): inserted, on 1 February 2002, by section 30(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 130(6): added, on 1 February 2002, by section 30(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 130(7): added, on 21 December 2010, by section 19 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 130(8): added, on 21 December 2010, by section 19 of the Education Amendment Act (No 3) 2010 (2010 No 134).

@@ -1,6 +1,6 @@
 # Section 159AD: Roles within tertiary education sector
 
-- **(1)**
+- **(1)** The Ministry is the Minister's principal policy adviser on tertiary education matters.
 
 - **(2)** The Qualifications Authority (or, in the case of universities, the New Zealand Vice-Chancellors Committee) is the body primarily responsible for quality assurance matters in the tertiary education sector.
 
@@ -9,4 +9,4 @@
 ## History
 
 - Section 159AD: inserted, on 1 January 2003, by section 8 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AD(1): repealed, on 1 January 2008, by section 10 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AD(1): substituted, on 21 December 2010, by section 29 of the Education Amendment Act (No 3) 2010 (2010 No 134).

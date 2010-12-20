@@ -12,7 +12,7 @@
 
   - **(c)** the Disciplinary Tribunal has ordered, under section 139AW(1)(g), that the registration or limited authority to teach be cancelled; or
 
-  - **(d)** the Teachers Council has ordered, under section 139AZC(8)(c), that the registration or limited authority to teach be cancelled.
+  - **(d)** the Teachers Council has ordered, under section 139AZCB(b), that the registration or limited authority to teach be cancelled.
 
 - **(2)** The Teachers Council may not cancel a teacher's registration or an authorised person's limited authority to teach under subsection (1)(a) or (b) without first—
 
@@ -22,7 +22,7 @@
 
 - **(3)** The fact that a teacher's registration or an authorised person's limited authority to teach has been cancelled does not prevent the teacher or authorised person from again being registered or being given a limited authority to teach.
 
-- **(4)** If a person's registration is ordered to be cancelled under section 139AZC(8)(c), and the person later applies for registration or for a limited authority to teach, he or she must be treated as a person who has not held a practising certificate for 5 years.
+- **(4)** If a person's registration is ordered to be cancelled under section 139AZCB(b), and the person later applies for registration or for a limited authority to teach, he or she must be treated as a person who has not held a practising certificate for 5 years.
 
 - **(5)** The Teachers Council must take all reasonable steps to ensure that employers are informed of the name of every person whose registration or limited authority to teach is cancelled—
 
@@ -33,3 +33,5 @@
 ## History
 
 - Section 129: substituted, on 17 May 2006, by section 23 of the Education Amendment Act 2006 (2006 No 19).
+- Section 129(1)(d): amended, on 21 December 2010, by section 18(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 129(4): amended, on 21 December 2010, by section 18(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).

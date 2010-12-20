@@ -28,15 +28,21 @@
 
     - **(ii)** able to resume responsibility for the children at short notice:
 
+  - **(ha)** any premises, during any period of use for the education or care of 3 or more children under the age of 6, none of whom attends for any period exceeding 2 hours per day, in circumstances where the children's parents or caregivers are—
+
+    - **(i)** in close proximity to the children and are able to be contacted; and
+
+    - **(ii)** able to resume responsibility for the children at short notice:
+
   - **(i)** any premises, during any period of use for the operation of a playgroup, licensed home-based education and care service, or hospital-based education and care service.
 
 - **(3)** Despite subsection (2), premises are early childhood education and care centres if they are—
 
-  - **(a)** within premises of a kind described in subsection (2); and
+  - **(a)** within premises of a kind described in any of paragraphs (a) to (h) or paragraph (i) of subsection (2); and
 
   - **(b)** used regularly or principally for the education or care of 3 or more children under the age of 6 who are children of—
 
-    - **(i)** staff who work within premises of a kind described in subsection (2); or
+    - **(i)** staff who work within premises of a kind described in any of paragraphs (a) to (h) or paragraph (i) of subsection (2); or
 
     - **(ii)** persons attending premises of that kind as residents or students.
 
@@ -45,3 +51,6 @@
 ## History
 
 - Section 310: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
+- Section 310(2)(ha): inserted, on 21 December 2010, by section 34(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 310(3)(a): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 310(3)(b)(i): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).

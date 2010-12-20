@@ -16,6 +16,7 @@
 - [Section 4B: Fees for foreign students](sections/0004b-fees-for-foreign-students.md)
 - [Section 4C: Minister may exempt certain foreign students from payment of fees](sections/0004c-minister-may-exempt-certain-foreign-students-from-payment-of-fees.md)
 - [Section 4D: Boards to reimburse the Crown for expenditure in respect of foreign students](sections/0004d-boards-to-reimburse-the-crown-for-expenditure-in-respect-of-foreign-st.md)
+- [Section 4E: Courses for foreign students](sections/0004e-courses-for-foreign-students.md)
 - [Section 5: Restrictions on enrolment at primary school](sections/0005-restrictions-on-enrolment-at-primary-school.md)
 - [Section 6: Restrictions on enrolment at secondary school](sections/0006-restrictions-on-enrolment-at-secondary-school.md)
 - [Section 7: Additional restrictions on enrolment at correspondence school](sections/0007-additional-restrictions-on-enrolment-at-correspondence-school.md)
@@ -78,6 +79,22 @@
 
 ### Part 3: Enrolment and attendance of students
 
+> Heading: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
+> Heading: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
+> Heading: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
+> Heading: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
+> Heading: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
+> Heading: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
+> Heading: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
+> Heading: inserted, on 21 December 2010, by section 11 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+
 - [Section 20: New Zealand citizens and residents between 6 and 16 to go to school](sections/0020-new-zealand-citizens-and-residents-between-6-and-16-to-go-to-school.md)
 - [Section 21: Long term exemptions from enrolment](sections/0021-long-term-exemptions-from-enrolment.md)
 - [Section 22: Secretary may exempt from enrolment](sections/0022-secretary-may-exempt-from-enrolment.md)
@@ -94,14 +111,65 @@
 - [Section 29: Penalty for irregular attendance](sections/0029-penalty-for-irregular-attendance.md)
 - [Section 30: Employment of school-age children](sections/0030-employment-of-school-age-children.md)
 - [Section 31: Ensuring attendance of students](sections/0031-ensuring-attendance-of-students.md)
+- [Section 31A: Nature of secondary-tertiary programme](sections/0031a-nature-of-secondary-tertiary-programme.md)
+- [Section 31B: Provider group for secondary-tertiary programme](sections/0031b-provider-group-for-secondary-tertiary-programme.md)
+- [Section 31C: Secretary may enter into agreement with provider group](sections/0031c-secretary-may-enter-into-agreement-with-provider-group.md)
+- [Section 31D: Provider group plan for secondary-tertiary programme](sections/0031d-provider-group-plan-for-secondary-tertiary-programme.md)
+- [Section 31E: Report to Secretary by provider group](sections/0031e-report-to-secretary-by-provider-group.md)
+- [Section 31F: Recognition as lead provider of secondary-tertiary programme](sections/0031f-recognition-as-lead-provider-of-secondary-tertiary-programme.md)
+- [Section 31G: Lead provider to co-ordinate secondary-tertiary programme](sections/0031g-lead-provider-to-co-ordinate-secondary-tertiary-programme.md)
+- [Section 31H: Government policies or priorities](sections/0031h-government-policies-or-priorities.md)
+- [Section 31I: Entry into secondary-tertiary programme](sections/0031i-entry-into-secondary-tertiary-programme.md)
+- [Section 31J: Provider group or lead provider to notify student and parents about any school attendance requirement](sections/0031j-provider-group-or-lead-provider-to-notify-student-and-parents-about-an.md)
+- [Section 31K: Withdrawal from secondary-tertiary programme](sections/0031k-withdrawal-from-secondary-tertiary-programme.md)
+- [Section 31L: Foreign students and secondary-tertiary programmes](sections/0031l-foreign-students-and-secondary-tertiary-programmes.md)
 - [Section 32: Hearings of proceedings may be private](sections/0032-hearings-of-proceedings-may-be-private.md)
 - [Section 33: Evidence of school roll, etc](sections/0033-evidence-of-school-roll-etc.md)
 - [Section 34: Burden of proof on parents](sections/0034-burden-of-proof-on-parents.md)
 - [Section 35: Fines to be paid to boards](sections/0035-fines-to-be-paid-to-boards.md)
-- [Section 35A: Registration and inspection of private schools](sections/0035a-registration-and-inspection-of-private-schools.md)
-- [Section 35AA: Suspensions and expulsions of students from private schools to be notified to Secretary](sections/0035aa-suspensions-and-expulsions-of-students-from-private-schools-to-be-noti.md)
-- [Section 35B: Courses for foreign students](sections/0035b-courses-for-foreign-students.md)
-- [Section 35C: Grants for private schools](sections/0035c-grants-for-private-schools.md)
+
+*Registration of private schools*
+
+- [Section 35A: Provisional and full registration of private schools](sections/0035a-provisional-and-full-registration-of-private-schools.md)
+- [Section 35AA: Suspensions and expulsions of students from private schools to be notified to Secretary](sections/0035aa-suspensions-and-expulsions-of-students-from-private-schools-to-be-noti.md) *(repealed)*
+- [Section 35B: Secretary may require application for registration of school](sections/0035b-secretary-may-require-application-for-registration-of-school.md)
+
+*Criteria for registration as private school*
+
+- [Section 35C: Criteria for registration as private school](sections/0035c-criteria-for-registration-as-private-school.md)
+- [Section 35D: Suitable premises](sections/0035d-suitable-premises.md)
+- [Section 35E: Additional and substituted premises to be approved](sections/0035e-additional-and-substituted-premises-to-be-approved.md)
+- [Section 35F: Tuition standards](sections/0035f-tuition-standards.md)
+- [Section 35G: Managers to be fit and proper persons](sections/0035g-managers-to-be-fit-and-proper-persons.md)
+
+*Managers to advise Secretary of private school ceasing operation*
+
+- [Section 35H: Managers must advise Secretary of school ceasing operation](sections/0035h-managers-must-advise-secretary-of-school-ceasing-operation.md)
+
+*Review of private schools registered under section 35A*
+
+- [Section 35I: Review of schools registered under section 35A](sections/0035i-review-of-schools-registered-under-section-35a.md)
+
+*Actions by Secretary in regard to schools registered under section 35A*
+
+- [Section 35J: Secretary's actions in regard to schools registered under section 35A](sections/0035j-secretary-s-actions-in-regard-to-schools-registered-under-section-35a.md)
+- [Section 35K: Suspension of registration if welfare of students may be at risk](sections/0035k-suspension-of-registration-if-welfare-of-students-may-be-at-risk.md)
+- [Section 35L: Duration of suspension](sections/0035l-duration-of-suspension.md)
+- [Section 35M: Process for cancellation of registration](sections/0035m-process-for-cancellation-of-registration.md)
+
+*Grants for private schools*
+
+- [Section 35N: Grants for private schools](sections/0035n-grants-for-private-schools.md)
+- [Section 35O: Record-keeping in relation to grants to private schools](sections/0035o-record-keeping-in-relation-to-grants-to-private-schools.md)
+- [Section 35P: Providing accounts to Secretary](sections/0035p-providing-accounts-to-secretary.md)
+
+*Suspensions and expulsions from private schools*
+
+- [Section 35Q: Suspensions and expulsions of students from private schools to be notified to Secretary](sections/0035q-suspensions-and-expulsions-of-students-from-private-schools-to-be-noti.md)
+
+*Offences in relation to private schools*
+
+- [Section 35R: Offences in relation to operation of private schools](sections/0035r-offences-in-relation-to-operation-of-private-schools.md)
 
 ### Part 4: Specialist Education Services Board
 
@@ -203,7 +271,7 @@
 - [Section 77A: Enrolment records](sections/0077a-enrolment-records.md)
 - [Section 78: Regulations relating to control and management of schools](sections/0078-regulations-relating-to-control-and-management-of-schools.md)
 - [Section 78A: Powers of entry and inspection](sections/0078a-powers-of-entry-and-inspection.md)
-- [Section 78B: Entry where school suspected of being unregistered](sections/0078b-entry-where-school-suspected-of-being-unregistered.md)
+- [Section 78B: Entry where private school suspected of being unregistered](sections/0078b-entry-where-private-school-suspected-of-being-unregistered.md)
 - [Section 78C: Police vetting of non-teaching and unregistered employees at schools](sections/0078c-police-vetting-of-non-teaching-and-unregistered-employees-at-schools.md)
 - [Section 78CA: Police vetting of contractors and their employees who work at schools](sections/0078ca-police-vetting-of-contractors-and-their-employees-who-work-at-schools.md)
 - [Section 78CB: Police vet must be obtained before person has unsupervised access to students](sections/0078cb-police-vet-must-be-obtained-before-person-has-unsupervised-access-to-s.md)
@@ -349,6 +417,7 @@
 
 - [Section 120A: Restrictions on appointment of teachers](sections/0120a-restrictions-on-appointment-of-teachers.md)
 - [Section 120B: Restrictions on continued employment of teachers](sections/0120b-restrictions-on-continued-employment-of-teachers.md)
+- [Section 120C: Restrictions on activities of teachers whose practising certificate or limited authority to teach subject to interim suspension](sections/0120c-restrictions-on-activities-of-teachers-whose-practising-certificate-or.md)
 
 *Teacher registration*
 
@@ -440,7 +509,7 @@
 - [Section 139AR: Complaints of misconduct](sections/0139ar-complaints-of-misconduct.md)
 - [Section 139AS: Complaints and reports relating to teacher conduct](sections/0139as-complaints-and-reports-relating-to-teacher-conduct.md)
 - [Section 139AT: Powers of Complaints Assessment Committee](sections/0139at-powers-of-complaints-assessment-committee.md)
-- [Section 139AU: Interim suspension until complaint of possible serious misconduct concluded](sections/0139au-interim-suspension-until-complaint-of-possible-serious-misconduct-conc.md)
+- [Section 139AU: Interim suspension until matter about or involving possible serious misconduct concluded](sections/0139au-interim-suspension-until-matter-about-or-involving-possible-serious-mi.md)
 - [Section 139AUA: Duration of interim suspension](sections/0139aua-duration-of-interim-suspension.md)
 - [Section 139AV: Investigation by Complaints Assessment Committee of reports of convictions](sections/0139av-investigation-by-complaints-assessment-committee-of-reports-of-convict.md)
 - [Section 139AW: Powers of Disciplinary Tribunal](sections/0139aw-powers-of-disciplinary-tribunal.md)
@@ -453,6 +522,8 @@
 *Review of competence*
 
 - [Section 139AZC: Complaints about competence](sections/0139azc-complaints-about-competence.md)
+- [Section 139AZCA: Investigation of mandatory reports about competence](sections/0139azca-investigation-of-mandatory-reports-about-competence.md)
+- [Section 139AZCB: Powers of Teachers Council after finding required level of competence not attained](sections/0139azcb-powers-of-teachers-council-after-finding-required-level-of-competence.md)
 
 *Police vetting*
 
