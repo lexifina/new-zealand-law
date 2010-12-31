@@ -2,13 +2,13 @@
 
 - **(1)** Except as otherwise provided in this Act or in subpart 3 of Part 2 of the Prisoners' and Victims' Claims Act 2005, the following actions shall not be brought after the expiration of 6 years from the date on which the cause of action accrued, that is to say,—
 
-  - **(a)** Actions founded on simple contract or on tort:
+  - **(a)** actions founded on simple contract or on tort:
 
-  - **(b)** Actions to enforce a recognisance:
+  - **(b)** actions to enforce a recognisance:
 
-  - **(c)** Actions to enforce an award, where the submission is not by a deed:
+  - **(c)** actions to enforce an award, where the submission is not by a deed:
 
-  - **(d)** Actions to recover any sum recoverable by virtue of any enactment, other than a penalty or forfeiture or sum by way of penalty or forfeiture.
+  - **(d)** actions to recover any sum recoverable by virtue of any enactment, other than a penalty or forfeiture or sum by way of penalty or forfeiture.
 
 - **(2)** An action for an account shall not be brought in respect of any matter which arose more than 6 years before the commencement of the action.
 
@@ -38,8 +38,9 @@
 
 ## History
 
-- Subsection (1) was amended, as from 4 June 2005, by section 73 Prisoners' and Victims' Claims Act 2005 (2005 No 74) by inserting the words or in subpart 3 of Part 2 of the Prisoners' and Victims' Claims Act 2005 after the word Act.
-- Subsections (6A) and (6B) were inserted, as from 1 February 1993 by section 55 Defamation Act 1992 (1992 No 105).
-- Subsection (7) was amended, as from 6 December 1962, by section 2(1) Limitation Amendment Act 1962 (1962 No 112).
-- Subsection (7) was substituted, as from 27 November 1970, by section 2(1) Limitation Amendment Act 1970 (1970 No 78).
-- The reference to section 76 Shipping and Seamen Act 1952 in subsection (8) , was substituted, as from 19 November 1953, for a reference to section 4 Shipping and Seamen Amendment Act 1948 pursuant to section 515(1) Shipping and Seamen Act 1952 (1952 No 49). The Shipping and Seamen Act 1952 was repealed, as from 1 February 1995, by section 202(1) Maritime Transport Act 1994 (1994 No 104).
+- Section 4(1): amended, on 4 June 2005, by section 73 of the Prisoners' and Victims' Claims Act 2005 (2005 No 74).
+- Section 4(6A): inserted, on 1 February 1993 by section 55 of the Defamation Act 1992 (1992 No 105).
+- Section 4(6B): inserted, on 1 February 1993 by section 55 of the Defamation Act 1992 (1992 No 105).
+- Section 4(7): amended, on 6 December 1962, by section 2(1) of the Limitation Amendment Act 1962 (1962 No 112).
+- Section 4(7): substituted, on 27 November 1970, by section 2(1) of the Limitation Amendment Act 1970 (1970 No 78).
+- Section 4(8): amended, on 19 November 1953, pursuant to section 515(1) of the Shipping and Seamen Act 1952 (1952 No 49). The Shipping and Seamen Act 1952: repealed, on 1 February 1995, by section 202(1) of the Maritime Transport Act 1994 (1994 No 104).

@@ -4,9 +4,9 @@
 
 - **(2)** If the person entitled to the preceding estate or interest was not in possession of the land on the date of the determination thereof, no action shall be brought by the person entitled to the succeeding estate or interest—
 
-  - **(a)** After the expiration of 60 years from the date on which the right of action accrued to the Crown where the Crown is entitled to the succeeding estate or interest; or
+  - **(a)** after the expiration of 60 years from the date on which the right of action accrued to the Crown where the Crown is entitled to the succeeding estate or interest; or
 
-  - **(b)** In any other case, after the expiration of 12 years from the date on which the right of action accrued to the person entitled to the preceding estate or interest, or 6 years from the date on which the right of action accrued to the person entitled to the succeeding estate or interest, whichever period last expires.
+  - **(b)** in any other case, after the expiration of 12 years from the date on which the right of action accrued to the person entitled to the preceding estate or interest, or 6 years from the date on which the right of action accrued to the person entitled to the succeeding estate or interest, whichever period last expires.
 
 - **(3)** The foregoing provisions of this section shall not apply where the preceding estate or interest is a leasehold interest other than one which is determinable with life or lives or with the cesser of a determinable life interest.
 

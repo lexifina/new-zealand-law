@@ -2,29 +2,21 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Action** means any proceeding in a Court of law other than a criminal proceeding
+  **action** means any proceeding in a Court of law other than a criminal proceeding
 
-  **Arbitration**, **award**, and **submission**
+  **land** includes corporeal hereditaments and rentcharges, and any legal or equitable estate or interest therein, including an interest in the proceeds of the sale of land held upon trust for sale, but save as aforesaid does not include any incorporeal hereditament
 
-> Arbitration, award, and submission: this definition was repealed, as from 1 July 1997, by section 17 Arbitration Act 1996 (1996 No 99).
+  **parent** has the same meaning as in the Deaths by Accidents Compensation Act 1952 as for the time being extended by any other enactment
 
-  **Land** includes corporeal hereditaments and rentcharges, and any legal or equitable estate or interest therein, including an interest in the proceeds of the sale of land held upon trust for sale, but save as aforesaid does not include any incorporeal hereditament
+  **personal estate** and **personal property** do not include chattels real
 
-  **Parent** has the same meaning as in the Deaths by Accidents Compensation Act 1952 as for the time being extended by any other enactment
+  **rent** includes a rentcharge and a rent service
 
-> The reference to the Deaths by Accidents Compensation Act 1952 in the definition of parent was substituted, as from 1 January 1953, for a reference to the Deaths by Accident Compensation Act 1908 pursuant to section 23 Deaths by Accidents Compensation Act 1952 (1952 No 35).
+  **rentcharge** means any annuity or periodical sum of money charged upon or payable out of land, except a rent service or interest on a mortgage on land
 
-  **Personal estate** and **personal property** do not include chattels real
+  **ship** includes every description of vessel used in navigation not propelled by oars
 
-  **Rent** includes a rentcharge and a rent service
-
-  **Rentcharge** means any annuity or periodical sum of money charged upon or payable out of land, except a rent service or interest on a mortgage on land
-
-  **Ship** includes every description of vessel used in navigation not propelled by oars
-
-  **Trust** and **trustee** have the same meanings respectively as in the Trustee Act 1956 as for the time being extended by any other enactment.
-
-> The reference to the Trustee Act 1956 in the definition of Trust was substituted, as from 1 January 1957, for a reference to the Trustee Act 1908 pursuant to section 89(1) Trustee Act 1956 (1956 No 61).
+  **trust** and **trustee** have the same meanings respectively as in the Trustee Act 1956 as for the time being extended by any other enactment.
 
 - **(2)** For the purposes of this Act, a person shall be deemed to be under a disability while he is an infant or of unsound mind.
 
@@ -40,15 +32,18 @@
 
 - **(7)** In Part 2 of this Act references to a right of action shall include references to a cause of action and to a right to receive money secured by a mortgage or charge on any property or to recover proceeds of the sale of land, and to a right to receive a share or interest in the personal estate of a deceased person; and references to the date of the accrual of a right of action shall—
 
-  - **(a)** In the case of an action for an account, be construed as references to the date on which the matter arose in respect of which an account is claimed:
+  - **(a)** in the case of an action for an account, be construed as references to the date on which the matter arose in respect of which an account is claimed:
 
-  - **(b)** In the case of an action upon a judgment, be construed as references to the date on which the judgment became enforceable:
+  - **(b)** in the case of an action upon a judgment, be construed as references to the date on which the judgment became enforceable:
 
-  - **(c)** In the case of an action to recover arrears of rent or interest, or damages in respect thereof, be construed as references to the date on which the rent or interest became due.
+  - **(c)** in the case of an action to recover arrears of rent or interest, or damages in respect thereof, be construed as references to the date on which the rent or interest became due.
 
 - **(8)** For the purposes of this Act a period of limitation which is prescribed by any of the enactments mentioned in Schedule 2 to this Act (as amended by this Act) shall not be deemed to be prescribed by this Act.
 
 ## History
 
-- A reference to the Mental Health Act 1969 in subsection (3) was substituted, as from 1 April 1970, for a reference to the Mental Health Act 1911 pursuant to section 129(1) Mental Health Act 1969 (1969 No 16). That reference was in turn substituted, as from 1 November 1992, for a reference to the Mental Health (Compulsory Assessment and Treatment) Act 1992 pursuant to section 137(1) Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
+- Section 2(1) *arbitration, award, and submission*: repealed, on 1 July 1997, by section 17 of the Arbitration Act 1996 (1996 No 99).
+- Section 2(1) *parent*: amended, on 1 January 1953, pursuant to section 23 of the Deaths by Accidents Compensation Act 1952 (1952 No 35).
+- Section 2(1) *trust*: amended, on 1 January 1957, pursuant to section 89(1) of the Trustee Act 1956 (1956 No 61).
+- Section 2(3): amended, on 1 November 1992, pursuant to section 137(1) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46).
 - Section 2(5): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).

@@ -8,4 +8,4 @@
 
 ## History
 
-- Part 2A (comprising sections 28A to 28C) was inserted, as from 2 September 1996, by section 2 Limitation Amendment Act 1996 (1996 No 131).
+- Section 28B: inserted, on 2 September 1996, by section 2 of the Limitation Amendment Act 1996 (1996 No 131).

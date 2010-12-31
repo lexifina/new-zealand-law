@@ -6,5 +6,5 @@ Provided that this Act shall not apply to any proceedings by the Crown for the r
 
 ## History
 
-- The reference to section 3 Customs Act 1966 was substituted, as from 1 January 1967, for a reference to section 3 Customs Act 1913 pursuant to section 311(1) Customs Act 1966 (1966 No 19).
-- The proviso was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the words Customs and Excise Act 1996 for the words Customs Acts within the meaning of [section 3 of the Customs Act 1966].
+- Section 32: amended, on 1 January 1967, pursuant to section 311(1) of the Customs Act 1966 (1966 No 19).
+- The proviso: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

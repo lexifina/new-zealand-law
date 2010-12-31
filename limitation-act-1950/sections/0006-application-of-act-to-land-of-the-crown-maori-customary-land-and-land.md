@@ -4,9 +4,9 @@
 
 - **(1A)** Notwithstanding anything in subsection (1) of this section, but subject to section 7A of this Act,—
 
-  - **(a)** Where any action to recover land that is Maori customary land within the meaning of Te Ture Whenua Maori Act 1993 is brought against the Crown or any person claiming through the Crown, this Act shall apply to that action; and
+  - **(a)** where any action to recover land that is Maori customary land within the meaning of Te Ture Whenua Maori Act 1993 is brought against the Crown or any person claiming through the Crown, this Act shall apply to that action; and
 
-  - **(b)** Where any action for damages or an injunction in respect of any trespass or injury to Maori customary land is brought against the Crown, or any person claiming through the Crown, this Act shall apply to that action.
+  - **(b)** where any action for damages or an injunction in respect of any trespass or injury to Maori customary land is brought against the Crown, or any person claiming through the Crown, this Act shall apply to that action.
 
 - **(2)** This Act shall be subject to the Land Transfer Act 1952, the Land Act 1948, section 344 of Te Ture Whenua Maori Act 1993, and section 51 of the Public Works Act 1981, so far as it is inconsistent with anything contained in those enactments.
 
@@ -14,5 +14,6 @@
 
 ## History
 
-- Subsection (1) was substituted, and subsection (1A) was inserted, as from 1 July 1993, by section 360 Te Ture Whenua Maori Act/ Maori Land Act 1993 (1993 No 4).
-- Subsection (2) was substituted, as from 1 July 1993, by section 360 Te Ture Whenua Maori Act / Maori Land Act 1993 (1993 No 4).
+- Section 6(1): substituted, on 1 July 1993, by section 360 of the Te Ture Whenua Maori Act/ Maori Land Act 1993 (1993 No 4).
+- Section 6(1A): inserted, on 1 July 1993, by section 360 of the Te Ture Whenua Maori Act/ Maori Land Act 1993 (1993 No 4).
+- Section 6(2): substituted, on 1 July 1993, by section 360 of the Te Ture Whenua Maori Act / Maori Land Act 1993 (1993 No 4).

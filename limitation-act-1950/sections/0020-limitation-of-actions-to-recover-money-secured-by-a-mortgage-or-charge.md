@@ -10,9 +10,9 @@
 
   Provided that—
 
-  - **(a)** Where a prior mortgagee or other encumbrancer has been in possession of the property charged, and an action is brought within one year of the discontinuance of that possession by the subsequent encumbrancer, he may recover by that action all the arrears of interest which fell due during the period of possession by the prior encumbrancer or damages in respect thereof, notwithstanding that the period exceeded 6 years:
+  - **(a)** where a prior mortgagee or other encumbrancer has been in possession of the property charged, and an action is brought within one year of the discontinuance of that possession by the subsequent encumbrancer, he may recover by that action all the arrears of interest which fell due during the period of possession by the prior encumbrancer or damages in respect thereof, notwithstanding that the period exceeded 6 years:
 
-  - **(b)** Where the property subject to the mortgage or charge comprises any future interest or life insurance policy and it is a term of the mortgage or charge that arrears of interest shall be treated as part of the principal sum of money secured by the mortgage or charge, interest shall not be deemed to become due before the right to receive the principal sum of money has accrued or is deemed to have accrued.
+  - **(b)** where the property subject to the mortgage or charge comprises any future interest or life insurance policy and it is a term of the mortgage or charge that arrears of interest shall be treated as part of the principal sum of money secured by the mortgage or charge, interest shall not be deemed to become due before the right to receive the principal sum of money has accrued or is deemed to have accrued.
 
 - **(5)** This section shall not apply to any mortgage or charge on a ship.
 

@@ -6,12 +6,12 @@
 
 - **(3)** For the purposes of this section,—
 
-  - **(a)** Possession of any land subject to a rentcharge by a person (other than the person entitled to the rentcharge) who does not pay the rent shall be deemed to be adverse possession of the rentcharge; and
+  - **(a)** possession of any land subject to a rentcharge by a person (other than the person entitled to the rentcharge) who does not pay the rent shall be deemed to be adverse possession of the rentcharge; and
 
-  - **(b)** Receipt of rent under a lease by a person wrongfully claiming, as mentioned in subsection (3) of the last preceding section, the land in reversion shall be deemed to be adverse possession of the land.
+  - **(b)** receipt of rent under a lease by a person wrongfully claiming, as mentioned in subsection (3) of the last preceding section, the land in reversion shall be deemed to be adverse possession of the land.
 
 - **(4)** For the purposes of this section, 1 or more joint tenants or tenants in common of any land can take (and shall be deemed at all times before the commencement of the Land Transfer Amendment Act 1995 to have been able to take) adverse possession of the land as against the other tenant or tenants.
 
 ## History
 
-- Subsection (4) was inserted, as from 30 March 1995, by section 2(2) Land Transfer Amendment Act 1995 (1995 No 11). Section 2(3) of that Act states that the enactment of that Act does not impose on any person any liability for any action, or failure or refusal to act, occurring before 30 March 1995.
+- Section 13(4): inserted, on 30 March 1995, by section 2(2) of the Land Transfer Amendment Act 1995 (1995 No 11).

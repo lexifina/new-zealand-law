@@ -13,4 +13,4 @@
 ## History
 
 - Section 25(1): substituted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- The reference to the Land Transfer Act 1952 in subsection (3) was substituted, as from 1 January 1953, for a reference to the repealed Land Transfer Act 1915 pursuant to section 245(1) Land Transfer Act 1952 (1952 No 52).
+- Section 25(3): amended, on 1 January 1953, pursuant to section 245(1) of the Land Transfer Act 1952 (1952 No 52).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 29 was substituted, as from 1 July 1997, by section 17 Arbitration Act 1996 (1996 No 99).
+- Section 29: substituted, on 1 July 1997, by section 17 of the Arbitration Act 1996 (1996 No 99).

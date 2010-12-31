@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 7A was inserted, as from 1 July 1993, by section 361 Te Ture Whenua Maori Act/ Maori Land Act 1993 (1993 No 4).
+- Section 7A: inserted, on 1 July 1993, by section 361 of the Te Ture Whenua Maori Act/ Maori Land Act 1993 (1993 No 4).

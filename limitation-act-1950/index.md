@@ -6,8 +6,11 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
+- [Section 2A: Act continues to apply despite its repeal to actions based on acts or omissions before 1 January 2011](sections/0002a-act-continues-to-apply-despite-its-repeal-to-actions-based-on-acts-or.md)
 
 ### Part 1: Periods of limitation for different classes of action
+
+> Heading: inserted, on 1 January 2011, by section 62 of the Limitation Act 2010 (2010 No 110).
 
 - [Section 3: Part 1 to be subject to provisions of Part 2 relating to disability, acknowledgment, fraud, etc](sections/0003-part-1-to-be-subject-to-provisions-of-part-2-relating-to-disability-ac.md)
 
@@ -42,7 +45,14 @@
 
 - [Section 21: Limitation of actions in respect of trust property](sections/0021-limitation-of-actions-in-respect-of-trust-property.md)
 - [Section 22: Limitation of actions claiming personal estate of a deceased person](sections/0022-limitation-of-actions-claiming-personal-estate-of-a-deceased-person.md)
-- [Section 23](sections/0023.md) *(repealed)*
+- [Section 23: Protection of persons acting in execution of statutory or other public duty](sections/0023-protection-of-persons-acting-in-execution-of-statutory-or-other-public.md) *(repealed)*
+
+*Longstop period of limitation*
+
+- [Section 23A: Actions to which longstop period of limitation applies](sections/0023a-actions-to-which-longstop-period-of-limitation-applies.md)
+- [Section 23B: Longstop period of limitation](sections/0023b-longstop-period-of-limitation.md)
+- [Section 23C: Discretion to allow relief for action of abuse of infant or of gradual process, disease, or infection injury](sections/0023c-discretion-to-allow-relief-for-action-of-abuse-of-infant-or-of-gradual.md)
+- [Section 23D: Matters to be taken into account under section 23C](sections/0023d-matters-to-be-taken-into-account-under-section-23c.md)
 
 ### Part 2: Extension of limitation periods in case of disability, acknowledgment, part payment, fraud, and mistake
 
@@ -63,7 +73,7 @@
 
 ### Part 2A: Application of limitation law of overseas countries
 
-> Part 2A (comprising sections 28A to 28C) was inserted, as from 2 September 1996, by section 2 Limitation Amendment Act 1996 (1996 No 131).
+> Part 2A: inserted, on 2 September 1996, by section 2 of the Limitation Amendment Act 1996 (1996 No 131).
 
 - [Section 28A: Interpretation](sections/0028a-interpretation.md)
 - [Section 28B: Application of this Part of this Act](sections/0028b-application-of-this-part-of-this-act.md)

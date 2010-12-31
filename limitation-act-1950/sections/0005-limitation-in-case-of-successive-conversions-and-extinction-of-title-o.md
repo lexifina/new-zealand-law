@@ -4,4 +4,4 @@
 
 - **(2)** Where any such cause of action has accrued to any person and the period prescribed for bringing that action and for bringing any action in respect of such a further conversion or wrongful detention as aforesaid expires without his having commenced action to recover possession of the chattel, the title of that person to the chattel shall be extinguished.
 
-- **(3)** Nothing in this section shall affect the provisions of subsection (1) of section 26 of the Sale of Goods Act 1908.
+- **(3)** Nothing in this section shall affect the provisions of subsection (1) of section 26of the Sale of Goods Act 1908.
