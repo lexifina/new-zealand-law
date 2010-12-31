@@ -4,4 +4,4 @@
 
 - **(2)** A copy of any entry in any register or of any document kept in the Patent Office or of any patent, or an extract from any such register or document, sealed with the seal of the Patent Office, and purporting to be certified by the Commissioner, shall be admitted in evidence without further proof and without production of the original.
 
-- **(3)** Where by this Act or otherwise by law the Commissioner is directed, authorised, or empowered to do, exercise, or perform any act, power, function, or duty, any notification in the Journal of the doing, exercise, or performance of any such act, power, function or duty shall be prima facie evidence that it was lawfully done, exercised, or performed.
+- **(3)** Where by this Act or otherwise by law the Commissioner is directed, authorised, or empowered to do, exercise, or perform any act, power, function, or duty, any notification in the *Journal* of the doing, exercise, or performance of any such act, power, function, or duty shall be prima facie evidence that it was lawfully done, exercised, or performed.

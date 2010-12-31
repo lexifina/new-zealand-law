@@ -8,4 +8,4 @@
 
 - **(4)** If the Commissioner (after hearing the patentee and any opponent, if desirous of being heard) is satisfied that the patent may properly be surrendered, he may accept the offer and by order revoke the patent.
 
-- **(5)** An appeal to the Court shall lie from any decision of the Commissioner under this section.
+- **(5)** An appeal to the court shall lie from any decision of the Commissioner under this section.

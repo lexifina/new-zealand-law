@@ -4,9 +4,9 @@
 
 - **(2)** Where—
 
-  - **(a)** A Treaty application has been amended under Article 19(1) of the Patent Cooperation Treaty; or
+  - **(a)** a Treaty application has been amended under Article 19(1) of the Patent Cooperation Treaty; or
 
-  - **(b)** A Treaty application has been amended under Article 34 of the Patent Cooperation Treaty, and New Zealand has been chosen by the applicant to be an elected State under Article 31(4)(a) of the Patent Cooperation Treaty within the prescribed time limit,—
+  - **(b)** a Treaty application has been amended under Article 34 of the Patent Cooperation Treaty, and New Zealand has been chosen by the applicant to be an elected State under Article 31(4)(a) of the Patent Cooperation Treaty within the prescribed time limit,—
 
   the description, claims, and drawings contained in that Treaty application shall be deemed, for the purposes of this Act, to have been amended on the day on which the amendment was made.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 26A to 26H and the preceding heading were inserted, as from 1 December 1992, by section 7 Patents Amendment Act 1992 (1992 No 81).
+- Section 26E: inserted, on 1 December 1992, by section 7 of the Patents Amendment Act 1992 (1992 No 81).

@@ -9,4 +9,4 @@
 
 - **(4)** Within the prescribed time after any such advertisement as aforesaid, any person interested may give notice to the Commissioner of opposition to the request, and where any such notice of opposition is given the Commissioner shall give notice thereof to the person by whom the request was made, and shall give to him and to the opponent an opportunity to be heard before he decides the case.
 
-- **(5)** An appeal to the Court shall lie from any decision of the Commissioner under this section.
+- **(5)** An appeal to the court shall lie from any decision of the Commissioner under this section.

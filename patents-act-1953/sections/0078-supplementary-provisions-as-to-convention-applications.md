@@ -2,9 +2,9 @@
 
 - **(1)** Where a person has applied for protection for an invention by an application which,—
 
-  - **(a)** In accordance with the terms of a treaty subsisting between any 2 or more convention countries, is equivalent to an application duly made in any one of those convention countries; or
+  - **(a)** in accordance with the terms of a treaty subsisting between any 2 or more convention countries, is equivalent to an application duly made in any one of those convention countries; or
 
-  - **(b)** In accordance with the law of any convention country, is equivalent to an application duly made in that convention country,—
+  - **(b)** in accordance with the law of any convention country, is equivalent to an application duly made in that convention country,—
 
   he shall be deemed for the purposes of this Act to have applied in that convention country.
 

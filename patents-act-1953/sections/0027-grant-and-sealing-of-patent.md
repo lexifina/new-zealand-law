@@ -4,16 +4,16 @@
 
 - **(2)** Subject to the following provisions of this Act with respect to patents of addition, a request under this section for the sealing of a patent shall be made not later than the expiration of 4 months from the date of the publication of the complete specification:
 
-  Provided that—
+  provided that—
 
-  - **(a)** Where at the expiration of the said 4 months any proceeding in relation to the application for the patent is pending in any Court or before the Commissioner, the request may be made within the prescribed period after the final determination of that proceeding:
+  - **(a)** where at the expiration of the said 4 months any proceeding in relation to the application for the patent is pending in any court or before the Commissioner, the request may be made within the prescribed period after the final determination of that proceeding:
 
-  - **(b)** Where the applicant or one of the applicants have died before the expiration of the time within which under the provisions of this subsection the request could otherwise be made, the said request may be made at any time within 12 months after the date of the death or at such later time as the Commissioner may allow.
+  - **(b)** where the applicant or one of the applicants has died before the expiration of the time within which under the provisions of this subsection the request could otherwise be made, the said request may be made at any time within 12 months after the date of the death or at such later time as the Commissioner may allow.
 
-- **(3)** The period within which under subsection (2) of this section a request for the sealing of a patent may be made may from time to time be extended by the Commissioner to such longer period as may be specified in an application made to him in that behalf, if the application is made and the prescribed fee paid within that longer period:
+- **(3)** The period within which under subsection (2) a request for the sealing of a patent may be made may from time to time be extended by the Commissioner to such longer period as may be specified in an application made to him in that behalf, if the application is made and the prescribed fee paid within that longer period:
 
-  Provided that the first-mentioned period shall not be extended under this subsection by more than 6 months or such shorter period as may be prescribed.
+  provided that the first-mentioned period shall not be extended under this subsection by more than 6 months or such shorter period as may be prescribed.
 
 - **(4)** Where in any case the longest period for making a request for the sealing of a patent allowable in that case by or under the foregoing provisions of this section has been allowed, and it is proved to the satisfaction of the Commissioner that hardship would arise in connection with the prosecution by an applicant of an application for a patent in any country outside New Zealand unless that period is extended, that period may be extended from time to time to such longer period as appears to the Commissioner to be necessary in order to prevent that hardship arising if an application in that behalf is made to him, and the prescribed fee is paid, within the first-mentioned period, or in the case of a second or subsequent application under this subsection, within the period to which that period was extended on the last preceding application thereunder.
 
-- **(5)** For the purposes of this section a proceeding shall be deemed to be pending so long as the time for any appeal therein (apart from any future extension of that time) has not expired, and a proceeding shall be deemed to be finally determined when the time for an appeal therein (apart from any such extension) has expired without the appeal being brought.
+- **(5)** For the purposes of this section a proceeding shall be deemed to be pending so long as the time for any appeal therein (apart from any future extension of that time) has not expired, and a proceeding shall be deemed to be finally determined when the time for any appeal therein (apart from any such extension) has expired without the appeal being brought.

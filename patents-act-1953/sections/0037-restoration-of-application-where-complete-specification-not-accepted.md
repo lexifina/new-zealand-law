@@ -1,6 +1,6 @@
 # Section 37: Restoration of application where complete specification not accepted
 
-- **(1)** Where an applicant has not complied with all the requirements imposed on him by or under this Act within the period prescribed by section 19 of this Act, or within any extension of the period granted by the Commissioner under that section or under section 93 of this Act, and the application has accordingly become void, the applicant may apply to the Commissioner in the prescribed manner for an order restoring the application and extending the period for complying with the requirements imposed on the applicant by or under this Act to such date as may be specified in that behalf in the order.
+- **(1)** Where an applicant has not complied with all the requirements imposed on him by or under this Act within the period prescribed by section 19, or within any extension of the period granted by the Commissioner under that section or under section 93, and the application has accordingly become void, the applicant may apply to the Commissioner in the prescribed manner for an order restoring the application and extending the period for complying with the requirements imposed on the applicant by or under this Act to such date as may be specified in that behalf in the order.
 
 - **(2)** Every such application shall contain a statement of the circumstances which led to the failure of the applicant to comply with the requirements imposed on him by or under this Act.
 
@@ -10,10 +10,10 @@
 
 - **(5)** After the expiration of the prescribed period the Commissioner shall hear the case, and issue an order which shall either—
 
-  - **(a)** Restore the application and extend the period for complying with the requirements imposed on the applicant by or under this Act to a period to be specified in that behalf in the order; or
+  - **(a)** restore the application and extend the period for complying with the requirements imposed on the applicant by or under this Act to a period to be specified in that behalf in the order; or
 
-  - **(b)** Dismiss the application.
+  - **(b)** dismiss the application.
 
-- **(6)** An order under this section shall contain or be subject to such provisions as may be prescribed for the protection of persons who may have availed themselves of the invention the subject of the application for a patent between the date when the period prescribed by section 19 of this Act, and every extension of that period granted under that section or under section 93 of this Act, for complying with all the requirements imposed on the applicant by or under this Act expired and the date of the application under this section.
+- **(6)** An order under this section shall contain or be subject to such provisions as may be prescribed for the protection of persons who may have availed themselves of the invention the subject of the application for a patent between the date when the period prescribed by section 19, and every extension of that period granted under that section or under section 93, for complying with all the requirements imposed on the applicant by or under this Act expired and the date of the application under this section.
 
-- **(7)** An appeal to the Court shall lie from the decision of the Commissioner under this section.
+- **(7)** An appeal to the court shall lie from the decision of the Commissioner under this section.

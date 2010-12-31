@@ -4,4 +4,4 @@ It is not an infringement of a patent for a person to make, use, exercise, or ve
 
 ## History
 
-- Section 68B was inserted, as from 19 December 2002, by section 3 Patents Amendment Act 2002 (2002 No 72).
+- Section 68B: inserted, on 19 December 2002, by section 3 of the Patents Amendment Act 2002 (2002 No 72).

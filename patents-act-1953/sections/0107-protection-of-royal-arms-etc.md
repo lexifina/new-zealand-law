@@ -4,4 +4,4 @@ The grant of a patent under this Act shall not in itself authorise the patentee 
 
 ## History
 
-- This section was substituted, as from 1 January 1982, by section 27(1) Flags, Emblems, and Names Protection Act 1981 (1981 No 47).
+- Section 107: replaced, on 1 January 1982, by section 27(1) of the Flags, Emblems, and Names Protection Act 1981 (1981 No 47).

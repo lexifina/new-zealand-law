@@ -4,4 +4,4 @@ The publication of a Treaty application, pursuant to Article 21 of the Patent Co
 
 ## History
 
-- Sections 26A to 26H and the preceding heading were inserted, as from 1 December 1992, by section 7 Patents Amendment Act 1992 (1992 No 81).
+- Section 26H: inserted, on 1 December 1992, by section 7 of the Patents Amendment Act 1992 (1992 No 81).

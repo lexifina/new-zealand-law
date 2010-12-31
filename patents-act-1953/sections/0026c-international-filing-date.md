@@ -4,4 +4,4 @@ A Treaty application shall be deemed to have been filed in New Zealand on its in
 
 ## History
 
-- Sections 26A to 26H and the preceding heading were inserted, as from 1 December 1992, by section 7 Patents Amendment Act 1992 (1992 No 81).
+- Section 26C: inserted, on 1 December 1992, by section 7 of the Patents Amendment Act 1992 (1992 No 81).

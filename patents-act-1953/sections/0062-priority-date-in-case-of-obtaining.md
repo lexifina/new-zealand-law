@@ -2,10 +2,10 @@
 
 Where an application is made for a patent for an invention which has been claimed in a complete specification filed in pursuance of any other such application, then, if—
 
-- **(a)** The Commissioner has refused to grant a patent in pursuance of that other application on the ground specified in paragraph (a) of subsection (1) of section 21 of this Act; or
+- **(a)** the Commissioner has refused to grant a patent in pursuance of that other application on the ground specified in paragraph (a) of subsection (1) of section 21; or
 
-- **(b)** A patent granted in pursuance of that other application has been revoked by the Court or the Commissioner on the ground specified in paragraph (a) of subsection (1) of section 21 or paragraph (c) of subsection (1) of section 41 of this Act; or
+- **(b)** a patent granted in pursuance of that other application has been revoked by the court or the Commissioner on the ground specified in paragraph (a) of subsection (1) of section 21 or paragraph (c) of subsection (1) of section 41; or
 
-- **(c)** The complete specification filed in pursuance of the said other application has, in proceedings under section 21 or section 42 of this Act, been amended by the exclusion of the claim relating to the said invention in consequence of a finding by the Commissioner that the invention was obtained by the applicant or patentee from any other person,—
+- **(c)** the complete specification filed in pursuance of the said other application has, in proceedings under section 21 or section 42, been amended by the exclusion of the claim relating to the said invention in consequence of a finding by the Commissioner that the invention was obtained by the applicant or patentee from any other person,—
 
 the Commissioner may direct that the first-mentioned application and any specification filed in pursuance thereof shall be deemed, for the purposes of the provisions of this Act relating to the priority date of claims of complete specifications, to have been filed on the date on which the corresponding document was or was deemed to have been filed in the proceedings upon the said other application.

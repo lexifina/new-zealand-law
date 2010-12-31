@@ -4,4 +4,4 @@ For the purposes of this Act, a Treaty application shall be deemed to be an appl
 
 ## History
 
-- Sections 26A to 26H and the preceding heading were inserted, as from 1 December 1992, by section 7 Patents Amendment Act 1992 (1992 No 81).
+- Section 26A: inserted, on 1 December 1992, by section 7 of the Patents Amendment Act 1992 (1992 No 81).

@@ -1,6 +1,6 @@
 # Section 18: Supplementary provisions as to examination, etc
 
-- **(1)** The powers of the Commissioner under section 14 or section 16 of this Act may be exercised either before or after the complete specification has been accepted or a patent granted to the applicant and references in those sections to the applicant shall accordingly be construed as including references to the patentee.
+- **(1)** The powers of the Commissioner under section 14 or section 16 may be exercised either before or after the complete specification has been accepted or a patent granted to the applicant, and references in those sections to the applicant shall accordingly be construed as including references to the patentee.
 
 - **(2)** Where a complete specification is amended under the foregoing provisions of this Act before it has been accepted, the amended specification shall be examined and investigated in like manner as the original specification.
 
