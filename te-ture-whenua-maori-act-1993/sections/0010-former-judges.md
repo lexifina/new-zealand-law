@@ -1,6 +1,6 @@
 # Section 10: Former Judges
 
-- **(1)** Subject to section 11 of this Act, the Governor-General may, by warrant, appoint any former Judge to be an acting Judge for such term not exceeding 2 years or, if the former Judge has attained the age of 72 years, not exceeding one year, as the Governor-General may specify.
+- **(1)** Subject to section 11, the Governor-General may, by warrant, appoint any former Judge to be an acting Judge for such term not exceeding 2 years or, if the former Judge has attained the age of 72 years, not exceeding one year, as the Governor-General may specify.
 
 - **(2)** During the term of the appointment, the former Judge may act as a Judge during such period or periods only, and in such place or places only, as the Chief Judge may determine.
 

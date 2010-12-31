@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **alienation**, in relation to Maori land,—
 
-- **(a)** includes, subject to paragraph (c) of this definition,—
+- **(a)** includes, subject to paragraph (c),—
 
   - **(i)** every form of disposition of Maori land or of any legal or equitable interest in Maori land, whether divided or undivided; and
 
@@ -22,23 +22,23 @@ In this Act, unless the context otherwise requires,—
 
   - **(vii)** the granting, renewal, variation, transfer, assignment, or mortgage of a forestry right over Maori land; and
 
-- **(b)** includes, subject to paragraph (c) of this definition, any disposition of Maori land or of any interest in Maori land which is effected by the Maori trustee or any other trustee; but
+- **(b)** includes, subject to paragraph (c), any disposition of Maori land or of any interest in Maori land which is effected by the Māori trustee or any other trustee; but
 
 - **(c)** does not include—
 
   - **(i)** a disposition by will of Maori land or of any interest in Maori land; or
 
-  - **(ii)** a disposition of a kind described in paragraph (a) of this definition that is effected by order of the Court; or
+  - **(ii)** a disposition of a kind described in paragraph (a) that is effected by order of the court; or
 
   - **(iii)** a surrender of a lease or licence over or in respect of Maori land or any interest in Maori land; or
 
   - **(iv)** the granting, for a term of not more than 3 years (including any term or terms of renewal), of a lease or licence over or in respect of Maori land or any interest in Maori land; or
 
-  - **(v)** a contract or arrangement for the granting of a lease or licence of a kind described in subparagraph (iv) of this paragraph; or
+  - **(v)** a contract or arrangement for the granting of a lease or licence of a kind described in subparagraph (iv); or
 
-  - **(vi)** the transfer or variation of a lease or licence of a kind described in subparagraph (iv) of this paragraph (other than a variation extending the term of such a lease or licence); or
+  - **(vi)** the transfer or variation of a lease or licence of a kind described in subparagraph (iv) (other than a variation extending the term of such a lease or licence); or
 
-  - **(vii)** a disposition by way of sale by a mortgagee pursuant to a power expressed or implied in any instrument of mortgage:
+  - **(vii)** a disposition by way of sale by a mortgagee pursuant to a power expressed or implied in any instrument of mortgage
 
 **beneficial estate** or **beneficial interest** does not include an estate or interest vested in any person by way of trust, mortgage, or charge
 
@@ -50,15 +50,15 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Surveyor** has the meaning given to that term by section 2 of the Survey Act 1986
 
-**Court** means, as the case may require, the Maori Land Court or the Maori Appellate Court or both
+**court** means, as the case may require, the Maori Land Court or the Maori Appellate Court or both
 
-**Crown land** means land that, in terms of Part 6 of this Act, has the status of Crown land
+**Crown land** means land that, in terms of Part 6, has the status of Crown land
 
 **District Land Registrar** means the District Land Registrar of the land registration district under the Land Transfer Act 1952 within which any land to be dealt with or affected is situated
 
 **forestry right** has the same meaning as in section 2 of the Forestry Rights Registration Act 1983
 
-**General land** means land that, in terms of Part 6 of this Act, has the status of General land
+**General land** means land that, in terms of Part 6, has the status of General land
 
 **General land owned by Maori** means General land that is owned for a beneficial estate in fee simple by a Maori or by a group of persons of whom a majority are Maori
 
@@ -70,9 +70,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means—
 
-  - **(i)** Maori land, General land, and Crown land that is on the landward side of mean high water springs; and
+  - **(i)** Māori land, General land, and Crown land that is on the landward side of mean high water springs; and
 
-  - **(ii)** Maori freehold land that is on the seaward side of mean high water springs; but
+  - **(ii)** Māori freehold land that is on the seaward side of mean high water springs; but
 
 - **(b)** does not include the public foreshore and seabed
 
@@ -86,15 +86,15 @@ In this Act, unless the context otherwise requires,—
 
 **Maori** means a person of the Maori race of New Zealand; and includes a descendant of any such person
 
-**Maori customary land** means land that, in terms of Part 6 of this Act, has the status of Maori customary land
+**Maori customary land** means land that, in terms of Part 6, has the status of Maori customary land
 
-**Maori freehold land** means land that, in terms of Part 6 of this Act, has the status of Maori freehold land
+**Maori freehold land** means land that, in terms of Part 6, has the status of Maori freehold land
 
 **Maori incorporation** or **incorporation** means a body corporate that is established under Part 13 of this Act, or that was established under or continued in existence by the provisions of Part 4 of the Maori Affairs Amendment Act 1967 and is still in existence
 
 **Maori land** means Maori customary land and Maori freehold land
 
-**Maori reserve** means any lands that are for the time being vested in the Maori Trustee as or for the purposes of a Maori reserve; and, in particular, includes all lands that are for the time being subject to the provisions of the Maori Reserved Land Act 1955
+**Maori reserve** means any lands that are for the time being vested in the Māori Trustee as or for the purposes of a Maori reserve; and, in particular, includes all lands that are for the time being subject to the provisions of the Maori Reserved Land Act 1955
 
 **Māori Trustee** means the Māori Trustee appointed under the Maori Trustee Act 1953
 
@@ -102,9 +102,9 @@ In this Act, unless the context otherwise requires,—
 
 **Ministry** means Te Puni Kōkiri
 
-**occupation order** means an order made under section 328 of this Act
+**occupation order** means an order made under section 328
 
-**order**, in relation to the Court,—
+**order**, in relation to the court,—
 
 - **(a)** means—
 
@@ -114,11 +114,11 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** an order made by the Chief Judge under section 44; and
 
-  - **(iv)** an order or decision made by a Judge, the Chief Judge, or the Court under sections 26B to 26ZB; and
+  - **(iv)** an order or decision made by a Judge, the Chief Judge, or the court under sections 26B to 26ZB; and
 
-- **(b)** includes a refusal to make an order, judgment, decision, or determination of a kind referred to in paragraph (a)(i) or paragraph (a)(ii) or paragraph (a)(iii):
+- **(b)** includes a refusal to make an order, judgment, decision, or determination of a kind referred to in paragraph (a)(i) or paragraph (a)(ii) or paragraph (a)(iii)
 
-**person under disability** means a person under disability within the meaning of Part 12 of this Act
+**person under disability** means a person under disability within the meaning of Part 12
 
 **preferred classes of alienees**, in relation to any alienation (other than an alienation of shares in a Maori incorporation), comprise the following:
 
@@ -128,11 +128,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** other beneficial owners of the land who are members of the hapu associated with the land:
 
-- **(d)** trustees of persons referred to in any of paragraphs (a) to (c) of this definition:
+- **(d)** trustees of persons referred to in any of paragraphs (a) to (c):
 
-- **(e)** descendants of any former owner who is or was a member of the hapu associated with the land:
+- **(e)** descendants of any former owner who is or was a member of the hapu associated with the land
 
-**preferred classes of alienees 2**, in relation to any alienation of shares in a Maori incorporation, comprise the following:
+**preferred classes of alienees**, in relation to any alienation of shares in a Maori incorporation, comprise the following:
 
 - **(a)** children and remoter issue of the alienating owner:
 
@@ -140,13 +140,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** other beneficial owners of the land who are members of the hapu associated with the land vested in the incorporation:
 
-- **(d)** trustees of persons referred to in any of paragraphs (a) to (c) of this definition:
+- **(d)** trustees of persons referred to in any of paragraphs (a) to (c):
 
 - **(e)** descendants of any former owner who is or was a member of the hapu associated with the land vested in the incorporation:
 
-- **(f)** the Maori incorporation, in any case where no person, who is, by virtue of paragraphs (a) to (e) of this definition, a member of a preferred class of alienees in relation to the alienation, accepts the owner's offer of an alienation of the shares to that member:
+- **(f)** the Maori incorporation, in any case where no person, who is, by virtue of paragraphs (a) to (e), a member of a preferred class of alienees in relation to the alienation, accepts the owner’s offer of an alienation of the shares to that member
 
-**prescribed** means prescribed by this Act or by regulations made for the purposes of this Act or by the rules of Court
+**prescribed** means prescribed by this Act or by regulations made for the purposes of this Act or by the rules of court
 
 **Registrar** means a Registrar of the Maori Land Court; and includes the Chief Registrar and a Deputy Registrar
 
@@ -158,7 +158,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** Housing New Zealand Corporation:
 
-- **(c)** the Maori Trust Office:
+- **(c)** the Māori Trustee
 
 **subdivision consent** has the same meaning as in section 2(1) of the Resource Management Act 1991 and includes a certificate of compliance as defined in that Act
 
@@ -180,27 +180,28 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 4 *ahi ka* inserted, on 1 July 2002, by section 5(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *alienation*: paragraph (a)(vii): inserted, on 1 July 2002, by section 5(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *alienation* paragraph (c)(iv): amended, on 11 April 2001, by section 3(1) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
-- Section 4 *forestry right*: inserted, on 1 July 2002, by section 5(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *general land owned by Maori*: amended, on 1 July 2002, by section 5(3) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *kaitiaki*: inserted, on 1 July 2002, by section 5(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *land*: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 4 *long-term lease*: inserted, on 1 July 2002, by section 5(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *Maori Trustee*: repealed, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 4 *Māori Trustee*: inserted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 4 *Māori Trustee*: amended, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 4 *order*: substituted, on 11 April 2001, by section 3(2) of the Te Ture Whenua Maori Amendment Act 2001/Maori Land Amendment Act 2001 (2001 No 11).
-- Section 4 *order* paragraph (a)(iv): inserted, on 26 September 2004, by section 5(1) of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
-- Section 4 *order* paragraph (a)(iv): amended, on 1 January 2005, by section 5(1) of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
-- Section 4 *Registrar*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 4 *State Loan Department* paragraph (a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100)..
-- Section 4 *State Loan Department* paragraph (b): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 4 *tikanga Maori*: inserted, on 1 July 2002, by section 5(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *tipuna*: inserted, on 1 July 2002, by section 5(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *wahi tapu*: inserted, on 1 July 2002, by section 5(1) Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *whanaunga*: inserted, on 1 July 2002, by section 5(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 *whangai*: inserted, on 1 July 2002, by section 5(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 4 heading: amended, on 1 July 2002, by section 5(4) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16) .
+- Section 4 heading: amended, on 1 July 2002, by section 5(4) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *ahi ka*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *alienation* paragraph (a)(vii): added, on 1 July 2002, by section 5(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *alienation* paragraph (b): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *alienation* paragraph (c)(iv): amended, on 11 April 2001, by section 3(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 4 *forestry right*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *General land owned by Maori*: amended, on 1 July 2002, by section 5(3) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *kaitiaki*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *land*: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 4 *long-term lease*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *Maori reserve*: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *Māori Trustee*: substituted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *order*: substituted, on 11 April 2001, by section 3(2) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 4 *order* paragraph (a)(iv): added, on 26 September 2004, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
+- Section 4 *order* paragraph (a)(iv): amended, on 1 January 2005, by section 5(1) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 4 *Registrar*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 4 *State Loan Department* paragraph (a): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 4 *State Loan Department* paragraph (b): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+- Section 4 *State Loan Department* paragraph (c): amended, on 1 July 2009, pursuant to section 30(2)(b) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *tikanga Maori*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *tipuna*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *wahi tapu*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *whanaunga*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 *whangai*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

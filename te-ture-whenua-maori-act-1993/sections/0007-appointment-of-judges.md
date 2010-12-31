@@ -12,7 +12,7 @@
 
   - **(c)** the aggregate number (for example, 7.5) must not exceed the maximum number of Judges that is for the time being permitted.
 
-- **(2A)** A person must not be appointed a Judge unless the person is suitable, having regard to the person's knowledge and experience of te reo Maori, tikanga Maori, and the Treaty of Waitangi.
+- **(2A)** A person must not be appointed a Judge unless the person is suitable, having regard to the person’s knowledge and experience of te reo Maori, tikanga Maori, and the Treaty of Waitangi.
 
 - **(3)** No person shall be appointed a Judge unless that person has held a practising certificate as a barrister or solicitor for at least 7 years.
 
@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 7(2): substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 7(2): amended, on 13 December 2006, by section 4 of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
-- Section 7(2AA): inserted, on 20 May 2004, by section 3(1) of the Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).
-- Section 7(2A): inserted, on 1 July 2002, by section 6 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 7(4): amended, on 6 March 2007, by section 4 of the Te Ture Whenua Maori Amendment Act 2007/Maori Land Amendment Act 2007 (2007 No 4).
-- Section 7(6): substituted, on 20 May 2004, by section 3(2) of the Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).
+- Section 7(2): substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 7(2): amended, on 13 December 2006, by section 4 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
+- Section 7(2AA): inserted, on 20 May 2004, by section 3(1) of Te Ture Whenua Maori Amendment Act 2004 (2004 No 48).
+- Section 7(2A): inserted, on 1 July 2002, by section 6 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 7(4): amended, on 6 March 2007, by section 4 of Te Ture Whenua Maori Amendment Act 2007 (2007 No 4).
+- Section 7(6): substituted, on 20 May 2004, by section 3(2) of Te Ture Whenua Maori Amendment Act 2004 (2004 No 48).

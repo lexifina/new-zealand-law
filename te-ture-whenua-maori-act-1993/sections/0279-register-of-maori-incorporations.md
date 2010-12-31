@@ -1,6 +1,6 @@
 # Section 279: Register of Maori incorporations
 
-- **(1)** The Registrar of every Maori Land Court district shall keep in the office of the Court a register of Maori incorporations existing on the commencement of this Act, or thereafter established under this Part of this Act, in respect of land situated in that district.
+- **(1)** The Registrar of every Maori Land Court district shall keep in the office of the court a register of Maori incorporations existing on the commencement of this Act, or thereafter established under this Part, in respect of land situated in that district.
 
 - **(2)** The register shall, in respect of every Maori incorporation registered in it, disclose the following particulars:
 
@@ -12,11 +12,11 @@
 
   - **(d)** the location of the office of the incorporation:
 
-  - **(e)** particulars of all orders made by the Court in relation to the incorporation (other than orders vesting the shares of any shareholder in any other person or persons):
+  - **(e)** particulars of all orders made by the court in relation to the incorporation (other than orders vesting the shares of any shareholder in any other person or persons):
 
-  - **(f)** the date of the filing in the Court of the annual statement of accounts of the incorporation:
+  - **(f)** the date of the filing in the court of the annual statement of accounts of the incorporation:
 
-  - **(g)** Every list of unclaimed dividends compiled by the incorporation under section 267 of this Act and transmitted to the Registrar for inclusion in the register:
+  - **(g)** every list of unclaimed dividends compiled by the incorporation under section 267 and transmitted to the Registrar for inclusion in the register:
 
   - **(h)** every special resolution.
 

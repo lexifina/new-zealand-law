@@ -2,10 +2,14 @@
 
 If any person—
 
-- **(a)** wilfully insults the Court or any member of it or any officer of the Court, during a sitting of the Court, or in going to or returning from any sitting; or
+- **(a)** wilfully insults the court or any member of it or any officer of the court, during a sitting of the court, or in going to or returning from any sitting; or
 
-- **(b)** wilfully interrupts the proceedings of the Court or otherwise misbehaves while the Court is sitting; or
+- **(b)** wilfully interrupts the proceedings of the court or otherwise misbehaves while the court is sitting; or
 
-- **(c)** wilfully and without lawful excuse disobeys any order or direction of the Judge in the course of any proceedings before the Court,—
+- **(c)** wilfully and without lawful excuse disobeys any order or direction of the Judge in the course of any proceedings before the court,—
 
-any officer of the Court, with or without the assistance of any member of the Police or other person, may, by order of the Judge, take the offender into custody and detain the offender until the rising of the Court.
+any officer of the court, with or without the assistance of any constable or other person, may, by order of the Judge, take the offender into custody and detain the offender until the rising of the court.
+
+## History
+
+- Section 90: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

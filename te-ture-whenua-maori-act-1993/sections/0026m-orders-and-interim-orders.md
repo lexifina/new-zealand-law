@@ -1,6 +1,6 @@
 # Section 26M: Orders and interim orders
 
-- **(1)** In making orders under sections 26B to 26L, the Judge or the Court, as the case may be, may do 1 or more of the following:
+- **(1)** In making orders under sections 26B to 26L, the Judge or the court, as the case may be, may do 1 or more of the following:
 
   - **(a)** incorporate or restate the terms of an agreement reached by the persons participating in an application:
 
@@ -18,7 +18,7 @@
 
     - **(ii)** require Te Ohu Kai Moana Trustee Limited to suspend recognition of a mandated iwi organisation until specified changes are made to its constitutional documents:
 
-    - **(iii)** until the Judge or the Court is satisfied that the dispute has been satisfactorily resolved, prevent an action—
+    - **(iii)** until the Judge or the court is satisfied that the dispute has been satisfactorily resolved, prevent an action—
 
       - **(A)** to allocate and transfer settlement assets under section 130 or section 135 of the Maori Fisheries Act 2004:
 
@@ -34,20 +34,20 @@
 
   - **(g)** make orders as to costs under section 79:
 
-  - **(h)** make other orders not inconsistent with the Maori Fisheries Act 2004, as the Judge or Court considers appropriate.
+  - **(h)** make other orders not inconsistent with the Maori Fisheries Act 2004, as the Judge or court considers appropriate.
 
-- **(2)** The Judge or the Court, at the request of any party, may also order, as considered appropriate, that an action referred to in subsection (1)(f)(iii) be subject to an interim injunction until—
+- **(2)** The Judge or the court, at the request of any party, may also order, as considered appropriate, that an action referred to in subsection (1)(f)(iii) be subject to an interim injunction until—
 
   - **(a)** the date specified in the order; or
 
   - **(b)** the conditions specified in the order are met; or
 
-  - **(c)** a further order is made by the Court; or
+  - **(c)** a further order is made by the court; or
 
   - **(d)** the order ceases to have effect.
 
-- **(3)** If the Court makes an order under subsection (1)(f)(iii) or subsection (2) that an action be prevented or be subject to an interim injunction, as the case may be, the affected assets must be held in trust by Te Ohu Kai Moana Trustee Limited in accordance with section 118A.
+- **(3)** If the court makes an order under subsection (1)(f)(iii) or subsection (2) that an action be prevented or be subject to an interim injunction, as the case may be, the affected assets must be held in trust by Te Ohu Kai Moana Trustee Limited in accordance with section 118A.
 
 ## History
 
-- Section 26M: inserted, on 26 September 2004, by section 3 of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 26M: inserted, on 26 September 2004, by section 3 of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).

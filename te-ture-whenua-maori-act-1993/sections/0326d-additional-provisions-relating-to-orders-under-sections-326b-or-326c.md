@@ -8,12 +8,12 @@
 
 - **(4)** Every appeal to the High Court under subsection (3) is by way of rehearing.
 
-- **(5)** Nothing in Part 10 of the Resource Management Act 1991 applies to any transfer, exchange, or other disposition of any land required by an order of the Court made under sections 326B or 326C.
+- **(5)** Nothing in Part 10 of the Resource Management Act 1991 applies to any transfer, exchange, or other disposition of any land required by an order of the court made under sections 326B or 326C.
 
-- **(6)** The Court's powers under this section and sections 326A to 326C are additional to, and not limited by or subject to, sections 315 to 317.
+- **(6)** The court’s powers under this section and sections 326A to 326C are additional to, and not limited by or subject to, sections 315 to 317.
 
-- **(7)** The Court may appoint expert assessors or valuers, as additional members of the Court, to assist it to determine issues of valuation or compensation under sections 326A to 326D.
+- **(7)** The court may appoint expert assessors or valuers, as additional members of the court, to assist it to determine issues of valuation or compensation under sections 326A to 326D.
 
 ## History
 
-- Section 326D: inserted, on 1 July 2002, by section 51 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 326D: inserted, on 1 July 2002, by section 51 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

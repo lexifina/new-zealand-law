@@ -6,7 +6,7 @@
 
 - **(3)** The Judge addressing an application for a determination may (but is not obliged to) do 1 or more of the following things:
 
-  - **(a)** determine the most appropriate representatives of a class or group of Maori, and order accordingly, if subsection (5) applies.
+  - **(a)** determine the most appropriate representatives of a class or group of Maori, and order accordingly, if subsection (5) applies:
 
   - **(b)** refer the application to the Maori Land Court for hearing and determination:
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 30C: inserted, on 1 July 2002, by section 11 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 30C(2): substituted, on 26 September 2004, by section 5(4) of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 30C: inserted, on 1 July 2002, by section 11 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 30C(2): substituted, on 26 September 2004, by section 5(4) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).

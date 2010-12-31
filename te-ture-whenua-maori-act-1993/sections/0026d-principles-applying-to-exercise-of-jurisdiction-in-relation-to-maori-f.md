@@ -6,22 +6,22 @@
 
   - **(a)** a proceeding for the purposes of this Act; and
 
-  - **(b)** an application within the ordinary jurisdiction of the Court.
+  - **(b)** an application within the ordinary jurisdiction of the court.
 
-- **(3)** The Court has the power and authority to give advice or make determinations as it thinks proper.
+- **(3)** The court has the power and authority to give advice or make determinations as it thinks proper.
 
-- **(4)** The Court must determine an application or matter referred to it for advice or determination under section 26B or section 26C by applying the same considerations as would be relevant under the Maori Fisheries Act 2004.
+- **(4)** The court must determine an application or matter referred to it for advice or determination under section 26B or section 26C by applying the same considerations as would be relevant under the Maori Fisheries Act 2004.
 
-- **(5)** Sections 26B and 26C do not limit the right of any person to appeal against any decision of the Court.
+- **(5)** Sections 26B and 26C do not limit the right of any person to appeal against any decision of the court.
 
-- **(6)** The Court does not have jurisdiction under section 26B or section 26C unless it is satisfied that section 181(1) of the Maori Fisheries Act 2004 has been complied with by the parties.
+- **(6)** The court does not have jurisdiction under section 26B or section 26C unless it is satisfied that section 181(1) of the Maori Fisheries Act 2004 has been complied with by the parties.
 
 - **(7)** Subsection (6) does not limit section 182 or section 185 or section 186 of the Maori Fisheries Act 2004.
 
-- **(8)** Where a dispute resolution process contemplated by section 181(1) of the Maori Fisheries Act 2004 has not been agreed or has not been complied with, the Court must order the parties to engage in a dispute resolution process on terms it prescribes unless it believes, for specified reasons, that such a process is inappropriate.
+- **(8)** Where a dispute resolution process contemplated by section 181(1) of the Maori Fisheries Act 2004 has not been agreed or has not been complied with, the court must order the parties to engage in a dispute resolution process on terms it prescribes unless it believes, for specified reasons, that such a process is inappropriate.
 
-- **(9)** Nothing in this section or in section 26B or section 26C restricts any other right of a person to bring proceedings in the Court.
+- **(9)** Nothing in this section or in section 26B or section 26C restricts any other right of a person to bring proceedings in the court.
 
 ## History
 
-- Section 26D: inserted, on 26 September 2004, by section 3 of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 26D: inserted, on 26 September 2004, by section 3 of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).

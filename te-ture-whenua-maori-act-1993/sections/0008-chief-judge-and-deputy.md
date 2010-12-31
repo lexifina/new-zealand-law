@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General shall from time to time, by warrant, appoint a Chief Judge of the Maori Land Court and a Deputy Chief Judge of the Maori Land Court.
 
-- **(2)** Subject to subsection (3) of this section, every person appointed as Chief Judge or as Deputy Chief Judge shall hold that office so long as that person holds office as a Judge.
+- **(2)** Subject to subsection (3), every person appointed as Chief Judge or as Deputy Chief Judge shall hold that office so long as that person holds office as a Judge.
 
 - **(3)** With the prior approval of the Governor-General, the Chief Judge and the Deputy Chief Judge may resign that office without resigning the office of Judge.
 

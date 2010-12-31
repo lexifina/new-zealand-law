@@ -6,20 +6,20 @@
 
   - **(a)** a proceeding for the purposes of this Act; and
 
-  - **(b)** an application within the ordinary jurisdiction of the Court.
+  - **(b)** an application within the ordinary jurisdiction of the court.
 
-- **(3)** The Court has the power and authority to give advice or make determinations as it thinks proper.
+- **(3)** The court has the power and authority to give advice or make determinations as it thinks proper.
 
-- **(4)** The Court must determine an application or matter referred to it for advice or determination under section 26P or section 26Q by applying the same criteria as would be applied under the Maori Commercial Aquaculture Claims Settlement Act 2004.
+- **(4)** The court must determine an application or matter referred to it for advice or determination under section 26P or section 26Q by applying the same criteria as would be applied under the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
-- **(5)** Sections 26P and 26Q do not limit the right of any person to appeal against any decision of the Court.
+- **(5)** Sections 26P and 26Q do not limit the right of any person to appeal against any decision of the court.
 
-- **(6)** The Court does not have jurisdiction under this section unless it is satisfied that section 53 of the Maori Commercial Aquaculture Claims Settlement Act 2004 has been complied with by the parties.
+- **(6)** The court does not have jurisdiction under this section unless it is satisfied that section 53 of the Maori Commercial Aquaculture Claims Settlement Act 2004 has been complied with by the parties.
 
-- **(7)** Where a dispute resolution process contemplated by section 53 of the Maori Commercial Aquaculture Claims Settlement Act 2004 has not been agreed or has not been complied with, the Court must order the parties to engage in a dispute resolution process on terms it prescribes unless it believes, for specified reasons, that such a process is inappropriate.
+- **(7)** Where a dispute resolution process contemplated by section 53 of the Maori Commercial Aquaculture Claims Settlement Act 2004 has not been agreed or has not been complied with, the court must order the parties to engage in a dispute resolution process on terms it prescribes unless it believes, for specified reasons, that such a process is inappropriate.
 
-- **(8)** Nothing in this section or in section 26P or section 26Q restricts any other right of a person to bring proceedings in the Court.
+- **(8)** Nothing in this section or in section 26P or section 26Q restricts any other right of a person to bring proceedings in the court.
 
 ## History
 
-- Section 26R: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 26R: inserted, on 1 January 2005, by section 3 of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).

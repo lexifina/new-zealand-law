@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 58B: inserted, on 1 January 2004, by section 46 of the Supreme Court Act 2003 (2003 No 53).
+- Section 58B: inserted, on 1 January 2004, by section 46 of the Supreme Court Act 2003 (2003 No 53).

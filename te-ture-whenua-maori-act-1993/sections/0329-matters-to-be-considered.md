@@ -8,7 +8,7 @@
 
   - **(c)** the best overall use and development of the land.
 
-- **(2)** Notwithstanding subsection (1) of this section, the Maori Land Court shall not make any order, unless it is satisfied—
+- **(2)** Notwithstanding subsection (1), the Maori Land Court shall not make any order, unless it is satisfied—
 
   - **(a)** that the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
 
@@ -18,11 +18,11 @@
 
     - **(ii)** may be for a specified term or until the occurrence of a defined event:
 
-  - **(b)** that there is a sufficient degree of support for the application among the owners, having regard to the nature and importance of the matter.
+  - **(b)** that there is a sufficient degree of support for the application among the owners, having regard to the nature and importance of the matter:
 
   - **(c)** that, in the circumstances, the extent of the beneficial interest in the land held by the person in whose favour the occupation order is to be made, or to which that person is entitled to succeed, justifies the occupation order.
 
 ## History
 
-- Section 329(2)(aa): inserted, on 1 July 2002, by section 53(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 329(2)(c): inserted, on 1 July 2002, by section 53(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 329(2)(aa): inserted, on 1 July 2002, by section 53(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 329(2)(c): added, on 1 July 2002, by section 53(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

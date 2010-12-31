@@ -2,7 +2,7 @@
 
 - **(1)** General meetings of the shareholders of a Maori incorporation shall from time to time be held as required by this Act or by the constitution of the incorporation.
 
-- **(2)** The Court may at any time by order direct the holding of a special general meeting of shareholders.
+- **(2)** The court may at any time by order direct the holding of a special general meeting of shareholders.
 
 - **(3)** All general meetings shall be summoned in the manner prescribed by the constitution of the incorporation.
 
@@ -10,7 +10,7 @@
 
 - **(5)** Unless, on any question submitted at a general meeting to a vote of the shareholders, a poll is demanded by not less than 5 persons present in person at the meeting, or by any person or persons entitled to exercise not less than one-tenth of the total votes of those present in person or by proxy at the meeting, every shareholder present in person or by proxy shall have 1 vote only, and a resolution shall be carried if a majority of the votes is in favour of it.
 
-- **(6)** If, on any question submitted to a vote of the shareholders, a poll is demanded in accordance with subsection (5) of this section, the voting powers of the shareholders shall be determined by the number of shares held by each shareholder.
+- **(6)** If, on any question submitted to a vote of the shareholders, a poll is demanded in accordance with subsection (5), the voting powers of the shareholders shall be determined by the number of shares held by each shareholder.
 
 - **(7)** A person acting as proxy for more than 1 shareholder shall be entitled to vote separately for each person for whom that person so acts.
 

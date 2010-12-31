@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 12(2): amended, on 6 March 2007, by section 6 of the Te Ture Whenua Maori Amendment Act 2007/Maori Land Amendment Act 2007 (2007 No 4).
+- Section 12(2): amended, on 6 March 2007, by section 6 of Te Ture Whenua Maori Amendment Act 2007 (2007 No 4).

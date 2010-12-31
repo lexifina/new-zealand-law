@@ -12,10 +12,10 @@
 
   - **(a)** refer some or all of the unresolved issues to a mediator for mediation; or
 
-  - **(b)** refer the unresolved issues to the Court for hearing and determination or for the provision of advice, as the case may be.
+  - **(b)** refer the unresolved issues to the court for hearing and determination or for the provision of advice, as the case may be.
 
-- **(4)** A Judge who refers unresolved issues to the Court under subsection (3)(b) may be the Judge who hears the matter or provides advice.
+- **(4)** A Judge who refers unresolved issues to the court under subsection (3)(b) may be the Judge who hears the matter or provides advice.
 
 ## History
 
-- Section 26L: inserted, on 26 September 2004, by section 3 of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 26L: inserted, on 26 September 2004, by section 3 of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).

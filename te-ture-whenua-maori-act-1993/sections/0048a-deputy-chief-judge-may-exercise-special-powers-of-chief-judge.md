@@ -4,4 +4,4 @@ The Deputy Chief Judge has and may exercise, subject to the direction of the Chi
 
 ## History
 
-- Section 48A: inserted, on 13 December 2006, by section 10 of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+- Section 48A: inserted, on 13 December 2006, by section 10 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).

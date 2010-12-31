@@ -2,11 +2,11 @@
 
 - **(1)** The Maori Land Court shall have jurisdiction in accordance with the succeeding provisions of this section to make a status order declaring that any land shall cease to be General land or General land owned by Maori and shall become Maori freehold land.
 
-- **(2)** Without limiting the classes of person who may apply to the Court for the exercise of its jurisdiction, the District Land Registrar for the land district in which any land that is beneficially owned by more than 10 Maori is situated may apply to the Court for the exercise of its jurisdiction under this section in respect of that land.
+- **(2)** Without limiting the classes of person who may apply to the court for the exercise of its jurisdiction, the District Land Registrar for the land district in which any land that is beneficially owned by more than 10 Maori is situated may apply to the court for the exercise of its jurisdiction under this section in respect of that land.
 
-- **(3)** The Court shall not make a status order under this section unless it is satisfied that—
+- **(3)** The court shall not make a status order under this section unless it is satisfied that—
 
-  - **(a)** the land is beneficially owned by one or more Maori; and
+  - **(a)** the land is beneficially owned by 1 or more Maori; and
 
   - **(b)** the owners have had adequate opportunity to consider the proposed change of status; and
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Heading: amended, on 1 July 2002, by section 20(2) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 133(1): amended, on 1 July 2002, by section 20(1) of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 133 heading: amended, on 1 July 2002, by section 20(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 133(1): amended, on 1 July 2002, by section 20(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

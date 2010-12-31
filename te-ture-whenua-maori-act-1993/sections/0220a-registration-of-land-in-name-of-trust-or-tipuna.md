@@ -42,7 +42,7 @@
 
 - **(8)** The Registrar-General of Land—
 
-  - **(a)** is entitled to rely on the Registrar's certificate issued under subsection (6)(a) as sufficient evidence that the direction has been given properly, unless there is evidence to the contrary; and
+  - **(a)** is entitled to rely on the Registrar’s certificate issued under subsection (6)(a) as sufficient evidence that the direction has been given properly, unless there is evidence to the contrary; and
 
   - **(b)** must have regard to subsection (7).
 
@@ -56,4 +56,4 @@
 
 ## History
 
-- Section 220A: inserted, on 1 July 2002, by section 31 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 220A: inserted, on 1 July 2002, by section 31 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

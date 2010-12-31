@@ -8,4 +8,4 @@ The intent of section 30 and sections 30B to 30I is—
 
 ## History
 
-- Second section 30A: inserted, on 1 July 2002, by section 11 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- First section 30A: inserted, on 1 July 2002, by section 11 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

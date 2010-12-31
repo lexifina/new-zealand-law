@@ -6,7 +6,7 @@
 
   - **(a)** the transferor is the registered holder of the shares; and
 
-  - **(b)** the transferee is a person to whom the shares may be alienated in accordance with Part 4 or Part 7 of this Act; and
+  - **(b)** the transferee is a person to whom the shares may be alienated in accordance with Part 4 or Part 7; and
 
   - **(c)** the transfer is in accordance with any regulations made under this Act relating to the number of shares that shall be the minimum share unit.
 
@@ -16,8 +16,9 @@
 
   - **(b)** they are duly appointed as trustees of the trust.
 
-- **(4)** Where any person holds shares in a representative capacity, that fact shall be recorded beside that person's name in the share register, but it shall not be necessary for the incorporation or any officer of the incorporation or any other person to go behind that entry in respect of any matter relating to the shares.
+- **(4)** Where any person holds shares in a representative capacity, that fact shall be recorded beside that person’s name in the share register, but it shall not be necessary for the incorporation or any officer of the incorporation or any other person to go behind that entry in respect of any matter relating to the shares.
 
 ## History
 
-- Section 264(2)(b): substituted, Section 264(2)(c): inserted, on 1 July 1994, by section 16 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 264(2)(b): substituted, on 1 July 1994, by section 16 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 264(2)(c): added, on 1 July 1994, by section 16 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).

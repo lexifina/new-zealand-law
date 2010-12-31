@@ -1,6 +1,6 @@
 # Section 223: General functions of responsible trustees
 
-Every person who is appointed as a responsible trustee of a trust constituted under this Part of this Act shall be responsible for—
+Every person who is appointed as a responsible trustee of a trust constituted under this Part shall be responsible for—
 
 - **(a)** carrying out the terms of the trust:
 

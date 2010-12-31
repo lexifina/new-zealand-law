@@ -10,4 +10,4 @@ All other enactments and rules of law relating to—
 
 - **(d)** succession to property owned by deceased persons at their death,—
 
-shall, in relation to estates to which this Part of this Act applies, be read subject to this Part.
+shall, in relation to estates to which this Part applies, be read subject to this Part.

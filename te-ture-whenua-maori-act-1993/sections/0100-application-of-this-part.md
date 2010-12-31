@@ -1,14 +1,14 @@
 # Section 100: Application of this Part
 
-- **(1)** Subject to subsection (2) of this section, this Part of this Act applies to all estates of deceased persons (whether or not Maori) comprising in whole or in part any beneficial interest in Maori freehold land.
+- **(1)** Subject to subsection (2), this Part applies to all estates of deceased persons (whether or not Maori) comprising in whole or in part any beneficial interest in Maori freehold land.
 
-- **(2)** This Part of this Act does not apply—
+- **(2)** This Part does not apply—
 
   - **(a)** where administration of the estate of the deceased owner has been granted before the commencement of this Act; or
 
   - **(b)** in respect of any beneficial interest in Maori freehold land, owned by the deceased person at his or her death, that has been vested in the person or persons entitled to the interest before the commencement of this Act; or
 
-  - **(c)** to the estate of a person who dies before the 1st day of July 1994 leaving a will executed before the commencement of this Act;—
+  - **(c)** to the estate of a person who dies before 1 July 1994 leaving a will executed before the commencement of this Act;—
 
   and in any such case the law applying immediately before the commencement of this Act shall continue to apply as if—
 
@@ -18,4 +18,6 @@
 
 ## History
 
-- Section 100(2): amended, on 1 July 1994, by section 3 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 100(2): amended, on 1 July 1994, by section 3 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 100(2)(d): added, on 1 July 1994, by section 3 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 100(2)(e): added, on 1 July 1994, by section 3 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).

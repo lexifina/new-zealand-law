@@ -28,8 +28,8 @@
 
   - **(f)** land (other than Maori customary land) that has not been alienated from the Crown for a subsisting estate in fee simple but is set aside or reserved for the use or benefit of Maori shall have the status of Crown land reserved for Maori.
 
-- **(3)** Notwithstanding anything in subsection (2) of this section, where any land had, immediately before the commencement of this Act, any particular status (being a status referred to in subsection (1) of this section) by virtue of any provision of any enactment or of any order made or any thing done in accordance with any such provision, that land shall continue to have that particular status unless and until it is changed in accordance with this Act.
+- **(3)** Notwithstanding anything in subsection (2), where any land had, immediately before the commencement of this Act, any particular status (being a status referred to in subsection (1)) by virtue of any provision of any enactment or of any order made or any thing done in accordance with any such provision, that land shall continue to have that particular status unless and until it is changed in accordance with this Act.
 
 ## History
 
-- Section 129(2)(c): amended, on 1 July 2002, by section 19 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 129(2)(c): amended, on 1 July 2002, by section 19 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

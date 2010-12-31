@@ -1,6 +1,6 @@
-# Section 26B: Advisory jurisdiction of Court
+# Section 26B: Advisory jurisdiction of court
 
-The Court has exclusive jurisdiction to advise on disputes referred to it—
+The court has exclusive jurisdiction to advise on disputes referred to it—
 
 - **(a)** under a dispute resolution process referred to in section 181(1) of the Maori Fisheries Act 2004:
 
@@ -8,4 +8,4 @@ The Court has exclusive jurisdiction to advise on disputes referred to it—
 
 ## History
 
-- Section 26B: inserted, on 26 September 2004, by section 3 of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 26B: inserted, on 26 September 2004, by section 3 of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).

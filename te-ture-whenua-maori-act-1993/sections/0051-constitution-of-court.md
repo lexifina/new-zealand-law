@@ -1,4 +1,4 @@
-# Section 51: Constitution of Court
+# Section 51: Constitution of court
 
 - **(1)** The Judges of the Maori Land Court for the time being shall be the Judges of the Maori Appellate Court.
 

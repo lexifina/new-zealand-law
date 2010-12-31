@@ -1,6 +1,6 @@
 # Section 96: Regulations
 
-Notwithstanding anything in section 95 of this Act, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+Notwithstanding anything in section 95, the Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
 - **(a)** prescribing the matters in respect of which fees are payable under this Act:
 

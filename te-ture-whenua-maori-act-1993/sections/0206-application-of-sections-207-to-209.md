@@ -1,8 +1,8 @@
 # Section 206: Application of sections 207 to 209
 
-- **(1)** Subject to subsection (2) of this section, the provisions of sections 207 to 209 of this Act shall apply to every lease of Maori freehold land granted pursuant to this Act or any corresponding former Act by which provision is made for or in respect of the payment of compensation for improvements effected by the lessee.
+- **(1)** Subject to subsection (2), the provisions of sections 207 to 209 shall apply to every lease of Maori freehold land granted pursuant to this Act or any corresponding former Act by which provision is made for or in respect of the payment of compensation for improvements effected by the lessee.
 
-- **(2)** The provisions of sections 207 to 209 of this Act shall not apply to any lease granted—
+- **(2)** The provisions of sections 207 to 209 shall not apply to any lease granted—
 
   - **(a)** under Part 25 of the Maori Affairs Act 1953 (before the repeal of that Part by section 6 of the Maori Purposes Act 1970); or
 

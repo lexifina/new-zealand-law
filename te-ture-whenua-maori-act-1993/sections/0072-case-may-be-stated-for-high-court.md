@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 72(1): amended, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 72(4): repealed, on 1 January 2004, by section 48(2) of the Supreme Court Act 2003 (2003 No 53).
+- Section 72(1): amended, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 72(4): repealed, on 1 January 2004, by section 48(2) of the Supreme Court Act 2003 (2003 No 53).

@@ -1,4 +1,4 @@
-# Section 26T: Procedure of Court in making determinations
+# Section 26T: Procedure of court in making determinations
 
 - **(1)** The jurisdiction conferred by section 26Q is exercised on written application to the Chief Judge by a party seeking the determination.
 
@@ -8,7 +8,7 @@
 
   - **(a)** if subsection (5) applies, determine the issue without a full or any hearing and make an order accordingly:
 
-  - **(b)** refer the application to the Court for hearing and determination:
+  - **(b)** refer the application to the court for hearing and determination:
 
   - **(c)** exercise the powers in section 67 for the purpose stated there:
 
@@ -26,7 +26,7 @@
 
 - **(6)** The Judge may dismiss or defer consideration of an application under subsection (3)(e) if—
 
-  - **(a)** it is vexatious, frivolous, or an abuse of the Court, or fails to satisfy rules of court; or
+  - **(a)** it is vexatious, frivolous, or an abuse of the court, or fails to satisfy rules of court; or
 
   - **(b)** it does not present serious issues for determination; or
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 26T: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
-- Section 26T(3)(a): amended, on 13 December 2006, by section 8 of the Te Ture Whenua Maori Amendment Act 2006/Maori Land Amendment Act 2006 (2006 No 76).
+- Section 26T: inserted, on 1 January 2005, by section 3 of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 26T(3)(a): amended, on 13 December 2006, by section 8 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).

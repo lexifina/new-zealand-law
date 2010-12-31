@@ -2,19 +2,19 @@
 
 - **(1)** Every Maori incorporation shall have a constitution governing its internal management.
 
-- **(2)** Subject to subsection (3) of this section and to section 253A of this Act, the constitution of every Maori incorporation shall be that prescribed by regulations made under this Act.
+- **(2)** Subject to subsection (3) and to section 253A, the constitution of every Maori incorporation shall be that prescribed by regulations made under this Act.
 
 - **(3)** A Maori incorporation may, by special resolution of the shareholders, alter, add to, or replace its constitution in accordance with any provision of this Act or any regulations made under this Act.
 
 - **(4)** Any alteration or addition so made to the constitution, and the provisions of any replacement constitution, shall, subject to the provisions of this Act and the regulations, be as valid as if originally contained in the constitution and be subject in like manner to alteration by special resolution.
 
-- **(5)** Every Maori incorporation shall transmit to the Registrar of the Maori Land District who maintains, under section 279 of this Act, the register of Maori incorporations in which particulars of that Maori incorporation are kept a copy of every special resolution made under subsection (3) of this section, together with—
+- **(5)** Every Maori incorporation shall transmit to the Registrar of the Maori Land district who maintains, under section 279, the register of Maori incorporations in which particulars of that Maori incorporation are kept a copy of every special resolution made under subsection (3) of this section, together with—
 
   - **(a)** particulars of the date on which and the place at which the meeting of shareholders was held; and
 
   - **(b)** a copy of the constitution or alteration or addition to the constitution or other document to which the special resolution relates.
 
-- **(6)** Every special resolution, constitution, alteration or addition to a constitution, or other document transmitted to the Registrar under subsection (5) of this section shall be—
+- **(6)** Every special resolution, constitution, alteration or addition to a constitution, or other document transmitted to the Registrar under subsection (5) shall be—
 
   - **(a)** annexed to the order incorporating the owners; and
 
@@ -24,5 +24,4 @@
 
 ## History
 
-- Section 268(2): amended, on 28 September 1993, by section 12 of the Te Ture Whenua Maori Amendment Act (No 2) 1993/Maori Land Amendment Act (No 2) 1993 (1993 No 104).
-- Section 268: substituted, on 1 July 1994, by section 17 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 268: substituted, on 1 July 1994, by section 17 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).

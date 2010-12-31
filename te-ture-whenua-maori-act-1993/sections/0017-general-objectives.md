@@ -1,12 +1,12 @@
 # Section 17: General objectives
 
-- **(1)** In exercising its jurisdiction and powers under this Act, the primary objective of the Court shall be to promote and assist in—
+- **(1)** In exercising its jurisdiction and powers under this Act, the primary objective of the court shall be to promote and assist in—
 
   - **(a)** the retention of Maori land and General land owned by Maori in the hands of the owners; and
 
   - **(b)** the effective use, management, and development, by or on behalf of the owners, of Maori land and General land owned by Maori.
 
-- **(2)** In applying subsection (1) of this section, the Court shall seek to achieve the following further objectives:
+- **(2)** In applying subsection (1), the court shall seek to achieve the following further objectives:
 
   - **(a)** to ascertain and give effect to the wishes of the owners of any land to which the proceedings relate:
 

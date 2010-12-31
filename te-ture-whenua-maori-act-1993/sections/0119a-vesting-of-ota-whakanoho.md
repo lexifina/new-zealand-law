@@ -4,4 +4,4 @@ Sections 117 to 119 apply, with all necessary modifications, to an occupation or
 
 ## History
 
-- Section 119A: inserted, on 1 July 2002, by section 17 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 119A: inserted, on 1 July 2002, by section 17 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

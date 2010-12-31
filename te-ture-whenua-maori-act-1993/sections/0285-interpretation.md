@@ -1,6 +1,6 @@
 # Section 285: Interpretation
 
-In this Part of this Act the term **land to which this Part of this Act applies** means—
+In this Part the term **land to which this Part applies** means—
 
 - **(a)** Maori land; and
 

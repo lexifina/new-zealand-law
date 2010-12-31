@@ -1,10 +1,10 @@
 # Section 244: Variation of trust
 
-- **(1)** The trustees of a trust to which this Part applies may apply to the Court to vary the trust.
+- **(1)** The trustees of a trust to which this Part applies may apply to the court to vary the trust.
 
-- **(2)** The Court may vary the trust by varying or replacing the order constituting the trust, or in any other manner the Court considers appropriate.
+- **(2)** The court may vary the trust by varying or replacing the order constituting the trust, or in any other manner the court considers appropriate.
 
-- **(3)** The Court may not exercise its powers under this section unless it is satisfied—
+- **(3)** The court may not exercise its powers under this section unless it is satisfied—
 
   - **(a)** that the beneficiaries of the trust have had sufficient notice of the application by the trustees to vary the trust and sufficient opportunity to discuss and consider it; and
 
@@ -12,5 +12,4 @@
 
 ## History
 
-- Section 244: amended, on 1 July 1994, by section 22 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
-- Section 244: substituted, on 1 July 2002, by section 36 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 244: substituted, on 1 July 2002, by section 36 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

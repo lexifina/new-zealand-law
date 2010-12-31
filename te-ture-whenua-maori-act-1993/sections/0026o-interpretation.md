@@ -4,4 +4,4 @@ In sections 26P to 26ZB, unless the context otherwise requires, **iwi aquacultur
 
 ## History
 
-- Section 26O: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 26O: inserted, on 1 January 2005, by section 3 of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).

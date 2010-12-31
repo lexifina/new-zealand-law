@@ -6,7 +6,7 @@
 
   - **(b)** specifying matters in the constitution which may, by special resolution of the shareholders, be altered, added to, or replaced.
 
-- **(2)** Without limiting the generality of subsection (1) of this section, regulations made under that subsection may provide for the following matters:
+- **(2)** Without limiting the generality of subsection (1), regulations made under that subsection may provide for the following matters:
 
   - **(a)** the mode of summoning and holding general meetings of shareholders, including the circumstances in which a shareholder may be required to withdraw:
 
@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 285(1): substituted, on 1 July 1994, by section 19 of the Te Ture Whenua Maori/Maori Land Amendment Act 1994 (1994 No 69).
+- Section 284(1): substituted, on 1 July 1994, by section 19 of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).

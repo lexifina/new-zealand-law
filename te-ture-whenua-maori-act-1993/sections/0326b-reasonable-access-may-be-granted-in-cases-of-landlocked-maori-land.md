@@ -1,6 +1,6 @@
 # Section 326B: Reasonable access may be granted in cases of landlocked Maori land
 
-- **(1)** The owners of landlocked land may apply at any time to the Court for an order in accordance with this section.
+- **(1)** The owners of landlocked land may apply at any time to the court for an order in accordance with this section.
 
 - **(2)** On an application made under this section,—
 
@@ -8,11 +8,11 @@
 
   - **(b)** every person having an estate or interest in the landlocked land, or in any other piece of land (whether or not that piece of land adjoins the landlocked land), that will or may be affected if the application is granted, or claiming to be a party to or to be entitled to any benefit under any mortgage, lease, easement, contract, or other instrument affecting or relating to any such land, and the local authority concerned, are entitled to be heard in relation to any application for, or proposal to make, any order under this section.
 
-- **(2A)** The applicant must, as soon as practicable after filing an application in the Court, send a copy of the application to the local authority concerned.
+- **(2A)** The applicant must, as soon as practicable after filing an application in the court, send a copy of the application to the local authority concerned.
 
-- **(3)** For the purposes of subsection (2), the Court may, if in its opinion notice of the application or proposal should be given to any person mentioned in that subsection, direct that such notice as it thinks fit must be given to that person by the applicant or by any other person.
+- **(3)** For the purposes of subsection (2), the court may, if in its opinion notice of the application or proposal should be given to any person mentioned in that subsection, direct that such notice as it thinks fit must be given to that person by the applicant or by any other person.
 
-- **(4)** In considering an application under this section, the Court must have regard to—
+- **(4)** In considering an application under this section, the court must have regard to—
 
   - **(a)** the nature and quality of the access (if any) to the landlocked land that existed when the applicant purchased or otherwise acquired the land; and
 
@@ -26,9 +26,9 @@
 
   - **(f)** issues of public safety raised by a rail operator, if the application affects a railway line; and
 
-  - **(g)** such other matters as the Court considers relevant.
+  - **(g)** such other matters as the court considers relevant.
 
-- **(5)** If, after taking into consideration the matters specified in subsection (4), and all other matters that the Court considers relevant, the Court is of the opinion that the applicant should be granted reasonable access to the landlocked land, it may make an order for that purpose—
+- **(5)** If, after taking into consideration the matters specified in subsection (4), and all other matters that the court considers relevant, the court is of the opinion that the applicant should be granted reasonable access to the landlocked land, it may make an order for that purpose—
 
   - **(a)** vesting in the owners of the legal estate in the landlocked land the legal estate in fee simple in any other piece of land (whether or not that piece of land adjoins the landlocked land) except land that is a national park, public reserve or railway line; or
 
@@ -36,6 +36,6 @@
 
 ## History
 
-- Section 326B: inserted, on 1 July 2002, by section 51 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
-- Section 326B(4)(f): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Section 326B(5)(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 326B: inserted, on 1 July 2002, by section 51 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 326B(4)(f): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+- Section 326B(5)(b): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

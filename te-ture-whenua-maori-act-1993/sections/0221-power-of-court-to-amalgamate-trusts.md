@@ -1,10 +1,10 @@
-# Section 221: Power of Court to amalgamate trusts
+# Section 221: Power of court to amalgamate trusts
 
-- **(1)** The Court may order the amalgamation of 2 or more trusts (other than kai tiaki trusts) constituted under this Part, if—
+- **(1)** The court may order the amalgamation of 2 or more trusts (other than kai tiaki trusts) constituted under this Part, if—
 
   - **(a)** all trustees of the trusts to be amalgamated apply for the order; and
 
-  - **(b)** the Court is satisfied that—
+  - **(b)** the court is satisfied that—
 
     - **(i)** the beneficiaries of the trusts to be amalgamated have had sufficient notice of the proposal to amalgamate and sufficient opportunity to discuss and consider it; and
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 221(1): substituted, on 1 July 2002, by section 32 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 221(1): substituted, on 1 July 2002, by section 32 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

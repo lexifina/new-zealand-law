@@ -6,11 +6,11 @@
 
   - **(b)** in other cases, the Chief Judge is satisfied, on receipt of a written application, that a review is necessary.
 
-- **(2)** The Court may refer some or all of the issues arising on a review of advice or a determination under subsection (1) to a mediator for mediation.
+- **(2)** The court may refer some or all of the issues arising on a review of advice or a determination under subsection (1) to a mediator for mediation.
 
 - **(3)** Sections 30D to 30G apply, with necessary changes, to mediation under subsection (2).
 
-- **(4)** The Court may, on any review under subsection (1), change any advice supplied by it under section 30(1)(a) or amend an order made by it under section 30(1)(b) to reflect changes of circumstances or fact.
+- **(4)** The court may, on any review under subsection (1), change any advice supplied by it under section 30(1)(a) or amend an order made by it under section 30(1)(b) to reflect changes of circumstances or fact.
 
 - **(5)** A review under subsection (1) must be completed within 3 months of receipt of the request or application for review.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 30I: inserted, on 1 July 2002, by section 11 of the Te Ture Whenua Maori Amendment Act 2002/Maori Land Amendment Act 2002 (2002 No 16).
+- Section 30I: inserted, on 1 July 2002, by section 11 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).

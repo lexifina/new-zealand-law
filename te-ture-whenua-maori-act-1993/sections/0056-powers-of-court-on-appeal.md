@@ -1,6 +1,6 @@
-# Section 56: Powers of Court on appeal
+# Section 56: Powers of court on appeal
 
-- **(1)** On any appeal, the Maori Appellate Court may, by order, do such one or more of the following things as it thinks fit:
+- **(1)** On any appeal, the Maori Appellate Court may, by order, do such 1 or more of the following things as it thinks fit:
 
   - **(a)** it may affirm the order appealed from:
 
@@ -16,4 +16,4 @@
 
   - **(g)** it may dismiss the appeal.
 
-- **(2)** The Maori Appellate Court, in the exercise of the jurisdiction conferred on it by this section, may exercise, as though it were the Maori Land Court, any of the discretionary powers conferred upon that Court.
+- **(2)** The Maori Appellate Court, in the exercise of the jurisdiction conferred on it by this section, may exercise, as though it were the Maori Land Court, any of the discretionary powers conferred upon that court.

@@ -1,6 +1,6 @@
 # Section 213: Interests of beneficiaries of putea trust
 
-- **(1)** Notwithstanding the constitution of a putea trust under section 212 of this Act, the beneficial interests in the land or the shares in respect of which the putea trust is constituted shall remain vested in the persons entitled to those interests when the putea trust was constituted.
+- **(1)** Notwithstanding the constitution of a putea trust under section 212, the beneficial interests in the land or the shares in respect of which the putea trust is constituted shall remain vested in the persons entitled to those interests when the putea trust was constituted.
 
 - **(2)** Where a putea trust is constituted in respect of shares in a Maori incorporation,—
 

@@ -1,6 +1,6 @@
 # Section 20: Jurisdiction in actions for recovery of land
 
-Notwithstanding anything to the contrary in the District Courts Act 1947, the Court shall have jurisdiction to hear and determine any proceeding for the recovery of Maori freehold land in the following cases:
+Notwithstanding anything to the contrary in the District Courts Act 1947, the court shall have jurisdiction to hear and determine any proceeding for the recovery of Maori freehold land in the following cases:
 
 - **(a)** where—
 

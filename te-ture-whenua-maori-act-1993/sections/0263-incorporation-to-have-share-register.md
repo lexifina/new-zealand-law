@@ -1,6 +1,6 @@
 # Section 263: Incorporation to have share register
 
-- **(1)** Every Maori incorporation shall, forthwith upon its constitution, establish a register (referred to as the share register), which shall constitute the official record of the shareholders, together with the number of shares held by each, and the address of each (where known).
+- **(1)** Every Maori incorporation shall, forthwith upon its constitution, establish a register (referred to as the **share register**), which shall constitute the official record of the shareholders, together with the number of shares held by each, and the address of each (where known).
 
 - **(2)** The share register shall be opened with the list of shareholders annexed to the order of incorporation.
 

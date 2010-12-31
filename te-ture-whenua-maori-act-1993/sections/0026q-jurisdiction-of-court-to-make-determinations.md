@@ -1,7 +1,7 @@
-# Section 26Q: Jurisdiction of Court to make determinations
+# Section 26Q: Jurisdiction of court to make determinations
 
-The Court has exclusive jurisdiction to hear and determine, and make orders accordingly, in relation to disputes referred to it under section 54 of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+The court has exclusive jurisdiction to hear and determine, and make orders accordingly, in relation to disputes referred to it under section 54 of the Maori Commercial Aquaculture Claims Settlement Act 2004.
 
 ## History
 
-- Section 26Q: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 26Q: inserted, on 1 January 2005, by section 3 of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).

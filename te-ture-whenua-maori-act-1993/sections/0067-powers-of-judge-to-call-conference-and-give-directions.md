@@ -4,7 +4,7 @@
 
 - **(2)** At any such conference, the Judge presiding may do all or any of the following things:
 
-  - **(a)** with the consent of the applicant, amend the application to give better effect to the applicant's intention:
+  - **(a)** with the consent of the applicant, amend the application to give better effect to the applicant’s intention:
 
   - **(b)** settle the issues to be determined:
 
@@ -14,16 +14,16 @@
 
   - **(e)** direct the filing of further particulars by any party:
 
-  - **(f)** direct further research by any party, or by the Registrar from the Court records:
+  - **(f)** direct further research by any party, or by the Registrar from the court records:
 
-  - **(g)** direct the filing by any party of any valuation, land use, or other report that may assist the Court in determining any matter in issue:
+  - **(g)** direct the filing by any party of any valuation, land use, or other report that may assist the court in determining any matter in issue:
 
   - **(h)** fix a time by which affidavits or other documents shall be filed:
 
-  - **(i)** exercise any powers of direction or appointment vested in the Court or a Judge by the rules of Court in respect of applications of the class with which the Judge is dealing:
+  - **(i)** exercise any powers of direction or appointment vested in the court or a Judge by the rules of court in respect of applications of the class with which the Judge is dealing:
 
   - **(j)** give such consequential directions as may be necessary:
 
   - **(k)** fix a time and place for the hearing of the application.
 
-- **(3)** Notwithstanding any of the foregoing provisions of this section, a Judge may, at any time before the hearing of an application has been commenced, exercise any of the powers specified in subsection (2) of this section without holding a conference under subsection (1) of this section.
+- **(3)** Notwithstanding any of the foregoing provisions of this section, a Judge may, at any time before the hearing of an application has been commenced, exercise any of the powers specified in subsection (2) without holding a conference under subsection (1).

@@ -1,4 +1,4 @@
-# Section 57: Decision of majority to be decision of Court
+# Section 57: Decision of majority to be decision of court
 
 - **(1)** The decision of the Maori Appellate Court shall be in accordance with the opinion of the majority of the Judges present.
 

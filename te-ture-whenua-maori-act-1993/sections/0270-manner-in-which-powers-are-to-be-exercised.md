@@ -1,6 +1,6 @@
 # Section 270: Manner in which powers are to be exercised
 
-- **(1)** Except as provided in this Part of this Act or in its constitution, a Maori incorporation shall act by and through its committee of management.
+- **(1)** Except as provided in this Part or in its constitution, a Maori incorporation shall act by and through its committee of management.
 
 - **(2)** The powers of the committee of management may be exercised by a majority of the members for the time being in office, but no decision of the committee shall be effective unless at least 3 members concur in it.
 

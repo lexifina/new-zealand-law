@@ -6,8 +6,8 @@
 
   - **(b)** deliver them to the Judge.
 
-- **(2)** The Judge may include the terms of resolution so delivered in an order signed by the Judge and sealed with the seal of the Court.
+- **(2)** The Judge may include the terms of resolution so delivered in an order signed by the Judge and sealed with the seal of the court.
 
 ## History
 
-- Section 26Y: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 26Y: inserted, on 1 January 2005, by section 3 of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).

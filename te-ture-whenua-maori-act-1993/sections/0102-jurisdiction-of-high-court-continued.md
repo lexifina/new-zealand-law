@@ -2,6 +2,6 @@
 
 The High Court shall continue to have jurisdiction and authority in relation to—
 
-- **(a)** the granting of administration of estates to which this Part of this Act applies; and
+- **(a)** the granting of administration of estates to which this Part applies; and
 
 - **(b)** the hearing and determining of proceedings in respect of testamentary and other matters relating to such estates.

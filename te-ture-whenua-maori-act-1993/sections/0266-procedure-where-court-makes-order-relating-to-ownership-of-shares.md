@@ -1,6 +1,6 @@
-# Section 266: Procedure where Court makes order relating to ownership of shares
+# Section 266: Procedure where court makes order relating to ownership of shares
 
-- **(1)** Where the Court makes an order for the vesting in any person of any shares in a Maori incorporation, the Registrar of the Court shall send a copy of the order to the secretary of the incorporation.
+- **(1)** Where the court makes an order for the vesting in any person of any shares in a Maori incorporation, the Registrar of the court shall send a copy of the order to the secretary of the incorporation.
 
 - **(2)** In any such case, the following provisions shall apply:
 

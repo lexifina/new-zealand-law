@@ -4,4 +4,4 @@ The Judges have all the immunities of a Judge of the High Court.
 
 ## History
 
-- Section 12A: inserted, on 20 May 2004, by section 5 of the Te Ture Whenua Maori Amendment Act 2004/Maori Land Amendment Act 2004 (2004 No 48).
+- Section 12A: inserted, on 20 May 2004, by section 5 of Te Ture Whenua Maori Amendment Act 2004 (2004 No 48).

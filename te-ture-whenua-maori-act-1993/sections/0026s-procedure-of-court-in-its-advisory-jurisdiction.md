@@ -1,4 +1,4 @@
-# Section 26S: Procedure of Court in its advisory jurisdiction
+# Section 26S: Procedure of court in its advisory jurisdiction
 
 - **(1)** The jurisdiction conferred by section 26P is exercised by written request to the Chief Judge by a party seeking advice.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 26S: inserted, on 1 January 2005, by section 3 of the Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
+- Section 26S: inserted, on 1 January 2005, by section 3 of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).

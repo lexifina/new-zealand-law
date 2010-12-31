@@ -1,8 +1,8 @@
 # Section 156: Effect of confirmation
 
-- **(1)** No instrument of alienation that is required to be confirmed under this Part of this Act shall have any force or effect until it is confirmed by the Court under this Part of this Act.
+- **(1)** No instrument of alienation that is required to be confirmed under this Part shall have any force or effect until it is confirmed by the court under this Part.
 
-- **(2)** Subject to subsection (3) of this section, on confirmation being granted, an instrument of alienation shall (if otherwise valid) take effect according to its terms, subject to the requirements (if any) of registration under the Land Transfer Act 1952, as from the date on which it would have taken effect had confirmation not been required.
+- **(2)** Subject to subsection (3), on confirmation being granted, an instrument of alienation shall (if otherwise valid) take effect according to its terms, subject to the requirements (if any) of registration under the Land Transfer Act 1952, as from the date on which it would have taken effect had confirmation not been required.
 
 - **(3)** The confirmation of a resolution of assembled owners shall not—
 

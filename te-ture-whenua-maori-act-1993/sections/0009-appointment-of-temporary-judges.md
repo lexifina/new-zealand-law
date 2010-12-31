@@ -1,6 +1,6 @@
 # Section 9: Appointment of temporary Judges
 
-- **(1)** Subject to section 11, the Governor-General may whenever in his or her opinion, it is necessary or expedient to make a temporary appointment, appoint 1 or more temporary Judges of the Maori Land Court to hold office for such period as is specified in the warrant of appointment.
+- **(1)** Subject to section 11, the Governor-General may whenever in his or her opinion, it is necessary or expedient to make a temporary appointment, appoint 1 or more temporary Judges of the Māori Land Court to hold office for such period as is specified in the warrant of appointment.
 
 - **(2)** The period specified must not exceed 2 years.
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 9: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 9(5): amended, on 6 March 2007, by section 5 of the Te Ture Whenua Maori Amendment Act 2007/Maori Land Amendment Act 2007 (2007 No 4).
+- Section 9: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 9(5): amended, on 6 March 2007, by section 5 of Te Ture Whenua Maori Amendment Act 2007 (2007 No 4).

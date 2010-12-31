@@ -1,6 +1,6 @@
-# Section 26C: Jurisdiction of Court to make determinations
+# Section 26C: Jurisdiction of court to make determinations
 
-The Court has exclusive jurisdiction to hear and determine, and make orders accordingly, in relation to—
+The court has exclusive jurisdiction to hear and determine, and make orders accordingly, in relation to—
 
 - **(a)** disputes referred to it under section 182 of the Maori Fisheries Act 2004:
 
@@ -12,4 +12,4 @@ The Court has exclusive jurisdiction to hear and determine, and make orders acco
 
 ## History
 
-- Section 26C: inserted, on 26 September 2004, by section 3 of the Te Ture Whenua Maori Amendment Act (No 2) 2004/Maori Land Amendment Act (No 2) 2004 (2004 No 79).
+- Section 26C: inserted, on 26 September 2004, by section 3 of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).

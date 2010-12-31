@@ -1,8 +1,8 @@
 # Section 359: Provisions of certain enactments not affected by this Act
 
-- **(1)** Except as otherwise expressly provided in this Act, this Act, in its application to any land that is subject to any of the enactments specified in subsection (2) of this section, shall be read subject to that enactment.
+- **(1)** Except as otherwise expressly provided in this Act, this Act, in its application to any land that is subject to any of the enactments specified in subsection (2), shall be read subject to that enactment.
 
-- **(2)** The enactments referred to in subsection (1) of this section are the following:
+- **(2)** The enactments referred to in subsection (1) are the following:
 
   - **(a)** Maori Reserved Land Act 1955:
 
