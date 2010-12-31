@@ -1,6 +1,6 @@
 # Section 9A: Certification of 2010 Tariff Document
 
-- **(1)** The chief executive must, by the close of 31 December 2009,—
+- **(1)** The chief executive must, by the close of 31 December 2009,—
 
   - **(a)** certify a copy of the Working Tariff Document; and
 
@@ -16,7 +16,7 @@
 
   - **(a)** references in the certified copy to Schedule 3 of the Customs and Excise Act 1996 are replaced with references to the Excise and Excise-equivalent Duties Table; and
 
-  - **(b)** the certified copy indicates clearly that any information in it that is not the contents of Schedule 1 as described in paragraphs (a) and (b) of subsection (2) does not form part of, or have legal effect as part of, the Tariff (as defined after 31 December 2009).
+  - **(b)** the certified copy indicates clearly that any information in it that is not the contents of Schedule 1 as described in paragraphs (a) and (b) of subsection (2) does not form part of, or have legal effect as part of, the Tariff (as defined after 31 December 2009).
 
 ## History
 

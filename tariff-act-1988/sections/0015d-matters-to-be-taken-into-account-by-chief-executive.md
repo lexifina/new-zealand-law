@@ -12,4 +12,4 @@ When the chief executive is investigating, for the purposes of section 15B, whet
 
 ## History
 
-- Section 15D: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15D: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).

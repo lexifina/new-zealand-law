@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Act to bind the Crown](sections/0002a-act-to-bind-the-crown.md)
 - [Section 3: The Tariff](sections/0003-the-tariff.md)
-- [Section 3A: Removal of all tariff duties by no later than 1 July 2006](sections/0003a-removal-of-all-tariff-duties-by-no-later-than-1-july-2006.md) *(repealed)*
+- [Section 3A: Removal of all tariff duties by no later than 1 July 2006](sections/0003a-removal-of-all-tariff-duties-by-no-later-than-1-july-2006.md) *(repealed)*
 - [Section 3B: Limits on rates of duty for certain goods pending removal of duty](sections/0003b-limits-on-rates-of-duty-for-certain-goods-pending-removal-of-duty.md) *(repealed)*
 - [Section 4: Enforcement of Tariff](sections/0004-enforcement-of-tariff.md)
 - [Section 5: Value of goods for the purpose of applying Tariff](sections/0005-value-of-goods-for-the-purpose-of-applying-tariff.md)

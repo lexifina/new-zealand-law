@@ -8,4 +8,4 @@
 
   the appropriate rate of duty or exemption specified in Part 2.
 
-- **(2)** The Minister may from time to time, by notice in the *Gazette*, withdraw or modify any approval granted under subsection (1) of this section.
+- **(2)** The Minister may from time to time, by notice in the *Gazette*, withdraw or modify any approval granted under subsection (1).

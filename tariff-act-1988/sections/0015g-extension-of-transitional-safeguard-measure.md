@@ -8,4 +8,4 @@ The Minister may extend a transitional safeguard measure applied under section 1
 
 ## History
 
-- Section 15G: substituted, on 1 October 2008, by section 10 of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15G: substituted, on 1 October 2008, by section 10 of the Tariff Amendment Act 2008 (2008 No 49).

@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 15C: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand-Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
+- Section 15C: inserted, on 1 July 2005, by section 7 of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).

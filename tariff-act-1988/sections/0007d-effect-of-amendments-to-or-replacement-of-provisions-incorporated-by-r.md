@@ -4,4 +4,4 @@ An amendment to, or replacement of, provisions incorporated under section 7C has
 
 ## History
 
-- Section 7D: inserted, on 1 January 2010, by section 4 of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7D: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by section 4 of the Tariff Amendment Act 2009 (2009 No 62).

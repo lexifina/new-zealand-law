@@ -8,4 +8,4 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
-- Section 16B: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 16B: inserted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

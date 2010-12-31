@@ -4,4 +4,4 @@ The Acts and Regulations Publication Act 1989 does not apply to provisions incor
 
 ## History
 
-- Section 7G: inserted, on 1 January 2010, by section 4 of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 7G: inserted, on 1 January 2010 (immediately after the commencement of the Tariff (AANZFTA) Amendment Act 2009), by section 4 of the Tariff Amendment Act 2009 (2009 No 62).
