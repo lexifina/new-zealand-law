@@ -70,7 +70,7 @@
 - [Section 34: Requirements for application under section 32(1)(a)](sections/0034-requirements-for-application-under-section-32-1-a.md)
 - [Section 35: Requirements for application under section 32(1)(b)](sections/0035-requirements-for-application-under-section-32-1-b.md)
 - [Section 36: Statutory declarations required](sections/0036-statutory-declarations-required.md)
-- [Section 37: Application of Limitation Act 1950 to applications for assessor's report, etc](sections/0037-application-of-limitation-act-1950-to-applications-for-assessor-s-repo.md)
+- [Section 37: Application of Limitation Act 2010 to applications for assessor's report, etc](sections/0037-application-of-limitation-act-2010-to-applications-for-assessor-s-repo.md)
 - [Section 38: Assessor's reports are eligibility reports or full reports](sections/0038-assessor-s-reports-are-eligibility-reports-or-full-reports.md)
 - [Section 39: Assessor's reports not to be done in certain cases](sections/0039-assessor-s-reports-not-to-be-done-in-certain-cases.md)
 - [Section 40: Eligibility report does not generally prevent claimant applying for and obtaining full report on same claim](sections/0040-eligibility-report-does-not-generally-prevent-claimant-applying-for-an.md)
