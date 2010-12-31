@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 8A was inserted, as from 3 July 1998, by section 5 Disputes Tribunals Amendment Act 1998 (1998 No 84).
-- Subsection (1) was amended, as from 1 April 2003, by section 4(1) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the words Remuneration Authority for the words Higher Salaries Commission.
+- Section 8A: inserted, on 3 July 1998, by section 5 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 8A(1): amended, on 1 April 2003, by section 4(1) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

@@ -4,10 +4,10 @@
 
 - **(2)** For the avoidance of doubt as to the privileges and immunities of Referees, parties, representatives, and witnesses in the proceedings of a Tribunal it is hereby declared that such proceedings are judicial proceedings.
 
-- **(3)** The privileges and immunities referred to in subsection (2) of this section shall extend and apply to—
+- **(3)** The privileges and immunities referred to in subsection (2) shall extend and apply to—
 
-  - **(a)** A Tribunal acting under section 40(2) of this Act; and
+  - **(a)** a Tribunal acting under section 40(2); and
 
-  - **(b)** An Investigator acting under section 41 of this Act; and
+  - **(b)** an Investigator acting under section 41; and
 
-  - **(c)** A person who gives information, or makes any statement, to the Investigator or Tribunal on any such occasion.
+  - **(c)** a person who gives information, or makes any statement, to the Investigator or Tribunal on any such occasion.

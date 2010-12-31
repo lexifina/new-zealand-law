@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part 1: Establishment of tribunals
+### Part 1: Establishment of Tribunals
 
 - [Section 4: Establishment of Tribunals](sections/0004-establishment-of-tribunals.md)
 - [Section 5: Exercise of Tribunal's jurisdiction](sections/0005-exercise-of-tribunal-s-jurisdiction.md)
@@ -102,9 +102,15 @@
 
 ### Part 6: Amendments to other Acts
 
-> This heading was repealed, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections 141 to 143 of that Act as to the transitional provisions.
+> Heading: repealed, on 19 December 2002, pursuant to section 7 of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
 
-> This heading was repealed, as from 1 April 2005, by section 139 Credit Contracts and Consumer Finance Act 2003 (2003 No 52). *See* sections 141 to 143 of that Act as to the transitional provisions.
+> Heading: repealed, on 19 December 2002, pursuant to section 7 of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+
+> Heading: repealed, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+
+> Heading: repealed, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+
+> Heading: repealed, on 19 December 2002, pursuant to section 7 of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
 
 
 *Amendments to Contracts (Privity) Act 1982*

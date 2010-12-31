@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 6 was substituted, and sections 6A to 6C were inserted, as from 3 July 1998, by section 3 Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 6B: inserted, on 3 July 1998, by section 3 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).

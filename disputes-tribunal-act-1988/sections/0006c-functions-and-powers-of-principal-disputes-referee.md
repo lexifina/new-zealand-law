@@ -2,23 +2,23 @@
 
 - **(1)** The functions of the Principal Disputes Referee are—
 
-  - **(a)** To undertake appropriate measures to ensure that the integrity of the office of Referee is maintained and that Referees operate effectively and efficiently:
+  - **(a)** to undertake appropriate measures to ensure that the integrity of the office of Referee is maintained and that Referees operate effectively and efficiently:
 
-  - **(b)** To oversee and maintain the integrity of the selection process for Referees:
+  - **(b)** to oversee and maintain the integrity of the selection process for Referees:
 
-  - **(c)** To oversee the administrative performance of the Tribunals and of Referees:
+  - **(c)** to oversee the administrative performance of the Tribunals and of Referees:
 
-  - **(d)** To give legal advice to Referees, as appropriate, to enhance the consistency of decision making:
+  - **(d)** to give legal advice to Referees, as appropriate, to enhance the consistency of decision making:
 
-  - **(e)** To advise the Chief District Court Judge on the assessment and fulfilment of the training needs of Referees:
+  - **(e)** to advise the Chief District Court Judge on the assessment and fulfilment of the training needs of Referees:
 
-  - **(f)** To advise the Chief District Court Judge on the rostering of Referees:
+  - **(f)** to advise the Chief District Court Judge on the rostering of Referees:
 
-  - **(g)** To liaise, where appropriate, with interested persons on matters affecting the Referees or Tribunal proceedings:
+  - **(g)** to liaise, where appropriate, with interested persons on matters affecting the Referees or Tribunal proceedings:
 
-  - **(h)** To liaise, where appropriate, with Referees:
+  - **(h)** to liaise, where appropriate, with Referees:
 
-  - **(i)** To carry out such other functions as are conferred on the Principal Disputes Referee by rules made under section 60.
+  - **(i)** to carry out such other functions as are conferred on the Principal Disputes Referee by rules made under section 60.
 
 - **(2)** Without limiting the generality of subsection (1), the Principal Disputes Referee may sit as a Referee and exercise the jurisdiction conferred on a Referee by this Act.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 6 was substituted, and sections 6A to 6C were inserted, as from 3 July 1998, by section 3 Disputes Tribunals Amendment Act 1998 (1998 No 84).
+- Section 6C: inserted, on 3 July 1998, by section 3 of the Disputes Tribunals Amendment Act 1998 (1998 No 84).
