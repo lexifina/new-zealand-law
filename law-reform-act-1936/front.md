@@ -6,7 +6,7 @@ An Act to effect reforms in the law relating to—
 
 - **(2)** the payment of compensation under the Deaths by Accidents Compensation Act 1908;
 
-- **(3)** charges on insurance money payable as indemnity for liability to pay damages or compensation;
+- **(3)** charges on insurance moneys payable as indemnity for liability to pay damages or compensation;
 
 - **(4)** the capacity, property, and liabilities of married women, and the liabilities of husbands;
 

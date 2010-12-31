@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (4) was repealed by section 34(1) Crown Proceedings Act 1950.
+- Section 18(4): repealed, on 1 January 1952, by section 34(1) of the Crown Proceedings Act 1950 (1950 No 54).
