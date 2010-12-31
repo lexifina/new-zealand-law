@@ -98,6 +98,8 @@
 
 ### Part 3: Amendments to other Acts
 
+> Heading: repealed, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
+
 
 *Amendment to Human Rights Act 1993*
 

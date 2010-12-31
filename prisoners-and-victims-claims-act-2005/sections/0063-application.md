@@ -12,10 +12,14 @@
 
   - **(a)** commenced before the commencement of this Act; or
 
-  - **(b)** one in respect of which a limitation defence (under the Limitation Act 1950 or any other law of New Zealand) could, before the commencement of this Act, have been pleaded successfully.
+  - **(b)** one in respect of which a limitation defence (under the Limitation Act 2010 or any other law of New Zealand) could, before the commencement of this Act, have been pleaded successfully.
 
 - **(3)** However, nothing in this subpart affects—
 
   - **(a)** an action or arbitration determined before the commencement of this Act; or
 
   - **(b)** the title to any property which is the subject of an action or arbitration of that kind.
+
+## History
+
+- Section 63(2)(b): amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
