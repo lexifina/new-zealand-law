@@ -1,6 +1,6 @@
 # Section 87S: Secretary to be licensing authority for open aviation market licences
 
-The Secretary shall be the licensing authority to grant open aviation market licences to New Zealand international airlines and foreign international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part of this Act.
+The Secretary shall be the licensing authority to grant open aviation market licences to New Zealand international airlines and foreign international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part.
 
 ## History
 

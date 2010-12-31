@@ -6,10 +6,10 @@
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $10,000.
 
-- **(2)** Subsection (1) of this section shall apply only where the person obstructed or impeded is in uniform or produces evidence of his or her authority.
+- **(2)** Subsection (1) shall apply only where the person obstructed or impeded is in uniform or produces evidence of his or her authority.
 
 ## History
 
-- Section 50 heading: amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 50(1): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 50 heading: amended, on 10 August 1992, pursuant to section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 50(1): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 50(1)(b): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).

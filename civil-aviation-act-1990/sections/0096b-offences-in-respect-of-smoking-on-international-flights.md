@@ -1,12 +1,12 @@
 # Section 96B: Offences in respect of smoking on international flights
 
-- **(1)** Every person commits an offence who, being a New Zealand international airline, without reasonable excuse, fails to comply with the requirements of section 96A(4) of this Act.
+- **(1)** Every person commits an offence who, being a New Zealand international airline, without reasonable excuse, fails to comply with the requirements of section 96A(4).
 
-- **(2)** Every person commits an offence who, being a New Zealand international airline, without reasonable excuse permits any person to smoke in contravention of section 96A(5) of this Act.
+- **(2)** Every person commits an offence who, being a New Zealand international airline, without reasonable excuse permits any person to smoke in contravention of section 96A(5).
 
 - **(3)**
 
-- **(4)** Every person who commits an offence against subsection (1) or subsection (2) of this section is liable to a fine not exceeding $4,000.
+- **(4)** Every person who commits an offence against subsection (1) or subsection (2) is liable to a fine not exceeding $4,000.
 
 - **(5)**
 

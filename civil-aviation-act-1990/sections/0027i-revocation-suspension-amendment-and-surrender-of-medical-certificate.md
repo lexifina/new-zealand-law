@@ -46,7 +46,7 @@
 
 - **(8)** If the Director revokes a medical certificate under subsection (2)(b) or subsection (3)(a)(ii) or subsection (7)(d) or subsection (11) or imposes any conditions, restrictions, or endorsements on a medical certificate under subsection (7)(a) or disqualifies a licence holder under subsection (7)(c), the licence holder has 20 working days from the date of the decision to ask the convener to review the decision under section 27L, after which time the decision may not be referred to the convener.
 
-- **(9)** A person who has had his or her medical certificate revoked, withdrawn, or suspended or who is disqualified from holding the medical certificate for a specified period must surrender the medical certificate to the Director, a person authorised by the Director, or a member of the police.
+- **(9)** A person who has had his or her medical certificate revoked, withdrawn, or suspended or who is disqualified from holding the medical certificate for a specified period must surrender the medical certificate to the Director, a person authorised by the Director, or a constable.
 
 - **(10)** If the Director issues a notice under this section, the Director—
 
@@ -67,3 +67,4 @@
 ## History
 
 - Section 27I: inserted, on 1 April 2002, by section 5 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 27I(9): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

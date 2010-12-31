@@ -10,7 +10,7 @@
 
 - **(5)** The Director may amend or revoke a New Zealand temporary stop notice before the period specified in that notice has expired.
 
-- **(6)** The Director must revoke a New Zealand temporary stop notice if the Authority receives notification from CASA of the Director of CASA' s response to the New Zealand temporary stop notice.
+- **(6)** The Director must revoke a New Zealand temporary stop notice if the Authority receives notification from CASA of the Director of CASA's response to the New Zealand temporary stop notice.
 
 ## History
 

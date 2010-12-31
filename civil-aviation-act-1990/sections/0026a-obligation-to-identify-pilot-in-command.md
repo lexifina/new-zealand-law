@@ -1,6 +1,6 @@
-# Section 26A: Obligation to identify pilot in command
+# Section 26A: Obligation to identify pilot-in-command
 
-- **(1)** If a pilot in command of an aircraft is alleged to have committed an offence under this Act or the rules, the Director or a member of the police may—
+- **(1)** If a pilot-in-command of an aircraft is alleged to have committed an offence under this Act or the rules, the Director or a constable may—
 
   - **(a)** inform the operator of the aircraft or the holder of the certificate of registration for the aircraft of the alleged offence; and
 
@@ -13,3 +13,4 @@
 ## History
 
 - Section 26A: inserted, on 1 June 2002, by section 10 of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 26A(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

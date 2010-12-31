@@ -74,9 +74,9 @@
 
   - **(b)** if the notice is published in the *Gazette* within 28 days of that date, the direction expires 90 days after that date unless, before the expiry of the 90-day period, the Minister, after complying with subsection (3)(b) and (c), extends the period for a further specified period not exceeding 90 days (the aggregate period may not exceed 180 days).
 
-- **(5A)** A direction is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
-
 - **(5)** If a direction takes effect on a date on or after the notice is published in the *Gazette*, the notice is a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+
+- **(5A)** A direction is not a regulation for the purposes of the Acts and Regulations Publication Act 1989.
 
 - **(6)** The Minister may rescind a direction made under subsection (1).
 

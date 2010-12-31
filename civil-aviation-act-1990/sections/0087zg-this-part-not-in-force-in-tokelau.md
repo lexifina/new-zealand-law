@@ -1,6 +1,6 @@
 # Section 87ZG: This Part not in force in Tokelau
 
-Except as may be provided in regulations made under section 4 of the Tokelau Act 1948, this Part of this Act shall not be in force in Tokelau.
+Except as may be provided in regulations made under section 4 of the Tokelau Act 1948, this Part shall not be in force in Tokelau.
 
 ## History
 

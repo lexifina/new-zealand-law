@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 75(1): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 75(2): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 75(1): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 75(2): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).

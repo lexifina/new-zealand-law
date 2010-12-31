@@ -1,6 +1,6 @@
 # Section 87C: Application for licence
 
-- **(1)** Every application for a licence under this Part of this Act shall be lodged with the Secretary.
+- **(1)** Every application for a licence under this Part shall be lodged with the Secretary.
 
 - **(2)** Every applicant for a licence shall, when making the application,—
 

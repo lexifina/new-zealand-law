@@ -34,9 +34,9 @@
 
   - **(p)** aviation communications services:
 
-  - **(q)** any persons, services, or things within any of the classes specified in paragraphs (a) to (p) of this subsection:
+  - **(q)** any persons, services, or things within any of the classes specified in paragraphs (a) to (p):
 
-  - **(r)** such other persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, or classes of such persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, as may, in the interests of safety or security, be specified in the rules.
+  - **(r)** such other persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, or classes of such persons, aircraft, aeronautical products, aviation related services, facilities, and equipment operated in support of the civil aviation system, as may, in the interests of safety or security, be specified in the rules:
 
   - **(s)** any person who is an aviation examiner or medical examiner.
 
@@ -44,9 +44,9 @@
 
 - **(3)** Subject to any rules made under this Act, an aviation document may be issued by the Director for such specified period and subject to such conditions as the Director considers appropriate in each particular case.
 
-- **(4)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 66 of this Act.
+- **(4)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 66.
 
 ## History
 
-- Section 7(3): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 7(1)(s): added, on 1 April 2002, by section 6 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 7(3): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).

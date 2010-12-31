@@ -20,4 +20,7 @@
 
 - Section 54 heading: amended, on 18 January 2008, by section 7(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 54(1): amended, on 18 January 2008, by section 7(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 54(1)(a): amended, on 18 January 2008, by section 7(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 54(1)(a)(i): amended, on 18 January 2008, by section 7(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 54(1)(b): amended, on 18 January 2008, by section 7(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 54(2): substituted, on 18 January 2008, by section 7(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).

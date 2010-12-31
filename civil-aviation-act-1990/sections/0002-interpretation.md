@@ -22,13 +22,13 @@
 
     except engine failure or damage that is limited to the engine, its cowlings, or accessories, or damage limited to propellers, wing tips, antennas, tyres, brakes, fairings, small dents, or puncture holes in the aircraft skin; or
 
-  - **(c)** the aircraft is missing or is completely inaccessible:
+  - **(c)** the aircraft is missing or is completely inaccessible
 
   **aerodrome**—
 
   - **(a)** means any defined area of land or water intended or designed to be used either wholly or partly for the landing, departure, and surface movement of aircraft; and
 
-  - **(b)** includes any buildings, installations, and equipment on or adjacent to any such area used in connection with the aerodrome or its administration:
+  - **(b)** includes any buildings, installations, and equipment on or adjacent to any such area used in connection with the aerodrome or its administration
 
   **aerodrome control service** means an air traffic control service provided for the control of aerodrome traffic
 
@@ -38,15 +38,11 @@
 
   - **(a)** all traffic in the manoeuvring area of an aerodrome; and
 
-  - **(b)** all aircraft flying in the vicinity of an aerodrome:
+  - **(b)** all aircraft flying in the vicinity of an aerodrome
 
   **aerodrome traffic circuit** means the pattern flown by aircraft operating in the vicinity of an aerodrome
 
   **aeronautical product** means anything that comprises or is intended to comprise any part of an aircraft or that is or is intended to be installed in or fitted or supplied to an aircraft; and includes fuel and other similar consumable items necessary for the operation of the aircraft
-
-  **aircraft** means any machine that can derive support in the atmosphere from the reactions of the air otherwise than by the reactions of the air against the surface of the earth
-
-  **aircraft flying in the vicinity of an aerodrome** means any aircraft that is in, entering, or leaving an aerodrome traffic circuit
 
   **air service** means an air transport service or an aerial work service, whether regular or casual
 
@@ -60,7 +56,7 @@
 
     - **(ii)** between aircraft and obstructions on any manoeuvring area; and
 
-  - **(b)** expediting and maintaining a safe and efficient flow of air traffic:
+  - **(b)** expediting and maintaining a safe and efficient flow of air traffic
 
   **air traffic service** includes—
 
@@ -76,7 +72,11 @@
 
   - **(f)** any alerting service:
 
-  - **(g)** any other air traffic service considered by the Director to be necessary or desirable for the safe and efficient operation of the civil aviation system:
+  - **(g)** any other air traffic service considered by the Director to be necessary or desirable for the safe and efficient operation of the civil aviation system
+
+  **aircraft** means any machine that can derive support in the atmosphere from the reactions of the air otherwise than by the reactions of the air against the surface of the earth
+
+  **aircraft flying in the vicinity of an aerodrome** means any aircraft that is in, entering, or leaving an aerodrome traffic circuit
 
   **alerting service** means an air traffic service provided to notify appropriate organisations regarding aircraft in need of search and rescue aid, and to assist such organisations as required
 
@@ -94,7 +94,7 @@
 
   **Australian temporary stop notice** has the same meaning as in section 3(1) of the Civil Aviation Act 1988 (Aust)
 
-  **Authority** means the Civil Aviation Authority of New Zealand established by section 72A of this Act
+  **Authority** means the Civil Aviation Authority of New Zealand established by section 72A
 
   **aviation document** means any licence, permit, certificate, or other document issued under this Act to or in respect of any person, aircraft, aerodrome, aeronautical procedure, aeronautical product, or aviation related service
 
@@ -104,7 +104,7 @@
 
   **aviation security officer** means a person for the time being employed as such in the Aviation Security Service
 
-  **Aviation Security Service** means the Aviation Security Service established under section 72B(2)(ca) of this Act
+  **Aviation Security Service** means the Aviation Security Service established under section 72B(2)(ca)
 
   **CASA** means—
 
@@ -112,7 +112,7 @@
 
   - **(b)** any successor of that Authority
 
-  **Civil Aviation Registry** means the Registry established under section 74 of this Act
+  **Civil Aviation Registry** means the Registry established under section 74
 
   **Commission** means the Transport Accident Investigation Commission established under the Transport Accident Investigation Commission Act 1990
 
@@ -134,17 +134,17 @@
 
   **dangerous goods** means articles or substances that are capable of posing risk to health, safety, property, or the environment and—
 
-  - **(a)** are listed in, or classified in accordance with, the ICAO's Technical Instructions for the Safe Transport of Dangerous Goods by Air ; or
+  - **(a)** are listed in, or classified in accordance with, the ICAO's *Technical Instructions for the Safe Transport of Dangerous Goods by Air*; or
 
-  - **(b)** have properties that would result in the articles or substances being classified as dangerous goods under the ICAO's Technical Instructions for the Safe Transport of Dangerous Goods by Air
+  - **(b)** have properties that would result in the articles or substances being classified as dangerous goods under the ICAO's *Technical Instructions for the Safe Transport of Dangerous Goods by Air*
 
   **deputy convener** means a medical practitioner appointed as deputy convener by the Minister under section 27J
 
-  **Director** means the person who is for the time being the Director of Civil Aviation under section 72I of this Act
+  **Director** means the person who is for the time being the Director of Civil Aviation under section 72I
 
   **flight information service** means an air traffic service provided for the purpose of giving advice and information intended for the safe and efficient conduct of flights
 
-  **General Manager** means the person who is for the time being the General Manager of the Aviation Security Service under section 72L of this Act
+  **General Manager** means the person who is for the time being the General Manager of the Aviation Security Service under section 72L
 
   **health professional** means a person who is, or is deemed to be, registered with an authority established or continued by section 114 of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
 
@@ -156,13 +156,13 @@
 
   **international airport** means any airport designated as an airport of entry and departure for international air traffic where the formalities incident to customs, immigration, public health, animal and plant quarantine, and similar procedures are carried out
 
-  **judicial officer** means a District Court Judge, a Justice, a Community Magistrate, or a Court Registrar (other than a member of the Police)
+  **judicial officer** means a District Court Judge, a Justice, a Community Magistrate, or a court Registrar (other than a constable)
 
   **manoeuvring area**—
 
   - **(a)** means that part of an aerodrome to be used for the take-off and landing of aircraft and for the surface movement of aircraft associated with take-off and landing; but
 
-  - **(b)** does not include areas set aside for loading, unloading, or maintenance of aircraft:
+  - **(b)** does not include areas set aside for loading, unloading, or maintenance of aircraft
 
   **medical examiner** means a medical practitioner to whom the Director has issued an aviation document under section 27F(1) or section 27Q(2)(b) to conduct examinations under section 27D
 
@@ -182,13 +182,13 @@
 
   - **(a)** means any building, facility, work, apparatus, equipment, or place, (whether or not part of an aerodrome) that is intended to assist in the control of air traffic or as an aid to air navigation; and
 
-  - **(b)** includes any land adjacent to any such building, facility, work, apparatus, equipment, or place, and used in connection therewith:
+  - **(b)** includes any land adjacent to any such building, facility, work, apparatus, equipment, or place, and used in connection therewith
 
   **New Zealand AOC with ANZA privileges** has the meaning set out in section 11G
 
-  **New Zealand registered aircraft** means any aircraft that is for the time being registered by the Director under section 6(1)(a) of this Act
+  **New Zealand Register of Aircraft** means the register of that name that is established under section 73
 
-  **New Zealand Register of Aircraft** means the register of that name that is established under section 73 of this Act
+  **New Zealand registered aircraft** means any aircraft that is for the time being registered by the Director under section 6(1)(a)
 
   **New Zealand temporary stop notice** means a notice issued under section 11C(1)
 
@@ -200,19 +200,19 @@
 
   **prescribed** means prescribed by this Act or by regulations or rules made under this Act
 
-  **rules** means ordinary rules made by the Minister or Governor-General and emergency rules made by the Director under Part 3 of this Act
+  **rules** means ordinary rules made by the Minister or Governor-General and emergency rules made by the Director under Part 3
 
-  **secretary** means the chief executive of the Ministry
+  **Secretary** means the chief executive of the Ministry
 
-  **security area** means an area that the Director has declared to be a security area under section 84 of this Act
+  **security area** means an area that the Director has declared to be a security area under section 84
 
-  **security designated aerodrome** means an aerodrome for the time being designated as a security aerodrome under section 82 of this Act
+  **security designated aerodrome** means an aerodrome for the time being designated as a security aerodrome under section 82
 
-  **security designated navigation installation** means a navigation installation for the time being designated as a security navigation installation under section 82 of this Act.
+  **security designated navigation installation** means a navigation installation for the time being designated as a security navigation installation under section 82
 
   **security enhanced area** means an area that the Director has declared to be a security enhanced area under section 84(1A)
 
-  **service charter** means a service charter prepared and made available to the public under section 72G of this Act.
+  **service charter** means a service charter prepared and made available to the public under section 72G
 
   **specified examination** means—
 
@@ -226,7 +226,7 @@
 
   **sterile area** means the area at an aerodrome, between the passenger inspection and screening station and the aircraft, into which access is strictly controlled
 
-  **unruly passenger offence** —
+  **unruly passenger offence**—
 
   - **(a)** means an offence against Part 5A; and
 
@@ -238,7 +238,7 @@
 
 - Section 2(1) *accident* paragraph (b): amended, on 1 June 2002, by section 4(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 2(1) *air traffic service* paragraph (g): amended, on 10 August 1992, by section 2(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) *air transport operations*: repealed, on 13 August 1996, by section 2 of the Civil Aviation Amendment Act 1996 (1996 No 91)
+- Section 2(1) *air transport operations*: repealed, on 13 August 1996, by section 2 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 2(1) *ANZA*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *ANZA mutual recognition agreements*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *Australia*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
@@ -246,37 +246,38 @@
 - Section 2(1) *Australian temporary stop notice*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *Authority*: inserted, on 10 August 1992, by section 2(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 2(1) *aviation examiner*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 2(1) *aviation examiner*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *Aviation Security Service*: amended, on 20 August 1993, by section 2 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 2(1) *aviation examiner*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *Aviation Security Service*: amended, on 20 August 1993, by section 2(2) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 2(1) *CASA*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *convener*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 2(1) *convener*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Convention*: substituted, on 1 June 2002, by section 4(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 2(1) *dangerous goods*: substituted, on 1 June 2004, by section 4(2) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *deputy convener*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 2(1) *deputy convener*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *deputy convener*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Director*: substituted, on 10 August 1992, by section 2(4) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) *General Manager*: inserted, on 20 August 1993, by section 2 of the Civil Aviation Amendment Act 1993 (1993 No 90).
-- Section 2(1) *health professional*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *General Manager*: inserted, on 20 August 1993, by section 2(1) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 2(1) *health professional*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *judicial officer*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).
 - Section 2(1) *medical examiner*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 2(1) *medical examiner*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *medical examiner*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *member*: inserted, on 10 August 1992, by section 2(5) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 2(1) *member*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 2(1) *Ministry*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 2(1) *New Zealand AOC with ANZA privileges*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *New Zealand registered aircraft*: amended, on 10 August 1992, by section 2(6) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) *New Zealand temporary stop notice*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *New Zealand temporary stop notice*: inserted, on 30 March 2007, by section 4(1) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(1) *performance agreement*: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *rules*: amended, on 1 August 2010, by section 4 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 2(1) *secretary*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 2(1) *security area*: amended, on 20 August 1993, by section 2 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+- Section 2(1) *Secretary*: substituted, on 1 December 2004, by section 3 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 2(1) *security area*: amended, on 20 August 1993, by section 2(3) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 - Section 2 *security enhanced area*: inserted, on 26 September 2007, by section 4(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 2(1) *service charter*: inserted, on 10 August 1992, by section 2(8) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 2(1) *specified examination*: inserted, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
-- Section 2 *sterile area*: inserted, on 26 September 2007, by section 4(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 2(1) *unruly passenger offence*: inserted, on 1 June 2004, by section 4(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 2(1) *service charter*: added, on 10 August 1992, by section 2(8) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 2(1) *specified examination*: added, on 1 April 2002, by section 4 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
+- Section 2(1) *sterile area*: added, on 26 September 2007, by section 4(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 2(1) *unruly passenger offence*: added, on 1 June 2004, by section 4(3) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 2(2): added, on 11 April 2008, by section 4(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).

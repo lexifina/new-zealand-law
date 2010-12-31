@@ -30,20 +30,20 @@
 
 - **(11)**
 
-- **(12)** The provisions of Schedule 3 to this Act shall apply in relation to the Authority.
+- **(12)** The provisions of Schedule 3 shall apply in relation to the Authority.
 
 ## History
 
 - Section 72A: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 72A(1A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 72A(1B) : inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 72A(1B): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(2): amended, on 1 June 2004, by section 30 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 72A(2A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(4A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 72A(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 72A(5): amended, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(6): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(9): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 72A(10): amended, on 21 December 1992, by section 42 of the Public Finance Amendment Act 1992 (1992 No 142).

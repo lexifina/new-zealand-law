@@ -8,11 +8,11 @@
 
 - **(4)** For the purposes of subsections (2) and (3), section 3 of the Carriage by Air Act 1940 applies as if the reference to the provisions of Article 28 of the Warsaw Convention included a reference to Article VIII of the Guadalajara Convention.
 
-- **(5)** Despite subsection (2), if Additional Protocol No 1 applies to carriage by air where that subsection applies, the applicable law includes—
+- **(5)** Despite subsection (2), if Additional Protocol No 1 applies to carriage by air where that subsection applies, the applicable law includes—
 
   - **(a)** the provisions of Article 22 of the Warsaw Convention as substituted by Additional Protocol No 1; and
 
-  - **(b)** the provisions of section 91H of this Act.
+  - **(b)** the provisions of section 91H.
 
 ## History
 

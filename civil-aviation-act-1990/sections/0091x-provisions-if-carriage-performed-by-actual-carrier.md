@@ -1,4 +1,4 @@
-# Section 91X: Provisions if carriage performed by actual carrier—
+# Section 91X: Provisions if carriage performed by actual carrier
 
 - **(1)** If the whole or any part of any carriage to which this Part applies is performed by an actual carrier,—
 

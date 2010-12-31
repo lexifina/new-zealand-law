@@ -14,7 +14,7 @@
 
   - **(a)** must—
 
-    - **(i)** detain the item or substance until it is delivered to a member of the police or, if the Director agrees, destroyed or otherwise disposed of; or
+    - **(i)** detain the item or substance until it is delivered to a constable or, if the Director agrees, destroyed or otherwise disposed of; or
 
     - **(ii)** deny entry into the security enhanced area to any person in possession of the item or substance; or
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 80C: inserted, on 18 January 2008, by section 14(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80C(4)(a)(i): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -1,8 +1,8 @@
 # Section 42: Recovery of fees and charges for aviation related services
 
-- **(1)** Subject to subsection (2) of this section, where a fee or charge is payable under this Act in respect of any function, power, duty, or service carried out or provided by the Authority or the Director in respect of any aircraft, the person whose name appears on the New Zealand Register of Aircraft in respect of that aircraft shall be deemed to be liable to pay that fee or charge.
+- **(1)** Subject to subsection (2), where a fee or charge is payable under this Act in respect of any function, power, duty, or service carried out or provided by the Authority or the Director in respect of any aircraft, the person whose name appears on the New Zealand Register of Aircraft in respect of that aircraft shall be deemed to be liable to pay that fee or charge.
 
-- **(2)** Any person who would otherwise be liable to pay a fee or charge in relation to any aircraft in terms of subsection (1) of this section shall not be so liable if that person—
+- **(2)** Any person who would otherwise be liable to pay a fee or charge in relation to any aircraft in terms of subsection (1) shall not be so liable if that person—
 
   - **(a)** proves that during any relevant period of use of the aircraft that person was not entitled, whether alone or together with some other person, to possession of the aircraft or that another person was unlawfully in possession of it; and
 

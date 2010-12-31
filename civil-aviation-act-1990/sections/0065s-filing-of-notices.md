@@ -28,7 +28,7 @@
 
   - **(j)** each reference in section 21A and section 78B to a reminder notice were a reference to an infringement notice and each reference in section 21A and section 78B to the reminder notice were a reference to the infringement notice; and
 
-  - **(k)** the references to reminder notices in the definition of *defendant* in section 2, and in section 212, and in any other relevant provisions of that Act or in any regulations made under that Act, were references to the infringement notice.
+  - **(k)** the references to reminder notices in the definition of defendant in section 2, and in section 212, and in any other relevant provisions of that Act or in any regulations made under that Act, were references to the infringement notice.
 
 - **(3)**
 

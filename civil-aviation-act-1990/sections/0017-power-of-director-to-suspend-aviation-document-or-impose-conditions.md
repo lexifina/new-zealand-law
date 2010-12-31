@@ -4,15 +4,15 @@
 
   - **(a)** considers such action necessary to ensure compliance with this Act or rules made under this Act; or
 
-  - **(b)** is satisfied that the holder has failed to comply with any conditions of an aviation document or with the requirements of section 12 of this Act; or
+  - **(b)** is satisfied that the holder has failed to comply with any conditions of an aviation document or with the requirements of section 12; or
 
-  - **(c)** is satisfied the holder has contravened or failed to comply with section 49 of this Act; or
+  - **(c)** is satisfied the holder has contravened or failed to comply with section 49; or
 
   - **(d)** considers that the privileges or duties for which the document has been granted are being carried out by the holder in a careless or incompetent manner; or
 
   - **(e)** in the case of a holder of a New Zealand AOC with ANZA privileges, has received from the Director of CASA a copy of an Australian temporary stop notice given to the holder.
 
-- **(2)** Without limiting the general provisions of subsection (1) of this section, the Director may suspend any aviation document relating to the use of any aircraft, aeronautical product, or the provision of any service, or impose conditions in respect of any such document, if he or she considers that there is reasonable doubt as to the airworthiness of the aircraft or as to the quality or safety of the aeronautical product or service to which the document relates.
+- **(2)** Without limiting the general provisions of subsection (1), the Director may suspend any aviation document relating to the use of any aircraft, aeronautical product, or the provision of any service, or impose conditions in respect of any such document, if he or she considers that there is reasonable doubt as to the airworthiness of the aircraft or as to the quality or safety of the aeronautical product or service to which the document relates.
 
 - **(3)** The suspension of any aviation document and any conditions imposed under subsection (1) or subsection (2) remain in force until the Director determines what action, if any, referred to in subsection (4) is to be taken; but any such suspension or conditions expire 10 working days after the date that the suspension or conditions are imposed unless, before the expiry of that 10-working day period, the Director extends the suspension or conditions for a further specified period.
 
@@ -34,7 +34,7 @@
 
 - **(6)** The whole or any part of an aviation document may be suspended under this section.
 
-- **(7)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 66 of this Act.
+- **(7)** Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under section 66.
 
 ## History
 

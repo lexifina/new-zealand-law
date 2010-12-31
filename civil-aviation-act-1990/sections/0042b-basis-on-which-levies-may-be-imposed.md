@@ -1,8 +1,8 @@
 # Section 42B: Basis on which levies may be imposed
 
-- **(1)** Different rates of levies may be imposed or varied under section 42A of this Act in respect of different classes of persons, aerodromes, aircraft, aeronautical products, or aviation related services, or on the basis of different times of use or on any other differential basis.
+- **(1)** Different rates of levies may be imposed or varied under section 42A in respect of different classes of persons, aerodromes, aircraft, aeronautical products, or aviation related services, or on the basis of different times of use or on any other differential basis.
 
-- **(2)** The rate of any levy imposed or varied under section 42A of this Act may be calculated according to any one of, or any combination of one or more of, the following factors:
+- **(2)** The rate of any levy imposed or varied under section 42A may be calculated according to any one of, or any combination of 1 or more of, the following factors:
 
   - **(a)** the quantity of aviation fuel purchased by any person:
 

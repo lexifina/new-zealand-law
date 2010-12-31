@@ -1,6 +1,6 @@
 # Section 87Z: Holder of open aviation market licence may operate non-scheduled international flights without authorisation under section 87ZE
 
-The holder of an open aviation market licence under this Part of this Act shall be entitled to carry on, to or from the countries or territories that may be served pursuant to the licence as prescribed under section 87U(2) of this Act, non-scheduled international flights engaged in the carriage of passengers, cargo, or mail for remuneration or hire without authorisation under section 87ZE of this Act.
+The holder of an open aviation market licence under this Part shall be entitled to carry on, to or from the countries or territories that may be served pursuant to the licence as prescribed under section 87U(2), non-scheduled international flights engaged in the carriage of passengers, cargo, or mail for remuneration or hire without authorisation under section 87ZE.
 
 ## History
 

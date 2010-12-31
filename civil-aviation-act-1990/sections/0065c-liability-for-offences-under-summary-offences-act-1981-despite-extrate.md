@@ -1,4 +1,4 @@
-# Section 65C: Liability for offences underSummary Offences Act 1981 despite extraterritoriality
+# Section 65C: Liability for offences under Summary Offences Act 1981 despite extraterritoriality
 
 - **(1)** Any person who commits an act or omission on an aircraft in flight outside New Zealand that would, if it occurred in New Zealand, be an offence against sections 3 (disorderly behaviour), 7 (fighting in public place), 9 (common assault), 11 (wilful damage), or 27 (indecent exposure) of the Summary Offences Act 1981, is liable under that Act as if the act or omission had occurred in New Zealand.
 

@@ -12,7 +12,7 @@
 
 - **(2)** Every person who commits an offence against subsection (1)(a) or (b) or (c) is liable to a fine not exceeding $5,000.
 
-- **(3)** Every person who commits an offence against subsection (1)(d) is liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000.
+- **(3)** Every person who commits an offence against subsection (1)(d) is liable to imprisonment for a term not exceeding 2 years or a fine not exceeding $10,000.
 
 - **(4)** It is a defence in a prosecution under subsection (1)(a) for using offensive or insulting words if the defendant proves that he or she had reasonable grounds to believe that his or her words would not be overheard by a crew member.
 

@@ -1,6 +1,6 @@
 # Section 19: Criteria for action taken under section 17 or section 18
 
-- **(1)** The provisions of this section shall apply for the purpose of determining whether an aviation document should be suspended or made subject to conditions under section 17 or revoked or made subject to conditions under section 18 of this Act.
+- **(1)** The provisions of this section shall apply for the purpose of determining whether an aviation document should be suspended or made subject to conditions under section 17 or revoked or made subject to conditions under section 18.
 
 - **(2)** Where this section applies, the Director may have regard to, and give such weight as the Director considers appropriate to, the following matters:
 
@@ -8,13 +8,13 @@
 
   - **(b)** any conviction for any transport safety offence, whether or not—
 
-    - **(i)** the conviction was in a New Zealand Court; or
+    - **(i)** the conviction was in a New Zealand court; or
 
     - **(ii)** the offence was committed before the commencement of this Act:
 
   - **(c)** any evidence that the person has committed a transport safety offence or has contravened or failed to comply with any rule made under this Act.
 
-- **(3)** The Director shall not be confined to consideration of the matters specified in subsection (2) of this section and may take into account such other matters and evidence as may be relevant.
+- **(3)** The Director shall not be confined to consideration of the matters specified in subsection (2) and may take into account such other matters and evidence as may be relevant.
 
 - **(4)** The Director may—
 
@@ -22,7 +22,7 @@
 
   - **(b)** consider information obtained from any source.
 
-- **(5)** If the Director proposes to take into account any information that is or may be prejudicial to a person, the Director shall, subject to subsection (6) of this section, as soon as is practicable, but, in the case of the suspension of an aviation document or the imposition of conditions under section 17, no later than 5 working days after suspending the aviation document or imposing conditions, disclose that information to that person and give that person a reasonable opportunity to refute or comment on it.
+- **(5)** If the Director proposes to take into account any information that is or may be prejudicial to a person, the Director shall, subject to subsection (6), as soon as is practicable, but, in the case of the suspension of an aviation document or the imposition of conditions under section 17, no later than 5 working days after suspending the aviation document or imposing conditions, disclose that information to that person and give that person a reasonable opportunity to refute or comment on it.
 
 - **(6)** Nothing in subsection (5) or subsection (7) requires the Director to disclose—
 
@@ -47,12 +47,12 @@
 ## History
 
 - Section 19(1): amended, on 1 June 2002, by section 8(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 19(2): amended, on 10 August 1992, by section 13(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(3): amended, on 10 August 1992, by section 3(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(4): amended, on 10 August 1992, by section 3(3)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(2): amended, on 10 August 1992, by section 13(1)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(2): amended, on 10 August 1992, by section 13(1)(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(3): amended, on 10 August 1992, by section 13(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 19(4): amended, on 10 August 1992, by section 13(3)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 19(4)(a): amended, on 10 August 1992, by section 13(3)(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(5): amended, on 10 August 1992, by section 13(4)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 19(5): amended, on 10 August 1992, by section 13(4)(b) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 19(5): amended, on 1 June 2002, by section 8(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
+- Section 19(5): amended, on 10 August 1992, by section 13(4)(a) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 19(6): substituted, on 1 June 2002, by section 8(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 19(7): substituted, on 1 June 2004, by section 12 of the Civil Aviation Amendment Act 2004 (2004 No 8).

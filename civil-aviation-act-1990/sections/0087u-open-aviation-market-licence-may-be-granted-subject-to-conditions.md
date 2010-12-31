@@ -1,8 +1,8 @@
 # Section 87U: Open aviation market licence may be granted subject to conditions
 
-- **(1)** The Secretary, after giving consideration to the application in accordance with section 87T of this Act, may refuse it, or may grant it wholly or partly, and subject to such conditions as the Secretary thinks fit.
+- **(1)** The Secretary, after giving consideration to the application in accordance with section 87T, may refuse it, or may grant it wholly or partly, and subject to such conditions as the Secretary thinks fit.
 
-- **(2)** Without prejudice to the generality of subsection (1) of this section, the Secretary, in granting any open aviation market licence, shall prescribe, in respect of any scheduled international air service and non-scheduled international flight carried on pursuant to the licence, the countries or territories that may be served.
+- **(2)** Without prejudice to the generality of subsection (1), the Secretary, in granting any open aviation market licence, shall prescribe, in respect of any scheduled international air service and non-scheduled international flight carried on pursuant to the licence, the countries or territories that may be served.
 
 - **(3)** The open aviation market licence shall be in such form as the Secretary thinks fit.
 

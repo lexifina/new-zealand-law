@@ -27,6 +27,8 @@
 
 > Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
+> Heading: inserted, on 30 March 2007, by section 8 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+
 
 *Preliminary provisions*
 
@@ -72,7 +74,7 @@
 - [Section 24: General power of entry](sections/0024-general-power-of-entry.md)
 - [Section 25: Powers of entry of Corporation](sections/0025-powers-of-entry-of-corporation.md)
 - [Section 26: Obligation to notify all accidents and incidents](sections/0026-obligation-to-notify-all-accidents-and-incidents.md)
-- [Section 26A: Obligation to identify pilot in command](sections/0026a-obligation-to-identify-pilot-in-command.md)
+- [Section 26A: Obligation to identify pilot-in-command](sections/0026a-obligation-to-identify-pilot-in-command.md)
 - [Section 27: Duty of Authority to notify accidents and incidents to Transport Accident Investigation Commission](sections/0027-duty-of-authority-to-notify-accidents-and-incidents-to-transport-accid.md)
 
 ### Part 2A: Medical certification
@@ -194,12 +196,16 @@
 
 > Part 5A: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 
+> Heading: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+
+> Heading: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+
 
 *Preliminary provisions*
 
 - [Section 65A: Application of this Part](sections/0065a-application-of-this-part.md)
 - [Section 65B: Liability for offences against this Part despite extraterritoriality](sections/0065b-liability-for-offences-against-this-part-despite-extraterritoriality.md)
-- [Section 65C: Liability for offences underSummary Offences Act 1981 despite extraterritoriality](sections/0065c-liability-for-offences-undersummary-offences-act-1981-despite-extrater.md)
+- [Section 65C: Liability for offences under Summary Offences Act 1981 despite extraterritoriality](sections/0065c-liability-for-offences-under-summary-offences-act-1981-despite-extrate.md)
 - [Section 65D: Foreign aircraft outside New Zealand](sections/0065d-foreign-aircraft-outside-new-zealand.md)
 - [Section 65E: Proceedings for offences](sections/0065e-proceedings-for-offences.md)
 
@@ -308,6 +314,8 @@
 
 > Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 
+> Heading: inserted, on 13 August 1996, by section 28 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+
 - [Section 87A: Interpretation](sections/0087a-interpretation.md)
 - [Section 87B: Scheduled international air service not to be carried on except pursuant to licence](sections/0087b-scheduled-international-air-service-not-to-be-carried-on-except-pursua.md)
 - [Section 87C: Application for licence](sections/0087c-application-for-licence.md)
@@ -360,7 +368,7 @@
 
 *Miscellaneous provisions*
 
-- [Section 87ZF: Provisions of this Part of this Act in addition to requirements of regulations and rules](sections/0087zf-provisions-of-this-part-of-this-act-in-addition-to-requirements-of-reg.md)
+- [Section 87ZF: Provisions of this Part in addition to requirements of regulations and rules](sections/0087zf-provisions-of-this-part-in-addition-to-requirements-of-regulations-and.md)
 - [Section 87ZG: This Part not in force in Tokelau](sections/0087zg-this-part-not-in-force-in-tokelau.md)
 
 ### Part 9: International air carriage competition
@@ -373,6 +381,8 @@
 ### Part 9A: International carriage by air
 
 > Part 9A: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
+
+> Heading: inserted, on 1 December 1999, by section 3 of the Civil Aviation Amendment Act 1999 (1999 No 70).
 
 - [Section 91A: Interpretation](sections/0091a-interpretation.md)
 - [Section 91B: Application of Guadalajara Convention](sections/0091b-application-of-guadalajara-convention.md)
@@ -407,7 +417,7 @@
 - [Section 91U: Interpretation](sections/0091u-interpretation.md)
 - [Section 91V: Application of this Part](sections/0091v-application-of-this-part.md)
 - [Section 91W: Exclusions](sections/0091w-exclusions.md)
-- [Section 91X: Provisions if carriage performed by actual carrier—](sections/0091x-provisions-if-carriage-performed-by-actual-carrier.md)
+- [Section 91X: Provisions if carriage performed by actual carrier](sections/0091x-provisions-if-carriage-performed-by-actual-carrier.md)
 - [Section 91Y: Provisions if carriage performed by successive carriers](sections/0091y-provisions-if-carriage-performed-by-successive-carriers.md)
 - [Section 91Z: Liability of carrier in respect of delay](sections/0091z-liability-of-carrier-in-respect-of-delay.md)
 - [Section 91ZA: Avoidance of liability](sections/0091za-avoidance-of-liability.md)

@@ -1,10 +1,10 @@
 # Section 87N: Scheduled international air service licence may be granted subject to conditions
 
-- **(1)** The Secretary, after giving consideration to the application in accordance with section 87M of this Act, may refuse it, or may grant it wholly or partly, and subject to such conditions as the Secretary thinks fit.
+- **(1)** The Secretary, after giving consideration to the application in accordance with section 87M, may refuse it, or may grant it wholly or partly, and subject to such conditions as the Secretary thinks fit.
 
 - **(2)** The scheduled international air service licence shall be in such form as the Secretary thinks fit.
 
-- **(3)** Without prejudice to the generality of subsection (1) of this section, the Secretary, in granting any scheduled international air service licence, may prescribe, in respect of the scheduled international air service,—
+- **(3)** Without prejudice to the generality of subsection (1), the Secretary, in granting any scheduled international air service licence, may prescribe, in respect of the scheduled international air service,—
 
   - **(a)** the countries or territories, or points within those countries or territories that may be served and the route or routes that may be followed:
 

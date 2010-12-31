@@ -6,11 +6,11 @@
 
 - **(3)**
 
-- **(4)** Notwithstanding subsection (1) of this section, the Director shall not delegate—
+- **(4)** Notwithstanding subsection (1), the Director shall not delegate—
 
   - **(a)**
 
-  - **(b)** the power under section 18 of this Act to revoke an aviation document.
+  - **(b)** the power under section 18 to revoke an aviation document.
 
 - **(5)** The provisions of sections 73(4) and 74 to 76 of the Crown Entities Act 2004 apply as if references to the board were references to the Director, with all necessary modifications.
 

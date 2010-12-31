@@ -2,11 +2,11 @@
 
 - **(1)** Every person commits an offence who—
 
-  - **(a)** carries on a scheduled international air service in New Zealand without a licence granted under Part 8A of this Act; or
+  - **(a)** carries on a scheduled international air service in New Zealand without a licence granted under Part 8A; or
 
-  - **(b)** being the holder of a licence granted under Part 8A of this Act, carries on a scheduled international air service in New Zealand in a manner contrary to the terms and conditions of the licence.
+  - **(b)** being the holder of a licence granted under Part 8A, carries on a scheduled international air service in New Zealand in a manner contrary to the terms and conditions of the licence.
 
-- **(2)** Every person who commits an offence against subsection (1) of this section is liable,—
+- **(2)** Every person who commits an offence against subsection (1) is liable,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $10,000; or
 

@@ -1,6 +1,6 @@
 # Section 38: Fees and charges
 
-- **(1)** Without limiting the power to make regulations conferred by section 100 of this Act, but subject to the provisions of this Act, the Governor-General may, from time to time, by Order in Council, make regulations prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
+- **(1)** Without limiting the power to make regulations conferred by section 100, but subject to the provisions of this Act, the Governor-General may, from time to time, by Order in Council, make regulations prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
 
   - **(a)** to provide funds for the establishment, maintenance, and operation of works, facilities, and services under this Act:
 
@@ -32,6 +32,6 @@
 
 ## History
 
-- Section 38(1)(b): amended, on 10 August 1992, by section 20(1) of the Civil Aviation Amendment Act 1992 (1992 No 75)..
+- Section 38(1)(b): amended, on 10 August 1992, by section 20(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 38(1)(ba): inserted, on 1 April 2002, by section 8 of the Civil Aviation (Medical Certification) Amendment Act 2001 (2001 No 87).
 - Section 38(4A): inserted, on 10 August 1992, by section 20(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).

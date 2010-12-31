@@ -10,15 +10,15 @@
 
     - **(ii)** the Environmental Risk Management Authority, established under the Hazardous Substances and New Organisms Act 1996, about the contents of any rule that relates to the transportation of hazardous substances as defined in section 2(1) of that Act.
 
-- **(2)** Subject to subsection (3) of this section, every ordinary rule shall be notified in the *Gazette* and be made available by the Authority for purchase by members of the public at a reasonable price, and the notification shall specify a place where the rule is available for inspection free of charge and for purchase.
+- **(2)** Subject to subsection (3), every ordinary rule shall be notified in the *Gazette* and be made available by the Authority for purchase by members of the public at a reasonable price, and the notification shall specify a place where the rule is available for inspection free of charge and for purchase.
 
-- **(3)** Where for reasons of security it is inappropriate to notify a rule under subsection (2) of this section, the Minister shall notify such persons as he or she considers appropriate or necessary in the circumstances and service of notification may be effected in such other manner as the Minister considers appropriate or necessary in the circumstances, and the rule shall apply only to each person so notified (with effect from service of the rule on the person).
+- **(3)** Where for reasons of security it is inappropriate to notify a rule under subsection (2), the Minister shall notify such persons as he or she considers appropriate or necessary in the circumstances and service of notification may be effected in such other manner as the Minister considers appropriate or necessary in the circumstances, and the rule shall apply only to each person so notified (with effect from service of the rule on the person).
 
 - **(4)**
 
 ## History
 
 - Section 34(1): substituted, on 1 August 2010, by section 7(1) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 34(2): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
-- Section 34(3): amended, on 1 August 2010, by section 7(2) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 34(4): repealed, on 1 August 2010, by section 7(3) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 34(2): amended, on 10 August 1992, by section 40(1) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 34(3): amended, on 1 August 2010, by section 7(2) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 34(4): repealed, on 1 August 2010, by section 7(3) of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).

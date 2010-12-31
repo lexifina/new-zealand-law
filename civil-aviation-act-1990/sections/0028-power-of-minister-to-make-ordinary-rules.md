@@ -69,6 +69,5 @@
 - Section 28(1)(cc): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 28(1)(cd): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 28(1)(ce): inserted, on 1 December 2004, by section 5 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
-- Section 28(5): substituted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 28(5A): inserted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
-- Section 28(5): amended, on 10 August 1992, by section 40(3) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 28(5): substituted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 28(5A): inserted, on 1 August 2010, by section 5 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).

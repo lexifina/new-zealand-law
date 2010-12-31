@@ -8,7 +8,7 @@
 
 - **(4)** The power of the Minister to delegate under this section—
 
-  - **(a)** is subject to section 28(9) of this Act and to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
+  - **(a)** is subject to section 28(9) and to any prohibitions, restrictions, or conditions contained in any other Act in relation to the delegation of the Minister's functions or powers; but
 
   - **(b)** does not limit any power of delegation conferred on the Minister by any other Act.
 

@@ -22,12 +22,14 @@
 
   - **(b)** dispose of or destroy the item or substance; or
 
-  - **(c)** deliver the item or substance to a member of the police.
+  - **(c)** deliver the item or substance to a constable.
 
-- **(6)** If an aviation security officer delivers an item or substance to a member of the police under subsection (5)(c), the aviation security officer must record the delivery and the relevant details of the seizure.
+- **(6)** If an aviation security officer delivers an item or substance to a constable under subsection (5)(c), the aviation security officer must record the delivery and the relevant details of the seizure.
 
 - **(7)** Despite anything in this section, if the aviation security officer has reasonable grounds to believe that an item or substance poses an imminent risk to safety, the aviation security officer may destroy or otherwise dispose of the item or substance.
 
 ## History
 
 - Section 80B: inserted, on 26 September 2007, by section 14(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 80B(5)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 80B(6): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

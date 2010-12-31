@@ -6,7 +6,7 @@
 
 - **(3)** The provisions of the Montreal Convention, the amended Convention and the Guadalajara Convention apply in New Zealand in accordance with subsection (1), irrespective of the nationality of the aircraft performing that carriage.
 
-- **(4)** The provisions of the amended Convention and the Guadalajara Convention apply in New Zealand subject to the provisions of the Montreal Convention, this Part.
+- **(4)** The provisions of the Montreal Convention, the amended Convention and the Guadalajara Convention apply in New Zealand subject to the provisions of this Part.
 
 - **(5)** Each version of Article 22 of the amended Convention set out in Schedule 4 applies in the circumstances outlined in the heading of that version.
 

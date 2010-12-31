@@ -1,8 +1,8 @@
 # Section 13A: Duties of pilot-in-command and operator during emergencies
 
-- **(1)** Subject to subsections (2) and (6) of this section, in an emergency that arises in flight, the pilot-in-command may breach the provisions of this Act or of regulations or rules made under this Act.
+- **(1)** Subject to subsections (2) and (6), in an emergency that arises in flight, the pilot-in-command may breach the provisions of this Act or of regulations or rules made under this Act.
 
-- **(2)** For the purposes of subsection (1) of this section, a breach of any prescribed requirement is permitted only if the pilot-in-command is satisfied that—
+- **(2)** For the purposes of subsection (1), a breach of any prescribed requirement is permitted only if the pilot-in-command is satisfied that—
 
   - **(a)** the emergency involves a danger to life or property; and
 
@@ -12,9 +12,9 @@
 
   - **(d)** the degree of danger involved in complying with the prescribed requirement is clearly greater than the degree of danger involved in deviating from it.
 
-- **(3)** Subject to subsections (4) to (6) of this section, where an emergency (not being an emergency that arises in flight) necessitates the urgent transportation of persons or medical or other supplies for the protection of life or property, the pilot-in-command of the aircraft or the operator of the aircraft may breach the provisions of this Act or of regulations or rules made under this Act.
+- **(3)** Subject to subsections (4) to (6), where an emergency (not being an emergency that arises in flight) necessitates the urgent transportation of persons or medical or other supplies for the protection of life or property, the pilot-in-command of the aircraft or the operator of the aircraft may breach the provisions of this Act or of regulations or rules made under this Act.
 
-- **(4)** For the purposes of subsection (3) of this section, a breach of any prescribed requirement is permitted only if—
+- **(4)** For the purposes of subsection (3), a breach of any prescribed requirement is permitted only if—
 
   - **(a)** the emergency involves a danger to life or property; and
 
@@ -24,7 +24,7 @@
 
   - **(d)** the degree of danger involved in deviating from the prescribed requirement is clearly less than the degree of risk in failing to attend to the emergency.
 
-- **(5)** Nothing in subsection (3) of this section permits—
+- **(5)** Nothing in subsection (3) permits—
 
   - **(a)** the operation of an aircraft that is not registered in New Zealand or elsewhere; or
 

@@ -16,7 +16,7 @@
 
   in a manner which causes unnecessary danger to any other person or to any property.
 
-- **(3)** Every person who commits an offence against subsection (1) or subsection (2) of this section is liable,—
+- **(3)** Every person who commits an offence against subsection (1) or subsection (2) is liable,—
 
   - **(a)** in the case of an individual, to imprisonment for a term not exceeding 12 months or a fine not exceeding $10,000; or
 

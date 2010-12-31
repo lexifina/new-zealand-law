@@ -16,10 +16,11 @@
 
   - **(b)** the powers and functions that the person is authorised to exercise under this Part.
 
-- **(5)** A member of the police may exercise all or any of the powers and functions that may be conferred on a person authorised by the Director under this Part.
+- **(5)** A constable may exercise all or any of the powers and functions that may be conferred on a person authorised by the Director under this Part.
 
 - **(6)** For the purposes of this Part, **person authorised by the Director** includes (but is not limited to) an aviation security officer authorised by the Director.
 
 ## History
 
 - Section 65A: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65A(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

@@ -4,7 +4,7 @@
 
   - **(a)** be signed by the Minister; and
 
-  - **(b)** contain a statement specifying the objective of the rule and the extent of any consultation under section 34 of this Act; and
+  - **(b)** contain a statement specifying the objective of the rule and the extent of any consultation under section 34; and
 
   - **(c)** set out fully the requirements of the rule, except where certain information is, under section 36, incorporated in the rule by reference.
 
@@ -12,7 +12,7 @@
 
   - **(a)** be signed by the Director; and
 
-  - **(b)** contain a statement specifying the objective of the rule and the extent of the consultation under section 35 of this Act that took place before the making of the rule; and
+  - **(b)** contain a statement specifying the objective of the rule and the extent of the consultation under section 35 that took place before the making of the rule; and
 
   - **(c)** set out fully the requirements of the rule, except where certain information is, under section 36, incorporated in the rule by reference.
 

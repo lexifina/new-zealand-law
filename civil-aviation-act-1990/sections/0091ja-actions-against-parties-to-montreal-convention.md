@@ -4,7 +4,7 @@
 
 - **(2)** Subsection (1) applies if any action is brought in a court in New Zealand by a Party to the Montreal Convention in accordance with Article 46 of the Montreal Convention to enforce a claim in respect of carriage undertaken by that Party.
 
-- **(3)** Rules of Court may provide for the manner in which any action to which subsection (1) applies is to be commenced and carried on.
+- **(3)** Rules of court may provide for the manner in which any action to which subsection (1) applies is to be commenced and carried on.
 
 - **(4)** Nothing in this section authorises the issue of execution against the property of any Party to the Montreal Convention.
 

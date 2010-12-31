@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 34A: inserted, on 1 August 2010, by section 8 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).
+- Section 34A: inserted, on 1 August 2010, by section 8 of the Civil Aviation (Cape Town Convention and Other Matters) Amendment Act 2010 (2010 No 42).

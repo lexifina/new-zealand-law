@@ -32,7 +32,7 @@
 
 - **(2)** Any person called upon to do so by an aviation security officer is justified in assisting him or her in good faith to arrest any person.
 
-- **(3)** An aviation security officer shall as soon as may be practicable deliver any person he or she arrests, and any item or substance he or she seizes, to a member of the Police.
+- **(3)** An aviation security officer shall as soon as may be practicable deliver any person he or she arrests, and any item or substance he or she seizes, to a constable.
 
 - **(4)** An aviation security officer may seize an item or substance in the possession of a person that the aviation security officer arrests if the aviation security officer has reasonable grounds to believe that the item or substance is evidence of an offence against an enactment specified in subsection (1).
 
@@ -44,5 +44,6 @@
 - Section 85(1B): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(1C): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(1D): inserted, on 26 September 2007, by section 16(3) of the Civil Aviation Amendment Act 2007 (2007 No 89).
+- Section 85(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 85(3): amended, on 26 September 2007, by section 16(4) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 85(4): added, on 26 September 2007, by section 16(5) of the Civil Aviation Amendment Act 2007 (2007 No 89).

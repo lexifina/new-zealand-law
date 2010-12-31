@@ -2,11 +2,11 @@
 
 The pilot-in-command of an aircraft shall—
 
-- **(a)** be responsible for the safe operation of the aircraft in flight, the safety and wellbeing of all passengers and crew, and the safety of cargo carried; and
+- **(a)** be responsible for the safe operation of the aircraft in flight, the safety and well-being of all passengers and crew, and the safety of cargo carried; and
 
 - **(b)** have final authority to control the aircraft while in command and for the maintenance of discipline by all persons on board; and
 
-- **(c)** subject to section 13A of this Act, be responsible for compliance with all relevant requirements of this Act and regulations and rules made under this Act.
+- **(c)** subject to section 13A, be responsible for compliance with all relevant requirements of this Act and regulations and rules made under this Act.
 
 ## History
 

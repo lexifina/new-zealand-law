@@ -1,3 +1,3 @@
 # Section 60: Commencement of period of disqualification
 
-Where an order is made disqualifying any person from holding or obtaining an aviation document, the period of disqualification shall commence on the date of the making of the order unless the Court making the order directs that the period of disqualification shall commence on a later date.
+Where an order is made disqualifying any person from holding or obtaining an aviation document, the period of disqualification shall commence on the date of the making of the order unless the court making the order directs that the period of disqualification shall commence on a later date.

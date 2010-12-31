@@ -6,4 +6,4 @@
 
   - **(b)** wilfully obstructs, or incites or encourages any person to obstruct an aviation security officer in the execution of his or her duty.
 
-- **(2)** Every person who commits an offence against subsection (1) of this section is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
+- **(2)** Every person who commits an offence against subsection (1) is liable to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.

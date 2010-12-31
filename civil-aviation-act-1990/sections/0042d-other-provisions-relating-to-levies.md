@@ -1,8 +1,8 @@
 # Section 42D: Other provisions relating to levies
 
-- **(1)** Every levy imposed under section 42A of this Act shall be paid to the Authority to be applied by the Authority in performing its functions under this Act.
+- **(1)** Every levy imposed under section 42A shall be paid to the Authority to be applied by the Authority in performing its functions under this Act.
 
-- **(2)** An Order in Council made under section 42A of this Act may—
+- **(2)** An Order in Council made under section 42A may—
 
   - **(a)** specify the persons by whom any levy is payable and the place at which it is payable:
 
@@ -10,7 +10,7 @@
 
   - **(c)** require returns to be made by persons by whom any levy is payable, and prescribe conditions relating to the making of such returns.
 
-- **(3)** Every levy imposed under section 42A of this Act is hereby deemed for the purposes of section 41 of this Act to be a charge payable under this Act.
+- **(3)** Every levy imposed under section 42A is hereby deemed for the purposes of section 41 to be a charge payable under this Act.
 
 - **(4)** Every such levy order is hereby declared to be a specific authorisation by an enactment for the purposes of section 43 of the Commerce Act 1986.
 

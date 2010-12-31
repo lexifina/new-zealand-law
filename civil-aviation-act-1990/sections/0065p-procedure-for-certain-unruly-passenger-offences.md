@@ -1,6 +1,6 @@
 # Section 65P: Procedure for certain unruly passenger offences
 
-- **(1)** If any offence specified in section 65Q(2) is alleged to have been committed by any person (in this section, the **defendant**), the pilot-in-command of the aircraft at the time of the alleged offence may, by any available means, notify, or cause to be notified,—
+- **(1)** If any offence specified in section 65Q(2) is alleged to have been committed by any person (in this section, the defendant), the pilot-in-command of the aircraft at the time of the alleged offence may, by any available means, notify, or cause to be notified,—
 
   - **(a)** the Director; or
 
@@ -16,7 +16,7 @@
 
 - **(4)** If the Director or the person authorised by the Director has reasonable grounds to suppose that any details provided under subsection (3) are false or misleading, he or she may require the person to give such verification of those details as it is reasonable in the circumstances to require that person to provide.
 
-- **(5)** If the person, without reasonable excuse, refuses or fails to comply with a request under subsection (3) or subsection (4), and persists in that refusal or failure after being warned by the Director or a person authorised by the Director that he or she may be arrested for committing an offence by that refusal or failure, a member of the police may arrest that person without warrant.
+- **(5)** If the person, without reasonable excuse, refuses or fails to comply with a request under subsection (3) or subsection (4), and persists in that refusal or failure after being warned by the Director or a person authorised by the Director that he or she may be arrested for committing an offence by that refusal or failure, a constable may arrest that person without warrant.
 
 - **(6)** Every person commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who, without reasonable excuse,—
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 65P: inserted, on 1 June 2004, by section 28 of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65P(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

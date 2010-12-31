@@ -1,8 +1,8 @@
 # Section 94: Joint ventures
 
-- **(1)** The Minister and any one or more local authorities, bodies, or persons may from time to time enter into and carry out such agreements for the execution, control, operation, or management of any work or undertaking authorised by this Act as may to them seem most suited to the circumstances.
+- **(1)** The Minister and any 1 or more local authorities, bodies, or persons may from time to time enter into and carry out such agreements for the execution, control, operation, or management of any work or undertaking authorised by this Act as may to them seem most suited to the circumstances.
 
-- **(2)** Any agreement entered into under subsection (1) of this section may provide for all or any of the following:
+- **(2)** Any agreement entered into under subsection (1) may provide for all or any of the following:
 
   - **(a)** for the establishment, maintenance, or operation of any aerodrome or services and facilities in connection with the operation of the aerodrome as a joint venture between the Minister and any other party or parties to the agreement:
 
@@ -26,6 +26,6 @@
 
   - **(k)** for the entering into contracts of insurance by any party to the agreement in respect of such matters in relation to the agreement as may require the provision of insurance.
 
-- **(3)** Any agreement entered into under subsection (1) of this section may from time to time be varied by the parties to the agreement or may be terminated in accordance with the terms of the agreement.
+- **(3)** Any agreement entered into under subsection (1) may from time to time be varied by the parties to the agreement or may be terminated in accordance with the terms of the agreement.
 
-- **(4)** Any agreement relating to the development or reconstruction of an aerodrome entered into by the Crown under section 224 of the Public Works Act 1981 may include any provision referred to in subsection (2) of this section.
+- **(4)** Any agreement relating to the development or reconstruction of an aerodrome entered into by the Crown under section 224 of the Public Works Act 1981 may include any provision referred to in subsection (2).

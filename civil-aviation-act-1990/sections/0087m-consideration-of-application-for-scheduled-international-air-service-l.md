@@ -8,7 +8,7 @@
 
   - **(c)** such other matters as the Minister thinks fit and has determined in writing should be taken into account.
 
-- **(2)** If the granting of the licence would be contrary to any agreement, arrangement, or convention referred to in subsection (1)(a) of this section, the Secretary shall refuse to grant the licence.
+- **(2)** If the granting of the licence would be contrary to any agreement, arrangement, or convention referred to in subsection (1)(a), the Secretary shall refuse to grant the licence.
 
 ## History
 

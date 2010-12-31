@@ -14,7 +14,7 @@
 
   **contract** includes an arrangement made without consideration
 
-  **contracting carrier** —
+  **contracting carrier**—
 
   - **(a)** means a person who, as a principal, makes a contract for carriage with a passenger, or with a person acting on behalf of the passenger; and
 

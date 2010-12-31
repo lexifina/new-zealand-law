@@ -7,4 +7,4 @@
 ## History
 
 - Section 65(1): amended, on 1 June 2004, by section 27 of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 65(2): inserted, on 13 August 1996, by section 22 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 65(2): added, on 13 August 1996, by section 22 of the Civil Aviation Amendment Act 1996 (1996 No 91).

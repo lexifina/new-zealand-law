@@ -1,6 +1,6 @@
 # Section 29: Rules relating to safety and security
 
-Without limiting the power conferred by section 28 of this Act, in the interests of safety or security within the civil aviation system the Minister may make all or any of the following ordinary rules:
+Without limiting the power conferred by section 28, in the interests of safety or security within the civil aviation system the Minister may make all or any of the following ordinary rules:
 
 - **(a)**
 

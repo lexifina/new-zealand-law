@@ -4,11 +4,11 @@
 
 - **(2)** Subject to this section, the Director may from time to time either generally or particularly delegate to any person who is not an employee of the Authority any of the Director's functions and powers under this Act, or under any regulations or rules made under this Act, other than—
 
-  - **(a)** the power under section 18 of this Act to revoke aviation documents; or
+  - **(a)** the power under section 18 to revoke aviation documents; or
 
-  - **(b)** the power under section 41 of this Act to suspend or revoke aviation documents; or
+  - **(b)** the power under section 41 to suspend or revoke aviation documents; or
 
-  - **(c)** the power under section 58 of this Act to issue infringement notices.
+  - **(c)** the power under section 58 to issue infringement notices.
 
 - **(2A)** Any function or power that may be delegated under subsection (2) to a person in New Zealand who is not an employee of the Authority may be delegated under that subsection to an officer of CASA for the purpose of enabling that officer to perform the function or exercise the power in Australia in respect of New Zealand AOCs with ANZA privileges.
 
@@ -40,6 +40,6 @@
 - Section 23B(2A): inserted, on 30 March 2007, by section 13 of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 23B(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 23B(6): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(9) : repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23B(10) : repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(9): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23B(10): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 23B(12): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

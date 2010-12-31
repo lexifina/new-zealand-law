@@ -1,6 +1,6 @@
 # Section 87ZD: Revocation of licences
 
-The Minister may revoke a licence granted under this Part of this Act if—
+The Minister may revoke a licence granted under this Part if—
 
 - **(a)** the service authorised by the licence is not commenced on the date specified in the licence; or
 
@@ -10,7 +10,7 @@ The Minister may revoke a licence granted under this Part of this Act if—
 
 - **(d)** the licence has been granted under or in accordance with any convention, agreement, or arrangement between the Government of New Zealand and the Government of any other country (whether or not any other Government is also a party thereof) and that convention, agreement, or arrangement has been terminated or has ceased to bind the Government of New Zealand or the Government of that other country; or
 
-- **(e)** the licence has been granted under or in accordance with any such convention, agreement, or arrangement referred to in paragraph (d) of this section and circumstances have occurred or any condition has been fulfilled whereby the Minister, or the Government of New Zealand, has become entitled under or in accordance with the convention, agreement, or arrangement, to revoke the licence.
+- **(e)** the licence has been granted under or in accordance with any such convention, agreement, or arrangement referred to in paragraph (d) and circumstances have occurred or any condition has been fulfilled whereby the Minister, or the Government of New Zealand, has become entitled under or in accordance with the convention, agreement, or arrangement, to revoke the licence.
 
 ## History
 

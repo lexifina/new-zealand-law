@@ -1,6 +1,6 @@
 # Section 87ZC: Suspension of licences
 
-Where the Minister is satisfied that a licensee has wilfully committed a breach of any of the conditions of a licence granted under this Part of this Act, the Minister may suspend the licence for such period as the Minister thinks fit.
+Where the Minister is satisfied that a licensee has wilfully committed a breach of any of the conditions of a licence granted under this Part, the Minister may suspend the licence for such period as the Minister thinks fit.
 
 ## History
 

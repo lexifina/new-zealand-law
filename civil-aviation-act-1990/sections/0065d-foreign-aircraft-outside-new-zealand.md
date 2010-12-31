@@ -6,7 +6,7 @@
 
     - **(i)** makes a request in the prescribed form to the Director or a person authorised by the Director to issue an infringement notice or to commence proceedings; and
 
-    - **(ii)** provides an undertaking in the prescribed form that he or she (or the operator of the aircraft) has not made or will not make a similar request to the authorities of any other state; and
+    - **(ii)** provides an undertaking in the prescribed form that he or she (or the operator of the aircraft) has not made or will not make a similar request to the authorities of any other State; and
 
   - **(b)** in the case of proceedings, the Attorney-General consents.
 
@@ -18,7 +18,7 @@
 
   - **(b)** the defendant requests a hearing in respect of the infringement offence to which the infringement notice relates.
 
-- **(4)** In any proceedings for an offence under this Part, the pilot-in-command' s request and undertaking, if made in the prescribed form or forms, are—
+- **(4)** In any proceedings for an offence under this Part, the pilot-in-command's request and undertaking, if made in the prescribed form or forms, are—
 
   - **(a)** admissible in evidence; and
 

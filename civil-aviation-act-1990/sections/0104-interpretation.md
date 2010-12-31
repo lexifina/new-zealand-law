@@ -2,7 +2,7 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **Aircraft Protocol** means the Protocol to the Convention on International Interests in Mobile Equipment on Matters Specific to Aircraft Equipment done at Cape Town on 16 November 2001 (a copy of the English text of which is set out in Schedule 8)
+  **Aircraft Protocol** means the Protocol to the Convention on International Interests in Mobile Equipment on Matters Specific to Aircraft Equipment done at Cape Town on 16 November 2001 (a copy of the English text of which is set out in Schedule 8)
 
   **Cape Town Convention** means the Convention on International Interests in Mobile Equipment done at Cape Town on 16 November 2001 (a copy of the English text of which is set out in Schedule 7)
 

@@ -12,7 +12,7 @@
 
   - **(b)** notify the holder—
 
-    - **(i)** that the Director believes on reasonable grounds that the holder is no longer able to comply with all the conditions specified in section 11G(4): and
+    - **(i)** that the Director believes on reasonable grounds that the holder is no longer able to comply with all the conditions specified in section 11G(4); and
 
     - **(ii)** of the grounds for the Director's belief; and
 

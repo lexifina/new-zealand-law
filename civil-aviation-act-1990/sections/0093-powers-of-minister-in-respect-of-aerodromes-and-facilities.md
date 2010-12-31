@@ -4,7 +4,7 @@
 
 - **(2)** All works undertaken under the authority of this section shall be public works within the meaning of the Public Works Act 1981.
 
-- **(3)** Subject to the provisions of this Act, the Minister may do all that is necessary, convenient, or incidental to the establishment, maintenance, and operation of any aerodrome under his or her complete or partial control or of any services or facilities in connection with the operation of any such aerodrome in all respects as if the operation of the aerodrome or of the services or facilities were a commercial undertaking, and, in particular, may himself or herself carry out any work or undertaking in respect of which he or she is authorised to enter into any agreement under section 94 of this Act.
+- **(3)** Subject to the provisions of this Act, the Minister may do all that is necessary, convenient, or incidental to the establishment, maintenance, and operation of any aerodrome under his or her complete or partial control or of any services or facilities in connection with the operation of any such aerodrome in all respects as if the operation of the aerodrome or of the services or facilities were a commercial undertaking, and, in particular, may himself or herself carry out any work or undertaking in respect of which he or she is authorised to enter into any agreement under section 94.
 
 - **(4)** Any power given to the Minister under this Act in respect of any aerodrome or any facilities in connection with any aerodrome may be exercised by him or her whether or not the aerodrome or the facilities had been established by him or her under this Act.
 

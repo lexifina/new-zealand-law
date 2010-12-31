@@ -1,8 +1,10 @@
 # Schedule 3: Provisions relating to Civil Aviation Authority of New Zealand
 
-*Made under Section 72A(12)*
+*Made under s 72A(12)*
 
 ### Membership
+
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 1
 
@@ -38,11 +40,15 @@
 
 ### Remuneration and expenses of Authority members
 
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
 ## 9
 
 > Schedule 3 clause 9: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ### Meetings
+
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 10
 
@@ -74,6 +80,8 @@
 
 ### Disclosure of interest
 
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
 ## 15
 
 > Schedule 3 clause 15: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -104,13 +112,15 @@
 
 ### Committees
 
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
 ## 20
 
 > Schedule 3 clause 20: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ### Execution of documents
 
-> Heading: inserted, on 20 August 1993, by section 16(3) of the Civil Aviation Amendment Act 1993 (1993 No 90).
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 20A
 
@@ -126,11 +136,15 @@
 
 ### Powers to borrow, etc
 
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
+
 ## 21
 
 > Schedule 3 clause 21: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ### Director
+
+> Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 22
 
@@ -142,13 +156,13 @@
 
 ### General Manager
 
-> Heading: inserted, on 20 August 1993, by section 16 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+> Heading: inserted, on 20 August 1993, by section 16(4) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 
 ## 23A
 
-The terms and conditions of employment of the General Manager appointed under section 72L of this Act shall be determined from time to time by the Authority.
+The terms and conditions of employment of the General Manager appointed under section 72L shall be determined from time to time by the Authority.
 
-> Schedule 3 clause 23A: inserted, on 20 August 1993, by section 16 of the Civil Aviation Amendment Act 1993 (1993 No 90).
+> Schedule 3 clause 23A: inserted, on 20 August 1993, by section 16(4) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 
 ## 23B
 
@@ -166,7 +180,7 @@ Subject to the terms and conditions of employment, the Director may at any time 
 
 ## 25A
 
-In respect of the functions of the Authority in relation to employees in the Aviation Security Service, the references in clauses 24 and 25 of this Schedule to the Director shall be read as references to the General Manager.
+In respect of the functions of the Authority in relation to employees in the Aviation Security Service, the references in clauses 24 and 25 to the Director shall be read as references to the General Manager.
 
 > Schedule 3 clause 25A: inserted, on 20 August 1993, by section 16(5) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 
@@ -208,11 +222,11 @@ Notwithstanding anything in this Act, a person who, immediately before becoming 
 
 ## 33
 
-Nothing in clause 32 of this Schedule entitles any person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
+Nothing in clause 32 entitles any person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
 ## 34
 
-For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with clause 32 of this Schedule, to an employee of the Authority who is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to that employee, means the Authority.
+For the purposes of applying the Government Superannuation Fund Act 1956, in accordance with clause 32, to an employee of the Authority who is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to that employee, means the Authority.
 
 ## 35
 
@@ -248,11 +262,11 @@ The Director or the General Manager may—
 
 ## 38
 
-> Schedule 3 clause 38 was repealed, as from 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+> Schedule 3 clause 38: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 38A
 
-The annual report shall separately identify all financial and performance matters that relate to the Aviation Security Service (including any direction given under section 72CA of this Act) and shall include a statement by the General Manager in relation to those matters.
+The annual report shall separately identify all financial and performance matters that relate to the Aviation Security Service (including any direction given under section 72CA) and shall include a statement by the General Manager in relation to those matters.
 
 > Schedule 3 clause 38A: inserted, on 20 August 1993, by section 16(7) of the Civil Aviation Amendment Act 1993 (1993 No 90).
 

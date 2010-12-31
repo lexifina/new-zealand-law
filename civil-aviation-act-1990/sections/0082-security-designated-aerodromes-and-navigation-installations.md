@@ -2,4 +2,4 @@
 
 - **(1)** The Minister may, by notice in the *Gazette*, designate any aerodrome or navigation installation as a security designated aerodrome or security designated navigation installation.
 
-- **(2)** Any designation under subsection (1) of this section may at any time be revoked, in whole or in part, or amended by the Minister by notice in the *Gazette*.
+- **(2)** Any designation under subsection (1) may at any time be revoked, in whole or in part, or amended by the Minister by notice in the *Gazette*.

@@ -1,6 +1,6 @@
 # Section 87D: Minister to be licensing authority for New Zealand international airlines
 
-The Minister shall be the licensing authority to grant scheduled international air service licences to New Zealand international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part of this Act.
+The Minister shall be the licensing authority to grant scheduled international air service licences to New Zealand international airlines and to exercise jurisdiction in respect of those licences in accordance with this Part.
 
 ## History
 

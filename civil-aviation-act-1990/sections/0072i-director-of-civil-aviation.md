@@ -4,7 +4,7 @@
 
 - **(2)** The Director shall have and may exercise such functions and powers as may be conferred or imposed on the Director by this Act, or regulations or rules made under this Act, and such functions and powers as may be delegated to the Director by the Authority under section 73 of the Crown Entities Act 2004.
 
-- **(3)** Without limiting subsection (2) of this section, the Director shall—
+- **(3)** Without limiting subsection (2), the Director shall—
 
   - **(a)** exercise control over entry into the civil aviation system through the granting of aviation documents under this Act; and
 
@@ -24,7 +24,7 @@
 
   - **(d)** ensure regular reviews of the civil aviation system to promote the improvement and development of its safety and security.
 
-- **(3A)** Without limiting subsection (2) of this section, where the Director believes on reasonable grounds—
+- **(3A)** Without limiting subsection (2), where the Director believes on reasonable grounds—
 
   - **(a)** that an unsafe condition exists in any aircraft or aeronautical product; and
 
@@ -64,13 +64,12 @@
 
 - Section 72I: inserted, on 10 August 1992, by section 31 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 72I(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 72I(3)(b): amended, on 1 June 2002, by section 16(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 72I(3)(b): amended, on 1 December 2004, by section 9 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
+- Section 72I(3)(b): amended, on 1 June 2002, by section 16(1) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 72I(3)(c): added, on 1 December 2004, by section 9 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 72I(3)(d): added, on 1 December 2004, by section 9 of the Civil Aviation Amendment Act (No 2) 2004 (2004 No 95).
 - Section 72I(3A): inserted, on 13 August 1996, by section 26 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 72I(3A): amended, on 1 June 2002, by section 16(2) of the Civil Aviation Amendment Act 2002 (2002 No 15).
-- Section 72I(3B): inserted, on 13 August 1996, by section 26 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 72I(3B): substituted, on 1 June 2002, by section 16(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 72I(3C): inserted, on 1 June 2002, by section 16(3) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 72I(3D): inserted, on 30 March 2007, by section 32 of the Civil Aviation Amendment Act 2004 (2004 No 8).

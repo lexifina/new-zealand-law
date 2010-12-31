@@ -12,23 +12,23 @@
 
   - **(ca)** prescribing those breaches of regulations made under paragraph (ee) that constitute infringement offences against this Act:
 
-  - **(d)** prescribing the penalty for each offence prescribed under paragraph (b) of this subsection, which,—
+  - **(d)** prescribing the penalty for each offence prescribed under paragraph (b), which,—
 
     - **(i)** in the case of an individual, shall be a fine not exceeding $10,000; or
 
     - **(ii)** in the case of a body corporate, shall be a fine not exceeding $50,000:
 
-  - **(e)** prescribing the infringement fee for each offence prescribed under paragraph (c) of this subsection, which,—
+  - **(e)** prescribing the infringement fee for each offence prescribed under paragraph (c), which,—
 
     - **(i)** in the case of an individual, shall not exceed $2,000; or
 
     - **(ii)** in the case of a body corporate, shall not exceed $12,000:
 
-  - **(ea)** prescribing the matters in respect of which fees or charges are to be payable under Part 8A of this Act, the amount of the fees or charges, and the persons liable to pay them:
+  - **(ea)** prescribing the matters in respect of which fees or charges are to be payable under Part 8A, the amount of the fees or charges, and the persons liable to pay them:
 
-  - **(eb)** providing for the refund or waiver of any fee or charge payable under Part 8A of this Act, in whole or in part, in any specified case or class of cases:
+  - **(eb)** providing for the refund or waiver of any fee or charge payable under Part 8A, in whole or in part, in any specified case or class of cases:
 
-  - **(ec)** prescribing the information and documents that may be required to be supplied by applicants for scheduled international air services licences under Part 8A of this Act, and the time within which such information or documents must be supplied:
+  - **(ec)** prescribing the information and documents that may be required to be supplied by applicants for scheduled international air services licences under Part 8A, and the time within which such information or documents must be supplied:
 
   - **(ed)** specifying, for the purposes of Part 1A, the agreements or arrangements between the Governments of Australia and New Zealand regarding mutual recognition of aviation-related certification:
 
@@ -68,11 +68,11 @@
 
 - Section 100(1)(ba): inserted, on 26 September 2007, by section 17(1) of the Civil Aviation Amendment Act 2007 (2007 No 89).
 - Section 100(1)(ca): inserted, on 26 September 2007, by section 17(2) of the Civil Aviation Amendment Act 2007 (2007 No 89).
-- Section 100(1)(d): amended, on 28 November 1991, by section 6 of the Civil Aviation Amendment Act 1991 (1991 No 116).
+- Section 100(1)(d): amended, on 28 November 1991, by section 6(a) of the Civil Aviation Amendment Act 1991 (1991 No 116).
 - Section 100(1)(d)(i): amended, on 1 June 2004, by section 39(1)(a) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 100(1)(d)(ii): amended, on 1 June 2004, by section 39(1)(b) of the Civil Aviation Amendment Act 2004 (2004 No 8).
-- Section 100(1)(e): amended, on 28 November 1991, by section 6 of the Civil Aviation Amendment Act 1991 (1991 No 116).
 - Section 100(1)(d)(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 100(1)(e): amended, on 28 November 1991, by section 6(b) of the Civil Aviation Amendment Act 1991 (1991 No 116).
 - Section 100(1)(e)(ii): amended, on 10 August 1992, by section 41 of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 100(1)(ea): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).
 - Section 100(1)(eb): inserted, on 13 August 1996, by section 32 of the Civil Aviation Amendment Act 1996 (1996 No 91).

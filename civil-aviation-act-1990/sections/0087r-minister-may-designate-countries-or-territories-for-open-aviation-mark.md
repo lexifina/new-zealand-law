@@ -1,6 +1,6 @@
 # Section 87R: Minister may designate countries or territories for open aviation market licences
 
-The Minister may from time to time, by notice in the *Gazette*, designate any one or more countries or territories in respect of which—
+The Minister may from time to time, by notice in the *Gazette*, designate any 1 or more countries or territories in respect of which—
 
 - **(a)** scheduled international air services; and
 

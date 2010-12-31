@@ -1,6 +1,6 @@
 # Section 52B: Failure to notify accident or incident
 
-- **(1)** Every pilot-in-command or operator commits an offence who, without reasonable excuse, fails to comply with subsection (1) or subsection (1A) or subsection (2) of section 26 of this Act (which subsections relate to the notification of an accident or incident).
+- **(1)** Every pilot-in-command or operator commits an offence who, without reasonable excuse, fails to comply with subsection (1) or subsection (1A) or subsection (2) of section 26 (which subsections relate to the notification of an accident or incident).
 
 - **(2)** Every pilot-in-command or operator who commits an offence against subsection (1) is liable,—
 

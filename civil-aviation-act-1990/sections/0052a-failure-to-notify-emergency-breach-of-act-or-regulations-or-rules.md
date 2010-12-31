@@ -1,6 +1,6 @@
 # Section 52A: Failure to notify emergency breach of Act or regulations or rules
 
-Every pilot-in-command commits an offence and is liable to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with section 13A(6) of this Act (which relates to the notification of breaches of this Act or regulations or rules made under this Act that are committed during an emergency).
+Every pilot-in-command commits an offence and is liable to a fine not exceeding $5,000 who, without reasonable excuse, fails to comply with section 13A(6) (which relates to the notification of breaches of this Act or regulations or rules made under this Act that are committed during an emergency).
 
 ## History
 

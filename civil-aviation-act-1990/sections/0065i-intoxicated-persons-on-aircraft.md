@@ -12,7 +12,7 @@
 
   - **(b)** subsection (1)(b) is liable to a fine not exceeding $3,000.
 
-- **(3)** For the purposes of this section, a person is intoxicated if the pilot-in-command (or senior flight attendant authorised by the pilot-in-command for this purpose) has reasonable grounds to believe that the person is under the influence of an intoxicating liquor, or substance to such an extent as to—
+- **(3)** For the purposes of this section, a person is **intoxicated** if the pilot-in-command (or senior flight attendant authorised by the pilot-in-command for this purpose) has reasonable grounds to believe that the person is under the influence of an intoxicating liquor, or substance to such an extent as to—
 
   - **(a)** be incapable of properly looking after himself or herself; or
 

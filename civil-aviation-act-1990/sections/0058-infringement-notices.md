@@ -8,9 +8,9 @@
 
   - **(b)** by sending it by post addressed to him or her at his or her last known place of residence or business; or
 
-  - **(c)** where the person is a holder of an aviation document, by serving it by post on that person at his or her last address for service provided under section 8 of this Act.
+  - **(c)** where the person is a holder of an aviation document, by serving it by post on that person at his or her last address for service provided under section 8.
 
-- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) of this section shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
+- **(3)** For the purposes of the Summary Proceedings Act 1957, an infringement notice sent to a person by post under paragraph (b) or paragraph (c) of subsection (2) shall be deemed to have been served on the person when it would have been delivered in the ordinary course of post.
 
 - **(4)** Every infringement notice shall be in the prescribed form and shall contain the following particulars:
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 58(1): amended, on 10 August 1992, by section 40 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 58(1): amended, on 10 August 1992, by section 40(2) of the Civil Aviation Amendment Act 1992 (1992 No 75).

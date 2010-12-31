@@ -6,7 +6,7 @@
 
   - **(a)** be proceeded against summarily for the alleged offence; or
 
-  - **(b)** be served with an infringement notice as provided in section 58 of this Act.
+  - **(b)** be served with an infringement notice as provided in section 58.
 
 ## History
 

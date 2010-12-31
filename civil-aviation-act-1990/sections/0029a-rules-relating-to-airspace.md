@@ -1,6 +1,6 @@
 # Section 29A: Rules relating to airspace
 
-Without limiting the power conferred by section 28 of this Act,—
+Without limiting the power conferred by section 28,—
 
 - **(a)** in the interests of safety or security within the civil aviation system; or
 
@@ -12,4 +12,4 @@ the Minister may make ordinary rules providing for the classification, designati
 
 ## History
 
-- Section 29A: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91)
+- Section 29A: inserted, on 13 August 1996, by section 12 of the Civil Aviation Amendment Act 1996 (1996 No 91).

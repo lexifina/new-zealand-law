@@ -1,6 +1,6 @@
 # Section 4: Application of Act
 
-- **(1)** Except as provided in section 53A, Part 5A, and section 96A of this Act, this Act and all regulations and rules made under this Act shall apply to the following:
+- **(1)** Except as provided in section 53A, Part 5A, and section 96A, this Act and all regulations and rules made under this Act shall apply to the following:
 
   - **(a)** every person, aircraft, aerodrome, aeronautical product, air service, and aviation related service, in New Zealand:
 
@@ -10,7 +10,7 @@
 
   - **(d)** every foreign registered aircraft operating in New Zealand.
 
-- **(2)** Notwithstanding subsection (1) of this section, the Minister, acting on the recommendation of the Authority or the Director, as the case may require, may, by agreement with the appropriate foreign aeronautical authority,—
+- **(2)** Notwithstanding subsection (1), the Minister, acting on the recommendation of the Authority or the Director, as the case may require, may, by agreement with the appropriate foreign aeronautical authority,—
 
   - **(a)** transfer to the aeronautical authority in the country of a foreign operator all or part of the responsibility for a New Zealand registered aircraft operated by that foreign operator that the Authority or the Director has under this Act or regulations or rules made under this Act:
 
@@ -20,9 +20,9 @@
 
 - **(2A)** Every New Zealand registered aircraft shall, while being operated over the high seas, be operated in a manner that complies with the Rules of the Air contained in Annex 2 of the Convention.
 
-- **(3)** Except where an act or omission is required in order to comply with the laws of any foreign state, every holder of an aviation document who, while outside New Zealand and exercising or purporting to exercise the privileges accorded by that document, commits an act or omission that would constitute an offence if it were committed in New Zealand, shall be deemed to have committed an offence under this Act and may be proceeded against in New Zealand as if the act or omission had occurred within New Zealand.
+- **(3)** Except where an act or omission is required in order to comply with the laws of any foreign State, every holder of an aviation document who, while outside New Zealand and exercising or purporting to exercise the privileges accorded by that document, commits an act or omission that would constitute an offence if it were committed in New Zealand, shall be deemed to have committed an offence under this Act and may be proceeded against in New Zealand as if the act or omission had occurred within New Zealand.
 
-- **(4)** Nothing in this section shall be interpreted as requiring a person or aircraft to contravene or be operated in contravention of a law of a foreign state that applies to or in respect of the person or aircraft.
+- **(4)** Nothing in this section shall be interpreted as requiring a person or aircraft to contravene or be operated in contravention of a law of a foreign State that applies to or in respect of the person or aircraft.
 
 - **(5)** Nothing in this Act shall be interpreted as limiting the privileges or immunities of—
 

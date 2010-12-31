@@ -12,7 +12,7 @@
 
     - **(iii)** obedience to orders or directions given by a lawful authority; or
 
-  - **(b)** was made necessary by force majeure; or
+  - **(b)** was made necessary by *force majeure*; or
 
   - **(c)** was necessary for the purpose of saving or attempting to save life.
 

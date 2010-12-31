@@ -1,6 +1,6 @@
 # Section 91P: High Contracting Parties not Party to Montreal Protocols
 
-- **(1)** Subsection (2) applies where, by reason of the fact that any High Contracting Party or Party, as the case may be, to the Warsaw Convention and the Hague Protocol is not a Party to any of Additional Protocols Nos 1 and 2 and Protocol No 4, the amended Convention is not applicable to any carriage by air.
+- **(1)** Subsection (2) applies where, by reason of the fact that any High Contracting Party or Party, as the case may be, to the Warsaw Convention and the Hague Protocol is not a Party to any of Additional Protocols Nos 1 and 2 and Protocol No 4, the amended Convention is not applicable to any carriage by air.
 
 - **(2)** If this subsection applies, the law applicable to any carriage by air is the law which would have been applicable if Part 1 and Schedules 1 and 2 of the Carriage by Air Act 1967 (as they read immediately before their repeal) had continued in force.
 

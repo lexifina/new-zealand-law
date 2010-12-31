@@ -14,7 +14,7 @@
 
 - **(5)** Every licence, rating, certificate, permit, authorisation, approval, or other document issued under the Civil Aviation Regulations 1953, that is in force immediately before the commencement of this Act, shall be deemed to be an aviation document issued under this Act, and shall have effect and be subject to the provisions of this Act accordingly.
 
-- **(6)** Every authorisation given under section 29A or section 29C of the Civil Aviation Act 1964, and every commission regime issued under section 29C of that Act, that is in force immediately before the commencement of this Act, shall be deemed to have been given or issued, as the case may be, under Part 9 of this Act, and shall have effect and be subject to the provisions of that Part accordingly.
+- **(6)** Every authorisation given under section 29A or section 29C of the Civil Aviation Act 1964, and every commission regime issued under section 29C of that Act, that is in force immediately before the commencement of this Act, shall be deemed to have been given or issued, as the case may be, under Part 9, and shall have effect and be subject to the provisions of that Part accordingly.
 
 - **(7)**
 

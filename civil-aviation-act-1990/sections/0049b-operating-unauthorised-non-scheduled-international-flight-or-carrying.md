@@ -2,11 +2,11 @@
 
 - **(1)** Every person commits an offence who—
 
-  - **(a)** operates a non-scheduled international flight to which section 87ZE of this Act applies contrary to the provisions of that section; or
+  - **(a)** operates a non-scheduled international flight to which section 87ZE applies contrary to the provisions of that section; or
 
   - **(b)** being the holder of an open aviation market licence, carries on a non-scheduled international flight in a manner contrary to the terms and conditions of the licence.
 
-- **(2)** Every person who commits an offence against subsection (1) of this section is liable,—
+- **(2)** Every person who commits an offence against subsection (1) is liable,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $6,000; or
 

@@ -1,8 +1,8 @@
 # Section 44A: Failure to comply with inspection or monitoring request
 
-- **(1)** Every person commits an offence who, without reasonable excuse, fails to comply with any requirement of the Director under subsection (1) or subsection (3) of section 15 of this Act.
+- **(1)** Every person commits an offence who, without reasonable excuse, fails to comply with any requirement of the Director under subsection (1) or subsection (3) of section 15.
 
-- **(2)** Every person who commits an offence against subsection (1) of this section is liable,—
+- **(2)** Every person who commits an offence against subsection (1) is liable,—
 
   - **(a)** in the case of an individual, to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $2,000 for every day or part of a day during which the offence is continued; or
 
