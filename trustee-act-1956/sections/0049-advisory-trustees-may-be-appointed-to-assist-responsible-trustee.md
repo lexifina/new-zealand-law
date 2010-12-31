@@ -4,31 +4,31 @@
 
 - **(2)** An advisory trustee may be appointed in respect of all or any part of the trust property—
 
-  - **(a)** By the testator, settlor, or other creator of the trust, in the instrument creating the trust; or
+  - **(a)** by the testator, settlor, or other creator of the trust, in the instrument creating the trust; or
 
-  - **(b)** By order of the Court made on the application of any beneficiary or trustee or of any person on whose application the Court would have power to appoint a new trustee; or
+  - **(b)** by order of the Court made on the application of any beneficiary or trustee or of any person on whose application the Court would have power to appoint a new trustee; or
 
-  - **(c)** By the responsible trustee or any person having power to appoint a new trustee; or
+  - **(c)** by the responsible trustee or any person having power to appoint a new trustee; or
 
-  - **(d)** In respect of the estate of a mentally disordered person, by order of the Court made on the application of the manager or person authorised to administer the estate or of any person on whose application the Court would have power under the Protection of Personal and Property Rights Act 1988 to appoint a manager of that estate; or
+  - **(d)** in respect of the estate of a mentally disordered person, by order of the Court made on the application of the manager or person authorised to administer the estate or of any person on whose application the Court would have power under the Protection of Personal and Property Rights Act 1988 to appoint a manager of that estate; or
 
-  - **(e)** In respect of the estate or any part of the estate of any person in respect of whom a property order is made under the Protection of Personal and Property Rights Act 1988, by order of the Court made on the application of the manager of the protected estate or of any person on whose application the Court would have power to make the protection order.
+  - **(e)** in respect of the estate or any part of the estate of any person in respect of whom a property order is made under the Protection of Personal and Property Rights Act 1988, by order of the Court made on the application of the manager of the protected estate or of any person on whose application the Court would have power to make the protection order.
 
 - **(3)** Where a trustee acts with an advisory trustee the trust property shall be vested in the first-mentioned trustee ( in this section referred to as the responsible trustee), who shall have the sole management and administration of the estate and its trusts as fully and effectually as if he were the sole trustee:
 
-  Provided that—
+  provided that—
 
-  - **(a)** The responsible trustee may consult the advisory trustee on any matter relating to the trusts or the estate:
+  - **(a)** the responsible trustee may consult the advisory trustee on any matter relating to the trusts or the estate:
 
-  - **(b)** The advisory trustee may advise the responsible trustee on any matter relating to the trusts or the estate, but shall not be a trustee in respect of the trust:
+  - **(b)** the advisory trustee may advise the responsible trustee on any matter relating to the trusts or the estate, but shall not be a trustee in respect of the trust:
 
-  - **(c)** Where any advice or direction is tendered or given by the advisory trustee, the responsible trustee may follow the same and act thereon, and shall not be liable for anything done or omitted by him by reason of his following that advice or direction:
+  - **(c)** where any advice or direction is tendered or given by the advisory trustee, the responsible trustee may follow the same and act thereon, and shall not be liable for anything done or omitted by him by reason of his following that advice or direction:
 
-  - **(d)** In any case where the responsible trustee is of opinion that such advice or direction conflicts with the trusts or any rule of law, or exposes him to any liability, or is otherwise objectionable, he may apply to the Court for directions in the matter, and the decision and order therein shall be final and shall bind the responsible trustee and the advisory trustee, and the Court may make such order as to costs as appears proper:
+  - **(d)** in any case where the responsible trustee is of opinion that such advice or direction conflicts with the trusts or any rule of law, or exposes him to any liability, or is otherwise objectionable, he may apply to the Court for directions in the matter, and the decision and order therein shall be final and shall bind the responsible trustee and the advisory trustee, and the Court may make such order as to costs as appears proper:
 
-    Provided that nothing in this paragraph shall make it necessary for the responsible trustee to apply to the Court for any such directions:
+    provided that nothing in this paragraph shall make it necessary for the responsible trustee to apply to the Court for any such directions:
 
-  - **(e)** Where advisory trustees are not unanimous, and tender to the responsible trustee conflicting advice or directions, the responsible trustee may similarly apply to the Court for directions.
+  - **(e)** where advisory trustees are not unanimous, and tender to the responsible trustee conflicting advice or directions, the responsible trustee may similarly apply to the Court for directions.
 
 - **(4)** No person dealing with the responsible trustee in relation to any trust property shall be concerned to inquire as to the concurrence or otherwise of the advisory trustee, or be affected by notice of the fact that the advisory trustee has not concurred.
 
@@ -38,7 +38,7 @@
 
   - **(aa)** where the responsible trustee is Public Trust, in accordance with Public Trust's scale of charges:
 
-  - **(b)** In any other case, by the responsible trustee if he is entitled to fix his own remuneration, or by the Court.
+  - **(b)** in any other case, by the responsible trustee if he is entitled to fix his own remuneration, or by the Court.
 
 - **(6)**
 

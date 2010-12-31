@@ -1,6 +1,6 @@
 # Section 13B: Duty of trustee to invest prudently
 
-Subject to sections 13C and 13D of this Act, a trustee exercising any power of investment shall exercise the care, diligence, and skill that a prudent person of business would exercise in managing the affairs of others.
+Subject to sections 13C and 13D, a trustee exercising any power of investment shall exercise the care, diligence, and skill that a prudent person of business would exercise in managing the affairs of others.
 
 ## History
 

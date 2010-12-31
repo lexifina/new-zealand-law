@@ -2,9 +2,9 @@
 
 Where—
 
-- **(a)** A trustee improperly advances trust money on the security of any property; and
+- **(a)** a trustee improperly advances trust money on the security of any property; and
 
-- **(b)** The security would, at the time of the investment, be a proper investment in all respects for a smaller sum than the sum actually advanced—
+- **(b)** the security would, at the time of the investment, be a proper investment in all respects for a smaller sum than the sum actually advanced—
 
 the security shall be deemed to be an investment that could properly be made in respect of the smaller sum, and the trustee shall be liable to make good only the sum advanced in excess of the smaller sum, with interest.
 

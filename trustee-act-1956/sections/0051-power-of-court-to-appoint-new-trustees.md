@@ -4,15 +4,15 @@
 
 - **(2)** In particular and without prejudice to the generality of the foregoing provision, the Court may make an order appointing a new trustee in substitution for a trustee who—
 
-  - **(a)** Has been held by the Court to have misconducted himself in the administration of the trust; or
+  - **(a)** has been held by the Court to have misconducted himself in the administration of the trust; or
 
-  - **(b)** Is convicted, whether summarily or on indictment, of a crime involving dishonesty as defined by section 2 of the Crimes Act 1961; or
+  - **(b)** is convicted, whether summarily or on indictment, of a crime involving dishonesty as defined by section 2 of the Crimes Act 1961; or
 
-  - **(c)** Is a mentally disordered person within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or whose estate or any part thereof is subject to a property order made under the Protection of Personal and Property Rights Act 1988; or
+  - **(c)** is a mentally disordered person within the meaning of the Mental Health (Compulsory Assessment and Treatment) Act 1992, or whose estate or any part thereof is subject to a property order made under the Protection of Personal and Property Rights Act 1988; or
 
-  - **(d)** Is a bankrupt; or
+  - **(d)** is a bankrupt; or
 
-  - **(e)** Is a corporation which has ceased to carry on business, or is in liquidation, or has been dissolved.
+  - **(e)** is a corporation which has ceased to carry on business, or is in liquidation, or has been dissolved.
 
 - **(3)** An order under this section, and any consequential vesting order or conveyance, shall not operate further or otherwise as a discharge to any former or continuing trustee than an appointment of new trustees under any power for that purpose contained in any instrument would have operated.
 

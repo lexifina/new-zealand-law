@@ -2,4 +2,4 @@
 
 - **(1)** This Act may be cited as the Trustee Act 1956.
 
-- **(2)** This Act shall come into force on the 1st day of January 1957.
+- **(2)** This Act shall come into force on 1 January 1957.

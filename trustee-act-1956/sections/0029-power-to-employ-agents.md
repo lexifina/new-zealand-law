@@ -6,21 +6,21 @@
 
 - **(2A)** Without restricting the other powers conferred by this section, a trustee may—
 
-  - **(a)** Employ a trustee corporation to be his agent for the purpose of investing any trust funds in his possession, whether at the commencement of the employment in a state of investment or not, whether they came into his possession before or after the commencement of this section, and whether they comprise the whole or any part of the trust estate to which they belong; and
+  - **(a)** employ a trustee corporation to be his agent for the purpose of investing any trust funds in his possession, whether at the commencement of the employment in a state of investment or not, whether they came into his possession before or after the commencement of this section, and whether they comprise the whole or any part of the trust estate to which they belong; and
 
-  - **(b)** Pay or transfer any such trust funds to the trustee corporation so employed.
+  - **(b)** pay or transfer any such trust funds to the trustee corporation so employed.
 
 - **(3)** Without prejudice to such general power of appointing agents as aforesaid—
 
-  - **(a)** A trustee may appoint a solicitor to be his agent to receive and give a discharge for any money or valuable consideration or property receivable by the trustee under the trust by permitting the solicitor to have the custody of, and to produce, a deed or instrument having in the body thereof or endorsed thereon a receipt for the money or valuable consideration or property, the deed or instrument being executed, or the endorsed receipt being signed, by the person entitled to give a receipt for that consideration:
+  - **(a)** a trustee may appoint a solicitor to be his agent to receive and give a discharge for any money or valuable consideration or property receivable by the trustee under the trust by permitting the solicitor to have the custody of, and to produce, a deed or instrument having in the body thereof or endorsed thereon a receipt for the money or valuable consideration or property, the deed or instrument being executed, or the endorsed receipt being signed, by the person entitled to give a receipt for that consideration:
 
-  - **(b)** A trustee shall not be chargeable with breach of trust by reason only of his having made or concurred in making any such appointment; and the production of any such deed or instrument by the solicitor shall have the same validity and effect as if the person appointing the solicitor had not been a trustee:
+  - **(b)** a trustee shall not be chargeable with breach of trust by reason only of his having made or concurred in making any such appointment; and the production of any such deed or instrument by the solicitor shall have the same validity and effect as if the person appointing the solicitor had not been a trustee:
 
-  - **(c)** A trustee may appoint a bank or solicitor to be his agent to receive and give a discharge for any money payable to the trustee under or by virtue of a policy of insurance, by permitting the bank or solicitor to have the custody of and to produce the policy of insurance with a receipt signed by the trustee, and a trustee shall not be chargeable with a breach of trust by reason only of his having made or concurred in making any such appointment:
+  - **(c)** a trustee may appoint a bank or solicitor to be his agent to receive and give a discharge for any money payable to the trustee under or by virtue of a policy of insurance, by permitting the bank or solicitor to have the custody of and to produce the policy of insurance with a receipt signed by the trustee, and a trustee shall not be chargeable with a breach of trust by reason only of his having made or concurred in making any such appointment:
 
-    Provided that nothing in this subsection shall exempt a trustee from any liability which he would have incurred if this Act and any enactment replaced by this Act had not been passed, in case he permits any such money, valuable consideration, or property to remain in the hands or under the control of the bank or solicitor for a period longer than is reasonably necessary to enable the bank or solicitor, as the case may be, to pay or transfer the same to the trustee.
+    provided that nothing in this subsection shall exempt a trustee from any liability which he would have incurred if this Act and any enactment replaced by this Act had not been passed, in case he permits any such money, valuable consideration, or property to remain in the hands or under the control of the bank or solicitor for a period longer than is reasonably necessary to enable the bank or solicitor, as the case may be, to pay or transfer the same to the trustee.
 
-- **(4)** Subsection (3) of this section shall apply whether the money or valuable consideration or property was or is received before or after the commencement of this Act.
+- **(4)** Subsection (3) shall apply whether the money or valuable consideration or property was or is received before or after the commencement of this Act.
 
 ## History
 

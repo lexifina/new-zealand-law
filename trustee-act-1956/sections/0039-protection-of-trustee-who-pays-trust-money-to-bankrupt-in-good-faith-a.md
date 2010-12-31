@@ -2,7 +2,7 @@
 
 - **(1)** If a trustee in good faith, without negligence, and without actual knowledge of the bankruptcy of any person, pays or transfers to or to the order of that person any trust money or trust property which he would have been entitled to receive (whether as a beneficiary or otherwise) if he had not been adjudged bankrupt, the trustee shall not be liable to the assignee in bankruptcy of the estate of the bankrupt for any money so paid or any property so transferred:
 
-  Provided that nothing in this section shall prejudice the right of the assignee in bankruptcy to follow the money or property or any part thereof into the hands of the persons who have received the same.
+  provided that nothing in this section shall prejudice the right of the assignee in bankruptcy to follow the money or property or any part thereof into the hands of the persons who have received the same.
 
 - **(2)** For the purposes of this section a trustee shall not be deemed to have actual knowledge of the bankruptcy of any person by reason merely of the fact that notice of the adjudication has been published in any newspaper or in the *Gazette*.
 

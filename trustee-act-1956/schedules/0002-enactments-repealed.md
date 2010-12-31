@@ -1,146 +1,171 @@
 # Schedule 2: Enactments repealed
 
-*Made under Section 89(1)*
+*Made under s 89(1)*
 
-1903, No 17 (Local)—The Timaru Harbour District and Harbour Board Act 1903:
-Section 4.
+### Administration Act 1952 (1952 No 56)
 
-1908, No 159—The Public Trust Office Act 1908:
-Sections 29(2) and 50; and paragraphs (a), (b), (c), (f), (g), and (p) of section 29(1).
-(1931 Reprint, Vol VIII, p 922.)
+*Amendment(s) incorporated in the Act(s).*
 
-1908, No 175—The Settled Land Act 1908.
-(1931 Reprint, Vol VIII, p 200.)
+### Aged and Infirm Persons Protection Act 1912 (1912 No 26) (1931 Reprint, Vol 2, p 890)
 
-1908, No 200—The Trustee Act 1908.
-(1931 Reprint, Vol VIII, p 873.)
+*Amendment(s) incorporated in the Act(s).*
 
-1912, No 26—The Aged and Infirm Persons Protection Act 1912:
-Section 17.
-(1931 Reprint, Vol II, p 890.)
+### Auckland Electric Power Board Act 1921–22 (1921–22 No 17 (L))
 
-1913, No 19—The Public Trust Office Amendment Act 1913:
-Sections 4 to 8, 10, 21, (r), (u), (v), and (w), and 25.
-(1931 Reprint, Vol VIII, p 972.)
+*Amendment(s) incorporated in the Act(s).*
 
-1913, No 6 (Local)—The Bluff Harbour Board Empowering Act 1913:
-Section 6.
+### Auckland Harbour Board Loan and Empowering Act 1951 (1951 No 17 (L)
 
-1913, No 8 (Local)—The Otago Harbour Board Empowering Act 1913:
-Section 14.
+*Amendment(s) incorporated in the Act(s).*
 
-1914, No 14 (Local)—The Napier Harbour Board Empowering and Loan Act 1914:
-Section 15.
+### Auckland Harbour Bridge Amendment Act 1956 (1956 No 58)
 
-1915, No 23—The Settled Land Amendment Act 1915.
-(1931 Reprint, Vol VIII, p 231.)
+*Amendment(s) incorporated in the Act(s).*
 
-1921-22, No 48—The Public Trust Office Amendment Act 1921-22:
-Sections 20(3), (4), 21, 64, 74, and 94; and paragraphs (a), (b), (d), (e), (g), (i), (j), (k), (l), (m), (p), (q), (r), (s), (v), and (w) of section 20(1); and paragraphs (a) and (b) of section 20(2).
-(1931 Reprint, Vol VIII, p 997.)
+### Auckland Metropolitan Drainage Act 1944 (1944 No 8 (L))
 
-1921, No 2 (Local)—The Dunedin District Drainage and Sewerage Amendment Act 1921:
-Section 7.
+*Amendment(s) incorporated in the Act(s).*
 
-1921-22, No 17 (Local)—The Auckland Electric Power Board Act 1921-22:
-Section 87.
+### Auckland Transport Board Act 1928 (1928 No 44)
 
-1922, No 44—The Settled Land Amendment Act 1922.
-(1931 Reprint, Vol VIII, p 232.)
+*Amendment(s) incorporated in the Act(s).*
 
-1924, No 33—The Trustee Amendment Act 1924.
-(1931 Reprint, Vol VIII, p 917.)
+### Bay of Islands Harbour Board Empowering Amendment Act 1953 (1953 No 12 (L))
 
-1925, No 38—The Electric Power Boards Act 1925:
-Section 116.
-(1931 Reprint, Vol III, p 53.)
+### Bluff Harbour Board Empowering Act 1913 (1913 No 6 (L))
 
-1928, No 44—The Auckland Transport Board Act 1928:
-Section 70.
+*Amendment(s) incorporated in the Act(s).*
 
-1933, No 32—The Trustee Amendment Act 1933.
+### Christchurch District Drainage Act 1951 (1951 No 21 (L))
 
-1934-35, No 42—The State Advances Corporation Act 1934-35:
-Section 23(1).
+*Amendment(s) incorporated in the Act(s).*
 
-1935, No 37—The Trustee Amendment Act 1935.
+### Christchurch-Lyttelton Road Tunnel Act 1956 (1956 No 16)
 
-1936, No 33—The Mortgagors and Lessees Rehabilitation Act 1936:
-Section 86(2).
+*Amendment(s) incorporated in the Act(s).*
 
-1936, No 58—The Statutes Amendment Act 1936:
-Section 80 to 82.
+### Dunedin District Drainage and Sewerage Amendment Act 1921 (1921 No 2 (L))
 
-1938, No 20—The Statutes Amendment Act 1938:
-Sections 56 and 57.
+*Amendment(s) incorporated in the Act(s).*
 
-1940, No 7—The National Savings Act 1940:
-Section 3(2).
+### Electric Power Boards Act 1925 (1925 No 38) (1931 Reprint, Vol 3, p 53)
 
-1944, No 8 (Local)—The Auckland Metropolitan Drainage Act 1944:
-Section 56(6).
+*Amendment(s) incorporated in the Act(s).*
 
-1946, No 14—The Trustee Amendment Act 1946.
+### Finance Act (No 2) 1952 (1952 No 81)
 
-1948, No 11 (Local)The Hutt Valley Drainage Act 1948:
-Section 54(5).
+*Amendment(s) incorporated in the Act(s).*
 
-1950, No 65—The Limitation Act 1950:
-So much of Schedule 2 as relates to the Trustee Act 1908.
+### Gisborne Harbour Board Empowering Amendment Act 1953 (1953 No 3 (L))
 
-1951, No 17 (Local)—The Auckland Harbour Board Loan and Empowering Act 1951:
-Section 7.
+*Amendment(s) incorporated in the Act(s).*
 
-1951, No 19 (Local)—The North Shore Drainage Act 1951:
-Section 52(5).
+### Hospitals Amendment Act 1953 (1953 No 17)
 
-1951, No 21 (Local)—The Christchurch District Drainage Act 1951:
-Section 63(6).
+*Amendment(s) incorporated in the Act(s).*
 
-1952, No 51—The Property Law Act 1952:
-Section 53.
+### Hutt Valley Drainage Act 1948 (1948 No 11 (L))
 
-1952, No 56—The Administration Act 1952:
-Sections 25, 31, and 32.
+*Amendment(s) incorporated in the Act(s).*
 
-1952, No 81—The Finance Act (No 2) 1952:
-Section 7(9)(e).
+### Lyttelton Harbour Board Loan and Empowering Act 1952 (1952 No 21 (L))
 
-1952, No 17 (Local)—The Wellington Harbour Board Loan and Empowering Act 1952:
-Section 7.
+*Amendment(s) incorporated in the Act(s).*
 
-1952, No 21 (Local)—The Lyttelton Harbour Board Loan and Empowering Act 1952:
-Section 5.
+### Maori Affairs Act 1953 (1953 No 94)
 
-1952, No 23 (Local)—The Taranaki Harbour Board Empowering Amendment Act 1952:
-Section 3.
+*Amendment(s) incorporated in the Act(s).*
 
-1953, No 17—The Hospitals Amendment Act 1953:
-Section 2.
+### Mortgagors and Lessees Rehabilitation Act 1936 (1936 No 33)
 
-1953, No 94—The Maori Affairs Act 1953:
-Section 30(1)(g).
+*Amendment(s) incorporated in the Act(s).*
 
-1953, No 3 (Local)—The Gisborne Harbour Board Empowering Amendment Act 1953:
-Section 3.
+### Napier Harbour Board Empowering and Loan Act 1914 (1914 No 14 (L))
 
-1953, No 12 (Local)—The Bay of Islands Harbour Board Empowering Amendment Act 1953.
+*Amendment(s) incorporated in the Act(s).*
 
-1954, No 51—The Penal Institutions Act 1954:
-So much of Schedule 1 as relates to the Trustee Amendment Act 1933.
+### National Savings Act 1940 (1940 No 7)
 
-1954, No 6 (Local)—The Whangarei Harbour Board Vesting and Empowering Amendment Act 1954.
+*Amendment(s) incorporated in the Act(s).*
 
-1954, No 15 (Local)—The Wanganui Harbour District and Empowering Amendment Act 1954:
-Section 9.
+### North Shore Drainage Act 1951 (1951 No 19 (L)
 
-1955, No 80—The Trustee Amendment Act 1955.
+*Amendment(s) incorporated in the Act(s).*
 
-1956, No 16—The Christchurch-Lyttelton Road Tunnel Act 1956:
-Section 31(2).
+### Otago Harbour Board Empowering Act 1913 (1913 No 8 (L))
 
-1956, No 58—The Auckland Harbour Bridge Amendment Act 1956:
-Section 6.
+*Amendment(s) incorporated in the Act(s).*
 
-1956, No 7 (Local)—The Tauranga Harbour Board Loan and Empowering Act 1956:
-Section 9.
+### Penal Institutions Act 1954 (1954 No 51)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Property Law Act 1952 (1952 No 51)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Public Trust Office Act 1908 (1908 No 159) (1931 Reprint, Vol 8, p 922)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Public Trust Office Amendment Act 1913 (1913 No 19) (1931 Reprint, Vol 8, p 972)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Public Trust Office Amendment Act 1921–22 (1921–22 No 48) (1931 Reprint, Vol 8, p 997)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Settled Land Act 1908 (1908 No 175) (1931 Reprint, Vol 8, p 200)
+
+### Settled Land Amendment Act 1915 (1915 No 23) (1931 Reprint, Vol 8, p 231)
+
+### Settled Land Amendment Act 1922 (1922 No 44) (1931 Reprint, Vol 8, p 232)
+
+### State Advances Corporation Act 1934–35 (1934–35 No 42)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1936 (1936 No 58)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1938 (1938 No 20)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Taranaki Harbour Board Empowering Amendment Act 1952 (1952 No 23 (L))
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Tauranga Harbour Board Loan and Empowering Act 1956 (1956 No 7 (L))
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Timaru Harbour District and Harbour Board Act 1903 (1903 No 17 (L))
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Trustee Act 1908 (1908 No 200) (1931 Reprint, Vol 8, p 873)
+
+### Trustee Amendment Act 1924 (1924 No 33) (1931 Reprint, Vol 8, p 917)
+
+### Trustee Amendment Act 1933 (1933 No 32)
+
+### Trustee Amendment Act 1935 (1935 No 37)
+
+### Trustee Amendment Act 1946 (1946 No 14)
+
+### Trustee Amendment Act 1955 (1955 No 80)
+
+### Wanganui Harbour District and Empowering Amendment Act 1954 (1954 No 15 (L))
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Wellington Harbour Board Loan and Empowering Act 1952 (1952 No 17 (L))
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Whangarei Harbour Board Vesting and Empowering Amendment Act 1954 (1954 No 6 (L))
+
+> Schedule 2: amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).

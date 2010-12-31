@@ -2,15 +2,15 @@
 
 - **(1)** Subject to the provisions of any regulations made under this Act, and unless the Court otherwise orders, the condition and accounts of any trust estate (being an estate which is not being administered by a trustee corporation) shall, on an application being made and notice thereof being given in the prescribed manner by or on behalf of any trustee or beneficiary in that estate, be investigated and audited by such solicitor or such chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996) as may be agreed on between the applicant trustee and his co-trustees and Public Trust, or between the applicant beneficiary and the trustees and Public Trust, as the case may be, or, in default of any such agreement, by a solicitor or a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996) appointed by Public Trust:
 
-  Provided that—
+  provided that—
 
-  - **(a)** Except with the leave of the Court, such an investigation or audit shall not be required within 12 months after any such previous investigation or audit; and
+  - **(a)** except with the leave of the Court, such an investigation or audit shall not be required within 12 months after any such previous investigation or audit; and
 
-  - **(b)** A beneficiary shall not be appointed under this section to make an investigation or audit; and
+  - **(b)** a beneficiary shall not be appointed under this section to make an investigation or audit; and
 
   - **(c)** Public Trust may require the applicant to deposit a sum of money covering the costs of the investigation and audit, as estimated by Public Trust, or to secure the same to Public Trust's satisfaction before proceeding with the application.
 
-- **(2)** The person making the investigation or audit (in this section called *the auditor*) shall have a right of access to the books, accounts and vouchers of the trustees, and to any securities and documents of title held by them on account of the estate, and may require from them such information and explanations as may be necessary for the performance of his duties.
+- **(2)** The person making the investigation or audit (in this section called the *auditor*) shall have a right of access to the books, accounts and vouchers of the trustees, and to any securities and documents of title held by them on account of the estate, and may require from them such information and explanations as may be necessary for the performance of his duties.
 
 - **(3)** Upon the completion of the investigation and audit, the auditor shall forward to the applicant, and to every trustee, and to Public Trust, a copy of the accounts of the estate, together with a report thereon, and a certificate signed by him to the effect that the accounts correctly show the state of the affairs of the estate, and that he has had the securities of the trust fund investments (if any) produced to and verified by him, or (as the case may be) that such accounts are deficient in such respects as may be specified in that certificate.
 

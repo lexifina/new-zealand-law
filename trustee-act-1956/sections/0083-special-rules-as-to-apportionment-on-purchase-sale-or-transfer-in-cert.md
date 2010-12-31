@@ -2,15 +2,15 @@
 
 - **(1)** For the purposes of this section—
 
-  - **(a)** The term **fixed-income asset** means any asset bearing interest or carrying the right to a dividend if—
+  - **(a)** the term **fixed-income asset** means any asset bearing interest or carrying the right to a dividend if—
 
-    - **(i)** The interest or dividend is payable at a fixed rate; and
+    - **(i)** the interest or dividend is payable at a fixed rate; and
 
-    - **(ii)** The trustee has no reason to believe that the interest or dividend payable in respect of the period to which the apportionment relates will not be paid reasonably promptly after the interest or dividend falls due:
+    - **(ii)** the trustee has no reason to believe that the interest or dividend payable in respect of the period to which the apportionment relates will not be paid reasonably promptly after the interest or dividend falls due:
 
-  - **(b)** The term **shares** means shares or stock of any company, whether incorporated in or outside New Zealand, except any such shares or stock which constitutes a fixed-income asset in accordance with paragraph (a) of this subsection:
+  - **(b)** the term **shares** means shares or stock of any company, whether incorporated in or outside New Zealand, except any such shares or stock which constitutes a fixed-income asset in accordance with paragraph (a):
 
-  - **(c)** An appropriation of shares (whether pursuant to the power conferred by paragraph (j) of subsection (1) of section 15 of this Act or otherwise) shall be deemed to be a transfer of those shares to which subsection (4) of this section applies.
+  - **(c)** an appropriation of shares (whether pursuant to the power conferred by paragraph (j) of subsection (1) of section 15 or otherwise) shall be deemed to be a transfer of those shares to which subsection (4) applies.
 
 - **(2)** Where any payment received by a trustee in respect of a sale of any fixed-income asset is or includes payment for the right to receive income accrued from that asset at the time of sale, though the income may not then be due, the amount of the accrued income shall, for the purposes of the trust, be deemed to have been received as income in respect of the period during which it so accrued.
 

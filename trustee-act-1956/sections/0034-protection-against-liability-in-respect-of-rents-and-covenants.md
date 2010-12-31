@@ -2,17 +2,17 @@
 
 - **(1)** Where a trustee liable as such for—
 
-  - **(a)** Any rent, covenant, or agreement reserved by or contained in any lease; or
+  - **(a)** any rent, covenant, or agreement reserved by or contained in any lease; or
 
-  - **(b)** Any rent, covenant, or agreement payable under or contained in any grant made in consideration of a rentcharge; or
+  - **(b)** any rent, covenant, or agreement payable under or contained in any grant made in consideration of a rent charge; or
 
-  - **(c)** Any indemnity given in respect of any rent, covenant, or agreement referred to in either of the foregoing paragraphs—
+  - **(c)** any indemnity given in respect of any rent, covenant, or agreement referred to in either of the foregoing paragraphs—
 
   satisfies all liabilities under the lease or grant which may have accrued and been claimed up to the date of the conveyance hereinafter mentioned, and, where necessary, sets apart a sufficient fund to answer any future claim that may be made in respect of any fixed and ascertained sum which the lessee or grantee agreed to lay out on the property demised or granted, although the period for laying out the same may not have arrived, then and in any such case the trustee may convey the property demised or granted to a purchaser, legatee, devisee, or other person entitled to call for a conveyance thereof, and thereafter—
 
-  - **(i)** He may distribute the trust estate (other than the fund, if any, set apart as aforesaid) to or amongst the persons entitled thereto, without appropriating any part, or any further part, as the case may be, of the trust estate to meet any future liability under the said lease or grant:
+  - **(i)** he may distribute the trust estate (other than the fund, if any, set apart as aforesaid) to or amongst the persons entitled thereto, without appropriating any part, or any further part, as the case may be, of the trust estate to meet any future liability under the said lease or grant:
 
-  - **(ii)** Notwithstanding the distribution, he shall not be personally liable in respect of any subsequent claim under the said lease or grant.
+  - **(ii)** notwithstanding the distribution, he shall not be personally liable in respect of any subsequent claim under the said lease or grant.
 
 - **(2)** For the purposes of this section a trustee shall be deemed to be liable as such for any liabilities arising from privity of estate which he may incur under the obligations contained in a lease or grant if he is entitled to reimburse himself out of the trust property for all expenses he may incur in respect of the liabilities.
 

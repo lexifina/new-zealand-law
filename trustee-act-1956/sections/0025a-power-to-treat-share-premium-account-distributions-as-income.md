@@ -6,15 +6,21 @@
 
 - **(3)** The maximum permitted fraction, in relation to the proceeds of any such distribution made to a trustee, is—
 
-> y - x
+|  | x |  |
+| --- | --- | --- |
+|  | y |  |
 
-  where x is the total amount of the distribution paid by the company to the holders of its stocks and shares; and y is the total amount required by the Court order to be transferred by the company, by reason of the distribution, from revenue reserves or profits to a capital replacement fund (however described) that is not available to holders of stocks or shares otherwise than in pursuance of a reduction of the capital of the company duly confirmed by the Court or in paying up unissued shares of the company to be issued to members of the company as fully paid bonus shares.
+  where—
+
+  - **(x)** is the total amount of the distribution paid by the company to the holders of its stocks and shares; and
+
+  - **(y)** is the total amount required by the Court order to be transferred by the company, by reason of the distribution, from revenue reserves or profits to a capital replacement fund (however described) that is not available to holders of stocks or shares otherwise than in pursuance of a reduction of the capital of the company duly confirmed by the Court or in paying up unissued shares of the company to be issued to members of the company as fully paid bonus shares.
 
 - **(4)** For the purposes of this section, a trustee may act upon a certificate by the secretary of the company as to—
 
-  - **(a)** The terms of the Court order; and
+  - **(a)** the terms of the Court order; and
 
-  - **(b)** The total amount distributed or to be distributed by the company pursuant to the Court order, and the total amount transferred or to be transferred to a capital replacement fund, in compliance with or in addition to the requirements of that order.
+  - **(b)** the total amount distributed or to be distributed by the company pursuant to the Court order, and the total amount transferred or to be transferred to a capital replacement fund, in compliance with or in addition to the requirements of that order.
 
 ## History
 

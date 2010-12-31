@@ -2,11 +2,11 @@
 
 All rules and principles of law which impose any duty on a trustee exercising a power of investment, including, without limiting the generality of the foregoing, all rules and principles which impose—
 
-- **(a)** Any duty to exercise the powers of a trustee in the best interests of all present and future beneficiaries of the trust:
+- **(a)** any duty to exercise the powers of a trustee in the best interests of all present and future beneficiaries of the trust:
 
-- **(b)** Any duty to act impartially towards beneficiaries and between different classes of beneficiaries:
+- **(b)** any duty to act impartially towards beneficiaries and between different classes of beneficiaries:
 
-- **(c)** Any duty to take advice,—
+- **(c)** any duty to take advice,—
 
 shall remain in force and apply in respect of any exercise of any power of investment, except so far as they are altered by or are inconsistent with this Act or any other enactment or the instrument, if any, creating the trust.
 

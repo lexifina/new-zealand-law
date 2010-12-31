@@ -1,32 +1,32 @@
 # Section 59: Vesting orders as to stock and things in action
 
-- **(1)** Subject to the provisions of subsections (2), (3), and (4) of this section, in any of the following cases, namely—
+- **(1)** Subject to the provisions of subsections (2), (3), and (4), in any of the following cases, namely—
 
-  - **(a)** Where the Court appoints or has appointed a trustee, or where a trustee has been appointed out of Court under any statutory or express power:
+  - **(a)** where the Court appoints or has appointed a trustee, or where a trustee has been appointed out of Court under any statutory or express power:
 
-  - **(b)** Where a trustee entitled, whether by way of mortgage or otherwise, alone or jointly with another person to stock or to a thing in action—
+  - **(b)** where a trustee entitled, whether by way of mortgage or otherwise, alone or jointly with another person to stock or to a thing in action—
 
-    - **(i)** Is under disability; or
+    - **(i)** is under disability; or
 
-    - **(ii)** Is out of the jurisdiction of the Court; or
+    - **(ii)** is out of the jurisdiction of the Court; or
 
-    - **(iii)** Cannot be found; or
+    - **(iii)** cannot be found; or
 
-    - **(iv)** Being a corporation, has ceased to carry on business or is in liquidation or has been dissolved; or
+    - **(iv)** being a corporation, has ceased to carry on business or is in liquidation or has been dissolved; or
 
-    - **(v)** Neglects or refuses to transfer stock or receive the dividends or income thereof, or to sue for or recover a thing in action, according to the direction of the person absolutely entitled thereto for 28 days next after a request in writing has been made to him by the person so entitled; or
+    - **(v)** neglects or refuses to transfer stock or receive the dividends or income thereof, or to sue for or recover a thing in action, according to the direction of the person absolutely entitled thereto for 28 days next after a request in writing has been made to him by the person so entitled; or
 
-    - **(vi)** Neglects or refuses to transfer stock or receive the dividends or income thereof, or to sue for or recover a thing in action for 28 days next after an order of the Court for that purpose has been served on him:
+    - **(vi)** neglects or refuses to transfer stock or receive the dividends or income thereof, or to sue for or recover a thing in action for 28 days next after an order of the Court for that purpose has been served on him:
 
-  - **(c)** Where it is uncertain who was the survivor of 2 or more trustees entitled to stock or to a thing in action:
+  - **(c)** where it is uncertain who was the survivor of 2 or more trustees entitled to stock or to a thing in action:
 
-  - **(d)** Where it is uncertain whether a trustee entitled alone or jointly with another person to stock or to a thing in action is alive or dead:
+  - **(d)** where it is uncertain whether a trustee entitled alone or jointly with another person to stock or to a thing in action is alive or dead:
 
-  - **(e)** Where there is no personal representative of a deceased person entitled to stock or to a thing in action or where it is uncertain who is the personal representative of a deceased person who is entitled to stock or to a thing in action:
+  - **(e)** where there is no personal representative of a deceased person entitled to stock or to a thing in action or where it is uncertain who is the personal representative of a deceased person who is entitled to stock or to a thing in action:
 
-  - **(f)** Where stock is standing in the name of a deceased person whose personal representative is under disability:
+  - **(f)** where stock is standing in the name of a deceased person whose personal representative is under disability:
 
-  - **(g)** Where stock or a thing in action is vested in a trustee whether by way of mortgage or otherwise and it appears to the Court to be expedient—
+  - **(g)** where stock or a thing in action is vested in a trustee whether by way of mortgage or otherwise and it appears to the Court to be expedient—
 
   the Court may make an order vesting the right to transfer or call for a transfer of stock, or to receive the dividends or income thereof, or to sue for or recover the thing in action in any person as the Court may appoint.
 

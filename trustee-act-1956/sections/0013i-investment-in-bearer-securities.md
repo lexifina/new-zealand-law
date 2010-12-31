@@ -2,7 +2,7 @@
 
 - **(1)** Unless expressly prohibited by the instrument creating the trust, a trustee shall not be liable for breach of trust by reason only of retaining or investing in securities that are payable to bearer.
 
-- **(2)** Any direction in an instrument creating a trust that investments shall be retained or made in the name of a trustee shall not, for the purposes of subsection (1) of this section, be deemed to be an express prohibition.
+- **(2)** Any direction in an instrument creating a trust that investments shall be retained or made in the name of a trustee shall not, for the purposes of subsection (1), be deemed to be an express prohibition.
 
 - **(3)** In any case where a trustee (not being a trustee corporation) retains or invests in securities payable to bearer, that trustee shall, until those securities are sold, deposit them for safe custody and collection of income with a bank.
 

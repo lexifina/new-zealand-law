@@ -1,12 +1,12 @@
 # Section 32: Power to carry on business
 
-- **(1)** Subject to the provisions of any other Act, if at the time of his death any person (whether alone or in partnership) is engaged in carrying on a business, trade, or occupation, it shall be lawful for his trustee to continue to carry on the same in the same manner for any one or more of the following periods:
+- **(1)** Subject to the provisions of any other Act, if at the time of his death any person (whether alone or in partnership) is engaged in carrying on a business, trade, or occupation, it shall be lawful for his trustee to continue to carry on the same in the same manner for any 1 or more of the following periods:
 
-  - **(a)** Two years from the death of that person:
+  - **(a)** 2 years from the death of that person:
 
-  - **(b)** Such period as may be necessary or desirable for the winding up of the business:
+  - **(b)** such period as may be necessary or desirable for the winding up of the business:
 
-  - **(c)** Such further period or periods as the Court may approve.
+  - **(c)** such further period or periods as the Court may approve.
 
 - **(2)** In exercise of the powers conferred by this section or by the instrument creating the trust, a trustee may employ any part of the deceased's estate which is subject to the same trusts; and may from time to time increase or diminish the part of the estate so employed; and may purchase stock, machinery, implements, and chattels for the purposes of the business; and may employ such managers, agents, servants, clerks, workmen, and others as he thinks fit; and may at any time enter into a partnership agreement to take the place of any partnership agreement subsisting immediately before the death of the deceased or at any time thereafter.
 

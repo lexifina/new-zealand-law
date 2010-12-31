@@ -4,4 +4,4 @@
 
 - **(2)** A trustee may reimburse himself or pay or discharge out of the trust property all expenses reasonably incurred in or about the execution of the trusts or powers; but, except as provided in this Act or any other Act or as agreed by the persons beneficially interested under the trust, no trustee shall be allowed the costs of any professional services performed by him in the execution of the trusts or powers unless the contrary is expressly declared by the instrument creating the trust:
 
-  Provided that the Court may on the application of the trustee allow such costs as in the circumstances seem just.
+  provided that the Court may on the application of the trustee allow such costs as in the circumstances seem just.

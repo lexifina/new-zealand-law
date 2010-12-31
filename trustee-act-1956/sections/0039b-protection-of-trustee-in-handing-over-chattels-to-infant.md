@@ -2,7 +2,7 @@
 
 - **(1)** A trustee may in his discretion deliver to an infant, or to the guardian or any of the guardians of an infant, any chattels absolutely vested in the infant, and the receipt of the infant or guardian shall be a complete discharge to the trustee for any chattels so delivered.
 
-- **(2)** The powers conferred by this section are in addition to the powers conferred by section 41 of this Act and, for the purposes of paragraph (a) of the proviso to that section, the value of the chattels delivered pursuant to this section shall not be taken into account in any way.
+- **(2)** The powers conferred by this section are in addition to the powers conferred by section 41 and, for the purposes of paragraph (a) of the proviso to that section, the value of the chattels delivered pursuant to this section shall not be taken into account in any way.
 
 ## History
 

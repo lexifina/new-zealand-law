@@ -2,29 +2,29 @@
 
 Without limiting the matters that a trustee may take into account, a trustee exercising any power of investment may have regard to the following matters so far as they are appropriate to the circumstances of the trust:
 
-- **(a)** The desirability of diversifying trust investments:
+- **(a)** the desirability of diversifying trust investments:
 
-- **(b)** The nature of existing trust investments and other trust property:
+- **(b)** the nature of existing trust investments and other trust property:
 
-- **(c)** The need to maintain the real value of the capital or income of the trust:
+- **(c)** the need to maintain the real value of the capital or income of the trust:
 
-- **(d)** The risk of capital loss or depreciation:
+- **(d)** the risk of capital loss or depreciation:
 
-- **(e)** The potential for capital appreciation:
+- **(e)** the potential for capital appreciation:
 
-- **(f)** The likely income return:
+- **(f)** the likely income return:
 
-- **(g)** The length of the term of the proposed investment:
+- **(g)** the length of the term of the proposed investment:
 
-- **(h)** The probable duration of the trust:
+- **(h)** the probable duration of the trust:
 
-- **(i)** The marketability of the proposed investment during, and on the determination of, the term of the proposed investment:
+- **(i)** the marketability of the proposed investment during, and on the determination of, the term of the proposed investment:
 
-- **(j)** The aggregate value of the trust estate:
+- **(j)** the aggregate value of the trust estate:
 
-- **(k)** The effect of the proposed investment in relation to the tax liability of the trust:
+- **(k)** the effect of the proposed investment in relation to the tax liability of the trust:
 
-- **(l)** The likelihood of inflation affecting the value of the proposed investment or other trust property.
+- **(l)** the likelihood of inflation affecting the value of the proposed investment or other trust property.
 
 ## History
 

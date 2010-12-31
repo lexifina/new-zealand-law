@@ -2,8 +2,8 @@
 
 A trustee acting or paying money in good faith in reliance on any power of attorney and on a statutory declaration or other sufficient evidence that the power of attorney has not been revoked shall not be liable for any such act or payment by reason of the fact that at the time of the act or payment the person who gave the power of attorney was subject to any disability, or bankrupt, or dead, or had done or suffered some act or thing to avoid the power, if this fact was not known to the trustee at the time of his so acting or paying:
 
-Provided that—
+provided that—
 
-- **(a)** Nothing in this section shall affect the right of any person entitled to the money against the person to whom the payment is made:
+- **(a)** nothing in this section shall affect the right of any person entitled to the money against the person to whom the payment is made:
 
-- **(b)** The person so entitled shall have the same remedy against the person to whom the payment is made as he would have had against the trustee.
+- **(b)** the person so entitled shall have the same remedy against the person to whom the payment is made as he would have had against the trustee.

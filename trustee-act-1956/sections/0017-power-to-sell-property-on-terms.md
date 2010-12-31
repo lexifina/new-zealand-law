@@ -8,9 +8,9 @@
 
 - **(4)** A trustee selling property on terms authorised by this section or by any order of the Court—
 
-  - **(a)** Is not, for the purposes of any provision of Part 2 of this Act, or for the purposes of any consent or direction required by the instrument, if any, creating the trust, lending money or investing trust funds; and
+  - **(a)** is not, for the purposes of any provision of Part 2, or for the purposes of any consent or direction required by the instrument, if any, creating the trust, lending money or investing trust funds; and
 
-  - **(b)** Shall not be liable for any loss that may be incurred by reason only of the security being insufficient at the date of the agreement or mortgage.
+  - **(b)** shall not be liable for any loss that may be incurred by reason only of the security being insufficient at the date of the agreement or mortgage.
 
 - **(5)**
 

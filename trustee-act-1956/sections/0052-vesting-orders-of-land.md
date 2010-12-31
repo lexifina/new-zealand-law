@@ -1,30 +1,30 @@
 # Section 52: Vesting orders of land
 
-- **(1)** Subject to the provisions of subsections (2) and (3) of this section, in any of the following cases, namely—
+- **(1)** Subject to the provisions of subsections (2) and (3), in any of the following cases, namely—
 
-  - **(a)** Where the Court appoints or has appointed a trustee of any land or interest therein, or where a trustee of any land or interest therein has been appointed out of Court under any statutory or express power:
+  - **(a)** where the Court appoints or has appointed a trustee of any land or interest therein, or where a trustee of any land or interest therein has been appointed out of Court under any statutory or express power:
 
-  - **(b)** Where a trustee entitled to or possessed of any land or interest therein, whether by way of mortgage or otherwise, or entitled to a contingent right therein, either solely or jointly with any other person—
+  - **(b)** where a trustee entitled to or possessed of any land or interest therein, whether by way of mortgage or otherwise, or entitled to a contingent right therein, either solely or jointly with any other person—
 
-    - **(i)** Is under disability; or
+    - **(i)** is under disability; or
 
-    - **(ii)** Is out of the jurisdiction of the Court; or
+    - **(ii)** is out of the jurisdiction of the Court; or
 
-    - **(iii)** Cannot be found; or
+    - **(iii)** cannot be found; or
 
-    - **(iv)** Being a corporation, has ceased to carry on business or is in liquidation or has been dissolved:
+    - **(iv)** being a corporation, has ceased to carry on business or is in liquidation or has been dissolved:
 
-  - **(c)** Where it is uncertain who was the survivor of 2 or more trustees jointly entitled to or possessed of any interest in land:
+  - **(c)** where it is uncertain who was the survivor of 2 or more trustees jointly entitled to or possessed of any interest in land:
 
-  - **(d)** Where it is uncertain whether the last trustee known to have been entitled to or possessed of any interest in land is alive or dead:
+  - **(d)** where it is uncertain whether the last trustee known to have been entitled to or possessed of any interest in land is alive or dead:
 
-  - **(e)** Where there is no personal representative of a deceased trustee who was entitled to or possessed of any interest in land, or where it is uncertain who is the personal representative of a deceased trustee who was entitled to or possessed of any interest in land:
+  - **(e)** where there is no personal representative of a deceased trustee who was entitled to or possessed of any interest in land, or where it is uncertain who is the personal representative of a deceased trustee who was entitled to or possessed of any interest in land:
 
-  - **(f)** Where a deceased person was entitled to or possessed of any interest in land and his personal representative is under disability:
+  - **(f)** where a deceased person was entitled to or possessed of any interest in land and his personal representative is under disability:
 
-  - **(g)** Where a trustee jointly or solely entitled to or possessed of any interest in land, or entitled to a contingent right therein, has been required, by or on behalf of a person entitled to require a conveyance of the land or interest or a release of the right, to convey the land or interest or to release the right, and has wilfully refused or neglected to convey the land or interest or release the right for 28 days after the date of the requirement:
+  - **(g)** where a trustee jointly or solely entitled to or possessed of any interest in land, or entitled to a contingent right therein, has been required, by or on behalf of a person entitled to require a conveyance of the land or interest or a release of the right, to convey the land or interest or to release the right, and has wilfully refused or neglected to convey the land or interest or release the right for 28 days after the date of the requirement:
 
-  - **(h)** Where land or any interest therein is vested in a trustee whether by way of mortgage or otherwise, and it appears to the Court to be expedient—
+  - **(h)** where land or any interest therein is vested in a trustee whether by way of mortgage or otherwise, and it appears to the Court to be expedient—
 
   the Court may make an order (in this Act called a vesting order) vesting the land or interest therein in any such person in any such manner and for any such estate or interest as the Court may direct, or releasing or disposing of the contingent right to such person as the Court may direct.
 
