@@ -181,7 +181,7 @@
 - [Section 114: Order or notice not affected by mistake of fact](sections/0114-order-or-notice-not-affected-by-mistake-of-fact.md)
 - [Section 115: Evidence in respect of unclaimed property](sections/0115-evidence-in-respect-of-unclaimed-property.md)
 - [Section 116: Crown not affected](sections/0116-crown-not-affected.md)
-- [Section 117: Limitation Act 1950 not affected](sections/0117-limitation-act-1950-not-affected.md)
+- [Section 117: Limitation Act 2010 not affected](sections/0117-limitation-act-2010-not-affected.md)
 
 ### Part 8: Miscellaneous provisions
 
