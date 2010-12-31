@@ -12,7 +12,7 @@
 - [Section 6: Damages for misrepresentation](sections/0006-damages-for-misrepresentation.md)
 - [Section 7: Cancellation of contract](sections/0007-cancellation-of-contract.md)
 - [Section 8: Rules applying to cancellation](sections/0008-rules-applying-to-cancellation.md)
-- [Section 9: Power of Court to grant relief](sections/0009-power-of-court-to-grant-relief.md)
+- [Section 9: Power of court to grant relief](sections/0009-power-of-court-to-grant-relief.md)
 - [Section 10: Recovery of damages](sections/0010-recovery-of-damages.md)
 - [Section 11: Assignees](sections/0011-assignees.md)
 - [Section 12: Jurisdiction of District Courts](sections/0012-jurisdiction-of-district-courts.md) *(repealed)*

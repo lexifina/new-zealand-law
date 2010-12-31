@@ -4,4 +4,4 @@ This Act does not apply to any contract, or any part of any contract, that is go
 
 ## History
 
-- Section 14A was inserted, as from 19 December 2002, by section 7 Contractual Remedies Amendment Act 2002 (2002 No 79).
+- Section 14A: inserted, on 19 December 2002, by section 7 of the Contractual Remedies Amendment Act 2002 (2002 No 79).
