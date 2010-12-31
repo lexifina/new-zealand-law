@@ -34,7 +34,7 @@
 
   Provided that a director shall not be so liable if he or she proves that the default in the repayment of the subscriptions was not due to any misconduct or negligence on his or her part.
 
-- **(7)** For the purposes of the Limitation Act 1950, any sum recoverable under subsection (5) or subsection (6) is not a penalty or forfeiture or sum by way of penalty or forfeiture.
+- **(7)**
 
 ## History
 
@@ -49,4 +49,4 @@
 - Section 37(6): amended, on 1 October 1997, by section 3 of the Securities Amendment Act 1997 (1997 No 16).
 - Section 37(6): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 37(6): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 37(7): inserted, on 15 April 2004, by section 11(5) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37(7): repealed, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
