@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 10 was repealed, as from 1 July 2004, by section 26 Visiting Forces Act 2004 (2004 No 59).
+- Section 10: repealed, on 1 July 2004, by section 26 of the Visiting Forces Act 2004 (2004 No 59).

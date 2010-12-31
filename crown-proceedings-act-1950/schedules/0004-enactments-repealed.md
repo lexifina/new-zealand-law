@@ -1,13 +1,15 @@
 # Schedule 4: Enactments repealed
 
-*Made under Section 34*
+*Made under s 34(1)*
 
-1908 No 34—The Crown Suits Act 1908 (1931 Reprint, Vol II, p 550.)
+### Crown Suits Act 1908 (1908 No 34) (Reprint of Statutes, Vol II, p 550)
 
-1910 No 54—The Crown Suits Amendment Act 1910 (1931 Reprint, Vol II, p 566.)
+### Crown Suits Amendment Act 1910 (1910 No 54) (Reprint of Statutes, Vol II, p 566)
 
-1936 No 31—The Law Reform Act 1936:
-Subsection (4) of section 18.
+### Law Reform Act 1936 (1936 No 31)
 
-1945 No 40—The Statutes Amendment Act 1945:
-Sections 18 to 23.
+*Amendment(s) incorporated in the Act(s)*.
+
+### Statutes Amendment Act 1945 (1945 No 40)
+
+*Amendment(s) incorporated in the Act(s)*.

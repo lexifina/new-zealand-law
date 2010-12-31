@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 33 was repealed, as from 1 January 1962, by section 10(1) Western Samoa Act 1961 (1961 No 68).
+- Section 33: repealed, at 11 pm on 1 January 1962, by section 10(1) of the Western Samoa Act 1961 (1961 No 68).

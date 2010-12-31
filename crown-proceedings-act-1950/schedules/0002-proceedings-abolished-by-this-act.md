@@ -1,20 +1,20 @@
 # Schedule 2: Proceedings abolished by this Act
 
-*Made under Section 12*
+*Made under s 12*
 
 ## 1
 
 Proceedings by Her Majesty by way of—
 
-- **(a)** Writs of *capias ad respondendum:*
+- **(a)** writs of *capias ad respondendum*:
 
-- **(b)** Informations in civil suits in lieu of statements of claim, except where such proceedings are expressly authorised by any Act:
+- **(b)** informations in civil suits in lieu of statements of claim, except where such proceedings are expressly authorised by any Act:
 
-- **(c)** Writs of *fieri facias* and *fieri capias*:
+- **(c)** writs of *fieri facias* and *fieri capias*:
 
-- **(d)** Informations of intrusion and writs of intrusion.
+- **(d)** informations of intrusion and writs of intrusion.
 
-> Paragraph (1)(d) was inserted, as from 1 January 1989, by section 2 Crown Proceedings Amendment Act 1988 (1988 No 115).
+> Schedule 2 clause 1(d): inserted, on 1 January 1989, by section 2 of the Crown Proceedings Amendment Act 1988 (1988 No 115).
 
 ## 2
 

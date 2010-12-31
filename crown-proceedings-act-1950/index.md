@@ -54,7 +54,7 @@
 
 *Supplemental*
 
-- [Section 30: Rules of Court](sections/0030-rules-of-court.md)
+- [Section 30: Rules of court](sections/0030-rules-of-court.md)
 - [Section 31: General rules to apply in the absence of special rules](sections/0031-general-rules-to-apply-in-the-absence-of-special-rules.md)
 - [Section 32: Crown proceedings in the Cook Islands](sections/0032-crown-proceedings-in-the-cook-islands.md)
 - [Section 33: Crown proceedings in Western Samoa](sections/0033-crown-proceedings-in-western-samoa.md) *(repealed)*
@@ -65,5 +65,5 @@
 
 - [Schedule 1: Enactments to bind the Crown](schedules/0001-enactments-to-bind-the-crown.md)
 - [Schedule 2: Proceedings abolished by this Act](schedules/0002-proceedings-abolished-by-this-act.md)
-- [Schedule 3](schedules/0003.md)
+- [Schedule 3: Forms](schedules/0003-forms.md)
 - [Schedule 4: Enactments repealed](schedules/0004-enactments-repealed.md)
