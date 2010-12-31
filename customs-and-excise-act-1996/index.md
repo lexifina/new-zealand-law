@@ -567,6 +567,7 @@
 - [Section 274B: Publication of details of arrangements for use of automated electronic systems](sections/0274b-publication-of-details-of-arrangements-for-use-of-automated-electronic.md)
 - [Section 274C: Variation and substitution of decisions made by automated electronic systems](sections/0274c-variation-and-substitution-of-decisions-made-by-automated-electronic-s.md)
 - [Section 274D: Appeals and reviews unaffected](sections/0274d-appeals-and-reviews-unaffected.md)
+- [Section 274E: No limitation of claims by Crown to recover duties or interest on duties, or on forfeiture proceedings, under this Act](sections/0274e-no-limitation-of-claims-by-crown-to-recover-duties-or-interest-on-duti.md)
 - [Section 275: Payments by chief executive out of public money](sections/0275-payments-by-chief-executive-out-of-public-money.md)
 - [Section 276: Application of Act to postal articles](sections/0276-application-of-act-to-postal-articles.md)
 - [Section 277: Declarations under this Act](sections/0277-declarations-under-this-act.md)

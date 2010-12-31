@@ -166,10 +166,6 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Limitation Act 1950 (1950 No 65) (RS Vol 6, p 845)
-
-*Amendment(s) incorporated in the Act(s).*
-
 ### Marine Mammals Protection Act 1978 (1978 No 80)
 
 *Amendment(s) incorporated in the Act(s).*
@@ -277,3 +273,5 @@
 ### Wool Industry Act 1977 (1977 No 92) (RS Vol 24, p 861)
 
 *Amendment(s) incorporated in the Act(s).*
+
+> Schedule 5: amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
