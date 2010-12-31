@@ -28,8 +28,9 @@
 
 - **(4)** Except as provided in section 10D(2)(b), no compensation is payable for the restitution of a stolen protected foreign object.
 
-- **(5)** Despite anything in the Limitation Act 1950, any claim that the person who possesses the stolen protected foreign object may have against the person from whom that object was acquired may be brought within 2 years of the date on which the order for restitution was made.
+- **(5)** Despite anything in the Limitation Act 2010, any claim that the person who possesses the stolen protected foreign object may have against the person from whom that object was acquired may be brought within 2 years of the date on which the order for restitution was made.
 
 ## History
 
 - Section 10E: inserted, on 1 May 2007, by section 14 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 10E(5): amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
