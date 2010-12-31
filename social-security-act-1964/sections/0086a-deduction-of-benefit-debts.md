@@ -12,7 +12,7 @@
 
   to the person from whom that money may be recovered as a debt due to the Crown (in this section and in sections 86C to 86I referred to as the debtor).
 
-- **(1A)** For the avoidance of doubt, it is declared that a deduction notice may be issued under subsection (1), despite the fact that the debt to the Crown under this Act may not be recovered by civil action in a court of law because of the Limitation Act 1950.
+- **(1A)** For the avoidance of doubt, it is declared that a deduction notice may be issued under subsection (1), despite the fact that the debt to the Crown under this Act may not be recovered by civil action in a court of law because of the Limitation Act 2010.
 
 - **(1B)** A deduction notice may be issued under subsection (1) to the Accident Compensation Corporation requiring the Corporation to deduct the amount due from any weekly compensation in respect of loss of earnings or loss of potential earning capacity that is payable, or becomes payable, to the debtor by the Corporation under the Injury Prevention, Rehabilitation, and Compensation Act 2001.
 
@@ -45,5 +45,6 @@
 - Section 86A: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86A(1): amended, on 17 September 1997, by section 23(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 86A(1A): inserted, on 17 September 1997, by section 23(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 86A(1A): amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
 - Section 86A(1B): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 86A(1C): inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
