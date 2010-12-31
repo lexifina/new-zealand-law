@@ -1,6 +1,6 @@
 # Section 106F: Review of Registrar's decision
 
-- **(1)** Any defendant or other person affected by any order or decision made by a Registrar under this Part of this Act may apply to a District Court Judge for a review of the order or decision.
+- **(1)** Any defendant or other person affected by any order or decision made by a Registrar under this Part may apply to a District Court Judge for a review of the order or decision.
 
 - **(2)** On any such review the Judge may confirm, rescind, or vary the Registrar's order or decision and the order or decision shall have effect, or cease to have effect, accordingly.
 

@@ -2,17 +2,17 @@
 
 - **(1)** A Court presided over by 2 or more Justices has jurisdiction in respect of a summary offence in the following cases, and in no other case, namely:
 
-  - **(a)** In any case where the enactment creating the offence expressly provides that jurisdiction may be exercised by a Court presided over by a Justice or Justices:
+  - **(a)** in any case where the enactment creating the offence expressly provides that jurisdiction may be exercised by a Court presided over by a Justice or Justices:
 
-  - **(b)** In any case where by any enactment jurisdiction is expressly given to a Justice or Justices:
+  - **(b)** in any case where by any enactment jurisdiction is expressly given to a Justice or Justices:
 
-  - **(c)** In any case where the offence is an infringement offence.
+  - **(c)** in any case where the offence is an infringement offence.
 
-- **(2)** A Court presided over by one Justice has jurisdiction in respect of a summary offence in the following cases, and in no other case, namely:
+- **(2)** A Court presided over by 1 Justice has jurisdiction in respect of a summary offence in the following cases, and in no other case, namely:
 
-  - **(a)** In any case where the enactment creating the offence expressly provides that jurisdiction may be exercised by a Court presided over by one Justice; or
+  - **(a)** in any case where the enactment creating the offence expressly provides that jurisdiction may be exercised by a Court presided over by 1 Justice; or
 
-  - **(b)** In any case where by any enactment jurisdiction is expressly given to one Justice.
+  - **(b)** in any case where by any enactment jurisdiction is expressly given to 1 Justice.
 
 ## History
 

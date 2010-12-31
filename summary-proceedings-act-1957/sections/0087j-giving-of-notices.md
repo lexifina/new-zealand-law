@@ -2,17 +2,17 @@
 
 - **(1)** A notice given to a person under any of sections 87B to 87I must be given by delivering it to that person—
 
-  - **(a)** Personally; or
+  - **(a)** personally; or
 
-  - **(b)** By leaving it at that person's usual or last known place of residence or business; or
+  - **(b)** by leaving it at that person's usual or last known place of residence or business; or
 
-  - **(c)** By posting it in an envelope addressed to that person at that place of residence or business.
+  - **(c)** by posting it in an envelope addressed to that person at that place of residence or business.
 
 - **(2)** If the notice is sent to the person by post, then, in the absence of evidence to the contrary,—
 
-  - **(a)** The notice must be treated as having been received by that person on the fourth day after the date on which it is posted; and
+  - **(a)** the notice must be treated as having been received by that person on the fourth day after the date on which it is posted; and
 
-  - **(b)** In proving the delivery of that notice, it is sufficient to prove the envelope was properly addressed and posted.
+  - **(b)** in proving the delivery of that notice, it is sufficient to prove the envelope was properly addressed and posted.
 
 ## History
 

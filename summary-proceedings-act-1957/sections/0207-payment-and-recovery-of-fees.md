@@ -2,7 +2,7 @@
 
 - **(1)** All fees, except such as may be payable in respect of keeping possession of or for storing or removing or selling goods seized under a warrant, shall be paid in the first instance by the party on whose behalf any proceedings are taken.
 
-- **(2)** Subject to the provisions of subsection (3) of this section, no District Court Judge or Justice or Community Magistrate or officer of the Court shall do any act for which a fee is payable unless the fee is first paid, but no such act if done shall be invalid by reason only of the non-payment of the fee.
+- **(2)** Subject to the provisions of subsection (3), no District Court Judge or Justice or Community Magistrate or officer of the Court shall do any act for which a fee is payable unless the fee is first paid, but no such act if done shall be invalid by reason only of the non-payment of the fee.
 
 - **(3)** Except as provided in regulations made under this Act, no fee shall be received or demanded from any constable or from any duly appointed officer or employee of the Crown or of any local authority or other statutory public body or Board in respect of proceedings instituted by him in the execution of his duty.
 

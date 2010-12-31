@@ -2,11 +2,11 @@
 
 The summary criminal jurisdiction of a District Court must be exercised in accordance with this Act—
 
-- **(a)** By a District Court Judge; or
+- **(a)** by a District Court Judge; or
 
-- **(b)** By one or more Justices; or
+- **(b)** by 1 or more Justices; or
 
-- **(c)** By one or more Community Magistrates.
+- **(c)** by 1 or more Community Magistrates.
 
 ## History
 

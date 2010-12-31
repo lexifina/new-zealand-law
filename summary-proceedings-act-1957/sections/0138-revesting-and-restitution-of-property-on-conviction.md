@@ -2,9 +2,9 @@
 
 - **(1)** The operation of any order for the restitution of any property to any person and the operation, in case of any summary conviction under this Act, of the provisions of subsection (1) of section 26 of the Sale of Goods Act 1908 as to the revesting of the property in stolen goods on conviction, shall (unless the Court by which the order was made or by which the defendant was convicted directs to the contrary in any case in which, in its opinion, the title to the property is not in dispute) be suspended—
 
-  - **(a)** In any case until the expiration of 14 days after the date of the conviction; and
+  - **(a)** in any case until the expiration of 14 days after the date of the conviction; and
 
-  - **(b)** In cases where notice of appeal is given within 14 days after the date of conviction, until the determination of the appeal,—
+  - **(b)** in cases where notice of appeal is given within 14 days after the date of conviction, until the determination of the appeal,—
 
   and, in cases where the operation of any such order or the operation of the said provisions is suspended until the determination of the appeal, the order or provisions, as the case may be, shall not take effect as to the property in question if the conviction is quashed on appeal.
   Provision may be made by regulations under this Act for securing the safe custody of any property, pending the suspension of the operation of any such order or of the said provisions.

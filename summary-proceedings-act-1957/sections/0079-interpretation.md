@@ -1,30 +1,30 @@
 # Section 79: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
-**Employer** includes, in relation to payments of the kind referred to in this section in the definition of the term *salary or wages*, the person or body making the payments
+**employer** includes, in relation to payments of the kind referred to in this section in the definition of the term *salary or wages*, the person or body making the payments
 
-**Fine** includes—
+**fine** includes—
 
-- **(a)** Any sum of money adjudged or ordered to be paid by a conviction or order, whether described as a fine, or as costs, expenses, fees, or otherwise:
+- **(a)** any sum of money adjudged or ordered to be paid by a conviction or order, whether described as a fine, or as costs, expenses, fees, or otherwise:
 
-- **(b)** Any prescribed costs, expenses, or fees payable in respect of the enforcement of any fine as defined in paragraph (a) of this definition:
+- **(b)** any prescribed costs, expenses, or fees payable in respect of the enforcement of any fine as defined in paragraph (a)
 
-**Salary or wages** includes—
+**salary or wages** includes—
 
-- **(a)** A retiring allowance or pension or other payment of a similar nature:
+- **(a)** a retiring allowance or pension or other payment of a similar nature:
 
 - **(b)** all payments of weekly compensation made by the Accident Compensation Corporation under the Injury Prevention, Rehabilitation, and Compensation Act 2001:
 
-- **(c)** A bonus or an incentive payment:
+- **(c)** a bonus or an incentive payment:
 
-- **(d)** A payment of commission:
+- **(d)** a payment of commission:
 
-- **(e)** A payment in consideration of work performed under a contract for services:
+- **(e)** a payment in consideration of work performed under a contract for services:
 
-- **(f)** A benefit.
+- **(f)** a benefit.
 
-> Salary or wages: paragraph (b) was amended, as from 1 April 1996, by section 11 Summary Proceedings Amendment Act 1995 (1995 No 64) by inserting the words or the Accident Rehabilitation and Compensation Insurance Act 1992. *See* clause 2 Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
+> Salary or wages: paragraph (b) was amended, as from 1 April 1996, by section 11 Summary Proceedings Amendment Act 1995 (1995 No 64) by inserting the words or the Accident Rehabilitation and Compensation Insurance Act 1992. *See* clause 2Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
 
 > Salary or wages: paragraphs (c) to (f) of this definition were inserted, as from 1 November 1998, by section 14 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 

@@ -4,29 +4,29 @@
 
 - **(2)** The Registrar shall send to the High Court Registry with the notice of appeal—
 
-  - **(a)** Any notice of bail, and any surety bond, relating to the defendant;
+  - **(a)** any notice of bail, and any surety bond, relating to the defendant;
 
-  - **(b)** The information, charge sheet, or complaint;
+  - **(b)** the information, charge sheet, or complaint;
 
-  - **(c)** A certified copy of any entry in the Criminal Records kept pursuant to section 71 of this Act containing the conviction, sentence, or order;
+  - **(c)** a certified copy of any entry in the Criminal Records kept pursuant to section 71 containing the conviction, sentence, or order;
 
-  - **(d)** Subject to subsection (3) of this section, a copy of any note made by the District Court Judge or Justice or Justices of the evidence given at the hearing and of any questions of law raised at the hearing and of any submissions made by either party;
+  - **(d)** subject to subsection (3), a copy of any note made by the District Court Judge or Justice or Justices of the evidence given at the hearing and of any questions of law raised at the hearing and of any submissions made by either party;
 
-  - **(e)** Where the defendant pleaded guilty, a summary of the facts stated by the informant;
+  - **(e)** where the defendant pleaded guilty, a summary of the facts stated by the informant;
 
-  - **(f)** A copy of any evidence taken under section 31 of this Act (which relates to taking the evidence of a defence witness at a distance) or under section 32 of this Act (which relates to taking the evidence of a person about to leave the country), and any statement admitted under section 33 of this Act (which relates to the admissibility of a statement made by a person who is seriously ill), and any affidavit filed;
+  - **(f)** a copy of any evidence taken under section 31 (which relates to taking the evidence of a defence witness at a distance) or under section 32 (which relates to taking the evidence of a person about to leave the country), and any statement admitted under section 33 (which relates to the admissibility of a statement made by a person who is seriously ill), and any affidavit filed;
 
-  - **(g)** Subject to subsection (3) of this section, a copy of any written judgment which the District Court Judge or Justice or Justices may have delivered;
+  - **(g)** subject to subsection (3), a copy of any written judgment which the District Court Judge or Justice or Justices may have delivered;
 
-  - **(h)** Any exhibits remaining in his custody; and
+  - **(h)** any exhibits remaining in his custody; and
 
-  - **(i)** Any report made by a Probation Officer.
+  - **(i)** any report made by a Probation Officer.
 
 - **(3)** Where an informant appeals against sentence only, the Registrar shall not be obliged to send to the High Court Registry—
 
-  - **(a)** The documents referred to in subsection (2)(d) of this section (other than the notes on sentencing); or
+  - **(a)** the documents referred to in subsection (2)(d) (other than the notes on sentencing); or
 
-  - **(b)** The documents referred to in subsection (2)(g) of this section,—
+  - **(b)** the documents referred to in subsection (2)(g),—
 
   unless otherwise directed by the presiding High Court Judge; but the Registrar shall, in all such cases, send to the High Court Registry the notes on sentencing.
 

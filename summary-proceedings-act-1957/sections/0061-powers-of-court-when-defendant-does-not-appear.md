@@ -2,16 +2,16 @@
 
 In any case where a summons has been served on the defendant a reasonable time before the hearing, or the defendant has been released on bail to attend personally at the hearing, and at the hearing only the informant appears, the following provisions shall apply:
 
-- **(a)** If the offence charged is one in respect of which the defendant is entitled to elect to be tried by a jury, the Court may either issue a warrant in the prescribed form to arrest the defendant and bring him before a Court, or may adjourn the hearing to such time and on such conditions as the Court thinks fit.
+- **(a)** if the offence charged is one in respect of which the defendant is entitled to elect to be tried by a jury, the Court may either issue a warrant in the prescribed form to arrest the defendant and bring him before a Court, or may adjourn the hearing to such time and on such conditions as the Court thinks fit.
   If the defendant does not appear at the time to which the hearing is adjourned, the Court or any Registrar may issue a warrant to arrest the defendant and bring him before a Court:
 
-- **(b)** If the offence charged is not one in respect of which the defendant is entitled to elect to be tried by a jury, then—
+- **(b)** if the offence charged is not one in respect of which the defendant is entitled to elect to be tried by a jury, then—
 
-  - **(i)** If the defendant is liable on conviction to a sentence of imprisonment or if, following his arrest, he has been released on bail to attend personally at the hearing, the Court may proceed with the hearing, or may issue a warrant in the prescribed form to arrest the defendant and bring him before a Court, or may adjourn the hearing to such time and on such conditions as the Court thinks fit:
+  - **(i)** if the defendant is liable on conviction to a sentence of imprisonment or if, following his arrest, he has been released on bail to attend personally at the hearing, the Court may proceed with the hearing, or may issue a warrant in the prescribed form to arrest the defendant and bring him before a Court, or may adjourn the hearing to such time and on such conditions as the Court thinks fit:
 
-  - **(ii)** In any other case the Court may proceed with the hearing or may adjourn the hearing to such time and on such conditions as the Court thinks fit.
+  - **(ii)** in any other case the Court may proceed with the hearing or may adjourn the hearing to such time and on such conditions as the Court thinks fit.
 
-- **(c)** If the offence charged is not one in respect of which the defendant is liable on conviction to a sentence of imprisonment, evidence of a fact or opinion which would be admissible if given by direct oral evidence, shall also be admissible if given by way of an affidavit.
+- **(c)** if the offence charged is not one in respect of which the defendant is liable on conviction to a sentence of imprisonment, evidence of a fact or opinion which would be admissible if given by direct oral evidence, shall also be admissible if given by way of an affidavit.
 
 ## History
 

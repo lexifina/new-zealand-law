@@ -1,6 +1,6 @@
 # Section 144: Appeal to Court of Appeal
 
-- **(1)** Either party may, with the leave of the High Court, appeal to the Court of Appeal against any determination of the High Court on any case stated for the opinion of the High Court under section 107 of this Act or against any determination of the High Court on a question of law arising in any general appeal:
+- **(1)** Either party may, with the leave of the High Court, appeal to the Court of Appeal against any determination of the High Court on any case stated for the opinion of the High Court under section 107 or against any determination of the High Court on a question of law arising in any general appeal:
 
   Provided that, if the High Court refuses to grant leave to appeal to the Court of Appeal, the Court of Appeal may grant special leave to appeal.
 

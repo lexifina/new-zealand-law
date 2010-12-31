@@ -2,13 +2,13 @@
 
 - **(1)** Where—
 
-  - **(a)** A person (other than the defendant) suffers loss through the sale under section 95 of this Act of property in which the person had an interest; and
+  - **(a)** a person (other than the defendant) suffers loss through the sale under section 95 of property in which the person had an interest; and
 
-  - **(b)** The defendant had not before the sale notified the Registrar of the person's interest in the property,—
+  - **(b)** the defendant had not before the sale notified the Registrar of the person's interest in the property,—
 
   a Court may, on the application of that person, order the defendant to pay to the person compensation in respect of the loss.
 
-- **(2)** Subsection (1) of this section shall not limit or affect any other remedy that a person may have in respect of loss referred to in that subsection.
+- **(2)** Subsection (1) shall not limit or affect any other remedy that a person may have in respect of loss referred to in that subsection.
 
 ## History
 

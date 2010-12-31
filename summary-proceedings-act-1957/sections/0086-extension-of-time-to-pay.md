@@ -2,9 +2,9 @@
 
 - **(1)** If a fine is payable and is not subject to an order for immediate payment, the Registrar may enter into an arrangement with a defendant providing for either or both of the following:
 
-  - **(a)** Allowing a greater time for payment:
+  - **(a)** allowing a greater time for payment:
 
-  - **(b)** Allowing payment to be made by instalments.
+  - **(b)** allowing payment to be made by instalments.
 
 - **(2)** If the Registrar enters into an arrangement under subsection (1), the period for which the fine remains unpaid must not exceed 5 years after the date on which the arrangement is entered into.
 

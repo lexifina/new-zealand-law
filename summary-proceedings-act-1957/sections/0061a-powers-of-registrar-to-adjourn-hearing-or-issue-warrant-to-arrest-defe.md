@@ -1,18 +1,18 @@
 # Section 61A: Powers of Registrar to adjourn hearing or issue warrant to arrest defendant
 
-- **(1)** If the Registrar has the power to adjourn the hearing of any charge under section 45A of this Act, the Registrar may either—
+- **(1)** If the Registrar has the power to adjourn the hearing of any charge under section 45A, the Registrar may either—
 
-  - **(a)** Adjourn the hearing; or
+  - **(a)** adjourn the hearing; or
 
-  - **(b)** Exercise the power conferred by section 61(a) or section 65 or section 66 of this Act to issue a warrant to arrest the defendant.
+  - **(b)** exercise the power conferred by section 61(a) or section 65 or section 66 to issue a warrant to arrest the defendant.
 
-- **(2)** If the Registrar does not have power to adjourn the hearing of any charge under section 45A of this Act, but considers that a warrant to arrest the defendant should be issued under section 61(a) or section 65 or section 66(7) of this Act, the Registrar shall refer the matter to a District Court Judge who may direct the Registrar to issue a warrant to arrest the defendant.
+- **(2)** If the Registrar does not have power to adjourn the hearing of any charge under section 45A, but considers that a warrant to arrest the defendant should be issued under section 61(a) or section 65 or section 66(7), the Registrar shall refer the matter to a District Court Judge who may direct the Registrar to issue a warrant to arrest the defendant.
 
 - **(3)** Subject to subsection (4), a Registrar may exercise any of the powers referred to in subsection (1)(b) if—
 
-  - **(a)** The Registrar is satisfied that the defendant was informed of the defendant's obligation to attend at the specified time and place; and
+  - **(a)** the Registrar is satisfied that the defendant was informed of the defendant's obligation to attend at the specified time and place; and
 
-  - **(b)** The defendant failed to so attend.
+  - **(b)** the defendant failed to so attend.
 
 - **(4)** A Registrar may not exercise any of the powers referred to in subsection (1)(b) if the Registrar is satisfied that the defendant failed to attend at the specified time or place because of a reasonable excuse.
 

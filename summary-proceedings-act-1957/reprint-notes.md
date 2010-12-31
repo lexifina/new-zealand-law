@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-It incorporates all the amendments to the Act as at 29 November 2010.
+It incorporates all the amendments to the Act as at 1 January 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -25,7 +25,13 @@ For more information about eprints and officialisation, please *see* http://www.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Electoral Referendum Act 2010 (2010 No 139): section 82
+
+Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): section 41
+
 Summary Proceedings Amendment Act (No 2) 2010
+
+Limitation Act 2010 (2010 No 110): section 58
 
 Animal Welfare Amendment Act 2010 (2010 No 93): section 10(1)
 
@@ -59,7 +65,7 @@ Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (20
 
 Summary Proceedings Amendment Act (No 2) 2008
 
-District Courts Amendment Act (No 2) 2008 (2008 No 39): section 4(3)-(5)
+District Courts Amendment Act (No 2) 2008 (2008 No 39): section 4(3)–(5)
 
 Criminal Disclosure Act 2008 (2008 No 38): section 40(1)
 

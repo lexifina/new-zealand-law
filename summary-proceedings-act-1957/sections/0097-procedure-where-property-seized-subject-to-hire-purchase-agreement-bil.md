@@ -1,14 +1,14 @@
 # Section 97: Procedure where property seized subject to hire purchase agreement, bill of sale, etc
 
-- **(1)** Notwithstanding the other provisions of this Act, where any property is seized under a warrant to seize property and, before the sale of the property under section 95 of this Act, any person (other than the defendant) claims an interest in the property,—
+- **(1)** Notwithstanding the other provisions of this Act, where any property is seized under a warrant to seize property and, before the sale of the property under section 95, any person (other than the defendant) claims an interest in the property,—
 
-  - **(a)** As owner under a hire purchase agreement; or
+  - **(a)** as owner under a hire purchase agreement; or
 
-  - **(b)** Under a bill of sale or otherwise as a security for a debt,—
+  - **(b)** under a bill of sale or otherwise as a security for a debt,—
 
   a District Court Judge may order the sale of all or part of the property in such manner and on such terms as the Judge thinks fit, and may direct the application of the proceeds of the sale in such manner and on such terms as the Judge thinks fit.
 
-- **(2)** Where any property is sold under section 95 of this Act and a claim of the kind referred to in subsection (1) of this section is made before the proceeds of the sale are fully applied or distributed, a District Court Judge may direct the application of the proceeds of the sale in such manner and on such terms as the Judge thinks fit where the Judge is satisfied that it would have been appropriate to have made an order under subsection (1) of this section before the sale.
+- **(2)** Where any property is sold under section 95 and a claim of the kind referred to in subsection (1) is made before the proceeds of the sale are fully applied or distributed, a District Court Judge may direct the application of the proceeds of the sale in such manner and on such terms as the Judge thinks fit where the Judge is satisfied that it would have been appropriate to have made an order under subsection (1) before the sale.
 
 ## History
 

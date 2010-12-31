@@ -1,6 +1,6 @@
 # Section 28: Mode of service in particular cases
 
-- **(1)** Notwithstanding anything in section 24 or section 26 of this Act, service of any document may be effected in accordance with the provisions of this section in any case to which those provisions apply.
+- **(1)** Notwithstanding anything in section 24 or section 26, service of any document may be effected in accordance with the provisions of this section in any case to which those provisions apply.
 
 - **(2)** Where a solicitor represents that he is authorised to accept service of any document on behalf of any person, it shall be sufficient service to deliver the document to him if he signs a memorandum stating that he accepts service of the document on behalf of that person.
 

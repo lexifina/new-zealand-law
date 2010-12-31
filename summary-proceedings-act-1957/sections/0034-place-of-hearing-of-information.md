@@ -6,7 +6,7 @@
 
 - **(3)** The Registrar may, with the consent of each party, order that a charge be heard in some other Court.
 
-- **(4)** When an order is made under subsection (2) or subsection (3) of this section, the Registrar shall forward the information to the Registrar of the Court to which it is ordered to be transferred.
+- **(4)** When an order is made under subsection (2) or subsection (3), the Registrar shall forward the information to the Registrar of the Court to which it is ordered to be transferred.
 
 ## History
 

@@ -1,114 +1,131 @@
 # Schedule 4: Enactments repealed
 
-*Made under Section 214(1)*
+*Made under s 214(1)*
 
-1908, No 32—The Crimes Act 1908:
-Sections 365 to 367, subsections (4) to (9) of section 368, and form 1 in Schedule 3.
-(1931 Reprint, Vol II, p 182.)
+### Atomic Energy Amendment Act 1957 (1957 No 12)
 
-1908, No 89—The Judicature Act 1908:
-Section 70.
-(1931 Reprint, Vol II, p 81.)
+*Amendment(s) incorporated in the Act(s).*
 
-1909, No 13—The Inferior Courts Procedure Act 1909:
-Section 13.
-(1931 Reprint, Vol II, p 59.)
+### Child Welfare Act 1925 (1925 No 22) (Reprinted 1931, Vol 3, p 1107)
 
-1922, No 35—The Crimes Amendment Act 1922:
-Section 4.
-(1931 Reprint, Vol II, p 345.)
+*Amendment(s) incorporated in the Act(s).*
 
-1925, No 22—The Child Welfare Act 1925:
-Subsection (2) of section 34.
-(Reprint, Vol III, p 1107.)
+### Crimes Act 1908 (1908 No 32) ( Reprinted 1931 Vol 2, p 81)
 
-1927, No 35—The Police Offences Act 1927:
-Subsection (4) of section 32, subsection (3) of section 53A, and section 85.
-(Reprinted 1955, Vol II, p 1744.)
+*Amendment(s) incorporated in the Act(s).*
 
-1927, No 37—The Justices of the Peace Act 1927.
-(1931 Reprint, Vol II, p 351.)
+### Crimes Amendment Act 1922 (1922 No 35) (Reprinted 1931, Vol 2, p 345)
 
-1936, No 58—The Statutes Amendment Act 1936:
-Subsections (1), (2), (2A), and (5) of section 42.
+*Amendment(s) incorporated in the Act(s).*
 
-1938, No 20—The Statutes Amendment Act 1938:
-Section 24.
+### Crimes Amendment Act 1955 (1955 No 67)
 
-1939, No 11—The Summary Penalties Act 1939.
+### Criminal Justice Act 1954 (1954 No 50)
 
-1946, No 13—The Justices of the Peace Amendment Act 1946.
+*Amendment(s) incorporated in the Act(s).*
 
-1947, No 16—The Magistrates' Courts Act 1947:
-Part 2, subsection (3) of section 116A, and Schedule 1.
+### Designs Act 1953 (1953 No 65)
 
-1948, No 20—The Justices of the Peace Amendment Act 1948.
+*Amendment(s) incorporated in the Act(s).*
 
-1949, No 7—The Transport Act 1949:
-Subsections (3) and (4) and paragraph (b) of subsection (5) of section 39 and section 163.
-(Reprinted 1955, Vol II, p 1841.)
+### Electoral Act 1956 (1956 No 107)
 
-1950, No 65—The Limitation Act 1950:
-So much of Schedule 2 as relates to the Justices of the Peace Act 1927.
+*Amendment(s) incorporated in the Act(s).*
 
-1950, No 91—The Statutes Amendment Act 1950:
-Sections 14 and 15.
+### Inferior Courts Procedure Act 1909 (1909 No 13) (Reprinted 1931, Vol 2, p 59)
 
-1952, No 41—The Summary Jurisdiction Act 1952.
+*Amendment(s) incorporated in the Act(s).*
 
-1952, No 44—The Justices of the Peace Amendment Act 1952.
+### Judicature Act 1908 (1908 No 89)
 
-1952, No 49—The Shipping and Seamen Act 1952:
-Subsection (5) of Section 158.
+*Amendment(s) incorporated in the Act(s).*
 
-1952, No 52—The Land Transfer Act 1952:
-Section 227.
+### Justices of the Peace Act 1927 (1927 No 37) (Reprinted 1931, Vol 2, p 351)
 
-1953, No 16—The Local Elections and Polls Act 1953:
-Subsection (4) of section 53.
+### Justices of the Peace Amendment Act 1946 (1946 No 13)
 
-1953, No 64—The Patents Act 1953:
-Section 109.
+### Justices of the Peace Amendment Act 1948 (1948 No 20)
 
-1953, No 65—The Designs Act 1953:
-Subsection (3) of section 42 and subsection (2) of section 43.
+### Justices of the Peace Amendment Act 1952 (1952 No 44)
 
-1953, No 66—The Trade Marks Act 1953:
-Subsection (2) of section 70.
+### Justices of the Peace Amendment Act 1955 (1955 No 12)
 
-1953, No 86—The Land Agents Act 1953:
-Subsection (2) of section 22 and paragraph (b) of subsection (1) of section 32.
+### Justices of the Peace Amendment Act (No 2) 1955 (1955 No 71)
 
-1954, No 43—The Merchandise Marks Act 1954:
-Subsection (2) of section 18.
+### Land Agents Act 1953 (1953 No 86)
 
-1954, No 50—The Criminal Justice Act 1954:
-Subsection (3) of section 54.
+*Amendment(s) incorporated in the Act(s).*
 
-1954, No 76—The Municipal Corporations Act 1954:
-Subsection (2) of section 374.
+### Land Transfer Act 1952 (1952 No 52)
 
-1955, No 12—The Justices of the Peace Amendment Act 1955.
+*Amendment(s) incorporated in the Act(s).*
 
-1955, No 67—The Crimes Amendment Act 1955.
+### Local Elections and Polls Act 1953 (1953 No 16)
 
-1955, No 71—The Justices of the Peace Amendment Act (No 2) 1955.
+*Amendment(s) incorporated in the Act(s).*
 
-1955, No 79—The Summary Jurisdiction Amendment Act 1955.
+### Magistrates' Courts Act 1947 (1947 No 16)
 
-1955, No 92—The Marriage Act 1955:
-Section 62.
+*Amendment(s) incorporated in the Act(s).*
 
-1956, No 21—The Stock Amendment Act 1956:
-Subsection (2) of section 23.
+### Marriage Act 1955 (1955 No 92)
 
-1956, No 22—The Veterinary Surgeons Act 1956:
-Subsection (2) of section 22.
+*Amendment(s) incorporated in the Act(s).*
 
-1956, No 107—The Electoral Act 1956:
-Subsection (4) of section 130 and subsection (2) of section 150.
+### Merchandise Marks Act 1954 (1954 No 43)
 
-1957, No 12—The Atomic Energy Amendment Act 1957:
-Subsection (2) of section 12.
+*Amendment(s) incorporated in the Act(s).*
+
+### Municipal Corporations Act 1954 (1954 No 76)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Patents Act 1953 (1953 No 64)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Police Offences Act 1927 (1927 No 35) (Reprinted 1955, Vol 2, p 1744)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Shipping and Seamen Act 1952 (1952 No 49)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1936 (1936 No 58)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1938 (1938 No 20)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1950 (1950 No 91)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Stock Amendment Act 1956 (1956 No 21)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Summary Jurisdiction Act 1952 (1952 No 41)
+
+### Summary Jurisdiction Amendment Act 1955 (1955 No 79)
+
+### Summary Penalties Act 1939 (1939 No 11)
+
+### Trade Marks Act 1953 (1953 No 66)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Transport Act 1949 (1949 No 7) (Reprinted 1955, Vol 2, p 1841)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Veterinary Surgeons Act 1956 (1956 No 22)
+
+*Amendment(s) incorporated in the Act(s).*
+
+> Schedule 4: amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
 
 > Offenders Legal Aid Act 1954: omitted, as from 1 February 1992, section 159(2) Legal Services Act 1991 (1991 No 71).

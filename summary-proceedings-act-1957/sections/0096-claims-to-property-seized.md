@@ -2,13 +2,13 @@
 
 - **(1)** Where a claim is made by a person other than the defendant in respect of property seized under a warrant to seize property, the claimant may—
 
-  - **(a)** Deposit with the Registrar the amount determined by the Registrar as being the value of the property claimed; or
+  - **(a)** deposit with the Registrar the amount determined by the Registrar as being the value of the property claimed; or
 
-  - **(b)** Give the Registrar such security as the Registrar may require for the value of the property claimed,—
+  - **(b)** give the Registrar such security as the Registrar may require for the value of the property claimed,—
 
   pending the decision of a District Court Judge upon the claim.
 
-- **(2)** Where a claimant fails to comply with paragraph (a) or paragraph (b) of subsection (1) of this section, the property may be sold as if no such claim had been made and the proceeds of the sale shall be held to abide the decision of a District Court Judge upon the claim.
+- **(2)** Where a claimant fails to comply with paragraph (a) or paragraph (b) of subsection (1), the property may be sold as if no such claim had been made and the proceeds of the sale shall be held to abide the decision of a District Court Judge upon the claim.
 
 - **(3)** Where a person other than the defendant has made a claim in respect of property seized under a warrant to seize property, or in respect of the value of the property or the proceeds of its sale, the Registrar shall issue a summons calling the defendant and the claimant before a District Court Judge and, in that event, any action brought in respect of the claim shall be stayed.
 

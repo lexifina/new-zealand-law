@@ -6,7 +6,7 @@
 
   - **(b)** to monitor the device or have it monitored.
 
-- **(2)** If it is necessary to do so to install, maintain, remove, or monitor a tracking device, a tracking device warrant authorises one or more authorised officers to do any of the following things at any time, using any necessary force:
+- **(2)** If it is necessary to do so to install, maintain, remove, or monitor a tracking device, a tracking device warrant authorises 1 or more authorised officers to do any of the following things at any time, using any necessary force:
 
   - **(a)** enter on to any premises specified in the warrant:
 

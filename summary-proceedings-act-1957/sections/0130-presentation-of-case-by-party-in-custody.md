@@ -5,11 +5,11 @@
 
 - **(2)** On the hearing of any general appeal by the informant against the sentence passed on the conviction or by the person convicted against a conviction and the sentence passed on the conviction or against the conviction only, the person convicted, if he is in custody, whether or not he is represented by counsel, shall be entitled to be present, and the manager of the prison in which the person convicted is detained shall, without further authority than this section, cause him to be taken to the High Court for the hearing.
 
-- **(3)** On the hearing of any general appeal against sentence only by the person convicted or of any appeal by way of case stated on a question of law only or of any appeal made under section 115D of this Act, any party to the appeal who is in custody, whether or not he is represented by counsel, shall not be entitled to be present except with the leave of the High Court, which may be given on the application in writing of that party.
+- **(3)** On the hearing of any general appeal against sentence only by the person convicted or of any appeal by way of case stated on a question of law only or of any appeal made under section 115D, any party to the appeal who is in custody, whether or not he is represented by counsel, shall not be entitled to be present except with the leave of the High Court, which may be given on the application in writing of that party.
 
 - **(4)** Where the leave of the High Court is given for a party to an appeal who is in custody to be present at the hearing of the appeal, the Registrar of that Court shall notify the manager of the prison in which that party is detained, and the manager shall, without further authority than this subsection, cause him to be taken to the High Court for the hearing.
 
-- **(5)** Any party to an appeal who is taken to the High Court pursuant to subsection (2) or subsection (4) of this section shall, unless his release is ordered by the High Court, and except while he is in the custody of the Court, remain in the custody of the escorting officer until returned to the prison in which he is to be detained.
+- **(5)** Any party to an appeal who is taken to the High Court pursuant to subsection (2) or subsection (4) shall, unless his release is ordered by the High Court, and except while he is in the custody of the Court, remain in the custody of the escorting officer until returned to the prison in which he is to be detained.
 
 ## History
 

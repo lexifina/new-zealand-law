@@ -2,37 +2,37 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Adjudged** includes ordered
+  **adjudged** includes ordered
 
-  **Bank**—
+  **bank**—
 
-  - **(a)** Means—
+  - **(a)** means—
 
-    - **(i)** A person carrying on in New Zealand the business of banking; and
+    - **(i)** a person carrying on in New Zealand the business of banking; and
 
-    - **(ii)** A credit union within the meaning of the Friendly Societies and Credit Unions Act 1982; and
+    - **(ii)** a credit union within the meaning of the Friendly Societies and Credit Unions Act 1982; and
 
-    - **(iii)** A building society within the meaning of the Building Societies Act 1965; but
+    - **(iii)** a building society within the meaning of the Building Societies Act 1965; but
 
-  - **(b)** Does not include the Reserve Bank of New Zealand established under the Reserve Bank of New Zealand Act 1989 (except in relation to an account maintained by that bank for an employee of the bank):
+  - **(b)** does not include the Reserve Bank of New Zealand established under the Reserve Bank of New Zealand Act 1989 (except in relation to an account maintained by that bank for an employee of the bank)
 
 > Bank: this definition was inserted, as from 1 November 1998, by section 2 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
-  **Benefit**—
+  **benefit**—
 
-  - **(a)** Means a benefit within the meaning of Part 1 of the Social Security Act 1964; but
+  - **(a)** means a benefit within the meaning of Part 1 of the Social Security Act 1964; but
 
-  - **(b)** Does not include—
+  - **(b)** does not include—
 
-    - **(i)** An orphan's benefit payable under section 28 of the Social Security Act 1964; or
+    - **(i)** an orphan's benefit payable under section 28 of the Social Security Act 1964; or
 
-    - **(ii)** An unsupported child's benefit payable under section 29 of that Act; or
+    - **(ii)** an unsupported child's benefit payable under section 29 of that Act; or
 
-    - **(iii)** A child disability allowance payable under section 39A of that Act; or
+    - **(iii)** a child disability allowance payable under section 39A of that Act; or
 
     - **(iv)** temporary additional support under section 61G of that Act or a special benefit continued under section 23 of the Social Security (Working for Families) Amendment Act 2004; or
 
-    - **(v)** A disability allowance payable under section 69C of that Act:
+    - **(v)** a disability allowance payable under section 69C of that Act
 
 > Benefit: this definition was inserted, as from 1 November 1998, by section 2 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 
@@ -42,7 +42,7 @@
 
   **constable** has the meaning given in section 4 of the Policing Act 2008
 
-  **Conviction** includes an order; and **convicted** has a corresponding meaning
+  **conviction** includes an order; and **convicted** has a corresponding meaning
 
   **Court** means a District Court constituted under the District Courts Act 1947
 
@@ -50,19 +50,19 @@
 
 > Court nearest to the committing Court: this definition was inserted, as from 1 May 1981, by section 3(1) and (2) Summary Proceedings Amendment Act 1980 (1980 No 84).
 
-  **Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002.
+  **Crown organisation** has the same meaning as in section 4 of the Crown Organisations (Criminal Liability) Act 2002
 
 > Crown organisation: this definition was inserted, as from 18 October 2002, by section 29(1) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 
-  **Defendant** means any person charged with an offence; and includes—
+  **defendant** means any person charged with an offence; and includes—
 
-  - **(a)** Any person against whom an order is sought in proceedings commenced by way of complaint; and
+  - **(a)** any person against whom an order is sought in proceedings commenced by way of complaint; and
 
-  - **(b)** Any person on whom a notice of prosecution has been served pursuant to section 20A of this Act; and
+  - **(b)** any person on whom a notice of prosecution has been served pursuant to section 20A; and
 
-  - **(c)** In relation to an infringement offence for which an infringement notice has been issued, any person served with a reminder notice in respect of the offence, or any person who gives notice requesting a hearing in respect of the offence, pursuant to section 21 of this Act; and
+  - **(c)** in relation to an infringement offence for which an infringement notice has been issued, any person served with a reminder notice in respect of the offence, or any person who gives notice requesting a hearing in respect of the offence, pursuant to section 21; and
 
-  - **(d)** a Crown organisation, if proceedings are brought against that organisation for an offence referred to in section 6 of the Crown Organisations (Criminal Liability) Act 2002.
+  - **(d)** a Crown organisation, if proceedings are brought against that organisation for an offence referred to in section 6 of the Crown Organisations (Criminal Liability) Act 2002
 
 > Defendant: this definition was substituted, as from 1 November 1980, by section 15(1) Transport Amendment Act 1980 (1980 No 96).
 
@@ -72,17 +72,17 @@
 
 > Defendant: paragraph (d) of this definition was inserted, as from 18 October 2002, by section 29(2) Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
 
-  **Indictable offence** means any offence for which the defendant may be proceeded against by indictment
+  **indictable offence** means any offence for which the defendant may be proceeded against by indictment:
 
-  Provided that an offence shall not be deemed to be an indictable offence solely because under section 66 of this Act the defendant could elect to be tried by a jury:
+  provided that an offence shall not be deemed to be an indictable offence solely because under section 66 the defendant could elect to be tried by a jury
 
-  **Informant** means the person by whom an information is laid; and includes—
+  **informant** means the person by whom an information is laid; and includes—
 
-  - **(a)** In respect of any charge where an information has not been laid, the person responsible for bringing the charge; and
+  - **(a)** in respect of any charge where an information has not been laid, the person responsible for bringing the charge; and
 
-  - **(b)** A person who files a notice of prosecution pursuant to section 20A(2) of this Act; and
+  - **(b)** a person who files a notice of prosecution pursuant to section 20A(2); and
 
-  - **(c)** In relation to an infringement offence for which an infringement notice has been issued, the Department, local body, or other authority in or by which the officer or employee who issued the notice was employed:
+  - **(c)** in relation to an infringement offence for which an infringement notice has been issued, the Department, local body, or other authority in or by which the officer or employee who issued the notice was employed
 
 > Informant: this definition was substituted, as from 1 November 1980, by section 15(1) Transport Amendment Act 1980 (1980 No 96). *See* section 1(2) of that Act and SR 1981/294.
 
@@ -90,27 +90,27 @@
 
 > Informant: paragraph (c) was amended, as from 1 July 1991, by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by adding the words or employee.
 
-  **Infringement fee**, in relation to an infringement offence, means the amount fixed as the infringement fee for the offence by or under the Act under which the offence is created
+  **infringement fee**, in relation to an infringement offence, means the amount fixed as the infringement fee for the offence by or under the Act under which the offence is created
 
 > Infringement fee: this definition was inserted, as from 1 November 1987, by section 2(3) Summary Proceedings Amendment Act 1987 (1987 No 165).
 
-  **Infringement notice** means a notice issued under—
+  **infringement notice** means a notice issued under—
 
-  - **(a)** Section 42A of the Transport Act 1962; or
+  - **(a)** section 42A of the Transport Act 1962; or
 
-  - **(b)** Section 14 of the Litter Act 1979; or
+  - **(b)** section 14 of the Litter Act 1979; or
 
   - **(ba)** section 41B of the Financial Reporting Act 1993; or
 
-  - **(c)** Section 32A of the Weights and Measures Act 1987; or
+  - **(c)** section 32A of the Weights and Measures Act 1987; or
 
   - **(ca)** section 57C of the Gas Act 1992; or
 
-  - **(d)** Section 58 of the Civil Aviation Act 1990; or
+  - **(d)** section 58 of the Civil Aviation Act 1990; or
 
   - **(da)** section 129 of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
 
-  - **(e)** Section 159 or section 159A of the Biosecurity Act 1993; or
+  - **(e)** section 159 or section 159A of the Biosecurity Act 1993; or
 
   - **(f)** section 66 of the Dog Control Act 1996; or
 
@@ -126,15 +126,15 @@
 
   - **(k)** any provision of any other Act providing for the use of the infringement notice procedure under section 21
 
-  **Infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
+  **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
 
 > infringement offence: this definition was inserted, as from 1 November 1987, by section 2(3) Summary Proceedings Amendment Act 1987 (1987 No 165).
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 > medical practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
-  **Minor traffic offence**
+  **minor traffic offence**
 
 > Minor traffic offence: this definition was inserted, as from 1 November 1980, by section 15(2) Transport Amendment Act 1980 (1980 No 96).
 
@@ -144,15 +144,15 @@
 
   **Registrar** means the Registrar of a Court; and includes any Deputy Registrar
 
-  **Representative**, in relation to a corporation, means a person duly appointed by the corporation to represent it for the purpose of doing any act or thing which the representative of a corporation is by this Act authorised to do, but a person so appointed shall not, by virtue only of being so appointed, be qualified to act on behalf of the corporation before the Court for any other purpose
+  **representative**, in relation to a corporation, means a person duly appointed by the corporation to represent it for the purpose of doing any act or thing which the representative of a corporation is by this Act authorised to do, but a person so appointed shall not, by virtue only of being so appointed, be qualified to act on behalf of the corporation before the Court for any other purpose
 
-  **Sentenced to detention** includes sentenced to imprisonment or borstal training or detention in a detention centre; and **sentence of detention** has a corresponding meaning
+  **sentenced to detention** includes sentenced to imprisonment or borstal training or detention in a detention centre; and **sentence of detention** has a corresponding meaning
 
 > Sentenced to detention: this definition was amended by section 2 Summary Proceedings Amendment Act 1973 (1973 No 117) by omitting the words or corrective training.
 
-  **Summary offence** means any offence for which the defendant may not, except pursuant to an election made under section 66 of this Act, be proceeded against by indictment; and, where the enactment creating an offence expressly provides that it may be dealt with either summarily or on indictment, includes such an offence that is dealt with summarily
+  **summary offence** means any offence for which the defendant may not, except pursuant to an election made under section 66, be proceeded against by indictment; and, where the enactment creating an offence expressly provides that it may be dealt with either summarily or on indictment, includes such an offence that is dealt with summarily
 
-  **Trial Judge**, in relation to a District Court, means a Judge who holds a warrant under section 28B of the District Courts Act 1947 to conduct trials on indictment.
+  **trial Judge**, in relation to a District Court, means a Judge who holds a warrant under section 28B of the District Courts Act 1947 to conduct trials on indictment.
 
 > Trial Judge: this definition was inserted, as from 1 May 1981, by section 3(3) Summary Proceedings Amendment Act 1980 (1980 No 84).
 

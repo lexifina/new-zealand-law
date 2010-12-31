@@ -2,37 +2,37 @@
 
 - **(1)** If—
 
-  - **(a)** The Registrar is—
+  - **(a)** the Registrar is—
 
-    - **(i)** Considering whether to make an attachment order under section 87(1)(b) in respect of salary or wages payable or to become payable to a defendant; or
+    - **(i)** considering whether to make an attachment order under section 87(1)(b) in respect of salary or wages payable or to become payable to a defendant; or
 
     - **(ia)** considering whether to vary, suspend, or cancel an arrangement extending the time to pay a fine or an attachment order under section 86B; or
 
-    - **(ii)** Assessing the amount of the protected earnings rate referred to in section 105(3); and
+    - **(ii)** assessing the amount of the protected earnings rate referred to in section 105(3); and
 
-  - **(b)** The salary or wages of the defendant includes a benefit; and
+  - **(b)** the salary or wages of the defendant includes a benefit; and
 
-  - **(c)** The Registrar wishes to verify information supplied by the defendant in respect of that benefit, or obtain information relating to the defendant in respect of that benefit, or obtain and verify that information,—
+  - **(c)** the Registrar wishes to verify information supplied by the defendant in respect of that benefit, or obtain information relating to the defendant in respect of that benefit, or obtain and verify that information,—
 
   the Registrar may, by notice in writing, require the chief executive of the department for the time being responsible for the administration of the Social Security Act 1964 (*the chief executive*) to provide the Registrar with the information specified in subsection (2) that is known to the chief executive.
 
 - **(2)** The information referred to in subsection (1) is—
 
-  - **(a)** The amount of any benefit that is paid to the defendant:
+  - **(a)** the amount of any benefit that is paid to the defendant:
 
-  - **(b)** The amount of any attachment order or deduction notice that applies to the defendant and is made or given or issued under any of the following Acts:
+  - **(b)** the amount of any attachment order or deduction notice that applies to the defendant and is made or given or issued under any of the following Acts:
 
-    - **(i)** The Social Security Act 1964:
+    - **(i)** the Social Security Act 1964:
 
-    - **(ii)** The Family Proceedings Act 1980:
+    - **(ii)** the Family Proceedings Act 1980:
 
-    - **(iii)** The Child Support Act 1991:
+    - **(iii)** the Child Support Act 1991:
 
-    - **(iv)** The Tax Administration Act 1994:
+    - **(iv)** the Tax Administration Act 1994:
 
-  - **(c)** Any amount that is being recovered from the defendant under section 86 of the Social Security Act 1964:
+  - **(c)** any amount that is being recovered from the defendant under section 86 of the Social Security Act 1964:
 
-  - **(d)** The composition of the defendant's family, including the number of family members who are dependent on the defendant.
+  - **(d)** the composition of the defendant's family, including the number of family members who are dependent on the defendant.
 
   - **(e)** the residential address and residential telephone number of the defendant:
 
@@ -42,11 +42,11 @@
 
 - **(3)** The chief executive must comply with any request under subsection (1)—
 
-  - **(a)** Within a reasonable period; and
+  - **(a)** within a reasonable period; and
 
-  - **(b)** In the manner specified in the notice; and
+  - **(b)** in the manner specified in the notice; and
 
-  - **(c)** Without imposing a charge.
+  - **(c)** without imposing a charge.
 
 - **(3A)** If the defendant has died and the chief executive is aware of that fact, the chief executive must advise the Registrar accordingly on receipt of a notice under subsection (1).
 

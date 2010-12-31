@@ -1,6 +1,6 @@
 # Section 12: Commencement of proceedings
 
-- **(1)** Except where the defendant has been arrested without warrant, all proceedings brought under this Part of this Act shall, subject to sections 20A and 21 of this Act, be commenced by the laying of an information or the making of a complaint.
+- **(1)** Except where the defendant has been arrested without warrant, all proceedings brought under this Part shall, subject to sections 20A and 21, be commenced by the laying of an information or the making of a complaint.
 
 - **(2)** Where a defendant has been arrested on any charge and no information has been laid, particulars of the charge against him shall be set out in a charge sheet.
 

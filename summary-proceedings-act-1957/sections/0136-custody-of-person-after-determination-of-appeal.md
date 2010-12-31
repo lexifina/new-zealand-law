@@ -1,12 +1,12 @@
 # Section 136: Custody of person after determination of appeal
 
-- **(1)** Where the decision of the High Court on any appeal has been given, or where an appeal has been dismissed for non-prosecution or a certificate has been given under section 107 of this Act that an appeal has not been prosecuted, any person who is liable under that decision or, as the case may be, under the decision appealed from to serve a sentence of detention or to be detained in custody and who is not in custody may be arrested without warrant by any constable or any officer of a prison.
+- **(1)** Where the decision of the High Court on any appeal has been given, or where an appeal has been dismissed for non-prosecution or a certificate has been given under section 107 that an appeal has not been prosecuted, any person who is liable under that decision or, as the case may be, under the decision appealed from to serve a sentence of detention or to be detained in custody and who is not in custody may be arrested without warrant by any constable or any officer of a prison.
 
 - **(2)** Where the High Court in giving any such decision quashes a sentence of detention imposed by the District Court and does not impose another sentence of detention, the Registrar of the High Court at the place where the decision is given shall send to the manager of the prison in which the person sentenced is detained or from which he was released on bail a certificate setting out the result of the appeal, and, if that person is in the custody of the manager and is not in custody for any other matter, he shall be released.
 
 - **(3)** Where the High Court in giving any such decision varies a sentence of detention imposed by the District Court, or amends the conviction in respect of which a sentence of detention was imposed by the District Court, the Registrar of the High Court at the place where the decision is given shall send to the manager a certificate as aforesaid, and the warrant issued in execution of the sentence of the District Court shall have effect as if it were amended in accordance with the certificate.
 
-- **(4)** Where under section 107 of this Act a District Court Judge or Justice or Justices have certified that an appeal has not been prosecuted, the Registrar of the District Court shall send that certificate to the manager of the prison at which any party to the appeal is detained.
+- **(4)** Where under section 107 a District Court Judge or Justice or Justices have certified that an appeal has not been prosecuted, the Registrar of the District Court shall send that certificate to the manager of the prison at which any party to the appeal is detained.
   Where an appeal has been dismissed for non-prosecution, the Registrar of the High Court shall send a certificate to that effect to the manager.
 
 ## History

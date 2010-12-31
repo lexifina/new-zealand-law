@@ -6,13 +6,13 @@
 
 - **(3)** For the purpose of having any statement of means given or completed, as the case may require, a Court may direct that a person be detained in the custody of the Court for such time, not exceeding 2 hours, as may be necessary to complete the statement of means.
 
-- **(4)** The failure of any Court to make an order under subsection (1) of this section shall not affect the validity of any other order of the Court.
+- **(4)** The failure of any Court to make an order under subsection (1) shall not affect the validity of any other order of the Court.
 
 - **(5)** The provisions of this section shall not prevent a Court making an order that the defendant pay a fine where—
 
-  - **(a)** The defendant is not present in Court; or
+  - **(a)** the defendant is not present in Court; or
 
-  - **(b)** The fee or fine payable is fixed by law.
+  - **(b)** the fee or fine payable is fixed by law.
 
 ## History
 

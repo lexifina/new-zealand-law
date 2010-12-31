@@ -19,7 +19,7 @@
 
   Provided that the defendant, whether or not he calls evidence, may address the Court at the end of the informant's case.
 
-- **(8)** Any exception, exemption, proviso, excuse, or qualification, whether it does or does not accompany the description of the offence in the enactment creating the offence, may be proved by the defendant, but, subject to the provisions of section 17 of this Act, need not be negatived in the information, and, whether or not it is so negatived, no proof in relation to the matter shall be required on the part of the informant.
+- **(8)** Any exception, exemption, proviso, excuse, or qualification, whether it does or does not accompany the description of the offence in the enactment creating the offence, may be proved by the defendant, but, subject to the provisions of section 17, need not be negatived in the information, and, whether or not it is so negatived, no proof in relation to the matter shall be required on the part of the informant.
 
 ## History
 

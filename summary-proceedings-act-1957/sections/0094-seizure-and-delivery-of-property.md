@@ -8,9 +8,9 @@
 
 - **(4)** Where property is seized under a warrant to seize property, the bailiff or constable shall forthwith deliver to the defendant, or leave for the defendant in a conspicuous place at the premises from which the property is seized, a notice in the prescribed form—
 
-  - **(a)** Listing all of the property seized; and
+  - **(a)** listing all of the property seized; and
 
-  - **(b)** Directing the defendant to notify the Registrar, within 7 days after the date of the seizure, whether the property listed is property of the defendant and the name and address of any other person who has an interest in the property as owner or otherwise.
+  - **(b)** directing the defendant to notify the Registrar, within 7 days after the date of the seizure, whether the property listed is property of the defendant and the name and address of any other person who has an interest in the property as owner or otherwise.
 
 - **(5)** All property seized under a warrant to seize property shall be delivered by the bailiff or constable to the Registrar or to any person or place specified for the purpose by the Registrar, and the Registrar must ensure that the property is retained until the fine is paid, or the property is sold, or a District Court Judge determines otherwise upon the hearing of a claim in respect of the property.
 

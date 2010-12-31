@@ -1,20 +1,20 @@
 # Section 84: Notice of fine
 
-- **(1)** Where, on the determination of an information or complaint, the defendant is ordered to pay or becomes liable to pay a fine and no order is made under section 83(1) of this Act for immediate payment, the Registrar shall, as soon as practicable, deliver to the defendant or send to the defendant by ordinary post addressed to the defendant's last known place of residence or business, a notice of the fine.
+- **(1)** Where, on the determination of an information or complaint, the defendant is ordered to pay or becomes liable to pay a fine and no order is made under section 83(1) for immediate payment, the Registrar shall, as soon as practicable, deliver to the defendant or send to the defendant by ordinary post addressed to the defendant's last known place of residence or business, a notice of the fine.
 
-- **(2)** Every notice given under subsection (1) of this section shall set out—
+- **(2)** Every notice given under subsection (1) shall set out—
 
-  - **(a)** The amount of the fine:
+  - **(a)** the amount of the fine:
 
-  - **(b)** The date on or before which payment of the fine is to be made:
+  - **(b)** the date on or before which payment of the fine is to be made:
 
-  - **(c)** The times and places at which payment of the fine may be made:
+  - **(c)** the times and places at which payment of the fine may be made:
 
-  - **(d)** The defendant's rights of appeal:
+  - **(d)** the defendant's rights of appeal:
 
-  - **(e)** That a Registrar or bailiff may enter into an arrangement with the defendant for an extension of time to pay, whether by instalments or otherwise:
+  - **(e)** that a Registrar or bailiff may enter into an arrangement with the defendant for an extension of time to pay, whether by instalments or otherwise:
 
-  - **(f)** A general description of the action that may be taken if the fine is not paid.
+  - **(f)** a general description of the action that may be taken if the fine is not paid.
 
 - **(3)** Failure to comply with this section shall not of itself invalidate any subsequent proceeding.
 

@@ -1,6 +1,6 @@
 # Section 77A: Stay of proceedings
 
-- **(1)** The Attorney-General may, at any time after an information has been laid against any person under this Part of this Act and before that person has been convicted or otherwise dealt with, direct that an entry be made in the Criminal Records kept pursuant to section 71 of this Act that the proceedings are stayed by his direction, and on that entry being made the proceedings shall be stayed accordingly.
+- **(1)** The Attorney-General may, at any time after an information has been laid against any person under this Part and before that person has been convicted or otherwise dealt with, direct that an entry be made in the Criminal Records kept pursuant to section 71 that the proceedings are stayed by his direction, and on that entry being made the proceedings shall be stayed accordingly.
 
 - **(2)** If an information is laid against the Crown Law Office in respect of an offence referred to in section 6 of the Crown Organisations (Criminal Liability) Act 2002, any decision to issue a direction under subsection (1) in respect of the proceedings to which the information relates must be made by the Attorney-General personally.
 

@@ -1,6 +1,6 @@
 # Section 98: Application of proceeds of sale
 
-Except as provided in any order made by a District Court Judge under section 97 of this Act, any surplus from the sale of any property under section 95 of this Act after payment of the fine shall be paid to the defendant.
+Except as provided in any order made by a District Court Judge under section 97, any surplus from the sale of any property under section 95 after payment of the fine shall be paid to the defendant.
 
 ## History
 

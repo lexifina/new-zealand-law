@@ -2,9 +2,9 @@
 
 - **(1)** Where a fine is payable, the Court may make an order doing either or both of the following:
 
-  - **(a)** Allowing a greater time than 28 days for payment:
+  - **(a)** allowing a greater time than 28 days for payment:
 
-  - **(b)** Allowing payment to be made by instalments.
+  - **(b)** allowing payment to be made by instalments.
 
 - **(1A)** Where a levy is payable under section 105B of the Sentencing Act 2002, an order made under subsection (1)—
 

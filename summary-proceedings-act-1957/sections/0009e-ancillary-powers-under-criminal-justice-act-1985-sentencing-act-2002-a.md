@@ -1,12 +1,12 @@
 # Section 9E: Ancillary powers under Criminal Justice Act 1985, Sentencing Act 2002, and Land Transport Act 1998
 
-A Court presided over by one or more Community Magistrates has, in exercising any power conferred on it by section 9C or section 9D,—
+A Court presided over by 1 or more Community Magistrates has, in exercising any power conferred on it by section 9C or section 9D,—
 
-- **(a)** Power to make, under section 138 of the Criminal Justice Act 1985 (which relates to the power to clear the Court and to forbid reports of proceedings), orders of any kind described in subsection (2) of that section:
+- **(a)** power to make, under section 138 of the Criminal Justice Act 1985 (which relates to the power to clear the Court and to forbid reports of proceedings), orders of any kind described in subsection (2) of that section:
 
-- **(b)** Power to make orders under section 140 of the Criminal Justice Act 1985 (which relates to the power to prohibit the publication of names and other particulars):
+- **(b)** power to make orders under section 140 of the Criminal Justice Act 1985 (which relates to the power to prohibit the publication of names and other particulars):
 
-- **(c)** All the powers and processes that a court has under the Criminal Justice Act 1985, the Sentencing Act 2002, or the Land Transport Act 1998 for the purpose of perfecting, or giving full effect to, any sentence imposed or order made under any of the provisions of those Acts referred to in section 9C or section 9D.
+- **(c)** all the powers and processes that a court has under the Criminal Justice Act 1985, the Sentencing Act 2002, or the Land Transport Act 1998 for the purpose of perfecting, or giving full effect to, any sentence imposed or order made under any of the provisions of those Acts referred to in section 9C or section 9D.
 
 ## History
 

@@ -28,7 +28,7 @@
 
   - **(b)** the informant applies to a District Court Judge or Registrar to withdraw the reminder notice filed or deemed to have been filed under section 21.
 
-- **(2)** The Judge or, subject to subsections (3) and (4), the Registrar may do one or more of the following:
+- **(2)** The Judge or, subject to subsections (3) and (4), the Registrar may do 1 or more of the following:
 
   - **(a)** authorise the informant to serve a reminder notice on a person other than the defendant (being a person to whom the infringement notice was issued or on whom it was deemed to have been served):
 

@@ -2,15 +2,15 @@
 
 - **(1)** Except as expressly provided by this Act or by any other enactment, where a District Court determines any information or complaint, and—
 
-  - **(a)** Convicts any defendant; or
+  - **(a)** convicts any defendant; or
 
-  - **(b)** Makes any order, including—
+  - **(b)** makes any order, including—
 
-    - **(i)** An order for the payment for costs; or
+    - **(i)** an order for the payment for costs; or
 
-    - **(ii)** An order declining an application for the payment for such costs; or
+    - **(ii)** an order declining an application for the payment for such costs; or
 
-    - **(iii)** An order for the estreat of a bond,—
+    - **(iii)** an order for the estreat of a bond,—
 
     the person convicted or against whom the order is made may appeal to the High Court.
 

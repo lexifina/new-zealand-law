@@ -2,9 +2,9 @@
 
 The period of imprisonment imposed under this Act in respect of the non-payment of any fine or where the sale of any property under any process does not produce sufficient proceeds to pay the fine, shall be such period as in the opinion of the Court or District Court Judge fixing the period will satisfy the justice of the case, not exceeding,—
 
-- **(a)** In the case of an offence that was punishable by imprisonment, the maximum term of imprisonment to which the defendant was liable on the conviction, or a period of 1 year, whichever is the lesser:
+- **(a)** in the case of an offence that was punishable by imprisonment, the maximum term of imprisonment to which the defendant was liable on the conviction, or a period of 1 year, whichever is the lesser:
 
-- **(b)** In any other case, a period of 3 months.
+- **(b)** in any other case, a period of 3 months.
 
 ## History
 

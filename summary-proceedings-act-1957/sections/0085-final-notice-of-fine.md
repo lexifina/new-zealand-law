@@ -2,31 +2,31 @@
 
 - **(1)** Where—
 
-  - **(a)** A defendant is liable to pay a fine; and
+  - **(a)** a defendant is liable to pay a fine; and
 
-  - **(b)** No order has been made under section 81 or section 83 of this Act; and
+  - **(b)** no order has been made under section 81 or section 83; and
 
-  - **(c)** No arrangement has been entered into under section 86 or section 86A; and
+  - **(c)** no arrangement has been entered into under section 86 or section 86A; and
 
-  - **(d)** The fine remains unpaid on the expiry of a period of 21 days beginning with the day on which it was imposed—
+  - **(d)** the fine remains unpaid on the expiry of a period of 21 days beginning with the day on which it was imposed—
 
   the Registrar shall deliver to the defendant or send to the defendant by ordinary post addressed to the defendant's last known place of residence or business, a final notice of the fine.
 
-- **(2)** The notice given under subsection (1) of this section shall—
+- **(2)** The notice given under subsection (1) shall—
 
-  - **(a)** Set out the matters specified in section 84(2) of this Act:
+  - **(a)** set out the matters specified in section 84(2):
 
-  - **(b)** Notify the defendant that if the fine is not paid within 28 days after the day on which it was imposed, and no arrangement has been entered into under section 86 or section 86A, enforcement action may then be commenced by—
+  - **(b)** notify the defendant that if the fine is not paid within 28 days after the day on which it was imposed, and no arrangement has been entered into under section 86 or section 86A, enforcement action may then be commenced by—
 
-    - **(i)** An order to seize property; or
+    - **(i)** an order to seize property; or
 
-    - **(ii)** An attachment order; or
+    - **(ii)** an attachment order; or
 
-    - **(iii)** A deduction notice,—
+    - **(iii)** a deduction notice,—
 
     and must set out in general terms the meaning and effects of those orders and that notice:
 
-  - **(c)** Notify the defendant that, instead of commencing enforcement action as described in paragraph (b) of this subsection, the Registrar may issue a warrant to arrest the defendant and have the defendant brought before a District Court Judge with a view to having a substitute sentence imposed.
+  - **(c)** notify the defendant that, instead of commencing enforcement action as described in paragraph (b), the Registrar may issue a warrant to arrest the defendant and have the defendant brought before a District Court Judge with a view to having a substitute sentence imposed.
 
 - **(3)** Failure to comply with this section shall not of itself invalidate any subsequent proceeding.
 

@@ -8,7 +8,7 @@
 
 - **(4)**
 
-- **(5)** On completion of a term of imprisonment or any sentence referred to in any of subsections (1) to (4) of this section, the fine in respect of which the term of imprisonment or the sentence was imposed shall be deemed to be remitted.
+- **(5)** On completion of a term of imprisonment or any sentence referred to in any of subsections (1) to (4), the fine in respect of which the term of imprisonment or the sentence was imposed shall be deemed to be remitted.
 
 ## History
 

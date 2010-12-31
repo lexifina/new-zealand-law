@@ -2,17 +2,17 @@
 
 - **(1)** When an information has been laid,—
 
-  - **(a)** Any District Court Judge or Justice or Community Magistrate or any Registrar (not being a constable) may issue a summons to the defendant, in the prescribed form:
+  - **(a)** any District Court Judge or Justice or Community Magistrate or any Registrar (not being a constable) may issue a summons to the defendant, in the prescribed form:
 
-  - **(b)** A warrant, in the prescribed form, to arrest the defendant and bring him before a Court may be issued by any Justice or any Community Magistrate or any Registrar (not being a constable), whether or not a summons has been issued or served, if the defendant is liable on conviction to a sentence of imprisonment, and if—
+  - **(b)** a warrant, in the prescribed form, to arrest the defendant and bring him before a Court may be issued by any Justice or any Community Magistrate or any Registrar (not being a constable), whether or not a summons has been issued or served, if the defendant is liable on conviction to a sentence of imprisonment, and if—
 
-    - **(i)** In the opinion of the Justice or Community Magistrate or Registrar a warrant is necessary to compel the attendance of the defendant; or
+    - **(i)** in the opinion of the Justice or Community Magistrate or Registrar a warrant is necessary to compel the attendance of the defendant; or
 
-    - **(ii)** Having regard to the gravity of the alleged offence and the circumstances of the case, the Justice or Community Magistrate or Registrar is of opinion that a warrant should be issued:
+    - **(ii)** having regard to the gravity of the alleged offence and the circumstances of the case, the Justice or Community Magistrate or Registrar is of opinion that a warrant should be issued:
 
-  - **(c)** In any case, a District Court Judge may, if he thinks fit, and whether or not a summons has been issued or served, issue a warrant, in the prescribed form, to arrest the defendant and bring him before a Court.
+  - **(c)** in any case, a District Court Judge may, if he thinks fit, and whether or not a summons has been issued or served, issue a warrant, in the prescribed form, to arrest the defendant and bring him before a Court.
 
-- **(2)** Where service of a summons to a defendant is to be effected in accordance with paragraph (c) of subsection (1) of section 24 of this Act the day on which the defendant is summoned to appear shall not be less than 21 days after the day on which the registered letter is posted.
+- **(2)** Where service of a summons to a defendant is to be effected in accordance with paragraph (c) of subsection (1) of section 24 the day on which the defendant is summoned to appear shall not be less than 21 days after the day on which the registered letter is posted.
 
 ## History
 

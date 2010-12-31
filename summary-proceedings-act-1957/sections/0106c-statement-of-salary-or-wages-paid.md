@@ -1,6 +1,6 @@
 # Section 106C: Statement of salary or wages paid
 
-For the purpose of determining the means of any defendant for the purposes of this Part of this Act, a statutory declaration given by or on behalf of any person stating that the person paid a stated amount of salary or wages to the defendant or in respect of a stated period as the defendant's employer shall, in the absence of evidence to the contrary, be sufficient evidence of the facts stated in the declaration.
+For the purpose of determining the means of any defendant for the purposes of this Part, a statutory declaration given by or on behalf of any person stating that the person paid a stated amount of salary or wages to the defendant or in respect of a stated period as the defendant's employer shall, in the absence of evidence to the contrary, be sufficient evidence of the facts stated in the declaration.
 
 ## History
 

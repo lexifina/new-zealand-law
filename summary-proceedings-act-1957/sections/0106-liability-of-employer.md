@@ -2,9 +2,9 @@
 
 - **(1)** As long as an attachment order remains in force, the employer to whom it relates shall from time to time, whenever any money becomes due and payable by the employer to the defendant by way of salary or wages—
 
-  - **(a)** Deduct from that money such sum as is sufficient to satisfy the charge on the money so far as the same has accrued before the day on which the salary or wages becomes due and payable; and
+  - **(a)** deduct from that money such sum as is sufficient to satisfy the charge on the money so far as the same has accrued before the day on which the salary or wages becomes due and payable; and
 
-  - **(b)** Not later than the 20th day of the month next after the month in which the deduction is made pay the amount so deducted to a person, or into a trust account, in accordance with section 208.
+  - **(b)** not later than the 20th day of the month next after the month in which the deduction is made pay the amount so deducted to a person, or into a trust account, in accordance with section 208.
 
 - **(2)** All sums so deducted are hereby deemed to have been paid by the employer in satisfaction of the salary or wages payable by the employer to the defendant.
 
@@ -14,7 +14,7 @@
 
 - **(5)** Where the employer makes default in the payment of any money in satisfaction of any such charge, that money shall become a debt due by the employer to the Crown, and may be recovered by the Crown by action in any Court of competent jurisdiction.
 
-- **(6)** Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who fails without reasonable excuse to comply with paragraph (a) or paragraph (b) of subsection (1) of this section.
+- **(6)** Every employer commits an offence and is liable on summary conviction to a fine not exceeding $1,000 who fails without reasonable excuse to comply with paragraph (a) or paragraph (b) of subsection (1).
 
 ## History
 

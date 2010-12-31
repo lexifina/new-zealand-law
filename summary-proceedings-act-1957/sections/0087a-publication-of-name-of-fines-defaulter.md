@@ -2,31 +2,31 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** A defendant has been ordered by a Court (other than a Youth Court) to pay any fine; and
+  - **(a)** a defendant has been ordered by a Court (other than a Youth Court) to pay any fine; and
 
-  - **(b)** The defendant has not made any payment in respect of the fine for at least 3 months before the date on which the Registrar proposes to arrange the publication of a notice under subsection (2) of this section relating to the defendant; and
+  - **(b)** the defendant has not made any payment in respect of the fine for at least 3 months before the date on which the Registrar proposes to arrange the publication of a notice under subsection (2) relating to the defendant; and
 
-  - **(c)** The defendant owes not less than $500 in unpaid fines; and
+  - **(c)** the defendant owes not less than $500 in unpaid fines; and
 
-  - **(d)** Either the fine is not subject to any arrangement under section 81 or section 86 or section 86A of this Act allowing payment of the fine over a specified period or the fine is subject to such an arrangement but the defendant is not for the time being observing the terms of the arrangement; and
+  - **(d)** either the fine is not subject to any arrangement under section 81 or section 86 or section 86A allowing payment of the fine over a specified period or the fine is subject to such an arrangement but the defendant is not for the time being observing the terms of the arrangement; and
 
-  - **(e)** No name suppression order was made in respect of the defendant in the proceedings in which the fine was imposed; and
+  - **(e)** no name suppression order was made in respect of the defendant in the proceedings in which the fine was imposed; and
 
-  - **(f)** The Registrar has been unable to locate the defendant after using reasonably available sources of information; and
+  - **(f)** the Registrar has been unable to locate the defendant after using reasonably available sources of information; and
 
-  - **(g)** The Registrar has confirmed the identity of the defendant by checking information held in relation to the defendant on any database accessible to the Registrar; and
+  - **(g)** the Registrar has confirmed the identity of the defendant by checking information held in relation to the defendant on any database accessible to the Registrar; and
 
-  - **(h)** The Registrar has no reason to suspect that the defendant has died.
+  - **(h)** the Registrar has no reason to suspect that the defendant has died.
 
-- **(2)** If this section applies, the Registrar may cause notice of the fines defaulter to be published in any newspaper and the notice may include one or more of the following details:
+- **(2)** If this section applies, the Registrar may cause notice of the fines defaulter to be published in any newspaper and the notice may include 1 or more of the following details:
 
-  - **(a)** The name of the defendant:
+  - **(a)** the name of the defendant:
 
-  - **(b)** The defendant's current or last known address:
+  - **(b)** the defendant's current or last known address:
 
-  - **(c)** The defendant's age (in years).
+  - **(c)** the defendant's age (in years).
 
-- **(3)** A Registrar who causes the publication under subsection (2) of this section of any particulars relating to a defendant shall take all reasonable steps to ensure that the particulars published are accurate and current.
+- **(3)** A Registrar who causes the publication under subsection (2) of any particulars relating to a defendant shall take all reasonable steps to ensure that the particulars published are accurate and current.
 
 ## History
 

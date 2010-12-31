@@ -1,6 +1,6 @@
 # Section 118: Setting down appeal for hearing
 
-When the Registrar of the High Court receives the documents referred to in section 117 of this Act, he shall set the appeal down for hearing on the first practicable sitting day in the most convenient place where sittings of the High Court are held and shall notify or cause to be notified the parties to the appeal of the time and place appointed for the hearing.
+When the Registrar of the High Court receives the documents referred to in section 117, he shall set the appeal down for hearing on the first practicable sitting day in the most convenient place where sittings of the High Court are held and shall notify or cause to be notified the parties to the appeal of the time and place appointed for the hearing.
 
 ## History
 

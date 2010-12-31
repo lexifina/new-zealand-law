@@ -4,11 +4,11 @@
 
 - **(2)** Where the decision is to refuse to make the order sought, the District Court shall, on being satisfied that an appeal against that decision is to be brought under this section, make an interim order to the effect sought by the applicant; and that interim order shall continue in force—
 
-  - **(a)** Until the expiry of the period prescribed by section 116 of this Act for the filing of notice of the appeal; or
+  - **(a)** until the expiry of the period prescribed by section 116 for the filing of notice of the appeal; or
 
-  - **(b)** If notice of the appeal is filed within that prescribed period, until the appeal is finally disposed of, or withdrawn, or abandoned.
+  - **(b)** if notice of the appeal is filed within that prescribed period, until the appeal is finally disposed of, or withdrawn, or abandoned.
 
-- **(3)** The provisions of sections 116 to 144 of this Act, as far as they are applicable and with the necessary modifications, shall apply to any such appeal as if the decision of the District Court were an order made on sentence.
+- **(3)** The provisions of sections 116 to 144, as far as they are applicable and with the necessary modifications, shall apply to any such appeal as if the decision of the District Court were an order made on sentence.
 
 ## History
 

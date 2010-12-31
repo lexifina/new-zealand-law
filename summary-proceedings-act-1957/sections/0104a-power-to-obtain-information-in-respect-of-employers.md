@@ -16,11 +16,11 @@
 
 - **(2)** The Commissioner of Inland Revenue must comply with any request under subsection (1A)—
 
-  - **(a)** Within a reasonable period; and
+  - **(a)** within a reasonable period; and
 
-  - **(b)** In the manner specified in the notice; and
+  - **(b)** in the manner specified in the notice; and
 
-  - **(c)** Without imposing a charge.
+  - **(c)** without imposing a charge.
 
 - **(3)** If the defendant has died and the Commissioner of Inland Revenue is aware of that fact, the Commissioner of Inland Revenue must advise the Registrar accordingly on receipt of a notice under subsection (1A).
 

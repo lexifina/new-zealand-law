@@ -1,24 +1,24 @@
 # Section 8: Other jurisdictions and powers not affected
 
-- **(1)** Nothing in this Part of this Act shall limit in any way—
+- **(1)** Nothing in this Part shall limit in any way—
 
-  - **(a)** The right to proceed against any person under Part 5 of this Act or under subsection (3) of section 345 of the Crimes Act 1961:
+  - **(a)** the right to proceed against any person under Part 5 or under subsection (3) of section 345 of the Crimes Act 1961:
 
-  - **(b)** The jurisdiction and powers of any District Court under Part 5 of the Act where any charge is made against any person under that Part:
+  - **(b)** the jurisdiction and powers of any District Court under Part 5 where any charge is made against any person under that Part:
 
-  - **(c)** The jurisdiction and powers of the High Court or a District Court in relation to any indictable offence or in relation to any offence in respect of which the accused elects to be tried by a jury or in relation to an offence that a District Court declines to deal with summarily under Part 2 of this Act:
+  - **(c)** the jurisdiction and powers of the High Court or a District Court in relation to any indictable offence or in relation to any offence in respect of which the accused elects to be tried by a jury or in relation to an offence that a District Court declines to deal with summarily under Part 2:
 
-  - **(d)** The jurisdiction and powers of any District Court in respect of any indictable offence for which the offender may be tried in a summary way independently of this Part of this Act:
+  - **(d)** the jurisdiction and powers of any District Court in respect of any indictable offence for which the offender may be tried in a summary way independently of this Part:
 
-  - **(e)** The jurisdiction and powers of any Youth Court established under section 433 of the Children, Young Persons, and Their Families Act 1989:
+  - **(e)** the jurisdiction and powers of any Youth Court established under section 433 of the Children, Young Persons, and Their Families Act 1989:
 
-  Provided that no person shall be liable to be punished twice for the same offence.
+  provided that no person shall be liable to be punished twice for the same offence.
 
 - **(2)** Where any person—
 
-  - **(a)** Is acquitted or convicted on a prosecution under section 6 of this Act, and is subsequently prosecuted under any other enactment in respect of the same matter; or
+  - **(a)** is acquitted or convicted on a prosecution under section 6, and is subsequently prosecuted under any other enactment in respect of the same matter; or
 
-  - **(b)** Is acquitted or convicted on a prosecution under any other enactment and is subsequently prosecuted under section 6 of this Act in respect of the same matter,—
+  - **(b)** is acquitted or convicted on a prosecution under any other enactment and is subsequently prosecuted under section 6 in respect of the same matter,—
 
   the plea of previous acquittal or, as the case may be, previous conviction, shall be available to that person to the same extent and in the same manner as if both prosecutions were under the Crimes Act 1961, and the provisions of sections 357 to 359 of that Act shall, with the necessary modifications, apply accordingly.
 

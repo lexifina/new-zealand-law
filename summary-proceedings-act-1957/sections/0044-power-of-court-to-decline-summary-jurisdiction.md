@@ -4,10 +4,10 @@
 
 - **(2)** Where a Court declines under this section to deal summarily with an offence, then—
 
-  - **(a)** If the defendant has been found guilty or has pleaded guilty, the Court shall commit him to the High Court for sentence, and the provisions of sections 169 to 171 of this Act, as far as they are applicable and with the necessary modifications, shall apply.
+  - **(a)** if the defendant has been found guilty or has pleaded guilty, the Court shall commit him to the High Court for sentence, and the provisions of sections 169 to 171, as far as they are applicable and with the necessary modifications, shall apply.
     In such a case the District Court Judge shall cause the information, a statement of the facts of the case, and the bail bond (if any) to be sent to the Registrar of the High Court:
 
-  - **(b)** In any other case, the Court shall deal with the case in all respects as if the offence were an indictable offence not punishable summarily.
+  - **(b)** in any other case, the Court shall deal with the case in all respects as if the offence were an indictable offence not punishable summarily.
 
 ## History
 

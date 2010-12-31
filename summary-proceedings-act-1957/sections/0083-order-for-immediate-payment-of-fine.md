@@ -2,35 +2,35 @@
 
 - **(1)** Where a fine is to be paid and—
 
-  - **(a)** The Court is satisfied that the defendant has sufficient means to pay the fine immediately; and
+  - **(a)** the Court is satisfied that the defendant has sufficient means to pay the fine immediately; and
 
-  - **(b)** Either—
+  - **(b)** either—
 
-    - **(i)** The defendant has no fixed place of residence; or
+    - **(i)** the defendant has no fixed place of residence; or
 
-    - **(ii)** The Court is satisfied that, by reason of the gravity of the offence, the character of the defendant, or other special circumstances, the fine should be paid immediately,—
+    - **(ii)** the Court is satisfied that, by reason of the gravity of the offence, the character of the defendant, or other special circumstances, the fine should be paid immediately,—
 
   the Court may order the defendant to pay the fine immediately.
 
 - **(1A)** Where a levy is payable under section 105B of the Sentencing Act 2002, an order made under subsection (1) must require payment of the levy at the same time as any other amount payable under the order.
 
-- **(2)** Where any order under subsection (1) of this section is not complied with, the Court may—
+- **(2)** Where any order under subsection (1) is not complied with, the Court may—
 
-  - **(a)** Direct that a warrant to seize property be issued in the prescribed form; or
+  - **(a)** direct that a warrant to seize property be issued in the prescribed form; or
 
-  - **(b)** Subject to subsection (3A) of this section, direct that a warrant of commitment be issued in the prescribed form for the imprisonment of the defendant for a period not exceeding the maximum prescribed by section 90 of this Act; or
+  - **(b)** subject to subsection (3A), direct that a warrant of commitment be issued in the prescribed form for the imprisonment of the defendant for a period not exceeding the maximum prescribed by section 90; or
 
-  - **(c)** Direct that the Registrar issue a deduction notice requiring a bank to deduct the amount due from a sum payable or to become payable to the defendant.
+  - **(c)** direct that the Registrar issue a deduction notice requiring a bank to deduct the amount due from a sum payable or to become payable to the defendant.
 
-- **(3)** Any warrant of commitment directed to be issued under subsection (2)(b) of this section may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
+- **(3)** Any warrant of commitment directed to be issued under subsection (2)(b) may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
 
 - **(3A)** A District Court Judge shall not issue a warrant of commitment under this section unless—
 
-  - **(a)** The defendant has had the same opportunity for legal representation as is available to a defendant who is liable to a sentence of imprisonment under section 30 of the Sentencing Act 2002; and
+  - **(a)** the defendant has had the same opportunity for legal representation as is available to a defendant who is liable to a sentence of imprisonment under section 30 of the Sentencing Act 2002; and
 
-  - **(b)** The defendant is before a District Court Judge.
+  - **(b)** the defendant is before a District Court Judge.
 
-- **(4)** Where a Court makes an order under subsection (1) of this section, or gives a direction under subsection (2) of this section, a record of the order or direction and the grounds on which it was made or given shall be entered in the Criminal Records required to be kept under section 71 of this Act.
+- **(4)** Where a Court makes an order under subsection (1), or gives a direction under subsection (2), a record of the order or direction and the grounds on which it was made or given shall be entered in the Criminal Records required to be kept under section 71.
 
 ## History
 

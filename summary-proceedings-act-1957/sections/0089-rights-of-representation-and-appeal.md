@@ -4,9 +4,9 @@
 
 - **(2)** Where a defendant is sentenced to community work, community detention, or home detention under section 88(3) or is imprisoned pursuant to a warrant of commitment issued under that provision,—
 
-  - **(a)** The defendant has, if sentenced by a District Court Judge, the same right to appeal under section 115 as if the defendant had been convicted on an information or complaint; and
+  - **(a)** the defendant has, if sentenced by a District Court Judge, the same right to appeal under section 115 as if the defendant had been convicted on an information or complaint; and
 
-  - **(b)** The defendant has, if sentenced by a Community Magistrate, a right of appeal under section 114A.
+  - **(b)** the defendant has, if sentenced by a Community Magistrate, a right of appeal under section 114A.
 
 - **(3)** On any such appeal under section 115 by a defendant sentenced by a District Court Judge, the High Court may, in addition to its powers under section 121, remit the matter to a District Court Judge to be dealt with as that Judge thinks fit under section 88(3), except that that Judge must not impose a sentence the same as that appealed against.
 

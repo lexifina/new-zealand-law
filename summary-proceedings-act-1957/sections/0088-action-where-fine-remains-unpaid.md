@@ -48,7 +48,7 @@
 
   - **(b)** the defendant is bailable as of right:
 
-  - **(c)** section 46 of this Act and Part 3 of the Bail Act 2000 apply with any necessary modifications as if the appearance before the Registrar constituted part of the hearing of a charge:
+  - **(c)** section 46 and Part 3 of the Bail Act 2000 apply with any necessary modifications as if the appearance before the Registrar constituted part of the hearing of a charge:
 
   - **(d)** for the purpose of any bail application by the defendant, if the defendant cannot practicably be brought immediately before the Registrar, a District Court Judge or a Community Magistrate, any member of the police or a bailiff may take the bail bond of the defendant and Parts 1 to 3 of the Bail Act 2000 apply with necessary modifications as if the bail bond were taken by a member of the police under section 21(1) of the Bail Act 2000.
 
@@ -66,17 +66,17 @@
 
 - **(2G)** If a defendant is brought before a Registrar under subsection (2)(a), the Registrar may examine the defendant as to his or her financial position and may—
 
-  - **(a)** invoke one or more of the enforcement actions in section 87; or
+  - **(a)** invoke 1 or more of the enforcement actions in section 87; or
 
   - **(b)** enter into an arrangement with the defendant under section 86; or
 
   - **(c)** if the Registrar is satisfied that neither of the actions described in paragraphs (a) or (b) will be effective, refer the defendant to a District Court Judge or a Community Magistrate with a report on the case, in which case subsections (2A) to (2D) and subsection (2F) apply.
 
-- **(3)** Subject to subsection (3AA) of this section, the District Court Judge or Community Magistrate may, after considering the report of the Registrar, and the financial position of the defendant (whether determined from any financial statement prepared by the defendant or from other sources)—
+- **(3)** Subject to subsection (3AA), the District Court Judge or Community Magistrate may, after considering the report of the Registrar, and the financial position of the defendant (whether determined from any financial statement prepared by the defendant or from other sources)—
 
-  - **(a)** Refer the matter to the Registrar with a direction that one or more of the enforcement procedures referred to in section 87(1) of this Act, as specified in the direction, be invoked; or
+  - **(a)** refer the matter to the Registrar with a direction that 1 or more of the enforcement procedures referred to in section 87(1), as specified in the direction, be invoked; or
 
-  - **(b)** Subject to section 106E of this Act, direct that a warrant of commitment in the prescribed form be issued; or
+  - **(b)** subject to section 106E, direct that a warrant of commitment in the prescribed form be issued; or
 
   - **(ba)** subject to sections 80A to 80ZM of the Sentencing Act 2002 and section 106E of this Act, sentence the defendant to a sentence of home detention; or
 
@@ -88,29 +88,29 @@
 
   - **(e)**
 
-  - **(f)** Direct that action be taken under paragraph (a) or paragraph (b) of this subsection in respect of a lesser amount than the fine due; or
+  - **(f)** direct that action be taken under paragraph (a) or paragraph (b) in respect of a lesser amount than the fine due; or
 
   - **(fa)** if the amount that the defendant owes in respect of 1 unpaid fine, or in total in respect of more than 1 unpaid fine, is $5,000 or more, refer the matter to the Registrar with a direction that action be taken under section 96A of the District Courts Act 1947 in relation to 1 or all of the fines making up the total owing by the defendant as if the fine or fines were an order for the payment of money and as if the Registrar had obtained the order; or
 
-  - **(fb)** Direct that a greater time for payment of the fine be allowed subject to such conditions as may be directed by the Judge or Community Magistrate; or
+  - **(fb)** direct that a greater time for payment of the fine be allowed subject to such conditions as may be directed by the Judge or Community Magistrate; or
 
-  - **(g)** Direct that no further enforcement proceedings be taken in respect of the fine for such period or subject to such conditions as may be directed by the Judge or Community Magistrate; or
+  - **(g)** direct that no further enforcement proceedings be taken in respect of the fine for such period or subject to such conditions as may be directed by the Judge or Community Magistrate; or
 
-  - **(h)** Remit the fine or a part of the fine.
+  - **(h)** remit the fine or a part of the fine.
 
-- **(3AAA)** No Community Magistrate may direct, under subsection (3)(b), the issue of a warrant of commitment; but, in any case where a Community Magistrate considers the issue of such a warrant to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case sections 45 to 59 of this Act, so far as they are applicable and with the necessary modifications, apply.
+- **(3AAA)** No Community Magistrate may direct, under subsection (3)(b), the issue of a warrant of commitment; but, in any case where a Community Magistrate considers the issue of such a warrant to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case sections 45 to 59, so far as they are applicable and with the necessary modifications, apply.
 
 - **(3AAB)** No Community Magistrate may sentence a defendant to a sentence of home detention under subsection (3)(ba); but in any case where a Community Magistrate considers such a sentence to be appropriate, the Community Magistrate must refer the matter to a District Court Judge, in which case sections 45 to 59, so far as they are applicable and with the necessary modifications, apply.
 
-- **(3AA)** Notwithstanding anything in subsection (3) of this section, where—
+- **(3AA)** Notwithstanding anything in subsection (3), where—
 
-  - **(a)** The fine was imposed in respect of a traffic offence (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) not punishable by imprisonment; and
+  - **(a)** the fine was imposed in respect of a traffic offence (as defined in section 2(1) of the Children, Young Persons, and Their Families Act 1989) not punishable by imprisonment; and
 
-  - **(b)** At the date of the commission of the offence, the defendant was a young person within the meaning of that Act,—
+  - **(b)** at the date of the commission of the offence, the defendant was a young person within the meaning of that Act,—
 
-  a period of imprisonment or sentence of home detention must not be imposed under subsection (3) of this section on the defendant in respect of the fine.
+  a period of imprisonment or sentence of home detention must not be imposed under subsection (3) on the defendant in respect of the fine.
 
-- **(3A)** Where a District Court Judge or Community Magistrate exercises any power conferred by subsection (3) of this section and considers it appropriate to do so, he or she may also make an order under subsection (9) of this section for the return of the defendant.
+- **(3A)** Where a District Court Judge or Community Magistrate exercises any power conferred by subsection (3) and considers it appropriate to do so, he or she may also make an order under subsection (9) for the return of the defendant.
 
 - **(4)**
 
@@ -118,17 +118,17 @@
 
 - **(6)** Any warrant of commitment directed to be issued under this section may be issued by any District Court Judge and may be withdrawn at any time by any District Court Judge.
 
-- **(7)** Where any direction is given under subsection (3)(f) of this section, the difference between the amount due under the fine and the amount in respect of which action is directed to be taken under that provision shall cease to be payable and no proceedings shall be taken or continued for its recovery.
+- **(7)** Where any direction is given under subsection (3)(f), the difference between the amount due under the fine and the amount in respect of which action is directed to be taken under that provision shall cease to be payable and no proceedings shall be taken or continued for its recovery.
 
 - **(8)** Where a District Court Judge or Community Magistrate makes any order (other than a direction for the issue of a warrant of commitment) under this section, the Judge or Community Magistrate may postpone the issue or defer the operation of the order for such period and subject to such conditions as he or she may direct.
 
 - **(9)** Where a District Court Judge or Community Magistrate makes any order (other than an order that directs the issue of a warrant of commitment) under this section, and considers it appropriate to do so, he or she may also issue an order for the return of the defendant; but the order shall not be executed until such time as the defendant ceases to comply with any of the conditions of the order, including (without limitation) the making of periodic payments due under an attachment order.
 
-- **(10)** An order for the return of the defendant issued under subsection (9) of this section may be executed by a bailiff.
+- **(10)** An order for the return of the defendant issued under subsection (9) may be executed by a bailiff.
 
-- **(11)** Where a fine is being paid by attachment order, no order issued under subsection (9) of this section for the return of a defendant shall be executed until such time as the Registrar has confirmed with the employer that no periodic payments or payments have been made and the reason why no such payment or payments have been made.
+- **(11)** Where a fine is being paid by attachment order, no order issued under subsection (9) for the return of a defendant shall be executed until such time as the Registrar has confirmed with the employer that no periodic payments or payments have been made and the reason why no such payment or payments have been made.
 
-- **(12)** Where a defendant is detained pursuant to an order issued under subsection (9) of this section, the provisions of subsection (2) of this section shall apply.
+- **(12)** Where a defendant is detained pursuant to an order issued under subsection (9), the provisions of subsection (2) shall apply.
 
 ## History
 

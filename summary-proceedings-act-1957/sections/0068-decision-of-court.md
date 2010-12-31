@@ -6,7 +6,7 @@
 
 - **(3)** When a written decision is sent to the Registrar as aforesaid, he shall deliver it at a time and place appointed by him.
 
-- **(4)** Every reserved decision delivered by the Registrar shall be entered in the Criminal Records kept pursuant to section 71 of this Act and signed by the Registrar, and shall have the same force and effect as if given by the Court on that date.
+- **(4)** Every reserved decision delivered by the Registrar shall be entered in the Criminal Records kept pursuant to section 71 and signed by the Registrar, and shall have the same force and effect as if given by the Court on that date.
 
 ## History
 

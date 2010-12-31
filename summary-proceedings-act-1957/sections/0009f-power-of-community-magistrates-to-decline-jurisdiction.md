@@ -1,6 +1,6 @@
 # Section 9F: Power of Community Magistrates to decline jurisdiction
 
-- **(1)** A Court presided over by one or more Community Magistrates may decline jurisdiction in respect of a summary offence and may refer the case to a Court presided over by a District Court Judge.
+- **(1)** A Court presided over by 1 or more Community Magistrates may decline jurisdiction in respect of a summary offence and may refer the case to a Court presided over by a District Court Judge.
 
 - **(2)** Where, under subsection (1), a Court declines jurisdiction in respect of a summary offence, that Court must forthwith adjourn the hearing of the charge to a time and place then appointed.
 

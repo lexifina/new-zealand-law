@@ -1,6 +1,6 @@
 # Section 93: Warrant to seize property
 
-- **(1)** Where any warrant to seize property is issued under section 83(2)(a), section 87(1)(a), or section 88(3)(a) of this Act, the warrant shall apply so as to authorise the seizure of any property apparently property of the defendant.
+- **(1)** Where any warrant to seize property is issued under section 83(2)(a), section 87(1)(a), or section 88(3)(a), the warrant shall apply so as to authorise the seizure of any property apparently property of the defendant.
 
 - **(2)** Every warrant to seize property shall contain full details of the fine and the amount remaining unpaid in respect of the fine.
 

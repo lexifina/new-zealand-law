@@ -1,10 +1,10 @@
 # Section 135: Execution of decision of High Court
 
-- **(1)** Where on any appeal the High Court confirms any conviction, sentence, order, or amount of any sum to be paid, or where the appeal is dismissed for non-prosecution, or where a certificate has been given under section 107 of this Act that the appeal has not been prosecuted, the decision of the District Court shall be enforced.
+- **(1)** Where on any appeal the High Court confirms any conviction, sentence, order, or amount of any sum to be paid, or where the appeal is dismissed for non-prosecution, or where a certificate has been given under section 107 that the appeal has not been prosecuted, the decision of the District Court shall be enforced.
 
-- **(2)** Where on any appeal the High Court sets aside or reverses any conviction, order, or other determination, or amends any conviction or other determination, or quashes or varies any sentence or order, or increases or reduces the amount of any sum ordered to be paid, the Registrar of the District Court shall make in the entry in the Criminal Records kept pursuant to section 71 of this Act relating to the decision appealed against a note of the decision of the High Court.
+- **(2)** Where on any appeal the High Court sets aside or reverses any conviction, order, or other determination, or amends any conviction or other determination, or quashes or varies any sentence or order, or increases or reduces the amount of any sum ordered to be paid, the Registrar of the District Court shall make in the entry in the Criminal Records kept pursuant to section 71 relating to the decision appealed against a note of the decision of the High Court.
 
-- **(3)** In any case to which subsection (2) of this section applies, the decision of the High Court or the decision of the District Court as amended or varied by the High Court, as the case may be, shall take effect as if it were the decision of the District Court:
+- **(3)** In any case to which subsection (2) applies, the decision of the High Court or the decision of the District Court as amended or varied by the High Court, as the case may be, shall take effect as if it were the decision of the District Court:
 
   Provided that, where the High Court imposes a sentence of detention, the warrant to be issued under section 91 of the Sentencing Act 2002 shall be issued out of the High Court and signed by a Judge:
 
@@ -16,11 +16,11 @@
 
 - **(4)** Where a party to an appeal has paid a fine in accordance with a sentence of the District Court and on the determination of the appeal—
 
-  - **(a)** His conviction is set aside; or
+  - **(a)** his conviction is set aside; or
 
-  - **(b)** The sentence is quashed and any other sentence imposed is not for the payment of a fine or is for the payment of a smaller fine; or
+  - **(b)** the sentence is quashed and any other sentence imposed is not for the payment of a fine or is for the payment of a smaller fine; or
 
-  - **(c)** The sentence is varied by a reduction in the amount of the fine imposed,—
+  - **(c)** the sentence is varied by a reduction in the amount of the fine imposed,—
 
   that party shall be entitled, subject to the order of the High Court, to a return of the sum paid or part thereof, as the case may be.
   For the purposes of this subsection the term **fine** includes any costs or other money ordered by the Court to be paid on the conviction of that party.

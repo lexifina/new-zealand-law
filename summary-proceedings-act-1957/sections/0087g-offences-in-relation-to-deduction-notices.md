@@ -2,9 +2,9 @@
 
 A person commits an offence and is liable on summary conviction to a fine not exceeding $2,000 who, without reasonable excuse,—
 
-- **(a)** Fails to make any deduction required by a deduction notice; or
+- **(a)** fails to make any deduction required by a deduction notice; or
 
-- **(b)** Fails, after making a deduction, to pay the amount deducted to the Registrar within the time specified in the notice.
+- **(b)** fails, after making a deduction, to pay the amount deducted to the Registrar within the time specified in the notice.
 
 ## History
 

@@ -4,21 +4,21 @@
 
 - **(1A)** If an application for a non-party disclosure hearing is granted under section 25 of the Criminal Disclosure Act 2008, the defendant may apply to a District Court Judge or Justice or Community Magistrate or the Registrar for the issue of a summons in the prescribed form calling on any person to appear at that hearing.
 
-- **(2)** Any summons issued under subsection (1) of this section may require the person summoned to bring with him and produce at the hearing such books, deeds, papers, writings, and photographs as may be mentioned in the summons.
+- **(2)** Any summons issued under subsection (1) may require the person summoned to bring with him and produce at the hearing such books, deeds, papers, writings, and photographs as may be mentioned in the summons.
 
-- **(3)** No person who is required under a summons issued under subsection (1) of this section to travel more than 15 kilometres to attend the hearing shall be bound to attend, unless expenses in accordance with the scale prescribed by regulations made under this Act are tendered to him.
+- **(3)** No person who is required under a summons issued under subsection (1) to travel more than 15 kilometres to attend the hearing shall be bound to attend, unless expenses in accordance with the scale prescribed by regulations made under this Act are tendered to him.
 
 - **(4)** If any District Court Judge or Registrar is satisfied that any person whose evidence at the hearing is required by either the informant or the defendant will not attend to give evidence without being compelled to do so, then, whether or not a summons has been issued or served, he may, if he thinks fit, issue a warrant in the prescribed form for the attendance of that person at the hearing.
 
-- **(4A)** Any person who is arrested pursuant to a warrant issued under subsection (4) of this section shall be brought as soon as possible before a District Court Judge, who may—
+- **(4A)** Any person who is arrested pursuant to a warrant issued under subsection (4) shall be brought as soon as possible before a District Court Judge, who may—
 
-  - **(a)** By warrant in the prescribed form order that the person be committed to a prison to be detained until the hearing; or
+  - **(a)** by warrant in the prescribed form order that the person be committed to a prison to be detained until the hearing; or
 
-  - **(b)** Grant the person bail.
+  - **(b)** grant the person bail.
 
-- **(4B)** Any person committed to prison pursuant to subsection (4A) of this section shall be treated in the same way as a prisoner awaiting trial.
+- **(4B)** Any person committed to prison pursuant to subsection (4A) shall be treated in the same way as a prisoner awaiting trial.
 
-- **(4C)** Where any person who is arrested pursuant to subsection (4) of this section is committed to prison pursuant to subsection (4A) of this section, that person shall, if he or she so requests, be brought before a District Court Judge for the purpose of making an application for bail, and the Judge may grant or refuse to grant bail on that application.
+- **(4C)** Where any person who is arrested pursuant to subsection (4) is committed to prison pursuant to subsection (4A), that person shall, if he or she so requests, be brought before a District Court Judge for the purpose of making an application for bail, and the Judge may grant or refuse to grant bail on that application.
 
 - **(4D)** If a person is granted bail under subsection (4A) or subsection (4C), sections 29, 30(3), and sections 31 to 38 of the Bail Act 2000, as far as they are applicable and with any necessary modifications, apply as if—
 

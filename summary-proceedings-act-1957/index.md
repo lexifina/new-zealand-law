@@ -35,7 +35,7 @@
 - [Section 13: Any person may lay an information](sections/0013-any-person-may-lay-an-information.md)
 - [Section 14: Time for laying information](sections/0014-time-for-laying-information.md)
 - [Section 15: Information to be in prescribed form and upon oath](sections/0015-information-to-be-in-prescribed-form-and-upon-oath.md)
-- [Section 16: Information to be for one offence only](sections/0016-information-to-be-for-one-offence-only.md)
+- [Section 16: Information to be for 1 offence only](sections/0016-information-to-be-for-1-offence-only.md)
 - [Section 17: Information to contain sufficient particulars](sections/0017-information-to-contain-sufficient-particulars.md)
 - [Section 17A: Certain informations to disclose range of penalties](sections/0017a-certain-informations-to-disclose-range-of-penalties.md)
 - [Section 18: Information to be filed in nearest Court](sections/0018-information-to-be-filed-in-nearest-court.md)

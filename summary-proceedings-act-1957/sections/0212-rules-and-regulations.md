@@ -4,13 +4,13 @@
 
 - **(2)** Without limiting the general power to make rules and regulations conferred by this section, rules or regulations may be made under this section—
 
-  - **(a)** Prescribing the forms to be used in respect of any proceedings to which this Act applies:
+  - **(a)** prescribing the forms to be used in respect of any proceedings to which this Act applies:
 
-  - **(b)** Prescribing the Court fees to be paid in respect of any proceedings or any processes to which this Act applies:
+  - **(b)** prescribing the Court fees to be paid in respect of any proceedings or any processes to which this Act applies:
 
-  - **(c)** Prescribing the fees, travelling allowances, and expenses payable to interpreters and to persons giving evidence in proceedings to which this Act applies:
+  - **(c)** prescribing the fees, travelling allowances, and expenses payable to interpreters and to persons giving evidence in proceedings to which this Act applies:
 
-  - **(d)** Prescribing the solicitors' fees payable by parties in proceedings to which this Act applies:
+  - **(d)** prescribing the solicitors' fees payable by parties in proceedings to which this Act applies:
 
   - **(da)** prescribing requirements or other matters in relation to the provision of particulars of reminder notices in electronic form under section 21, and any matters in relation to the verification or processing of those particulars:
 
@@ -28,17 +28,17 @@
 
     - **(vi)** any related matter:
 
-  - **(e)** Prescribing the procedure for the taking of the evidence of witnesses under sections 31, 32, and 174 of this Act, including provisions for requiring the attendance of witnesses, the answering of questions, and the production of documents:
+  - **(e)** prescribing the procedure for the taking of the evidence of witnesses under sections 31, 32, and 174, including provisions for requiring the attendance of witnesses, the answering of questions, and the production of documents:
 
-  - **(ea)** Prescribing the factors to be taken into account in deciding, for the purposes of Part 3 of this Act, whether or not a defendant has or has had sufficient means to pay a sum adjudged to be paid by a conviction:
+  - **(ea)** prescribing the factors to be taken into account in deciding, for the purposes of Part 3, whether or not a defendant has or has had sufficient means to pay a sum adjudged to be paid by a conviction:
 
-  - **(eb)** Providing for information about proceedings under this Act to be transferred between courts, where that information is relevant to proceedings under the Domestic Violence Act 1995 or the Harassment Act 1997, including (without limitation) provision for such information to be transferred between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising original jurisdiction and courts exercising appellate jurisdiction:
+  - **(eb)** providing for information about proceedings under this Act to be transferred between courts, where that information is relevant to proceedings under the Domestic Violence Act 1995 or the Harassment Act 1997, including (without limitation) provision for such information to be transferred between different courts, or between different divisions of the same court, or between courts exercising civil jurisdiction and courts exercising criminal jurisdiction, or between courts exercising original jurisdiction and courts exercising appellate jurisdiction:
 
   - **(ec)** amending Schedule 1 by adding offences to, or removing offences from, Part 1 or Part 2 of that schedule:
 
   - **(ed)** prescribing transitional arrangements for the trial and sentencing of persons charged with offences that are added to or removed from Part 1 or Part 2 of Schedule 1
 
-  - **(f)** Providing for any other matters in respect of which regulations are contemplated under this Act.
+  - **(f)** providing for any other matters in respect of which regulations are contemplated under this Act.
 
 - **(3)**
 

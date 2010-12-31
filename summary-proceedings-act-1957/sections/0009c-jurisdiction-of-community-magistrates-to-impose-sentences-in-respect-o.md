@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to any summary offence (not being a continuing offence) in respect of which—
 
-  - **(a)** The maximum term of imprisonment (if any) that can be imposed does not exceed 3 months; and
+  - **(a)** the maximum term of imprisonment (if any) that can be imposed does not exceed 3 months; and
 
-  - **(b)** The maximum fine that can be imposed does not exceed $7,500.
+  - **(b)** the maximum fine that can be imposed does not exceed $7,500.
 
 - **(2)** If a person who is charged with an offence to which this section applies is found guilty of that offence by a court presided over by a District Court Judge or pleads guilty to that offence, a court presided over by 1 or more Community Magistrates may, in accordance with the Sentencing Act 2002, do 1 or more of the following acts:
 
@@ -38,7 +38,7 @@
 
   - **(m)** make, under section 131(3)(a) of that Act, an order that sets aside the disposition by the offender of a motor vehicle or of an interest in a motor vehicle.
 
-- **(3)** No Court presided over by one or more Community Magistrates may impose on any person for any offence a sentence of imprisonment (within the meaning of section 4(1) of the Sentencing Act 2002).
+- **(3)** No Court presided over by 1 or more Community Magistrates may impose on any person for any offence a sentence of imprisonment (within the meaning of section 4(1) of the Sentencing Act 2002).
 
 ## History
 

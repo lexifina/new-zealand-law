@@ -14,13 +14,13 @@
 
 - **(3D)** Where under any determination in respect of which either party appeals the Court has made a non-association order in respect of the defendant, the period of non-association shall cease to run on the day the notice of appeal is filed.
 
-- **(4)** Except as provided in subsection (1) of this section or in any other enactment, no warrant or order shall be issued or take effect in execution of any determination in respect of which a notice of appeal has been filed until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution.
+- **(4)** Except as provided in subsection (1) or in any other enactment, no warrant or order shall be issued or take effect in execution of any determination in respect of which a notice of appeal has been filed until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution.
 
 - **(5)** Where any warrant to seize is issued before a notice of intention to appeal is filed, then—
 
-  - **(a)** If the warrant has not been executed, it shall be suspended until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution:
+  - **(a)** if the warrant has not been executed, it shall be suspended until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution:
 
-  - **(b)** If the warrant has been executed, any goods that have been seized but not sold shall be returned to the owner.
+  - **(b)** if the warrant has been executed, any goods that have been seized but not sold shall be returned to the owner.
 
 ## History
 

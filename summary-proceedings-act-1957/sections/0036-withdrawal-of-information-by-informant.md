@@ -2,13 +2,13 @@
 
 - **(1)** Any information may by leave of the Court be withdrawn by the informant before the defendant has been convicted or the information has been dismissed or, in any case where the defendant has pleaded guilty, before he has been sentenced or otherwise dealt with.
 
-- **(1A)** A Registrar may exercise the power conferred by subsection (1) of this section to grant leave if the informant is a sworn or non-sworn member of the Police and has notified the Registrar in writing that the defendant has successfully completed a programme of diversion (being a programme conducted by the Police).
+- **(1A)** A Registrar may exercise the power conferred by subsection (1) to grant leave if the informant is a sworn or non-sworn member of the Police and has notified the Registrar in writing that the defendant has successfully completed a programme of diversion (being a programme conducted by the Police).
 
 - **(1B)** A Registrar may exercise the power conferred by section 140 of the Criminal Justice Act 1985 (which relates to orders prohibiting the publication of names) to make an order that has permanent effect if—
 
-  - **(a)** The Registrar grants leave under subsection (1A); and
+  - **(a)** the Registrar grants leave under subsection (1A); and
 
-  - **(b)** The informant agrees to the making of that order.
+  - **(b)** the informant agrees to the making of that order.
 
 - **(2)**
 

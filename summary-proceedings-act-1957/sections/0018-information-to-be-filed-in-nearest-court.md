@@ -6,6 +6,6 @@
 
   Provided also that failure to comply with the provisions of this section shall not be deemed to invalidate any proceedings.
 
-- **(2)** Notwithstanding anything in subsection (1) of this section, where 2 or more informations to which this Part of this Act applies are laid against the same defendant, it shall be a sufficient compliance with the provisions of this section if the informations are filed in an office of the Court in which any one of the informations could be filed or has already been filed.
+- **(2)** Notwithstanding anything in subsection (1), where 2 or more informations to which this Part applies are laid against the same defendant, it shall be a sufficient compliance with the provisions of this section if the informations are filed in an office of the Court in which any one of the informations could be filed or has already been filed.
 
 - **(3)** Nothing in this section shall apply in any case where there is a statutory provision to the contrary.

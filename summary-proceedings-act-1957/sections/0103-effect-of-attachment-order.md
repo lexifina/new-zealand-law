@@ -1,6 +1,6 @@
 # Section 103: Effect of attachment order
 
-- **(1)** An attachment order under section 87(1)(b) or section 88(3)(a) of this Act shall be in writing in the prescribed form and shall be dealt with and have effect as provided in sections 104 to 106B of this Act.
+- **(1)** An attachment order under section 87(1)(b) or section 88(3)(a) shall be in writing in the prescribed form and shall be dealt with and have effect as provided in sections 104 to 106B.
 
 - **(2)**
 

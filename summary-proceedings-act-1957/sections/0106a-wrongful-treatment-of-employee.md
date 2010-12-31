@@ -8,7 +8,7 @@
 
   - **(c)** the employer becoming aware that an attachment order is being or has been made in respect of the employee.
 
-- **(2)** In the prosecution for an offence against subsection (1) of this section in which it is proved that the employer, within the period referred to in subsection (3), dismissed the employee or altered the employee's position in the employer's business or undertaking to the employee's prejudice, it shall be deemed to be proved that the action was taken by reason of the circumstances referred to in subsection (1)(a) or (b) or (c) unless the employer proves to the contrary.
+- **(2)** In the prosecution for an offence against subsection (1) in which it is proved that the employer, within the period referred to in subsection (3), dismissed the employee or altered the employee's position in the employer's business or undertaking to the employee's prejudice, it shall be deemed to be proved that the action was taken by reason of the circumstances referred to in subsection (1)(a) or (b) or (c) unless the employer proves to the contrary.
 
 - **(3)** The period is 6 months after, as the case may be,—
 

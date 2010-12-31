@@ -1,13 +1,13 @@
 # Section 116: Notice of appeal
 
-- **(1)** Subject to subsection (1A) of this section, the appellant under any general appeal shall, within 28 days after the defendant has been sentenced or otherwise dealt with or the order has been made, file in the office of the Court whose determination is appealed against a notice in writing of the appeal and of the grounds thereof.
+- **(1)** Subject to subsection (1A), the appellant under any general appeal shall, within 28 days after the defendant has been sentenced or otherwise dealt with or the order has been made, file in the office of the Court whose determination is appealed against a notice in writing of the appeal and of the grounds thereof.
   The notice shall be in the prescribed form and shall be filed in duplicate.
 
-- **(1A)** In the case of an appeal under section 115C of this Act or section 33 of the Criminal Disclosure Act 2008, the notice of appeal required by subsection (1) of this section shall be filed within 3 days after the date of the decision against which the appeal is brought.
+- **(1A)** In the case of an appeal under section 115C or section 33 of the Criminal Disclosure Act 2008, the notice of appeal required by subsection (1) shall be filed within 3 days after the date of the decision against which the appeal is brought.
 
-- **(2)** The Registrar receiving the notice shall forthwith deliver or post one copy to the respondent or his solicitor and notify the District Court Judge or Justice or Justices whose determination is appealed against of the appeal and of the grounds thereof.
+- **(2)** The Registrar receiving the notice shall forthwith deliver or post 1 copy to the respondent or his solicitor and notify the District Court Judge or Justice or Justices whose determination is appealed against of the appeal and of the grounds thereof.
 
-- **(3)** In the case of any general appeal in respect of a determination in the Chatham Islands, subsection (1) of this section shall be read as if for the words 28 days there were substituted the words 3 months, and subsection (1A) of this section shall be read as if for the words 3 days there were substituted the words 10 days.
+- **(3)** In the case of any general appeal in respect of a determination in the Chatham Islands, subsection (1) shall be read as if for the words 28 days there were substituted the words 3 months, and subsection (1A) shall be read as if for the words 3 days there were substituted the words 10 days.
 
 ## History
 

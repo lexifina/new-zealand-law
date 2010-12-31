@@ -14,7 +14,7 @@ For the purposes of this section and sections 200B to 200P,—
 
 - **(b)** in relation to an authorised officer who is a Customs officer within the meaning of the Customs and Excise Act 1996, means the New Zealand Customs Service
 
-**tracking device** means a device that, when installed in or on a thing, may be used to help ascertain, by electronic or other means, either or both of the following
+**tracking device** means a device that, when installed in or on a thing, may be used to help ascertain, by electronic or other means, either or both of the following:
 
 - **(a)** the location of a thing or person:
 

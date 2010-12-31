@@ -4,9 +4,9 @@
 
 - **(2)** Every reference in this or any other Act or in any regulation or bylaw to a conviction for an offence shall, in relation to an infringement offence where—
 
-  - **(a)** An order has been made as referred to in subsection (1) of this section that the defendant pay a fine and costs; or
+  - **(a)** an order has been made as referred to in subsection (1) that the defendant pay a fine and costs; or
 
-  - **(b)** An order is deemed by virtue of section 21(5) of this Act to have been made that the defendant pay a fine and costs,—
+  - **(b)** an order is deemed by virtue of section 21(5) to have been made that the defendant pay a fine and costs,—
 
   be deemed to be a reference to the making of that order.
 
