@@ -2,9 +2,9 @@
 
 - **(1)** Subject to any provision to the contrary in any other enactment, in any proceedings before—
 
-  - **(a)** A tribunal or authority that is established by or pursuant to any enactment and that has power to compel the attendance of witnesses; or
+  - **(a)** a tribunal or authority that is established by or pursuant to any enactment and that has power to compel the attendance of witnesses; or
 
-  - **(b)** A tribunal or authority that has a duty to act judicially,—
+  - **(b)** a tribunal or authority that has a duty to act judicially,—
 
   anything said, written, or done in those proceedings by a member of the tribunal or authority, or by a party, representative, or witness, is protected by absolute privilege.
 

@@ -4,10 +4,10 @@
 
 - **(2)** In any proceedings for defamation, where—
 
-  - **(a)** Judgment is given in favour of the plaintiff; and
+  - **(a)** judgment is given in favour of the plaintiff; and
 
-  - **(b)** The amount of damages awarded to the plaintiff is less than the amount claimed; and
+  - **(b)** the amount of damages awarded to the plaintiff is less than the amount claimed; and
 
-  - **(c)** In the opinion of the Judge, the damages claimed are grossly excessive,—
+  - **(c)** in the opinion of the Judge, the damages claimed are grossly excessive,—
 
-  the Court shall award the defendant by whom the damages are payable the solicitor and client costs of the defendant in the proceedings.
+  the court shall award the defendant by whom the damages are payable the solicitor and client costs of the defendant in the proceedings.

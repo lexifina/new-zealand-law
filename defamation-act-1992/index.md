@@ -61,7 +61,7 @@
 - [Section 31: Other evidence in mitigation of damages](sections/0031-other-evidence-in-mitigation-of-damages.md)
 - [Section 32: Defendant's right to prove other matters in mitigation of damages not affected](sections/0032-defendant-s-right-to-prove-other-matters-in-mitigation-of-damages-not.md)
 - [Section 33: Review of damages](sections/0033-review-of-damages.md)
-- [Section 34: Statements in open Court](sections/0034-statements-in-open-court.md)
+- [Section 34: Statements in open court](sections/0034-statements-in-open-court.md)
 
 ### Part 4: Procedure
 
@@ -88,11 +88,11 @@
 
 - [Section 53: Agreements to indemnify against liability for defamation](sections/0053-agreements-to-indemnify-against-liability-for-defamation.md)
 - [Section 54: Act not to derogate from Parliamentary privilege, etc](sections/0054-act-not-to-derogate-from-parliamentary-privilege-etc.md)
-- [Section 55: Amendment to Limitation Act 1950](sections/0055-amendment-to-limitation-act-1950.md)
+- [Section 55: Amendment to Limitation Act 1950](sections/0055-amendment-to-limitation-act-1950.md) *(repealed)*
 - [Section 56: Repeals, revocations, and consequential amendments](sections/0056-repeals-revocations-and-consequential-amendments.md)
 
 ### Schedules
 
-- [Schedule 1: Publications protected by qualified privilege](schedules/0001-publications-protected-by-qualified-privilege.md)
+- [Schedule 1: Publications protected by qualified privilege](schedules/0001-publications-protected-by-qualified-privilege/index.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Enactments repealed](schedules/0003-enactments-repealed.md)

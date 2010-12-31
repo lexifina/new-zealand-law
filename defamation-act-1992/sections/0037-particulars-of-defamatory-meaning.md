@@ -6,6 +6,6 @@
 
 - **(3)** Where the plaintiff alleges that the matter that is the subject of the proceedings was used in a defamatory sense other than its natural and ordinary meaning, the plaintiff shall give particulars specifying—
 
-  - **(a)** The persons or class of persons to whom the defamatory meaning is alleged to be known; and
+  - **(a)** the persons or class of persons to whom the defamatory meaning is alleged to be known; and
 
-  - **(b)** The other facts and circumstances on which the plaintiff relies in support of the plaintiff's allegations.
+  - **(b)** the other facts and circumstances on which the plaintiff relies in support of the plaintiff's allegations.

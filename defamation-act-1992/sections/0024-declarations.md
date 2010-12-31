@@ -4,8 +4,8 @@
 
 - **(2)** Where, in any proceedings for defamation,—
 
-  - **(a)** The plaintiff seeks only a declaration and costs; and
+  - **(a)** the plaintiff seeks only a declaration and costs; and
 
-  - **(b)** The Court makes the declaration sought,—
+  - **(b)** the court makes the declaration sought,—
 
-  the plaintiff shall be awarded solicitor and client costs against the defendant in the proceedings, unless the Court orders otherwise.
+  the plaintiff shall be awarded solicitor and client costs against the defendant in the proceedings, unless the court orders otherwise.
