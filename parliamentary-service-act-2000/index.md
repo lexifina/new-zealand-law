@@ -9,7 +9,22 @@
 
 ### Part 1: Preliminary provisions
 
+> Heading: inserted, on 1 January 2011, by section 4 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+
+> Heading: inserted, on 1 January 2011, by section 7 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+
+
+*Interpretation*
+
 - [Section 3: Interpretation](sections/0003-interpretation.md)
+- [Section 3A: Meaning of publish in sections 3B and 3C](sections/0003a-meaning-of-publish-in-sections-3b-and-3c.md)
+- [Section 3B: Meaning of funding entitlements for parliamentary purposes](sections/0003b-meaning-of-funding-entitlements-for-parliamentary-purposes.md)
+- [Section 3C: Apportionment of funding for election advertisement or referendum advertisement published both before and during regulated period](sections/0003c-apportionment-of-funding-for-election-advertisement-or-referendum-adve.md)
+- [Section 3D: Opinion given by Electoral Commission may be taken into account in determining whether advertisement is election advertisement](sections/0003d-opinion-given-by-electoral-commission-may-be-taken-into-account-in-det.md)
+- [Section 3E: Interpretation of determinations under section 20A of Civil List Act 1979](sections/0003e-interpretation-of-determinations-under-section-20a-of-civil-list-act-1.md)
+
+*Purposes*
+
 - [Section 4: Purposes of this Act](sections/0004-purposes-of-this-act.md)
 - [Section 5: Act to bind the Crown](sections/0005-act-to-bind-the-crown.md)
 
@@ -76,12 +91,18 @@
 
 ### Part 5: Miscellaneous provisions
 
+> Heading: inserted, on 1 January 2011, by section 8 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+
 
 *Exercise of Speaker's powers*
 
 - [Section 33: Deputy Speaker may act as Speaker](sections/0033-deputy-speaker-may-act-as-speaker.md)
 - [Section 34: Delegation of powers by Speaker](sections/0034-delegation-of-powers-by-speaker.md)
 - [Section 35: Status of delegations](sections/0035-status-of-delegations.md)
+
+*Recovery of amounts paid made outside entitlements*
+
+- [Section 35A: Recovery of amounts paid outside entitlements to funding for parliamentary purposes](sections/0035a-recovery-of-amounts-paid-outside-entitlements-to-funding-for-parliamen.md)
 
 *Amendments to other Acts*
 

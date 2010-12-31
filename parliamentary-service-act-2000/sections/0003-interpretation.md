@@ -16,7 +16,21 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** in relation to the period commencing immediately after the dissolution or expiry of a Parliament and ending with the first meeting of the House of Representatives after the general election, the person who held the office of Deputy Speaker at the time of the dissolution or expiry of the Parliament
 
+**election advertisement** has the meaning given to it by section 3A of the Electoral Act 1993 (as inserted by section 5 of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010)
+
+**electioneering** means—
+
+- **(a)** a communication of the kind described in section 3B(2)(a); and
+
+- **(b)** an advertisement of the kind described in section 3B(2)(b); and
+
+- **(c)** an advertisement of the kind described in section 3B(2)(c)
+
+**funding entitlements for parliamentary purposes** has the meaning given to it by section 3B
+
 **General Manager** means the General Manager of the Parliamentary Service
+
+**government initiated referendum** means a binding or indicative referendum initiated by the Government
 
 **Leader of the House** means the Leader of the House of Representatives
 
@@ -38,6 +52,12 @@ In this Act, unless the context otherwise requires,—
 
 **recognised party** means a political party for the time being recognised for parliamentary purposes under the Standing Orders of the House of Representatives
 
+**referendum advertisement** means an advertisement in any medium that may reasonably be regarded as encouraging or persuading voters to vote, or not to vote, in a particular way in a government initiated referendum
+
+**regulated period**, in relation to a general election, has the meaning given to it by section 3B(2) and (3) of the Electoral Act 1993 (as inserted by section 5 of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010)
+
+**regulated period**, in relation to a government initiated referendum, means the period (if any) specified in an enactment as being the regulated period for the referendum
+
 **review committee** means a committee that is for the time being established under section 20
 
 **Speaker** means—
@@ -47,3 +67,13 @@ In this Act, unless the context otherwise requires,—
 - **(b)** in relation to the period commencing immediately after the close of any polling day at a general election and ending with the first meeting of the House of Representatives after the general election, the person who held the office of Speaker of the House of Representatives on that day
 
 **support services** includes the provision of accommodation.
+
+## History
+
+- Section 3 *election advertisement*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *electioneering*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *funding entitlements for parliamentary purposes*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *government initiated referendum*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *referendum advertisement*: inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *regulated period* (in relation to a general election): inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 *regulated period* (in relation to a government initiated referendum): inserted, on 1 January 2011, by section 5 of the Parliamentary Service Amendment Act 2010 (2010 No 138).
