@@ -6,9 +6,10 @@
 
 - **(3)** Any terms and conditions included in the sharemilking agreement that are inconsistent with the terms and conditions specified in the Schedule hereto (in so far as they would operate to the disadvantage of the sharemilker) shall, on and after the 1st day of August 1938, or the date of the agreement (whichever is the later), be deemed to be null and void.
 
-- **(4)** Notwithstanding any other provision of this section, the Limitation Act 1950 shall be read subject to the terms and conditions specified in the Schedule hereto.
+- **(4)** Notwithstanding any other provision of this section, the Limitation Act 2010 shall be read subject to the terms and conditions specified in the Schedule hereto.
 
 ## History
 
 - Subsection (1) was amended by section 2(1) Sharemilking Agreements Amendment Act 1985 (1985 No 98).
 - Subsection (4) was added by section 2 Sharemilking Agreements Amendment Act 1965 (1965 No 110).
+- Section 3(4): amended, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).
