@@ -1,6 +1,6 @@
 # Section 42: Documents
 
-- **(1)** Where the information in respect of which an information privacy request is made by any individual is comprised in a document, that information may be made available in one or more of the following ways:
+- **(1)** Where the information in respect of which an information privacy request is made by any individual is comprised in a document, that information may be made available in 1 or more of the following ways:
 
   - **(a)** by giving the individual a reasonable opportunity to inspect the document; or
 
@@ -14,16 +14,16 @@
 
   - **(f)** by furnishing oral information about its contents.
 
-- **(2)** Subject to section 43 of this Act, the agency shall make the information available in the way preferred by the individual requesting it unless to do so would—
+- **(2)** Subject to section 43, the agency shall make the information available in the way preferred by the individual requesting it unless to do so would—
 
   - **(a)** impair efficient administration; or
 
   - **(b)** be contrary to any legal duty of the agency in respect of the document; or
 
-  - **(c)** prejudice the interests protected by section 27 or section 28 or section 29 of this Act and (in the case of the interests protected by section 28 of this Act) there is no countervailing public interest.
+  - **(c)** prejudice the interests protected by section 27 or section 28 or section 29 and (in the case of the interests protected by section 28) there is no countervailing public interest.
 
-- **(3)** Where the information is not provided in the way preferred by the individual requesting it, the agency shall, subject to section 32 of this Act, give to that individual—
+- **(3)** Where the information is not provided in the way preferred by the individual requesting it, the agency shall, subject to section 32, give to that individual—
 
   - **(a)** the reason for not providing the information in that way; and
 
-  - **(b)** if that individual so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by section 27 or section 28 or section 29 of this Act and (in the case of the interests protected by section 28 of this Act) there is no countervailing public interest.
+  - **(b)** if that individual so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by section 27 or section 28 or section 29 and (in the case of the interests protected by section 28) there is no countervailing public interest.

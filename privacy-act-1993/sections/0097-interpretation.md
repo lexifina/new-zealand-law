@@ -1,6 +1,6 @@
 # Section 97: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **adverse action** means any action that may adversely affect the rights, benefits, privileges, obligations, or interests of any specific individual; and, without limiting the generality of the foregoing, includes any decision—
 
@@ -26,21 +26,21 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **information matching programme** means the comparison (whether manually or by means of any electronic or other device) of any document that contains personal information about 10 or more individuals with 1 or more other documents that contain personal information about 10 or more individuals, for the purpose of producing or verifying information that may be used for the purpose of taking adverse action against an identifiable individual
 
-**information matching provision** means any provision specified in the second column of Schedule 3 to this Act as an information matching provision of an enactment specified in the first column of that Schedule
+**information matching provision** means any provision specified in the second column of Schedule 3 as an information matching provision of an enactment specified in the first column of that schedule
 
-**information matching rules** means the rules for the time being set out in Schedule 4 to this Act
+**information matching rules** means the rules for the time being set out in Schedule 4
 
-**Monetary payment** includes—
+**monetary payment** includes—
 
 - **(a)** a benefit within the meaning of section 3(1) of the Social Security Act 1964:
 
-- **(b)** a lump sum payable under section 61DB or section 61DC or section 61DD of that Act:
+- **(b)** a lump sum payable under section 61DB or section 61DC or section 61DD of that Act:
 
 - **(c)** any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section 124(1)(d) or (da) of that Act:
 
 - **(d)** any monetary entitlement payable under Part 4, Part 10, or Part 11 of the Injury Prevention, Rehabilitation, and Compensation Act 2001
 
-**specified agency** means any of the following agencies
+**specified agency** means any of the following agencies:
 
 - **(a)** the Accident Compensation Corporation:
 
@@ -56,7 +56,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 - **(bd)** the Ministry of Health:
 
-- **(c)** the Department for Courts:
+- **(c)** the Ministry of Justice:
 
 - **(d)** the Department of Corrections:
 
@@ -82,7 +82,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 - **(i)** the Regulator, as defined in the Accident Insurance Act 1998:
 
-- **(j)** any tertiary institution, secondary school, or private training establishment (as those terms are defined in the Education Act 1989) to which section 226A or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the Social Security Act 1964.
+- **(j)** any tertiary institution, secondary school, or private training establishment (as those terms are defined in the Education Act 1989) to which section 226A or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the Social Security Act 1964:
 
 - **(k)** the Ministry of Education:
 
@@ -92,15 +92,16 @@ In this Part of this Act, unless the context otherwise requires,—
 
 - Section 97 *adverse action* paragraph (g): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 97 *monetary payment* paragraph (d): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 97 *specified agency*: substituted, on 15 November 2000, by section 3(1) of the Privacy Amendment Act 2000 (2000 No 76).
+- Section 97 *specified agency*: substituted, on 15 November 2000, by section 3(1) of the Privacy Amendment Act 2000 (2000 No 76).
 - Section 97 *specified agency* paragraph (aa): inserted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 97 *specified agency* paragraph (ba): inserted, on 1 July 2006, by section 8(1) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 97 *specified agency* paragraph (ba): inserted, on 1 July 2006, by section 8(1) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 *specified agency* paragraph (bb): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (bc): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 97 *specified agency* paragraph (bd): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 97 *specified agency* paragraph (c): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 97 *specified agency* paragraph (fa): inserted, on 1 July 2006, by section 8(2) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 97 *specified agency* paragraph (ga): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 97 *specified agency* paragraph (gb)substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 97 *specified agency* paragraph (gb): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97 *specified agency* paragraph (gc): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 97 *specified agency* paragraph (gd): inserted, on 21 April 2005, by section 16 of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 97 *specified agency* paragraph (gd): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).

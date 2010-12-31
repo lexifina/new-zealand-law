@@ -6,7 +6,7 @@
 
   - **(b)** in relation to any proceedings that are or have been before the Human Rights Review Tribunal under this Part, in any proceedings in a District Court, the High Court, the Court of Appeal, or the Supreme Court.
 
-- **(2)** Where, pursuant to subsection (1) of this section, the Director of Human Rights Proceedings appears in any proceedings of a kind described in that subsection, he or she shall, unless those proceedings are by way of appeal, have the right—
+- **(2)** Where, pursuant to subsection (1), the Director of Human Rights Proceedings appears in any proceedings of a kind described in that subsection, he or she shall, unless those proceedings are by way of appeal, have the right—
 
   - **(a)** to call evidence on any matter (including evidence in rebuttal) that should be taken into account in the proceedings:
 
@@ -14,11 +14,11 @@
 
   but shall have no greater rights than parties to the proceedings in respect of the calling of evidence or evidence in rebuttal, or in respect of the examination, cross-examination, and re-examination of witnesses.
 
-- **(3)** Where, pursuant to subsection (1) of this section, the Director of Human Rights Proceedings, not being a party to any proceedings before the Tribunal, appears in those proceedings or in any proceedings in any court in relation to those proceedings, the Tribunal or the Court, as the case may be, may make such order as it thinks fit—
+- **(3)** Where, pursuant to subsection (1), the Director of Human Rights Proceedings, not being a party to any proceedings before the Tribunal, appears in those proceedings or in any proceedings in any court in relation to those proceedings, the Tribunal or the court, as the case may be, may make such order as it thinks fit—
 
-  - **(a)** as to the payment by any party to the proceedings before the Tribunal or the Court of the costs incurred by the Director of Human Rights Proceedings in so doing; or
+  - **(a)** as to the payment by any party to the proceedings before the Tribunal or the court of the costs incurred by the Director of Human Rights Proceedings in so doing; or
 
-  - **(b)** as to the payment by the Director of Human Rights Proceedings of any costs incurred by any of the parties to the proceedings before the Tribunal or the Court by reason of the appearance of the Director of Human Rights Proceedings.
+  - **(b)** as to the payment by the Director of Human Rights Proceedings of any costs incurred by any of the parties to the proceedings before the Tribunal or the court by reason of the appearance of the Director of Human Rights Proceedings.
 
 - **(4)** Costs ordered to be paid by the Director of Human Rights Proceedings shall be paid by the Privacy Commissioner.
 
@@ -26,14 +26,14 @@
 
 - **(6)** Nothing in this section limits or affects—
 
-  - **(a)** section 85(2) of this Act; or
+  - **(a)** section 85(2); or
 
   - **(b)** any power of a court to award costs in any proceedings to which the Director of Human Rights Proceedings is a party.
 
 ## History
 
+- Section 86 heading: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 86(1): substituted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
-- Section 86(2): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 86(2): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 86(3): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 86(3)(a): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).

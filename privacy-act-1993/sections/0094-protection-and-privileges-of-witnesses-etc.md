@@ -1,6 +1,6 @@
 # Section 94: Protection and privileges of witnesses, etc
 
-- **(1)** Except as provided in section 119 of this Act, every person shall have the same privileges in relation to the giving of information to, the answering of questions put by, and the production of documents and things to, the Commissioner or any employee of the Commissioner as witnesses have in any court.
+- **(1)** Except as provided in section 119, every person shall have the same privileges in relation to the giving of information to, the answering of questions put by, and the production of documents and things to, the Commissioner or any employee of the Commissioner as witnesses have in any court.
 
 - **(1A)** Nothing in subsection (1) prevents the Commissioner or any employee of the Commissioner from—
 
@@ -22,11 +22,11 @@
 
   - **(b)** may give his or her opinion only to the parties to the complaint or to the Director of Human Rights Proceedings or to the Human Rights Review Tribunal as to whether or not the claim of privilege is valid:
 
-    Provided that nothing in this paragraph prevents the Commissioner or any employee of the Commissioner from releasing, either generally or to any particular person, the opinion in a form that does not identify either the producer of the information, document, or thing or any person who is the subject of the information, document, or thing:
+    provided that nothing in this paragraph prevents the Commissioner or any employee of the Commissioner from releasing, either generally or to any particular person, the opinion in a form that does not identify either the producer of the information, document, or thing or any person who is the subject of the information, document, or thing:
 
   - **(c)** must not take into account the information or any information in the document or thing in forming any opinion concerning the release of any other information.
 
-- **(2)** No person shall be liable to prosecution for an offence against any enactment, other than section 127 of this Act, by reason of that person's compliance with any requirement of the Commissioner or any employee of the Commissioner under section 91 of this Act.
+- **(2)** No person shall be liable to prosecution for an offence against any enactment, other than section 127, by reason of that person's compliance with any requirement of the Commissioner or any employee of the Commissioner under section 91.
 
 ## History
 

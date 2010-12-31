@@ -1,6 +1,6 @@
 # Section 84: Remedies that may be sought
 
-In any proceedings before the Human Rights Review Tribunal, the Director of Human Rights Proceedings or the aggrieved individual (as the case may be) may seek such of the remedies described in section 85 of this Act as he or she thinks fit.
+In any proceedings before the Human Rights Review Tribunal, the Director of Human Rights Proceedings or the aggrieved individual (as the case may be) may seek such of the remedies described in section 85 as he or she thinks fit.
 
 ## History
 

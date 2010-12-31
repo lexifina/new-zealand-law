@@ -1,8 +1,8 @@
 # Section 35: Charges
 
-- **(1)** Subject to section 36 of this Act, a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
+- **(1)** Subject to section 36, a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
 
-  - **(a)** the provision of assistance in accordance with section 38 of this Act; or
+  - **(a)** the provision of assistance in accordance with section 38; or
 
   - **(b)** the making of the request to that agency; or
 
@@ -18,9 +18,9 @@
 
     - **(ii)** the attaching, to any information, of a statement of any correction sought but not made.
 
-- **(2)** Subject to subsection (4) of this section, an agency that is not a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
+- **(2)** Subject to subsection (4), an agency that is not a public sector agency shall not require the payment, by or on behalf of any individual who wishes to make an information privacy request, of any charge in respect of—
 
-  - **(a)** the provision of assistance in accordance with section 38 of this Act; or
+  - **(a)** the provision of assistance in accordance with section 38; or
 
   - **(b)** the making of the request to that agency; or
 
@@ -38,8 +38,8 @@
 
     - **(ii)** the attaching, to any information, of a statement of any correction sought but not made.
 
-- **(4)** Where an agency that is not a public sector agency makes information available in compliance, in whole or in part, with an information privacy request, the agency may require the payment of a charge in respect of the provision of assistance, by that agency, in accordance with section 38 of this Act, in respect of that request.
+- **(4)** Where an agency that is not a public sector agency makes information available in compliance, in whole or in part, with an information privacy request, the agency may require the payment of a charge in respect of the provision of assistance, by that agency, in accordance with section 38, in respect of that request.
 
-- **(5)** Any charge fixed by an agency pursuant to subsection (3) or subsection (4) of this section or pursuant to an authority granted pursuant to section 36 of this Act in respect of an information privacy request shall be reasonable, and (in the case of a charge fixed in respect of the making available of information) regard may be had to the cost of the labour and materials involved in making information available in accordance with the request and to any costs incurred pursuant to a request of the applicant for the request to be treated as urgent.
+- **(5)** Any charge fixed by an agency pursuant to subsection (3) or subsection (4) or pursuant to an authority granted pursuant to section 36 in respect of an information privacy request shall be reasonable, and (in the case of a charge fixed in respect of the making available of information) regard may be had to the cost of the labour and materials involved in making information available in accordance with the request and to any costs incurred pursuant to a request of the applicant for the request to be treated as urgent.
 
-- **(6)** The provisions of subsections (3) to (5) of this section, in so far as they relate to the fixing, by any agency that is not a public sector agency, of any charge in respect of any information privacy request, shall apply subject to any provisions to the contrary in any code of practice issued under section 46 of this Act and for the time being in force.
+- **(6)** The provisions of subsections (3) to (5), in so far as they relate to the fixing, by any agency that is not a public sector agency, of any charge in respect of any information privacy request, shall apply subject to any provisions to the contrary in any code of practice issued under section 46 and for the time being in force.

@@ -6,7 +6,7 @@
 
   **agency**—
 
-  - **(a)** means any person or body of persons, whether corporate or unincorporate, and whether in the public sector or the private sector; and, for the avoidance of doubt, includes a Department; but
+  - **(a)** means any person or body of persons, whether corporate or unincorporate, and whether in the public sector or the private sector; and, for the avoidance of doubt, includes a department; but
 
   - **(b)** does not include—
 
@@ -38,11 +38,11 @@
 
   **collect** does not include receipt of unsolicited information
 
-  **Commissioner** means the Privacy Commissioner referred to in section 12 and appointed in accordance with section 28(1)(b) of the Crown Entities Act 2004
+  **Commissioner** means the Privacy Commissioner referred to in section 12 of this Act and appointed in accordance with section 28(1)(b) of the Crown Entities Act 2004
 
   **correct**, in relation to personal information, means to alter that information by way of correction, deletion, or addition; and **correction** has a corresponding meaning
 
-  **department** means a government department named in Part 1 of Schedule 1 to the Ombudsmen Act 1975
+  **department** means a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975
 
   **Deputy Commissioner** means the Deputy Privacy Commissioner appointed under section 15
 
@@ -52,7 +52,7 @@
 
   - **(a)** any writing on any material:
 
-  - **(b)** any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
+  - **(b)** any information recorded or stored by means of any tape recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
 
   - **(c)** any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 
@@ -66,7 +66,7 @@
 
   - **(b)** any regulations within the meaning of the Regulations (Disallowance) Act 1989 made by Order in Council
 
-  **Human Rights Review Tribunal or Tribunal** means the Human Rights Review Tribunal continued by section 93 of the Human Rights Act 1993
+  **Human Rights Review Tribunal** or **Tribunal** means the Human Rights Review Tribunal continued by section 93 of the Human Rights Act 1993
 
   **individual** means a natural person, other than a deceased natural person
 
@@ -84,7 +84,7 @@
 
   - **(b)** the Government Communications Security Bureau
 
-  **international organisation** means any organisation of States or Governments of States or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
+  **international organisation** means any organisation of states or governments of states or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
 
   **local authority**—
 
@@ -148,7 +148,7 @@
 
   **public sector agency**—
 
-  - **(a)** means an agency that is a Minister, a Department, an organisation, or a local authority; and
+  - **(a)** means an agency that is a Minister, a department, an organisation, or a local authority; and
 
   - **(b)** includes any agency that is an unincorporated body (being a board, council, committee, or other body)—
 
@@ -182,18 +182,17 @@
 
   - **(b)** a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
-- **(2)** For the avoidance of doubt, it is hereby declared that the fact that any body (being a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, by any provision of an Act, to inquire into a specified matter) is not excluded from the definition of the term *agency* in subsection (1) by virtue of subparagraph (xii) of paragraph (b) of that definition does not mean that such a body is not excluded from that definition by virtue of subparagraph (vii) or subparagraph (viii) of that paragraph.
+- **(2)** For the avoidance of doubt, it is hereby declared that the fact that any body (being a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, by any provision of an Act, to inquire into a specified matter) is not excluded from the definition of the term agency in subsection (1) by virtue of subparagraph (xii) of paragraph (b) of that definition does not mean that such a body is not excluded from that definition by virtue of subparagraph (vii) or subparagraph (viii) of that paragraph.
 
 ## History
 
 - Section 2(1) *agency* paragraph (b)(viii): amended, on 3 September 1996, by section 2(1) of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 2(1) *Commissioner*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 2(1) *Complaints Review Tribunal*: repealed, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) *Complaints Review Tribunal* or *Tribunal*: repealed, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *Director of Human Rights Proceedings*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 2(1) *Human Rights Review Tribunal* or *Tribunal*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) *Human Rights Review Tribunal* or *Tribunal*: inserted, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) *news medium*: amended, on 5 July 1996, by section 2 of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
-- Section 2(1) *news medium*: amended, on 1 December 1995, by section 20 of the Radio New Zealand Act 1995 (1995 No 52).
 - Section 2(1) *permanent resident of New Zealand*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) *personal information*: substituted, on 3 September 1996, by section 2(3) of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 2 *personal information*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2(1) *personal information*: amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2(1) *Proceedings Commissioner*: repealed, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).

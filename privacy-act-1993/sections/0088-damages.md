@@ -1,6 +1,6 @@
 # Section 88: Damages
 
-- **(1)** In any proceedings under section 82 or section 83 of this Act, the Tribunal may award damages against the defendant for an interference with the privacy of an individual in respect of any one or more of the following:
+- **(1)** In any proceedings under section 82 or section 83, the Tribunal may award damages against the defendant for an interference with the privacy of an individual in respect of any 1 or more of the following:
 
   - **(a)** pecuniary loss suffered as a result of, and expenses reasonably incurred by the aggrieved individual for the purpose of, the transaction or activity out of which the interference arose:
 
@@ -12,7 +12,7 @@
 
 - **(2)** Damages recovered by the Director of Human Rights Proceedings under this section shall be paid to the aggrieved individual on whose behalf the proceedings were brought or, if that individual is a minor who is not married or in a civil union or lacks the capacity to manage his or her own financial affairs, in the discretion of the Director of Human Rights Proceedings to Public Trust.
 
-- **(3)** Where money is paid to Public Trust under subsection (2) of this section,—
+- **(3)** Where money is paid to Public Trust under subsection (2),—
 
   - **(a)** section 12 of the Minors' Contracts Act 1969 shall apply in the case of a minor who is not married or in a civil union; and
 

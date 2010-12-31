@@ -1,6 +1,6 @@
 # Section 83: Aggrieved individual may bring proceedings before Human Rights Review Tribunal
 
-Notwithstanding section 82(2) of this Act, the aggrieved individual (if any) may himself or herself bring proceedings before the Human Rights Review Tribunal against a person to whom section 82 of this Act applies if the aggrieved individual wishes to do so, and—
+Notwithstanding section 82(2), the aggrieved individual (if any) may himself or herself bring proceedings before the Human Rights Review Tribunal against a person to whom section 82 applies if the aggrieved individual wishes to do so, and—
 
 - **(a)** the Commissioner or the Director of Human Rights Proceedings is of the opinion that the complaint does not have substance or that the matter ought not to be proceeded with; or
 

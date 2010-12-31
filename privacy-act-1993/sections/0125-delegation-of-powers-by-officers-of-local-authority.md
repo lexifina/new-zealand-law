@@ -4,7 +4,7 @@
 
   - **(a)** the power to delegate under this section; and
 
-  - **(b)** any power delegated to that officer or employee by a local authority pursuant to section 124 of this Act, unless that delegation authorises that officer or employee to delegate that power to other officers or employees pursuant to this section.
+  - **(b)** any power delegated to that officer or employee by a local authority pursuant to section 124, unless that delegation authorises that officer or employee to delegate that power to other officers or employees pursuant to this section.
 
 - **(2)** Subject to any general or special directions given or conditions attached by the officer or employee making the delegation, the officer or employee to whom any powers are delegated under this section may exercise those powers in the same manner and with the same effect as if they had been conferred on that officer or employee directly by this section and not by delegation.
 

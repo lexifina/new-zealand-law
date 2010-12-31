@@ -6,17 +6,17 @@
 
   - **(b)** an assessment of the extent of the programme's compliance, during that year, with—
 
-    - **(i)** sections 99 to 103 of this Act; and
+    - **(i)** sections 99 to 103; and
 
     - **(ii)** the information matching rules; and
 
-  - **(c)** the details of each extension granted under section 102 of this Act, the reasons why the extension was granted, and the grounds in support of those reasons; and
+  - **(c)** the details of each extension granted under section 102, the reasons why the extension was granted, and the grounds in support of those reasons; and
 
-  - **(d)** the details of each approval given, during that year, under clause 3 of Schedule 4 to this Act, the reasons why the approval was given, and the grounds in support of those reasons.
+  - **(d)** the details of each approval given, during that year, under clause 3 of Schedule 4, the reasons why the approval was given, and the grounds in support of those reasons.
 
-- **(2)** Nothing in subsection (1) of this section requires the Commissioner to include in any annual report, in respect of any authorised information matching programme, any information the disclosure of which would be likely to frustrate the objective of the programme.
+- **(2)** Nothing in subsection (1) requires the Commissioner to include in any annual report, in respect of any authorised information matching programme, any information the disclosure of which would be likely to frustrate the objective of the programme.
 
-- **(3)** For the purposes of carrying out any assessment required by subsection (1)(b) of this section, Part 9 of this Act shall apply, with such modifications as are necessary, as if the assessment were an investigation under Part 8 of this Act.
+- **(3)** For the purposes of carrying out any assessment required by subsection (1)(b), Part 9 shall apply, with such modifications as are necessary, as if the assessment were an investigation under Part 8.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Schedule 1: Provisions applying in respect of Commissioner
 
-*Made under Section 25*
+*Made under s 25*
 
 ## 1: Employment of experts
 
@@ -22,7 +22,7 @@
 
 - **(3)** Subject to the Government Superannuation Fund Act 1956, nothing in subclause (2) of this clause entitles any such person to become a contributor to the Government Superannuation Fund after that person has once ceased to be a contributor.
 
-- **(4)** For the purpose of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2) of this clause, to a person who holds office as the Commissioner or the Deputy Commissioner or, as the case may be, is in the service of the Commissioner as an employee and (in any such case) is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Commissioner.
+- **(4)** For the purpose of applying the Government Superannuation Fund Act 1956, in accordance with subclause (2), to a person who holds office as the Commissioner or the Deputy Commissioner or, as the case may be, is in the service of the Commissioner as an employee and (in any such case) is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Commissioner.
 
 > Schedule 1 clause 4(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 

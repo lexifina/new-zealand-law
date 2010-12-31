@@ -1,6 +1,6 @@
 # Section 49: Notification, availability, and commencement of code
 
-- **(1)** Where a code of practice is issued under section 46 of this Act,—
+- **(1)** Where a code of practice is issued under section 46,—
 
   - **(a)** the Commissioner shall ensure that there is published in the *Gazette*, as soon as practicable after the code is issued, a notice—
 
@@ -14,4 +14,4 @@
 
     - **(ii)** for purchase by members of the public at a reasonable price.
 
-- **(2)** Every code of practice issued under section 46 of this Act shall come into force on the 28th day after the date of its notification in the *Gazette* or on such later day as may be specified in the code.
+- **(2)** Every code of practice issued under section 46 shall come into force on the 28th day after the date of its notification in the *Gazette* or on such later day as may be specified in the code.
