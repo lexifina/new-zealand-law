@@ -5261,7 +5261,7 @@ PIE investments and retirement scheme contributions)
 
 **sound recording** is defined in the Copyright Act 1994
 
-**source in New Zealand**, for income, means a source described in section YD 4 (Classes of income treated as having New Zealand source) and section YZ 1 (Source rule for interest))
+**source in New Zealand**, for income, means a source described in section YD 4 (Classes of income treated as having New Zealand source) and section YZ 1 (Source rule for interest)
 
 **special account** means a special home ownership account
 
