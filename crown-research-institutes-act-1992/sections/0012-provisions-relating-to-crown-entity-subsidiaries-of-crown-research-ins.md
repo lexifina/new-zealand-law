@@ -12,5 +12,4 @@
 
 ## History
 
-- Section 12 was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Sections 12 and 13 were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 12: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -6,6 +6,6 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 21 was substituted, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10).
-- Subsections (1) and (2) were amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words Crown entity before the word subsidiary.
+- Section 21: substituted, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
+- Section 21(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 21(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

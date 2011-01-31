@@ -2,19 +2,19 @@
 
 - **(1)** Within 3 months after the end of each financial year of a Crown Research Institute, the board of the Crown Research Institute shall deliver to the shareholding Ministers—
 
-  - **(a)** A report of the operations of the Crown Research Institute and those of its Crown entity subsidiaries (if any) during that financial year; and
+  - **(a)** a report of the operations of the Crown Research Institute and those of its Crown entity subsidiaries (if any) during that financial year; and
 
-  - **(b)** Audited consolidated financial statements for that financial year consisting of statements of financial position, profit and loss, changes in financial position, and such other statements as may be necessary to show the financial position of the Crown Research Institute and its Crown entity subsidiaries and the financial results of their operations during the financial year; and
+  - **(b)** audited consolidated financial statements for that financial year consisting of statements of financial position, profit and loss, changes in financial position, and such other statements as may be necessary to show the financial position of the Crown Research Institute and its Crown entity subsidiaries and the financial results of their operations during the financial year; and
 
-  - **(c)** The auditor's report on those financial statements; and
+  - **(c)** the auditor's report on those financial statements; and
 
   - **(d)** a statement of responsibility for the financial statements that, with any necessary modifications, complies with section 155 of the Crown Entities Act 2004.
 
-- **(2)** Every report under subsection (1)(a) of this section shall—
+- **(2)** Every report under subsection (1)(a) shall—
 
-  - **(a)** Contain such information as is necessary to enable an informed assessment of the operations of the Crown Research Institute and its Crown entity subsidiaries, including a comparison of the performance of the Crown Research Institute and Crown entity subsidiaries with the relevant statement of corporate intent; and
+  - **(a)** contain such information as is necessary to enable an informed assessment of the operations of the Crown Research Institute and its Crown entity subsidiaries, including a comparison of the performance of the Crown Research Institute and Crown entity subsidiaries with the relevant statement of corporate intent; and
 
-  - **(b)** State the dividend (if any) that could be paid to the Crown by the Crown Research Institute for the financial year to which the report relates; and
+  - **(b)** state the dividend (if any) that could be paid to the Crown by the Crown Research Institute for the financial year to which the report relates; and
 
   - **(c)** report on the extent of the Crown Research Institute's and each of its Crown entity subsidiaries' compliance with their obligation to be a good employer under section 118 of the Crown Entities Act 2004 (including their equal employment opportunities programmes) in that financial year; and
 
@@ -30,10 +30,15 @@
 
 ## History
 
-- Subsection (1)(a) and (1)(b) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words Crown entity before the word subsidiaries.
-- Subsection (1)(c) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the expression ; and.
-- Subsection (1)(d) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (2)(a) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words Crown entity before the word subsidiaries in both places it appears.
-- Subsection (2)(b) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the expression ; and.
-- Subsection (2)(c) to (e) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (3) to (5) were inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 17(1)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(1)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(1)(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(1)(d): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)(c): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)(d): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(2)(e): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 17(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

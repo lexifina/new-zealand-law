@@ -10,6 +10,4 @@
 
 ## History
 
-- In the original section 11, subsection (6) was inserted, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).
-- Section 11 was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 11 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 11: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

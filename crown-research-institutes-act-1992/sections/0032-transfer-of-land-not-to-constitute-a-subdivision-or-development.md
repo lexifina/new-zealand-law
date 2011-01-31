@@ -2,8 +2,8 @@
 
 Nothing in section 11 or Part 10 of the Resource Management Act 1991 applies to the transfer of land or an interest in land to a Crown Research Institute—
 
-- **(a)** Pursuant to this Act; or
+- **(a)** pursuant to this Act; or
 
-- **(b)** By another Crown Research Institute,—
+- **(b)** by another Crown Research Institute,—
 
-where that transfer occurs not later than the 30th day of June 1994.
+where that transfer occurs not later than 30 June 1994.

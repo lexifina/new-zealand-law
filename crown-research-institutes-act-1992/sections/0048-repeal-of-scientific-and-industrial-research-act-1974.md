@@ -1,11 +1,11 @@
 # Section 48: Repeal of Scientific and Industrial Research Act 1974
 
-- **(1)** The enactments specified in Schedule 2 to this Act are hereby repealed.
+- **(1)** The enactments specified in Schedule 2 are hereby repealed.
 
-- **(2)** The Ombudsmen Act 1975 is hereby consequentially amended by omitting from Part 1 of Schedule 1 the item relating to the Department of Scientific and Industrial Research.
-
-- **(3)** The State Sector Act 1988 is hereby consequentially amended by omitting from Schedule 1 (as substituted by section 28(1) of the State Sector Amendment Act (No 2) 1989) the item relating to the Department of Scientific and Industrial Research.
-
-- **(4)** Section 47 of this Act is hereby consequentially repealed.
+- **(2)–(4)** *Amendment(s) incorporated in the Act(s)*.
 
 - **(5)** This section shall come into force on a date to be appointed by the Governor-General by Order in Council.
+
+## History
+
+- Section 48: brought into force, on 10 April 1998, by the Crown Research Institutes Act Commencement Order 1998 (SR 1998/40).

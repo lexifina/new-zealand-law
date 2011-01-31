@@ -6,7 +6,9 @@
 
   - **(b)** acquire an interest in any partnership, joint venture, or other association of persons, or an interest in a company other than in its shares; or
 
-  - **(c)** settle, or be or appoint a trustee of, a trust,-other than
+  - **(c)** settle, or be or appoint a trustee of, a trust,—
+
+  other than—
 
   - **(d)** after written notice to its parent Crown Research Institute (in the case of a Crown entity subsidiary of a Crown Research Institute) or to the shareholding Ministers (in the case of a Crown Research Institute); and
 
@@ -18,4 +20,4 @@
 
 ## History
 
-- Sections 12 and 13 were substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 13: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

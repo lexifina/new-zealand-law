@@ -1,7 +1,7 @@
 # Section 46: Amendments and repeal
 
-- **(1)** The enactments specified in Schedule 1 to this Act are hereby amended in the manner indicated in that Schedule.
+- **(1)** The enactments specified in Schedule 1 are hereby amended in the manner indicated in that schedule.
 
-- **(2)** Section 11 of the Atomic Energy Amendment Act 1957 is hereby consequentially repealed.
+- **(2)** *Amendment(s) incorporated in the Act(s)*.
 
-- **(3)** This section shall come into force on the 1st day of July 1992.
+- **(3)** This section shall come into force on 1 July 1992.

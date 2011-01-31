@@ -1,41 +1,90 @@
 # Schedule 1: Enactments amended
 
-*Made under Section 46(1)*
+*Made under s 46(1)*
 
-### (Which amendments take effect on the 1st day of July 1992)
+| *(Which amendments take effect on 1 July 1992)* |
+| --- |
 
-| Enactment | Amendment |
-| --- | --- |
-| 1945, No 41—The Atomic Energy Act 1945 (RS Vol 1, p 189) | By repealing the definition of the term *Minister for Scientific and Industrial Research* in section 2, and substituting the following definition:**Minister of Research, Science, and Technology** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Foundation for Research, Science, and Technology Act 1990. By omitting from section 12 the words Minister for Scientific and Industrial Research in each place where they occur, and substituting in each case the words Minister of Research, Science, and Technology. By omitting from section 13(1) the words and at any laboratory under the control of the Department of Scientific and Industrial Research or any other Department of State, and substituting the words at any laboratory under the control of any Department of State, and at any other laboratory for the time being approved by the Minister of Research, Science, and Technology. By omitting from the proviso to subsection (2) of section 13, and also from subsection (3) of that section, the words Minister for Scientific and Industrial Research, and substituting in each case the words Minister of Research, Science, and Technology. By omitting from section 13(3) the words and any laboratory under the control of the Department of Scientific and Industrial Research or any other Department of State, and substituting the words any laboratory under the control of any Department of State, and any laboratory for the time being approved by the Minister of Research, Science, and Technology. By omitting from section 14 the words Minister for Scientific and Industrial Research, and substituting the words Minister of Research, Science, and Technology. By repealing section 16, and substituting the following section:16Granting of consents, etcIn granting any consent or approval or imposing any requirement under this Act, the Minister or the Minister of Research, Science, and Technology, as the case may be, may impose such conditions as he or she thinks fit. |
-| 1952, No 55—The Dairy Industry Act 1952 (RS Vol 26, p 113) | By inserting, after section 4, the following section:4AAnalysts who are not public servants1The Director may from time to time appoint any suitable person (not being an employee in the State Services) to be an Analyst for the purposes of this Act.2Every person appointed under subsection (1) of this section—aShall be appointed for such term, not exceeding 3 years, as the Director thinks fit, and may from time to time be re-appointed:bMay be paid, out of money appropriated by Parliament for the purpose, such remuneration as the Director from time to time determines:cMay at any time be removed from office by the Director for incapacity, neglect of duty, or misconduct:dMay at any time resign his or her office by writing addressed to the Director.3Every person appointed under subsection (1) of this section shall, on the expiration of his or her term of appointment, or on the sooner expiry of his or her appointment by removal from office or resignation, surrender to the Director his or her warrant of appointment.4No person appointed by the Director under subsection (1) of this section shall by reason only of that appointment be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956. |
-| 1956, No 47—The Government Superannuation Fund Act 1956 (RS Vol 21, p 209) | By inserting in the definition of the term *controlling authority* in section 2(1) (as substituted by section 87 of the State Sector Act 1988), after paragraph (ea) (as inserted by section 2 of the Government Superannuation Fund Amendment Act (No 2) 1990), the following paragraphs:ebA contributor employed in a Crown Research Institute, means the chief executive of that Crown Research Institute:ecA contributor employed in a subsidiary of a Crown Research Institute, means the chief executive of that subsidiary: By inserting, after section 2A (as substituted by section 3 of the Government Superannuation Fund Amendment Act (No 2) 1990), the following section:2BApplication to certain employees of Crown Research Institutes1This section applies to every person—aWho becomes an employee of a Crown Research Institute, or of any subsidiary of a Crown Research Institute, at any time within 9 months of the date of establishment of that Crown Research Institute; andbWho was, immediately before becoming so employed, a contributor under this Act.2For the purposes of this section,—a**Date of establishment** in relation to any Crown Research Institute, means the date declared, by the Minister of Finance by notice in the *Gazette* for the purposes of this section, to be the date on which any Crown Research Institute is or was established; andb**Crown Research Institute** means a Crown Research Institute within the meaning of the Crown Research Institutes Act 1992; andc**Subsidiary** has the same meaning as in section 158 of the Companies Act 1955.3For the purposes of this Act,—aEvery person to whom this section applies shall be deemed to be employed in the Government service so long as that person continues to be employed by any Crown Research Institute or any subsidiary of a Crown Research Institute; andbThis Act shall apply to that person in all respects as if service with any Crown Research Institute or subsidiary of a Crown Research Institute were Government service.4Except as provided in sections 61R and 61S of this Act, once any person to whom this section applies has ceased to be a contributor under this Act that person shall not be entitled to again become a contributor under this Act by virtue of any employment in any Crown Research Institute or subsidiary of a Crown Research Institute. |
-|  |  |
-| 1965, No 23—The Radiation Protection Act 1965 (RS Vol 18, p 673) | By repealing paragraph (c) of subsection (2) of section 5 (as substituted by section 2 of the Radiation Protection Amendment Act 1986). By repealing paragraph (f) of section 5(2) (as so substituted), and substituting the following paragraph:fTwo persons who by reason of academic or technical training have relevant knowledge of, or experience in, the use of ionising or non-ionising radiation, and of whom at least 1 is qualified physicist. By repealing section 5C(2) (as so substituted.) |
-|  |  |
-| 1969, No 53—The Apiaries Act 1969 (RS Vol 21, p 163) | By inserting in section 26(1), after the expression section 39A (as inserted by section 11(2) of the Apiaries Amendment Act 1980), the expression or section 39B. By inserting in section 28(1), after the expression section 39A, (as inserted by section 11(2) of the Apiaries Amendment Act 1980), the expression or section 39B. By inserting, after section 39A (as inserted by section 11(1) of the Apiaries Amendment Act 1980), the following section:39BAnalysts who are not public servants1The Director-General may from time to time appoint any suitable person (not being an employee in the State Services) to be an analyst for the purposes of this Act.2Every person appointed under subsection (1) of this sectionaShall be appointed for such term, not exceeding 3 years, as the Director-General thinks fit, and may from time to time be re-appointed:bMay be paid, out of money appropriated by Parliament for the purposes, such remuneration as the Director-General from time to time determines:cMay at any time be removed from office by the Director-General for incapacity, neglect of duty, or misconduct:dMay at any time resign his or her office by writing addressed to the Director-General.3Every person appointed under subsection (1) of this section shall, on the expiration of his or her term of appointment, or on the sooner expiry of his or her appointment by removal from office or resignation, surrender to the Director-General his or her warrant of appointment.4No person appointed by the Director-General under subsection (1) of this section shall by reason only of that appointment be deemed to be employed in the service of the Crown for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956. |
-| 1971, No 25—The Mining Act 1971 (RS Vol 17, p 355) | By omitting from section 153(3) the words the Director of the New Zealand Geological Survey, and substituting the words such person as is from time to time designated by the Minister for the purposes of this subsection. By omitting from section 153(4) the words the New Zealand Geological Survey, and substituting the words such body as is from time to time designated by the Minister. |
-| 1975, No 9—The Ombudsmen Act 1975 (RS Vol 21, p 657) |  |
-| 1979, No 21—The Coal Mines Act 1979 | By repealing section 210(2)(d). |
-|  |  |
-|  |  |
-| 1981, No 47—The Flags, Emblems, and Names Protection Act 1981 | By repealing section 20 and substituting the following section:20Unauthorised use of certain commercial names1Subject to subsections (4) to (6) of this section, every person commits an offence against this Act who—aCauses any association (whether incorporated or unincorporated) to be to be formed under any name, title, style, or designation—iThat includes any word or name to which this subsection applies; oriiThat so closely resembles any word or name to which this subsection applies as to be likely to deceive or mislead any person; orbPublicly uses in connection with any business, trade, or occupation—iAny word or name to which this subsection applies; oriiAny word or name that so closely resembles any word or name to which this subsection applies as to be likely to deceive or mislead any person.2Every association (whether incorporated or unincorporated) commits an offence against this Act which carries on its activities under any name, title, style, or designation that includes any word or name to which subsection (1) of this section applies, unless the association has been registered under that name, title, style, or designation in reliance on subsection (5) of this section.3Subsection (1) of this section applies to the following:aThe word D.S.I.R.:bThe name Department of Scientific and Industrial Research:cThe word Ruakura:dThe name Wheat Research Institute:eThe name New Zealand Soil Bureau:fThe name New Zealand Oceanographic Institute:gThe name Soil Conservation Centre:hThe name Physics and Engineering Laboratory:iThe name Institute of Nuclear Sciences:jThe name Dominion Physical Laboratory:kThe word NECAL:lThe word NZGS:mThe name Animal Research Laboratory:nThe name Agricultural Research Centre:oThe name Management Consultancy Services:pThe word MAF:qThe name New Zealand Communicable Disease Centre.4Subsections (1) and (2) of this section do not apply to the use of any word or name where that use is expressly authorised by or under any other Act or by the Governor-General by Order in Council.5A registering authority may authorise the registration of any association under any name, title, style, or designation that includes any word or name to which subsection (1) of this section applies if the Registrar is satisfied that—aThe word or name comprises the whole or part of the proper name of any town or road or other place, and that the name is or is to be used in full by the association; orbThe word or name is the surname (not being a surname taken or used for the purpose of defeating the intention of this section) of a foundation member of the company or incorporated society;—and, in the context in which it is used or is intended to be used, is not likely to deceive any person.6Nothing in this section shall prohibit or affect the use by any person of any name, title, style, designation, or word if, immediately before the commencement if this section, that use was expressly authorised by any consent, permission, approval, or authority given by any person lawfully entitled to give it. By repealing so much of Schedule 3 as relates to the Scientific and Industrial Research Act 1974. |
-| 1981, No 56—The Meat Act 1981 | By inserting in section 4(2), after the words part-time, the words or full-time. |
-| 1983, No 46—The Civil Defence Act 1983 | By repealing section 19(2)(n). |
-|  |  |
-| 1987, No 65—The Conservation Act 1987 | By inserting in section 24 (as inserted by section 15 of the Conservation Law Reform Act 1990), after subsection (7), the following subsection:7AEvery disposition of land by the Crown to a Crown Research Institute pursuant to the Crown Research Institutes Act 1992 shall be deemed to be a disposition of land for the purposes of this section. |
-| 1988, No 48—The Soil Conservation and Rivers Control Amendment Act 1988 | By omitting from section 6(3) the words the Department of Scientific and Industrial Research, and substituting the words such body as is from time to time designated by the Minister for the purposes of this subsection. |
-| 1989, No 18—The Trade in Endangered Species Act 1989 | By repealing paragraph (b) of section 7(1), and substituting the following paragraph:bSuch Crown Research Institute (within the meaning of the Crown Research Institutes Act 1992) as the Minister from time to time determines: |
-| 1989, No 44—The Public Finance Act 1989 |  |
-| 1991, No 70—The Crown Minerals Act 1991 | By omitting from section 90(4) the words the Director of Department of Scientific and Industrial Research Geology and Geophysics, and substituting the words such person as is from time to time designated by the Minister for the purposes of this subsection. |
+### Animal Remedies Act 1967 (1967 No 51) (RS Vol 21, p 11)
 
-> An item relating to the Films Act 1983 was omitted, as from 1 October 1994, by section 150(2) Films, Videos, and Publications Classification Act 1993 (1993 No 94).
+*Amendment(s) incorporated in the Act(s).*
 
-> An item relating to the Public Finance Act 1989 was omitted, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).
+### Apiaries Act 1969 (1969 No 53) (RS Vol 21, p 163)
 
-> This Schedule was amended, as from 2 July 2001, by section 86(1) Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87) by omitting the items relating to the Fertilisers Act 1960. *See* Part 8 (comprising sections 87 to 122) of that Act as to the transitional provisions. *See* clause 2 Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001 (SR 2001/100).
+*Amendment(s) incorporated in the Act(s).*
 
-> This Schedule was amended, as from 2 July 2001, by section 86(1) Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87) by omitting the items relating to the Animal Remedies Act 1967. *See* Part 8 (comprising sections 87 to 122) of that Act as to the transitional provisions. *See* clause 2 Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001 (SR 2001/100).
+### Atomic Energy Act 1945 (1945 No 41) (RS Vol 1, p 189)
 
-> This Schedule was amended, as from 2 July 2001, by section 150(1) Hazardous Substances and New Organisms Act 1996 (1996 No 30) by omitting the items relating to the Pesticides Act 1979 and the Toxic Substances Act 1979. *See* Parts 11 to 16 of that Act (comprising sections 151 to 259) as to the transitional provisions. *See* clause 2 Hazardous Substances and New Organisms Act Commencement Order (No 2) 2001 (SR 2001/171).
+*Amendment(s) incorporated in the Act(s).*
 
-> This Schedule was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the items relating to the Ombudsmen Act 1975 and the Public Finance Act 1989.
+### Coal Mines Act 1979 (1979 No 21)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Dairy Industry Act 1952 (1952 No 55) (RS Vol 26, p 113)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Civil Defence Act 1983 (1983 No 46)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Conservation Act 1987 (1987 No 65)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Crown Minerals Act 1991 (1991 No 70)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Fertilisers Act 1960 (1960 No 33) (RS Vol 19, p 335)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Films Act 1983 (1983 No 130)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Flags, Emblems, and Names Protection Act 1981 (1981 No 47)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Government Superannuation Fund Act 1956 (1956 No 47) (RS Vol 21, p 209)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Meat Act 1981 (1981 No 56)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Mining Act 1971 (1971 No 25) (RS Vol 17, p 355)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Pesticides Act 1979 (1979 No 26)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Public Finance Act 1989 (1989 No 44)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Radiation Protection Act 1965 (1965 No 23) (RS Vol 18, p 673)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Toxic Substances Act 1979 (1979 No 27)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Trade in Endangered Species Act 1989 (1989 No 18)
+
+*Amendment(s) incorporated in the Act(s).*

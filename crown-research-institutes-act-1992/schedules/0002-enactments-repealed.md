@@ -1,31 +1,38 @@
 # Schedule 2: Enactments repealed
 
-*Made under Section 48(1)*
+*Made under s 48(1)*
 
-### (Which repeals take effect on the commencement of section 48 of this Act)
+| *(Which repeals take effect on the commencement of section 48)* |
+| --- |
 
-1952, No 69—The Reserves and Other Lands Disposal Act 1952:
-Section 10.
+### Finance Act 1988 (1988 No 107)
 
-1955, No 49—The Reserves and Other Lands Disposal Act 1955:
-Section 20.
+*Amendment(s) incorporated in the Act(s).*
 
-1974, No 6—The Scientific and Industrial Research Act 1974 (RS Vol 24, p 773.)
+### Foundation for Research, Science, and Technology Act 1990 (1990 No 72)
 
-1985, No 96—The Scientific and Industrial Research Amendment Act 1985 (RS Vol 24, p 784.)
+*Amendment(s) incorporated in the Act(s).*
 
-1987, No 15—The Weights and Measures Act 1987:
-Section 43(6).
+### Public Finance Act 1989 (1989 No 44)
 
-1987, No 55—The Scientific and Industrial Research Amendment Act 1987 (RS Vol 24, p 784.)
+*Amendment(s) incorporated in the Act(s).*
 
-1988, No 107—The Finance Act 1988:
-Section 18(2)(d).
+### Reserves and Other Lands Disposal Act 1952 (1952 No 69)
 
-1989, No 44—The Public Finance Act 1989:
-So much of Schedule 1 as relates to the Scientific and Industrial Research Act 1974.
+*Amendment(s) incorporated in the Act(s).*
 
-1990, No 14—The Scientific and Industrial Research Amendment Act 1990.
+### Reserves and Other Lands Disposal Act 1955 (1955 No 49)
 
-1990, No 72—The Foundation for Research, Science, and Technology Act 1990:
-So much of Schedule 2 as relates to the Scientific and Industrial Research Act 1974.
+*Amendment(s) incorporated in the Act(s).*
+
+### Scientific and Industrial Research Act 1974 (1974 No 6) (RS Vol 24, p 773)
+
+### Scientific and Industrial Research Amendment Act 1985 (1985 No 96) (RS Vol 24, p 784)
+
+### Scientific and Industrial Research Amendment Act 1987 (1987 No 55) (RS Vol 24, p 784)
+
+### Scientific and Industrial Research Amendment Act 1990 (1990 No 14)
+
+### Weights and Measures Act 1987 (1987 No 15)
+
+*Amendment(s) incorporated in the Act(s).*

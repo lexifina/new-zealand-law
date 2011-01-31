@@ -4,5 +4,4 @@ A Crown Research Institute must comply with any Order in Council made under sect
 
 ## History
 
-- Section 9 was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
-- Section 9 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 9: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
