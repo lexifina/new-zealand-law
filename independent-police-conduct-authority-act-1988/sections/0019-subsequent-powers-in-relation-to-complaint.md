@@ -2,16 +2,16 @@
 
 The Authority may at any time—
 
-- **(a)** Review a Police investigation of a complaint:
+- **(a)** review a Police investigation of a complaint:
 
-- **(b)** Decide to investigate a complaint itself:
+- **(b)** decide to investigate a complaint itself:
 
-- **(c)** Where it oversees a Police investigation, give such directions to the Police concerning the investigation as it thinks fit:
+- **(c)** where it oversees a Police investigation, give such directions to the Police concerning the investigation as it thinks fit:
 
-- **(d)** Direct the Police to re-open an investigation, and thereafter oversee the investigation:
+- **(d)** direct the Police to reopen an investigation, and thereafter oversee the investigation:
 
-- **(e)** Direct the Police to reconsider their proposals for action on a complaint:
+- **(e)** direct the Police to reconsider their proposals for action on a complaint:
 
-- **(f)** Decide, in accordance with section 18 of this Act, to take no further action on the complaint:
+- **(f)** decide, in accordance with section 18, to take no further action on the complaint:
 
-- **(g)** Decide that no action by the Authority is required on the ground that it considers that the outcome of a Police investigation is satisfactory.
+- **(g)** decide that no action by the Authority is required on the ground that it considers that the outcome of a Police investigation is satisfactory.

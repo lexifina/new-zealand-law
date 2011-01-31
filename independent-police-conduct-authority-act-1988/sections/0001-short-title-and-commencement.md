@@ -7,3 +7,4 @@
 ## History
 
 - Section 1(1): amended, on 29 November 2007, by section 5(2) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 1(2): this Act brought into force, on 1 April 1989, by the Police Complaints Authority Act Commencement Order 1988 (SR 1988/309).

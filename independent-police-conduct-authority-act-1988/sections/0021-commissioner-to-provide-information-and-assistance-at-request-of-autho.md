@@ -4,6 +4,6 @@
 
 - **(2)** Where the Authority oversees a Police investigation of a complaint, the Commissioner shall, whenever the Authority so requests, provide to the Authority—
 
-  - **(a)** Any or all information in the possession or under the control of the Police that is relevant to the complaint:
+  - **(a)** any or all information in the possession or under the control of the Police that is relevant to the complaint:
 
-  - **(b)** A report on the progress of the investigation.
+  - **(b)** a report on the progress of the investigation.

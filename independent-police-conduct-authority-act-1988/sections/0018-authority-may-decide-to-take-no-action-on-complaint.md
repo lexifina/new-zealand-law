@@ -2,17 +2,17 @@
 
 - **(1)** The Authority may in its discretion decide to take no action, or, as the case may require, no further action, on any complaint if—
 
-  - **(a)** The complaint relates to a matter of which the person alleged to be aggrieved has had knowledge for more than 12 months before the complaint was made; or
+  - **(a)** the complaint relates to a matter of which the person alleged to be aggrieved has had knowledge for more than 12 months before the complaint was made; or
 
-  - **(b)** In the opinion of the Authority—
+  - **(b)** in the opinion of the Authority—
 
-    - **(i)** The subject-matter of the complaint is minor; or
+    - **(i)** the subject matter of the complaint is minor; or
 
-    - **(ii)** The complaint is frivolous or vexatious or is not made in good faith; or
+    - **(ii)** the complaint is frivolous or vexatious or is not made in good faith; or
 
-    - **(iii)** The person alleged to be aggrieved does not desire that action be taken or, as the case may be, continued; or
+    - **(iii)** the person alleged to be aggrieved does not desire that action be taken or, as the case may be, continued; or
 
-    - **(iv)** The identity of the complainant is unknown and investigation of the complaint would thereby be substantially impeded; or
+    - **(iv)** the identity of the complainant is unknown and investigation of the complaint would thereby be substantially impeded; or
 
     - **(v)** there is, or was, in all the circumstances an adequate remedy or right of appeal, other than the right to petition the House of Representatives, that it would be reasonable, or would have been reasonable, for the person alleged to be aggrieved to exercise.
 

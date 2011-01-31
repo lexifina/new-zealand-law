@@ -8,9 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part : Independent Police Conduct Authority
-
-> Heading: substituted, on 29 November 2007, by section 7 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+*Independent Police Conduct Authority*
 
 - [Section 4: Independent Police Conduct Authority established](sections/0004-independent-police-conduct-authority-established.md)
 - [Section 4A: Crown entity](sections/0004a-crown-entity.md)
@@ -32,7 +30,7 @@
 - [Section 11D: Investment of money](sections/0011d-investment-of-money.md) *(repealed)*
 - [Section 11E: Exemption from income tax](sections/0011e-exemption-from-income-tax.md)
 
-### Part : Functions of Authority
+*Functions of Authority*
 
 - [Section 12: Functions of Authority](sections/0012-functions-of-authority.md)
 - [Section 13: Duty of Commissioner to notify Authority of certain incidents involving death or serious bodily harm](sections/0013-duty-of-commissioner-to-notify-authority-of-certain-incidents-involvin.md)
@@ -46,14 +44,14 @@
 - [Section 21: Commissioner to provide information and assistance at request of Authority](sections/0021-commissioner-to-provide-information-and-assistance-at-request-of-autho.md)
 - [Section 22: Power of Police to investigate complaints and other matters](sections/0022-power-of-police-to-investigate-complaints-and-other-matters.md)
 
-### Part : Proceedings of Authority
+*Proceedings of Authority*
 
 - [Section 23: Proceedings of Authority](sections/0023-proceedings-of-authority.md)
 - [Section 24: Powers of Authority in relation to investigations](sections/0024-powers-of-authority-in-relation-to-investigations.md)
 - [Section 25: Protection and privileges of witnesses, etc](sections/0025-protection-and-privileges-of-witnesses-etc.md)
 - [Section 26: Disclosure of certain matters not to be required](sections/0026-disclosure-of-certain-matters-not-to-be-required.md)
 
-### Part : Procedure on completion of investigation
+*Procedure on completion of investigation*
 
 - [Section 27: Procedure after investigation by Authority](sections/0027-procedure-after-investigation-by-authority.md)
 - [Section 28: Procedure after investigation by Police](sections/0028-procedure-after-investigation-by-police.md)
@@ -61,9 +59,7 @@
 - [Section 30: Parties to be informed of progress and result of investigation](sections/0030-parties-to-be-informed-of-progress-and-result-of-investigation.md)
 - [Section 31: Adverse comment](sections/0031-adverse-comment.md)
 
-### Part : Miscellaneous provisions
-
-> Heading: inserted, on 29 November 2007, by section 25 of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+*Miscellaneous provisions*
 
 - [Section 32: Authority and staff to maintain secrecy](sections/0032-authority-and-staff-to-maintain-secrecy.md)
 - [Section 33: Proceedings privileged](sections/0033-proceedings-privileged.md)
