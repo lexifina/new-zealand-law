@@ -16,9 +16,9 @@
 
   - **(b)** differ according to differences in time or circumstance.
 
-- **(4)** The Bank must, before issuing a solvency standard, have regard to relevant overseas standards for the purpose of ensuring that the solvency standard to be issued by the Bank (the *proposed standard*) does not apply, in respect of a particular insurer, in an unreasonable manner (as compared to other insurers) as a result of the insurer being incorporated in New Zealand or some other jurisdiction.
+- **(4)** The Bank must, before issuing a solvency standard, have regard to relevant overseas standards for the purpose of ensuring that the solvency standard to be issued by the Bank (the **proposed standard**) does not apply, in respect of a particular insurer, in an unreasonable manner (as compared to other insurers) as a result of the insurer being incorporated in New Zealand or some other jurisdiction.
 
-- **(5)** In subsection (4), *relevant overseas standards* means standards relating to solvency or capital that—
+- **(5)** In subsection (4), **relevant overseas standards** means standards relating to solvency or capital that—
 
   - **(a)** relate to matters that are the same as, or similar to, those that are covered by the proposed solvency standard; and
 
