@@ -16,9 +16,11 @@ In this Act, unless the context otherwise requires,—
 
 **Archives Council** and **Council** mean the Archives Council established by section 14
 
-**Archives New Zealand** means the department of State called Archives New Zealand (Te Rua Mahara o te Kāwanatanga) and the national repository, both of which are continued by section 9
+**Archives New Zealand** means the repository referred to in section 9
 
 **Chief Archivist** means the Chief Archivist referred to in section 10
+
+**chief executive** means the chief executive of the department
 
 **controlling local authority**, in relation to a local authority record,—
 
@@ -35,6 +37,8 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** in relation to a public archive, the public office that has power to determine conditions of access to the public archive; and
 
 - **(b)** includes any successor to that public office
+
+**department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **discharge register** means the register referred to in section 19(1)(b)
 
@@ -86,7 +90,7 @@ In this Act, unless the context otherwise requires,—
 
 **local authority record** means a record or class of records in any form, in whole or in part, created or received (whether before or after the commencement of this Act) by a local authority in the conduct of its affairs
 
-**Minister** means the Minister of the Crown for the time being responsible for the administration of this Act
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **Minister’s papers** means records created or received (whether before or after the commencement of this Act) by a Minister while holding office as a Minister of the Crown
 
@@ -195,3 +199,10 @@ In this Act, unless the context otherwise requires,—
 **tertiary education institution** has the same meaning as in section 7(1)(e) of the Crown Entities Act 2004
 
 **tikanga Māori** means Māori customary values and practices.
+
+## History
+
+- Section 4 *Archives New Zealand*: substituted, on 1 February 2011, by section 4(1) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 *chief executive*: inserted, on 1 February 2011, by section 4(3) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 *department*: inserted, on 1 February 2011, by section 4(3) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 *Minister*: substituted, on 1 February 2011, by section 4(2) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

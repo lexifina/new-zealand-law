@@ -12,7 +12,7 @@
 
   - **(e)** the administrative head of the controlling public office agrees to the public record being discharged; and
 
-  - **(f)** the person to whom the public record is to be discharged is not a Minister of the Crown, the Chief Archivist, an employee of Archives New Zealand, the Archives Council, a member of the Archives Council, or an employee of the controlling public office.
+  - **(f)** the person to whom the public record is to be discharged is not a Minister of the Crown, the Chief Archivist, an employee in the department, the Archives Council, a member of the Archives Council, or an employee of the controlling public office.
 
 - **(2)** The Chief Archivist may authorise in writing the discharge of a class of public records that contains information about identified persons only if—
 
@@ -33,3 +33,7 @@
   - **(b)** ceases to have status as a public record or to be subject to this Act.
 
 - **(4)** A public record discharged under this section must be noted in the discharge register, in accordance with section 19(1)(b).
+
+## History
+
+- Section 25(1)(f): amended, on 1 February 2011, by section 14 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

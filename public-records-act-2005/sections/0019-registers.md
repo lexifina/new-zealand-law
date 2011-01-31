@@ -18,4 +18,8 @@
 
     - **(iv)** the conditions agreed to under section 40(4)(a) as to public access for protected records transferred to the control of the Chief Archivist.
 
-- **(2)** The Chief Archivist must make the registers available for public inspection at Archives New Zealand.
+- **(2)** The Chief Archivist must make the registers available for public inspection.
+
+## History
+
+- Section 19(2): amended, on 1 February 2011, by section 11 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

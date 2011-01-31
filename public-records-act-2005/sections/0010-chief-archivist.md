@@ -2,6 +2,11 @@
 
 - **(1)** There is an office of the Chief Archivist.
 
-- **(2)** The Chief Archivist is also the chief executive of Archives New Zealand.
+- **(2)** The Chief Archivist is the person for the time being appointed to that office by the chief executive under the State Sector Act 1988.
 
-- **(3)** The person holding office as the Chief Archivist immediately before the commencement of this Act continues to hold that office on the commencement of this Act on the same terms and conditions.
+- **(3)**
+
+## History
+
+- Section 10(2): substituted, on 1 February 2011, by section 6 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 10(3): repealed, on 1 February 2011, by section 6 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).

@@ -30,7 +30,7 @@
 
   - **(a)** must identify the public records to which the instruction relates; and
 
-  - **(b)** must direct Archives New Zealand to make payments to the controlling public office for the maintenance, preservation, and public use of any such public records at a rate agreed by the Chief Archivist and the controlling public office; and
+  - **(b)** must direct the department to make payments to the controlling public office for the maintenance, preservation, and public use of any such public records at a rate agreed by the Chief Archivist and the controlling public office; and
 
   - **(c)** may contain conditions relating to the preservation and use of the public records concerned; and
 
@@ -53,3 +53,7 @@
 - **(7)** A deferral permitted under subsection (1)(d) may be renewed by the responsible Minister, after consultation with the Minister.
 
 - **(8)** Every transfer deferred under this section must be noted in the register of deferred transfers, in accordance with section 19(1)(a).
+
+## History
+
+- Section 22(5)(b): amended, on 1 February 2011, by section 13 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
