@@ -10,7 +10,7 @@
 
 - **(2)** Any employee of any Government Department, if engaged in the collection and processing of official statistics, and if the information so collected is primarily for statistical purposes and the respondent has been so informed shall, subject to agreement with an appropriate officer of the Department concerned, if required to do so by the Statistician, make a similar statutory declaration of secrecy, regardless of whether he has made a declaration of secrecy under any other Act.
 
-- **(2A)** An employee of Archives New Zealand who has access to public records that are subject to the restriction of section 37(2), must, if required to do so by the Statistician, make a similar declaration of secrecy, whether or not that person has made a declaration of secrecy under any other Act.
+- **(2A)** An employee in the department responsible for the administration of the Public Records Act 2005 who has access to public records that are subject to the restriction of section 37(2) must, if required to do so by the Statistician, make a similar declaration of secrecy, whether or not that person has made a declaration of secrecy under any other Act.
 
 - **(3)** An employee who has made a statutory declaration of secrecy under subsection (2) of this section or subsection (2)(b) of section 37C of this Act shall be deemed to be an employee of the Department for the purposes of—
 
@@ -37,5 +37,6 @@
 - Subsection (1) was substituted, as from 1 July 1983, by section 2 Statistics Amendment Act (No 2) 1982 (1982 No 163).
 - Subsection (1) was amended, as from 15 December 1994, by section 2(4)(b) Statistics Amendment Act 1994 (1994 No 159) by substituting the words Statistics New Zealand for the words the Department of Statistics.
 - Subsection (2A) was inserted, as from 21 April 2005, by section 67(1) Public Records Act 2005 (2005 No 40).
+- Section 21(2A): amended, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Subsection (3) was substituted, and subsection (3A) inserted, as from 6 November 1986, by section 2 Statistics Amendment Act 1986 (1986 No 110).
 - Subsections (3B) and (3C) were inserted, as from 16 December 1988, by section 2 Statistics Amendment Act 1988 (1988 No 213).
