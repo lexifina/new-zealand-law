@@ -2,11 +2,11 @@
 
 - **(1)** The functions of the Foundation are—
 
-  - **(a)** To allocate funds for the production of outputs relating to public good science and technology:
+  - **(a)** to allocate funds for the production of outputs relating to public good science and technology:
 
-  - **(b)** To allocate funds pursuant to ministerial schemes:
+  - **(b)** to allocate funds pursuant to ministerial schemes:
 
-  - **(c)** To provide independent policy advice to the Minister on matters relating to research, science, and technology, including advice on national priorities for those matters.
+  - **(c)** to provide independent policy advice to the Minister on matters relating to research, science, and technology, including advice on national priorities for those matters.
 
 - **(2)** The Foundation's advice on matters relating to national priorities for research, science, and technology shall be formulated after consultation between the Foundation and representatives of industry, researchers, Maori, and the community.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 5 was substituted, as from 1 April 1993, by section 3 Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
+- Section 5: substituted, on 1 April 1993, by section 3 of the Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).

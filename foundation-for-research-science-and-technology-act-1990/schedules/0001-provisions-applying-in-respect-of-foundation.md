@@ -1,56 +1,54 @@
 # Schedule 1: Provisions applying in respect of Foundation
 
-*Made under Section 13*
+*Made under s 13*
 
 ## 1: Term of office
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 1: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 2: Continuation in office after term expires
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 2: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 3: Extraordinary vacancies
 
-> Subclause (1) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
-
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 3: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 4: Meetings
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 4: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 5: Presiding Member to preside at meetings
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 5: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 6: Voting at meetings
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 6: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 7: Procedure
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 7: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 8: Committees
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 8: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 9: Remuneration and travelling allowances
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 9: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 10: Employees
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 10: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 11: Personnel policy
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 11: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 12: Equal employment opportunities programme
 
-> Clauses 1 to 12 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 12: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 13: Superannuation or retiring allowances
 
@@ -64,27 +62,27 @@
 
 ## 14: Crown may provide services for Foundation
 
-> Clauses 14 to 19 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 14: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 15: Application of certain Acts to members and employees
 
-> Clauses 14 to 19 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 15: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 16: Funds of Foundation
 
-> Clauses 14 to 19 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 16: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 17: Bank accounts
 
-> Clauses 14 to 19 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 17: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 18: Investment of money
 
-> Clauses 14 to 19 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 18: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 19: Seal
 
-> Clauses 14 to 19 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 19: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 20: Exemption from income tax
 
@@ -92,20 +90,16 @@ The income of the Foundation shall be exempt from income tax.
 
 ## 21: Annual report
 
-> Clause 21(3) was substituted, as from 21 December 1992, by section 42 Public Finance Amendment Act 1992 (1992 No 142).
-
-> Clauses 21 to 24 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 21: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 22: Further matters to be included in annual report
 
-> Clause 22 was substituted, as from 1 April 1993, by section 7 Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
-
-> Clauses 21 to 24 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 22: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 23: Statement of Foundation's goals
 
-> Clauses 21 to 24 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 23: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 
 ## 24: Members not personally liable
 
-> Clauses 21 to 24 were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+> Schedule 1 clause 24: repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

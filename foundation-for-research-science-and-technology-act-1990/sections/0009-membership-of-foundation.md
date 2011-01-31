@@ -14,7 +14,9 @@
 
 ## History
 
-- Subsection (1) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by omitting the words , who shall be appointed by the Governor-General on the recommendation of the Minister.
-- Subsections (2) and (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (4) and (5) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 9(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(4): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 9(5): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

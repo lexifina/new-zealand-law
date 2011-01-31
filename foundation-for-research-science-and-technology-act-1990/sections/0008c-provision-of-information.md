@@ -10,5 +10,4 @@
 
 ## History
 
-- Sections 8A, 8B and 8C were inserted, as from 1 April 1993, by section 6 Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
-- Section 8C was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 8C: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

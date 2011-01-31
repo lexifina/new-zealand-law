@@ -4,6 +4,6 @@
 
 - **(2)** The following enactments are hereby consequentially repealed:
 
-  - **(a)** Section 2 of the Carter Observatory Amendment Act 1977:
+  - **(a)** section 2 of the Carter Observatory Amendment Act 1977:
 
-  - **(b)** Section 18(4) of the Finance Act 1988.
+  - **(b)** section 18(4) of the Finance Act 1988.

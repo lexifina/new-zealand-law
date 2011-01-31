@@ -6,4 +6,4 @@ An Act—
 
 - **(b)** To provide for matters incidental thereto
 
-BE IT ENACTED by the Parliament of New Zealand as follows:
+Be it enacted by the Parliament of New Zealand as follows:

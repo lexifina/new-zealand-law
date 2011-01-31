@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 7 was substituted, as from 1 April 1993, by section 4(1) Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18). See section 4(2) of that Act as to this section applying as if the notice given to the Foundation under the former section 7 and in force immediately before the commencement of this section had been given under this section.
-- Subsection (4) was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 7: substituted, on 1 April 1993, by section 4(1) of the Foundation for Research, Science, and Technology Amendment Act 1993 (1993 No 18).
+- Section 7(4): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
