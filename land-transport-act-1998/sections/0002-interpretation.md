@@ -564,7 +564,7 @@
 
   **the rules** means the ordinary rules and emergency rules made under this Act and the rules referred to in section 220
 
-  **Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Foundation for Research, Science, and Technology Act 1990
+  **Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Research, Science, and Technology Act 2010
 
   **Secretary** means the chief executive of the Ministry
 
@@ -867,6 +867,7 @@
 - Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *Science Minister*: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *service charter*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *small passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
