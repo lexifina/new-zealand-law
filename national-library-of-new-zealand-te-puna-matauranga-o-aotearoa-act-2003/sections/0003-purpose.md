@@ -6,11 +6,7 @@ The purpose of this Act is to provide for the preservation, protection, developm
 
 - **(b)** maintain and enhance the Alexander Turnbull Library, as part of the National Library; and
 
-- **(c)** continue the mutually supportive roles of—
-
-  - **(i)** the National Librarian, as Chief Executive of the National Library; and
-
-  - **(ii)** the Chief Librarian of the Alexander Turnbull Library, as an employee of the National Library; and
+- **(c)** continue the mutually supportive roles of the National Librarian and the Chief Librarian; and
 
 - **(d)** establish an unincorporated body called the Guardians Kaitiaki of the Alexander Turnbull Library for the purpose, among other things, of providing assurance to the people of New Zealand that the collections of the Alexander Turnbull Library are held in perpetuity; and
 
@@ -23,3 +19,7 @@ The purpose of this Act is to provide for the preservation, protection, developm
 - **(h)** ensure that the power to require public documents referred to in paragraph (g) extends to Internet documents and authorises the National Librarian to copy such documents; and
 
 - **(i)** provide for other related matters.
+
+## History
+
+- Section 3(c): substituted, on 1 February 2011, by section 4 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).

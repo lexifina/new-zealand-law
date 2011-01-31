@@ -25,6 +25,7 @@
 - [Section 7: Purpose of National Library](sections/0007-purpose-of-national-library.md)
 - [Section 8: National Librarian](sections/0008-national-librarian.md)
 - [Section 9: Functions and powers of National Librarian](sections/0009-functions-and-powers-of-national-librarian.md)
+- [Section 9A: Delegations by National Librarian](sections/0009a-delegations-by-national-librarian.md)
 
 *Oral histories*
 
@@ -35,7 +36,7 @@
 - [Section 11: Continuation of Alexander Turnbull Library](sections/0011-continuation-of-alexander-turnbull-library.md)
 - [Section 12: Purposes of Alexander Turnbull Library](sections/0012-purposes-of-alexander-turnbull-library.md)
 - [Section 13: Chief Librarian of Alexander Turnbull Library](sections/0013-chief-librarian-of-alexander-turnbull-library.md)
-- [Section 14: Functions and powers of Chief Librarian](sections/0014-functions-and-powers-of-chief-librarian.md)
+- [Section 14: Functions, duties, and powers of Chief Librarian](sections/0014-functions-duties-and-powers-of-chief-librarian.md)
 - [Section 15: Documents may be made available for public exhibition](sections/0015-documents-may-be-made-available-for-public-exhibition.md)
 
 #### Subpart 3: Guardians of Alexander Turnbull Library
