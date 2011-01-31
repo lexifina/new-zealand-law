@@ -4,8 +4,6 @@
 
 Ministry of Agriculture and Forestry.
 
-Archives New Zealand (Te Rua Mahara o te Kawanatanga)
-
 Department of Building and Housing
 
 Department of Conservation.
@@ -48,13 +46,9 @@ Ministry of Maori Development.
 
 Ministry of Pacific Island Affairs.
 
-National Library of New Zealand Te Puna Matauranga o Aotearoa
-
 New Zealand Customs Service.
 
 Department of the Prime Minister and Cabinet.
-
-Ministry of Research, Science, and Technology.
 
 Ministry of Science and Innovation
 
@@ -71,6 +65,12 @@ Ministry of Transport.
 The Treasury.
 
 Ministry of Women's Affairs.
+
+> Schedule 1: amended, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+> Schedule 1: amended, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+> Schedule 1: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
 > Schedule 1: amended, on 1 November 2010, by clause 3 of the State Sector (Ministry of Science and Innovation) Order 2010 (SR 2010/247).
 
