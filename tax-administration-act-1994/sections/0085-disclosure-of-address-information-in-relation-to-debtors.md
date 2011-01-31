@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the responsible department for the purpose of assisting the responsible department to recover money owed by debtors to the responsible department, acting in the name of the Crown.
 
-- **(2)** For the purpose of this section, any officer or employee or agent of the responsible department authorised in that behalf by the chief executive of that department may from time to time supply to the Commissioner any debtor information held by that Department.
+- **(2)** For the purpose of this section, any officer or employee or agent of the responsible department authorised in that behalf by the chief executive of that department may from time to time supply to the Commissioner any debtor information held by that department.
 
 - **(3)** Where, in relation to any debtor, information is supplied by any authorised officer of the responsible department to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the debtor.
 
@@ -16,7 +16,7 @@
 
 - **(6)** In this section, unless the context otherwise requires,—
 
-  **authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that Department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section
+  **authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section
 
   **debtor** means—
 
@@ -34,12 +34,11 @@
 
 - Section 85(1): substituted, on 21 December 2004, by section 93(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 85(2): amended, on 21 December 2004, by section 93(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(2) *authorised officer*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 85(3): amended, on 21 December 2004, by section 93(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(3) *authorised officer*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 85(4) *authorised officer*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 85(6) *authorised officer*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 85(6) *authorised officer*: amended, on 21 December 2004, by section 93(4)(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 85(6) *debtor* paragraph (b): amended, on 16 September 1997, by section 2(a) of the Tax Administration Amendment Act 1997 (1997 No 70).
-- Section 85(6) *debtor* paragraph (c): added, on 16 September 1997, by section 2(b) of the Tax Administration Amendment Act 1997 (1997 No 70).
+- Section 85(6) *authorised officer*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 85(6) *debtor* paragraph (b): amended, on 17 September 1997, by section 2(a) of the Tax Administration Amendment Act 1997 (1997 No 70).
+- Section 85(6) *debtor* paragraph (c): added, on 17 September 1997, by section 2(b) of the Tax Administration Amendment Act 1997 (1997 No 70).
 - Section 85(6) *debtor* paragraph (d): added, on 21 December 2004, by section 93(4)(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

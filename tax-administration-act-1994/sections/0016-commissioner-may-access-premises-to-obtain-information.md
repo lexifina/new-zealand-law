@@ -42,9 +42,9 @@
 
 - Section 16 heading: substituted, on 26 March 2003, by section 83(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(2): substituted, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(2A); inserted, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(2A): inserted, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(3): amended, on 26 March 2003, by section 83(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(4): amended, on 26 March 2003, by section 83(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(5)(b): substituted, on 26 March 2003, by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(5)(ba): inserted, on 26 March 2003, by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(5)(b): substituted, on 26 March 2003 (applying to a warrant issued on or after 15 May 2003), by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(5)(ba): inserted, on 26 March 2003 (applying to a warrant issued on or after 15 May 2003), by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(7) *judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).

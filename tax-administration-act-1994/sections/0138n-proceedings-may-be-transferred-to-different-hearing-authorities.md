@@ -10,7 +10,7 @@
 
   - **(a)** the Commissioner may apply to—
 
-    - **(i)** the authority to transfer a small claims challenge to the general jurisdiction of the Taxation Review Authority; or
+    - **(i)** the Authority to transfer a small claims challenge to the general jurisdiction of the Taxation Review Authority; or
 
     - **(ii)** the High Court to have the challenge transferred to the High Court; or
 

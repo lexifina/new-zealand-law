@@ -12,7 +12,7 @@
 
 - **(4)** A person is not required to inform the Commissioner of an amount of annual gross income for the tax year from employment, interest, or dividends that is not included in the income statement unless the total amount is more than $200.
 
-- **(5)** For the purposes of subsection (4), the amount of annual gross income for the tax year from interest must not include an amount of interest in relation to which there was no requirement to prepare a RWT withholding certificate under section 25(7).
+- **(5)** For the purpose of subsection (4), the amount of annual gross income for the tax year from interest must not include an amount of interest in relation to which there was no requirement to prepare a RWT withholding certificate under section 25(7).
 
 - **(6)** If the Commissioner accepts as correct the information given by the person under subsection (1), the Commissioner must issue another income statement that incorporates that information.
 
@@ -20,7 +20,7 @@
 
   - **(a)** the taxpayer receives an income statement due to incorrect information held by the Commissioner; and
 
-  - **(b)** Section 33A(1) applies to the taxpayer; and
+  - **(b)** section 33A(1) applies to the taxpayer; and
 
   - **(c)** the taxpayer has not requested an income statement.
 
@@ -28,12 +28,12 @@
 
 ## History
 
-- Section 80F: inserted, on 7 October 1998, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 80F(1): amended, on 26 March 2003, by section 104(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 80F(2): substituted, on 26 March 2003, by section 104(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80F: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80F(1): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 104(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80F(2): substituted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 104(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80F(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 80F(3): repealed, on 26 March 2003, by section 104(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80F(3): repealed, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 104(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80F(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 80F(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 80F(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 80F(6A): inserted, on 8 September 1999, by section 68(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80F(6A): inserted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 68(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).

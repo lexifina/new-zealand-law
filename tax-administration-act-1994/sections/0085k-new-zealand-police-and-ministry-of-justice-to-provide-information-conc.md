@@ -4,9 +4,9 @@
 
 - **(2)** For the purposes of this section,—
 
-  - **(a)** the Commissioner of Police, or any authorised officer of the police, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subsection (3) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under subpart 4 of Part 5A of the Child Support Act 1991; and
+  - **(a)** the Commissioner of Police, or any authorised officer of the Police, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subsection (3) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under subpart 4 of Part 5A of the Child Support Act 1991; and
 
-  - **(b)** the chief executive of the Ministry, or any authorised officer of the Ministry, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subsection (3) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under Child Support Act 1991subpart 4 of Part 5A of the .
+  - **(b)** the chief executive of the Ministry, or any authorised officer of the Ministry, must, within 10 working days of a request by the Commissioner, provide the Commissioner with the information specified in subsection (3) that is requested by the Commissioner in connection with the exercise or performance of any of the Commissioner's duties, powers, or functions under subpart 4 of Part 5A of the Child Support Act 1991.
 
 - **(3)** For the purposes of subsection (2), the information that may be provided is—
 
@@ -34,9 +34,9 @@
 
   **authorised officer of the Ministry** means an officer of the Ministry who is authorised by the chief executive of the Ministry to provide information under this section
 
-  **authorised officer of the police** means a Police employee who is authorised by the Commissioner of Police to provide information under this section
+  **authorised officer of the Police** means a Police employee who is authorised by the Commissioner of Police to provide information under this section
 
-  **ministry** means the Ministry of Justice
+  **Ministry** means the Ministry of Justice
 
   **sex offence** means an offence under any of sections 127 to 144C of the Crimes Act 1961
 
@@ -45,4 +45,4 @@
 ## History
 
 - Section 85K: inserted, on 26 September 2006, by section 52 of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 85K(5) *authorised officer of the police*: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 85K(5) *authorised officer of the Police*: amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

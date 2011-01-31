@@ -40,13 +40,13 @@
 
   - **(a)** a natural person for whom the settlor has natural love and affection; or
 
-  - **(b)** an organisation or a trust whose income is exempt under section CW 41 or CW 42 of the Income Tax Act 2007; or
+  - **(b)** an organisation or a trust whose income is exempt under section CW 41 or CW 42 of the Income Tax Act 2007 of the Income Tax Act 1994; or
 
   - **(c)** a natural person that satisfies paragraph (a) and an organisation or a trust that satisfies paragraph (b)
 
   **relative** means, in relation to a person, another person connected with the person by blood relationship, marriage, civil union or de facto relationship, or adoption.
 
-- **(6)** For the purpose of the **relative** definition—
+- **(6)** For the purpose of the relative definition—
 
   - **(a)** persons are connected by blood relationship if one is the child of the other:
 
@@ -62,8 +62,7 @@
 - Section 173M(2)(fb): inserted, on 6 October 2009, by section 692(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173M(2)(g): substituted, on 6 October 2009, by section 692(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 173M(4)(ab): inserted, on 6 October 2009, by section 692(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 173M(5) *family trust* paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 173M(5) *relative*: amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 173M(5)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 173M(5)(b) *family trust* paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 173M(6)(b): substituted, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 173M(7): repealed, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).

@@ -73,6 +73,6 @@
 ## History
 
 - Section 89M: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89M(1): amended, on 21 December 2004, by section 102(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89M(6B): inserted, on 21 December 2004, by section 102(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89M(7): substituted, on 21 December 2004, by section 102(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89M(1): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 102(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89M(6B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 102(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89M(7): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 102(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

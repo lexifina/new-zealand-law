@@ -10,4 +10,4 @@
 
 - Section 172 heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 172(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 172(1): amended on 26 July 1996, by section 51 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 172(1): amended, on 26 July 1996, by section 51 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

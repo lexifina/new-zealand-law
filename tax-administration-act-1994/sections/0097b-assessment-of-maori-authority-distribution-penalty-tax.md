@@ -6,14 +6,13 @@
 
 - **(3)** Sections 109, 111 and 113 apply to an assessment made under this section as if—
 
-  - **(a)** the references to taxpayer in those sections included a Maori authority chargeable with Maori authority distribution penalty tax; and
+  - **(a)** the references to *taxpayer* in those sections included a Maori authority chargeable with Maori authority distribution penalty tax; and
 
-  - **(b)** the reference to tax already assessed in section 113 included Maori authority distribution penalty tax already assessed under this section.
+  - **(b)** the reference to *tax already assessed* in section 113 included Maori authority distribution penalty tax already assessed under this section.
 
 - **(4)** An assessment made under this section is subject to challenge in the same manner as an assessment of income tax imposed under section BB 1 of the Income Tax Act 2007, and Part 7 of this Act applies accordingly.
 
 ## History
 
-- Section 97B: inserted, on 26 March 2003 (applying for the 2004–05 and subsequent income years), by section 108(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 97B: inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 108(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 97B(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 97B(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

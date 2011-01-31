@@ -2,11 +2,11 @@
 
 - **(1)** In any case in which the Commissioner deems it necessary to hold an inquiry for the purpose of obtaining any information with respect to the liability of any person for any tax or duty under any of the Inland Revenue Acts or any other information required for the purposes of the administration or enforcement of any of those Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, the Commissioner may apply in writing to a District Court Judge to hold an inquiry under this section.
 
-- **(2)** For the purposes of any such inquiry the District Court Judge may summon, and examine on oath touching any matter which is relevant to the subject-matter of the inquiry, all persons whom the Commissioner or any other person interested requires to be so called and examined.
+- **(2)** For the purposes of any such inquiry the District Court Judge may summon, and examine on oath touching any matter which is relevant to the subject matter of the inquiry, all persons whom the Commissioner or any other person interested requires to be so called and examined.
 
 - **(3)** The District Court Judge shall have all such jurisdiction and authority touching the summoning and examination of any such person as the Judge would have in respect of a witness in a civil action within the Judge's ordinary jurisdiction; and the person so summoned and examined shall, subject to the Inland Revenue Acts, have all such rights and be subject to all such liabilities as the person would have and be subject to if the person were such a witness.
 
-- **(4)** The Commissioner and every person who is interested in the subject-matter of the inquiry may be represented by a barrister or solicitor, who may examine, cross-examine, and re-examine, in accordance with the ordinary practice, any person so summoned:
+- **(4)** The Commissioner and every person who is interested in the subject matter of the inquiry may be represented by a barrister or solicitor, who may examine, cross-examine, and re-examine, in accordance with the ordinary practice, any person so summoned:
 
   provided that every person so summoned may be cross-examined by the Commissioner or by the Commissioner's barrister or solicitor.
 

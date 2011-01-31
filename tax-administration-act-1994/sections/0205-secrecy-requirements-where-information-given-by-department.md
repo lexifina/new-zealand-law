@@ -1,4 +1,4 @@
-# Section 205: Secrecy requirements where information given by Department
+# Section 205: Secrecy requirements where information given by department
 
 *[repealed]*
 

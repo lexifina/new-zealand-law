@@ -4,7 +4,7 @@
 
   - **(a)** liability for the penalty tax arose because of a debit arising to the Maori authority credit account under section OK 17 of the Income Tax Act 2007 in relation to an arrangement to obtain a tax advantage, and it is established subsequently that, in relation to the debit, a credit arises to the Maori authority credit account in accordance with section OK 9 of that Act; or
 
-  - **(b)** liability for the penalty tax arose because of a refund of a Maori authority distribution having been sent but not having been received by the Maori authority, or not having been known by the Maori authority to have been received, before the end of the imputation year; or
+  - **(b)** liability for the penalty tax arose because of a refund of a Maori authority distribution having been sent but not having been received by the Maori authority, or not having been known by the Maori authority to have been received, before the end of the tax year; or
 
   - **(c)** liability for the penalty tax arose because of a debit arising to the Maori authority credit account under section OK 13 of the Income Tax Act 2007, and the Maori authority did not become aware of the arising of the debit in sufficient time to allow it to remove the debit balance before the end of the year.
 
@@ -14,8 +14,7 @@
 
 ## History
 
-- Section 181B: inserted, on 26 March 2003 (applying for the 2004–05 and subsequent income years), by section 147(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 181B: inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 147(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 181B(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 181B(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 181B(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 181B(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 181B(1)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

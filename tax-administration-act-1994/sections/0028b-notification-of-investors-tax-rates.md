@@ -4,4 +4,4 @@ A New Zealand resident who is an investor in a multi-rate PIE must provide their
 
 ## History
 
-- First section 28B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 611(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 28B: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by section 611(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

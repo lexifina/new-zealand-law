@@ -32,14 +32,14 @@
 
 ## History
 
-- Section 111(1): amended, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by section 214(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 111(1)(ba): inserted, on 7 October 1998 (applying to the 1999–2000 and subsequent income years), by section 30(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 111(1)(bb): inserted, on 7 October 1998 (applying to the 1999–2000 and subsequent income years), by section 30(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 111(2): repealed, on 24 October 2001 (applying on the first day of the 2002–03 income year), by section 214(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
-- Section 111(3): repealed, on 24 October 2001 (applying on the first day of the 2002–03 income year), by section 214(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
-- Section 111(4): repealed, on 24 October 2001 (applying on the first day of the 2002–03 income year), by section 214(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
-- Section 111(5): repealed, on 24 October 2001 (applying on the first day of the 2002–03 income year), by section 214(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85), with application as from the first day of the 2002-03 income year.
-- Section 111(6): substituted, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by section 214(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 111(7): added, , on 7 October 1998 (applying to the 1999–2000 and subsequent income years), by section 30(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 111(7): amended, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by section 214(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(1): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 214(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(1)(ba): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 30(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 111(1)(bb): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 30(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 111(2): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 214(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(3): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 214(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(4): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 214(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(5): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 214(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(6): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 214(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 111(7): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 30(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 111(7): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 214(4) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 111(8): added, on 21 December 2004 (applying to notices that are issued on or after 1 April 2005), by section 117(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -56,7 +56,7 @@
 
   **business** means—
 
-  - **(a)** in respect of offences that do not relate to GST, a business, profession, trade, manufacture, occupation, or calling of any kind; and includes the activities of a Department of State or of an organisation or society:
+  - **(a)** in respect of offences that do not relate to GST, a business, profession, trade, manufacture, occupation, or calling of any kind; and includes the activities of a department of State or of an organisation or society:
 
   - **(b)** in respect of offences that relate to GST, a taxable activity as defined in section 6 of the Goods and Services Tax Act 1985
 

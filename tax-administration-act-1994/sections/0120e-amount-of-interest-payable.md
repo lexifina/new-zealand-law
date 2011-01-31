@@ -14,9 +14,9 @@
 
   - **(r)** is the Commissioner's paying rate or the taxpayer's paying rate applying on the day.
 
-- **(2)** the amount of interest payable in an interest period, is the sum of the amounts calculated under subsection (1) for each day in the interest period.
+- **(2)** The amount of interest payable in an interest period, is the sum of the amounts calculated under subsection (1) for each day in the interest period.
 
-- **(3)** the amount of interest outstanding at any time in an interest period is—
+- **(3)** The amount of interest outstanding at any time in an interest period is—
 
   - **(a)** the sum of the amounts calculated under subsection (1) for each day in the interest period that falls before that time; less
 

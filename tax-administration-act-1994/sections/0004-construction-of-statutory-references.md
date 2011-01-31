@@ -6,4 +6,4 @@ Except where there is express provision to the contrary,—
 
 - **(b)** a reference in this Act to some other particular element is to be construed as a reference to that element in its immediate context.
 
-for example, a reference to paragraph (f) is to be construed as a reference to paragraph (f) of the section, subsection, definition, or clause in which that paragraph is contained.
+For example, a reference to paragraph (f) is to be construed as a reference to paragraph (f) of the section, subsection, definition, or clause in which that paragraph is contained.

@@ -24,7 +24,7 @@
 
   - **(d)** pay the taxpayer the net amount of interest payable by the Commissioner for the period.
 
-- **(5)** In this section, the expressions **unpaid tax** and **overpaid tax** include—
+- **(5)** In this section, the expressions *unpaid tax* and *overpaid tax* include—
 
   - **(a)** any tax which has not been paid or which has been overpaid; and
 

@@ -12,7 +12,7 @@
 
   - **(b)** liable for another shortfall penalty that is a disqualifying penalty for the purpose of this subsection.
 
-- **(3)** For the purpose of this section
+- **(3)** For the purpose of this section—
 
   **disqualifying offence** means—
 
@@ -62,7 +62,7 @@
 
       - **(C)** before the date on which the taxpayer takes the tax position to which the current penalty relates.
 
-- **(4)** The period referred to in the definitions of *disqualifying offence* and *disqualifying penalty*, in subsection (3), and in subsection (5) is—
+- **(4)** The period referred to in the definitions of disqualifying offence and disqualifying penalty, in subsection (3), and in subsection (5) is—
 
   - **(a)** 2 years, if the current penalty relates to—
 
@@ -76,7 +76,7 @@
 
   - **(b)** 4 years, if the period is not given by paragraph (a).
 
-- **(5)** For the purpose of subsections (1 and (2), a shortfall penalty that relates to a tax shortfall arising from a tax position taken by a taxpayer is determined as if the taxpayer were not liable for a shortfall penalty that relates to a tax shortfall arising from another tax position taken by the taxpayer, if—
+- **(5)** For the purpose of subsections (1) and (2), a shortfall penalty that relates to a tax shortfall arising from a tax position taken by a taxpayer is determined as if the taxpayer were not liable for a shortfall penalty that relates to a tax shortfall arising from another tax position taken by the taxpayer, if—
 
   - **(a)** the Commissioner becomes aware of both tax shortfalls as a consequence of a single investigation or voluntary disclosure; and
 
@@ -89,8 +89,7 @@
 ## History
 
 - Section 141FB: substituted, on 21 December 2004, by section 127 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 141FB(2)(b)(i): repealed (with effect on 26 March 2003), on 26 March 2003, by section 130 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 141FB(4)(a)(ii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141FB(4)(a)(iii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141FB(4)(a)(iv): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 141FB(5): amended (with effect on 21 December 2004), on 21 December 2004 , by section 148 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 141FB(5): amended (with effect on 21 December 2004), on 21 June 2005 , by section 148 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

@@ -1,4 +1,4 @@
-# Section 198: Offences relating to obstruction of Departmental functions
+# Section 198: Offences relating to obstruction of departmental functions
 
 *[repealed]*
 

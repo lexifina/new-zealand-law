@@ -18,7 +18,7 @@
 
   - **(f)** be accompanied by the information described in subsection (2).
 
-- **(2)** The application under subsection (1) must be accompanied by, —
+- **(2)** The application under subsection (1) must be accompanied by,—
 
   - **(a)** for a signatory who expects to derive income from employment, evidence of the amount of income from employment derived by them in the period of 1 month immediately before the date on which the application is made:
 

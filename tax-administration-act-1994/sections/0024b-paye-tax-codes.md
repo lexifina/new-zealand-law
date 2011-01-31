@@ -42,8 +42,8 @@
 - Section 24B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 24B(3)(a): amended, on 1 April 2009, by section 39(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(ab): inserted, on 1 April 2009, by section 39(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 24B(3)(bb): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 130(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 24B(3)(bb): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 130(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 24B(3)(c): substituted, on 1 April 2009, by section 16(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(d): substituted, on 1 April 2009, by section 16(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(e): substituted, on 1 October 2008, by section 18(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 24B(3)(gb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 607(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 24B(3)(gb): inserted (with effect on 1 April 2009), on 6 October 2009 (applying for 2009–10 and later income years), by section 607(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

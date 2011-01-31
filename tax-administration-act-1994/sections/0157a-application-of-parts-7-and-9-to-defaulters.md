@@ -12,11 +12,11 @@
 
     - **(iv)** section 46 of the Student Loan Scheme Act 1992; or
 
-    - **(v)** another tax law specifying obligations in relation to withholdings or deductions of tax that operates by incorporating, or by reference to, section 157 of this Act; and
+    - **(v)** another tax law specifying obligations in relation to withholdings or deductions of tax that operates by incorporating, or by reference to, section 157; and
 
   - **(b)** fails to comply with the Commissioner's notice,—
 
-  is liable to prosecution for an offence under Part 9 of this Act but is not liable—
+  is liable to prosecution for an offence under Part 9 but is not liable—
 
   - **(c)** to pay interest on the amount of unpaid tax under Part 7; or
 

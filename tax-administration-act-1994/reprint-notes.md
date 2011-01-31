@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Tax Administration Act 1994.
-The eprint incorporates all the amendments to the Act as at 1 January 2011.
+The eprint incorporates all the amendments to the Act as at 1 February 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -25,13 +25,15 @@ For more information about eprints and officialisation, please *see* http://www.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Public Records Amendment Act (No 2) 2010 (2010 No 133): section 19
+
 Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): sections 143, 145–147, 150, 151, 156, 157, 159–161, 189
 
 Limitation Act 2010 (2010 No 110): section 58
 
 Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): section 126–131, 134–172
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): sections 42, 43, 55, 5673(1), 100
+Taxation (Budget Measures) Act 2010 (2010 No 27): sections 42, 43, 55, 56, 73(1), 100
 
 Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3): sections 28, 29
 
@@ -43,94 +45,103 @@ Immigration Act 2009 (2009 No 51): section 406(1)
 
 Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): section 10
 
-Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 596–702
+Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 596–611, 613–624, 626–674, 688–702
+
+Māori Trustee Amendment Act 2009 (2009 No 12): section 30(2)(a)
 
 Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 216, 217
 
-Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 23, 32
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): section 23
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 16(1), 17(1), 24, 26, 27, 39, 40
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 16(1), 17(1), 26, 39, 40
 
 Policing Act 2008 (2008 No 72): section 130(1)
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 10, 11, 18(1), 54, 55, 56
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 10, 11, 18(1), 55, 56
 
 Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 28, 29
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 14–25
+Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 14–23, 25
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109):
-Part 2
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): sections 188, 189, 192–194, 196–200, 202, 203, 205, 206, 209–228, 230–232, 234–246, 250–265, 267, 268
 
-Income Tax Act 2007 (2007 No 97): section ZA 2(1)
+Income Tax Act 2007 (2007 No 97): section ZA 2
 
-Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): sections 52–55
+Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19): sections 53, 54, 56
 
-Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 176, 180, 182, 184, 185, 188, 196, 197, 198, 199
+Student Loan Scheme Amendment Act 2007 (2007 No 13): section 44
+
+Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81): sections 169–175, 178, 183, 189–191, 193–199
+
+Child Support Amendment Act 2006 (2006 No 42): sections 51, 52
+
+KiwiSaver Act 2006 (2006 No 40): section 231
+
+Tax Administration Amendment Act 2006
 
 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3): sections 210(4)–(8), (10), (12), (14), (17), (18), 217, 218, 241–251, 258–260
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): section 348
 
-Taxation (Urgent Measures) Act 2005 (2005 No 121): sections 8–11
+Taxation (Urgent Measures) Act 2005 (2005 No 121): sections 9–11
 
-Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79): sections 119–153
+Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79): sections 120–122, 125, 127–131, 133–143, 145–150
 
 Public Records Act 2005 (2005 No 40): section 67(1)
 
-Charities Act 2005 (2005 No 39): sections 69–71
+Charities Act 2005 (2005 No 39): sections 70, 71
 
 Tax Administration Amendment Act 2005
 
-Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): sections 26, 27
+Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111): sections 88, 91–110, 112–119, 121–123, 125–129, 134–142
 
-Taxation (Disaster Relief) Act 2004 (2004 No 4): sections 7, 8
+Taxation (Working for Families) Act 2004 (2004 No 52): section 27
 
-Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) 2003 (2003 No 122): sections 102–138
+Income Tax Act 2004 (2004 No 35): section YA 2
 
-Gambling Act 2003 (2003 No 51): section 374
+Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122): sections 103, 105–107, 109, 111, 113–125, 128, 129, 132–134, 136–138
 
 State Sector Amendment Act 2003 (2003 No 41): section 14
 
-Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5): sections 81–150
+Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5): sections 82–85, 87–92, 96–98, 100–102, 104–121, 123–128, 130–137, 139–147, 149, 150
 
-Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32): sections 72–94
+Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32): sections 73–75, 77–80, 82–84, 86–94
+
+Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85): sections 189–193, 196–208, 210–215, 217–225, 227, 229, 231, 232, 236
 
 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): section 338
 
-Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4): sections 43–56
-
-Student Loan Scheme Amendment Act (No 2) 2000 (2000 No 96): sections 15–17
+Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4): sections 43–45, 47–49, 52–56
 
 Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88): section 9
 
-Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39): sections 59–80
+Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39): sections 60, 61, 65, 67–69, 71, 73, 75, 79, 80
 
 Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34): sections 33–40
 
 Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
 
-Taxation (Tax Rate Increase) Act 1999 (1999 No 143): sections 14–16
+Taxation (Tax Rate Increase) Act 1999 (1999 No 143): section 16
 
 Personal Property Securities Act 1999 (1999 No 126): section 191(1)
 
-Taxation (Remedial Matters) Act 1999 (1999 No 98): sections 57–76
+Taxation (Remedial Matters) Act 1999 (1999 No 98): sections 58–62, 65, 67–69, 71–73, 75, 76
 
 Estate Duty Repeal Act 1999 (1999 No 64): sections 16, 17
 
 Taxation (Parental Tax Credit) Act 1999 (1999 No 62): sections 14–21
 
-Stamp Duty Abolition Act 1999 (1999 No 61): sections 7, 9, 10
+Stamp Duty Abolition Act 1999 (1999 No 61): sections 7, 10
 
-Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59): sections 61–115
+Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59): sections 62–64, 66–79, 81–87, 89–99, 101–115
 
 Accident Insurance Act 1998 (1998 No 114): section 416
 
-Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107): sections 24–30
+Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107): sections 25–27, 29–30
 
-Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): sections 2–41
+Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101): sections 3–6, 9–14, 16, 19, 21–25, 27–41
 
-Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): sections 11, 12(i)
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
 
 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91): section 30
 
@@ -138,27 +149,17 @@ District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Rating Valuations Act 1998 (1998 No 69): section 54(1)
 
-Taxation (Remedial Provisions) Act 1998 (1998 No 7): sections 38–48
+Taxation (Remedial Provisions) Act 1998 (1998 No 7): sections 40–41, 43, 48
 
-Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)(c)
-
-Taxation (Remedial Provisions) Act 1997 (1997 No 74): sections 56, 65–107, 121, 143, 144
+Taxation (Remedial Provisions) Act 1997 (1997 No 74): sections 68–82, 84, 86–89, 92–96, 98, 99, 102–104, 106, 107, 143, 144
 
 Tax Administration Amendment Act 1997
 
-Taxation (Superannuation Surcharge Abolition) Act 1997 (1997 No 59): sections 11–16
+Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59): sections 12, 14, 15
 
-Taxation (Income Tax Rates) Act 1997 (1997 No 9): sections 27–35
+Taxation (Remedial Provisions) Act 1996 (1996 No 159): sections 41, 42, 44
 
-Income Tax (Provisional Tax Interest Rates) Regulations 1996 (SR 1996/159): clauses 2, 3
-
-Taxation (Superannuation Surcharge Reduction) Act 1996 (1996 No 161): sections 5–8
-
-Taxation (Remedial Provisions) Act 1996 (1996 No 159): sections 39–44
-
-Privacy Amendment Act 1996 (1996 No 142): section 8(4)
-
-Taxation (Core Provisions) Act 1996 (1996 No 67): sections 429–483
+Taxation (Core Provisions) Act 1996 (1996 No 67): sections 430–432, 441, 442, 447–450, 452–457, 459, 461, 465, 469–472, 474–477, 483
 
 Tax Administration Amendment Act (No 2) 1996
 
@@ -173,5 +174,7 @@ Tax Administration Amendment Act (No 2) 1995 (1995 No 72)
 Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): section 6(1)(b)
 
 Tax Administration Amendment Act 1995 (1995 No 24)
+
+Statistics Amendment Act 1994 (1994 No 159): section 2(7)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)

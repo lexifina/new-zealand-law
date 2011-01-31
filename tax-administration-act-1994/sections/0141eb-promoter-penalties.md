@@ -18,17 +18,17 @@
 
   - **(c)** had the taxation-related characteristics that would, under the tax position referred to in paragraph (b), produce for the promoter the maximum taxation-related benefits from the arrangement.
 
-- **(5)** A promoter who satisfies paragraph (a) of the definition of *promoter* in section 141EC is liable for the promoter penalty associated with the arrangement—
+- **(5)** A promoter who satisfies paragraph (a) of the definition of promoter in section 141EC is liable for the promoter penalty associated with the arrangement—
 
   - **(a)** jointly and severally with the other such promoters of the arrangement, for the whole promoter penalty:
 
   - **(b)** jointly and severally with each promoter of the arrangement who is liable for part of the promoter penalty under subsection (6), for the part of the promoter penalty for which the other promoter is liable.
 
-- **(6)** A promoter who does not satisfy paragraph (a) of the definition of *promoter* in section 141EC is jointly and severally liable, with the other promoters of the arrangement, for the portion of the promoter penalty that is associated with the arrangement entered into by taxpayers to whom the promoter offered, sold, issued or promoted the arrangement.
+- **(6)** A promoter who does not satisfy paragraph (a) of the definition of promoter in section 141EC is jointly and severally liable, with the other promoters of the arrangement, for the portion of the promoter penalty that is associated with the arrangement entered into by taxpayers to whom the promoter offered, sold, issued or promoted the arrangement.
 
 ## History
 
-- Section 141EB: inserted, on 26 March 2003, by section 128(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 141EB: inserted, on 26 March 2003 (applying to arrangements entered into on and after 26 March 2003), by section 128(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141EB(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 141EB(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141EB(4)(b): amended (with effect on 26 March 2003), on 25 November 2003 (applying to arrangements entered into on and after 26 March 2003), by section 129(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

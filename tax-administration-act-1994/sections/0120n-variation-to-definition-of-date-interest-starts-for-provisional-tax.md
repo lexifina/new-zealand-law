@@ -1,4 +1,4 @@
-# Section 120N: Variation to definition of *date interest starts* for provisional tax
+# Section 120N: Variation to definition of date interest starts for provisional tax
 
 Where the due date for the payment of tax is an instalment date for provisional tax, the definition of **date interest starts** is to be construed as if the words the later of the following days and subparagraph (ii) were omitted from paragraph (b) of that definition.
 

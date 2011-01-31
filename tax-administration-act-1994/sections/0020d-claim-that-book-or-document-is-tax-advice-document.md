@@ -14,7 +14,7 @@
 
   - **(a)** a brief description of the form and contents of the book or document; and
 
-  - **(b)** the name of the tax advisor giving the tax, advice in relation to which the book or document was created; and
+  - **(b)** the name of the tax advisor giving the tax advice in relation to which the book or document was created; and
 
   - **(c)** the approved advisor group to which the tax advisor belonged when the book or document was created; and
 
@@ -46,7 +46,7 @@
 
 ## History
 
-- Section 20D: inserted, on 21 June 2005, by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20D: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of the requirement is given after 21 June 2005), by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 20D(4)(a): amended, on 18 December 2006, by section 174 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 20D(4)(d): amended, on 6 October 2009, by section 602(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20D(4)(e): added, on 6 October 2009, by section 602(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

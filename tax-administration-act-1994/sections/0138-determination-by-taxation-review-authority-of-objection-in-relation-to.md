@@ -6,7 +6,7 @@
 
 - **(3)** For the purpose of considering an objection referred to an Authority by the Commissioner under subsection (1), the Taxation Review Authority may call for such evidence as the Authority may require and shall, notwithstanding anything in this or any other Inland Revenue Act, have free access to all records under the control of the Commissioner which relate directly to the remuneration paid to the employee or, as the case may be, the group of employees where any allowance granted or to be granted (to that employee or to the employees in that group) is the allowance to which the objection referred to that Taxation Review Authority by the Commissioner under subsection (1) relates.
 
-- **(4)** Notwithstanding anything in this or any other Inland Revenue Act, every decision or determination of a Taxation Review Authority made under subsection (2) of this section shall be final and conclusive.
+- **(4)** Notwithstanding anything in this or any other Inland Revenue Act, every decision or determination of a Taxation Review Authority made under subsection (2) shall be final and conclusive.
 
 ## History
 

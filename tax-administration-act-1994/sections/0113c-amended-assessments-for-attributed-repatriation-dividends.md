@@ -2,7 +2,7 @@
 
 - **(1)** Subsection (2) applies if—
 
-  - **(a)** a person has derived a dividend from a controlled foreign company (CFC) under section CD 21 of the Income Tax Act 2007; and
+  - **(a)** a person has derived a dividend from a controlled foreign company (*CFC*) under section CD 21 of the Income Tax Act 2007; and
 
   - **(b)** a financial arrangement of the CFC has matured within 5 years of the date on which it was entered into, or an amount owing under the financial arrangement has been remitted or released giving rise to a dividend; and
 

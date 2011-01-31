@@ -1,4 +1,4 @@
-# Section 155: Application of other provisions of that Act to imputation penalty tax and dividend withholding payment penalty tax
+# Section 155: Application of other provisions of this Act to imputation penalty tax and dividend withholding payment penalty tax
 
 *[repealed]*
 

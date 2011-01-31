@@ -1,6 +1,6 @@
 # Section 91AAL: Determination on maximum pooling value
 
-- **(1)** A person may apply, in writing, to the Commissioner for the issue of a determination allowing them a maximum pooling continued value for an item of depreciable property greater than that currently available to them.
+- **(1)** A person may apply, in writing, to the Commissioner for the issue of a determination allowing them a maximum pooling value for an item of depreciable property greater than that currently available to them.
 
 - **(2)** When determining whether or not to grant an application, the Commissioner must have regard to the following factors:
 

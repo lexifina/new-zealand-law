@@ -33,7 +33,7 @@
 - Section 44(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 44(3): amended, on 1 October 1996, by section 10 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 44(5): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 44(5): amended, on 24 October 2001, by section 197(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 44(5): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 197(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 44(6): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 44(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44(6): amended, on 24 October 2001, by section 197(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 44(6): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 197(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

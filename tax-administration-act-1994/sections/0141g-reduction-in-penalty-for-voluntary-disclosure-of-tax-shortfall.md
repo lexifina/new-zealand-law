@@ -20,7 +20,7 @@
 
     - **(ii)** 75%, if subparagraph (i) does not apply:
 
-  - **(b)** For post-notification disclosure is 40%.
+  - **(b)** for post-notification disclosure is 40%.
 
 - **(4)** A taxpayer is deemed to have been notified of a pending tax audit or investigation, or that the tax audit or investigation has started, if—
 
@@ -40,16 +40,16 @@
 
 - **(5)** An audit or investigation starts at the earlier of—
 
-  - **(a)** the end of the first interview an officer of the Department has with the taxpayer or the taxpayer's representative after the taxpayer receives the notice referred to in subsection (4); and
+  - **(a)** the end of the first interview an officer of the department has with the taxpayer or the taxpayer's representative after the taxpayer receives the notice referred to in subsection (4); and
 
   - **(b)** the time when—
 
-    - **(i)** an officer of the Department inspects information (including books or records) of the taxpayer after the taxpayer receives the notice referred to in subsection (4); and
+    - **(i)** an officer of the department inspects information (including books or records) of the taxpayer after the taxpayer receives the notice referred to in subsection (4); and
 
     - **(ii)** the taxpayer is notified of the inspection.
 
 ## History
 
-- Section 141G: inserted, on 12 December 1995, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 141G: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141G(1): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by section 130(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141G(3)(a): substituted (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by section 256(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

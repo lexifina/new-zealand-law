@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Accident Compensation Corporation for the purpose of establishing an information matching programme to enable the Corporation to assess levies for employers, self-employed persons, private domestic workers, and shareholder-employees in accordance with the Accident Compensation Act 2001.
 
-- **(2)** For the purposes of subsection (1), for the year commencing on 1 April 2002 and every subsequent year, on request, by notice, from the chief executive of the Corporation, the Commissioner may, at any time, supply to any authorised officer of the Corporation all of the following information that is held by the Department:
+- **(2)** For the purposes of subsection (1), for the year commencing on 1 April 2002 and every subsequent year, on request, by notice, from the chief executive of the Corporation, the Commissioner may, at any time, supply to any authorised officer of the Corporation all of the following information that is held by the department:
 
   - **(a)** the names, addresses, and ACC file numbers for employers, self-employed persons, private domestic workers, and shareholder-employees:
 
@@ -26,7 +26,7 @@
 
 - **(3)** In this section,—
 
-  **earnings as an employee**, **employer**, **private domestic worker**, and **self-employed person** have the meanings given to them by section 6 of the Accident Compensation Act 2001
+  **earnings as an employee, employer, private domestic worker, and self-employed person** have the meanings given to them by section 6 of the Accident Compensation Act 2001
 
   **earnings as a self-employed person** has the meaning given to it by section 6 of the Accident Compensation Act 2001
 

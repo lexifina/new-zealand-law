@@ -52,7 +52,7 @@
 
   - **(c)** section 143A(1)(b) or (c):
 
-  - **(d)** section 143A(1)(b) or (c):
+  - **(d)** section 143B(1)(b) or (c):
 
   - **(e)** section 143H.
 
@@ -60,7 +60,7 @@
 
 ## History
 
-- Section 20F: inserted, on 21 June 2005, by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20F: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of the requirement is given after 21 June 2005), by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 20F(2)(a): amended, on 18 December 2006, by section 175 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 20F(2)(d): amended, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20F(2)(e): added, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

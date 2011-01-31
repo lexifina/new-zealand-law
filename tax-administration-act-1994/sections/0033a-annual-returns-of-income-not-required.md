@@ -16,8 +16,6 @@
 
     - **(iv)** a source or sources other than those listed in subparagraphs (i) to (iiic) and the total amount derived is $200 or less; and
 
-    - **(iv)**
-
   - **(b)** derives a total of $200 or less of—
 
     - **(i)** income that is subject to the PAYE rules in relation to which the person's obligations under those rules are not met; and
@@ -120,29 +118,19 @@
 
       - **(A)** an amount or proportion of a schedular payment for which the Commissioner has made a determination under section RD 8(3) of the Income Tax Act 2007:
 
-      - **(B)** income that is a personal service rehabilitation payment for a claimant under the Accident Compensation Act 2001:
+      - **(B)** income that is a personal service rehabilitation payment for a claimantunder the Accident Compensation Act 2001:
 
     - **(ii)** beneficiary income; or
-
-  - **(d)**
 
   - **(db)**
 
   - **(e)** has a tax loss or tax loss component, other than a tax loss component under section LE 2 of the Income Tax Act 2007; or
 
-  - **(e)**
-
   - **(f)** has a loss balance; or
-
-  - **(f)**
 
   - **(g)** has carried forward to the income year a tax credit under section LE 3 of the Income Tax Act 2007; or
 
-  - **(g)**
-
   - **(h)** held an RWT exemption certificate under section 32E at any time in the tax year; or
-
-  - **(h)**
 
   - **(i)**
 
@@ -176,78 +164,63 @@
 
 ## History
 
-- Section 33A: substituted, on 7 October 1998, by section 9(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 33A heading: amended, on 24 October 2001, by section 193(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 33A(1): substituted, on 27 March 1998, by section 61(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 33A: substituted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 9(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 33A heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 193(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 33A(1): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 61(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 33A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(a): substituted, on 17 October 2002, by section 75(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 33A(1)(a): amended, on 1 April 2005, by section 183 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 33A(1)(a)(iii): amended, on 17 October 2002, by section 75(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 33A(1)(a)(iiib): inserted (with effect on 26 March 2003), on 25 November 2003, by section 107(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 33A(1)(a)(iiic): inserted, on 1 July 2008, by section 197(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 33A(1)(a)(iiic): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1)(a)(iv): added, on 17 October 2002 (with application as from the 2002–03 income year), by section 75(2) Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 33A(1)(a)(iv): amended, on 1 July 2008, by section 197(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 33A(1)(a)(iv): added, on 17 October 2002, by section 75(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002.
-- Section 33A(1)(a)(iv): amended (with effect on 26 March 2003), on 25 November 2003, by section 107(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Second section 33A(1)(a)(iv): added, on 26 March 2003, by section 90(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33A(1)(a)(iv): added, on 26 March 2003, by section 90(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003.
-- Section 33A(1)(a)(iv): repealed (with effect on 26 March 2003), on 25 November 2003, by section 107(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 33A(1)(a): substituted, on 17 October 2002 (applying on and after 17 October 2002), by section 75(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 33A(1)(a): amended (with effect on 1 April 2005), on 18 December 2006, by section 183 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 33A(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 33A(1)(a)(iii): amended, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 75(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 33A(1)(a)(iiib): inserted (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by section 107(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 33A(1)(a)(iiic): substituted, on 1 July 2008, by section 197(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33A(1)(a)(iiic): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 33A(1)(a)(iv): added, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 75(2) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 33A(1)(a)(iv): amended, on 1 July 2008, by section 197(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 33A(1)(a)(iv): amended (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by section 107(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 33A(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(b)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(iii): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 33A(1)(b)(iv): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(iv)(AA): repealed, on 1 April 2009, by section 17(1)(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(iv)(AAA): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(iv)(A): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(iv)(A): amended, on 1 April 2009, by section 17(1)(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(iv)(A): amended (with effect on 1 April 2008), on 29 May 2008, by section 10(1)(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(AA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)(a) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 33A(1)(b)(iv)(AAA): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 134(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(iv)(A): amended, on 1 April 2010 (applying for 2010–11 and later income years), by section 134(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(iv)(A): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)(b) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(iv)(A): amended (with effect on 1 April 2008), on 29 May 2008, by section 56(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 33A(1)(b)(iv)(A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(iv)(BA): repealed, on 1 April 2009, by section 17(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(iv)(B): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(iv)(B): amended (with effect on 1 April 2008), on 29 May 2008, by section 10(1)(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(iv)(BA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)(c) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 33A(1)(b)(iv)(B): amended, on 1 April 2010 (applying for 2010–11 and later income years), by section 134(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(iv)(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by section 10(1)(d) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(iv)(B): amended (with effect on 1 April 2008), on 29 May 2008, by section 56(b) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 33A(1)(b)(iv)(B): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(v): substituted, on 24 December 1999, by section 16(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
-- Section 33A(1)(b)(v)(AA): repealed, on 1 April 2009, by section 17(1)(d) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(v)(AAA): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(v)(A): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(v)(A): amended, on 1 April 2009, by section 17(1)(e) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(v)(A): amended (with effect on 1 April 2008), on 29 May 2008, by section 10(1)(f) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v): substituted, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by section 16(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
+- Section 33A(1)(b)(v)(AA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)(d) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 33A(1)(b)(v)(AAA): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 134(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(v)(A): amended, on 1 April 2010 (applying for 2010–11 and later income years), by section 134(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(v)(A): amended, on 1 April 2009 (applying for 2009–10 income years and later income years), by section 17(1)(e) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(v)(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(v)(A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(v)(BA): repealed, on 1 April 2009, by section 17(1)(f) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(v)(B): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(v)(B): amended (with effect on 1 April 2008), on 29 May 2008, by section 10(1)(h) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(v)(BA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)(f) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 33A(1)(b)(v)(B): amended, on 1 April 2010 (applying for 2010–11 and later income years), by section 134(6) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(v)(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by section 10(1)(h) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(v)(B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(v)(B): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(vi): substituted, on 24 December 1999, by section 16(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
-- Section 33A(1)(b)(vi)(AA): repealed, on 1 April 2009, by section 17(1)(g) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(vi)(AAA): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 134(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(vi)(A): amended, on 1 April 2009, by section 17(1)(h) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(vi)(A): amended (with effect on 1 April 2008), on 29 May 2008, by section 10(1)(j) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(vi): substituted, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by section 16(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
+- Section 33A(1)(b)(vi)(AA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)(g) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 33A(1)(b)(vi)(AAA): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 134(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(1)(b)(vi)(A): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)(h) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vi)(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(vi)(A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(vi)(BA): repealed, on 1 April 2009, by section 17(1)(i) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(vi)(B): amended (with effect on 1 April 2008), on 29 May 2008, by section 10(1)(l) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(vi)(BA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)(i) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section 33A(1)(b)(vi)(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by section 10(1)(l) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33A(1)(b)(vi)(B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(vi)(B): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(via): inserted, on 24 December 1999, by section 16(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
-- Section 33A(1)(b)(via): amended (with effect on 1 April 2008), on 29 May 2008, by section 10(1)(m) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 33A(1)(b)(vib): inserted, on 26 March 2003, by section 90(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33A(1)(b)(vib): amended, on 1 April 2009, by section 17(1)(j) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(vib): amended (with effect on 1 April 2008), on 29 May 2008, by section 10(1)(n) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(via): inserted, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by section 16(1) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
+- Section 33A(1)(b)(via): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by section 10(1)(m) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 33A(1)(b)(vib): inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 90(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 33A(1)(b)(vib): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)(j) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)(b)(vii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(vii): amended, on 26 March 2003, by section 90(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 33A(1)(b)(vii): amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 90(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33A(1)(b)(viii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(viii): amended, on 26 March 2003, by section 90(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33A(1)(b)(ixa): inserted, on 10 October 2000, by section 61(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 33A(1)(b)(viii): amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 90(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 33A(1)(b)(ixa): inserted, on 10 October 2000 (applying on and after 1 April 1999), by section 61(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 33A(1)(b)(ixb): repealed (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by section 146(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)(b)(ixc): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1)(b)(x): repealed, on 20 May 1999, by section 65(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 33A(1)(b)(x)(B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(b)(xi): added, on 1 October 2007, by section 53 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 33A(1)(b)(xi): amended (with effect on 1 April 2010), on 21 December 2010 (applying for 2010–11 and later income years), by section 146(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -258,55 +231,39 @@
 - Section 33A(1)(e): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 33A(1)(e): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 33A(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(f): substituted, on 24 May 1999 (applying on and after 1 October 1999), by section 16 of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 33A(1)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)(f): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 33A(1)(f): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 33A(1)(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(g): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)(g): amended, on 7 March 2010, by section 28(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(h): repealed, on 7 March 2010, by section 28(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(i): repealed, on 7 March 2010, by section 28(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)(j): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1)(j): repealed (with effect on 1 April 2008), on 6 October 2009, by section 619(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 33A(1B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2): substituted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 61(1) Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 33A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(2)(a): substituted (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by section 146(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(2)(c): substituted, on 20 May 1999, by section 65(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 33A(2)(cb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- First section 33A(2)(d): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(2)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - 
-- Second section 33A(2)(d): repealed, on 25 November 2003, by section 107(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 33A(2)(d): substituted, on 17 October 2002, by section 75(3) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(2)(d)(i): substituted, on 1 July 2008, by section 197(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(2)(d)(i)(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)(db): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- First section 33A(2)(e): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Second section 33A(2)(e): repealed, on 25 November 2003, by section 107(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- First section 33A(2)(f): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Second section 33A(2)(f): repealed (with effect on 21 December 2004), 21 June 2005, by section 126(3) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- First section 33A(2)(g): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Second section 33A(2)(g): repealed, on 25 November 2003, by section 107(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- First section 33A(2)(h): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(h): repealed, on 25 November 2003, by section 107(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 33A(2)(e): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(2)(f): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(2)(g): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 33A(2)(h): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(i): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(2)(j): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(k): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(l): repealed, on 17 October 2002, by section 75(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 33A(2)(l): repealed, on 17 October 2002 (applying on first day of 2002–03 income year), by section 75(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 33A(2)(m): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(n): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(2)(o): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(2B): inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(3): amended, on 20 August 1997 (applying to the tax on taxable income for the 1998–99 and subsequent income years), by section 13(3) and (4) Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
-- Section 33A(3)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 33A(4): amended, on 27 March 2001, by section 47(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 33A(4): amended, on 20 August 1997 (applying to the tax on taxable income for the 1998–99 and subsequent income years) by section 13(3) and (4) Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
-- Section 33A(5): amended, on 8 December 2009, by section 134(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 33A(4): amended, on 27 March 2001 (applying on and after 27 March 2001), by section 47(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 33A(5): amended, on 8 December 2009 (applying for 2009–10 and later income years), by section 134(8) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 33A(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(5): amended, on 27 March 1998, by section 61(2) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 33A: inserted (with effect on 1 April 1995), 1 July 1996, by section 5(1) of the Tax Administration Amendment Act 1996 (1996 No 19).
-- Section 33A: substituted, on 14 May 1997, by section 28(1) of the Taxation (Income Tax Rates) Act 1997 (1997 No 9).
-- Section 33A: substituted, on 14 May 1997, by section 30(1) of the Taxation (Income Tax Rates) Act 1997 (1997 No 9).
+- Section 33A(5): amended, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 61(2) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).

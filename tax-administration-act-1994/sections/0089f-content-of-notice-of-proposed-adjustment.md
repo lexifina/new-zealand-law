@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 89F: substituted, on 21 December 2004, by section 99(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89F: substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 99(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

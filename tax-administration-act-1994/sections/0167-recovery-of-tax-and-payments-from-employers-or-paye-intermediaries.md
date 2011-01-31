@@ -8,7 +8,7 @@
 
   - **(b)** where the employer is a company, upon the liquidation of the company, the amount of the tax or payment shall have the ranking provided for in Schedule 7 to the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act); and
 
-  - **(c)** where the employer is a company, upon the appointment of a receiver on behalf of the holder of any debenture given by the company secured by a charge over any property of the company, or upon possession being taken on behalf of the debenture holder of the property, the amount of the tax or payment shall have the ranking provided for in Schedule 7 to the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act), as if the receiver were a liquidator.
+  - **(c)** where the employer is a company, upon the appointment of a receiver on behalf of the holder of any debenture given by the company secured by a charge over any property of the company, or upon possession being taken on behalf of the debenture holder of the property, the amount of the tax or payment shall have the ranking provided for in Schedule 7 of the Companies Act 1993 (whether or not the company has been incorporated or registered under that Act), as if the receiver were a liquidator.
 
 - **(2B)** This section applies to a person instead of an employer if—
 
@@ -24,13 +24,9 @@
 
 - **(3)** This section shall apply notwithstanding anything in any other Act, and in particular section 308 of the Companies Act 1955 shall apply subject to this section.
 
-- **(3)**
-
 - **(4)** In this section—
 
   **tax deduction**, or **combined tax and earner-related payment**, does not include any late payment penalty or any shortfall penalty.
-
-- **(4)**
 
 ## History
 
@@ -49,11 +45,5 @@
 - Section 167(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 167(2B): inserted (with effect on 26 March 2003), on 25 November 2003 (applying for pay periods beginning on and after 1 April 2004), by section 136(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 167(2B)(b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 167(2B)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 167(2B)(b)(i): amended, on 21 December 2004 (applying for pay periods beginning on or after 1 April 2004), by section 131(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 167(2B)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 167(2B)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 167(2B)(b)(ii): amended, on 21 December 2004 (applying for pay periods beginning on or after 1 April 2004), by section 131(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 167(2C): inserted (with effect on 26 March 2003), on 25 November 2003 (applying for pay periods beginning on and after 1 April 2004), by section 136(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 167(3): repealed (with effect on 26 March 2003), on 25 November 2003 (applying for pay periods beginning on and after 1 April 2004), by section 136(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 167(4): repealed (with effect on 26 March 2003), on 25 November 2003 (applying for pay periods beginning on and after 1 April 2004), by section 136(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

@@ -31,24 +31,24 @@
 
   - **(d)** the date of the withdrawal.
 
-  anything that does not contain these statements is not a notice of withdrawal of a product ruling.
+  Anything that does not contain these statements is not a notice of withdrawal of a product ruling.
 
 - **(6)** The Commissioner shall also give notice of the withdrawal to the person who applied for the product ruling.
 
 ## History
 
-- Section 91FJ: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FJ(2): substituted, on 20 May 1999, by section 95(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91FJ(2): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 95(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(2): amended, on 7 September 2010, by section 167 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91FJ(3): substituted, on 20 May 1999, by section 95(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ(3A): inserted, on 20 May 1999, by section 95(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ(4): amended, on 20 May 1999, by section 95(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(3): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 95(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(3A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 95(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91FJ(4)(b): amended, on 20 May 1999, by section 95(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ(4)(c): added, on 20 May 1999, by section 95(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 95(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 95(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(4)(c): added, on 20 May 1999 (applying on and after 20 May 1999), by section 95(4) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(4)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91FJ(5)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91FJ(5)(c): amended, on 20 May 1999, by section 95(5) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ(5)(ca): inserted, on 20 May 1999, by section 95(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91FJ(5)(cb): inserted, on 20 May 1999, by section 95(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(5)(c): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 95(5) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(5)(ca): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 95(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FJ(5)(cb): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 95(6) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FJ(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

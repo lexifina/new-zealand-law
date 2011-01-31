@@ -1,4 +1,4 @@
-# Section 199: Penalty for failure to furnish returns etc
+# Section 199: Penalty for failure to furnish returns, etc
 
 *[repealed]*
 

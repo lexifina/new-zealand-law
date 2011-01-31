@@ -6,10 +6,10 @@
 
   - **(a)** notify the making of a status ruling by notice in the *Gazette*; and
 
-  - **(b)** publish the status ruling in a publication of the department .
+  - **(b)** publish the status ruling in a publication of the department.
 
 - **(3)** The Commissioner must notify the making of and publish a status ruling as soon as possible but not before the 2-month period specified in section 91FH(3) has passed, unless the applicant has requested earlier publication of their product ruling under that section.
 
 ## History
 
-- Section 91GG: inserted, on 20 May 1999, by section 96(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GG: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 97(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

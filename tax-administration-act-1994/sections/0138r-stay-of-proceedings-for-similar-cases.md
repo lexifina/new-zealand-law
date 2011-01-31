@@ -16,7 +16,7 @@
 
 - **(6)** A stay under subsection (1) lapses on the expiry of 14 days following the day on which any of the following occurs:
 
-  - **(a)** the expiry of the 14 day period specified in subsection (4), if the disputant has issued a notice requiring there to be no stay of proceedings and the Commissioner has not within the 14 day period made an application under subsection (4); or
+  - **(a)** the expiry of the 14-day period specified in subsection (4), if the disputant has issued a notice requiring there to be no stay of proceedings and the Commissioner has not within the 14-day period made an application under subsection (4); or
 
   - **(b)** the making by the High Court of an order dismissing an application by the Commissioner under subsection (4); or
 

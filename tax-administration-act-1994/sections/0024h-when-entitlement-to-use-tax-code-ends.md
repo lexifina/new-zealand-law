@@ -13,7 +13,7 @@
 
 - **(6)** When an employee’s entitlement to use a certain tax code ends, their employer is not liable for withholding a reduced amount of tax for a payment if they have not received notice that the entitlement has ended.
 
-- **(7)** An employee is not entitled to use the tax code ‘ML’ in a tax year if the employee knows or expects, or should have known or expected, that they will not be entitled to a tax credit under section LC 4 of the Income Tax Act 2007.
+- **(7)** An employee is not entitled to use the tax code ML in a tax year if the employee knows or expects, or should have known or expected, that they will not be entitled to a tax credit under section LC 4 of the Income Tax Act 2007.
 
 ## History
 

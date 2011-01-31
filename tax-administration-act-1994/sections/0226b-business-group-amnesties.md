@@ -34,7 +34,7 @@
 
   - **(f)** providing any other information required by the Commissioner.
 
-- **(6)** A person who is eligible under subsection (4) and gives a notice under subsection (5) is a person (an affected person) who benefits from the amnesty.
+- **(6)** A person who is eligible under subsection (4) and gives a notice under subsection (5) is a person (an *affected person*) who benefits from the amnesty.
 
 - **(7)** The Commissioner may, as if the business group amnesty were not declared,—
 

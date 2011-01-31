@@ -16,5 +16,3 @@
 
 - Section 183F: inserted, on 26 July 1996, by section 62 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 183F(1): substituted, on 6 October 2009, by section 699 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 183F(1)(ba): inserted, on 23 September 1997, by section 105 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 183F(1)(bb): inserted, on 1 April 2008, by section 266 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

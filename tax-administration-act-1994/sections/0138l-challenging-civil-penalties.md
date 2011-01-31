@@ -12,11 +12,11 @@
 
     - **(i)** the late provision of a tax return; or
 
-    - **(ii)** The late payment of tax; or
+    - **(ii)** the late payment of tax; or
 
   - **(ab)** a civil penalty imposed under section 215 of the KiwiSaver Act 2006; or
 
-  - **(b)** the percentage applicable to the civil penalty:
+  - **(b)** the percentage applicable to the civil penalty.
 
 ## History
 

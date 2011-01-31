@@ -10,7 +10,7 @@
 
     - **(i)** an income-tested benefit, an orphan’s benefit, or an unsupported child’s benefit paid or payable under the Social Security Act 1964; or
 
-    - **(ii)** a WFF tax credit under section 80KN; and
+    - **(ii)** a WFF tax credit paid under section 80KN; and
 
   - **(b)** ends on the earlier of—
 

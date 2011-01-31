@@ -1,4 +1,4 @@
-# Section 203: Offence for failure of officers of Department to maintain secrecy
+# Section 203: Offence for failure of officers of department to maintain secrecy
 
 *[repealed]*
 

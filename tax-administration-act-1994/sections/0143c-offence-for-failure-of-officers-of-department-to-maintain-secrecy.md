@@ -1,4 +1,4 @@
-# Section 143C: Offence for failure of officers of Department to maintain secrecy
+# Section 143C: Offence for failure of officers of department to maintain secrecy
 
 - **(1)** A person who knowingly acts in contravention of a provision of section 81 commits an offence against this Act.
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 143C: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 143C: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

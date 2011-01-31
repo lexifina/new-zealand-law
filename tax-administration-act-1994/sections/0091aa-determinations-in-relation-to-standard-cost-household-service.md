@@ -1,6 +1,6 @@
 # Section 91AA: Determinations in relation to standard-cost household service
 
-- **(1)** For the purpose of the Inland Revenue Acts, the Commissioner may determine that a service is a standard-cost house hold service if—
+- **(1)** For the purpose of the Inland Revenue Acts, the Commissioner may determine that a service is a standard-cost household service if—
 
   - **(a)** the activity of providing the service is carried on by taxpayers who are natural persons; and
 
@@ -18,7 +18,7 @@
 
   - **(a)** requirements for the exemption under section CW 61 of the Income Tax Act 2007 of income that a taxpayer derives from providing the standard-cost household service:
 
-  - **(b)** a figure for a cost or costs that for the purpose of this Act may be treated as being incurred by a taxpayer in deriving exempt income from providing the standard cost household service:
+  - **(b)** a figure for a cost or costs that for the purpose of this Act may be treated as being incurred by a taxpayer in deriving exempt income from providing the standard-cost household service:
 
   - **(c)** a method that a taxpayer may use to calculate a figure for a cost or costs that for the purpose of this Act may be treated as being incurred by a taxpayer in deriving exempt income from providing the standard-cost household service:
 
@@ -40,15 +40,14 @@
 
 ## History
 
-- Section 91AA(1): inserted, on 25 November 2003, by section 120 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 91AA(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA: inserted, on 25 November 2003, by section 120 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 91AA(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91AA(2): amended, on 21 December 2004, by section 109(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91AA(2): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by section 109(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 91AA(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 91AA(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91AA(2)(a): amended, on 21 December 2004, by section 109(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91AA(2)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91AA(2)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91AA(3): amended, on 21 December 2004, by section 109(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 91AA(3): amended (with effect on 25 November 2003), on 21 December 2004 (applying for 2003–04 and subsequent income years), by section 109(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 91AA(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91AA(6): amended, on 7 September 2010, by section 142(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91AA(6): amended, on 7 September 2010, by section 142(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

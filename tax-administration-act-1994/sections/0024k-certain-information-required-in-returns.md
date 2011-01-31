@@ -16,7 +16,7 @@
 
   - **(a)** its dividend statement under section 67 if it is an ICA company; or
 
-  - **(b)** if paragraph (a) does not apply, a form approved by the Commissioner, containing the information set out in section 67(a) to (c) and (f)and filed no later than 31 May after the end of the tax year.
+  - **(b)** if paragraph (a) does not apply, a form approved by the Commissioner, containing the information set out in section 67(a) to (c) and (f) and filed no later than 31 May after the end of the tax year.
 
 - **(4)** The Maori authority making the distribution and withholding the amount of tax under section RA 6(1) of the Income Tax Act 2007 must provide to the Commissioner information in relation to the amount of tax in its annual Maori authority credit account return.
 

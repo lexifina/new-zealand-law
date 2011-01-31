@@ -12,6 +12,6 @@
 
 ## History
 
-- Section 43: substituted, on 24 October 2001, by section 196 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 43(4): substituted, on 17 October 2002, by section 77(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 43(5): added, on 17 October 2002, by section 77(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 43: substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 196(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 43(4): substituted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 77(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 43(5): added, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 77(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).

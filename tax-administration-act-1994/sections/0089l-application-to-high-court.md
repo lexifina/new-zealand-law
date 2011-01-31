@@ -18,7 +18,7 @@
 
 - **(3)** For the purposes of subsection (1), an **exceptional circumstance**—
 
-  - **(a)** is an event or circumstance beyond the control of the Commissioner or an officer of the Department that provides the Commissioner with a reasonable justification for not rejecting an adjustment proposed by a disputant within the response period; and
+  - **(a)** is an event or circumstance beyond the control of the Commissioner or an officer of the department that provides the Commissioner with a reasonable justification for not rejecting an adjustment proposed by a disputant within the response period; and
 
   - **(b)** without limiting paragraph (a), includes a change to a tax law, or a new tax law, or a decision of a court in respect of a tax law, that is enacted or made within the response period.
 

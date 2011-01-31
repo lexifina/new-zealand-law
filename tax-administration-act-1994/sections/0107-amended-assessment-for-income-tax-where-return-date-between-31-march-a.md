@@ -10,9 +10,11 @@ the validity of the amended assessment in respect of the income derived during a
 
 ## History
 
-- Section 107 heading: amended, on 24 October 2001, by section 212(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 107: substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 457 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 107 heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 212(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 107: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 107: amended, on 24 October 2001, by section 212(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 107: amended, on 24 October 2001, by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 107(b): amended, on 24 October 2001, by section 212(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 107: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 107(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 107(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 107(b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 212(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 107(b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

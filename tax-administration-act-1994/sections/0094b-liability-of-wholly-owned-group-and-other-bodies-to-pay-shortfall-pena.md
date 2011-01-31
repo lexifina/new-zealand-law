@@ -10,7 +10,7 @@
 
   - **(a)** in respect of a tax position taken; or
 
-  - **(b)** as a consequence of how or the way in which a tax position is taken,—
+  - **(b)** as a consequence of how or the way in which a tax position is taken—
 
   by the partnership or the other group of persons, as the case may be.
 

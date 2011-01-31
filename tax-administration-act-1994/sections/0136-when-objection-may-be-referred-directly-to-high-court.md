@@ -130,5 +130,5 @@
 - Section 136(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 136(5): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 471 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 136(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 136(17)(a): amended, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 136(19)(a): amended, on 24 October 2001 (applying to the 2002–03 and subsequent income years), by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 136(17)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 136(19)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

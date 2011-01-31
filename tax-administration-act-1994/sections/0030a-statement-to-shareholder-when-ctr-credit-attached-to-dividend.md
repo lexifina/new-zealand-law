@@ -14,10 +14,9 @@ Where a CTR company attaches a CTR credit to a dividend under section OD 20 of t
 
 ## History
 
-- Section 30A: inserted, on 27 March 1998, by section 41(1) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
+- Section 30A: inserted, on 27 March 1998 (applying to dividends paid on and after 1 April 1998), by section 41(1) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 - Section 30A heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 30A: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 30A: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 30A(a): repealed, on 27 March 1998, by section 60(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 30A(a): repealed, on 8 September 1999 (applying on 1 April 1998), by section 60(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 30A(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 30A(c)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

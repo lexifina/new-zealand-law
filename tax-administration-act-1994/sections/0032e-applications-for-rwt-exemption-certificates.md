@@ -10,7 +10,7 @@
 
   - **(c)** the Public Trust or a company that would be a member of the same wholly-owned group of companies as the Public Trust, if it were a company for the purposes of this Act:
 
-  - **(d)** the Maori Trustee:
+  - **(d)** the Māori Trustee:
 
   - **(e)** a statutory trustee company:
 
@@ -26,7 +26,7 @@
 
     - **(ii)** lending money or granting credit, or buying or discounting a credit instrument:
 
-  - **(g)** a person that is
+  - **(g)** a person that is—
 
     - **(i)** a nominee company subject to practice rules made by the Council of the New Zealand Law Society under section 96 of the Lawyers and Conveyancers Act 2006 and operated by a barrister and solicitor or an incorporated law firm; or
 
@@ -61,6 +61,7 @@
 ## History
 
 - Section 32E: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 32E(2)(d): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 32E(2)(ec): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(ed): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(i)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 616(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

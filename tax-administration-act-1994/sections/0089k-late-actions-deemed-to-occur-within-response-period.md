@@ -24,13 +24,15 @@
 
       - **(B)** specifying the matters required by section 89F; or,—
 
-    - **(iii)** a statement of position
+      as soon as reasonably practicable after becoming aware of the disputant's failure to reject the Commissioner's proposed adjustment or to issue a notice within the applicable response period, the Commissioner may issue a notice in favour of the disputant stating that—
+
+    - **(iii)** a statement of position:
 
   - **(c)** the disputant's rejection of the Commissioner's notice of proposed adjustment; or
 
-  - **(d)** the disputant's notice of proposed adjustment—
+  - **(d)** the disputant's notice of proposed adjustment; or
 
-  - **(e)** the disputant's statement of position
+  - **(e)** the disputant's statement of position:
 
   is to be treated for all purposes under this Part as if it had been given within the applicable response period.
 
@@ -53,14 +55,12 @@
 ## History
 
 - Section 89K: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 89K(1)(a): substituted, on 21 December 2004, by section 234(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 89K(1)(a)(ii): amended, on 21 December 2004, by section 101(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(a)(ii): amended, on 21 December 2004, by section 101(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(a)(iii): added, on 21 December 2004, by section 101(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(a)(iii): inserted, on 21 December 2004, by section 101(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(b)(ii)(A): amended, on 21 December 2004, by section 101(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(b)(ii)(B): amended, on 21 December 2004, by section 101(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(d): amended, on 21 December 2004, by section 101(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(1)(e): inserted, on 21 December 2004, by section 101(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(3)(a): substituted, on 21 December 2004, by section 101(7) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 89K(3)(b): substituted, on 21 December 2004, by section 101(7) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)(a): substituted (with effect on 21 December 2004), on 3 April 2006 (applying to disputes commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 234(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 89K(1)(b)(ii): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)(b)(ii)(A): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(4) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)(b)(ii)(B): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)(b)(iii): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(5) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)(d): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(1)(e): added, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(6) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(3)(a): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(7) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89K(3)(b): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 101(7) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

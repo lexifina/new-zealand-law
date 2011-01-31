@@ -16,7 +16,7 @@
 
   - **(g)** conditions stipulated by the Commissioner.
 
-  anything that does not contain these statements is not a product ruling.
+  Anything that does not contain these statements is not a product ruling.
 
 - **(1B)** The Commissioner may stipulate conditions about the answer to a proscribed question, and stipulating those conditions is treated as not determining the proscribed question for the purposes of section 91F(4)(a).
 
@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 91FH: substituted, on 20 May 1999, by section 93(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FH: substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 93(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FH(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91FH(1B): inserted, on 7 September 2010, by section 166(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FH(4)(a): amended, on 7 September 2010, by section 166(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

@@ -10,8 +10,9 @@
 
 ## History
 
-- Section 80B: inserted, on 7 October 1998, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80B: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 80B(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 80B(1): amended, on 8 September 1999, by section 65(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 80B(2): substituted, on 26 March 2003, by section 102(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 80B(3): repealed, on 26 March 2003, by section 102(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80B(1): amended, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by section 65(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80B(2): substituted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 102(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80B(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 80B(3): repealed, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 102(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

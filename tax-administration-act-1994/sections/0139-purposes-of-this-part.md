@@ -2,7 +2,7 @@
 
 The purposes of this Part are—
 
-- **(a)** to encourage taxpayers to comply voluntarily with their tax obligations and to co-operate with the Department; and
+- **(a)** to encourage taxpayers to comply voluntarily with their tax obligations and to co-operate with the department; and
 
 - **(b)** to ensure that penalties for breaches of tax obligations are imposed impartially and consistently; and
 

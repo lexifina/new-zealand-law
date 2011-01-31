@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 183D: substituted, on 1 April 1997, by section 104(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 183D: substituted (with effect on 1 April 1997), on 23 September 1997, by section 104(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 183D(1)(aa): inserted, on 7 October 1998 (applying to penalties that arise on and after 1 April 1999), by section 40(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 183D(1)(bb): inserted, on 1 April 2005, by section 139 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 183D(1)(bc): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).

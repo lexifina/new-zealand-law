@@ -13,4 +13,4 @@
 
 ## History
 
-- Section 24Q: inserted, on 7 January 2010, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 24Q: inserted (with effect on 6 January 2010), on 6 October 2009, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

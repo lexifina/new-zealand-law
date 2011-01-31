@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 80KLB: inserted (with effect on 1 April 2008), on 6 October 2009, by section 636(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 80KLB: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 636(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

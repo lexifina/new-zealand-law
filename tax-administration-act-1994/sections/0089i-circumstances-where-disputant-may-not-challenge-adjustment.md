@@ -1,6 +1,6 @@
 # Section 89I: Circumstances where disputant may not challenge adjustment
 
-- **(1)** a disputant may not challenge an adjustment proposed by the Commissioner if the disputant—
+- **(1)** A disputant may not challenge an adjustment proposed by the Commissioner if the disputant—
 
   - **(a)** accepts the adjustment in writing; or
 

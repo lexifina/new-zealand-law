@@ -1,6 +1,6 @@
 # Section 69: Annual ICA return
 
-- **(1)** An imputation credit account (ICA) company must provide to the Commissioner an annual ICA return in the prescribed form for a tax year, showing —
+- **(1)** An imputation credit account (ICA) company must provide to the Commissioner an annual ICA return in the prescribed form for a tax year, showing—
 
   - **(a)** the opening balance and closing balance of the imputation credit account for the tax year:
 
@@ -28,7 +28,7 @@
 
     - **(ii)** the amount and source of all credits and debits to the company’s policyholder credit account for the tax year that have arisen as described in sections OA 5(7)(a) and OA 6(7)(a) of that Act:
 
-  - **(h)** when the company is a public unit trust or a group investment fund that derives category A income —
+  - **(h)** when the company is a public unit trust or a group investment fund that derives category A income—
 
     - **(i)** the opening and closing balances of the trust’s or fund’s ASC account for the tax year:
 
@@ -45,19 +45,3 @@
 ## History
 
 - Section 69: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 69(1): substituted, on 1 April 2003, by section 112(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 69(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 69(1)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 69(1)(e)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 69(1)(ea): inserted, on 27 March 1998, by section 45 of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
-- Section 69(1)(ea)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 69(1)(ea)(ii): amended, on 1 April 2005, by section 132 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 69(1)(fa)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 69(1)(f)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 69(1)(fa): inserted, on 17 October 2002, by section 81(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 69(1B): inserted, on 1 April 2003, by section 112(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 69(1B)(a): amended, on 1 April 2005, by section 227(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 69(1B)(b): amended, on 1 April 2005, by section 227(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 69(2): repealed, on 26 March 2003, by section 99(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 69(3): repealed, on 26 March 2003, by section 99(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 69(4): repealed, on 26 March 2003, by section 99(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

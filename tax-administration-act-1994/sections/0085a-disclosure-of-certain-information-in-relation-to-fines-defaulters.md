@@ -2,7 +2,7 @@
 
 - **(1)** The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Ministry of Justice for the purpose of establishing an information matching programme to enable the Ministry of Justice to locate any fines defaulter.
 
-- **(2)** For the purpose of this section, any authorised officer of the Ministry of Justice may from time to time supply to the Commissioner any fines defaulter information held by that Ministry.
+- **(2)** For the purpose of this section, any authorised officer of the Ministry of Justice may from time to time supply to the Commissioner any fines defaulter information held by that department.
 
 - **(3)** If, in relation to any fines defaulter, information is supplied by any authorised officer of the Ministry of Justice to the Commissioner, the Commissioner may compare that information with any information held by the Commissioner which relates to the fines defaulter.
 
@@ -24,7 +24,7 @@
 
 - **(6)** In this section, unless the context otherwise requires,—
 
-  **authorised officer**, in relation to the Ministry of Justice, means any officer, employee, or agent of that Ministry who is authorised by the chief executive to supply information to or receive information from the Commissioner under this section
+  **authorised officer**, in relation to the Ministry of Justice, means any officer, employee, or agent of that department who is authorised by the chief executive to supply information to or receive information from the Commissioner under this section
 
   **chief executive** means the chief executive of the Ministry of Justice
 
@@ -36,7 +36,7 @@
 
   - **(c)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
 
-  - **(d)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies
+  - **(d)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies:
 
   - **(e)** a levy payable under section 105B of the Sentencing Act 2002
 

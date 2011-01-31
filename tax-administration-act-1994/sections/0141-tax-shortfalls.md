@@ -22,9 +22,9 @@
 
   the tax shortfall for a tax type shall be calculated by—
 
-  - **(c)** setting off the tax effects of the overstatements against the understatement, in the case of one tax shortfall; and
+  - **(c)** setting off the tax effects of the overstatements against the understatement, in the case of 1 tax shortfall; and
 
-  - **(d)** setting off the tax effects of the overstatements pro-rated against the understatements, in the case of more than 1 tax shortfall.
+  - **(d)** setting off the tax effects of the overstatements prorated against the understatements, in the case of more than 1 tax shortfall.
 
 - **(6)** If—
 
@@ -88,7 +88,7 @@
 
     - **(ii)** in respect of a similar or identical article, item, or matter,—
 
-  the tax shortfalls arising from the taxpayer's tax positions are to be aggregated and deemed to be one tax shortfall.
+  the tax shortfalls arising from the taxpayer's tax positions are to be aggregated and deemed to be 1 tax shortfall.
 
 - **(11)**
 
@@ -116,20 +116,20 @@
 
 - Section 141: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 141(2): amended, on 21 December 2004 (applying for withholding payments made on or after 1 April 2005), by section 125(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 141(3): substituted (with effect on 1 April 1997), on 23 September 1997, by section 92(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 141(5): substituted (with effect on 1 April 1997), on 23 September 1997, by section 92(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(3): substituted, on 23 September 1997, by section 92(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(5): substituted, on 23 September 1997, by section 92(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 141(7): amended, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 250(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7)(b): amended, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 250(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7)(c): substituted, on 1 April 2010, by section 679(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141(7B): inserted, on 1 April 2008 (applying for tax positions taken on or after 1 April 2008), by section 250(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7C): inserted, on 19 December 2007 (applying for the 2008–09 and later income years), by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141(7D): inserted, on 19 December 2007 (applying for the 2008–09 and later income years), by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141(7C): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 141(7D): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 250(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141(7D): amended, on 1 April 2010, by section 679(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 141(9): amended, on 23 September 1997, by section 92(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 141(11): repealed, on 24 October 2001 (applying on the first day of the 2002–03 income year), by section 227 of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 141(11): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by section 227(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 141(12A): inserted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 474(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 141(12A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 141(12A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 141(12A): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by section 123(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 141(14): inserted (with effect on 1 April 1997), on ???, by section 92(4) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 141(14): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 141(14): added, on 23 September 1997, by section 92(4) Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 141(14)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

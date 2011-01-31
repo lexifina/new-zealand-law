@@ -20,7 +20,7 @@
 
 - **(5)** Failure to give the notice of determination does not invalidate the determination.
 
-- **(6)** Failure to give the notice of determination does not invalidate the determination.
+- **(6)** Particulars of the determination are treated as correctly reflecting what should have been recorded in the memorandum account.
 
 - **(7)** The memorandum account person must record those changes that are necessary or appropriate to ensure that all memorandum accounts of the person correctly reflect the determination.
 

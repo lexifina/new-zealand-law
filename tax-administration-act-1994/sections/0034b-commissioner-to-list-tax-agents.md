@@ -12,7 +12,7 @@
 
     - **(ii)** a person carrying on a business or occupation in which returns of income are prepared:
 
-    - **(iii)** the Maori Trustee.
+    - **(iii)** the Māori Trustee.
 
 - **(3)** A person who is not a tax agent and who is eligible to be a tax agent may give a notice (the **application**) to the Commissioner in a form approved by the Commissioner—
 
@@ -87,3 +87,4 @@
 ## History
 
 - Section 34B: inserted, on 19 December 2007, by section 199 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 34B(2)(b)(iii): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

@@ -18,5 +18,5 @@ In this Part—
 
 ## History
 
-- Section 173B: inserted, on 20 May 1999 (applying on and after the 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 173B: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 173B *contested tax*: repealed, on 8 December 2009, by section 142 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -16,9 +16,9 @@
 
   - **(b)** after the expiry of the time bar that, under—
 
-    - **(i)** Sections 108 and 108B; or
+    - **(i)** sections 108 and 108B; or
 
-    - **(ii)** Sections 108A and 108B,—
+    - **(ii)** sections 108A and 108B,—
 
     applies to the assessment.
 

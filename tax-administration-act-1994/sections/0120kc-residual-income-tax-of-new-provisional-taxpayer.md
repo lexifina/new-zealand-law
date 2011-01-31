@@ -12,7 +12,7 @@
 
   - **(c)** in 1 instalment on the interest instalment date F for the taxpayer's corresponding income year, if section RC 9(9)(c) of that Act applies.
 
-- **(2)** In this section, a reference to an instalment classified by the letters A to F is a reference to an instalment date in the table in Schedule 3, Part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
+- **(2)** In this section, a reference to an instalment classified by the letters A to F is a reference to an instalment date in the table in schedule 3, part A of the Income Tax Act 2007 on which an instalment of provisional tax is payable by a provisional taxpayer for an income year that corresponds to a tax year.
 
 > Example
 >
@@ -24,7 +24,7 @@
 > At the end of the year, Mr Yellow's residual income tax is $20,000.
 > He is not subject to GST.
 >
-> Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following final month in transitional year (s MB 20(2) and Schedule 13, Part B Income Tax Act 2004).
+> Instalments in transitional year: 28th day of 5th, 9th, and 13th months after balance date, and final instalment on 28th day of month following final month in transitional year (s MB 20(2) and schedule 13, part B Income Tax Act 2004).
 > But first business day falls within 30 days of the date that would be the first instalment, 28 August (s MB 20(4)(a) of that Act), so no instalment is due.
 > The April instalment only is due on 7 May.
 >
@@ -34,7 +34,7 @@
 >
 > Second instalment due 7 May: $15,000 × 8/14 − $4,285 = $4,286
 >
-> Final instalment due 28 June: $15,000 − $8,571 = $6,429
+> Final instalment due 28 June: $15,000 − $8,571 = $6,429.
 >
 > Three interest start dates apply: 16 January, 8 May, and 29 June (s 120KD(2)).
 >
@@ -55,11 +55,11 @@
 
 ## History
 
-- Section 120KC: inserted, on 1 October 2007 (applying for income years corresponding to the 2008–09 and subsequent tax years), by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 120KC: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 243(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 120KC(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 120KC(1)(b): substituted (with effect on 1 October 2007), on 19 December 2007, by section 236(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KC(1)(b): substituted (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 236(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KC(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KC(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 120KC example: substituted, on 1 October 2007, by section 196(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 120KC example: substituted, on 1 October 2007 (applying for 2008–09 and later income years), by section 196(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 120KC example heading: substituted (with effect on 1 October 2007), on 19 December 2007, by section 237 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 120KC example: amended (with effect on 1 April 2008), on 6 October 2009, by section 664(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 120KC example: amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 664(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

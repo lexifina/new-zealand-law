@@ -2,7 +2,7 @@
 
 - **(1)** This section applies if the Commissioner makes for a taxpayer—
 
-  - **(a)** an assessment (the new assessment) of tax for which the taxpayer has not been assessed earlier:
+  - **(a)** an assessment (the **new assessment**) of tax for which the taxpayer has not been assessed earlier:
 
   - **(b)** an amended assessment (the **increased assessment**)—
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Section 142A: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 142A: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 142A(1): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(1B): repealed, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 142A(2): substituted, on 1 April 2008, by section 261(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -35,24 +35,22 @@
 
 ### Part 2A: Taxpayer's tax obligations
 
-> Part 2A: inserted, on 1 April 1997, by section 6 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 2A: inserted, on 26 July 1996, by section 6 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 15A: Purpose of this Part](sections/0015a-purpose-of-this-part.md)
 - [Section 15B: Taxpayer's tax obligations](sections/0015b-taxpayer-s-tax-obligations.md)
 
 ### Part 2B: Intermediaries for PAYE, provisional tax, and resident passive income
 
-> Part 2B: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Part 2B: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 6 October 2009, by section 598(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: repealed (with effect on 1 April 2008), on 6 October 2009, by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 1 April 2008), on 6 October 2009 (applying for tax on income derived in 2008–09 or later income years), by section 598(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *PAYE intermediaries*
@@ -69,17 +67,14 @@
 - [Section 15L: Amended monthly schedules](sections/0015l-amended-monthly-schedules.md)
 - [Section 15M: Subsidy claim forms](sections/0015m-subsidy-claim-forms.md)
 
-**RWT proxies**
+*RWT proxies*
 
 - [Section 15N: RWT proxies](sections/0015n-rwt-proxies.md)
 
-**Tax pooling intermediaries**
+*Tax pooling intermediaries*
 
 - [Section 15O: Establishing tax pooling accounts](sections/0015o-establishing-tax-pooling-accounts.md)
 - [Section 15P: Role of Commissioner](sections/0015p-role-of-commissioner.md)
-
-*Tax pooling intermediaries*
-
 - [Section 15Q: Applications to establish tax pooling accounts](sections/0015q-applications-to-establish-tax-pooling-accounts.md)
 - [Section 15R: Fitness of applicants](sections/0015r-fitness-of-applicants.md)
 - [Section 15S: Requirements for applications to establish tax pooling accounts](sections/0015s-requirements-for-applications-to-establish-tax-pooling-accounts.md)
@@ -97,15 +92,15 @@
 
 > Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 7 January 2010, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted (with effect on 6 January 2010), on 6 October 2009, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+
+> Heading: repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
@@ -162,7 +157,7 @@
 - [Section 24O: Certain information required from agricultural, horticultural, or viticultural employers](sections/0024o-certain-information-required-from-agricultural-horticultural-or-viticu.md)
 - [Section 24P: Variation of requirements](sections/0024p-variation-of-requirements.md)
 
-**Payroll donations**
+*Payroll donations*
 
 - [Section 24Q: Transfer of payroll donations by employers](sections/0024q-transfer-of-payroll-donations-by-employers.md)
 
@@ -174,7 +169,6 @@
 - [Section 27: Provision of tax file numbers](sections/0027-provision-of-tax-file-numbers.md)
 - [Section 28: Recipient of resident passive income to provide tax file number when RWT not withheld](sections/0028-recipient-of-resident-passive-income-to-provide-tax-file-number-when-r.md)
 - [Section 28B: Notification of investors’ tax rates](sections/0028b-notification-of-investors-tax-rates.md)
-- [Section 28B: Investor advising portfolio tax rate entity of portfolio investor rate](sections/0028b-investor-advising-portfolio-tax-rate-entity-of-portfolio-investor-rate.md) *(repealed)*
 - [Section 28C: Person advising retirement savings scheme of retirement scheme prescribed rate](sections/0028c-person-advising-retirement-savings-scheme-of-retirement-scheme-prescri.md)
 - [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
 - [Section 30: Statement to shareholder when FDP credit attached to dividend](sections/0030-statement-to-shareholder-when-fdp-credit-attached-to-dividend.md)
@@ -312,7 +306,7 @@
 
 ### Part 3A: Income statements
 
-> Part 3A: inserted, on 7 October 1998, by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+> Part 3A: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 22(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 
 - [Section 80A: Application](sections/0080a-application.md)
 - [Section 80B: Notification required that taxpayer not subject to this Part](sections/0080b-notification-required-that-taxpayer-not-subject-to-this-part.md)
@@ -324,7 +318,7 @@
 - [Section 80H: Income statement deemed assessment](sections/0080h-income-statement-deemed-assessment.md)
 - [Section 80I: Deemed matters](sections/0080i-deemed-matters.md)
 
-### Part 3B: Credits of Tax
+### Part 3B: Credits of tax
 
 > Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
@@ -409,6 +403,10 @@
 ### Part 4A: Disputes procedures
 
 > Part 4A: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 89A: Purpose of this Part](sections/0089a-purpose-of-this-part.md)
 - [Section 89AB: Response periods](sections/0089ab-response-periods.md)
@@ -495,19 +493,21 @@
 
 - [Section 91AAQ: Determination on insurer as non-attributing active CFC](sections/0091aaq-determination-on-insurer-as-non-attributing-active-cfc.md)
 
-**Determinations relating to relocation payments**
+*Determinations relating to relocation payments*
 
 - [Section 91AAR: Determination relating to eligible relocation expenses](sections/0091aar-determination-relating-to-eligible-relocation-expenses.md)
 
 ### Part 5A: Binding rulings
 
-> Part 5A: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Part 5A: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted, on 1 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 - [Section 91A: Purpose of this Part](sections/0091a-purpose-of-this-part.md)
 - [Section 91B: Interpretation](sections/0091b-interpretation.md)
@@ -627,6 +627,8 @@
 
 > Heading: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
+> Heading: inserted, on 26 July 1996, by section 36(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
 - [Section 120: Commissioner to pay interest on certain excess tax](sections/0120-commissioner-to-pay-interest-on-certain-excess-tax.md) *(repealed)*
 - [Section 120A: Purpose of this Part and nature of interest](sections/0120a-purpose-of-this-part-and-nature-of-interest.md)
 - [Section 120AA: Application of Part](sections/0120aa-application-of-part.md)
@@ -653,7 +655,7 @@
 - [Section 120KE: Provisional tax and rules on use of money interest](sections/0120ke-provisional-tax-and-rules-on-use-of-money-interest.md)
 - [Section 120L: Meaning of unpaid tax and overpaid tax for provisional tax purposes](sections/0120l-meaning-of-unpaid-tax-and-overpaid-tax-for-provisional-tax-purposes.md)
 - [Section 120M: Where provisional tax paid by company does not count as overpaid tax](sections/0120m-where-provisional-tax-paid-by-company-does-not-count-as-overpaid-tax.md)
-- [Section 120N: Variation to definition of *date interest starts* for provisional tax](sections/0120n-variation-to-definition-of-date-interest-starts-for-provisional-tax.md)
+- [Section 120N: Variation to definition of date interest starts for provisional tax](sections/0120n-variation-to-definition-of-date-interest-starts-for-provisional-tax.md)
 - [Section 120O: Variation to definition of date interest starts](sections/0120o-variation-to-definition-of-date-interest-starts.md)
 - [Section 120OB: Variation to definitions for determining interest chargeable or payable to PAYE intermediaries](sections/0120ob-variation-to-definitions-for-determining-interest-chargeable-or-payabl.md)
 - [Section 120OC: Application of sections 120A, 120AA and 120D to 120I to PAYE intermediaries](sections/0120oc-application-of-sections-120a-120aa-and-120d-to-120i-to-paye-intermedia.md)
@@ -723,9 +725,18 @@
 
 > Part 9: substituted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
-> Heading: repealed, on 26 July 1996, pursuant to section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Heading: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: repealed, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 - [Section 139: Purposes of this Part](sections/0139-purposes-of-this-part.md)
+
+*Civil penalties*
+
 - [Section 139A: Late filing penalty for certain returns](sections/0139a-late-filing-penalty-for-certain-returns.md)
 - [Section 139AAA: Late filing penalty for GST returns](sections/0139aaa-late-filing-penalty-for-gst-returns.md)
 - [Section 139AA: Non-electronic filing penalty](sections/0139aa-non-electronic-filing-penalty.md)
@@ -736,7 +747,7 @@
 - [Section 140A: Underestimation penalty where income tax underestimated as at final instalment date](sections/0140a-underestimation-penalty-where-income-tax-underestimated-as-at-final-in.md) *(repealed)*
 - [Section 140B: Imputation penalty tax payable where end of year debit balance](sections/0140b-imputation-penalty-tax-payable-where-end-of-year-debit-balance.md)
 - [Section 140BB: Transitional imputation penalty tax payable in some circumstances](sections/0140bb-transitional-imputation-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
-- [Section 140C: Transitional imputation penalty tax payable in some circumstances](sections/0140c-transitional-imputation-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
+- [Section 140C: Transitional imputation penalty tax payable in some circumstances](sections/0140c-transitional-imputation-penalty-tax-payable-in-some-circumstances.md)
 - [Section 140CA: Transitional FDP penalty tax payable in some circumstances](sections/0140ca-transitional-fdp-penalty-tax-payable-in-some-circumstances.md) *(repealed)*
 - [Section 140CB: Maori authority distribution penalty tax payable where end of year debit balance](sections/0140cb-maori-authority-distribution-penalty-tax-payable-where-end-of-year-deb.md)
 - [Section 140D: Application of other provisions of Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0140d-application-of-other-provisions-of-act-to-imputation-penalty-tax-and-d.md) *(repealed)*
@@ -754,7 +765,7 @@
 - [Section 141ED: Not paying employer monthly schedule amount](sections/0141ed-not-paying-employer-monthly-schedule-amount.md)
 - [Section 141F: Commissioner to determine portions in which shortfall penalty payable by taxpayer and officers of taxpayer](sections/0141f-commissioner-to-determine-portions-in-which-shortfall-penalty-payable.md)
 - [Section 141FB: Reduction of penalties for previous behaviour](sections/0141fb-reduction-of-penalties-for-previous-behaviour.md)
-- [Section 141FC: Loss attributing qualifying companies-reduction of shortfall penalties](sections/0141fc-loss-attributing-qualifying-companies-reduction-of-shortfall-penalties.md) *(repealed)*
+- [Section 141FC: Loss attributing qualifying companies—reduction of shortfall penalties](sections/0141fc-loss-attributing-qualifying-companiesreduction-of-shortfall-penalties.md) *(repealed)*
 - [Section 141FD: Shareholders of loss-attributing qualifying companies](sections/0141fd-shareholders-of-loss-attributing-qualifying-companies.md)
 - [Section 141G: Reduction in penalty for voluntary disclosure of tax shortfall](sections/0141g-reduction-in-penalty-for-voluntary-disclosure-of-tax-shortfall.md)
 - [Section 141H: Reduction for disclosure of unacceptable tax position](sections/0141h-reduction-for-disclosure-of-unacceptable-tax-position.md)
@@ -780,9 +791,9 @@
 - [Section 143: Absolute liability offences](sections/0143-absolute-liability-offences.md)
 - [Section 143A: Knowledge offences](sections/0143a-knowledge-offences.md)
 - [Section 143B: Evasion or similar offence](sections/0143b-evasion-or-similar-offence.md)
-- [Section 143C: Offence for failure of officers of Department to maintain secrecy](sections/0143c-offence-for-failure-of-officers-of-department-to-maintain-secrecy.md)
+- [Section 143C: Offence for failure of officers of department to maintain secrecy](sections/0143c-offence-for-failure-of-officers-of-department-to-maintain-secrecy.md)
 - [Section 143D: Offence for failure of other persons to maintain secrecy](sections/0143d-offence-for-failure-of-other-persons-to-maintain-secrecy.md)
-- [Section 143E: Secrecy requirements where information given by Department](sections/0143e-secrecy-requirements-where-information-given-by-department.md)
+- [Section 143E: Secrecy requirements where information given by department](sections/0143e-secrecy-requirements-where-information-given-by-department.md)
 - [Section 143F: Offence in relation to inquiries](sections/0143f-offence-in-relation-to-inquiries.md)
 - [Section 143G: Offence in relation to court orders](sections/0143g-offence-in-relation-to-court-orders.md)
 - [Section 143H: Obstruction](sections/0143h-obstruction.md)
@@ -811,7 +822,7 @@
 
 - [Section 153: Imputation penalty tax payable where end of year debit balance of imputation credit account](sections/0153-imputation-penalty-tax-payable-where-end-of-year-debit-balance-of-impu.md) *(repealed)*
 - [Section 154: Dividend withholding payment penalty tax payable where end of year debit balance](sections/0154-dividend-withholding-payment-penalty-tax-payable-where-end-of-year-deb.md) *(repealed)*
-- [Section 155: Application of other provisions of that Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0155-application-of-other-provisions-of-that-act-to-imputation-penalty-tax.md) *(repealed)*
+- [Section 155: Application of other provisions of this Act to imputation penalty tax and dividend withholding payment penalty tax](sections/0155-application-of-other-provisions-of-this-act-to-imputation-penalty-tax.md) *(repealed)*
 
 ### Part 10: Recoveries
 
@@ -848,7 +859,7 @@
 
 ### Part 10A: Tax recovery agreements
 
-> Part 10A: inserted, on 20 May 1999 (applying on and after the 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+> Part 10A: inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 112(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 - [Section 173A: Application of Part](sections/0173a-application-of-part.md)
 - [Section 173B: Definitions](sections/0173b-definitions.md)
@@ -864,6 +875,8 @@
 ### Part 10B: Transfers of excess tax
 
 > Part 10B: inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+
+> Heading: inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 
 > Heading: inserted, on 17 October 2002, by section 91(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 
@@ -936,13 +949,15 @@
 
 ### Part 12: Offences and penalties
 
-> Part 12: repealed, on 26 July 1996, pursuant to section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+> Part 12: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 > Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
-> Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56)
+> Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
-> Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56)
+> Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+
+> Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
 > Heading: repealed, on 26 July 1996, by section 64 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
@@ -964,14 +979,14 @@
 
 *Offences*
 
-- [Section 198: Offences relating to obstruction of Departmental functions](sections/0198-offences-relating-to-obstruction-of-departmental-functions.md) *(repealed)*
-- [Section 199: Penalty for failure to furnish returns etc](sections/0199-penalty-for-failure-to-furnish-returns-etc.md) *(repealed)*
+- [Section 198: Offences relating to obstruction of departmental functions](sections/0198-offences-relating-to-obstruction-of-departmental-functions.md) *(repealed)*
+- [Section 199: Penalty for failure to furnish returns, etc](sections/0199-penalty-for-failure-to-furnish-returns-etc.md) *(repealed)*
 - [Section 200: Offence for failure to provide information requested by Commissioner](sections/0200-offence-for-failure-to-provide-information-requested-by-commissioner.md) *(repealed)*
 - [Section 201: Offence for officers and employees of corporate bodies](sections/0201-offence-for-officers-and-employees-of-corporate-bodies.md) *(repealed)*
 - [Section 202: Further offences for officers and employees of corporate bodies](sections/0202-further-offences-for-officers-and-employees-of-corporate-bodies.md) *(repealed)*
-- [Section 203: Offence for failure of officers of Department to maintain secrecy](sections/0203-offence-for-failure-of-officers-of-department-to-maintain-secrecy.md) *(repealed)*
+- [Section 203: Offence for failure of officers of department to maintain secrecy](sections/0203-offence-for-failure-of-officers-of-department-to-maintain-secrecy.md) *(repealed)*
 - [Section 204: Offence for failure of other persons to maintain secrecy](sections/0204-offence-for-failure-of-other-persons-to-maintain-secrecy.md) *(repealed)*
-- [Section 205: Secrecy requirements where information given by Department](sections/0205-secrecy-requirements-where-information-given-by-department.md) *(repealed)*
+- [Section 205: Secrecy requirements where information given by department](sections/0205-secrecy-requirements-where-information-given-by-department.md) *(repealed)*
 - [Section 206: Offences relating to tax deductions](sections/0206-offences-relating-to-tax-deductions.md) *(repealed)*
 - [Section 207: Offences for failure to deduct specified superannuation contribution withholding tax](sections/0207-offences-for-failure-to-deduct-specified-superannuation-contribution-w.md) *(repealed)*
 - [Section 208: Offences relating to resident withholding tax](sections/0208-offences-relating-to-resident-withholding-tax.md) *(repealed)*
@@ -993,6 +1008,9 @@
 
 - [Section 219: Evidence in proceedings for failure to furnish returns or information](sections/0219-evidence-in-proceedings-for-failure-to-furnish-returns-or-information.md) *(repealed)*
 - [Section 220: Evidence of financial or property transactions](sections/0220-evidence-of-financial-or-property-transactions.md) *(repealed)*
+
+*Penalties*
+
 - [Section 221: Penalties for offences](sections/0221-penalties-for-offences.md) *(repealed)*
 - [Section 222: Penalties for failure to meet various tax obligations](sections/0222-penalties-for-failure-to-meet-various-tax-obligations.md) *(repealed)*
 - [Section 223: Publication of names of tax evaders](sections/0223-publication-of-names-of-tax-evaders.md) *(repealed)*
@@ -1010,8 +1028,8 @@
 ### Part 14: Transitional provisions and savings
 
 - [Section 227: Transitional provisions and savings](sections/0227-transitional-provisions-and-savings.md)
-- [Section 228: Commissioner and Department](sections/0228-commissioner-and-department.md)
-- [Section 229: References to Department, etc](sections/0229-references-to-department-etc.md)
+- [Section 228: Commissioner and department](sections/0228-commissioner-and-department.md)
+- [Section 229: References to department, etc](sections/0229-references-to-department-etc.md)
 
 ### Schedules
 

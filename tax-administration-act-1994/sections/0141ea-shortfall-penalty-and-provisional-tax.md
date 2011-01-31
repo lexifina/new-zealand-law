@@ -8,4 +8,4 @@ Despite sections 141A to 141E, a provisional taxpayer who uses a GST ratio in a 
 
 ## History
 
-- Section 141EA: inserted, on 1 October 2007 (applying for income years corresponding to the 2008–09 and subsequent tax years), by section 251(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 141EA: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by section 251(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

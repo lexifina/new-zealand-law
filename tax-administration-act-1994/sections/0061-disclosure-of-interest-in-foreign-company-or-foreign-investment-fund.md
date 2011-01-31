@@ -6,7 +6,7 @@
 
   - **(b)** such other information as may be required by the Commissioner in respect of that interest for the purposes of the administration of the Income Tax Act 2007:
 
-  provided that, unless the Commissioner requires, no person shall be required to disclose a control interest to the extent to which such control interest exists only by virtue of the application of EX 3(1)(b) or (d) of the Income Tax Act 2007.
+  provided that, unless the Commissioner requires, no person shall be required to disclose a control interest to the extent to which such control interest exists only by virtue of the application of section EX 3(1)(b) or (d) of the Income Tax Act 2007.
 
 - **(1B)** A resident foreign trustee of a foreign trust who makes the disclosure required by section 59B is exempt from the requirements of subsection (1).
 
@@ -18,14 +18,10 @@
 
 ## History
 
-- Section 61 heading: amended, on 17 October 2002, by section 80(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 61 heading: amended, on 17 October 2002 (applying on and after 17 October 2002), by section 80(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 61(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 628(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 61(1): amended (with effect on 1 April 2005), on 6 October 2009, by section 628(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 61(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 61(1): amended, on 1 April 2005, by section 131 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 61(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 61(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 61(1) proviso: amended (with effect on 1 April 2008), on 6 October 2009, by section 628(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 61(1) proviso: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 61(1B): inserted, on 1 October 2006, by section 222 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 61(1C): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 628(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 61(1C): substituted, on 1 April 2010 (applying for 2010–11 and later income years), by section 628(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

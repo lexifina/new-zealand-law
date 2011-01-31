@@ -5,4 +5,4 @@ The Commissioner may specify conditions relating to the format, either general o
 
 ## History
 
-- Section 36AB: substituted, on 1 April 2010 (applying for the 2009–10 and later income years), by section 621(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 36AB: substituted, on 1 April 2010 (applying for 2009–10 and later income years), by section 621(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

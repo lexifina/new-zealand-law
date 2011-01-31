@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 183AA: inserted, on 1 October 2010, by section 56of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 183AA: inserted, on 1 October 2010, by section 56 of the Taxation (Budget Measures) Act 2010 (2010 No 27).

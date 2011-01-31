@@ -10,7 +10,7 @@
 
   - **(tax rate)** is the basic tax rate set out in schedule 1, part A, clause 3 of the Income Tax Act 2007
 
-  - **(~~income~~)** is the amount of income of the superannuation fund under section CS 1 of the Income Tax Act 2007
+  - **(~~income~~)** is the amount of income of the superannuation fund under section CS 1 of the Income Tax Act 2007.
 
 - **(3)** A trustee of a superannuation fund may recover an amount from the member or the other person making the withdrawal irrespective of the superannuation fund's trust deed.
 
