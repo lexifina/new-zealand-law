@@ -76,6 +76,8 @@
 
   **issuer** has the meaning given to it by section 4
 
+  **licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
+
   **local authority** means a local authority within the meaning of the Local Government Act 2002
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
@@ -150,6 +152,7 @@
 - Section 2(1) *infringement fee*: inserted, on 18 June 2007, by section 4(2) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 2(1) *infringement notice*: inserted, on 18 June 2007, by section 4(2) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 2(1) *infringement offence*: inserted, on 18 June 2007, by section 4(2) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 2(1) *licensed insurer*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *Minister*: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) *reporting entity*: substituted, on 7 August 1996, by section 2 of the Financial Reporting Amendment Act 1996 (1996 No 86).

@@ -14,6 +14,9 @@
 
 - **(5)** Each notice published in the *Gazette* under this section is a regulation for the purposes of the Regulations (Disallowance) Act 1989 and the Acts and Regulations Publication Act 1989.
 
+- **(6)** The Securities Commission must not grant an exemption under this section in respect of an issuer that is a licensed insurer.
+
 ## History
 
 - Section 35A: inserted, on 18 June 2007, by section 18 of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 35A(6): added, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

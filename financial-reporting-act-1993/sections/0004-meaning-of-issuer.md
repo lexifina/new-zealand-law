@@ -18,6 +18,8 @@
 
   - **(d)** every insurer to whom Part 10 of the Accident Compensation Act 2001 applies:
 
+  - **(da)** every licensed insurer (other than a Lloyd's underwriter within the meaning of the Insurance (Prudential Supervision) Act 2010 or an insurer that is included in a class of insurers that is the subject of an exemption under section 238(1)(b) of that Act):
+
   - **(e)** every operator within the meaning of the Retirement Villages Act 2003 (other than a receiver or liquidator, or a person who has no financial interest in the village).
 
 - **(2)** Every registered bank (within the meaning of section 2(1) of the Reserve Bank of New Zealand Act 1989) that has allotted securities to the public within the meaning of the Securities Act 1978 is an issuer for the purposes of this Act.
@@ -32,4 +34,5 @@
 - Section 4(1)(ba): inserted, on 11 August 2007, by section 5 of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 4(1)(d): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 4(1)(d): amended on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 4(1)(da): inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 4(1)(e): added, on 1 May 2007, by section 109(1) of the Retirement Villages Act 2003 (2003 No 112).
