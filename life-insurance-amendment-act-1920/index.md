@@ -20,7 +20,7 @@
 - [Section 8: Industrial companies to deposit forms with Secretary for Justice](sections/0008-industrial-companies-to-deposit-forms-with-secretary-for-justice.md)
 - [Section 9: Industrial insurance policies to contain approved provisions](sections/0009-industrial-insurance-policies-to-contain-approved-provisions.md)
 - [Section 10: Non-forfeiture of industrial policies](sections/0010-non-forfeiture-of-industrial-policies.md)
-- [Section 11: Application of provisions of principal Act to industrial insurance companies](sections/0011-application-of-provisions-of-principal-act-to-industrial-insurance-com.md)
+- [Section 11: Application of provisions of principal Act to industrial insurance companies](sections/0011-application-of-provisions-of-principal-act-to-industrial-insurance-com.md) *(repealed)*
 - [Section 12: Minister may require additional information](sections/0012-minister-may-require-additional-information.md)
 - [Section 13: Governor-General may make regulations](sections/0013-governor-general-may-make-regulations.md)
 - [Section 14: Penalties on company making default](sections/0014-penalties-on-company-making-default.md)
