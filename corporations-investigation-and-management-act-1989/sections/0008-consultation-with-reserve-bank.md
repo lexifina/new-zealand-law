@@ -2,20 +2,20 @@
 
 - **(1)** For the purposes of this section—
 
-  **registered bank** means a registered bank within the meaning of section 2 of the Reserve Bank of New Zealand Act 1989
+  **licensed insurer** means a licensed insurer within the meaning of the Insurance (Prudential Supervision) Act 2010
 
-  **specified institution** means a person that continues to be subject to Part 5C of the Reserve Bank of New Zealand Act 1964 by virtue of section 190 of the Reserve Bank of New Zealand Act 1989.
+  **registered bank** means a registered bank within the meaning of section 2(1) of the Reserve Bank of New Zealand Act 1989.
 
-- **(2)** The Registrar shall consult with the Reserve Bank before—
+- **(2)** The Registrar must consult the Reserve Bank of New Zealand before—
 
-  - **(a)** giving a written notice requiring any registered bank or specified institution to supply any information under section 9:
+  - **(a)** giving a written notice requiring any licensed insurer or registered bank to supply any information under section 9:
 
-  - **(b)** appointing any person to carry out an investigation of the affairs of any registered bank or specified institution under section 19:
+  - **(b)** appointing any person to carry out an investigation of the affairs of any licensed insurer or registered bank under section 19:
 
-  - **(c)** giving a written notice to any registered bank or specified institution that it is considered to be a corporation at risk.
+  - **(c)** giving a written notice to any licensed insurer or registered bank that it is considered to be a corporation at risk.
 
-- **(3)** The Securities Commission shall consult with the Reserve Bank before making a recommendation to the Minister under section 38 in respect of any registered bank or specified institution.
+- **(3)** The Securities Commission must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under section 38 in respect of any licensed insurer or registered bank.
 
 ## History
 
-- Section 8: substituted, on 1 February 1990, by section 185 of the Reserve Bank of New Zealand Act 1989 (1989 No 157).
+- Section 8: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
