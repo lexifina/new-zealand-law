@@ -14,6 +14,6 @@
 
 ## History
 
-- Section 36(1A): inserted, on 8 September 2010, by section 6(1) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
-- Section 36(2): amended, on 8 September 2010, by section 6(2) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
-- Section 36(3): amended, on 8 September 2010, by section 6(3) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
+- Section 36(1A): inserted, on 8 September 2010, by section 6(1) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
+- Section 36(2): amended, on 8 September 2010, by section 6(2) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
+- Section 36(3): amended, on 8 September 2010, by section 6(3) of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).

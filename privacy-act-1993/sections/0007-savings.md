@@ -12,11 +12,11 @@
 
   - **(a)** that is contained in any regulations within the meaning of the Regulations (Disallowance) Act 1989 made by Order in Council and in force—
 
-    - **(i)** in so far as those principles apply to a department, a Minister, an organisation, or a public sector agency (as defined in paragraph (b) of the definition of that term in section 2(1)) that is established for the purposes of assisting or advising, or performing functions connected with, a department, a Minister, or an organisation, immediately before 1 July 1983; and
+    - **(i)** in so far as those principles apply to a department, a Minister, an organisation, or a public sector agency (as defined in paragraph (b) of the definition of that term in section 2(1)) that is established for the purposes of assisting or advising, or performing functions connected with, a department, a Minister, or an organisation, immediately before 1 July 1983; and
 
     - **(ii)** in so far as those principles apply to a local authority or a public sector agency (as so defined) that is established for the purposes of assisting or advising, or performing functions connected with, a local authority, immediately before 1 March 1988; and
 
-    - **(iii)** in so far as those principles apply to any other agency, immediately before 1 July 1993; and
+    - **(iii)** in so far as those principles apply to any other agency, immediately before 1 July 1993; and
 
   - **(b)** that—
 

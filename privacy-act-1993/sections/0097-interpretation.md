@@ -36,15 +36,15 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** a lump sum payable under section 61DB or section 61DC or section 61DD of that Act:
 
-- **(c)** any special assistance granted out of the Crown Bank Account from money appropriated by Parliament under section 124(1)(d) or (da) of that Act:
+- **(c)** any special assistance granted out of a Crown Bank Account from money appropriated by Parliament under section 124(1)(d) or (da) of that Act:
 
-- **(d)** any monetary entitlement payable under Part 4, Part 10, or Part 11 of the Injury Prevention, Rehabilitation, and Compensation Act 2001
+- **(d)** any monetary entitlement payable under Part 4, Part 10, or Part 11 of the Accident Compensation Act 2001
 
 **specified agency** means any of the following agencies:
 
 - **(a)** the Accident Compensation Corporation:
 
-- **(aa)** the Regulator, as defined by Part 10 of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+- **(aa)** the Regulator, as defined by Part 10 of the Accident Compensation Act 2001:
 
 - **(b)** the Chief Registrar of Electors:
 
@@ -91,20 +91,23 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 97 *adverse action* paragraph (g): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 97 *monetary payment* paragraph (d): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 97 *specified agency*: substituted, on 15 November 2000, by section 3(1) of the Privacy Amendment Act 2000 (2000 No 76).
-- Section 97 *specified agency* paragraph (aa): inserted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 97 *specified agency* paragraph (ba): inserted, on 1 July 2006, by section 8(1) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 97 *specified agency* paragraph (bb): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 97 *specified agency* paragraph (bc): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 97 *specified agency* paragraph (bd): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 97 *specified agency* paragraph (c): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 97 *specified agency* paragraph (fa): inserted, on 1 July 2006, by section 8(2) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 97 *specified agency* paragraph (ga): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 97 *specified agency* paragraph (gb): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 97 *specified agency* paragraph (gc): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 97 *specified agency* paragraph (gd): inserted, on 21 April 2005, by section 16 of the Citizenship Amendment Act 2005 (2005 No 43).
-- Section 97 *specified agency* paragraph (gd): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 97 *specified agency* paragraph (ha): inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
-- Section 97 *specified agency* paragraph (k): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 97 *monetary payment* paragraph (c): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 97 *monetary payment* paragraph (d): substituted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 97 *monetary payment* paragraph (d): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 97 *specified agency*: substituted, on 15 November 2000, by section 3(1) of the Privacy Amendment Act 2000 (2000 No 76).
+- Section 97 *specified agency* paragraph (aa): inserted, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 97 *specified agency* paragraph (aa): amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 97 *specified agency* paragraph (ba): inserted, on 1 July 2006, by section 8(1) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 97 *specified agency* paragraph (bb): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 97 *specified agency* paragraph (bc): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 97 *specified agency* paragraph (bd): inserted, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 97 *specified agency* paragraph (c): amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 97 *specified agency* paragraph (fa): inserted, on 1 July 2006, by section 8(2) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Section 97 *specified agency* paragraph (ga): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 97 *specified agency* paragraph (gb): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 97 *specified agency* paragraph (gc): inserted, on 18 March 2002, by section 101(3) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 97 *specified agency* paragraph (gd): inserted, on 21 April 2005, by section 16 of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 97 *specified agency* paragraph (gd): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 97 *specified agency* paragraph (ha): inserted, on 15 December 2003, by section 145 of the Motor Vehicle Sales Act 2003 (2003 No 12).
+- Section 97 *specified agency* paragraph (k): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
 - Section 97 *specified agency* paragraph (l): added, on 20 May 2010, by section 78(2) of the Education Amendment Act 2010 (2010 No 25).

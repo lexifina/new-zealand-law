@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 113: expired, on 1 July 1997, by section 114.
+- Section 113: expired, on 1 July 1997, by section 114.

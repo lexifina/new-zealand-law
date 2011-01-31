@@ -4,5 +4,5 @@ Sections 92Q to 92W and Part 4 of the Human Rights Act 1993 shall apply, with su
 
 ## History
 
-- Section 89: substituted, on 1 February 1994, by section 145 of the Human Rights Act 1993 (1993 No 82).
-- Section 89: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 89: substituted, on 1 February 1994, by section 145 of the Human Rights Act 1993 (1993 No 82).
+- Section 89: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).

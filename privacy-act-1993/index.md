@@ -99,9 +99,9 @@
 
 ### Part 8: Complaints
 
-> Heading: substituted (with effect on 1 July 1993), on 1 July 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
+> Heading: substituted (with effect on 1 July 1993), on 3 September 1996, by section 4 of the Privacy Amendment Act 1996 (1996 No 142).
 
-> Heading: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+> Heading: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 
 *Interpretation*
@@ -131,7 +131,7 @@
 - [Section 76: Compulsory conferences](sections/0076-compulsory-conferences.md)
 - [Section 77: Procedure after investigation](sections/0077-procedure-after-investigation.md)
 - [Section 78: Procedure in relation to charging](sections/0078-procedure-in-relation-to-charging.md)
-- [Section 79: Breaches of certain principles occurring before 1 July 1996](sections/0079-breaches-of-certain-principles-occurring-before-1-july-1996.md)
+- [Section 79: Breaches of certain principles occurring before 1 July 1996](sections/0079-breaches-of-certain-principles-occurring-before-1-july-1996.md)
 - [Section 80: Commissioner to report breach of duty or misconduct](sections/0080-commissioner-to-report-breach-of-duty-or-misconduct.md)
 
 *Special procedure relating to intelligence organisations*
@@ -144,7 +144,7 @@
 - [Section 83: Aggrieved individual may bring proceedings before Human Rights Review Tribunal](sections/0083-aggrieved-individual-may-bring-proceedings-before-human-rights-review.md)
 - [Section 84: Remedies that may be sought](sections/0084-remedies-that-may-be-sought.md)
 - [Section 85: Powers of Human Rights Review Tribunal](sections/0085-powers-of-human-rights-review-tribunal.md)
-- [Section 86: Right of Proceedings Commissioner to appear in proceedings](sections/0086-right-of-proceedings-commissioner-to-appear-in-proceedings.md)
+- [Section 86: Right of Director of Human Rights Proceedings to appear in proceedings](sections/0086-right-of-director-of-human-rights-proceedings-to-appear-in-proceedings.md)
 - [Section 87: Proof of exceptions](sections/0087-proof-of-exceptions.md)
 - [Section 88: Damages](sections/0088-damages.md)
 - [Section 89: Certain provisions of Human Rights Act 1993 to apply](sections/0089-certain-provisions-of-human-rights-act-1993-to-apply.md)
@@ -197,7 +197,7 @@
 
 ### Part 11A: Transfer of personal information outside New Zealand
 
-> Part 11A: inserted, on 8 September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
+> Part 11A: inserted, on 8 September 2010, by section 8 of the Privacy (Cross-border Information) Amendment Act 2010 (2010 No 113).
 
 - [Section 114A: Interpretation](sections/0114a-interpretation.md)
 - [Section 114B: Prohibition on transfer of personal information outside New Zealand](sections/0114b-prohibition-on-transfer-of-personal-information-outside-new-zealand.md)
@@ -253,10 +253,10 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying in respect of Commissioner](schedules/0001-provisions-applying-in-respect-of-commissioner.md)
+- [Schedule 1: Provisions applying in respect of Commissioner](schedules/0001-provisions-applying-in-respect-of-commissioner/index.md)
 - [Schedule 2: Public registers](schedules/0002-public-registers.md)
 - [Schedule 3: Information matching provisions](schedules/0003-information-matching-provisions.md)
-- [Schedule 4: Information matching rules](schedules/0004-information-matching-rules.md)
+- [Schedule 4: Information matching rules](schedules/0004-information-matching-rules/index.md)
 - [Schedule 5: Law enforcement information](schedules/0005-law-enforcement-information.md)
 - [Schedule 5A: Basic principles of national application set out in Part Two of the OECD Guidelines](schedules/0005a-basic-principles-of-national-application-set-out-in-part-two-of-the-oe.md)
 - [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md)

@@ -12,4 +12,4 @@ and, for the purposes of any such consultation, the Commissioner may disclose to
 
 ## History
 
-- Section 117A: inserted, on 1 July 1996, by section 81(3) of the Health and Disability Commissioner Act 1994 (1994 No 88).
+- Section 117A: inserted, on 1 July 1996, by section 81(3) of the Health and Disability Commissioner Act 1994 (1994 No 88).

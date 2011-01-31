@@ -12,4 +12,4 @@ and, for the purposes of any such consultation, the Commissioner may disclose to
 
 ## History
 
-- Section 117: amended, on 21 October 1994, by section 81(2) of the Health and Disability Commissioner Act 1994 (1994 No 88).
+- Section 117: amended, on 21 October 1994, by section 81(2) of the Health and Disability Commissioner Act 1994 (1994 No 88).

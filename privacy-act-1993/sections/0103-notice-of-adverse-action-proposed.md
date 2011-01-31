@@ -1,6 +1,6 @@
 # Section 103: Notice of adverse action proposed
 
-- **(1)** Subject to subsections (1A) to (2A) of this section and to section 180C(1) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
+- **(1)** Subject to subsections (1A) to (2A) and to section 180C(1) of the Corrections Act 2004, a specified agency shall not take adverse action against any individual on the basis (whether wholly or in part) of a discrepancy produced by an authorised information matching programme—
 
   - **(a)** unless that agency has given that individual written notice—
 
@@ -8,7 +8,7 @@
 
     - **(ii)** stating that the individual has 5 working days from the receipt of the notice in which to show cause why the action should not be taken; and
 
-  - **(b)** Until the expiration of those 5 working days.
+  - **(b)** until the expiration of those 5 working days.
 
 - **(1A)** Nothing in subsection (1) shall prevent the department for the time being responsible for the administration of the Social Security Act 1964 from immediately suspending a sickness, training, unemployment, independent youth, or emergency benefit, or a job search allowance, paid to an individual where the discrepancy arises in respect of departure information supplied to that department pursuant to section 280 of the Customs and Excise Act 1996, and where, before or immediately after the decision to suspend, the department gives the individual written notice—
 
@@ -74,20 +74,18 @@
 
 ## History
 
-- Section 103(1): amended, on 9 April 2008, by section 7(2) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
-- Section 103(1): amended, on 10 April 2006, by section 4(1) of the Privacy Amendment Act 2006 (2006 No 11).
-- Section 103(1): amended, on 1 April 2005, by section 24(1) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 103(1): amended, on 30 June 1993, by section 2 of the Privacy Amendment Act 1993 (1993 No 59).
-- Section 103(1A): inserted, on 30 June 1993, by section 2(2) of the Privacy Amendment Act 1993 (1993 No 59).
-- Section 103(1A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 103(1A): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
-- Section 103(1B): inserted, on 1 April 2005, by section 24(2) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 103(1B): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 103(1C): inserted, on 8 August 2008, by section 297 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 103(2): amended, on 1 April 2005, by section 24(3) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 103(2): amended, on 30 June 1993, by section 2(3)(a) of the Privacy Amendment Act 1993 (1993 No 59).
-- Section 103(2A): inserted, on 10 April 2006, by section 4(2) of the Privacy Amendment Act 2006 (2006 No 11).
-- Section 103(2A): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
-- Section 103(3): amended, on 1 April 2005, by section 24(4) of the Taxation (Working for Families) Act 2004 (2004 No 52).
-- Section 103(3): amended, on 30 June 1993, by section 2(3)(b) of the Privacy Amendment Act 1993 (1993 No 59).
-- Section 103(5): added, on 10 April 2006, by section 4(3) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(1): amended, on 9 April 2008, by section 7(2) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 103(1): amended, on 10 April 2006, by section 4(1) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(1A): inserted, on 30 June 1993, by section 2(2) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(1A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 103(1A): amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 103(1B): inserted, on 1 April 2005, by section 24(2) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 103(1C): inserted, on 8 August 2008, by section 297 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 103(2): amended, on 1 April 2005, by section 24(3) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(2): amended, on 30 June 1993, by section 2(3)(a) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(2A): inserted, on 10 April 2006, by section 4(2) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(2A): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
+- Section 103(3): amended, on 1 April 2005, by section 24(4) of the Taxation (Working for Families) Act 2004 (2004 No 52).
+- Section 103(3): amended, on 30 June 1993, by section 2(3)(b) of the Privacy Amendment Act 1993 (1993 No 59).
+- Section 103(5): added, on 10 April 2006, by section 4(3) of the Privacy Amendment Act 2006 (2006 No 11).

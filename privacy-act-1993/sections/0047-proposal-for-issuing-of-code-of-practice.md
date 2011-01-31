@@ -6,7 +6,7 @@
 
 - **(3)** An application may be made pursuant to subsection (2) only—
 
-  - **(a)** by a body the purpose of which, or 1 of the purposes of which, is to represent the interests of any class or classes of agency, or of any industry, profession, or calling; and
+  - **(a)** by a body the purpose of which, or one of the purposes of which, is to represent the interests of any class or classes of agency, or of any industry, profession, or calling; and
 
   - **(b)** where the code of practice sought by the applicant is intended to apply in respect of the class or classes of agency, or the industry, profession, or calling, that the applicant represents, or any activity of any such class or classes of agency or of any such industry, profession, or calling.
 

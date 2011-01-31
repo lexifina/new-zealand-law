@@ -20,13 +20,13 @@
 
 ## History
 
-- Section 88(1A): inserted, on 4 June 2005, by section 74 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
-- Section 88(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 88(2): amended, on 22 October 2003, by section 4 of the Privacy Amendment Act 2003 (2003 No 94).
-- Section 88(2): amended, on 19 December 2002, by section 3(1) of the Privacy Amendment Act 2002 (2002 No 73).
-- Section 88(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 88(2): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 88(3): amended, on 19 December 2002, by section 3(2) of the Privacy Amendment Act 2002 (2002 No 73).
-- Section 88(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 88(3)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 88(3)(b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 88(1A): inserted, on 4 June 2005, by section 74 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 88(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 88(2): amended, on 22 October 2003, by section 4 of the Privacy Amendment Act 2003 (2003 No 94).
+- Section 88(2): amended, on 19 December 2002, by section 3(1) of the Privacy Amendment Act 2002 (2002 No 73).
+- Section 88(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 88(2): amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 88(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 88(3)(a): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 88(3)(b): amended, on 19 December 2002, by section 3(2) of the Privacy Amendment Act 2002 (2002 No 73).
+- Section 88(3)(b): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

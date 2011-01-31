@@ -4,7 +4,7 @@
 
 - **(2)** Notwithstanding anything in subsection (1), the Commissioner may disclose such matters as in the Commissioner's opinion ought to be disclosed for the purposes of giving effect to this Act.
 
-- **(3)** Except where it is necessary to do so for the purposes of referring a matter to the Director of Human Rights Proceedings pursuant to section 77(2) of this section, the power conferred by subsection (2) of this section shall not extend to—
+- **(3)** Except where it is necessary to do so for the purposes of referring a matter to the Director of Human Rights Proceedings pursuant to section 77(2), the power conferred by subsection (2) of this section shall not extend to—
 
   - **(a)** any matter that might prejudice—
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 116(3): amended, on 22 October 2003, by section 6 of the Privacy Amendment Act 2003 (2003 No 94).
+- Section 116(3): amended, on 22 October 2003, by section 6 of the Privacy Amendment Act 2003 (2003 No 94).

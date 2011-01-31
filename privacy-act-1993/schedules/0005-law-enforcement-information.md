@@ -1,167 +1,94 @@
 # Schedule 5: Law enforcement information
 
-*Made under Sections 111, 113*
+*Made under ss 111, 113*
 
-| *Ministry of Justice records* |  |  |
-| --- | --- | --- |
-| *Subject* | *Description* | *Access available to* |
-| Court document processing | Particulars of proceedings in respect of which informations are to be laid; the acceptance of data for and the preparations of associated documents | Police |
-| Serious Fraud Office |  |  |
-| Department of Corrections |  |  |
-|  |  |  |
-| Legal Services Agency, limited only to finding out whether or not an applicant for criminal legal aid has any charges currently pending determination by the courts |  |  |
-| Details of hearings | Details of hearings of proceedings in respect of which an information has been laid, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Police (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
-| New Zealand Transport Agency (access is limited to traffic cases only) |  |  |
-| Serious Fraud Office (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |  |  |
-| Department of Corrections |  |  |
-| Legal Services Agency, for the purpose of determining an application for a grant of legal aid (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |  |  |
-| Enforcement of fines and other orders | Particulars of writs, warrants, or orders in force and issued or made on default in the payment of fines or other monetary sums ordered in proceedings commenced by indictment or information; particulars of the persons to whom the writs, warrants, or orders relate; and particulars of fines, sentences, or orders imposed or made against those persons, including the amounts remaining payable thereunder and the arrangements for payment | Police |
-| Department of Corrections |  |  |
-| Legal Services Agency, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter |  |  |
-|  |  |  |
-|  |  |  |
-| Non-performance of bail conditions | Records relating to failure to comply with bail conditions entered under section 38(3) or section 63(3) of the Bail Act 2000 | Police |
+| *Ministry of Justice records* |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| *Subject* |  | *Description* |  | *Access available to* |
+| Court document processing |  | Particulars of proceedings in respect of which informations are to be laid; the acceptance of data for and the preparations of associated documents |  | PoliceSerious Fraud OfficeDepartment of CorrectionsLegal Services Agency, limited only to finding out whether or not an applicant for criminal legal aid has any charges currently pending determination by the courts |
+| Details of hearings |  | Details of hearings of proceedings in respect of which an information has been laid, including convictions, sentences, and all other matters ancillary and subsequent to a determination |  | Police (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment)New Zealand Transport Agency (access is limited to traffic cases only)Serious Fraud Office (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment)Department of CorrectionsLegal Services Agency, for the purpose of determining an application for a grant of legal aid (access is limited so as to exclude details relating to young persons, being persons over 14 years but under 17 years, where the offence did not carry a liability to imprisonment) |
+| Enforcement of fines and other orders |  | Particulars of writs, warrants, or orders in force and issued or made on default in the payment of fines or other monetary sums ordered in proceedings commenced by indictment or information; particulars of the persons to whom the writs, warrants, or orders relate; and particulars of fines, sentences, or orders imposed or made against those persons, including the amounts remaining payable thereunder and the arrangements for payment |  | PoliceDepartment of CorrectionsLegal Services Agency, for the purpose of determining an application for a grant of legal aid in relation to a criminal matter |
+| Non-performance of bail conditions |  | Records relating to failure to comply with bail conditions entered under section 38(3) or section 63(3) of the Bail Act 2000 |  | Police |
 
-| *Police records* |  |  |  |
-| --- | --- | --- | --- |
-| *Subject* | *Description* | *Access available to* |  |
-| Details of overseas hearings | Details of hearings of overseas proceedings before overseas courts, including convictions, sentences, and all other matters ancillary and subsequent to a determination | Ministry of Justice |  |
-| Ministry of Transport |  |  |  |
-| Department of Corrections |  |  |  |
-| Serious Fraud Office |  |  |  |
-| Police temporary file index | Details of active or recently closed Police files, including the file numbers and location of the files, and the names of complainants, victims, witnesses, suspects, and alleged offenders | Ministry of Justice (access is limited to— |  |
-| (a) | obtaining information about parties to offences for the purpose of processing cases before a court: |  |  |
-| (b) | updating Police records) |  |  |
-| Ministry of Transport |  |  |  |
-| Offender identity | Particulars of the identity of persons who have been charged with an offence | Department of Corrections (access is limited to identity details for the purposes of— |  |
-|  | (a) | entering information relating to prosecutions initiated otherwise than by the Police; or |  |
-|  | (ab) | undertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or entering information relating to prosecutions initiated otherwise than by the Police; or |  |
-|  | (b) | research conducted by the department, and with the limitation that Schedule information so obtained must not be published in a form which could reasonably be expected to identify the individual concerned) |  |
-|  | Ministry of Justice (access is limited to— |  |  |
-|  | (a) | identity details for the purposes of— |  |
-|  |  | (i) | entering information relating to prosecutions initiated otherwise than by the Police; or |
-|  |  | (ii) | providing assistance to victims in accordance with the Criminal Justice Act 1985. the Sentencing Act 2002, the Parole Act 2002, the Victims' Rights Act 2002, and the Prisoners' and Victims' Claims Act 2005; or |
-|  |  | (iii) | updating an existing database of court proceedings; or |
-|  | (b) | obtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned) |  |
-|  | Ministry of Transport |  |  |
-| Victim identity | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal justice Act 1985, the Sentencing Act 2002, the Parole Act 2002, the Victims' Rights Act 2002, and the Prisoners' and Victims' Claims Act 2005) |  |
-| Ministry of Transport |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-| Medical details | An indicator to identify persons who are or have been special patients under the Mental Health (Compulsory Assessment and Treatment) Act 1992 or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients (within the meaning of that Act) | New Zealand Transport Agency (access is limited to obtaining information for the purposes of— |  |
-| (a) | subpart 2 of Part 4A of the Land Transport Act 1998; or |  |  |
-| (b) | section 19 of the Land Transport Act 1998 |  |  |
-| Department of Corrections |  |  |  |
-| Ministry of Justice |  |  |  |
-| Ministry of Transport |  |  |  |
-| Traffic offence and infringement enforcement and document processing | Traffic offence and infringement enforcement processing, including infringement fees enforcement and preparation of documents | New Zealand Transport Agency |  |
-| Ministry of Justice (access is limited to obtaining information for the purpose of processing cases before a court) |  |  |  |
-| Ministry of Transport |  |  |  |
-| Legal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |  |  |  |
-| Vehicles of interest | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |  |
-|  |  |  |  |
-| Vehicles imported under Land Transport Act 1998 | Particulars of an impounded vehicle, including make, model, type, registration plate number, vehicle identification number; the section of the Land Transport Act 1998 under which it is impounded, the date on which it was impounded, and the place where it is impounded; whether any appeals are yet to be determined; particulars of the person who was driving the vehicle immediately before its impoundment, including the full name, full address, telephone number, occupation, driver licence number, and date of birth of that person and the same particulars also for every person, other than that driver, who is registered in respect of the vehicle | Ministry of Justice (access is limited to giving effect to action taken, under Part 3 of the Summary Proceedings Act 1957, to enforce the payment of fines, reparation, and related payments) |  |
-| Wanted persons | Particulars concerning persons wanted for arrest | New Zealand Transport Agency |  |
-| Ministry of Justice (access is limited to obtaining information for the purposes of— |  |  |  |
-| (a) | subpart 2 of Part 4A of the Land Transport Act 1998: |  |  |
-| (b) | carrying out the functions conferred on the Authority by section 69(1) of the Land Transport Management Act 2003: |  |  |
-| (c) | carrying out the functions conferred on the Authority by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |  |  |
-| Ministry of Transport |  |  |  |
-|  |  |  |  |
-| Missing persons | Particulars concerning persons missing or required to be located | New Zealand Transport Agency (access is limited so as to exclude such particulars as the Police may determine in any case) |  |
-| Ministry of Justice (access is limited to persons required to be located in connection with fines enforcement) |  |  |  |
-| Ministry of Transport |  |  |  |
-| Firearms licences | Particulars of persons authorised to possess firearms in accordance with the Arms Act 1983 | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the Domestic Violence Act 1995) |  |
-| Ministry of Transport |  |  |  |
-| Protection orders | Details of protection orders made under the Domestic Violence Act 1995 | Department of Corrections (access is limited to obtaining information about any offender who is subject to a protection order while also subject to— |  |
-| (a) | a full-time custodial sentence (including while released on parole or subject to conditions imposed under section 93 of the Sentencing Act 2002); or |  |  |
-| (b) | a sentence of supervision, community work, or community detention; or |  |  |
-| (c) | a non-association order; or |  |  |
-| (d) | a sentence of home detention (including while subject to post-detention conditions). |  |  |
-| Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any protection order.) |  |  |  |
-| Restraining orders | Details of restraining orders made under the Harassment Act 1997 | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to— |  |
-| (a) | a full-time custodial sentence (including while released on parole or subject to conditions imposed under section 93 of the Sentencing Act 2002); or |  |  |
-| (b) | a sentence of supervision, community work, or community detention; or |  |  |
-| (c) | a non-association order; or |  |  |
-| (d) | a sentence of home detention (including while subject to post-detention conditions). |  |  |
-| Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any restraining order.) |  |  |  |
+| *Police records* |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| *Subject* |  | *Description* |  | *Access available to* |
+| Details of overseas hearings |  | Details of hearings of overseas proceedings before overseas courts, including convictions, sentences, and all other matters ancillary and subsequent to a determination |  | Ministry of JusticeMinistry of TransportDepartment of CorrectionsSerious Fraud Office |
+| Police temporary file index |  | Details of active or recently closed Police files, including the file numbers and location of the files, and the names of complainants, victims, witnesses, suspects, and alleged offenders |  | Ministry of Justice (access is limited to—aobtaining information about parties to offences for the purpose of processing cases before a court:bupdating Police records)Ministry of Transport |
+| Offender identity |  | Particulars of the identity of persons who have been charged with an offence |  | Department of Corrections (access is limited to identity details for the purposes of—aentering information relating to prosecutions initiated otherwise than by the Police; orabundertaking criminal history checks of persons wishing to visit prisons who have consented to such a check; or entering information relating to prosecutions initiated otherwise than by the Police; orbresearch conducted by the department, and with the limitation that information so obtained must not be published in a form which could reasonably be expected to identify the individual concerned)Ministry of Justice (access is limited to—aidentity details for the purposes of—ientering information relating to prosecutions initiated otherwise than by the Police; oriiproviding assistance to victims in accordance with the Criminal Justice Act 1985. the Sentencing Act 2002, the Parole Act 2002, the Victims' Rights Act 2002, and the Prisoners' and Victims' Claims Act 2005; oriiiupdating an existing database of court proceedings; orbobtaining information for the purpose of research conducted by the Ministry, and with the limitation that information so obtained must not be published in a form that could reasonably be expected to identify the individual concerned)Ministry of Transport |
+| Victim identity |  | The name, sex, date of birth, address, and telephone number of persons who are the victims of a criminal offence in respect of which another person has been charged |  | Ministry of Justice (access is limited to identity details for the purpose of providing assistance to victims in accordance with the Criminal justice Act 1985, the Sentencing Act 2002, the Parole Act 2002, the Victims' Rights Act 2002, and the Prisoners' and Victims' Claims Act 2005)Ministry of Transport |
+| Medical details |  | An indicator to identify persons who are or have been special patients under the Mental Health (Compulsory Assessment and Treatment) Act 1992 or any former Act and the hospitals at which those persons are or have been detained as special patients, or as committed patients, or as patients (within the meaning of that Act) |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of—asubpart 2 of Part 4A of the Land Transport Act 1998; orbsection 19 of the Land Transport Act 1998Department of CorrectionsMinistry of JusticeMinistry of Transport |
+| Traffic offence and infringement enforcement and document processing |  | Traffic offence and infringement enforcement processing, including infringement fees enforcement and preparation of documents |  | New Zealand Transport AgencyMinistry of Justice (access is limited to obtaining information for the purpose of processing cases before a court)Ministry of TransportLegal Services Agency (access is limited to obtaining information for the purpose of processing cases before a court, and for determining an application for a grant of legal aid relating to a criminal matter) |
+| Vehicles of interest |  | Particulars of motor vehicles stolen, unlawfully taken, missing, abandoned, or found, or where location is for other reasons required to be known by the Police |  | Ministry of Transport (access is limited so as to exclude such particulars as the Police may determine in any case) |
+| Vehicles impounded under Land Transport Act 1998 |  | Particulars of an impounded vehicle, including make, model, type, registration plate number, vehicle identification number; the section of the Land Transport Act 1998 under which it is impounded, the date on which it was impounded, and the place where it is impounded; whether any appeals are yet to be determined; particulars of the person who was driving the vehicle immediately before its impoundment, including the full name, full address, telephone number, occupation, driver licence number, and date of birth of that person and the same particulars also for every person, other than that driver, who is registered in respect of the vehicle |  | Ministry of Justice (access is limited to giving effect to action taken, under Part 3 of the Summary Proceedings Act 1957, to enforce the payment of fines, reparation, and related payments) |
+| Wanted persons |  | Particulars concerning persons wanted for arrest |  | New Zealand Transport Agency (access is limited to obtaining information for the purposes of—asubpart 2 of Part 4A of the Land Transport Act 1998:bcarrying out the functions conferred on the Authority by section 69(1) of the Land Transport Management Act 2003:ccarrying out the functions conferred on the Authority by the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626)Ministry of Justice (access is limited to persons wanted in connection with fines enforcement)Ministry of Transport |
+| Missing persons |  | Particulars concerning persons missing or required to be located |  | New Zealand Transport Agency (access is limited so as to exclude such particulars as the Police may determine in any case)Ministry of Justice (access is limited to persons required to be located in connection with fines enforcement)Ministry of Transport |
+| Firearms licences |  | Particulars of persons authorised to possess firearms in accordance with the Arms Act 1983 |  | Ministry of Justice (access is limited to identity details of persons who possess firearms, where that information is required for the purpose of serving orders made under the Domestic Violence Act 1995)Ministry of Transport |
+| Protection orders |  | Details of protection orders made under the Domestic Violence Act 1995 |  | Department of Corrections (access is limited to obtaining information about any offender who is subject to a protection order while also subject to—aa full-time custodial sentence (including while released on parole or subject to conditions imposed under section 93 of the Sentencing Act 2002); orba sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; orca non-association order; orda sentence of home detention (including while subject to post-detention conditions).Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any protection order.) |
+| Restraining orders |  | Details of restraining orders made under the Harassment Act 1997 |  | Department of Corrections (access is limited to obtaining information about any offender who is subject to a restraining order while also subject to—aa full-time custodial sentence (including while released on parole or subject to conditions imposed under section 93 of the Sentencing Act 2002); orba sentence of periodic detention, supervision, intensive supervision, community service, community programme, community work, or community detention; orca non-association order; orda sentence of home detention (including while subject to post-detention conditions).Access is for the purpose of managing the offender's sentence and any post-sentence conditions in a manner consistent with any restraining order.) |
 
-| *New Zealand Transport Agency records* |  |  |
-| --- | --- | --- |
-| *Subject* | *Description* | *Access available to* |
-| Driver Licence register (except photographic images on driver licences) | A national register of all driver licences | Department of Corrections |
-| Ministry of Justice |  |  |
-| Ministry of Transport |  |  |
-| Police |  |  |
-| Local authorities authorised under section 112 |  |  |
-| Serious Fraud Office |  |  |
-| Ministry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be— |  |  |
-| (a) | registered as owners of vehicles on the motor vehicles register; or |  |
-| (b) | holders of licences issued under the Road User Charges Act 1977 |  |
-| Transport services licensing register | A national register of all transport service licences | Police |
-| Demerit points | The recording of demerit points in relation to traffic offences | Police |
-| Rail licensing register | A national register of all licences under the Railways Act 2005 | Police |
+| *New Zealand Transport Agency records* |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| *Subject* |  | *Description* |  | *Access available to* |
+| Driver licence register (except photographic images on driver licences) |  | A national register of all driver licences |  | Department of CorrectionsMinistry of JusticeMinistry of TransportPoliceLocal authorities authorised under section 112Serious Fraud OfficeMinistry of Transport (access is limited to obtaining information for the purpose of verifying the identity of people who are or apply to be—aregistered as owners of vehicles on the motor vehicles register; orbholders of licences issued under the Road User Charges Act 1977 |
+| Transport services licensing register |  | A national register of all transport service licences |  | Police |
+| Demerit points |  | The recording of demerit points in relation to traffic offences |  | Police |
+| Rail licensing register |  | A national register of all licences under the Railways Act 2005 |  | Police |
 
-| *Registrar of Motor Vehicles records* |  |  |
-| --- | --- | --- |
-| *Subject* | *Description* | *Access available to* |
-| Motor vehicles register | A national register of all motor vehicles | Ministry of Justice |
-| Ministry of Transport |  |  |
-| Police |  |  |
-| Local authorities authorised under section 112 |  |  |
-| Serious Fraud Office |  |  |
-| New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |  |  |
-| (a) | section 69(1) of the Land Transport Management Act 2003: |  |
-| (b) | the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |  |
-| Legal Services Agency (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter) |  |  |
-| An enforcement authority under the Land Transport Management Act 2003. |  |  |
-| Road user charges | Details of licences issued under the Road User Charges Act 1977 and details of the corresponding licence holders | Police (access is limited to obtaining information for the purpose of enforcing the Road User Charges Act 1977) |
-| New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by— |  |  |
-| (a) | section 69(1) of the Land Transport Management Act 2003: |  |
-| (b) | the notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |  |
+| *Registrar of Motor Vehicles records* |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| *Subject* |  | *Description* |  | *Access available to* |
+| Motor vehicles register |  | A national register of all motor vehicles |  | Ministry of JusticeMinistry of TransportPoliceLocal authorities authorised under section 112Serious Fraud OfficeNew Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by—asection 69(1) of the Land Transport Management Act 2003:bthe notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626)Legal Services Agency (access is limited to obtaining information for the purpose of determining financial eligibility of an applicant for a grant of legal aid in relation to a criminal matter)An enforcement authority under the Land Transport Management Act 2003. |
+| Road user charges |  | Details of licences issued under the Road User Charges Act 1977 and details of the corresponding licence holders |  | Police (access is limited to obtaining information for the purpose of enforcing the Road User Charges Act 1977)New Zealand Transport Agency (access is limited to obtaining information for the purposes of carrying out the functions conferred on the Authority by—asection 69(1) of the Land Transport Management Act 2003:bthe notice dated 22 August 1993 and published in the *Gazette* on 2 September 1993 at page 2626) |
 
-| *Department of Corrections records* |  |  |  |
-| --- | --- | --- | --- |
-| *Subject* | *Description* | *Access available to* |  |
-| Community-based sentences, sentences of home detention, and conditions of release | Particulars of persons— | Police (access is limited to— |  |
-| (a) | released on probation or parole, or released on conditions under Part 6 of the Criminal Justice Act 1985, or sentenced to community service, periodic detention, supervision, or a community programme; or . | (a) | the person's area of reporting: |
-| (b) | in the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer) |  |  |
-| (b) | released on parole, home detention, or compassionate release under subpart 2 of Part 1 of the Parole Act 2002 or sentenced to supervision, or community work | Ministry of Justice |  |
-| Ministry of Transport |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-| Records of prisoners | Particulars of prisoners in a prison, including the date of release from the prison | Police (access is limited to the location and the date of release of the prisoner) |  |
-| Ministry of Justice |  |  |  |
-| Ministry of Transport |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| *Department of Corrections records* |  |  |  |  |
+| --- | --- | --- | --- | --- |
+| *Subject* |  | *Description* |  | *Access available to* |
+| Community-based sentences, sentences of home detention, and conditions of release |  | Particulars of persons—areleased on probation or parole, or released on conditions under Part 6 of the Criminal Justice Act 1985, or sentenced to community service, periodic detention, supervision, or a community programme; or breleased on parole, home detention, or compassionate release under subpart 2 of Part 1 of the Parole Act 2002 or sentenced to supervision, intensive supervision, community work, community detention, or home detention. |  | Police (access is limited to—athe person's area of reporting:bin the case of a person released from a prison, the conditions of the person's release (whether imposed on release or imposed or varied subsequently, and including any direction issued to that person by a probation officer)Ministry of JusticeMinistry of Transport |
+| Records of prisoners |  | Particulars of prisoners in a prison, including the date of release from the prison |  | Police (access is limited to the location and the date of release of the prisoner)Ministry of JusticeMinistry of Transport |
+
+> Schedule 5: amended, on 1 December 2009, by section 4 of the Privacy Amendment Act 2009 (2009 No 39).
+
+> Schedule 5: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Schedule 5: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+
+> Schedule 5: amended, on 1 October 2007, by section 95(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+
+> Schedule 5: amended, on 20 September 2007, by section 4(1) of the Privacy Amendment Act 2007 (2007 No 73).
+
+> Schedule 5: amended, on 20 September 2007, by section 4(2)(a) of the Privacy Amendment Act 2007 (2007 No 73).
+
+> Schedule 5: amended, on 20 September 2007, by section 4(3) of the Privacy Amendment Act 2007 (2007 No 73).
+
+> Schedule 5: amended, on 20 September 2007, by section 4(4) of the Privacy Amendment Act 2007 (2007 No 73).
+
+> Schedule 5: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
+
+> Schedule 5: amended, on 4 June 2005, by section 75(a) of the Prisoners' and Victims' Claims Act 2005 (2005 No 74).
+
+> Schedule 5: amended, on 4 June 2005, by section 75(b) of the Prisoners' and Victims' Claims Act 2005 (2005 No 74).
+
+> Schedule 5: amended, on 1 June 2005, by section 205(3) of the Corrections Act 2004 (2004 No 50).
+
+> Schedule 5: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+
+> Schedule 5: amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+
+> Schedule 5: amended, on 1 October 2003, by section 12(3) of the State Sector Amendment Act 2003 (2003 No 41).
+
+> Schedule 5: amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
+
+> Schedule 5: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+
+> Schedule 5: amended, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
+
+> Schedule 5: amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+
+> Schedule 5: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+
+> Schedule 5: amended, on 3 June 1998, by section 2 of the Privacy Amendment Act 1998 (1998 No 57).
 
 ## History
 
-- Schedule 5: substituted, on 27 June 1997, by clause 2 of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).
-- Schedule 5: amended, on 1 December 2009, by section 4 of the Privacy Amendment Act 2009 (2009 No 39).
-- Schedule 5: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Schedule 5: amended, on 20 September 2007, by section 4(1) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by section 4(2)(a) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by section 4(2)(b) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by section 4(2)(c) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by section 4(3) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 20 September 2007, by section 4(4) of the Privacy Amendment Act 2007 (2007 No 73).
-- Schedule 5: amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Schedule 5: amended, on 1 October 2007, by section 95(6) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Schedule 5: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
-- Schedule 5: amended, on 4 June 2005, by section 75(a) of the Prisoners' and Victims' Claims Act 2005 (2005 No 74).
-- Schedule 5: amended, on 4 June 2005, by section 75(b) of the Prisoners' and Victims' Claims Act 2005 (2005 No 74).
-- Schedule 5: amended, on 1 June 2005, by section 205(3) of the Corrections Act 2004 (2004 No 50).
-- Schedule 5: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
-- Schedule 5: amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Schedule 5: amended, on 1 October 2003, by section 12(3) of the State Sector Amendment Act 2003 (2003 No 41).
-- Schedule 5: amended, on 17 December 2002, by section 53 of the Victims' Rights Act 2002 (2002 No 39).
-- Schedule 5: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
-- Schedule 5: amended, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
-- Schedule 5: amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
-- Schedule 5: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Schedule 5: amended, on 3 June 1998, by section 2 of the Privacy Amendment Act 1998 (1998 No 57).
+- Schedule 5: substituted, on 27 June 1997, by clause 2 of the Privacy (Fifth Schedule) Order 1997 (SR 1997/86).

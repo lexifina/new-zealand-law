@@ -4,4 +4,4 @@ The Commissioner shall not, in any report or statement made pursuant to this Act
 
 ## History
 
-- Section 120: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 120: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

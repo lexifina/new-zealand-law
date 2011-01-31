@@ -1,6 +1,6 @@
 # Section 9: Postponement of application of principle 11 to lists used for direct marketing
 
-- **(1)** Nothing in principle 11 shall apply, before 1 July 1996, in relation to the disclosure, by any agency, of personal information collected before 1 July 1993 for direct marketing purposes, where that disclosure is made to another agency for the purpose of enabling that other agency to engage in direct marketing.
+- **(1)** Nothing in principle 11 shall apply, before 1 July 1996, in relation to the disclosure, by any agency, of personal information collected before 1 July 1993 for direct marketing purposes, where that disclosure is made to another agency for the purpose of enabling that other agency to engage in direct marketing.
 
 - **(2)** For the purposes of subsection (1), **direct marketing** means—
 

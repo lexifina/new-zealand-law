@@ -62,4 +62,4 @@
 
 ## History
 
-- Section 46(2)(aa): inserted, on 1 July 1994, by section 2 of the Privacy Amendment Act 1994 (1994 No 70).
+- Section 46(2)(aa): inserted, on 1 July 1994, by section 2 of the Privacy Amendment Act 1994 (1994 No 70).

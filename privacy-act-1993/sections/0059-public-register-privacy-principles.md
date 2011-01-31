@@ -19,4 +19,3 @@ The public register privacy principles are as follows:
 | Principle 4 |
 | *Charging for access to public register* |
 | Personal information shall be made available from a public register for no charge or for no more than a reasonable charge. |
-|  |

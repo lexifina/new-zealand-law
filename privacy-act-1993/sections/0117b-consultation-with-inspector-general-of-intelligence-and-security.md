@@ -12,4 +12,4 @@ and, for the purposes of any such consultation, the Commissioner may disclose to
 
 ## History
 
-- Section 117B: inserted, on 2 July 1996, by section 33 of the Inspector-General of Intelligence and Security Act 1996 (1996 No 47).
+- Section 117B: inserted, on 2 July 1996, by section 33 of the Inspector-General of Intelligence and Security Act 1996 (1996 No 47).

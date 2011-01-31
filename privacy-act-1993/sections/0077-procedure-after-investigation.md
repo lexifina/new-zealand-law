@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 77(2): amended, on 22 October 2003, by section 3 of the Privacy Amendment Act 2003 (2003 No 94).
-- Section 77(3): amended, on 22 October 2003, by section 3 of the Privacy Amendment Act 2003 (2003 No 94).
+- Section 77(2): amended, on 22 October 2003, by section 3 of the Privacy Amendment Act 2003 (2003 No 94).
+- Section 77(3): amended, on 22 October 2003, by section 3 of the Privacy Amendment Act 2003 (2003 No 94).

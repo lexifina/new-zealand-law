@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 72A: inserted, on 1 July 1996, by section 81(1) of the Health and Disability Commissioner Act 1994 (1994 No 88).
+- Section 72A: inserted, on 1 July 1996, by section 81(1) of the Health and Disability Commissioner Act 1994 (1994 No 88).

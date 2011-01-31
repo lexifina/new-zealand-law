@@ -124,23 +124,23 @@ The information privacy principles are as follows:
 | Principle 11 |  |  |  |
 | *Limits on disclosure of personal information* |  |  |  |
 | An agency that holds personal information shall not disclose the information to a person or body or agency unless the agency believes, on reasonable grounds,— |  |  |  |
-|  | (a) | that the disclosure of the information is one of the purposes in connection with which the information was obtained or is directly related to the purposes in connection with which the information was obtained; or |  |
-|  | (b) | that the source of the information is a publicly available publication; or |  |
-|  | (c) | that the disclosure is to the individual concerned; or |  |
-|  | (d) | that the disclosure is authorised by the individual concerned; or |  |
-|  | (e) | that non-compliance is necessary— |  |
-|  |  | (i) | to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or |
-|  |  | (ii) | for the enforcement of a law imposing a pecuniary penalty; or |
-|  |  | (iii) | for the protection of the public revenue; or |
-|  |  | (iv) | for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or |
-|  | (f) | that the disclosure of the information is necessary to prevent or lessen a serious and imminent threat to— |  |
-|  |  | (i) | public health or public safety; or |
-|  |  | (ii) | the life or health of the individual concerned or another individual; or |
-|  | (g) | that the disclosure of the information is necessary to facilitate the sale or other disposition of a business as a going concern; or |  |
-|  | (h) | that the information— |  |
-|  |  | (i) | is to be used in a form in which the individual concerned is not identified; or |
-|  |  | (ii) | is to be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or |
-|  | (i) | that the disclosure of the information is in accordance with an authority granted under section 54. |  |
+| (a) | that the disclosure of the information is one of the purposes in connection with which the information was obtained or is directly related to the purposes in connection with which the information was obtained; or |  |  |
+| (b) | that the source of the information is a publicly available publication; or |  |  |
+| (c) | that the disclosure is to the individual concerned; or |  |  |
+| (d) | that the disclosure is authorised by the individual concerned; or |  |  |
+| (e) | that non-compliance is necessary— |  |  |
+|  | (i) | to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or |  |
+|  | (ii) | for the enforcement of a law imposing a pecuniary penalty; or |  |
+|  | (iii) | for the protection of the public revenue; or |  |
+|  | (iv) | for the conduct of proceedings before any court or tribunal (being proceedings that have been commenced or are reasonably in contemplation); or |  |
+| (f) | that the disclosure of the information is necessary to prevent or lessen a serious and imminent threat to— |  |  |
+|  | (i) | public health or public safety; or |  |
+|  | (ii) | the life or health of the individual concerned or another individual; or |  |
+| (g) | that the disclosure of the information is necessary to facilitate the sale or other disposition of a business as a going concern; or |  |  |
+| (h) | that the information— |  |  |
+|  | (i) | is to be used in a form in which the individual concerned is not identified; or |  |
+|  | (ii) | is to be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify the individual concerned; or |  |
+| (i) | that the disclosure of the information is in accordance with an authority granted under section 54. |  |  |
 |  |  |  |  |
 | Principle 12 |  |  |  |
 | *Unique identifiers* |  |  |  |
@@ -148,13 +148,12 @@ The information privacy principles are as follows:
 | (2) | An agency shall not assign to an individual a unique identifier that, to that agency's knowledge, has been assigned to that individual by another agency, unless those 2 agencies are associated persons within the meaning of subpart YB of the Income Tax Act 2007. |  |  |
 | (3) | An agency that assigns unique identifiers to individuals shall take all reasonable steps to ensure that unique identifiers are assigned only to individuals whose identity is clearly established. |  |  |
 | (4) | An agency shall not require an individual to disclose any unique identifier assigned to that individual unless the disclosure is for one of the purposes in connection with which that unique identifier was assigned or for a purpose that is directly related to one of those purposes. |  |  |
-|  |  |  |  |
 
 ## History
 
-- Section 6 principle 2(2)(d)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 3(4)(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 10(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
-- Section 6 principle 11(e)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 2(2)(d)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 3(4)(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 10(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 11(e)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 12(2): amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 6 principle 12(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 6 principle 12(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

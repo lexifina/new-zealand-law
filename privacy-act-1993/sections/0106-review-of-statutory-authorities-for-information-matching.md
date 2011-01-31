@@ -1,10 +1,10 @@
 # Section 106: Review of statutory authorities for information matching
 
-- **(1)** As soon as practicable after 1 January 1994, and then at intervals of not more than 5 years, the Commissioner shall—
+- **(1)** As soon as practicable after 1 January 1994, and then at intervals of not more than 5 years, the Commissioner shall—
 
   - **(a)** review the operation of every information matching provision since—
 
-    - **(i)** 19 December 1991 (in the case of the first review carried out under this paragraph); or
+    - **(i)** 19 December 1991 (in the case of the first review carried out under this paragraph); or
 
     - **(ii)** the date of the last review carried out under this paragraph (in the case of every subsequent review); and
 

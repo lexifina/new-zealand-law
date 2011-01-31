@@ -6,4 +6,4 @@ This Part applies to the following requests (in this Act referred to as informat
 
 - **(b)** a request made pursuant to subclause (1)(b) of principle 6 to be given access to personal information:
 
-- **(c)** a request made pursuant to subclause (1) of principle 7 for correction of personal information.
+- **(c)** a request made pursuant to subclause (1) of principle 7 for correction of personal information.

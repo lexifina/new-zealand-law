@@ -4,4 +4,4 @@ In any proceedings before the Human Rights Review Tribunal, the Director of Huma
 
 ## History
 
-- Section 84: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 84: amended, on 1 January 2002, by section 71(1) of the Human Rights Amendment Act 2001 (2001 No 96).
