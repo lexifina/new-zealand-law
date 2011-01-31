@@ -182,7 +182,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(xi)** investing, administering, or managing funds or money on behalf of other persons:
 
-  - **(xii)** underwriting or placement of life insurance or other investment related insurance:
+  - **(xii)** issuing, or undertaking liability under, life insurance policies as an insurer:
 
   - **(xiii)** money or currency changing; and
 
@@ -235,6 +235,8 @@ In this Act, unless the context otherwise requires,—
 - **(g)** the investigation of matters relating to security under the New Zealand Security Intelligence Service Act 1969:
 
 - **(h)** any action referred to in paragraphs (a) to (g) taken in respect of legislation of an overseas jurisdiction that is broadly equivalent to the enactments listed in those paragraphs
+
+**life insurance policy** means a life policy within the meaning of section 6(1) of the Insurance (Prudential Supervision) Act 2010
 
 **Minister** means the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of this Act
 
@@ -381,3 +383,8 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** credit and debit card transactions if the credit or debit card number accompanies the transaction; and
 
   - **(iii)** any other transfer or transaction or class of transfers or transactions declared by regulations not to be a wire transfer for the purposes of this Act.
+
+## History
+
+- Section 2 *financial institution* paragraph (a)(xii): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 2 *life insurance policy*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
