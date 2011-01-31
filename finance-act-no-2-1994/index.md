@@ -8,7 +8,7 @@
 
 ### Part 1: Miscellaneous provisions
 
-- [Section 2: Foundation for Research, Science, and Technology](sections/0002-foundation-for-research-science-and-technology.md)
+- [Section 2: Foundation for Research, Science, and Technology](sections/0002-foundation-for-research-science-and-technology.md) *(repealed)*
 - [Section 3: Local Authorities Loans Board: appointment of certain members](sections/0003-local-authorities-loans-board-appointment-of-certain-members.md)
 - [Section 4: Local Authorities Loans Board: validating certain decisions](sections/0004-local-authorities-loans-board-validating-certain-decisions.md)
 - [Section 5: Otago Area Health Board: deeming interest in land to include appurtenant easements](sections/0005-otago-area-health-board-deeming-interest-in-land-to-include-appurtenan.md)
