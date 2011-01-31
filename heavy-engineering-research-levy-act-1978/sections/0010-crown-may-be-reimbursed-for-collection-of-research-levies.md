@@ -4,4 +4,4 @@ For the purpose of reimbursing the Crown for any expenses incurred by the Custom
 
 ## History
 
-- Section 10 was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the word Customs for the words Collector of Customs and the word Collector.
+- Section 10: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

@@ -1,6 +1,6 @@
 # Section 6: Recovery and collection
 
-- **(1)** All research levies imposed under this Act shall be recoverable in any Court of competent jurisdiction as a debt due to the Association.
+- **(1)** All research levies imposed under this Act shall be recoverable in any court of competent jurisdiction as a debt due to the Association.
 
 - **(2)** Research levies imposed on levied items produced within New Zealand shall be payable by the producer directly to the Association within such period after the items were produced as may be specified by the Association.
 
@@ -8,5 +8,4 @@
 
 ## History
 
-- Subsection (3) was substituted, as from 1 October 1986, by section 29(4) Customs Amendment Act 1986 (1986 No 44).
-- Subsection (3) was substituted, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27).
+- Section 6(3): substituted, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
