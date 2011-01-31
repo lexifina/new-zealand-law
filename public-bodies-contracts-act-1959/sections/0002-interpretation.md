@@ -12,6 +12,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 9 December 1976, by section 2(1) Public Bodies Contracts Amendment Act 1976 (1976 No 115) by inserting the words or omitting therefrom.
-- Subsection (3) was amended, as from 9 December 1976, by section 2(2) Public Bodies Contracts Amendment Act 1976 (1976 No 115) by inserting the words , so long as the name remains part of the said Schedule,.
-- Section 2 was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+- Section 2: replaced, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
