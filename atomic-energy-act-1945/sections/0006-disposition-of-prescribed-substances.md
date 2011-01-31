@@ -4,8 +4,8 @@
 
 - **(2)** The Minister may serve notice on any person who has produced any mineral, concentrate, or other material containing any prescribed substance that he proposes to acquire, on behalf of Her Majesty, the mineral, concentrate, or other material, and upon the service of the notice and the payment of purchase price in accordance with this section, the mineral, concentrate, or material shall become the property of the Crown and shall be delivered to the Minister or as he shall direct.
 
-- **(3)** There shall be payable out of money appropriated by Parliament for the purpose in respect of the acquisition of any substance under this section a sum equal to the price which the owner thereof might reasonably have been expected to obtain upon a sale thereof effected by him immediately before the date of the service of the notice referred to in subsection (2) of this section.
+- **(3)** There shall be payable out of money appropriated by Parliament for the purpose in respect of the acquisition of any substance under this section a sum equal to the price which the owner thereof might reasonably have been expected to obtain upon a sale thereof effected by him immediately before the date of the service of the notice referred to in subsection (2).
 
 ## History
 
-- Section 6 was substituted by section 7(1) Atomic Energy Amendment Act 1957.
+- Section 6: replaced, on 4 October 1957, by section 7(1) of the Atomic Energy Amendment Act 1957 (1957 No 12).

@@ -4,4 +4,4 @@ Any person who fails to comply with, or contravenes, any provision, prohibition,
 
 ## History
 
-- Section 18 was amended by section 12(1)Atomic Energy Amendment Act 1957 by substituting the words shall be liable on summary conviction to a fine not exceeding $1,000, or to imprisonment for a term not exceeding 6 months for the words shall be liable on indictment to a fine not exceeding £1,000, or to imprisonment for a term not exceeding 5 years.
+- Section 18: amended, on 4 October 1957, by section 12(1) of the Atomic Energy Amendment Act 1957 (1957 No 12).

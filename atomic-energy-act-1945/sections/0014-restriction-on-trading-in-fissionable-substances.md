@@ -4,4 +4,4 @@ No person shall, without the prior written consent of the Minister of Research, 
 
 ## History
 
-- Section 14 was amended by section 46(1) Crown Research Institutes Act 1992 (1992 No 47).
+- Section 14: amended, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).

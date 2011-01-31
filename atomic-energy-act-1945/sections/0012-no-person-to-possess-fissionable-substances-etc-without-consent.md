@@ -8,4 +8,6 @@
 
 ## History
 
-- Section 12 was amended by section 46(1) Crown Research Institutes Act 1992 (1992 No 47).
+- Section 12(1): amended, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 12(2): amended, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 12(3): amended, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).

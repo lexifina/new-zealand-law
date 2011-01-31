@@ -8,9 +8,9 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Application of Act in Cook Islands](sections/0003-application-of-act-in-cook-islands.md)
 - [Section 4: Notification of discovery of uranium](sections/0004-notification-of-discovery-of-uranium.md)
-- [Section 4A: Grant of rewards in respect of the discovery of prescribed substances](sections/0004a-grant-of-rewards-in-respect-of-the-discovery-of-prescribed-substances.md) *(repealed)*
+- [Section 4A: Grants of rewards in respect of the discovery of prescribed substances](sections/0004a-grants-of-rewards-in-respect-of-the-discovery-of-prescribed-substances.md) *(repealed)*
 - [Section 4B: Grants to assist persons prospecting for or producing prescribed substances](sections/0004b-grants-to-assist-persons-prospecting-for-or-producing-prescribed-subst.md) *(repealed)*
-- [Section 5: Minister may control mining or concentrating of prescribed substances](sections/0005-minister-may-control-mining-or-concentrating-of-prescribed-substances.md)
+- [Section 5: Minister may control mining or concentrating of substances containing uranium](sections/0005-minister-may-control-mining-or-concentrating-of-substances-containing.md)
 - [Section 5A: Application of Mining Act 1971 with respect to prescribed substances](sections/0005a-application-of-mining-act-1971-with-respect-to-prescribed-substances.md) *(repealed)*
 - [Section 5B: Provisions where Crown party to instrument affecting mining privilege](sections/0005b-provisions-where-crown-party-to-instrument-affecting-mining-privilege.md) *(repealed)*
 - [Section 6: Disposition of prescribed substances](sections/0006-disposition-of-prescribed-substances.md)
