@@ -10,7 +10,7 @@
 
     - **(iii)** any other person, partnership, corporation, or company carrying on in New Zealand the business of banking:
 
-  - **(b)** a life insurance company, being a company as defined in section 2 of the Life Insurance Act 1908:
+  - **(b)** an insurer that issues, or is liable under, life insurance policies:
 
   - **(c)** a building society as defined in section 2 of the Building Societies Act 1965:
 
@@ -58,6 +58,7 @@
 
 ## History
 
+- Section 3(1)(b): substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 3(1)(e): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 3(1)(j): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3(1)(l): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
