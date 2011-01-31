@@ -15,3 +15,9 @@
 - **(3)** A registered society may, in accordance with subsection (1) or subsection (2) of this section, transfer so much of any surplus of a fund as can be safely and equitably used to any deficient fund of any registered branch of the society.
 
 - **(4)** A registered branch of any registered society may, in accordance with subsection (1) or subsection (2) of this section, transfer so much of any surplus of a branch fund as can be safely and equitably used to any deficient fund of the society of which it is a branch.
+
+- **(5)** This section does not apply to a licensed insurer.
+
+## History
+
+- Section 76(5): added, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

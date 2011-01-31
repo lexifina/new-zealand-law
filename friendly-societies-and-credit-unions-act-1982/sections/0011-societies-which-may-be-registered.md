@@ -14,8 +14,14 @@
 
 - **(3)** No society or branch shall be registered under this Act which contracts with any person for the assurance of a gross sum or of an annuity in excess of the limits specified in section 42 of this Act.
 
+- **(3A)** Subsection (3) does not apply to a licensed insurer.
+
 - **(4)** In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)(d) of this section—
 
   - **(a)** the rules shall bind the society or registered branch and its members, and all persons claiming through them respectively, to the same extent as if each member had subscribed his name and (where appropriate) affixed his seal, and there were in such rules a covenant on the part of himself, his executors and administrators, to conform to such rules subject to the provisions of this Act:
 
   - **(b)** all money payable by a member to the society or to a registered branch shall be deemed to be a debt due from such member to the society or registered branch, and shall be recoverable as such.
+
+## History
+
+- Section 11(3A): inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

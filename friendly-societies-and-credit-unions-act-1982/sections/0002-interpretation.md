@@ -44,6 +44,8 @@ In this Act, unless the context otherwise requires,—
 
 **land** includes any interest in land
 
+**licensed insurer** has the same meaning as in section 6(1) of the Insurance (Prudential Supervision) Act 2010
+
 **meeting** includes (where the rules of a society or branch so allow) a meeting of delegates appointed by members
 
 **Minister** means the Minister of the Crown having for the time being charge of the administration of this Act
@@ -80,3 +82,4 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *bank*: amended, on 10 September 1993, pursuant to section 23(1) of the Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21).
 - Section 2 *bank*: amended, on 1 May 1988, pursuant to section 40(1) of the Trustee Bank Restructuring Act 1988 (1988 No 90).
 - Section 2 *bank*: amended, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 2 *licensed insurer*: inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
