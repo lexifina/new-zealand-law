@@ -8,7 +8,7 @@
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $30,000.
 
-- **(3)** It shall be no defence to a charge under subsection (1) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
+- **(3)** It shall be no defence to a charge under subsection (1) that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
 
 - **(4)** Every person commits an offence against this Act who exhibits or displays an objectionable publication to any person under the age of 18 years knowing or having reasonable cause to believe that the publication is objectionable.
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 22 February 2005, by section 29(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (5) was substituted, as from 22 February 2005, by section 29(2) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 127(2): substituted, on 22 February 2005, by section 29(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 127(5): substituted, on 22 February 2005, by section 29(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

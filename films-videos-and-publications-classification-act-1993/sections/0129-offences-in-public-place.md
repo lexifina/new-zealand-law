@@ -2,7 +2,7 @@
 
 - **(1)** Every person commits an offence against this Act who exhibits or displays an objectionable publication in or within view of a public place.
 
-- **(2)** It shall be no defence to a charge under subsection (1) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
+- **(2)** It shall be no defence to a charge under subsection (1) that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
 
 - **(2A)** Every person who commits an offence against subsection (1) is liable,—
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Subsection (2A) was inserted, as from 22 February 2005, by section 30(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (4) was substituted, as from 22 February 2005, by section 30(2) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 129(2A): inserted, on 22 February 2005, by section 30(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 129(4): substituted, on 22 February 2005, by section 30(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

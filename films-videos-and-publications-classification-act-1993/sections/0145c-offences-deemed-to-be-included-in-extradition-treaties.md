@@ -16,8 +16,8 @@
 
   - **(a)** for whose international relations the Government of a foreign country is responsible; and
 
-  - **(b)** to which the extradition treaty and the Optional protocol extend.
+  - **(b)** to which the extradition treaty and the Optional Protocol extend.
 
 ## History
 
-- Sections 145A to 145C were inserted, as from 22 February 2005, by section 34(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 145C: inserted, on 22 February 2005, by section 34(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

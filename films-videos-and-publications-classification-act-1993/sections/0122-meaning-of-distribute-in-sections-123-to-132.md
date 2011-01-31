@@ -12,7 +12,7 @@
 
   - **(b)** knows what, in general terms, the publication is or contains.
 
-- **(3)** To avoid doubt, to distribute, in relation to a publication, does not include to facilitate access to the publication by providing only some or all of the means necessary for—
+- **(3)** To avoid doubt, **to distribute**, in relation to a publication, does not include to facilitate access to the publication by providing only some or all of the means necessary for—
 
   - **(a)** delivery of the publication in physical form; or
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 122 was substituted, as from 22 February 2005, by section 25 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 122: substituted, on 22 February 2005, by section 25 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

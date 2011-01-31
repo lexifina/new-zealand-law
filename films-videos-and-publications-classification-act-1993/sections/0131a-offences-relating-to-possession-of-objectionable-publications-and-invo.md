@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 131A was inserted, as from 22 February 2005, by section 31(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 131A: inserted, on 22 February 2005, by section 31(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

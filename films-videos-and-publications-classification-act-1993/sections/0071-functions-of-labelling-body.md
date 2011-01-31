@@ -2,13 +2,13 @@
 
 The functions of the labelling body are as follows:
 
-- **(a)** In accordance with regulations made under this Act,—
+- **(a)** in accordance with regulations made under this Act,—
 
-  - **(i)** To assign a rating to any film referred to it for the issue of a label:
+  - **(i)** to assign a rating to any film referred to it for the issue of a label:
 
-  - **(ii)** Where appropriate, to assign a description to any such film to indicate whether it contains anti-social behaviour, cruelty, violence, crime, horror, sex, or offensive language or behaviour:
+  - **(ii)** where appropriate, to assign a description to any such film to indicate whether it contains antisocial behaviour, cruelty, violence, crime, horror, sex, or offensive language or behaviour:
 
-- **(b)** To issue in respect of any such film a label that contains the rating and description (if any) assigned to that film:
+- **(b)** to issue in respect of any such film a label that contains the rating and description (if any) assigned to that film:
 
 - **(ba)** to issue, on an application under section 9(1) in respect of the film and in accordance with regulations made under this Act, but without a direction of the Classification Office under section 36, labels (containing the classification of, and any description assigned to, the item) in respect of a film—
 
@@ -22,8 +22,9 @@ The functions of the labelling body are as follows:
 
   - **(ii)** a publication (other than a film) that is the subject of a condition imposed pursuant to section 27(4)(a):
 
-- **(c)** To examine, in accordance with regulations made under this Act, any film poster used or intended to be used in relation to the public supply or public exhibition of any film.
+- **(c)** to examine, in accordance with regulations made under this Act, any film poster used or intended to be used in relation to the public supply or public exhibition of any film.
 
 ## History
 
-- Paragraphs (ba) and (bb) were inserted, as from 21 May 2005, by section 21 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 71(ba): inserted, on 21 May 2005, by section 21 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 71(bb): inserted, on 21 May 2005, by section 21 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

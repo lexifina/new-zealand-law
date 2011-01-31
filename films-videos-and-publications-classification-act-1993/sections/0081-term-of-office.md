@@ -8,5 +8,4 @@
 
 ## History
 
-- Section 81 was substituted, as from 24 March 1999, by section 2 Films, Videos, and Publications Classification Amendment Act 1999 (1999 No 13).
-- Section 81 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 81: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

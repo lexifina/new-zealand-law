@@ -4,4 +4,4 @@ Every offence against this Act or any regulations made under this Act and that i
 
 ## History
 
-- Section 142 was amended, as from 22 February 2005, by section 33(2) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2) by substituting the words and that is not an offence against a section specified in section 141A(a) to (c) is for the words shall be.
+- Section 142: amended, on 22 February 2005, by section 33(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

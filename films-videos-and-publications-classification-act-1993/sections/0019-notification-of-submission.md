@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 19 was substituted, as from 22 February 2005, by section 10(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section 10(3) of that Act as to the transitional provision.
+- Section 19: substituted, on 22 February 2005, by section 10(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

@@ -10,4 +10,4 @@ Every offence against any of the following sections of this Act is punishable on
 
 ## History
 
-- Section 141A was inserted, as from 22 February 2005, by section 33(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 141A: inserted, on 22 February 2005, by section 33(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

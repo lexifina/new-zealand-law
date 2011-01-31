@@ -1,57 +1,67 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 150(2)*
+*Made under s 150(2)*
 
-1963, No 22-The Indecent Publications Act 1963 (RS Vol 16, p 179).
+### Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13)
 
-1972, No 136-The Indecent Publications Amendment Act 1972 (RS Vol 16, p 203).
+*Amendment(s) incorporated in the Act(s).*
 
-1977, No 79-The Indecent Publications Amendment Act 1977 (RS Vol 16, p 204).
+### Acts and Regulations Publication Act 1989 (1989 No 142)
 
-1982, No 136—The Indecent Publications Amendment Act 1982 (RS Vol 16, p 205).
+*Amendment(s) incorporated in the Act(s).*
 
-1983, No 136-The Indecent Publications Amendment Act 1983 (RS Vol 16, p 205).
+### Crown Research Institutes Act 1992 (1992 No 47)
 
-1983, No 130-The Films Act 1983.
+*Amendment(s) incorporated in the Act(s).*
 
-1985, No 175-The Films Amendment Act 1985.
+### Films Act 1983 (1983 No 130)
 
-1986, No 48-The Taxation Acts Repeal Act 1986:
-So much of Schedule 1 as relates to the Films Act 1983.
+### Films Amendment Act 1985 (1985 No 175)
 
-1986, No 90-The Indecent Publications Amendment Act 1986.
+### Films Amendment Act 1987 (1987 No 140)
 
-1987, No 85-The Video Recordings Act 1987.
+### Films Amendment Act 1990 (1990 No 58)
 
-1987, No 140-The Films Amendment Act 1987.
+### Foreign Affairs Amendment Act 1993 (1993 No 48)
 
-1989, No 142-The Acts and Regulations Publication Act 1989:
-Section 25, and the heading above that section.
+*Amendment(s) incorporated in the Act(s).*
 
-1990, No 58-The Films Amendment Act 1990.
+### Human Rights Act 1993 (1993 No 82)
 
-1990, No 59-The Video Recordings Amendment Act 1990.
+*Amendment(s) incorporated in the Act(s).*
 
-1990, No 108-The Smoke-free Environment Act 1990:
-Section 65.
+### Indecent Publications Act 1963 (1963 No 22) (RS Vol 16, p 179)
 
-1991, No 60-The Judicature Amendment Act 1991:
-So much of the Schedule as relates to the Films Act 1983, and so much of the Schedule as relates to the Video Recordings Act 1987.
+### Indecent Publications Amendment Act 1972 (1972 No 136) (RS Vol 16, p 203)
 
-1992, No 13-The Accident Rehabilitation and Compensation Insurance Act 1992:
-Section 171.
+### Indecent Publications Amendment Act 1977 (1977 No 79) (RS Vol 16, p 204)
 
-1992, No 19-The Museum of New Zealand Te Papa Tongarewa Act 1992:
-So much of Schedule 3 as relates to the Films Act 1983.
+### Indecent Publications Amendment Act 1982 (1982 No 136) (RS Vol 16, p 205)
 
-1992, No 47-The Crown Research Institutes Act 1992:
-So much of Schedule 1 as relates to the Films Act 1983.
+### Indecent Publications Amendment Act 1983 (1983 No 136) (RS Vol 16, p 205)
 
-1993, No 28-The Privacy Act 1993:
-So much of Schedule 6 as relates to the Films Act 1983.
+### Indecent Publications Amendment Act 1986 (1986 No 90)
 
-1993, No 48-The Foreign Affairs Amendment Act 1993:
-So much of Schedule 1 as relates to the Films Act 1983.
+### Judicature Amendment Act 1991 (1991 No 60)
 
-1993, No 82-The Human Rights Act 1993:
-So much of Schedule 2 as relates to the Films Act 1983.
+*Amendment(s) incorporated in the Act(s).*
+
+### Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Privacy Act 1993 (1993 No 28)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Smoke-free Environments Act 1990 (1990 No 108)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Taxation Acts Repeal Act 1986 (1986 No 48)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Video Recordings Act 1987 (1987 No 85)
+
+### Video Recordings Amendment Act 1990 (1990 No 59)

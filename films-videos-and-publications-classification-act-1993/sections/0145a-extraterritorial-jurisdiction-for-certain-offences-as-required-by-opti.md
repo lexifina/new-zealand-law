@@ -8,7 +8,7 @@
 
   - **(b)** a representation of the sexual parts of a person of that kind for primarily sexual purposes
 
-  **Optional Protocol** means the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, adopted by the General Assembly of the United Nations at New York on 25 May 2000
+  **Optional Protocol** means the Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, adopted by the General Assembly of the United Nations at New York on 25 May 2000
 
   **relevant offence** means an offence against—
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Sections 145A to 145C were inserted, as from 22 February 2005, by section 34(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 145A: inserted, on 22 February 2005, by section 34(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

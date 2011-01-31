@@ -2,9 +2,9 @@
 
 - **(1)** Every person commits an offence against this Act who—
 
-  - **(a)** Makes an objectionable publication; or
+  - **(a)** makes an objectionable publication; or
 
-  - **(b)** Makes a copy of an objectionable publication for the purposes of supply, distribution, display, or exhibition to any other person; or
+  - **(b)** makes a copy of an objectionable publication for the purposes of supply, distribution, display, or exhibition to any other person; or
 
   - **(c)** imports into New Zealand an objectionable publication for the purposes of supply or distribution to any other person; or
 
@@ -20,7 +20,7 @@
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $30,000.
 
-- **(3)** It shall be no defence to a charge under subsection (1) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
+- **(3)** It shall be no defence to a charge under subsection (1) that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was objectionable.
 
 - **(4)** Without limiting the generality of this section, a publication may be—
 
@@ -34,7 +34,11 @@
 
 ## History
 
-- Subsection (1)(c) to (f) was substituted, as from 22 February 2005, by section 26(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (2) was substituted, as from 22 February 2005, by section 26(2) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (4)(a) and (b) was substituted, as from 22 February 2005, by section 26(3) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (4)(c) was inserted, as from 22 February 2005, by section 26(3) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 123(1)(c): substituted, on 22 February 2005, by section 26(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 123(1)(d): substituted, on 22 February 2005, by section 26(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 123(1)(e): substituted, on 22 February 2005, by section 26(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 123(1)(f): substituted, on 22 February 2005, by section 26(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 123(2): substituted, on 22 February 2005, by section 26(2) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 123(4)(a): substituted, on 22 February 2005, by section 26(3) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 123(4)(b): substituted, on 22 February 2005, by section 26(3) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 123(4)(c): added, on 22 February 2005, by section 26(3) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

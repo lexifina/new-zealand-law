@@ -4,7 +4,7 @@
 
 - **(2)** Section 161 of the Customs and Excise Act 1996 applies to an investigation of an offence against this Act concerning the importation or exportation of objectionable publications to the same extent as that section applies to an investigation of an offence against that Act; and section 162 of that Act applies accordingly.
 
-- **(3)** A Customs officer may arrest a person without warrant in accordance with section 174(1) of the Customs and Excise Act 1996, as if the person were suspected of an offence against section 209 of that Act, if the Customs officer has reasonable cause to suspect that the person has committed an offence against section 124(1) of this Act involving—
+- **(3)** A Customs officer may arrest a person without warrant in accordance with section 174(1) of the Customs and Excise Act 1996, as if the person were suspected of an offence against section 209 of that Act, if the Customs officer has reasonable cause to suspect that the person has committed an offence against section 124(1) involving—
 
   - **(a)** the importation into New Zealand of an objectionable publication for the purposes of supply or distribution; or
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 118A was inserted, as from 22 February 2005, by section 24 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 118A: inserted, on 22 February 2005, by section 24 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 36A was inserted, as from 21 May 2005, by section 13 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 36A: inserted, on 21 May 2005, by section 13 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

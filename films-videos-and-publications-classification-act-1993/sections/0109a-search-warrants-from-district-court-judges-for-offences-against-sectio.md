@@ -24,4 +24,4 @@
 
 ## History
 
-- Sections 109A to 109C were inserted, as from 22 February 2005, by section 23(1) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 109A: inserted, on 22 February 2005, by section 23(1) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

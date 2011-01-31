@@ -9,7 +9,7 @@
 ### Part 1: Preliminary provisions
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of *objectionable*](sections/0003-meaning-of-objectionable.md)
+- [Section 3: Meaning of objectionable](sections/0003-meaning-of-objectionable.md)
 - [Section 3A: Publication may be age-restricted if it contains highly offensive language likely to cause serious harm](sections/0003a-publication-may-be-age-restricted-if-it-contains-highly-offensive-lang.md)
 - [Section 3B: Publication may be age-restricted if likely to be injurious to public good for specified reasons](sections/0003b-publication-may-be-age-restricted-if-likely-to-be-injurious-to-public.md)
 - [Section 3C: Procedure for classification under sections 3A and 3B](sections/0003c-procedure-for-classification-under-sections-3a-and-3b.md)
@@ -47,7 +47,7 @@
 - [Section 19: Notification of submission](sections/0019-notification-of-submission.md)
 - [Section 20: Right to make submissions](sections/0020-right-to-make-submissions.md)
 - [Section 21: Other assistance](sections/0021-other-assistance.md)
-- [Section 22: No right to be heard](sections/0022-no-right-to-be-heard.md)
+- [Section 22: No right to be heard](sections/0022-no-right-to-be-heard.md)
 
 *Examination and classification of publications*
 
@@ -191,7 +191,7 @@
 - [Section 101: Board may sit in divisions](sections/0101-board-may-sit-in-divisions.md)
 - [Section 102: Provision of administrative services to Board](sections/0102-provision-of-administrative-services-to-board.md)
 
-*Inspectors of publications*
+*Inspectors of Publications*
 
 - [Section 103: Inspectors of Publications](sections/0103-inspectors-of-publications.md)
 - [Section 104: Inspectors who are not public servants](sections/0104-inspectors-who-are-not-public-servants.md)
@@ -217,7 +217,7 @@
 - [Section 117: Appeal against order for destruction](sections/0117-appeal-against-order-for-destruction.md)
 - [Section 118: Disposal of things seized](sections/0118-disposal-of-things-seized.md)
 - [Section 118A: Application of Customs and Excise Act 1996](sections/0118a-application-of-customs-and-excise-act-1996.md)
-- [Section 119: No action to lie](sections/0119-no-action-to-lie.md)
+- [Section 119: No action to lie](sections/0119-no-action-to-lie.md)
 
 ### Part 8: Offences
 
@@ -254,7 +254,7 @@
 *Miscellaneous provisions*
 
 - [Section 136: Disposal and forfeiture following conviction](sections/0136-disposal-and-forfeiture-following-conviction.md)
-- [Section 137: No action to lie](sections/0137-no-action-to-lie.md)
+- [Section 137: No action to lie](sections/0137-no-action-to-lie.md)
 - [Section 138: Liability of employers and principals](sections/0138-liability-of-employers-and-principals.md)
 - [Section 139: Directors and officers of bodies corporate](sections/0139-directors-and-officers-of-bodies-corporate.md)
 - [Section 140: Evidence of publication, etc](sections/0140-evidence-of-publication-etc.md)

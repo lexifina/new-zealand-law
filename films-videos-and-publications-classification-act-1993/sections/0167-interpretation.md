@@ -1,6 +1,6 @@
 # Section 167: Interpretation
 
-In sections 168 to 170 of this Act, unless the context otherwise requires,—
+In sections 168 to 170, unless the context otherwise requires,—
 
 **Chief Censor** means the Chief Censor of Films under the Films Act 1983
 

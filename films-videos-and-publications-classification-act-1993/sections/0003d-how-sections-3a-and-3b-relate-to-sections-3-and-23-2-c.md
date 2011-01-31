@@ -4,4 +4,4 @@ Sections 3A and 3B are not limited by section 3, and do not limit the Classifica
 
 ## History
 
-- Sections 3A to 3D were inserted, as from 22 February 2005, by section 5 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2). *See* section 6 of that Act as to the transitional provision.
+- Section 3D: inserted, on 22 February 2005, by section 5 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

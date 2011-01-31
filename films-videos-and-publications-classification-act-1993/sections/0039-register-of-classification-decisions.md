@@ -4,10 +4,10 @@
 
 - **(2)** The Chief Censor shall cause to be entered into the register, in respect of each publication examined by the Classification Office or the Board under this Act,—
 
-  - **(a)** The classification given to the publication by the Classification Office; and
+  - **(a)** the classification given to the publication by the Classification Office; and
 
-  - **(b)** Where that publication is examined by the Board, the classification given to the publication by the Board; and
+  - **(b)** where that publication is examined by the Board, the classification given to the publication by the Board; and
 
-  - **(c)** Such other particulars as may be prescribed.
+  - **(c)** such other particulars as may be prescribed.
 
 - **(3)** The register shall be open to inspection by the public during ordinary office hours.

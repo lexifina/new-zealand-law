@@ -4,6 +4,6 @@
 
 - **(2)** Every person who commits an offence against this section is liable to a fine not exceeding,—
 
-  - **(a)** In the case of an individual, $3,000:
+  - **(a)** in the case of an individual, $3,000:
 
-  - **(b)** In the case of a body corporate, $10,000.
+  - **(b)** in the case of a body corporate, $10,000.

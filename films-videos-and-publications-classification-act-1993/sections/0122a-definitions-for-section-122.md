@@ -24,4 +24,4 @@ In section 122,—
 
 ## History
 
-- Section 122A was inserted, as from 22 February 2005, by section 25 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 122A: inserted, on 22 February 2005, by section 25 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

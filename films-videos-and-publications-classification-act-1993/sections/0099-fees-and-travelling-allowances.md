@@ -6,8 +6,8 @@
 
   - **(b)** in accordance with the fees framework, to be reimbursed for actual and reasonable travelling and other expenses incurred in carrying out his or her office as a member.
 
-- **(2)** For the purposes of subsection (1)(b), *fees framework* means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
+- **(2)** For the purposes of subsection (1)(b), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
 
 ## History
 
-- Section 99 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 99: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

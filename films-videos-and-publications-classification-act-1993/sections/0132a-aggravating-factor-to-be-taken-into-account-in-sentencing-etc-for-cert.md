@@ -1,6 +1,6 @@
 # Section 132A: Aggravating factor to be taken into account in sentencing, etc, for certain publications offences
 
-- **(1)** This section applies to an offence (the offence) if it is committed after the commencement of this section and it is an offence against—
+- **(1)** This section applies to an offence (the **offence**) if it is committed after the commencement and it is an offence against—
 
   - **(a)** section 124(1); or
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 132A was inserted, as from 22 February 2005, by section 32 Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 132A: inserted, on 22 February 2005, by section 32 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).

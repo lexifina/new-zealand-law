@@ -2,14 +2,14 @@
 
 - **(1)** Every person commits an offence against this Act who—
 
-  - **(a)** Supplies, distributes, exhibits, displays, or otherwise deals with a restricted publication otherwise than in accordance with the classification assigned to that publication under this Act; or
+  - **(a)** supplies, distributes, exhibits, displays, or otherwise deals with a restricted publication otherwise than in accordance with the classification assigned to that publication under this Act; or
 
-  - **(b)** Delivers to any person any restricted publication with intent that it should be dealt with by that person or any other person in such manner as to constitute an offence against this section.
+  - **(b)** delivers to any person any restricted publication with intent that it should be dealt with by that person or any other person in such manner as to constitute an offence against this section.
 
-- **(2)** Every person who commits an offence against subsection (1) of this section is liable to a fine not exceeding,—
+- **(2)** Every person who commits an offence against subsection (1) is liable to a fine not exceeding,—
 
-  - **(a)** In the case of an individual, $3,000:
+  - **(a)** in the case of an individual, $3,000:
 
-  - **(b)** In the case of a body corporate, $10,000.
+  - **(b)** in the case of a body corporate, $10,000.
 
-- **(3)** It shall be no defence to a charge under subsection (1) of this section that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was a restricted publication.
+- **(3)** It shall be no defence to a charge under subsection (1) that the defendant had no knowledge or no reasonable cause to believe that the publication to which the charge relates was a restricted publication.
