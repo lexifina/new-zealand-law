@@ -26,10 +26,12 @@
 
   - **(k)** to be a good employer in accordance with section 118 of the Crown Entities Act 2004.
 
-- **(2)** Each DHB must pursue its objectives in accordance with its district strategic plan, its annual plan, its statement of intent, and any directions or requirements given to it by the Minister under section 33 of this Act or section 103 of the Crown Entities Act 2004, or under section 107 of the Crown Entities Act 2004.
+- **(2)** Each DHB must pursue its objectives in accordance with any plan prepared under section 38, its statement of intent, and any directions or requirements given to it by the Minister under section 33, 33A, or 33B of this Act, or section 103 of the Crown Entities Act 2004, or under section 107 of the Crown Entities Act 2004.
 
 ## History
 
 - Section 22(1)(ba): inserted, on 9 November 2010, by section 8(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 22(1)(k): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 22(2): amended, on 24 February 2011, by section 8(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 22(2): amended, on 24 February 2011, by section 8(3) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 22(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

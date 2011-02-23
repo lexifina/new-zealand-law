@@ -2,8 +2,6 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **annual plan** means an annual plan of a DHB under section 39
-
   **board**, in relation to a publicly-owned health and disability organisation, means the members of the board of the organisation
 
   **board committee**, in relation to the board of a DHB, means the community and public health advisory committee, disability support advisory committee, or hospital advisory committee, and any other committee of the board appointed under clause 38(1) of Schedule 3
@@ -39,8 +37,6 @@
   - **(a)** provided to people with disabilities for their care or support or to promote their inclusion and participation in society, and independence; or
 
   - **(b)** provided for purposes related or incidental to the care or support of people with disabilities or to the promotion of the inclusion and participation in society, and independence of such people
-
-  **district strategic plan** means a plan of a DHB determined under section 38 covering a period of at least 5, and not more than 10, years
 
   **eligible people** means people who are eligible to receive services funded under this Act, as specified by the Minister in a direction issued under section 103 of the Crown Entities Act 2004
 
@@ -158,7 +154,7 @@
 
 ## History
 
-- Section 6(1) *annual plan*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *annual plan*: repealed, on 24 February 2011, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *board*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *CHFA*: inserted, on 17 May 2005, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 6(1) *conflict of interest*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -167,6 +163,7 @@
 - Section 6(1) *conflict of interest* paragraph (c): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(1) *conflict of interest* paragraph (c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *Crown entity subsidiary*: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 6(1) *district strategic plan*: repealed, on 24 February 2011, by section 5(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) *eligible people*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *good employer*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) *health practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

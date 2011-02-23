@@ -1,3 +1,7 @@
 # Section 40: Consultation on proposed changes to annual plan
 
-As soon as reasonably practicable after proposing a significant change to policies, outputs, or funding for outputs stated in its most recent annual plan, a DHB must consult its resident population about the proposed change.
+*[repealed]*
+
+## History
+
+- Section 40: repealed, on 24 February 2011, by section 15 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

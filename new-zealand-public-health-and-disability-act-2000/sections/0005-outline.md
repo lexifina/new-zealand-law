@@ -29,7 +29,7 @@
 
   - **(d)** are statutory entities rather than companies:
 
-  - **(e)** are accountable in a number of ways (under the Crown Entities Act 2004 and sections 38 to 42), for example, through annual plans agreed with the Minister of Health, and statements of intent.
+  - **(e)** are accountable in a number of ways (under the Crown Entities Act 2004 and sections 38 to 42), for example, through plans prepared under section 38, and statements of intent.
 
 - **(4)** The board of each DHB must have 3 permanent advisory committees (the community and public health advisory committee, disability support advisory committee, and hospital advisory committee (sections 34 to 36 and Schedule 4)), but may also establish other committees (Schedule 3—clause 38(1)).
 
@@ -51,6 +51,7 @@
 ## History
 
 - Section 5(3)(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(3)(e): amended, on 24 February 2011, by section 4(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2011 No 118).
 - Section 5(3)(e): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(5): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(6): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

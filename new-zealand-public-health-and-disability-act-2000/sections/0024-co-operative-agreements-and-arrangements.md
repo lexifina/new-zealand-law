@@ -12,7 +12,7 @@
 
   - **(a)** if the consent of the Minister or authority by regulations is required for that agreement or arrangement by section 28, that consent or authority exists; or
 
-  - **(b)** in any other case, the DHB is authorised to enter into the agreement or arrangement by its district strategic plan or annual plan, or by the Minister.
+  - **(b)** in any other case, the DHB is authorised to enter into the agreement or arrangement by a plan prepared under section 38, or by the Minister.
 
 - **(3)** Any authority given by the Minister for the purposes of subsection (2) may be given subject to any conditions the Minister specifies.
 
@@ -25,3 +25,7 @@
 - **(5)** In determining whether or not to enter into co-operative agreements or arrangements under subsection (1), DHBs must comply fully with any guidelines issued under subsection (4).
 
 - **(6)** As soon as practicable after issuing the guidelines for DHBs under subsection (4), the Minister must present to the House of Representatives a copy of those guidelines.
+
+## History
+
+- Section 24(2)(b): amended, on 24 February 2011, by section 10 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).

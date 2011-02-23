@@ -31,6 +31,8 @@
 
 ### Part 3: District Health Boards
 
+> Heading: inserted, on 24 February 2011, by section 14 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+
 - [Section 19: Establishment of DHBs](sections/0019-establishment-of-dhbs.md)
 - [Section 20: Process for restructuring geographical areas of DHBs](sections/0020-process-for-restructuring-geographical-areas-of-dhbs.md)
 - [Section 21: Application of Crown Entities Act 2004 to DHBs](sections/0021-application-of-crown-entities-act-2004-to-dhbs.md)
@@ -49,6 +51,11 @@
 - [Section 31: Replacement of board by commissioner](sections/0031-replacement-of-board-by-commissioner.md)
 - [Section 32: Ministerial directions](sections/0032-ministerial-directions.md)
 - [Section 33: Minister may require provision of services](sections/0033-minister-may-require-provision-of-services.md)
+- [Section 33A: Proposals and directions in relation to administrative, support, and procurement services](sections/0033a-proposals-and-directions-in-relation-to-administrative-support-and-pro.md)
+
+*Ministerial directions to all DHBs*
+
+- [Section 33B: Minister may give directions to all DHBs](sections/0033b-minister-may-give-directions-to-all-dhbs.md)
 
 *Committees*
 
@@ -59,9 +66,9 @@
 *Accountability of DHBs*
 
 - [Section 37: Responsibility of board](sections/0037-responsibility-of-board.md) *(repealed)*
-- [Section 38: District strategic plans](sections/0038-district-strategic-plans.md)
-- [Section 39: District annual plans](sections/0039-district-annual-plans.md)
-- [Section 40: Consultation on proposed changes to annual plan](sections/0040-consultation-on-proposed-changes-to-annual-plan.md)
+- [Section 38: Planning framework and requirements](sections/0038-planning-framework-and-requirements.md)
+- [Section 39: Resolution of disputes over contents of plan](sections/0039-resolution-of-disputes-over-contents-of-plan.md)
+- [Section 40: Consultation on proposed changes to annual plan](sections/0040-consultation-on-proposed-changes-to-annual-plan.md) *(repealed)*
 
 *Financial provisions*
 

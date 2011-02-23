@@ -18,7 +18,13 @@
 
   - **(f)** specifying kinds of information for the purposes of clause 49 of Schedule 3:
 
-  - **(g)**
+  - **(g)** in relation to any plans to be prepared under section 38(1)(a) or 38(1)(b),—
+
+    - **(i)** specifying the form of the plan; and
+
+    - **(ii)** imposing requirements relating to the content of the plan; and
+
+    - **(iii)** imposing procedural requirements (such as a requirement for consultation) that must be complied with in the preparation of the plan:
 
   - **(h)**
 
@@ -26,7 +32,7 @@
 
   - **(j)** providing for any other matters contemplated by this Act or necessary for its administration or necessary for giving it full effect.
 
-- **(2)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing rules by which disputes or differences between any 1 or more publicly-owned health and disability organisations or providers of services or other persons may be mediated or arbitrated with the agreement of the persons concerned.
+- **(2)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing rules by which disputes or differences between any 1 or more publicly-owned health and disability organisations or providers of services or other persons are to be mediated or arbitrated.
 
 - **(3)** The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
@@ -56,6 +62,7 @@
 - Section 92(1)(b): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 92(1)(c): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 92(1)(d): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 92(1)(g): repealed, on 25 December 2002, by section 51(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 92(1)(g): substituted, on 24 February 2011, by section 23(1) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 92(1)(h): repealed, on 25 December 2002, by section 51(1) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 92(2): amended, on 24 February 2011, by section 23(2) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 92(3)(c)(i): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

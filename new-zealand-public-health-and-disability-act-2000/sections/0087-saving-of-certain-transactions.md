@@ -8,6 +8,10 @@ The validity or enforceability of any deed, agreement, right, or obligation ente
 
 - **(c)** any provision of Schedules 3 to 6; or
 
-- **(d)** any provision in any statement of intent or district strategic plan or annual plan; or
+- **(d)** any provision in any statement of intent or plan prepared under section 38; or
 
 - **(e)** any direction or requirement given under this Act or any other Act.
+
+## History
+
+- Section 87(d): amended, on 24 February 2011, by section 22 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
