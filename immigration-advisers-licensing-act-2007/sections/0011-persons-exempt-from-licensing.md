@@ -24,10 +24,11 @@ The following persons are exempt from the requirement to be licensed:
 
   - **(i)** immigration advice offshore; and
 
-  - **(ii)** advice only in respect of applications for temporary entry class visas with conditions authorising study in New Zealand:
+  - **(ii)** advice only in respect of applications made under the Immigration Act 2009 for a temporary entry class visa—temporary visa—student visa:
 
 - **(i)** persons exempted by regulations made under section 12.
 
 ## History
 
 - Section 11(h): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 11(h)(ii): substituted, on 25 February 2011, by regulation 3 of the Immigration Advisers Licensing (Partial Removal of Exemption) Regulations 2011 (SR 2011/19).
