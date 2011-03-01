@@ -38,7 +38,7 @@
 - [Section 20: Annual return of party donations for year ending 31 December 2009](sections/0020-annual-return-of-party-donations-for-year-ending-31-december-2009.md)
 - [Section 21: Transitional provision relating to section 210C of principal Act](sections/0021-transitional-provision-relating-to-section-210c-of-principal-act.md)
 - [Section 22: Saving of section 19 of Interpretation Act 1999](sections/0022-saving-of-section-19-of-interpretation-act-1999.md)
-- [Section 23: Transitional regulations](sections/0023-transitional-regulations.md)
+- [Section 23: Transitional regulations](sections/0023-transitional-regulations.md) *(repealed)*
 - [Section 24: Expiry of section 23](sections/0024-expiry-of-section-23.md)
 
 ### Schedules
