@@ -4,9 +4,7 @@
 
 ### Part 1: Government departments
 
-Archives New Zealand
-
-Archives New Zealand (Te Rua Mahara o te Kawanatanga)
+Canterbury Earthquake Recovery Authority
 
 The Crown Law Office.
 
@@ -54,15 +52,11 @@ The Ministry of Maori Development.
 
 The Ministry of Pacific Island Affairs.
 
-The Ministry of Research, Science, and Technology.
-
 Ministry of Science and Innovation
 
 The Ministry of Transport.
 
 The Ministry of Women's Affairs.
-
-The National Library Department.
 
 The National Provident Fund Department.
 
@@ -81,6 +75,14 @@ The Ministry of Social Development.
 Statistics New Zealand.
 
 The Treasury.
+
+> Schedule 1 Part 1: amended, on 29 March 2011, by clause 3 of the Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/66).
+
+> Schedule 1 Part 1: amended, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+
+> Schedule 1 Part 1: amended, on 1 February 2011, by section 18 of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
+
+> Schedule 1 Part 1: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
 > Schedule 1 Part 1: amended, on 1 November 2010, by clause 3 of the Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010 (SR 2010/246).
 
@@ -344,8 +346,6 @@ The Environmental Risk Management Authority
 
 Families Commission
 
-The Foundation for Research, Science, and Technology
-
 The Gambling Commission
 
 Genesis Power Limited.
@@ -541,6 +541,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
 > Schedule 1 Part 2: amended, on 21 December 2010, by section 16 of the New Zealand Productivity Commission Act 2010 (2010 No 136).
 

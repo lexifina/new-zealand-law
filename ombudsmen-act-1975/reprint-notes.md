@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Ombudsmen Act 1975.
-The eprint incorporates all the amendments to the Act as at 21 December 2010.
+The eprint incorporates all the amendments to the Act as at 29 March 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -25,7 +25,15 @@ For more information about eprints and officialisation, please *see* http://www.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011
+
 New Zealand Productivity Commission Act 2010 (2010 No 136): section 16
+
+Public Records Amendment Act (No 2) 2010 (2010 No 133): section 19
+
+National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132): section 18
+
+Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
 New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): section 30
 
