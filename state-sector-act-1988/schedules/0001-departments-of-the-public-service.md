@@ -6,6 +6,8 @@ Ministry of Agriculture and Forestry.
 
 Department of Building and Housing
 
+Canterbury Earthquake Recovery Authority
+
 Department of Conservation.
 
 Department of Corrections.
@@ -65,6 +67,8 @@ Ministry of Transport.
 The Treasury.
 
 Ministry of Women's Affairs.
+
+> Schedule 1: amended, on 29 March 2011, by clause 3 of the State Sector (Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/65).
 
 > Schedule 1: amended, on 1 February 2011, by section 19 of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 
