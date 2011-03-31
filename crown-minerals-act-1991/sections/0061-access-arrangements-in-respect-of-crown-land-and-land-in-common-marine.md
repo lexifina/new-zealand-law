@@ -1,8 +1,8 @@
-# Section 61: Access arrangements in respect of Crown land
+# Section 61: Access arrangements in respect of Crown land and land in common marine and coastal area
 
-- **(1)** The appropriate Minister may, by agreement, enter into an access arrangement in respect of Crown land.
+- **(1)** The appropriate Minister may, by agreement, enter into an access arrangement in respect of Crown land or the common marine and coastal area.
 
-- **(1A)** The Minister of Conservation must not accept any application for an access arrangement or enter into any access arrangement relating to any Crown owned mineral in any Crown owned land or internal waters (as defined in section 4 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977) described in Schedule 4, except in relation to any activities as follows:
+- **(1A)** The Minister of Conservation must not accept any application for an access arrangement or enter into any access arrangement relating to any Crown owned mineral in any Crown owned land or internal waters (as defined in section 4 of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977) or land of the common marine and coastal area described in Schedule 4, except in relation to any activities as follows:
 
   - **(a)** that are necessary for the construction, use, maintenance, or rehabilitation, of an emergency exit or service shaft for an underground mining operation, where these cannot safely be located elsewhere, provided that it does not result in—
 
@@ -62,7 +62,10 @@
 
 ## History
 
+- Section 61 heading: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 61(1): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(1A): inserted, on 26 November 1997, by section 2(1) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
+- Section 61(1A): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 61(3): added, on 28 September 1993, by section 12 of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 61(4): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
 - Section 61(5): added, on 26 November 1997, by section 2(2) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).

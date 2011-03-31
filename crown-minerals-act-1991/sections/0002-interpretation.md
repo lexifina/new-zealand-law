@@ -2,7 +2,15 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **access arrangement** and **arrangement** means an arrangement between a person desiring access to land for the purpose of carrying out mineral-related activities and the owner and occupier of the land, permitting such access, either entered into by way of agreement or determined by an arbitrator in accordance with this Act
+  **access arrangement** and **arrangement** means an arrangement to permit access to land—
+
+  - **(a)** entered into by way of arrangement or determined by an arbiter in accordance with this Act; and
+
+  - **(b)** between a person desiring to carry out mineral-related activities and either—
+
+    - **(i)** the owner (and occupier, if any) of the land; or
+
+    - **(ii)** in the case of land in the common marine and coastal area that is not a customary marine title area, the appropriate Minister
 
   **bed** means—
 
@@ -15,6 +23,10 @@
   **change** includes amend, add to, delete from, and replace
 
   **coal** means anthracite, bituminous coal, sub-bituminous coal, lignite, peat, and oil shale; and includes every other substance worked or normally worked with coal
+
+  **coastal marine area** has the meaning given in section 2(1) of the Resource Management Act 1991
+
+  **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
   **contravene** includes fail to comply with
 
@@ -41,6 +53,12 @@
   **Crown owned mineral** means any mineral that is the property of the Crown
 
   **current** means, in relation to a permit, that the permit has been granted and has not expired or been surrendered or revoked; and **currency** has a corresponding meaning
+
+  **customary marine title agreement** has the meaning given to agreement in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+  **customary marine title group** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+  **customary marine title order** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
   **discovery** means the discovery of a deposit or occurrence of a mineral
 
@@ -186,8 +204,6 @@
 
   **public bridge** means a bridge or culvert intended for public use or for use in connection with any public work within the meaning of the Public Works Act 1981 and under the control of the Government or any public authority
 
-  **public foreshore and seabed** has the same meaning as in section 5 of the Foreshore and Seabed Act 2004
-
   **public notice**, when given by the Minister, means notice published in 1 or more daily newspapers circulating in the main metropolitan areas
 
   **railway** means a railway within the meaning of the New Zealand Railways Corporation Act 1981 and also within the meaning of section 2 of the Public Works Act 1981
@@ -248,11 +264,11 @@
 
   - **(b)** a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
-- **(2)** **Appropriate Minister**, in relation to Crown land, means—
+- **(2)** **Appropriate Minister**, in relation to Crown land or land in the common marine and coastal area, means—
 
   - **(a)** the Minister charged with the administration of the land or of the enactment (if any) that the land is subject to; and
 
-  - **(b)** the Minister of Conservation, if the Crown land is public foreshore and seabed; or
+  - **(b)** the Minister of Conservation, if the land is part of the common marine and coastal area; or
 
   - **(c)** the Minister of Lands if paragraphs (a) and (b) do not apply; or
 
@@ -276,6 +292,12 @@
 
 ## History
 
+- Section 2(1) *access arrangement* and *arrangement*: substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *coastal marine area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *customary marine title agreement*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *customary marine title group*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *customary marine title order*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *enforcement officer*: inserted, on 28 September 1993, by section 2(1) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *exploration permit*: amended, on 28 September 1993, by section 2(2)(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *industrial rocks and building stones*: amended, on 28 September 1993, by section 2(2)(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
@@ -285,7 +307,9 @@
 - Section 2(1) *occupier* paragraph (a): amended, on 21 August 2003, by section 3 of the Crown Minerals Amendment Act 2003 (2003 No 45).
 - Section 2(1) *owner* paragraph (b): amended, on 28 September 1993, by section 2(2)(e) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) *prospecting permit*: amended, on 28 September 1993, by section 2(2)(f) of the Crown Minerals Amendment Act 1993 (1993 No 139).
-- Section 2(1) *public foreshore and seabed*: inserted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 2(1) *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *Secretary*: substituted, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 - Section 2(1) *territorial sea*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(2): substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 2(2): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(2)(b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

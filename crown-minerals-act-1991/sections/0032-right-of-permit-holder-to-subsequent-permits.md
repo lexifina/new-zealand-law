@@ -22,7 +22,7 @@
 
   - **(b)** a mining permit shall be deemed to be a mining permit and an exploration permit and a prospecting permit.
 
-- **(7)** The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned.
+- **(7)** The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned except in the case of minerals owned by customary marine title groups, as provided for in section 83(2) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to section 84 of that Act.
 
 ## History
 
@@ -30,3 +30,4 @@
 - Section 32(3): amended, on 28 September 1993, by section 6(2) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 32(5): substituted, on 28 September 1993, by section 6(3) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 32(7): added, on 28 September 1993, by section 6(4) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 32(7): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

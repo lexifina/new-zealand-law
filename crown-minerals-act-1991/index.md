@@ -102,7 +102,7 @@
 - [Section 58: Disputes as to classification of land and activities](sections/0058-disputes-as-to-classification-of-land-and-activities.md)
 - [Section 59: Notice of request for grant of right of access](sections/0059-notice-of-request-for-grant-of-right-of-access.md)
 - [Section 60: Grant of right of access by access arrangement](sections/0060-grant-of-right-of-access-by-access-arrangement.md)
-- [Section 61: Access arrangements in respect of Crown land](sections/0061-access-arrangements-in-respect-of-crown-land.md)
+- [Section 61: Access arrangements in respect of Crown land and land in common marine and coastal area](sections/0061-access-arrangements-in-respect-of-crown-land-and-land-in-common-marine.md)
 - [Section 61A: Access to Crown land where mineral not property of the Crown](sections/0061a-access-to-crown-land-where-mineral-not-property-of-the-crown.md)
 - [Section 61B: Access arrangements in respect of Crown land where mineral not property of the Crown](sections/0061b-access-arrangements-in-respect-of-crown-land-where-mineral-not-propert.md)
 - [Section 62: Prohibition of access in respect of Crown land](sections/0062-prohibition-of-access-in-respect-of-crown-land.md)

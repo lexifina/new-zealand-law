@@ -18,7 +18,10 @@
 
   - **(g)** land having an area of 4.05 hectares or less.
 
+- **(3)** Land within the common marine and coastal area is deemed, for the purpose of subsection (2), not to be within any of the classes of land described in that subsection.
+
 ## History
 
 - Section 55(1): amended, on 28 September 1993, by section 11(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 55(2): amended, on 28 September 1993, by section 11(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
+- Section 55(3): added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

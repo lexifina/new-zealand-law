@@ -4,7 +4,7 @@
 
 - **(2)** Subject to sections 8, 50, 51, and 62, a permit holder (and employees, agents, and contractors of a permit holder authorised for that purpose) may enter land to which the permit relates and carry out minimum impact activity.
 
-- **(3)** Notwithstanding subsections (1) and (2), no person may enter on land under either of those subsections without the written consent of the owner and occupier unless at least 10 working days' notice has been given to every owner and every occupier of the land of—
+- **(3)** Notwithstanding subsections (1) and (2), no person may enter on land under either of those subsections without the written consent of each owner and occupier, and any customary marine title group unless at least 10 working days' notice has been given to each person or group whose consent is required of—
 
   - **(a)** the date of intended entry; and
 
@@ -12,6 +12,11 @@
 
   - **(c)** a telephone number in New Zealand of the person who intends to enter the land.
 
-- **(4)** Every person who enters land under this section shall, if required by any owner or occupier to do so, produce a copy of the authorisation or permit which gives the right of entry under this section.
+- **(4)** Every person who enters land under this section shall, if required by any owner or occupier or customary marine title group to do so, produce a copy of the authorisation or permit which gives the right of entry under this section.
 
 - **(5)** A person who enters land under this section shall not carry out any activity other than a minimum impact activity.
+
+## History
+
+- Section 49(3): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 49(4): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
