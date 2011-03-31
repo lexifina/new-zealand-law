@@ -50,6 +50,8 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Surveyor** has the meaning given to that term by section 2 of the Survey Act 1986
 
+**common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **court** means, as the case may require, the Maori Land Court or the Maori Appellate Court or both
 
 **Crown land** means land that, in terms of Part 6, has the status of Crown land
@@ -74,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** Māori freehold land that is on the seaward side of mean high water springs; but
 
-- **(b)** does not include the public foreshore and seabed
+- **(b)** does not include the common marine and coastal area
 
 **lease** includes a tenancy at will, and any other tenancy that confers a leasehold interest upon the tenant, whether at law or in equity; and the terms **sublease**, **lessee**, and **sublessee** have corresponding meanings
 
@@ -185,10 +187,12 @@ In this Act, unless the context otherwise requires,—
 - Section 4 *alienation* paragraph (a)(vii): added, on 1 July 2002, by section 5(2) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *alienation* paragraph (b): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 *alienation* paragraph (c)(iv): amended, on 11 April 2001, by section 3(1) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 4 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 *forestry right*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *General land owned by Maori*: amended, on 1 July 2002, by section 5(3) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *kaitiaki*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *land*: substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 4 *land* paragraph (b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 *long-term lease*: inserted, on 1 July 2002, by section 5(1) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 *Maori reserve*: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 *Māori Trustee*: substituted, on 1 July 2009, by section 30(1) of the Māori Trustee Amendment Act 2009 (2009 No 12).

@@ -12,9 +12,9 @@
 
 - **(6)** When a rehearing has been granted, the period allowed for an appeal to the Maori Appellate Court shall not commence to run until the rehearing has been disposed of by a final order of the court.
 
-- **(7)** Subsection (6) applies, with the necessary modifications, to appeals to the High Court under section 63(2) of the Foreshore and Seabed Act 2004.
+- **(7)**
 
 ## History
 
 - Section 43(1): amended, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 43(7): added, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 43(7): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

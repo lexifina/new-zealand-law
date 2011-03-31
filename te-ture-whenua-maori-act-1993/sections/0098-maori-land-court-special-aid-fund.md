@@ -8,11 +8,11 @@
 
   - **(a)** any person or class of person heard or represented in any proceedings before the court:
 
-  - **(b)** any barrister or solicitor appointed to assist the court under section 70(3)(a):
+  - **(b)** any barrister or solicitor appointed to assist the court under section 70(3)(a).
 
-  - **(c)** an amicus curiae appointed under the Foreshore and Seabed Act 2004.
+  - **(c)**
 
-- **(3A)** Before making an order for payment under subsection (3)(a) in relation to a proceeding under the Foreshore and Seabed Act 2004, the court must take into account the financial position of the whānau, hapū, or iwi on whose behalf the order is made.
+- **(3A)**
 
 - **(4)** A duplicate of any order made by the court under subsection (3) shall be forwarded by post to the Legal Services Agency as soon as practicable after the making of the order.
 
@@ -42,8 +42,8 @@
 
 ## History
 
-- Section 98(3)(c): added, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 98(3A): inserted, on 17 January 2005, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 98(3)(c): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 98(3A): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 98(4): amended, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
 - Section 98(5): amended, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).
 - Section 98(7): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
