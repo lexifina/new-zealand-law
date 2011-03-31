@@ -16,7 +16,7 @@
 
   - **(d)** transfer that part, or any part thereof, to the Crown for a public reserve or for addition to a public reserve or for any purpose of public convenience or utility or as Crown land subject to the Land Act 1948.
 
-- **(1A)** To avoid doubt, this section does not apply to the public foreshore and seabed within the meaning of the Foreshore and Seabed Act 2004.
+- **(1A)** To avoid doubt, this section does not apply to the common marine and coastal area within the meaning of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
 - **(2)** Where the council pursuant to subsection (1)(a)(i) sells the land to the owner or owners of any adjoining land, it may require, notwithstanding the provisions of any other enactment, the amalgamation of that land with the adjoining land under 1 certificate of title.
   The District Land Registrar may, if he thinks fit, dispense with any survey that would otherwise be required for the purposes of the issue of a certificate of title under this section, and may issue a certificate of title limited as to parcels.
@@ -47,7 +47,7 @@
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
 - Subsection (1)(a) was amended, as from 7 July 2004, by section 11 Local Government Act 1974 Amendment Act 2004 (2004 No 64) by omitting the words , pursuant to a special order,.
-- Subsection (1A) was inserted, as from 25 November 2004, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 345(1A): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Subsections (2A) and (2B) were inserted, as from 14 January 1983, by section 22 Local Government Amendment Act (No 2) 1982 (1982 No 166).
 - The proviso to the original subsection (3) was amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by substituting the word Conservation for the word Lands.
 - The original subsection (3) was substituted, and subsections (4) to (6) were inserted, as from 1 October 1991, by section 362 Resource Management Act 1991 (1991 No 69).
