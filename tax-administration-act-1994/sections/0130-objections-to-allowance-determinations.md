@@ -18,7 +18,7 @@
 - Section 130(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 130(1): amended (with effect on 1 April 1995), on 10 April 1995, by section 14(1)(a) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 130(1): amended (with effect on 1 April 1995), on 10 April 1995, by section 14(1)(b) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 130(2): amended , on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 130(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 130(2): amended (with effect on 1 April 1995), on 10 April 1995, by section 14(2)(a) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 130(2): amended (with effect on 1 April 1995), on 10 April 1995, by section 14(2)(b) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 130(2): amended (with effect on 1 April 1995), on 10 April 1995, by section 14(2)(c) of the Tax Administration Amendment Act 1995 (1995 No 24).

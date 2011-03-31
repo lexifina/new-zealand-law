@@ -63,6 +63,6 @@
 - Section 85A(4)(f): added, on 10 April 2006, by section 4(1) of the Tax Administration Amendment Act 2006 (2006 No 14).
 - Section 85A(6) *authorised officer*: amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 85A(6) *chief executive*: amended, on 1 October 2003, pursuant to section 14(1) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 85A(6) *fines defaulter*: substituted, on 10 April 2006, by section 4(2) Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(6) *fines defaulter*: substituted, on 10 April 2006, by section 4(2) of the Tax Administration Amendment Act 2006 (2006 No 14).
 - Section 85A(6) *fines defaulter* paragraph (e): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 - Section 85A(6) *fines defaulter information*: substituted, on 10 April 2006, by section 4(2) of the Tax Administration Amendment Act 2006 (2006 No 14).

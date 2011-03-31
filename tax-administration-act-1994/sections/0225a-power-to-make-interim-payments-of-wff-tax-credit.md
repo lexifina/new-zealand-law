@@ -31,6 +31,6 @@
 - Section 225A(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 225A(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 225A(2)(b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 702(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 225(2)(b)(iii): amended, on 1 April 2008, by section 267(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 225A(2)(b)(iii): amended, on 1 April 2008, by section 267(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225A(2)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by section 702(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 225(2)(b)(iv): amended, on 1 April 2008, by section 267(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 225A(2)(b)(iv): amended, on 1 April 2008, by section 267(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -245,7 +245,6 @@
 - Section 33A(2)(a): substituted (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by section 146(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)(cb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(2)(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- 
 - Section 33A(2)(d)(i): substituted, on 1 July 2008, by section 197(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(2)(d)(i)(B): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(2)(db): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

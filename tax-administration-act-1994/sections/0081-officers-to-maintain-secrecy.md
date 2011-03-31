@@ -86,7 +86,7 @@
 
   - **(g)** communicating to any authorised person under section 62 of the Student Loan Scheme Act 1992 any information required for the purpose specified in subsection (2) or (2A) of that section:
 
-  - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 62A of the Student Loan Scheme Act 1992 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section.
+  - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 62A of the Student Loan Scheme Act 1992 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 
   - **(gc)** communicating to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)(b) of that section:
 
@@ -177,8 +177,8 @@
 - Section 81(4)(d): amended, on 15 December 1994, pursuant to section 2(7) of the Statistics Amendment Act 1994 (1994 No 159).
 - Section 81(4)(eb): inserted, on 25 November 2003, by section 117(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)(f): amended (with effect on 21 December 2004), on 3 April 2006, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 81(4)(f)(ii): amended, on 26 September 2006, by section 51(1) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)(fb): inserted, on 1 November 2006, by section 71 of the Charities Act 2005 (2005 No 39).

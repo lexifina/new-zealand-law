@@ -180,8 +180,8 @@
 - [Section 31C: Notification requirements for multi-rate PIEs](sections/0031c-notification-requirements-for-multi-rate-pies.md)
 - [Section 32: Records of specified charitable, benevolent, philanthropic, or cultural bodies](sections/0032-records-of-specified-charitable-benevolent-philanthropic-or-cultural-b.md)
 - [Section 32A: Records to be provided by employer who contributes to superannuation fund](sections/0032a-records-to-be-provided-by-employer-who-contributes-to-superannuation-f.md)
-- [Section 32B: Certification requirements for withdrawals subject to section CS 1 of Income Tax Act 2007](sections/0032b-certification-requirements-for-withdrawals-subject-to-section-cs-1-of.md)
-- [Section 32C: Certification requirements for transfers from superannuation funds](sections/0032c-certification-requirements-for-transfers-from-superannuation-funds.md)
+- [Section 32B: Certification requirements for withdrawals subject to section CS 1 of Income Tax Act 2007](sections/0032b-certification-requirements-for-withdrawals-subject-to-section-cs-1-of.md) *(repealed)*
+- [Section 32C: Certification requirements for transfers from superannuation funds](sections/0032c-certification-requirements-for-transfers-from-superannuation-funds.md) *(repealed)*
 - [Section 32D: Disclosure requirements for purpose of continuity provisions and public unit trusts](sections/0032d-disclosure-requirements-for-purpose-of-continuity-provisions-and-publi.md)
 
 *Resident passive income*
@@ -231,6 +231,7 @@
 - [Section 41A: Returns by persons with tax credits for housekeeping payments and charitable or other public benefit gifts](sections/0041a-returns-by-persons-with-tax-credits-for-housekeeping-payments-and-char.md)
 - [Section 41B: Return by person applying for tax credit on redundancy payment](sections/0041b-return-by-person-applying-for-tax-credit-on-redundancy-payment.md)
 - [Section 42: Returns by joint venturers, partners, and partnerships](sections/0042-returns-by-joint-venturers-partners-and-partnerships.md)
+- [Section 42B: Returns by look-through companies and owners of interests](sections/0042b-returns-by-look-through-companies-and-owners-of-interests.md)
 - [Section 43: Income tax returns and assessments by executors or administrators](sections/0043-income-tax-returns-and-assessments-by-executors-or-administrators.md)
 - [Section 43A: Non-active companies may be excused from filing returns](sections/0043a-non-active-companies-may-be-excused-from-filing-returns.md)
 - [Section 44: Commissioner may in certain cases demand special returns, and make special assessments](sections/0044-commissioner-may-in-certain-cases-demand-special-returns-and-make-spec.md)
@@ -841,7 +842,7 @@
 - [Section 163: No limitation of action to recover tax](sections/0163-no-limitation-of-action-to-recover-tax.md)
 - [Section 164: Crown Proceedings Act 1950 not affected](sections/0164-crown-proceedings-act-1950-not-affected.md)
 - [Section 165: Recovery of tax paid by one person on behalf of another](sections/0165-recovery-of-tax-paid-by-one-person-on-behalf-of-another.md)
-- [Section 165AA: Recovery of tax paid by superannuation fund](sections/0165aa-recovery-of-tax-paid-by-superannuation-fund.md)
+- [Section 165AA: Recovery of tax paid by superannuation fund](sections/0165aa-recovery-of-tax-paid-by-superannuation-fund.md) *(repealed)*
 - [Section 165A: Recovery of excess tax credits allowed](sections/0165a-recovery-of-excess-tax-credits-allowed.md)
 - [Section 165B: Recovery of overpaid refunds: NRWT](sections/0165b-recovery-of-overpaid-refunds-nrwt.md)
 - [Section 166: Tax paid in excess may be set off against additional tax when assessment reopened](sections/0166-tax-paid-in-excess-may-be-set-off-against-additional-tax-when-assessme.md)
@@ -1022,6 +1023,7 @@
 - [Section 225AA: Regulations: co-operative dairy and marketing companies](sections/0225aa-regulations-co-operative-dairy-and-marketing-companies.md)
 - [Section 225A: Power to make interim payments of WFF tax credit](sections/0225a-power-to-make-interim-payments-of-wff-tax-credit.md)
 - [Section 225B: Order in Council amending schedule 27](sections/0225b-order-in-council-amending-schedule-27.md)
+- [Section 225C: Order in Council amending schedule 38 of Income Tax Act 2007](sections/0225c-order-in-council-amending-schedule-38-of-income-tax-act-2007.md)
 - [Section 226: Power to extend time for doing anything under Act](sections/0226-power-to-extend-time-for-doing-anything-under-act.md)
 - [Section 226B: Business group amnesties](sections/0226b-business-group-amnesties.md)
 

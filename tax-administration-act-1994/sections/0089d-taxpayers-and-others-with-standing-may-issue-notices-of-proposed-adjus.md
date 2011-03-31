@@ -6,7 +6,7 @@
 
   - **(b)** has not previously issued a notice of proposed adjustment to the taxpayer in respect of the assessment, whether or not in breach of section 89C,—
 
-  the taxpayer may, subject to subsection (2), issue a notice of proposed adjustment in respect of the assessment.
+  the taxpayer may, subject to subsection (2), issue a notice of proposed adjustment in respect of the assessment except to the extent to which the assessment takes into account amounts arising under subpart HB of the Income Tax Act 2007.
 
 - **(2)** A taxpayer who has not furnished a return of income for an assessment period may dispute the assessment made by the Commissioner only by furnishing a return of income for the assessment period.
 
@@ -35,6 +35,7 @@
 ## History
 
 - Section 89D: inserted, on 1 October 1996, by section 11 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89D(1) proviso: amended, on 1 April 2011, by section 153 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 89D(2): substituted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2A): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2B): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 203(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

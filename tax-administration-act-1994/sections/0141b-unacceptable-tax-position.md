@@ -62,11 +62,13 @@
 
     - **(i)** a partnership; or
 
+    - **(ib)** a look-through company; or
+
     - **(ii)** any other group of persons that derive or incur amounts jointly or that are assessed together,—
 
-    is to be treated as if it were a tax return of every taxpayer who is a partner in the partnership or person in such group; and
+    is to be treated as if it were a tax return of every taxpayer who is a partner in the partnership, effective look-through interest holder for the look-through company, or person in such group; and
 
-  - **(b)** the tax rate in a return period applying to a partnership is deemed to be the same as the basic rate of income tax for companies for the relevant period.
+  - **(b)** the tax rate in a return period applying to a partnership or a look-through company is deemed to be the same as the basic rate of income tax for companies for the relevant period.
 
 - **(9)** The amounts or the percentage specified in subsection (2) may be varied from time to time by the Governor-General by Order in Council.
 
@@ -88,5 +90,8 @@
 - Section 141B(6): substituted, on 21 June 2005, by section 147(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 141B(7): amended, on 26 March 2003 (applying to a tax position that a taxpayer takes on or after 1 April 2003), by section 125(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 141B(8): amended (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 680(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141B(8)(a)(ib): inserted, on 1 April 2011, by section 158(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 141B(8)(a) proviso: amended, on 1 April 2011, by section 158(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 141B(8)(a)(ii): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 141B(8)(b): amended, on 1 April 2011, by section 158(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 141B(8)(b): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 475(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).

@@ -56,5 +56,5 @@
 - Section 120KD(1): amended (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 238(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KD(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KD(2): amended (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 238(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 120KD example heading: substituted (with effect on 1 October 2007), on 19 December 2007, by section 239 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 120KD example: substituted, on 1 October 2007 (applying for 2008–09 and later income years), by section 197(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 120KD example heading: substituted (with effect on 1 October 2007), on 19 December 2007, by section 239 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -34,11 +34,21 @@
 
 - **(7)** For a tax year, the PIE must file a return in the prescribed form in relation to information prescribed by the Commissioner—
 
-  - **(a)** by the 30 June after the end of the tax year if—
+  - **(a)** by the 31 May after the end of the tax year if—
 
     - **(i)** the PIE has a corresponding income year that does not end after the end of the tax year; and
 
-    - **(ii)** the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
+    - **(ii)** the PIE is not a superannuation fund or retirement savings scheme; and
+
+    - **(iii)** the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
+
+  - **(ab)** by the 30 June after the end of the tax year if—
+
+    - **(i)** the PIE has a corresponding income year that does not end after the end of the tax year; and
+
+    - **(ii)** the PIE is a superannuation fund or retirement savings scheme; and
+
+    - **(iii)** the PIE continues to meet the requirements for PIE status at the end of the corresponding income year; or
 
   - **(b)** by the end of the second month after that in which the PIE’s corresponding income year ends, if—
 
@@ -51,3 +61,4 @@
 ## History
 
 - Section 57B: substituted, on 1 April 2010 (applying for 2010–11 and later income years), by section 626(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 57B(7)(a): substituted, on 1 April 2011, by section 149 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

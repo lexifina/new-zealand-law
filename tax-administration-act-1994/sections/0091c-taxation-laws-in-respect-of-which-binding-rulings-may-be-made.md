@@ -89,7 +89,7 @@
 - Section 91C(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91C(1)(e)(i): amended, on 20 May 1999 (applying on and after 20 May 1999), by section 76(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91C(1)(e)(ia): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 76(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91C(1)(e)(v): amended (with effect on 1 October 1996), 23 September 1997, by section 74(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91C(1)(e)(v): amended (with effect on 1 October 1996), on 23 September 1997, by section 74(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91C(1)(e)(vi): added, on 23 September 1997, by section 74(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 91C(1)(eb): inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91C(1)(eb): amended (with effect on 1 April 2008), on 8 December 2009, by section 139(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

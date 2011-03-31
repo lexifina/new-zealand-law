@@ -8,9 +8,9 @@ Estate and Gift Duties Act 1968
 
 Estate Duty Abolition Act 1993
 
-Gaming Duties Act 1971
-
 Estate Duty Repeal Act 1999
+
+Gaming Duties Act 1971
 
 Goods and Services Tax Act 1985
 

@@ -6,7 +6,7 @@
 
   - **(b)** disclose all relevant facts and documents relating to the arrangement for which the ruling is sought; and
 
-  - **(bb)** if the person making the application is the promoter of the arrangement, make a statutory declaration that paragraph (b) has been complied with and that all relevant facts are correct.
+  - **(bb)** if the person making the application is the promoter of the arrangement, make a statutory declaration that paragraph (b) has been complied with and that all relevant facts are correct:
 
   - **(c)** explain—
 

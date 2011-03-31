@@ -2,7 +2,7 @@
 
 - **(1)** A disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
-  - **(a)** the assessment includes an adjustment proposed by the Commissioner which the disputant has rejected within the applicable response period; and
+  - **(a)** the assessment includes an adjustment proposed by the Commissioner which the disputant or their look-through company has rejected within the applicable response period; and
 
   - **(b)** where the assessment is an amended assessment, an adjustment proposed by the Commissioner that is included in the assessment—
 
@@ -22,7 +22,7 @@
 
 - **(3)** A disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
-  - **(a)** the Commissioner rejects, within the applicable response period, an adjustment proposed by the disputant and does not subsequently issue an amended assessment; and
+  - **(a)** the Commissioner rejects, within the applicable response period, an adjustment proposed by the disputant or their look-through company and does not subsequently issue an amended assessment; and
 
   - **(b)** the disputant files the proceedings, in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or High Court Rules, within the response period of the written disputable decision from the Commissioner that the proposed adjustment will not be adjusted; and
 
@@ -31,5 +31,7 @@
 ## History
 
 - Section 138B: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138B(1)(a): amended, on 1 April 2011, by section 155(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 138B(3)(a): amended, on 1 April 2011, by section 155(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 138B(3)(b): amended, on 21 December 2004, by section 121 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 138B(3)(c): added, on 21 December 2004, by section 121 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

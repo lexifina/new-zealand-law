@@ -17,5 +17,5 @@
 - Section 140B(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 140B(1): amended (with effect on 16 November 2004), on 21 June 2005, by section 146(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 140B(2): substituted (with effect on 16 November 2004), on 21 June 2005, by section 146(2) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 140(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 140B(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 140B(3): added (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by section 246(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
