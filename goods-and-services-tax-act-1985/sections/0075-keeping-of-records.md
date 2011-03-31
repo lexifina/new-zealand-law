@@ -14,6 +14,16 @@
 
   Provided that the Commissioner may, in the Commissioner's discretion, on application in writing being made to the Commissioner in that behalf, authorise any such registered person, by notification in writing, to keep and retain outside New Zealand or, as the case may be, in a language other than the English language, such of those records as the Commissioner determines.
 
+- **(3B)** For the purposes of section 11(1)(mb), the supplier must maintain sufficient records to enable the following particulars in relation to the supply to be ascertained:
+
+  - **(a)** the name and address of the recipient; and
+
+  - **(b)** the registration number of the recipient; and
+
+  - **(c)** a description of land; and
+
+  - **(d)** the consideration for the supply.
+
 - **(4)** This section shall not require the retention of any records—
 
   - **(a)** in respect of which the Commissioner has given notice in writing that retention is not required:
@@ -32,5 +42,6 @@
 - Subsection (2)(c) was amended, as from 28 July 1988, by section 4(2) Goods and Services Tax Amendment Act (No 3) 1988 (1988 No 125) by inserting the expression or section 78B(7).
 - Subsection (3) was amended, as from 1 April 1992, by section 10(1)(a) and (b) respectively Goods and Services Tax Amendment Act 1992 (1992 No 2) by substituting the expression subsections (4) and (5) for the expression subsection (4) and by substituting the expression 7 years for the expression 10 years.
 - Subsection (3) was amended, as from 19 December 1989, by section 15 Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words copies of records issued by that registered person, and
+- Section 75(3B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 21(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (4)(b) was amended, as from 1 July 1994, by section 9 Goods and Services Amendment Act 1994 (1994 No 77) by substituting the word liquidated for the words wound up and finally dissolved.
 - Subsection (5) was inserted, as from 1 April 1992, by section 10(2) Goods and Services Tax Amendment Act 1992 (1992 No 2).

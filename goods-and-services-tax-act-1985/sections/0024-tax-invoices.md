@@ -82,6 +82,16 @@
 
   Provided that this subsection shall not require that recipient to keep such records where the consideration in money for that supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
 
+- **(7B)** Despite subsections (1) and (3), if a tax invoice is not available in relation to a supply of goods to which section 60B(3) to (5) apply, the nominated person must maintain sufficient records to enable the following particulars to be ascertained:
+
+  - **(a)** the name and address of the supplier; and
+
+  - **(b)** the date on which payment for the supply was made; and
+
+  - **(c)** a description of the goods supplied; and
+
+  - **(d)** the consideration for the supply.
+
 - **(8)** Where any amount of tax charged is required to be shown on any tax invoice, and that amount consists of any number of dollars and cents together with any fraction or part of a cent, that fraction or part of that cent,—
 
   - **(a)** if less than or equal to half of that cent, may be disregarded for the purposes of this section:
@@ -109,5 +119,6 @@
 - Subsection (6A) was inserted, as from 19 December 1989, by section 11(4) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Subsection (7) was amended, as from 3 December 1985, by section 19(3) Goods and Services Tax Amendment Act 1986 (1986 No 43) by substituting the words supplier makes a supply, not being a taxable supply, for the words supplier, not being a registered person, makes a supply
 - Subsection (7) proviso was inserted, as from 3 December 1985, by section 19(4) Goods and Services Tax Amendment Act 1986 (1986 No 43), and was amended, as from 28 September 1993, by section 3(1) Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 31) by substituting the expression $50 for the expression $20. *See* section 3(2) Goods and Services Tax Amendment Act (No 2) 1993 as to that section applying with respect to supplies of secondhand goods made on or after 28 September 1993.
+- Section 24(7B) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 16(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (8) was inserted, as from 3 December 1985, by section 19(5) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsections (9) and (10) were inserted, as from 19 December 1989, by section 11(5) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

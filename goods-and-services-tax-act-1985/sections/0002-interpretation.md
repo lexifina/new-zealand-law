@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, other than in section 12, unless the context otherwise requires,—
 
+  **adjustment period**, for a supply of goods or services to which sections 8(4B)(b), 9(2)(h), 20(3C) to (3J), and 21 to 21H apply, means a first or subsequent adjustment period referred to in section 21G(2):
+
   **associated supply** means—
 
   - **(a)** a supply for which the supplier and recipient are associated persons:
@@ -22,21 +24,25 @@
 
   as the context requires; and any variant of the word *challenge* is to have a like meaning
 
-  **commercial dwelling** means—
+  **commercial dwelling**—
 
-  - **(a)** any hotel, motel, inn, hostel, or boardinghouse; or
+  - **(a)** means—
 
-  - **(b)** any camping ground; or
+    - **(i)** a hotel, motel, homestay, farmstay, bed and breakfast establishment, inn, hostel, or boardinghouse:
 
-  - **(c)** any convalescent home, nursing home, rest home, or hospice; or
+    - **(ii)** a serviced apartment managed or operated by a third party for which services in addition to the supply of accommodation are provided and in relation to which a resident does not have quiet enjoyment, as that term is used in section 38 of the Residential Tenancies Act 1986:
 
-  - **(d)** any establishment similar to any of the kinds referred to in paragraphs (a) to (c) of this definition;—
+    - **(iii)** a convalescent home, nursing home, rest home, or hospice:
 
-  but does not include—
+    - **(iv)** a camping ground:
 
-  - **(e)** a hospital except to the extent that that hospital is a residential establishment:
+    - **(v)** premises of a similar kind to those referred to in subparagraphs (i) to (iv); and
 
-  - **(f)** a dwelling situated within a retirement village or within a rest home, where the consideration paid or payable for the supply of accommodation in that dwelling is for the right to occupy that dwelling:
+  - **(b)** excludes—
+
+    - **(i)** a hospital except to the extent to which the hospital is a residential establishment:
+
+    - **(ii)** a dwelling situated in a retirement village or rest home if the consideration paid or payable for the supply of accommodation in the dwelling is for the right to occupy the dwelling:
 
   **Commissioner** means the *Commissioner of Inland Revenue* as defined in the Tax Administration Act 1994
 
@@ -68,7 +74,21 @@
 
   **due date**, in relation to the payment of tax by a registered person, means the last day for payment determined by either section 19C(1) or 23(1) for that registered person
 
-  **dwelling** means any building, premises, structure, or other place, or any part thereof, used predominantly as a place of residence or abode of any individual, together with any appurtenances belonging thereto and enjoyed with it; but does not include a commercial dwelling
+  **dwelling**, for a person,—
+
+  - **(a)** means premises, as defined in section 2 of the Residential Tenancies Act 1986,—
+
+    - **(i)** that the person occupies, or that it can reasonably be foreseen that the person will occupy, as their principal place of residence; and
+
+    - **(ii)** in relation to which the person has quiet enjoyment, as that term is used in section 38 of the Residential Tenancies Act 1986; and
+
+  - **(b)** includes—
+
+    - **(i)** accommodation provided to a person who is occupying the same premises, or part of the same premises, as the supplier of the accommodation and who meets the requirements of paragraph (a)(i):
+
+    - **(ii)** any appurtenances belonging to or used with the premises; and
+
+  - **(c)** excludes a commercial dwelling:
 
   **emissions unit** means a unit as defined in section 4(1) of the Climate Change Response Act 2002
 
@@ -115,6 +135,26 @@
   Provided that nothing in this definition shall apply to any insurance specified in section 3 of this Act:
 
   **invoice** means a document notifying an obligation to make payment
+
+  **land**, in sections 5(24), 11(1)(mb), 21E, 21G(5), 21H(3), 60B(6), 75(3B), and 78F,—
+
+  - **(a)** includes—
+
+    - **(i)** an estate or interest in land:
+
+    - **(ii)** a right that gives rise to an interest in land:
+
+    - **(iii)** an option to acquire land or an estate or interest in land:
+
+    - **(iv)** a share in the share capital of a flat-owning or office-owning company, as defined in section 121A of the Land Transfer Act 1952:
+
+  - **(b)** does not include—
+
+    - **(i)** a mortgage:
+
+    - **(ii)** a lease of a dwelling:
+
+    - **(iii)** an interest in land in circumstances where the supply is made periodically and 25% or less of the total consideration specified in the agreement, in addition to any regular payments, is paid or payable under the agreement in advance of or contemporaneously with the supply being made
 
   **late payment penalty** has the meaning given to it in section 3(1) of the Tax Administration Act 1994
 
@@ -190,7 +230,17 @@
 
   **Partnership** and **Partner** have the meanings set out in the Partnership Act 1908
 
+  **percentage actual use** is defined in section 21G(1)(a) for the purposes of sections 8(4B)(b), 9(2)(h), and 21 to 21H
+
+  **percentage difference** is defined in section 21G(1)(c) for the purposes of sections 21 to 21H
+
+  **percentage intended use** is defined in section 21G(1)(b) for the purposes of sections 8(4B)(b), 20(3H), and 21 to 21H
+
   **person** includes a company, an unincorporated body of persons, a public authority, and a local authority
+
+  **previous actual use** has the meaning given in section 21C(b)(i)
+
+  **principal place of residence**, in the definition of **dwelling** and in sections 5(15), 11(1)(mb), and 78F(2), means a place that a person occupies as their main residence for the period to which the agreement for the supply of accommodation relates
 
   **provisional tax** means provisional tax as defined in section YA 1 of the Income Tax Act 2007
 
@@ -293,16 +343,13 @@
 ## History
 
 - Section 2(1): amended, by section 82(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) *adjustment period*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *additional tax*: repealed, on 1 April 1997, by section 2(1) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *associated persons*: repealed, on 1 October 2000, by section 82(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *associated supply*: inserted, on 3 April 2006, by section 283(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *balance date*: substituted, on 1 October 2007, by section 283(4) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *challenge*: inserted, on 1 October 1996, by section 2(2) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
-- Section 2(1) *commercial dwelling* paragraph (c): amended by section 2(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *commercial dwelling* paragraph (d): substituted by section 2(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 2(1) *commercial dwelling* paragraph (d): amended, by section 2(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 2(1) *commercial dwelling* paragraph (e): repealed, by section 2(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 2(1) *commercial dwelling* paragraph (f): repealed, by section 2(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 2(1) *commercial dwelling*: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *Commissioner*: amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 2(1) *Commissioner*: amended, on 1 April 1995, by section 51(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 2(1) *company*: amended, on 1 April 2008, by section 30 of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -313,6 +360,7 @@
 - Section 2(1) *dealer in fine metal*: inserted, on 3 December 1992, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *debit note*: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) *due date*: substituted by section 82(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 2(1) *dwelling*: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *emissions unit*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 704(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) *fine metal*: inserted, on 3 December 1985, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *going concern*: inserted, on 10 April 1995, by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
@@ -332,6 +380,7 @@
 - Section 2(1) *input tax* paragraph (c)(ii): inserted, on 12 December 1995, by section 2(2) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
 - Section 2(1) *input tax* proviso: inserted, on 3 December 1985, by section 2(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) *input tax* proviso: amended, on 22 March 1989, by section 2(3) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 2(1) *land*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *late payment penalty*: inserted, by section 2(3) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) *licence to occupy*: inserted, on 1 August 1990, by section 2(2) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
@@ -351,6 +400,11 @@
 - Section 2(1) *Officer of the Department*: inserted, on 1 April 1995, by section 51(2) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
 - Section 2(1) *Partnership* and *Partner*: inserted, on 10 October 2000, by section 82(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) *penal tax*: repealed, by section 2(4) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+- Section 2(1) *percentage actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *percentage difference*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *percentage intended use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *previous actual use*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) *principal place of residence*: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 4(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) *provisional tax*: inserted, on 1 October 2007, by section 283(6) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) *provisional tax*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) *public authority*: amended (with effect on 1 August 1988), on 6 October 2009, by section 704(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

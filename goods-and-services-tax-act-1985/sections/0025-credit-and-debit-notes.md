@@ -6,6 +6,8 @@
 
   - **(aa)** the nature of that supply of goods and services has been fundamentally varied or altered; or
 
+  - **(ab)** section 11(1)(mb) was incorrectly applied to the treatment of the supply, so that the supply was either zero-rated when it should not have been, or not zero-rated when it should have been; or
+
   - **(b)** the previously agreed consideration for that supply of goods and services has been altered, whether due to the offer of a discount or otherwise; or
 
   - **(c)** the goods and services or part of those goods and services supplied have been returned to the supplier,—
@@ -70,7 +72,9 @@
 
   - **(d)** if any registered person claims to have lost the original credit note or debit note, the supplier or recipient, as the case may be, may provide a copy clearly marked *copy only*:
 
-  - **(e)** a supplier shall not be required to provide a recipient with a credit note pursuant to paragraph (a) of this subsection in any case where and to the extent that the amount of the excess referred to in that paragraph arises as a result of the recipient taking up a prompt payment discount offered by the supplier and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice.
+  - **(e)** a supplier shall not be required to provide a recipient with a credit note pursuant to paragraph (a) of this subsection in any case where and to the extent that the amount of the excess referred to in that paragraph arises as a result of the recipient taking up a prompt payment discount offered by the supplier and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice:
+
+  - **(f)** in the case of a supply to which subsection (1)(ab) applies, a credit note may not be issued after 7 years from the date of settlement of the transaction relating to the supply.
 
 - **(3A)** Where a recipient, being a registered person, creates a document containing the particulars specified in this section and purporting to be a credit note or a debit note in respect of a supply of goods and services made to the recipient by a supplier, being a registered person, that document shall be deemed to be a credit note or, as the case may be, a debit note provided by the supplier under subsection (3) of this section where—
 
@@ -113,6 +117,7 @@
 ## History
 
 - Subsection (1)(aa) was inserted, as from 3 December 1985, by section 20(1) Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(1)(ab) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (2)(a) was amended, as from 21 June 2005, by section 157 Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79) by substituting the words tax charged on a taxable supply made by that supplier and be for the words tax charged by that supplier in relation to a taxable supply.
 - Subsection (2)(b) was amended, as from 3 December 1985, by section 20(2) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words of input tax
 - Subsection (2)(b) was amended, as from 25 November 2003, by section 159(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the word deduction for the words deduction of input tax.
@@ -124,6 +129,7 @@
 - Subsection 3(b)(vi) was repealed, as from 3 December 1985, by section 20(4) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (3)(c) and (d) were amended, as from 3 December 1985, by section 20(5) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words or debit note
 - Subsection (3)(e) was amended, as from 3 December 1985, by section 20(6) Goods and Services Tax Amendment Act 1986 (1986 No 43) by inserting the words and that the terms of the prompt payment discount offer are clearly stated on the face of the tax invoice
+- Section 25(3)(f): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 17(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsections (3A) and (3B) were inserted, as from 3 December 1985, by section 20(7) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (3C) was inserted, as from 19 December 1989, by section 12 Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Subsection (4) was substituted, as from 3 December 1985, by section 20(8) Goods and Services Tax Amendment Act 1986 (1986 No 43).

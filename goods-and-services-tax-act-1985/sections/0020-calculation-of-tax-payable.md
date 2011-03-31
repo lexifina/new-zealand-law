@@ -10,7 +10,9 @@
 
   - **(c)** sufficient records are maintained as required pursuant to section 24(7) of this Act where the supply is a supply of secondhand goods to which that section relates; or
 
-  - **(d)** the supply is a supply of services that is treated by section 5B as being made by the recipient and the recipient has accounted for the output tax charged in respect of the supply:
+  - **(d)** the supply is a supply of services that is treated by section 5B as being made by the recipient and the recipient has accounted for the output tax charged in respect of the supply; or
+
+  - **(e)** the supply is a supply of goods and services that is treated as made under section 60B to a nominated person and that person maintains sufficient records as required by section 24(7B):
 
   Provided that where a tax invoice or debit note or credit note in relation to that supply has been provided in accordance with this Act, the Commissioner may determine that no deduction for input tax in relation to that supply shall be made unless that tax invoice or debit note or credit note is retained in accordance with the provisions of section 75 of this Act.
 
@@ -58,7 +60,7 @@
 
   - **(da)**
 
-  - **(e)** any amount calculated in accordance with sections 21E, 21F, 21G and 21H in relation to any goods and services so applied during that taxable period; and
+  - **(e)** any amount calculated under sections 21D(1) and (3)(a), and 21F; and
 
   - **(ea)**
 
@@ -94,6 +96,53 @@
 
 - **(3B)**
 
+- **(3C)** For the purposes of subsection (3), input tax may be deducted only to the extent to which the goods or services are used for, or are available for use in, making taxable supplies.
+  Subsection (3D) overrides this subsection.
+
+- **(3D)** A registered person is not required to apportion input tax in an adjustment period if they make both taxable and exempt supplies and have reasonable grounds to believe that the total value of their exempt supplies will not be more than the lesser of—
+
+  - **(a)** $90,000:
+
+  - **(b)** 5% of the total consideration for all their taxable and exempt supplies for the adjustment period.
+
+- **(3E)** A registered person who principally makes supplies of financial services may choose to use a fair and reasonable method of apportionment, as agreed with the Commissioner, in relation to the supply for an apportionment on acquisition.
+  For this purpose,—
+
+  - **(a)** the method must have regard to the tenor of subsections (3C) to (3J):
+
+  - **(b)** the person may include a group of companies.
+
+- **(3F)** The method used to calculate the amount that may be deducted on acquisition is set out in subsections (3C) to (3J).
+  The rules for calculating adjustments are set out in sections 21 to 21H.
+
+- **(3G)** In determining the extent to which goods or services are used for making taxable supplies, a person must estimate at the time of acquisition how they intend to use the goods or services, choosing a determination method that provides a fair and reasonable result.
+  The determination is expressed as a percentage of the total use.
+
+- **(3H)** The extent to which a deduction for input tax is allowed is calculated using the formula—
+
+| full input tax deduction × percentage intended use. |
+| --- |
+
+- **(3I)** In the formula in subsection (3H),—
+
+  - **(a)** **full input tax deduction** is the total amount of input tax on the supply:
+
+  - **(b)** **percentage intended use** has the meaning set out in section 21G(1)(b).
+
+- **(3J)** For a supply to which section 11(1)(mb) applies, the recipient must,—
+
+  - **(a)** on acquisition,—
+
+    - **(i)** identify the nominal amount of tax (the *nominal GST component*) that would be chargeable on the value of the supply, as if the value were equal to the consideration charged for the supply, at the rate set out in section 8(1); and
+
+    - **(ii)** determine the extent to which they intend to use the goods or services as described in subsection (3G); and
+
+    - **(iii)** account for output tax under section 20(4) for the proportion of the nominal GST component for any non-taxable use of the goods; and
+
+  - **(b)** for later adjustment periods, make adjustments under the apportionment rules set out in sections 21 to 21H in relation to the taxable supply referred to in paragraph (a).
+
+- **(3K)** For the purposes of subsections (3) and (3C), to the extent to which a non-profit body uses goods or services other than for making exempt supplies, the goods or services are treated as being used for making taxable supplies.
+
 - **(4)** For the purpose of subsection (3), output tax in relation to a supply made by a registered person must be attributed to a taxable period—
 
   - **(a)** in the case of a registered person who is required to account for tax payable on an invoice or a hybrid basis under section 19, if the supply is made or is deemed to be made during the taxable period; or
@@ -104,7 +153,12 @@
 
     - **(ib)** to the extent that payment for the supply has been made during the taxable period, if the supply is a supply of services that is treated as being made in New Zealand by section 8(4B) together with any one of sections 9(1), 9(3)(a), 9(3)(aa), 9(6), 9(8), 25AA(2)(a) or 25AA(3)(a); or
 
-    - **(ii)** if the supply of goods and services is made during the taxable period by the registered person and neither of subparagraphs (i) and (ib) applies.
+    - **(ii)** if the supply of goods and services is made during the taxable period by the registered person and neither of subparagraphs (i) and (ib) applies; or,
+
+  - **(c)** in the case of a registered person who is required to account for tax payable under section 21D(1) and (3)(b), for the relevant adjustment period.
+
+- **(4B)** A person who is treated under section 5(23) as a supplier of goods under section 11(1)(mb) is denied a deduction under subsection (3) in relation to the supply.
+  However, this subsection does not apply to a person required to account for tax under section 5(23) who later becomes a registered person under section 51 and uses the relevant goods for making taxable supplies.
 
 - **(5)** If, in relation to any taxable period and any registered person, the total amount that may be deducted under subsection (3) exceeds the aggregate amount of the output tax of that registered person attributable to that taxable period, the amount of the excess shall, subject to this Act, be refunded to that registered person by the Commissioner pursuant to section 46 of this Act.
 
@@ -117,6 +171,8 @@
 - Subsection (2)(c) was inserted, as from 3 December 1985, by section 17(3) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (2)(c) was amended, as from 1 January 2005, by section 154(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words relates; or for the expression relates:. *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
 - Subsection (2)(d) was inserted, as from 1 January 2005, by section 154(2) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122). *See* clause 2 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act Commencement Order 2004 (SR 2004/226).
+- Section 20(2)(d): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(2)(e) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (3)(a) (that part before subpara (i)) was amended, as from 25 November 2003, by section 154(3)(a) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words amount of the following: for the words amount of input tax—.
 - Subsection (3)(a)(i) was amended, as from 22 March 1989, by section 6(1) Goods and Services Tax Amendment Act 1989 (1989 No 8) by inserting the words (not being a supply of secondhand goods to which paragraph (c) of the definition of the term *input tax* in section 2(1) of this Act applies),
 - Subsection (3)(a)(i) was amended by section 99(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words section 3A(1)(c) of the *input tax* definition applies for the words paragraph (c) of the definition of the term *input tax* in section 2(1) of this Act applies, with application as from 10 October 2000.
@@ -152,7 +208,7 @@
 - Subsection (3)(d) proviso paragraph (v) was amended, as from 1 April 2002, by section 338 Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by inserting, after the words the Accident Insurance Act 1998, the words or the Injury Prevention, Rehabilitation, and Compensation Act 2001. *See* Part 10 of that Act for provisions relating to transition from competitive provisions of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
 - Subsection (3)(da) was inserted, as from 3 December 1985, by section 17(11) Goods and Services Tax Amendment Act 1986 (1986 No 43), and repealed, as from 1 August 1990, by section 8(1) Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Subsection (3)(db) was inserted, after subsection (3)(d), by section 99(4) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
-- Subsection (3)(e) was amended by section 99(6) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words sections 21E, 21F, 21G and 21H for the words section 21(5) of this Act, with application as from 10 October 2000.
+- Section 20(3)(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (3)(ea) was repealed by section 99(7) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application on 10 October 2000.
 - Subsection (3)(g) was inserted, as from 24 March 1988, by section 11(2) Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Subsection (3)(g) was amended, as from 25 November 2003, by section 154(6) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words period; and for the expression period:.
@@ -163,8 +219,20 @@
 - A new subsection (3A) was inserted by section 64(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) with application to fringe benefits provided or granted: (a) as from 1 January 2002, for an employer who pays fringe benefit tax on a quarterly basis; (b) as from 1 April 2001, for an employer who pays fringe benefit tax on an annual basis; and (c) as from the 2000-01 income year, for an employer who pays fringe benefit tax on an income year basis. *See* section 64(3) of that Act which states that if a fringe benefit is provided or granted before the relevant time in subsection (1) and the tax payable for the taxable period in which the fringe benefit is provided or granted has not yet been paid, a registered person must treat the fringe benefit as one to which subsection (1) applies.
 - Subsection (3AB) was repealed by section 99(7) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application on 10 October 2000.
 - Subsection (3B) was repealed by section 99(7) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application on 10 October 2000.
+- Section 20(3C) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3D) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3E) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3F) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3G) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3H) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3I) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3J) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(3K) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (4) was substituted by section 99(8) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39), with application as from 10 October 2000.
 - Subsection (4)(b)(i) was amended, as from 25 November 2003, by section 154(7)(a) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the words 25(4) and is not treated by section 8(4B) as being made in New Zealand; or for the words or 25(4); or.
 - Subsection (4)(b)(ib) was inserted, as from 25 November 2003, by section 154(7)(a) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Subsection (4)(b)(ii) was substituted, as from 25 November 2003, by section 154(7)(b) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 20(4)(b)(ii): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(4)(c): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 20(4B) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 14(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (5) was amended by section 99(9) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by omitting the words of this section and section 83(2) of this Act, with application as from 10 October 2000.

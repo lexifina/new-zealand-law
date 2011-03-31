@@ -84,6 +84,12 @@
 
     - **(ii)** the supplier and the recipient intend that the supply is of a taxable activity, or part of a taxable activity, that is capable of being carried on as a going concern by the recipient; or
 
+  - **(mb)** the supply wholly or partly consists of land, being a supply—
+
+    - **(i)** made by a registered person to another registered person who acquires the goods with the intention of using them for making taxable supplies; and
+
+    - **(ii)** that is not a supply of land intended to be used as a principal place of residence of the recipient of the supply or a person associated with them under section 2A(1)(c); or
+
   - **(n)** the supply of new fine metal, being the first supply of the new fine metal after its refining, by the refiner to a dealer in fine metal, for the purpose of supplying the fine metal for use as an investment item; or
 
   - **(o)** the goods are supplied to or by the Crown as consideration for a supply—
@@ -142,6 +148,10 @@
 
 - **(8)** The Commissioner may extend the 60-day period if the Commissioner is satisfied, upon the written application of the supplier, that circumstances beyond the control of the supplier and the recipient have prevented, or will prevent, the export of the boat or aircraft within the period.
 
+- **(8B)** Whether a supply of goods is zero-rated under subsection (1)(mb) is determined at the time of settlement of the transaction relating to the supply.
+
+- **(8C)** Despite subsections (1)(mb) and (8B), a supplier may choose to apply the provisions of this Act applying before the changes made by the Taxation (GST and Remedial Matters) Act 2010 if they enter into a binding agreement before 1 April 2011 for which the time of supply is after that date.
+
 - **(9)** For the purpose of this section—
 
   **aircraft** has the meaning set out in section 2 of the Civil Aviation Act 1990
@@ -182,6 +192,7 @@
 - Section 11(1)(l)(i): substituted (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(ii): substituted (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(iib): inserted (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)(n): amended, on 1 January 2009, by section 79(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)(o): substituted (with effect on 1 July 2010), on 21 December 2010, by section 10(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(3B): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -189,6 +200,8 @@
 - Section 11(3D): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by section 273(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by section 273(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(8B) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 11(8C) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(9) *consumable stores*: inserted, by section 240(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 11(9) *consumable stores* paragraph (a): amended (with effect from 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(9) *foreign-going ship*: substituted (with effect from 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

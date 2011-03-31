@@ -1,0 +1,22 @@
+# Section 21D: Calculating amount of adjustment
+
+- **(1)** If a percentage difference arises for an adjustment period, a registered person must make a positive or negative adjustment for the period of an amount calculated using the formula—
+
+| full input tax deduction × percentage difference. |
+| --- |
+
+- **(2)** In the formula,—
+
+  - **(a)** *full input tax deduction* is the total amount of input tax on the supply, including any nominal GST component chargeable under section 20(3J)(a)(i):
+
+  - **(b)** **percentage difference** has the meaning set out in section 21G(1)(c).
+
+- **(3)** For the purposes of subsection (1),—
+
+  - **(a)** if the adjustment is positive and the percentage actual use is more than the person's percentage intended use or previous actual use, as applicable, the person is entitled to an additional deduction under section 20(3)(e):
+
+  - **(b)** if the adjustment is negative and the percentage actual taxable use is less than the person's percentage intended use or previous actual use, as applicable, the person must treat the amount as a positive amount of output tax and account for it under section 21A.
+
+## History
+
+- Section 21D: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 15(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

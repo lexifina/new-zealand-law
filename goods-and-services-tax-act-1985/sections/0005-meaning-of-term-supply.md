@@ -179,7 +179,7 @@
 
 - **(14B)** If part of a supply of an equity security or participatory security is the supply of a right to receive supplies of goods and services that are not exempt supplies, the supply of the right is treated as being a supply of goods and services made for a consideration.
 
-- **(15)** Where a dwelling is included in a supply, the supply of that dwelling is deemed to be a separate supply from the supply of any other real property included in the supply.
+- **(15)** When a principal place of residence is included in a supply, the supply of the residence is deemed to be a separate supply from the supply of any other real property included in the supply.
 
 - **(16)** Where a registered person has claimed a deduction in accordance with section 20(3) of this Act in respect of the supply of a dwelling, any subsequent supply by the registered person of—
 
@@ -189,7 +189,7 @@
 
   will, for the avoidance of doubt but subject to subsections (17), (18), and (19)(b) of this section, be deemed to be a taxable supply.
 
-- **(17)** The supply of a dwelling shall, where that dwelling has been deemed to be supplied under section 21(1) of this Act and the consideration in money for the supply has been deemed under section 10(8) of this Act to be the lesser of the cost or open market value of the dwelling, not be deemed to be a taxable supply provided no deduction has subsequently been allowed under section 21F of this Act based on the lesser of the cost or open market value of that dwelling.
+- **(17)**
 
 - **(18)** Where a registered person has claimed a deduction in accordance with section 20(3) of this Act in respect of a proportion of a dwelling, the supply of that dwelling shall be deemed to be a taxable supply only to the extent that the proportion claimed bears to the whole dwelling.
 
@@ -202,6 +202,12 @@
 - **(20)** A supply of services to which section 11A(1)(ma) applies is treated as the only supply of services for the consideration provided by the warrantor.
 
 - **(21)** If goods and services are provided under warranty, the supply of the goods and services is treated as a supply of services for the purpose of section 11A(1)(ma).
+
+- **(22)** In relation to a supply to which subsection (2) applies, if the supply by the first person would be zero-rated under section 11(1)(mb), the second person must zero-rate the supply in the same way.
+
+- **(23)** If section 11(1)(mb) is treated as applying to a supply of goods and, after the date on which the relevant transaction is settled, it is found that the provision does not apply, the recipient of the supply is treated as if they were a supplier making, on the date of settlement, a supply of those goods that is chargeable with tax under section 8(1).
+
+- **(24)** If a supply that wholly or partly consists of land is made, and the supply includes the provision of services, the supply of the services is treated as a supply of goods for the purposes of section 11(1)(mb).
 
 ## History
 
@@ -282,10 +288,13 @@
 - Section 5(13B)(b): substituted, by section 86(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(14): substituted, on 6 October 2009, by section 705 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 5(14B): inserted, on 3 April 2006, by section 285(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 5(15): added, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(15): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(16): added, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 5(17): amended, by section 86(10) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(18): added, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
 - Section 5(19): added, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
 - Section 5(20): added, by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 5(21): added, by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 5(22): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 5(23): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

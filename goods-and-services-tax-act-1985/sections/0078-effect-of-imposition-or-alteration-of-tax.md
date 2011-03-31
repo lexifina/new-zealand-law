@@ -40,6 +40,6 @@
 - Subsection (2) proviso was inserted, as from 3 December 1985, by section 34(2) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (2) first and second provisos were substituted, as from 23 March 1989, by section 20 Finance Act 1989 (1989 No 13).
 - In subsection (3) the Acts and Regulations Publication Act 1989 was substituted for the repealed Regulations Act 1936. In 3 places, the words , or determined pursuant to, were inserted, as from 3 December 1985, by section 34(3)(a) Goods and Services Tax Amendment Act 1986 (1986 No 43). In paragraphs (a) and (b) the words or determined were inserted, as from 3 December 1985, by section 34(3)(b) of that Act. The provisos were inserted by section 34(4) of that Act.
-- Section 78(3) proviso: amended (with effect on 1 October 2010), on 21 December 2010, by section 22 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78(3) second proviso: amended (with effect on 1 October 2010), on 21 December 2010, by section 22 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Subsection (5) was substituted, as from 3 December 1985, by section 34(5) Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Subsection (6) was inserted, as from 25 November 2003, by section 168 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

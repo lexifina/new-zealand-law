@@ -16,6 +16,23 @@
 
 - **(3)** If a person is treated by subsection (1)(c) as being a registered person, the person is treated as being registered from the original date of registration to the date when the Commissioner cancels the registration.
 
+- **(4)** For the purposes of this Act, in relation to a supply to which section 11(1)(mb) applies, a recipient who is treated as a supplier under section 5(23)—
+
+  - **(a)** is treated as registered from the date of the supply under section 5(23); and
+
+  - **(b)** must apply under section 51(2) to the Commissioner for registration.
+
+- **(5)** A person who is treated as registered under subsection (4)(b) may ask the Commissioner to cancel their registration under section 52(2) once they have accounted for output tax as required under section 5(23).
+
+- **(6)** For the purposes of subsection (5), section 5(3) does not apply if—
+
+  - **(a)** the person seeks cancellation of their registration by the end of the taxable period in which they have accounted for the output tax under section 5(23); or
+
+  - **(b)** the Commissioner so determines, on application by the person.
+
 ## History
 
 - Section 51B: inserted, on 21 December 2004, by section 158 of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 51B(6): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 19(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

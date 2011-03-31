@@ -94,7 +94,9 @@
 
 - **(7A)** If goods and services are deemed to be supplied by a person under section 5(3), the consideration in money for the supply is treated as being the open market value of the supply.
 
-- **(8)** Where goods and services are deemed to be supplied by a person under section 5(3) and the goods and services were acquired before 1 October 1986 or, where goods and services are treated as being supplied under section 21, the consideration in money for either supply shall be deemed to be the lesser of—
+- **(7B)** If goods and services are treated as supplied by a person under section 5(23), the value of the supply is an amount equal to the consideration for the supply first made to the recipient.
+
+- **(8)** Where goods and services are deemed to be supplied by a person under section 5(3) and the goods and services were acquired before 1 October 1986 , the consideration in money for either supply shall be deemed to be the lesser of—
 
   - **(a)** the cost of those goods and services to the supplier, including any input tax deduction claimed in respect of the supply of those goods and services to that supplier:
 
@@ -196,6 +198,8 @@
 - Section 10(7)(a): amended, on 1 April 2008, by section 272(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 10(7)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(7A): inserted, by section 89(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 10(7B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 9(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 10(8): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 9(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 10(8): amended, by section 89(7) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 10(8): amended, on 3 December 1985, by section 8(7)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 10(8): amended, on 3 December 1985, by section 8(7)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).

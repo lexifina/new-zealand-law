@@ -45,5 +45,5 @@
 - Section 17(1)(a)(vi): substituted, on 3 December 1985, by section 15(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 17(1)(c): substituted, on 19 December 1989, by section 10 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 17(1B): inserted (with effect from 30 November 2007), on 19 December 2007, by section 275(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 17(1B): amended, on 21 December 2010 (applying to taxable periods ending on or after 30 November 2007), by section 12(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 17(1B): amended, on 21 December 2010 (applying to taxable periods ending on or after 30 November 2007), by section 12(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 17(3): inserted, on 21 December 2004, by section 147(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

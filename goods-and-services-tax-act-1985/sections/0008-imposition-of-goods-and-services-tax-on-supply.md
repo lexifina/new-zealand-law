@@ -42,9 +42,9 @@
 
   - **(b)** the recipient of the supply—
 
-    - **(i)** does not, in the 12-month period that ends with the month in which the supply of the services is made, make supplies of which at least 95% in total value are taxable supplies; and
+    - **(i)** estimates at the time of acquisition that the percentage intended use of the services is less than 95%; or
 
-    - **(ii)** does not at the time of the supply have reasonable grounds for believing that the recipient of the supply will, in the 12-month period that begins with the month in which the supply of the services is made, make supplies of which at least 95% in total value are taxable supplies; and
+    - **(ii)** determines at the end of an adjustment period that the percentage actual use of the services is less than 90%; and
 
   - **(c)** the supply would be a taxable supply if made in New Zealand by a registered person in the course or furtherance of a taxable activity carried on by the registered person.
 
@@ -86,6 +86,7 @@
 - Section 8(4): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(4): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4B): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(4B)(b): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 7(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 8(4C): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(5): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(5): amended, on 1 January 2005, by section 146(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
