@@ -484,6 +484,8 @@ The Police
 
 Privacy Commissioner
 
+Private Security Personnel Licensing Authority
+
 Public Trust
 
 Quotable Value Limited
@@ -541,6 +543,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115)
 
 > Schedule 1 Part 2: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 

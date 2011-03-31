@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Ombudsmen Act 1975.
-The eprint incorporates all the amendments to the Act as at 29 March 2011.
+The eprint incorporates all the amendments to the Act as at 1 April 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -38,6 +38,8 @@ Research, Science, and Technology Act 2010 (2010 No 131): section 18
 New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118): section 30
 
 Electricity Industry Act 2010 (2010 No 116): section 166
+
+Private Security Personnel and Private Investigators Act 2010 (2010 No 115): section 121(1)
 
 Ombudsmen Act (Schedule 1—Ministry of Science and Innovation) Order 2010
 
