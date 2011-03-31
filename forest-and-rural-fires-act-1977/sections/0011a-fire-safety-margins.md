@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 11A and 11B were inserted, as from 17 May 2005, by section 4 Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 11A: inserted, on 17 May 2005, by section 4 of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).

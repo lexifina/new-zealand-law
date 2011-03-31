@@ -13,5 +13,5 @@
 
 ## History
 
-- Subsections (1) and (2) were amended, as from 1 April 1987, by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124) by substituting the words The Minister of Forestry, the Secretary of Forestry, or any for the words The Minister, the Director-General, or any Conservator of Forests or.
-- Subsections (1) and (2) were amended, as from 1 January 1991, by section 31(1) Forest and Rural Fires Amendment Act 1990 (1990 No 137) by substituting the words The National Rural Fire Officer or any for the words The Minister of Forestry, the Secretary of Forestry, or any..
+- Section 63(1): amended, on 1 January 1991, by section 31(1) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 63(2): amended, on 1 January 1991, by section 31(1) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).

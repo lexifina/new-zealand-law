@@ -8,5 +8,5 @@
 
 ## History
 
-- Sections 56 and 57 were substituted, as from 1 January 1991, by section 28 Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-- Subsection (1A) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 57: substituted, on 1 January 1991, by section 28 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 57(1A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

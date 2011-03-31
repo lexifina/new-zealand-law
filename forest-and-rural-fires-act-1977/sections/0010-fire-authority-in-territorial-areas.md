@@ -4,4 +4,4 @@ The Fire Authority of each territorial area shall be the territorial authority h
 
 ## History
 
-- Section 10 was substituted, as from 1 January 1991, by section 8 Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 10: substituted, on 1 January 1991, by section 8 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).

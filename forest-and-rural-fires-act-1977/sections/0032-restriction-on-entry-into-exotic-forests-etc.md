@@ -4,4 +4,4 @@ Where fire hazard conditions exist, any Fire Authority may at any time and from 
 
 ## History
 
-- Section 32 was amended, as from 10 April 1990, by section 37 Conservation Law Reform Act 1990 (1990 No 31) by substituting the words Part 4A of the Conservation Act 1987 for the words section 58 of the Land Act 1948.
+- Section 32: amended, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).

@@ -17,10 +17,16 @@
 
 ## History
 
-- Section 11 was amended, as from 1 April 1987, by section 65(1), Conservation Act 1987 (1987 No 65) by inserting the words of Conservation after the expressions Director-General and Minister.
-- Subsection (2) was amended, as from 1 April 1987, by section 5(1)(a) Forest and Rural Fires Amendment Act 1987 (1987 No 119) by substituting the words any officer or employee of the Department of Conservation for the words any Conservator of Forests.
-- Subsection (2A) was inserted, as from 1 April 1987, by section 5(2) Forest and Rural Fires Amendment Act (1987 No 119).
-- Subsection (3) was amended, as from 1 April 1987, by section 5(1)(b) Forest and Rural Fires Amendment Act (1987 No 119) by substituting the words or officer or employee of the Department of Conservation for the words or Conservator.
-- Subsection (4) was amended, as from 1 April 1987, by section 5(1)(a) Forest and Rural Fires Amendment Act 1987 (1987 No 119) by substituting the words any officer or employee of the Department of Conservation for the words any Conservator.
-- Subsections (4) and (6) were amended, as from 1 April 1987, by section 5(1)(b) Forest and Rural Fires Amendment Act (1987 No 119) by substituting the words or officer or employee of the Department of Conservation for the words or Conservator.
-- Subsection (6) was amended, as from 1 April 1988, by section 90(a) State Sector Act 1988 (1988 No 20) by substituting a reference to the State Sector Act 1988 for a reference to the State Services Act 1962.
+- Section 11(1): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 11(2): amended (with effect on 1 April 1987), on 1 July 1987, by section 5(1)(a) of the Forest and Rural Fires Amendment Act 1987 (1987 No 119).
+- Section 11(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 11(2A): inserted (with effect on 1 April 1987), on 1 July 1987, by section 5(2) of the Forest and Rural Fires Amendment Act (1987 No 119).
+- Section 11(3): amended (with effect on 1 April 1987), on 1 July 1987, by section 5(1)(b) of the Forest and Rural Fires Amendment Act (1987 No 119).
+- Section 11(3): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 11(4): amended (with effect on 1 April 1987), on 1 July 1987, by section 5(1)(a) of the Forest and Rural Fires Amendment Act 1987 (1987 No 119).
+- Section 11(4): amended (with effect on 1 April 1987), on 1 July 1987, by section 5(1)(b) of the Forest and Rural Fires Amendment Act 1987 (1987 No 119).
+- Section 11(4): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 11(5): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 11(6): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 11(6): amended (with effect on 1 April 1987), on 1 July 1987, by section 5(1)(b) of the Forest and Rural Fires Amendment Act 1987 (1987 No 119).
+- Section 11(6): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

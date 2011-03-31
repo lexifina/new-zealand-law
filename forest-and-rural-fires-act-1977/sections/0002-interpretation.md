@@ -2,105 +2,79 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Apparatus** includes all haulage or other means of transport, and all machinery, equipment, devices, materials, and things used for or in connection with fire control
+  **apparatus** includes all haulage or other means of transport, and all machinery, equipment, devices, materials, and things used for or in connection with fire control
 
-  **Area** includes any land, locality, location, or place, whether in a district or not, to which a fire control measure applies or may apply
+  **area** includes any land, locality, location, or place, whether in a district or not, to which a fire control measure applies or may apply
 
-  **Backburn** means a counterfire commenced from within continuous fuel for the purpose of fighting a fire
+  **backburn** means a counterfire commenced from within continuous fuel for the purpose of fighting a fire
 
-  **Brigade** or **fire brigade** means a group of persons organised and trained for the prevention, suppression, and extinction of fires in urban areas, and responsible to the National Commander or a Department of State for discipline and duty; and includes a volunteer fire brigade and an industrial fire brigade registered under the Fire Service Act 1975 and a defence fire brigade (as defined in section 2(1) of that Act)
+  **brigade** or **fire brigade** means a group of persons organised and trained for the prevention, suppression, and extinction of fires in urban areas, and responsible to the National Commander or a department of State for discipline and duty; and includes a volunteer fire brigade and an industrial fire brigade registered under the Fire Service Act 1975 and a defence fire brigade (as defined in section 2(1) of that Act)
 
-> Brigade: this definition was amended, as from 20 October 1978, by section 2(4) Fire Service Amendment Act 1978 (1978 No 49) by inserting the words and a defence fire brigade (as defined in section 2(1) of that Act).
+  **broadcast** means broadcast as defined in section 2 of the Broadcasting Act 1976
 
-> Brigade: this definition was amended, as from 1 January 1991, by section 2(1) Forest and Rural Fires Amendment Act 1990 (1990 No 137) by substituting the words National Commander for the words New Zealand Fire Service Commission.
+  **burnout** means a counterfire commenced from a natural or previously constructed firebreak for the purpose of fighting a fire
 
-  **Broadcast** means broadcast as defined in section 2 of the Broadcasting Act 1989
+  **commercial or semi-commercial forest area**—
 
-> Broadcast: the reference to the Broadcasting Act 1976 was substituted, as from 1 July 1989, for a reference to the Broadcasting Act 1976 pursuant to section 89(1) Broadcasting Act 1989 (1989 No 25).
+  - **(a)** means any area of land—
 
-  **Burnout** means a counterfire commenced from a natural or previously constructed firebreak for the purpose of fighting a fire
+    - **(i)** on which trees are managed or harvested, or both, so that income is thereby gained; and
 
-  **Commercial or semi-commercial forest area**—
+    - **(ii)** to which the public has no access as of right; and
 
-  - **(a)** Means any area of land—
+  - **(b)** includes any area of land that is the subject of a Crown forestry licence, whether or not there is a public right of access to that area; but
 
-    - **(i)** On which trees are managed or harvested, or both, so that income is thereby gained; and
+  - **(c)** does not include—
 
-    - **(ii)** To which the public has no access as of right; and
+    - **(i)** any area of land on which trees are planted as a shelter belt to mitigate the effect of wind on adjoining pasture or crops or orchards; or
 
-  - **(b)** Includes any area of land that is the subject of a Crown forestry licence, whether or not there is a public right of access to that area; but
+    - **(ii)** any area of land on which trees, shrubs, plants, or grasses are maintained under section 134 of the Soil Conservation and Rivers Control Act 1941;—
 
-  - **(c)** Does not include—
+  and **commercial or semi-commercial forestry** has a corresponding meaning
 
-    - **(i)** Any area of land on which trees are planted as a shelter belt to mitigate the effect of wind on adjoining pasture or crops or orchards; or
+  **conservation area** has the same meaning as in the Conservation Act 1987, and includes land being managed under section 61 or section 62 of that Act; but does not include any marginal strip as defined in section 2(1) of that Act
 
-    - **(ii)** Any area of land on which trees, shrubs, plants, or grasses are maintained under section 134 of the Soil Conservation and Rivers Control Act 1941;—
+  **Director-General** means the Director-General of Forests appointed under the Forests Act 1949; and includes any person for the time being authorised pursuant to that Act, or the State Sector Act 1988, or any other enactment, to exercise and perform the powers and duties of the Director-General of Forests
 
-    and **commercial or semi-commercial forestry** has a corresponding meaning:
+  **district** means, as the case may require,—
 
-> Commercial or semi-commercial forest area: this definition was inserted, as from 2 September 1996, by section 2(1) Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+  - **(a)** a territorial area; or
 
-  **Conservation area** has the same meaning as in the Conservation Act 1987, and includes land being managed under section 61 or section 62 of that Act; but does not include any marginal strip as defined in section 2(1) of that Act
+  - **(b)** a rural fire district; or
 
-> Conservation area this definition was inserted, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65).
+  - **(c)** a State area; or
 
-> Conservation area: this definition was substituted, as from 1 December 1989, by section 2(2) Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+  - **(d)** an area in respect of which the New Zealand Fire Service Commission has entered into an agreement or arrangement with a Fire Authority pursuant to sections 9(a) and 14(2), but only to the extent of that agreement or arrangement; or
 
-  **Conservator of Forests**
+  - **(e)** an area in respect of which a local authority exercises the functions of a Fire Authority pursuant to section 9(b), but only to the extent approved under that section by the New Zealand Fire Service Commission
 
-> Conservator of Forests: this definition was repealed, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65).
+  **eligible landholder** means any owner, lessee, sublessee, licensee, permittee, or other person having a right lawfully to use or occupy any land or structure for an unexpired period of not less than 10 years, including any rights of extension or renewal; and includes a mortgagee in possession
 
-  **County area**
+  **essential services** means services—
 
-> County area: this definition was repealed, as from 1 January 1991, by section 2(2) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+  - **(a)** for the supply and distribution of food, water, fuel, power, and other necessities:
 
-  **Director-General**
+  - **(b)** for the maintenance of transport and communication facilities essential to the well-being of the community:
 
-> Director-General: this definition was repealed, as from 1 April 1987, and replaced by a definition of the term Secretary, pursuant to section 2(2)(c) Forests Act 1949 (1949 No 19) (as inserted by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124)).
+  - **(c)** for the maintenance of the health of the community:
 
-  **District** means, as the case may require,—
+  - **(d)** for the maintenance of law and order, public safety, and the defence of the State:
 
-  - **(a)** A territorial area; or
+  - **(e)** for the preservation of property at immediate risk of destruction or deterioration
 
-  - **(b)** A rural fire district; or
+  **exotic forest** means a forest, woodlot, or plantation comprised principally or entirely of tree species not indigenous to New Zealand
 
-  - **(c)** A State area; or
+  **farming**—
 
-  - **(d)** An area in respect of which the New Zealand Fire Service Commission has entered into an agreement or arrangement with a Fire Authority pursuant to sections 9(a) and 14(2) of this Act, but only to the extent of that agreement or arrangement; or
+  - **(a)** includes—
 
-  - **(e)** An area in respect of which a local authority exercises the functions of a Fire Authority pursuant to section 9(b) of this Act, but only to the extent approved under that section by the New Zealand Fire Service Commission:
+    - **(i)** the use of land for orchards:
 
-> District: this definition was substituted, as from 1 January 1991, by section 2(3) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+    - **(ii)** the use of trees as shelter belts to mitigate the effects of wind on pastures, crops, or orchards:
 
-  **Eligible landholder** means any owner, lessee, sublessee, licensee, permittee, or other person having a right lawfully to use or occupy any land or structure for an unexpired period of not less than 10 years, including any rights of extension or renewal; and includes a mortgagee in possession
+    - **(iii)** the maintenance of any area of land on which trees, shrubs, plants, or grasses are maintained under section 134 of the Soil Conservation and Rivers Control Act 1941:
 
-  **Essential services** means services—
-
-  - **(a)** For the supply and distribution of food, water, fuel, power, and other necessities:
-
-  - **(b)** For the maintenance of transport and communication facilities essential to the well-being of the community:
-
-  - **(c)** For the maintenance of the health of the community:
-
-  - **(d)** For the maintenance of law and order, public safety, and the defence of the State:
-
-  - **(e)** For the preservation of property at immediate risk of destruction or deterioration:
-
-  **Exotic forest** means a forest, woodlot, or plantation comprised principally or entirely of tree species not indigenous to New Zealand
-
-  **Farming**—
-
-  - **(a)** Includes—
-
-    - **(i)** The use of land for orchards:
-
-    - **(ii)** The use of trees as shelter belts to mitigate the effects of wind on pastures, crops, or orchards:
-
-    - **(iii)** The maintenance of any area of land on which trees, shrubs, plants, or grasses are maintained under section 134 of the Soil Conservation and Rivers Control Act 1941:
-
-  - **(b)** Does not include farm forestry or any other type of commercial or semi-commercial forestry:
-
-> Farming: this definition was inserted, as from 2 September 1996, by section 2(1) Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+  - **(b)** does not include farm forestry or any other type of commercial or semi-commercial forestry
 
   **Fire Authority**,—
 
@@ -122,31 +96,23 @@
 
   - **(f)** in relation to an area in respect of which a territorial authority exercises the powers of a Fire Authority under section 9(b), means the territorial authority to the extent provided by the agreement between the New Zealand Fire Service Commission, the National Rural Fire Authority, and the territorial authority
 
-> Fire Authority: this definition was amended, by section 65(1) Conservation Act 1987 (1987 No 65).
+  **fire control**, in relation to forest, rural, and other areas of vegetation, means—
 
-> Fire Authority: this definition was amended, by section (2)(1)(a) Forest and Rural Fires Amendment Act 1987.
+  - **(a)** the prevention, detection, control, restriction, suppression, and extinction of fire; and
 
-> Fire Authority: this definition was substituted, as from 1 January 1991, by section 2(4) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+  - **(b)** the safeguarding of life and property from damage and risk of damage by or in relation to fire; and
 
-> Fire Authority: this definition was substituted, as from 17 May 2005, by section 3(1) Forest and Rural Fires Amendment Act 2005 (2005 No 53).
-
-  **Fire control**, in relation to forest, rural, and other areas of vegetation, means—
-
-  - **(a)** The prevention, detection, control, restriction, suppression, and extinction of fire; and
-
-  - **(b)** The safeguarding of life and property from damage and risk of damage by or in relation to fire; and
-
-  - **(c)** All measures conducive to or intended to further or effect such prevention, detection, control, restriction, suppression, extinction, or safe-guarding;—
+  - **(c)** all measures conducive to or intended to further or effect such prevention, detection, control, restriction, suppression, extinction, or safe guarding;—
 
   and **fire control measure** has a corresponding meaning
 
-  **Fire Officer** or **Rural Fire Officer** means a person appointed as a Rural Fire Officer by or pursuant to section 13 of this Act
+  **Fire Officer** or **Rural Fire Officer** means a person appointed as a Rural Fire Officer by or pursuant to section 13
 
-  **Fire plan** means a statement compiled and issued by a Fire Authority defining policy, chain of command, and procedure, in relation to fire control by that Authority
+  **fire plan** means a statement compiled and issued by a Fire Authority defining policy, chain of command, and procedure, in relation to fire control by that Authority
 
   **fire safety margin**,—
 
-  - **(a)** in relation to a State area (other than land administered by the Minister of Conservation pursuant to section 9A of the Foreshore and Seabed Endowment Revesting Act 1991), means the land outside the State area that is within 1 km of the boundary of the State area, excluding any land—
+  - **(a)** in relation to a State area other than the common marine and coastal area or any reclaimed land that is subject to subpart 3 of Part 2 of the Marine and Coastal Area (Takutai Moana) Act 2011 (as defined in section 29(1) of that Act), means the land outside the State area that is within 1 km of the boundary of the State area, excluding any land—
 
     - **(i)** specified in a *Gazette* notice given under section 11B:
 
@@ -154,249 +120,151 @@
 
     - **(iii)** in a rural fire district; and
 
-  - **(b)** in relation to a forest area, means the land outside the forest area but within such a distance (not exceeding 1 km) from the boundary of the forest area as is approved by the Fire Authority for the area; but
+  - **(b)** in relation to a forest area, means the land outside the forest area but within such a distance (not exceeding 1 km) from the boundary of the forest area as is approved by the Fire Authority for the area; but
 
   - **(c)** does not include any land being the whole or part of a defence area within the meaning of the Defence Act 1990
 
-> Fire safety margin: this definition was amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by inserting the words of Conservation.
+  **firebreak** means a natural or artificial physical barrier against the spread of fire from or into any area of continuous flammable material
 
-> Fire safety margin: this definition was substituted, as from 1 December 1989, by section 2(3) Forest and Rural Fires Amendment Act 1989 (1989 No 120). The Defence Act 1990 was substituted, as from 1 April 1990, for the repealed Defence Act 1971, by section 105(2) Defence Act 1990 (1990 No 28).
+  **foreshore** means such parts of the bed, shore, or banks of the sea or a river as are covered and uncovered by the flow and ebb of the tide at mean spring tides
 
-> Fire safety margin: this definition was amended, as from 31 May 1996, by clause 3 State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122) by substituting the words Crown Forestry Management for the words New Zealand Forestry Corporation.
+  **forest** includes, in addition to areas of tree species,—
 
-> Fire safety margin: this definition was substituted, as from 2 September 1996, by section 2(2) Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+  - **(a)** all access ways or strips, roads, pathways, snig tracks and other tracks, bridges, airfields, airstrips, helicopter pads, tramways, and railways:
 
-> fire safety margin: this definition was substituted, as from 17 May 2005, by section 3(2) Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+  - **(b)** all grazing areas, firebreaks, clearings (whether natural or otherwise), and burntover areas:
 
-  **Firebreak** means a natural or artificial physical barrier against the spread of fire from or into any area of continuous flammable material
+  - **(c)** areas containing thinnings, slash, sawdust, slabs, or other debris:
 
-  **Foreshore** means such parts of the bed, shore, or banks of the sea or a river as are covered and uncovered by the flow and ebb of the tide at mean spring tides
+  - **(d)** areas of vegetation other than tree species:
 
-> Foreshore: this definition was inserted, as from 25 November 1994, by section 4 Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
+  - **(e)** all banks, beds, arms, or shores of streams, creeks, reservoirs, rivers, or lakes, or of the sea:
 
-  **Forest** includes, in addition to areas of tree species,—
+  - **(f)** all earthworks (including dams and stopbanks):
 
-  - **(a)** All access ways or strips, roads, pathways, snig tracks and other tracks, bridges, airfields, airstrips, helicopter pads, tramways, and railways:
-
-  - **(b)** All grazing areas, firebreaks, clearings (whether natural or otherwise), and burntover areas:
-
-  - **(c)** Areas containing thinnings, slash, sawdust, slabs, or other debris:
-
-  - **(d)** Areas of vegetation other than tree species:
-
-  - **(e)** All banks, beds, arms, or shores of streams, creeks, reservoirs, rivers, or lakes, or of the sea:
-
-  - **(f)** All earthworks (including dams and stopbanks):
-
-  - **(g)** All buildings and other structures,—
+  - **(g)** all buildings and other structures,—
 
   contained within a forest, or adjacent to and used in connection with a forest
 
-  **Forest area** means an area of land registered in the Forest Area Register of a Fire Authority pursuant to section 17 of this Act
+  **forest area** means an area of land registered in the Forest Area Register of a Fire Authority pursuant to section 17
 
-  **Forest produce** means trees and plants and the produce of trees and plants
+  **forest produce** means trees and plants and the produce of trees and plants
 
-  **Landholder** means any owner, lessee, sublessee, licensee, holder of a permit, or other person, having a right lawfully to use or occupy any land or structure for an unexpired period of not less than one year, including any rights of extension or renewal; and includes a mortgagee in possession
+  **landholder** means any owner, lessee, sublessee, licensee, holder of a permit, or other person, having a right lawfully to use or occupy any land or structure for an unexpired period of not less than 1 year, including any rights of extension or renewal; and includes a mortgagee in possession
 
   **local authority** means a territorial authority within the meaning of the Local Government Act 2002
 
-> Local authority: this definition was substituted, as from 1 January 1991, by section 2(5) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-
-> Local authority: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-
-  **Maritime Park**
-
-> Maritime Park: the reference to the Reserves Act 1977 was substituted, as from 1 April 1978, for a reference to the Reserves and Domains Act 1953 pursuant to section 125(1) Reserves Act 1977 (1977 No 66).
-
-> Maritime Park: this definition was repealed, as from 2 September 1996, by section 2(3) Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-
   **Minister** means the Minister of Internal Affairs
-
-> Minister: this definition was amended, as from 1 April 1987, by section 2(2)(a) Forests Act 1949 (1949 No 19) and section 32(1) State-Owned Enterprises Act 1986 (1986 No 124) by substituting a reference to the Minister of Forestry for a reference to the Minister of Forests.
-
-> Minister: this definition was substituted, as from 1 January 1991, by section 2(6) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
 
   **National Commander** means the National Commander appointed under section 17M of the Fire Service Act 1975
 
-> National Commander: this definition was inserted, as from 1 January 1991, by section 2(6) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+  **National Rural Fire Authority** means the National Rural Fire Authority constituted under section 14A(1) of the Fire Service Act 1975
 
   **National Rural Fire Officer** means the National Rural Fire Officer appointed under section 17W of the Fire Service Act 1975
 
-> National Rural Fire Officer: this definition was inserted, as from 1 January 1991, by section 2(6) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-
-  **National Rural Fire Authority** means the National Rural Fire Authority constituted under section 14A(1) of the Fire Service Act 1975
-
-> National Rural Fire Authority: this definition was inserted, as from 1 January 1991, by section 2(6) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-
   **New Zealand Fire Service Commission** means the New Zealand Fire Service Commission constituted by the Fire Service Act 1975
 
-  **Notice** has the meaning set out in section 63 of this Act
+  **notice** has the meaning set out in section 63
 
-  **Open air**, in relation to fires, means otherwise than within—
+  **open air**, in relation to fires, means otherwise than within—
 
-  - **(a)** A fireplace (including any enclosed fireproof place or incinerator for combustion by fire) constructed and maintained in a dwelling or other structure or in any other place to the approval of the public or local authority having jurisdiction to issue the relevant permit to build such dwelling or structure or to authorise the construction or installation of the fireplace; or
+  - **(a)** a fireplace (including any enclosed fireproof place or incinerator for combustion by fire) constructed and maintained in a dwelling or other structure or in any other place to the approval of the public or local authority having jurisdiction to issue the relevant permit to build such dwelling or structure or to authorise the construction or installation of the fireplace; or
 
-  - **(b)** An incinerator operated by or with the written approval of the Director-General of Conservation or of a Fire Officer having jurisdiction to issue permits to light fires within the relevant district within which the State area is situated; or
+  - **(b)** an incinerator operated by or with the written approval of the Director-General of Conservation or of a Fire Officer having jurisdiction to issue permits to light fires within the relevant district within which the State area is situated; or
 
-  - **(c)** Any barbecue, whether fixed or portable,—
+  - **(c)** any barbecue, whether fixed or portable,—
 
-    - **(i)** Which is of a type or construction prescribed by regulations under this Act or authorised, specifically or generally, by the Fire Officer or Chief Fire Officer within whose jurisdiction the barbecue is to be used; and
+    - **(i)** which is of a type or construction prescribed by regulations under this Act or authorised, specifically or generally, by the Fire Officer or Chief Fire Officer within whose jurisdiction the barbecue is to be used; and
 
-    - **(ii)** Which is used in any area so prescribed or authorised:
+    - **(ii)** which is used in any area so prescribed or authorised:
 
-  - **(d)** Such other receptacle or place as may from time to time be authorised by the Fire Authority for the relevant District or be prescribed:
+  - **(d)** such other receptacle or place as may from time to time be authorised by the Fire Authority for the relevant District or be prescribed
 
-> Open air: paragraph (b) of this definition was amended, as from 1 April 1981, by section 80(1) National Parks Act 1980 (1980 No 66) by omitting the words National or where they first occur and inserting the words Director-General of Lands in the case of a National Park or.
+  **open season**, or **open fire season**, in respect of any area or district, means a period of time, whether of fixed or indefinite duration, during which period the lighting of fires in the open air in that area or district is neither prohibited nor restricted under section 22
 
-> Open air: paragraph (b) of this definition was amended, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by substituting the words Director-General of Conservation for the words relevant Commissioner of Crown Lands.
+  **owner**, in relation to any land or structure, means the person who for the time being is entitled to the rack rent thereof or who would be so entitled if the land or structure were let at a rack rent; and includes any public or local authority which for the time being has control of the land or structure; and, in relation to any movables, means the person who for the time being is in possession of such movables
 
-> Open air: paragraph (b) of this definition was amended, as from 1 December 1989, by section 2(1) Forest and Rural Fires Amendment Act 1989 (1989 No 120) by substituting the words Director-General of Conservation for the words Director-General of Lands.
+  **permit**, in relation to the lighting of fires in the open air, means a fire control measure in accordance with which a person may light such fires without committing an offence against section 23(1); and includes a special permit issued pursuant to section 24
 
-> Open air: paragraph (b) of this definition was substituted, as from 2 September 1996, by section 2(4) Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-
-  **Open season**, or **open fire season**, in respect of any area or district, means a period of time, whether of fixed or indefinite duration, during which period the lighting of fires in the open air in that area or district is neither prohibited nor restricted under section 22 of this Act
-
-> Open season or open fire season: this definition was substituted, as from 2 September 1996, by section 2(5) Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-
-  **Owner**, in relation to any land or structure, means the person who for the time being is entitled to the rack rent thereof or who would be so entitled if the land or structure were let at a rack rent; and includes any public or local authority which for the time being has control of the land or structure; and, in relation to any movables, means the person who for the time being is in possession of such movables
-
-  **Permit**, in relation to the lighting of fires in the open air, means a fire control measure in accordance with which a person may light such fires without committing an offence against section 23(1) of this Act; and includes a special permit issued pursuant to section 24 of this Act
-
-  **Person** includes any association, body, or authority, whether corporate or not
-
-  **Prescribed**
-
-> Prescribed: this definition was substituted, as from 1 April 1987, by section 2(2) Forest and Rural Fires Amendment Act 1987 (1987 No 119).
-
-> Prescribed: this definition was repealed, as from 1 January 1991, by section 2(7) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+  **person** includes any association, body, or authority, whether corporate or not
 
   **Principal Fire Officer**—
 
-  - **(a)** In relation to any State area for which a Principal Rural Fire Officer is appointed by the Minister of Conservation or any other district for which a Principal Rural Fire Officer is appointed by the Fire Authority, means that officer or, where he is absent or unavailable or unable to act, the person acting as Principal Fire Officer pursuant to the Fire Plan for that area or district:
+  - **(a)** in relation to any State area for which a Principal Rural Fire Officer is appointed by the Minister of Conservation or any other district for which a Principal Rural Fire Officer is appointed by the Fire Authority, means that officer or, where he is absent or unavailable or unable to act, the person acting as Principal Fire Officer pursuant to the fire plan for that area or district:
 
-  - **(b)** In relation to any district (other than a State area) for which there is only one Fire Officer, means that officer or, where he is absent or unavailable or unable to act, the person acting as Principal Fire Officer pursuant to the Fire Plan for that district:
+  - **(b)** in relation to any district (other than a State area) for which there is only 1 Fire Officer, means that officer or, where he is absent or unavailable or unable to act, the person acting as Principal Fire Officer pursuant to the fire plan for that district:
 
-  - **(c)** In relation to any State area for which no Principal Rural Fire Officer has been appointed by the Minister of Conservation, means any Rural Fire Officer appointed under section 13(3) of this Act and any warranted officer appointed under section 59(1) of the Conservation Act 1987:
+  - **(c)** in relation to any State area for which no Principal Rural Fire Officer has been appointed by the Minister of Conservation, means any Rural Fire Officer appointed under section 13(3) and any warranted officer appointed under section 59(1) of the Conservation Act 1987
 
-> Principal Fire Officer: paragraphs (a) and (c) of this definition were amended, as from 1 April 1987, by section 2(1)(b) Forest and Rural Fires Amendment 1987 (1987 No 119) by inserting the words of Conservation.
+  **prohibited season** or **prohibited fire season** means a period of time, whether of fixed or indefinite duration, specified pursuant to this Act, during which period the lighting of fires in the open air is prohibited under this Act
 
-> Para (c) was amended, as from 1 April 1987, by section 2(2)(d) Forests Act 1949 (1949 No 19) and section 32(1) State-Owned Enterprises Act 1986 (1986 No 124) by substituting a reference to a Forestry Officer for a reference to a Forest Officer.
-
-> Principal Fire Officer: paragraph (c) of this definition was amended, as from 2 September 1996, by section 2(5)(a) Forest and Rural Fires Amendment Act 1996 (1996 No 123) by substituting the words Rural Fire Officer appointed under section 13(3) of this Act and any warranted officer appointed under section 59(1) of the Conservation Act 1987 for the words Forestry Officer under the Forests Act 1949.
-
-  **Prohibited season** or **prohibited fire season** means a period of time, whether of fixed or indefinite duration, specified pursuant to this Act, during which period the lighting of fires in the open air is prohibited under this Act
-
-  **Property** includes real and personal property, and any estate or interest in any real or personal property, and any debt, and any thing in action, and any other right or interest; and, without limiting the generality of the foregoing words, shall be deemed to include any public work (as defined by the Public Works Act 1981) situated within a district, and in particular any stopbank so situated
-
-> Property: the reference to the Public Works Act 1981 was substituted, as from 1 February 1982, for a reference to the Public Works Act 1928 pursuant to section 248(1) Public Works Act 1981 (1981 No 35).
+  **property** includes real and personal property, and any estate or interest in any real or personal property, and any debt, and any thing in action, and any other right or interest; and, without limiting the generality of the foregoing words, shall be deemed to include any public work (as defined by the Public Works Act 1981) situated within a district, and in particular any stopbank so situated
 
   **regional council** means a regional council within the meaning of the Local Government Act 2002
 
-> Regional Council: this definition was inserted, as from 1 January 1991, by section 2(8) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+  **restricted season** or **restricted fire season** means a period of time, whether of fixed or indefinite duration, specified pursuant to this Act, during which period permits or authorities are required by this Act for the lighting of fires in the open air
 
-> Regional council: this definition was substituted, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
+  **rural fire committee** means a rural fire committee constituted under this Act
 
-  **Restricted season** or **restricted fire season** means a period of time, whether of fixed or indefinite duration, specified pursuant to this Act, during which period permits or authorities are required by this Act for the lighting of fires in the open air
+  **rural fire district** means a rural fire district constituted under this Act
 
-  **Rural Fire Mediator** or **Mediator** means a Rural Fire Mediator appointed by the National Rural Fire Officer from a panel of persons maintained by the Minister under section 64 of this Act
+  **Rural Fire Mediator** or **mediator** means a Rural Fire Mediator appointed by the National Rural Fire Officer from a panel of persons maintained by the Minister under section 64
 
-> Rural Fire Mediator: this definition was amended, as from 1 April 1987, by section 2(1)(b) Forest and Rural Fires Amendment 1987 (1987 No 119) by inserting the words of Forestry.
+  **specially protected property** means property which, or the nature of which, has been defined, by notice in the *Gazette*, under section 6
 
-> Rural Fire Mediator: this definition was substituted, as from 1 January 1991, by section 2(9) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-
-  **Rural fire committee** means a rural fire committee constituted under this Act
-
-  **Rural fire district** means a rural fire district constituted under this Act
-
-  **Secretary**
-
-> Secretary: this definition was substituted for the definition of the term Director-General, as from 1 April 1987, by section 2(2)(c) Forests Act 1949 (1949 No 19) (as inserted by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124)).
-
-> Secretary: this definition was amended, as from 1 April 1988, by section 90(a) State Sector Act 1988 (1988 No 20) by substituting a reference to the State Sector Act 1988 for a reference to the State Services Act 1962.
-
-> Secretary: this definition was repealed, as from 2 September 1996, by section 2(6)(b) Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-
-  **Specially protected property** means property which, or the nature of which, has been defined, by notice in the *Gazette*, under section 6 of this Act
-
-> Specially protected property: this definition was substituted, as from 1 January 1991, by section 2(10) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
-
-  **Specially protected site** means the land, structure, or place on, in, or at which any specially protected property is or may be situated
+  **specially protected site** means the land, structure, or place on, in, or at which any specially protected property is or may be situated
 
   **State area**—
 
-  - **(a)** Subject to paragraph (c) of this definition, means—
+  - **(a)** subject to paragraph (c), means—
 
-    - **(i)** Any conservation area; and
+    - **(i)** any conservation area; and
 
-    - **(ii)** Any National Park within the meaning of the National Parks Act 1980; and
+    - **(ii)** any national park within the meaning of the National Parks Act 1980; and
 
-    - **(iii)** Any lands of the Crown within the meaning of section 176 of the Land Act 1948; and
+    - **(iii)** any lands of the Crown within the meaning of section 176 of the Land Act 1948; and
 
-    - **(iv)** Any Government purpose reserve within the meaning of section 22 of the Reserves Act 1977 that is classified under section 16 of that Act for the purpose of wildlife management or for other specified wildlife purposes; and
+    - **(iv)** any government purpose reserve within the meaning of section 22 of the Reserves Act 1977 that is classified under section 16 of that Act for the purpose of wildlife management or for other specified wildlife purposes; and
 
-    - **(v)** Any land administered by the Minister of Conservation pursuant to section 9A of the Foreshore and Seabed Endowment Revesting Act 1991, so far as it is saved by section 30(2) of the Foreshore and Seabed Act 2004; and
+    - **(v)** the common marine and coastal area (as defined in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
 
-    - **(va)** the public foreshore and seabed administered by the Minister of Conservation under the Foreshore and Seabed Act 2004; and
+    - **(va)** reclaimed land vested in the Crown under section 30 or 31 of that Act; and
 
-    - **(vi)** Any other land or class of land (whether or not vested in or administered by the Crown) declared by the Minister of Conservation by notice in the *Gazette* to be a State area for the purposes of this Act; but
+    - **(vi)** any other land or class of land (whether or not vested in or administered by the Crown) declared by the Minister of Conservation by notice in the *Gazette* to be a State area for the purposes of this Act; but
 
   - **(b)**
 
-  - **(c)** Unless declared to be a State area by notice in the *Gazette* under paragraph (a)(vi) of this definition, does not include—
+  - **(c)** unless declared to be a State area by notice in the *Gazette* under paragraph (a)(vi), does not include—
 
-    - **(i)** Any area included in a rural fire district:
+    - **(i)** any area included in a rural fire district:
 
-    - **(ii)** Any conservation area for the time being expressly excluded from any State area by the Director-General of Conservation, by notice in the *Gazette*:
+    - **(ii)** any conservation area for the time being expressly excluded from any State area by the Director-General of Conservation, by notice in the *Gazette*:
 
-    - **(iii)** Any Fire District within the meaning of the Fire Service Act 1975:
+    - **(iii)** any Fire District within the meaning of the Fire Service Act 1975:
 
-    - **(iv)** Any land reserved from sale or other disposition under Part 4A of the Conservation Act 1987 or any former enactment:
+    - **(iv)** any land reserved from sale or other disposition under Part 4A of the Conservation Act 1987 or any former enactment:
 
-    - **(v)** Any reserve within the meaning of the Reserves Act 1977 that is controlled and managed by any administering body within the meaning of that Act:
+    - **(v)** any reserve within the meaning of the Reserves Act 1977 that is controlled and managed by any administering body within the meaning of that Act:
 
-    - **(vi)** Any Government purpose reserve within the meaning of section 22 of the Reserves Act 1977 that is classified under section 16 of that Act other than for the purpose of wildlife management or other specified wildlife purposes:
+    - **(vi)** any government purpose reserve within the meaning of section 22 of the Reserves Act 1977 that is classified under section 16 of that Act other than for the purpose of wildlife management or other specified wildlife purposes:
 
-    - **(vii)** Any local purpose reserve within the meaning of section 23 of the Reserves Act 1977:
+    - **(vii)** any local purpose reserve within the meaning of section 23 of the Reserves Act 1977:
 
     - **(viii)** any easement acquired and held for conservation purposes under section 7(2) of the Conservation Act 1987:
 
-    - **(ix)** any right of way or other easement acquired for the purposes of section 12 of the Reserves Act 1977 and held for those purposes under that Act
+    - **(ix)** any right of way or other easement acquired for the purposes of section 12 of the Reserves Act 1977 and held for those purposes under that Act:
 
     - **(x)** any fire safety margin attached to a State area by operation of this Act
 
-> State area: paragraph (a) of this definition was substituted, as from 1 April 1987, by section 65(1) Conservation Act 1987 (1987 No 65) by substituting paragraph (a).
+  **sufficiently described**, in respect of any area or parcel of land, or any structure or place, means that the area, parcel, structure or place is described or defined in any manner reasonably sufficient to show its location and extent, including description or definition—
 
-> State area: paragraph (a)(v) of this definition was amended, as from 25 November 2004, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93) by inserting the words , so far as it is saved by section 30(2) of the Foreshore and Seabed Act 2004 after the expression 1991.
+  - **(a)** by physical features; or
 
-> State area: paragraph (a)(va) of this definition was inserted, as from 25 November 2004, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93).
+  - **(b)** as all or part of the land controlled by 1 or more local authorities; or
 
-> State area: paragraph (b) of this definition was amended, as from 25 November 2004, by section 103(1) Foreshore and Seabed Act 2004 (2004 No 93) by substituting the words paragraphs (a)(v) and (a)(va) for the expression paragraph (a)(v).
+  - **(c)** by boundaries marked by aerial photographs; or
 
-> State area: this definition was substituted, as from 1 December 1989, by section 2(4) Forest and Rural Fires Amendment Act 1989 (1989 No 120).
-
-> State area: this definition was amended as from 10 April 1990, by section 37 Conservation Law Reform Act 1990 (1990 No 31) by substituting the words Part 4A of the Conservation Act 1987 for the words s 58(1) of the Land Act 1948.
-
-> State area: paragraph (k) of this definition was inserted, as from 25 November 1994, by section 4 Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
-
-> State area: this definition was substituted, as from 2 September 1996, by section 2(7) Forest and Rural Fires Amendment Act 1996 (1996 No 123).
-
-> State area: paragraph (a)(vi) of this definition was amended, as from 17 May 2005, by section 3(3)(a) Forest and Rural Fires Amendment Act 2005 (2005 No 53) by substituting the word but for the word and.
-
-> State area: paragraph (b) of this definition was repealed, as from 17 May 2005, by section 3(3)(b) Forest and Rural Fires Amendment Act 2005 (2005 No 53).
-
-> State area: paragraph (c)(viii) and (ix) were inserted, as from 15 November 2000, by section 3 Forest and Rural Fires Amendment Act 2000 (2000 No 68).
-
-> State area: paragraph (c)(x) of this definition was inserted, as from 17 May 2005, by section 3(4) Forest and Rural Fires Amendment Act 2005 (2005 No 53).
-
-  **Sufficiently described**, in respect of any area or parcel of land, or any structure or place, means that the area, parcel, structure or place is described or defined in any manner reasonably sufficient to show its location and extent, including description or definition—
-
-  - **(a)** By physical features; or
-
-  - **(b)** As all or part of the land controlled by one or more local authorities; or
-
-  - **(c)** By boundaries marked by aerial photographs; or
-
-  - **(d)** By any other sufficient or popular or untechnical reference—
+  - **(d)** by any other sufficient or popular or untechnical reference—
 
   to the approval of the relevant Fire Authority or Fire Authorities; and *sufficiently describe* and *sufficient description* have corresponding meanings
 
@@ -410,22 +278,60 @@
 
   - **(d)** a fire safety margin attached to a State area
 
-> Territorial area: this definition was inserted, as from 1 January 1991, by section 2(11) Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+  **vegetation** includes—
 
-> Territorial area: this definition was substituted, as from 17 May 2005, by section 3(5) Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+  - **(a)** all plants and the produce thereof, live or dead, standing, fallen, windblown, cut, broken, pulverised, sawn, or harvested, natural or disturbed, in use or as waste, rubbish, refuse or debris, stump, stubble, or otherwise; and
 
-  **Vegetation** includes—
+  - **(b)** fossil fuel exposed at or lying within 20 metres of the surface of any land; and
 
-  - **(a)** All plants and the produce thereof, live or dead, standing, fallen, windblown, cut, broken, pulverised, sawn, or harvested, natural or disturbed, in use or as waste, rubbish, refuse or debris, stump, stubble, or otherwise; and
-
-  - **(b)** Fossil fuel exposed at or lying within 20 metres of the surface of any land; and
-
-  - **(c)** Peat in any form;—
+  - **(c)** peat in any form;—
 
   but does not include wood forming part of a structure or otherwise in processed form.
 
 - **(2)** Where any person is empowered or required to do or suffer any thing by or in relation to this Act, or in relation to fire control, but is—
 
-  - **(a)** Subject to any disability or incapacity, or is dead, or is for any other reason unable to do or suffer that thing, it shall be lawful and sufficient for the appropriate agent, assignee, receiver, liquidator, manager, guardian, trustee, or personal representative of that person to do or suffer that thing:
+  - **(a)** subject to any disability or incapacity, or is dead, or is for any other reason unable to do or suffer that thing, it shall be lawful and sufficient for the appropriate agent, assignee, receiver, liquidator, manager, guardian, trustee, or personal representative of that person to do or suffer that thing:
 
-  - **(b)** An association, body, or authority, whether corporate or not, it shall be lawful or sufficient for a secretary, clerk, manager, director, chairman, mayor, committee member, or other appointee or holder of office, or for its solicitor, to do or suffer that thing as agent or representative for, on behalf of, in the name of or in the place of that association, body, or authority.
+  - **(b)** an association, body, or authority, whether corporate or not, it shall be lawful or sufficient for a secretary, clerk, manager, director, chairman, mayor, committee member, or other appointee or holder of office, or for its solicitor, to do or suffer that thing as agent or representative for, on behalf of, in the name of or in the place of that association, body, or authority.
+
+## History
+
+- Section 2(1) *brigade*: amended, on 1 January 1991, by section 2(1) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *brigade*: amended, on 20 October 1978, by section 2(4) of the Fire Service Amendment Act 1978 (1978 No 49).
+- Section 2(1) *commercial or semi-commercial forest area*: inserted, on 2 September 1996, by section 2(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *conservation area*: substituted, on 1 December 1989, by section 2(2) of the Forest and Rural Fires Amendment Act 1989 (1989 No 120).
+- Section 2(1) *Conservator of Forests*: repealed, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 2(1) *county area*: repealed, on 1 January 1991, by section 2(2) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *Director-General*: amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 2(1) *district*: substituted, on 1 January 1991, by section 2(3) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *farming*: inserted, on 2 September 1996, by section 2(1) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *Fire Authority*: substituted, on 17 May 2005, by section 3(1) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 2(1) *fire safety margin*: substituted, on 17 May 2005, by section 3(2) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 2(1) *fire safety margin* paragraph (a): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *foreshore*: inserted, on 25 November 1994, by section 4 of the Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
+- Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *maritime park*: repealed, on 2 September 1996, by section 2(3) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *Minister*: substituted, on 1 January 1991, by section 2(6) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *National Commander*: inserted, on 1 January 1991, by section 2(6) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *National Rural Fire Authority*: inserted, on 1 January 1991, by section 2(6) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *National Rural Fire Officer*: inserted, on 1 January 1991, by section 2(6) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *open air* paragraph (b): substituted, on 2 September 1996, by section 2(4) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *open season* or *open fire season*: substituted, on 2 September 1996, by section 2(5) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *prescribed*: repealed, on 1 January 1991, by section 2(7) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *Principal Fire Officer* paragraph (a): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(1)(b) of the Forest and Rural Fires Amendment 1987 (1987 No 119).
+- Section 2(1) *Principal Fire Officer* paragraph (c): amended, on 2 September 1996, by section 2(6)(a) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *Principal Fire Officer* paragraph (c): amended (with effect on 1 April 1987), on 1 July 1987, by section 2(1)(b) of the Forest and Rural Fires Amendment 1987 (1987 No 119).
+- Section 2(1) *property*: amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
+- Section 2(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *Rural Fire Mediator* or *mediator*: substituted, on 1 January 1991, by section 2(9) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *Secretary*: repealed, on 2 September 1996, by section 2(6)(b) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *specially protected property*: substituted, on 1 January 1991, by section 2(10) of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 2(1) *State area*: substituted, on 2 September 1996, by section 2(7) of the Forest and Rural Fires Amendment Act 1996 (1996 No 123).
+- Section 2(1) *State area* paragraph (a)(v): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *State area* paragraph (a)(va): substituted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *State area* paragraph (a)(vi): amended, on 17 May 2005, by section 3(3)(a) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 2(1) *State area* paragraph (b): repealed, on 17 May 2005, by section 3(3)(b) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 2(1) *State area* paragraph (c)(viii): added, on 15 November 2000, by section 3 of the Forest and Rural Fires Amendment Act 2000 (2000 No 68).
+- Section 2(1) *State area* paragraph (c)(ix): added, on 15 November 2000, by section 3 of the Forest and Rural Fires Amendment Act 2000 (2000 No 68).
+- Section 2(1) *State area* paragraph (c)(x): added, on 17 May 2005, by section 3(4) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).
+- Section 2(1) *territorial area*: substituted, on 17 May 2005, by section 3(5) of the Forest and Rural Fires Amendment Act 2005 (2005 No 53).

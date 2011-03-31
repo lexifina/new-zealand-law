@@ -4,14 +4,13 @@
 
 - **(2)** Any person who is dissatisfied with any requirements of the Principal Rural Fire Officer under this section may, within 14 days after notice thereof has been given, request the National Rural Fire Officer to appoint a Rural Fire Mediator to give in the public interest a final decision regarding the requirements of the notice.
 
-- **(3)** Pending the decision of the Mediator the notice shall be deemed suspended.
+- **(3)** Pending the decision of the mediator the notice shall be deemed suspended.
 
-- **(4)** Every person who fails or refuses to comply with such requirements of the Principal Rural Fire Officer or Mediator, as the case may be, commits an offence against this Act.
+- **(4)** Every person who fails or refuses to comply with such requirements of the Principal Rural Fire Officer or mediator, as the case may be, commits an offence against this Act.
 
 ## History
 
-- Subsection (1) was substituted, as from 1 April 1987, by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124).
-- Subsection (2) was amended, as from 1 April 1987, by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124) by substituting the words Principal Rural Fire Officer for the word Director-General.
-- Subsection (2) was amended, as from 1 April 1987, by section 2(1)(a) Forest and Rural Fires Amendment Act 1987 (1987 No 119) by inserting the words of Forestry.
-- Subsection (2) was amended, as from 1 January 1991, by section 20 Forest and Rural Fires Amendment Act 1990 (1990 No 137) by substituting the words of Forestry for the words Minister of Forestry.
-- Subsection (4) was amended, as from 1 April 1987, by section 32(1) State-Owned Enterprises Act 1986 (1986 No 124) by substituting the words Principal Rural Fire Officer for the word Director-General.
+- Section 33(1): substituted, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
+- Section 33(2): amended, on 1 January 1991, by section 20 of the Forest and Rural Fires Amendment Act 1990 (1990 No 137).
+- Section 33(2): amended, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
+- Section 33(4): amended, on 1 April 1987, by section 32(1) of the State-Owned Enterprises Act 1986 (1986 No 124).
