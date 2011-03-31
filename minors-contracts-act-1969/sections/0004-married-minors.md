@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 4 was repealed, as from 26 April 2005, by section 4(1) Minors' Contracts Amendment Act 2005 (2005 No 16).
+- Section 4: repealed, on 26 April 2005, by section 4(1) of the Minors' Contracts Amendment Act 2005 (2005 No 16).
