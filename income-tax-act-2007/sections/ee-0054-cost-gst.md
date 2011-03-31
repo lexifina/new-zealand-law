@@ -7,17 +7,24 @@
 ### Cost reduced: input tax
 
 - **(2)** The item’s cost is reduced by subtracting the amount, if any, of input tax applying to the supply of the item to the person.
-  This subsection is overridden by subsection (3).
+  This subsection is overridden by subsections (3) and (4).
 
-### Cost reduced: input tax
+### Deductions from output tax
 
-- **(3)** This subsection applies to an item that was not acquired or produced for the principal purpose of making taxable supplies but is applied in an income year principally for that purpose.
-  The item’s cost is reduced by subtracting a proportion of the amount, if any, calculated under sections 21F and 21G, and deductible under section 20(3)(e), of the Goods and Services Tax Act 1985.
-  The proportion is the proportion of the amount that arises from the application of the item in the income year principally for the purpose of making taxable supplies.
+- **(3)** The item's cost is reduced by the amount of any adjustment taken into account in the income year under section 20(3)(e) of the Goods and Services Tax Act 1985.
 
-### Cost increased: output tax
+### Adjustments for output tax
 
-- **(4)** This subsection applies to an item that was acquired or produced for the principal purpose of making taxable supplies but is applied in an income year other than for that purpose.
-  The item’s cost is increased by adding the amount, if any, of output tax charged in the income year for the supply of the item because section 21 of the Goods and Services Tax Act 1985 applies to the supply.
+- **(4)** The item's cost is increased by adding an amount of deductible output tax that the person has for the income year.
 
-*Defined in this Act: amount, depreciable property, depreciation loss, depreciation recovery income, GST, income year, input tax, output tax, taxable supply*
+*Defined in this Act: amount, deductible output tax, depreciable property, depreciation loss, depreciation recovery income, GST, income year, input tax, output tax*
+
+## History
+
+- Section EE 54(2): amended, on 1 April 2011, by section 54(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 54(3) heading: substituted, on 1 April 2011 (applying to taxable supplies made on or after 1 April 2011), by section 54(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 54(3): substituted, on 1 April 2011 (applying to taxable supplies made on or after 1 April 2011), by section 54(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 54(4) heading: substituted, on 1 April 2011 (applying to taxable supplies made on or after 1 April 2011), by section 54(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 54(4): substituted, on 1 April 2011 (applying to taxable supplies made on or after 1 April 2011), by section 54(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 54 list of defined terms *deductible output tax*: inserted, on 1 April 2011, by section 54(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 54 list of defined terms *taxable supply*: repealed, on 1 April 2011, by section 54(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -12,11 +12,13 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 > | Row | Range of dollar in taxable income | Tax rate |
 > | --- | --- | --- |
-> | 1 | $0 – $14,000 | 0.1150 |
-> | 2 | $14,001 – $48,000 | 0.1925 |
-> | 3 | $48,001 – $70,000 | 0.3150 |
-> | 4 | $70,001 upwards | 0.3550 |
+> | 1 | $0 – $14,000 | 0.105 |
+> | 2 | $14,001 – $48,000 | 0.175 |
+> | 3 | $48,001 – $70,000 | 0.300 |
+> | 4 | $70,001 upwards | 0.330 |
 > | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
+
+> Schedule 1 Part A table 1: substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 71(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 Part A table 1: substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 71(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -26,7 +28,9 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 ## 2: Taxable income: companies
 
-To the extent to which a company does not have a basic rate under clauses 3 to 8, the basic rate of income tax for the company on each dollar of the company’s taxable income is 0.30.
+To the extent to which a company does not have a basic rate under clauses 3 to 8, the basic rate of income tax for the company on each dollar of the company’s taxable income is 0.28.
+
+> Schedule 1 Part A clause 2: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 97(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 3: Taxable income: trustees
 
@@ -38,11 +42,13 @@ The basic rate of income tax on each dollar of a taxable distribution made by a 
 
 ## 5: Schedular taxable income: category A income
 
-The basic rate of income tax for a trustee on each dollar of the trustee’s schedular taxable income that is for category A income is 0.30.
+The basic rate of income tax for a trustee on each dollar of the trustee’s schedular taxable income that is for category A income is 0.28.
+
+> Schedule 1 Part A clause 5: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 97(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 ## 6: Taxable income: trustees of certain funds
 
-To the extent to which a trustee does not have a basic rate under clause 4 or 5, the basic rate of income tax on each dollar of taxable income is 0.30 if the income is of a trustee of—
+To the extent to which a trustee does not have a basic rate under clause 4 or 5, the basic rate of income tax on each dollar of taxable income is 0.28 if the income is of a trustee of—
 
 - **(a)** an approved unit trust to which the Income Tax Act (Exempt Unit Trusts) Order 1990 applies:
 
@@ -52,15 +58,21 @@ To the extent to which a trustee does not have a basic rate under clause 4 or 5,
 
 > Schedule 1 clause 6 heading: inserted, on 1 April 2008, by section 554(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Schedule 1 Part A clause 6: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 97(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
 ## 7: Taxable income: Maori authorities
 
-The basic rate of income tax for a Maori authority on each dollar of the Maori authority’s taxable income is 0.195.
+The basic rate of income tax for a Maori authority on each dollar of the Maori authority’s taxable income is 0.175.
+
+> Schedule 1 Part A clause 7: amended, on 1 April 2011, by section 136(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 ## 8: Schedular taxable income: schedular policyholder base income
 
-The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is for schedular policyholder base income is 0.30.
+The basic rate of income tax for a person on each dollar of the person’s schedular taxable income that is for schedular policyholder base income is 0.28.
 
 > Schedule 1 part A clause 8 heading: amended, on 1 July 2010, by section 577(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 1 Part A clause 8: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 97(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 part A clause 8: amended, on 1 July 2010, by section 577(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -72,13 +84,15 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 
 | Row | Range of dollar in all-inclusive pay | Tax rate |
 | --- | --- | --- |
-| 1 | $0 – $12,390 | 0.1299 |
-| 2 | $12,391 – $39,845 | 0.2384 |
-| 3 | $39,846 – $54,915 | 0.4599 |
-| 4 | $54,916 upwards | 0.5504 |
+| 1 | $0 – $12,530 | 0.1173 |
+| 2 | $12,531 – $40,580 | 0.2121 |
+| 3 | $40,581 – $55,980 | 0.4286 |
+| 4 | $55,981 upwards | 0.4925 |
 | How to use this table:Find the range in the second column for each dollar in the person's all-inclusive pay under section RD 51, and apply the relevant rate for the dollar in the third column. |  |  |
 
-> Schedule 1 Part C table 1: substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 72(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 1 Part C table 1: substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 72(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 1 Part C table 1: substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 72(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 Part C table 1: substituted, on 1 April 2009, by section 11(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
@@ -181,17 +195,17 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 | --- | --- | --- | --- | --- |
 | *Row* | *Conditions* | *Payment rate* |  |  |
 | 1 | The payer of the interest— |  |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
-|  | (b) | has not received a payment rate election from the recipient of the interest. | 0.33 |  |
+|  | (a) |  | has been supplied with the tax file number of a person who is paid interest; and |  |
+|  | (b) |  | has not received a payment rate election from the recipient of the interest, ignoring the receipt of an election for the 0.33 payment rate before 1 October 2010 (if any). | 0.28 |
 | 2 | The payer of the interest— |  |  |  |
-|  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |  |
-|  | (b) | has received a payment rate election from the recipient of the interest, choosing the 0.33 payment rate. | 0.33 |  |
+|  | (a) |  | has been supplied with the tax file number of a person who is paid interest; and |  |
+|  | (b) |  | has received a payment rate election from the recipient of the interest, choosing the 0.28 payment rate. | 0.28 |
 | 3 | The payer of the interest— |  |  |  |
 |  | (a) | has been supplied with the tax file number of a person who is paid interest; and |  |  |
 |  | (b) | has received a payment rate election from the recipient of the interest,–– |  |  |
-|  |  | (i) | on or after 1 October 2010, choosing the 0.33 payment rate: |  |
-|  |  | (ii) | before 1 October 2010, choosing the 0.39 or 0.38 payment rate. | 0.33 |
-| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.33 |  |  |
+|  |  | (i) | on or after 1 October 2010, choosing the 0.30 payment rate: |  |
+|  |  | (ii) | before 1 October 2010, choosing the 0.39 or 0.38 payment rate. | 0.30 |
+| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.30 |  |  |
 | *How to use this table* |  |  |  |  |
 | Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
 |  |  |  |  |  |
@@ -202,9 +216,17 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 
 > Schedule 1 Part D table 3: substituted (with effect on 1 April 2010), on 7 September 2010, by section 120(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
+> Schedule 1 Part D table 3 row 1: substituted, on 1 April 2011, by section 98 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 1 Part D table 3 row 2: substituted, on 1 April 2011, by section 98 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
 > Schedule 1 Part D table 3 row 3: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
+> Schedule 1 Part D table 3 row 3: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 122(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
 > Schedule 1 Part D table 3 row 4: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 1 Part D table 3 row 4: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 122(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 ## 5: Dividends and replacement payments
 
@@ -218,7 +240,7 @@ The payment rate for a payment of resident passive income that consists of a tax
 
 | *Row* | *Conditions* | *Payment rate* |  |
 | --- | --- | --- | --- |
-| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.38 payment rate in row 2. | 0.195 |  |
+| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.38 payment rate in row 2. | 0.175 |  |
 | 2 | The Maori authority: |  |  |
 |  | (a) | makes a taxable Maori authority distribution that is more than $200; and |  |
 |  | (b) | does not have a record of the tax file number of the member to whom the distribution is made. | 0.33 |
@@ -228,6 +250,8 @@ The payment rate for a payment of resident passive income that consists of a tax
 | Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |
 
 > Schedule 1 Part D clause 6: amended (with effect on 1 April 2008), on 7 December 2009, by section 122(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+> Schedule 1 Part D table 4 row 1: amended, on 1 April 2011, by section 136(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 1 Part D table 4 row 1: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 122(5)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 

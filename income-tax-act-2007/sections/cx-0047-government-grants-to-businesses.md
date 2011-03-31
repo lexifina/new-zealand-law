@@ -50,12 +50,12 @@
 
 ## History
 
-- Section CX 47(1)(a): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section CX 47(1)(b): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section CX 47(1)(c): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section CX 47(1)(d): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section CX 47(1)(a): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CX 47(1)(b): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CX 47(1)(c): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CX 47(1)(d): substituted (with effect on 1 October 2010), on 21 December 2010, by section 35(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CX 47(3) heading: substituted (with effect on 1 October 2009), on 6 October 2009, by section 56(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CX 47(3): substituted (with effect on 1 October 2009), on 6 October 2009, by section 56(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CX 47(4) heading: added (with effect on 1 October 2010), on 21 December 2010, by section 35(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section CX 47(4): added (with effect on 1 October 2010), on 21 December 2010, by section 35(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section CX 47(4) heading: added (with effect on 1 October 2010), on 21 December 2010, by section 35(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CX 47(4): added (with effect on 1 October 2010), on 21 December 2010, by section 35(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CX 47 list of defined terms *large budget screen production grant*: repealed (with effect on 1 October 2009), on 6 October 2009, by section 52(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 1 February 2011.
+The eprint incorporates all the amendments to the Act as at 1 April 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -27,21 +27,21 @@ For more information about eprints and officialisation, please *see* http://www.
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18
 
-Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): sections 27, 28, 30, 32–34, 35, 37(1), (4), 38, 41–44, 47–52, 55, 56(1), (3), 57–60, 64–66, 72, 75, 80, 82–95, 97–103, 105–110, 113, 114, 116–125, 126(1), 127–129, 130(2), (3), 131, 132(3), (10), (13), (17), (18), (20), (22), (29), (30)–(32), (35), (39), (43), (46), 133, 139(1)(a), (1)(e), 141, 189
+Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): sections 26–95, 96(1),97–114,116–141, 189
 
 Governor-General Act 2010 (2010 No 122): sections 22–25
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 5–11, 14, 15, 17–67, 69–87, 89–93, 95, 97–113, 115, 116, 117(2), (4)-(15), (18)-(26), (28), (29), (31), (33)-(35), 118–124
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 5–12, 14–93, 95–116, 117(2), (4)–(16), (18)–(35), 118–124
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): section 7
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): sections 4–40 59(1), 60(1), 61(1), 62(1), 63(1), 64(1), 65(1), 66(1), 67(1), 68(1), 69(1), 70(1), 71(1), 72(1), 75, 76, 77(1)-(3), 78, 79, 80, 81(1), (2), 84, 92, 94, 96(2)-(4)
+Taxation (Budget Measures) Act 2010 (2010 No 27): sections 4–40 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 75, 76, 77, 78, 79, 80, 81–94, 96(2)–(5), (7)–(9), 97–99
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 
-Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 4–72, 74–76, 78(1), 80(1), 83–117, 118(2)–(20), (22)-(29), (31)–(34), (36), 120, 121, 122(1),(2), (4)-(6), 123–126
+Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): sections 4–72, 74–77, 78(1)–(3), (5), 80(1), 83–117, 118(2)–(20), (22)-(29), (31)–(36), 119–121, 122, 123–126
 
 Income Tax (Minimum Family Tax Credit) Order 2009 (SR 2009/367): clause 3
 

@@ -77,14 +77,14 @@
 ## History
 
 - Section CB 36: substituted (with effect on 1 January 2009), on 6 October 2009, by section 10 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CB 36: added, on 26 September 2008, by section 68 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section CB 36(4B) heading: inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CB 36(6): substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CB 36(7): substituted (with effect on 1 July 2010), on 21 December 2010, by section 27 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section CB 36(9) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CB 36(10) heading: added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CB 36(10): added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CB 36 list of defined terms *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 6(5)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section CB 36 list of defined terms *forest sink emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(5)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36: added, on 26 September 2008, by section 68 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section CB 36(4B) heading: inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(4B): inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(6) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(6): substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(7): substituted (with effect on 1 July 2010), on 21 December 2010, by section 27 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CB 36(9) heading: substituted (with effect on 1 January 2009), on 7 September 2010, by section 6(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(10) heading: added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36(10): added (with effect on 1 July 2010), on 7 September 2010, by section 6(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36 list of defined terms *fishing quota emissions unit*: inserted (with effect on 1 July 2010), on 7 September 2010, by section 6(5)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 36 list of defined terms *forest sink emissions unit*: inserted (with effect on 1 January 2009), on 7 September 2010, by section 6(5)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

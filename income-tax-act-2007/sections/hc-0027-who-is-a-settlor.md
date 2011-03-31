@@ -10,6 +10,8 @@
 
   - **(c)** section CW 59 (New Zealand companies operating in Niue); and
 
+  - **(cb)** section MB 7 (Family scheme income of settlor of trust); and
+
   - **(d)** section YA 1 (Definitions), the definition of **settlement**; and
 
   - **(e)** subpart YB (Associated persons and nominees) as modified by section YB 10 (Who is a settlor?).
@@ -58,6 +60,7 @@
 
 ## History
 
+- Section HC 27(1)(cb): inserted, on 1 April 2011, by section 79 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HC 27(1)(e): substituted, on 1 April 2010, by section 264(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 264(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HC 27(3B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

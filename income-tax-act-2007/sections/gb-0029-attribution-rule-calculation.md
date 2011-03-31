@@ -16,7 +16,9 @@
 
   - **(a)** if the associated entity is a trustee of a trust, the trustees are treated as not having made a distribution of beneficiary income out of the year’s income:
 
-  - **(b)** if the associated entity is a partnership, the associated entity is treated as a taxpayer and section HG 2 (Partnerships are transparent) does not apply.
+  - **(b)** if the associated entity is a partnership, the associated entity is treated as a taxpayer and section HG 2 (Partnerships are transparent) does not apply:
+
+  - **(c)** if the associated entity is a look-through company, the associated entity is treated as a taxpayer and section HB 1 (Look-through companies are transparent) does not apply.
 
 ### Salary paid or fringe benefits treated as deductions
 
@@ -60,8 +62,11 @@
 
 - **(7)** If the amount attributable is to be attributed to more than 1 working person, the share attributed to each working person must reflect the respective value of the services personally performed by each working person.
 
-*Defined in this Act: beneficiary income, company, deduction, dividend, fringe benefit, fringe benefit tax, income, income year, net income, taxpayer, tax loss, tax year, trustee*
+*Defined in this Act: beneficiary income, company, deduction, dividend, fringe benefit, fringe benefit tax, income, income year, look-through company, net income, taxpayer, tax loss, tax year, trustee*
 
 ## History
 
-- Section GB 29(2)(b): amended, on 1 April 2008, by section 16(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section GB 29(2)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 69(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section GB 29(2)(b): amended, on 1 April 2008, by section 16(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section GB 29(2)(c): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 69(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section GB 29 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 69(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

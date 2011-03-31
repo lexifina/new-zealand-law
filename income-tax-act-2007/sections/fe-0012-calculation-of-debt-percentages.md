@@ -7,7 +7,7 @@
 
 ### Requirement for worldwide group
 
-- **(2)** If the debt percentage of the New Zealand group is more than 75% as described in section FE 5(1)(a), the entity must calculate the debt percentage of their worldwide group under the rules set out in sections FE 17 and FE 18.
+- **(2)** If the debt percentage of the New Zealand group is, as applicable, more than 60% as described in section FE 5(1)(a), or more than 75% as described in section FE 5(1)(b), then the entity must calculate the debt percentage of their worldwide group under the rules set out in sections FE 17 and FE 18.
 
 ### Debt percentage of group
 
@@ -45,6 +45,7 @@
 ## History
 
 - Section FE 12(1): amended (with effect on 30 June 2009), on 6 October 2009, by section 212(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 12(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 89(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 12(2): amended (with effect on 30 June 2009), on 6 October 2009, by section 212(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(5): substituted (with effect on 30 June 2009), on 6 October 2009, by section 212(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

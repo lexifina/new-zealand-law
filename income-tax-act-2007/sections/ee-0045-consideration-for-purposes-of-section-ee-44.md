@@ -80,17 +80,17 @@
 
 ## History
 
-- Section EE 45(1) heading: substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(1): substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(1B) heading: inserted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(1B): inserted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(2) heading: substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(2): substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(3): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(6): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(7): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(8): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(9): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(9)(b): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(10): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EE 45(11): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(8) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EE 45(1) heading: substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(1): substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(1B) heading: inserted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(1B): inserted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(2) heading: substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(2): substituted (with effect on 1 April 2008), on 21 December 2010, by section 52(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(3): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(6): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(7): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(8): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(9): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(9)(b): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(10): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(11): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(8) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

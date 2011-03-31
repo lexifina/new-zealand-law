@@ -12,7 +12,7 @@
 
   - **(b)** under a share purchase scheme:
 
-  - **(c)** by a superannuation fund to the extent to which the value of the loan constitutes income of the fund under section CS 18 (Value of loan treated as fund income):
+  - **(c)**
 
   - **(d)** as an advance of salary and wages, if,—
 
@@ -25,4 +25,9 @@
 - **(3)** The employer provides a fringe benefit in a tax year in which the loan is owing.
   The circumstances in which a loan is owing include a case in which, under the arrangement for the loan, an amount is payable in the future, or would be payable in the future if a particular event happened, and the employee or an associated person is or would be liable to pay the amount.
 
-*Defined in this Act: amount, arrangement, associated person, employee, employee share loan, employer, employment-related loan, fringe benefit, income, pay, share purchase scheme, superannuation fund, tax year*
+*Defined in this Act: amount, arrangement, associated person, employee, employee share loan, employer, employment-related loan, fringe benefit, income, pay, share purchase scheme, tax year*
+
+## History
+
+- Section CX 10(2)(c): repealed, on 1 April 2011, by section 16(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CX 10 list of defined terms *superannuation fund*: repealed, on 1 April 2011, by section 16(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

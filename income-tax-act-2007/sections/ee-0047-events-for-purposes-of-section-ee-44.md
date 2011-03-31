@@ -7,7 +7,7 @@
 ### Change of use or location of use
 
 - **(2)** The first event is the change of use, or change of location of use, of an item of property, as a result of which a person is denied a deduction for an amount of depreciation loss for the item for the next income year.
-  The event is treated as occurring on the first day of the next income year.
+  The event is treated as occurring on the first day of the next income year, and includes a change in use of an item for the purposes of the definition of **commercial fit-out** and a change in the status of a building related to an item for the purposes of that definition.
 
 ### Loss or theft
 
@@ -51,3 +51,7 @@
 - **(10)** The ninth event is described in section EZ 21(2) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
 
 *Defined in this Act: amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, pay, property*
+
+## History
+
+- Section EE 47(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 53(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

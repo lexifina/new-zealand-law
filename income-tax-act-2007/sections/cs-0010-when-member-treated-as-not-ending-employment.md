@@ -1,23 +1,7 @@
 # Section CS 10: When member treated as not ending employment
 
-### When this section applies
+*[repealed]*
 
-- **(1)** This section applies for the purposes of sections CS 7 to CS 9.
+## History
 
-### Transfer to related employer
-
-- **(2)** A member is treated as not ending their employment with an employer (**employer A**) if the member transfers from employer A to another employer (**employer B**) and employer B is a related employer of employer A.
-
-### Related employer
-
-- **(3)** Employer B is a related employer of employer A if employer B—
-
-  - **(a)** is treated as a separate employer from employer A; and
-
-  - **(b)** is—
-
-    - **(i)** a branch or division of employer A; or
-
-    - **(ii)** associated with employer A.
-
-*Defined in this Act: associated person, employer, member*
+- Section CS 10: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

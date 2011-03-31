@@ -1,5 +1,7 @@
 # Section CS 16: Superannuation scheme becomes superannuation fund
 
-If a superannuation scheme becomes a superannuation fund, every amount in the superannuation scheme at the time it becomes a superannuation fund is treated as being a member’s contribution to the superannuation fund.
+*[repealed]*
 
-*Defined in this Act: amount, member’s contribution, superannuation fund, superannuation scheme*
+## History
+
+- Section CS 16: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

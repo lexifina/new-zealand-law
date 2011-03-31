@@ -22,9 +22,9 @@
 
 - **(3)** It is not necessary to the existence of a fringe benefit that an employment relationship exists when the employee receives the benefit.
 
-### Relationship with subpart RD
+### Relationship with subpartRD
 
-- **(4)** Sections RD 25to RD 63 (which relate to fringe benefit tax) deal with the calculation of the taxable value of fringe benefits.
+- **(4)** SectionsRD 25to RD 63 (which relate to fringe benefit tax) deal with the calculation of the taxable value of fringe benefits.
 
 ### Arrangements
 

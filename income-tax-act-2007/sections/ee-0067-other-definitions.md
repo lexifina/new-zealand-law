@@ -48,14 +48,18 @@ In this Act,—
 
 **provisional rate** means a provisional rate as described in section EE 35
 
+**special excluded depreciable property** means all buildings that are items not specified in schedule 39 (Items for purposes of definition of special excluded depreciable property)
+
 **special rate** means a special rate as described in section EE 35
 
 **straight-line method** means the method of calculating an amount of depreciation loss for an item of depreciable property by subtracting, in each income year, a constant percentage of the item’s cost, to its owner, from the item’s adjusted tax value
 
 **straight-line rate** means the rate that a person using the straight-line method applies to an item of depreciable property.
 
-*Defined in this Act: acquire, adjusted tax value, amount, building, depreciable intangible property, depreciable property, depreciation loss, depreciation method, diminishing value method, diminishing value rate, economic rate, estimated residual market value, estimated useful life, fixed life intangible property, improvement, income year, international aircraft, legal life, New Zealand, own, pay, petroleum, petroleum-related depreciable property, plant variety rights, pool, pool method, property, provisional rate, special rate, straight-line method, straight-line rate*
+*Defined in this Act: acquire, adjusted tax value, amount, building, depreciable intangible property, depreciable property, depreciation loss, depreciation method, diminishing value method, diminishing value rate, economic rate, estimated residual market value, estimated useful life, fixed life intangible property, improvement, income year, international aircraft, legal life, New Zealand, own, pay, petroleum, petroleum-related depreciable property, plant variety rights, pool, pool method, property, provisional rate, special excluded depreciable property, special rate, straight-line method, straight-line rate*
 
 ## History
 
-- Section EE 67 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 67 definition *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 83(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 67 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 67 list of defined terms *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 83(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

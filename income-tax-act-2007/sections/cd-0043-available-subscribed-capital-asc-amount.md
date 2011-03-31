@@ -4,7 +4,7 @@
 
 - **(1)** For a share (the **share**) in a company at any relevant time (the **calculation time**), the amount of **available subscribed capital** is calculated using the formula—
 
-> 1 July 1994 balance + subscriptions – returns.
+> 1 July 1994 balance + subscriptions – returns – look-through company returns.
 
 ### Definition of items in formula
 
@@ -16,9 +16,11 @@
 
     - **(ii)** in any other case, zero:
 
-  - **(b)** **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share:
+  - **(b)** **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring section HB 1 (Look-through companies are transparent):
 
-  - **(c)** **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22 or CD 24 or a corresponding provision of an earlier Act.
+  - **(c)** **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22 or CD 24 or a corresponding provision of an earlier Act:
+
+  - **(d)** *look-through company returns* is the total amount of consideration that the company paid, before the calculation time, on the cancellation or buyback of shares in the relevant class while the company was a look-through company, ignoring section HB 1.
 
 ### 1 July 1994 balance
 
@@ -210,12 +212,17 @@
 
   - **(b)** the issue of shares was not in consideration for the acquisition, directly or indirectly, of shares in another company.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, Maori authority, New Zealand, non-attributing Australian CFC, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, associated person, available subscribed capital, bonus issue, bonus issue in lieu, cancellation, common market value interest, common voting interest, company, consideration, controlled foreign company, dividend, exempt income, FDP, FDP credit, FDP ratio, fully credited, grey list company, group investment fund, imputation credit, imputation ratio, look-through company, Maori authority, New Zealand, non-attributing Australian CFC, on-market cancellation, pay, qualifying share premium, share, shareholder, shares of the same class, slice rule, superannuation fund, tax year, taxable bonus issue, taxable income*
 
 ## History
 
+- Section CD 43(1) formula: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CD 43(2)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CD 43(2)(c): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section CD 43(2)(d): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 29(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43(8)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 20(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 43(9)(b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 10(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CD 43(27)(b): amended, on 1 April 2008, by section 316 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CD 43 list of defined terms *consideration*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 20(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 43 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 29(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section CD 43 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 20(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

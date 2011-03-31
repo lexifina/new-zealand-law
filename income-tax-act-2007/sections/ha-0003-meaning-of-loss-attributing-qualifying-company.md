@@ -1,6 +1,7 @@
 # Section HA 3: Meaning of loss-attributing qualifying company
 
-In this Act, a **loss-attributing qualifying company (LAQC)** means a qualifying company that, for the whole of an income year, meets the requirements of section HA 10.
-If section HA 12 applies, the company is not eligible to be an LAQC.
+*[repealed]*
 
-*Defined in this Act: income year, LAQC, loss-attributing qualifying company, qualifying company*
+## History
+
+- Section HA 3: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 71(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

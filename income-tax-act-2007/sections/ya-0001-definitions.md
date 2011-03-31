@@ -465,7 +465,11 @@ Australian wine producer rebate) for the purposes of that section
 
 **broodmare** means a broodmare that is bloodstock
 
-**building**, in subparts EE and EZ, does not include a grandparented structure
+**building**, in subparts EE and EZ, does not include—
+
+- **(a)** a grandparented structure:
+
+- **(b)** commercial fit-out
 
 **building society** is defined in section 2 of the Building Societies Act 1965
 
@@ -695,6 +699,18 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** a security, whether legal or equitable, over an estate or interest in land
 
+**commercial building** means a building that is not, in part or in whole, a dwelling, unless use as a dwelling is a secondary and minor use
+
+**commercial fit-out** means an item to the extent to which it is––
+
+- **(a)** plant attached to a commercial building, but not used inside a dwelling within the commercial building:
+
+- **(b)** attached to, and non-structural in relation to, a building, if the item is not used for weatherproofing the building and––
+
+  - **(i)** is not used in relation to, and is not part of, a dwelling within the building; or
+
+  - **(ii)** is used in relation to, but is not part of, a dwelling within the building, and the building is a commercial building
+
 **commercial production** means the production of petroleum—
 
 - **(a)** in a state suitable for delivery to a buyer, consumer, processor, refinery, or user; and
@@ -736,6 +752,8 @@ Australian wine producer rebate) for the purposes of that section
 - **(a)** means a body corporate or other entity that has a legal existence separate from that of its members, whether it is incorporated or created in New Zealand or elsewhere:
 
 - **(ab)** does not include a partnership:
+
+- **(abb)** does not include a look-through company, except in the PAYE rules, the FBT rules, the NRWT rules, the RWT rules, the ESCT rules, the RSCT rules, and for the purposes of subpart FO (Amalgamation of companies):
 
 - **(ac)** includes a listed limited partnership:
 
@@ -860,6 +878,8 @@ Australian wine producer rebate) for the purposes of that section
 - **(b)** rendering a service of any kind in New Zealand:
 
 - **(c)** providing the use of, or right to use, in New Zealand, any personal property or services of a person other than the non-resident contractor
+
+**contract of employment** is defined in section DC 3B(3) (Payments to working owners) for the purposes of that section and the definition of **working owner**
 
 **contract of service** is defined in section DC 4(5) (Payments to working partners) for the purposes of that section
 
@@ -1127,6 +1147,23 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** the other company is allowed a deduction, in the calculation of the income tax imposed by a country or territory other than New Zealand on the income of the other company, for the amount paid to the foreign company
 
+**deductible output tax**, in sections DB 2 (Goods and services tax) and EE 54 (Cost:
+GST) the sum of the following amounts, as applicable:
+
+- **(a)** an amount of output tax charged in relation to a supply of goods and services that the Goods and Services Tax Act 1985 treats a registered person as making under—
+
+  - **(i)** section 5(23) of that Act:
+
+  - **(ii)** section 5B of that Act when they have no deduction for any input tax on the acquisition of the goods or services:
+
+  - **(iii)** the old apportionment rules referred to in section 21H of that Act; and
+
+- **(b)** an amount that is the result of an apportionment of input tax made in relation to the supply under section 20(3C) to (3I) of that Act to the extent to which the person does not have a deduction from output tax for the full amount of input tax:
+
+- **(c)** an amount of output tax accounted for in relation to the supply under section 20(3J) of that Act:
+
+- **(d)** an amount of output tax that is the result of adjustment made in relation to the supply under sections 21 to 21H of that Act
+
 **deduction**, for a person, means a deduction of the person under section BD 2 (Deductions)
 
 **deemed rate of return method** means the method of calculating FIF income or FIF loss in section EX 55 (Deemed rate of return method)
@@ -1188,6 +1225,8 @@ Australian wine producer rebate) for the purposes of that section
 - **(b)** includes income that a person had under the corresponding provision of an earlier Act
 
 **derivative instrument** means a derivative as defined in NZIAS 39
+
+**derived from New Zealand**
 
 **designated group investment fund** is defined in section HR 3(6) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
@@ -1363,6 +1402,24 @@ Australian wine producer rebate) for the purposes of that section
 
 **double tax agreement** is defined in section BH 1 (Double tax agreements)
 
+**dwelling**––
+
+- **(a)** means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place; but
+
+- **(b)** does not include any of the following:
+
+  - **(i)** a hospital:
+
+  - **(ii)** a hotel, motel, inn, hostel, or boardinghouse:
+
+  - **(iii)** a serviced apartment for which paid services in addition to the supply of accommodation are provided to a resident, and in relation to which a resident does not have quiet enjoyment, as that term is used in section 38 of the Residential Tenancies Act 1986:
+
+  - **(iv)** a convalescent home, nursing home, or hospice:
+
+  - **(v)** a rest home or retirement village, except to the extent that, in relation to a relevant place, it is, or can reasonably be foreseen to be, occupied as a person's principal place of residence for independent living:
+
+  - **(vi)** a camping ground
+
 **early balance date** has the meaning given in section YE 1(6) (References to balance dates and years)
 
 **early life regime application day** means, for a life insurer that chooses to apply the new life insurance rules, as provided in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, for an income year that includes 1 July 2010, the first day of that income year
@@ -1374,6 +1431,8 @@ Australian wine producer rebate) for the purposes of that section
 **education grant** is defined in section CF 1(2) (Benefits, pensions, compensation, and government grants) for the purposes of that section
 
 **effective interest** is defined in section HA 43 (Meaning of effective interest)
+
+**effective look-through interest** is defined in section HB 1(5) (Look-through companies are transparent)
 
 **election day worker** means a person to whom all the following apply
 
@@ -1421,6 +1480,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(d)** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 14 (which relate to share purchase schemes):
 
+- **(db)** does not include an owner of a look-through company or a person who has a look-through interest for a look-through company, unless the owner or person is a working owner:
+
 - **(e)** for an employer, means an employee of the employer
 
 **employee share loan** is defined in section CX 35 (Meaning of employee share loan)
@@ -1442,6 +1503,8 @@ Australian wine producer rebate) for the purposes of that section
   - **(i)** for an unincorporated body of persons other than a partnership, the manager or other principal officer:
 
   - **(ii)** for a partnership, each partner:
+
+  - **(iib)** a look-through company, to the extent that paragraph (db) of the definition of **employee** does not apply:
 
   - **(iii)** for the estate of a deceased person, a trust, a company in liquidation, an assigned estate, or for any other property vested or controlled in a fiduciary capacity, each person in whom the property has become vested or to whom control of the property has passed:
 
@@ -1530,6 +1593,12 @@ Australian wine producer rebate) for the purposes of that section
 **end date** is defined in section RA 15(3) (Payment dates for interim and other tax payments) for the purposes of that section
 
 **engaged in full-time work** is defined in section LC 5 (Meaning of engaged in full-time work) for the purposes of section LC 4 (Tax credits for transitional circumstances)
+
+**entering owner**––
+
+- **(a)** means a person who acquires an owner's interests for a look-through company:
+
+- **(b)** includes a person who already has owner's interests for a look-through company when they acquire another owner's interests
 
 **entering partner**—
 
@@ -2323,6 +2392,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(f)** site huts
 
+**grandparenting income year** is defined in section HA 5(5) (Elections to become qualifying company)
+
 **grandparenting start day** is defined in section EY 30 (Transitional adjustments: life risk)
 
 **grant-related suspensory loan** means a loan—
@@ -2549,6 +2620,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **income**, for a person, means income of the person under section BD 1(1) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
 
+**income derived from New Zealand**
+
 **income from employment**—
 
 - **(a)** means salary or wages or an extra pay:
@@ -2616,6 +2689,12 @@ Australian wine producer rebate) for the purposes of that section
 - **(g)** widows’ benefit
 
 **increase in savings** is defined in section LZ 12 (Meaning of increase in savings) for the purposes of sections LZ 9 to LZ 11 (which relate to credits for savings in special accounts)
+
+**independent living** means occupancy of a place under an arrangement that––
+
+- **(a)** does not have a level of compulsory care:
+
+- **(b)** has a level of compulsory care that is merely incidental to the occupancy
 
 **indirect income interest** is defined in section EX 10 (Indirect income interests)
 
@@ -2759,6 +2838,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** section 61 of the Tax Administration Act 1994
 
+**investment activity**is defined in section MB 3 (When person carries on 1 or more businesses or investment activities) for the purpose of that section
+
 **investment society dividend** means—
 
 - **(a)** a dividend declared by a friendly society; or
@@ -2853,7 +2934,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(c)** sections FB 3 to FB 5 (which relate to the transfer of land on a settlement of relationship property)
 
-**LAQC** means a loss-attributing qualifying company as defined in section HA 3 (Meaning of loss-attributing qualifying company)
+**LAQC**
 
 **large budget film grant** means a payment that—
 
@@ -3153,6 +3234,58 @@ Australian wine producer rebate) for the purposes of that section
 
 **long-term bailment** is defined in section EC 27 (Some definitions) for the purposes of subpart EC (Valuation of livestock)
 
+**look-through company** means an entity––
+
+- **(a)** that is described in paragraph (a) of the definition of *company*; and
+
+- **(b)** that, treating the entity as a company for the purposes of this definition, is resident in New Zealand under section YD 2 (Residence of companies); and
+
+- **(c)** that is not treated under, or for the purposes of, a double tax agreement as not resident in New Zealand; and
+
+- **(d)** for which there are 5 or fewer look-through counted owners, treating look-through counted owners who are relatives, ignoring any later death or dissolution of marriage, union, or relationship, as 1 person; and
+
+- **(e)** for which all owners have only look-through interests; and
+
+- **(f)** that is not a flat-owning company; and
+
+- **(g)** for which an election under section HB 13 (Valid elections) has been received by the Commissioner
+
+**look-through company deduction** is defined in section HB 11(12) (Limitation on deductions by persons with interests in look-through companies)
+
+**look-through counted owner** means, for an entity, a person who––
+
+- **(a)** is a natural person that––
+
+  - **(i)** is not a trustee; and
+
+  - **(ii)** has a look-through interest for the entity:
+
+- **(b)** is a natural person who has derived, as beneficiary income of a trust, income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year or 1 of the last 3 income years:
+
+- **(c)** is a trustee of a trust that––
+
+  - **(i)** has a look-through interest for the entity or that has a direct or indirect beneficial interest in a look-through interest for the entity, treating co-trustees as 1 person; and
+
+  - **(ii)** has not distributed, as beneficiary income, all income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year and all of the last 3 income years:
+
+- **(d)** is a natural person that has a voting interest or a market value interest in relation to a company that has derived, as beneficiary income from a trust, income that arose from a direct or indirect beneficial interest in a look-through interest for the entity for the current income year or 1 of the last 3 income years
+
+**look-through interest** means a person's shares in an entity, or in a look-through company (*LTC*) treating the look-through company as a company for the purposes of this definition, if—
+
+- **(a)** every other shareholder in the entity or LTC has the same rights, proportionally, as the person to vote or participate in any decision-making concerning—
+
+  - **(i)** the distributions to be made by the entity or LTC; and
+
+  - **(ii)** the entity's or LTC's constitution; and
+
+  - **(iii)** varying the capital of the entity or LTC; and
+
+  - **(iv)** appointing or electing directors of the entity or LTC; and
+
+- **(b)** every other shareholder has the same rights, proportionally, as the person in relation to when the entity or LTC distributes its profits or its assets if the entity or LTC acquires, redeems, or cancels its shares, or reduces or returns its share capital, whether on liquidation or not; and
+
+- **(c)** the entity or LTC has only shareholders that are natural persons, or corporate trustees
+
 **loss**—
 
 - **(a)** includes an amount of depreciation loss, except when any of paragraphs (b) to (d) applies:
@@ -3175,7 +3308,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **loss period** is defined in section IQ 7(4) (When group membership lacking in loss period) for the purposes of that section
 
-**loss-attributing qualifying company** is defined in section HA 3 (Meaning of loss-attributing qualifying company)
+**loss-attributing qualifying company**
 
 **low-turnover trader** is defined in section EB 13(2) (Low-turnover valuation) for the purposes of subpart EB (Valuation of trading stock (including dealer’s livestock))
 
@@ -3345,7 +3478,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(iii)** is liable to pay a levy to the board for the year or enters into produce transactions with the board during the year:
 
-- **(b)** in subpart CS (Superannuation funds), and in the definition of **withdrawal**, is defined in the Superannuation Schemes Act 1989:
+- **(b)**
 
 - **(c)** in subpart HE (Mutual associations) in relation to a statutory producer board and to an income year, means a person who—
 
@@ -3505,7 +3638,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** does not include a vehicle the gross laden weight of which is more than 3500 kilograms
 
-**multi-rate PIE**means a company, superannuation fund, or group investment fund that—
+**multi-rate PIE** means a company, superannuation fund, or group investment fund that—
 
 - **(a)** meets the requirements of section HM 7 (Requirements); and
 
@@ -3933,6 +4066,8 @@ Australian wine producer rebate) for the purposes of that section
 
 **ownership interest** is defined in section YC 18(6) (Reverse takeovers) for the purposes of that section and section YC 18B (Corporate reorganisations not affecting economic ownership)
 
+**owner's interests** means the relevant interests in rights and obligations and other property, status, and things that a person who has an effective look-through interest for a look-through company has as a result of applying section HB 1 (Look-through companies are transparent) or otherwise
+
 **paid work** is defined in section LC 5(5) (Meaning of engaged in full-time work) for the purposes of that section
 
 **parental entitlement period** means the period of time described in section MD 11(1)(b)(i) (Entitlement to parental tax credit)
@@ -4197,6 +4332,8 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** sections 28B, 31B, 31C, 33(1C), 38(1B), 57B, and 61(1C) of the Tax Administration Act 1994
 
+**plant** does not include an item that is structural in relation to a building
+
 **plant variety rights** means proprietary rights granted for a plant variety under the Plant Variety Rights Act 1987 or similar rights given similar protection under the laws of a country or territory other than New Zealand
 
 **planting** is defined in section DO 8 (Meaning of planting and plot) for the purposes of sections DO 5 to DO 8 (which relate to horticultural plants)
@@ -4460,6 +4597,10 @@ PIE investments and retirement scheme contributions)
 
 - **(a)** in subpart EE (Depreciation), includes consents granted in or after the 1996–97 tax year under the Resource Management Act 1991:
 
+- **(ab)** in subpart FB (Transfers of relationship property), is defined in section FB 1(4) (What this subpart does):
+
+- **(ac)** in subpart FC (Distribution, transmission, and gifts of property), is defined in section FC 1(2) (What this subpart does):
+
 - **(b)** in the financial arrangements rules, and in the definitions of **agreement for the sale and purchase**, **forward contract**, **right**, **short-term agreement for sale and purchase**, **short-term option**, and **specified option** does not include a financial arrangement or foreign exchange:
 
 - **(c)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
@@ -4545,6 +4686,10 @@ PIE investments and retirement scheme contributions)
   - **(iii)** life insurance companies; or
 
   - **(iv)** superannuation funds
+
+**QCP transitional process** is defined in section HZ 4B(7) (Qualifying companies: transition into partnership)
+
+**QCST transitional process** is defined in section HZ 4D(4) (Qualifying companies: transition into sole traderships)
 
 **qualifying asset** is defined in section EZ 28 (Meaning of qualifying asset)
 
@@ -4975,7 +5120,11 @@ PIE investments and retirement scheme contributions)
 
 **section 200** is defined in section CZ 7(4) (Primary producer co-operative companies: 1987–88 income year) for the purposes of that section
 
-**secured amounts** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+**secured amounts**—
+
+- **(a)** is defined in section HB 11(12) (Limitation on deductions by persons with interests in look-through companies) for the purposes of that section:
+
+- **(b)** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
 
 **secured arrangement**,—
 
@@ -5037,7 +5186,7 @@ PIE investments and retirement scheme contributions)
 
 **settlor**,—
 
-- **(a)** is defined in section HC 27 (Who is a settlor?) for the purposes of section CW 59 (New Zealand companies operating in Niue), subpart YB (Associated persons and nominees), the consolidation rules, the trust rules, and the definition of **settlement**:
+- **(a)** is defined in section HC 27 (Who is a settlor?) for the purposes of section CW 59 (New Zealand companies operating in Niue), section MB 7 (Family scheme income of settlor of trust), subpart YB (Associated persons and nominees), the consolidation rules, the trust rules, and the definition of **settlement**:
 
 - **(b)** in sections HC 36 and HC 37 (which relate to minor beneficiaries), has the meaning given in paragraph (a), with the following qualifications:
 
@@ -5047,7 +5196,7 @@ PIE investments and retirement scheme contributions)
 
   - **(iii)** in section HC 27(2) the transfer of value does not include services that are incidental to the operation of the trust, such as bookkeeping or accounting services or those provided in being a trustee:
 
-  - **(c)** has the meaning given in paragraph (a) modified by section YB 10 (Who is a settlor?) for the purposes of sections YB 7 to YB 9 (which relate to associated persons)
+- **(c)** has the meaning given in paragraph (a) modified by section YB 10 (Who is a settlor?) for the purposes of sections YB 7 to YB 9 (which relate to associated persons)
 
 **share**—
 
@@ -5161,7 +5310,9 @@ PIE investments and retirement scheme contributions)
 
   - **(i)** a shareholder in and an employee of the company; and
 
-  - **(ii)** a person to whom section RD 3(2) to (4) applies
+  - **(ii)** a person to whom section RD 3(2) to (4) applies:
+
+- **(c)** does not include an owner of a look-through company or a person who has a look-through interest for a look-through company
 
 **shareholder FDP ratio** is defined in section OC 39 (Meaning of shareholder FDP ratio) for the purposes of sections OC 23 and OC 36 (which relate to FDP credits and debits)
 
@@ -5245,7 +5396,7 @@ PIE investments and retirement scheme contributions)
 
 - **(b)** excludes an activity that enables a change in the intensity of a farming practice employed in a farming activity on the land
 
-**significant financial hardship** is defined in section CS 3(2) (Exclusion of withdrawal on grounds of hardship) for the purposes of that section
+**significant financial hardship**
 
 **slice rule** means the rule set out in section CD 23(3) (Ordering rule and slice rule) for calculating the amount of available subscribed capital per share
 
@@ -5283,13 +5434,15 @@ PIE investments and retirement scheme contributions)
 
 - **(h)** a statutory producer board other than a body that derives only exempt income:
 
-  - **(i)** any other statutory body that does not issue shares, if—
+- **(i)** any other statutory body that does not issue shares, if—
 
-    - **(i)** the statutory body is established by an Act of the Parliament of New Zealand or by a statute of the legislature, whether federal or state or provincial, of any territory outside New Zealand; and
+  - **(i)** the statutory body is established by an Act of the Parliament of New Zealand or by a statute of the legislature, whether federal or state or provincial, of any territory outside New Zealand; and
 
-    - **(ii)** the Commissioner, having regard to the terms of the statute by which the body is established, is satisfied that it would be appropriate to treat the body as a special corporate entity for the purposes of those provisions of this Act whose application is dependent on the measurement of voting and market value interests:
+  - **(ii)** the Commissioner, having regard to the terms of the statute by which the body is established, is satisfied that it would be appropriate to treat the body as a special corporate entity for the purposes of those provisions of this Act whose application is dependent on the measurement of voting and market value interests:
 
 - **(j)** any body incorporated under the Incorporated Societies Act 1908, for an income year in which the body on no day in the income year has shares on issue to the members of the body
+
+**special excluded depreciable property** is defined in section EE 67 (Other definitions)
 
 **special home ownership account** means a special home ownership account operated by a person under Part 2 of the Home Ownership Savings Act 1974
 
@@ -5596,6 +5749,8 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **tax pooling account** is defined in section RP 17B (Tax pooling accounts and their use)
 
+**tax position** means, for the purposes of sections HZ 4B and HZ 4D (which relate to the transition of a qualifying company into a partnership or sole tradership), a status, right, obligation, liability, asset, or other thing authorised or arising under, required or imposed by, or necessary to comply with an Inland Revenue Act, and includes tax assets and accounting positions in relation to an Inland Revenue Act, and debts payable to the Commissioner
+
 **tax withheld** means an amount of tax—
 
 - **(a)** withheld from a PAYE income payment under the PAYE rules to the extent to which it is a tax credit under section LB 1 (Tax credits for PAYE income payments):
@@ -5658,11 +5813,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **temporary building** means—
 
-- **(a)** a building that—
-
-  - **(i)** is erected under a permit issued by a local authority or a public authority; and
-
-  - **(ii)** must be demolished or removed if the local authority or the public authority requires its demolition or removal; or
+- **(a)**
 
 - **(b)** a building that—
 
@@ -5774,6 +5925,8 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **transaction shares** is defined in section CD 34B (Distributions to members of co-operative companies)
 
+**transfer** means, for the purposes of sections HZ 4B and HZ 4D (which relate to the transition of a qualifying company into a partnership or sole tradership), a sale, purchase, disposal, acquisition, cessation, assumption, discharge, assignment, vesting, divesting, gift, supply, or other transfer in relation to liabilities and assets, and associated legal rights and obligations
+
 **transfer amount** is defined in section FB 19(3) (Leased assets) for the purposes of that section
 
 **transfer of value**—
@@ -5818,7 +5971,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **trust rules** means—
 
-- **(a)** section CS 18 (Value of loan treated as fund income):
+- **(a)**
 
 - **(b)** sections DV 1 to DV 7 (which relate to superannuation funds):
 
@@ -5991,13 +6144,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** does not include a share in a building society that is irredeemable, or redeemable only at the society’s option, on which a dividend is declared and payable from the annual surplus revenue of the building society
 
-**withdrawal**,—
-
-- **(a)** in subpart CS (Superannuation funds), includes the direct transfer of an amount by a superannuation fund to another superannuation fund or a superannuation scheme:
-
-- **(b)** in section CS 7 (Exclusion of withdrawal when member ends employment), means a withdrawal of amounts, and any return on amounts, contributed to a superannuation fund during the time a member is employed by the employer with whom the member is ending their employment:
-
-- **(c)** in section CS 9 (Exclusion of withdrawal from defined benefit fund when member ends employment), means a withdrawal of amounts, and any return on amounts, contributed to a defined benefit fund during the time a member is employed by the employer with whom the member is ending their employment
+**withdrawal**
 
 **withdrawal certificate**, for a special account that is a special home ownership account, means a withdrawal certificate as defined in the Home Ownership Savings Act 1974
 
@@ -6013,6 +6160,16 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** a day in the period starting on 25 December in a year and ending on 15 January (both dates inclusive) in the following year
 
+**working owner** means a person who, in relation to a look-through company that is not wholly or mainly engaged in investing money or in holding, or dealing in, shares, securities, investments, or estates or interests in land, ignoring section HB 1 (Look-through companies are transparent),––
+
+- **(a)** is an owner of the look-through company; and
+
+- **(b)** personally and actively performs duties that––
+
+  - **(i)** are required to be performed in carrying on the business of the look-through company; and
+
+  - **(ii)** are performed by the person during the currency of, and as required by, a contract of employment
+
 **workplace group policy** is defined in section EY 30 (Transitional adjustments: life risk)
 
 **work-related relocation** is defined in section CW 17B(4) (Relocation payments)
@@ -6021,7 +6178,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **year** means a 12-month period
 
-**year of payment** is defined in section LP 2(5) (Tax credits for supplementary dividends) for the purposes of subpart LP (Tax credits for supplementary dividends)
+**year of payment**
 
 **year of transfer**, for a relationship agreement, means the income year in which the date of transfer falls
 
@@ -6032,17 +6189,17 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *1973 version provisions*: repealed, on 1 April 2010, by section 557(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *1988 version provisions*: repealed, on 1 April 2010, by section 557(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *1990 version provisions*: repealed, on 1 April 2010, by section 557(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *abating WFF tax credit*: inserted, on 1 April 2008, by section 550(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *ACC*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section YA 1 *accident compensation earnings-related payment* paragraph (d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *abating WFF tax credit*: inserted, on 1 April 2008, by section 550(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *ACC*: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *accident compensation earnings-related payment* paragraph (d): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *accommodation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *actuarial reserves*: amended, on 1 July 2010, by section 557(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *actuarially determined*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *after-income tax earnings*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *after-income tax loss*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *agricultural, horticultural, or viticultural company*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *amount of tax*: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section YA 1 *amount of tax*: amended, on 1 April 2008, by section 550(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *amount of tax*: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *amount of tax*: amended, on 1 April 2008, by section 550(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *ancillary tax* paragraph (kb): inserted, on 1 April 2008, by section 550(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *arm's length amount*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *asset base*: inserted, on 1 July 2010, by section 557(12) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6056,26 +6213,30 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *attribution period*: inserted, on 1 April 2010, by section 557(18) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *basic tax rate* paragraph (a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *basic tax rate* paragraph (a): amended, on 1 April 2008, by section 550(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *beneficial interest*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *benefit fund PIE*: inserted, on 1 April 2010, by section 557(19) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *best estimate assumptions*: inserted, on 1 July 2010, by section 557(20) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *boutique investor class*: inserted, on 1 April 2010, by section 557(21) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *boutique investor class* paragraph (d): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 132(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *boutique investor class* paragraph (d): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 132(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *branch equivalent income*: amended (with effect on 30 June 2009), on 6 October 2009, by section 557(22) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *branch equivalent loss*: amended (with effect on 30 June 2009), on 6 October 2009, by section 557(23) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 96(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 *building*: substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *calculation period*: inserted, on 1 April 2010, by section 557(24) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *cancellation*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(25) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *capital contribution*: substituted (with effect on 20 May 2010), on 28 May 2010, by section 96(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section YA 1 *capital contribution*: inserted, on 1 April 2008, by section 23(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
-- Section YA 1 *charitable or other public benefit gift*: amended (with effect on 1 April 2008), on 7 September 2010, by section 117(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *capital contribution*: substituted (with effect on 20 May 2010), on 28 May 2010, by section 96(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 *capital contribution*: inserted, on 1 April 2008, by section 23(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *charitable or other public benefit gift*: amended (with effect on 1 April 2008), on 7 September 2010, by section 117(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *charitable or other public benefit gift*: amended, on 6 January 2010, by section 557(26) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *charitable organisation* paragraph (a): amended, on 1 April 2008, by section 550(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *child*: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section YA 1 *child* paragraph (c): amended, on 1 April 2008, by section 550(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *civil union partner*: amended, on 1 April 2009, by section 36(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 *charitable organisation* paragraph (a): amended, on 1 April 2008, by section 550(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *child*: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *child* paragraph (c): amended, on 1 April 2008, by section 550(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *civil union partner*: amended, on 1 April 2009, by section 36(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *class of policies*: inserted, on 1 July 2010, by section 557(27) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *combined tax and earner-related payment* paragraph (b)(iii): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *combined tax and earner-related payment* paragraph (b)(iii): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *commercial building*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *commercial fit-out*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(6) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *company* paragraph (ab): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *company* paragraph (abb): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *company* paragraph (ac): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *company* paragraph (ad): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *complying fund calculation period*: repealed, on 1 April 2009, by section 56(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
@@ -6083,6 +6244,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *consideration* paragraph (aa): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(28) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *consolidated FDP group*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(29) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *continuity provisions* paragraph (i): substituted (with effect on 30 June 2009), on 6 October 2009, by section 557(30) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *contract of employment*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(8) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *control*: repealed, on 1 April 2010, by section 557(31) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *convert*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 557(32) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *convert*: inserted, on 26 September 2008, by section 76(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -6099,10 +6261,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *current accounting year*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(38) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *debt security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(39) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *deductible foreign equity distribution*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(40) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *deductible output tax*: inserted, on 1 April 2011, by section 132(9) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *dependent child*: substituted, on 24 August 2010 (applying for the 2008–09 and later income years), by section 7(1) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Section YA 1 *derivative instrument*: substituted (with effect on 30 June 2009), on 6 October 2009, by section 557(41) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *derivative instrument*: inserted, on 1 April 2008, by section 550(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *derived from New Zealand*: repealed, on 21 December 2010, by section 132(10) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *derived from New Zealand*: repealed, on 21 December 2010, by section 132(10) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *development*: amended, on 1 April 2008, by section 550(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *direct income interest*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(42) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *dispose* paragraph (g): amended, on 1 April 2008, by section 23(4) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -6113,15 +6276,19 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *dividend* paragraph (d)(i): substituted, on 1 April 2010, by section 557(44)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *dividend* paragraph (f): added (with effect on 1 April 2008), on 7 December 2009, by section 118(4) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *donee organisation*: inserted, on 6 January 2010, by section 557(45) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *dwelling*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(11) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *early life regime application day*: inserted, on 1 July 2010, by section 557(46) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *effective look-through interest*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(12) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *emergency event*: inserted, on 6 October 2009, by section 557(47) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(48) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *emissions unit shortfall year*: inserted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 132(13) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *emissions unit shortfall year*: inserted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 132(13) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *employee* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(49) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employee* paragraph (c)(i): amended, on 1 April 2008, by section 550(12) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *employee* paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(50) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *employee* paragraph (db): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(14) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *employee's superannuation accumulation* paragraph (a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(51) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employee's superannuation accumulation* paragraph (a): substituted, on 1 April 2008, by section 135(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section YA 1 *employer* paragraph (b)(iib): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(15) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *employer* paragraph (c)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(52)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer* paragraph (c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(52)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employer contribution*: inserted, on 1 April 2008, by section 135(5) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -6137,6 +6304,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *employer's superannuation contribution*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employment*: amended, on 23 November 2010, by section 25 of the Governor-General Act 2010 (2010 No 122).
 - Section YA 1 *employment* paragraph (b): amended, on 1 April 2008, by section 550(13) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *entering owner*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(16) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *entering partner*: inserted, on 1 April 2008, by section 23(5) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *equity instrument*: inserted, on 1 April 2008, by section 550(14) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *ESCT*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(58) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6147,7 +6315,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *excluded ancillary tax* paragraph (d): repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(62) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *excluded fixed rate security*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(63) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *excluded preference share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(64) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *exempt interest* paragraph (f): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *exempt interest* paragraph (f): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *existing business*: inserted, on 1 July 2010, by section 557(65) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *exit level*: inserted, on 1 April 2010, by section 557(66) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *exit period*: inserted, on 1 April 2010, by section 557(66) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6164,8 +6332,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *financial asset*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(71) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *financial institution*: inserted (with effect on 1 June 2010), on 7 September 2010, by section 117(6) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *financial institution special purpose vehicle*: inserted (with effect on 1 June 2010), on 7 September 2010, by section 117(6) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section YA 1 *financial institution special purpose vehicle* paragraph (c): substituted, on 21 December 2010, by section 132(17)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section YA 1 *financial institution special purpose vehicle* paragraph (d)(ii): amended, on 21 December 2010, by section 132(17)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *financial institution special purpose vehicle* paragraph (c): substituted, on 21 December 2010, by section 132(17)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *financial institution special purpose vehicle* paragraph (d)(ii): amended, on 21 December 2010, by section 132(17)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *financial risk*: inserted, on 1 July 2010, by section 557(72) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *financial statements*: substituted, on 1 April 2010, by section 557(73) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *first tracking date*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(74) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6182,7 +6350,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *foreign dividend company*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(78) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *foreign dividend company net earnings*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(79) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *foreign group*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(80) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *foreign non-dividend income*: substituted, on 21 December 2010, by section 132(18) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *foreign non-dividend income*: substituted, on 21 December 2010, by section 132(18) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *foreign PIE equivalent*: inserted, on 1 April 2010, by section 557(81) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *forest land emissions unit*: substituted (with effect on 1 January 2009), on 7 September 2010, by section 117(9) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *forest land emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(82) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6198,7 +6366,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *gifting settlor*: inserted, on 1 April 2008, by section 550(21) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *government screen production payment*: repealed (with effect on 1 January 2010), on 7 September 2010, by section 117(11) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *government screen production payment*: inserted, on 6 October 2009, by section 557(86) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *grandparented structure*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 96(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 *grandparented structure*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 96(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 *grandparenting income year*: inserted, on 1 April 2011, by section 132(19) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *grandparenting start day*: inserted, on 1 July 2010, by section 557(87) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *grey list company*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(88) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *grey list dividend*: repealed (with effect on 30 June 2008), on 6 October 2009, by section 557(89) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6211,11 +6380,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *IFRS 4*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(93) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *IFRSE*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(94) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *impaired credit adjustment*: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *income from employment* paragraph (b)(iv): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section YA 1 *income derived from New Zealand*: repealed, on 21 December 2010, by section 132(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *income from employment* paragraph (b)(iv): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *income derived from New Zealand*: repealed, on 21 December 2010, by section 132(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *income from employment* paragraph (d): added (with effect on 1 April 2008), on 6 October 2009, by section 557(95) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *income interest* paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by section 557(96) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *income tax liability* paragraph (a)(ii): substituted, on 1 April 2010, by section 557(97) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *independent living*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(21) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *industry research co-operative*: repealed, on 1 October 2009, by section 20(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *initial provisional tax liability* paragraph (b)(ii): amended, on 1 April 2009, by section 22(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 *internal software development*: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6225,6 +6395,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *international tax rules* paragraph (a)(xiv): repealed, on 1 April 2010, by section 557(100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *international tax rules* paragraph (a)(xv): repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(99) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *international tax rules* paragraph (b): amended, on 1 April 2010, by section 557(101) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *investment activity*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 96(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *investor* paragraph (b): substituted, on 1 April 2010, by section 557(102) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *investor* paragraph (c): repealed, on 1 April 2008, by section 550(26) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *investor class*: inserted, on 1 April 2010, by section 557(103) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6237,9 +6408,10 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *KiwiSaver calculation period*: repealed, on 1 April 2009, by section 56(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *Kyoto unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 557(105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *Kyoto unit*: inserted, on 26 September 2008, by section 76(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section YA 1 *land investment company*: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010-11 and later income years), by section 132(22) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *land investment company*: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010-11 and later income years), by section 132(22) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *land loss*: inserted, on 1 April 2010, by section 557(106) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *land provisions*: inserted, on 1 April 2010, by section 557(107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *LAQC*: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(23) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *large budget film grant*: inserted (with effect on 1 January 2010), on 7 September 2010, by section 117(14) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *large budget screen production grant*: repealed, on 1 January 2010, by section 557(108) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *lease* paragraph (d)(vi): amended (with effect on 1 April 2008), on 7 December 2009, by section 118(9) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -6267,8 +6439,14 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *listed research provider*: repealed, on 1 October 2009, by section 20(4) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *loan* paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by section 557(117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *local authority* paragraph (b)(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section YA 1 *look-through company*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(24) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *look-through company deduction*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(25) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *look-through counted owner*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(26) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *look-through interest*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(27) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *loss-attributing qualifying company*: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(28) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *loss balance*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(13) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *market value circumstance* paragraph (a)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(118) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *member* paragraph (b): repealed, on 1 April 2011, by section 117(16) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *member credit contribution*: inserted, on 1 April 2008, by section 135(6) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *member credit contribution* paragraph (a)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(119)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *member credit contribution* paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(119)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6298,7 +6476,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(128) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *non-creditable dividend*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(129) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *non-filing taxpayer* paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(130) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *non-filing taxpayer* paragraph (b): amended, on 21 December 2010, by section 132(29) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *non-filing taxpayer* paragraph (b): amended, on 21 December 2010, by section 132(29) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *non-integral fee*: inserted, on 1 April 2008, by section 550(33) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *non-Kyoto greenhouse gas unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 557(131) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *non-Kyoto greenhouse gas unit* paragraph (a): amended (with effect on 1 January 2009), on 7 September 2010, by section 117(18) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -6307,7 +6485,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *non-resident entertainer* paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(134) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *non-resident entertainer* paragraph (c): repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(134) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *non-resident seasonal worker*: inserted, on 6 October 2009, by section 557(135) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *non-resident seasonal worker*: repealed (with effect on 6 October 2009), on 21 December 2010, by section 132(31) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *non-resident seasonal worker*: repealed (with effect on 6 October 2009), on 21 December 2010, by section 132(31) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *notified investor rate*: inserted, on 1 April 2010, by section 557(136) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *notified investor rate*: amended, on 1 October 2010, by section 30(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *novelty*: inserted, on 1 April 2008, by section 550(34) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6325,10 +6503,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *onshore development*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 557(139) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *operating lease*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(140) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *outstanding claims reserve*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(141) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *outstanding claims reserve* paragraph (a): amended (with effect on 1 April 2008), on 21 December 2010, by section 132(32) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *outstanding claims reserve* paragraph (a): amended (with effect on 1 April 2008), on 21 December 2010, by section 132(32) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *overseas eligible expenditure*: repealed, on 1 October 2009, by section 20(5) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *overtime*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(142) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *ownership interest*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(143) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *owner's interests*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(33) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *Part F activity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(144) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *partner*: substituted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *partner’s associate*: inserted, on 1 April 2008, by section 23(11) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -6341,7 +6520,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *payroll donation*: inserted, on 6 January 2010, by section 557(147) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *personal service rehabilitation payment*: inserted, on 1 April 2008, by section 550(38) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *personal service rehabilitation payment* paragraph (a): substituted (with effect on 1 July 2008), on 6 October 2009, by section 557(148)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *personal service rehabilitation payment* paragraph (a): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *personal service rehabilitation payment* paragraph (a): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *personal service rehabilitation payment* paragraph (c): substituted (with effect on 1 July 2008), on 6 October 2009, by section 557(148)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *petroleum mining development*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(149) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *petroleum mining operations*: substituted, on 1 April 2008, by section 550(39) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6349,7 +6528,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *PFSI forestry income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 118(17) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *PIE*: inserted, on 1 April 2010, by section 557(150) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *PIE rules*: inserted, on 1 April 2010, by section 557(150) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *PIE rules* paragraph (a)(vii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 118(18) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *PIE rules* paragraph (a)(vii): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 118(18) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *plant*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(34) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *policy liabilities*: inserted, on 1 July 2010, by section 557(151) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *policyholder base*: substituted, on 1 July 2010, by section 557(152) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *policyholder base allowable deductions*: inserted, on 1 July 2010, by section 557(152) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6417,15 +6597,19 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *present value (net)*: inserted, on 1 July 2010, by section 557(168) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *principal caregiver*: amended, on 1 April 2008, by section 550(49) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *profit participation policy*: inserted, on 1 July 2010, by section 557(169) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *profit participation policy* paragraph (b)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by section 132(35) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section YA 1 *profit participation policy* paragraph (c): added (with effect on 1 July 2010), on 21 December 2010, by section 132(35) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *profit participation policy* paragraph (b)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by section 132(35) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *profit participation policy* paragraph (c): added (with effect on 1 July 2010), on 21 December 2010, by section 132(35) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *profit-related debenture*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(170) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *projected transactions shareholding*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 117(21) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *projected transactions shareholding*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 117(21) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *property* paragraph (ab): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(36) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *property* paragraph (ac): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(36) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *proportional-stapling company*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(171) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *protected family support*: repealed, on 1 April 2008, by section 550(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *protected family tax credit*: inserted, on 1 April 2008, by section 550(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *PSR period*: inserted, on 1 July 2010, by section 557(172) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *qualifying event*: repealed, on 6 October 2009, by section 557(173) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *QCP transitional process*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(37) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *QCST transitional process*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(38) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *recognised seasonal employment scheme*: inserted, on 6 October 2009, by section 557(174) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *redundancy payment*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(175) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *redundancy payment*: inserted, on 1 April 2008, by section 550(51) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6454,7 +6638,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *resident group member*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(183) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *residential mortgage backed security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(184) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *residual income tax* paragraph (b)(iiib): inserted, on 1 April 2008, by section 550(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *residual income tax* paragraph (b)(iiic): inserted (with effect on 1 April 2009), on 21 December 2010, by section 132(39) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *residual income tax* paragraph (b)(iiic): inserted (with effect on 1 April 2009), on 21 December 2010, by section 132(39) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *residual income tax* paragraph (b)(vb): inserted, on 1 April 2008, by section 550(56) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *retained earnings*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(185) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *retirement savings scheme*: inserted, on 1 April 2008, by section 550(57) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6484,7 +6668,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *schedular income* paragraph (f): amended (with effect on 1 April 2008), on 6 October 2009, by section 557(193) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *schedular policyholder base income*: inserted, on 1 July 2010, by section 557(194) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *scientific or technological uncertainty*: inserted, on 1 April 2008, by section 550(59) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *secured amounts*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(195) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *secured amounts*: substituted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(40) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *settlor*: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(41) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *settlor* paragraph (c): added, on 1 April 2010, by section 557(196) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *share* paragraph (bb): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(197) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *share purchase agreement*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(198) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6495,9 +6680,13 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *shareholder base*: inserted, on 1 July 2010, by section 557(201) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *shareholder base allowable deductions*: inserted, on 1 July 2010, by section 557(201) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *shareholder base income*: inserted, on 1 July 2010, by section 557(201) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *shareholder-employee* paragraph (b)(ii): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(42) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *shareholder-employee* paragraph (c): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(42) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *significant financial hardship*: repealed, on 1 April 2011, by section 117(27) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *small partnership*: inserted, on 1 April 2008, by section 23(13) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *sound commercial reason*: inserted, on 1 April 2008, by section 550(61) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section YA 1 *source in New Zealand*:amended, on 21 December 2010, by section 132(43) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *source in New Zealand*:amended, on 21 December 2010, by section 132(43) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 96(7) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *stapled*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(202) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *stapled debt security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(202) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *starting date*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(203) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6511,11 +6700,13 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *tax charity*: inserted, on 1 July 2008, by section 48(5) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section YA 1 *tax loss*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(31) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *tax pooling account*: substituted (with effect on 1 April 2009), on 6 October 2009, by section 557(209) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *tax position*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(44) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *tax withheld*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(210) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *taxable distribution*: amended (with effect on 1 April 2008), on 7 December 2009, by section 118(32) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *taxation law*: substituted (with effect on 30 June 2009), on 6 October 2009, by section 557(208) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *technology*: inserted, on 1 April 2008, by section 550(63) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *telecommunications service*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(211) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *temporary building* paragraph (a): repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by section 96(9) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *tertiary institution*: repealed, on 1 October 2009, by section 20(7) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *timber*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(33) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *Tokelau International Trust Fund*: inserted, on 1 April 2008, by section 550(65) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6524,10 +6715,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *trading stock* paragraph (b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(28)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *trading stock* paragraph (c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(28)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *trading stock* paragraph (c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(214)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 *trading transaction*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 117(29) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *trading transaction*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 117(29) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *transaction shares*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 117(29) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section YA 1 *transfer of value* paragraph (b)(ii): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 132(46) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section YA 1 *transfer*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(45) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 *transfer of value* paragraph (b)(ii): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by section 132(46) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *transitional period*: inserted, on 1 April 2008, by section 550(66) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *trust rules* paragraph (a): repealed, on 1 April 2011, by section 117(30) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *turnover*: amended, on 1 April 2008, by section 23(14) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *UFTC*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(215) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *UFTC accounting period*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(216) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6539,8 +6732,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *WFF tax credit*: inserted, on 1 April 2008, by section 550(68) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *widely-held GIF*: substituted, on 1 April 2010, by section 557(220) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *widely-held superannuation fund*: substituted, on 1 April 2010, by section 557(221) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *withdrawal*: repealed, on 1 April 2011, by section 117(32) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *working owner*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(47) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *work-related relocation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(222) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *workplace group policy*: inserted, on 1 July 2010, by section 118(34) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *year of payment*: repealed, on 1 April 2011, by section 118(35) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *zero-rated investor*: added, on 1 April 2010, by section 557(223) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *zero-rated investor*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 118(36) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *zero-rated portfolio investor*: repealed, on 1 April 2010, by section 557(223) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

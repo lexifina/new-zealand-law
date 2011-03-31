@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An ICA company that is not a qualifying company has an imputation credit for an amount equal to 42.86% of the personal services attribution under section GB 29 (Attribution rule: calculation).
+- **(1)** An ICA company that is not a qualifying company has an imputation credit for an amount equal to 38.89% of the personal services attribution under section GB 29 (Attribution rule: calculation).
 
 ### Table reference
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section OB 16(1): amended, on 1 April 2011, by section 96 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 16(1): amended, on 1 April 2008, by section 496 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

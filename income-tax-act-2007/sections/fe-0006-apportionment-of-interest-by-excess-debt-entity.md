@@ -47,11 +47,15 @@
 
   - **(e)** **threshold amount** is, as applicable,—
 
-    - **(i)** if the excess debt entity is a company or trustee, the greater of 75% and 110% of the debt percentage of their worldwide group:
+    - **(i)** if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)(g), the greater of 60% and 110% of the debt percentage of their worldwide group:
 
-    - **(ii)** if the person is a natural person who is not a trustee, 75%.
+    - **(ii)** if the person is a natural person who is not described in section FE 2(1)(g), 60%:
 
-*Defined in this Act: amount, company, deduction, excess debt entity, financial arrangement, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, pay, total group debt, trustee*
+    - **(iii)** if the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)(g), the greater of 75% and 110% of the debt percentage of their worldwide group:
+
+    - **(iv)** if the person is a natural person who is described in section FE 2(1)(g), 75%.
+
+*Defined in this Act: amount, company, deduction, excess debt entity, excess debt outbound company, financial arrangement, fixed-rate foreign equity, fixed-rate share, income, income year, interest, natural person, New Zealand, pay, total group debt, trustee*
 
 ## History
 
@@ -61,5 +65,7 @@
 - Section FE 6(3)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 211(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)(ab): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6(3)(ac): inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 6(3)(e): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 88(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section FE 6 list of defined terms *excess debt outbound company*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 88(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 6 list of defined terms *fixed-rate foreign equity*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 6 list of defined terms *fixed-rate share*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 211(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

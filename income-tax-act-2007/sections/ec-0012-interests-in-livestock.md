@@ -31,4 +31,17 @@
   Separate elections are required for the person’s partnership interest and for their other livestock interests.
   The person is not required to choose the same valuation method in both cases.
 
-*Defined in this Act: cost price, income year, lease, national standard cost scheme, profit-sharing arrangement, specified livestock, type*
+### Look-through company owners' interests
+
+- **(5)** For the purposes of an election under this section, a person's interest for a look-through company that owns livestock is treated separately from any other interest that the person has in livestock.
+  Separate elections are required for the person's owner's interest and for their other livestock interests.
+  The person is not required to choose the same valuation method in both cases.
+
+*Defined in this Act: cost price, income year, lease, look-through company, national standard cost scheme, owner's interests, profit-sharing arrangement, specified livestock, type*
+
+## History
+
+- Section EC 12(5) heading: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 46(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EC 12(5): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 46(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EC 12 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 46(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EC 12 list of defined terms *owner's interests*: inserted, on 1 April 2011, by section 46(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

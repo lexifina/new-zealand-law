@@ -71,6 +71,8 @@
 
 #### Subpart CB: Income from business or trade-like activities
 
+> Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 26(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
 > Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 10 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -159,6 +161,11 @@
 *Stolen property*
 
 - [Section CB 32: Property obtained by theft](sections/cb-0032-property-obtained-by-theft.md)
+
+*Look-through companies*
+
+- [Section CB 32B: Owners of look-through companies](sections/cb-0032b-owners-of-look-through-companies.md)
+- [Section CB 32C: Income for first year of look-through company](sections/cb-0032c-income-for-first-year-of-look-through-company.md)
 
 *Mutual associations*
 
@@ -403,6 +410,20 @@
 
 #### Subpart CS: Superannuation funds
 
+> Subpart CS: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Heading: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Heading: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Heading: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Heading: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Heading: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
+> Heading: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
 
 *Withdrawals*
 
@@ -410,36 +431,36 @@
 
 *Exclusions*
 
-- [Section CS 2: Exclusions of withdrawals of various kinds](sections/cs-0002-exclusions-of-withdrawals-of-various-kinds.md)
-- [Section CS 3: Exclusion of withdrawal on grounds of hardship](sections/cs-0003-exclusion-of-withdrawal-on-grounds-of-hardship.md)
-- [Section CS 4: Exclusion of withdrawal to settle division of relationship property](sections/cs-0004-exclusion-of-withdrawal-to-settle-division-of-relationship-property.md)
-- [Section CS 5: Exclusion of withdrawal paid as annuity or pension](sections/cs-0005-exclusion-of-withdrawal-paid-as-annuity-or-pension.md)
-- [Section CS 6: Exclusion of withdrawal on partial retirement](sections/cs-0006-exclusion-of-withdrawal-on-partial-retirement.md)
-- [Section CS 7: Exclusion of withdrawal when member ends employment](sections/cs-0007-exclusion-of-withdrawal-when-member-ends-employment.md)
-- [Section CS 8: Exclusion of withdrawal when member ends employment: lock-in rule](sections/cs-0008-exclusion-of-withdrawal-when-member-ends-employment-lock-in-rule.md)
-- [Section CS 9: Exclusion of withdrawal from defined benefit fund when member ends employment](sections/cs-0009-exclusion-of-withdrawal-from-defined-benefit-fund-when-member-ends-emp.md)
-- [Section CS 10: When member treated as not ending employment](sections/cs-0010-when-member-treated-as-not-ending-employment.md)
-- [Section CS 10B: Exclusion of permitted withdrawals from KiwiSaver schemes and complying superannuation funds](sections/cs-0010b-exclusion-of-permitted-withdrawals-from-kiwisaver-schemes-and-complyin.md)
+- [Section CS 2: Exclusions of withdrawals of various kinds](sections/cs-0002-exclusions-of-withdrawals-of-various-kinds.md) *(repealed)*
+- [Section CS 3: Exclusion of withdrawal on grounds of hardship](sections/cs-0003-exclusion-of-withdrawal-on-grounds-of-hardship.md) *(repealed)*
+- [Section CS 4: Exclusion of withdrawal to settle division of relationship property](sections/cs-0004-exclusion-of-withdrawal-to-settle-division-of-relationship-property.md) *(repealed)*
+- [Section CS 5: Exclusion of withdrawal paid as annuity or pension](sections/cs-0005-exclusion-of-withdrawal-paid-as-annuity-or-pension.md) *(repealed)*
+- [Section CS 6: Exclusion of withdrawal on partial retirement](sections/cs-0006-exclusion-of-withdrawal-on-partial-retirement.md) *(repealed)*
+- [Section CS 7: Exclusion of withdrawal when member ends employment](sections/cs-0007-exclusion-of-withdrawal-when-member-ends-employment.md) *(repealed)*
+- [Section CS 8: Exclusion of withdrawal when member ends employment: lock-in rule](sections/cs-0008-exclusion-of-withdrawal-when-member-ends-employment-lock-in-rule.md) *(repealed)*
+- [Section CS 9: Exclusion of withdrawal from defined benefit fund when member ends employment](sections/cs-0009-exclusion-of-withdrawal-from-defined-benefit-fund-when-member-ends-emp.md) *(repealed)*
+- [Section CS 10: When member treated as not ending employment](sections/cs-0010-when-member-treated-as-not-ending-employment.md) *(repealed)*
+- [Section CS 10B: Exclusion of permitted withdrawals from KiwiSaver schemes and complying superannuation funds](sections/cs-0010b-exclusion-of-permitted-withdrawals-from-kiwisaver-schemes-and-complyin.md) *(repealed)*
 
 *Transfers to or from superannuation funds and superannuation schemes*
 
-- [Section CS 11: Transfer by superannuation fund to another superannuation fund](sections/cs-0011-transfer-by-superannuation-fund-to-another-superannuation-fund.md)
-- [Section CS 12: Transfer from superannuation scheme to superannuation fund](sections/cs-0012-transfer-from-superannuation-scheme-to-superannuation-fund.md)
-- [Section CS 13: Investment by superannuation fund in another superannuation fund](sections/cs-0013-investment-by-superannuation-fund-in-another-superannuation-fund.md)
+- [Section CS 11: Transfer by superannuation fund to another superannuation fund](sections/cs-0011-transfer-by-superannuation-fund-to-another-superannuation-fund.md) *(repealed)*
+- [Section CS 12: Transfer from superannuation scheme to superannuation fund](sections/cs-0012-transfer-from-superannuation-scheme-to-superannuation-fund.md) *(repealed)*
+- [Section CS 13: Investment by superannuation fund in another superannuation fund](sections/cs-0013-investment-by-superannuation-fund-in-another-superannuation-fund.md) *(repealed)*
 
 *Treatment of amounts when superannuation fund becomes superannuation scheme or vice versa*
 
-- [Section CS 14: Superannuation fund becomes superannuation scheme](sections/cs-0014-superannuation-fund-becomes-superannuation-scheme.md)
-- [Section CS 15: Superannuation fund becomes foreign superannuation scheme](sections/cs-0015-superannuation-fund-becomes-foreign-superannuation-scheme.md)
-- [Section CS 16: Superannuation scheme becomes superannuation fund](sections/cs-0016-superannuation-scheme-becomes-superannuation-fund.md)
+- [Section CS 14: Superannuation fund becomes superannuation scheme](sections/cs-0014-superannuation-fund-becomes-superannuation-scheme.md) *(repealed)*
+- [Section CS 15: Superannuation fund becomes foreign superannuation scheme](sections/cs-0015-superannuation-fund-becomes-foreign-superannuation-scheme.md) *(repealed)*
+- [Section CS 16: Superannuation scheme becomes superannuation fund](sections/cs-0016-superannuation-scheme-becomes-superannuation-fund.md) *(repealed)*
 
 *Treatment of distributions when superannuation fund wound up*
 
-- [Section CS 17: Superannuation fund wound up](sections/cs-0017-superannuation-fund-wound-up.md)
+- [Section CS 17: Superannuation fund wound up](sections/cs-0017-superannuation-fund-wound-up.md) *(repealed)*
 
 *Treatment of loans to members*
 
-- [Section CS 18: Value of loan treated as fund income](sections/cs-0018-value-of-loan-treated-as-fund-income.md)
+- [Section CS 18: Value of loan treated as fund income](sections/cs-0018-value-of-loan-treated-as-fund-income.md) *(repealed)*
 
 #### Subpart CT: Income from petroleum mining
 
@@ -630,6 +651,8 @@
 
 > Heading: added, on 1 April 2008, by section 9(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
+> Heading: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 36 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
 
 *Goods and services tax*
 
@@ -769,6 +792,10 @@
 *Partners and partnerships*
 
 - [Section CX 62: Amounts of excluded income for partners](sections/cx-0062-amounts-of-excluded-income-for-partners.md)
+
+*Look-through companies*
+
+- [Section CX 63: Dividends derived after company ceased to be look-through company](sections/cx-0063-dividends-derived-after-company-ceased-to-be-look-through-company.md)
 
 #### Subpart CZ: Terminating provisions
 
@@ -953,12 +980,14 @@
 *Capital contributions*
 
 - [Section DB 64: Capital contributions](sections/db-0064-capital-contributions.md)
+- [Section DB 65: Allowance for certain commercial buildings](sections/db-0065-allowance-for-certain-commercial-buildings.md)
 
 #### Subpart DC: Employee or contractor expenditure
 
 - [Section DC 1: Lump sum payments on retirement](sections/dc-0001-lump-sum-payments-on-retirement.md)
 - [Section DC 2: Pension payments to former employees](sections/dc-0002-pension-payments-to-former-employees.md)
 - [Section DC 3: Pension payments to former partners](sections/dc-0003-pension-payments-to-former-partners.md)
+- [Section DC 3B: Payments to working owners](sections/dc-0003b-payments-to-working-owners.md)
 - [Section DC 4: Payments to working partners](sections/dc-0004-payments-to-working-partners.md)
 - [Section DC 5: Payments to spouses, civil union partners, or de facto partners: services](sections/dc-0005-payments-to-spouses-civil-union-partners-or-de-facto-partners-services.md)
 - [Section DC 6: Contributions to employees’ benefit funds](sections/dc-0006-contributions-to-employees-benefit-funds.md)
@@ -1154,6 +1183,10 @@
 
 > Heading: inserted, on 1 April 2008, by section 10(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
+> Heading: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 45(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+> Heading: added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 45(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
 
 *Superannuation funds*
 
@@ -1184,6 +1217,16 @@
 *Partners and partnerships*
 
 - [Section DV 20: Partners](sections/dv-0020-partners.md)
+- [Section DV 21: Losses for QCs entering partnership regime](sections/dv-0021-losses-for-qcs-entering-partnership-regime.md)
+
+*Look-through companies*
+
+- [Section DV 22: Owners of look-through companies](sections/dv-0022-owners-of-look-through-companies.md)
+- [Section DV 23: Losses for QCs entering look-through companies rules](sections/dv-0023-losses-for-qcs-entering-look-through-companies-rules.md)
+
+*Sole traders*
+
+- [Section DV 24: Losses for QCs becoming sole traderships](sections/dv-0024-losses-for-qcs-becoming-sole-traderships.md)
 
 #### Subpart DW: Expenditure specific to certain industries
 
@@ -2336,6 +2379,7 @@
 - [Section FB 8: Patent applications and patent rights](sections/fb-0008-patent-applications-and-patent-rights.md)
 - [Section FB 9: Financial arrangements rules](sections/fb-0009-financial-arrangements-rules.md)
 - [Section FB 10: Continuity provisions: shares and options](sections/fb-0010-continuity-provisions-shares-and-options.md)
+- [Section FB 10B: Look-through companies](sections/fb-0010b-look-through-companies.md)
 - [Section FB 11: Pension payments to former employees](sections/fb-0011-pension-payments-to-former-employees.md)
 - [Section FB 12: Pension payments to former partners](sections/fb-0012-pension-payments-to-former-partners.md)
 - [Section FB 13: Trading stock](sections/fb-0013-trading-stock.md)
@@ -2707,6 +2751,7 @@
 - [Section GB 23: Excessive remuneration to relatives](sections/gb-0023-excessive-remuneration-to-relatives.md)
 - [Section GB 24: Exemption for genuine contracts](sections/gb-0024-exemption-for-genuine-contracts.md)
 - [Section GB 25: Close company remuneration to shareholders, directors, or relatives](sections/gb-0025-close-company-remuneration-to-shareholders-directors-or-relatives.md)
+- [Section GB 25B: Excessive effective look-through interests](sections/gb-0025b-excessive-effective-look-through-interests.md)
 
 *Arrangements involving repatriation of commercial bills*
 
@@ -2807,12 +2852,16 @@
 
 #### Subpart HA: Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)
 
+> Heading: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 74(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+> Heading: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 77(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
 
 *Introductory provisions*
 
 - [Section HA 1: What this subpart does](sections/ha-0001-what-this-subpart-does.md)
 - [Section HA 2: Meaning of qualifying company](sections/ha-0002-meaning-of-qualifying-company.md)
-- [Section HA 3: Meaning of loss-attributing qualifying company](sections/ha-0003-meaning-of-loss-attributing-qualifying-company.md)
+- [Section HA 3: Meaning of loss-attributing qualifying company](sections/ha-0003-meaning-of-loss-attributing-qualifying-company.md) *(repealed)*
 - [Section HA 4: Conditions applying](sections/ha-0004-conditions-applying.md)
 
 *Qualifying company status*
@@ -2820,10 +2869,11 @@
 - [Section HA 5: Elections to become qualifying company](sections/ha-0005-elections-to-become-qualifying-company.md)
 - [Section HA 6: Corporate requirements](sections/ha-0006-corporate-requirements.md)
 - [Section HA 7: Shareholding requirements](sections/ha-0007-shareholding-requirements.md)
+- [Section HA 7B: Grandparenting requirement](sections/ha-0007b-grandparenting-requirement.md)
 - [Section HA 8: Shareholders’ personal liability](sections/ha-0008-shareholders-personal-liability.md)
 - [Section HA 8B: No CFC income interests or FIF direct income interests of 10% or more](sections/ha-0008b-no-cfc-income-interests-or-fif-direct-income-interests-of-10-or-more.md)
 - [Section HA 9: Limit on foreign non-dividend income](sections/ha-0009-limit-on-foreign-non-dividend-income.md)
-- [Section HA 10: Nature of LAQC shares](sections/ha-0010-nature-of-laqc-shares.md)
+- [Section HA 10: Nature of LAQC shares](sections/ha-0010-nature-of-laqc-shares.md) *(repealed)*
 - [Section HA 11: When requirements no longer met: qualifying companies](sections/ha-0011-when-requirements-no-longer-met-qualifying-companies.md)
 - [Section HA 11B: When requirements no longer met: LAQCs](sections/ha-0011b-when-requirements-no-longer-met-laqcs.md)
 - [Section HA 12: Avoidance arrangements](sections/ha-0012-avoidance-arrangements.md)
@@ -2837,17 +2887,17 @@
 - [Section HA 17: Dividends derived by qualifying companies](sections/ha-0017-dividends-derived-by-qualifying-companies.md)
 - [Section HA 18: Treatment of dividends when qualifying company status ends](sections/ha-0018-treatment-of-dividends-when-qualifying-company-status-ends.md)
 - [Section HA 19: Credit accounts and dividend statements](sections/ha-0019-credit-accounts-and-dividend-statements.md)
-- [Section HA 20: Attribution of tax losses](sections/ha-0020-attribution-of-tax-losses.md)
+- [Section HA 20: Attribution of tax losses](sections/ha-0020-attribution-of-tax-losses.md) *(repealed)*
 - [Section HA 21: Loss balances not carried forward](sections/ha-0021-loss-balances-not-carried-forward.md)
 - [Section HA 22: Group companies using tax losses](sections/ha-0022-group-companies-using-tax-losses.md)
 - [Section HA 23: Treatment of tax losses on amalgamation](sections/ha-0023-treatment-of-tax-losses-on-amalgamation.md)
 
 *Special tax matters for loss-attributing qualifying companies*
 
-- [Section HA 24: Treatment of tax losses other than certain foreign losses](sections/ha-0024-treatment-of-tax-losses-other-than-certain-foreign-losses.md)
-- [Section HA 25: Treatment of certain foreign losses](sections/ha-0025-treatment-of-certain-foreign-losses.md)
-- [Section HA 26: Attribution when balance dates differ](sections/ha-0026-attribution-when-balance-dates-differ.md)
-- [Section HA 27: Attribution when loss results in reduction in value of shares](sections/ha-0027-attribution-when-loss-results-in-reduction-in-value-of-shares.md)
+- [Section HA 24: Treatment of tax losses other than certain foreign losses](sections/ha-0024-treatment-of-tax-losses-other-than-certain-foreign-losses.md) *(repealed)*
+- [Section HA 25: Treatment of certain foreign losses](sections/ha-0025-treatment-of-certain-foreign-losses.md) *(repealed)*
+- [Section HA 26: Attribution when balance dates differ](sections/ha-0026-attribution-when-balance-dates-differ.md) *(repealed)*
+- [Section HA 27: Attribution when loss results in reduction in value of shares](sections/ha-0027-attribution-when-loss-results-in-reduction-in-value-of-shares.md) *(repealed)*
 
 *Elections: qualifying companies*
 
@@ -2857,6 +2907,7 @@
 - [Section HA 31: Revocation of directors’ elections](sections/ha-0031-revocation-of-directors-elections.md)
 - [Section HA 32: Revocation of shareholders’ elections: by notice](sections/ha-0032-revocation-of-shareholders-elections-by-notice.md)
 - [Section HA 33: Revocation of shareholders’ elections: by event](sections/ha-0033-revocation-of-shareholders-elections-by-event.md)
+- [Section HA 33B: Transitional rules for look-through companies, partnerships, and sole traderships](sections/ha-0033b-transitional-rules-for-look-through-companies-partnerships-and-sole-tr.md)
 - [Section HA 34: Period of grace following death of shareholder](sections/ha-0034-period-of-grace-following-death-of-shareholder.md)
 - [Section HA 35: Period of grace following revocation of election](sections/ha-0035-period-of-grace-following-revocation-of-election.md)
 - [Section HA 36: Period of grace following revocation of joint election](sections/ha-0036-period-of-grace-following-revocation-of-joint-election.md)
@@ -2864,8 +2915,8 @@
 
 *Elections: loss-attributing qualifying companies*
 
-- [Section HA 38: Elections by directors and shareholders required](sections/ha-0038-elections-by-directors-and-shareholders-required.md)
-- [Section HA 39: Revocation of elections](sections/ha-0039-revocation-of-elections.md)
+- [Section HA 38: Elections by directors and shareholders required](sections/ha-0038-elections-by-directors-and-shareholders-required.md) *(repealed)*
+- [Section HA 39: Revocation of elections](sections/ha-0039-revocation-of-elections.md) *(repealed)*
 
 *Qualifying company election tax*
 
@@ -2877,6 +2928,24 @@
 
 - [Section HA 43: Meaning of effective interest](sections/ha-0043-meaning-of-effective-interest.md)
 - [Section HA 44: Measuring effective interests](sections/ha-0044-measuring-effective-interests.md)
+
+#### Subpart HB: Look-through companies
+
+> Subpart HB: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+
+- [Section HB 1: Look-through companies are transparent](sections/hb-0001-look-through-companies-are-transparent.md)
+- [Section HB 2: Previous income and expenditure or loss](sections/hb-0002-previous-income-and-expenditure-or-loss.md)
+- [Section HB 3: Loss balances extinguished](sections/hb-0003-loss-balances-extinguished.md)
+- [Section HB 4: General provisions relating to disposals](sections/hb-0004-general-provisions-relating-to-disposals.md)
+- [Section HB 5: Disposal of owner’s interests](sections/hb-0005-disposal-of-owners-interests.md)
+- [Section HB 6: Disposal of trading stock](sections/hb-0006-disposal-of-trading-stock.md)
+- [Section HB 7: Disposal of depreciable property](sections/hb-0007-disposal-of-depreciable-property.md)
+- [Section HB 8: Disposal of financial arrangements and certain excepted financial arrangements](sections/hb-0008-disposal-of-financial-arrangements-and-certain-excepted-financial-arra.md)
+- [Section HB 9: Disposal of short-term agreements for sale and purchase](sections/hb-0009-disposal-of-short-term-agreements-for-sale-and-purchase.md)
+- [Section HB 10: Disposal of livestock](sections/hb-0010-disposal-of-livestock.md)
+- [Section HB 11: Limitation on deductions by persons with interests in look-through companies](sections/hb-0011-limitation-on-deductions-by-persons-with-interests-in-look-through-com.md)
+- [Section HB 12: Limitation on deductions by owners of look-through companies: carry-forward](sections/hb-0012-limitation-on-deductions-by-owners-of-look-through-companies-carry-for.md)
+- [Section HB 13: LTC elections](sections/hb-0013-ltc-elections.md)
 
 #### Subpart HC: Trusts
 
@@ -3352,6 +3421,9 @@
 - [Section HZ 2: Trusts that may become complying trusts](sections/hz-0002-trusts-that-may-become-complying-trusts.md)
 - [Section HZ 3: Special partnerships: transition into limited partnerships and limited partnerships deduction rules](sections/hz-0003-special-partnerships-transition-into-limited-partnerships-and-limited.md)
 - [Section HZ 4: Overseas limited partnerships: transition into limited partnerships deduction rules](sections/hz-0004-overseas-limited-partnerships-transition-into-limited-partnerships-ded.md)
+- [Section HZ 4B: Qualifying companies: transition into partnership](sections/hz-0004b-qualifying-companies-transition-into-partnership.md)
+- [Section HZ 4C: Qualifying companies: transition into look-through companies](sections/hz-0004c-qualifying-companies-transition-into-look-through-companies.md)
+- [Section HZ 4D: Qualifying companies: transition into sole traderships](sections/hz-0004d-qualifying-companies-transition-into-sole-traderships.md)
 - [Section HZ 5: Transitional provisions for PIE rules](sections/hz-0005-transitional-provisions-for-pie-rules.md)
 - [Section HZ 6: Saving of binding rules relating to portfolio investment entities](sections/hz-0006-saving-of-binding-rules-relating-to-portfolio-investment-entities.md)
 - [Section HZ 7: Saving of binding rulings relating to settlements on trusts](sections/hz-0007-saving-of-binding-rulings-relating-to-settlements-on-trusts.md)
@@ -3782,10 +3854,17 @@
 
 - [Section MB 1: Adjustments for calculation of family scheme income](sections/mb-0001-adjustments-for-calculation-of-family-scheme-income.md)
 - [Section MB 2: Adjustment for period that is less or more than 1 year](sections/mb-0002-adjustment-for-period-that-is-less-or-more-than-1-year.md)
-- [Section MB 3: When person carries on 1 or more businesses](sections/mb-0003-when-person-carries-on-1-or-more-businesses.md)
+- [Section MB 3: When person carries on 1 or more businesses or investment activities](sections/mb-0003-when-person-carries-on-1-or-more-businesses-or-investment-activities.md)
 - [Section MB 4: Family scheme income of major shareholders in close companies](sections/mb-0004-family-scheme-income-of-major-shareholders-in-close-companies.md)
 - [Section MB 5: Treatment of distributions from superannuation schemes](sections/mb-0005-treatment-of-distributions-from-superannuation-schemes.md)
 - [Section MB 6: Treatment of distributions from retirement savings schemes](sections/mb-0006-treatment-of-distributions-from-retirement-savings-schemes.md)
+- [Section MB 7: Family scheme income of settlor of trust](sections/mb-0007-family-scheme-income-of-settlor-of-trust.md)
+- [Section MB 8: Family scheme income from fringe benefits](sections/mb-0008-family-scheme-income-from-fringe-benefits.md)
+- [Section MB 9: Family scheme income from deposits in main income equalisation accounts](sections/mb-0009-family-scheme-income-from-deposits-in-main-income-equalisation-account.md)
+- [Section MB 10: Family scheme income from certain pensions and annuities](sections/mb-0010-family-scheme-income-from-certain-pensions-and-annuities.md)
+- [Section MB 11: Family scheme income from amounts derived by dependent children](sections/mb-0011-family-scheme-income-from-amounts-derived-by-dependent-children.md)
+- [Section MB 12: Family scheme income from non-residents' foreign-sourced income](sections/mb-0012-family-scheme-income-from-non-residents-foreign-sourced-income.md)
+- [Section MB 13: Family scheme income from other payments](sections/mb-0013-family-scheme-income-from-other-payments.md)
 
 #### Subpart MC: Entitlements under family scheme
 
@@ -4921,6 +5000,8 @@
 
 #### Subpart RD: Employment-related taxes
 
+> Heading: repealed, on 1 April 2011, by section 114 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+
 
 *Introductory provision*
 
@@ -5345,7 +5426,7 @@
 - [Section YB 10: Who is a settlor?](sections/yb-0010-who-is-a-settlor.md)
 - [Section YB 11: Trustee and person with power of appointment or removal](sections/yb-0011-trustee-and-person-with-power-of-appointment-or-removal.md)
 - [Section YB 12: Partnership and partner](sections/yb-0012-partnership-and-partner.md)
-- [Section YB 13: Trusts: person and trustee for person](sections/yb-0013-trusts-person-and-trustee-for-person.md) *(repealed)*
+- [Section YB 13: Look-through companies and owners of interests](sections/yb-0013-look-through-companies-and-owners-of-interests.md)
 - [Section YB 14: Tripartite relationship](sections/yb-0014-tripartite-relationship.md)
 - [Section YB 15: Exceptions for employee trusts](sections/yb-0015-exceptions-for-employee-trusts.md)
 - [Section YB 16: Exceptions for certain trusts and charitable organisations](sections/yb-0016-exceptions-for-certain-trusts-and-charitable-organisations.md)
@@ -5469,6 +5550,8 @@
 - [Schedule 32: Recipients of charitable or other public benefit gifts](schedules/0032-recipients-of-charitable-or-other-public-benefit-gifts.md)
 - [Schedule 36: State enterprises](schedules/0036-state-enterprises.md)
 - [Schedule 37: Statutory producer boards](schedules/0037-statutory-producer-boards.md)
+- [Schedule 38: Acts exempting income from tax: income included in family scheme income](schedules/0038-acts-exempting-income-from-tax-income-included-in-family-scheme-income.md)
+- [Schedule 39: Items for purposes of definition of special excluded depreciable property](schedules/0039-items-for-purposes-of-definition-of-special-excluded-depreciable-prope.md)
 - [Schedule 48: Enactments repealed](schedules/0048-enactments-repealed.md)
 - [Schedule 49: Enactments amended](schedules/0049-enactments-amended.md)
 - [Schedule 50: Amendments to Tax Administration Act 1994](schedules/0050-amendments-to-tax-administration-act-1994.md)

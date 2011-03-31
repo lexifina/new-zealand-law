@@ -1,5 +1,7 @@
 # Section CS 4: Exclusion of withdrawal to settle division of relationship property
 
-Section CS 1 does not apply to a withdrawal to the extent to which the withdrawal is necessary to settle the division of relationship property under the Property (Relationships) Act 1976 upon the ending of a marriage, civil union, or de facto relationship for the purpose of whichever is applicable of sections 2A(2), 2AB(2) and 2D(4) of that Act.
+*[repealed]*
 
-*Defined in this Act: withdrawal*
+## History
+
+- Section CS 4: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

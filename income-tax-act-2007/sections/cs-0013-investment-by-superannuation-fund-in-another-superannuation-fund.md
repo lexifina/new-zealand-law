@@ -1,21 +1,7 @@
 # Section CS 13: Investment by superannuation fund in another superannuation fund
 
-### Superannuation fund investing in another superannuation fund
+*[repealed]*
 
-- **(1)** If a superannuation fund (**superannuation fund A**) is a member of another superannuation fund (**superannuation fund B**),—
+## History
 
-  - **(a)** superannuation fund A’s investment in superannuation fund B is not a transfer; and
-
-  - **(b)** a withdrawal of an amount related to superannuation fund A’s investment in superannuation fund B is not a transfer; and
-
-  - **(c)** a withdrawal of an amount related to superannuation fund A’s investment in superannuation fund B is not a withdrawal to which section CS 2 applies.
-
-### Superannuation fund investing in superannuation scheme
-
-- **(2)** If a superannuation fund is a member of a superannuation scheme,—
-
-  - **(a)** the fund’s investment in the scheme is not a transfer; and
-
-  - **(b)** a withdrawal by the fund related to the investment is not a transfer.
-
-*Defined in this Act: amount, member, superannuation fund, superannuation scheme, withdrawal*
+- Section CS 13: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

@@ -8,6 +8,11 @@
 
 ### Supplementary dividend holding companies
 
-- **(2)** Some special rules exist for a supplementary dividend holding company that allow a supplementary dividend and a tax credit for a supplementary dividend to pass through a chain of companies.
+- **(2)**
 
 *Defined in this Act: amount, company, dividend, imputation credit, non-resident, pay, supplementary dividend, supplementary dividend holding company, tax credit*
+
+## History
+
+- Section LP 1(2) heading: repealed, on 1 April 2011, pursuant to section 77 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 1(2): repealed, on 1 April 2011, by section 77 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

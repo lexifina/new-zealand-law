@@ -30,6 +30,8 @@
 
   - **(b)** a person who is within the second degree of relationship to the deceased person
 
+  **property** includes a look-through interest for a look-through company
+
   **tax-base property** means—
 
   - **(a)** revenue account property:
@@ -40,4 +42,10 @@
 
   - **(d)** an item for which a deduction for an amount of depreciation loss arises.
 
-*Defined in this Act: amount, attributing interest, cash basis person, company, deduction, de facto partner, depreciation loss, FIF, financial arrangement, revenue account property, settlement, transfer of value, trustee*
+*Defined in this Act: amount, attributing interest, cash basis person, company, deduction, de facto partner, depreciation loss, FIF, financial arrangement, look-through company, look-through interest, revenue account property, settlement, transfer of value, trustee*
+
+## History
+
+- Section FC 1(2) *property*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 63(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section FC 1 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 63(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section FC 1 list of defined terms *look-through interest*: inserted, on 1 April 2011, by section 63(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

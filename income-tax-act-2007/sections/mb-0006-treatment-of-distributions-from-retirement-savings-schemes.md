@@ -22,4 +22,4 @@
 
 ## History
 
-- Section MB 6: added, on 1 April 2008, by section 457 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MB 6: added, on 1 April 2008, by section 457 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

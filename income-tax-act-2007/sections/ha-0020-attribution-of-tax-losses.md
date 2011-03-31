@@ -1,5 +1,7 @@
 # Section HA 20: Attribution of tax losses
 
-A tax loss of an LAQC is treated as a loss incurred by the shareholders of the company under sections HA 24 to HA 27.
+*[repealed]*
 
-*Defined in this Act: LAQC, shareholder, tax loss*
+## History
+
+- Section HA 20: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 74(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

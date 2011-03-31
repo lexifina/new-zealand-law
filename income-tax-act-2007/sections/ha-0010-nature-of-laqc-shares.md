@@ -1,17 +1,7 @@
 # Section HA 10: Nature of LAQC shares
 
-All shares in an LAQC must carry—
+*[repealed]*
 
-- **(a)** the same shareholder decision-making rights on—
+## History
 
-  - **(i)** the distributions to be made by the company; and
-
-  - **(ii)** the company’s constitution; and
-
-  - **(iii)** varying the capital of the company; and
-
-  - **(iv)** appointing or electing directors of the company; and
-
-- **(b)** the same rights when the company distributes its profits or its assets, if the company acquires, redeems, or cancels its shares, or in another way reduces or returns its share capital, whether on liquidation or not.
-
-*Defined in this Act: cancellation, director, liquidation, LAQC, share, shareholder decision-making rights*
+- Section HA 10: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 74(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

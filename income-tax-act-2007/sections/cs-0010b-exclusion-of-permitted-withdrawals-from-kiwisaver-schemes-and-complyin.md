@@ -1,9 +1,7 @@
 # Section CS 10B: Exclusion of permitted withdrawals from KiwiSaver schemes and complying superannuation funds
 
-Section CS 1 does not apply to a permitted withdrawal from a KiwiSaver scheme or a complying superannuation fund.
-
-*Defined in this Act: complying superannuation fund, KiwiSaver scheme, permitted withdrawal*
+*[repealed]*
 
 ## History
 
-- Section CS 10B: inserted, on 1 April 2008, by section 123 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section CS 10B: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

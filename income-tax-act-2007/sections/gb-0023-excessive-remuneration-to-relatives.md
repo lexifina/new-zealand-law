@@ -16,9 +16,9 @@
 
 - **(2)** This section also applies when—
 
-  - **(a)** a person carries on a business in partnership; and
+  - **(a)** a person carries on a business in partnership or has an effective look-through interest for a look-through company; and
 
-  - **(b)** the partnership employs or engages a relative of the person or, in a case in which the person is a company, a relative of a director or shareholder in the company, to perform services for the business; and
+  - **(b)** the partnership or look-through company employs or engages a relative of the person or, in a case in which the person is a company, a relative of a director or shareholder in the company, to perform services for the business; and
 
   - **(c)** the Commissioner considers that the income payable to the relative for the services is excessive; and
 
@@ -64,4 +64,11 @@
 
 - **(7)** If an amount provided by a company to a relative of a director or shareholder for services is allocated to the company under subsection (4), it is treated as a dividend paid by the company and derived by the relative.
 
-*Defined in this Act: close company, company, director, dividend, income, relative, shareholder*
+*Defined in this Act: close company, company, director, dividend, effective look-through interest, income, look-through company, relative, shareholder*
+
+## History
+
+- Section GB 23(2)(a): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 67(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section GB 23(2)(b): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 67(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section GB 23 list of defined terms *effective look-through interest*: inserted, on 1 April 2011, by section 67(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section GB 23 list of defined terms *look-through company*: inserted, on 1 April 2011, by section 67(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -37,9 +37,9 @@
 
 ## History
 
-- Section HA 5(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HA 5(1B) heading: inserted (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HA 5(1B): inserted (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HA 5(5) heading: added (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HA 5(5): added (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HA 5 list of defined terms *grandparenting income year*: inserted (with effect on 1 April 2010), on 21 December 2010, by section 72(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HA 5(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 5(1B) heading: inserted (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 5(1B): inserted (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 5(5) heading: added (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 5(5): added (with effect on 1 April 2010), on 21 December 2010 (applying for income years beginning on or after 1 April 2010), by section 72(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 5 list of defined terms *grandparenting income year*: inserted (with effect on 1 April 2010), on 21 December 2010, by section 72(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

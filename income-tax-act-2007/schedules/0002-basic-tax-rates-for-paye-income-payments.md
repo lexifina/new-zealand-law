@@ -68,9 +68,11 @@ If an employee has notified their employer that the employee’s tax code is CAE
 
 ## 8: NSW tax code
 
-If an employee has notified their employer that the employee's tax code is NSW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a non-resident seasonal worker is set by applying the rate of 0.15 for each dollar of the payment.
+If an employee has notified their employer that the employee's tax code is NSW under section 24B(3) of the Tax Administration Act 1994, the basic tax rate amount for a payment for employment as a non-resident seasonal worker is set by applying the rate of 0.105 for each dollar of the payment.
 
 > Schedule 2 Part A clause 8: added, on 6 October 2009, by section 578 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 2 Part A clause 8: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 137(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 ## 9: “SB” tax code
 

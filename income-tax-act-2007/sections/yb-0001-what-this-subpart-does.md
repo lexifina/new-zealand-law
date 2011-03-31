@@ -56,10 +56,12 @@
 
 ### Supplementary dividend holding companies
 
-- **(8)** A special rule applies for the purposes of section LP 2 (Tax credits for supplementary dividends) to determine when a company is associated with a supplementary dividend holding company, *see* section LP 2(6).
+- **(8)**
 
 *Defined in this Act: associated person, company, loss-attributing qualifying company, low-turnover trader, New Zealand resident, nominee, non-resident, relative, settlor, shareholder, supplementary dividend holding company, trustee*
 
 ## History
 
 - Section YB 1: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YB 1(8) heading: repealed, on 1 April 2011, pursuant to section 119 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YB 1(8): repealed, on 1 April 2011, by section 119 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -75,7 +75,7 @@
 
 ### Relationship with subject matter
 
-- **(11)** This section is modified by sections HZ 3 and HZ 4 (which relate to transitions to limited partnerships).
+- **(11)** This section is modified by sections HZ 3, HZ 4, and HZ 4B (which relate to transitions to limited partnerships).
 
 ### Some definitions
 
@@ -107,3 +107,4 @@
 
 - Section HG 11: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section HG 11(8)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 277 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HG 11(11): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 81(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

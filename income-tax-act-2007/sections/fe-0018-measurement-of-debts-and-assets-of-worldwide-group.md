@@ -29,13 +29,23 @@
 
 ### Default percentage
 
-- **(5)** The debt percentage of the worldwide group of an excess debt entity is treated as 68.1818% in the following cases:
+- **(5)** The debt percentage of the worldwide group of an excess debt entity is treated as,––
 
-  - **(a)** the entity is unable to calculate the percentage and does not ask the Commissioner to make an estimate under subsection (4):
+  - **(a)** 54.5454%, if the excess debt entity is not a trustee and not an excess debt outbound company, or is a trustee who is not described in section FE 2(1)(g), and––
 
-  - **(b)** the Commissioner cannot reasonably estimate the debt percentage under subsection (4):
+    - **(i)** the entity is unable to calculate the percentage and does not ask the Commissioner to make an estimate under subsection (4):
 
-  - **(c)** no member of the entity’s worldwide group, other than the entity, is not resident in New Zealand.
+    - **(ii)** the Commissioner cannot reasonably estimate the debt percentage under subsection (4):
+
+    - **(iii)** no member of the entity's worldwide group, other than the entity, is not resident in New Zealand; or
+
+  - **(b)** 68.1818%, if the excess debt entity is an excess debt outbound company, or is a trustee who is described in section FE 2(1)(g), and––
+
+    - **(i)** the entity is unable to calculate the percentage and does not ask the Commissioner to make an estimate under subsection (4):
+
+    - **(ii)** the Commissioner cannot reasonably estimate the debt percentage under subsection (4):
+
+    - **(iii)** no member of the entity's worldwide group, other than the entity, is not resident in New Zealand.
 
 *Defined in this Act: amount, Commissioner, deduction, excess debt entity, generally accepted accounting practice, income year, resident in New Zealand, total group assets, total group debt*
 
@@ -47,6 +57,5 @@
 - Section FE 18(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 217(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 217(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(4): amended (with effect on 30 June 2009), on 6 October 2009, by section 217(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 18(5): amended (with effect on 30 June 2009), on 6 October 2009, by section 217(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 18(5)(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 217(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 18(5): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 90(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 18 list of defined terms *natural person*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 217(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

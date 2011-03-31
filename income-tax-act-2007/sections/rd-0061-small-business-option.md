@@ -20,7 +20,7 @@
 
 - **(3)** The employer must pay FBT on the taxable value of fringe benefits in the tax year in which they make their election and in later tax years either—
 
-  - **(a)** at the rate of 55.04% of the taxable value of a fringe benefit; or
+  - **(a)** at the rate of 49.25% of the taxable value of a fringe benefit; or
 
   - **(b)** by calculating for the relevant tax year the total pay of each employee under sections RD 50 and RD 53.
 
@@ -44,6 +44,7 @@
 - Section RD 61(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 518(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by section 518(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61(1)(a): amended, on 1 April 2009, by section 19 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 61(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 70(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 61(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 70(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 61(3)(a): amended, on 1 April 2009, by section 9(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 61(6): amended (with effect on 1 April 2008), on 6 October 2009, by section 518(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

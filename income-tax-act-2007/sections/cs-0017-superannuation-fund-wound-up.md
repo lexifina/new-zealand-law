@@ -1,5 +1,7 @@
 # Section CS 17: Superannuation fund wound up
 
-When a superannuation fund is wound up, a distribution related to a member’s membership is treated as being a withdrawal.
+*[repealed]*
 
-*Defined in this Act: member, superannuation fund, withdrawal*
+## History
+
+- Section CS 17: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

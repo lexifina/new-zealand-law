@@ -1,5 +1,7 @@
 # Section CS 15: Superannuation fund becomes foreign superannuation scheme
 
-If a superannuation fund becomes a foreign superannuation scheme, every amount in the superannuation fund is treated as if it had been withdrawn immediately before the fund became a foreign superannuation scheme.
+*[repealed]*
 
-*Defined in this Act: amount, foreign superannuation scheme, superannuation fund*
+## History
+
+- Section CS 15: repealed, on 1 April 2011, by section 12 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

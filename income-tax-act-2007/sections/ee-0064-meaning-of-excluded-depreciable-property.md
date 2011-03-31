@@ -22,4 +22,14 @@
 
   - **(b)** the Commissioner allowed it to be accounted for in that income year using the standard value method, the replacement value method, or the annual revaluation method.
 
-*Defined in this Act: Commissioner, depreciable property, excluded depreciable property, income year, New Zealand, property, qualifying improvement, qualifying asset*
+### Another exclusion
+
+- **(3)** **Excluded depreciable property** does not include special excluded depreciable property.
+
+*Defined in this Act: Commissioner, depreciable property, excluded depreciable property, income year, New Zealand, property, qualifying improvement, qualifying asset, special excluded depreciable property, trading stock*
+
+## History
+
+- Section EE 64(3) heading: added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 82(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 64(3): added, on 1 April 2011 (applying for the 2011–12 and later income years), by section 82(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 64 list of defined terms *special excluded depreciable property*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 82(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
