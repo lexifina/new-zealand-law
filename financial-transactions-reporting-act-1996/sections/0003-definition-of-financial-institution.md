@@ -54,7 +54,7 @@
 
   - **(m)** an accountant, but only to the extent that the accountant receives funds in the course of that person's business for the purposes of deposit or investment.
 
-- **(2)** A person shall not be regarded as a financial institution for the purposes of this Act merely because that person carries on business as a security guard within the meaning of section 4 of the Private Investigators and Security Guards Act 1974.
+- **(2)** A person shall not be regarded as a financial institution for the purposes of this Act merely because that person carries on business as a security technician, security consultant, confidential document destruction agent, or property guard within the meaning of the Private Security Personnel and Private Investigators Act 2010.
 
 ## History
 
@@ -63,3 +63,4 @@
 - Section 3(1)(j): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
 - Section 3(1)(l): substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 3(1)(la): inserted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 3(2): amended, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
