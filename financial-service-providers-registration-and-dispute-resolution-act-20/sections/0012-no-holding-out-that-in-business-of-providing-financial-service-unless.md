@@ -14,5 +14,6 @@
 
 ## History
 
-- Section 12: brought into force, on 1 December 2010 (in respect of financial services other than financial adviser services), by clause 3 of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Section 12: brought into force (in respect of financial services other than financial adviser services), on 1 December 2010, by clause 3 of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
+- Section 12: brought into force (in respect of financial adviser services), on 1 April 2011, by clause 4 of the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 (SR 2010/231).
 - Section 12(1): substituted, on 1 July 2010, by section 12 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
