@@ -75,6 +75,7 @@
 > Part 2 heading: inserted, on 1 November 2006, by section 15 of the Protected Objects Amendment Act 2006 (2006 No 37).
 
 - [Section 11: Establishing the ownership and custody of ngā taonga tūturu](sections/0011-establishing-the-ownership-and-custody-of-nga-taonga-tuturu.md)
+- [Section 11A: Taonga tūturu found in customary marine title area](sections/0011a-taonga-tuturu-found-in-customary-marine-title-area.md)
 - [Section 12: Maori Land Court’s jurisdiction over ngā taonga tūturu](sections/0012-maori-land-courts-jurisdiction-over-nga-taonga-tuturu.md)
 
 ### Part 3: Miscellaneous
