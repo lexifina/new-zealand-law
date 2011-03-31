@@ -8,7 +8,7 @@
 
   - **(b)** any reserve controlled and managed from time to time by an administering body (whether or not that administering body is a local authority) under an appointment to control and manage made in accordance with the Reserves Act 1977 or any corresponding former Act, within the Hauraki Gulf, its islands, and coastal area:
 
-  - **(c)** all foreshore and seabed that is land owned by the Crown within the Hauraki Gulf other than foreshore or seabed held for defence purposes:
+  - **(c)** all the common marine and coastal area within the Hauraki Gulf other than foreshore or seabed held for defence purposes:
 
   - **(d)** all seawater within the Hauraki Gulf:
 
@@ -41,3 +41,7 @@
 - **(7)** Despite any provision of the Defence Act 1990 and subsection (6), the Minister of Defence may administer and manage the land or any part of the land in Part 2 of Schedule 4 jointly with the Commissioner or an administering body for the purposes of the Park as if it were a recreation reserve under section 17 of the Reserves Act 1977.
 
 - **(8)** For the purposes of subsection (7), **Commissioner** has the same meaning as in section 2 of the Reserves Act 1977.
+
+## History
+
+- Section 33(2)(c): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

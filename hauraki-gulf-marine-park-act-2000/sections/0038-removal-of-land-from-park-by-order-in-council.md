@@ -1,4 +1,4 @@
-# Section 38: Removal of Crown-owned land from Park by Order in Council
+# Section 38: Removal of land from Park by Order in Council
 
 - **(1)** The Governor-General may, by Order in Council, and acting on the recommendation of the Minister, remove any land in section 33(2)(a), (b), (c), and (e) from the Park.
 
@@ -9,3 +9,7 @@
   - **(b)** the purposes of the Act under which the land is held:
 
   - **(c)** the status or classification of the land.
+
+## History
+
+- Section 38 heading: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

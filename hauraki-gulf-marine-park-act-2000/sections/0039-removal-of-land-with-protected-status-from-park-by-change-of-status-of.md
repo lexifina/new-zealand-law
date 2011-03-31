@@ -1,4 +1,4 @@
-# Section 39: Removal of Crown-owned land from Park by change of status of land
+# Section 39: Removal of land with protected status from Park by change of status of land
 
 - **(1)** Land, marine mammal sanctuaries, and marine reserves in section 33(2)(a), (b), and (c) may be removed from the Park by any of the following actions:
 
@@ -21,3 +21,7 @@
 - **(3)** A local authority or the administering body of a reserve must, before requesting the revocation of a reserve under section 24 of the Reserves Act 1977, consider the purpose of the Park.
 
 - **(4)** The notice, Order in Council, or other instrument that carries out the action in subsection (1), must state that the land, marine mammal sanctuary, or marine reserve has been removed from the Park.
+
+## History
+
+- Section 39 heading: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).

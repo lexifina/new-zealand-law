@@ -53,8 +53,8 @@
 
 *Removal of land, foreshore, seabed, waters, or fisheries from Park*
 
-- [Section 38: Removal of Crown-owned land from Park by Order in Council](sections/0038-removal-of-crown-owned-land-from-park-by-order-in-council.md)
-- [Section 39: Removal of Crown-owned land from Park by change of status of land](sections/0039-removal-of-crown-owned-land-from-park-by-change-of-status-of-land.md)
+- [Section 38: Removal of land from Park by Order in Council](sections/0038-removal-of-land-from-park-by-order-in-council.md)
+- [Section 39: Removal of land with protected status from Park by change of status of land](sections/0039-removal-of-land-with-protected-status-from-park-by-change-of-status-of.md)
 - [Section 40: Removal of other areas from Park](sections/0040-removal-of-other-areas-from-park.md)
 - [Section 41: Removal of land in private ownership and certain fisheries from Park](sections/0041-removal-of-land-in-private-ownership-and-certain-fisheries-from-park.md)
 - [Section 42: Entries in register](sections/0042-entries-in-register.md)
