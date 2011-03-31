@@ -80,6 +80,8 @@
 
   **court** means a District Court or, where proceedings are commenced in the High Court, the High Court
 
+  **customary marine title group** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
   **deemed value** means an interim deemed value or an annual deemed value
 
   **deemed value amount** means the amount of any interim or annual deemed value payable in respect of any catch taken in excess of any annual catch entitlement, as determined under section 76
@@ -386,6 +388,8 @@
 
   **Permit Register** means the Permit Register kept under section 98
 
+  **planning document** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
   **port**—
 
   - **(a)** means any area of land and water intended or designed to be used either wholly or partly for the berthing, unloading, departure, movement, and servicing of vessels:
@@ -401,6 +405,10 @@
   **premises** means any land or building; and includes any vessel, or any vehicle or conveyance of any kind whatever
 
   **processing** includes cutting, shelling, freezing, and the use of all other methods of manufacture and preservation
+
+  **protected customary right** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+  **protected customary rights order** and **agreement** have the meanings given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
   **protected species** means—
 
@@ -615,6 +623,7 @@
 - Section 2(1) *chief executive*: amended, on 9 September 1999, by section 2(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *commercial fisher*: substituted, on 1 October 2004, by section 3(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) *conservation services*: inserted, on 9 September 1999, by section 2(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 2(1) *customary marine title group*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *deemed value*: inserted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *deemed value amount*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *deemed value rate*: substituted, on 9 September 1999, by section 2(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -661,7 +670,10 @@
 - Section 2(1) *overseas investment fishing provisions*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *overseas investment in fishing quota*: inserted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
 - Section 2(1) *overseas person*: substituted, on 25 August 2005, by section 75 of the Overseas Investment Act 2005 (2005 No 82).
+- Section 2(1) *planning document*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *port*: inserted, on 1 October 2004, by section 3(7) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
+- Section 2(1) *protected customary right*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *protected customary rights order* and *agreement*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) *publicly notify*: amended, on 9 September 1999, pursuant to section 90(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) *quota weight equivalent*: amended, on 1 April 1998, by section 3(2) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) *Registrar*: repealed, on 9 September 1999, by section 2(6) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).

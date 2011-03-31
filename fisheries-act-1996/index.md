@@ -230,7 +230,7 @@
 
 - [Section 89: All fishing to be authorised by fishing permit unless specific exemption held](sections/0089-all-fishing-to-be-authorised-by-fishing-permit-unless-specific-exempti.md)
 - [Section 89A: Exemption relating to farmed fish and spat catching](sections/0089a-exemption-relating-to-farmed-fish-and-spat-catching.md)
-- [Section 89B: Exemption relating to customary rights orders](sections/0089b-exemption-relating-to-customary-rights-orders.md)
+- [Section 89B: Exemption relating to protected customary rights](sections/0089b-exemption-relating-to-protected-customary-rights.md)
 - [Section 90: Application for fishing permit](sections/0090-application-for-fishing-permit.md) *(repealed)*
 - [Section 91: Issue of fishing permit](sections/0091-issue-of-fishing-permit.md)
 - [Section 92: Fishing permit may be issued subject to conditions](sections/0092-fishing-permit-may-be-issued-subject-to-conditions.md)
@@ -514,7 +514,7 @@
 - [Section 186Y: Revocation of registration](sections/0186y-revocation-of-registration.md)
 - [Section 186Z: Appeal against revocation of fish farmer registration](sections/0186z-appeal-against-revocation-of-fish-farmer-registration.md)
 - [Section 186ZA: Subpart does not affect Freshwater Fish Farming Regulations 1983](sections/0186za-subpart-does-not-affect-freshwater-fish-farming-regulations-1983.md)
-- [Section 186ZB: Subpart does not apply to fish farming under customary rights order](sections/0186zb-subpart-does-not-apply-to-fish-farming-under-customary-rights-order.md)
+- [Section 186ZB: Subpart does not apply to fish farming under protected customary rights order or agreement](sections/0186zb-subpart-does-not-apply-to-fish-farming-under-protected-customary-right.md)
 
 #### Subpart 3: Spat catching
 
