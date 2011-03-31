@@ -12,6 +12,10 @@ In this Act, unless the context otherwise requires,—
 
 **capital value** has the meaning set out in section 2(1) of the Rating Valuations Act 1998
 
+**common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
+**customary marine title area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **district** means the district of a local authority; and includes a region
 
 **district valuation roll** means,—
@@ -100,6 +104,8 @@ In this Act, unless the context otherwise requires,—
 
 **special consultative procedure** means the procedure set out in section 83 of the Local Government Act 2002
 
+**structure** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **targeted rate** means a rate set under section 16 or section 19
 
 **territorial authority** means a territorial authority within the meaning of the Local Government Act 2002
@@ -110,6 +116,8 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 *annual plan*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *capital project*: inserted, on 28 June 2006, by section 4(1) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 5 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 5 *customary marine title area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 *district*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *funding impact statement*: inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *funding impact statement* paragraph (a): substituted, on 27 November 2010, by section 50 of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -123,4 +131,5 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *remission policy*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *special consultative procedure*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5 *structure*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 5 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

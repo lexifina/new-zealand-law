@@ -22,11 +22,15 @@ Land vested in the Crown and forming part of—
 
 - **(a)** a flood ponding area:
 
-- **(b)** any foreshore:
+- **(b)**
 
-- **(c)** the bed of the territorial sea:
+- **(c)**
 
 - **(d)** the bed of any navigable lake or navigable river.
+
+> Schedule 1 Part 1 clause 2(b): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+> Schedule 1 Part 1 clause 2(c): repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 ## *3*
 
@@ -179,6 +183,28 @@ Land used or occupied by, or for the purposes of, an institution that is carried
 ## *22*
 
 Land on which any vice-regal residence or Parliament building is situated.
+
+## *23*
+
+The common marine and coastal area, including any customary marine title area, within the meaning of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
+> Schedule 1 Part 1 clause 23: added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+## *24*
+
+The bed of Te Whaanga Lagoon in the Chatham Islands.
+
+> Schedule 1 Part 1 clause 24: added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
+## *25*
+
+Structures that are—
+
+- **(a)** fixed to, or under, or over any part of the common marine and coastal area; and
+
+- **(b)** owned, or deemed to be owned, by the Crown under section 18 or 19 of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
+> Schedule 1 Part 1 clause 25: added, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 ### Notes:
 
