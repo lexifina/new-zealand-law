@@ -4,4 +4,4 @@ No member of a Fish and Game Council shall be personally liable for any default 
 
 ## History
 
-- Section 26ZB: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZB: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).

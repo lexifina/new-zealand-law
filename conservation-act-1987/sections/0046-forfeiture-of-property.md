@@ -1,16 +1,16 @@
 # Section 46: Forfeiture of property
 
-- **(1)** Subject to subsection (2) of this section, where any warranted officer has seized any thing under this Act, it shall be retained by the Director-General pending the trial of that person in respect of the offence in respect of which it was seized.
+- **(1)** Subject to subsection (2), where any warranted officer has seized any thing under this Act, it shall be retained by the Director-General pending the trial of that person in respect of the offence in respect of which it was seized.
 
-- **(2)** Where any member of the Police has seized any thing under this Act, it shall be retained by the Commissioner of Police pending the trial of the person in respect of the offence in respect of which it was received.
+- **(2)** Where any constable has seized any thing under this Act, it shall be retained by the Commissioner of Police pending the trial of the person in respect of the offence in respect of which it was received.
 
 - **(3)** If satisfied that any thing seized under this Act may perish, rot, or spoil, the Director-General may arrange for its sale (at a price that is reasonable in the circumstances) in any manner, the Director-General thinks fit.
 
-- **(4)** Subject to subsections (2) and (8) of this section, if no proceedings are taken in respect of the offence concerned within 12 months of the seizure of any thing under this Act, or if the information concerned is dismissed, the thing or, as the case may be, the proceeds from its sale, shall be released from the custody of the Crown.
+- **(4)** Subject to subsections (2) and (8), if no proceedings are taken in respect of the offence concerned within 12 months of the seizure of any thing under this Act, or if the information concerned is dismissed, the thing or, as the case may be, the proceeds from its sale, shall be released from the custody of the Crown.
 
-- **(5)** Subject to subsection (7) of this section, on the conviction of any person for any offence against this Act,—
+- **(5)** Subject to subsection (7), on the conviction of any person for any offence against this Act,—
 
-  - **(a)** any ship, vehicle, aircraft, conveyance, machinery, implement, appliance, material, container, goods, equipment, fishing gear, or hunting weapon used in the commission of the offence may, on the direction of the Court, be forfeited to the Crown; and in that case shall be disposed of as the Minister thinks fit; and
+  - **(a)** any ship, vehicle, aircraft, conveyance, machinery, implement, appliance, material, container, goods, equipment, fishing gear, or hunting weapon used in the commission of the offence may, on the direction of the court, be forfeited to the Crown; and in that case shall be disposed of as the Minister thinks fit; and
 
   - **(b)** any animal, animal product, freshwater fish, freshwater fish product, natural or historic resource, or plant in respect of which the offence has been committed, whether or not it has been seized or taken possession of under this Act, shall be forfeit to the Crown, and shall be disposed of as the Minister thinks fit, unless it is a wild animal or a part of any wild animal, in which case it shall be dealt with under the Wild Animal Control Act 1977.
 
@@ -36,9 +36,10 @@
 
 ## History
 
-- Section 46(5)(a): amended, on 10 April 1990, by section 26(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 46(5)(b): amended, on 10 April 1990, by section 26(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 46(6): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 46(6)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 46(7A): inserted, on 10 April 1990, by section 26(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 46(7A)(b): amended, on 13 March 1996, by section 35 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 46(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 46(5)(a): amended, on 10 April 1990, by section 26(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(5)(b): amended, on 10 April 1990, by section 26(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(6)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 46(6)(b)(ii): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 46(7A): inserted, on 10 April 1990, by section 26(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 46(7A)(b): amended, on 13 March 1996, by section 35 of the Conservation Amendment Act 1996 (1996 No 1).

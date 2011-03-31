@@ -1,12 +1,12 @@
 # Section 58: Delegation of powers by Director-General
 
-- **(1)** Subject to subsection (2) of this section, the Director-General may from time to time, by writing under the Director-General's hand, either generally or particularly, and either unconditionally or subject to any conditions the Director-General thinks fit, delegate to such officer or officers or employee or employees of the Department as the Director-General thinks fit all or any of the powers exercisable by the Director-General under this Act or any other enactment, including any power delegated to the Director-General under this Act.
+- **(1)** Subject to subsection (2), the Director-General may from time to time, by writing under the Director-General's hand, either generally or particularly, and either unconditionally or subject to any conditions the Director-General thinks fit, delegate to such officer or officers or employee or employees of the Department as the Director-General thinks fit all or any of the powers exercisable by the Director-General under this Act or any other enactment, including any power delegated to the Director-General under this Act.
 
-- **(2)** The Director-General shall keep at the Director-General's office a copy of every instrument by which a delegation under subsection (1) of this section is effected, and shall permit any person to inspect any such copy.
+- **(2)** The Director-General shall keep at the Director-General's office a copy of every instrument by which a delegation under subsection (1) is effected, and shall permit any person to inspect any such copy.
 
 - **(3)** The Director-General shall not—
 
-  - **(a)** delegate the power of delegation conferred on the Director-General by subsection (1) of this section; or
+  - **(a)** delegate the power of delegation conferred on the Director-General by subsection (1); or
 
   - **(b)** without the written consent of the Minister delegate any power delegated to the Director-General by the Minister; or
 
@@ -14,11 +14,11 @@
 
 - **(4)** Subject to—
 
-  - **(a)** the conditions (if any) subject to which any power was delegated under subsection (1) of this section; and
+  - **(a)** the conditions (if any) subject to which any power was delegated under subsection (1); and
 
   - **(b)** any general or special directions given by the Director-General,—
 
-  every person to whom any powers are delegated under subsection (1) of this section may exercise those powers in the same manner and with the same effect as if they had been conferred on that person directly and not by delegation.
+  every person to whom any powers are delegated under subsection (1) may exercise those powers in the same manner and with the same effect as if they had been conferred on that person directly and not by delegation.
 
 - **(5)** A delegation under this section may be made to—
 
@@ -30,7 +30,7 @@
 
   - **(d)** the holders for the time being of any specified offices, or class or classes of office, in the Department.
 
-- **(6)** Every delegation under subsection (1) of this section shall be revocable at will but its revocation shall not take effect until it has been communicated to the delegate, and until revoked it shall continue in force according to its tenor; and if the Director-General by whom it was made ceases to hold office, it shall continue to have effect as if made—
+- **(6)** Every delegation under subsection (1) shall be revocable at will but its revocation shall not take effect until it has been communicated to the delegate, and until revoked it shall continue in force according to its tenor; and if the Director-General by whom it was made ceases to hold office, it shall continue to have effect as if made—
 
   - **(a)** by the Director-General for the time being; or
 
@@ -44,6 +44,11 @@
 
   - **(c)** shall inform the other person that a copy of the instrument of delegation may be inspected at the Director-General's office.
 
-- **(8)** No delegation under subsection (1) of this section shall affect or prevent the exercise of any power by the Director-General.
+- **(8)** No delegation under subsection (1) shall affect or prevent the exercise of any power by the Director-General.
 
-- **(9)** For the purposes only of subsection (1) of this section, every warranted officer shall be deemed to be an officer of the Department.
+- **(9)** For the purposes only of subsection (1), every warranted officer shall be deemed to be an officer of the Department.
+
+## History
+
+- Section 58(3)(c): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
+- Section 58(6)(b): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).

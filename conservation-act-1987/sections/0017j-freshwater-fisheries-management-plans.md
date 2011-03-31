@@ -12,10 +12,10 @@
 
   - **(c)** any provision in any conservation management strategy or conservation management plan.
 
-- **(4)** Any freshwater fisheries management plan may apply to any one or more freshwater fish species within any area.
+- **(4)** Any freshwater fisheries management plan may apply to any 1 or more freshwater fish species within any area.
 
 - **(5)** In preparing any freshwater fisheries management plan, the Director-General shall have regard to any sports fish and game management plan having effect in that area.
 
 ## History
 
-- Section 17J: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17J: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).

@@ -1,8 +1,8 @@
 # Section 51: Consent or approval may be conditional
 
-- **(1)** Except where it is otherwise expressly provided in this Act or any other Act, every arrangement, approval, authority, concurrence, consent, decision, order, permission, permit, waiver, or other similar action given, granted, issued, made, or reached by the Minister under this Act or any other Act in respect of any conservation area, or any land to which section 61 or section 62 of this Act applies, shall be subject to the payment of such rents and compensation, and to such conditions (including a requirement to give any security), as the Minister may impose.
+- **(1)** Except where it is otherwise expressly provided in this Act or any other Act, every arrangement, approval, authority, concurrence, consent, decision, order, permission, permit, waiver, or other similar action given, granted, issued, made, or reached by the Minister under this Act or any other Act in respect of any conservation area, or any land to which section 61 or section 62 applies, shall be subject to the payment of such rents and compensation, and to such conditions (including a requirement to give any security), as the Minister may impose.
 
-- **(2)** Where the Minister has given, granted, issued, made or reached any arrangement, approval, authority, concession, concurrence, consent, easement, decision, lease, licence, order, permission, permit, waiver, or other similar action under this Act or any other Act in respect of any conservation area, or any land to which section 61 or section 62 of this Act applies, the Minister may take all necessary proceedings—
+- **(2)** Where the Minister has given, granted, issued, made or reached any arrangement, approval, authority, concession, concurrence, consent, easement, decision, lease, licence, order, permission, permit, waiver, or other similar action under this Act or any other Act in respect of any conservation area, or any land to which section 61 or section 62 applies, the Minister may take all necessary proceedings—
 
   - **(a)** to enforce any conditions of the arrangement, approval, authority, concession, concurrence, consent, easement, decision, lease, licence, order, permission, permit, waiver, or other similar actions:
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 51: substituted, on 1 July 1996, by section 37 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 51: substituted, on 1 July 1996, by section 37 of the Conservation Amendment Act 1996 (1996 No 1).

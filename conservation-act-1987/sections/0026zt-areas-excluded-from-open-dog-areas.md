@@ -2,7 +2,7 @@
 
 An open dog area may not include—
 
-- **(a)** any part of an area declared under section 18 of this Act to be held for the purpose of a wilderness area, an ecological area, or a sanctuary area or for 2 or more of those purposes; or
+- **(a)** any part of an area declared under section 18 to be held for the purpose of a wilderness area, an ecological area, or a sanctuary area or for 2 or more of those purposes; or
 
 - **(b)** any part of a reserve classified—
 
@@ -28,4 +28,4 @@ An open dog area may not include—
 
 ## History
 
-- Section 26ZT: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZT: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).

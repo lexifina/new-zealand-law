@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may—
 
-  - **(a)** if requested to do so under section 24H(7) of this Act or if any conservation management strategy or conservation management plan relating to any conservation area provides for its closure in whole or in part for conservation purposes, to public entry, close the area or any part of it to public entry in accordance with the strategy or plan; and
+  - **(a)** if requested to do so under section 24H(7) or if any conservation management strategy or conservation management plan relating to any conservation area provides for its closure in whole or in part for conservation purposes, to public entry, close the area or any part of it to public entry in accordance with the strategy or plan; and
 
   - **(b)** to the extent only that the conservation of any natural or historic resource of a conservation area for which there is no conservation management strategy or conservation management plan requires the closure of the area to public entry, close the area to public entry; and
 
@@ -10,9 +10,9 @@
 
   and during the closure no person not authorised to do so by the Director-General shall remain on or enter the area.
 
-- **(2)** For so long as a conservation area is closed under subsection (1) of this section, the Director-General shall take all reasonable steps to ensure that members of the public are made aware of the closure and the reasons for it.
+- **(2)** For so long as a conservation area is closed under subsection (1), the Director-General shall take all reasonable steps to ensure that members of the public are made aware of the closure and the reasons for it.
 
 ## History
 
-- Section 13(1)(a): substituted, on 10 April 1990, by section 7(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 13(1)(b): amended, on 10 April 1990, by section 7(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 13(1)(a): substituted, on 10 April 1990, by section 7(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 13(1)(b): amended, on 10 April 1990, by section 7(2) of the Conservation Law Reform Act 1990 (1990 No 31).

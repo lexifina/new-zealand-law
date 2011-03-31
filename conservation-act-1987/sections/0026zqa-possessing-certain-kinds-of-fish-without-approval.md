@@ -12,7 +12,7 @@
 
   - **(a)** the applicant must advertise, on at least 2 consecutive Saturdays in at least 1 newspaper circulating in the area concerned, the intention to possess the fish:
 
-  - **(b)** every advertisement under paragraph (a) must state that submissions or objections in respect of its subject-matter should be sent to the Director-General:
+  - **(b)** every advertisement under paragraph (a) must state that submissions or objections in respect of its subject matter should be sent to the Director-General:
 
   - **(c)** the Director-General may require an applicant to provide an environmental impact assessment report before the Minister grants approval.
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 26ZQA: inserted, on 15 November 2000, by section 4 of the Conservation Amendment Act 2000 (2000 No 56).
+- Section 26ZQA: inserted, on 15 November 2000, by section 4 of the Conservation Amendment Act 2000 (2000 No 56).

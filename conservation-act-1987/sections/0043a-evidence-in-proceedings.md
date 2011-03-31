@@ -1,6 +1,6 @@
 # Section 43A: Evidence in proceedings
 
-- **(1)** Subject to subsections (3) and (4) of this section, in any proceedings in respect of an offence against any provision of Part 5B or Part 5C of this Act or of any regulation made under section 48A of this Act, a certificate purporting to be signed by the Director-General or any officer authorised by the Director-General for that purpose to the effect that, on a date specified in the certificate, the defendant or other named person was not the holder of a fishing permit or dog control permit, as the case may be, shall, in the absence of proof to the contrary, be sufficient evidence of the matter stated in the certificate.
+- **(1)** Subject to subsections (3) and (4), in any proceedings in respect of an offence against any provision of Part 5B or Part 5C or of any regulation made under section 48A, a certificate purporting to be signed by the Director-General or any officer authorised by the Director-General for that purpose to the effect that, on a date specified in the certificate, the defendant or other named person was not the holder of a fishing permit or dog control permit, as the case may be, shall, in the absence of proof to the contrary, be sufficient evidence of the matter stated in the certificate.
 
 - **(2)** A copy of any licence or document granted or issued under this Act which is certified correct by the Director-General, or any officer of the Department duly authorised by the Director-General in that behalf, shall be sufficient, in the absence of proof to the contrary, to prove that licence or other document.
 
@@ -10,5 +10,4 @@
 
 ## History
 
-- Section 43A: inserted, on 10 April 1990, by section 25 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 43A: substituted, on 2 May 1996, by section 5 of the Conservation Amendment Act 1996 (1996 No 14).
+- Section 43A: substituted, on 2 May 1996, by section 5 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).

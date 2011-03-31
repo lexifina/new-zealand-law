@@ -8,7 +8,7 @@
 
   - **(c)** to review and report to the Minister or the Director-General on the effectiveness of the Department's administration of general policies prepared under the Wildlife Act 1953, the Marine Reserves Act 1971, the Reserves Act 1977, the Wild Animal Control Act 1977, the Marine Mammals Protection Act 1978, and this Act:
 
-  - **(d)** to investigate any nature conservation or other conservation matters the Authority considers are of national importance, and to advise the Minister or the Director-General, as appropriate on such matters:
+  - **(d)** to investigate any nature conservation or other conservation matters the Authority considers are of national importance, and to advise the Minister or the Director-General, as appropriate, on such matters:
 
   - **(e)** to consider and make proposals for the change of status or classification of areas of national and international importance:
 
@@ -26,8 +26,8 @@
 
 ## History
 
-- Section 6B: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 6B(1)(a): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
-- Section 6B(1)(b): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
-- Section 6B(1)(c): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
-- Section 6B(1)(f): repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 6B: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6B(1)(a): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 6B(1)(b): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 6B(1)(c): amended, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 6B(1)(f): repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).

@@ -6,7 +6,7 @@
 
   - **(b)** the variation will result in a reduction of the adverse effects or the duration of the activity.
 
-- **(2)** The concessionaire may at any time apply to the Minister for a variation or extension to the concession and such application shall be treated as if it were an application for a concession; and the provisions of sections 17S to 17ZB of this Act shall apply accordingly.
+- **(2)** The concessionaire may at any time apply to the Minister for a variation or extension to the concession and such application shall be treated as if it were an application for a concession; and the provisions of sections 17S to 17ZB shall apply accordingly.
 
 - **(3)** The Minister, on request or on his or her own motion, may vary the conditions of a concession where—
 
@@ -18,7 +18,7 @@
 
   and the concessionaire shall be bound by every such variation.
 
-- **(4)** Subject to subsection (5) of this section, a memorandum of any variation or extension shall be executed by the Minister and by the concessionaire and, if it relates to a lease or licence or easement registered with the District Land Registrar, shall be registered with the District Land Registrar who shall enter an appropriate memorial on the register book copy of the lease or licence or easement and on the outstanding copy thereof.
+- **(4)** Subject to subsection (5), a memorandum of any variation or extension shall be executed by the Minister and by the concessionaire and, if it relates to a lease or licence or easement registered with the District Land Registrar, shall be registered with the District Land Registrar who shall enter an appropriate memorial on the register book copy of the lease or licence or easement and on the outstanding copy thereof.
 
 - **(5)** Notwithstanding anything to the contrary in section 66 of the Land Transfer Act 1952, a memorial of variation of any lease in respect of which a certificate of title has been issued under that section shall be entered on all relevant instruments and on that certificate of title, which shall have full validity, subject to that variation.
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 17ZC: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZC: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

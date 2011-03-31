@@ -1,6 +1,6 @@
 # Section 26ZZM: Disposal of seized dog
 
-- **(1)** Where a warranted officer or any other person seizes a dog under any provision of section 26ZZL of this Act, that warranted officer or other person may—
+- **(1)** Where a warranted officer or any other person seizes a dog under any provision of section 26ZZL, that warranted officer or other person may—
 
   - **(a)** cause that dog to be returned to its owner; or
 
@@ -8,7 +8,7 @@
 
   - **(c)** place the dog in the custody of a territorial authority to be impounded under section 69 of the Dog Control Act 1996.
 
-- **(2)** Where a dog is held by the Director-General under subsection (1)(b) of this section, the following provisions shall apply:
+- **(2)** Where a dog is held by the Director-General under subsection (1)(b), the following provisions shall apply:
 
   - **(a)** the Director-General may, in his or her discretion, return the dog to its owner subject to payment by the owner of any charges incurred, unless the Director-General, in his or her discretion, decides to waive or reduce the charges:
 
@@ -22,10 +22,10 @@
 
   - **(d)** the sale, destruction, or other disposal of a dog under these provisions shall not relieve any former owner of the dog of the liability to pay any fees incurred in respect of the dog's seizure, sustenance, and holding.
 
-- **(3)** Where a dog which is not registered under the Dog Control Act 1996 but which ought to be so registered is held by the Department under subsection (1)(b) of this section, no offence is committed against section 42 of that Act by the person holding the dog under subsection (1)(b) of this section.
+- **(3)** Where a dog which is not registered under the Dog Control Act 1996 but which ought to be so registered is held by the Department under subsection (1)(b), no offence is committed against section 42 of that Act by the person holding the dog under subsection (1)(b).
 
-- **(4)** Except as provided in subsection (1)(c) of this section, nothing in section 69 of the Dog Control Act 1996 affects or limits the provisions of this section.
+- **(4)** Except as provided in subsection (1)(c), nothing in section 69 of the Dog Control Act 1996 affects or limits the provisions of this section.
 
 ## History
 
-- Section 26ZZM: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZZM: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).

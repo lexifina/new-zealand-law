@@ -1,6 +1,6 @@
 # Section 16A: Exchanges of stewardship areas
 
-- **(1)** Subject to subsections (2) and (3) of this section, the Minister may, by notice in the *Gazette*, authorise the exchange of any stewardship area or any part of any stewardship area for any other land.
+- **(1)** Subject to subsections (2) and (3), the Minister may, by notice in the *Gazette*, authorise the exchange of any stewardship area or any part of any stewardship area for any other land.
 
 - **(2)** The Minister shall not authorise any such exchange unless the Minister is satisfied, after consultation with the local Conservation Board, that the exchange will enhance the conservation values of land managed by the Department and promote the purposes of this Act.
 
@@ -12,7 +12,7 @@
 
 - **(6)** Upon the transfer of any stewardship area or any part of any stewardship area under this section, that land shall cease to be subject to this Act.
 
-- **(7)** Nothing in section 26 or section 49 of this Act shall apply to the exchange of land under this section.
+- **(7)** Nothing in section 26 or section 49 shall apply to the exchange of land under this section.
 
 - **(7A)** Nothing in section 40 of the Public Works Act 1981 applies to the exchange of land under this section.
 
@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 16A: inserted, on 10 April 1990, by section 11 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 16A(7A): inserted, on 25 November 1994, by section 5 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 16A: inserted, on 10 April 1990, by section 11 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 16A(7A): inserted, on 25 November 1994, by section 5 of the Conservation Amendment Act 1994 (1994 No 108).

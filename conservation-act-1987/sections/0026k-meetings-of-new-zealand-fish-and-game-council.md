@@ -1,14 +1,14 @@
 # Section 26K: Meetings of New Zealand Fish and Game Council
 
-- **(1)** Meetings of the New Zealand Fish and Game Council shall be held at least twice a year at such times and places as the New Zealand Fish and Game Council or the Chairperson from time to time appoints.
+- **(1)** Meetings of the New Zealand Fish and Game Council shall be held at least twice a year at such times and places as the New Zealand Fish and Game Council or the chairperson from time to time appoints.
 
-- **(2)** A special meeting shall be called by the Chairperson whenever 3 or more members so request in writing.
+- **(2)** A special meeting shall be called by the chairperson whenever 3 or more members so request in writing.
 
 - **(3)** At any meeting of the New Zealand Fish and Game Council, a majority of the members in office shall form a quorum, and no business shall be transacted at any meeting unless such a quorum is present.
 
 - **(4)** Every question before any meeting of the New Zealand Fish and Game Council shall be determined by a majority of the members present and voting on the question, and proper minutes shall be kept of proceedings.
 
-- **(5)** At any meeting of the New Zealand Fish and Game Council, the Chairperson of that meeting shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
+- **(5)** At any meeting of the New Zealand Fish and Game Council, the chairperson of that meeting shall have a deliberative vote and, in the case of an equality of votes, shall also have a casting vote.
 
 - **(6)** The powers of the New Zealand Fish and Game Council shall not be affected by any vacancy in its membership, nor shall the proceedings of the New Zealand Fish and Game Council be invalidated merely because of the subsequent discovery that some defect existed in the appointment of any member.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 26K: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26K: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).

@@ -1,12 +1,12 @@
 # Section 17M: Procedure for preparation, approval, review, and amendment of sports fish and game management plans
 
-- **(1)** Every draft sports fish and game management plan shall be prepared by a Fish and Game Council in the manner provided in subsection (2) of this section.
+- **(1)** Every draft sports fish and game management plan shall be prepared by a Fish and Game Council in the manner provided in subsection (2).
 
 - **(2)** The following provisions shall apply to the preparation and approval of sports fish and game management plans:
 
   - **(a)** the Fish and Game Council—
 
-    - **(i)** shall publish a notice of the draft plan either in some newspaper circulating in the area in which the subject-matter of the notice is situated or, if the draft is of national importance, at least once in each of 5 daily newspapers published in Auckland, Hamilton, Wellington, Christchurch, and Dunedin, respectively; and
+    - **(i)** shall publish a notice of the draft plan either in some newspaper circulating in the area in which the subject matter of the notice is situated or, if the draft is of national importance, at least once in each of 5 daily newspapers published in Auckland, Hamilton, Wellington, Christchurch, and Dunedin, respectively; and
 
     - **(ii)** shall give notice of the draft plan to the Director-General and, so far as is practicable, to representatives of the appropriate iwi authorities, and to the appropriate regional councils and territorial authorities within the meaning of the Local Government Act 2002; and
 
@@ -18,7 +18,7 @@
 
     - **(vi)** shall give full consideration to any submissions and opinion made known to the Fish and Game Council:
 
-  - **(b)** every notice under paragraph (a) of this subsection shall state that the draft plan is available for inspection at the places and times specified in the notice:
+  - **(b)** every notice under paragraph (a) shall state that the draft plan is available for inspection at the places and times specified in the notice:
 
   - **(c)** from the date of public notification of a draft plan until public opinion of it has been made known to the Fish and Game Council, the draft shall be made available by the Fish and Game Council for public inspection during normal office hours, in such places and quantities as are likely to encourage public participation in the development of the proposal:
 
@@ -26,13 +26,13 @@
 
   - **(e)** the Fish and Game Council shall prepare a summary of the submissions received on the draft and public opinion made known about it:
 
-  - **(f)** the Fish and Game Council shall send the draft to the Minister with the summary prepared under paragraph (e) of this subsection and a written statement of any matters of content on which the Director-General and the Council are unable to agree:
+  - **(f)** the Fish and Game Council shall send the draft to the Minister with the summary prepared under paragraph (e) and a written statement of any matters of content on which the Director-General and the Council are unable to agree:
 
   - **(g)** the Minister shall approve the draft or send it back to the Fish and Game Council for further consideration before approving it.
 
 - **(3)** The Fish and Game Council may at any time review or amend any sports fish and game management plan.
 
-- **(4)** Subject to subsection (6) of this section, the review of any sports fish and game management plan and amendments shall be dealt with under subsection (2) of this section, which shall apply with any necessary modifications.
+- **(4)** Subject to subsection (6), the review of any sports fish and game management plan and amendments shall be dealt with under subsection (2), which shall apply with any necessary modifications.
 
 - **(5)** The following provision shall also apply in relation to the review of any sports fish and game management plan:
 
@@ -42,9 +42,9 @@
 
   - **(c)** the Minister may, after consultation with the Fish and Game Councils affected, extend that period of review.
 
-- **(6)** Where the proposed amendment of any sports fish and game management plan is of such a nature that the Fish and Game Council considers that it will not materially affect the objectives or policies expressed in the plan or the public interest in the area concerned, the amendment shall be dealt with under paragraphs (e) to (g) of subsection (2) of this section, which shall apply with any necessary modifications.
+- **(6)** Where the proposed amendment of any sports fish and game management plan is of such a nature that the Fish and Game Council considers that it will not materially affect the objectives or policies expressed in the plan or the public interest in the area concerned, the amendment shall be dealt with under paragraphs (e) to (g) of subsection (2), which shall apply with any necessary modifications.
 
 ## History
 
-- Section 17M: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 17M(2)(a)(ii): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 17M: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17M(2)(a)(ii): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

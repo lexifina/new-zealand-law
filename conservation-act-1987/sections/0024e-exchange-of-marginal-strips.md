@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may, by notice in the *Gazette*, authorise the exchange of any marginal strip for another strip of land.
 
-- **(2)** The Minister shall not authorise the exchange of any marginal strip unless the Minister is satisfied that the exchange will better achieve the purposes specified in section 24C of this Act.
+- **(2)** The Minister shall not authorise the exchange of any marginal strip unless the Minister is satisfied that the exchange will better achieve the purposes specified in section 24C.
 
 - **(3)** The land taken by the Crown in exchange for any marginal strip shall be deemed to be reserved as marginal strip.
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 24E: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24E: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).

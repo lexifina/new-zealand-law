@@ -8,7 +8,7 @@
 
   **amend**, in relation to any conservation management strategy, conservation management plan, freshwater fisheries management plan, or sports fish and game management plan, means any change that does not affect the objectives of the strategy or plan
 
-  **Anglers Notice** means a notice published in the *Gazette* by a Fish and Game Council under section 26R of this Act
+  **Anglers Notice** means a notice published in the *Gazette* by a Fish and Game Council under section 26R
 
   **animal** means any member of the animal kingdom other than a human being
 
@@ -24,6 +24,8 @@
 
   **certified aerodrome** means an aerodrome licensed under the Civil Aviation Regulations 1953 or certificated under rules made under the Civil Aviation Act 1990
 
+  **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
   **companion dog** means a dog certified by the Top Dog Companion Trust as being a companion dog or a dog under training as a companion dog
 
   **concession** or **concession document**—
@@ -38,7 +40,7 @@
 
     - **(iv)** an easement—
 
-    granted under Part 3B of this Act; and
+    granted under Part 3B; and
 
   - **(b)** includes any activity authorised by the concession document
 
@@ -52,7 +54,7 @@
 
   - **(d)** the grantee of an easement—
 
-  under Part 3B of this Act
+  under Part 3B
 
   **conservation** means the preservation and protection of natural and historic resources for the purpose of maintaining their intrinsic values, providing for their appreciation and recreational enjoyment by the public, and safeguarding the options of future generations
 
@@ -62,21 +64,23 @@
 
   - **(b)** land in respect of which an interest is held under this Act for conservation purposes
 
-  **Conservation Board** or **Board** means a Conservation Board established under section 6L of this Act
+  **Conservation Board** or **Board** means a Conservation Board established under section 6L
 
   **conservation management plan** means a conservation management plan approved under section 14E of the Wildlife Act 1953, section 8 of the Marine Reserves Act 1971, section 40B of the Reserves Act 1977, section 3D of the Marine Mammals Protection Act 1978, or section 17G of this Act
 
-  **conservation management strategy** means a conservation management strategy approved under section 17F of this Act
+  **conservation management strategy** means a conservation management strategy approved under section 17F
 
   **contaminant** has the same meaning as it has in the Resource Management Act 1991
 
-  **controlled dog area** means any area declared, by notice published in the *Gazette* under section 26ZS of this Act, to be a controlled dog area
+  **controlled dog area** means any area declared, by notice published in the *Gazette* under section 26ZS, to be a controlled dog area
 
   **Crown land** has the same meaning as in the Land Act 1948
 
+  **customary marine title area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
   **day** means a period of 24 hours beginning at midnight and ending with the following midnight
 
-  **department** means the Department of Conservation
+  **Department** means the Department of Conservation
 
   **Deputy Director-General** means a Deputy Director-General of Conservation
 
@@ -86,11 +90,11 @@
 
   **effect** has the same meaning as it has in the Resource Management Act 1991
 
-  **Fish and Game Council** means a Fish and Game Council established under section 26P of this Act
+  **Fish and Game Council** means a Fish and Game Council established under section 26P
 
-  **fish and game ranger** means a fish and game ranger appointed pursuant to section 26FA of this Act or deemed to be appointed under that section
+  **fish and game ranger** means a fish and game ranger appointed pursuant to section 26FA or deemed to be appointed under that section
 
-  **fishery** means one or more stocks or parts of stocks or one or more species of freshwater fish or aquatic life that can be treated as a unit for the purposes of conservation or management
+  **fishery** means 1 or more stocks or parts of stocks or 1 or more species of freshwater fish or aquatic life that can be treated as a unit for the purposes of conservation or management
 
   **fishery officer** means any officer specified as such in section 76 of the Fisheries Act 1983
 
@@ -122,7 +126,7 @@
 
   **freshwater fish** includes all species of finfish of the Classes Agnatha and Osteichthyes, and all shellfish of the Classes Mollusca and Crustacea, that must, at any time in the life history of the species, inhabit fresh water; and includes any part thereof and such finfish and shellfish that seasonally migrate into or out of freshwater
 
-  **freshwater fisheries management plan** means a freshwater fisheries management plan approved under section 17K of this Act
+  **freshwater fisheries management plan** means a freshwater fisheries management plan approved under section 17K
 
   **game** has the same meaning as in the Wildlife Act 1953
 
@@ -140,7 +144,7 @@
 
   **interest**, in relation to any land, includes an estate in, and a right over or in respect of, the land; but does not include any right under or in respect of any covenant registered against land
 
-  **lake** means a body of fresh water whose bed has an area of 8 hectares or more and which is entirely or nearly surrounded by land
+  **lake** means a body of fresh water whose bed has an area of 8 hectares or more and which is entirely or nearly surrounded by land
 
   **lease**—
 
@@ -156,7 +160,7 @@
 
     - **(iii)** any document purporting to be a lease (whether or not the document gives the lessee exclusive possession of the land concerned) and purporting to be issued under this Act before the commencement of section 2(2) of the Conservation Amendment Act 1996; but
 
-  - **(b)** does not include a licence referred to in paragraph (b)(ii) of the definition of the term **licence**;—
+  - **(b)** does not include a licence referred to in paragraph (b)(ii) of the definition of the term licence;—
 
   and **lessee** has a corresponding meaning
 
@@ -164,19 +168,19 @@
 
   - **(a)** means—
 
-    - **(i)** a *profit a prendre* or any other grant that gives a non-exclusive interest in land; or
+    - **(i)** a *profit à prendre* or any other grant that gives a non-exclusive interest in land; or
 
     - **(ii)** a grant that makes provision for any activity on the land that the licensee is permitted to carry out; and
 
   - **(b)** includes—
 
-    - **(i)** any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a) of this definition) and issued under any former Act; and
+    - **(i)** any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a)) and issued under any former Act; and
 
     - **(ii)** any document purporting to be a licence and purporting to grant an exclusive interest in land, and issued under any former Act or issued under this Act before the commencement of section 2(2) of the Conservation Amendment Act 1996; and
 
-    - **(iii)** any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a) of this definition) and issued under this Act before the commencement of the said section 2(2);—
+    - **(iii)** any document purporting to be a licence (whether or not the licence gives an interest, or makes any provision, referred to in paragraph (a)) and issued under this Act before the commencement of the said section 2(2);—
 
-    and **licensee** has a corresponding meaning
+  and **licensee** has a corresponding meaning
 
   **livestock** means any ass, cattle, or other browsing animal (not being a deer or goat or a marine mammal, fish, or shellfish), horse, mule, sheep, or swine, of whatever age or sex and whether or not neutered; and includes any animal, of whatever age or sex and whether or not neutered, of a class declared to be livestock for the purposes of this Act by the Governor-General by Order in Council
 
@@ -186,7 +190,7 @@
 
   **Maori land** has the same meaning as in Te Ture Whenua Maori Act 1993
 
-  **marginal strip** means any strip of land reserved or deemed to be reserved by section 24 or section 24E(3) or section 24G of this Act for the purposes specified in section 24C of this Act; and includes any part of any such strip
+  **marginal strip** means any strip of land reserved or deemed to be reserved by section 24 or section 24E(3) or section 24G for the purposes specified in section 24C; and includes any part of any such strip
 
   **Minister** means the Minister of Conservation
 
@@ -204,17 +208,17 @@
 
   and includes any interest in a natural resource
 
-  **nature conservation** means the preservation and protection of the natural resources of New Zealand, having regard to their intrinsic values and having special regard to indigenous flora and fauna, natural eco-systems and landscape
+  **nature conservation** means the preservation and protection of the natural resources of New Zealand, having regard to their intrinsic values and having special regard to indigenous flora and fauna, natural ecosystems, and landscape
 
-  **New Zealand Conservation Authority** or **Conservation Authority** or **Authority** means the New Zealand Conservation Authority established under section 6A of this Act
+  **New Zealand Conservation Authority** or **Conservation Authority** or **Authority** means the New Zealand Conservation Authority established under section 6A
 
-  **New Zealand Fish and Game Council** means the New Zealand Fish and Game Council established under section 26B of this Act
+  **New Zealand Fish and Game Council** means the New Zealand Fish and Game Council established under section 26B
 
-  **Nga Whenua Rahui kawenata** means an agreement entered into under section 27A of this Act
+  **Nga Whenua Rahui kawenata** means an agreement entered into under section 27A
 
-  **open dog area** means any area declared, by notice published in the *Gazette* under section 26ZS of this Act, to be an open dog area
+  **open dog area** means any area declared, by notice published in the *Gazette* under section 26ZS, to be an open dog area
 
-  **operational work plan** means an annual operational work plan having effect under section 26Q(3) of this Act
+  **operational work plan** means an annual operational work plan having effect under section 26Q(3)
 
   **owner**, in relation to any dog, means every person who—
 
@@ -224,19 +228,21 @@
 
   - **(c)** the parent or guardian of a person under the age of 16 years who—
 
-    - **(i)** is the owner of the dog pursuant to paragraph (a) or paragraph (b) of this definition; and
+    - **(i)** is the owner of the dog pursuant to paragraph (a) or paragraph (b); and
 
     - **(ii)** is a member of the parent's or guardian's household living with and dependent on the parent or guardian;—
 
   but does not include any person who has seized or taken custody of the dog under this Act or the Animal Welfare Act 1999 or the National Parks Act 1980 or the Dog Control Act 1996 or any order made under the Dog Control Act 1996 or the Animal Welfare Act 1999
 
-  **permit** in relation to Part 3B of this Act,—
+  **permit** in relation to Part 3B,—
 
   - **(a)** means a grant of rights to undertake an activity that does not require an interest in land; and
 
   - **(b)** includes any authorisation or licence granted before the date of commencement of this definition that granted similar rights; and—
 
   **permit holder** has a corresponding meaning
+
+  **planning document** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
   **plant** means any member of the plant kingdom; and includes any alga, bacterium, or fungus, and any part of or seed or spore from any plant
 
@@ -274,15 +280,15 @@
 
   - **(b)** its augmentation, enhancement, or expansion
 
-  **review**, in relation to any conservation management strategy or management plan, means to consider all objectives and policies of those provisions under review and to approve a new strategy or plan, having regard to increased knowledge or changed circumstances; and, for the purposes of this definition, an objective is a statement of intent from which a policy is derived
+  **review**, in relation to any conservation management strategy or management plan, means to consider all objectives and policies of those provisions under review and to approve a new strategy or plan, having regard to increased knowledge or changed circumstances; and, for the purposes of this definition, an **objective** is a statement of intent from which a policy is derived
 
-  **sale** includes every method of disposition for valuable consideration, including barter; and includes the disposition to an agent for sale on consignment; and also includes offering or attempting to sell, or receiving or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or permitting to be sold, offered, or exposed for sale; and also includes disposal by way of gambling; and sell and sold have corresponding meanings
+  **sale** includes every method of disposition for valuable consideration, including barter; and includes the disposition to an agent for sale on consignment; and also includes offering or attempting to sell, or receiving or having in possession for sale, or exposing for sale, or sending or delivering for sale, or causing or permitting to be sold, offered, or exposed for sale; and also includes disposal by way of gambling; and **sell** and **sold** have corresponding meanings
 
   **ship** means a ship, boat, hovercraft, raft, or vessel of any other description used, or designed to be used, in navigation
 
   **sports fish** means every species of freshwater fish that the Governor-General may declare, by Order in Council, to be sports fish for the purposes of this Act; and any such Order in Council may be expressed to apply to freshwater fish in any specified freshwater or other waters
 
-  **sports fish and game management plan** means a sports fish and game management plan approved under section 17M of this Act
+  **sports fish and game management plan** means a sports fish and game management plan approved under section 17M
 
   **sports fishing guide** means a person whose services are actively promoted or advertised for hire or reward with the express purpose of organising and assisting persons to fish for sports fish
 
@@ -300,9 +306,9 @@
 
   - **(b)** a watercourse area; or
 
-  - **(c)** land held under this Act for one or more of the purposes described in section 18(1) of this Act; or
+  - **(c)** land held under this Act for 1 or more of the purposes described in section 18(1); or
 
-  - **(d)** land in respect of which an interest is held under this Act for one or more of the purposes described in section 18(1) of this Act
+  - **(d)** land in respect of which an interest is held under this Act for 1 or more of the purposes described in section 18(1)
 
   **taking**—
 
@@ -310,7 +316,7 @@
 
   - **(b)** in relation to any fish, means fishing; and **takes** and **to take** have a corresponding meaning
 
-  **Taupo fishery** means the fishery to which section 14 of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 relates
+  **Taupo Fishery** means the fishery to which section 14 of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926 relates
 
   **vehicle** has the same meaning as in the Land Transport Act 1998; but includes any vehicle from which any wheels have been removed
 
@@ -318,13 +324,13 @@
 
   - **(a)** who—
 
-    - **(i)** is a warranted officer appointed under section 59 of this Act; or
+    - **(i)** is a warranted officer appointed under section 59; or
 
-    - **(ii)** is a person deemed by section 59(2) or section 59(9) of this Act to be a warranted officer for the purposes of this Act; and
+    - **(ii)** is a person deemed by section 59(2) or section 59(9) to be a warranted officer for the purposes of this Act; and
 
   - **(b)** is acting on or in respect of any matter or thing arising, situated, or formerly situated in the district, area, or areas for which the person is appointed or is deemed to be a warranted officer
 
-  **watercourse area** means land for the time being declared to be such an area under section 23 of this Act
+  **watercourse area** means land for the time being declared to be such an area under section 23
 
   **wild animal** has the same meaning as in section 2 of the Wild Animal Control Act 1977; but does not include any animal product derived from a wild animal
 
@@ -332,83 +338,83 @@
 
   **working day** means a day that is not a Saturday, a Sunday, Waitangi Day, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, or a day during a period commencing on any Christmas Day and ending with the 15th day of the following January.
 
-- **(2)** In this Act, unless the context otherwise requires, **conservation park**, **ecological area**, **sanctuary area**, or **wilderness area**, mean an area held for ecological, park, sanctuary, or wilderness purposes under section 18(1) of this Act.
+- **(2)** In this Act, unless the context otherwise requires, **conservation park**, **ecological area**, **sanctuary area**, or **wilderness area**, mean an area held for ecological, park, sanctuary, or wilderness purposes under section 18(1).
 
-- **(3)** For the purposes of this Act, the Governor-General may from time to time, by Order in Council, declare any species to be included in or excluded from the definitions of the terms **aquatic life**, **freshwater fish**, or **sports fish** in subsection (1) of this section; and any such declaration may be expressed to apply to any species in any specified areas or waters, or generally throughout New Zealand.
+- **(3)** For the purposes of this Act, the Governor-General may from time to time, by Order in Council, declare any species to be included in or excluded from the definitions of the terms aquatic life, freshwater fish, or sports fish in subsection (1); and any such declaration may be expressed to apply to any species in any specified areas or waters, or generally throughout New Zealand.
 
 ## History
 
-- Section 2(1) *aircraft*: the Civil Aviation Act 1990 was substituted, on 1 September 1990, for the repealed Civil Aviation Act 1964 pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
-- Section 2(1) *activity*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *amend*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *Anglers Notice*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *aquatic life*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *bed*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *certified aerodrome*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *companion dog*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *concession*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *concessionaire*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *Conservation Board* or *Board*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *conservation management plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *conservation management plan*: amended, on 27 September 2001, by section 3(a) of the Conservation Amendment Act 2001 (2001 No 59).
-- Section 2(1) *conservation management strategy*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *contaminant*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *controlled dog area*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *day*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *Director*: inserted, on 25 November 1994, by section 2(1) of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 2(1) *District Anglers Notice*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *District Anglers Notice*: omitted, on 13 March 1996, by section 2(1) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *effect*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *Fish and Game Council*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *fish and game ranger*: inserted, on 25 November 1994, by section 2(2) of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 2(1) *fishery*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *fishery officer*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *fishing*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *foreshore*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *freshwater*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *freshwater fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *freshwater fisheries management plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *game*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *game bird habitat stamp*: inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 2(1) *game hunting guide*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *guide dog*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *guide dog*: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act (2002 No 3(P)).
-- Section 2(1) *historic resource*: the Historic Places Act 1993 has been substituted, on 1 July 1993, for the repealed Historic Places Act 1980 by section 118(1) of the Historic Places Act 1993 (1993 No 38).
-- Section 2(1) *indigenous fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *lake*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *lease*: substituted, on 1 July 1996, by section 2(2) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *licence*: substituted, on 1 July 1996, by section 2(2) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *livestock*: amended, on 25 November 1994, by section 2(3) of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 2(1) *management plan*: repealed, on 27 September 2001, by section 3(b) of the Conservation Amendment Act 2001 (2001 No 59).
-- Section 2(1) *manawhenua*: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
-- Section 2(1) *Maori*: Te Ture Whenua Maori Act 1993 substituted, on 1 July 1993, for the repealed Maori Affairs Act 1993.
-- Section 2(1) *Maori land*: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
-- Section 2(1) *marginal strip*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *nature conservation*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *New Zealand Conservation Authority*, or *Conservation Authority* or *Authority*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *New Zealand Fish and Game Council*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *Nga Whenua Rahui kawenata*: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
-- Section 2(1) *open dog area*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *operational work plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *owner*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
-- Section 2(1) *permit*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *private land*: Te Ture Whenua Maori Act 1993 substituted, on 1 July 1993, for the repealed Maori Affairs Act 1993.
-- Section 2(1) *protected wildlife*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *protected wildlife vulnerable to dogs*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *review*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *sale*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *sale*: amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 2(1) *ship*: substituted, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 2(1) *sports fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *sports fish and game management plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *sports fishing guide*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *taking*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *Taupo**fishing*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 2(1) *warranted officer*: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
-- Section 2(1) *wildlife*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 2(1) *walkway*: repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
-- Section 2(1) *walkway*: repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
-- Section 2(3): inserted, on 10 April 1990, by section 3(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section (3):inserted, on 10 April 1990, by section 3(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *activity*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *aircraft*: amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
+- Section 2(1) *amend*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *Anglers Notice*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *aquatic life*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *bed*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *certified aerodrome*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *companion dog*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *concession* or *concession document*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *concessionaire*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *Conservation Board* or *Board*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *conservation management plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *conservation management plan*: amended, on 27 September 2001, by section 3(a) of the Conservation Amendment Act 2001 (2001 No 59).
+- Section 2(1) *conservation management strategy*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *contaminant*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *controlled dog area*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *customary marine title area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *day*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *Director*: inserted, on 25 November 1994, by section 2(1) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 2(1) *District Anglers Notice*: repealed, on 13 March 1996, by section 2(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *effect*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *Fish and Game Council*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *fish and game ranger*: inserted, on 25 November 1994, by section 2(2) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 2(1) *fishery*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *fishery officer*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *fishing*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *foreshore*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *freshwater*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *freshwater fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *freshwater fisheries management plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *game*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *game bird habitat stamp*: inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 2(1) *game hunting guide*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *guide dog*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *guide dog*: amended, on 30 April 2003, by section 28(1) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
+- Section 2(1) *historic resource*: amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
+- Section 2(1) *indigenous fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *lake*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *lease*: substituted, on 1 July 1996, by section 2(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *licence*: substituted, on 1 July 1996, by section 2(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *livestock*: amended, on 25 November 1994, by section 2(3) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 2(1) *management plan*: repealed, on 27 September 2001, by section 3(b) of the Conservation Amendment Act 2001 (2001 No 59).
+- Section 2(1) *manawhenua*: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
+- Section 2(1) *Maori*: amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *Maori land*: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
+- Section 2(1) *marginal strip*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *nature conservation*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *New Zealand Conservation Authority* or *Conservation Authority* or *Authority*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *New Zealand Fish and Game Council*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *Nga Whenua Rahui kawenata*: inserted, on 24 March 1993, by section 2 of the Conservation Amendment Act 1993 (1993 No 9).
+- Section 2(1) *open dog area*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *operational work plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *owner*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *owner*: amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 2(1) *permit*: inserted, on 13 March 1996, by section 2(4) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *planning document*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 2(1) *private land* paragraph (a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) *protected wildlife*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *protected wildlife vulnerable to dogs*: inserted, on 2 May 1996, by section 2(1) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *review*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *sale*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *sale*: amended, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 2(1) *ship*: substituted (with effect on 1 April 1987), on 2 July 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 2(1) *sports fish*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *sports fish and game management plan*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *sports fishing guide*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(1) *taking*: substituted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *Taupo Fishery*: inserted, on 10 April 1990, by section 3(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 2(1) *walkway*: repealed, on 30 September 2008, by section 82 of the Walking Access Act 2008 (2008 No 101).
+- Section 2(1) *warranted officer*: substituted, on 2 May 1996, by section 2(2) of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 2(1) *wildlife*: inserted, on 13 March 1996, by section 2(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 2(3): added, on 10 April 1990, by section 3(2) of the Conservation Law Reform Act 1990 (1990 No 31).

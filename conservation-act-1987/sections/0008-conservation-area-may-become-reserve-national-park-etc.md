@@ -4,11 +4,11 @@
 
 - **(1A)** The Minister may from time to time, by notice in the *Gazette*, declare any conservation area to be a reserve under the Reserves Act 1977 and to have a classification under that Act, or to be included in any existing reserve under that Act, and may in like manner amend or revoke any such notice; and every such declaration shall have effect as a reservation under that Act for the purposes specified in the notice.
 
-- **(2)** Upon becoming a reserve, sanctuary, refuge, or national park, a conservation area shall cease to be a conservation area, notwithstanding that there has been no compliance with section 16 or section 26 of this Act.
+- **(2)** Upon becoming a reserve, sanctuary, refuge, or national park, a conservation area shall cease to be a conservation area, notwithstanding that there has been no compliance with section 16 or section 26.
 
-- **(3)** Upon the revocation of any notice given under subsection (1A) of this section, the land to which that notice related shall become a conservation area and have the same status as it had immediately before the commencement of that notice.
+- **(3)** Upon the revocation of any notice given under subsection (1A), the land to which that notice related shall become a conservation area and have the same status as it had immediately before the commencement of that notice.
 
 ## History
 
-- Section 8(1A): inserted, on 10 April 1990, by section 6(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 8(3): inserted, on 10 April 1990, by section 6(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 8(1A): inserted, on 10 April 1990, by section 6(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 8(3): added, on 10 April 1990, by section 6(2) of the Conservation Law Reform Act 1990 (1990 No 31).

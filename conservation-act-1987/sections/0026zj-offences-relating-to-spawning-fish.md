@@ -12,7 +12,7 @@
 
   - **(e)** while in the vicinity of any river or stream where sports fish are congregating or have congregated for spawning, has possession or control of any spear, gaff, speargun, trap, or similar device or material suitable for the taking of any sports fish, in circumstances likely to result in the taking of sports fish.
 
-- **(2)** Nothing in subsection (1) of this section shall apply to—
+- **(2)** Nothing in subsection (1) shall apply to—
 
   - **(a)** the taking of freshwater fish or the eggs or larvae of such fish for the purposes of scientific investigation or data collection, under a permit or authority under this Act, and in accordance with any conditions imposed by such permit or authority:
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 26ZJ: inserted, on 10 April 1990, by section 17of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZJ: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).

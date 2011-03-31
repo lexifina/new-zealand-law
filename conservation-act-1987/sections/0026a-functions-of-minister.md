@@ -4,9 +4,9 @@
 
   - **(a)** to approve policies and management plans for sports fish and game, and their habitats:
 
-  - **(b)** to recommend to the Governor-General the making of any necessary Orders in Council under section 2(3) of this Act:
+  - **(b)** to recommend to the Governor-General the making of any necessary Orders in Council under section 2(3):
 
-  - **(c)** to define not more than 12 regions for the purposes of this Part of this Act, by notice in the *Gazette*; and the Minister may in like manner—
+  - **(c)** to define not more than 12 regions for the purposes of this Part, by notice in the *Gazette*; and the Minister may in like manner—
 
     - **(i)** alter the boundaries of any region by including any defined area in the region, or by excluding any defined area from the region and including that area in any other region:
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 26A: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26A: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).

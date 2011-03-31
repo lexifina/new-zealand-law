@@ -8,7 +8,7 @@
 
   - **(c)** regulating the protection of natural or historic resources or conservation areas, or conservation areas of any class or description, and the prevention of fires in them:
 
-  - **(d)** in fulfilment of the conditions of the deed of cession of Stewart Island dated the 29th day of June 1864, and after consultation with the Maori owners, securing to the Maori the Titi Islands and other islands adjacent to Stewart Island mentioned in the deed, and protecting the islands from trespassers, and the birds frequenting them from destruction:
+  - **(d)** in fulfilment of the conditions of the deed of cession of Stewart Island dated 29 June 1864, and after consultation with the Maori owners, securing to the Maori the Titi Islands and other islands adjacent to Stewart Island mentioned in the deed, and protecting the islands from trespassers, and the birds frequenting them from destruction:
 
   - **(e)** providing for the care, management, and protection of any natural or historic resource or any conservation area or areas:
 
@@ -32,7 +32,7 @@
 
   - **(o)** providing for such matters as may be contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-- **(2)** Any regulations made under subsection (1)(k) of this section may—
+- **(2)** Any regulations made under subsection (1)(k) may—
 
   - **(a)** specify the person by whom any fees or levies prescribed under this Act are payable:
 
@@ -48,6 +48,6 @@
 
 ## History
 
-- Section 48: substituted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 48(1)(m): amended, on 15 November 2000, by section 5 of the Conservation Amendment Act 2000 (2000 No 56).
-- Section 48(2): amended, on 25 November 1994, by section 22 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 48: substituted, on 10 April 1990, by section 27 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 48(1)(m): amended, on 15 November 2000, by section 5 of the Conservation Amendment Act 2000 (2000 No 56).
+- Section 48(2): amended, on 25 November 1994, by section 22 of the Conservation Amendment Act 1994 (1994 No 108).

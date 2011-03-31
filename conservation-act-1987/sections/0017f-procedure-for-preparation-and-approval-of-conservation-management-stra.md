@@ -2,9 +2,9 @@
 
 The following provisions shall apply to the preparation and approval of draft conservation management strategies:
 
-- **(a)** every draft shall be prepared by the Director-General in consultation with the Conservation Boards affected by it and such other persons or organisations, as the Director-General considers practicable and appropriate, and then notified in accordance with section 49(1) of this Act and to the appropriate regional councils and territorial authorities within the meaning of the Local Government Act 2002 and to the appropriate iwi authorities, and that provision shall apply as if the notice were required to be given by the Minister:
+- **(a)** every draft shall be prepared by the Director-General in consultation with the Conservation Boards affected by it and such other persons or organisations, as the Director-General considers practicable and appropriate, and then notified in accordance with section 49(1) and to the appropriate regional councils and territorial authorities within the meaning of the Local Government Act 2002 and to the appropriate iwi authorities, and that provision shall apply as if the notice were required to be given by the Minister:
 
-- **(b)** every notice under paragraph (a) of this section shall—
+- **(b)** every notice under paragraph (a) shall—
 
   - **(i)** state that the draft strategy is available for inspection at the places and times specified in the notice; and
 
@@ -22,11 +22,11 @@ The following provisions shall apply to the preparation and approval of draft co
 
 - **(h)** the Director-General shall prepare a summary of the submissions received on the draft and public opinion made known about it:
 
-- **(i)** after considering such submissions and public opinion, the Director-General shall revise the draft and shall, subject to paragraph (j) of this section, send to the Conservation Boards affected the revised draft and the summary prepared under paragraph (h) of this section:
+- **(i)** after considering such submissions and public opinion, the Director-General shall revise the draft and shall, subject to paragraph (j), send to the Conservation Boards affected the revised draft and the summary prepared under paragraph (h):
 
-- **(j)** the Director-General shall comply with paragraph (i) of this section before—
+- **(j)** the Director-General shall comply with paragraph (i) before—
 
-  - **(i)** the expiration of 8 months after the date of publication of the notice given under paragraph (a) of this section; or
+  - **(i)** the expiration of 8 months after the date of publication of the notice given under paragraph (a); or
 
   - **(ii)** such later date as may be fixed in that behalf by the Minister:
 
@@ -34,9 +34,9 @@ The following provisions shall apply to the preparation and approval of draft co
 
   - **(i)** may request the Director-General to revise the draft; and
 
-  - **(ii)** shall send the draft to the Authority for approval, together with a written statement of any matters of content on which the Director-General and the Boards are unable to agree and a copy of the summary prepared under paragraph (h) of this section:
+  - **(ii)** shall send the draft to the Authority for approval, together with a written statement of any matters of content on which the Director-General and the Boards are unable to agree and a copy of the summary prepared under paragraph (h):
 
-- **(l)** the Conservation Boards affected shall send the draft received under paragraph (i) of this section to the Conservation Authority before—
+- **(l)** the Conservation Boards affected shall send the draft received under paragraph (i) to the Conservation Authority before—
 
   - **(i)** the expiration of 6 months after the date of its referral to the Boards by the Director-General; or
 
@@ -56,5 +56,5 @@ The following provisions shall apply to the preparation and approval of draft co
 
 ## History
 
-- Section 17F: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 17F(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 17F: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17F(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

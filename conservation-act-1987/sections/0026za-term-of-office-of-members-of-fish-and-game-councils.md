@@ -1,6 +1,6 @@
 # Section 26ZA: Term of office of members of Fish and Game Councils
 
-- **(1)** Subject to subsections (2) to (5) of this section, every member of a Fish and Game Council shall hold office for a term of 3 years and may be re-elected.
+- **(1)** Subject to subsections (2) to (5), every member of a Fish and Game Council shall hold office for a term of 3 years and may be re-elected.
 
 - **(2)** Any member of a Fish and Game Council may at any time be removed from office by the Minister for bankruptcy, inability to perform the functions of the office, neglect of duty, or misconduct, or a conviction for an offence involving sports fish or game or protected wildlife (being an offence under this Act or any other Act).
 
@@ -14,7 +14,7 @@
 
   - **(b)** in any other case, the Council may appoint a person to fill the vacancy after giving public notice of its intention to do so.
 
-- **(6)** Where the Minister discharges a Fish and Game Council under subsection (3) of this section,—
+- **(6)** Where the Minister discharges a Fish and Game Council under subsection (3),—
 
   - **(a)** elections shall be held to fill the vacancies thereby created; and
 
@@ -24,6 +24,6 @@
 
 ## History
 
-- Section 26ZA: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZA(2): amended, on 13 March 1996, by section 21 of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZA(2): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 26ZA: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZA(2): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 26ZA(2): amended, on 13 March 1996, by section 21 of the Conservation Amendment Act 1996 (1996 No 1).

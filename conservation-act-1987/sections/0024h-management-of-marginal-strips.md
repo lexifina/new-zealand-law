@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may from time to time appoint suitable persons to be managers of marginal strips.
 
-- **(2)** Subject to subsection (6)(c) of this section, the Minister may appoint one of the following persons to be the manager of any marginal strip:
+- **(2)** Subject to subsection (6)(c), the Minister may appoint one of the following persons to be the manager of any marginal strip:
 
   - **(a)** the owner for the time being of the land adjoining that strip:
 
@@ -12,7 +12,7 @@
 
 - **(4)** Subject to this section, the manager of a marginal strip shall—
 
-  - **(a)** Manage the strip in a way that best serves the purposes specified in section 24C of this Act; and
+  - **(a)** manage the strip in a way that best serves the purposes specified in section 24C; and
 
   - **(b)** enable members of the public to have access along the strip.
 
@@ -22,11 +22,11 @@
 
   - **(a)** the licence holder may manage and harvest exotic plantation trees existing at the time of the grant of the licence on any marginal strip adjoining the land to which the licence relates:
 
-  - **(b)** the licence holder may carry out one replanting of such trees on the strip:
+  - **(b)** the licence holder may carry out 1 replanting of such trees on the strip:
 
   - **(c)** the Minister may appoint either the licence holder or the Director-General to be manager of the strip, but shall not appoint any other person to be the manager.
 
-- **(7)** The manager of a marginal strip may request the Minister to close temporarily the strip under section 13 of this Act where any operation proposed on the strip will significantly affect public safety or where fire hazard conditions exist.
+- **(7)** The manager of a marginal strip may request the Minister to close temporarily the strip under section 13 where any operation proposed on the strip will significantly affect public safety or where fire hazard conditions exist.
 
 - **(8)** The manager of a marginal strip shall comply with any reasonable requirements or restrictions imposed in respect of the strip by the Minister by notice in writing to the manager; and the Minister shall impose such requirements or restrictions, or both, as the Minister considers reasonably necessary or expedient to protect the strip, having particular regard to the maintenance of riparian vegetation, wildlife, water quality, the health of aquatic life, and to maintain access to and the recreational use of the strip.
 
@@ -38,18 +38,18 @@
 
   - **(b)** any complaint relating to a marginal strip is being investigated; or
 
-  - **(c)** any requirement or restriction under subsection (8) of this section is being proposed.
+  - **(c)** any requirement or restriction under subsection (8) is being proposed.
 
 - **(11)** The manager of a marginal strip shall obtain the written consent of the Minister before making any significant change to the management regime of the strip, and before making or erecting any significant improvements to or on the strip.
 
-- **(12)** Subject to subsection (9) of this section, any expense incurred by a manager under this section shall be borne by the manager.
+- **(12)** Subject to subsection (9), any expense incurred by a manager under this section shall be borne by the manager.
 
 - **(13)** Every manager of a marginal strip commits an offence who—
 
   - **(a)** knowingly damages the marginal strip or causes to be damaged the strip or any part of it; or
 
-  - **(b)** knowingly uses the marginal strip for any purpose contrary to any provision of or to any requirement imposed under this Part of this Act.
+  - **(b)** knowingly uses the marginal strip for any purpose contrary to any provision of or to any requirement imposed under this Part.
 
 ## History
 
-- Section 24H: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24H: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).

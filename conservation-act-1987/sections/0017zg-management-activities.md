@@ -1,6 +1,6 @@
 # Section 17ZG: Management activities
 
-- **(1)** Subject to this Act, nothing in this Part of this Act shall affect or limit the proper exercise by the Minister or Director-General of any power to manage any land held or managed under this Act or any Act specified in Schedule 1 to this Act.
+- **(1)** Subject to this Act, nothing in this Part shall affect or limit the proper exercise by the Minister or Director-General of any power to manage any land held or managed under this Act or any Act specified in Schedule 1.
 
 - **(2)** Without limiting any power exercisable by the Minister, the Minister may—
 
@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 17ZG: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZG: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

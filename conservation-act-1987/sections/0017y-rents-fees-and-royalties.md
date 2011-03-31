@@ -1,6 +1,6 @@
 # Section 17Y: Rents, fees, and royalties
 
-- **(1)** It shall be a condition of the Minister's granting a concession under this Part of this Act that the person or body to whom the concession is granted—
+- **(1)** It shall be a condition of the Minister's granting a concession under this Part that the person or body to whom the concession is granted—
 
   - **(a)** shall pay any specified rents, fees, and royalties to the Minister; and
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 17Y: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17Y: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

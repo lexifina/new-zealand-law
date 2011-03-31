@@ -2,11 +2,11 @@
 
 - **(1)** Notwithstanding anything in the State-Owned Enterprises Act 1986 but subject to the Public Works Act 1981, no conservation area or interest in a conservation area shall be disposed of except in accordance with this Act.
 
-- **(2)** Nothing in subsection (1) of this section restricts or prevents the granting under this Act of a lease, licence, or easement over any conservation area.
+- **(2)** Nothing in subsection (1) restricts or prevents the granting under this Act of a lease, licence, or easement over any conservation area.
 
 - **(3)** Nothing in section 42 of the Public Works Act 1981 applies to the disposal of any conservation area or interest in a conservation area.
 
 ## History
 
-- Section 16(1): substituted, on 10 April 1990, by section 10 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 16(3): inserted, on 25 November 1994, by section 4 of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 16(1): substituted, on 10 April 1990, by section 10 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 16(3): added, on 25 November 1994, by section 4 of the Conservation Amendment Act 1994 (1994 No 108).

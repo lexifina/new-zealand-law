@@ -10,4 +10,4 @@ The Director-General shall keep reasonably available for public inspection durin
 
 ## History
 
-- Section 17ZI: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZI: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

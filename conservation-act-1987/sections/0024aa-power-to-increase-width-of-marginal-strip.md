@@ -2,17 +2,17 @@
 
 - **(1)** Where the Crown proposes to sell or otherwise dispose of any land, the proposal shall be subject to the succeeding provisions of this section.
 
-- **(2)** During the period of 20 working days commencing on the day after the date of the receipt of a notification under section 24(2A) of this Act in respect of the proposal,—
+- **(2)** During the period of 20 working days commencing on the day after the date of the receipt of a notification under section 24(2A) in respect of the proposal,—
 
   - **(a)** the sale or other disposition shall not proceed; and
 
   - **(b)** the Director-General shall notify the responsible department or agency whether or not he or she intends to investigate the proposal to ascertain whether or not it is appropriate to increase the width of any marginal strip that would be reserved from the sale or other disposition.
 
-- **(3)** If the Director-General fails to notify the responsible department or agency in accordance with subsection (2)(b) of this section, the department or agency may proceed with the sale or other disposition after the expiration of the period specified in that subsection and section 24 of this Act shall apply accordingly.
+- **(3)** If the Director-General fails to notify the responsible department or agency in accordance with subsection (2)(b), the department or agency may proceed with the sale or other disposition after the expiration of the period specified in that subsection and section 24 shall apply accordingly.
 
-- **(4)** If the Director-General notifies the responsible department or agency in accordance with subsection (2)(b) of this section that he or she intends to investigate the proposal,—
+- **(4)** If the Director-General notifies the responsible department or agency in accordance with subsection (2)(b) that he or she intends to investigate the proposal,—
 
-  - **(a)** the prohibition contained in subsection (2)(a) of this section shall be deemed to be extended by a further 20 working days; and
+  - **(a)** the prohibition contained in subsection (2)(a) shall be deemed to be extended by a further 20 working days; and
 
   - **(b)** during that further period of 20 working days, the Minister shall advise the responsible department or agency whether or not he or she requires the reservation of a marginal strip having a width exceeding 20 metres, and, where the Minister requires the reservation of such a marginal strip, he or she shall also specify the width of the marginal strip to be reserved.
 
@@ -20,11 +20,11 @@
 
   - **(a)** to provide effective access along the strip; and
 
-  - **(b)** to maintain the value of the strip in terms of the purposes specified in section 24C of this Act.
+  - **(b)** to maintain the value of the strip in terms of the purposes specified in section 24C.
 
-- **(6)** Where the reservation of any marginal strip under section 24(1) of this Act creates a residual area of land that is of such size or shape that it has little or no potential use either alone or in conjunction with the remainder of the land being sold or disposed of, that residual area of land may be added to the marginal strip by agreement between the responsible department or agency, and the Minister.
+- **(6)** Where the reservation of any marginal strip under section 24(1) creates a residual area of land that is of such size or shape that it has little or no potential use either alone or in conjunction with the remainder of the land being sold or disposed of, that residual area of land may be added to the marginal strip by agreement between the responsible department or agency, and the Minister.
 
-- **(7)** Where the disposition takes the form of the renewal of a lease or licence under the Land Act 1948 that is referred to in section 24(7) of this Act, the lessee or licensee is entitled to a reduction in rent or fees or royalties for any injurious affection to the lessee or licensee caused by any reservation of a marginal strip having a width exceeding 20 metres.
+- **(7)** Where the disposition takes the form of the renewal of a lease or licence under the Land Act 1948 that is referred to in section 24(7), the lessee or licensee is entitled to a reduction in rent or fees or royalties for any injurious affection to the lessee or licensee caused by any reservation of a marginal strip having a width exceeding 20 metres.
 
 - **(8)** Any reduction in rent or fees or royalties payable under this section shall be assessed by the Minister responsible for the administration of the land.
 
@@ -36,5 +36,4 @@
 
 ## History
 
-- Section 24AA: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 24AA: inserted, on 13 March 1996, by section 11 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24AA: inserted, on 13 March 1996, by section 11 of the Conservation Amendment Act 1996 (1996 No 1).

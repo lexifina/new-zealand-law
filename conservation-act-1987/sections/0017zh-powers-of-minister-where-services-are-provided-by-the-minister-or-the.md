@@ -4,7 +4,7 @@ Where any community service, benefit, or facility has been provided by the Minis
 
 - **(a)** the Minister may, in accordance with this section and the relevant concession document, assess the amount of contribution to be paid to the Minister by the concessionaires towards the cost of providing and maintaining that service, benefit, or facility:
 
-- **(b)** the contribution assessed under paragraph (a) of this section in respect of the capital cost of providing any such service, benefit, or facility shall be apportioned by the Minister among those concessionaires in such manner as he or she thinks fit and shall be paid in one amount or over a period of years as the Minister may determine, and the Minister may in like manner apportion among those concessionaires an annual contribution to be paid by them to the Minister to meet the cost of maintaining any such service, benefit, or facility:
+- **(b)** the contribution assessed under paragraph (a) in respect of the capital cost of providing any such service, benefit, or facility shall be apportioned by the Minister among those concessionaires in such manner as he or she thinks fit and shall be paid in 1 amount or over a period of years as the Minister may determine, and the Minister may in like manner apportion among those concessionaires an annual contribution to be paid by them to the Minister to meet the cost of maintaining any such service, benefit, or facility:
 
 - **(c)** the amount apportioned by the Minister to be paid by any concessionaire shall be due and payable to and recoverable by the Minister on the expiration of 3 months after the service of a demand made on the concessionaire by the Minister or the Director-General:
 
@@ -16,4 +16,4 @@ Where any community service, benefit, or facility has been provided by the Minis
 
 ## History
 
-- Section 17ZH: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZH: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

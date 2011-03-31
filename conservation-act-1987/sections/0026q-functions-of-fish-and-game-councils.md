@@ -8,7 +8,7 @@
 
     - **(ii)** the success rate and degree of satisfaction of users of the sports fish and game resource; and
 
-    - **(iii)** the condition and trend of eco-systems as habitats for sports fish and game:
+    - **(iii)** the condition and trend of ecosystems as habitats for sports fish and game:
 
   - **(b)** to maintain and improve the sports fish and game resource—
 
@@ -58,9 +58,9 @@
 
     - **(i)** licences to hunt or kill game, and game bird habitat stamps, in accordance with the Wildlife Act 1953 and any regulations made under it; and
 
-    - **(ii)** licences to take sports fish, in accordance with this Part of this Act and any regulations made under this Act; and
+    - **(ii)** licences to take sports fish, in accordance with this Part and any regulations made under this Act; and
 
-    - **(iii)** game hunting guide licences in accordance with the Wildlife Act 1953 and sports fishing guide licences in accordance with this Act.
+    - **(iii)** game hunting guide licences in accordance with the Wildlife Act 1953 and sports fishing guide licences in accordance with this Act:
 
   - **(g)** to sell or arrange the sale of, in New Zealand or outside New Zealand, game bird habitat stamps and associated products:
 
@@ -74,18 +74,19 @@
 
   - **(b)** such plans shall be submitted to the Minister for the Minister's approval if there is no sports fish and game management plan for the time being in force for the area:
 
-  - **(c)** the Minister shall approve or amend plans submitted under paragraph of this subsection:
+  - **(c)** the Minister shall approve or amend plans submitted under paragraph (b):
 
-  - **(d)** Subject (b) to paragraph (e) of this subsection, such plans shall have effect on and from the date of their completion by a Council but shall be subject to any amendments made by the Minister:
+  - **(d)** subject to paragraph (e), such plans shall have effect on and from the date of their completion by a Council but shall be subject to any amendments made by the Minister:
 
   - **(e)** if there is no management plan for any species of sports fish or game for the time being in force for the region of a Council, those provisions of the Council's operational work plan that relate to the management of those species for which there is no management plan shall not have effect until approved by the Minister.
 
 ## History
 
-- Section 26Q: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26Q(1)(b)(iii): amended, on 13 March 1996, by section 17(1) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26Q(1)(d)(ii): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 26Q(1)(f)(i): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Subsection (1)(f)(ii): amended, on 13 March 1996, by section 17(2) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26Q(1)(f)(iii): inserted, on 13 March 1996, by section 17(3) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26Q(1)(g) and Section 26Q(1)(h): inserted, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26Q: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26Q(1)(b)(iii): amended, on 13 March 1996, by section 17(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26Q(1)(d)(ii): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26Q(1)(f)(i): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26Q(1)(f)(ii): amended, on 13 March 1996, by section 17(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26Q(1)(f)(iii): added, on 13 March 1996, by section 17(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26Q(1)(g): added, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26Q(1)(h): added, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).

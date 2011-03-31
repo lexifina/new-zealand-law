@@ -19,7 +19,11 @@
 
 ### Part 2A: New Zealand Conservation Authority and Conservation Boards
 
-> Part 2A, except sections 6A and 6L: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
+> Part 2A: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 
 *New Zealand Conservation Authority*
@@ -53,7 +57,7 @@
 
 ### Part 2B: Guardians of Lakes Manapouri, Monowai, and Te Anau
 
-> Part 2B, comprising section 6X: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
+> Part 2B: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 6X: Guardians of Lakes Manapouri, Monowai, and Te Anau](sections/0006x-guardians-of-lakes-manapouri-monowai-and-te-anau.md)
 
@@ -74,11 +78,11 @@
 
 ### Part 3A: Management planning
 
-> Part 3A, comprising sections 17A to 17N: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+> Part 3A: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 17A: Conservation areas to be managed by Department](sections/0017a-conservation-areas-to-be-managed-by-department.md)
 - [Section 17B: General policy](sections/0017b-general-policy.md)
-- [Section 17C: General policy under more than one Act](sections/0017c-general-policy-under-more-than-one-act.md)
+- [Section 17C: General policy under more than 1 Act](sections/0017c-general-policy-under-more-than-1-act.md)
 - [Section 17D: Conservation management strategies](sections/0017d-conservation-management-strategies.md)
 - [Section 17E: Conservation management plans](sections/0017e-conservation-management-plans.md)
 - [Section 17F: Procedure for preparation and approval of conservation management strategies](sections/0017f-procedure-for-preparation-and-approval-of-conservation-management-stra.md)
@@ -93,7 +97,7 @@
 
 ### Part 3B: Concessions
 
-> Part 3B (comprising sections 17O to 17ZJ): inserted, on 1 July 1996, by section 7(1)of the of the Conservation Amendment Act 1996 (1996 No 1).
+> Part 3B: inserted, on 1 July 1996, by section 7(1) of the of the Conservation Amendment Act 1996 (1996 No 1).
 
 - [Section 17O: Application](sections/0017o-application.md)
 - [Section 17P: Relationship with the Resource Management Act 1991](sections/0017p-relationship-with-the-resource-management-act-1991.md)
@@ -131,7 +135,7 @@
 
 ### Part 4A: Marginal strips
 
-> Section 24, previously in Part 4 of this Act, was repealed, on 10 April 1991, and a new Part 4A, comprising sections 24 and 24A to 24J: inserted, on 10 April 1991, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
+> Part 4A: inserted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 24: Marginal strips reserved](sections/0024-marginal-strips-reserved.md)
 - [Section 24A: Power to reduce width of marginal strip](sections/0024a-power-to-reduce-width-of-marginal-strip.md)
@@ -154,9 +158,17 @@
 - [Section 25: Management of stewardship areas](sections/0025-management-of-stewardship-areas.md)
 - [Section 26: Disposal of stewardship areas](sections/0026-disposal-of-stewardship-areas.md)
 
-### Part 5A: Sports fish and game councils
+### Part 5A: Sports Fish and Game Councils
 
-> Sections 26A to 26ZF: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+> Part 5A: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 
 *Functions of Minister*
@@ -165,7 +177,7 @@
 
 *New Zealand Fish and Game Council*
 
-- [Section 26B: New Zealand Fish and Game Council established](sections/0026b-new-zealand-fish-and-game-council-established.md)
+- [Section 26B: Establishment and powers of New Zealand Fish and Game Council](sections/0026b-establishment-and-powers-of-new-zealand-fish-and-game-council.md)
 - [Section 26C: Functions of New Zealand Fish and Game Council](sections/0026c-functions-of-new-zealand-fish-and-game-council.md)
 - [Section 26D: Membership](sections/0026d-membership.md)
 - [Section 26DA: Members not personally liable](sections/0026da-members-not-personally-liable.md)
@@ -189,7 +201,7 @@
 
 *Fish and Game Councils*
 
-- [Section 26P: Fish and Game Councils established](sections/0026p-fish-and-game-councils-established.md)
+- [Section 26P: Establishment and powers of Fish and Game Councils](sections/0026p-establishment-and-powers-of-fish-and-game-councils.md)
 - [Section 26Q: Functions of Fish and Game Councils](sections/0026q-functions-of-fish-and-game-councils.md)
 - [Section 26R: Fish and Game Council responsibilities](sections/0026r-fish-and-game-council-responsibilities.md)
 - [Section 26S: Powers of Fish and Game Councils](sections/0026s-powers-of-fish-and-game-councils.md)
@@ -209,6 +221,14 @@
 
 ### Part 5B: Freshwater fisheries
 
+> Part 5B: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+
+> Heading: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+
 - [Section 26ZG: Application of Part](sections/0026zg-application-of-part.md)
 
 *Maori fishing rights*
@@ -219,8 +239,6 @@
 
 - [Section 26ZI: Taking sports fish without licence prohibited](sections/0026zi-taking-sports-fish-without-licence-prohibited.md)
 - [Section 26ZJ: Offences relating to spawning fish](sections/0026zj-offences-relating-to-spawning-fish.md)
-- [Section 26ZJA: Sports fishing guides](sections/0026zja-sports-fishing-guides.md) *(repealed)*
-- [Section 26ZJB: Use of gaffs prohibited](sections/0026zjb-use-of-gaffs-prohibited.md) *(repealed)*
 - [Section 26ZK: Fishing competitions relating to sports fish](sections/0026zk-fishing-competitions-relating-to-sports-fish.md)
 - [Section 26ZL: Restrictions on fishing](sections/0026zl-restrictions-on-fishing.md)
 - [Section 26ZM: Transfer or release of live aquatic life](sections/0026zm-transfer-or-release-of-live-aquatic-life.md)
@@ -235,6 +253,8 @@
 - [Section 26ZR: Using hazardous substances to catch or destroy fish](sections/0026zr-using-hazardous-substances-to-catch-or-destroy-fish.md)
 
 ### Part 5C: Control of dogs
+
+> Part 5C: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
 
 - [Section 26ZS: Controlled dog areas and open dog areas](sections/0026zs-controlled-dog-areas-and-open-dog-areas.md)
 - [Section 26ZT: Areas excluded from open dog areas](sections/0026zt-areas-excluded-from-open-dog-areas.md)
@@ -309,7 +329,7 @@
 - [Section 57: Delegation of powers by Minister](sections/0057-delegation-of-powers-by-minister.md)
 - [Section 58: Delegation of powers by Director-General](sections/0058-delegation-of-powers-by-director-general.md)
 - [Section 59: Warranted officers](sections/0059-warranted-officers.md)
-- [Section 60: Purchase of land for administrative purposes](sections/0060-purchase-of-land-for-administrative-purposes.md)
+- [Section 60: Acquisition of land for administrative purposes](sections/0060-acquisition-of-land-for-administrative-purposes.md)
 - [Section 60A: Persons in respect of whose actions Director-General may recover costs, require royalties, etc](sections/0060a-persons-in-respect-of-whose-actions-director-general-may-recover-costs.md)
 - [Section 60B: Director-General may recover certain costs](sections/0060b-director-general-may-recover-certain-costs.md)
 - [Section 60C: Indirect applications](sections/0060c-indirect-applications.md)
@@ -329,7 +349,7 @@
 
 ### Schedules
 
-- [Schedule 1: Other enactments administered by department](schedules/0001-other-enactments-administered-by-department.md)
+- [Schedule 1: Other enactments administered by Department](schedules/0001-other-enactments-administered-by-department.md)
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)
 - [Schedule 3: Consequential amendments to regulations](schedules/0003-consequential-amendments-to-regulations.md)
 - [Schedule 4: Land that may be protected area](schedules/0004-land-that-may-be-protected-area.md)

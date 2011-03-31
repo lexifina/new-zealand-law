@@ -4,10 +4,10 @@
 
 - **(2)** A concession lapses on the expiry of 2 years after the date of commencement of the concession, or after the expiry of such longer period as the Minister may allow, unless the concession is exercised before the end of that period.
 
-- **(3)** Any money paid under the concession (including any money paid under any of sections 60A to 60D of this Act) shall, unless the Minister otherwise directs, be forfeit to the Minister.
+- **(3)** Any money paid under the concession (including any money paid under any of sections 60A to 60D) shall, unless the Minister otherwise directs, be forfeit to the Minister.
 
-- **(4)** Any activity carried on by the concessionaire under a concession that has been cancelled under subsection (1) of this section or has lapsed under subsection (2) of this section shall be deemed to be an activity carried on without the authority of the Minister for the purposes of section 39 of this Act.
+- **(4)** Any activity carried on by the concessionaire under a concession that has been cancelled under subsection (1) or has lapsed under subsection (2) shall be deemed to be an activity carried on without the authority of the Minister for the purposes of section 39.
 
 ## History
 
-- Section 17ZD: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZD: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

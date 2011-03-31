@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 17R: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17R: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 17R(2): added, on 20 April 2010, by section 4 of the Conservation Amendment Act 2010 (2010 No 14).

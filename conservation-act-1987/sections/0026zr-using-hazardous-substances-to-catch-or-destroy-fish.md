@@ -12,6 +12,5 @@
 
 ## History
 
-- Section 26ZR: substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 26ZR(1): amended, on 13 March 1996, by section 30(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZR: substituted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 26ZR(2): substituted, on 7 July 2010, by section 5 of the Conservation Amendment Act (No 2) 2010 (2010 No 54).

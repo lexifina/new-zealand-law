@@ -2,23 +2,23 @@
 
 - **(1)** The members of the Authority shall be appointed by the Minister having regard to the interests of conservation, natural earth and marine sciences, and recreation, and the Authority shall consist of—
 
-  - **(a)** two persons appointed after consultation with the Minister of Maori Affairs:
+  - **(a)** 2 persons appointed after consultation with the Minister of Maori Affairs:
 
-  - **(b)** two persons appointed after consultation with the Minister of Tourism:
+  - **(b)** 2 persons appointed after consultation with the Minister of Tourism:
 
-  - **(c)** one person appointed after consultation with the Minister of Local Government:
+  - **(c)** 1 person appointed after consultation with the Minister of Local Government:
 
-  - **(ca)** one person nominated by Te Runanga o Ngai Tahu (as established by section 6 of Te Runanga o Ngai Tahu Act 1996):
+  - **(ca)** 1 person nominated by Te Rūnanga o Ngāi Tahu (as established by section 6 of Te Runanga o Ngai Tahu Act 1996):
 
-  - **(d)** one person appointed on the recommendation of the Royal Society of New Zealand:
+  - **(d)** 1 person appointed on the recommendation of the Royal Society of New Zealand:
 
-  - **(e)** one person appointed on the recommendation of the Royal Forest and Bird Protection Society of New Zealand Incorporated:
+  - **(e)** 1 person appointed on the recommendation of the Royal Forest and Bird Protection Society of New Zealand Incorporated:
 
-  - **(f)** one person appointed on the recommendation of the Federated Mountain Clubs of New Zealand Incorporated:
+  - **(f)** 1 person appointed on the recommendation of the Federated Mountain Clubs of New Zealand Incorporated:
 
-  - **(g)** four persons appointed following public notice given in accordance with subsection (2) of this section.
+  - **(g)** 4 persons appointed following public notice given in accordance with subsection (2).
 
-- **(2)** Every notice required by subsection (1)(g) of this section shall—
+- **(2)** Every notice required by subsection (1)(g) shall—
 
   - **(a)** state the number of appointments intended to be made to the Authority:
 
@@ -38,6 +38,6 @@
 
 ## History
 
-- Section 6D: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 6D(1)(ca): inserted, on 1 October 1998, by section 272(1) of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
-- Section 6D(2)(d): substituted, on 7 May 1999, by section 2 of the Conservation Amendment Act 1999 (1999 No 30).
+- Section 6D: inserted, on 10 April 1990, by section 5 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6D(1)(ca): inserted, on 22 October 1998, by section 272(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6D(2)(d): substituted, on 7 May 1999, by section 2 of the Conservation Amendment Act 1999 (1999 No 30).

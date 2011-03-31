@@ -1,6 +1,6 @@
 # Section 26ZW: Matters to be taken into account in relation to declaration
 
-The Minister shall, in deciding whether to publish a notice under section 26ZS of this Act in respect of any land that is part of a conservation area, take account of—
+The Minister shall, in deciding whether to publish a notice under section 26ZS in respect of any land that is part of a conservation area, take account of—
 
 - **(a)** the purposes for which the land is held:
 
@@ -22,4 +22,4 @@ The Minister shall, in deciding whether to publish a notice under section 26ZS o
 
 ## History
 
-- Section 26ZW: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZW: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).

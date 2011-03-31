@@ -14,11 +14,11 @@
 
   - **(f)** at all times, without let or hindrance, in order to investigate something the officer believes on reasonable grounds to be an offence against this Act, or to investigate or apprehend any person the officer believes on reasonable grounds to have committed such an offence,—
 
-    - **(i)** by any means whatever, enter upon, pass through, or remain on any land (other than a dwellinghouse or the enclosed garden or curtilage of any dwellinghouse) or any hut, tent, caravan, holiday home, or other erection (not being a permanent residence), or any shop, warehouse, factory, bond, store sic: bond store, office, sawmill, or any other premises of any description, or into or upon any lake, river, pond, lagoon, or other water (whether natural or artificially constructed):
+    - **(i)** by any means whatever, enter upon, pass through, or remain on any land (other than a dwellinghouse or the enclosed garden or curtilage of any dwellinghouse) or any hut, tent, caravan, holiday home, or other erection (not being a permanent residence), or any shop, warehouse, factory, bond, store, office, sawmill, or any other premises of any description, or into or upon any lake, river, pond, lagoon, or other water (whether natural or artificially constructed):
 
     - **(ii)** enter any vehicle, ship, or aircraft that is being used or is intended to be used or has been used in breach of this Act or that the officer reasonably believes is being or is intended to be or has been so used:
 
-    - **(iii)** search any land or any hut, tent, caravan, holiday home, or other erection (not being a permanent residence), or any shop, warehouse, factory, bond store, office, sawmill, or other premises of any description, or any vehicle, ship, or aircraft referred to in subparagraph (ii) of this paragraph, or any riding or pack animal, or other device for transportation or carriage found on any land as aforesaid or on any such premises or any lake, river, pond, lagoon, or other water.
+    - **(iii)** search any land or any hut, tent, caravan, holiday home, or other erection (not being a permanent residence), or any shop, warehouse, factory, bond store, office, sawmill, or other premises of any description, or any vehicle, ship, or aircraft referred to in subparagraph (ii), or any riding or pack animal, or other device for transportation or carriage found on any land as aforesaid or on any such premises or any lake, river, pond, lagoon, or other water.
 
 - **(2)** The production by a warranted officer of a warrant of appointment shall be sufficient evidence of the officer's appointment.
 
@@ -30,16 +30,17 @@
 
 - **(4B)** When exercising a power of entry under this section, a warranted officer shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
 
-- **(5)** Any member of the Police or warranted officer who has reason to believe that an offence against this Act has been committed in respect of any animal, animal product, freshwater fish, freshwater fish product, natural or historic resource, or plant may seize it.
+- **(5)** Any constable or warranted officer who has reason to believe that an offence against this Act has been committed in respect of any animal, animal product, freshwater fish, freshwater fish product, natural or historic resource, or plant may seize it.
 
-- **(6)** In the case of every warranted officer, the provisions of this section are subject to any restrictions or limitations specified in the warrant issued to that person under section 59 of this Act.
+- **(6)** In the case of every warranted officer, the provisions of this section are subject to any restrictions or limitations specified in the warrant issued to that person under section 59.
 
 ## History
 
-- Section 40(1)(a): amended, on 10 April 1990, by section 23(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(1)(b): amended, on 10 April 1990, by section 23(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(1)(c): amended, on 10 April 1990, by section 23(1)(c) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(4A): inserted, on 10 April 1990, by section 23(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(4B): inserted, on 10 April 1990, by section 23(2) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(5): amended, on 10 April 1990, by section 23(3) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 40(6): inserted, on 10 April 1990, by section 23(4) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)(a): amended, on 10 April 1990, by section 23(1)(a) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)(b): amended, on 10 April 1990, by section 23(1)(b) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(1)(c): amended, on 10 April 1990, by section 23(1)(c) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(4A): inserted, on 10 April 1990, by section 23(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(4B): inserted, on 10 April 1990, by section 23(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 40(5): amended, on 10 April 1990, by section 23(3) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40(6): added, on 10 April 1990, by section 23(4) of the Conservation Law Reform Act 1990 (1990 No 31).

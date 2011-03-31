@@ -6,5 +6,5 @@
 
 ## History
 
-- Section 26ZF: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZF(2): inserted, on 13 March 1996, by section 22 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZF: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZF(2): added, on 13 March 1996, by section 22 of the Conservation Amendment Act 1996 (1996 No 1).

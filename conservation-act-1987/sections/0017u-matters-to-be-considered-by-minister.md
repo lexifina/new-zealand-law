@@ -8,11 +8,11 @@
 
   - **(c)** any measures that can reasonably and practicably be undertaken to avoid, remedy, or mitigate any adverse effects of the activity:
 
-  - **(d)** any information received by the Minister under section 17S or section 17T of this Act:
+  - **(d)** any information received by the Minister under section 17S or section 17T:
 
   - **(e)** any relevant environmental impact assessment, including any audit or review:
 
-  - **(f)** any relevant oral or written submissions received as a result of any relevant public notice issued under section 49 of this Act:
+  - **(f)** any relevant oral or written submissions received as a result of any relevant public notice issued under section 49:
 
   - **(g)** any relevant information which may be withheld from any person in accordance with the Official Information Act 1982 or the Privacy Act 1993.
 
@@ -36,7 +36,7 @@
 
 - **(5)** The Minister may grant a lease or a licence (other than a *profit à prendre*) granting an interest in land only if—
 
-  - **(a)** the lease or licence relates to one or more fixed structures and facilities (which structures and facilities do not include any track or road except where the track or road is an integral part of a larger facility); and
+  - **(a)** the lease or licence relates to 1 or more fixed structures and facilities (which structures and facilities do not include any track or road except where the track or road is an integral part of a larger facility); and
 
   - **(b)** in any case where the application includes an area or areas around the structure or facility,—
 
@@ -56,8 +56,8 @@
 
   - **(c)** the competent operation of the activity concerned.
 
-- **(7)** For the purposes of subsection (6) of this section, the competent operation of an activity includes the necessity for the activity to achieve adequate investment and maintenance.
+- **(7)** For the purposes of subsection (6), the competent operation of an activity includes the necessity for the activity to achieve adequate investment and maintenance.
 
 ## History
 
-- Section 17U: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17U: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

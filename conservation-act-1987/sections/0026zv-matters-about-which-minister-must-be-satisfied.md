@@ -1,6 +1,6 @@
 # Section 26ZV: Matters about which Minister must be satisfied
 
-The Minister shall not publish a notice under section 26ZS of this Act in respect of any land unless the Minister is satisfied—
+The Minister shall not publish a notice under section 26ZS in respect of any land unless the Minister is satisfied—
 
 - **(a)** that the declaration of that land as a controlled dog area or an open dog control area is consistent with—
 
@@ -16,4 +16,4 @@ The Minister shall not publish a notice under section 26ZS of this Act in respec
 
 ## History
 
-- Section 26ZV: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).
+- Section 26ZV: inserted, on 2 May 1996, by section 3 of the Conservation Amendment Act (No 2) 1996 (1996 No 14).

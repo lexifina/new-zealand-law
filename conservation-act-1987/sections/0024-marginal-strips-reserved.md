@@ -26,13 +26,13 @@
 
 - **(6)** Every disposition of any land by the Crown to a State enterprise pursuant to the State-Owned Enterprises Act 1986, on or after the commencement of this section (whether the agreement to dispose of that land was entered into before that date or is entered into after that date), shall be deemed to be a disposition of land for the purposes of this section.
 
-- **(7)** Notwithstanding subsection (6) of this section, where the freehold of any land subject to a lease or licence under the Land Act 1948 is transferred by the Crown to Landcorp Farming Limited, the reservation of any marginal strip on any part of the land to which the lease or licence relates shall not have effect until either the lease or licence is renewed or the freehold of the area to which the lease or licence relates is transferred to the lessee or licensee, whichever first occurs.
+- **(7)** Notwithstanding subsection (6), where the freehold of any land subject to a lease or licence under the Land Act 1948 is transferred by the Crown to Landcorp Farming Limited, the reservation of any marginal strip on any part of the land to which the lease or licence relates shall not have effect until either the lease or licence is renewed or the freehold of the area to which the lease or licence relates is transferred to the lessee or licensee, whichever first occurs.
 
 - **(7A)** Every disposition of land by the Crown to a Crown Research Institute pursuant to the Crown Research Institutes Act 1992 shall be deemed to be a disposition of land for the purposes of this section.
 
 - **(7B)** Nothing in this section applies to the vesting or proposed vesting of any reserve under section 26 of the Reserves Act 1977.
 
-- **(7C)** Nothing in this section applies to the vesting of a right, title, or interest in reclaimed land under section 355 of the Resource Management Act 1991.
+- **(7C)** Nothing in this section applies to the vesting of a right, title, or interest in reclaimed land under section 355 of the Resource Management Act 1991 or under section 39 or 43 of the Marine and Coastal Area (Takutai Moana) Act 2011.
 
 - **(8)** Except as otherwise expressly provided, this section shall apply to the disposition of any land by the Crown under the provisions of any enactment.
 
@@ -46,17 +46,18 @@
 
   - **(d)** the grant or renewal of a lease or licence of any land pursuant to section 12 of the New Zealand Railways Corporation Restructuring Act 1990:
 
-  - **(e)** The sale or other disposition of land held by the New Zealand Railways Corporation to a Crown transferee company within the meaning of section 2 of the New Zealand Railways Corporation Restructuring Act 1990 or to any other person.
+  - **(e)** the sale or other disposition of land held by the New Zealand Railways Corporation to a Crown transferee company within the meaning of section 2 of the New Zealand Railways Corporation Restructuring Act 1990 or to any other person.
 
 ## History
 
-- Section 24: substituted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 24(1)(c): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
-- Section 24(2A): inserted, on 13 March 1996, by section 9(1) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 24(5): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 24(7): amended, on 13 March 1996, by section 9(2) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 24(7): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
-- Section 24(7A): inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
-- Section 24(7B): inserted, on 13 March 1996, by section 9(3) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 24(7C): inserted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 24(9): substituted, on 28 August 1990, by section 2 of the Conservation Amendment Act 1990 (1990 No 106).
+- Section 24: substituted, on 10 April 1990, by section 15 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 24(1)(c): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 24(2A): inserted, on 13 March 1996, by section 9(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24(5): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 24(7): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
+- Section 24(7): amended, on 13 March 1996, by section 9(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24(7A): inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 24(7B): inserted, on 13 March 1996, by section 9(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 24(7C): inserted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 24(7C): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 24(9): substituted, on 28 August 1990, by section 2 of the Conservation Amendment Act 1990 (1990 No 106).

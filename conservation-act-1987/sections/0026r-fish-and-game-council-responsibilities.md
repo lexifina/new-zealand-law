@@ -2,7 +2,7 @@
 
 - **(1)** In the performance of their responsibilities, Fish and Game Councils shall abide by the requirements of this Act and the Wildlife Act 1953 and any regulations made under either of those Acts.
 
-- **(2)** Except as provided in section 26Q(1) of this Act, Fish and Game Councils shall not, within their areas of jurisdiction, engage in any activity that has as its predominant purpose the making of a commercial gain from that activity.
+- **(2)** Except as provided in section 26Q(1), Fish and Game Councils shall not, within their areas of jurisdiction, engage in any activity that has as its predominant purpose the making of a commercial gain from that activity.
 
 - **(3)** The following provisions apply to Anglers Notices:
 
@@ -34,8 +34,9 @@
 
 ## History
 
-- Section 26R: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26R(2): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
-- Section 26R(3): substituted, on 13 March 1996, by section 18(1) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26R(4) and Section 26R(5): amended, on 13 March 1996, by section 18(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26R(6): amended, on 13 March 1996, by section 18(3) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26R(2): amended, on 17 May 1993, by section 6 of the Wildlife Amendment Act 1993 (1993 No 39).
+- Section 26R(3): substituted, on 13 March 1996, by section 18(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(4): amended, on 13 March 1996, by section 18(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(5): amended, on 13 March 1996, by section 18(2)(a) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26R(6): amended, on 13 March 1996, by section 18(2)(b) of the Conservation Amendment Act 1996 (1996 No 1).

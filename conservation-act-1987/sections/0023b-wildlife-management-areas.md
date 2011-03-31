@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 23B: inserted, on 13 March 1996, by section 8 of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 23B: inserted, on 13 March 1996, by section 8 of the Conservation Amendment Act 1996 (1996 No 1).

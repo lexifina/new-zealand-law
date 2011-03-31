@@ -1,6 +1,6 @@
 # Section 23: Watercourse areas
 
-- **(1)** Subject to subsections (2) and (3) of this section, if satisfied that any land that is—
+- **(1)** Subject to subsections (2) and (3), if satisfied that any land that is—
 
   - **(a)** land held under this Act for conservation purposes; or
 
@@ -8,13 +8,13 @@
 
   - **(c)** held under section 21(2)(a) of the Queen Elizabeth the Second National Trust Act 1977; or
 
-  - **(d)** subject to an agreement under section 76 or section 77 of the Reserves Act 1977, section 22 of the Queen Elizabeth the Second National Trust Act 1977, or section 52 of the Historic Places Act 1980,—
+  - **(d)** subject to an agreement under section 76 or section 77 of the Reserves Act 1977, section 22 of the Queen Elizabeth the Second National Trust Act 1977, or section 6 of the Historic Places Act 1993,—
 
   adjoins any river, lake, or stream, for which a water conservation order has been made under the Resource Management Act 1991, or that is otherwise protected, and has, when considered with the river, lake, or stream, outstanding wild, scenic, or other natural or recreational characteristics, the Minister may, by notice in the *Gazette*, declare it to be held for the purpose of a watercourse area; and, subject to this Act, it shall thereafter be so held.
 
-- **(2)** No land to which paragraph (c) of subsection (1) of this section applies shall be declared to be held for the purpose of a watercourse area under that subsection without the consent of the Queen Elizabeth the Second National Trust.
+- **(2)** No land to which paragraph (c) of subsection (1) applies shall be declared to be held for the purpose of a watercourse area under that subsection without the consent of the Queen Elizabeth the Second National Trust.
 
-- **(3)** No land to which paragraph (d) of subsection (1) of this section applies shall be declared to be held for the purpose of a watercourse area under that subsection without the consent of its owner.
+- **(3)** No land to which paragraph (d) of subsection (1) applies shall be declared to be held for the purpose of a watercourse area under that subsection without the consent of its owner.
 
 - **(4)** A watercourse area that was a reserve immediately before it became such an area does not thereby cease to be a reserve.
 
@@ -28,4 +28,5 @@
 
 ## History
 
-- Section 23(1)(d): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 23(1): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 23(1)(d): amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).

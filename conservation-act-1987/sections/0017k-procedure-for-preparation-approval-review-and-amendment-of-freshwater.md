@@ -2,9 +2,9 @@
 
 - **(1)** The following provisions shall apply to the preparation and approval of freshwater fisheries management plans:
 
-  - **(a)** every draft plan shall be prepared by the Director-General in consultation with the Conservation Boards affected by it and such other persons or organisations, including representatives of the appropriate iwi authorities, as the Director-General considers practicable and appropriate, and then notified in accordance with section 49(1) of this Act and to the appropriate regional councils and territorial authorities within the meaning of the Local Government Act 2002, and that provision shall apply as if the notice were required to be given by the Minister:
+  - **(a)** every draft plan shall be prepared by the Director-General in consultation with the Conservation Boards affected by it and such other persons or organisations, including representatives of the appropriate iwi authorities, as the Director-General considers practicable and appropriate, and then notified in accordance with section 49(1) and to the appropriate regional councils and territorial authorities within the meaning of the Local Government Act 2002, and that provision shall apply as if the notice were required to be given by the Minister:
 
-  - **(b)** every notice under paragraph (a) of this subsection shall—
+  - **(b)** every notice under paragraph (a) shall—
 
     - **(i)** state that the draft plan is available for inspection at the places and times specified in the notice; and
 
@@ -22,27 +22,27 @@
 
   - **(h)** the Director-General shall prepare a summary of the submissions received on the draft and public opinion made known about it:
 
-  - **(i)** after considering such submissions and public opinion, the Director-General shall, subject to paragraph (j) of this subsection, revise the draft plan:
+  - **(i)** after considering such submissions and public opinion, the Director-General shall, subject to paragraph (j), revise the draft plan:
 
-  - **(j)** the Director-General shall comply with paragraph (i) of this subsection before—
+  - **(j)** the Director-General shall comply with paragraph (i) before—
 
-    - **(i)** the expiration of 8 months after the date of publication of the notice given under paragraph (a) of this subsection; or
+    - **(i)** the expiration of 8 months after the date of publication of the notice given under paragraph (a); or
 
     - **(ii)** such later date as may be fixed in that behalf by the Minister:
 
   - **(k)** the Conservation Authority shall, if so required by the Minister, consider the draft and send any written comments on the draft to the Minister and the Director-General:
 
-  - **(l)** the Director-General, after having regard to any comments received under paragraph (k) of this subsection,—
+  - **(l)** the Director-General, after having regard to any comments received under paragraph (k),—
 
     - **(i)** may amend the draft:
 
-    - **(ii)** shall send to the Minister the draft, with any revisions, and the summary prepared under paragraph (h) of this subsection:
+    - **(ii)** shall send to the Minister the draft, with any revisions, and the summary prepared under paragraph (h):
 
   - **(m)** the Minister shall approve the draft or send it back to the Director-General for further consideration before approving it.
 
 - **(2)** The Director-General may at any time review or amend any such management plan.
 
-- **(3)** The review of any freshwater fisheries management plan shall be dealt with under subsection (1) of this section, which shall apply with any necessary modifications.
+- **(3)** The review of any freshwater fisheries management plan shall be dealt with under subsection (1), which shall apply with any necessary modifications.
 
 - **(4)** The following provisions shall also apply in relation to the review of any freshwater fisheries management plan:
 
@@ -50,11 +50,11 @@
 
   - **(b)** a freshwater fisheries management plan shall be reviewed as a whole by the Director-General not later than 10 years after the date of its approval.
 
-- **(5)** Subject to subsection (6) of this section, the amendment of any freshwater fisheries management plan shall be dealt with under subsection (1) of this section, which shall apply with any necessary modifications.
+- **(5)** Subject to subsection (6), the amendment of any freshwater fisheries management plan shall be dealt with under subsection (1), which shall apply with any necessary modifications.
 
-- **(6)** Where any such amendment is of such a nature that the Director-General considers that it will not materially affect the objectives or policies expressed in the plan or the public interest in the area concerned, the amendment shall be dealt with under paragraphs (i) to (m) of subsection (1) of this section, which shall apply with any necessary modifications.
+- **(6)** Where any such amendment is of such a nature that the Director-General considers that it will not materially affect the objectives or policies expressed in the plan or the public interest in the area concerned, the amendment shall be dealt with under paragraphs (i) to (m) of subsection (1), which shall apply with any necessary modifications.
 
 ## History
 
-- Section 17K: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 17K(1)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 17K: inserted, on 10 April 1990, by section 13(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 17K(1)(a): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

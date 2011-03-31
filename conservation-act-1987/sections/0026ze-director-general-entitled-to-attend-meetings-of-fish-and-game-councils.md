@@ -4,4 +4,4 @@ Notice in writing of every meeting of a Fish and Game Council and of the busines
 
 ## History
 
-- Section 26ZE: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZE: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).

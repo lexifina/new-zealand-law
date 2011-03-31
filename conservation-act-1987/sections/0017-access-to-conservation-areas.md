@@ -1,6 +1,6 @@
 # Section 17: Access to conservation areas
 
-- **(1)** Except as provided by or under this section, Part 3B, or section 38(1) of this Act, the entry to and use of conservation areas by the public shall be free of charge.
+- **(1)** Except as provided by or under this section, Part 3B, or section 38(1), the entry to and use of conservation areas by the public shall be free of charge.
 
 - **(2)** The Minister may impose a reasonable charge for the use of facilities (other than paths and tracks) that are provided by the Minister in or in respect of any conservation area.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 17: substituted, on 1 July 1996, by section 3(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17: substituted, on 1 July 1996, by section 3(1) of the Conservation Amendment Act 1996 (1996 No 1).

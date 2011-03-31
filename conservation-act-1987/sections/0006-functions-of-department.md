@@ -1,6 +1,6 @@
 # Section 6: Functions of Department
 
-The functions of the Department are to administer this Act and the enactments specified in Schedule 1 to this Act, and, subject to this Act and those enactments and to the directions (if any) of the Minister,—
+The functions of the Department are to administer this Act and the enactments specified in Schedule 1, and, subject to this Act and those enactments and to the directions (if any) of the Minister,—
 
 - **(a)** to manage for conservation purposes, all land, and all other natural and historic resources, for the time being held under this Act, and all other land and natural and historic resources whose owner agrees with the Minister that they should be managed by the Department:
 
@@ -26,4 +26,4 @@ The functions of the Department are to administer this Act and the enactments sp
 
 ## History
 
-- Section 6(ab): inserted, on 10 April 1990, by section 4 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 6(ab): inserted, on 10 April 1990, by section 4 of the Conservation Law Reform Act 1990 (1990 No 31).

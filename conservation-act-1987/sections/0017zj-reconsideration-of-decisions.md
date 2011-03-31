@@ -1,6 +1,6 @@
 # Section 17ZJ: Reconsideration of decisions
 
-Without limiting any other provision in this Part of this Act, upon application by an applicant for a concession,—
+Without limiting any other provision in this Part, upon application by an applicant for a concession,—
 
 - **(a)** where the Minister has declined to grant a concession to the applicant, the Minister may reconsider that decision:
 
@@ -8,4 +8,4 @@ Without limiting any other provision in this Part of this Act, upon application 
 
 ## History
 
-- Section 17ZJ: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZJ: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

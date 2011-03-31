@@ -1,6 +1,6 @@
 # Section 20: Wilderness areas
 
-- **(1)** Subject to subsections (2) to (4) of this section, the following provisions apply to every wilderness area:
+- **(1)** Subject to subsections (2) to (4), the following provisions apply to every wilderness area:
 
   - **(a)** its indigenous natural resources shall be preserved:
 
@@ -22,10 +22,10 @@
 
 - **(3)** If satisfied that the undertaking of any scientific test or study in a wilderness area is necessary or desirable for the preservation of indigenous natural resources, the Minister may authorise it.
 
-- **(4)** Nothing in subsection (1) of this section prevents the doing of any thing for any person's protection, or because of some emergency involving any person's property.
+- **(4)** Nothing in subsection (1) prevents the doing of any thing for any person's protection, or because of some emergency involving any person's property.
 
 ## History
 
-- Section 20(1)(d): substituted, on 25 November 1994, by section 8(1) of the Conservation Amendment Act 1994 (1994 No 108).
-- Section 20(2)(a): amended, on 10 April 1990, by section 14 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 20(3): substituted, on 25 November 1994, by section 8(2) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 20(1)(d): substituted, on 25 November 1994, by section 8(1) of the Conservation Amendment Act 1994 (1994 No 108).
+- Section 20(2)(a): amended, on 10 April 1990, by section 14 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 20(3): substituted, on 25 November 1994, by section 8(2) of the Conservation Amendment Act 1994 (1994 No 108).

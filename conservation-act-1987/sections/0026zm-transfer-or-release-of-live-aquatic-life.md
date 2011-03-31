@@ -12,28 +12,28 @@
 
   - **(a)** the transfer of live aquatic life to or the release of live aquatic life in a new location where the species does not already exist (including the transfer of a new species to or the release of a new species in an existing or a new fish farm):
 
-  - **(b)** the transfer of a species of live aquatic life to any land or water managed or administered under this Act or any other Act specified in Schedule 1 to this Act.
+  - **(b)** the transfer of a species of live aquatic life to any land or water managed or administered under this Act or any other Act specified in Schedule 1.
 
-- **(4)** The following provisions shall apply where the approval of the Minister of Conservation is required under subsection (3) of this section:
+- **(4)** The following provisions shall apply where the approval of the Minister of Conservation is required under subsection (3):
 
-  - **(a)** the applicant shall advertise, on at least 2 consecutive Saturdays in at least one newspaper circulating in the area concerned, the intention to transfer or release live aquatic life:
+  - **(a)** the applicant shall advertise, on at least 2 consecutive Saturdays in at least 1 newspaper circulating in the area concerned, the intention to transfer or release live aquatic life:
 
-  - **(b)** every advertisement under paragraph (a) of this subsection shall state that submissions or objections in respect of its subject-matter should be sent to the Director-General within 20 working days after the date specified in the advertisement for that purpose (being a date that is not earlier than the date on which the advertisement is first published):
+  - **(b)** every advertisement under paragraph (a) shall state that submissions or objections in respect of its subject matter should be sent to the Director-General within 20 working days after the date specified in the advertisement for that purpose (being a date that is not earlier than the date on which the advertisement is first published):
 
   - **(c)** the Director-General may require an applicant to provide an environmental impact assessment report before granting approval.
 
-- **(5)** Every person commits an offence and is liable to a fine not exceeding $5,000 who contravenes or fails to comply with subsection (1) of this section.
+- **(5)** Every person commits an offence and is liable to a fine not exceeding $5,000 who contravenes or fails to comply with subsection (1).
 
 - **(5A)** Nothing in this section applies to the transfer of any live aquatic life to an existing fish farm where the species is already present.
 
 - **(6)** Except where the Director-General or the Director-General of Agriculture and Fisheries requires it to comply with this section, nothing in this section shall apply to the transfer by a Fish and Game Council of sports fish to another location within the same island in New Zealand where the species is already present.
 
-- **(7)** Except as provided in subsections (5A) and (6) of this section, this section applies to all persons.
+- **(7)** Except as provided in subsections (5A) and (6), this section applies to all persons.
 
 ## History
 
-- Section 26ZM: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 26ZM(4)(b): amended, on 17 May 2005, by section 3 of the Conservation Amendment Act 2005 (2005 No 47).
-- Section 26ZM(5): substituted, on 13 March 1996, by section 26(1) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZM(5A): inserted, on 13 March 1996, by section 26(1) of the Conservation Amendment Act 1996 (1996 No 1).
-- Section 26ZM(7): inserted, on 13 March 1996, by section 26(2) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZM: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26ZM(4)(b): amended, on 17 May 2005, by section 3 of the Conservation Amendment Act 2005 (2005 No 47).
+- Section 26ZM(5): substituted, on 13 March 1996, by section 26(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZM(5A): inserted, on 13 March 1996, by section 26(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 26ZM(7): added, on 13 March 1996, by section 26(2) of the Conservation Amendment Act 1996 (1996 No 1).

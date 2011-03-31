@@ -4,8 +4,8 @@
 
 - **(2)** The Minister shall at all times have power in the public interest, and in his or her discretion, to refuse any application for consent whatever or to grant his or her consent subject to such conditions as he or she thinks fit.
 
-- **(3)** Unless the concession document otherwise provides, the provisions of sections 17P, 17S, 17T, 17U, 17W, 17X, 17ZB, and 17ZC of this Act apply to any application to transfer, sublease, assign, mortgage, or otherwise dispose of a concessionaire's interest in a concession or any part of a concession.
+- **(3)** Unless the concession document otherwise provides, the provisions of sections 17P, 17S, 17T, 17U, 17W, 17X, 17ZB, and 17ZC apply to any application to transfer, sublease, assign, mortgage, or otherwise dispose of a concessionaire's interest in a concession or any part of a concession.
 
 ## History
 
-- Section 17ZE: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17ZE: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

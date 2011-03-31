@@ -8,15 +8,15 @@
 
   - **(b)** the relevant conservation management strategy or conservation management plan does not make any provision for the activity to which the application relates in a conservation area,—
 
-  the Minister, after complying with the provisions of sections 17S, 17T, and 17U of this Act, may grant a concession.
+  the Minister, after complying with the provisions of sections 17S, 17T, and 17U, may grant a concession.
 
 - **(3)** The Minister may decline any application, whether or not it is in accordance with any relevant conservation management strategy or conservation management plan, if he or she considers that the effects of the activity are such that a review of the strategy or plan, or the preparation of a strategy or plan, is more appropriate.
 
-- **(4)** On declining an application under subsection (3) of this section, the Minister, if requested by the applicant to do so and after consultation with the relevant Conservation Board, may initiate a review of the strategy or plan pursuant to section 17H of this Act or the preparation of a strategy or plan under this Act.
+- **(4)** On declining an application under subsection (3), the Minister, if requested by the applicant to do so and after consultation with the relevant Conservation Board, may initiate a review of the strategy or plan pursuant to section 17H or the preparation of a strategy or plan under this Act.
 
 - **(5)** The Minister may require the applicant to pay all or part of the reasonable costs of such a review or the preparation of a strategy or plan.
 
-- **(6)** Subsection (4) of this section does not affect the power of the Director-General to initiate a review or an amendment to a strategy or plan under section 17H or section 17I of this Act.
+- **(6)** Subsection (4) does not affect the power of the Director-General to initiate a review or an amendment to a strategy or plan under section 17H or section 17I.
 
 - **(7)** It shall be a condition of every concession document that the concessionaire must act in accordance with every relevant conservation management strategy and conservation management plan for the time being in force, including any amendments to the strategy or plan, whether the strategy or plan or amendment was approved before or on or after the date on which the concession became effective; and that condition shall be deemed to be included in every concession document.
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 17W: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).
+- Section 17W: inserted, on 1 July 1996, by section 7(1) of the Conservation Amendment Act 1996 (1996 No 1).

@@ -4,4 +4,4 @@ Notice in writing of every meeting of the New Zealand Fish and Game Council and 
 
 ## History
 
-- Section 26L: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26L: inserted, on 10 April 1990, by section 17 of the Conservation Law Reform Act 1990 (1990 No 31).
