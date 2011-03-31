@@ -12,7 +12,7 @@ The Fund consists of—
 
 - **(e)** any other money that may be lawfully payable into the Fund:
 
-- **(f)** money in a Crown Bank Account opened under section 39.
+- **(f)** money in a Crown Bank Account opened under section 39.
 
 ## History
 

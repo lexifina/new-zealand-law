@@ -12,7 +12,7 @@
 
     - **(ii)** has not deprived another person of paid employment to engage the person to do that work on an unpaid basis.
 
-- **(2)** The chief executive of the Ministry of Foreign Affairs and Trade must determine any question that arises as to whether an aid agency fulfils the qualifications set out in subsection (1).
+- **(2)** The chief executive of the Ministry of Foreign Affairs and Trade must determine any question that arises as to whether an aid agency fulfils the qualifications set out in subsection (1).
 
 ## History
 

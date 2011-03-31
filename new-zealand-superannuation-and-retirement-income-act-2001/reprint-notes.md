@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the New Zealand Superannuation and Retirement Income Act 2001.
-The reprint incorporates all the amendments to the Act as at 7 July 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,11 +80,11 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16): clauses 6, 7
+
 New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010
 
 New Zealand Superannuation and Retirement Income Amendment Act 2010
-
-Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21): clauses 5, 6
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 
