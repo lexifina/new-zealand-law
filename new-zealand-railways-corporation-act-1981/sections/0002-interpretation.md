@@ -8,6 +8,8 @@
 
   **charges** includes rates and fares
 
+  **common marine and coastal area** has the same meaning as in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
   **conditions of employment**—
 
   - **(a)** includes rates of remuneration; and
@@ -62,7 +64,7 @@
 
   **railway** includes—
 
-  - **(a)** all land belonging to the Crown, or forming part of any public reserve within the meaning of the Reserves Act 1977, upon which any Corporation railway is constructed, or which is or is reputed to be held or used in connection with or for the purposes of the Corporation, and all land which is under the control of the Corporation or which is held by the Corporation or under lease, licence, or otherwise for the purposes of the Corporation; and
+  - **(a)** all land belonging to the Crown, or forming part of any public reserve within the meaning of the Reserves Act 1977 or forming part of the common marine and coastal area, upon which any Corporation railway is constructed, or which is or is reputed to be held or used in connection with or for the purposes of the Corporation, and all land which is under the control of the Corporation or which is held by the Corporation or under lease, licence, or otherwise for the purposes of the Corporation; and
 
   - **(b)** all buildings, erections, wharves, jetties, works, rolling stock, motor vehicles, vessels, plant, machinery, goods, chattels, and other fixed or movable property of every description or kind belonging to the Corporation and situate on any such land or held or used, or reputed to be held or used, in connection with or for the purposes of the Corporation:
 
@@ -80,6 +82,8 @@
 
 > Section 2(1) *authorised representative*: inserted, on 1 July 1985, by section 2(1) of the New Zealand Railways Corporation Act 1985 (1985 No 105).
 
+> Section 2(1) *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+
 > Section 2(1) *conditions of employment*: inserted, on 1 July 1985, by section 2(2) of the New Zealand Railways Corporation Amendment Act 1985 (1985 No 105).
 
 > Section 2(1) *Crown transferee company*: inserted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
@@ -95,6 +99,8 @@
 > Section 2(1) *officer*: repealed, on 10 November 1987, by section 20(3)(a) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
 
 > Section 2(1) *promotion*: repealed, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+
+> Section 2(1) *railway* paragraph (a): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 > Section 2(1) *railway operator*: inserted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 

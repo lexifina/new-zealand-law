@@ -8,6 +8,8 @@ Subject to this Act, the Corporation may from time to time for the purposes of c
 
   provided also that no land shall be disposed of by way of sale, conveyance, transfer, or assignment without the prior written consent of the Minister, who shall have due regard to the future development of the railways:
 
+- **(ab)** occupy, use, or manage any railway that is located in the common marine and coastal area:
+
 - **(b)** purchase, take on lease, be granted, accept, or otherwise acquire any property, either by agreement or subject to section 30, compulsorily, whether by or on behalf of the Crown, or on its own behalf and to acquire in its own name without further payment any property vested in or held or occupied by the Crown for railway purposes:
 
 - **(c)** hold, furnish, equip, develop, improve, alter, extend, repair, and maintain any property:
@@ -23,3 +25,7 @@ Subject to this Act, the Corporation may from time to time for the purposes of c
 - **(h)** mortgage or otherwise charge any property held in its own name:
 
 - **(i)** except as otherwise provided in this or any other Act, generally exercise any rights or undertake any liabilities in respect of any property that could be carried on, exercised, or undertaken by any individual owning such property.
+
+## History
+
+- Section 24(ab): inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
