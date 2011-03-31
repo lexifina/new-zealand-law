@@ -1,4 +1,4 @@
-# Section 2AB: multiple employments of certain medical practitioners
+# Section 2AB: Multiple employments of certain medical practitioners
 
 - **(1)** This section applies to a medical practitioner who is an employee of a district health board and,—
 
@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 2AB: inserted, on 9 November 2004, by section 8 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 23 of that Act for the transitional provision relating to the giving of notice.
-- Section 2AB : amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 2AB: inserted, on 9 November 2004, by section 8 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 2AB heading: amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

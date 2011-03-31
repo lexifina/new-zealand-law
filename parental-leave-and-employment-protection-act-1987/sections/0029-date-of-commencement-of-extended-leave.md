@@ -1,10 +1,10 @@
 # Section 29: Date of commencement of extended leave
 
-Except as otherwise provided by section 27 or section 30 of this Act, extended leave shall begin,—
+Except as otherwise provided by section 27 or section 30, extended leave shall begin,—
 
 - **(a)** in the case of a female employee who has taken maternity leave in relation to the birth or adoption of the child, on any date in the period beginning with the expiry or earlier determination of the employee's maternity leave, and ending,—
 
-  - **(i)** in the case of a child born to the employee, with the date on which the child attains the age of 12 months; or
+  - **(i)** in the case of a child born to the employee, with the date on which the child attains the age of 12 months; or
 
   - **(ii)** in the case of a child adopted by the employee, with the date that is the first anniversary of the date on which the employee first assumed the care of the child with a view to adoption:
 
@@ -22,7 +22,8 @@ Except as otherwise provided by section 27 or section 30 of this Act, extended l
 
 ## History
 
-- Section 29: amended, on 1 July 2002, by section 21 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 29(b): amended, on 1 July 2002, by section 21 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 29(b)(i): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 29(d): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 29(b): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 29(b)(i): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 29(c): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 29(d): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 29(d): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

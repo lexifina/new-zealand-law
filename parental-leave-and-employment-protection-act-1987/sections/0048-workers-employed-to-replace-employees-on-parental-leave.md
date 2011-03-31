@@ -4,4 +4,4 @@ Where a temporary employee is employed to replace an employee who is on parental
 
 - **(a)** that the temporary employee is being employed on a temporary basis in the place of an employee who is on parental leave; and
 
-- **(b)** that the employee may return to work, in accordance with section 45 of this Act, before the date on which the employee is required to return to work at the end of the parental leave.
+- **(b)** that the employee may return to work, in accordance with section 45, before the date on which the employee is required to return to work at the end of the parental leave.

@@ -2,9 +2,9 @@
 
 - **(1)** An employee who wishes to take parental leave under this Act shall give written notice to the employee's employer of the employee's wish to take that leave.
 
-- **(2)** The notice under subsection (1) of this section shall state the proposed date on which the employee wishes to commence leave, and the duration of the leave.
+- **(2)** The notice under subsection (1) shall state the proposed date on which the employee wishes to commence leave, and the duration of the leave.
 
-- **(3)** Except where the employee is proposing to adopt a child, the notice under subsection (1) of this section—
+- **(3)** Except where the employee is proposing to adopt a child, the notice under subsection (1)—
 
   - **(a)** shall be given at least 3 months before the expected date of delivery; and
 
@@ -22,9 +22,11 @@
 
 ## History
 
-- Section 31B(3): amended, on 1 July 2002, by section 10 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 31B(3)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
-- Section 31B(3)(b): amended, on 1 July 2002, by section 21 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 31B(3)(c): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 31B(3)(c): amended, on 1 July 2002, by section 21 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 31B(3)(c)(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
+- Section 31(3)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 31(3)(b): amended, on 1 July 2002, by section 10 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(b): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(c): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 31(3)(c): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(c)(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 31(3)(c)(i): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 31(3)(c)(ii): amended, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

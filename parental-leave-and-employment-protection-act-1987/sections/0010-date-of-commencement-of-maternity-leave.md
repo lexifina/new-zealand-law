@@ -8,10 +8,10 @@ Maternity leave shall begin—
 
 - **(c)** on such earlier date—
 
-  - **(i)** as is determined in accordance with section 11 or section 12 or section 13 of this Act; or
+  - **(i)** as is determined in accordance with section 11 or section 12 or section 13; or
 
-  - **(ii)** as is appointed by the employer pursuant to section 14 of this Act.
+  - **(ii)** as is appointed by the employer pursuant to section 14.
 
 ## History
 
-- Section 10(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 10(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).

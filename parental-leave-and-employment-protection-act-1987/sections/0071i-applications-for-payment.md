@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 71I: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71I(1): amended, on 1 July 2006, by section 30(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71I(2)(a): amended, on 1 July 2006, by section 30(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71I(2)(d): amended, on 1 July 2006, by section 30(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71I(4): inserted, on 1 July 2006, by section 30(3) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71I: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71I(1): amended, on 1 July 2006, by section 30(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71I(2)(a): amended, on 1 July 2006, by section 30(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71I(2)(d): amended, on 1 July 2006, by section 30(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71I(4): added, on 1 July 2006, by section 30(3) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

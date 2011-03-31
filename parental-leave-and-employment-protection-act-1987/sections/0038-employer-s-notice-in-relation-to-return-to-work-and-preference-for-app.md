@@ -10,6 +10,6 @@ Within 21 days after the beginning of an employee's parental leave, the employer
 
   - **(ii)** in any other case, the period of 26 weeks during which the employer will give the employee preference over other applicants for any position which is vacant and which is substantially similar to the position held by the employee at the beginning of the employee's parental leave; and
 
-- **(c)** where paragraph (b)(i) of this section applies, the employee's obligations under section 39 of this Act; and
+- **(c)** where paragraph (b)(i) applies, the employee's obligations under section 39; and
 
-- **(d)** the employee's rights under section 45 of this Act.
+- **(d)** the employee's rights under section 45.

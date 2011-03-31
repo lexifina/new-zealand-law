@@ -1,6 +1,6 @@
 # Section 23: Entitlement of employee to extended leave
 
-Except as otherwise provided in this Act, and subject to sections 25 to 30 of this Act, every employee—
+Except as otherwise provided in this Act, and subject to sections 25 to 30, every employee—
 
 - **(a)** who—
 
@@ -14,5 +14,5 @@ shall be entitled to extended leave in accordance with this Act.
 
 ## History
 
-- Section 23(a)(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 23(b): amended, on 1 July 2002, by section 11 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 23(a)(ii): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 23(b): amended, on 1 July 2002, by section 11 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).

@@ -22,7 +22,7 @@ If by or under any Act, whether passed before or after the date of the commencem
 
 - **(c)** the first-mentioned body corporate and the second-mentioned body corporate shall be deemed, in relation to the employee, to be the same employer.
 
-> Schedule clause 2: amended, on 1 July 2002, by section 22 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Schedule clause 2: amended, on 1 July 2002, by section 22 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 ## 3
 
@@ -56,4 +56,4 @@ If (whether before or after the commencement of this Act) an employee of an empl
 
 ## 6
 
-For the purposes of clause 5 of this Schedule, any 2 employers are to be treated as associated if one is a company of which the other (directly or indirectly) has control, or if both are companies of which a third person (directly or indirectly) has control; and the expression *associated employer* shall be construed accordingly.
+For the purposes of clause 5, any 2 employers are to be treated as associated if one is a company of which the other (directly or indirectly) has control, or if both are companies of which a third person (directly or indirectly) has control; and the expression *associated employer* shall be construed accordingly.

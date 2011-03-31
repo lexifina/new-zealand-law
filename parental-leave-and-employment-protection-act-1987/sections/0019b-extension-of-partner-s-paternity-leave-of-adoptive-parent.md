@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 19B: inserted, on 1 December 2004, by section 14 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 19B(2)(a): amended, on 1 December 2005, by section 30 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 19B: inserted, on 1 December 2004, by section 14 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 19B(2)(a): amended, on 1 December 2005, by section 30 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).

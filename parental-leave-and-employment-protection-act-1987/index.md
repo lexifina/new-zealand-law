@@ -7,27 +7,21 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 1A: Purpose](sections/0001a-purpose.md)
 
-### Part : Interpretation
-
-> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+*Interpretation*
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 2A: multiple employments generally](sections/0002a-multiple-employments-generally.md)
-- [Section 2AB: multiple employments of certain medical practitioners](sections/0002ab-multiple-employments-of-certain-medical-practitioners.md)
-- [Section 2AC: multiple employments of teachers](sections/0002ac-multiple-employments-of-teachers.md)
+- [Section 2A: Multiple employments generally](sections/0002a-multiple-employments-generally.md)
+- [Section 2AB: Multiple employments of certain medical practitioners](sections/0002ab-multiple-employments-of-certain-medical-practitioners.md)
+- [Section 2AC: Multiple employments of teachers](sections/0002ac-multiple-employments-of-teachers.md)
 - [Section 2AD: Concurrent employment and self-employment](sections/0002ad-concurrent-employment-and-self-employment.md)
-- [Section 2B: multiple births or adoptions](sections/0002b-multiple-births-or-adoptions.md)
+- [Section 2B: Multiple births or adoptions](sections/0002b-multiple-births-or-adoptions.md)
 
-### Part : Application of Act
-
-> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+*Application of Act*
 
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Application of this Act to employees who have non-statutory rights to parental leave](sections/0004-application-of-this-act-to-employees-who-have-non-statutory-rights-to.md)
 
-### Part : Restrictions on parental leave
-
-> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+*Restrictions on parental leave*
 
 - [Section 5: Restriction on parental leave under this Act where employee or employee's spouse or partner takes parental leave under any other provision](sections/0005-restriction-on-parental-leave-under-this-act-where-employee-or-employe.md)
 - [Section 6: Restriction on taking of parental leave within 6 months of end of previous period of parental leave in respect of another child](sections/0006-restriction-on-taking-of-parental-leave-within-6-months-of-end-of-prev.md)
@@ -48,7 +42,7 @@
 
 ### Part 2: Partner's/paternity leave
 
-> Heading: substituted, on 1 July 2002, by section 21 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Part 2 heading: substituted, on 1 July 2002, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 - [Section 17: Entitlement of employee to partner's/paternity leave](sections/0017-entitlement-of-employee-to-partner-s-paternity-leave.md)
 - [Section 18: Entitlement of other adoptive parent to partner's/paternity leave](sections/0018-entitlement-of-other-adoptive-parent-to-partner-s-paternity-leave.md)
@@ -64,7 +58,7 @@
 
 - [Section 23: Entitlement of employee to extended leave](sections/0023-entitlement-of-employee-to-extended-leave.md)
 - [Section 24: Entitlement of adoptive parent to extended leave](sections/0024-entitlement-of-adoptive-parent-to-extended-leave.md)
-- [Section 25: Restriction where two or more children born or adopted at one time](sections/0025-restriction-where-two-or-more-children-born-or-adopted-at-one-time.md) *(repealed)*
+- [Section 25: Restriction where 2 or more children born or adopted at one time](sections/0025-restriction-where-2-or-more-children-born-or-adopted-at-one-time.md) *(repealed)*
 - [Section 26: Duration of extended leave](sections/0026-duration-of-extended-leave.md)
 - [Section 27: Extended leave to be shared between parents](sections/0027-extended-leave-to-be-shared-between-parents.md)
 - [Section 28: Extended leave may be taken consecutively or concurrently with other parent's leave or parental leave payments](sections/0028-extended-leave-may-be-taken-consecutively-or-concurrently-with-other-p.md)
@@ -86,7 +80,7 @@
 
 ### Part 5: Rights and obligations after commencement of parental leave
 
-- [Section 40: Presumption that employee's position can be kept open in the case of first period of parental leave not exceeding 4 weeks](sections/0040-presumption-that-employee-s-position-can-be-kept-open-in-the-case-of-f.md)
+- [Section 40: Presumption that employee's position can be kept open in the case of first period of parental leave not exceeding 4 weeks](sections/0040-presumption-that-employee-s-position-can-be-kept-open-in-the-case-of-f.md)
 - [Section 41: Presumption that employee's position can be kept open in the case of other periods of parental leave](sections/0041-presumption-that-employee-s-position-can-be-kept-open-in-the-case-of-o.md)
 - [Section 42: Employer's obligations in respect of remuneration and holiday pay](sections/0042-employer-s-obligations-in-respect-of-remuneration-and-holiday-pay.md)
 - [Section 43: Continuity of employment](sections/0043-continuity-of-employment.md)
@@ -107,13 +101,13 @@
 
 ### Part 7: Remedies available to employees
 
-> Heading: inserted, on 1 July 2002, by section 18 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Heading: inserted, on 1 July 2002, by section 18 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> Heading: amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: amended, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
-> Heading: inserted, on 1 July 2006, by section 20 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: inserted, on 1 July 2006, by section 20 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
-> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
 - [Section 55: Interim order](sections/0055-interim-order.md)
 - [Section 56: Parental leave complaints](sections/0056-parental-leave-complaints.md)
@@ -132,7 +126,7 @@
 - [Section 69: Penalties](sections/0069-penalties.md) *(repealed)*
 - [Section 70: Enforcement of judgments](sections/0070-enforcement-of-judgments.md)
 
-*Role of labour inspectors in relation to employees*
+*Role of Labour Inspectors in relation to employees*
 
 - [Section 70A: Labour Inspectors may make determinations in respect of employees](sections/0070a-labour-inspectors-may-make-determinations-in-respect-of-employees.md)
 - [Section 70B: Demand notice](sections/0070b-demand-notice.md)
@@ -151,13 +145,27 @@
 
 ### Part 7A: Payment for parental leave
 
-> Part 7A: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+> Part 7A: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
-> Heading: amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 
-> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+> Heading: amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+> Heading: inserted, on 1 July 2006, by section 46 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+
+> Heading: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 
 *Preliminary provisions*
@@ -233,7 +241,8 @@
 - [Section 72D: Application of Employment Relations Act 2000 in case of self-employed persons](sections/0072d-application-of-employment-relations-act-2000-in-case-of-self-employed.md)
 - [Section 73: Regulations](sections/0073-regulations.md)
 - [Section 74: Repeal](sections/0074-repeal.md)
-- [Section 75: Consequential amendments](sections/0075-consequential-amendments.md)
+- [Section 75: Consequential amendments](sections/0075-consequential-amendments.md) *(repealed)*
+- [Section ](sections/9999.md)
 - [Section 76: Transitional provisions](sections/0076-transitional-provisions.md)
 - [Section 77: Savings provisions](sections/0077-savings-provisions.md)
 

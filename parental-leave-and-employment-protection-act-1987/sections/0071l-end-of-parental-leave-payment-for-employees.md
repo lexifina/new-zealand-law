@@ -24,10 +24,9 @@
 
 ## History
 
-- Section 71L: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 71L heading: amended, on 1 July 2006, by section 34(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71L(1)(a): amended, on 1 December 2005, by section 33 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 71L(1)(a): amended, on 1 December 2004, by section 20 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 71L(3)(b): amended, on 1 July 2006, by section 34(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 71L(3)(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
-- Section 71L(4): amended, on 1 July 2006, by section 34(3) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71L: inserted, on 1 July 2002, by section 4(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71L heading: amended, on 1 July 2006, by section 34(1) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71L(1)(a): amended, on 1 December 2005, by section 33 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 71L(3)(b): amended, on 1 July 2006, by section 34(2) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71L(3)(b): amended, on 26 April 2005, by section 8 of the Parental Leave and Employment Protection Amendment Act 2005 (2005 No 18).
+- Section 71L(4): amended, on 1 July 2006, by section 34(3) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

@@ -14,4 +14,4 @@ shall be entitled to maternity leave in accordance with this Act.
 
 ## History
 
-- Section 7(b): substituted, on 1 December 2004, by section 9 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89). *See* section 23 of that Act for the transitional provision relating to the giving of notice.
+- Section 7(b): substituted, on 1 December 2004, by section 9 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).

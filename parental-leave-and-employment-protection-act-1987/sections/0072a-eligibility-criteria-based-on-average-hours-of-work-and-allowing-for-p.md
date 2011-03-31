@@ -12,7 +12,7 @@
 
   - **(b)** on leave without pay (other than parental leave) with the employer's agreement for that hour; or
 
-  - **(c)** entitled to a payment of weekly compensation under the Injury Prevention, Rehabilitation, and Compensation Act 2001 for that hour; or
+  - **(c)** entitled to a payment of weekly compensation under the Accident Compensation Act 2001 for that hour; or
 
   - **(d)** on volunteers leave (within the meaning of the Volunteers Employment Protection Act 1973) for that hour; or
 
@@ -24,12 +24,13 @@
 
   - **(a)** in accordance with the terms of the employee's employment; or
 
-  - **(b)** by reference to the employee's hours of work before any period of leave without pay began, in the case of a period of leave without pay that started longer than 12 months ago.
+  - **(b)** by reference to the employee's hours of work before any period of leave without pay began, in the case of a period of leave without pay that started longer than 12 months ago.
 
-- **(4)** **week** means the employee's ordinary working week.
+- **(4)** **Week** means the employee's ordinary working week.
 
 ## History
 
-- Section 72A: inserted, on 1 July 2002, by section 20 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 72A(1): amended, on 1 December 2004, by section 22 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
-- Section 72A(2)(d): substituted, on 1 April 2004, by section 15 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 72A: inserted, on 1 July 2002, by section 20 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 72A(1): amended, on 1 December 2004, by section 22 of the Parental Leave and Employment Protection Amendment Act 2004 (2004 No 89).
+- Section 72A(2)(c): amended on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 72A(2)(d): substituted, on 1 April 2004, by section 15 of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).

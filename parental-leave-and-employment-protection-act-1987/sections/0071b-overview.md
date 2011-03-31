@@ -2,7 +2,7 @@
 
 - **(1)** Section 71A and this section are preliminary provisions relating to the parental leave scheme.
 
-- **(2)** Sections 71C to 71CDare interpretation provisions for this Part.
+- **(2)** Sections 71C to 71CD are interpretation provisions for this Part.
 
 - **(3)** Sections 71D and 71DA confer entitlements to parental leave payments, primarily on female employees and self-employed persons respectively.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 71B: inserted, on 1 July 2002, by section 4(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71B: substituted, on 1 July 2006, by section 21 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

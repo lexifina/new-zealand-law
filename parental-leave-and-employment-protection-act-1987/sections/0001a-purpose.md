@@ -10,4 +10,4 @@ The purpose of this Act is to—
 
 ## History
 
-- Section 1A: inserted, on 1 July 2006, by section 7 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 1A: inserted, on 1 July 2006, by section 7 of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).

@@ -2,19 +2,19 @@
 
 - **(1)** Where any employee alleges that the employee's employer—
 
-  - **(a)** is not justified in stating, in the notice given to the employee under section 36 of this Act, that the employee is not entitled to take any period of parental leave or that the employee's position cannot be kept open; or
+  - **(a)** is not justified in stating, in the notice given to the employee under section 36, that the employee is not entitled to take any period of parental leave or that the employee's position cannot be kept open; or
 
-  - **(b)** has, in contravention of section 49(1) of this Act, terminated the employee's employment or given the employee notice terminating the employee's employment; or
+  - **(b)** has, in contravention of section 49(1), terminated the employee's employment or given the employee notice terminating the employee's employment; or
 
   - **(c)** has taken other action, or has omitted to do something, that affects, to the employee's disadvantage, the employee's rights and benefits in respect of parental leave or a parental leave payment; or
 
-  - **(d)** has exercised, without reasonable justification, the powers conferred on the employer by section 14 or section 16 of this Act,—
+  - **(d)** has exercised, without reasonable justification, the powers conferred on the employer by section 14 or section 16,—
 
-  that allegation shall be a parental leave complaint to which this section applies, and the employee may use, in respect of that parental leave complaint, the procedures provided in sections 57 to 67 of this Act.
+  that allegation shall be a parental leave complaint to which this section applies, and the employee may use, in respect of that parental leave complaint, the procedures provided in sections 57 to 67.
 
 - **(2)** A parental leave complaint to which this section applies shall not be made—
 
-  - **(a)** after the expiration of 26 weeks from the date on which the subject-matter of the complaint arose; or
+  - **(a)** after the expiration of 26 weeks from the date on which the subject matter of the complaint arose; or
 
   - **(b)** after the expiration of 26 weeks from—
 
@@ -26,12 +26,12 @@
 
   whichever is the later.
 
-- **(3)** The procedures provided in sections 57 to 67 of this Act may be used before or after the making of an interim order under section 55 of this Act.
+- **(3)** The procedures provided in sections 57 to 67 may be used before or after the making of an interim order under section 55.
 
 - **(4)** A parental leave complaint to which this section applies is not a personal grievance within the meaning of section 103 of the Employment Relations Act 2000.
 
 ## History
 
-- Section 56(1): amended, on 1 July 2002, by section 14(2) of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 56(1)(c): substituted, on 1 July 2002, by section 15 of the Parental Leave And Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 56(4): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 56(1): amended, on 1 July 2002, by section 14(2) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 56(1)(c): substituted, on 1 July 2002, by section 15 of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 56(4): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
