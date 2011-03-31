@@ -18,6 +18,8 @@
 
 - **(3A)** In exercising a power under any of subsections (1) to (3), the Trust must have regard (in accordance with the provisions of the relevant Act) to a statutory acknowledgement that relates to the site or sites concerned.
 
+- **(3B)** The Trust must comply with section 89 of the Marine and Coastal Area (Takutai Moana) Act 2011.
+
 - **(4)** The Trust shall make its decision within 3 months after an application in respect of a site is lodged with the Trust under section 11 or section 12, unless the Trust, by written notice to the applicant, requires the applicant to provide further information relating to the application.
 
 - **(5)** Subject to subsections (6) and (7) or where the Trust requires further information under subsection (4), the Trust may extend the time period specified in subsection (4).
@@ -43,4 +45,5 @@
 ## History
 
 - Section 14(3A): inserted, on 1 October 1998, by section 228 of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 14(3B): inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 14(10): substituted, on 1 August 2003, by section 102(1) of the Resource Management Amendment Act 2003 (2003 No 23).

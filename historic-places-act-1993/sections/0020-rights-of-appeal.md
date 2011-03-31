@@ -48,6 +48,8 @@
 
 - **(6A)** For the purposes of subsection (6)(e), if the court has regard to a statutory acknowledgement, the court must have regard to the statutory acknowledgement in accordance with the provisions of the relevant Act.
 
+- **(6B)** In determining an appeal in respect of a decision made under section 14(1)(a) or (b) that relates to a customary marine title area, the court must have particular regard to any planning documents lodged with the New Zealand Historic Places Trust under section 89 of the Marine and Coastal Area (Takutai Moana) Act 2011 that are relevant to an archaeological site within the customary marine title area.
+
 - **(7)** Nothing in this section limits or affects the powers of the Trust to issue a requirement for a heritage order.
 
 ## History
@@ -62,3 +64,4 @@
 - Section 20(6)(e): added, on 1 October 1998, by section 229(1) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 20(6)(f): added, on 1 August 2006, by section 5 of the Historic Places Amendment Act 2006 (2006 No 33).
 - Section 20(6A): inserted, on 1 October 1998, by section 229(2) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 20(6B): inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
