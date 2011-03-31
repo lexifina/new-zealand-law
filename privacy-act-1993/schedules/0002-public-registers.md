@@ -42,6 +42,7 @@
 | Patents Act 1953 |  | Sections 83 and 84 |
 | Personal Property Securities Act 1999 |  | Sections 139 and 171 to 174 |
 | Plumbers, Gasfitters, and Drainlayers Act 2006 |  | Section 70 |
+| Private Security Personnel and Private Investigators Act 2010 |  | Section 97 |
 | Radiocommunications Act 1989 |  | Section 5, 6, and 28 |
 | Rating Valuations Act 1998 |  | Section 7 |
 | Real Estate Agents Act 2008 |  | Sections 63 to 70 |
@@ -55,6 +56,8 @@
 | Transport (Vehicle and Driver Registration and Licensing) Act 1986 |  | Section 18 |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 73 |
+
+> Schedule 2 Part 1: amended, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 
 > Schedule 2 Part 1: amended, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 

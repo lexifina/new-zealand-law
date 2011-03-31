@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Privacy Act 1993.
-The reprint incorporates all the amendments to the Act as at 1 February 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -83,6 +83,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 Electoral Referendum Act 2010 (2010 No 139): section 81(2)
 
 Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): section 40(2)
+
+Private Security Personnel and Private Investigators Act 2010 (2010 No 115): section 121(1)
 
 Privacy (Cross-border Information) Amendment Act 2010
 
