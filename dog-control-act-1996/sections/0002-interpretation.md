@@ -130,7 +130,7 @@ but does not include any person who has seized or taken custody of the dog under
 
   - **(ivc)** certified for use by the Director of Civil Defence Emergency Management for the purposes of carrying out the functions, duties, and powers conferred by the Civil Defence Emergency Management Act 2002; or
 
-  - **(v)** owned by a security guard as defined in section 4 of the Private Investigators and Security Guards Act 1974 and kept solely or principally for the purposes of carrying on the business of a security guard; or
+  - **(v)** owned by a property guard as defined in section 9 of the Private Security Personnel and Private Investigators Act 2010 or a property guard employee as defined in section 17 of that Act, and kept solely or principally for the purpose of doing the things specified in section 9(1)(a) to (c) of that Act; or
 
   - **(vi)** declared by resolution of the territorial authority to be a working dog for the purposes of this Act, or any dog of a class so declared by the authority, being a dog owned by any class of persons specified in the resolution and kept solely or principally for the purposes specified in the resolution.
 
@@ -154,3 +154,4 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 *working dog* paragraph (b)(iva): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 *working dog* paragraph (b)(ivb): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
 - Section 2 *working dog* paragraph (b)(ivc): inserted, on 1 December 2003, by section 3(3) of the Dog Control Amendment Act 2003 (2003 No 119).
+- Section 2 *working dog* paragraph (b)(v): substituted, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
