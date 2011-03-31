@@ -2,10 +2,12 @@
 
 *Made under Section 60G*
 
-| 1. | To a single beneficiary |  | $161.76 a week, subject to Income Test 3. |
+| 1. | To a single beneficiary |  | $167.83 a week, subject to Income Test 3. |
 | --- | --- | --- | --- |
-| 2. | To a beneficiary who is married or in a civil union or in a de facto relationship and whose spouse or partner is granted, in his or her own right, an independent youth benefit |  | $161.76 a week, subject to Income Test 4. |
-| 3. | To any other beneficiary who is married or in a civil union or in a de facto relationship and |  | $161.76 a week, subject to Income Test 3. |
+| 2. | To a beneficiary who is married or in a civil union or in a de facto relationship and whose spouse or partner is granted, in his or her own right, an independent youth benefit |  | $167.83 a week, subject to Income Test 4. |
+| 3. | To any other beneficiary who is married or in a civil union or in a de facto relationship and |  | $167.83 a week, subject to Income Test 3. |
+
+> Schedule 26 clause 1: amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
 
 > Schedule 26 clause 1: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -13,11 +15,15 @@
 
 > Schedule 26 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
+> Schedule 26 clause 2: amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+
 > Schedule 26 clause 2: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
 > Schedule 26 clause 2: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
 > Schedule 26 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
+
+> Schedule 26 clause 3: amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
 
 > Schedule 26 clause 3: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 

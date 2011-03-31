@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Social Security Act 1964.
-The eprint incorporates all the amendments to the Act as at 1 January 2011.
+The eprint incorporates all the amendments to the Act as at 1 April 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -24,6 +24,8 @@ This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16): clauses 4(1), 5(1)
 
 Limitation Act 2010 (2010 No 110): section 58
 

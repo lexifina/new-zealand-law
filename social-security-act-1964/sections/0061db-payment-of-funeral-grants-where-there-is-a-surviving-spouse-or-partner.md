@@ -8,7 +8,7 @@ If a person, other than a child, dies and the deceased person is survived by—
 
 - **(c)** any other dependent child or dependent children (whether dependent on the deceased or any other person) aged 16 years or 17 years of whom the deceased person was the parent—
 
-the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,855.75 to meet the deceased person's reasonable funeral expenses if—
+the chief executive may, in the chief executive's discretion, pay a funeral grant not exceeding $1,925.34 to meet the deceased person's reasonable funeral expenses if—
 
 - **(d)** those funeral expenses cannot be paid from the aggregate of—
 
@@ -25,6 +25,7 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 - Section 61DB: amended, on 1 April 2010 (applying only in respect of persons who die on or after 1 April 2010), by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Section 61DB: amended, on 1 April 2009, by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 - Section 61DB(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 61DB(c): amended, on 1 April 2011 (applying only in respect of people who die on or after 1 April 2011), by clause 4(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
 - Section 61DB(c): amended, on 1 April 2008, by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 - Section 61DB(d)(ii): amended, on 1 April 2005, by section 6(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61DB(d)(ii): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
