@@ -4,7 +4,7 @@
 
   - **(a)** a public reserve is required for any public work; or
 
-  - **(b)** any Crown land, or public foreshore and seabed, is required for any public work; or
+  - **(b)** any Crown land, or common marine and coastal area, is required for any public work; or
 
   - **(c)** any wildlife management reserve, wildlife refuge, or wildlife sanctuary within the meaning of the Wildlife Act 1953 is required for any public work; or
 
@@ -18,7 +18,7 @@
 
   - **(a)** the Minister of Conservation, if it is a conservation area within the meaning of the Conservation Act 1987 or is managed by the Department of Conservation under section 61 or section 62 of that Act:
 
-  - **(b)** the Minister of Transport or the Minister of Conservation, as may be appropriate, if it is part of the public foreshore and seabed:
+  - **(b)** the Minister of Transport or the Minister of Conservation, as may be appropriate, if it is part of the common marine and coastal area:
 
   - **(c)** the Minister of Conservation, if it is a wildlife management reserve, wildlife refuge, or wildlife sanctuary within the meaning of the Wildlife Act 1953.
 
@@ -35,11 +35,13 @@
 ## History
 
 - Section 52(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 52(1)(b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 52(1)(b): amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 52(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 52(3)(a): substituted, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)(aa): repealed, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 52(3)(ab): repealed, on 1 April 1988, by section 15(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 52(3)(b): amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 52(3)(b): amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 52(3)(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 52(3)(c): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

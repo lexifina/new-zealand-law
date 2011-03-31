@@ -8,6 +8,8 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Surveyor** means the Chief Surveyor appointed for the land district in which is situated any land to be dealt with under this Act; and includes his deputy
 
+**common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
+
 **construction** and **execution**, in relation to a work, include the establishment, constitution, operation, maintenance and undertaking of the work; and **construct** and **execute** have corresponding meanings
 
 **Crown land** means all land included within that term in the Land Act 1948, except lands held or occupied by any person under the Crown on deferred payment, occupation with right of purchase, perpetual lease, lease in perpetuity, renewable lease, or under any other kind of lease or licence, or for any other estate or interest
@@ -26,7 +28,7 @@ In this Act, unless the context otherwise requires,—
 
 **Environment Court** means the Environment Court constituted under the Resource Management Act 1991
 
-**Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the Conservation Act 1987 or any of the Acts specified in Schedule 1 of that Act (except the public foreshore and seabed), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
+**Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the Conservation Act 1987 or any of the Acts specified in Schedule 1 of that Act (except the common marine and coastal area), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
 
 **intellectual property** includes all property rights constituted by the Patents Act 1953, the Designs Act 1953, the Trade Marks Act 2002, and the Plant Varieties Act 1973, and includes any trade secret; but does not include any property rights constituted by the Copyright Act 1994
 
@@ -39,8 +41,6 @@ In this Act, unless the context otherwise requires,—
 **motorway** means a motorway declared as such by the Governor-General in Council under section 138; and includes all bridges, drains, culverts, or other structures or works forming part of any motorway so declared; but does not include any local road, access way, or service lane (or the supports of any such road, way, or lane) that crosses over or under a motorway on a different level
 
 **notice** means a statement conveying the general effect of a matter or thing done or intended to be done
-
-**public foreshore and seabed** has the same meaning as in section 5 of the Foreshore and Seabed Act 2004
 
 **public notice** means a notice published in a newspaper circulating in the area in which the subject-matter of the notice arises, or to which it relates; and, if there is no such newspaper, then by a printed or written placard posted in some conspicuous place on the land or works affected by such notice or to which it relates; and **publicly notified** has a corresponding meaning
 
@@ -81,9 +81,11 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 2 *airport authority*: inserted, on 18 December 1986, by section 9 of the Airport Authorities Amendment Act 1986 (1986 No 128).
+- Section 2 *common marine and coastal area*: inserted, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 *Environment Court*: inserted, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 *essential work*: repealed, on 31 March 1987, by section 2(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Government work*: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 *Government work*: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 *Government work*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 2 *Government work*: amended, on 25 November 1994, by section 4 of the Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
 - Section 2 *Government work*: amended, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -97,7 +99,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Ministry*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 *National Roads Board*: repealed, on 1 October 1989, by section 116(4) of the Transit New Zealand Act 1989 (1989 No 75).
 - Section 2 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 2 *public foreshore and seabed*: inserted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 2 *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 *public work* and *work*: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *railway* paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *State highway*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
