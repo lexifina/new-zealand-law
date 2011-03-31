@@ -4,33 +4,33 @@
 
 - **(2)** Any person other than a member of the Police may at any time, with the leave of the Registrar, file a written complaint with him against any holder of a certificate of approval.
 
-- **(3)** The Registrar shall refuse leave under subsection (2) of this section unless he is satisfied that the complainant has a personal interest in the subject-matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
+- **(3)** The Registrar shall refuse leave under subsection (2) unless he is satisfied that the complainant has a personal interest in the subject-matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
 
-- **(4)** No complaint may be made under this section except on one or more of the following grounds:
+- **(4)** No complaint may be made under this section except on 1 or more of the following grounds:
 
-  - **(a)** That the holder of the certificate of approval has been convicted of any crime involving dishonesty or of any specified offence:
+  - **(a)** that the holder of the certificate of approval has been convicted of any crime involving dishonesty or of any specified offence:
 
-  - **(b)** That the holder of the certificate of approval has been convicted of an offence under any of the provisions specified in Schedule 3 to this Act:
+  - **(b)** that the holder of the certificate of approval has been convicted of an offence under any of the provisions specified in Schedule 3:
 
-  - **(c)** That the holder of the certificate of approval has contravened any provision in this Act or in any regulations made under this Act:
+  - **(c)** that the holder of the certificate of approval has contravened any provision in this Act or in any regulations made under this Act:
 
-  - **(d)** That the holder of the certificate of approval has been guilty of misconduct or negligence as a responsible employee in the course of the business to which the certificate of approval relates.
+  - **(d)** that the holder of the certificate of approval has been guilty of misconduct or negligence as a responsible employee in the course of the business to which the certificate of approval relates.
 
 - **(5)** The complaint shall specify the grounds on which it is made.
 
 - **(6)** The complainant shall, within 7 days after filing the complaint with the Registrar, cause copies of the complaint to be served respectively on the holder of the certificate of approval and the licensee by whom he is employed.
 
-- **(7)** Where a complaint is made under this section, the provisions of sections 54, 55, and 56 of this Act shall apply, with the necessary modifications, in the same way as if it were a complaint against a licensee.
+- **(7)** Where a complaint is made under this section, the provisions of sections 54, 55, and 56 shall apply, with the necessary modifications, in the same way as if it were a complaint against a licensee.
 
 - **(8)** If, after hearing a complaint in respect of a holder of a certificate of approval in accordance with this section, the Registrar is satisfied that the grounds of the complaint have been proved, he may do all or any of the following things:
 
-  - **(a)** Subject to subsection (10) of this section, make an order cancelling the certificate of approval:
+  - **(a)** subject to subsection (10), make an order cancelling the certificate of approval:
 
-  - **(b)** Make an order suspending the certificate of approval for such period, not exceeding 3 years, as the Registrar shall specify in the order:
+  - **(b)** make an order suspending the certificate of approval for such period, not exceeding 3 years, as the Registrar shall specify in the order:
 
-  - **(c)** Fine the holder of the certificate of approval any amount not exceeding $200:
+  - **(c)** fine the holder of the certificate of approval any amount not exceeding $200:
 
-  - **(d)** Reprimand the holder of the certificate of approval.
+  - **(d)** reprimand the holder of the certificate of approval.
 
 - **(9)** If, after hearing the complaint, the Registrar is not satisfied that the grounds of the complaint have been proved, he shall dismiss the complaint.
 

@@ -6,8 +6,8 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of *private investigator*](sections/0003-meaning-of-private-investigator.md)
-- [Section 4: Meaning of *security guard*](sections/0004-meaning-of-security-guard.md)
+- [Section 3: Meaning of private investigator](sections/0003-meaning-of-private-investigator.md)
+- [Section 4: Meaning of security guard](sections/0004-meaning-of-security-guard.md)
 
 ### Part 1: Administration of Act
 

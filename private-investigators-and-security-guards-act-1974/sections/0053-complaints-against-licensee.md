@@ -4,17 +4,17 @@
 
 - **(2)** Any person other than a member of the Police may at any time, with the leave of the Registrar, file a written complaint with him against any licensee.
 
-- **(3)** The Registrar shall refuse leave under subsection (2) of this section unless he is satisfied that the complainant has a personal interest in the subject-matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
+- **(3)** The Registrar shall refuse leave under subsection (2) unless he is satisfied that the complainant has a personal interest in the subject-matter of the complaint, and that the complaint is made in good faith and is not frivolous or vexatious.
 
-- **(4)** No complaint may be made under this section except on one or more of the following grounds:
+- **(4)** No complaint may be made under this section except on 1 or more of the following grounds:
 
-  - **(a)** That the licensee has been convicted of any crime involving dishonesty or of any specified offence:
+  - **(a)** that the licensee has been convicted of any crime involving dishonesty or of any specified offence:
 
-  - **(b)** Any of the grounds specified in section 58 of this Act:
+  - **(b)** any of the grounds specified in section 58:
 
-  - **(c)** That the licensee has contravened any provision in this Act or in any regulations made under this Act:
+  - **(c)** that the licensee has contravened any provision in this Act or in any regulations made under this Act:
 
-  - **(d)** That the licensee has been guilty of misconduct or negligence in the course of the business to which the licence relates.
+  - **(d)** that the licensee has been guilty of misconduct or negligence in the course of the business to which the licence relates.
 
 - **(5)** The complainant shall specify the grounds on which it is made.
 

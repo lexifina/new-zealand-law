@@ -1,10 +1,10 @@
 # Section 25: Hearing of application for licence
 
-- **(1)** Except as provided in section 24 of this Act, the Registrar shall fix a time and place for the hearing of an application for a licence, and shall give not less than 14 clear days' notice of the hearing to—
+- **(1)** Except as provided in section 24, the Registrar shall fix a time and place for the hearing of an application for a licence, and shall give not less than 14 clear days' notice of the hearing to—
 
-  - **(a)** The applicant; and
+  - **(a)** the applicant; and
 
-  - **(b)** Every person who has filed a notice of objection to the grant of the application in accordance with section 22 or section 23 of this Act.
+  - **(b)** every person who has filed a notice of objection to the grant of the application in accordance with section 22 or section 23.
 
 - **(2)** At the hearing, the applicant and every objector shall be entitled to appear and to be heard, and to call evidence, and to cross-examine, and re-examine witnesses.
 

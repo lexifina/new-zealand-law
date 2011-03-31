@@ -4,4 +4,4 @@
 
 - **(2)** The Registrar shall notify the applicant in writing of his decision.
 
-- **(3)** Where the Registrar grants an application under this section he shall, on payment of the prescribed fee (if any), issue a certificate of approval in the appropriate form in Schedule 2 to this Act to the person to whom it relates.
+- **(3)** Where the Registrar grants an application under this section he shall, on payment of the prescribed fee (if any), issue a certificate of approval in the appropriate form in Schedule 2 to the person to whom it relates.

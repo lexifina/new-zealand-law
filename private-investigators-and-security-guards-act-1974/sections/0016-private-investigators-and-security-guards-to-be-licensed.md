@@ -4,7 +4,7 @@
 
 - **(2)** No person shall be a security guard unless he is the holder of a security guard's licence for every class of the business of a security guard that he carries on.
 
-- **(3)** Every person who contravenes subsection (1) or subsection (2) of this section commits an offence against this Act.
+- **(3)** Every person who contravenes subsection (1) or subsection (2) commits an offence against this Act.
 
 ## History
 

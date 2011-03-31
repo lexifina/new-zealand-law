@@ -2,15 +2,15 @@
 
 - **(1)** The following persons shall have a right of appeal to a District Court against a decision of the Registrar under this Act:
 
-  - **(a)** Where an application is refused (whether in whole or in part), the applicant; and
+  - **(a)** where an application is refused (whether in whole or in part), the applicant; and
 
-  - **(b)** Where a licence is suspended or cancelled, the licensee; and
+  - **(b)** where a licence is suspended or cancelled, the licensee; and
 
-  - **(c)** Where a certificate of approval is suspended or cancelled, the person whose certificate of approval is suspended or cancelled; and
+  - **(c)** where a certificate of approval is suspended or cancelled, the person whose certificate of approval is suspended or cancelled; and
 
-  - **(d)** Where the employment of an officer of a company that is a licensee is terminated, the officer; and
+  - **(d)** where the employment of an officer of a company that is a licensee is terminated, the officer; and
 
-  - **(e)** Where a licensee or person holding a certificate of approval is fined, the licensee or person.
+  - **(e)** where a licensee or person holding a certificate of approval is fined, the licensee or person.
 
 - **(2)** An appeal under this section shall be brought within 28 days after the date on which the appellant was notified in writing by the Registrar of the decision appealed against, or within such further period as the Court may allow.
 
@@ -18,11 +18,11 @@
 
 - **(4)** On hearing the appeal, the Court may—
 
-  - **(a)** Confirm, vary, or reverse the decision appealed against; or
+  - **(a)** confirm, vary, or reverse the decision appealed against; or
 
-  - **(b)** In the case of an order suspending a licence or certificate of approval, vary the period of the suspension; or
+  - **(b)** in the case of an order suspending a licence or certificate of approval, vary the period of the suspension; or
 
-  - **(c)** Refer the matter back to the Registrar with directions to him or her to reconsider the whole or any specified part of the matter.
+  - **(c)** refer the matter back to the Registrar with directions to him or her to reconsider the whole or any specified part of the matter.
 
 - **(5)** The decision of the Court on the appeal shall be final.
 

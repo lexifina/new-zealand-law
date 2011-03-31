@@ -4,15 +4,15 @@
 
 - **(2)** No person, being the holder of a licence or certificate of approval, shall—
 
-  - **(a)** Either orally or in writing claim, suggest, or imply that, by virtue of his licence, certificate of approval, occupation, or business, he has any power or authority that he does not in law have; or
+  - **(a)** either orally or in writing claim, suggest, or imply that, by virtue of his licence, certificate of approval, occupation, or business, he has any power or authority that he does not in law have; or
 
-  - **(b)** Use or attempt to use his licence or certificate of approval for the purpose of exercising, claiming, suggesting, or implying such a power or authority; or
+  - **(b)** use or attempt to use his licence or certificate of approval for the purpose of exercising, claiming, suggesting, or implying such a power or authority; or
 
-  - **(c)** Either orally or in writing describe or refer to himself as a detective or by any other expression or term containing the word detective ; or
+  - **(c)** either orally or in writing describe or refer to himself as a detective or by any other expression or term containing the word detective; or
 
-  - **(d)** Wear any article of clothing, badge, or other article, that is likely to cause any member of the public to believe that the holder of the licence or certificate of approval is a member of the Police.
+  - **(d)** wear any article of clothing, badge, or other article, that is likely to cause any member of the public to believe that the holder of the licence or certificate of approval is a member of the Police.
 
-- **(3)** Every person who contravenes subsection (2) of this section commits an offence against this Act.
+- **(3)** Every person who contravenes subsection (2) commits an offence against this Act.
 
 ## History
 

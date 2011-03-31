@@ -2,11 +2,11 @@
 
 - **(1)** Where the Registrar is satisfied in respect of an application for a licence that the provisions of this Act have been complied with and that the applicant is a proper person to be the holder of the licence, he shall grant the application, but otherwise he shall refuse to grant the application.
 
-- **(1A)** In the case of an application for a security guard's licence, the Registrar may grant a licence under subsection (1) of this section either—
+- **(1A)** In the case of an application for a security guard's licence, the Registrar may grant a licence under subsection (1) either—
 
-  - **(a)** For all of the classes of the business of a security guard specified in section 4 of this Act ; or
+  - **(a)** for all of the classes of the business of a security guard specified in section 4; or
 
-  - **(b)** For any particular class or classes of that business that he specifies in the licence.
+  - **(b)** for any particular class or classes of that business that he specifies in the licence.
 
 - **(2)** The Registrar shall notify the applicant in writing of his decision.
 

@@ -2,11 +2,11 @@
 
 - **(1)** A licensee may at any time apply in writing to the Registrar to amend his licence by—
 
-  - **(a)** Changing the registered office of the licensee; or
+  - **(a)** changing the registered office of the licensee; or
 
-  - **(b)** Specifying any additional place from which the licensee may carry on the business to which the licence relates; or
+  - **(b)** specifying any additional place from which the licensee may carry on the business to which the licence relates; or
 
-  - **(c)** Deleting any place of business specified in the licence.
+  - **(c)** deleting any place of business specified in the licence.
 
 - **(2)** Every application shall be accompanied by the licence to which it relates.
 

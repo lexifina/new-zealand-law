@@ -4,11 +4,11 @@
 
 - **(2)** The application shall state the following information:
 
-  - **(a)** The full name of the applicant and (where he is a licensee) his registered office:
+  - **(a)** the full name of the applicant and (where he is a licensee) his registered office:
 
-  - **(b)** The full name, residential address, occupation, and date of birth of the person in respect of whom the application is made:
+  - **(b)** the full name, residential address, occupation, and date of birth of the person in respect of whom the application is made:
 
-  - **(c)** Such other matters as may be prescribed.
+  - **(c)** such other matters as may be prescribed.
 
 - **(3)** The application shall be accompanied by the prescribed fee (if any), and by 2 identical photographs of the person in respect of whom the application is made.
 
@@ -16,7 +16,7 @@
 
 - **(5)** The Registrar shall cause a copy of the application to be served on the Police.
 
-- **(6)** The application shall not be heard before the expiry of one month after subsection (5) of this section has been complied with.
+- **(6)** The application shall not be heard before the expiry of 1 month after subsection (5) has been complied with.
 
 ## History
 

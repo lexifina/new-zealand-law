@@ -1,6 +1,6 @@
 # Section 60: Registrar to cancel licences and certificates of approval in certain cases, unless special factors present
 
-- **(1)** The provisions of this section shall apply notwithstanding any other provisions of this Part of this Act.
+- **(1)** The provisions of this section shall apply notwithstanding any other provisions of this Part.
 
 - **(2)** Where the holder of a licence, or of a certificate of approval is convicted of any crime involving dishonesty or of any specified offence, the Registrar shall cancel the licence or certificate of approval unless, having regard to the nature and circumstances of the offence, he or she is satisfied that the interests of the public do not require the cancellation of the licence or certificate of approval.
 

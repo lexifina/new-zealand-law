@@ -4,21 +4,21 @@
 
 - **(2)** The application shall state the following information:
 
-  - **(a)** The full name, residential address, occupation, and date of birth of the applicant:
+  - **(a)** the full name, residential address, occupation, and date of birth of the applicant:
 
-  - **(b)** In the case of a company, the full name, residential address, occupation, and date of birth of every officer of the company, and the nature of all other business carried on or proposed to be carried on by the applicant:
+  - **(b)** in the case of a company, the full name, residential address, occupation, and date of birth of every officer of the company, and the nature of all other business carried on or proposed to be carried on by the applicant:
 
-  - **(c)** The full address of every place of business from which the applicant proposes to carry on the business to which the application relates:
+  - **(c)** the full address of every place of business from which the applicant proposes to carry on the business to which the application relates:
 
-  - **(d)** The proposed registered office of the applicant, being one of the places of business specified in the application:
+  - **(d)** the proposed registered office of the applicant, being one of the places of business specified in the application:
 
-  - **(e)** Such other matters as may be prescribed.
+  - **(e)** such other matters as may be prescribed.
 
 - **(2A)** In the case of an application for a security guard's licence, it shall also state—
 
-  - **(a)** That the applicant proposes to carry on all of the classes of the business of a security guard specified in section 4 of this Act ; or
+  - **(a)** that the applicant proposes to carry on all of the classes of the business of a security guard specified in section 4; or
 
-  - **(b)** Where he does not intend to carry on all of those classes of business, the particular classes that he does propose to carry on.
+  - **(b)** where he does not intend to carry on all of those classes of business, the particular classes that he does propose to carry on.
 
 - **(3)** The application may also state an address, other than the residential address of the applicant, at which documents relating to the application may be served on him.
 

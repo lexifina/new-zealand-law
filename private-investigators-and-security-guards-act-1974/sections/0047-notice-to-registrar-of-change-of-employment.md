@@ -4,7 +4,7 @@
 
 - **(2)** Where any holder of a certificate of approval commences employment with any licensee, the licensee shall within 7 days notify the Registrar in writing of the name of the holder, the address at which he is employed, and the date on which he commenced his employment.
 
-- **(3)** Every licensee who contravenes subsection (1) or subsection (2) of this section commits an offence against this Act.
+- **(3)** Every licensee who contravenes subsection (1) or subsection (2) commits an offence against this Act.
 
 ## History
 

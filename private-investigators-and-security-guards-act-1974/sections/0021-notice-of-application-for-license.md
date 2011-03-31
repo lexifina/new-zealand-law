@@ -4,7 +4,7 @@
 
 - **(2)** Every applicant for a licence shall cause a notice, in the prescribed form (if any), of his application to be published twice, at intervals of not more than 14 days, in a newspaper or newspapers approved for the purpose by the Registrar.
 
-- **(3)** The application shall not be heard before the expiry of one month after subsections (1) and (2) of this section have been complied with.
+- **(3)** The application shall not be heard before the expiry of 1 month after subsections (1) and (2) have been complied with.
 
 ## History
 

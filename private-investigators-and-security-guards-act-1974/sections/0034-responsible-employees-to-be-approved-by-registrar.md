@@ -6,11 +6,11 @@
 
 - **(3)** Any person who—
 
-  - **(a)** Being a licensee, employs any person as a responsible employee, or permits any person to act as a responsible employee, in contravention of subsection (1) or subsection (2) of this section ; or
+  - **(a)** being a licensee, employs any person as a responsible employee, or permits any person to act as a responsible employee, in contravention of subsection (1) or subsection (2); or
 
-  - **(b)** Is employed as a responsible employee by a licensee, or acts as a responsible employee of a licensee, in contravention of subsection (1) or subsection (2) of this section ; or
+  - **(b)** is employed as a responsible employee by a licensee, or acts as a responsible employee of a licensee, in contravention of subsection (1) or subsection (2); or
 
-  - **(c)** Not being the holder of a certificate of approval to be a responsible employee of a private investigator or security guard, holds himself out to any person or to the public as being a responsible employee of a private investigator or security guard—
+  - **(c)** not being the holder of a certificate of approval to be a responsible employee of a private investigator or security guard, holds himself out to any person or to the public as being a responsible employee of a private investigator or security guard—
 
   commits an offence against this Act.
 
