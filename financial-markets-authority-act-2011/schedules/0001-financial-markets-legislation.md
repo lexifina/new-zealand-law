@@ -1,0 +1,47 @@
+# Schedule 1: Financial markets legislation
+
+*Made under s 4*
+
+### Part 1
+
+Financial Advisers Act 2008
+
+Financial Service Providers (Registration and Dispute Resolution) Act 2008
+
+Parts 4 and 5 and Schedules 1 and 2 of the KiwiSaver Act 2006
+
+Securities Act 1978
+
+Securities Markets Act 1988
+
+Securities Transfer Act 1991
+
+Superannuation Schemes Act 1989
+
+Unit Trusts Act 1960
+
+### Part 2
+
+Anti-Money Laundering and Countering Financing of Terrorism Act 2009
+
+Building Societies Act 1965
+
+Companies Act 1993
+
+Co-operative Companies Act 1996
+
+Corporations (Investigation and Management) Act 1989
+
+Sections 220, 228, 229, 240, 242, and 256 to 260 of the Crimes Act 1961
+
+Financial Reporting Act 1993
+
+Friendly Societies and Credit Unions Act 1982
+
+Industrial and Provident Societies Act 1908
+
+Limited Partnerships Act 2008
+
+Part 5C of the Reserve Bank of New Zealand Act 1989
+
+Trustee Companies Act 1967
