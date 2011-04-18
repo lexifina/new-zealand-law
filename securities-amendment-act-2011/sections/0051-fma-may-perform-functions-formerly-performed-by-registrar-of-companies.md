@@ -1,0 +1,3 @@
+# Section 51: FMA may perform functions formerly performed by Registrar of Companies in relation to registration of prospectuses
+
+For the purpose of effectively managing the transition relating to the amendments in sections 20 and 21 of this Act (which include changes to the process for registering prospectuses), the FMA may, in the manner that it thinks fit and on a temporary basis, perform the same, or substantially similar, functions as the Registrar of Companies performed, before the commencement of this section, in relation to the registration of prospectuses under the principal Act (whether those functions were performed on a formal or an informal basis).
