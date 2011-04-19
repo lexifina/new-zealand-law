@@ -10,6 +10,6 @@
 
 - **(5)** Except as otherwise expressly provided by this Act, a design when registered shall be registered as of the date on which the application for registration was made, or such other date (whether earlier or later than that date) as the Commissioner may in any particular case direct:
 
-  Provided that no proceedings shall be taken in respect of any infringement committed before the date on which the certificate of registration of the design under this Act is issued.
+  provided that no proceedings shall be taken in respect of any infringement committed before the date on which the certificate of registration of the design under this Act is issued.
 
-- **(6)** An appeal to the Court shall lie from any decision of the Commissioner under subsection (3) of this section.
+- **(6)** An appeal to the court shall lie from any decision of the Commissioner under subsection (3).

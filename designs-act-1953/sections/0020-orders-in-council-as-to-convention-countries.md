@@ -4,4 +4,4 @@ For the purpose of giving effect to any international agreement or arrangement t
 
 ## History
 
-- Section 20 was substituted, as from 14 October 1999, by section 2(1) Designs Amendment Act 1999 (1999 No 120). *See* section 2(4) of that Act as to this substitution not affecting any order made under the original section 20.
+- Section 20: replaced, on 14 October 1999, by section 2(1) of the Designs Amendment Act 1999 (1999 No 120).

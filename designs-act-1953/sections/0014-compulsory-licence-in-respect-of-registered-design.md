@@ -6,4 +6,4 @@
 
 - **(3)** No order shall be made under this section which would be at variance with any treaty, convention, arrangement, or engagement applying to New Zealand and any convention country.
 
-- **(4)** An appeal to the Court shall lie from any order of the Commissioner under this section.
+- **(4)** An appeal to the court shall lie from any order of the Commissioner under this section.

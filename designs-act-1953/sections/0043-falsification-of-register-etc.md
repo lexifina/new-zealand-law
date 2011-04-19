@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was repealed by section 214(1) Summary Proceedings Act 1957.
+- Section 43(2): repealed, on 1 April 1958, by section 214(1) of the Summary Proceedings Act 1957 (1957 No 87).

@@ -4,4 +4,4 @@
 
 - **(2)** At any time after a design has been registered any person interested may apply to the Commissioner for the cancellation of the registration of the design on the ground that the design was not, at the date of the registration thereof, new or original, or on any other ground on which the Commissioner could have refused to register the design; and the Commissioner may make such order on the application as he thinks fit.
 
-- **(3)** An appeal to the Court shall lie from any order of the Commissioner under subsection (2) of this section.
+- **(3)** An appeal to the court shall lie from any order of the Commissioner under subsection (2).
