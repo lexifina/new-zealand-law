@@ -26,8 +26,8 @@
 - [Section 14: Public health advisory committee](sections/0014-public-health-advisory-committee.md)
 - [Section 15: Health workforce advisory committee](sections/0015-health-workforce-advisory-committee.md)
 - [Section 16: National advisory committee on health and disability support services ethics](sections/0016-national-advisory-committee-on-health-and-disability-support-services.md)
-- [Section 17: National health epidemiology and quality assurance advisory committee](sections/0017-national-health-epidemiology-and-quality-assurance-advisory-committee.md)
-- [Section 18: Mortality review committees](sections/0018-mortality-review-committees.md)
+- [Section 17: National health epidemiology and quality assurance advisory committee](sections/0017-national-health-epidemiology-and-quality-assurance-advisory-committee.md) *(repealed)*
+- [Section 18: Mortality review committees](sections/0018-mortality-review-committees.md) *(repealed)*
 
 ### Part 3: District Health Boards
 
