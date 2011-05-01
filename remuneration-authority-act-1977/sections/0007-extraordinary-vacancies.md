@@ -14,5 +14,8 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
-- Subsections (1) , (2) , (3), (6) were amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the word Commission.
+- Section 7(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 7(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 7(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 7(3): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 7(6): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

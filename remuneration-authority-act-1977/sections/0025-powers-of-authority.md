@@ -8,4 +8,6 @@
 
 ## History
 
-- Section 19 was amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the word Commission wherever it appears (except for in the reference to Commission of Inquiry in subs (1)).
+- Section 25(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 25(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 25(3): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

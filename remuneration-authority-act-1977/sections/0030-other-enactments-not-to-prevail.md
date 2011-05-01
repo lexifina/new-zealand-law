@@ -4,4 +4,4 @@ Notwithstanding any provision of any other Act authorising any person or body to
 
 ## History
 
-- Section 30 was amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the words Higher Salaries Commission and the words that Authority for the words that Commission.
+- Section 30: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

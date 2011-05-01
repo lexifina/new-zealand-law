@@ -10,5 +10,9 @@
 
 ## History
 
-- Section 5 was amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the word Commission wherever it appears.
-- The reference to the State Sector Act 1988 in subsection (4) was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to section 88(1) State Sector Act 1988 (1988 No 20).
+- Section 5 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 5(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 5(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 5(3): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 5(4): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 5(4): amended, on 1 April 1988, pursuant to section 88(1) of the State Sector Act 1988 (1988 No 20).

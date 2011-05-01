@@ -4,4 +4,4 @@ No member of the Authority shall be personally liable for any act done or defaul
 
 ## History
 
-- Section 29 was amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the word Commission wherever it appears.
+- Section 29: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

@@ -7,4 +7,4 @@
 ## History
 
 - Section 27(1): amended, on 8 December 2009, by section 9 of the Remuneration Authority Amendment Act 2009 (2009 No 65).
-- Section 27 was amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the word Commission.
+- Section 27(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

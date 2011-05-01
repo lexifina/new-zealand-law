@@ -2,9 +2,9 @@
 
 - **(1)** The functions of the Authority shall be—
 
-  - **(a)** To consider and determine the following matters:
+  - **(a)** to consider and determine the following matters:
 
-    - **(i)** The salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the Civil List Act 1979:
+    - **(i)** the salaries and allowances of members of the House of Representatives, being the salaries and allowances required to be fixed by the Authority pursuant to the Civil List Act 1979:
 
     - **(ii)**
 
@@ -12,29 +12,29 @@
 
     - **(iv)**
 
-    - **(v)** The remuneration of the officers specified in Schedule 4 to this Act:
+    - **(v)** the remuneration of the officers specified in Schedule 4:
 
-    - **(va)** remuneration in accordance with section 47(1)(b) of the Crown Entities Act 2004:.
+    - **(va)** remuneration in accordance with section 47(1)(b) of the Crown Entities Act 2004:
 
     - **(vi)**
 
-  - **(b)** To consider and make determinations with respect to the superannuation rights and obligations of the members of the House of Representatives who are contributors under Part 6 of the Government Superannuation Fund Act 1956, being rights fixed at the commencement of this Act by that Part and other provisions of that Act:
+  - **(b)** to consider and make determinations with respect to the superannuation rights and obligations of the members of the House of Representatives who are contributors under Part 6 of the Government Superannuation Fund Act 1956, being rights fixed at the commencement of this Act by that Part and other provisions of that Act:
 
-  - **(ba)** To consider and make determinations with respect to the superannuation rights and obligations of those members of the House of Representatives who are not contributors under Part 6 of the Government Superannuation Fund Act 1956:
+  - **(ba)** to consider and make determinations with respect to the superannuation rights and obligations of those members of the House of Representatives who are not contributors under Part 6 of the Government Superannuation Fund Act 1956:
 
   - **(bb)** to determine issues about how any provision of a determination is to be interpreted or applied or is to operate:
 
-  - **(c)** To carry out such other functions as may be conferred or imposed on it by this Act or any other enactment.
+  - **(c)** to carry out such other functions as may be conferred or imposed on it by this Act or any other enactment.
 
-- **(2)** In carrying out its functions under subsection (1)(a) of this section, the Authority may fix scales of salaries and scales of allowances or ranges of rates of remuneration or alternative forms of remuneration within a remuneration package for any position, and may prescribe rules governing the application of any such scales of salaries or allowances, or ranges of rates of remuneration, or alternative forms of remuneration within a remuneration package fixed by it.
+- **(2)** In carrying out its functions under subsection (1)(a), the Authority may fix scales of salaries and scales of allowances or ranges of rates of remuneration or alternative forms of remuneration within a remuneration package for any position, and may prescribe rules governing the application of any such scales of salaries or allowances, or ranges of rates of remuneration, or alternative forms of remuneration within a remuneration package fixed by it.
 
-- **(2A)** The Authority shall, in making a determination under subsection (1)(ba) of this section, determine—
+- **(2A)** The Authority shall, in making a determination under subsection (1)(ba), determine—
 
-  - **(a)** The maximum amount that in any year may be paid by way of superannuation subsidy (which amount must be the same for all members but which may be expressed as a specified monetary amount or as a percentage of an ordinary member's salary as the Authority determines) in respect of those members of the House of Representatives who choose to contribute to any registered superannuation scheme; and
+  - **(a)** the maximum amount that in any year may be paid by way of superannuation subsidy (which amount must be the same for all members but which may be expressed as a specified monetary amount or as a percentage of an ordinary member's salary as the Authority determines) in respect of those members of the House of Representatives who choose to contribute to any registered superannuation scheme; and
 
-  - **(b)** The contribution that the member must make to that registered superannuation scheme in order to be entitled to any of the subsidy referred to in paragraph (a) of this subsection, expressed as a ratio of the subsidy to the member's contribution.
+  - **(b)** the contribution that the member must make to that registered superannuation scheme in order to be entitled to any of the subsidy referred to in paragraph (a) of this subsection, expressed as a ratio of the subsidy to the member's contribution.
 
-- **(2B)** For the avoidance of doubt, it is hereby declared that the Crown's liability to any registered superannuation scheme to which a member referred to in subsection (1)(ba) of this section chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (2A) of this section.
+- **(2B)** For the avoidance of doubt, it is hereby declared that the Crown's liability to any registered superannuation scheme to which a member referred to in subsection (1)(ba) chooses to contribute shall be limited to payment of such subsidy as may be determined pursuant to subsection (2A).
 
 - **(2C)** In this section **registered superannuation scheme** means any superannuation scheme that is registered under the Superannuation Schemes Act 1989.
 
@@ -42,16 +42,20 @@
 
 ## History
 
-- Subsection (1)(a)(vii) was substituted, as from 8 March 1985, by section 2(1) Higher Salaries Commission Amendment Act 1985 (1985 No 20).
-- Section 12 was substituted, as from 1 April 1985, by section 3(1) Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135).
-- Section 12 was substituted, as from 1 April 1988, by section 4 Higher Salaries Commission Amendment Act 1988 (1988 No 24).
-- Section 12 was amended, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54) by substituting the word Authority for the word Commission wherever it appears.
+- Section 12: substituted, on 1 April 1988, by section 4 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
+- Section 12(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12(1)(a)(i): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12(1)(a)(ii): repealed, on 8 December 2009, by section 6 of the Remuneration Authority Amendment Act 2009 (2009 No 65).
-- Subsection (1)(a)(iii) was repealed, as from 19 December 1989, by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Subsection (1)(a)(iv) was repealed, as from 1 November 1989, by section 2(1) Higher Salaries Commission Amendment Act 1989 (1989 No 35). *See* section 11 of that Act for transitional provision in respect of allowances.
-- Subsection (1)(a)(va) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (1)(a)(vi) was repealed, as from 19 December 1989, by section 32(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Subsection (1)(b) was substituted, and subsection (1)(ba) was inserted, as from 1 July 1992, by section 2(1) Higher Salaries Commission Amendment Act 1992 (1992 No 66).
-- Subsection (1)(ba) was substituted, as from 1 October 1995, by section 32(1) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Subsection (1)(bb) was inserted, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Subsections (2A) to (2C) were inserted, as from 1 July 1992, by section 2(2) Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 12(1)(a)(iii): repealed, on 19 December 1989, by section 32(1) of the State Sector Amendment Act ((No 2) 1989 (1989 No 136).
+- Section 12(1)(a)(iv): repealed, on 1 November 1989, by section 2(1) of the Higher Salaries Commission Amendment Act 1989 (1989 No 35).
+- Section 12(1)(a)(va): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 12(1)(a)(vi): repealed, on 19 December 1989, by section 32(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 12(1)(b): substituted, on 1 July 1992, by section 2(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 12(1)(ba): substituted, on 1 October 1995, by section 32(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 12(1)(bb): inserted, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12(2A): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 12(2A): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12(2A)(a): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12(2B): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 12(2C): inserted, on 1 July 1992, by section 2(2) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).

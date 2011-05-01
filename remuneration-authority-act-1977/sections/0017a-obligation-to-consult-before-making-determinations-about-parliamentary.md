@@ -8,4 +8,4 @@ Before making a determination under section 12(1)(a)(i), the Authority must—
 
 ## History
 
-- Section 17A was inserted, as from 1 April 2003, by section 3(2) Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 17A: inserted, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
