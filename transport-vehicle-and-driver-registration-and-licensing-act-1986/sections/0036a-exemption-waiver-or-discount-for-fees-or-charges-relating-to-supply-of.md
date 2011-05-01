@@ -4,4 +4,4 @@ Notwithstanding anything in section 19, or in any regulations made under section
 
 ## History
 
-- This section was inserted, as from 30 April 1997, by section 12 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).
+- Section 36A: inserted on 30 April 1997, by section 12 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).

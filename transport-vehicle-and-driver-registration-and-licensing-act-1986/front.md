@@ -2,4 +2,4 @@
 
 An Act to consolidate and amend the law relating to the registration and licensing of motor vehicles, the licensing of drivers, and related matters, and to replace Parts 2 and 3 of the Transport Act 1962
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Be it enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:

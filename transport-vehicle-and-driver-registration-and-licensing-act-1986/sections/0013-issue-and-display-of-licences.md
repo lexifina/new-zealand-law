@@ -12,14 +12,14 @@
 
 - **(6)** The Secretary may authorise any person (whether or not employed in the Ministry of Transport) to issue licences for motor vehicles under this section, and any such authorisation may—
 
-  - **(a)** Include within the authorisation any employees or agents of the person principally authorised:
+  - **(a)** include within the authorisation any employees or agents of the person principally authorised:
 
-  - **(b)** Specify the manner in which the authority is to be exercised:
+  - **(b)** specify the manner in which the authority is to be exercised:
 
-  - **(c)** Also be expressed to apply for the purposes of issuing substitute licences under section 15.
+  - **(c)** also be expressed to apply for the purposes of issuing substitute licences under section 15.
 
 ## History
 
-- Subsection (1) was amended, as from 30 April 1997, by section 5(1) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2) by inserting the words or a person authorised in that behalf under subsection (6),.
-- Subsection (3) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by substituting the words the appropriate levies payable under section 214 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 for the words the accident compensation levy. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
-- Subsection (6) was inserted, as from 30 April 1997, by section 5(2) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).
+- Section 13(1): amended, on 30 April 1997, by section 5(1) of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).
+- Section 13(3): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 13(6): inserted, on 30 April 1997, by section 5(2) of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).

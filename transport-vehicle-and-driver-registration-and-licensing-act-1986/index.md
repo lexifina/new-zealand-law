@@ -10,7 +10,7 @@
 
 ### Part 1: Registration and licensing of motor vehicles
 
-- [Section 4](sections/0004.md) *(repealed)*
+- [Section 4: Registrar of motor vehicles](sections/0004-registrar-of-motor-vehicles.md) *(repealed)*
 - [Section 5: Motor vehicles to be registered and licensed](sections/0005-motor-vehicles-to-be-registered-and-licensed.md)
 - [Section 6: Exemptions from registration and licensing and related fees](sections/0006-exemptions-from-registration-and-licensing-and-related-fees.md) *(repealed)*
 - [Section 6A: Production of vehicle inspection certificate](sections/0006a-production-of-vehicle-inspection-certificate.md)
@@ -98,7 +98,7 @@
 - [Section 52](sections/0052.md) *(repealed)*
 - [Section 53: Consequential amendments to Transport Act 1962](sections/0053-consequential-amendments-to-transport-act-1962.md)
 - [Section 54: Vesting of Motor Vehicles (Third-party Risks) Indemnity Fund in Accident Compensation Corporation](sections/0054-vesting-of-motor-vehicles-third-party-risks-indemnity-fund-in-accident.md)
-- [Section 55: Consequential amendment to Motor Vehicle Dealers Act 1975](sections/0055-consequential-amendment-to-motor-vehicle-dealers-act-1975.md)
+- [Section 55: Consequential amendment to Motor Vehicle Dealers Act 1975](sections/0055-consequential-amendment-to-motor-vehicle-dealers-act-1975.md) *(repealed)*
 - [Section 56: Consequential amendments to Road User Charges Act 1977](sections/0056-consequential-amendments-to-road-user-charges-act-1977.md)
 - [Section 57](sections/0057.md) *(repealed)*
 - [Section 58: Repeals and revocation](sections/0058-repeals-and-revocation.md)

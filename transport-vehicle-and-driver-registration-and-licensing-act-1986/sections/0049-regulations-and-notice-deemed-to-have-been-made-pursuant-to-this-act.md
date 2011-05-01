@@ -4,10 +4,10 @@
 
 - **(2)** This section applies to—
 
-  - **(a)** The Transport (Fees for Details of Motor Vehicle Register) Regulations 1981 (SR 1981/83):
+  - **(a)** the Transport (Fees for Details of Motor Vehicle Register) Regulations 1981 (SR 1981/83):
 
-  - **(b)** The Transport (Drivers Licensing) Regulations 1985 (SR 1985/68):
+  - **(b)** the Transport (Drivers Licensing) Regulations 1985 (SR 1985/68):
 
-  - **(c)** The Transport (Drivers Licensing) Regulations 1985 Amendment No 1 (SR 1985/260):
+  - **(c)** the Transport (Drivers Licensing) Regulations 1985 Amendment No 1 (SR 1985/260):
 
-  - **(d)** The Transport (Vehicle Registration and Licensing) Notice 1985 (SR 1985/99).
+  - **(d)** the Transport (Vehicle Registration and Licensing) Notice 1985 (SR 1985/99).

@@ -4,15 +4,15 @@
 
 - **(2)** Subject to subsection (3) of this section, any person shall, on making application to the Registrar,—
 
-  - **(a)** Be entitled to a certificate containing—
+  - **(a)** be entitled to a certificate containing—
 
-    - **(i)** The name and address of the person registered as the owner of a specified motor vehicle; and
+    - **(i)** the name and address of the person registered as the owner of a specified motor vehicle; and
 
-    - **(ii)** The expiry date specified in a warrant of fitness or certificate of fitness, or evidence of vehicle inspection under the Land Transport Act 1998, issued in respect of a specified motor vehicle; and
+    - **(ii)** the expiry date specified in a warrant of fitness or certificate of fitness, or evidence of vehicle inspection under the Land Transport Act 1998, issued in respect of a specified motor vehicle; and
 
-    - **(iii)** Information regarding any requirement made for a vehicle standards compliance audit; or
+    - **(iii)** information regarding any requirement made for a vehicle standards compliance audit; or
 
-  - **(b)** If the person so wishes, the person shall be entitled to that information given orally or by other means.
+  - **(b)** if the person so wishes, the person shall be entitled to that information given orally or by other means.
 
 - **(3)** No person shall be entitled to a certificate or to be given information under subsection (2) of this section unless the person has paid the appropriate prescribed fee (if any), or the Registrar is satisfied that adequate arrangements have been made for the later payment of that fee.
 
@@ -26,9 +26,9 @@
 
 ## History
 
-- Subsection (2) was substituted, as from 30 October 1995, by section 12(1) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110). *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 2) 1995 (SR 1995/200).
-- Subsection (2)(a)(ii) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by inserting the words , or evidence of vehicle inspection under the Land Transport Act 1998,.
-- Subsection (4) was substituted, as from 30 October 1995, by section 12(2) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110). *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 2) 1995 (SR 1995/200).
-- Subsection (5) was amended, as from 30 October 1995, by section 12(3) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110) by substituting the word Registrar for the words Attorney-General. *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 2) 1995 (SR 1995/200).
-- Subsection (5A) was inserted, as from 30 October 1995, by section 12(4) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110). *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 2) 1995 (SR 1995/200).
-- Subsection (6) was repealed, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
+- Section 19(2): substituted on 30 October 1995, by section 12(1) of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110).
+- Section 19(2)(a)(ii): amended on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 19(4): substituted on 30 October 1995, by section 12(2) of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110).
+- Section 19(5): amended on 30 October 1995, by section 12(3) of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110).
+- Section 19(5A): inserted on 30 October 1995, by section 12(4) of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110).
+- Section 19(6): repealed on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

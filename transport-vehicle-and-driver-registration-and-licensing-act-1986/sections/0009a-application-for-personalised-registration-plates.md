@@ -4,4 +4,4 @@ Any person who wishes to obtain personalised registration plates (including any 
 
 ## History
 
-- Section 9 was substituted, and sections 9A to 9E were inserted, as from 7 January 1989, by section 3 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1988 (1988 No 171).
+- Section 9A: inserted, on 7 January 1989, by section 3 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1988 (1988 No 171).

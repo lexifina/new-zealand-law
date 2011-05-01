@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 9 was substituted, and sections 9A to 9E were inserted, as from 7 January 1989, by section 3 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1988 (1988 No 171).
-- Subsection (4) was inserted, as from 2 September 1993, by section 7 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110). *See* clause 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order 1993 (SR 1993/256).
+- Section 9C: inserted, on 7 January 1989, by section 3 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1988 (1988 No 171).
+- Section 9C(4): inserted, on 2 September 1993, by section 7 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110).

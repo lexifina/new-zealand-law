@@ -6,6 +6,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 December 1994, by section 15 Vehicle and Driver Registration and Licensing Amendment Act 1992 (1992 No 110) by substituting the words prescribed fee for the words fee prescribed in Part 3 of Schedule 2 to this Act. *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order 1994 (SR 1994/243).
-- Subsection (1) was amended, as from 30 October 1995, by section 7(1) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1995 (1995 No 45) by omitting the words section 24 of. *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 3) 1995 (SR 1995/201).
-- Subsection (2) was repealed, as from 30 October 1995, by section 7(2) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1995 (1995 No 45). *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order (No 3) 1995 (SR 1995/201).
+- Section 25(1): amended on 1 December 1994, by section 15 of the Vehicle and Driver Registration and Licensing Amendment Act 1992 (1992 No 110).
+- Section 25(1): amended on 30 October 1995, by section 7(1) of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1995 (1995 No 45).
+- Section 25(2): repealed on 30 October 1995, by section 7(2) of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1995 (1995 No 45).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (3) was substituted, as from 2 September 1993, by section 18 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110). *See* regulation 2 Transport (Vehicle and Driver Registration and Licensing) Amendment Act Commencement Order 1993 (SR 1993/256).
-- Subsection (3) was substituted, as from 1 September 1997, by section 9(1) Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2). *See* clause 2(b) Transport (Vehicle and Driver Registration and Licensing) Amendment Acts Commencement Order 1997 (SR 1997/140).
+- Section 28(3): substituted on 2 September 1993, by section 18 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1992 (1992 No 110).
+- Section 28(3): substituted on 1 September 1997, by section 9(1) of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).

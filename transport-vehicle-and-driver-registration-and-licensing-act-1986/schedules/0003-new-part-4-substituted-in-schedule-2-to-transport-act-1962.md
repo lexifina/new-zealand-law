@@ -6,4 +6,4 @@
 
 ## History
 
-- This Schedule was repealed, as from 1 August 1987, by section 38 Transport Amendment Act 1987 (1987 No 96)
+- Schedule 3: repealed on 1 August 1987, by section 38 of the Transport Amendment Act 1987 (1987 No 96).

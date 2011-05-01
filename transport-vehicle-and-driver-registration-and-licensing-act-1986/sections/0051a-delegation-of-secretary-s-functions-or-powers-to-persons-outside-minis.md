@@ -20,6 +20,6 @@
 
 ## History
 
-- This section was inserted, as from 20 August 1993, by section 35(1) Land Transport Act 1993 (1993 No 88).
-- Subsection (2A) was inserted, as from 29 July 1995, by section 9 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1995 (1995 No 45).
-- Subsection (8) was inserted, as from 30 April 1997, by section 13 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).
+- Section 51A: inserted on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
+- Section 51A(2A): inserted on 29 July 1995, by section 9 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1995 (1995 No 45).
+- Section 51A(8): inserted on 30 April 1997, by section 13 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1997 (1997 No 2).

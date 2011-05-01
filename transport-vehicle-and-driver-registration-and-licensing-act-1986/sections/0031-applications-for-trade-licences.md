@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 2002, by section 337(1) Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by adding the words and the appropriate levies payable under section 214 of the Injury Prevention, Rehabilitation, and Compensation Act 2001. *See* Part 10 of that Act for provisions relating to transition from competitive provision of workplace accident insurance. *See* Part 11 of that Act for transitional provisions relating to entitlements provided by Corporation.
+- Section 31(2): amended on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49), by adding the words and the appropriate levies payable under section 214 of the Injury Prevention, Rehabilitation, and Compensation Act 2001.

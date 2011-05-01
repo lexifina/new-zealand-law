@@ -6,11 +6,11 @@
 
 - **(3)** The person who for the time being has an appropriate contract with the Registrar may dispose of the right to receive personalised registration plates—
 
-  - **(a)** On payment of an agreed price:
+  - **(a)** on payment of an agreed price:
 
-  - **(b)** By auction or tender:
+  - **(b)** by auction or tender:
 
-  - **(c)** By any other means of sale or disposition.
+  - **(c)** by any other means of sale or disposition.
 
 - **(4)** There shall not be more than one contract under this section in force at any one time.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- This section was substituted, and sections 9A to 9E were inserted, as from 7 January 1989, by section 3 Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1988 (1988 No 171).
+- Section 9: substituted, on 7 January 1989, by section 3 of the Transport (Vehicle and Driver Registration and Licensing) Amendment Act 1988 (1988 No 171).
