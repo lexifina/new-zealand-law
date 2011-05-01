@@ -2,25 +2,25 @@
 
 - **(1)** Subject to subsection (2) of this section, where any Judge dies while in office and leaves a spouse or partner, there shall be paid to the spouse or partner, at the election of the spouse or partner,—
 
-  - **(a)** A lump sum being—
+  - **(a)** a lump sum being—
 
-    - **(i)** One year's salary of the Judge calculated at the rate of salary payable to him or her when he or she was last a contributor to the Judges Superannuation Account; or
+    - **(i)** one year's salary of the Judge calculated at the rate of salary payable to him or her when he or she was last a contributor to the Judges Superannuation Account; or
 
-    - **(ii)** A refund of the Judge's contributions to the Judges Superannuation Account including interest, as if he or she had ceased judicial service on the date of his or her death and made an election under section 81P(1)(a) of this Act—
+    - **(ii)** a refund of the Judge's contributions to the Judges Superannuation Account including interest, as if he or she had ceased judicial service on the date of his or her death and made an election under section 81P(1)(a) of this Act—
 
     whichever is the greater, and the spouse or partner shall have no further claim against the Judges Superannuation Account; or
 
-  - **(b)** Both—
+  - **(b)** both—
 
-    - **(i)** A lump sum, being not more than 80 percent of the maximum sum that the Judge could have elected to receive under section 91 of this Act had the Judge resigned from office under section 81H(c) of this Act on the date of his or her death and had the Judge been entitled to make an election under section 91 of this Act at the date of his or her death; and
+    - **(i)** a lump sum, being not more than 80 percent of the maximum sum that the Judge could have elected to receive under section 91 of this Act had the Judge resigned from office under section 81H(c) of this Act on the date of his or her death and had the Judge been entitled to make an election under section 91 of this Act at the date of his or her death; and
 
-    - **(ii)** An annuity at one-half of the rate of the retiring allowance to which the deceased Judge would have been entitled if he or she had resigned from office under section 81H(c) of this Act on the date of his or her death, reduced by the same proportion as the proportion of the retiring allowance which the Judge would have had to surrender under section 91 of this Act for the purpose of providing a lump sum equal to that payable under subparagraph (i) of this paragraph.
+    - **(ii)** an annuity at one-half of the rate of the retiring allowance to which the deceased Judge would have been entitled if he or she had resigned from office under section 81H(c) of this Act on the date of his or her death, reduced by the same proportion as the proportion of the retiring allowance which the Judge would have had to surrender under section 91 of this Act for the purpose of providing a lump sum equal to that payable under subparagraph (i) of this paragraph.
 
 - **(2)** Where a Judge dies while in office after making an election under section 91 of this Act and leaves a spouse or partner,—
 
-  - **(a)** Subsection (1)(a) of this section shall not apply; and
+  - **(a)** subsection (1)(a) of this section shall not apply; and
 
-  - **(b)** Any lump sum payable under subsection (1)(b)(i) of this section shall be reduced by such amount as the Judge elected to receive under section 91 of this Act.
+  - **(b)** any lump sum payable under subsection (1)(b)(i) of this section shall be reduced by such amount as the Judge elected to receive under section 91 of this Act.
 
 - **(3)** Every election under subsection (1) of this section shall be made in writing delivered to the Authority, and shall not be capable of revocation or variation after the first payment from the Judges Superannuation Account in accordance with the election is accepted by the spouse or partner.
 

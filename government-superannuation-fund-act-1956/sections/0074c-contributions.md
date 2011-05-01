@@ -4,11 +4,11 @@
 
 - **(2)** The contribution to be deducted from the salary of a Judge in accordance with subsection (1) of this section shall be—
 
-  - **(a)** Seven percent if his age is under 42 years at the commencement of his judicial service:
+  - **(a)** seven percent if his age is under 42 years at the commencement of his judicial service:
 
-  - **(b)** Seven and a half percent if he has then attained the age of 42 years but has not attained the age of 50 years:
+  - **(b)** seven and a half percent if he has then attained the age of 42 years but has not attained the age of 50 years:
 
-  - **(c)** Eight percent if he has then attained the age of 50 years.
+  - **(c)** eight percent if he has then attained the age of 50 years.
 
 - **(3)** Notwithstanding subsection (1) of this section, where the judicial service completed by any Judge is such that if he were to retire he would be entitled to the maximum retiring allowance payable under section 74E of this Act, no further contributions shall be deducted from his salary in respect of any period after the 31st day of December 1980 or after such service has been completed, whichever is the later.
 

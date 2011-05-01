@@ -4,11 +4,11 @@
 
 - **(2)** For the purposes of this section—
 
-  **Appropriate fraction** means one twenty-fourth part less, in the case where a Judge is under the age of 55 years at the date on which the retiring allowance is first to be paid, one nine-thousandth part in respect of every month or part of a month after that date during which the Judge is under that age
+  **appropriate fraction** means one twenty-fourth part less, in the case where a Judge is under the age of 55 years at the date on which the retiring allowance is first to be paid, one nine-thousandth part in respect of every month or part of a month after that date during which the Judge is under that age
 
-  **Pension percentage** means the percentage calculated in accordance with the following formula
+  **pension percentage** means the percentage calculated in accordance with the following formula
 
-  P x (0.7 + (0.014 x t))
+> P × (0.7 + (0.014 × t))
 
   where—
 
@@ -16,9 +16,9 @@
 
   - **(t)** is the number, if any, of years (including fractions of a year) not exceeding 9.5, by which the date which is the earlier of—
 
-    - **(a)** The date on which judicial service ceased; or
+    - **(a)** the date on which judicial service ceased; or
 
-    - **(b)** The date on which a period of 16 years of judicial service was completed,—
+    - **(b)** the date on which a period of 16 years of judicial service was completed,—
 
     precedes the 1st day of October 1999.
 

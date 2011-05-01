@@ -2,9 +2,9 @@
 
 - **(1)** Subject to this section, where any person—
 
-  - **(a)** Is appointed as an Associate Judge; and
+  - **(a)** is appointed as an Associate Judge; and
 
-  - **(b)** Was, immediately before that appointment, holding office as a Judge,—
+  - **(b)** was, immediately before that appointment, holding office as a Judge,—
 
   that person may elect to pay contributions in respect of that person's service as an Associate Judge as if that service were service as a Judge.
 

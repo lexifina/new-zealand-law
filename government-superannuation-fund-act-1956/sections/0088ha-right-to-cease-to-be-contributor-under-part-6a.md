@@ -2,17 +2,17 @@
 
 Any contributor under this Part of this Act may, subject to regulations made under section 97 of this Act, elect to cease to be a contributor to the Fund and—
 
-- **(a)** To leave the contributor's contributions in the Fund and to receive—
+- **(a)** to leave the contributor's contributions in the Fund and to receive—
 
-  - **(i)** A deferred pension; or
+  - **(i)** a deferred pension; or
 
-  - **(ii)** A deferred lump sum,—
+  - **(ii)** a deferred lump sum,—
 
   in accordance with those regulations; or
 
 - **(aa)** to transfer to the Police Superannuation Scheme (being the superannuation scheme registered with that name under Part 1 of the Superannuation Schemes Act 1989 on 20 November 1992) in accordance with those regulations; or
 
-- **(b)** To receive a refund of the contributor's contributions in accordance with those regulations.
+- **(b)** to receive a refund of the contributor's contributions in accordance with those regulations.
 
 ## History
 

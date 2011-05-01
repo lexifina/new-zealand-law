@@ -6,15 +6,15 @@
 
 - **(2A)** For the purposes of this section—
 
-  **Appropriate percentage** means 1.5 percent less, in the case of a person to whom subsection (2) of this section applies,—
+  **appropriate percentage** means 1.5 percent less, in the case of a person to whom subsection (2) of this section applies,—
 
   - **(a)** 0.004 percent in respect of every month or part of a month after the date of retirement during which the contributor is of or over the age of 53 years but under the age of 58 years; and
 
   - **(b)** 0.002 percent in respect of every month or part of a month after the date of retirement and during which the contributor is under the age of 53 years.
 
-  **Pension percentage** means the percentage calculated in accordance with the following formula
+  **pension percentage** means the percentage calculated in accordance with the following formula
 
-  P x (0.7 + (0.014 X t))
+> P × (0.7 + (0.014 × t))
 
   where—
 
@@ -26,15 +26,15 @@
 
 - **(3)** The Authority may from time to time suspend, reduce, or cancel any retiring allowance payable under section 61K of this Act (as applied by section 88Z of this Act) to any contributor under this Part of this Act who has not attained the age of 58 years if—
 
-  - **(a)** The contributor resumes employment whether in the Government service or elsewhere, or becomes gainfully self-employed; or
+  - **(a)** the contributor resumes employment whether in the Government service or elsewhere, or becomes gainfully self-employed; or
 
-  - **(b)** The contributor has ceased to be medically unfit for further duty, and fails to accept any employment offered by a controlling authority that is considered by the Authority to be suitable and reasonable for the contributor; or
+  - **(b)** the contributor has ceased to be medically unfit for further duty, and fails to accept any employment offered by a controlling authority that is considered by the Authority to be suitable and reasonable for the contributor; or
 
-  - **(c)** The Authority is satisfied that the degree of disability of the contributor is not sufficient to justify the payment of part or all of the allowance; or
+  - **(c)** the Authority is satisfied that the degree of disability of the contributor is not sufficient to justify the payment of part or all of the allowance; or
 
-  - **(d)** The contributor fails without sufficient justification to submit to medical examination when and as often as required by the Authority; or
+  - **(d)** the contributor fails without sufficient justification to submit to medical examination when and as often as required by the Authority; or
 
-  - **(e)** The Authority does not know the present whereabouts of the contributor, or whether the contributor is alive or dead.
+  - **(e)** the Authority does not know the present whereabouts of the contributor, or whether the contributor is alive or dead.
 
 - **(4)** Any suspension, reduction, or cancellation of a retiring allowance under subsection (3) of this section shall cease when the contributor attains the age of 58 years.
 

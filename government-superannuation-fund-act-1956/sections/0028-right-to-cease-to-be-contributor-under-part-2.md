@@ -3,13 +3,13 @@
 - **(1)** Any contributor may at any time deliver to the Authority notice in writing of the contributor's intention to cease to be a contributor to the Fund on the expiration of the day on which the notice is received by the Authority.
   Any such notice shall state whether the contributor—
 
-  - **(a)** Elects to receive from the Fund a refund without interest of the total amount of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund); or
+  - **(a)** elects to receive from the Fund a refund without interest of the total amount of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund); or
 
-  - **(b)** Elects, subject to regulations made under section 97 of this Act, to leave the contributor's contributions in the Fund, and to receive—
+  - **(b)** elects, subject to regulations made under section 97 of this Act, to leave the contributor's contributions in the Fund, and to receive—
 
-    - **(i)** A deferred pension; or
+    - **(i)** a deferred pension; or
 
-    - **(ii)** A deferred lump sum,—
+    - **(ii)** a deferred lump sum,—
 
     in accordance with those regulations.
 

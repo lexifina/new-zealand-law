@@ -2,15 +2,15 @@
 
 - **(1)** Where any contributor under this Part of this Act dies before becoming entitled to a retiring allowance and leaves a spouse or partner, there shall be paid out of the Fund to the spouse or partner, at the election of the spouse or partner,—
 
-  - **(a)** An annuity at—
+  - **(a)** an annuity at—
 
-    - **(i)** One-half of the rate of the retiring allowance to which the contributor would have been entitled if the contributor had retired on the date of the contributor's death on the ground of medical unfitness for further duty, disregarding the effect of any election made under section 40 or section 48 of this Act; or
+    - **(i)** one-half of the rate of the retiring allowance to which the contributor would have been entitled if the contributor had retired on the date of the contributor's death on the ground of medical unfitness for further duty, disregarding the effect of any election made under section 40 or section 48 of this Act; or
 
     - **(ii)** the rate of $390 a year—
 
     whichever is the greater; or
 
-  - **(b)** The amount of the contributor's contributions to the Fund, less any amounts received by the contributor from the Fund during the contributor's lifetime.
+  - **(b)** the amount of the contributor's contributions to the Fund, less any amounts received by the contributor from the Fund during the contributor's lifetime.
 
 - **(2)** Where any contributor under this Part dies, after becoming entitled to a retiring allowance and while still entitled to a retiring allowance, and leaves a spouse or partner who last became the spouse or partner of the contributor before the contributor became entitled to receive a retiring allowance, there is to be paid out of the Fund to the spouse or partner, at the election of the spouse or partner,—
 
@@ -24,31 +24,31 @@
 
 - **(3)** Where any contributor under this Part of this Act dies and leaves a spouse or partner who last became the spouse or partner of the contributor after the contributor became entitled to a retiring allowance and who is not entitled to any payment under subsection (2) of this section, there shall be payable out of the Fund to the spouse or partner, at the election of the spouse or partner,—
 
-  - **(a)** An annuity at the appropriate proportion of the retiring allowance to which the deceased contributor was entitled at the date of the contributor's death, disregarding the effect of any election made under section 40 or section 48 of this Act which shall be—
+  - **(a)** an annuity at the appropriate proportion of the retiring allowance to which the deceased contributor was entitled at the date of the contributor's death, disregarding the effect of any election made under section 40 or section 48 of this Act which shall be—
 
-    - **(i)** Ten percent of that allowance where the contributor dies less than 2 years after the spouse or partner last became the spouse or partner of the contributor:
+    - **(i)** ten percent of that allowance where the contributor dies less than 2 years after the spouse or partner last became the spouse or partner of the contributor:
 
-    - **(ii)** Twenty percent of that allowance where the contributor dies 2 or more years but less than 3 years after the spouse or partner last became the spouse or partner of the contributor:
+    - **(ii)** twenty percent of that allowance where the contributor dies 2 or more years but less than 3 years after the spouse or partner last became the spouse or partner of the contributor:
 
-    - **(iii)** Thirty percent of that allowance where the contributor dies 3 or more years but less than 4 years after the spouse or partner last became the spouse or partner of the contributor:
+    - **(iii)** thirty percent of that allowance where the contributor dies 3 or more years but less than 4 years after the spouse or partner last became the spouse or partner of the contributor:
 
-    - **(iv)** Forty percent of that allowance where the contributor dies 4 or more years but less than 5 years after the spouse or partner last became the spouse or partner of the contributor:
+    - **(iv)** forty percent of that allowance where the contributor dies 4 or more years but less than 5 years after the spouse or partner last became the spouse or partner of the contributor:
 
-    - **(v)** Fifty percent of that allowance where the contributor dies 5 or more years after the spouse or partner last became the spouse or partner of the contributor; or
+    - **(v)** fifty percent of that allowance where the contributor dies 5 or more years after the spouse or partner last became the spouse or partner of the contributor; or
 
-  - **(b)** The amount of the contributor's contributions to the Fund, less any amounts received by the contributor from the Fund during the contributor's lifetime.
+  - **(b)** the amount of the contributor's contributions to the Fund, less any amounts received by the contributor from the Fund during the contributor's lifetime.
 
 - **(4)** Every election under subsection (1), subsection (2), or subsection (3) of this section shall be made in writing delivered to the Authority, and shall not be capable of revocation or variation after the first payment from the Fund in accordance with the election is accepted by the spouse or partner.
 
 - **(5)** The entitlement of any spouse or partner to any lump sum or annuity under this section is not affected by any change in the relationship status of that spouse or partner.
 
-- **(6)** On or after 1 July 2002, any person living at that date to whom the remarriage rule applies-
+- **(6)** On or after 1 July 2002, any person living at that date to whom the remarriage rule applies—
 
   - **(a)** is entitled to an annuity under Part 2 or Part 5 or Part 6 of the principal Act, as the case may be, as if the remarriage rule had not applied; but
 
   - **(b)** is not entitled to an annuity for any period before 1 July 2002 during which the remarriage rule applied to that person.
 
-- **(6A)** In subsection (6), the **remarriage rule** means the rules contained in-
+- **(6A)** In subsection (6), the **remarriage rule** means the rules contained in—
 
   - **(a)** section 45(5) and (6) of the principal Act (before they were repealed by section 4 of the Government Superannuation Fund Amendment Act 2003):
 

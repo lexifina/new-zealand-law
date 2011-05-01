@@ -4,19 +4,19 @@
 
 - **(2)** Where a child of a deceased Judge has attained the age of 16 years and would be entitled to an allowance under subsection (1) of this section if that child had not attained that age, the Authority may grant or continue an allowance to that child at such rate as the Authority may determine, not exceeding the rate calculated under subsection (6) of this section,—
 
-  - **(a)** For assisting in the education of that child, up to the end of the calendar year in which the child attains the age of 18 years:
+  - **(a)** for assisting in the education of that child, up to the end of the calendar year in which the child attains the age of 18 years:
 
-  - **(b)** Where the child has a physical or mental disability that prevents the child from earning a living, for such period as the Authority thinks fit.
+  - **(b)** where the child has a physical or mental disability that prevents the child from earning a living, for such period as the Authority thinks fit.
 
 - **(3)** No allowance shall be paid to any child of a deceased Judge under this section if an allowance is already payable to that child under this Act.
 
 - **(4)** Any money payable under this section to or on behalf of a child of a deceased Judge may, at the discretion of the Authority, be—
 
-  - **(a)** Paid to the child directly; or
+  - **(a)** paid to the child directly; or
 
-  - **(b)** Expended by the Authority for the benefit of the child; or
+  - **(b)** expended by the Authority for the benefit of the child; or
 
-  - **(c)** Paid to Public Trust or any other person to be expended on behalf of the child in such manner as Public Trust or that other person thinks fit.
+  - **(c)** paid to Public Trust or any other person to be expended on behalf of the child in such manner as Public Trust or that other person thinks fit.
 
 - **(5)** Any receipt given by an infant or any other person for any money paid under the authority of this section shall be a good discharge to the Authority.
 

@@ -2,9 +2,9 @@
 
 Any person who—
 
-- **(a)** Is or may be affected by a decision made by, or under the authority of, the Authority under section 19E of this Act or otherwise in respect of any scheme; and
+- **(a)** is or may be affected by a decision made by, or under the authority of, the Authority under section 19E of this Act or otherwise in respect of any scheme; and
 
-- **(b)** Disagrees with or is dissatisfied with that decision—
+- **(b)** disagrees with or is dissatisfied with that decision—
 
 may appeal to the Appeals Board against that decision.
 

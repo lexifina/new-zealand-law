@@ -8,13 +8,13 @@
 
 - **(2)** Every election under subsection (1) of this section—
 
-  - **(a)** Shall be made in writing; and
+  - **(a)** shall be made in writing; and
 
-  - **(b)** Shall be delivered to the Authority—
+  - **(b)** shall be delivered to the Authority—
 
-    - **(i)** Within 3 months after the date on which the person ceases to be a member; and
+    - **(i)** within 3 months after the date on which the person ceases to be a member; and
 
-    - **(ii)** Before the person who made the election has accepted any portion of that person's annual retiring allowance.
+    - **(ii)** before the person who made the election has accepted any portion of that person's annual retiring allowance.
 
 - **(3)** No person shall have the right to revoke or amend any election made under subsection (1) of this section or to make any further election after the person has accepted any payment under this section.
 
@@ -28,27 +28,27 @@
 
   - **(C)** is the annual retiring allowance that would have been payable—
 
-    - **(a)** Had that person not elected to defer the annual retiring allowance, but after allowing for the effect of any election under section 84A or section 84AA or section 84C of this Act; and
+    - **(a)** had that person not elected to defer the annual retiring allowance, but after allowing for the effect of any election under section 84A or section 84AA or section 84C of this Act; and
 
-    - **(b)** Had Part 3 of the Government Superannuation Fund Amendment Act 1990 not been enacted:
+    - **(b)** had Part 3 of the Government Superannuation Fund Amendment Act 1990 not been enacted:
 
   - **(n)** is the number, if any, of years (including fractions of a year) by which the date on which service as a member ceased precedes whichever is the earlier of—
 
-    - **(a)** The date to which the person elected to defer the annual retiring allowance; or
+    - **(a)** the date to which the person elected to defer the annual retiring allowance; or
 
-    - **(b)** The 1st day of October 1999.
+    - **(b)** the 1st day of October 1999.
 
 - **(6)** In any case where the person ceases to be a member before the 1st day of April 1990, the formula for the purposes of subsection (4) of this section is—
 
-  C X (0.7 + (0.014 X t))
+> C × (0.7 + (0.014 × t))
 
   where—
 
   - **(C)** is the annual retiring allowance that would have been payable—
 
-    - **(a)** Had that person not elected to defer the annual retiring allowance, but after allowing for the effect of any election under section 84A or section 84AA or section 84C of this Act; and
+    - **(a)** had that person not elected to defer the annual retiring allowance, but after allowing for the effect of any election under section 84A or section 84AA or section 84C of this Act; and
 
-    - **(b)** Had neither Part 1 nor Part 3 of the Government Superannuation Fund Amendment Act 1990 been enacted:
+    - **(b)** had neither Part 1 nor Part 3 of the Government Superannuation Fund Amendment Act 1990 been enacted:
 
   - **(t)** is the number, if any, of years (including fractions of a year) by which the date to which the person elected to defer the annual retiring allowance precedes the 1st day of October 1999.
 

@@ -2,19 +2,19 @@
 
 The provisions of this Part of this Act shall not apply to the following persons:
 
-- **(a)** Members of Parliament or Ministers of the Crown, except as provided in Part 6 of this Act:
+- **(a)** members of Parliament or Ministers of the Crown, except as provided in Part 6 of this Act:
 
-- **(b)** Judges and the Solicitor-General except as provided in Part 4 and Part 5 of this Act:
+- **(b)** judges and the Solicitor-General except as provided in Part 4 and Part 5 of this Act:
 
 - **(c)**
 
-- **(d)** Members of the regular forces except as provided in Parts 3 and 3A of this Act:
+- **(d)** members of the regular forces except as provided in Parts 3 and 3A of this Act:
 
-- **(e)** Persons entitled under any other Act to receive pensions on retirement from the Government service:
+- **(e)** persons entitled under any other Act to receive pensions on retirement from the Government service:
 
-- **(f)** Persons remunerated by fees or commission and not by wages or salary:
+- **(f)** persons remunerated by fees or commission and not by wages or salary:
 
-- **(g)** Persons contributing under Part 2A of this Act, except as provided in that part of this Act.
+- **(g)** persons contributing under Part 2A of this Act, except as provided in that part of this Act.
 
 ## History
 

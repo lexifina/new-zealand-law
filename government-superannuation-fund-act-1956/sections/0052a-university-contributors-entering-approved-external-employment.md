@@ -4,31 +4,31 @@
 
 - **(2)** Where any contributor who is in the Education service under any University or University College of Agriculture, and who has been a contributor for a period of not less than 5 years, retires from that service and enters approved external employment, he may, with the approval of the controlling authority, elect in writing—
 
-  - **(a)** To continue to contribute to the Fund on the basis set out in subsection (5) of this section after his retirement for a period not exceeding 5 years so long as he remains in approved external employment:
+  - **(a)** to continue to contribute to the Fund on the basis set out in subsection (5) of this section after his retirement for a period not exceeding 5 years so long as he remains in approved external employment:
 
-  - **(b)** To postpone, for such period or periods while he remains in approved external employment as the controlling authority approves, the acceptance by him of a refund of the contributions made by him to the Fund.
+  - **(b)** to postpone, for such period or periods while he remains in approved external employment as the controlling authority approves, the acceptance by him of a refund of the contributions made by him to the Fund.
 
 - **(3)** Except with the approval of the Authority,—
 
-  - **(a)** Every initial election under subsection (2) of this section in respect of any period shall be delivered to the Authority before the retirement of the contributor; and
+  - **(a)** every initial election under subsection (2) of this section in respect of any period shall be delivered to the Authority before the retirement of the contributor; and
 
-  - **(b)** Every subsequent election under subsection (2) of this section which is made by a contributor who has continued to contribute to the Fund in respect of any period of approved external employment shall be delivered to the Authority before the contributor ceases to contribute to the Fund.
+  - **(b)** every subsequent election under subsection (2) of this section which is made by a contributor who has continued to contribute to the Fund in respect of any period of approved external employment shall be delivered to the Authority before the contributor ceases to contribute to the Fund.
 
 - **(4)** The period during which any person continues to contribute to the Fund under this section shall be deemed for the purpose of this Act to be contributory service; and he shall be deemed to receive during that period the salary on the basis of which he was contributing immediately before his retirement.
 
 - **(5)** In respect of his contributory service during the last-mentioned period, every contributor shall pay into the Fund within such time and in such manner as the Authority may allow in that behalf—
 
-  - **(a)** The contributions payable by him under this Act; and
+  - **(a)** the contributions payable by him under this Act; and
 
-  - **(b)** The amount by which those contributions are less than the amount certified by the Government Actuary as the total amount of contributions that would require to be so paid if the contributions provided the total cost of the benefits to which the contributor may become entitled under this Act.
+  - **(b)** the amount by which those contributions are less than the amount certified by the Authority, after receiving advice from an actuary, as the total amount of contributions that would require to be so paid if the contributions provided the total cost of the benefits to which the contributor may become entitled under this Act.
 
 - **(6)** Except with the consent of the Authority, no part of the amount paid by the contributor under paragraph (b) of subsection (5) of this section shall be deemed to form part of his contributions to the Fund.
 
 - **(7)** Where any contributor re-enters the Education service immediately following the termination of any period of approved external employment,—
 
-  - **(a)** If he continued to contribute to the Fund during that period, he may continue to contribute to the Fund upon his re-entry into the Education service:
+  - **(a)** if he continued to contribute to the Fund during that period, he may continue to contribute to the Fund upon his re-entry into the Education service:
 
-  - **(b)** If an election by him to postpone the acceptance of a refund of the contributions made by him to the Fund continued until the end of that period, that election shall be deemed to extend for a further period of 5 years after the date of his re-entry into the Education service:
+  - **(b)** if an election by him to postpone the acceptance of a refund of the contributions made by him to the Fund continued until the end of that period, that election shall be deemed to extend for a further period of 5 years after the date of his re-entry into the Education service:
 
     Provided that the contributor may, with the approval of the controlling authority, at any time during that further period, elect in writing to resume contributing to the Fund as from the date of the election or some subsequent date within that further period.
 
@@ -57,4 +57,5 @@
 - Subsection (2) was amended, as from 1 January 1962, by section 59(1) Universities Act 1961 (1961 No 54) by substituting the words any University or University College of Agriculture for the words the university of New Zealand or under any University that is a constituent institution of that University or under any agricultural college.
 - In subsections (5) and (6) and (8) the word Superintendent was substituted for the word Board, as from 1 October 1995, by section 33 Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Subsections (3), (5), (6), and (8) were amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
+- Section 52A(5)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Subsection (13) was amended, as from 29 March 1985, by section 22(1) Government Superannuation Fund Amendment Act 1985 (1985 No 62) by substituting the expression sections 45 and 47 for the expression sections 45, 46, and 47.

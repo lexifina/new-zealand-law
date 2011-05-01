@@ -4,11 +4,11 @@
 
   Provided that the Authority may, in its discretion, suspend or reduce or cancel any retiring allowance payable under this section, whether it first became payable before or after the commencement of this subsection, if—
 
-  - **(a)** It is of opinion that the degree of disability is insufficient to justify the payment of the retiring allowance in full or in part; or
+  - **(a)** it is of opinion that the degree of disability is insufficient to justify the payment of the retiring allowance in full or in part; or
 
-  - **(b)** The contributor fails without sufficient justification to submit himself for medical examination when and as often as required by the Authority; or
+  - **(b)** the contributor fails without sufficient justification to submit himself for medical examination when and as often as required by the Authority; or
 
-  - **(c)** The Authority does not know the present whereabouts of the contributor or whether he is alive or dead.
+  - **(c)** the Authority does not know the present whereabouts of the contributor or whether he is alive or dead.
 
 - **(1A)** The Authority may, in its discretion, vary or revoke any decision made by it under subsection (1) of this section, whether the decision was made or the retiring allowance first became payable before or after the commencement of this subsection.
 

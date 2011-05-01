@@ -8,9 +8,9 @@
 
 - **(2)** Subject to subsection (3) of this section, every election under subsection (1) of this section shall take effect from—
 
-  - **(a)** The date of the election; or
+  - **(a)** the date of the election; or
 
-  - **(b)** The commencement of, or any date during, the contributor's period of continuous Government service immediately preceding the date of the election—
+  - **(b)** the commencement of, or any date during, the contributor's period of continuous Government service immediately preceding the date of the election—
 
   at the option of the contributor.
 
@@ -18,17 +18,17 @@
 
 - **(4)** Except with the consent of the Authority, and subject to such conditions as it thinks fit, no election may be made under subsection (1) of this section by any person—
 
-  - **(a)** Who is not a permanent full-time employee in the Government service; or
+  - **(a)** who is not a permanent full-time employee in the Government service; or
 
-  - **(b)** In respect of any period during which the contributor was not a permanent full-time employee in the Government service; or
+  - **(b)** in respect of any period during which the contributor was not a permanent full-time employee in the Government service; or
 
-  - **(c)** Whose permanent full-time employment in the Government service commences before the contributor attains the age of 50 years and who has not made the election under subsection (1) of this section in respect of that service before the contributor attains that age or within 6 months after the commencement of that service, whichever is the later; or
+  - **(c)** whose permanent full-time employment in the Government service commences before the contributor attains the age of 50 years and who has not made the election under subsection (1) of this section in respect of that service before the contributor attains that age or within 6 months after the commencement of that service, whichever is the later; or
 
-  - **(d)** Whose permanent full-time employment in the Government service commences after the contributor attains the age of 50 years, unless the election under subsection (1) of this section in respect of that service is made within 6 months after the commencement of that service; or
+  - **(d)** whose permanent full-time employment in the Government service commences after the contributor attains the age of 50 years, unless the election under subsection (1) of this section in respect of that service is made within 6 months after the commencement of that service; or
 
-  - **(e)** Who has previously made more than one election under section 61R(1) of this Act; or
+  - **(e)** who has previously made more than one election under section 61R(1) of this Act; or
 
-  - **(f)** Who has ceased to be a contributor to the Fund by virtue of section 92G(1) of this Act.
+  - **(f)** who has ceased to be a contributor to the Fund by virtue of section 92G(1) of this Act.
 
 ## History
 

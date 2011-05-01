@@ -2,9 +2,9 @@
 
 - **(1)** Every appeal to the Appeals Board—
 
-  - **(a)** Shall be determined as soon as practicable; and
+  - **(a)** shall be determined as soon as practicable; and
 
-  - **(b)** Shall be determined by the Appeals Board as if the decision appealed against were one for it to make, rather than the Authority.
+  - **(b)** shall be determined by the Appeals Board as if the decision appealed against were one for it to make, rather than the Authority.
 
 - **(2)** The Appeals Board may at any time dismiss any appeal if it is satisfied that the appeal is frivolous or vexatious.
 

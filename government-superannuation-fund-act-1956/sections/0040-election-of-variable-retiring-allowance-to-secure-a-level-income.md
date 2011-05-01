@@ -15,9 +15,9 @@
 
 - **(7)** An election under this section may be made—
 
-  - **(a)** At any time within the 3 months immediately preceding the retirement of the contributor, or at any time after retirement and before acceptance of the first instalment of the retiring allowance; or
+  - **(a)** at any time within the 3 months immediately preceding the retirement of the contributor, or at any time after retirement and before acceptance of the first instalment of the retiring allowance; or
 
-  - **(b)** With the consent of the Authority, at any later date.
+  - **(b)** with the consent of the Authority, at any later date.
 
 - **(8)** More than one election may be made by a contributor under this section, except that second or subsequent elections may be made only with the consent of the Authority.
 

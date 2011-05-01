@@ -4,9 +4,9 @@
 
 - **(2)** Where any person who is a member on the 30th day of June 1992—
 
-  - **(a)** Is not re-elected as a member at any general election that takes place after that date; or
+  - **(a)** is not re-elected as a member at any general election that takes place after that date; or
 
-  - **(b)** Ceases to be a member after that date by reason of his or her seat having become vacant under section 32 of the Electoral Act 1956,—
+  - **(b)** ceases to be a member after that date by reason of his or her seat having become vacant under section 32 of the Electoral Act 1956,—
 
   nothing in this Part of this Act shall apply in respect of any subsequent period of service as a member.
 

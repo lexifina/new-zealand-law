@@ -2,7 +2,15 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
-  **Administration manager**, in relation to a scheme, means the person appointed under section 19 of this Act to manage the administration of the scheme
+  **actuary** means—
+
+  - **(a)** a person who is a Fellow of the New Zealand Society of Actuaries Incorporated; or
+
+  - **(b)** a person whom the Authority considers to have an equivalent professional qualification
+
+> Section 2(1) *actuary*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+
+  **administration manager**, in relation to a scheme, means the person appointed under section 19 of this Act to manage the administration of the scheme
 
 > Administration manager: this definition was inserted, as from 1 October 1995, by section 2(6) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 
@@ -14,11 +22,11 @@
 
 > Appointed member: this definition was inserted, as from 1 July 1992, by section 2(1) Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61) and repealed, as from 1 October 1995, by section 2(1) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 
-  **Beneficiary** means any person who is eligible to receive a benefit
+  **beneficiary** means any person who is eligible to receive a benefit
 
 > Beneficiary: this definition was inserted, as from 1 October 1995, by section 2(6) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 
-  **Benefit** means any lump sum, annuity, pension, allowance, refund, or other payment arising under this Act from membership of a scheme
+  **benefit** means any lump sum, annuity, pension, allowance, refund, or other payment arising under this Act from membership of a scheme
 
 > Benefit: this definition was inserted, as from 1 October 1995, by section 2(6) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 
@@ -28,7 +36,7 @@
 
 > Board: this definition was repealed, as from 2 October 2001, by section 4(3) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements.
 
-  **Child**, in relation to any contributor, includes any child in respect of whom an interim order under section 5 of the Adoption Act 1955 has been made in favour of that contributor, and any person whom the Authority regards as being a member of the family of the contributor immediately before the contributor's death
+  **child**, in relation to any contributor, includes any child in respect of whom an interim order under section 5 of the Adoption Act 1955 has been made in favour of that contributor, and any person whom the Authority regards as being a member of the family of the contributor immediately before the contributor's death
 
 > Child: this definition was inserted, as from 29 March 1985, by section 2(1) Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 
@@ -38,17 +46,17 @@
 
   **Commonwealth** means the British Commonwealth of Nations; and includes every territory for whose international relations the Government of any country of the Commonwealth is responsible
 
-  **Contributor** means a contributor to the Fund
+  **contributor** means a contributor to the Fund
 
-  **Contributory service**, in relation to any contributor,—
+  **contributory service**, in relation to any contributor,—
 
-  - **(a)** Means any period in respect of which he or she has been, or is deemed by virtue of any enactment to have been, a contributor to the Fund, or to any Superannuation Fund abolished by the Superannuation Act 1947; but
+  - **(a)** means any period in respect of which he or she has been, or is deemed by virtue of any enactment to have been, a contributor to the Fund, or to any Superannuation Fund abolished by the Superannuation Act 1947; but
 
-  - **(b)** Does not include, for the purposes of calculating any allowance, annuity, refund, or other benefit, any period in respect of which any other allowance, annuity, refund, or other benefit has already been paid or is already being paid from the Fund, or any such abolished Fund, unless—
+  - **(b)** does not include, for the purposes of calculating any allowance, annuity, refund, or other benefit, any period in respect of which any other allowance, annuity, refund, or other benefit has already been paid or is already being paid from the Fund, or any such abolished Fund, unless—
 
-    - **(i)** That other allowance, annuity, refund, or other benefit has been repaid to the Fund, or any such abolished Fund; or
+    - **(i)** that other allowance, annuity, refund, or other benefit has been repaid to the Fund, or any such abolished Fund; or
 
-    - **(ii)** This Act otherwise provides or the Authority otherwise determines:
+    - **(ii)** this Act otherwise provides or the Authority otherwise determines:
 
 > Contributory service: this definition was substituted, as from 1 April 1988, by section 5 Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 
@@ -56,15 +64,15 @@
 
 > Contributory service: this definition was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
 
-  **Controlling authority**, in relation to,—
+  **controlling authority**, in relation to,—
 
-  - **(a)** A contributor employed in the Public Service, means the chief executive of the Department concerned:
+  - **(a)** a contributor employed in the Public Service, means the chief executive of the Department concerned:
 
   - **(b)** a contributor employed in the Education service, means the employer as defined in section 2 of the State Sector Act 1988
 
   - **(c)**
 
-  - **(ca)** A contributor employed by the New Zealand Qualifications Authority established under Part 20 of the Education Act 1989, means the chief executive of that Authority:
+  - **(ca)** a contributor employed by the New Zealand Qualifications Authority established under Part 20 of the Education Act 1989, means the chief executive of that Authority:
 
   - **(cb)** a contributor employed by Career Services established under Part 22 of the Education Act 1989 means the general manager of that Service:
 
@@ -72,17 +80,17 @@
 
   - **(d)**
 
-  - **(e)** A contributor employed in a State enterprise, means the chief executive of that enterprise:
+  - **(e)** a contributor employed in a State enterprise, means the chief executive of that enterprise:
 
-  - **(ea)** A contributor employed in a subsidiary of a State enterprise, means the chief executive of that subsidiary:
+  - **(ea)** a contributor employed in a subsidiary of a State enterprise, means the chief executive of that subsidiary:
 
-  - **(eb)** A contributor employed in a Crown Research Institute, means the chief executive of that Crown Research Institute:
+  - **(eb)** a contributor employed in a Crown Research Institute, means the chief executive of that Crown Research Institute:
 
-  - **(ec)** A contributor employed in a Crown entity subsidiary of a Crown Research Institute, means the chief executive of that Crown entity subsidiary:
+  - **(ec)** a contributor employed in a Crown entity subsidiary of a Crown Research Institute, means the chief executive of that Crown entity subsidiary:
 
-  - **(f)** A contributor employed in any other part of the State services, means the employing authority concerned:
+  - **(f)** a contributor employed in any other part of the State services, means the employing authority concerned:
 
-  - **(g)** Any other contributor, means, subject to any other Act, the person out of whose money payments are required to be made in accordance with section 95(2) of this Act in respect of that contributor's contributions:
+  - **(g)** any other contributor, means, subject to any other Act, the person out of whose money payments are required to be made in accordance with section 95(2) of this Act in respect of that contributor's contributions:
 
 > Controlling authority: this definition was substituted, as from 1 April 1988, by section 87 State Sector Act 1988 (1988 No 20).
 
@@ -114,15 +122,15 @@
 
 > Crown entity subsidiary: this definition was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
 
-  **Custodian** means a person appointed under section 19A(1) to act as custodian of the Fund, or any part of the Fund
+  **custodian** means a person appointed under section 19A(1) to act as custodian of the Fund, or any part of the Fund
 
 > Custodian: this definition was inserted, as from 1 October 1995, by section 2(6) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 
 > Custodian: this definition was substituted, as from 2 October 2001, by section 4(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
-  **Department** means any branch of the Government service that is administered separately
+  **department** means any branch of the Government service that is administered separately
 
-  **Education service** has the meaning given to it by section 2 of the State Sector Act 1988
+  **education service** has the meaning given to it by section 2 of the State Sector Act 1988
 
 > Education service: paragraph (d) was substituted, as from 22 October 1959, by section 2(1) Superannuation Amendment Act 1959 (1959 No 85).
 
@@ -144,11 +152,11 @@
 
 > Education service: this definition was substituted, as from 2 October 2000, by section 240 Employment Relations Act 2000 (2000 No 24).
 
-  **Endowed college or school** means any educational institution which is not established under the Education Act 1989, but is maintained wholly or partly by grants from public money or by the proceeds of public endowments granted by the Crown, and is for the time being approved by the Minister of Education for the purposes of this Act
+  **endowed college or school** means any educational institution which is not established under the Education Act 1989, but is maintained wholly or partly by grants from public money or by the proceeds of public endowments granted by the Crown, and is for the time being approved by the Minister of Education for the purposes of this Act
 
 > Endowed college or school: the Education Act 1989 (1989 No 80) has been substituted for the repealed Education Act 1964, which had previously been substituted for the repealed Education Act 1914.
 
-  **Financial year** means the period of 12 months ending with the 30th day of June
+  **financial year** means the period of 12 months ending with the 30th day of June
 
 > Financial year: this definition was inserted, as from 1 April 1975 by section 2(1) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
@@ -178,7 +186,7 @@
 
 > Government Superannuation Fund Authority or Authority: this definition was inserted, as from 2 October 2001, by section 4(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
-  **Government Superannuation Fund Authority board or board** means the Board of that entity as referred to in section 15A(4)
+  **Government Superannuation Fund Authority Board or Board** means the Board of that entity as referred to in section 15A(4)
 
 > Government Superannuation Fund Authority board or board: this definition was inserted, as from 2 October 2001, by section 4(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
@@ -192,7 +200,7 @@
 
 > Health Service: this definition was repealed, as from 9 June 1995, by section 2(5) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 
-  **Invest** means to carry on any activity, do any act, or enter into any transaction that the Authority considers to be for the purpose, directly or indirectly, of—
+  **invest** means to carry on any activity, do any act, or enter into any transaction that the Authority considers to be for the purpose, directly or indirectly, of—
 
   - **(a)** enhancing or protecting the value of the Fund:
 
@@ -200,11 +208,11 @@
 
 > Invest: this definition was inserted, as from 2 October 2001, by section 4(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
-  **Investment manager**, in relation to the Fund or any part of the Fund, means the person appointed under section 19 of this Act to manage the investment of the Fund or part, as the case may be
+  **investment manager**, in relation to the Fund or any part of the Fund, means the person appointed under section 19 of this Act to manage the investment of the Fund or part, as the case may be
 
 > Investment manager: this definition was inserted, as from 1 October 1995, by section 2(6) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 
-  **Liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
+  **liabilities** means liabilities, debts, charges, duties, and obligations of every description (whether present or future, actual or contingent, and whether payable or to be observed or performed in New Zealand or elsewhere)
 
 > Liabilities: this definition was inserted, as from 2 October 2001, by section 4(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
@@ -212,7 +220,7 @@
 
 > medical practitioner: this definition was inserted, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48). *See* sections 178 to 227 of that Act as to the transitional provisions.
 
-  **Member of the Prisons Service** means an employee of a department of State who occupies a position that carries custodial or supervisory responsibility over prisoners
+  **member of the Prisons Service** means an employee of a department of State who occupies a position that carries custodial or supervisory responsibility over prisoners
 
 > Member of the Prisons Service: this definition was inserted, as from 25 December 1986, by section 2(1) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 
@@ -230,7 +238,7 @@
 
 > partner: this definition was inserted, as from 26 April 2005, by section 3 Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 
-  **Property** means property of every kind, whether tangible or intangible, real or personal, corporeal or incorporeal; and includes, without limitation,—
+  **property** means property of every kind, whether tangible or intangible, real or personal, corporeal or incorporeal; and includes, without limitation,—
 
   - **(a)** choses in action and money:
 
@@ -240,11 +248,11 @@
 
 > Property: this definition was inserted, as from 2 October 2001, by section 4(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
-  **Rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
+  **rights** means all rights, powers, privileges, and immunities, whether actual, contingent, or prospective
 
 > Rights: this definition was inserted, as from 2 October 2001, by section 4(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
-  **Salary**—
+  **salary**—
 
   - **(a)** means the salary and wages paid regularly in return for services:
 
@@ -260,13 +268,13 @@
 
 > Salary: this definition was substituted, as from 2 October 2001, by section 4(2) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
-  **Scheme** means any arrangement constituted under any Part of this Act, being an arrangement principally for the purpose of providing retirement benefits to natural persons
+  **scheme** means any arrangement constituted under any Part of this Act, being an arrangement principally for the purpose of providing retirement benefits to natural persons
 
 > Scheme: this definition was inserted, as from 1 October 1995, by section 2(6) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 
-  **Service organisation** means any organisation that is for the time being approved by the Minister of Finance for the purposes of this Act, and consists wholly or substantially of persons who are employed by the Government or are contributors to the Fund
+  **service organisation** means any organisation that is for the time being approved by the Minister of Finance for the purposes of this Act, and consists wholly or substantially of persons who are employed by the Government or are contributors to the Fund
 
-  **Spouse**, in relation to any person, includes any man or woman whom the Authority, in its discretion, regards as being the wife or husband of the person immediately before the person's death
+  **spouse**, in relation to any person, includes any man or woman whom the Authority, in its discretion, regards as being the wife or husband of the person immediately before the person's death
 
 > Spouse: this definition was inserted, as from 1 April 1975, by section 2(1) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
@@ -282,7 +290,7 @@
 
 > State enterprise: this definition was repealed, as from 1 April 1988, by section 6(3) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 
-  **Subsidiary** has the same meaning as in sections 5 to 8 of the Companies Act 1993
+  **subsidiary** has the same meaning as in sections 5 to 8 of the Companies Act 1993
 
 > Subsidiary: this definition was inserted, as from 2 October 2001, by section 4(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
 
@@ -296,13 +304,13 @@
 
 - **(2)** Subject to the consent of the Authority in each case or class of cases, the term **Government service** shall be deemed to include—
 
-  - **(a)** Any training as the holder of a scholarship or bursary approved for the purposes of this paragraph by a controlling authority:
+  - **(a)** any training as the holder of a scholarship or bursary approved for the purposes of this paragraph by a controlling authority:
 
-  - **(b)** Any training as a student at a library school:
+  - **(b)** any training as a student at a library school:
 
-  - **(c)** Any service or training performed or undergone by a contributor before or after he became a contributor:
+  - **(c)** any service or training performed or undergone by a contributor before or after he became a contributor:
 
-  - **(d)** Any service in any of Her Majesty's forces:
+  - **(d)** any service in any of Her Majesty's forces:
 
     Provided that this subsection shall not apply with respect to any contributor who retired before the 5th day of December 1951.
 

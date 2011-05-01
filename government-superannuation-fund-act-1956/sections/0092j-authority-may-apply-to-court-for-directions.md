@@ -2,13 +2,13 @@
 
 Without limiting any right of any person to take any action in any Court, the Authority or any contributor or chargeholder, or any person claiming to be a chargeholder may apply to any Court of competent jurisdiction for an order—
 
-- **(a)** As to whether or not any charge should be or should have been registered in respect of any contributor or chargeholder; or
+- **(a)** as to whether or not any charge should be or should have been registered in respect of any contributor or chargeholder; or
 
-- **(b)** As to whether any payment is to be made to any chargeholder or person claiming to be a chargeholder; or
+- **(b)** as to whether any payment is to be made to any chargeholder or person claiming to be a chargeholder; or
 
-- **(c)** As to the amount of any payment to be made to any chargeholder or person claiming to be a chargeholder; or
+- **(c)** as to the amount of any payment to be made to any chargeholder or person claiming to be a chargeholder; or
 
-- **(d)** As to the release of any charge.
+- **(d)** as to the release of any charge.
 
 ## History
 

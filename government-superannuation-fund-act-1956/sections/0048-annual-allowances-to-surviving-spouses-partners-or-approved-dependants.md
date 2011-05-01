@@ -2,7 +2,7 @@
 
 - **(1)** In this section—
 
-  **Approved dependant**, in relation to a contributor, means a person who, on the date of an election made by the contributor under this section, is wholly or partially dependent on the contributor, and who is approved by the Authority for the purposes of that election
+  **approved dependant**, in relation to a contributor, means a person who, on the date of an election made by the contributor under this section, is wholly or partially dependent on the contributor, and who is approved by the Authority for the purposes of that election
 
   **partner**, in relation to a contributor, means the person who was the contributor's civil union partner or de facto partner on the date of an election made by the contributor under this section
 
@@ -24,11 +24,11 @@
 
 - **(4)** An election by a contributor to surrender portion of his retiring allowance in accordance with this section may be—
 
-  - **(a)** An absolute election to surrender portion of the retiring allowance:
+  - **(a)** an absolute election to surrender portion of the retiring allowance:
 
-  - **(b)** A contingent election to surrender portion of the retiring allowance in the event of the contributor surviving the spouse, partner, or approved dependant:
+  - **(b)** a contingent election to surrender portion of the retiring allowance in the event of the contributor surviving the spouse, partner, or approved dependant:
 
-  - **(c)** An absolute election, in accordance with paragraph (a) of this subsection, combined with a contingent election to surrender a further portion of the retiring allowance in the event of the contributor surviving the spouse, partner, or approved dependant.
+  - **(c)** an absolute election, in accordance with paragraph (a) of this subsection, combined with a contingent election to surrender a further portion of the retiring allowance in the event of the contributor surviving the spouse, partner, or approved dependant.
 
 - **(5)** The maximum amount or proportion of his retiring allowance that any contributor may surrender on making an election under this section may be fixed by regulations, and if not so fixed, may be determined by the Authority.
 
@@ -40,11 +40,11 @@
 
 - **(9)** On the death of a contributor who has made an election under this section, the following provisions shall apply:
 
-  - **(a)** The right of his spouse or partner to receive a refund in respect of his contributions to the Fund shall be deemed to have ceased and determined:
+  - **(a)** the right of his spouse or partner to receive a refund in respect of his contributions to the Fund shall be deemed to have ceased and determined:
 
-  - **(b)** The right of his personal representatives to receive a refund in respect of his contributions to the Fund shall be deemed to have ceased and determined, except as otherwise provided in paragraph (c) of this subsection:
+  - **(b)** the right of his personal representatives to receive a refund in respect of his contributions to the Fund shall be deemed to have ceased and determined, except as otherwise provided in paragraph (c) of this subsection:
 
-  - **(c)** On the death of the contributor or on the death of the spouse or partner or approved dependant, whichever is the later, the amount of the contributions of the contributor to the Fund, less any sums which the contributor has received out of the Fund in his lifetime, and less the amount of any annual allowance paid to the spouse or partner or approved dependant under this section, and less any sums which have been paid or may become payable in the future out of the Fund to or on behalf of any child or children of the contributor, shall be paid to the personal representatives of the deceased contributor in trust for the persons entitled thereto under his will or under the statutes relating to the distribution of intestates' estates, as the case may be.
+  - **(c)** on the death of the contributor or on the death of the spouse or partner or approved dependant, whichever is the later, the amount of the contributions of the contributor to the Fund, less any sums which the contributor has received out of the Fund in his lifetime, and less the amount of any annual allowance paid to the spouse or partner or approved dependant under this section, and less any sums which have been paid or may become payable in the future out of the Fund to or on behalf of any child or children of the contributor, shall be paid to the personal representatives of the deceased contributor in trust for the persons entitled thereto under his will or under the statutes relating to the distribution of intestates' estates, as the case may be.
 
 - **(10)** Every election under this section shall be in writing delivered to the Authority.
 

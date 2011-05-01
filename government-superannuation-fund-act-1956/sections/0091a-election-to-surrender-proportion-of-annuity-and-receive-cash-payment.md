@@ -4,9 +4,9 @@
 
 - **(2)** Any surviving spouse or partner to whom this section applies may elect to surrender the right to a proportion of the annuity and to receive instead payment out of the Fund of a sum equal to—
 
-  - **(a)** In the case of an annuity payable to the spouse or partner of a person who was a contributor under Part 2A, Part 3A, Part 4, Part 5A, Part 6A, or Part 6B of this Act, 12 times the amount by which the annuity is reduced by the surrender:
+  - **(a)** in the case of an annuity payable to the spouse or partner of a person who was a contributor under Part 2A, Part 3A, Part 4, Part 5A, Part 6A, or Part 6B of this Act, 12 times the amount by which the annuity is reduced by the surrender:
 
-  - **(b)** In the case of an annuity payable to the spouse or partner of a person who was a contributor under any other Part of this Act (other than Part 6), Part 2 of the Government Superannuation Fund Amendment Act 1962, or Part 2 of the Government Superannuation Fund Amendment Act 1970, 10.8 times the amount by which the annuity is reduced by the surrender.
+  - **(b)** in the case of an annuity payable to the spouse or partner of a person who was a contributor under any other Part of this Act (other than Part 6), Part 2 of the Government Superannuation Fund Amendment Act 1962, or Part 2 of the Government Superannuation Fund Amendment Act 1970, 10.8 times the amount by which the annuity is reduced by the surrender.
 
 - **(2A)**
 

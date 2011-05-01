@@ -2,33 +2,33 @@
 
 - **(1)** The contribution to be made by a contributor shall be the following percentage of his salary, and shall be deducted from his salary and paid to the Fund as the salary becomes payable from time to time, that is to say:
 
-  - **(a)** Unless the contributor (in accordance with subsection (4) of section 2 of the Government Superannuation Fund Amendment Act 1969) has duly elected to contribute under paragraph (b) of this subsection,—
+  - **(a)** unless the contributor (in accordance with subsection (4) of section 2 of the Government Superannuation Fund Amendment Act 1969) has duly elected to contribute under paragraph (b) of this subsection,—
 
-    - **(i)** Six percent if his age does not exceed 30 years at the commencement of his contributory service:
+    - **(i)** six percent if his age does not exceed 30 years at the commencement of his contributory service:
 
-    - **(ii)** Seven percent if his age then exceeds 30 years but does not exceed 35 years:
+    - **(ii)** seven percent if his age then exceeds 30 years but does not exceed 35 years:
 
-    - **(iii)** Eight percent if his age then exceeds 35 years but does not exceed 40 years:
+    - **(iii)** eight percent if his age then exceeds 35 years but does not exceed 40 years:
 
-    - **(iv)** Nine percent if his age then exceeds 40 years but does not exceed 45 years:
+    - **(iv)** nine percent if his age then exceeds 40 years but does not exceed 45 years:
 
-    - **(v)** Ten percent if his age then exceeds 45 years but does not exceed 50 years:
+    - **(v)** ten percent if his age then exceeds 45 years but does not exceed 50 years:
 
-    - **(vi)** Eleven percent if his age then exceeds 50 years:
+    - **(vi)** eleven percent if his age then exceeds 50 years:
 
-  - **(b)** If the contributor (in accordance with subsection (4) of section 2 of the Government Superannuation Fund Amendment Act 1969) has duly elected to contribute under this paragraph,—
+  - **(b)** if the contributor (in accordance with subsection (4) of section 2 of the Government Superannuation Fund Amendment Act 1969) has duly elected to contribute under this paragraph,—
 
-    - **(i)** Five percent if his age does not exceed 30 years at the commencement of his contributory service:
+    - **(i)** five percent if his age does not exceed 30 years at the commencement of his contributory service:
 
-    - **(ii)** Six percent if his age then exceeds 30 years but does not exceed 35 years:
+    - **(ii)** six percent if his age then exceeds 30 years but does not exceed 35 years:
 
-    - **(iii)** Seven percent if his age then exceeds 35 years but does not exceed 40 years:
+    - **(iii)** seven percent if his age then exceeds 35 years but does not exceed 40 years:
 
-    - **(iv)** Eight percent if his age then exceeds 40 years but does not exceed 45 years:
+    - **(iv)** eight percent if his age then exceeds 40 years but does not exceed 45 years:
 
-    - **(v)** Nine percent if his age then exceeds 45 years but does not exceed 50 years:
+    - **(v)** nine percent if his age then exceeds 45 years but does not exceed 50 years:
 
-    - **(vi)** Ten percent if his age then exceeds 50 years.
+    - **(vi)** ten percent if his age then exceeds 50 years.
 
   - **(c)**
 

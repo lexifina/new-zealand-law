@@ -2,19 +2,19 @@
 
 - **(1)** During each financial year the Minister of Finance shall pay into the Fund out of public money, without further appropriation than this Act, the amount by which the amounts of the benefits estimated to be payable out of the Fund during that year in respect of contributors who are—
 
-  - **(a)** Employees or former employees of Departments, Crown entities, or Offices of Parliament (as those terms are defined in the Public Finance Act 1989); or
+  - **(a)** employees or former employees of Departments, Crown entities, or Offices of Parliament (as those terms are defined in the Public Finance Act 1989); or
 
-  - **(b)** Employees or former employees of such other entities as the Minister may direct—
+  - **(b)** employees or former employees of such other entities as the Minister may direct—
 
-  exceeds the sum of the proportion of those benefits certified by the Government Actuary as having been provided by the contributions paid in respect of those benefits and the amounts estimated to be paid into the Fund during that year under subsection (2) of this section.
+  exceeds the sum of the proportion of those benefits certified by the Authority, after receiving advice from an actuary, as having been provided by the contributions paid in respect of those benefits and the amounts estimated to be paid into the Fund during that year under subsection (2) of this section.
 
 - **(2)** Where—
 
-  - **(a)** Subsection (1) of this section does not apply in respect of any contributor; or
+  - **(a)** subsection (1) of this section does not apply in respect of any contributor; or
 
-  - **(b)** The salaries of any contributors to the Fund are payable out of money that is not public money,—
+  - **(b)** the salaries of any contributors to the Fund are payable out of money that is not public money,—
 
-  there shall be paid out of the money from which the salaries of those contributors are paid and into the Government Superannuation Fund in each financial year, at such time or times during the year as may be reasonably specified by the Authority, the amount by which the contributions estimated to be paid during that year by those contributors is less than the amount certified by the Government Actuary as the total amount of contributions that would require to be so paid if the contributions of contributors provided the total cost of the benefits to which the contributors may become entitled under this Act:
+  there shall be paid out of the money from which the salaries of those contributors are paid and into the Government Superannuation Fund in each financial year, at such time or times during the year as may be reasonably specified by the Authority, the amount by which the contributions estimated to be paid during that year by those contributors is less than the amount certified by the Authority, after receiving advice from an actuary, as the total amount of contributions that would require to be so paid if the contributions of contributors provided the total cost of the benefits to which the contributors may become entitled under this Act:
 
   Provided that, if the Minister of Finance so directs, the amount to be paid into the Government Superannuation Fund out of any such money in any specified financial year shall be such lesser amount as that Minister may specify.
 
@@ -24,8 +24,10 @@
 
 ## History
 
+- Section 95(1): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - The original subsection (1)(a) was substituted, as from 20 November 1979, by section 20(1) Government Superannuation Fund Amendment Act (1979 No 46).
 - The original subsection (2) proviso was inserted, as from 27 October 1965, by section 3 Superannuation Amendment Act 1965 (1965 No 116).
+- Section 95(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - The original subsection (4) was substituted, as from 1 November 1976, by section 34 Government Superannuation Amendment Act 1976 (1976 No 30).
 - The original subsection (4) was substituted, as from 20 November 1979 by section 20(2) Government Superannuation Fund Amendment Act 1979 (1979 No 46).
 - The original subsection (4) was substituted, as from 29 March 1985, by section 7 Government Superannuation Fund Amendment Act (No 2) 1985 (1985 No 63).

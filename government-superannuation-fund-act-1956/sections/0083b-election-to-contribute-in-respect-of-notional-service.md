@@ -8,9 +8,9 @@
 
 - **(4)** Where a person makes an election under subsection (1) of this section, that person shall pay into the Parliamentary Superannuation Account an amount equal to the superannuation contribution that would have been deducted under section 83(1) of this Act if—
 
-  - **(a)** That person had been elected a member at the general election mentioned in subsection (1) of this section; and
+  - **(a)** that person had been elected a member at the general election mentioned in subsection (1) of this section; and
 
-  - **(b)** That person had been receiving, from the polling day appointed for that general election until the day on which that person's salary commenced to be payable consequent on that person's election as a member at the by-election, a salary at a rate equal to that payable to an ordinary member as at the date on which the election is made by that person under subsection (1) of this section.
+  - **(b)** that person had been receiving, from the polling day appointed for that general election until the day on which that person's salary commenced to be payable consequent on that person's election as a member at the by-election, a salary at a rate equal to that payable to an ordinary member as at the date on which the election is made by that person under subsection (1) of this section.
 
 - **(5)** Where any amount payable pursuant to subsection (4) of this section is not paid within 6 months after the polling day appointed for the general election next following the by-election at which the person was elected, that amount or so much of it as is for the time being unpaid shall thereafter bear interest at the rate for the time being determined by the Authority for the purposes of the proviso to section 23A(6) of this Act.
 

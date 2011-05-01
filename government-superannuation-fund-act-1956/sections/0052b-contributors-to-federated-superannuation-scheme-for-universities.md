@@ -5,17 +5,17 @@
 
 - **(2)** No person shall be entitled to elect to become a contributor or to contribute to the Fund in respect of any period in respect of which the employer's subsidy under the Superannuation Scheme has been paid from the Consolidated Account, but any such period shall rank as contributory service if he has been or becomes a contributor to the Fund—
 
-  - **(a)** For the purposes of determining the person's rate of contribution to the Fund; and
+  - **(a)** for the purposes of determining the person's rate of contribution to the Fund; and
 
-  - **(b)** In determining any reduction of a retiring allowance relating to a previous period of contributory service that has been surrendered under section 91 of this Act.
+  - **(b)** in determining any reduction of a retiring allowance relating to a previous period of contributory service that has been surrendered under section 91 of this Act.
 
 - **(3)** Notwithstanding anything in subsection (11) of section 52A of this Act, any period of approved external employment within the meaning of subsection (1) of that section in respect of which a contributor in the Education Service under a University or University College of Agriculture in New Zealand has contributed for a policy under the Superannuation Scheme shall rank as contributory service for the purpose of determining whether or not the person is entitled to receive a retiring allowance if the said policy was unencumbered at the date of its maturity or at the date of the contributor's last retirement from the Education service, whichever date is the earlier.
 
 - **(4)** The Governor-General may from time to time, by Order in Council,—
 
-  - **(a)** Approve for the purposes of this section any scheme established to provide superannuation for employees of a University of a country within the Commonwealth (other than New Zealand), or of an organisation constituted in a country within the Commonwealth (other than New Zealand) being an organisation engaged in research or educational service:
+  - **(a)** approve for the purposes of this section any scheme established to provide superannuation for employees of a University of a country within the Commonwealth (other than New Zealand), or of an organisation constituted in a country within the Commonwealth (other than New Zealand) being an organisation engaged in research or educational service:
 
-  - **(b)** Declare that this section shall apply to a teacher or group of teachers in the Education service as if the teacher or group of teachers was employed by a University in New Zealand.
+  - **(b)** declare that this section shall apply to a teacher or group of teachers in the Education service as if the teacher or group of teachers was employed by a University in New Zealand.
 
 ## History
 

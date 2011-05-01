@@ -2,9 +2,9 @@
 
 Every amount payable by a person into the Fund under any provision of this Act shall constitute a debt due by the person to the Authority, and—
 
-- **(a)** May be recovered accordingly by the Authority; and
+- **(a)** may be recovered accordingly by the Authority; and
 
-- **(b)** Following such recovery, shall be paid into the Fund.
+- **(b)** following such recovery, shall be paid into the Fund.
 
 ## History
 

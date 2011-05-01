@@ -2,7 +2,7 @@
 
 - **(1)** On or after 1 July 2002, where any contributor under this Part dies, whether before or after becoming entitled to a retiring allowance, and leaves a child or children under the age of 16 years, there must be paid out of the Fund to, or on behalf of, each child an allowance calculated under section 61Q(7).
 
-- **(1A)** Without limiting its application, subsection (1)-
+- **(1A)** Without limiting its application, subsection (1)—
 
   - **(a)** applies to any child to whom section 47(1) (before it was amended by section 5 of the Government Superannuation Fund Amendment Act 2003) or section 47(2) applied immediately before 1 July 2002:
 
@@ -12,9 +12,9 @@
 
 - **(2)** Where any child of a deceased contributor under this Part of this Act has attained the age of 16 years and would be entitled to an allowance under subsection (1) of this section if that child had not attained that age, the Authority may grant or continue an allowance to that child—
 
-  - **(a)** For assisting in the education of that child up to the end of the calendar year in which the child attains the age of 18 years:
+  - **(a)** for assisting in the education of that child up to the end of the calendar year in which the child attains the age of 18 years:
 
-  - **(b)** Where the child has a physical or mental disability that prevents the child from earning a living, for such period as the Authority thinks fit.
+  - **(b)** where the child has a physical or mental disability that prevents the child from earning a living, for such period as the Authority thinks fit.
 
 - **(3)** Any money payable out of the Fund under this section to or on behalf of a child of a deceased contributor may, at the discretion of the Authority, be either paid to the child directly, or expended by the Authority for the benefit of the child, or paid to Public Trust or any other person to be expended on behalf of the child in such manner as Public Trust or that other person thinks fit.
 

@@ -2,11 +2,11 @@
 
 - **(1)** Nothing in this Part of this Act shall require any person—
 
-  - **(a)** Who is appointed after the commencement of this Act to a position of General Manager (or any other position designated by the chief executive of the Department of Corrections and which is not covered by an award or agreement negotiated under section 68 of the State Sector Act 1988 (as amended by section 16 of the State Sector Amendment Act (No 2) 1989)); and
+  - **(a)** who is appointed after the commencement of this Act to a position of General Manager (or any other position designated by the chief executive of the Department of Corrections and which is not covered by an award or agreement negotiated under section 68 of the State Sector Act 1988 (as amended by section 16 of the State Sector Amendment Act (No 2) 1989)); and
 
-  - **(b)** Who was not, immediately before that appointment, a member of the Prisons Service; and
+  - **(b)** who was not, immediately before that appointment, a member of the Prisons Service; and
 
-  - **(c)** Who elects, within 3 months of being so appointed, that this Part of this Act shall not apply to him or her,—
+  - **(c)** who elects, within 3 months of being so appointed, that this Part of this Act shall not apply to him or her,—
 
   to contribute to the Fund under this Part of this Act.
 

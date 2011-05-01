@@ -1,6 +1,6 @@
 # Schedule 1: Notice of charge
 
-*Made under Section 92A(4)*
+*Made under s 92A(4)*
 
 This is to inform you that [Name], a contributor to the Fund, has granted a charge over his or her contributions to the Fund in favour of [Name], chargeholder.
 It is accepted that the charge is of no effect until it has been registered in the register of charges maintained under section 92A of the Government Superannuation Fund Act 1956.

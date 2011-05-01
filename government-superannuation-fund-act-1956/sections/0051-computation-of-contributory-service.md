@@ -15,9 +15,9 @@
 
 - **(4)** In this section the term **Samoan Public Service** means,—
 
-  - **(a)** In respect of the period after the termination on the 1st day of January 1962 of the Trusteeship Agreement for the Territory of Western Samoa, the service in any capacity of the Government of Western Samoa or of the Western Samoa Trust Estates Corporation:
+  - **(a)** in respect of the period after the termination on the 1st day of January 1962 of the Trusteeship Agreement for the Territory of Western Samoa, the service in any capacity of the Government of Western Samoa or of the Western Samoa Trust Estates Corporation:
 
-  - **(b)** In respect of the period before that termination, the Western Samoan Public Service within the meaning of section 2 of the Samoa Amendment Act 1949, and service in any office in which the holder for the time being of the office was deemed under subsection (8) of section 50 of this Act to be a permanent officer of the Western Samoan Public Service.
+  - **(b)** in respect of the period before that termination, the Western Samoan Public Service within the meaning of section 2 of the Samoa Amendment Act 1949, and service in any office in which the holder for the time being of the office was deemed under subsection (8) of section 50 of this Act to be a permanent officer of the Western Samoan Public Service.
 
 ## History
 

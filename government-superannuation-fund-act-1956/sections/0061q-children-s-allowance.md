@@ -4,9 +4,9 @@
 
 - **(2)** Where a child of a deceased contributor under this Part of this Act has attained the age of 16 years and would be entitled to an allowance under subsection (1) of this section if that child had not attained that age the Authority may grant or continue an allowance to that child at such rate as the Authority may determine, not exceeding the rate calculated under subsection (7) of this section,—
 
-  - **(a)** For assisting in the education of that child, up to the end of the calendar year in which the child attains the age of 18 years:
+  - **(a)** for assisting in the education of that child, up to the end of the calendar year in which the child attains the age of 18 years:
 
-  - **(b)** Where the child has a physical or mental disability that prevents the child from earning a living, for such period as the Authority thinks fit.
+  - **(b)** where the child has a physical or mental disability that prevents the child from earning a living, for such period as the Authority thinks fit.
 
 - **(3)** No allowance shall be paid to any child of a deceased contributor under this section if an allowance is already payable to that child under this section as the child of another contributor.
 

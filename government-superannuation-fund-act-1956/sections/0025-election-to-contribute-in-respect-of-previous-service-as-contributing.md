@@ -4,9 +4,9 @@ Subject to the provisions of this Part of this Act, any contributor to the Fund 
 
 Provided that where under the provisions of this section a female contributor elects, on or after the 1st day of April 1962, and whether before or after the enactment of this proviso, to contribute to the Fund from any date before the said 1st day of April 1962, she shall for the purposes of this Act be deemed—
 
-- **(a)** To have been a contributor to the Fund during the period to which her election relates; and
+- **(a)** to have been a contributor to the Fund during the period to which her election relates; and
 
-- **(b)** To have received, as a result of the Government Service Equal Pay Act 1960, a benefit by way of an increase in salary maximum that became effective on the 1st day of April 1962.
+- **(b)** to have received, as a result of the Government Service Equal Pay Act 1960, a benefit by way of an increase in salary maximum that became effective on the 1st day of April 1962.
 
 ## History
 

@@ -2,13 +2,13 @@
 
 - **(1)** This section applies to any person who is—
 
-  - **(a)** A member; or
+  - **(a)** a member; or
 
-  - **(b)** A person who has ceased to be a member on or after the 1st day of April 1987 but who—
+  - **(b)** a person who has ceased to be a member on or after the 1st day of April 1987 but who—
 
-    - **(i)** Is entitled to an annual retiring allowance under this Part of this Act; or
+    - **(i)** is entitled to an annual retiring allowance under this Part of this Act; or
 
-    - **(ii)** Will, on attaining the age of 50, 55, or 60 years, become entitled to an annual retiring allowance under this Part of this Act.
+    - **(ii)** will, on attaining the age of 50, 55, or 60 years, become entitled to an annual retiring allowance under this Part of this Act.
 
 - **(2)** Where any person to whom this section applies dies on or after the 1st day of April 1987 and does not leave a spouse or partner, there shall be paid to that person's personal representatives in trust for the persons entitled to receive it under that person's will or under the Acts relating to the distribution of intestate estates, as the case may be, without interest, twice the total amount of that person's contributions under this Part of this Act, less any amounts received by that person from the Parliamentary Superannuation Account since that person last became a member.
 

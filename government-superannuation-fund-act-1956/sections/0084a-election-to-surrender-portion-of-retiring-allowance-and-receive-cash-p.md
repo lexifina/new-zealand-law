@@ -4,9 +4,9 @@
 
 - **(2)** Notwithstanding anything in subsection (1) of this section, a member who intends to cease to be a member within the following 3 months may make an election under that subsection as if that member had become entitled to an annual retiring allowance under this Part of this Act if—
 
-  - **(a)** That member would have been so entitled if that member had ceased to be a member on the day before the date of the making of the election; or
+  - **(a)** that member would have been so entitled if that member had ceased to be a member on the day before the date of the making of the election; or
 
-  - **(b)** That member would be so entitled if that member were to continue in office as a member for a further period (not exceeding 3 months) and were then to cease to be a member.
+  - **(b)** that member would be so entitled if that member were to continue in office as a member for a further period (not exceeding 3 months) and were then to cease to be a member.
 
 - **(3)** Where any member to whom subsection (2) of this section applies has made an election under subsection (1) of this section, that member may make a further election, before that member ceases to be a member, to thereupon receive not more than half the amount that that member would be entitled to receive if that member had been entitled to an annual retiring allowance when that person made the election under subsection (1) of this section.
 
@@ -28,9 +28,9 @@
 
 - **(12)** Except as provided in subsection (3) of this section, any amount which a person is entitled to receive by virtue of an election made pursuant to subsection (2) of this section shall become payable—
 
-  - **(a)** On the date on which that person becomes entitled to payment of the annual retiring allowance; or
+  - **(a)** on the date on which that person becomes entitled to payment of the annual retiring allowance; or
 
-  - **(b)** On the date of that person's death,—
+  - **(b)** on the date of that person's death,—
 
   whichever is the earlier.
 

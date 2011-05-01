@@ -2,11 +2,11 @@
 
 - **(1)** Every contributor who is an employee in the Public Service within the meaning of the State Sector Act 1988 or who is an Education Board employee to whom this section applies may elect to contribute to the Fund in respect of a period (in this section referred to as a period of notional service) not exceeding—
 
-  - **(a)** Five years in the case of a contributor who will have less than 35 years' contributory service on the date on which he attains the age of 60 years if he makes no election under this section:
+  - **(a)** five years in the case of a contributor who will have less than 35 years' contributory service on the date on which he attains the age of 60 years if he makes no election under this section:
 
-  - **(b)** The period necessary to give the contributor 40 years of contributory service on the date on which he attains the age of 60 years in the case of a contributor who will have 35 years or more contributory service on that date if he makes no election under this section.
+  - **(b)** the period necessary to give the contributor 40 years of contributory service on the date on which he attains the age of 60 years in the case of a contributor who will have 35 years or more contributory service on that date if he makes no election under this section.
 
-- **(2)** Notwithstanding anything to the contrary in subsection (1) of this section, where any such employee is a contributor in respect of any period or periods of service or training included as Government service under paragraph (a) or paragraph (c) of subsection (2) of section 2 of this Act, the maximum period of notional service specified in respect of that contributor under subsection (1) of this section shall be reduced by the period or periods of that service or training for which he is a contributor.
+- **(2)** Notwithstanding anything to the contrary in subsection (1) of this section, where any such employee is a contributor in respect of any period or periods of service or training included as Government service under paragraph (a)will or paragraph (c) of subsection (2) of section 2 of this Act, the maximum period of notional service specified in respect of that contributor under subsection (1) of this section shall be reduced by the period or periods of that service or training for which he is a contributor.
 
 - **(3)** Where any contributor who has elected under this section to contribute in respect of notional service subsequently elects to contribute in respect of any other period of service, the period for which he may so elect to contribute in respect of that other service shall be reduced, where necessary, to the extent that the maximum period of notional service specified under subsection (1) of this section would have been reduced under this section had the election to contribute in respect of other service preceded the election to contribute in respect of notional service.
 

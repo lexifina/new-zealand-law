@@ -2,9 +2,9 @@
 
 - **(1)** Subject to subsections (2) and (3) of this section, each member of the Appeals Board—
 
-  - **(a)** Shall be appointed for a term not exceeding 3 years; and
+  - **(a)** shall be appointed for a term not exceeding 3 years; and
 
-  - **(b)** May from time to time be reappointed.
+  - **(b)** may from time to time be reappointed.
 
 - **(2)** The Minister may at any time remove a member of the Appeals Board from office for disability affecting the performance of the member's duties as a member, bankruptcy, neglect of duty, or misconduct, proved to the satisfaction of the Minister.
 

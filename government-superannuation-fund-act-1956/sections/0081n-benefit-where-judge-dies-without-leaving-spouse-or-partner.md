@@ -2,9 +2,9 @@
 
 - **(1)** Where any Judge dies and does not leave a spouse or partner, there shall be paid to the Judge's personal representatives in trust for the persons entitled to receive them under the Judge's will, or under the Acts relating to the distribution of intestate estates, as the case may be,—
 
-  - **(a)** Where the Judge dies while in office, the amount that the Judge would have been entitled to receive if he or she had made an election under section 81P(1)(a) of this Act on the date of his or her death:
+  - **(a)** where the Judge dies while in office, the amount that the Judge would have been entitled to receive if he or she had made an election under section 81P(1)(a) of this Act on the date of his or her death:
 
-  - **(b)** Where the Judge dies after becoming entitled to a retiring allowance, the amount that the Judge would have been entitled to receive if he or she had made an election under section 81P(1)(a) of this Act on the date from which the first payment of the retiring allowance was payable, less any amounts received by him or her from the Judges Superannuation Account.
+  - **(b)** where the Judge dies after becoming entitled to a retiring allowance, the amount that the Judge would have been entitled to receive if he or she had made an election under section 81P(1)(a) of this Act on the date from which the first payment of the retiring allowance was payable, less any amounts received by him or her from the Judges Superannuation Account.
 
 - **(2)** Any money payable under subsection (1) of this section to the personal representatives of a deceased Judge may, if no grant of probate or of letters of administration is obtained within 3 months after the death of the Judge, be paid to Public Trust in trust for the persons beneficially entitled to that money.
 

@@ -4,11 +4,11 @@ Section 61S of this Act shall apply in respect of Judges as if—
 
 - **(a)** Judges were contributors under Part 2A of this Act:
 
-- **(b)** Paragraph (b) of subsection (1) of that section, and the reference to that paragraph in subsection (5) of that section, had been repealed:
+- **(b)** paragraph (b) of subsection (1) of that section, and the reference to that paragraph in subsection (5) of that section, had been repealed:
 
-- **(c)** The references in that section to Government service included judicial service:
+- **(c)** the references in that section to Government service included judicial service:
 
-- **(d)** The references in that section to section 61L of this Act were references to section 74E of this Act.
+- **(d)** the references in that section to section 61L of this Act were references to section 74E of this Act.
 
 ## History
 

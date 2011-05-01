@@ -2,23 +2,23 @@
 
 - **(1)** This section applies to any person—
 
-  - **(a)** Who ceases to be a member on or after the 1st day of April 1987; and
+  - **(a)** who ceases to be a member on or after the 1st day of April 1987; and
 
-  - **(b)** Who, at the time of so ceasing to be a member, has not attained the age of 50 years; and
+  - **(b)** who, at the time of so ceasing to be a member, has not attained the age of 50 years; and
 
-  - **(c)** Who will, if he or she attains the age of 50 years, become entitled under section 84 of this Act to an annual retiring allowance.
+  - **(c)** who will, if he or she attains the age of 50 years, become entitled under section 84 of this Act to an annual retiring allowance.
 
 - **(2)** Any person to whom this section applies—
 
-  - **(a)** Shall be deemed, for the purposes of this section, to become entitled to an annual retiring allowance on the day after the date on which that person ceases to be a member (being an annual retiring allowance calculated as if that person had become entitled to receive an annual retiring allowance on that day); and
+  - **(a)** shall be deemed, for the purposes of this section, to become entitled to an annual retiring allowance on the day after the date on which that person ceases to be a member (being an annual retiring allowance calculated as if that person had become entitled to receive an annual retiring allowance on that day); and
 
-  - **(b)** May, within 3 months after ceasing to be a member and before attaining the age of 50 years, elect to surrender the right to receive a proportion of the annual retiring allowance and to receive instead payment out of the Parliamentary Superannuation Account of a sum equal to 12 times the amount by which the annual retiring allowance is reduced by the surrender.
+  - **(b)** may, within 3 months after ceasing to be a member and before attaining the age of 50 years, elect to surrender the right to receive a proportion of the annual retiring allowance and to receive instead payment out of the Parliamentary Superannuation Account of a sum equal to 12 times the amount by which the annual retiring allowance is reduced by the surrender.
 
 - **(3)** Where any person to whom this section applies exercises a right of election under this section and an annual retiring allowance subsequently becomes payable to that person pursuant to section 84 of this Act or an annuity subsequently becomes payable to that person's spouse or partner pursuant to section 86B or section 86C of this Act,—
 
-  - **(a)** That annual retiring allowance or the annual retiring allowance on which the annuity is based shall be calculated in accordance with subsections (3) and (4) of section 84 of this Act as if subsection (2) of this section had not been passed; and
+  - **(a)** that annual retiring allowance or the annual retiring allowance on which the annuity is based shall be calculated in accordance with subsections (3) and (4) of section 84 of this Act as if subsection (2) of this section had not been passed; and
 
-  - **(b)** That annual retiring allowance or the annual retiring allowance on which the annuity is based shall be reduced by the same proportion as that which that person had elected to surrender and all rights in respect of the proportion surrendered shall be determined.
+  - **(b)** that annual retiring allowance or the annual retiring allowance on which the annuity is based shall be reduced by the same proportion as that which that person had elected to surrender and all rights in respect of the proportion surrendered shall be determined.
 
 - **(4)** Every election under this section shall be made in writing and delivered to the Authority before the person who made the election has accepted any instalment of that person's annual retiring allowance.
 

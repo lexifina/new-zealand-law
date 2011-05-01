@@ -2,7 +2,7 @@
 
 Where a person who is required to pay an amount into the Fund under any provision of this Act fails to do so at the time required by this Act, the person shall pay into the Fund on demand by the Authority, in addition to that amount, interest on that amount—
 
-- **(a)** For the period from the time required by this Act for payment (or the date of commencement of this section, whichever is the later) until the time at which the amount is paid into the Fund; and
+- **(a)** for the period from the time required by this Act for payment (or the date of commencement of this section, whichever is the later) until the time at which the amount is paid into the Fund; and
 
 - **(b)** at a rate calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*.
 

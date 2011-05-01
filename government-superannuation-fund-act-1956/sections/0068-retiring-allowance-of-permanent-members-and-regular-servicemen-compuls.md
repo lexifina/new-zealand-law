@@ -22,9 +22,9 @@
 
 - **(7)** In any case where, under the provisions of subsection (4) of this section, the Authority has deferred the commencement of the payment of a retiring allowance to any contributor to any specified date,—
 
-  - **(a)** For the purposes of the proviso to subsection (11) of section 48 of this Act, but of no other part of that subsection, the contributor shall be deemed to be in receipt of the retiring allowance from the date of his retirement:
+  - **(a)** for the purposes of the proviso to subsection (11) of section 48 of this Act, but of no other part of that subsection, the contributor shall be deemed to be in receipt of the retiring allowance from the date of his retirement:
 
-  - **(b)** For the purposes of section 91 of this Act, the contributor shall be deemed not to become entitled to the retiring allowance until the specified date.
+  - **(b)** for the purposes of section 91 of this Act, the contributor shall be deemed not to become entitled to the retiring allowance until the specified date.
 
 ## History
 

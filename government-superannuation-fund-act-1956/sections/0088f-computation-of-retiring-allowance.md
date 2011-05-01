@@ -12,23 +12,23 @@
 
 - **(2)** The retiring allowance of every contributor to the Fund under this Part of this Act—
 
-  - **(a)** Who has attained the age of 50 years; and
+  - **(a)** who has attained the age of 50 years; and
 
-  - **(b)** Who has completed not less than 10 years' actual contributory service; and
+  - **(b)** who has completed not less than 10 years' actual contributory service; and
 
-  - **(c)** Who has agreed in writing that this section should apply to him or her; and
+  - **(c)** who has agreed in writing that this section should apply to him or her; and
 
-  - **(d)** In respect of whom the Commissioner of Police has agreed that this section should apply—
+  - **(d)** in respect of whom the Commissioner of Police has agreed that this section should apply—
 
   shall be an amount equal to the pension percentage of the contributor's final average earnings.
 
 - **(2A)** For the purposes of this section—
 
-  **Appropriate percentage** means 1.5 percent less, in the case of a contributor to whom subsection (2) of this section applies, 0.004 percent in respect of every month or part of a month after the date of retirement and during which the contributor is under the age of 55 years
+  **appropriate percentage** means 1.5 percent less, in the case of a contributor to whom subsection (2) of this section applies, 0.004 percent in respect of every month or part of a month after the date of retirement and during which the contributor is under the age of 55 years
 
-  **Pension percentage** means the percentage calculated in accordance with the following formula
+  **pension percentage** means the percentage calculated in accordance with the following formula
 
-  P x (0.7 + (0.014 X t))
+> P × (0.7 + (0.014 × t))
 
   where—
 
@@ -40,15 +40,15 @@
 
 - **(3)** The Authority may from time to time suspend, reduce, or cancel any retiring allowance payable under subsection (1) of this section to any contributor who has not attained the age of 55 years if—
 
-  - **(a)** The contributor resumes employment, whether in the Government service or elsewhere, or becomes gainfully self-employed; or
+  - **(a)** the contributor resumes employment, whether in the Government service or elsewhere, or becomes gainfully self-employed; or
 
-  - **(b)** The contributor has ceased to be medically unfit for further duty, and fails to accept any employment offered by a controlling authority that is considered by the Authority to be suitable and reasonable for the contributor; or
+  - **(b)** the contributor has ceased to be medically unfit for further duty, and fails to accept any employment offered by a controlling authority that is considered by the Authority to be suitable and reasonable for the contributor; or
 
-  - **(c)** The Authority is satisfied that the degree of disability of the contributor is not sufficient to justify the payment of part or all of the allowance; or
+  - **(c)** the Authority is satisfied that the degree of disability of the contributor is not sufficient to justify the payment of part or all of the allowance; or
 
-  - **(d)** The contributor fails without sufficient justification to submit himself for medical examination when and as often as required by the Authority; or
+  - **(d)** the contributor fails without sufficient justification to submit himself for medical examination when and as often as required by the Authority; or
 
-  - **(e)** The Authority does not know the present whereabouts of the contributor, or whether the contributor is alive or dead.
+  - **(e)** the Authority does not know the present whereabouts of the contributor, or whether the contributor is alive or dead.
 
 - **(4)** Any suspension, reduction, or cancellation of a retiring allowance under subsection (3) of this section shall cease when the contributor attains the age of 55 years.
 

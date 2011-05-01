@@ -2,21 +2,21 @@
 
 - **(1)** This section applies to any person who is—
 
-  - **(a)** A member; or
+  - **(a)** a member; or
 
-  - **(b)** A person who has ceased to be a member on or after the 1st day of April 1987 but who—
+  - **(b)** a person who has ceased to be a member on or after the 1st day of April 1987 but who—
 
-    - **(i)** Is entitled to an annual retiring allowance under this Part of this Act; or
+    - **(i)** is entitled to an annual retiring allowance under this Part of this Act; or
 
-    - **(ii)** Will, on attaining the age of 50, 55, or 60 years, become entitled to an annual retiring allowance under this Part of this Act.
+    - **(ii)** will, on attaining the age of 50, 55, or 60 years, become entitled to an annual retiring allowance under this Part of this Act.
 
 - **(2)** Where any person to whom this section applies dies on or after the 1st day of April 1987, whether before or after becoming entitled to an annual retiring allowance under this Part of this Act, and leaves a child or children under the age of 16 years, there shall be paid to or on behalf of every such child an allowance at the rate calculated under subsection (8) of this section until the child attains the age of 16 years.
 
 - **(3)** Where a child of a deceased person has attained the age of 16 years and would be entitled to an allowance under subsection (2) of this section if that child had not attained that age, the Authority may grant or continue an allowance to that child at such rate as the Authority may determine, not exceeding the rate calculated under subsection (8) of this section,—
 
-  - **(a)** For assisting in the education of that child, up to the close of the 31st day of December of the year in which the child attains the age of 18 years:
+  - **(a)** for assisting in the education of that child, up to the close of the 31st day of December of the year in which the child attains the age of 18 years:
 
-  - **(b)** Where the child has a physical or mental disability that prevents the child from earning a living, for such period as the Authority thinks fit.
+  - **(b)** where the child has a physical or mental disability that prevents the child from earning a living, for such period as the Authority thinks fit.
 
 - **(4)** No allowance shall be paid to any child of a deceased person under this section if an allowance is already payable to that child under this section as the child of another person.
 
@@ -24,11 +24,11 @@
 
 - **(6)** Any money payable out of the Parliamentary Superannuation Account under this section to or on behalf of a child of a deceased person may, at the discretion of the Authority, be—
 
-  - **(a)** Paid to the child directly; or
+  - **(a)** paid to the child directly; or
 
-  - **(b)** Expended by the Authority for the benefit of the child; or
+  - **(b)** expended by the Authority for the benefit of the child; or
 
-  - **(c)** Paid to Public Trust or any other person to be expended on behalf of the child in such manner as Public Trust or that other person thinks fit.
+  - **(c)** paid to Public Trust or any other person to be expended on behalf of the child in such manner as Public Trust or that other person thinks fit.
 
 - **(7)** Any receipt given by an infant or any other person for any money paid under the authority of this section shall be a good discharge to the Authority.
 

@@ -4,11 +4,11 @@
 
 - **(2)** The retiring allowance of any person who has made an election under subsection (1) of this section shall be calculated under section 61L of this Act (as applied by section 88Z of this Act) except that—
 
-  - **(a)** The contributor's final average earnings shall be determined under section 61L of this Act as if the date on which the contributor ceased contributions was the date of the contributor's retirement:
+  - **(a)** the contributor's final average earnings shall be determined under section 61L of this Act as if the date on which the contributor ceased contributions was the date of the contributor's retirement:
 
-  - **(b)** The final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is to be paid exceeds the index number for the quarter immediately following the date on which the contributor ceased contributions:
+  - **(b)** the final average earnings shall be increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is to be paid exceeds the index number for the quarter immediately following the date on which the contributor ceased contributions:
 
-  - **(c)** For the purposes of section 88T of this Act, the date upon which the allowance is to be paid shall be treated as the date of the contributor's retirement.
+  - **(c)** for the purposes of section 88T of this Act, the date upon which the allowance is to be paid shall be treated as the date of the contributor's retirement.
 
 - **(3)** Where any contributor who has made an election under subsection (1) of this section dies before becoming entitled to receive a retiring allowance, that person shall be deemed to have been a contributor to the Fund on the date of the person's death.
 

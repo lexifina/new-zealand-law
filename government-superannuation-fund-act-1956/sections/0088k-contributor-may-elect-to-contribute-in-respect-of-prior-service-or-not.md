@@ -4,11 +4,11 @@
 
 - **(2)** Except with the consent of the Authority, and subject to such conditions as it thinks fit, including payment of contributions at such rate or rates as may be determined by the Authority, no election may be made under subsection (1) of this section by any contributor—
 
-  - **(a)** Who is not receiving salary as a full-time member of the Police; or
+  - **(a)** who is not receiving salary as a full-time member of the Police; or
 
-  - **(b)** In respect of any period during which the contributor was not a permanent full-time employee in the Government service; or
+  - **(b)** in respect of any period during which the contributor was not a permanent full-time employee in the Government service; or
 
-  - **(c)** Who has attained the age of 50 years.
+  - **(c)** who has attained the age of 50 years.
 
 - **(3)** No contributor may contribute under this Part of this Act in respect of any training or service to which section 2(2) of this Act applies or under section 23A of this Act in respect of any notional service without the consent of the Commissioner of Police and the Authority which, in the case of the Authority, may be given subject to such conditions as it thinks fit, including payment of contributions at such rate or rates as may be determined by the Authority.
 
@@ -16,9 +16,9 @@
 
 - **(5)** Without limiting the power of the Authority to require greater contributions in any case to which subsection (2) or subsection (3) of this section applies, where a contributor makes an election to contribute under this section, the contributor shall pay contributions in respect of the service to which the election relates at the appropriate rate under this Part of this Act—
 
-  - **(a)** On the salary received by the contributor in respect of that period; or
+  - **(a)** on the salary received by the contributor in respect of that period; or
 
-  - **(b)** As if the contributor received salary in respect of that period at the rate of salary payable to the contributor at the date of the election—
+  - **(b)** as if the contributor received salary in respect of that period at the rate of salary payable to the contributor at the date of the election—
 
   whichever is the greater.
 

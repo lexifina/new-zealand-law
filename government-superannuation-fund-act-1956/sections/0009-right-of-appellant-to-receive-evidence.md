@@ -2,13 +2,13 @@
 
 - **(1)** The Appeals Board shall—
 
-  - **(a)** Send to the appellant, not less than 14 days before determining the appeal,—
+  - **(a)** send to the appellant, not less than 14 days before determining the appeal,—
 
-    - **(i)** A copy of the report by the Authority on the decision appealed against; and
+    - **(i)** a copy of the report by the Authority on the decision appealed against; and
 
-    - **(ii)** A copy of any other written evidence that has been received by the Appeals Board to date; and
+    - **(ii)** a copy of any other written evidence that has been received by the Appeals Board to date; and
 
-  - **(b)** Send to the appellant, as soon as practicable after it is received, a copy of any other written evidence that is received by the Appeals Board before the determination of the matter.
+  - **(b)** send to the appellant, as soon as practicable after it is received, a copy of any other written evidence that is received by the Appeals Board before the determination of the matter.
 
 - **(2)** Section 17 of the Official Information Act 1982 (which relates to deletion of information from documents) shall apply to copies of written evidence sent to the appellant under this section.
 

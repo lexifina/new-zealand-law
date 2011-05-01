@@ -2,11 +2,11 @@
 
 - **(1)** Subject to the provisions of this Part of this Act, any person who for the time being is employed in the Government service and is not a contributor to the Fund may elect to become a contributor to the Fund—
 
-  - **(a)** From the date of his election; or
+  - **(a)** from the date of his election; or
 
-  - **(b)** From the commencement of the period of his continuous service in the Government service immediately preceding the date of his election; or
+  - **(b)** from the commencement of the period of his continuous service in the Government service immediately preceding the date of his election; or
 
-  - **(c)** From any date during the period of that prior continuous service:
+  - **(c)** from any date during the period of that prior continuous service:
 
     Provided that no election shall be made under this section by any person who is not permanently employed or by any person who is employed otherwise than on a full-time basis or who has been so employed for any part of the period of that prior continuous service for which he wishes to elect to become a contributor except with the consent of the Authority:
 
@@ -16,9 +16,9 @@
 
 - **(2)** Section 35 of this Act, as substituted by section 8 of the Government Superannuation Fund Amendment Act 1962, shall not apply, by reason only of the operation of subsection (5) of the said section 35, to any female who makes an election under this section on or after the 1st day of April 1962, whether before or after the passing of this Act, if that person—
 
-  - **(a)** Was over the age of 40 years on the said 1st day of April 1962; and
+  - **(a)** was over the age of 40 years on the said 1st day of April 1962; and
 
-  - **(b)** Commenced her permanent employment in the Government service before the 1st day of October 1961.
+  - **(b)** commenced her permanent employment in the Government service before the 1st day of October 1961.
 
 ## History
 

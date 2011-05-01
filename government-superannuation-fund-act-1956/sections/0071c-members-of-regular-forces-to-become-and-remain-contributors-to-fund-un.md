@@ -6,25 +6,25 @@
 
   - **(a)**
 
-  - **(b)** Any person who—
+  - **(b)** any person who—
 
-    - **(i)** Is a chaplain in the regular forces; and
+    - **(i)** is a chaplain in the regular forces; and
 
-    - **(ii)** Is a member of a church superannuation scheme; and
+    - **(ii)** is a member of a church superannuation scheme; and
 
-    - **(iii)** With the consent of the New Zealand Defence Council, elects not to become a contributor to the Fund:
+    - **(iii)** with the consent of the New Zealand Defence Council, elects not to become a contributor to the Fund:
 
-  - **(c)** Any person—
+  - **(c)** any person—
 
-    - **(i)** Whose age at the date of becoming a member of the regular forces is not less than 35 years; and
+    - **(i)** whose age at the date of becoming a member of the regular forces is not less than 35 years; and
 
-    - **(ii)** Who is not a contributor to the Fund; and
+    - **(ii)** who is not a contributor to the Fund; and
 
-    - **(iii)** Who, with the consent of the New Zealand Defence Council, elects not to become a contributor to the Fund:
+    - **(iii)** who, with the consent of the New Zealand Defence Council, elects not to become a contributor to the Fund:
 
-  - **(d)** Any person who becomes a member of the regular forces and has received or is in receipt of any benefit under Part 3 or this Part of this Act unless the New Zealand Defence Council and the Authority agree that the person may become a member of the Fund:
+  - **(d)** any person who becomes a member of the regular forces and has received or is in receipt of any benefit under Part 3 or this Part of this Act unless the New Zealand Defence Council and the Authority agree that the person may become a member of the Fund:
 
-  - **(e)** Any person who becomes a member of the regular forces and has received or is receiving any pension or retiring allowance in respect of service as a regular member of the armed forces of any State (other than New Zealand) unless the New Zealand Defence Council and the Authority agree that the person may become a member of the Fund.
+  - **(e)** any person who becomes a member of the regular forces and has received or is receiving any pension or retiring allowance in respect of service as a regular member of the armed forces of any State (other than New Zealand) unless the New Zealand Defence Council and the Authority agree that the person may become a member of the Fund.
 
 - **(3)** Except with the consent of the New Zealand Defence Council and the Authority, no person may make an election under paragraph (a), paragraph (b), or paragraph (c) of subsection (2) of this section more than 6 months after the date on which the person becomes a member of the regular forces.
 

@@ -2,9 +2,9 @@
 
 - **(1)** Any contributor who becomes entitled to a retiring allowance under this Act may elect to surrender the right to receive a proportion of the retiring allowance and to receive instead payment out of the Fund of a sum equal to,—
 
-  - **(a)** In the case of a contributor to the Fund under Part 2A, Part 4, Part 5A, Part 6A, or Part 6B of this Act, 12 times the amount by which the annual retiring allowance is reduced by the surrender:
+  - **(a)** in the case of a contributor to the Fund under Part 2A, Part 4, Part 5A, Part 6A, or Part 6B of this Act, 12 times the amount by which the annual retiring allowance is reduced by the surrender:
 
-  - **(b)** In the case of any other contributor (not being a contributor to whom section 71M of this Act or section 14 of the Government Superannuation Fund Amendment Act 1970 applies or a person to whom an annual retiring allowance is payable under Part 6 of this Act), 10.8 times the amount by which the annual retiring allowance is reduced by the surrender.
+  - **(b)** in the case of any other contributor (not being a contributor to whom section 71M of this Act or section 14 of the Government Superannuation Fund Amendment Act 1970 applies or a person to whom an annual retiring allowance is payable under Part 6 of this Act), 10.8 times the amount by which the annual retiring allowance is reduced by the surrender.
 
 - **(2)** For the purposes of subsection (1) of this section a contributor shall be deemed to be entitled to a retiring allowance under this Act in any case where he would have been so entitled if he had retired on the date of his election.
 
@@ -34,9 +34,9 @@
 
 - **(15)** Except as provided in subsection (5) of this section, any amount which a contributor is entitled to receive under this section shall become payable—
 
-  - **(a)** On the date on which the contributor becomes entitled to payment of the retiring allowance; or
+  - **(a)** on the date on which the contributor becomes entitled to payment of the retiring allowance; or
 
-  - **(b)** In the case of a contributor to whom subsection (2) of this section applies, on the date of his death,—
+  - **(b)** in the case of a contributor to whom subsection (2) of this section applies, on the date of his death,—
 
   whichever is the earlier.
 

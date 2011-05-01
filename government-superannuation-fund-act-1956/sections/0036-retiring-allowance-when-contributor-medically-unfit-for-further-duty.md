@@ -4,15 +4,15 @@
 
 - **(2)** The Authority may, in its discretion, suspend or reduce or cancel any retiring allowance payable under this section, whether it first became payable before or after the commencement of this subsection, if—
 
-  - **(a)** The contributor resumes employment, whether in the Government service or elsewhere, or becomes gainfully self-employed; or
+  - **(a)** the contributor resumes employment, whether in the Government service or elsewhere, or becomes gainfully self-employed; or
 
-  - **(b)** The contributor, having ceased to be medically unfit for further duty, fails to accept any employment offered by a controlling authority and considered by the Authority to be suitable and reasonable for him; or
+  - **(b)** the contributor, having ceased to be medically unfit for further duty, fails to accept any employment offered by a controlling authority and considered by the Authority to be suitable and reasonable for him; or
 
-  - **(c)** The Authority is of the opinion that the degree of disability of the contributor is insufficient to justify the payment of the retiring allowance in full or in part; or
+  - **(c)** the Authority is of the opinion that the degree of disability of the contributor is insufficient to justify the payment of the retiring allowance in full or in part; or
 
-  - **(d)** The contributor fails without sufficient justification to submit himself for medical examination when and as often as required by the Authority; or
+  - **(d)** the contributor fails without sufficient justification to submit himself for medical examination when and as often as required by the Authority; or
 
-  - **(e)** The Authority does not know the present whereabouts of the contributor or whether he is alive or dead.
+  - **(e)** the Authority does not know the present whereabouts of the contributor or whether he is alive or dead.
 
 - **(2A)** The Authority may, in its discretion, vary or revoke any decision made by it under this section in respect of any retiring allowance payable under this section, whether the decision was made or the retiring allowance first became payable before or after the commencement of this subsection.
 

@@ -6,19 +6,19 @@
 
 - **(3)** This section also applies to all contributors under this Part of this Act—
 
-  - **(a)** Who have made an election under section 61S(1)(d) of this Act to receive a retiring allowance; or
+  - **(a)** who have made an election under section 61S(1)(d) of this Act to receive a retiring allowance; or
 
-  - **(b)** Who have made an initial election under section 61S(1)(d) of this Act and who die before making a further election provided for in that paragraph or before the date specified in that further election.
+  - **(b)** who have made an initial election under section 61S(1)(d) of this Act and who die before making a further election provided for in that paragraph or before the date specified in that further election.
 
 - **(4)** This section also applies to all contributors under this Part of this Act—
 
-  - **(a)** Who have attained the age of 50 years; and
+  - **(a)** who have attained the age of 50 years; and
 
-  - **(b)** Who have completed not less than 10 years' contributory service; and
+  - **(b)** who have completed not less than 10 years' contributory service; and
 
-  - **(c)** Who have agreed in writing that this section should apply to them; and
+  - **(c)** who have agreed in writing that this section should apply to them; and
 
-  - **(d)** Whose controlling authority has agreed in writing that this section should apply to them.
+  - **(d)** whose controlling authority has agreed in writing that this section should apply to them.
 
 ## History
 

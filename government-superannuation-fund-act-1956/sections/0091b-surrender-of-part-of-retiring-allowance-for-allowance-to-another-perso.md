@@ -14,9 +14,9 @@
 
 - **(7)** Where a person who has surrendered a portion of a basic retiring allowance under this section dies,—
 
-  - **(a)** Any annuity payable in respect of the basic retiring allowance shall be calculated on that portion of the basic retiring allowance that has not been surrendered under this section; and
+  - **(a)** any annuity payable in respect of the basic retiring allowance shall be calculated on that portion of the basic retiring allowance that has not been surrendered under this section; and
 
-  - **(b)** The allowance payable to the assignee under this section shall continue until the death of the assignee and shall be increased in accordance with subsection (4) of this section as if the contributor's basic retiring allowance remained payable.
+  - **(b)** the allowance payable to the assignee under this section shall continue until the death of the assignee and shall be increased in accordance with subsection (4) of this section as if the contributor's basic retiring allowance remained payable.
 
 - **(8)** The minimum annuities referred to in sections 45, 74J, and 81K of this Act shall be reduced by the proportion that the basic retiring allowance on which they are based has been surrendered under subsection (1) of this section.
 

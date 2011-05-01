@@ -4,15 +4,15 @@
 
 - **(2)** Nothing in this Part of this Act shall apply in respect of—
 
-  - **(a)** Any person who is first appointed as a Judge or as Solicitor-General after the 30th day of June 1992; or
+  - **(a)** any person who is first appointed as a Judge or as Solicitor-General after the 30th day of June 1992; or
 
-  - **(b)** Any period of judicial service after the 30th day of June 1992 by any person who resumes judicial service after that date (other than a person whose contributions in respect of his or her previous period of judicial service remained, as a result of an election made by that person under this Part of this Act, in the Judges Superannuation Account throughout the period between that person's two periods of judicial service).
+  - **(b)** any period of judicial service after the 30th day of June 1992 by any person who resumes judicial service after that date (other than a person whose contributions in respect of his or her previous period of judicial service remained, as a result of an election made by that person under this Part of this Act, in the Judges Superannuation Account throughout the period between that person's two periods of judicial service).
 
 - **(3)** Nothing in subsection (2) of this section prevents any person who, as at the close of the 30th day of June 1992, is a temporary Judge and who is appointed as a Judge immediately after ceasing to be a temporary Judge, from—
 
-  - **(a)** Contributing in accordance with section 81G(3) of this Act in respect of his or her service as a temporary Judge; and
+  - **(a)** contributing in accordance with section 81G(3) of this Act in respect of his or her service as a temporary Judge; and
 
-  - **(b)** Contributing under this Part of this Act in respect of that immediately following period of service as a Judge.
+  - **(b)** contributing under this Part of this Act in respect of that immediately following period of service as a Judge.
 
 - **(4)** Nothing in subsection (2) of this section prevents any person who, as at the close of the 30th day of June 1992, is a Master to whom this Part of this Act applies, and who takes office as a Judge immediately after ceasing to be a Master, from contributing under this Part of this Act in respect of his or her period of service as a Judge.
 

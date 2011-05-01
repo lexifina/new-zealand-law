@@ -2,17 +2,17 @@
 
 In this Part of this Act, unless the context otherwise requires,—
 
-**Accrued leave** includes in respect of a contributor any Armed Forces Terminal Benefit (payable pursuant to section 54 of the Defence Act 1971) which is taken as leave
+**accrued leave** includes in respect of a contributor any Armed Forces Terminal Benefit (payable pursuant to section 54 of the Defence Act 1971) which is taken as leave
 
-**Basic pay**, in relation to a member of the regular forces, means the daily rate of pay for that member's rank and seniority including, where applicable, trade classification or other qualification pay but excluding other allowances
+**basic pay**, in relation to a member of the regular forces, means the daily rate of pay for that member's rank and seniority including, where applicable, trade classification or other qualification pay but excluding other allowances
 
-**Contributory service** includes any period of accrued leave as a member of the regular forces due to a contributor at the date of the contributor's discharge or release from the regular forces
+**contributory service** includes any period of accrued leave as a member of the regular forces due to a contributor at the date of the contributor's discharge or release from the regular forces
 
-**Regular forces** means the Royal New Zealand Navy, the Regular Force of the New Zealand Army, and the Regular Air Force collectively
+**regular forces** means the Royal New Zealand Navy, the Regular Force of the New Zealand Army, and the Regular Air Force collectively
 
-**Retirement date** means in respect of a contributor the final day of accrued leave taken after the contributor's discharge or release from the regular forces; and **retire** and **retirement** have corresponding meanings
+**retirement date** means in respect of a contributor the final day of accrued leave taken after the contributor's discharge or release from the regular forces; and **retire** and **retirement** have corresponding meanings
 
-**Salary**, in relation to a member of the regular forces, means the basic pay payable to the member and in respect of any person who has made an election pursuant to section 66B of this Act also includes Flying Qualification Pay and Surveying Pay.
+**salary**, in relation to a member of the regular forces, means the basic pay payable to the member and in respect of any person who has made an election pursuant to section 66B of this Act also includes Flying Qualification Pay and Surveying Pay.
 
 ## History
 

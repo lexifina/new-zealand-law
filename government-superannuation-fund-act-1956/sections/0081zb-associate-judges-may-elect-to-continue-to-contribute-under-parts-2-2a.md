@@ -2,9 +2,9 @@
 
 - **(1)** Notwithstanding anything in this Act but subject to this section, any person who—
 
-  - **(a)** Is appointed as an Associate Judge; and
+  - **(a)** is appointed as an Associate Judge; and
 
-  - **(b)** Was, immediately before that appointment, a contributor under Part 2 or Part 2A or Part 3 or Part 3A of this Act,—
+  - **(b)** was, immediately before that appointment, a contributor under Part 2 or Part 2A or Part 3 or Part 3A of this Act,—
 
   may elect to continue to contribute under Part 2 or Part 2A or Part 3 or Part 3A of this Act, as the case may be, while that person continues to hold office as an Associate Judge.
 

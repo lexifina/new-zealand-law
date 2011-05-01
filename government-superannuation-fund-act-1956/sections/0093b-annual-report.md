@@ -2,11 +2,11 @@
 
 - **(1)** The Authority must include, in its annual report required under section 150 of the Crown Entities Act 2004, a report on matters affecting the Fund during that year, which report must include—
 
-  - **(a)** The financial statements, together with the audit report and management statement relating to those financial statements; and
+  - **(a)** the financial statements, together with the audit report and management statement relating to those financial statements; and
 
   - **(b)**
 
-  - **(c)** The name and address of the person to whom all correspondence from the members should be sent.
+  - **(c)** the name and address of the person to whom all correspondence from the members should be sent.
 
 - **(1A)** The annual report must also include (in addition to any other requirements)—
 

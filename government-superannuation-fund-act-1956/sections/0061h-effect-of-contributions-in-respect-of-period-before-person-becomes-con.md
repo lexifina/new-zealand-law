@@ -2,9 +2,9 @@
 
 Where any contributor who makes or is deemed to have made an election under section 61E of this Act to contribute to the Fund under this Part of this Act has elected under Part 2 of section 61C of this Act to contribute to the Fund in respect of any period before the date on which he became a contributor, the contributor's contributory service shall be deemed not to have commenced at any date in that period until the contributor has paid into the Fund such contributions as the Authority has determined in respect of that period; and, where necessary, any adjustment of the contributor's contribution rate by reference to the contributor's age at the commencement of that period shall be made only—
 
-- **(a)** From the date on which payment of those contributions is completed; and
+- **(a)** from the date on which payment of those contributions is completed; and
 
-- **(b)** In respect of service after that date.
+- **(b)** in respect of service after that date.
 
 ## History
 

@@ -4,9 +4,9 @@
 
   Provided that this subsection shall not apply to any person who—
 
-  - **(a)** Has been employed in the Government service continuously from a date before the 1st day of January 1946; or
+  - **(a)** has been employed in the Government service continuously from a date before the 1st day of January 1946; or
 
-  - **(b)** Has become a contributor to the Fund, with the approval of the Appeals Board, during the period commencing on the 1st day of April 1975 and ending with the 13th day after the date on which the Superannuation Schemes Act 1976 received the Governor-General's assent.
+  - **(b)** has become a contributor to the Fund, with the approval of the Appeals Board, during the period commencing on the 1st day of April 1975 and ending with the 13th day after the date on which the Superannuation Schemes Act 1976 received the Governor-General's assent.
 
 - **(2)** No person shall be entitled to elect under this Part of this Act to become a contributor or to contribute to the Fund in respect of any period during which he was a defaulter within the meaning of the National Service Emergency Regulations 1940.
 

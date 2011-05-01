@@ -8,9 +8,9 @@
 
 - **(4)** No election shall be made under this section so as to enable any contributor—
 
-  - **(a)** To contribute to the Fund in respect of any period of service for which the contributor is receiving or has received any pension or retiring allowance except with the consent of the Authority and subject to such conditions as may be imposed by the Authority:
+  - **(a)** to contribute to the Fund in respect of any period of service for which the contributor is receiving or has received any pension or retiring allowance except with the consent of the Authority and subject to such conditions as may be imposed by the Authority:
 
-  - **(b)** To contribute to the Fund in respect of any period of contributory service in excess of 10 years occurring before the commencement of the contributor's current actual continuous service as a member of the regular forces unless that earlier contributory service was service as a member of the regular forces.
+  - **(b)** to contribute to the Fund in respect of any period of contributory service in excess of 10 years occurring before the commencement of the contributor's current actual continuous service as a member of the regular forces unless that earlier contributory service was service as a member of the regular forces.
 
 ## History
 

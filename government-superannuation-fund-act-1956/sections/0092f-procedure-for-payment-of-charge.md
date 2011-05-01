@@ -8,9 +8,9 @@
 
 - **(4)** Where any notice has been given to the Authority under subsection (1) of this section and the Authority has reason to believe that there is a genuine dispute or doubt as to the amount that should be paid to the chargeholder, the Authority shall not make any payment to the chargeholder unless that payment is—
 
-  - **(a)** Agreed to by the contributor or, if the contributor is deceased, the contributor's personal representative; or
+  - **(a)** agreed to by the contributor or, if the contributor is deceased, the contributor's personal representative; or
 
-  - **(b)** Made pursuant to an order of the Court under section 92J of this Act.
+  - **(b)** made pursuant to an order of the Court under section 92J of this Act.
 
 ## History
 

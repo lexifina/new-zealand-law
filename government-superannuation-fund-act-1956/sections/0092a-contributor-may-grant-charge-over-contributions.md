@@ -6,13 +6,13 @@
 
 - **(3)** No charge shall be registered against the contributions of any contributor if—
 
-  - **(a)** There is already a charge registered against those contributions; or
+  - **(a)** there is already a charge registered against those contributions; or
 
-  - **(b)** A copy of any order made under section 25 of the Property (Relationships) Act 1976 or any arrangement or deed entered into pursuant to section 31(1) of that Act has been served on the Authority in respect of the contributions of the contributor, and is still in force; or
+  - **(b)** a copy of any order made under section 25 of the Property (Relationships) Act 1976 or any arrangement or deed entered into pursuant to section 31(1) of that Act has been served on the Authority in respect of the contributions of the contributor, and is still in force; or
 
-  - **(c)** A charging order has been served on the Authority in accordance with section 120(4) of the Family Proceedings Act 1980 in respect of the contributions of the contributor and is still in force; or
+  - **(c)** a charging order has been served on the Authority in accordance with section 120(4) of the Family Proceedings Act 1980 in respect of the contributions of the contributor and is still in force; or
 
-  - **(d)** The contributor has notified the Authority that the contributor intends to cease Government service or wishes to cease to be a contributor to the Fund.
+  - **(d)** the contributor has notified the Authority that the contributor intends to cease Government service or wishes to cease to be a contributor to the Fund.
 
 - **(4)** Every notification of a charge shall be in the appropriate form specified in Schedule 1 to this Act or a form to like effect, and shall be accompanied by the fee (if any) prescribed in any regulations made under section 97 of this Act.
 

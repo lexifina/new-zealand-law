@@ -6,13 +6,13 @@
 
 - **(3)** No election shall be made under this section so as to enable any contributing member—
 
-  - **(a)** To contribute to the Fund in respect of any period of service for which he is receiving or has received any pension or retiring allowance:
+  - **(a)** to contribute to the Fund in respect of any period of service for which he is receiving or has received any pension or retiring allowance:
 
     Provided that such an election may be made with the consent of the Authority and subject to such conditions as may be imposed by the Authority; or
 
-  - **(b)** To contribute to the Fund from any date before the date of his attaining the age of 17 years; or
+  - **(b)** to contribute to the Fund from any date before the date of his attaining the age of 17 years; or
 
-  - **(c)** To contribute to the Fund in respect of any period of contributory service in excess of 10 years before the commencement of his actual continuous service as a permanent member of the regular forces or regular serviceman:
+  - **(c)** to contribute to the Fund in respect of any period of contributory service in excess of 10 years before the commencement of his actual continuous service as a permanent member of the regular forces or regular serviceman:
 
     Provided that paragraph (c) of this subsection shall not apply to any election in so far as it relates to service as a permanent member of the regular forces or regular serviceman.
 

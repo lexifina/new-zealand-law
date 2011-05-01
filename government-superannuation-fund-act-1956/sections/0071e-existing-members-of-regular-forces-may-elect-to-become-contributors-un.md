@@ -6,19 +6,19 @@
 
   - **(a)**
 
-  - **(b)** Any person who—
+  - **(b)** any person who—
 
-    - **(i)** Is a chaplain in the regular forces; and
+    - **(i)** is a chaplain in the regular forces; and
 
-    - **(ii)** Is a member of a church superannuation scheme:
+    - **(ii)** is a member of a church superannuation scheme:
 
-  - **(c)** Any person whose age at the date of becoming a member of the regular forces was not less than 35 years.
+  - **(c)** any person whose age at the date of becoming a member of the regular forces was not less than 35 years.
 
 - **(3)** The following persons shall not be entitled to make an election under this section without the consent of the New Zealand Defence Council and the Authority:
 
-  - **(a)** Any member of the regular forces who has received or is in receipt of any benefit under Part 3 or this Part of this Act:
+  - **(a)** any member of the regular forces who has received or is in receipt of any benefit under Part 3 or this Part of this Act:
 
-  - **(b)** Any member of the regular forces who has received or is receiving any pension or retiring allowance in respect of service as a regular member of the armed forces of any State other than New Zealand.
+  - **(b)** any member of the regular forces who has received or is receiving any pension or retiring allowance in respect of service as a regular member of the armed forces of any State other than New Zealand.
 
 - **(4)** Every election made under subsection (1) of this section shall take effect on and from the 5th day of December 1986 and the contributions payable by the contributors who make such elections and the benefits payable in respect of contributions by such contributors shall be calculated accordingly.
 

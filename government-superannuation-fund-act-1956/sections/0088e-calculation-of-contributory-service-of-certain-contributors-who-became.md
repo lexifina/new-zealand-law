@@ -2,17 +2,17 @@
 
 - **(1)** This section applies to every person—
 
-  - **(a)** Who became a contributor under this Part of this Act by virtue of section 88B(3) of this Act; or
+  - **(a)** who became a contributor under this Part of this Act by virtue of section 88B(3) of this Act; or
 
-  - **(b)** Who becomes a contributor under this Part of this Act under section 88B(4) of this Act—
+  - **(b)** who becomes a contributor under this Part of this Act under section 88B(4) of this Act—
 
   and who retires or dies on or after attaining the age of 55 years.
 
 - **(2)** For the purpose of calculating the contributory service of any person to whom this section applies—
 
-  - **(a)** The person shall, subject to subsection (3) of this section, be deemed to have completed an extra period of service as a member of the Police, being the difference between the age of the person at the date of retirement and the age of 60 years; and
+  - **(a)** the person shall, subject to subsection (3) of this section, be deemed to have completed an extra period of service as a member of the Police, being the difference between the age of the person at the date of retirement and the age of 60 years; and
 
-  - **(b)** The contributory service of the person as so increased shall, subject to subsection (3) of this section, be further increased by one-seventh.
+  - **(b)** the contributory service of the person as so increased shall, subject to subsection (3) of this section, be further increased by one-seventh.
 
 - **(3)** No person to whom this section applies shall be entitled to have more than 40 years' contributory service counted for any of the purposes of this Act unless that person has more than 40 years' actual contributory service, in which case only the actual contributory service shall be counted.
 

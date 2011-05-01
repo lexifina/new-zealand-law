@@ -4,15 +4,15 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(a)**
 
-- **(b)** Prescribing, for the purposes of all or any of sections 28(1)(b), 61R(1)(b), 71JA, 81OA, 86FA, and 88HA of this Act,—
+- **(b)** prescribing, for the purposes of all or any of sections 28(1)(b), 61R(1)(b), 71JA, 81OA, 86FA, and 88HA of this Act,—
 
-  - **(i)** Terms and conditions in relation to any election under any of those sections:
+  - **(i)** terms and conditions in relation to any election under any of those sections:
 
-  - **(ii)** Requirements relating to the contributors who are eligible to make any such election, such as a requirement that the contributor has been accepted for membership of another scheme:
+  - **(ii)** requirements relating to the contributors who are eligible to make any such election, such as a requirement that the contributor has been accepted for membership of another scheme:
 
-  - **(iii)** Restrictions on the period during which any such election may be made:
+  - **(iii)** restrictions on the period during which any such election may be made:
 
-  - **(iv)** The way in which any deferred benefit or deferred lump sum or refund is to be determined:
+  - **(iv)** the way in which any deferred benefit or deferred lump sum or refund is to be determined:
 
 - **(ba)** prescribing, for the purposes of section 88HA, the way in which any transfer value is to be determined and paid:
 
@@ -20,19 +20,19 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(d)** prescribing money that may be lawfully payable out of the Fund under section 15(b):
 
-- **(e)** Prescribing requirements in relation to the making of any election or application, or the giving of any notice, under this Act, including the evidence required in support of any election, application, or notice:
+- **(e)** prescribing requirements in relation to the making of any election or application, or the giving of any notice, under this Act, including the evidence required in support of any election, application, or notice:
 
-- **(f)** Prescribing requirements in relation to the supply by contributors or beneficiaries of such information as may reasonably be required for the purpose of administering this Act:
+- **(f)** prescribing requirements in relation to the supply by contributors or beneficiaries of such information as may reasonably be required for the purpose of administering this Act:
 
-- **(g)** Prescribing the manner in which contributions are to be computed in the case of contributors whose salary—
+- **(g)** prescribing the manner in which contributions are to be computed in the case of contributors whose salary—
 
-  - **(i)** Is computed at an hourly or daily rate; and
+  - **(i)** is computed at an hourly or daily rate; and
 
-  - **(ii)** Does not include payment for the time during which the contributor is not actually employed:
+  - **(ii)** does not include payment for the time during which the contributor is not actually employed:
 
-- **(h)** Prescribing the persons, or class of persons, who may make deductions from the salaries of contributors for payment into the Fund, and the time at which deductions shall cease in respect of contributors who retire, die, or cease to be contributors:
+- **(h)** prescribing the persons, or class of persons, who may make deductions from the salaries of contributors for payment into the Fund, and the time at which deductions shall cease in respect of contributors who retire, die, or cease to be contributors:
 
-- **(i)** Providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+- **(i)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 ## History
 

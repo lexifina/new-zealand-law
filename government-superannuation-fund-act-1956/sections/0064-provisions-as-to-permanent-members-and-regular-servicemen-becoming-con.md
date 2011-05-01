@@ -10,11 +10,11 @@
 
 - **(2)** Subject to the provisions of this Part of this Act, any permanent member of the regular forces who was a permanent member at the commencement of this Part of this Act and is not a contributor to the Fund may, with the consent of the Authority, elect to become a contributor to the Fund—
 
-  - **(a)** From the date of his election; or
+  - **(a)** from the date of his election; or
 
-  - **(b)** From the commencement of the period of his continuous service as a permanent member immediately preceding the date of his election; or
+  - **(b)** from the commencement of the period of his continuous service as a permanent member immediately preceding the date of his election; or
 
-  - **(c)** From any date during the period of that prior continuous service,—
+  - **(c)** from any date during the period of that prior continuous service,—
 
   not being in any case a date before the day on which he attains the age of 17 years.
 

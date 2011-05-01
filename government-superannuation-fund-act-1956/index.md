@@ -560,5 +560,5 @@
 
 - [Schedule 1: Notice of charge](schedules/0001-notice-of-charge.md)
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
-- [Schedule 3: Further provisions relating to Appeals Board](schedules/0003-further-provisions-relating-to-appeals-board.md)
-- [Schedule 4: Further provisions relating to board of government superannuation fund authority](schedules/0004-further-provisions-relating-to-board-of-government-superannuation-fund.md)
+- [Schedule 3: Further provisions relating to Appeals Board](schedules/0003-further-provisions-relating-to-appeals-board/index.md)
+- [Schedule 4: Further provisions relating to board of government superannuation fund authority](schedules/0004-further-provisions-relating-to-board-of-government-superannuation-fund/index.md)

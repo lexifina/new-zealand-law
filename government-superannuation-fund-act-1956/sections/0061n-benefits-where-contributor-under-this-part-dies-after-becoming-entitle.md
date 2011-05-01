@@ -2,25 +2,25 @@
 
 - **(1)** Where any contributor under this Part of this Act dies after becoming entitled to a retiring allowance and leaves a spouse or partner who last became the spouse or partner of the contributor before the contributor became entitled to a retiring allowance, there shall be paid out of the Fund to the spouse or partner, at the election of the spouse or partner,—
 
-  - **(a)** The amount that the contributor would have been entitled to receive if the contributor had made an election under section 61S(1)(a) of this Act on the date from which the first payment of the retiring allowance was payable, less any amounts received by the contributor from the Fund; or
+  - **(a)** the amount that the contributor would have been entitled to receive if the contributor had made an election under section 61S(1)(a) of this Act on the date from which the first payment of the retiring allowance was payable, less any amounts received by the contributor from the Fund; or
 
-  - **(b)** An annuity at one-half of the rate of retiring allowance to which the deceased contributor was entitled at the date of the contributor's death disregarding the effect of any election made under section 40 or section 48 of this Act (as applied by section 61T(2) of this Act).
+  - **(b)** an annuity at one-half of the rate of retiring allowance to which the deceased contributor was entitled at the date of the contributor's death disregarding the effect of any election made under section 40 or section 48 of this Act (as applied by section 61T(2) of this Act).
 
 - **(2)** Where any contributor under this Part of this Act dies after becoming entitled to a retiring allowance and leaves a spouse or partner who last became the spouse or partner of the contributor after the contributor became entitled to a retiring allowance, there shall be paid out of the Fund to the spouse or partner, at the election of the spouse or partner,—
 
-  - **(a)** The amount that the contributor would have been entitled to receive if the contributor had made an election under section 61S(1)(a) of this Act on the date from which the first payment of the retiring allowance was payable, less any amounts received by the contributor from the Fund; or
+  - **(a)** the amount that the contributor would have been entitled to receive if the contributor had made an election under section 61S(1)(a) of this Act on the date from which the first payment of the retiring allowance was payable, less any amounts received by the contributor from the Fund; or
 
-  - **(b)** An annuity being the appropriate proportion of the retiring allowance to which the deceased contributor was entitled at the date of the contributor's death, disregarding the effect of any election made under section 40 or section 48 of this Act (as applied by section 61T(2) of this Act), which shall be—
+  - **(b)** an annuity being the appropriate proportion of the retiring allowance to which the deceased contributor was entitled at the date of the contributor's death, disregarding the effect of any election made under section 40 or section 48 of this Act (as applied by section 61T(2) of this Act), which shall be—
 
-    - **(i)** Ten percent of that allowance where the contributor dies less than 2 years after the spouse or partner last became the spouse or partner of the contributor:
+    - **(i)** ten percent of that allowance where the contributor dies less than 2 years after the spouse or partner last became the spouse or partner of the contributor:
 
-    - **(ii)** Twenty percent of that allowance where the contributor dies 2 or more years but less than 3 years after the spouse or partner last became the spouse or partner of the contributor:
+    - **(ii)** twenty percent of that allowance where the contributor dies 2 or more years but less than 3 years after the spouse or partner last became the spouse or partner of the contributor:
 
-    - **(iii)** Thirty percent of that allowance where the contributor dies 3 or more years but less than 4 years after the spouse or partner last became the spouse or partner of the contributor:
+    - **(iii)** thirty percent of that allowance where the contributor dies 3 or more years but less than 4 years after the spouse or partner last became the spouse or partner of the contributor:
 
-    - **(iv)** Forty percent of that allowance where the contributor dies 4 or more years but less than 5 years after the spouse or partner last became the spouse or partner of the contributor:
+    - **(iv)** forty percent of that allowance where the contributor dies 4 or more years but less than 5 years after the spouse or partner last became the spouse or partner of the contributor:
 
-    - **(v)** Fifty percent of that allowance where the contributor dies 5 or more years after the spouse or partner last became the spouse or partner of the contributor.
+    - **(v)** fifty percent of that allowance where the contributor dies 5 or more years after the spouse or partner last became the spouse or partner of the contributor.
 
 - **(3)** Every election under subsection (1) or subsection (2) of this section shall be made in writing delivered to the Authority, and shall not be capable of revocation or variation after the first payment from the Fund in accordance with the election is accepted by the spouse or partner.
 

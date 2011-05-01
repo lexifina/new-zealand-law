@@ -6,9 +6,9 @@
 
   Provided also that, except with the consent of the Authority,—
 
-  - **(a)** No person shall elect to contribute to the Fund in respect of any part of that period for which his employment was otherwise than on a full-time basis:
+  - **(a)** no person shall elect to contribute to the Fund in respect of any part of that period for which his employment was otherwise than on a full-time basis:
 
-  - **(b)** No person who is employed otherwise than on a full-time basis shall elect to contribute to the Fund in respect of any part of that period, whether or not his service was on a full-time basis during that part of that period.
+  - **(b)** no person who is employed otherwise than on a full-time basis shall elect to contribute to the Fund in respect of any part of that period, whether or not his service was on a full-time basis during that part of that period.
 
 - **(2)** For the purposes of this section employment in the Post Office as a message-boy for any period in excess of 2 years shall be deemed to be service in the Government service.
 

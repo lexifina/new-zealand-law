@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to every person—
 
-  - **(a)** Who becomes a contributor under this Part of this Act under section 88B(1) of this Act and who is a member of the Police at the date of the person's death or retirement:
+  - **(a)** who becomes a contributor under this Part of this Act under section 88B(1) of this Act and who is a member of the Police at the date of the person's death or retirement:
 
-  - **(b)** Who becomes a contributor under this Part of this Act by virtue of section 88B(3) of this Act or under section 88B(4) of this Act, and who dies or retires before attaining the age of 55 years in circumstances in which a retiring allowance or annuity is payable.
+  - **(b)** who becomes a contributor under this Part of this Act by virtue of section 88B(3) of this Act or under section 88B(4) of this Act, and who dies or retires before attaining the age of 55 years in circumstances in which a retiring allowance or annuity is payable.
 
 - **(2)** For the purpose of calculating the contributory service of any person to whom this section applies, the actual contributory service of that person as a member of the Police shall, subject to subsection (3) of this section, be increased by 25 percent.
 

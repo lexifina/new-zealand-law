@@ -2,13 +2,13 @@
 
 - **(1)** This section applies to every person—
 
-  - **(a)** Who becomes an employee of a Crown Research Institute, or of any Crown entity subsidiary of a Crown Research Institute, at any time within 9 months of the date of establishment of that Crown Research Institute; and
+  - **(a)** who becomes an employee of a Crown Research Institute, or of any Crown entity subsidiary of a Crown Research Institute, at any time within 9 months of the date of establishment of that Crown Research Institute; and
 
-  - **(b)** Who was, immediately before becoming so employed, a contributor under this Act.
+  - **(b)** who was, immediately before becoming so employed, a contributor under this Act.
 
 - **(2)** For the purposes of this section,—
 
-  - **(a)** **Date of establishment** in relation to any Crown Research Institute, means the date declared, by the Minister of Finance by notice in the *Gazette* for the purposes of this section, to be the date on which any Crown Research Institute is or was established; and
+  - **(a)** **date of establishment** in relation to any Crown Research Institute, means the date declared, by the Minister of Finance by notice in the *Gazette* for the purposes of this section, to be the date on which any Crown Research Institute is or was established; and
 
   - **(b)** **Crown Research Institute** means a Crown Research Institute within the meaning of the Crown Research Institutes Act 1992; and
 
@@ -16,9 +16,9 @@
 
 - **(3)** For the purposes of this Act,—
 
-  - **(a)** Every person to whom this section applies shall be deemed to be employed in the Government service so long as that person continues to be employed by any Crown Research Institute or any Crown entity subsidiary of a Crown Research Institute; and
+  - **(a)** every person to whom this section applies shall be deemed to be employed in the Government service so long as that person continues to be employed by any Crown Research Institute or any Crown entity subsidiary of a Crown Research Institute; and
 
-  - **(b)** This Act shall apply to that person in all respects as if service with any Crown Research Institute or Crown entity subsidiary of a Crown Research Institute were Government service.
+  - **(b)** this Act shall apply to that person in all respects as if service with any Crown Research Institute or Crown entity subsidiary of a Crown Research Institute were Government service.
 
 - **(4)** Except as provided in sections 61R and 61S of this Act, once any person to whom this section applies has ceased to be a contributor under this Act that person shall not be entitled to again become a contributor under this Act by virtue of any employment in any Crown Research Institute or Crown entity subsidiary of a Crown Research Institute.
 

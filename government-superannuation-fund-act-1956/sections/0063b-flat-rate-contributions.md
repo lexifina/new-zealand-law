@@ -6,9 +6,9 @@
 
 - **(2)** Every such election shall take effect—
 
-  - **(a)** From the time when the contributor becomes a contributor if the election is made at that time; and
+  - **(a)** from the time when the contributor becomes a contributor if the election is made at that time; and
 
-  - **(b)** In any other case, at the expiration of 6 months from the date of the receipt of the election.
+  - **(b)** in any other case, at the expiration of 6 months from the date of the receipt of the election.
 
 - **(3)** Subject to subsection (4) of this section, any contributor who is contributing to the Fund on the basis specified in subsection (1) of this section may at any time elect to contribute to the Fund on the basis specified in the said section 63A of this Act.
   Every such election shall take effect at the expiration of 6 months from the date of the receipt of the election.
@@ -20,9 +20,9 @@
 - **(6)** Where a contributor who is contributing to the Fund on the basis specified in subsection (1) of this section elects to contribute on the basis specified in the said section 63A of this Act from the time when the election takes effect, he may at the same time elect to contribute on the basis set out in the said section 63A in respect of the whole or any part of the period during which he made contributions on the basis specified in subsection (1) of this section.
   In every such case,—
 
-  - **(a)** From the expiration of 6 months from the date of the receipt of the election, the contributor shall be deemed to have contributed to the Fund on the basis specified in the said section 63A of this Act during the period to which the election relates:
+  - **(a)** from the expiration of 6 months from the date of the receipt of the election, the contributor shall be deemed to have contributed to the Fund on the basis specified in the said section 63A of this Act during the period to which the election relates:
 
-  - **(b)** The contributor shall pay into the Fund within such time and in such manner as the Authority may allow in that behalf the balance of his contributions on the basis specified in the said section 63A of this Act for the period to which the election relates together with compound interest thereon calculated at the rate of 5 percent per annum with annual rests.
+  - **(b)** the contributor shall pay into the Fund within such time and in such manner as the Authority may allow in that behalf the balance of his contributions on the basis specified in the said section 63A of this Act for the period to which the election relates together with compound interest thereon calculated at the rate of 5 percent per annum with annual rests.
 
 - **(7)** Where any contributor was, at the 31st day of March 1975 (by reason of an election under section 30 of this Act) contributing a proportion of the percentage of salary that he would otherwise contribute on the basis specified in section 29 or section 63A of this Act, as the case may be, he may continue to contribute that proportion.
 

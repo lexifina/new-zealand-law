@@ -6,9 +6,9 @@
 
 - **(3)** Except as provided in section 85C of this Act, no person who, in accordance with this section,—
 
-  - **(a)** Receives a payment pursuant to an election made under subsection (1) of this section; or
+  - **(a)** receives a payment pursuant to an election made under subsection (1) of this section; or
 
-  - **(b)** Receives a refund under subsection (2) of this section,—
+  - **(b)** receives a refund under subsection (2) of this section,—
 
   shall be entitled to any other benefit under this Part of this Act.
 

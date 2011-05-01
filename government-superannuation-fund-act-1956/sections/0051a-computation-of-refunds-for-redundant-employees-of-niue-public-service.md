@@ -2,11 +2,11 @@
 
 Where the cessation of service at any time after the 1st day of June 1991 of any contributor from the Niue Public Service is compulsory for any reason other than misconduct, section 42 of this Act shall apply and be read as if it entitled the contributor to receive a refund of an amount which is the sum of—
 
-- **(a)** The total amount of the contributor's contributions to the Fund (less any sums already received by the contributor from the Fund); and
+- **(a)** the total amount of the contributor's contributions to the Fund (less any sums already received by the contributor from the Fund); and
 
-- **(b)** The total amount paid to the Fund in respect of that contributor by the Niue Government under section 95(2) of this Act; and
+- **(b)** the total amount paid to the Fund in respect of that contributor by the Niue Government under section 95(2) of this Act; and
 
-- **(c)** A sum by way of interest on both of the total amounts referred to in paragraphs (a) and (b) of this subsection, computed in the same manner as provided for in section 42(3) of this Act.
+- **(c)** a sum by way of interest on both of the total amounts referred to in paragraphs (a) and (b) of this subsection, computed in the same manner as provided for in section 42(3) of this Act.
 
 ## History
 

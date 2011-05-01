@@ -4,15 +4,15 @@
 
 - **(2)** The Authority may from time to time suspend, reduce, or cancel any retiring allowance payable under this section to any contributor who has not attained the age of 60 years if—
 
-  - **(a)** The contributor resumes employment, whether in the Government service or elsewhere, or becomes gainfully self-employed; or
+  - **(a)** the contributor resumes employment, whether in the Government service or elsewhere, or becomes gainfully self-employed; or
 
-  - **(b)** The contributor has ceased to be medically unfit for further duty, and fails to accept any employment offered by a controlling authority that is considered by the Authority to be suitable and reasonable for the contributor; or
+  - **(b)** the contributor has ceased to be medically unfit for further duty, and fails to accept any employment offered by a controlling authority that is considered by the Authority to be suitable and reasonable for the contributor; or
 
-  - **(c)** The Authority is satisfied that the degree of disability of the contributor is not sufficient to justify the payment of part or all of the allowance; or
+  - **(c)** the Authority is satisfied that the degree of disability of the contributor is not sufficient to justify the payment of part or all of the allowance; or
 
-  - **(d)** The contributor fails without sufficient justification to submit himself for medical examination when and as often as required by the Authority; or
+  - **(d)** the contributor fails without sufficient justification to submit himself for medical examination when and as often as required by the Authority; or
 
-  - **(e)** The Authority does not know the present whereabouts of the contributor, or whether the contributor is alive or dead.
+  - **(e)** the Authority does not know the present whereabouts of the contributor, or whether the contributor is alive or dead.
 
 - **(3)** Any suspension, reduction, or cancellation of a retiring allowance under subsection (2) of this section shall cease when the contributor attains the age of 60 years.
 

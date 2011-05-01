@@ -8,9 +8,9 @@
 
 - **(4)** Part 2A of this Act shall apply in all respects to any person who becomes a contributor to the Fund under this section except that—
 
-  - **(a)** Section 61R of this Act shall not apply; and
+  - **(a)** section 61R of this Act shall not apply; and
 
-  - **(b)** Any such person who is at any time on leave of absence without salary may make an election as if section 88J of this Act applied to that person, and that section shall thereupon apply with all necessary modifications.
+  - **(b)** any such person who is at any time on leave of absence without salary may make an election as if section 88J of this Act applied to that person, and that section shall thereupon apply with all necessary modifications.
 
 - **(5)** Notwithstanding any other provision of this section, no permanent officer of the Niue Public Service shall be entitled to make an election under subsection (1) of this section after the 9th day of June 1995.
 

@@ -4,17 +4,17 @@
 
 - **(2)** Except with the consent of the Authority, and subject to such conditions as it thinks fit, including payment of contributions at such rate or rates as may be determined by the Authority, no election may be made under subclause (1) of this section by any person—
 
-  - **(a)** Who is not a full-time member of the regular forces; or
+  - **(a)** who is not a full-time member of the regular forces; or
 
-  - **(b)** In respect of any period during which the contributor was not a permanent full-time employee in the Government service; or
+  - **(b)** in respect of any period during which the contributor was not a permanent full-time employee in the Government service; or
 
-  - **(c)** Who has attained the age of 50 years.
+  - **(c)** who has attained the age of 50 years.
 
 - **(3)** Without limiting the power of the Authority to require greater contributions in any case to which subsection (2) of this section applies, where a contributor makes an election to contribute under this section, the contributor shall contribute to the Fund in respect of the period to which the election relates as if that service had been service as a member of the regular forces—
 
-  - **(a)** On the salary received by the contributor in respect of that period; or
+  - **(a)** on the salary received by the contributor in respect of that period; or
 
-  - **(b)** As if the contributor received salary in respect of that period at the rate of salary payable to the contributor at the date of the election—
+  - **(b)** as if the contributor received salary in respect of that period at the rate of salary payable to the contributor at the date of the election—
 
   whichever is the greater.
 

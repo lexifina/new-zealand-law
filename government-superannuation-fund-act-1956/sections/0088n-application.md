@@ -4,19 +4,19 @@
 
 - **(1A)** Nothing in this Part of this Act shall apply in respect of—
 
-  - **(a)** Any person who first becomes a member of the Prisons Service after the 30th day of June 1992; or
+  - **(a)** any person who first becomes a member of the Prisons Service after the 30th day of June 1992; or
 
-  - **(b)** Any period of service as a member of the Prisons Service after the 30th day of June 1992 by any person who rejoins the Prisons Service after that date (other than a person whose contributions in respect of his or her previous period of service as a member of the Prisons Service remained, as a result of an election made by that person under section 61S(1)(b) of this Act (as applied by section 88U(1) of this Act), in the Fund throughout the period between that person's two periods of service as a member of the Prisons Service).
+  - **(b)** any period of service as a member of the Prisons Service after the 30th day of June 1992 by any person who rejoins the Prisons Service after that date (other than a person whose contributions in respect of his or her previous period of service as a member of the Prisons Service remained, as a result of an election made by that person under section 61S(1)(b) of this Act (as applied by section 88U(1) of this Act), in the Fund throughout the period between that person's two periods of service as a member of the Prisons Service).
 
 - **(1B)** Nothing in subsection (1A) of this section prevents any person who returns to service in the Prisons Service on or after the 1st day of July 1992 from again electing to become a contributor to the Fund under this Part of this Act if—
 
-  - **(a)** That person was, as at the close of the 30th day of June 1992, a contributor to the Fund under this Part of this Act who was on leave of absence, without salary, from the Prisons Service; and
+  - **(a)** that person was, as at the close of the 30th day of June 1992, a contributor to the Fund under this Part of this Act who was on leave of absence, without salary, from the Prisons Service; and
 
-  - **(b)** That person has, throughout the period beginning with the date on which he or she began his or her period of leave of absence, without salary, from the Prisons Service and ending with the date on which he or she returned to service with the Prisons Service, either—
+  - **(b)** that person has, throughout the period beginning with the date on which he or she began his or her period of leave of absence, without salary, from the Prisons Service and ending with the date on which he or she returned to service with the Prisons Service, either—
 
-    - **(i)** Continued to contribute to the Fund in accordance with section 32 of this Act (as applied by section 88Z(2) of this Act); or
+    - **(i)** continued to contribute to the Fund in accordance with section 32 of this Act (as applied by section 88Z(2) of this Act); or
 
-    - **(ii)** As a result of an election made by that person under section 61R(1)(c) of this Act (as applied by section 88U(2) of this Act) allowed his or her contributions to remain in the Fund.
+    - **(ii)** as a result of an election made by that person under section 61R(1)(c) of this Act (as applied by section 88U(2) of this Act) allowed his or her contributions to remain in the Fund.
 
 - **(2)** This Part of this Act shall not apply in respect of any person who has been a member of the Prisons Service but is not a member of the Prisons Service at the date of the person's retirement or death.
 

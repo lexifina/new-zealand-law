@@ -2,25 +2,25 @@
 
 - **(1)** Where any member dies on or after the 1st day of April 1987 and leaves a spouse or partner, there shall be paid to the spouse or partner, at the election of the spouse or partner,—
 
-  - **(a)** A lump sum being—
+  - **(a)** a lump sum being—
 
-    - **(i)** One year's salary of an ordinary member calculated at the rate payable at the date of death; or
+    - **(i)** one year's salary of an ordinary member calculated at the rate payable at the date of death; or
 
-    - **(ii)** Without interest, twice the total amount of that member's contributions under this Part of this Act—
+    - **(ii)** without interest, twice the total amount of that member's contributions under this Part of this Act—
 
   whichever is the greater; or
 
-  - **(b)** An annuity at one-half of the rate of the annual retiring allowance to which the member would have been entitled from time to time under section 84 of this Act if—
+  - **(b)** an annuity at one-half of the rate of the annual retiring allowance to which the member would have been entitled from time to time under section 84 of this Act if—
 
-    - **(i)** He or she had ceased to be a member on the date of his or her death; and
+    - **(i)** he or she had ceased to be a member on the date of his or her death; and
 
-    - **(ii)** Nothing in that section required him or her to attain the age of 50 years or to serve as a member for any minimum period; or
+    - **(ii)** nothing in that section required him or her to attain the age of 50 years or to serve as a member for any minimum period; or
 
-  - **(c)** Both—
+  - **(c)** both—
 
-    - **(i)** A lump sum, being not more than 80 percent of the maximum sum that the member could have elected to receive under section 84A of this Act had the member been entitled to make an election under that section at the date of the member's death and nothing in section 84 of this Act required him or her to attain the age of 50 years or to serve as a member for any minimum period; and
+    - **(i)** a lump sum, being not more than 80 percent of the maximum sum that the member could have elected to receive under section 84A of this Act had the member been entitled to make an election under that section at the date of the member's death and nothing in section 84 of this Act required him or her to attain the age of 50 years or to serve as a member for any minimum period; and
 
-    - **(ii)** An annuity at the rate fixed by paragraph (b) of this subsection, reduced by the same proportion as the proportion of the annual retiring allowance which the member would have had to surrender under section 84A(1) of this Act for the purpose of providing a lump sum equal to that payable under subparagraph (i) of this paragraph.
+    - **(ii)** an annuity at the rate fixed by paragraph (b) of this subsection, reduced by the same proportion as the proportion of the annual retiring allowance which the member would have had to surrender under section 84A(1) of this Act for the purpose of providing a lump sum equal to that payable under subparagraph (i) of this paragraph.
 
 - **(2)** Every election under subsection (1) of this section shall be made in writing delivered to the Authority, and shall not be capable of revocation or variation after the first payment from the Parliamentary Superannuation Account in accordance with the election is accepted by the spouse or partner.
 

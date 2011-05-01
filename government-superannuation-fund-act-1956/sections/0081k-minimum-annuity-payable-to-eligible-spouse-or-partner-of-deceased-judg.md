@@ -2,19 +2,19 @@
 
 - **(1)** This section applies to a spouse or partner—
 
-  - **(a)** Who is the spouse or partner of a Judge who has died; and
+  - **(a)** who is the spouse or partner of a Judge who has died; and
 
-  - **(b)** Who last became the spouse or partner of the Judge before the Judge received any instalment of a retiring allowance (irrespective of the date at which the Judge became entitled to receive a retiring allowance); and
+  - **(b)** who last became the spouse or partner of the Judge before the Judge received any instalment of a retiring allowance (irrespective of the date at which the Judge became entitled to receive a retiring allowance); and
 
-  - **(c)** Who is entitled to a benefit under section 81L or section 81M(1) of this Act, and who elects to receive an annuity.
+  - **(c)** who is entitled to a benefit under section 81L or section 81M(1) of this Act, and who elects to receive an annuity.
 
 - **(2)** Notwithstanding anything in section 81L or section 81M(1) of this Act, but subject to subsection (3) of this section, the minimum annuity payable to a spouse or partner to whom this section applies shall be 25 percent of the salary payable to the Judge at the date of the Judge's retirement or death, whichever first occurs.
 
 - **(3)** The minimum annuity referred to in subsection (2) of this section shall be reduced—
 
-  - **(a)** By the same proportion as that which the spouse or partner elects to surrender under section 81L(1)(b) of this Act; and
+  - **(a)** by the same proportion as that which the spouse or partner elects to surrender under section 81L(1)(b) of this Act; and
 
-  - **(b)** In the case of the spouse or partner of a Judge who has made an election under section 91 of this Act before his or her death, by the same proportion as that which the Judge elected to surrender under that election.
+  - **(b)** in the case of the spouse or partner of a Judge who has made an election under section 91 of this Act before his or her death, by the same proportion as that which the Judge elected to surrender under that election.
 
 ## History
 

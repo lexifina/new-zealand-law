@@ -4,9 +4,9 @@
 
 - **(2)** The payments to the contributor shall be without interest, but shall be increased,—
 
-  - **(a)** In accordance with paragraph (a) of section 61S(1) or paragraph (a) of section 81P(1) of this Act, if the contributor is entitled to make and has made an election under that paragraph; or
+  - **(a)** in accordance with paragraph (a) of section 61S(1) or paragraph (a) of section 81P(1) of this Act, if the contributor is entitled to make and has made an election under that paragraph; or
 
-  - **(b)** In accordance with paragraph (a) of section 71K (1) of this Act, if that paragraph applies to the contributor.
+  - **(b)** in accordance with paragraph (a) of section 71K (1) of this Act, if that paragraph applies to the contributor.
 
 - **(3)** Where any person who is required to be a contributor under this Act ceases to be a contributor to the Fund by virtue of subsection (1) of this section, that person shall forthwith again become a contributor to the Fund as if that person had not previously been a contributor to the Fund.
 

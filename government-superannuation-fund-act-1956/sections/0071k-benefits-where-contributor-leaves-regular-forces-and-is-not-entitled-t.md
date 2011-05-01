@@ -2,9 +2,9 @@
 
 - **(1)** Where any contributor under this Part of this Act is discharged or released from the regular forces in circumstances where no retiring allowance is payable, the contributor shall be entitled to receive a refund of the total amount of the contributor's contributions to the Fund (less any amounts already received by the contributor from the Fund), increased—
 
-  - **(a)** In respect of contributions paid in respect of any period of contributory service under Part 3 or this Part of this Act by 0.25 percent for every month between the date of commencement of the contributor's contributory service under Part 3 or this Part of this Act and the date of payment of the refund; and
+  - **(a)** in respect of contributions paid in respect of any period of contributory service under Part 3 or this Part of this Act by 0.25 percent for every month between the date of commencement of the contributor's contributory service under Part 3 or this Part of this Act and the date of payment of the refund; and
 
-  - **(b)** Where the New Zealand Defence Council and the Authority so agree, by a further sum by way of interest computed as if the contributions paid by the contributor (after deducting all sums from time to time received by the contributor from the Fund) had been invested at compound interest with yearly rests at a rate calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*; and, except in the case of payments made during the financial year in which the contributor retires, that interest shall be computed as if all money paid into or out of the Fund in any financial year had been paid on the 30th day of June in that year.
+  - **(b)** where the New Zealand Defence Council and the Authority so agree, by a further sum by way of interest computed as if the contributions paid by the contributor (after deducting all sums from time to time received by the contributor from the Fund) had been invested at compound interest with yearly rests at a rate calculated using a method that has been determined by the Authority, approved by the Minister, and published in the *Gazette*; and, except in the case of payments made during the financial year in which the contributor retires, that interest shall be computed as if all money paid into or out of the Fund in any financial year had been paid on the 30th day of June in that year.
 
 - **(2)** For the purposes of determining the amount of any refund of contributions payable to any contributor under subsection (1) of this section, the amount of the refund shall include any amount payable to the contributor under section 35(1) of the Government Superannuation Fund Amendment Act 1976.
 
@@ -14,9 +14,9 @@
 
 - **(5)** For the purposes of subsection (3) of this section the transfer value of a contributor's contributions shall be—
 
-  - **(a)** The amount of the refund that the contributor would be entitled to receive under subsection (1) of this section, increased by 10 percent of that amount for every complete year of the contributor's contributory service in excess of 10 years' contributory service, and an appropriate portion of 10 percent for any part year of such contributory service; or
+  - **(a)** the amount of the refund that the contributor would be entitled to receive under subsection (1) of this section, increased by 10 percent of that amount for every complete year of the contributor's contributory service in excess of 10 years' contributory service, and an appropriate portion of 10 percent for any part year of such contributory service; or
 
-  - **(b)** Twice the amount of the refund that the contributor would be entitled to receive pursuant to subsection (1) of this section,—
+  - **(b)** twice the amount of the refund that the contributor would be entitled to receive pursuant to subsection (1) of this section,—
 
   whichever is the lesser, and the amount that would be included in any refund of contributions payable to the contributor by virtue of section 35(1) of the Government Superannuation Fund Amendment Act 1976.
 
@@ -26,19 +26,19 @@
 
 - **(8)** In any case where a person has elected to leave contributions in the Fund under subsection (6) of this section, the provisions of subsections (6) and (7) of section 61R of this Act shall apply in all respects to that person, with such modifications as may be necessary, as if—
 
-  - **(a)** Every reference to Government service were a reference to service in the regular forces; and
+  - **(a)** every reference to Government service were a reference to service in the regular forces; and
 
-  - **(b)** Every reference to section 61S were a reference to section 71K of this Act.
+  - **(b)** every reference to section 61S were a reference to section 71K of this Act.
 
 - **(9)** Where a contributor who has elected to leave contributions in the Fund under subsection (6) of this section dies while any contributions are held in the Fund on his or her behalf and while not contributing and leaves a spouse or partner, sections 61M and 61Q of this Act shall not apply and there shall be paid out of the Fund to the spouse or partner, at the election of the spouse or partner,—
 
-  - **(a)** A refund of the contributor's contributions to the Fund increased in respect of contributions paid in respect of any period of contributory service under Part 3 or this Part of this Act by 0.25 percent for every month between the date of commencement of the contributor's contributory service under Part 3 or this Part of this Act and the date of the contributor's death; or
+  - **(a)** a refund of the contributor's contributions to the Fund increased in respect of contributions paid in respect of any period of contributory service under Part 3 or this Part of this Act by 0.25 percent for every month between the date of commencement of the contributor's contributory service under Part 3 or this Part of this Act and the date of the contributor's death; or
 
-  - **(b)** An annuity of one-half of the rate of the retiring allowance to which the deceased contributor would have been entitled if the contributor had become entitled to a retiring allowance calculated under section 71G of this Act on the date of the contributor's death as if—
+  - **(b)** an annuity of one-half of the rate of the retiring allowance to which the deceased contributor would have been entitled if the contributor had become entitled to a retiring allowance calculated under section 71G of this Act on the date of the contributor's death as if—
 
-    - **(i)** The date on which the contributor was discharged or released from the regular forces was the date of the contributor's retirement; and
+    - **(i)** the date on which the contributor was discharged or released from the regular forces was the date of the contributor's retirement; and
 
-    - **(ii)** The final average earnings of the contributor were increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date of the contributor's death exceeds the index number for the quarter immediately following the date on which the contributor was discharged or released from the regular forces—
+    - **(ii)** the final average earnings of the contributor were increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date of the contributor's death exceeds the index number for the quarter immediately following the date on which the contributor was discharged or released from the regular forces—
 
   and the entitlement of the spouse or partner to the refund or annuity shall not be affected by any change in the relationship status of that spouse or partner.
 

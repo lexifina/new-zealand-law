@@ -4,19 +4,19 @@
 
 - **(1A)** For the purposes of subsection (1) of this section,—
 
-  **Appropriate percentage** means 1.5 percent—
+  **appropriate percentage** means 1.5 percent—
 
-  - **(a)** Plus 0.002 percent in respect of every month or part of a month before the retirement during which the contributor is over the age of 60 years but under the age of 65 years; or
+  - **(a)** plus 0.002 percent in respect of every month or part of a month before the retirement during which the contributor is over the age of 60 years but under the age of 65 years; or
 
-  - **(b)** Less, in the case of a retiring allowance to which the contributor is entitled under subsection (3) or subsection (4) of section 61I of this Act,—
+  - **(b)** less, in the case of a retiring allowance to which the contributor is entitled under subsection (3) or subsection (4) of section 61I of this Act,—
 
     - **(i)** 0.004 percent in respect of every month or part of a month after the date of retirement during which the contributor is of or over the age of 55 years but under the age of 60 years; and
 
     - **(ii)** 0.002 percent in respect of every month or part of a month after the date of retirement during which the contributor is under the age of 55 years:
 
-  **Pension percentage** means the percentage calculated in accordance with the following formula
+  **pension percentage** means the percentage calculated in accordance with the following formula
 
-  P x (0.7 + (0.014 x t))
+> P × (0.7 + (0.014 × t))
 
   where—
 
@@ -46,15 +46,15 @@
 
 > Subsection (6) appropriate percentage: this definition was repealed, as from 1 April 1990, by section 13(3) Government Superannuation Fund Amendment Act 1990 (1990 No 30).
 
-  **Earnings** means the salary on which a contributor paid contributions to the Fund, whether or not the contributor actually receives that salary and, in the case of a contributor whose contributory service has not been on a full-time basis at any time, shall include the earnings on which the contributor would have paid contributions if the contributory service had been on a full-time basis
+  **earnings** means the salary on which a contributor paid contributions to the Fund, whether or not the contributor actually receives that salary and, in the case of a contributor whose contributory service has not been on a full-time basis at any time, shall include the earnings on which the contributor would have paid contributions if the contributory service had been on a full-time basis
 
-  **Final average earnings** means—
+  **final average earnings** means—
 
-  - **(a)** The final average earnings of a contributor computed in accordance with the following formula:
+  - **(a)** the final average earnings of a contributor computed in accordance with the following formula:
 
     FAE = ( E1 X P5) + ( E2 X P5) + ( E3 X P5) + ( E4 X P5) + E5 / 5 — — — — P1 P2 P3 P4
 
-    where
+    where—
 
     - **(FAE)** is the final average earnings:
 
@@ -78,23 +78,23 @@
 
     - **(P1)** is the all groups index number of the New Zealand Consumer Price Index for the quarter that occurred 4 quarters before the quarter from which P2 is derived; or
 
-  - **(b)** The earnings of the contributor in respect of the 12 months ending with the day before the day on which the contributor is entitled to receive a retiring allowance—
+  - **(b)** the earnings of the contributor in respect of the 12 months ending with the day before the day on which the contributor is entitled to receive a retiring allowance—
 
   whichever is the lesser.
 
 - **(7)** Notwithstanding subsection (6) of this section, where a contributor's contributory service has not been continuous during the 5 years immediately before the day on which the contributor becomes entitled to receive a retiring allowance, and the contributor has paid contributions in respect of all or part of the period of 12 months immediately before that day, the contributor's final average earnings shall comprise—
 
-  - **(a)** The contributor's final average earnings as determined under paragraph (a) of the definition of the term *final average earnings* in subsection (6) of this section; and
+  - **(a)** the contributor's final average earnings as determined under paragraph (a) of the definition of the term *final average earnings* in subsection (6) of this section; and
 
-  - **(b)** One-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service, as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) of this section for the adjustment of earnings by reference to appropriate quarters of the all groups index number of the New Zealand Consumer Price Index—
+  - **(b)** one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service, as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) of this section for the adjustment of earnings by reference to appropriate quarters of the all groups index number of the New Zealand Consumer Price Index—
 
   but shall not exceed the earnings of the contributor during the 12 months immediately before the day on which the contributor is entitled to receive a retiring allowance, increased to an annual basis in any case where the contributor did not pay contributions in respect of the whole of that period.
 
 - **(8)** Notwithstanding subsection (6) of this section, where a contributor's contributory service has not been continuous during the 5 years immediately before the day on which the contributor becomes entitled to receive a retiring allowance, and the contributor has not paid contributions in respect of any part of the 12 months immediately preceding that day, the contributor's final average earnings shall comprise—
 
-  - **(a)** The contributor's final average earnings as determined under paragraph (a) of the definition of the term *final average earnings* in subsection (6) of this section; and
+  - **(a)** the contributor's final average earnings as determined under paragraph (a) of the definition of the term *final average earnings* in subsection (6) of this section; and
 
-  - **(b)** One-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) of this section for the adjustment of earnings by reference to appropriate quarters of the all groups index number of the New Zealand Consumer Price Index,—
+  - **(b)** one-fifth of the contributor's earnings before that 5 year period for a period equal to the period of interruption of the contributory service as adjusted by the Authority, which shall make the adjustments having regard to the formula set out in subsection (6) of this section for the adjustment of earnings by reference to appropriate quarters of the all groups index number of the New Zealand Consumer Price Index,—
 
   but shall not in any event exceed the earnings of the contributor during the 12 months immediately before the day on which the last interruption to the contributor's contributory service commenced, increased to an annual basis in any case where the contributor did not pay contributions in respect of the whole of that period; and further increased by the percentage (if any) as certified by the Government Statistician by which the all groups index number of the New Zealand Consumer Price Index for the quarter which immediately precedes the date upon which the retiring allowance is first to be paid exceeds the index number for the quarter immediately following the date on which contributions were last paid.
 

@@ -4,15 +4,15 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **Judge** means—
 
-- **(a)** A Judge of the High Court appointed under section 4 of the Judicature Act 1908:
+- **(a)** a Judge of the High Court appointed under section 4 of the Judicature Act 1908:
 
 - **(b)** a Judge of the Employment Court appointed under section 200 of the Employment Relations Act 2000 or deemed to have been appointed under that Act by subsection (1) or subsection (2) of section 253 of that Act:
 
-- **(c)** A Judge of the Compensation Court appointed under section 41 of the Workers' Compensation Act 1956:
+- **(c)** a Judge of the Compensation Court appointed under section 41 of the Workers' Compensation Act 1956:
 
-- **(d)** A Judge of the Maori Land Court appointed under section 7 of the Maori Affairs Act 1993:
+- **(d)** a Judge of the Maori Land Court appointed under section 7 of the Maori Affairs Act 1993:
 
-- **(e)** A Judge of the District Court appointed under section 5 or section 5A of the District Courts Act 1947,—
+- **(e)** a Judge of the District Court appointed under section 5 or section 5A of the District Courts Act 1947,—
 
 and includes, for the purpose of calculating any retiring allowance, annuity, other allowance, or payment that is payable under this Part, any person to whom this Part of this Act has applied and who has ceased to be a Judge
 
@@ -24,23 +24,23 @@ and includes, for the purpose of calculating any retiring allowance, annuity, ot
 
 **Judicial service** means—
 
-- **(a)** Any service as a Judge; and
+- **(a)** any service as a Judge; and
 
-- **(b)** Any service as a temporary Judge in respect of which contributions are paid as if that service were service as a Judge,—
+- **(b)** any service as a temporary Judge in respect of which contributions are paid as if that service were service as a Judge,—
 
 and, where such service is not continuous, shall be the aggregate of all such periods of service
 
-**Temporary Judge** means—
+**temporary Judge** means—
 
-- **(a)** A Judge of the High Court appointed under section 11 of the Judicature Act 1908:
+- **(a)** a Judge of the High Court appointed under section 11 of the Judicature Act 1908:
 
-- **(b)** A Judge of the Employment Court appointed under section 207 of the Employment Relations Act 2000
+- **(b)** a Judge of the Employment Court appointed under section 207 of the Employment Relations Act 2000:
 
-- **(c)** A Judge of the Compensation Court appointed under section 43 of the Workers' Compensation Act 1956:
+- **(c)** a Judge of the Compensation Court appointed under section 43 of the Workers' Compensation Act 1956:
 
-- **(d)** A Judge of the Maori Land Court appointed under section 11 of Te Ture Whenua Maori Act 1993:
+- **(d)** a Judge of the Maori Land Court appointed under section 11 of Te Ture Whenua Maori Act 1993:
 
-- **(e)** A Judge of the District Court appointed under section 10 of the District Courts Act 1947.
+- **(e)** a Judge of the District Court appointed under section 10 of the District Courts Act 1947.
 
 > Temporary Judge: paragraph (b) was substituted, as from 19 August 1991, by section 11(2) Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
 

@@ -15,9 +15,9 @@
 - **(6)** Where a contributor who is contributing to the Fund under the provisions of this section or the corresponding provisions of any previous section or under the provisions of subsection (6) of section 22B of this Act on the basis of 6 percent or any lesser percentage of his salary elects to contribute at his standard rate of contribution on and after the date when the election takes effect, he may at the same time elect to contribute at his standard rate of contribution in respect of the whole or any part of the period of his contributions on the basis of 6 percent or any lesser percentage of his salary.
   In every such case,—
 
-  - **(a)** From the expiration of 6 months commencing on the date of receipt of the election, the contributor shall be deemed to have contributed at his standard rate during the period to which the election relates; and
+  - **(a)** from the expiration of 6 months commencing on the date of receipt of the election, the contributor shall be deemed to have contributed at his standard rate during the period to which the election relates; and
 
-  - **(b)** The contributor shall pay into the Fund, within such time and in such manner as the Authority may allow in that behalf, the balance of his contributions at his standard rate of contribution for the period to which the election relates together with compound interest thereon calculated at the rate of 5 percent per annum with annual rests.
+  - **(b)** the contributor shall pay into the Fund, within such time and in such manner as the Authority may allow in that behalf, the balance of his contributions at his standard rate of contribution for the period to which the election relates together with compound interest thereon calculated at the rate of 5 percent per annum with annual rests.
 
 - **(7)** Where any contributor was, at the 31st day of March 1975, by reason of an election under the provisions of section 30 of this Act, contributing a percentage of salary less than his standard rate of contributions, he may continue to contribute at the rate applicable to him at that date.
 

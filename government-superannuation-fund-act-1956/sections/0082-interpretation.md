@@ -2,19 +2,19 @@
 
 - **(1)** In this Part of this Act, unless the context otherwise requires,—
 
-  **Member** means a member of the House of Representatives; and includes any person who is for the time being receiving a salary fixed by a determination made under section 16 of the Civil List Act 1979
+  **member** means a member of the House of Representatives; and includes any person who is for the time being receiving a salary fixed by a determination made under section 16 of the Civil List Act 1979
 
-  **Ordinary member** means a member of the House of Representatives who holds no other office in respect of which a salary is payable under the Civil List Act 1979
+  **ordinary member** means a member of the House of Representatives who holds no other office in respect of which a salary is payable under the Civil List Act 1979
 
-  **Salary**, in relation to a member, means the salary payable to that member under the Civil List Act 1979
+  **salary**, in relation to a member, means the salary payable to that member under the Civil List Act 1979
 
-  **Year** means a period of 12 months ending with the 31st day of December.
+  **year** means a period of 12 months ending with the 31st day of December.
 
 - **(2)** For the purpose of computing the length of any period of service of any person as a member for the purposes of this Part of this Act,—
 
-  - **(a)** Where any period of such service has commenced or ended before the 1st day of July in any year, it shall be deemed to have commenced or ended, as the case may be, at the beginning of that year:
+  - **(a)** where any period of such service has commenced or ended before the 1st day of July in any year, it shall be deemed to have commenced or ended, as the case may be, at the beginning of that year:
 
-  - **(b)** Where any period of such service has commenced or ended on or after the 1st day of July in any year, it shall be deemed to have commenced or ended, as the case may be, at the end of that year.
+  - **(b)** where any period of such service has commenced or ended on or after the 1st day of July in any year, it shall be deemed to have commenced or ended, as the case may be, at the end of that year.
 
 ## History
 

@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this Part of this Act, unless the context otherwise requires,—
 
-  **Contributing member** means a contributor to the Fund who is a permanent member of the regular forces or who is a regular serviceman
+  **contributing member** means a contributor to the Fund who is a permanent member of the regular forces or who is a regular serviceman
 
 > Contributing member: amended, as from 1 November 1976, by section 18(a) Government Superannuation Fund Amendment Act 1976 (1976 No 30) by adding the words or who is a regular serviceman.
 
@@ -10,15 +10,15 @@
 
   **New Zealand forces** means any of Her Majesty's forces that have been established in New Zealand, whether before or after the commencement of this Act
 
-  **Permanent member of the regular forces** or **permanent member** means any person who is a member of any of the regular forces by virtue of a contract to serve therein for a specified period not being less than 2 years or for any subsequent period or periods continuous with any such specified period
+  **permanent member of the regular forces** or **permanent member** means any person who is a member of any of the regular forces by virtue of a contract to serve therein for a specified period not being less than 2 years or for any subsequent period or periods continuous with any such specified period
 
-  **Regular forces** means the Royal New Zealand Navy, the Regular Force of the New Zealand Army, and the Regular Air Force collectively
+  **regular forces** means the Royal New Zealand Navy, the Regular Force of the New Zealand Army, and the Regular Air Force collectively
 
 > Regular forces and regular serviceman: substituted, as from 1 November 1976, for the original definition of the term regular forces by section 18(b) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
-  **Regular serviceman** means a serviceman of the regular forces
+  **regular serviceman** means a serviceman of the regular forces
 
-  **Salary**, in relation to any member of the New Zealand forces, means the basic pay payable to him, plus the value of rations or ration allowance as determined by the Minister of Finance; but, except as otherwise provided by or under this Act, does not include any other allowances.
+  **salary**, in relation to any member of the New Zealand forces, means the basic pay payable to him, plus the value of rations or ration allowance as determined by the Minister of Finance; but, except as otherwise provided by or under this Act, does not include any other allowances.
 
   **Service Board**
 

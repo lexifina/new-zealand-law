@@ -4,11 +4,11 @@
 
 - **(1A)** For the purposes of this section—
 
-  **Appropriate percentage** means 1.5 percent
+  **appropriate percentage** means 1.5 percent
 
-  **Pension percentage** means the percentage calculated in accordance with the following formula
+  **pension percentage** means the percentage calculated in accordance with the following formula
 
-  P x (0.7 + (0.014 X t))
+> P × (0.7 + (0.014 × t))
 
   where—
 

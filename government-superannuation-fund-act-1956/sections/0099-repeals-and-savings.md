@@ -16,9 +16,9 @@
 
 - **(7)** The repeal of the following enactments shall not affect the amendments made by those enactments, namely:
 
-  - **(a)** Subsections (1), (3), and (4) of section 90 of the Superannuation Act 1947:
+  - **(a)** subsections (1), (3), and (4) of section 90 of the Superannuation Act 1947:
 
-  - **(b)** Subsection (2) of section 3 of the Superannuation Amendment Act 1948.
+  - **(b)** subsection (2) of section 3 of the Superannuation Amendment Act 1948.
 
 ## History
 

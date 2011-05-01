@@ -6,11 +6,11 @@
 
 - **(1B)** For the purposes of this section—
 
-  **Appropriate fraction** means one one hundred-and-twentieth part
+  **appropriate fraction** means one one hundred-and-twentieth part
 
-  **Pension percentage** means the percentage calculated in accordance with the following formula
+  **pension percentage** means the percentage calculated in accordance with the following formula
 
-  P x (0.7 + (0.014 x t))
+> P × (0.7 + (0.014 × t))
 
   where—
 
@@ -28,73 +28,73 @@
 
 - **(3)** This section shall apply to the following persons:
 
-  - **(a)** Every contributor whose age is not less than 65 years:
+  - **(a)** every contributor whose age is not less than 65 years:
 
-  - **(b)** Every contributor whose age is not less than 60 years and whose length of contributory service is not less than 40 years:
+  - **(b)** every contributor whose age is not less than 60 years and whose length of contributory service is not less than 40 years:
 
-  - **(c)** Every contributor employed in the New Zealand Railways Corporation or the Police within the meaning of the Police Act 1958 or the Prisons Service within the meaning of Part 2 of the Government Superannuation Fund Amendment Act 1962 or who became employed in the Public Service within the meaning of the State Sector Act 1988 after the 31st day of July 1964 or who became an Education Board employee to whom section 23A of this Act applies after the 30th day of November 1967, being a contributor whose age is not less than 60 years:
+  - **(c)** every contributor employed in the New Zealand Railways Corporation or the Police within the meaning of the Police Act 1958 or the Prisons Service within the meaning of Part 2 of the Government Superannuation Fund Amendment Act 1962 or who became employed in the Public Service within the meaning of the State Sector Act 1988 after the 31st day of July 1964 or who became an Education Board employee to whom section 23A of this Act applies after the 30th day of November 1967, being a contributor whose age is not less than 60 years:
 
-  - **(d)** Every contributor whose retirement is considered by the Authority to be justified by occupational strain, or by impairment of efficiency arising out of his or her employment, or for any other reason—
+  - **(d)** every contributor whose retirement is considered by the Authority to be justified by occupational strain, or by impairment of efficiency arising out of his or her employment, or for any other reason—
 
-    - **(i)** If his or her age is not less than 60 years; or
+    - **(i)** if his or her age is not less than 60 years; or
 
-    - **(ii)** If his or her age is not less than 58 years and the length of his or her contributory service is not less than 40 years:
+    - **(ii)** if his or her age is not less than 58 years and the length of his or her contributory service is not less than 40 years:
 
-  - **(e)** Every contributor employed in the New Zealand Railways Corporation to whom this section is applied by the controlling authority, being a contributor whose length of contributory service is not less than 35 years:
+  - **(e)** every contributor employed in the New Zealand Railways Corporation to whom this section is applied by the controlling authority, being a contributor whose length of contributory service is not less than 35 years:
 
-  - **(f)** Every contributor to whom this section is applied by the controlling authority, being—
+  - **(f)** every contributor to whom this section is applied by the controlling authority, being—
 
-    - **(i)** A contributor whose age is not less than 60 years; or
+    - **(i)** a contributor whose age is not less than 60 years; or
 
-    - **(ii)** A contributor whose age is not less than 55 years and whose length of contributory service is not less than 30 years; or
+    - **(ii)** a contributor whose age is not less than 55 years and whose length of contributory service is not less than 30 years; or
 
-    - **(iii)** A contributor whose length of contributory service is not less than 35 years; or
+    - **(iii)** a contributor whose length of contributory service is not less than 35 years; or
 
-    - **(iv)** A contributor whose age is not less than 50 years and whose length of contributory service is not less than 20 years:
+    - **(iv)** a contributor whose age is not less than 50 years and whose length of contributory service is not less than 20 years:
 
       Provided that this subparagraph shall not apply to any contributor unless he so consents in writing:
 
-  - **(g)** Every contributor to whom this section is applied by the controlling authority, being a contributor who—
+  - **(g)** every contributor to whom this section is applied by the controlling authority, being a contributor who—
 
-    - **(i)** Has contributory service of not less than 5 years, which shall have commenced before the coming into force of this paragraph; and
+    - **(i)** has contributory service of not less than 5 years, which shall have commenced before the coming into force of this paragraph; and
 
-    - **(ii)** Has been employed in the Government service for a period of not less than 40 years; and
+    - **(ii)** has been employed in the Government service for a period of not less than 40 years; and
 
-    - **(iii)** Has been compulsorily retired by his controlling authority.
+    - **(iii)** has been compulsorily retired by his controlling authority.
 
 - **(4)** This section shall also apply to every contributor who has been employed in the Government service continuously from a date before the 1st day of January 1946, or whose period of contributory service commenced before that date, if the length of his or her contributory service is not less than 40 years.
 
 - **(5)** Except as provided in subsection (2) of section 22, or subsection (4) of section 23, or subsection (7) of section 23A, or subsection (2) of section 24, of this Act, this section shall also apply to the following persons:
 
-  - **(a)** Every female contributor whose age is not less than 55 years and whose contributory service commenced before the 1st day of April 1962, being—
+  - **(a)** every female contributor whose age is not less than 55 years and whose contributory service commenced before the 1st day of April 1962, being—
 
-    - **(i)** A female contributor whose age was not less than 55 years on the 1st day of April 1962 or who attained that age at any time before the 1st day of April 1965; or
+    - **(i)** a female contributor whose age was not less than 55 years on the 1st day of April 1962 or who attained that age at any time before the 1st day of April 1965; or
 
-    - **(ii)** A female contributor whose age was not less than 45 years on the 1st day of April 1962 and who, after attaining the age of 55 years, completed a period of contributory service additional to that which she had completed before attaining that age, which additional period was not less than the period between the 1st day of April 1962 and the date on which she attained the age of 55 years; or
+    - **(ii)** a female contributor whose age was not less than 45 years on the 1st day of April 1962 and who, after attaining the age of 55 years, completed a period of contributory service additional to that which she had completed before attaining that age, which additional period was not less than the period between the 1st day of April 1962 and the date on which she attained the age of 55 years; or
 
-    - **(iii)** A female contributor who, in the opinion of her controlling authority, received as a result of the Government Service Equal Pay Act 1960 no benefit by way of either an increase in salary or an increase in salary maximum, being a benefit that became effective on or before the 1st day of April 1962; or
+    - **(iii)** a female contributor who, in the opinion of her controlling authority, received as a result of the Government Service Equal Pay Act 1960 no benefit by way of either an increase in salary or an increase in salary maximum, being a benefit that became effective on or before the 1st day of April 1962; or
 
-    - **(iv)** A female contributor who, in the opinion of her controlling authority, received as a result of the Government Service Equal Pay Act 1960 a benefit by way of either an increase in salary or an increase in salary maximum, being a benefit that became effective on or before the 1st day of April 1962, or a female contributor who was at that date undergoing a course of training for the purpose of qualifying for a position for which such a benefit by way of either an increase in salary or an increase in salary maximum would be obtained as a result of the Government Service Equal Pay Act 1960:
-
-      Provided that the annual retiring allowance of a contributor to whom this section applies by reason only of this subparagraph shall be reduced as provided in subsection (6) of this section:
-
-  - **(b)** Every female contributor whose length of contributory service is not less than 30 years and whose contributory service commenced before the 1st day of April 1962, being—
-
-    - **(i)** A female contributor who had completed that length of contributory service on the 1st day of April 1962 or who completed that length of contributory service at any time before the 1st day of April 1965; or
-
-    - **(ii)** A female contributor whose length of contributory service on the 1st day of April 1962 was not less than 20 years, and who, after completing 30 years of contributory service, completed a further period of contributory service not less than her period of contributory service between the 1st day of April 1962 and the date on which she completed 30 years of contributory service; or
-
-    - **(iii)** A female contributor who, in the opinion of her controlling authority, received as a result of the Government Service Equal Pay Act 1960 no benefit by way of either an increase in salary or an increase in salary maximum, being a benefit that became effective on or before the 1st day of April 1962; or
-
-    - **(iv)** A female contributor who, in the opinion of her controlling authority, received as a result of the Government Service Equal Pay Act 1960 an increase in salary or an increase in salary maximum that became effective on or before the 1st day of April 1962, or a female contributor who was at that date undergoing a course of training for the purpose of qualifying for a position for which such benefit by way of either an increase in salary or an increase in salary maximum would be obtained as a result of the Government Service Equal Pay Act 1960:
+    - **(iv)** a female contributor who, in the opinion of her controlling authority, received as a result of the Government Service Equal Pay Act 1960 a benefit by way of either an increase in salary or an increase in salary maximum, being a benefit that became effective on or before the 1st day of April 1962, or a female contributor who was at that date undergoing a course of training for the purpose of qualifying for a position for which such a benefit by way of either an increase in salary or an increase in salary maximum would be obtained as a result of the Government Service Equal Pay Act 1960:
 
       Provided that the annual retiring allowance of a contributor to whom this section applies by reason only of this subparagraph shall be reduced as provided in subsection (6) of this section:
 
-  - **(c)** Every female contributor whose contributory service commenced before the 1st day of April 1962 and to whom this section is applied by her controlling authority, being—
+  - **(b)** every female contributor whose length of contributory service is not less than 30 years and whose contributory service commenced before the 1st day of April 1962, being—
 
-    - **(i)** A female contributor whose age on the 1st day of April 1962 was not less than 50 years; or
+    - **(i)** a female contributor who had completed that length of contributory service on the 1st day of April 1962 or who completed that length of contributory service at any time before the 1st day of April 1965; or
 
-    - **(ii)** A female contributor whose age on the 1st day of April 1962 was not less than 40 years and who, after attaining the age of 50 years, completed a period of contributory service additional to that which she had completed before attaining that age, which additional period was not less than the period between the 1st day of April 1962 and the date on which she attained the age of 50 years.
+    - **(ii)** a female contributor whose length of contributory service on the 1st day of April 1962 was not less than 20 years, and who, after completing 30 years of contributory service, completed a further period of contributory service not less than her period of contributory service between the 1st day of April 1962 and the date on which she completed 30 years of contributory service; or
+
+    - **(iii)** a female contributor who, in the opinion of her controlling authority, received as a result of the Government Service Equal Pay Act 1960 no benefit by way of either an increase in salary or an increase in salary maximum, being a benefit that became effective on or before the 1st day of April 1962; or
+
+    - **(iv)** a female contributor who, in the opinion of her controlling authority, received as a result of the Government Service Equal Pay Act 1960 an increase in salary or an increase in salary maximum that became effective on or before the 1st day of April 1962, or a female contributor who was at that date undergoing a course of training for the purpose of qualifying for a position for which such benefit by way of either an increase in salary or an increase in salary maximum would be obtained as a result of the Government Service Equal Pay Act 1960:
+
+      Provided that the annual retiring allowance of a contributor to whom this section applies by reason only of this subparagraph shall be reduced as provided in subsection (6) of this section:
+
+  - **(c)** every female contributor whose contributory service commenced before the 1st day of April 1962 and to whom this section is applied by her controlling authority, being—
+
+    - **(i)** a female contributor whose age on the 1st day of April 1962 was not less than 50 years; or
+
+    - **(ii)** a female contributor whose age on the 1st day of April 1962 was not less than 40 years and who, after attaining the age of 50 years, completed a period of contributory service additional to that which she had completed before attaining that age, which additional period was not less than the period between the 1st day of April 1962 and the date on which she attained the age of 50 years.
 
 - **(5A)** Subsection (5) of this section shall apply, in relation to any female contributor who is a member of the Police of New Zealand, as if every reference, in subparagraphs (i), (ii), (iii), and (iv) of paragraph (a), in subparagraphs (i), (ii), (iii), and (iv) of paragraph (b), and in subparagraphs (i) and (ii) of paragraph (c), of the said subsection (5), to the 1st day of April 1962, were a reference to the 1st day of November 1965, and as if every reference in those subparagraphs to the 1st day of April 1965 were a reference to the 1st day of November 1968.
 

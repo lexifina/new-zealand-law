@@ -2,9 +2,9 @@
 
 Where a contributor under this Part of this Act dies and leaves no spouse or partner there shall be paid to the contributor's personal representatives in trust for the persons entitled to receive them under the contributor's will or under the Acts relating to the distribution of intestate estates, as the case may be, the contributor's contributions to the Fund, without interest, less—
 
-- **(a)** Any amounts received by the contributor from the Fund during the contributor's lifetime; and
+- **(a)** any amounts received by the contributor from the Fund during the contributor's lifetime; and
 
-- **(b)** Any amounts that have been paid or may become payable out of the Fund to or on behalf of any child of the contributor.
+- **(b)** any amounts that have been paid or may become payable out of the Fund to or on behalf of any child of the contributor.
 
 ## History
 

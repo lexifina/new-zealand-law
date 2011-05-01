@@ -6,9 +6,9 @@
 
 - **(3)** For the purposes of this section, where any contributor who makes or is deemed to have made an election under section 61E of this Act to contribute to the Fund under this Part of this Act—
 
-  - **(a)** Elected before the 1st day of May 1985 under section 60A of this Act to leave all the contributor's contributions in the Fund on a contingent basis; and
+  - **(a)** elected before the 1st day of May 1985 under section 60A of this Act to leave all the contributor's contributions in the Fund on a contingent basis; and
 
-  - **(b)** Becomes a contributor to the Fund again before uplifting those contributions under that section,—
+  - **(b)** becomes a contributor to the Fund again before uplifting those contributions under that section,—
 
   the provision of section 29(1)(a) of this Act under which the contributor would have contributed had the contributor been entitled to elect to contribute under Part 2 of this Act shall be determined by the operation of section 60A(4) of this Act, and the contributor shall be deemed to be contributing under that provision immediately before the 1st day of May 1985.
 

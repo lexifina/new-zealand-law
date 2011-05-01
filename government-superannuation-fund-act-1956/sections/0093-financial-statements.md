@@ -4,11 +4,11 @@
 
 - **(2)** The annual financial statements shall be prepared in accordance with generally accepted accounting practice (as defined in section 3 of the Financial Reporting Act 1993) and shall include—
 
-  - **(a)** A statement of the financial position of the Fund at its balance date:
+  - **(a)** a statement of the financial position of the Fund at its balance date:
 
-  - **(b)** An operating statement reflecting the revenues and expenses of the Fund for the financial year:
+  - **(b)** an operating statement reflecting the revenues and expenses of the Fund for the financial year:
 
-  - **(c)** A statement of cash flows reflecting cash flows of the Fund for the financial year.
+  - **(c)** a statement of cash flows reflecting cash flows of the Fund for the financial year.
 
 ## History
 

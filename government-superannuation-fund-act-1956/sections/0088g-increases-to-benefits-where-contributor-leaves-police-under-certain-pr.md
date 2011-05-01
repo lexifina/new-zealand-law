@@ -26,11 +26,11 @@
 
   - **(I)** is—
 
-    - **(a)** Five percent, where the contributor has 5 years' but less than 6 years' service in the Police:
+    - **(a)** five percent, where the contributor has 5 years' but less than 6 years' service in the Police:
 
-    - **(b)** Ten percent, where the contributor has 6 years' but less than 7 years' service in the Police:
+    - **(b)** ten percent, where the contributor has 6 years' but less than 7 years' service in the Police:
 
-    - **(c)** Fifteen percent, where the contributor has 7 or more years' service in the Police.
+    - **(c)** fifteen percent, where the contributor has 7 or more years' service in the Police.
 
 - **(3)** The refund payable under subsection (1) of this section to any person who has 5 or more years' service in the Police and all the contributor's contributory service as a member of the Police is on or after the 1st day of May 1985 shall be further increased in accordance with the following formula:
 
@@ -44,11 +44,11 @@
 
   - **(I)** is—
 
-    - **(a)** Five percent, where the contributor has 5 years' but less than 6 years' service in the Police:
+    - **(a)** five percent, where the contributor has 5 years' but less than 6 years' service in the Police:
 
-    - **(b)** Ten percent, where the contributor has 6 years' but less than 7 years' service in the Police:
+    - **(b)** ten percent, where the contributor has 6 years' but less than 7 years' service in the Police:
 
-    - **(c)** Fifteen percent, where the contributor has 7 or more years' service in the Police.
+    - **(c)** fifteen percent, where the contributor has 7 or more years' service in the Police.
 
 - **(4)** The increases provided for in subsections (2) and (3) of this section shall not be paid in respect of contributions made in respect of any period during which the contributor was not a member of the Police; notwithstanding that the contributor may have paid contributions in respect of that period, and irrespective of whether or not the person was a member of the Police when the contributions were paid.
 

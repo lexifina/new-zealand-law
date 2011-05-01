@@ -40,9 +40,9 @@
 
 - **(15)** Except as provided in subsection (5) of this section, any amount which a contributor is entitled to receive under this section shall become payable—
 
-  - **(a)** On the date on which the contributor becomes entitled to payment of the retiring allowance; or
+  - **(a)** on the date on which the contributor becomes entitled to payment of the retiring allowance; or
 
-  - **(b)** In the case of a contributor to whom subsection (2) of this section applies, on the date of the contributor's death,—
+  - **(b)** in the case of a contributor to whom subsection (2) of this section applies, on the date of the contributor's death,—
 
   whichever is the earlier.
 

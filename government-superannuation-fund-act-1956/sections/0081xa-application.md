@@ -2,9 +2,9 @@
 
 - **(1)** Nothing in this Part of this Act shall apply in respect of—
 
-  - **(a)** Any person who is first appointed as an Associate Judge after the 30th day of June 1992; or
+  - **(a)** any person who is first appointed as an Associate Judge after the 30th day of June 1992; or
 
-  - **(b)** Any period of service as an Associate Judge after the 30th day of June 1992 by any person who resumes service as a Master after that date (other than a person whose contributions in respect of his or her previous period of service as an Associate Judge remained, as a result of an election made by that person under Part 5A of this Act (as applied by section 81Y(4) or section 81Z(3) of this Act), in the Judges Superannuation Account throughout the period between the person's two periods of service as an Associate Judge).
+  - **(b)** any period of service as an Associate Judge after the 30th day of June 1992 by any person who resumes service as a Master after that date (other than a person whose contributions in respect of his or her previous period of service as an Associate Judge remained, as a result of an election made by that person under Part 5A of this Act (as applied by section 81Y(4) or section 81Z(3) of this Act), in the Judges Superannuation Account throughout the period between the person's two periods of service as an Associate Judge).
 
 - **(2)** Notwithstanding anything to the contrary in this Act, nothing in this Part or Part 5A of this Act shall apply in respect of any period of service as an Associate Judge after the effective date of an election under section 81OA of this Act.
 
