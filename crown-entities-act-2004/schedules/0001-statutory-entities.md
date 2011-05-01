@@ -99,6 +99,7 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Drug Free Sport New Zealand |  |  |  |  |  |  |  |
 | Electricity Authority |  |  |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |  |  |
+| Financial Markets Authority |  |  |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |  |  |
 | Human Rights Commission |  |  |  |  |  |  |  |
 | Independent Police Conduct Authority |  |  |  |  |  |  |  |
@@ -106,9 +107,10 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | New Zealand Productivity Commission |  |  |  |  |  |  |  |
 | Office of Film and Literature Classification |  |  |  |  |  |  |  |
 | Privacy Commissioner |  |  |  |  |  |  |  |
-| Securities Commission |  |  |  |  |  |  |  |
 | Takeovers Panel |  |  |  |  |  |  |  |
 | Transport Accident Investigation Commission |  |  |  |  |  |  |  |
+
+> Schedule 1 Part 3: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 1 Part 3: amended, on 21 December 2010, by section 16 of the New Zealand Productivity Commission Act 2010 (2010 No 136).
 
