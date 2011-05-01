@@ -15,3 +15,5 @@ and that the railway and rolling stock are in good and efficient repair and may 
 ## History
 
 - Section 175: amended, on 1 April 1988, by section 44 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 175(a): amended, on 1 April 1988, by section 44 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 175(b): amended, on 1 April 1988, by section 44 of the Public Works Amendment Act 1988 (1988 No 43).

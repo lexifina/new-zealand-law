@@ -14,7 +14,7 @@
 
 - **(7)** On completion of such surveys (if any) as may be necessary, there shall be registered in the office of the District Land Registrar a certificate by the Minister, Minister of Railways, or the local authority, as the case may require, in the form set out in Schedule 5.
 
-- **(8)** If a certificate of title for the land has not been issued, the certificate issued under this section by the Minister or Minister of Railways shall have the same effect as a warrant issued under the hand of the Governor-General in accordance with section 12 of the Land Transfer Act 1952 and shall be deemed to be such a warrant; and the District Land Registrar shall without fee issue a certificate of title for the land in form No 1 in Schedule 1 to that Act.
+- **(8)** If a certificate of title for the land has not been issued, the certificate issued under this section by the Minister or Minister of Railways shall have the same effect as a warrant issued under the hand of the Governor-General in accordance with section 12 of the Land Transfer Act 1952 and shall be deemed to be such a warrant; and the District Land Registrar shall without fee issue a certificate of title for the land in form 1 of Schedule 1 of that Act.
 
 - **(8A)** If a certificate of title for the land has been issued, the certificate issued under this section by the Minister or Minister of Railways shall be deemed to be a memorandum of transfer of the land described in it from the Crown to the person to whom the land is granted; and the District Land Registrar shall register it without fee.
 
@@ -50,8 +50,6 @@
 ## History
 
 - Section 107(5): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 107(5): amended, on 1 April 1988, by section 26(a) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 107(5): amended, on 1 April 1988, by section 26(b) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 107(6): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 107(7): amended, on 16 December 1983, by section 4(1) of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107(8): amended, on 16 December 1983, by section 4(2) of the Public Works Amendment Act 1983 (1983 No 150).

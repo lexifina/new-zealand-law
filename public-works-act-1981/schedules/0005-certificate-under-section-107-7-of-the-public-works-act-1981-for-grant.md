@@ -16,11 +16,21 @@ Reservations and restrictions to affect land to be granted:
 
 I hereby certify that the above particulars are correct and that the Minister of Lands, *or* Minister of Railways, *or* other notifying authority [*describe*] has approved the granting of such land.
 
-chief executive of the department within the meaning ofsection 2 of the Survey Act 1986*or*General Manager of Railways *or*Principal Administrative Officer
+Chief executive of the department within the meaning of section 2 of the Survey Act 1986:
+
+*or*
+
+General Manager of Railways:
+
+*or*
+
+Principal Administrative Officer:
+
+> Schedule 5 heading: amended, on 16 December 1983, by section 4(9)(a) of the Public Works Amendment Act 1983 (1983 No 150).
 
 > Schedule 5: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 
-> Schedule 5: amended, on 16 December 1983, by section 4(9)(a) of the Public Works Amendment Act 1983 (1983 No 150).
+> Schedule 5: amended, on 1 April 1988, by section 84(4)(a) of the Public Works Amendment Act 1988 (1988 No 43).
 
 > Schedule 5: amended, on 16 December 1983, by section 4(9)(b) of the Public Works Amendment Act 1983 (1983 No 150).
 

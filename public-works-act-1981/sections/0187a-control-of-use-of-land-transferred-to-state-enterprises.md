@@ -1,4 +1,4 @@
-# Section 187A: Control of use of land to be transferred to State enterprises
+# Section 187A: Control of use of land transferred to State enterprises
 
 *[repealed]*
 

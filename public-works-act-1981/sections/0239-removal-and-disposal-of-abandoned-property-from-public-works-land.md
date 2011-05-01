@@ -14,7 +14,7 @@
 
     the Minister or the local authority, as the case may be, may give not less than 10 working days' notice, by advertisement in 2 issues of a daily newspaper circulating in the district in which the land held for the public work is situated, of his or its intention to sell or destroy the property, but if the Minister or the local authority is satisfied that the condition of the property is such that it is of little or no value, he or it may dispense with the giving of such notice:
 
-  - **(b)** if the property is a motor vehicle to which is affixed a licence to use the vehicle for the current licensing year, the Minister or the local authority may give not less than 10 working days' notice to the last registered owner of his or its intention to sell or destroy the vehicle.
+  - **(b)** if the property is a motor vehicle to which is affixed a licence to use the vehicle for the current licensing year, the Minister or the local authority may give not less than 10 working days' notice to the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle of his or its intention to sell or destroy the vehicle.
 
 - **(3)** The Minister or the local authority, or any other person, shall not be liable for any loss or damage occasioned by or following upon the removal of the property pursuant to subsection (1).
 
@@ -26,15 +26,17 @@
 
   the Minister or the local authority, at any time after the expiry of the notice, may sell the property to any person, who shall thereupon become the lawful owner of it, or the Minister or local authority may cause the property to be destroyed, and in neither case shall any liability attach to the Minister or to the local authority or to any other person for any loss or damage occasioned thereby.
 
-- **(5)** The proceeds of the sale of any property sold in accordance with this section shall be paid into the Public Account or the general revenues of the local authority, as the case may be.
+- **(5)** The proceeds of the sale of any property sold in accordance with this section shall be paid into a Crown Bank Account or the general revenues of the local authority, as the case may be.
 
 - **(6)** For the purposes of this section, a vehicle shall be deemed to have been abandoned if it is left unused for a period of more than 1 month without the approval of the Minister or local authority, as the case may be.
 
 - **(7)** For the purposes of this section, **vehicle** means a contrivance equipped with wheels or revolving runners upon which it moves or is moved; and includes a contrivance from which the road wheels or revolving runners have been removed.
 
-- **(8)** In this section, expressions defined in the Transport (Vehicle and Driver Registration and Licensing) Act 1986 have, in relation to any motor vehicle, the meanings so defined.
+- **(8)** In this section, expressions defined in the Land Transport Act 1998 have, in relation to any motor vehicle, the meanings so defined.
 
 ## History
 
 - Section 239(1): amended, on 1 April 1988, by section 81 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 239(8): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 239(2)(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 239(5): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 239(8): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).

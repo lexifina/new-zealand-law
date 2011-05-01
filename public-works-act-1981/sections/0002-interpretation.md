@@ -2,9 +2,9 @@
 
 In this Act, unless the context otherwise requires,—
 
-**aerodrome** means any defined area of land or water intended or designed to be used either wholly or partly for the landing, departure, movement, and servicing of aircraft; and includes any buildings, installations, roads, and equipment on or adjacent to any such area used in connection with the aerodrome or its adminstration; and also includes any defined air space required for the safe operation of aircraft using the aerodrome; and also includes a military airfield
+**aerodrome** means any defined area of land or water intended or designed to be used either wholly or partly for the landing, departure, movement, and servicing of aircraft; and includes any buildings, installations, roads, and equipment on or adjacent to any such area used in connection with the aerodrome or its administration; and also includes any defined air space required for the safe operation of aircraft using the aerodrome; and also includes a military airfield
 
-**Airport Authority** has the same meaning as in the Airport Authorities Act 1966
+**airport authority** has the same meaning as in the Airport Authorities Act 1966
 
 **Chief Surveyor** means the Chief Surveyor appointed for the land district in which is situated any land to be dealt with under this Act; and includes his deputy
 
@@ -30,11 +30,11 @@ In this Act, unless the context otherwise requires,—
 
 **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the Conservation Act 1987 or any of the Acts specified in Schedule 1 of that Act (except the common marine and coastal area), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
 
-**intellectual property** includes all property rights constituted by the Patents Act 1953, the Designs Act 1953, the Trade Marks Act 2002, and the Plant Varieties Act 1973, and includes any trade secret; but does not include any property rights constituted by the Copyright Act 1994
+**intellectual property** includes all property rights constituted by the Patents Act 1953, the Designs Act 1953, the Trade Marks Act 2002, and the Plant Variety Rights Act 1987, and includes any trade secret; but does not include any property rights constituted by the Copyright Act 1994
 
 **land** includes any estate or interest in land
 
-**local authority** means any regional council, territorial authority, Catchment Authority or Regional Water Board, Harbour Board, Electric Power Board, Education Authority within the meaning of the Education Act 1964, Council of any University within the meaning of the Universities Act 1961, Airport Authority, and any other person or body, however designated, having authority, under any Act, to undertake the construction or execution of any public work
+**local authority** means any regional council, territorial authority, catchment authority or regional water board, harbour board, electric power board, education authority within the meaning of the Education Act 1964, council of any university within the meaning of the Education Act 1989, airport authority, and any other person or body, however designated, having authority, under any Act, to undertake the construction or execution of any public work
 
 **local work** means a work constructed or intended to be constructed by or under the control of a local authority, or for the time being under the control of a local authority
 
@@ -42,7 +42,7 @@ In this Act, unless the context otherwise requires,—
 
 **notice** means a statement conveying the general effect of a matter or thing done or intended to be done
 
-**public notice** means a notice published in a newspaper circulating in the area in which the subject-matter of the notice arises, or to which it relates; and, if there is no such newspaper, then by a printed or written placard posted in some conspicuous place on the land or works affected by such notice or to which it relates; and **publicly notified** has a corresponding meaning
+**public notice** means a notice published in a newspaper circulating in the area in which the subject matter of the notice arises, or to which it relates; and, if there is no such newspaper, then by a printed or written placard posted in some conspicuous place on the land or works affected by such notice or to which it relates; and **publicly notified** has a corresponding meaning
 
 **public reserve** and **reserve** have the same meaning as in the Reserves Act 1977
 
@@ -50,9 +50,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** every Government work or local work that the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain, and every use of land for any Government work or local work which the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain by or under this or any other Act; and include anything required directly or indirectly for any such Government work or local work or use:
 
-- **(b)** every Government work or local work constructed, undertaken, established, managed, operated, or maintained by any Education Authority within the meaning of the Education Act 1964 and every use of land for any Government work or local work which such Education Authority constructs, undertakes, establishes, manages, operates, or maintains, and include anything required directly or indirectly for any such Government work or local work or use:
+- **(b)** every Government work or local work constructed, undertaken, established, managed, operated, or maintained by any education authority within the meaning of the Education Act 1964 and every use of land for any Government work or local work which such education authority constructs, undertakes, establishes, manages, operates, or maintains, and include anything required directly or indirectly for any such Government work or local work or use:
 
-- **(c)** any Government work or local work that is, or is required, for any university within the meaning of the Universities Act 1961
+- **(c)** any Government work or local work that is, or is required, for any university within the meaning of the Education Act 1989
 
 **railway** includes—
 
@@ -60,11 +60,11 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** all buildings, erections, wharves, jetties, works, rolling stock, motor vehicles, vessels, plant, machinery, goods, chattels, and other fixed or moveable property of every description or kind capable of being used in respect of a railway, and situated or to be situated on any such land or held or used, or reputed to be held or used in connection with or for the purposes of a railway; and
 
-- **(c)** all telephone, electric telegraph, or other communications installations used in connection with a railway:
+- **(c)** all telephone, electric telegraph, or other communications installations used in connection with a railway
 
 **road** means a road as defined in section 121
 
-**State highway** means a state highway declared as such under section 60 of the Government Roading Powers Act 1989
+**State highway** means a State highway declared as such under section 60 of the Government Roading Powers Act 1989
 
 **stopping**, in relation to a road, includes diverting
 
@@ -87,23 +87,25 @@ In this Act, unless the context otherwise requires,—
 - Section 2 *Government work*: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Government work*: amended, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 *Government work*: amended, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 2 *Government work*: amended, on 25 November 1994, by section 4 of the Foreshore and Seabed Endowment Revesting Amendment Act 1994 (1994 No 113).
 - Section 2 *Government work*: amended, on 10 April 1990, by section 37 of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 2 *intellectual property*: inserted, on 31 March 1987, by section 2(3) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *intellectual property*: amended, on 20 August 2003, by section 201 of the Trade Marks Act 2002 (2002 No 49).
-- Section 2 *intellectual property*: amended, on 1 January 1995, by section 136(1) of the Copyright Act 1994 (1994 No 143).
+- Section 2 *intellectual property*: amended, on 1 January 1995, by section 236(1) of the Copyright Act 1994 (1994 No 143).
+- Section 2 *intellectual property*: amended, on 16 June 1988, pursuant to section 41(1) of the Plant Variety Rights Act 1987 (1987 No 5).
 - Section 2 *local authority*: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *local authority*: amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 *local authority*: amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2 *local authority*: amended, on 31 March 1987, by section 2(4) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *Minister*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 *Ministry*: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 2 *National Roads Board*: repealed, on 1 October 1989, by section 116(4) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 2 *National Roads Board*: repealed, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 2 *Planning Tribunal*: repealed, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 *public foreshore and seabed*: repealed, on 1 April 2011, by section 128 of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 *public work* and *work*: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 *public work* and *work* paragraph (c): amended, on 23 July 1990, pursuant to section 50(5) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2 *railway* paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 *State highway*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2 *State highway*: amended, on 1 October 1989, by section 116(4) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 2 *State highway*: amended, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 2 *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2 *urban area*: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

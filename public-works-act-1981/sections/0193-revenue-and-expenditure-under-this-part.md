@@ -2,7 +2,7 @@
 
 - **(1)** All revenue arising out of the granting of licences, permits, or privileges under section 191 or under regulations in force under section 190, and all fees, dues, and charges received by virtue of section 191 or those regulations shall—
 
-  - **(a)** in the case of works under the control of the Minister, be paid into the Account to which the cost of the public work has been charged:
+  - **(a)** in the case of works under the control of the Minister, be paid into the account to which the cost of the public work has been charged:
 
   - **(b)** in the case of works under the control of a local authority, be paid into the general revenues of the local authority.
 

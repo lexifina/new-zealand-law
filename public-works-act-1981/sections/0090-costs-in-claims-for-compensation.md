@@ -1,6 +1,6 @@
 # Section 90: Costs in claims for compensation
 
-- **(1)** Subject to the provisions of this section, the costs of a hearing by the Land Valuation Tribunal under this Part of this Act shall be in the discretion of the Tribunal, which may direct to and by whom and in what manner those costs or any part of them shall be paid.
+- **(1)** Subject to the provisions of this section, the costs of a hearing by the Land Valuation Tribunal under this Part shall be in the discretion of the Tribunal, which may direct to and by whom and in what manner those costs or any part of them shall be paid.
 
 - **(2)** Where the respondent has made an offer of any amount for compensation and the compensation awarded is less than the amount so offered, the Tribunal may order the claimant to bear his own costs and to pay the costs of the respondent in so far as the costs of either party are incurred after the making of the offer.
 

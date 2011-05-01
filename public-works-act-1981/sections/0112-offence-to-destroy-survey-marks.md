@@ -4,4 +4,4 @@
 
 - **(2)** Every person who wilfully obstructs any authorised person exercising any powers conferred on him by section 110 or section 111, or his assistants, in carrying out any such survey or investigation commits an offence against this Act.
 
-- **(3)** Where any person is convicted of an offence under subsection (1), the Court may, in addition to imposing any penalty, order the person so convicted to pay the cost of repairing, restoring, or reinstating any trigonometrical station, survey peg, mark, block, post, pole, or temporary building so destroyed, mutilated, defaced, taken away, or altered as to position.
+- **(3)** Where any person is convicted of an offence under subsection (1), the court may, in addition to imposing any penalty, order the person so convicted to pay the cost of repairing, restoring, or reinstating any trigonometrical station, survey peg, mark, block, post, pole, or temporary building so destroyed, mutilated, defaced, taken away, or altered as to position.

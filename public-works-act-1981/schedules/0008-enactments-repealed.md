@@ -48,6 +48,8 @@
 
 ### Finance Act 1950 (1950 No 93) (Reprinted 1975, Vol 3, p 2562)
 
+*Amendment(s) incorporated in the Act(s).*
+
 ### Finance Act 1951 (1951 No 78) (Reprinted 1975, Vol 3, p 2564)
 
 *Amendment(s) incorporated in the Act(s).*
@@ -60,11 +62,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Finance Act (No 2) 1953 (1953 No 115) (Reprinted 1975, Vol 3, p 2578)
+### Finance Act (No 2) 1953 (1953 No 115) (Reprinted 1975, Vol 3, p 2578)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Finance Act (No 2) 1955 (1955 No 103) (Reprinted 1975, Vol 3, p 2584)
+### Finance Act (No 2) 1955 (1955 No 103) (Reprinted 1975, Vol 3, p 2584)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -80,7 +82,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Finance Act (No 2) 1964 (1964 No 121) (Reprinted 1975, Vol 3, p 2607)
+### Finance Act (No 2) 1964 (1964 No 121) (Reprinted 1975, Vol 3, p 2607)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -124,7 +126,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Maori Purposes Act 1974 (1974 No 144) (Reprinted 1975, Vol 3, p 2620)
+### Maori Purposes Act 1974 (1974 No 144) (Reprinted 1975, Vol 3, p 2620)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -132,7 +134,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Ministry of Works Act 1943 (1943 No 3) (Reprinted 1975, Vol 3, p 2502)
+### Ministry of Works Act 1943 (1943 No 3) (Reprinted 1975, Vol 3, p 2502)
 
 ### Public Finance Act 1977 (1977 No 65)
 
@@ -174,7 +176,7 @@
 
 ### Public Works Amendment Act 1970 (1970 No 145) (Reprinted 1975, Vol 3, p 2611)
 
-### Public Works Amendment Act 1971 (1971 No 124) (Reprint 1975, Vol 3, p 2614)
+### Public Works Amendment Act 1971 (1971 No 124) (Reprinted 1975, Vol 3, p 2614)
 
 ### Public Works Amendment Act 1972 (1972 No 96) (Reprinted 1975, Vol 3, p 2614)
 

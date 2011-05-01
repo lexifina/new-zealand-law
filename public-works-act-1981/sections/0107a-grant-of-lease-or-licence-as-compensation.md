@@ -16,11 +16,11 @@
 
 - **(5)** Subject to subsection (6), all rents and profits derived from any lease or licence granted under this section shall be paid into—
 
-  - **(a)** the Crown Bank Account, where the notifying authority is a Minister of the Crown:
+  - **(a)** a Crown Bank Account, where the notifying authority is a Minister of the Crown:
 
   - **(b)** the appropriate revenue account of the notifying authority, in any other case.
 
-- **(6)** Any lease or licence granted in accordance with this section in respect of Crown land shall be granted by the Commissioner of Crown Lands, and shall be administered under the Land Act 1948.
+- **(6)** Any lease or licence granted in accordance with this section in respect of Crown land shall be granted by the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986, and shall be administered under the Land Act 1948.
 
 - **(7)** Nothing in this section shall oblige the notifying authority to grant a lease or licence on terms more favourable to the lessee or licensee than the lease or licence taken or acquired by the notifying authority.
 
@@ -28,5 +28,6 @@
 
 - Section 107A: inserted, on 16 December 1983, by section 5 of the Public Works Amendment Act 1983 (1983 No 150).
 - Section 107A(1)(a): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 107A(5)(a): substituted, on 1 July 1989, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- 
+- Section 107A(5)(a): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
 - Section 107A(6): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).

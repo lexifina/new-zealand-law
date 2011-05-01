@@ -1,6 +1,6 @@
 # Section 25: Environment Judge may conduct inquiry alone by agreement
 
-An Environment Judge or alternate Environment Judge, sitting alone or with any other member of the Environment Court shall, if both the Minister or local authority and the objector agree, have jurisdiction to conduct the inquiry under section 24 and to report on the inquiry and make recommendations in respect of it.
+An Environment Judge or alternate Environment Judge, sitting alone or with any other member of the court shall, if both the Minister or local authority and the objector agree, have jurisdiction to conduct the inquiry under section 24 and to report on the inquiry and make recommendations in respect of it.
 
 ## History
 

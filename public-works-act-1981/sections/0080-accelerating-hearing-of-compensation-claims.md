@@ -6,11 +6,11 @@
 
   - **(b)** the execution has been completed of every portion of the work which will affect the amount of the land of that person which will have to be taken for the work or which will injuriously affect or damage the land of that person; or
 
-  - **(c)** the Minister or local authority and the owner of the land to be taken for any work have agreed to the land being taken and to the compensation being assessed in accordance with this Part of this Act.
+  - **(c)** the Minister or local authority and the owner of the land to be taken for any work have agreed to the land being taken and to the compensation being assessed in accordance with this Part.
 
 - **(2)** In any case to which subsection (1)(a) applies, the claimant shall by notice in writing require the Minister or local authority to indicate whether the Minister or local authority intends to proceed with the acquisition of the claimant's land.
 
-- **(3)** If the Minister or local authority confirms the intention to acquire the land or if paragraph (b) or paragraph (c) of subsection (1) applies, the claimant shall proceed with the claim under this section and the making of such a claim shall operate for the purposes of section 17 as an agreement by the claimant under section 17 to the claimant's estate or interest in that land being taken subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part of this Act.
+- **(3)** If the Minister or local authority confirms the intention to acquire the land or if paragraph (b) or paragraph (c) of subsection (1) applies, the claimant shall proceed with the claim under this section and the making of such a claim shall operate for the purposes of section 17 as an agreement by the claimant under section 17 to the claimant's estate or interest in that land being taken subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part.
 
 - **(4)** If at the expiration of a period of 3 months from the date on which the notice pursuant to subsection (2) was given to the Minister, or local authority—
 
@@ -20,11 +20,11 @@
 
   then the claimant may advise the Minister or local authority in writing that the notice given under subsection (2) is to constitute—
 
-  - **(c)** an agreement by the claimant to the claimant's estate or interest in that land being taken, subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part of this Act; or
+  - **(c)** an agreement by the claimant to the claimant's estate or interest in that land being taken, subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part; or
 
   - **(d)** a withdrawal of the notice given in respect of the claimant's land under section 18(1)(a).
 
-- **(5)** In any case to which subsection (1)(b) applies, the making of a claim under this section in respect of any land to be taken shall operate, for the purposes of section 17, as an agreement by the claimant to the claimant's estate or interest in that land being taken subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part of this Act.
+- **(5)** In any case to which subsection (1)(b) applies, the making of a claim under this section in respect of any land to be taken shall operate, for the purposes of section 17, as an agreement by the claimant to the claimant's estate or interest in that land being taken subject to subsection (7) and subject to the compensation to be paid being left to be determined under this Part.
 
 - **(6)** Any requirement or claim made under this section shall—
 

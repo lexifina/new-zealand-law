@@ -12,7 +12,7 @@
 
 - **(2)** On the making of such an order Public Trust shall for the purposes of this Act be deemed to be the legal guardian, manager, trustee, or agent of the person in respect of whom the order was made and, notwithstanding the provisions of any Act, rule of law, deed, or other instrument, may enter into an agreement with the Minister or local authority for the acquisition of the land under section 17 or section 18 or for the payment of the purchase price or compensation.
 
-- **(3)** If Public Trust is unable to reach agreement with the Minister or local authority on the compensation to be paid it may, on behalf of any person referred to in subsection (1), make and pursue a claim in accordance with the provisions of this Part of this Act for any compensation payable under this Act.
+- **(3)** If Public Trust is unable to reach agreement with the Minister or local authority on the compensation to be paid it may, on behalf of any person referred to in subsection (1), make and pursue a claim in accordance with the provisions of this Part for any compensation payable under this Act.
 
 - **(4)** In any case to which subsection (3) applies, any period of time prescribed by or under this Act in respect of any such claim shall not commence to run before the date on which the order was made under subsection (1).
 
@@ -22,5 +22,6 @@
 
 - Section 81 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 81(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 81(5): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

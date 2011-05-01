@@ -12,7 +12,7 @@
 
     - **(iv)** the actual and reasonable costs incurred by him in transporting his goods and chattels and those of his family from the land taken or acquired to the land acquired in substitution, but not exceeding the reasonable costs of such transport by road over a distance of 80 kilometres, or such greater distance as is necessary to reach the nearest land that reasonably could have been acquired in substitution:
 
-  - **(b)** An allowance for any improvements not readily removable from the land taken or acquired which are of particular use to a disabled owner or any disabled member of an owner's family and which are not reflected in the market value of the land.
+  - **(b)** an allowance for any improvements not readily removable from the land taken or acquired which are of particular use to a disabled owner or any disabled member of an owner's family and which are not reflected in the market value of the land.
 
 - **(2)** No person shall be entitled to compensation under this section unless—
 

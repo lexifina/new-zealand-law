@@ -16,5 +16,4 @@
 
 ## History
 
-- Section 61(2): amended, on 1 October 1989, by section 116(4) of the Transit New Zealand Act 1989 (1989 No 75).
-- Section 61(2)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

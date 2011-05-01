@@ -1,6 +1,6 @@
 # Section 203: Poll for proposed irrigation scheme
 
-- **(1)** Subject to section 207 and subsection (2) of this section, at the time of the public notification under section 202 of charges and of a description of the proposed scheme, or at any time thereafter, the Minister shall arrange for a poll to be taken on the question whether the proposed irrigation scheme should be undertaken.
+- **(1)** Subject to section 207 and subsection (2), at the time of the public notification under section 202 of charges and of a description of the proposed scheme, or at any time thereafter, the Minister shall arrange for a poll to be taken on the question whether the proposed irrigation scheme should be undertaken.
 
 - **(2)** If the Minister is of the opinion that the acceptability of any proposed irrigation scheme could be fairly ascertained by an inquiry in writing of all the persons who are ratepayers in respect of land in the proposed irrigation district, the Minister may dispense with a poll and arrange to notify by post the said ratepayers of the charges and the description of the proposed scheme as notified under section 202.
 

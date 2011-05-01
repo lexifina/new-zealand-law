@@ -16,7 +16,7 @@
 
 - **(3)** Where the Minister is satisfied that alternative access has become available to any land that has been granted an access under this section, the Minister may close any access provided under this section on giving not less than 3 months' notice in writing to the owner and occupier of the land affected.
 
-- **(4)** If the owner or occupier of any land to which subsection (1) applies objects to any decision of the Minister under this section, the Minister shall appoint a competent person to confer with the owner and, if possible, to agree with him as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the nearest District Court, and the decision of the Court thereon shall be final.
+- **(4)** If the owner or occupier of any land to which subsection (1) applies objects to any decision of the Minister under this section, the Minister shall appoint a competent person to confer with the owner and, if possible, to agree with him as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the nearest District Court, and the decision of the court thereon shall be final.
 
 ## History
 

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2), where—
 
-  - **(a)** land has been notified in any of the ways described in paragraph (a), paragraph (b), paragraph (c), or paragraph (d) of the definition of the term *notified* in section 59, and the notification has subsequently been cancelled or withdrawn; or
+  - **(a)** land has been notified in any of the ways described in paragraph (a), paragraph (b), paragraph (c), or paragraph (d) of the definition of the term notified in section 59, and the notification has subsequently been cancelled or withdrawn; or
 
   - **(b)** a Proclamation or declaration has been revoked under section 54; or
 

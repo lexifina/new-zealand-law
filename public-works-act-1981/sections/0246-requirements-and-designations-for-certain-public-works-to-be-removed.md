@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 246: repealed, on 1 February 1984, by section 40(4) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
+- Section 246: repealed, on 16 December 1983, by section 40(4) of the Town and Country Planning Amendment Act 1983 (1983 No 149).

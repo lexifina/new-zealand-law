@@ -8,7 +8,7 @@
 
 - **(2)** Before commencing any such alteration, the Minister shall cause a plan of it to be prepared and to be submitted to the local authority having the control of the work proposed to be altered, or to the owner of the water supply pipe or gas supply pipe, power supply, or link, or other work, as the case may be.
 
-- **(3)** If the local authority or owner objects to the proposed alteration, the Minister shall appoint a competent person to confer with the authority or owner, and to agree with it or him as to the manner in which the alteration shall be made; and if no agreement can be reached between the parties, the matter shall be referred to the District Court nearest to the work in question, and the decision of the Court thereon shall be final.
+- **(3)** If the local authority or owner objects to the proposed alteration, the Minister shall appoint a competent person to confer with the authority or owner, and to agree with it or him as to the manner in which the alteration shall be made; and if no agreement can be reached between the parties, the matter shall be referred to the District Court nearest to the work in question, and the decision of the court thereon shall be final.
 
 - **(4)** The Minister may at any time interfere with any such road, public work, pipe, power supply, or link so far as is necessary to effect all necessary repairs on any railway lawfully constructed thereon, but shall give to such local authority or owner not less than 10 working days' notice of his intention to do so, except in the circumstances set out in subsection (5).
 

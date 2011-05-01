@@ -1,6 +1,6 @@
 # Section 115: Certificate of consent may be registered
 
-- **(1)** Where it is proposed that land shall be declared to be road pursuant to section 114, and any consents required under subsection (2) have been given in writing, the Minister or local authority may forward a certificate in accordance with this section to the District Land Registrar who shall, without fee, register it against the title to all land affected.
+- **(1)** Where it is proposed that land shall be declared to be road pursuant to section 114, and any consents required under subsection (2) of that section have been given in writing, the Minister or local authority may forward a certificate in accordance with this section to the District Land Registrar who shall, without fee, register it against the title to all land affected.
 
 - **(2)** Every certificate under this section shall set out—
 

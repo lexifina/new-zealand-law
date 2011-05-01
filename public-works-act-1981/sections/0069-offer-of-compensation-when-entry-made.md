@@ -10,7 +10,7 @@
 
 - **(5)** If the extent of land to be taken cannot be accurately defined when the offer is made, the offer shall be deemed to be an offer by way of compensation without prejudice to the right of the Minister to make an application under section 79, or the right of the owner to bring a claim for compensation under this Act upon the issue of a Proclamation or declaration under this Act, and if the compensation so assessed is less than the amount paid to the owner by way of compensation, then the award of the Tribunal shall be for the payment by the claimant to the respondent of the amount of the difference and the costs of the inquiry.
 
-- **(6)** Subject to subsection (5), the acceptance of any offer may at the option of the owner be in full and final settlement of compensation or without prejudice to the owner's right to have compensation determined under this Part of this Act.
+- **(6)** Subject to subsection (5), the acceptance of any offer may at the option of the owner be in full and final settlement of compensation or without prejudice to the owner's right to have compensation determined under this Part.
 
 - **(7)** Nothing in this section shall inhibit or delay the bringing of a claim for compensation under section 80.
 

@@ -10,7 +10,7 @@
 
 - **(2)** If the Land Valuation Tribunal considers that the claimant in respect of any land taken or acquired for a public work has at any time after the relevant date done anything on or under the land with the purpose and effect of rendering the execution of the work more difficult or costly, the Tribunal shall take into account, by way of deduction from the amount of compensation to be awarded, any increase in the cost of executing the work caused or likely to be caused thereby; and if the Tribunal considers such increase in cost exceeds the value of the land taken, the award shall be for the payment by the claimant to the respondent of the amount of such excess and the costs of the inquiry.
 
-- **(3)** The carrying out of repairs or maintenance to any improvements on the land to a value not exceeding, in any 3-yearly period, 15 percent of the value of the improvements on that land as shown on the valuation roll for the district, shall for the purposes of this section be deemed not to have been done with the purpose and effect of rendering the execution of the work on that land more difficult or costly.
+- **(3)** The carrying out of repairs or maintenance to any improvements on the land to a value not exceeding, in any 3-yearly period, 15% of the value of the improvements on that land as shown on the valuation roll for the district, shall for the purposes of this section be deemed not to have been done with the purpose and effect of rendering the execution of the work on that land more difficult or costly.
 
 - **(4)** Where any such claimant has at any time after the relevant date done anything on or under the land with the effect of rendering the execution of the work more difficult or costly he shall be presumed to have done so with that purpose unless he proves that in so doing he took reasonable precautions to avoid that effect.
 
@@ -50,7 +50,7 @@
 - Section 71(6)(a): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(6)(b): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Section 71(7): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 71(8): amended, on 2 September 1996, by section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 71(8): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 71(9): substituted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 71(9): amended, on 2 September 1996, by section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
-- Section 71(10): amended, on 2 September 1996, by section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 71(9): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 71(10): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).

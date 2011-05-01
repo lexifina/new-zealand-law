@@ -9,7 +9,7 @@
   - **(b)** the body or persons in whom the land or its control is vested, and the lessee or licensee (if any), if the land is a reserve or an endowment or is held in trust.
     Notwithstanding anything to the contrary in any Act or rule of law, the body or persons in whom any land or its control is so vested shall have authority to give any consent that may be required for the purposes of this section:
 
-  - **(c)** the owner or Minister in charge of the Department of State that administers the land, if the land is not of a class referred to in paragraph (a) or paragraph (b):
+  - **(c)** the owner or Minister in charge of the department of State that administers the land, if the land is not of a class referred to in paragraph (a) or paragraph (b):
 
   - **(d)** the Minister of Railways, if the land is held for a railway:
 
@@ -31,7 +31,6 @@
 
 ## History
 
-- Section 114(2)(e): substituted, on 1 April 1988, by section 31 of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 114(2)(f): repealed, on 1 April 1988, by section 31 of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 114(2)(e): substituted, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 114(2)(f): repealed, on 1 April 1988, by section 31(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 114(2)(g): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 114(2)(g): amended, on 1 October 1989, by section 116(4) of the Transit New Zealand Act 1989 (1989 No 75).

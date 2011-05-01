@@ -1,6 +1,6 @@
 # Section 59: Interpretation
 
-In this Part of this Act and in Part 6, unless the context otherwise requires,—
+In this Part and in Part 6, unless the context otherwise requires,—
 
 **claimant** means any person claiming compensation under this Act
 
@@ -18,7 +18,7 @@ In this Part of this Act and in Part 6, unless the context otherwise requires,�
 
 - **(d)**
 
-- **(e)** made the subject of negotiations under section 17 or a notice under section 18(1) , in which case the date of notification shall be the date on which the negotiations commenced or the date of the service of the notice, as the case may be:
+- **(e)** made the subject of negotiations under section 17 or a notice under section 18(1), in which case the date of notification shall be the date on which the negotiations commenced or the date of the service of the notice, as the case may be
 
 **notifying authority** means any person or local authority who or which has the financial responsibility for any public work in respect of which any land has been notified
 

@@ -12,7 +12,7 @@
 
 - **(6)** Any such licence, permit, or privilege may be immediately revoked upon the breach of any of the terms or conditions upon or subject to which it is granted, or if in the opinion of the Minister or local authority concerned the service of the public so requires.
 
-- **(7)** If the secondary use authorised by any such notice includes the general characteristics of a reserve within the meaning of the Reserves Act 1977 or of a National Park within the meaning of the National Parks Act 1980, the Minister, by the same or another notice, may specify which (if any) of the provisions of either of those Acts shall apply to the land, and may vest the control of it in—
+- **(7)** If the secondary use authorised by any such notice includes the general characteristics of a reserve within the meaning of the Reserves Act 1977 or of a national park within the meaning of the National Parks Act 1980, the Minister, by the same or another notice, may specify which (if any) of the provisions of either of those Acts shall apply to the land, and may vest the control of it in—
 
   - **(a)** any local authority;
 

@@ -16,6 +16,6 @@
 
 - **(4)** Any land taken under subsection (1) and vested under subsection (2) in—
 
-  - **(a)** the territorial authority, may be dealt with by the territorial authority in all respects as if it had been comprised in a road stopped under section 116 of this Act:
+  - **(a)** the territorial authority, may be dealt with by the territorial authority in all respects as if it had been comprised in a road stopped under section 116:
 
   - **(b)** the Crown, shall be deemed to be stopped Government road.

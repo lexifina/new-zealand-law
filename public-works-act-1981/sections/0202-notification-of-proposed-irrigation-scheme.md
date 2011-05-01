@@ -28,7 +28,7 @@
 
     - **(xii)** the intended order of construction or availability of supply to any specified part of the scheme;
 
-    - **(xiii)** the minimum percentage, being not less than 60 percent, of valid votes cast at any poll under this Part of this Act required by the Minister to be in favour of the proposed irrigation scheme as a prerequisite to its construction;
+    - **(xiii)** the minimum percentage, being not less than 60%, of valid votes cast at any poll under this Part required by the Minister to be in favour of the proposed irrigation scheme as a prerequisite to its construction;
 
     - **(xiv)** the season; and
 
@@ -42,9 +42,9 @@
 
 ## History
 
-- Section 201(1): amended, on 1 April 1988, by section 56(1) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 201(1)(a): amended, on 1 April 1988, by section 56(2) of the Public Works Amendment Act 1988 (1988 No 43).
-- Section 201(1)(a)(iii): amended, on 16 December 1983, by section 9(a) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 201(1)(a)(iii): amended, on 1 November 1982, by section 5 of the Public Works Amendment Act 1982 (1982 No 182).
-- Section 201(1)(a)(iv): amended, on 16 December 1983, by section 9(b) of the Public Works Amendment Act 1983 (1983 No 150).
-- Section 201(3): amended, on 1 April 1988, by section 56(3) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 202(1): amended, on 1 April 1988, by section 56(1) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 202(1)(a): amended, on 1 April 1988, by section 56(2) of the Public Works Amendment Act 1988 (1988 No 43).
+- Section 202(1)(a)(iii): amended, on 16 December 1983, by section 9(a) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 202(1)(a)(iii): amended, on 1 November 1982, by section 5 of the Public Works Amendment Act 1982 (1982 No 182).
+- Section 202(1)(a)(iv): amended, on 16 December 1983, by section 9(b) of the Public Works Amendment Act 1983 (1983 No 150).
+- Section 202(3): amended, on 1 April 1988, by section 56(3) of the Public Works Amendment Act 1988 (1988 No 43).

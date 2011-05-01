@@ -12,7 +12,7 @@
 
   - **(c)** where the value of the land taken for any public work has, on or before the specified date, been increased or reduced by the work or the prospect of the work, the amount of that increase or reduction shall not be taken into account:
 
-  - **(d)** the special suitability or adaptability of the land, or of any natural material acquired or taken under section 27, for any purpose shall not be taken into account if that purpose is a purpose to which it could be applied only pursuant to statutory powers, or a purpose for which there is no market apart from the special needs of a particular purchaser or the requirements of any Government department or of any local authority:
+  - **(d)** the special suitability or adaptability of the land, or of any natural material acquired or taken under section 27, for any purpose shall not be taken into account if that purpose is a purpose to which it could be applied only pursuant to statutory powers, or a purpose for which there is no market apart from the special needs of a particular purchaser or the requirements of any government department or of any local authority:
 
   - **(e)** the Tribunal shall take into account by way of deduction from that part of the total amount of compensation that would otherwise be awarded on any claim in respect of a public work that comprises the market value of the land taken and any injurious affection to land arising out of the taking, any increase in the value of any land of the claimant that is injuriously affected, or in the value of any other land in which the claimant has an interest, caused before the specified date or likely to be caused after that date by the work or the prospect of the work:
 
@@ -45,5 +45,5 @@
 ## History
 
 - Section 62(1)(f): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 62(1)(f): amended, on 1 October 1989, by section 116(4) of the Transit New Zealand Act 1989 (1989 No 75).
+- Section 62(1)(f): amended, on 1 October 1989, by section 116(4) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 62(2)(e): repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

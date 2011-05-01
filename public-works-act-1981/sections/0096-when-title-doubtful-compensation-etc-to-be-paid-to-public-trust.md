@@ -1,4 +1,4 @@
-# Section 96: When title doubtful compensation, etc, to be paid to Public Trust—
+# Section 96: When title doubtful compensation, etc, to be paid to Public Trust
 
 If any doubt or dispute arises as to the right of any person to receive any compensation awarded under this Act, or any purchase money or compensation agreed to be paid by the Minister or a local authority under this Act,—
 
@@ -6,7 +6,7 @@ If any doubt or dispute arises as to the right of any person to receive any comp
 
 - **(b)** in the case of purchase money or compensation exceeding $1,000 agreed to be paid, the Minister or local authority, as the case may be, may pay the money to Public Trust; and the High Court may make such order in relation to it, upon the application of any of the parties interested, as it thinks just and proper; and Public Trust shall deal with and pay such purchase money or compensation in accordance with that order:
 
-- **(c)** in any case which may be heard or disposed of by the High Court under this section, that Court may order that all or any costs incurred in or in relation to the case, either before the Tribunal or the High Court, shall be paid by such of the parties, whether claimant, respondent, or a person so interested, or that such costs be apportioned between such parties in such manner respectively as the High Court may order; and that Court may vary or revoke any order previously made by the Tribunal as to costs:
+- **(c)** in any case which may be heard or disposed of by the High Court under this section, that court may order that all or any costs incurred in or in relation to the case, either before the Tribunal or the High Court, shall be paid by such of the parties, whether claimant, respondent, or a person so interested, or that such costs be apportioned between such parties in such manner respectively as the High Court may order; and that court may vary or revoke any order previously made by the Tribunal as to costs:
 
 - **(d)** in the case of compensation not exceeding $1,000 awarded by the Tribunal, or purchase money, or compensation not exceeding $1,000 agreed to be paid, the Minister or local authority, as the case may be, may pay it to the parties entitled to the rents and profits of the land or to Public Trust to be disbursed by it as it thinks fit.
 

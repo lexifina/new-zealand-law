@@ -4,7 +4,7 @@
 
   - **(a)** cause a survey to be made and a plan to be prepared, and lodged with the Chief Surveyor, showing the land required to be taken and the names of the owners of the land so far as they can be ascertained; and
 
-  - **(b)** cause a notice to be published in the Gazette and twice publicly notified giving—
+  - **(b)** cause a notice to be published in the *Gazette* and twice publicly notified giving—
 
     - **(i)** a general description of the land required to be taken (including the name of and number in the road or some other readily identifiable description of the place where the land is situated); and
 

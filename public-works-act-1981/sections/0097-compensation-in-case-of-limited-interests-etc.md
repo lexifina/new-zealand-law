@@ -8,7 +8,7 @@
 
   the compensation or purchase money shall be dealt with as follows:
 
-  - **(c)** if the compensation or purchase money amounts to $5,000 or more it shall be paid to Public Trust; and Public Trust shall apply it, upon an order of the High Court made on the petition of any person claiming any estate or interest in the money, to one or more of the following purposes:
+  - **(c)** if the compensation or purchase money amounts to $5,000 or more it shall be paid to Public Trust; and Public Trust shall apply it, upon an order of the High Court made on the petition of any person claiming any estate or interest in the money, to 1 or more of the following purposes:
 
     - **(i)** to the discharge of any debt or encumbrance affecting the land, or affecting any land settled therewith, or to the same or like uses, trusts, or purposes:
 

@@ -14,7 +14,7 @@
 
 - **(2)** The chief executive of the department within the meaning of section 2 of the Survey Act 1986 or local authority shall ensure that public notice is given of every public auction or invitation for public tenders or applications under this section, and that written notice of it is served on the person from whom the land was acquired if he can be readily ascertained, and on every owner of land adjoining the land proposed to be sold, not later than 20 working days before the date fixed for the auction or for the closing of tenders or applications, as the case may be.
 
-- **(3)** Subject to section 40(2) , where any land held for a Government work—
+- **(3)** Subject to section 40(2), where any land held for a Government work—
 
   - **(a)** is not required for that work; or
 

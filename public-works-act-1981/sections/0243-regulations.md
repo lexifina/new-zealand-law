@@ -10,7 +10,7 @@
 
   - **(d)**
 
-  - **(e)** prescribing the fees payable by any Government department, local authority, or any other body corporate or person in respect of—
+  - **(e)** prescribing the fees payable by any government department, local authority, or any other body corporate or person in respect of—
 
     - **(i)** preparing, checking, processing and, where applicable, gazetting any document:
 

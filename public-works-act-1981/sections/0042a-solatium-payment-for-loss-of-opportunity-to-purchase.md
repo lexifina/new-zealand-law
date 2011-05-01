@@ -1,4 +1,4 @@
-# Section 42A: *Solatium* payment for loss of opportunity to purchase
+# Section 42A: Solatium payment for loss of opportunity to purchase
 
 - **(1)** Where—
 
@@ -6,11 +6,11 @@
 
   - **(b)** any provision of an Act of Parliament returns to Maori ownership any land that immediately before being so returned was held for a public work,—
 
-  any person (being the person from whom that land was acquired or the successor of the person from whom that land was acquired) who would, but for section 8A(5) of the Treaty of Waitangi Act 1975 or the effect of the Act of Parliament by which the land was returned to Maori ownership, have received in respect of that land in the normal course of events an offer under section 40 or section 41 may, at the time at which the offer would have been made, apply to the Land Valuation Tribunal for a *solatium* payment from the Crown for the loss of the opportunity to purchase the land.
+  any person (being the person from whom that land was acquired or the successor of the person from whom that land was acquired) who would, but for section 8A(5) of the Treaty of Waitangi Act 1975 or the effect of the Act of Parliament by which the land was returned to Maori ownership, have received in respect of that land in the normal course of events an offer under section 40 or section 41 may, at the time at which the offer would have been made, apply to the Land Valuation Tribunal for a solatium payment from the Crown for the loss of the opportunity to purchase the land.
 
 - **(2)** Every person who makes an application to the Land Valuation Tribunal under subsection (1) shall, as soon as practicable after making that application, serve a copy of that application on the chief executive of the department within the meaning of section 2 of the Survey Act 1986.
 
-- **(3)** Subject to subsection (4), the Land Valuation Tribunal shall, in assessing the amount of any *solatium* payment payable under this section, take into account—
+- **(3)** Subject to subsection (4), the Land Valuation Tribunal shall, in assessing the amount of any solatium payment payable under this section, take into account—
 
   - **(a)** the fact that the person from whom the land was acquired was paid, at the time of acquisition, the then market price as agreed or assessed; and
 
@@ -24,7 +24,7 @@
 
   - **(f)** the likely market value of the opportunity to purchase the land.
 
-- **(4)** No *solatium* payment payable under this section in respect of the loss of the opportunity to purchase any land shall exceed $20,000.
+- **(4)** No solatium payment payable under this section in respect of the loss of the opportunity to purchase any land shall exceed $20,000.
 
 ## History
 

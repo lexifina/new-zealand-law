@@ -18,11 +18,10 @@
 
 - **(7)** Notwithstanding anything in subsections (1), (2), and (3), if the land comprising any stopped road or any part of that land intersects or is adjacent to any reserve, endowment, or land held for a public work, the Minister may, by the notice declaring the road to be stopped or by a subsequent notice, declare that land or part to be added to the reserve, endowment, or land held for a public work, as the case may be; and thereupon the land shall vest in the owner of the land to which it is added and be subject to the same reservations and trusts as the land to which it is added.
 
-- **(8)** If any reserve or endowment is vested in the Crown or, not being so vested, is lawfully administered by the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986, any land added to it under subsection (7), or any part of land so added, may be incorporated in any lease or licence of adjacent land within the reserve or endowment.
+- **(8)** If any reserve or endowment is vested in the Crown or, not being so vested, is lawfully administered by the Commissioner of Crown Lands appointed under section 12A of the Survey Act 1986, any land added to it under subsection (7), or any part of land so added, may be incorporated in any lease or licence of adjacent land within the reserve or endowment.
 
 - **(9)** Any land incorporated in a lease or licence under subsection (6) shall, subject to any consequential adjustment of rent, be held on the same tenure and on the same terms and conditions, and be subject to the same rights, titles, interests, and encumbrances, as the other land comprised in that lease or licence.
 
 ## History
 
-- Section 117(8): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 2) 1989 (1989 No 139).
-- Section 117(8): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
+- Section 117(8): amended, on 1 February 1990, pursuant to section 9(2) of the Survey Amendment Act (No 3) 1989 (1989 No 139).

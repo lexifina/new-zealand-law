@@ -8,7 +8,7 @@
 
 - **(2)** Where a natural lake exists before the construction of a Government work, or a work acquired by the Crown, which increases the area of that lake, the whole of the lake as so increased in area shall be deemed to be a natural lake for the purposes of this section.
 
-- **(3)** In addition to all powers of making regulations in respect of lakes conferred on him by the Harbours Act 1950 or by any other Act, but subject to the Resource Management Act 1991 and subsection (4) of this section, the Governor-General may from time to time, by Order in Council, in respect of any artificial lake, make regulations—
+- **(3)** In addition to all powers of making regulations in respect of lakes conferred on him by the Harbours Act 1950 or by any other Act, but subject to the Resource Management Act 1991 and subsection (4), the Governor-General may from time to time, by Order in Council, in respect of any artificial lake, make regulations—
 
   - **(a)** prohibiting, or permitting, regulating, and prescribing terms and conditions for, the use of the lake or its waters or any part of it or its waters:
 
@@ -18,7 +18,7 @@
 
 - **(4)** Any regulations made under subsection (3)(b) shall not permit the discharge or placing of any matter into or in the lake in contravention of any Act, regulation, or bylaw.
 
-- **(5)** Regulations under this section may be made generally in respect of all artificial lakes, or in respect of any one or more of such lakes.
+- **(5)** Regulations under this section may be made generally in respect of all artificial lakes, or in respect of any 1 or more of such lakes.
 
 - **(6)** The power of making regulations under this section shall be exercisable in respect of such parts of any natural lake as lie within 350 metres from—
 

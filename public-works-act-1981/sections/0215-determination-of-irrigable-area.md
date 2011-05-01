@@ -8,7 +8,7 @@
 
 - **(4)** In determining from time to time the irrigable area of land, the Minister shall take into consideration any request made in writing by an occupier as to the irrigable area of any part of his land.
 
-- **(5)** Where any occupier is dissatisfied with any determination of the Minister under this section, the occupier and the Authority shall each appoint an assessor to determine the matter, and, subject to subsection (6), the decision of the assessors shall be final.
+- **(5)** Where any occupier is dissatisfied with any determination of the Minister under this section, the occupier and the Minister shall each appoint an assessor to determine the matter, and, subject to subsection (6), the decision of the assessors shall be final.
 
 - **(6)** Where the assessors appointed under subsection (5) are unable to agree on the irrigable area of the land of any occupier the assessors shall—
 

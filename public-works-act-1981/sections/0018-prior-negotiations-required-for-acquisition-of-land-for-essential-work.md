@@ -40,13 +40,13 @@
 
 - **(5)** If the land required is—
 
-  - **(a)** Maori freehold land as defined in section 2 of the Maori Affairs Act 1953; and
+  - **(a)** Maori freehold land as defined in section 4 of Te Ture Whenua Maori Act 1993; and
 
   - **(b)** beneficially owned by more than 4 persons; and
 
   - **(c)** not vested in any trustee or trustees—
 
-  the Minister, or any person authorised generally or particularly in writing by him, or the local authority, as the case may be, before complying with the provisions of subsection (1), may apply to the Maori Land Court for the district in which the land is situated for an order under the provisions of Part 9 of the Maori Affairs Amendment Act 1974.
+  the Minister, or any person authorised generally or particularly in writing by him, or the local authority, as the case may be, before complying with the provisions of subsection (1), may apply to the Maori Land Court for the district in which the land is situated for an order under the provisions of Part 10 of Te Ture Whenua Maori Act 1993.
   The Maori Land Court shall deal with the application as if a notice under an enactment had been issued to the owners.
 
 - **(6)** If an agent is appointed by the Maori Land Court, he shall, subject to the terms of the appointment, be deemed to be the owner of the land for the purposes of this section.
@@ -55,7 +55,7 @@
 
   - **(a)** after reasonable inquiry the owner of the land cannot be found or is absent from New Zealand without appearing to have appointed an attorney with power to act on his behalf, and a period of 3 months has elapsed since notification was attempted to be given under subsection (1); or
 
-  - **(b)** in the case of land to which subsection (5) relates, an order has not been made within 6 months after the application to the Court under that subsection; or
+  - **(b)** in the case of land to which subsection (5) relates, an order has not been made within 6 months after the application to the court under that subsection; or
 
   - **(c)** the owner of the land has indicated that he does not object to the acquisition but he has no power to sell the land; or
 
@@ -70,4 +70,6 @@
 ## History
 
 - Section 18(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 18(5): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 18(5)(a): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 18(8): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

@@ -24,11 +24,11 @@
 
   - **(b)** enquire into the adequacy of the consideration given to alternative sites, routes, or other methods of achieving those objectives:
 
-  - **(c)** in its discretion, send the matter back to the Minister or local authority for further consideration in the light of any directions given by the Environment Court:
+  - **(c)** in its discretion, send the matter back to the Minister or local authority for further consideration in the light of any directions given by the court:
 
   - **(d)** decide whether, in its opinion, it would be fair, sound, and reasonably necessary for achieving the objectives of the Minister or local authority, as the case may require, for the land of the objector to be taken:
 
-  - **(e)** prepare a written report on the objection and on the Environment Court's findings:
+  - **(e)** prepare a written report on the objection and on the court's findings:
 
   - **(f)** submit its report and findings to the Minister or local authority, as the case may require.
 
@@ -38,13 +38,13 @@
 
 - **(10)** The report and findings of the Environment Court shall be binding on the Minister or, as the case may be, the local authority.
 
-- **(11)** Any objection filed under section 23 may be withdrawn by the objector at any time before the Environment Court makes its report and findings under this section.
+- **(11)** Any objection filed under section 23 may be withdrawn by the objector at any time before the court makes its report and findings under this section.
 
-- **(12)** Where the objection is withdrawn by the objector pursuant to subsection (1), the Environment Court shall not be obliged to make a report and findings under this section.
+- **(12)** Where the objection is withdrawn by the objector pursuant to subsection (11), the court shall not be obliged to make a report and findings under this section.
 
 - **(13)** The Environment Court may award such costs as it considers just either in favour of or against the objector, the Crown, or the local authority.
 
-- **(14)** Subject to sections 299 and 308 of the Resource Management Act 1991 no appeal shall lie from any report or recommendation of the Environment Court under this section.
+- **(14)** Subject to sections 299 and 308 of the Resource Management Act 1991, no appeal shall lie from any report or recommendation of the Environment Court under this section.
 
 ## History
 
@@ -70,4 +70,5 @@
 - Section 24(12): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(13): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): substituted, on 16 December 1983, by section 38(1) of the Town and Country Planning Amendment Act 1983 (1983 No 149).
+- Section 24(14): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 24(14): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

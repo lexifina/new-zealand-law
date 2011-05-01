@@ -12,7 +12,7 @@
 
 - **(2)** Where a developer wishes to undertake a survey or other investigation on any land for the purpose of gathering information necessary for any application for any right, designation, consent, or permit, or for the preparation of any report, required for any proposed development, the developer may, upon giving the owner and occupier of the land not less than 10 working days' notice of its intention to do so, apply to the District Court for an order under this section.
 
-- **(3)** On being satisfied that the proposed survey or investigation is necessary for the purposes of the proposed development, that the proposed development may properly be undertaken by the developer, and that the developer has taken all reasonable steps to negotiate an agreement for entry, the Court may make an order authorising the developer to:
+- **(3)** On being satisfied that the proposed survey or investigation is necessary for the purposes of the proposed development, that the proposed development may properly be undertaken by the developer, and that the developer has taken all reasonable steps to negotiate an agreement for entry, the court may make an order authorising the developer to:
 
   - **(a)** enter and re-enter the land at reasonable times, with or without such assistants, aircraft, boats, vehicles, appliances, machinery, and equipment as are reasonably necessary for making any kind of survey or investigation:
 
@@ -24,7 +24,7 @@
 
   - **(b)** the specific powers intended to be exercised; and
 
-  - **(c)** such other conditions as the Court thinks fit to impose.
+  - **(c)** such other conditions as the court thinks fit to impose.
 
 - **(5)** Before exercising any powers authorised by an order made under this section, the developer shall serve the order on the owner and occupier of the land to which the order relates.
 

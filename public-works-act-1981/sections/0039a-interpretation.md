@@ -1,6 +1,6 @@
 # Section 39A: Interpretation
 
-In this Part of this Act, unless the context otherwise requires, **Minister** means the Minister of Lands.
+In this Part, unless the context otherwise requires, **Minister** means the Minister of Lands.
 
 ## History
 

@@ -48,7 +48,7 @@
 
 - **(13)**
 
-- **(14)** If default is made by a local authority for more than 14 days in payment of any amount due by it under an agreement entered into under this section, the amount in respect of which default has been made, together with interest at the rate of 8 percent per annum or at such other rate as may be provided by the agreement, shall be recoverable as a debt due by the local authority in default to the Crown or, as the case may be, to the other local authority to which the amount should have been paid.
+- **(14)** If default is made by a local authority for more than 14 days in payment of any amount due by it under an agreement entered into under this section, the amount in respect of which default has been made, together with interest at the rate of 8% per annum or at such other rate as may be provided by the agreement, shall be recoverable as a debt due by the local authority in default to the Crown or, as the case may be, to the other local authority to which the amount should have been paid.
 
 - **(15)** A certificate under the hand of the Controller and Auditor-General shall, until the contrary is proved, be sufficient evidence of the amount in respect of which default has been so made and of the date on which it was payable.
 
@@ -56,7 +56,7 @@
 
 - **(17)** Agreements may be made under this section in respect of any undertaking that has been completed or partially completed as well as in respect of any undertaking not commenced.
 
-- **(18)** Housing New Zealand Corporation or the New Zealand Transport Agency may be a party to an agreement with any local authority under this section in relation to any undertaking which, in the opinion of the Minister of Finance and any other Minister, is of both national and local importance in the same manner and to the same effect as if the Corporation or the Board were a Minister of the Crown.
+- **(18)** Housing New Zealand Corporation or the New Zealand Transport Agency may be a party to an agreement with any local authority under this section in relation to any undertaking which, in the opinion of the Minister of Finance and any other Minister, is of both national and local importance in the same manner and to the same effect as if the Corporation or the Agency were a Minister of the Crown.
 
 - **(19)** Notwithstanding anything to the contrary in this Act, any land taken, acquired, or used for any undertaking in respect of which an agreement has been made under this section may be transferred or leased to any party to the agreement, or sold or otherwise disposed of, and the proceeds thereof shared or distributed, in accordance with the provisions of the agreement.
 
@@ -79,5 +79,4 @@
 - Section 224(18): substituted, on 1 April 1988, by section 70(5) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 224(18): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 224(18): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 224(18): amended, on 1 October 1989, pursuant to section 116(3)(a) of the Transit New Zealand Act 1989 (1989 No 75).
 - Section 224(20): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

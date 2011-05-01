@@ -81,8 +81,8 @@
 - [Section 40: Disposal to former owner of land not required for public work](sections/0040-disposal-to-former-owner-of-land-not-required-for-public-work.md)
 - [Section 41: Disposal of former Maori land when no longer required](sections/0041-disposal-of-former-maori-land-when-no-longer-required.md)
 - [Section 42: Disposal in other cases of land not required for public work](sections/0042-disposal-in-other-cases-of-land-not-required-for-public-work.md)
-- [Section 42A: *Solatium* payment for loss of opportunity to purchase](sections/0042a-solatium-payment-for-loss-of-opportunity-to-purchase.md)
-- [Section 42B: Notice of right to apply for *solatium* payment](sections/0042b-notice-of-right-to-apply-for-solatium-payment.md)
+- [Section 42A: Solatium payment for loss of opportunity to purchase](sections/0042a-solatium-payment-for-loss-of-opportunity-to-purchase.md)
+- [Section 42B: Notice of right to apply for solatium payment](sections/0042b-notice-of-right-to-apply-for-solatium-payment.md)
 - [Section 43: Land may be sold on deferred payments](sections/0043-land-may-be-sold-on-deferred-payments.md)
 - [Section 44: Application of purchase money](sections/0044-application-of-purchase-money.md)
 - [Section 45: Land held for public work may be leased, etc](sections/0045-land-held-for-public-work-may-be-leased-etc.md)
@@ -158,7 +158,7 @@
 - [Section 93: Costs in claims withdrawn or abandoned](sections/0093-costs-in-claims-withdrawn-or-abandoned.md)
 - [Section 94: Interest on compensation money](sections/0094-interest-on-compensation-money.md)
 - [Section 95: Finality of award and enforcement](sections/0095-finality-of-award-and-enforcement.md)
-- [Section 96: When title doubtful compensation, etc, to be paid to Public Trust—](sections/0096-when-title-doubtful-compensation-etc-to-be-paid-to-public-trust.md)
+- [Section 96: When title doubtful compensation, etc, to be paid to Public Trust](sections/0096-when-title-doubtful-compensation-etc-to-be-paid-to-public-trust.md)
 - [Section 97: Compensation in case of limited interests, etc](sections/0097-compensation-in-case-of-limited-interests-etc.md)
 - [Section 98: Public Trust may invest compensation money](sections/0098-public-trust-may-invest-compensation-money.md)
 - [Section 99: Mortgaged land](sections/0099-mortgaged-land.md)
@@ -200,9 +200,9 @@
 
 - [Section 121: Interpretation](sections/0121-interpretation.md) *(repealed)*
 - [Section 122: Certain roads vested in Crown](sections/0122-certain-roads-vested-in-crown.md) *(repealed)*
-- [Section 123: Certain roads vested in Crown](sections/0123-certain-roads-vested-in-crown.md) *(repealed)*
-- [Section 124: Certain roads vested in Crown](sections/0124-certain-roads-vested-in-crown.md) *(repealed)*
-- [Section 125: Certain roads vested in Crown](sections/0125-certain-roads-vested-in-crown.md) *(repealed)*
+- [Section 123: Provisions relating to construction of motorways to apply to roads constructed pursuant to middle line](sections/0123-provisions-relating-to-construction-of-motorways-to-apply-to-roads-con.md) *(repealed)*
+- [Section 124: Minister may make roads and declare Government or district roads](sections/0124-minister-may-make-roads-and-declare-government-or-district-roads.md) *(repealed)*
+- [Section 125: Roads in areas where no territorial authority exists, etc](sections/0125-roads-in-areas-where-no-territorial-authority-exists-etc.md) *(repealed)*
 - [Section 126: Powers of Minister over roads under his control](sections/0126-powers-of-minister-over-roads-under-his-control.md) *(repealed)*
 - [Section 127: Powers of Minister in regard to swing gates and cattlestops on roads](sections/0127-powers-of-minister-in-regard-to-swing-gates-and-cattlestops-on-roads.md) *(repealed)*
 
@@ -219,10 +219,14 @@
 
 ### Part 10: Access ways and service lanes
 
+> Part 10: repealed, on 1 October 1989, by section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
+
 - [Section 136: Minister may construct access ways and service lanes](sections/0136-minister-may-construct-access-ways-and-service-lanes.md) *(repealed)*
 - [Section 137: Control and management may be vested in Council](sections/0137-control-and-management-may-be-vested-in-council.md) *(repealed)*
 
 ### Part 11: Motorways
+
+> Part 11: repealed, on 1 October 1989, by section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
 
 - [Section 137A: Interpretation](sections/0137a-interpretation.md) *(repealed)*
 - [Section 138: Governor-General may authorise and declare motorways](sections/0138-governor-general-may-authorise-and-declare-motorways.md) *(repealed)*
@@ -244,6 +248,8 @@
 - [Section 152: Offences](sections/0152-offences.md) *(repealed)*
 
 ### Part 12: Limited access roads
+
+> Part 12: repealed, on 1 October 1989, by section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
 
 - [Section 152A: Interpretation](sections/0152a-interpretation.md) *(repealed)*
 - [Section 153: Creation and revocation of limited access roads](sections/0153-creation-and-revocation-of-limited-access-roads.md) *(repealed)*
@@ -300,10 +306,12 @@
 
 ### Part 16: Protection of public works (including aerodromes)
 
+> Part 16: repealed, on 1 October 1991, pursuant to section 362 of the Resource Management Act 1991 (1991 No 69).
+
 - [Section 185A: Interpretation](sections/0185a-interpretation.md) *(repealed)*
 - [Section 186: This Part not to derogate from Town and Country Planning Act 1977](sections/0186-this-part-not-to-derogate-from-town-and-country-planning-act-1977.md) *(repealed)*
 - [Section 187: Control of use of land in vicinity of essential works](sections/0187-control-of-use-of-land-in-vicinity-of-essential-works.md) *(repealed)*
-- [Section 187A: Control of use of land to be transferred to State enterprises](sections/0187a-control-of-use-of-land-to-be-transferred-to-state-enterprises.md) *(repealed)*
+- [Section 187A: Control of use of land transferred to State enterprises](sections/0187a-control-of-use-of-land-transferred-to-state-enterprises.md) *(repealed)*
 - [Section 188: Removal of trees, buildings, etc, interfering with use of aerodrome](sections/0188-removal-of-trees-buildings-etc-interfering-with-use-of-aerodrome.md) *(repealed)*
 - [Section 189: Minister may direct local authority or airport authority to serve notice under this Part and in default may serve notice on its behalf](sections/0189-minister-may-direct-local-authority-or-airport-authority-to-serve-noti.md) *(repealed)*
 
@@ -322,6 +330,8 @@
 - [Section 193: Revenue and expenditure under this Part](sections/0193-revenue-and-expenditure-under-this-part.md)
 
 ### Part 18: Government drains
+
+> Part 18: repealed, on 1 April 1988, pursuant to section 52 of the Public Works Amendment Act 1988 (1988 No 43).
 
 - [Section 194: Minister to have powers of territorial authority](sections/0194-minister-to-have-powers-of-territorial-authority.md) *(repealed)*
 - [Section 195: Government drains](sections/0195-government-drains.md) *(repealed)*
@@ -372,7 +382,7 @@
 - [Section 227: Advances for purchase of plant and equipment](sections/0227-advances-for-purchase-of-plant-and-equipment.md)
 - [Section 228: Authorising Government to construct public works outside New Zealand](sections/0228-authorising-government-to-construct-public-works-outside-new-zealand.md)
 - [Section 229: Improvement of farm land](sections/0229-improvement-of-farm-land.md)
-- [Section 230: Minister of the Crown may appoint person to sell land, stores, etc, by auction](sections/0230-minister-of-the-crown-may-appoint-person-to-sell-land-stores-etc-by-au.md)
+- [Section 230: Minister of Crown may appoint person to sell stores, etc, by auction](sections/0230-minister-of-crown-may-appoint-person-to-sell-stores-etc-by-auction.md)
 - [Section 231: Money due by local authority may be deducted from money payable by Government](sections/0231-money-due-by-local-authority-may-be-deducted-from-money-payable-by-gov.md)
 - [Section 232: Minister may execute instruments](sections/0232-minister-may-execute-instruments.md) *(repealed)*
 - [Section 233: Notice of entry to be given](sections/0233-notice-of-entry-to-be-given.md)
@@ -395,7 +405,7 @@
 
 ### Schedules
 
-- [Schedule 1: Notice of intention to take land for [*insert description of* *public* *work*] in [*insert name of district*]](schedules/0001-notice-of-intention-to-take-land-for-insert-description-of-public-work.md)
+- [Schedule 1: Notice of intention to take land for [*description of* *public* *work*] in [*name of district*]](schedules/0001-notice-of-intention-to-take-land-for-description-of-public-work-in-nam.md)
 - [Schedule 2: Statutory declaration](schedules/0002-statutory-declaration.md)
 - [Schedule 3](schedules/0003.md)
 - [Schedule 4: Notice requiring claim to be heard by Land Valuation Tribunal](schedules/0004-notice-requiring-claim-to-be-heard-by-land-valuation-tribunal.md)
