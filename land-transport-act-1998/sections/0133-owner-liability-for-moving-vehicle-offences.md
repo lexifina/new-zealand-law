@@ -4,7 +4,7 @@
 
   - **(a)** the person who allegedly committed the offence:
 
-  - **(b)** a person who, at the time of the alleged offence, was registered as the owner, or one of the owners, of the vehicle involved in the offence in a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+  - **(b)** the person who, at the time of the alleged offence, was registered under Part 17 in respect of the vehicle involved in the offence (or, if the offence is alleged to have been committed before the commencement of section 242, a person who, at the time of the alleged offence, was registered as the owner, or one of the owners, of that vehicle in a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986):
 
   - **(c)** a person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether jointly with any other person or not);—
 
@@ -35,3 +35,7 @@
     - **(ii)** establishing that the person could not identify the driver, after taking all reasonable steps to do so.
 
 - **(5)** In proceedings for a moving vehicle offence, a statutory declaration given under subsection (4) is, in the absence of proof to the contrary, sufficient evidence of the matters stated in the declaration; and it is admissible for all purposes of any proceedings under this section.
+
+## History
+
+- Section 133(1)(b): substituted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).

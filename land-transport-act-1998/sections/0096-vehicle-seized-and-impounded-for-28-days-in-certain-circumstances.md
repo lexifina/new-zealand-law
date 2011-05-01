@@ -64,7 +64,7 @@
 
   - **(b)** give the driver a copy of the notice, unless the driver has left the scene; and
 
-  - **(c)** give the registered owner of the vehicle a copy of the notice, if the registered owner is present at the time of the seizure, or as soon as practicable send a copy to the registered owner by ordinary post to the registered owner's last known place of residence or business or postal address, or address as recorded on the register of motor vehicles; and
+  - **(c)** give the person registered under Part 17 in respect of the vehicle a copy of the notice, if that person is present at the time of the seizure, or as soon as practicable send a copy to that person by ordinary post to that person's last known place of residence or business or postal address, or address as recorded on the register of motor vehicles; and
 
   - **(d)** cause a copy of the notice to be given to the storage provider who stores the motor vehicle; and
 
@@ -151,6 +151,7 @@
 - Section 96(1E): inserted, on 16 January 2006, by section 50(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(2)(a)(i): amended, on 1 December 2009, by section 22(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(2)(a)(iia): inserted, on 2 May 2003 by section 8(3) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(2)(c): substituted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 96(2A): inserted, on 1 December 2009, by section 22(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4): substituted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(4A): inserted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

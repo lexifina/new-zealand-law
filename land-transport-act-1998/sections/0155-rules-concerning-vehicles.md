@@ -20,7 +20,7 @@ Without limiting the general power to make rules under section 152, ordinary rul
 
 - **(ea)** provide for the periodical or other examination of traction engines and the issue of a certificate of compliance for boilers and other pressure vessels:
 
-- **(f)** subject to the Transport (Vehicle and Driver Registration and Licensing) Act 1986,—
+- **(f)** subject to Part 17,—
 
   - **(i)** specify when vehicles are to be registered, deregistered, or re-registered:
 
@@ -31,3 +31,4 @@ Without limiting the general power to make rules under section 152, ordinary rul
 ## History
 
 - Section 155(ea): inserted, on 16 January 2006, by section 75 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 155(f): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).

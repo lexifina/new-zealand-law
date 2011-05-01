@@ -20,7 +20,7 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 1 year or more in the case of a first or second offence against this section or section 56(1) or (2), or section 58(1), or section 60(1).
 
-- **(3A)** If a person is convicted of a third or subsequent offence against this section or section 56(1) or (2), or section 58(1), or section 60(1) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
+- **(3A)** If a person is convicted of a third or subsequent offence against this section or section 56(1) or (2), or section 57A(1), or section 58(1), or section 60(1) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the court must order the person to be disqualified from holding or obtaining a driver licence for more than 1 year.
 
 - **(3B)** Subsection (3A) does not apply if an order is made under section 65.
 
@@ -33,4 +33,5 @@
 - Section 61(2A): inserted, on 1 November 2009, by section 11 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(3)(b): substituted, on 16 January 2006, by section 34(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 61(3A): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 61(3A): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 61(3B): inserted, on 16 January 2006, by section 34(3) of the Land Transport Amendment Act 2005 (2005 No 77).

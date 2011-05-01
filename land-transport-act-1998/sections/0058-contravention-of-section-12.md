@@ -14,7 +14,7 @@
 
   - **(b)** the court must order the person to be disqualified from holding or obtaining a driver licence for 6 months or more.
 
-- **(3)** If a person commits a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), 60(1), and 61(1) and (2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
+- **(3)** If a person commits a third or subsequent offence against subsection (1) or any of sections 56(1), 56(2), 57A(1), 60(1), and 61(1) and (2) (whether or not that offence is of the same kind as the person's first or second offence against any of those provisions), the person commits an indictable offence and on conviction—
 
   - **(a)** the maximum penalty is imprisonment for a term not exceeding 2 years or a fine not exceeding $6,000; and
 
@@ -30,6 +30,7 @@
 
 - Section 58(1): substituted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(1A): inserted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 58(3): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(3): amended, on 16 January 2006, by section 32(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 58(3)(b): amended, on 16 January 2006, by section 32(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 58(3A): inserted, on 16 January 2006, by section 32(3) of the Land Transport Amendment Act 2005 (2005 No 77).

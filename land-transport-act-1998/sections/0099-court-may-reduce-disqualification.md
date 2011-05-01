@@ -18,6 +18,8 @@
 
     - **(vi)** section 56(1) or (2):
 
+    - **(via)** section 57A(1):
+
     - **(vii)** section 58(1):
 
     - **(viii)** section 60(1):
@@ -64,6 +66,7 @@
 
 - Section 99 heading: amended, on 16 January 2006, by section 53(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(1): substituted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 99(1)(b)(via): inserted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 99(1)(b)(x): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 99(1A): inserted, on 16 January 2006, by section 53(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 99(2)(a): amended, on 16 January 2006, by section 53(3) of the Land Transport Amendment Act 2005 (2005 No 77).

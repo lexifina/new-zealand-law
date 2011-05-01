@@ -529,7 +529,7 @@
 - [Section 167: Regulations](sections/0167-regulations.md)
 - [Section 168: Regulations relating to fees and charges for land transport](sections/0168-regulations-relating-to-fees-and-charges-for-land-transport.md)
 - [Section 168A: Agency may declare that vehicle is mobility device or is not motor vehicle](sections/0168a-agency-may-declare-that-vehicle-is-mobility-device-or-is-not-motor-veh.md)
-- [Section 168B: Order in Council for certain land transport revenue](sections/0168b-order-in-council-for-certain-land-transport-revenue.md)
+- [Section 168B: Order in Council for certain land transport revenue](sections/0168b-order-in-council-for-certain-land-transport-revenue.md) *(repealed)*
 
 ### Part 12: The Crown and land transport
 
@@ -653,17 +653,88 @@
 
 > Heading: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 
+> Heading: inserted, on 1 May 2011, by section 32(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: inserted, on 1 May 2011, by section 32(5) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: inserted, on 1 May 2011, by section 32(6) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: inserted, on 1 May 2011, by section 32(8) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: inserted, on 1 May 2011, by section 32(9) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: inserted, on 1 May 2011, by section 32(13) of the Land Transport Amendment Act 2009 (2009 No 17).
+
+> Heading: inserted, on 1 May 2011, by section 32(15) of the Land Transport Amendment Act 2009 (2009 No 17).
+
 > Heading: added, on 29 June 2009, by section 32(16) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 > Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 > Heading: added, on 29 June 2009, by section 32(17) of the Land Transport Amendment Act 2009 (2009 No 17).
 
+> Heading: inserted, on 1 May 2011, by section 32(18) of the Land Transport Amendment Act 2009 (2009 No 17).
+
 
 *Preliminary provisions*
 
 - [Section 233: Interpretation matters applying to this Part](sections/0233-interpretation-matters-applying-to-this-part.md)
+
+*Register of motor vehicles*
+
+- [Section 234: Register of motor vehicles](sections/0234-register-of-motor-vehicles.md)
+- [Section 235: Purposes of register](sections/0235-purposes-of-register.md)
+- [Section 236: Application for information from register](sections/0236-application-for-information-from-register.md)
+- [Section 237: Entitlement to receive information](sections/0237-entitlement-to-receive-information.md)
+- [Section 238: Registrar may confirm or deny match of information](sections/0238-registrar-may-confirm-or-deny-match-of-information.md)
+- [Section 239: Further restrictions](sections/0239-further-restrictions.md)
+- [Section 240: Complaints procedure](sections/0240-complaints-procedure.md)
 - [Section 241: Authorised access to name and address only](sections/0241-authorised-access-to-name-and-address-only.md)
+
+*Registration and licensing requirements*
+
+- [Section 242: Motor vehicles must be registered and licensed](sections/0242-motor-vehicles-must-be-registered-and-licensed.md)
+- [Section 243: Application for registration](sections/0243-application-for-registration.md)
+- [Section 244: Application for, and issuing of, licence](sections/0244-application-for-and-issuing-of-licence.md)
+- [Section 245: Commencement of licence](sections/0245-commencement-of-licence.md)
+- [Section 246: Change of use of motor vehicle](sections/0246-change-of-use-of-motor-vehicle.md)
+
+*Change of registered person on sale or other disposition*
+
+- [Section 247: Obligations of sellers and acquirers of motor vehicles](sections/0247-obligations-of-sellers-and-acquirers-of-motor-vehicles.md)
+- [Section 248: Prohibition against use of motor vehicle](sections/0248-prohibition-against-use-of-motor-vehicle.md)
+- [Section 249: Circumstances when motor vehicle may be seized and impounded](sections/0249-circumstances-when-motor-vehicle-may-be-seized-and-impounded.md)
+- [Section 250: Personal property](sections/0250-personal-property.md)
+- [Section 251: Storage of impounded motor vehicles](sections/0251-storage-of-impounded-motor-vehicles.md)
+- [Section 252: Release of motor vehicle](sections/0252-release-of-motor-vehicle.md)
+- [Section 253: Disposal of motor vehicle](sections/0253-disposal-of-motor-vehicle.md)
+- [Section 254: Impounded motor vehicle not to be damaged](sections/0254-impounded-motor-vehicle-not-to-be-damaged.md)
+
+*Cancellation of registration*
+
+- [Section 255: Cancellation of registration](sections/0255-cancellation-of-registration.md)
+- [Section 256: Discretion to refund fees](sections/0256-discretion-to-refund-fees.md)
+
+*Registration plates*
+
+- [Section 257: Issue of plates and certificates of registration](sections/0257-issue-of-plates-and-certificates-of-registration.md)
+- [Section 258: Supplementary plates](sections/0258-supplementary-plates.md)
+- [Section 259: Contract to dispose of rights to personalised plates](sections/0259-contract-to-dispose-of-rights-to-personalised-plates.md)
+- [Section 260: Acquisition and disposal of personalised plates](sections/0260-acquisition-and-disposal-of-personalised-plates.md)
+- [Section 261: Eligibility for trade plates](sections/0261-eligibility-for-trade-plates.md)
+- [Section 262: Application for trade plates](sections/0262-application-for-trade-plates.md)
+- [Section 263: Transitional provision for existing registration plates](sections/0263-transitional-provision-for-existing-registration-plates.md)
+
+*General provisions relating to registration and licensing*
+
+- [Section 264: Replacement of certificate of registration, licence, or registration plates](sections/0264-replacement-of-certificate-of-registration-licence-or-registration-pla.md)
+- [Section 265: Surrender and seizure of registration plates and facsimile plates](sections/0265-surrender-and-seizure-of-registration-plates-and-facsimile-plates.md)
+- [Section 266: Registrar may prohibit or decline to issue plates](sections/0266-registrar-may-prohibit-or-decline-to-issue-plates.md)
+- [Section 267: Appeal to District Court](sections/0267-appeal-to-district-court.md)
+
+*Offences and penalties*
+
+- [Section 268: Infringement offences](sections/0268-infringement-offences.md)
 
 *Regulations*
 
@@ -678,6 +749,11 @@
 
 - [Section 272: Delegations](sections/0272-delegations.md)
 - [Section 273: Authorisations by Registrar](sections/0273-authorisations-by-registrar.md)
+
+*Fees and charges*
+
+- [Section 274: Land transport revenue to be paid into national land transport fund](sections/0274-land-transport-revenue-to-be-paid-into-national-land-transport-fund.md)
+- [Section 275: Other prescribed fees received under this Part](sections/0275-other-prescribed-fees-received-under-this-part.md)
 
 ### Schedules
 

@@ -100,7 +100,7 @@
 
   **driver licence** means a licence to drive that is issued or has effect under this Act; and includes an endorsement on a driver licence
 
-  **enforcement authority**, in relation to an infringement offence, means—
+  **enforcement authority**, in relation to an infringement offence, means (except in relation to Part 17)—
 
   - **(a)** the New Zealand Police, in any case:
 
@@ -232,7 +232,7 @@
 
     - **(ii)** licensed for a specified purpose or to carry out a specified activity, including an authority conferred by an endorsement on a driver licence:
 
-  - **(b)** in relation to a vehicle, licensed under Part 1 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+  - **(b)** in relation to a vehicle, licensed under Part 17
 
   **light rail vehicle** has the same meaning as in section 4(1) of the Railways Act 2005
 
@@ -512,9 +512,9 @@
 
   **regional council** means a regional council within the meaning of the Local Government Act 2002
 
-  **register of motor vehicles** means a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+  **register of motor vehicles** means the register continued and maintained under section 234
 
-  **registered**, in relation to a vehicle, means registered under the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+  **registered**, in relation to a vehicle, means registered under Part 17
 
   **Registrar**, in relation to the execution of a warrant of confiscation, means any Registrar of the High Court or of a District Court, as the case may require, and includes a Deputy Registrar
 
@@ -801,6 +801,7 @@
 - Section 2(1) *Director*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *doctor's surgery*: amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *enforcement authority*: substituted, on 28 June 2006, by section 4(1) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
+- Section 2(1) *enforcement authority*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *enforcement authority* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *enforcement authority* paragraph (c): repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
@@ -819,6 +820,7 @@
 - Section 2(1) *land transport register* paragraph (a): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *land transport register* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *large passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *licensed* paragraph (b): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *light rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *logbook*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -860,6 +862,8 @@
 - Section 2(1) *rail vehicle*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *regional council*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *regional land transport strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *register of motor vehicles*: substituted, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *registered*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *registered medical practitioner*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *registered optometrist*: repealed, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *Registrar*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

@@ -8,7 +8,7 @@
 
 - **(2)** Section 96(4) and section 97 (other than subsections (2) to (4)) (which set out requirements and rights relating to the seizure and impoundment of vehicles) apply, with any necessary modifications, to the seizure and impoundment of a vehicle under this section as if the vehicle were being seized under section 96.
 
-- **(3)** A constable who is of or above the level of position of inspector may from time to time, after giving notice in writing to the registered owner of the vehicle, apply to a District Court Judge for an order extending the period for which a vehicle has been impounded under this section; and a District Court Judge may order that the vehicle be impounded for a further period not exceeding 7 days as the Judge thinks fit and may from time to time renew any extension ordered under this subsection.
+- **(3)** A constable who is of or above the level of position of inspector may from time to time, after giving notice in writing to the person registered under Part 17 in respect of the vehicle, apply to a District Court Judge for an order extending the period for which a vehicle has been impounded under this section; and a District Court Judge may order that the vehicle be impounded for a further period not exceeding 7 days as the Judge thinks fit and may from time to time renew any extension ordered under this subsection.
 
 - **(4)** For the purposes of this section,—
 
@@ -18,4 +18,5 @@
 
 ## History
 
+- Section 123(3): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 123(3): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
