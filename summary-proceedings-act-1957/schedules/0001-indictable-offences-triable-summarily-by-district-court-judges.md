@@ -226,7 +226,7 @@
 |  |  | 380 |  | Carrying on business fraudulently |
 |  |  | 382(4) |  | Persons prohibited from managing companies |
 |  |  | 383(6) |  | Court may disqualify directors |
-|  |  | 385(9) |  | Registrar may prohibit persons from managing companies. |
+|  |  | 385(9) |  | Registrar or Financial Markets Authority may prohibit persons from managing companies. |
 | Companies Special Investigations Act 1958 |  | 28 |  | Destroying or altering records |
 | Compulsory Retirement Savings Scheme Referendum Act 1997 |  | 54 |  | Voting papers |
 | Copyright Act 1994 |  | 131 |  | Offences relating to making or dealing with infringing objects |
@@ -315,7 +315,9 @@
 |  |  | 58(3) |  | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle |
 |  |  | 60(3) |  | Failing or refusing to allow blood specimen to be taken |
 |  |  | 61(1), (2) |  | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle |
-|  |  | 62(1) |  | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section 61) |
+|  |  | 62(1) |  | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section 61)Causing bodily injury or death by carelessly driving under influence of drink or drug or both |
+|  |  | 62(1A) |  | Causing bodily injury or death by driving impaired and with blood containing evidence of use of drugs or prescription medicine |
+|  |  | 62(1B) |  | Causing bodily injury or death by driving or attempting to drive with blood containing evidence of use of drugs or prescription medicine |
 | Local Electoral Act 2001 |  | 123 and 124 |  | Offences in respect of official documents and voting offences |
 | Local Government Act 2002 |  | 232(2) |  | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
 | Marriage Act 1955 |  | 58 |  | Unlawful solemnisation of marriage |
@@ -388,6 +390,10 @@
 | Trade Unions Act 1908 |  | 29 |  | Circulating false copies of rules, etc |
 | Trustee Companies Management Act 1975 |  | 20 |  | Destroying or altering records |
 | Veterinary Surgeons Act 1956 |  | 22 |  | Offences as to registration |
+
+> Schedule 1 Part 2: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+
+> Schedule 1 Part 2: amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 > Schedule 1 Part 2: amended, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
