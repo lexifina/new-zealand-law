@@ -12,7 +12,9 @@ This schedule identifies—
 
 | **Licensing authority** | *Licensed provider* | *Enactment* |
 | --- | --- | --- |
-| Securities Commission | Authorised financial advisers and qualifying financial entities | Financial Advisers Act 2008 |
+| Financial Markets Authority | Authorised financial advisers and qualifying financial entities | Financial Advisers Act 2008 |
 | Reserve Bank of New Zealand | Registered banks | Reserve Bank of New Zealand Act 1989 |
+
+> Schedule 2: amended, on 1 May 2011, by section 84(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 2: amended, on 1 July 2010, by section 37 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).

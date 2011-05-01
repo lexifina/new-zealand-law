@@ -1,6 +1,6 @@
 # Section 79A: Pecuniary order for contravening wholesale certification requirement
 
-- **(1)** The High Court may, on application by the Commission, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under section 49B.
+- **(1)** The High Court may, on application by the Financial Markets Authority, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under section 49B.
 
 - **(2)** The amount of the pecuniary penalty must not, in respect of each act or omission, exceed $100,000 in the case of an individual or $300,000 in the case of an entity.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 79A: inserted, on 1 July 2010, by section 36 of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 79A(1): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
