@@ -2,11 +2,11 @@
 
 - **(1)** This section applies to any dispute between a society and a member thereof, or a representative of a member, in his capacity as a member, in respect of any matter except the construction or effect of—
 
-  - **(a)** A mortgage instrument; or
+  - **(a)** a mortgage instrument; or
 
-  - **(b)** Any other contract contained in any document other than the society's rules.
+  - **(b)** any other contract contained in any document other than the society's rules.
 
-- **(2)** Sections 109 to 112 of this Act shall have effect in respect of disputes to which this section applies, but, except so far as a society's rules otherwise expressly provide, shall not have effect in respect of any other dispute.
+- **(2)** Sections 109 to 112 shall have effect in respect of disputes to which this section applies, but, except so far as a society's rules otherwise expressly provide, shall not have effect in respect of any other dispute.
 
 - **(3)** Where the provisions of those sections have effect, and in accordance therewith a dispute is to be determined by arbitration, no Court shall have jurisdiction to determine it except so far as those provisions confer jurisdiction in that behalf.
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- In subsection (3) the words or by the Registrar were omitted, as from 27 November 1970, by section 8(2)(b) Building Societies Amendment Act 1970 (1970 No 117).
+- Section 108(3): amended, on 27 November 1970, by section 8(2)(b) of the Building Societies Amendment Act 1970 (1970 No 117).

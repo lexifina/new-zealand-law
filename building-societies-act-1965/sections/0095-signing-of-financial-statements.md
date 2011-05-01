@@ -8,6 +8,4 @@
 
 ## History
 
-- Sections 92 to 97 were substituted, as from 1 September 1987, by section 20 Building Societies Amendment Act 1987 (1987 No 175).
-- Section 95 was substituted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106).
-- Section 95 was substituted, as from 15 April 2004, by section 5 Building Societies Amendment Act 2004 (2004 No 22).
+- Section 95: substituted, on 15 April 2004, by section 5 of the Building Societies Amendment Act 2004 (2004 No 22).

@@ -4,23 +4,23 @@
 
 - **(2)** A society may be put into liquidation by the appointment by the Court as liquidator of a named person or an Official Assignee for a named district.
 
-- **(3)** An application for the appointment of a liquidator under subsection (2) of this section may be made by—
+- **(3)** An application for the appointment of a liquidator under subsection (2) may be made by—
 
-  - **(a)** A member authorised by special resolution to make the application:
+  - **(a)** a member authorised by special resolution to make the application:
 
-  - **(b)** A judgment creditor for a sum exceeding $100:
+  - **(b)** a judgment creditor for a sum exceeding $100:
 
-  - **(c)** The Registrar in the exercise of any power conferred by this Act.
+  - **(c)** the FMAin the exercise of any power conferred by this Act.
 
 - **(4)** Subject to the provisions of this Act and of any regulations made under this Act, a society shall be deemed for the purposes of any liquidation under this section to be a company, and the provisions of Parts 16 and 17 of the Companies Act 1993 relating to the liquidation of companies, so far as they are applicable and with the necessary modifications, shall apply accordingly.
 
-- **(5)** Where in the exercise of any power conferred by this Act the Registrar makes an application under this section, the Court may, if it thinks fit, having regard to the interests of those members of the society (if any) who were not responsible for the relevant default, and to all the other circumstances, refuse to make an order appointing a liquidator, and may make its refusal subject to any conditions.
+- **(5)** Where in the exercise of any power conferred by this Act the FMA makes an application under this section, the Court may, if it thinks fit, having regard to the interests of those members of the society (if any) who were not responsible for the relevant default, and to all the other circumstances, refuse to make an order appointing a liquidator, and may make its refusal subject to any conditions.
 
-- **(6)** The conditions that the Court may impose under subsection (5) of this section may include conditions for ensuring—
+- **(6)** The conditions that the Court may impose under subsection (5) may include conditions for ensuring—
 
-  - **(a)** That the society be dissolved under section 114 or section 115 of this Act; or
+  - **(a)** that the society be dissolved under section 114 or section 115; or
 
-  - **(b)** That the society unite under section 32 of this Act with another society, or that it transfer its engagements to another society under section 33 of this Act—
+  - **(b)** that the society unite under section 32 with another society, or that it transfer its engagements to another society under section 33—
 
   and may also include conditions for ensuring that the relevant default be made good, and that the costs of the proceedings on the application be met by the person or persons responsible for that default.
 
@@ -28,4 +28,6 @@
 
 ## History
 
-- Sections 118, 119, and 120 were substituted, as from 1 July 1994, by section 8 Building Societies Amendment Act 1993 (1993 No 111). *See* section 9 of that Act for the transitional provisions applying to the winding up of societies.
+- Section 118: substituted, on 1 July 1994, by section 8 of the Building Societies Amendment Act 1993 (1993 No 111).
+- Section 118(3)(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 118(5): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

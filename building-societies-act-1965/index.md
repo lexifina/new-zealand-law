@@ -18,7 +18,11 @@
 
 ### Part 2: Constitution of building societies
 
-> This heading was substituted for the previous heading Purposes and General Powers of Societies, as from 1 September 1987, by section 4(1) Building Societies Amendment Act 1987 (1987 No 175).
+> Heading: substituted, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).
+
+> Heading: inserted, on 1 April 1981, by section 9(1) of the Building Societies Amendment Act 1980.
+
+> Heading: inserted, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 
 *Functions and general powers of building societies*
@@ -90,7 +94,9 @@
 
 ### Part 3: Advances
 
-> Parts 3, 4, 5 and 6 (sections 35 to 71) were repealed, and Part 5A (sections 56A to 56G) inserted, as from 1 September 1987, by sections 12 and 13 Building Societies Amendment Act 1987 (1987 No 175).
+> Part 3: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
+
+> Heading: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 35: Advances on security of mortgage of land for residential purposes](sections/0035-advances-on-security-of-mortgage-of-land-for-residential-purposes.md) *(repealed)*
 - [Section 36](sections/0036.md) *(repealed)*
@@ -118,7 +124,7 @@
 
 ### Part 4: Investment and banking of surplus funds
 
-> Parts 3, 4, 5 and 6 (sections 35 to 71) were repealed, and Part 5A (sections 56A to 56G) inserted, as from 1 September 1987, by sections 12 and 13 Building Societies Amendment Act 1987 (1987 No 175).
+> Part 4: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 54: Interpretation](sections/0054-interpretation.md) *(repealed)*
 - [Section 55: Investment and banking of surplus funds](sections/0055-investment-and-banking-of-surplus-funds.md) *(repealed)*
@@ -126,7 +132,7 @@
 
 ### Part 5: Borrowing powers, investors and depositors
 
-> Parts 3, 4, 5 and 6 (sections 35 to 71) were repealed, and Part 5A (sections 56A to 56G) inserted, as from 1 September 1987, by sections 12 and 13 Building Societies Amendment Act 1987 (1987 No 175).
+> Part 5: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 56: Borrowing powers](sections/0056-borrowing-powers.md) *(repealed)*
 - [Section 57: Restrictions on savings bank deposits](sections/0057-restrictions-on-savings-bank-deposits.md) *(repealed)*
@@ -140,7 +146,7 @@
 
 ### Part 5A: Investment and borrowing
 
-> Parts 3, 4, 5 and 6 (sections 35 to 71) were repealed, and Part 5A (sections 56A to 56G) inserted, as from 1 September 1987, by sections 12 and 13 Building Societies Amendment Act 1987 (1987 No 175).
+> Part 5A: inserted, on 1 September 1987, by section 13 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 56A: Investment powers](sections/0056a-investment-powers.md)
 - [Section 56B: Borrowing powers](sections/0056b-borrowing-powers.md)
@@ -152,7 +158,7 @@
 
 ### Part 6: Powers of control of Registrar
 
-> Parts 3, 4, 5 and 6 (sections 35 to 71) were repealed, and Part 5A (sections 56A to 56G) inserted, as from 1 September 1987, by sections 12 and 13 Building Societies Amendment Act 1987 (1987 No 175).
+> Part 6: repealed, on 1 September 1987, by section 12 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 64: Power to order suspension of borrowing and subscriptions for shares](sections/0064-power-to-order-suspension-of-borrowing-and-subscriptions-for-shares.md) *(repealed)*
 - [Section 65: Procedure to be followed in making order](sections/0065-procedure-to-be-followed-in-making-order.md) *(repealed)*
@@ -240,7 +246,7 @@
 
 ### Part 7A: Conversion to company
 
-> Part 7A (comprising sections 113A to 113S and heading) was inserted, as from 1 September 1987, by section 26 Building Societies Amendment Act 1987 (1987 No 175).
+> Part 7A: inserted, on 1 September 1987, by section 26 of the Building Societies Amendment Act 1987 (1987 No 175).
 
 - [Section 113A: Building society may approve scheme for conversion of society into company under Companies Act 1955](sections/0113a-building-society-may-approve-scheme-for-conversion-of-society-into-com.md)
 - [Section 113B: Cancellation of approval of scheme for conversion by High Court](sections/0113b-cancellation-of-approval-of-scheme-for-conversion-by-high-court.md)
@@ -292,7 +298,7 @@
 - [Section 122A: Powers of inspection of Registrar](sections/0122a-powers-of-inspection-of-registrar.md)
 - [Section 122B: Registrar may refuse to disclose information relating to inspection](sections/0122b-registrar-may-refuse-to-disclose-information-relating-to-inspection.md)
 - [Section 122C: Appeals from decisions under section 122B](sections/0122c-appeals-from-decisions-under-section-122b.md)
-- [Section 122D: Power of Registrar to require actuary's certificate as to appropriations by ballot](sections/0122d-power-of-registrar-to-require-actuary-s-certificate-as-to-appropriatio.md)
+- [Section 122D: Power of FMA to require actuary's certificate as to appropriations by ballot](sections/0122d-power-of-fma-to-require-actuary-s-certificate-as-to-appropriations-by.md)
 - [Section 123: Inspections and special meetings](sections/0123-inspections-and-special-meetings.md)
 - [Section 124: Compulsory cancellation or suspension of registration](sections/0124-compulsory-cancellation-or-suspension-of-registration.md)
 - [Section 125: Cancellation of registration at request of society](sections/0125-cancellation-of-registration-at-request-of-society.md)

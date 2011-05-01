@@ -6,5 +6,5 @@
 
 ## History
 
-- In subsection (1) the words or the Registrar where the dispute is referred to him were omitted, as from 27 November 1970, by section 8(2)(d) Building Societies Amendment Act 1970.
-- Subsection (2) was repealed, as from 1 July 1997, by section 17 Arbitration Act 1996 (1996 No 99).
+- Section 113(1): amended, on 27 November 1970, by section 8(2)(d) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 113(2): repealed, on 1 July 1997, by section 17 of the Arbitration Act 1996 (1996 No 99).

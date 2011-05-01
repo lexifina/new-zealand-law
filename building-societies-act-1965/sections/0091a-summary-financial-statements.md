@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 91A was inserted, as from 15 April 2004, by section 3 Building Societies Amendment Act 2004 (2004 No 22).
+- Section 91A: inserted, on 15 April 2004, by section 3 of the Building Societies Amendment Act 2004 (2004 No 22).

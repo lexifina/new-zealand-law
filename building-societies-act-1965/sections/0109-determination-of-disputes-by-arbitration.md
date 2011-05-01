@@ -4,9 +4,9 @@
 
 - **(2)** Every such reference to arbitration shall be—
 
-  - **(a)** To a sole arbitrator agreed on by the parties to the dispute; or
+  - **(a)** to a sole arbitrator agreed on by the parties to the dispute; or
 
-  - **(b)** If the parties do not agree on a sole arbitrator, to 2 arbitrators, one to be appointed by each party to the dispute, with power to the 2 arbitrators to appoint an umpire.
+  - **(b)** if the parties do not agree on a sole arbitrator, to 2 arbitrators, one to be appointed by each party to the dispute, with power to the 2 arbitrators to appoint an umpire.
 
 - **(3)** No such arbitrator or umpire shall be beneficially interested, whether directly or indirectly, in the funds of the society.
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 109 was substituted, as from 27 November 1970, by section 7(1) Building Societies Amendment Act 1970 (1970 No 117). *See* section 7(2) and (3) of that Act.
-- Subsection (4) was substituted by section 25 Building Societies Amendment Act 1987 (1987 No 175).
+- Section 109: substituted, on 27 November 1970, by section 7(1) of the Building Societies Amendment Act 1970 (1970 No 117).
+- Section 109(4): substituted, by section 25 of the Building Societies Amendment Act 1987 (1987 No 175).

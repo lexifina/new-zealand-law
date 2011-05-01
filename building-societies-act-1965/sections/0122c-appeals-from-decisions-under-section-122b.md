@@ -1,6 +1,6 @@
 # Section 122C: Appeals from decisions under section 122B
 
-- **(1)** Any person who is aggrieved by the refusal of any person to disclose any information under section 122B of this Act may appeal to the Court within 21 days after being notified of that refusal, or within such further time as the Court may allow.
+- **(1)** Any person who is aggrieved by the refusal of any person to disclose any information under section 122B may appeal to the Court within 21 days after being notified of that refusal, or within such further time as the Court may allow.
 
 - **(2)** On hearing the appeal, the Court may confirm the refusal, or give such directions or make such determination in the matter as the Court thinks fit.
 

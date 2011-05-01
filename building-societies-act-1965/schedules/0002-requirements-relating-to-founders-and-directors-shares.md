@@ -8,11 +8,11 @@ In this Schedule—
 
 **The relevant period of 5 years** means—
 
-- **(a)** Where the relevant shares are issued in compliance with subsection (1) of section 29 of this Act, the period of 5 years beginning with the date on which a certificate is issued by the Registrar under that subsection; and
+- **(a)** where the relevant shares are issued in compliance with subsection (1) of section 29, the period of 5 years beginning with the date on which a certificate is issued by the Registrar under that subsection; and
 
-- **(b)** Where the relevant shares are issued in compliance with section 70 of this Act, the period of 5 years beginning with the date of the service on the society of a notice under that section:
+- **(b)** where the relevant shares are issued in compliance with section 70, the period of 5 years beginning with the date of the service on the society of a notice under that section:
 
-**The relevant shares** means shares issued by a society in compliance with subsection (1) of section 29 or section 70 of this Act.
+**The relevant shares** means shares issued by a society in compliance with subsection (1) of section 29 or section 70.
 
 ## 2
 
@@ -34,9 +34,9 @@ Until the end of the relevant period of 5 years, and so long as the society is n
 
 - **(2)** Not less than one month before making the application, the Registrar shall send to the society notice of his or her decision, and may, if he or she thinks fit, afford to the society an opportunity of submitting, as an alternative to the liquidation of the society under the Companies Act 1993, proposals for—
 
-  - **(a)** Dissolving the society in one of the ways mentioned in sections 114 and 115 of this Act; or
+  - **(a)** dissolving the society in one of the ways mentioned in sections 114 and 115; or
 
-  - **(b)** Uniting the society under section 32 of this Act with another society, or transferring its engagements to another society under section 33 of this Act;—
+  - **(b)** uniting the society under section 32 with another society, or transferring its engagements to another society under section 33;—
 
   and the Registrar may, having regard to the proposals, postpone his or her decision to make the application.
 
@@ -46,13 +46,13 @@ Until the end of the relevant period of 5 years, and so long as the society is n
 
 ## 6
 
-- **(1)** Until the end of the relevant period of 5 years, the society shall not, without the consent of the Registrar, unite with another society under section 32 of this Act, or transfer its engagements to another society under section 33 of this Act, unless the other society (or, in the case of a union with 2 or more societies, one of those societies) has been incorporated for more than 5 years and has assets which exceed $200,000 in value.
+- **(1)** Until the end of the relevant period of 5 years, the society shall not, without the consent of the Registrar, unite with another society under section 32, or transfer its engagements to another society under section 33, unless the other society (or, in the case of a union with 2 or more societies, one of those societies) has been incorporated for more than 5 years and has assets which exceed $200,000 in value.
 
 - **(2)** In giving his consent under this clause—
 
-  - **(a)** To a union, where any of the holders of the relevant shares will become holders of shares in the society formed on the union; or
+  - **(a)** to a union, where any of the holders of the relevant shares will become holders of shares in the society formed on the union; or
 
-  - **(b)** To a transfer of engagements, where any of the holders of the relevant shares will become holders of shares in the society to which the engagements are transferred—
+  - **(b)** to a transfer of engagements, where any of the holders of the relevant shares will become holders of shares in the society to which the engagements are transferred—
 
   the Registrar may attach to his consent conditions that are in his opinion equivalent to the conditions that under the foregoing provisions of this Schedule attach to the relevant shares.
 

@@ -2,13 +2,13 @@
 
 - **(1)** Subject to the provisions of this section, the Registrar, with the approval of the Minister, may cancel or suspend the registration of a society if he is satisfied—
 
-  - **(a)** That a certificate of incorporation has been obtained for the society by fraud or mistake; or
+  - **(a)** that a certificate of incorporation has been obtained for the society by fraud or mistake; or
 
-  - **(b)** That the society exists for an illegal purpose; or
+  - **(b)** that the society exists for an illegal purpose; or
 
-  - **(c)** That the society has wilfully, and after notice from the Registrar, contravened any of the provisions of this Act; or
+  - **(c)** that the society has wilfully, and after notice from the Registrar, contravened any of the provisions of this Act; or
 
-  - **(d)** That the society has ceased to exist.
+  - **(d)** that the society has ceased to exist.
 
 - **(2)** Any cancellation or suspension of registration under this section shall be effected in writing signed by the Registrar.
 

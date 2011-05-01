@@ -4,10 +4,10 @@
 
 - **(2)** Any power, right, or authority that a society has pursuant to this Act may be exercised—
 
-  - **(a)** As a principal, agent, attorney, contractor, trustee, or otherwise:
+  - **(a)** as a principal, agent, attorney, contractor, trustee, or otherwise:
 
-  - **(b)** By or through an agent, attorney, contractor, trustee, or otherwise.
+  - **(b)** by or through an agent, attorney, contractor, trustee, or otherwise.
 
 ## History
 
-- Section 9 was repealed, the preceding heading was substituted, and sections 9A to 9F were inserted, as from 1 September 1987, by section 4(1) Building Societies Amendment Act 1987 (1987 No 175).
+- Section 9B: inserted, on 1 September 1987, by section 4(1) of the Building Societies Amendment Act 1987 (1987 No 175).

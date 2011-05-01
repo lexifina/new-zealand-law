@@ -26,8 +26,5 @@
 
 ## History
 
-- Section 97A was inserted, as from 1 September 1987, by section 20 Building Societies Amendment Act 1987 (1987 No 175).
-- Section 97A(2): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
-- Subsection (2) was amended, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106) by substituting the words Except in the case of a society that is an issuer within the meaning of section 4 of the Financial Reporting Act 1993, 2 for the word Two.
-- Subsection (2A) was inserted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106).
-- Section 97A was substituted, as from 15 April 2004, by section 6 Building Societies Amendment Act 2004 (2004 No 22).
+- Section 97A: substituted, on 15 April 2004, by section 6 of the Building Societies Amendment Act 2004 (2004 No 22).
+- Section 97A(2): substituted, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

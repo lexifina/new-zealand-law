@@ -4,6 +4,6 @@
 
 - **(2)** This section applies—
 
-  - **(a)** To any document sent to the Registrar under or pursuant to this Act; and
+  - **(a)** to any document sent to the Registrar under or pursuant to this Act; and
 
-  - **(b)** To any document consisting of a statement issued by a society pursuant to subsection (1) of section 34 of this Act.
+  - **(b)** to any document consisting of a statement issued by a society pursuant to subsection (1) of section 34.

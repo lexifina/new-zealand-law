@@ -6,9 +6,9 @@
 
 - **(3)** For the purposes of this section—
 
-  - **(a)** Notice of a meeting shall be taken to be duly given if the notice is given in the manner provided by this Act and by the society's rules:
+  - **(a)** notice of a meeting shall be taken to be duly given if the notice is given in the manner provided by this Act and by the society's rules:
 
-  - **(b)** A meeting of a society shall be taken to be duly held if it is held in the manner provided by the society's rules.
+  - **(b)** a meeting of a society shall be taken to be duly held if it is held in the manner provided by the society's rules.
 
 - **(4)** Notwithstanding anything in a society's rules, the business that may be dealt with at the annual general meeting, or at any other meeting, shall include any resolution to be passed as a special resolution.
 
@@ -16,5 +16,6 @@
 
 ## History
 
-- Subsection (2) was amended, as from 22 December 1980, by section 16(a) and (b) Building Societies Amendment Act 1980 (1980 No 92) by substituting the words all the members aged 18 years or more for the words all the members, and by substituting the expression $50 for the words two dollars.
-- Subsection (2) was further amended, as from 1 September 1987, by section 16 Building Societies Amendment Act 1987 (1987 No 175) by substituting the expression $200 for the expression $50.
+- Section 81(2): amended, on 1 September 1987, by section 16 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 81(2): amended, on 22 December 1980, by section 16(a) of the Building Societies Amendment Act 1980 (1980 No 92).
+- Section 81(2): amended, on 22 December 1980, by section 16(b) of the Building Societies Amendment Act 1980 (1980 No 92).

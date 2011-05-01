@@ -4,4 +4,4 @@
 
 - **(2)** Where any such register, record, or book of account is not kept by making records in a bound book but is kept by some other means, adequate precautions shall be taken for guarding against falsification and for facilitating its discovery.
 
-- **(3)** Where default is made in complying with subsection (2) of this section, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
+- **(3)** Where default is made in complying with subsection (2), the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.

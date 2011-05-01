@@ -1,16 +1,16 @@
 # Section 113H: Prohibition on issue of terminating or bonus balloting shares in company to which society converts
 
-- **(1)** No shares shall be issued in the capital of a company into which a society has become converted pursuant to this Part of this Act that—
+- **(1)** No shares shall be issued in the capital of a company into which a society has become converted pursuant to this Part that—
 
-  - **(a)** Are to terminate at the end of given periods or on the attainment of specified results; or
+  - **(a)** are to terminate at the end of given periods or on the attainment of specified results; or
 
-  - **(b)** Entitle the holder to participate in a ballot for the purpose of ascertaining which of the holders of such shares are entitled to receive any prizes arising in respect of those shares.
+  - **(b)** entitle the holder to participate in a ballot for the purpose of ascertaining which of the holders of such shares are entitled to receive any prizes arising in respect of those shares.
 
-- **(2)** Nothing in subsection (1) of this section prevents a company into which a society has become converted from issuing any shares that,—
+- **(2)** Nothing in subsection (1) prevents a company into which a society has become converted from issuing any shares that,—
 
-  - **(a)** If the company is incorporated under the Companies Act 1955, a company incorporated under that Act is authorised or permitted to issue; or
+  - **(a)** if the company is incorporated under the Companies Act 1955, a company incorporated under that Act is authorised or permitted to issue; or
 
-  - **(b)** If the company is incorporated under the Companies Act 1933, a company incorporated under that Act is authorised or permitted to issue.
+  - **(b)** if the company is incorporated under the Companies Act 1933, a company incorporated under that Act is authorised or permitted to issue.
 
 ## History
 

@@ -4,9 +4,9 @@
 
 - **(2)** Notice of every union of societies shall be sent to the Registrar for registration.
 
-- **(3)** If any society fails to send notice to the Registrar under subsection (2) of this section, the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
+- **(3)** If any society fails to send notice to the Registrar under subsection (2), the society, and every officer of the society who is in default, shall be guilty of an offence against this Act.
 
 ## History
 
-- Sections 32, 33, and 34 were substituted, and section 34A and its preceding heading inserted, as from 1 September 1987, by section 11 Building Societies Amendment Act 1987 (1987 No 175).
-- Section 32(2): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 32: substituted, on 1 September 1987, by section 11 of the Building Societies Amendment Act 1987 (1987 No 175).
+- Section 32(2): amended, on 20 September 2007, by section 7 of the Building Societies Amendment Act 2007 (2007 No 43).

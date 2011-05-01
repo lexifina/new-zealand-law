@@ -4,7 +4,7 @@
 
   - **(a)** register the document in the register; and
 
-  - **(b)** give written advice of the registration to the person from whom the document was received (except in the case of an annual turn or the financial statements and reports referred to in section 97A(1)).
+  - **(b)** give written advice of the registration to the person from whom the document was received (except in the case of an annual return or the financial statements and reports referred to in section 97A(1)).
 
 - **(2)** Neither registration nor refusal of registration of a document by the Registrar affects, or creates a presumption as to, the validity or invalidity of the document or the correctness or otherwise of the information contained in it.
 

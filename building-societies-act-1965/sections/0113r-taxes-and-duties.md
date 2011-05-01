@@ -2,9 +2,9 @@
 
 For the purposes of the Acts of Parliament specified in the Schedule to the Tax Administration Act 1994, and any other enactment that imposes or provides for the collection of a tax, duty, levy, rate, or other charge—
 
-- **(a)** Any society that has become converted into a company and the company into which the society has become converted shall be deemed to be the same person; and
+- **(a)** any society that has become converted into a company and the company into which the society has become converted shall be deemed to be the same person; and
 
-- **(b)** All transactions entered into by, and acts of, the society before the conversion date shall be deemed to have been entered into by, or to be those of, the company and to have been entered into or performed by the company at the time when they were entered into or performed by the society.
+- **(b)** all transactions entered into by, and acts of, the society before the conversion date shall be deemed to have been entered into by, or to be those of, the company and to have been entered into or performed by the company at the time when they were entered into or performed by the society.
 
 ## History
 

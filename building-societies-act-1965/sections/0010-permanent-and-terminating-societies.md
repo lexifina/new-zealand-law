@@ -6,18 +6,18 @@
 
 - **(3)** A terminating society is a society—
 
-  - **(a)** Which by its rules is to terminate—
+  - **(a)** which by its rules is to terminate—
 
-    - **(i)** At a fixed date; or
+    - **(i)** at a fixed date; or
 
-    - **(ii)** When a result specified in its rules is attained; or
+    - **(ii)** when a result specified in its rules is attained; or
 
-  - **(b)** Which has included in its capital any subscriptions paid in respect of groups of shares which are to terminate at the end of given periods or on the attainment of specified results.
+  - **(b)** which has included in its capital any subscriptions paid in respect of groups of shares which are to terminate at the end of given periods or on the attainment of specified results.
 
 - **(4)** No society shall, on or after the 1st day of April 1981, issue or re-issue any shares in groups which are to terminate at the end of given periods or on the attainment of specified results.
 
-- **(5)** Notwithstanding subsection (1) of this section, no terminating society shall be first registered under this Act on or after the 1st day of April 1981.
+- **(5)** Notwithstanding subsection (1), no terminating society shall be first registered under this Act on or after the 1st day of April 1981.
 
 ## History
 
-- Section 10 was substituted by section 3 Building Societies Amendment Act 1980.
+- Section 10: substituted, by section 3 of the Building Societies Amendment Act 1980.

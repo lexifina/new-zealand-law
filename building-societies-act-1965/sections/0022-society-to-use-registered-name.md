@@ -4,4 +4,4 @@
 
   Provided that the Registrar may from time to time, by writing, authorise any society to use for any specified purpose or purposes any abbreviation of that name approved by him in that behalf.
 
-- **(2)** If any society contravenes the provisions of subsection (1) of this section, the society, and every director of the society who is a party to the contravention, shall be guilty of an offence and shall be liable to a fine not exceeding $20 and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence has continued.
+- **(2)** If any society contravenes the provisions of subsection (1), the society, and every director of the society who is a party to the contravention, shall be guilty of an offence and shall be liable to a fine not exceeding $20 and, if the offence is a continuing one, to a further fine not exceeding $20 for every day during which the offence has continued.

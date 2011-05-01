@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 97B was inserted, as from 15 April 2004, by section 6 Building Societies Amendment Act 2004 (2004 No 22).
+- Section 97B: inserted, on 15 April 2004, by section 6 of the Building Societies Amendment Act 2004 (2004 No 22).

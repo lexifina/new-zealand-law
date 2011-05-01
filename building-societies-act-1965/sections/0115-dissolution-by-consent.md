@@ -4,15 +4,15 @@
 
 - **(2)** The instrument of dissolution shall set out—
 
-  - **(a)** The liabilities and assets of the society, in detail:
+  - **(a)** the liabilities and assets of the society, in detail:
 
-  - **(b)** The number of members, and the amount standing to their credit in the society's books:
+  - **(b)** the number of members, and the amount standing to their credit in the society's books:
 
-  - **(c)** The claims of depositors and other creditors, and the provision to be made for their payment:
+  - **(c)** the claims of depositors and other creditors, and the provision to be made for their payment:
 
-  - **(d)** The intended appropriation or division of the funds and property of the society:
+  - **(d)** the intended appropriation or division of the funds and property of the society:
 
-  - **(e)** The names of one or more persons to be appointed as trustees for the purposes of the dissolution, and their remuneration.
+  - **(e)** the names of one or more persons to be appointed as trustees for the purposes of the dissolution, and their remuneration.
 
 - **(3)** Alterations in the instrument of dissolution may be made with the like consent, testified in the same manner.
 
