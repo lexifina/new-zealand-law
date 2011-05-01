@@ -12,10 +12,14 @@
 
 - **(3)** The Minister may give such notice whether or not the Board has recommended that there be any change to those contributions but shall not do so without prior consultation with the Board.
 
-- **(4)** Neither the Minister nor the Board may give a notice under this section unless reasonably satisfied, after due enquiry and (in the case of the Minister) taking advice from the Government Actuary, and having regard only to the financial position of the DBP contributors scheme (and not that of the DBP annuitants scheme) or the aircrew superannuation scheme, as the case may be, that the increases or decreases—
+- **(4)** Neither the Minister nor the Board may give a notice under this section unless reasonably satisfied, after due enquiry and having regard only to the financial position of the DBP contributors scheme (and not that of the DBP annuitants scheme) or the aircrew superannuation scheme, as the case may be, that the increases or decreases—
 
   - **(a)** are necessary in order to ensure that any trust fund in respect of the DBP contributors scheme or aircrew superannuation scheme is not in a deficit or surplus position, or to reduce such deficit or surplus position, taking account of the scheme's projected liabilities, the value of its property, and the projected level of future contributions to the scheme; and
 
   - **(b)** will result in contributions being at a level which, on reasonable assumptions, is likely to achieve neither a surplus nor a deficit in the trust fund of the DBP contributors scheme or aircrew superannuation scheme at the time that the last contributor to that scheme ceases to so contribute.
 
 - **(5)** Any notice under subsection (2) shall specify the date on which such increases or decreases are to be implemented, but that date shall not be less than 3 months after the date of the notice.
+
+## History
+
+- Section 44(4): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -2,7 +2,11 @@
 
 In this Act, unless the context otherwise requires,—
 
-**actuary** means a person who is a Fellow of the New Zealand Society of Actuaries
+**actuary** means—
+
+- **(a)** a person who is a Fellow of the New Zealand Society of Actuaries Incorporated; or
+
+- **(b)** a person whom the Board considers to have an equivalent professional qualification
 
 **aircrew superannuation scheme** means that part of the Standard Scheme for Local Authorities Superannuation (including Harbourmasters and (Ships') Pilots) which is known as the Aircrew Superannuation Scheme
 
@@ -77,8 +81,6 @@ In this Act, unless the context otherwise requires,—
   - **(ii)** the Board as trustee of that unit trust or pool
 
 **global asset trust** means the trust referred to in clause 2 of Schedule 2 which is to be established in accordance with the proposal
-
-**Government Actuary** includes any actuary for the time being authorised by delegation by the Government Actuary to exercise or perform any of the powers or functions of the Government Actuary
 
 **instrument** includes—
 
@@ -168,6 +170,8 @@ and **manage** and **manager** have corresponding meanings
 
 ## History
 
+- Section 2 *actuary*: substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 *existing scheme* or *scheme* paragraph (b): amended, on 29 October 1997, by section 3 of the National Provident Fund Restructuring Amendment Act 1997 (1997 No 83).
+- Section 2 *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2 *proposal*: amended, on 8 May 1992, by section 2 of the National Provident Fund Restructuring Amendment Act 1992 (1992 No 38).
