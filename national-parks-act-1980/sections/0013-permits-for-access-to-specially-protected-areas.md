@@ -2,7 +2,7 @@
 
 - **(1)** No person shall enter or remain in any specially protected area, except under the authority of and in accordance with a permit issued by the Minister under this section.
 
-- **(2)** The Minister may from time to time issue a permit under this section to one or more persons granting access to any specially protected area and may amend or revoke any such permit at any time.
+- **(2)** The Minister may from time to time issue a permit under this section to 1 or more persons granting access to any specially protected area and may amend or revoke any such permit at any time.
 
 - **(3)** Every such permit shall contain such conditions as the Minister determines.
 

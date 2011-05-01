@@ -20,7 +20,7 @@
 
   - **(b)** the proposed liberation is not inconsistent with any general policy statement, conservation management strategy, or management plan having effect in relation to the area.
 
-- **(4)** Subject to subsection (3) of this section, if—
+- **(4)** Subject to subsection (3), if—
 
   - **(a)** the doing of anything in a wilderness area is in conformity with the conservation management strategy or management plan for the area; and
 
@@ -30,8 +30,8 @@
 
 - **(5)** If satisfied that the undertaking of any scientific test or study in a wilderness area is necessary or desirable for the preservation of indigenous natural resources, the Minister may authorise it.
 
-- **(6)** Nothing in subsection (2) of this section prevents the doing of anything necessary for any person's protection or because of some emergency involving any person's property.
+- **(6)** Nothing in subsection (2) prevents the doing of anything necessary for any person's protection or because of some emergency involving any person's property.
 
 ## History
 
-- Section 14: substituted, on 25 November 1994, by section 5 of the National Parks Amendment Act 1994 (1994 No 112).
+- Section 14: replaced, on 25 November 1994, by section 5(1) of the National Parks Amendment Act 1994 (1994 No 112).

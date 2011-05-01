@@ -1,14 +1,14 @@
 # Section 44: General policy for parks
 
-- **(1)** The Authority may, in accordance with subsections (2) to (7) of this section, adopt statements of general policy for national parks and amend such statements so that they are adapted to changing circumstances or in accordance with increased knowledge.
+- **(1)** The Authority may, in accordance with subsections (2) to (7), adopt statements of general policy for national parks and amend such statements so that they are adapted to changing circumstances or in accordance with increased knowledge.
 
 - **(2)** Every statement of general policy shall be prepared initially in draft form by the Director-General in consultation with the Authority.
 
-- **(3)** Unless the Authority acting under subsection (7) of this section otherwise resolves, the Director-General shall, on the direction of the Authority,—
+- **(3)** Unless the Authority acting under subsection (7) otherwise resolves, the Director-General shall, on the direction of the Authority,—
 
   - **(a)** give notice by advertisement published in daily newspapers circulating in the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin of the availability of the draft statement of general policy for public inspection; and
 
-  - **(b)** in that notice invite persons and organisations interested to lodge with the Director-General written comments on the draft statements of general policy before a date specified in the notice being not less than 2 months after the date of publication of the notice; and
+  - **(b)** in that notice invite persons and organisations interested to lodge with the Director-General written comments on the draft statements of general policy before a date specified in the notice being not less than 2 months after the date of publication of the notice; and
 
   - **(c)** make the draft statement of general policy available for public inspection, free of charge, during ordinary office hours at the office of the Director-General at Wellington and at such other places as the Authority decides.
 

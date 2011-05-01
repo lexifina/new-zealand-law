@@ -6,5 +6,4 @@
 
 ## History
 
-- Section 11(2): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 11(2): amended, on 25 November 1994, by section 4(1) of the National Parks Amendment Act 1994 (1994 No 112).

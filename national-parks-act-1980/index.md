@@ -34,7 +34,7 @@
 
 ### Part 2: National Parks and Reserves Authority
 
-> Heading: repealed, on 10 April 1990, by section 112(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: repealed, on 25 May 1990, by section 112(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 17: National Parks and Reserves Authority](sections/0017-national-parks-and-reserves-authority.md) *(repealed)*
 - [Section 18: Functions of Authority](sections/0018-functions-of-authority.md)
@@ -50,21 +50,21 @@
 - [Section 27: Fees and travelling expenses of members of Authority](sections/0027-fees-and-travelling-expenses-of-members-of-authority.md) *(repealed)*
 - [Section 28: Public Bodies Meetings Act 1962 to apply to Authority](sections/0028-public-bodies-meetings-act-1962-to-apply-to-authority.md) *(repealed)*
 
-### Part 3: National Parks and Reserves Boards
+### Part 3: National parks and reserves boards
 
-> Heading: repealed, on 10 April 1990, by section 114(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+> Heading: repealed, on 19 July 1990, by section 114(2) of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 29: National parks and reserves boards](sections/0029-national-parks-and-reserves-boards.md) *(repealed)*
 - [Section 30: Functions of Boards](sections/0030-functions-of-boards.md)
 - [Section 31: Board may release recommendations, reports, or advice to public](sections/0031-board-may-release-recommendations-reports-or-advice-to-public.md) *(repealed)*
-- [Section 32: Membership of Boards](sections/0032-membership-of-boards.md) *(repealed)*
-- [Section 33: Term of office of members of Board](sections/0033-term-of-office-of-members-of-board.md) *(repealed)*
-- [Section 34: Chairman of Board](sections/0034-chairman-of-board.md) *(repealed)*
+- [Section 32: Membership of boards](sections/0032-membership-of-boards.md) *(repealed)*
+- [Section 33: Term of office of members of board](sections/0033-term-of-office-of-members-of-board.md) *(repealed)*
+- [Section 34: Chairman of board](sections/0034-chairman-of-board.md) *(repealed)*
 - [Section 35: Meetings of Board](sections/0035-meetings-of-board.md) *(repealed)*
-- [Section 36: Director-General entitled to attend meetings of Board](sections/0036-director-general-entitled-to-attend-meetings-of-board.md) *(repealed)*
-- [Section 37: Servicing of Boards](sections/0037-servicing-of-boards.md) *(repealed)*
-- [Section 38: Fees and travelling expenses of members of Board](sections/0038-fees-and-travelling-expenses-of-members-of-board.md) *(repealed)*
-- [Section 39: Public Bodies Meetings Act 1962 to apply to Board](sections/0039-public-bodies-meetings-act-1962-to-apply-to-board.md) *(repealed)*
+- [Section 36: Director-General entitled to attend meetings of board](sections/0036-director-general-entitled-to-attend-meetings-of-board.md) *(repealed)*
+- [Section 37: Servicing of boards](sections/0037-servicing-of-boards.md) *(repealed)*
+- [Section 38: Fees and travelling expenses of members of board](sections/0038-fees-and-travelling-expenses-of-members-of-board.md) *(repealed)*
+- [Section 39: Public Bodies Meetings Act 1962 to apply to board](sections/0039-public-bodies-meetings-act-1962-to-apply-to-board.md) *(repealed)*
 
 ### Part 4: Administration
 
@@ -148,8 +148,8 @@
 
 ### Part 8: Miscellaneous provisions
 
-- [Section 72: Former Authority and Boards to cease to exist](sections/0072-former-authority-and-boards-to-cease-to-exist.md)
-- [Section 73: Assets, liabilities, and rights of former Authority and Boards transferred to Crown](sections/0073-assets-liabilities-and-rights-of-former-authority-and-boards-transferr.md)
+- [Section 72: Former Authority and boards to cease to exist](sections/0072-former-authority-and-boards-to-cease-to-exist.md)
+- [Section 73: Assets, liabilities, and rights of former Authority and boards transferred to Crown](sections/0073-assets-liabilities-and-rights-of-former-authority-and-boards-transferr.md)
 - [Section 74: Director-General may execute documents on behalf of the Crown](sections/0074-director-general-may-execute-documents-on-behalf-of-the-crown.md)
 - [Section 75: Director-General may act in proceedings on behalf of the Crown](sections/0075-director-general-may-act-in-proceedings-on-behalf-of-the-crown.md)
 - [Section 76: Certificates of title in respect of national parks](sections/0076-certificates-of-title-in-respect-of-national-parks.md)

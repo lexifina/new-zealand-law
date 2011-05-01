@@ -1,4 +1,4 @@
-# Section 39: Public Bodies Meetings Act 1962 to apply to Board
+# Section 39: Public Bodies Meetings Act 1962 to apply to board
 
 *[repealed]*
 

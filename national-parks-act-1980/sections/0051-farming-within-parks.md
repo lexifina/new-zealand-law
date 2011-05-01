@@ -2,8 +2,8 @@
 
 - **(1)** This section applies to farming land and grazing land that, in the public interest, should continue to be farmed or grazed.
 
-- **(2)** The Minister may, in accordance with the management plan for the park, grant concessions under section 49 of this Act over any part of the park that is land to which this section applies.
+- **(2)** The Minister may, in accordance with the management plan for the park, grant concessions under section 49 over any part of the park that is land to which this section applies.
 
 ## History
 
-- Section 51: substituted, on 1 July 1996, by section 7 of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 51: replaced, on 1 July 1996, by section 7 of the National Parks Amendment Act 1996 (1996 No 4).

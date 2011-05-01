@@ -6,7 +6,7 @@
 
   - **(a)** can be granted without permanently affecting the rights of the public in respect of the park; and
 
-  - **(b)** is not inconsistent with section 4 of this Act.
+  - **(b)** is not inconsistent with section 4.
 
 - **(3)** The Minister may impose a reasonable charge for the use of any facilities (other than a path or track) provided by the Minister in or in respect of any park.
 
@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 49: substituted, on 1 July 1996, by section 5(1) of the National Parks Amendment Act 1996 (1996 No 4).
-- Section 49(7): added, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).
+- Section 49: replaced, on 1 July 1996, by section 5(1) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 49(7): inserted, on 21 October 2000, by section 22 of the Forests (West Coast Accord) Act 2000 (2000 No 45).

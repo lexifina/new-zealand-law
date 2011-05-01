@@ -16,7 +16,7 @@
 
   - **(g)** setting apart and prescribing conditions and fixing charges for the use of parking areas within any park, and providing for the removal from any such area of any motor vehicle parked there in breach of any such condition:
 
-  - **(h)** prohibiting or regulating the use of any internal combustion engine in any park, whether or not that engine is the means of propulsion of any vehicle, boat, machinery, or appliance.
+  - **(h)** prohibiting or regulating the use of any internal combustion engine in any park, whether or not that engine is the means of propulsion of any vehicle, boat, machinery, or appliance:
 
   - **(i)** prescribing conditions on which persons may be permitted to enter or remain in any wilderness area within any park:
 
@@ -26,14 +26,14 @@
 
   - **(l)** prescribing conditions upon which operators and pilots in command of aircraft may land and take off or set down, pick up, or recover within any park any person, livestock, carcass, or article of any description:
 
-  - **(m)** prescribing fines, not exceeding $500 in any one case, for the breach of any bylaw made under paragraphs (a) to (j) of this subsection:
+  - **(m)** prescribing fines, not exceeding $500 in any one case, for the breach of any bylaw made under paragraphs (a) to (j):
 
-  - **(n)** prescribing fines, not exceeding $5,000 in any one case, for the breach of any bylaw made under paragraph (k) or paragraph (l) of this subsection.
+  - **(n)** prescribing fines, not exceeding $5,000 in any one case, for the breach of any bylaw made under paragraph (k) or paragraph (l).
 
-- **(2)** Bylaws may be made under subsection (1) of this section in respect of parks generally, or in respect of any one or more of those parks.
+- **(2)** Bylaws may be made under subsection (1) in respect of parks generally, or in respect of any 1 or more of those parks.
 
 - **(3)** The publication in the *Gazette* of any bylaws purporting to have been made under this section shall be conclusive evidence that the bylaws have been made under this section.
 
 ## History
 
-- Section 56(1)(d): substituted, on 10 April 1990, by section 124 of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 56(1)(d): replaced, on 10 April 1990, by section 124 of the Conservation Law Reform Act 1990 (1990 No 31).

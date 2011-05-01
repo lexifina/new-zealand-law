@@ -8,4 +8,8 @@
 
   - **(b)** in that notice invite persons and organisations interested to send to the Director-General written suggestions on the proposal under investigation.
 
-- **(3)** The Director-General shall, on receiving any such request, give notice to the Minister of Energy of the proposal under investigation.
+- **(3)** The Director-General shall, on receiving any such request, give notice to the responsible Minister of the Crown of the proposal under investigation.
+
+## History
+
+- Section 8(3): amended, on 2 January 1990, pursuant to section 4(a) of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).

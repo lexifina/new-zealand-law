@@ -6,7 +6,7 @@
 
 - **(3)** Where any vehicle is so removed, the owner or other person in charge of the vehicle shall be liable to the Crown for the cost of removing the vehicle and for the charges that, under bylaws made under this Act, would be payable for the use of that parking space if the vehicle had been parked there by the owner or other person in charge.
 
-- **(4)** Unless, within 2 months after the date on which a vehicle is removed under subsection (1) or subsection (2) of this section, the owner or some other person removes the vehicle from the park or other place where it is stored and pays to the Minister on behalf of the Crown the cost of removing and storing it under subsection (1) of this section or, as the case may be, the cost of removing it under subsection (2) of this section and the parking charges payable under that subsection, then,—
+- **(4)** Unless, within 2 months after the date on which a vehicle is removed under subsection (1) or subsection (2), the owner or some other person removes the vehicle from the park or other place where it is stored and pays to the Minister on behalf of the Crown the cost of removing and storing it under subsection (1) or, as the case may be, the cost of removing it under subsection (2) and the parking charges payable under that subsection, then,—
 
   - **(a)** if the vehicle—
 
@@ -14,7 +14,7 @@
 
     - **(ii)** is a motor vehicle and no licence to use the vehicle for the current licensing year is affixed to it,—
 
-    the Minister may give not less than 14 days' notice by advertisement in 2 issues of a newspaper circulating in the district in which the park is situated, of his intention to sell or destroy the vehicle:
+    the Minister may give not less than 14 days' notice by advertisement in 2 issues of a newspaper circulating in the district in which the park is situated, of his intention to sell or destroy the vehicle:
 
   - **(b)** if—
 
@@ -22,24 +22,28 @@
 
     - **(ii)** a licence to use the vehicle for the current licensing year is affixed to it,—
 
-    the Minister may give not less than 14 days' notice to the last registered owner of the vehicle of his intention to sell or destroy the vehicle.
+    the Minister may give not less than 14 days' notice to the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle of his intention to sell or destroy the vehicle.
 
-- **(5)** Any notice under subsection (4)(b) of this section may be given by personal delivery to the last registered owner, or by posting it to him by registered letter addressed to him at his last known place of residence or business in New Zealand.
+- **(5)** Any notice under subsection (4)(b) may be given by personal delivery to the person in question, or by posting it to him by registered letter addressed to him at his last known place of residence or business in New Zealand.
 
-- **(6)** Unless, before the expiry of the notice given under subsection (4) of this section, the owner of the vehicle—
+- **(6)** Unless, before the expiry of the notice given under subsection (4), the owner of the vehicle—
 
-  - **(a)** pays to the Minister on behalf of the Crown the cost of removing and storing the vehicle under subsection (1) of this section, or, as the case may be, the cost of removing it under subsection (2) of this section and the parking charges payable under that subsection, and, in either case, the cost of any advertisements published under this section; and
+  - **(a)** pays to the Minister on behalf of the Crown the cost of removing and storing the vehicle under subsection (1), or, as the case may be, the cost of removing it under subsection (2) and the parking charges payable under that subsection, and, in either case, the cost of any advertisements published under this section; and
 
   - **(b)** removes the vehicle from the park or other place to which it was removed,—
 
   the Minister may, at any time after the expiry of the notice, sell the vehicle to any person who shall thereupon become the lawful owner of the vehicle, or the Minister may cause the vehicle to be destroyed.
 
-- **(7)** The proceeds of the sale of any vehicle sold in accordance with this section shall be the property of the Crown and shall be paid into the Public Account to the credit of the Trust Account and applied under section 57 of this Act as if it were money received under this Act.
+- **(7)** The proceeds of the sale of any vehicle sold in accordance with this section shall be the property of the Crown and shall be paid into a Crown Bank Account and applied under section 57 as if it were money received under this Act.
 
-- **(8)** For the purposes of this section, and without limiting the meaning of the term *abandoned*, a boat or vehicle shall be deemed to have been abandoned if it is left unused for a period of more than 1 month without the approval of the Minister.
+- **(8)** For the purposes of this section, and without limiting the meaning of the term *abandoned*, a boat or vehicle shall be deemed to have been abandoned if it is left unused for a period of more than 1 month without the approval of the Minister.
 
-- **(9)** In this section expressions defined in the Transport (Vehicle and Driver Registration and Licensing) Act 1986 have, in relation to any motor vehicle, the meanings so defined.
+- **(9)** In this section expressions defined in the Land Transport Act 1998 have, in relation to any motor vehicle, the meanings so defined.
 
 ## History
 
+- Section 71(4)(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 71(5): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 71(7): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 71(9): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 71(9): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

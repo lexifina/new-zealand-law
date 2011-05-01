@@ -1,6 +1,6 @@
 # Section 56C: Requirements in relation to dog control permits
 
-- **(1)** The Director-General, in exercising his or her powers under subsection (1) or subsection (3)(b) of section 56B of this Act, shall have regard to—
+- **(1)** The Director-General, in exercising his or her powers under subsection (1) or subsection (3)(b) of section 56B, shall have regard to—
 
   - **(a)** any actual or potential risk to protected wildlife vulnerable to dogs that is on or in the vicinity of the national park or the part of the national park in respect of which the permit is sought:
 
@@ -18,7 +18,7 @@
 
     that may or will occur in the national park or in relation to the use of the national park.
 
-- **(2)** The Director-General shall not issue a dog control permit under section 56B(1) of this Act unless he or she is satisfied—
+- **(2)** The Director-General shall not issue a dog control permit under section 56B(1) unless he or she is satisfied—
 
   - **(a)** that a dog is essential for the proposed activity; and
 

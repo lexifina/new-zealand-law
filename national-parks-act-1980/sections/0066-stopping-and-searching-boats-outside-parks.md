@@ -2,19 +2,19 @@
 
 - **(1)** Any authorised officer who has good cause to suspect that an offence against this Act or any bylaws made under this Act has been committed on or from or in respect of any boat or by any person on any boat, may, while that boat is within the territorial sea of New Zealand, and if he has reasonable cause to believe that evidence relating to the offence is on that boat,—
 
-  - **(a)** at any time that is reasonable in the circumstances, stop, board, and search the boat; and
+  - **(a)** at any time that is reasonable in the circumstances, stop, Board, and search the boat; and
 
-  - **(b)** inspect, seize, and detain any specimens of plants or animals, rock, mineral, soil, or protected New Zealand objects on board that he has good cause to believe have been taken from a park; and
+  - **(b)** inspect, seize, and detain any specimens of plants or animals, rock, mineral, soil, or protected New Zealand objects on Board that he has good cause to believe have been taken from a park; and
 
   - **(c)** arrest without warrant any person whom he has good cause to suspect of having committed such an offence.
 
-- **(2)** Any authorised officer may exercise the powers conferred on him by subsection (1) of this section with the aid of such assistants as he considers to be necessary for the purpose.
+- **(2)** Any authorised officer may exercise the powers conferred on him by subsection (1) with the aid of such assistants as he considers to be necessary for the purpose.
 
-- **(3)** When exercising any power conferred by subsection (1) of this section, an authorised officer shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
+- **(3)** When exercising any power conferred by subsection (1), an authorised officer shall produce evidence of his or her identity and authority whenever reasonably requested to do so.
 
 - **(4)** Every person commits an offence against this Act who in any way prevents or attempts to prevent any authorised officer or any assistant of any authorised officer from exercising any power conferred by this section.
 
-- **(5)** Section 61 of this Act shall apply with respect to anything seized under subsection (1)(b) of this section as if it had been seized under that section.
+- **(5)** Section 61 shall apply with respect to anything seized under subsection (1)(b) as if it had been seized under that section.
 
 - **(6)** In this section the term **authorised officer** means—
 
@@ -32,4 +32,4 @@
 
 - Section 66(1)(a): amended, on 10 April 1990, by section 126(1) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 66(1)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 66(3): substituted, on 10 April 1990, by section 126(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 66(3): replaced, on 10 April 1990, by section 126(2) of the Conservation Law Reform Act 1990 (1990 No 31).

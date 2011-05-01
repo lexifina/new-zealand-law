@@ -2,9 +2,9 @@
 
 In addition to the functions specified elsewhere in this Act or in any other Act, the functions of the Authority shall be—
 
-- **(a)** to prepare and approve statements of general policy for national parks in accordance with section 44 of this Act:
+- **(a)** to prepare and approve statements of general policy for national parks in accordance with section 44:
 
-- **(b)** to approve management plans and amendments to and reviews of management plans for national parks in accordance with section 48 of this Act:
+- **(b)** to approve management plans and amendments to and reviews of management plans for national parks in accordance with section 48:
 
 - **(c)** to advise the Minister or the Director-General on the priorities for the expenditure of any money appropriated by Parliament for the purposes of this Act:
 

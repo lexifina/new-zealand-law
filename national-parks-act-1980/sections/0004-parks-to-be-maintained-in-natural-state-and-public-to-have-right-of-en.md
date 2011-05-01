@@ -2,7 +2,7 @@
 
 - **(1)** It is hereby declared that the provisions of this Act shall have effect for the purpose of preserving in perpetuity as national parks, for their intrinsic worth and for the benefit, use, and enjoyment of the public, areas of New Zealand that contain scenery of such distinctive quality, ecological systems, or natural features so beautiful, unique, or scientifically important that their preservation is in the national interest.
 
-- **(2)** It is hereby further declared that, having regard to the general purposes specified in subsection (1) of this section, national parks shall be so administered and maintained under the provisions of this Act that—
+- **(2)** It is hereby further declared that, having regard to the general purposes specified in subsection (1), national parks shall be so administered and maintained under the provisions of this Act that—
 
   - **(a)** they shall be preserved as far as possible in their natural state:
 

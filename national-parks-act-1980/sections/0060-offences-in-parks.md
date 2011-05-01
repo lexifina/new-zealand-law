@@ -24,7 +24,7 @@
 
   - **(k)** in any way interferes with or damages the natural or historic features of any park; or
 
-  - **(l)** contravenes or fails to comply with section 51A of this Act.
+  - **(l)** contravenes or fails to comply with section 51A.
 
 - **(2)** Every person commits an offence against this Act who—
 
@@ -36,7 +36,7 @@
 
   - **(d)** unlawfully alters, obliterates, defaces, pulls up, removes, interferes with, or destroys any boundary marks, or any stamp, mark, sign, poster, intentions book, concession, or other right or authority issued by the Minister or the Department.
 
-- **(3)** Every person commits an offence against this Act who uses, receives, sells, or otherwise disposes of any item specified in paragraph (d) or paragraph (h) of subsection (1) of this section knowing it to have been removed unlawfully from any park.
+- **(3)** Every person commits an offence against this Act who uses, receives, sells, or otherwise disposes of any item specified in paragraph (d) or paragraph (h) of subsection (1) knowing it to have been removed unlawfully from any park.
 
 - **(4)** Every person commits an offence against this Act who, without being authorised by the Minister (the proof of which shall be on the person charged),—
 
@@ -46,18 +46,19 @@
 
   - **(c)** from outside a park, shoots at any animal or any other object or thing inside the park with any firearm.
 
-- **(5)** Where any person is found discharging a firearm in contravention of subsection (4) of this section, section 61(6) of this Act shall apply in respect of that firearm in all respects as if it were illegally in the possession of that person in the park.
+- **(5)** Where any person is found discharging a firearm in contravention of subsection (4), section 61(6) shall apply in respect of that firearm in all respects as if it were illegally in the possession of that person in the park.
 
 - **(6)** Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence, be liable to pay the cost of repairing or restoring any damage done to the park, or to any plant or property growing or being in the park in the course of committing such an offence.
 
-- **(7)** Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence and in addition to any costs for which he may be liable under subsection (6) of this section, be liable to pay twice the full market value of any animal or substance removed from the park if the District Court Judge is satisfied that the animal or substance was so removed in the course of committing such an offence for commercial or other gain.
+- **(7)** Any person convicted of an offence under this section shall, in addition to any penalty for which he may be liable for the offence and in addition to any costs for which he may be liable under subsection (6), be liable to pay twice the full market value of any animal or substance removed from the park if the District Court Judge is satisfied that the animal or substance was so removed in the course of committing such an offence for commercial or other gain.
 
-- **(8)** For the purposes of subsections (6) and (7) of this section, the cost or value shall be assessed by a District Court Judge, and shall be recoverable summarily in like manner as a fine.
+- **(8)** For the purposes of subsections (6) and (7), the cost or value shall be assessed by a District Court Judge, and shall be recoverable summarily in like manner as a fine.
 
 ## History
 
 - Section 60(1)(d): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 60(1)(j): substituted, on 1 July 1996, by section 10(1) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(1)(j): replaced, on 1 July 1996, by section 10(1) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 60(1)(l): inserted, on 1 July 1996, by section 10(2) of the National Parks Amendment Act 1996 (1996 No 4).
+- Section 60(2)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 60(2)(c): amended, on 1 July 1996, by section 10(3)(a) of the National Parks Amendment Act 1996 (1996 No 4).
 - Section 60(2)(d): amended, on 1 July 1996, by section 10(3)(b) of the National Parks Amendment Act 1996 (1996 No 4).

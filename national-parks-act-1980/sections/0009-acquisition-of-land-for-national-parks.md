@@ -6,4 +6,4 @@
 
   - **(b)** the land, easement, or interest may be taken or otherwise acquired under the Public Works Act 1928 as for a public work under that Act.
 
-- **(2)** All land, easements, or interests in land acquired under subsection (1) of this section shall vest in Her Majesty for national park purposes, and all lands acquired by the Minister by way of lease under this section shall, during the term of the lease, be subject to this Act.
+- **(2)** All land, easements, or interests in land acquired under subsection (1) shall vest in Her Majesty for national park purposes, and all lands acquired by the Minister by way of lease under this section shall, during the term of the lease, be subject to this Act.

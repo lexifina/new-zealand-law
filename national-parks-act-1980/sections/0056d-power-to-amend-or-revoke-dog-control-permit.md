@@ -1,6 +1,6 @@
 # Section 56D: Power to amend or revoke dog control permit
 
-The Director-General may amend or revoke a dog control permit issued under section 56B(1) of this Act.
+The Director-General may amend or revoke a dog control permit issued under section 56B(1).
 
 ## History
 

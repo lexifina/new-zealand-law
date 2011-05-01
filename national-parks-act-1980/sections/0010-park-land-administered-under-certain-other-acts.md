@@ -10,13 +10,12 @@
 
   - **(a)** making any decision or taking any action under this Act that affects the administration of the Tourist and Health Resorts Control Act 1908; or
 
-  - **(b)** making any bylaw under section 56 of this Act that affects the administration of the Tourist and Health Resorts Control Act 1908.
+  - **(b)** making any bylaw under section 56 that affects the administration of the Tourist and Health Resorts Control Act 1908.
 
 ## History
 
-- Section 10(1): amended, by section 21(2) of the Tourist Hotel Corporation of New Zealand 1989 (1989 No 130).
-- Section 10(2): amended, by section 21(1) of the Tourist Hotel Corporation of New Zealand 1989 (1989 No 130).
-- Section 10(2): amended, by section 21(2) of the Tourist Hotel Corporation of New Zealand 1989 (1989 No 130).
+- Section 10(1): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
+- Section 10(2): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(3): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(4)(a): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
 - Section 10(4)(b): amended, on 23 March 1990, by section 21(2) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).

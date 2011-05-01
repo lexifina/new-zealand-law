@@ -2,11 +2,11 @@
 
 - **(1)** In addition to the functions specified elsewhere in this Act or in any other Act, the functions of each Board shall be—
 
-  - **(a)** to recommend management plans, and the review or amendment of such plans, for parks within the jurisdiction of the Board in accordance with sections 45 to 47 of this Act:
+  - **(a)** to recommend management plans, and the review or amendment of such plans, for parks within the jurisdiction of the Board in accordance with sections 45 to 47:
 
   - **(b)** to consider and determine priorities for the implementation of management plans for national parks:
 
-  - **(c)** to make recommendations to the Minister for the appointment of honorary rangers under section 40 of this Act:
+  - **(c)** to make recommendations to the Minister for the appointment of honorary rangers under section 40:
 
   - **(d)** to review and report to the Director-General or the Authority, as appropriate, on the effectiveness of the administration of the general policies for national parks within the jurisdiction of the Board:
 
@@ -30,6 +30,8 @@
 
 ## History
 
-- Section 30(1)(a): substituted, on 10 April 1990, by section 113(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(a): replaced, on 10 April 1990, by section 113(1) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(d): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987(1987 No 65).
 - Section 30(1)(e): repealed, on 10 April 1990, by section 113(2) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 30(1)(f): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 30(2): inserted, on 10 April 1990, by section 113(3) of the Conservation Law Reform Act 1990 (1990 No 31).

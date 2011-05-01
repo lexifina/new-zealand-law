@@ -2,7 +2,7 @@
 
 The Department shall, subject to this Act, and in accordance with—
 
-- **(a)** any statements of general policy adopted under section 44 of this Act; and
+- **(a)** any statements of general policy adopted under section 44; and
 
 - **(aa)** any conservation management strategy for the time being in force in respect of a park; and
 

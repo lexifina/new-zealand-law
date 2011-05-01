@@ -1,6 +1,6 @@
 # Section 56L: Strict liability
 
-- **(1)** In any prosecution for any offence against any provision of section 56I of this Act, it shall not be necessary for the prosecution to prove that the defendant intended to commit an offence.
+- **(1)** In any prosecution for any offence against any provision of section 56I, it shall not be necessary for the prosecution to prove that the defendant intended to commit an offence.
 
 - **(2)** It shall be a defence in any such prosecution if the defendant proves—
 

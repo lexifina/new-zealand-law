@@ -4,13 +4,13 @@
 
   - **(a)** a bylaw made under this Act; or
 
-  - **(b)** a dog control permit issued under section 56B of this Act; or
+  - **(b)** a dog control permit issued under section 56B; or
 
-  - **(c)** section 56E of this Act,—
+  - **(c)** section 56E,—
 
   seize that dog.
 
-- **(2)** Where a dog is in a national park by virtue of a permit issued under section 56B of this Act, any ranger may seize that dog if—
+- **(2)** Where a dog is in a national park by virtue of a permit issued under section 56B, any ranger may seize that dog if—
 
   - **(a)** the dog is not in the immediate vicinity of the holder of the permit and the ranger has good cause to suspect that there is a significant risk—
 
@@ -40,7 +40,7 @@
 
   that ranger or other person may seize that dog.
 
-- **(4)** Where a ranger has, under any provision of subsections (1) to (3) of this section, power to seize a dog but is of the opinion that it is impracticable to do so, that ranger may, without any further inquiry, destroy that dog.
+- **(4)** Where a ranger has, under any provision of subsections (1) to (3), power to seize a dog but is of the opinion that it is impracticable to do so, that ranger may, without any further inquiry, destroy that dog.
 
 ## History
 

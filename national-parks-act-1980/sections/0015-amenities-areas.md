@@ -4,4 +4,4 @@
 
 - **(2)** While any such area is set apart, the development and operation of recreational and public amenities and related services appropriate for the public use and enjoyment of the park may be authorised in accordance with this Act and the management plan.
 
-- **(3)** The principles applicable to national parks shall, notwithstanding section 4 of this Act, apply only so far as they are compatible with the development and operation of such amenities and services.
+- **(3)** The principles applicable to national parks shall, notwithstanding section 4, apply only so far as they are compatible with the development and operation of such amenities and services.
