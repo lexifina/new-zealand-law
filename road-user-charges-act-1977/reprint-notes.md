@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Road User Charges Act 1977.
-The eprint incorporates all the amendments to the Act as at 15 October 2010.
+The eprint incorporates all the amendments to the Act as at 1 May 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -32,6 +32,8 @@ Road User Charges (Rates) Order 2010
 Road User Charges (Rates) Order 2009
 
 Road User Charges Amendment Act 2009
+
+Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60): section 17
 

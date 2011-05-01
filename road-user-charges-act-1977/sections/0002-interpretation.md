@@ -78,7 +78,7 @@
 
   - **(b)** any person for the time being authorised by the chief executive to exercise or perform any of the powers, duties, or functions of the Registrar under this Act
 
-  **registration plate** means a registration plate issued under the Transport Act 1962 or the Transport (Vehicle and Driver Registration and Licensing) Act 1986; and includes a trade plate and a personalised registration plate
+  **registration plate** means a registration plate issued under the Transport Act 1962 or the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or Part 17 of the Land Transport Act 1998; and includes a trade plate and a personalised registration plate
 
   **road** includes a highway (whether or not it has been declared to be a State highway) and a street
 
@@ -138,6 +138,7 @@
 - Section 2(1) *petrol* paragraph (a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 2(1) *Registrar*: substituted, on 30 April 1997, by section 2(1) of the Road User Charges Amendment Act 1997 (1997 No 7).
 - Section 2(1) *registration plate*: substituted, on 30 April 1986, by section 56(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
+- Section 2(1) *registration plate*: amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *supplementary licence*: amended, on 1 April 1993, by section 2(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
 - Section 2(1) *time licence*: amended, on 1 April 1993, by section 2(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
 - Section 2(1) *trailer*: substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
