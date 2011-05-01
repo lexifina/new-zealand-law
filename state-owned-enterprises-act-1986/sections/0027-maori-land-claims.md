@@ -8,4 +8,4 @@ The submission in respect of any land or interest in land of a claim under secti
 
 ## History
 
-- Section 27: substituted, on 9 December 1987, by section 10(1) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
+- Section 27: substituted (with effect on 9 December 1987), on 30 June 1988, by section 10(1) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).

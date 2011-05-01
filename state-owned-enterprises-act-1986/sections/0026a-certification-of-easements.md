@@ -4,9 +4,9 @@
 
 - **(2)** The District Land Registrar shall enter a memorial of the easement upon the relevant certificate of title by reference to the certificate in which it is described as if that certificate were the instrument creating the easement.
 
-- **(3)** Where a memorial of an easement is entered upon the relevant certificate of title under subsection (2) of this section, the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the Land Transfer Act 1952.
+- **(3)** Where a memorial of an easement is entered upon the relevant certificate of title under subsection (2), the easement shall be treated for all purposes including all subsequent dealings as if it had been created under the Land Transfer Act 1952.
 
 ## History
 
-- Section 26A: inserted, on 10 April 1992, by section 6 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Section 26A(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 26A: inserted, on 10 April 1992, by section 6 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 26A(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).

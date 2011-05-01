@@ -1,12 +1,10 @@
 # Schedule 4: Transitional provisions
 
-*Made under Section 32(2)*
+*Made under s 32(2)*
 
-*(Having effect in respect of the period beginning on 1 April 1987 and ending with the close of 31 December 1987)*
+*(Having effect in respect of the period beginning on 1 April 1987 and ending with the close of 31 December 1987)*
 
-### 1
-
-### Civil Aviation Act 1964
+### Part 1: Civil Aviation Act 1964
 
 ## 1
 
@@ -14,11 +12,9 @@ The Civil Aviation Act 1964 shall have effect as if, after section 32, there wer
 
 ## 32A: Application of Act to Airways Corporation of New Zealand Limited
 
-Every reference in sections 11 and 27 of this Act to the Minister shall be deemed to include a reference to the Airways Corporation of New Zealand Limited.
+Every reference in sections 11 and 27 to the Minister shall be deemed to include a reference to the Airways Corporation of New Zealand Limited.
 
-### 2
-
-### Electricity Act 1968
+### Part 2: Electricity Act 1968
 
 ## 2
 
@@ -42,7 +38,7 @@ Every reference in sections 11 and 27 of this Act to the Minister shall be deeme
 
 ## 7
 
-> Schedule 4 clause 7: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+> Schedule 4 clause 7: repealed, on 8 August 1990, by section 4(2) of the Electricity Amendment Act 1990 (1990 No 95).
 
 ## 8
 
@@ -86,9 +82,7 @@ The following enactments shall have effect as if, for every reference therein to
 
 > Schedule 4 clause 14: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
 
-### 3
-
-### Land Act 1948
+### Part 3: Land Act 1948
 
 ## 15
 
@@ -100,11 +94,11 @@ The following enactments shall have effect as if, for every reference therein to
 
 ## 17
 
-The Land Act 1948 shall have effect in respect of any land transferred to the Land Corporation Limited pursuant to the State-Owned Enterprises Act 1986 where at the date of transfer there is a lease, licence, permit, or tenancy in respect of that land to which any or all of the following provisions of the Land Act 1948 (or any corresponding provisions of any former Land Act, as the case may be) apply, and those provisions shall continue to apply to that lease, licence, permit, or tenancy (and any renewal thereof pursuant to a right expressly conferred thereby or by any Act) as if the land were still Crown land subject to this Act and every reference in those provisions to a Commissioner of Crown Lands, the Land Settlement Board, the Board, or the Department included a reference to the Land Corporation Limited:
+The Land Act 1948 shall have effect in respect of any land transferred to the Land Corporation Limited pursuant to the State-Owned Enterprises Act 1986 where at the date of transfer there is a lease, licence, permit, or tenancy in respect of that land to which any or all of the following provisions of the Land Act 1948 (or any corresponding provisions of any former Land Act, as the case may be) apply, and those provisions shall continue to apply to that lease, licence, permit, or tenancy (and any renewal thereof pursuant to a right expressly conferred thereby or by any Act) as if the land were still Crown land subject to this Act and every reference in those provisions to a Commissioner of Crown Lands, the Land Settlement Board, the board, or the department included a reference to the Land Corporation Limited:
 
 - **(a)** sections 18, 50, 50A to 50F, 56, 60, 60A, 60B, and 65:
 
-- **(b)** Subsections (1), (2), and (4) of section 67:
+- **(b)** subsections (1), (2), and (4) of section 67:
 
 - **(c)** sections 68, 68A, 69, and 81 to 85:
 
@@ -114,11 +108,9 @@ The Land Act 1948 shall have effect in respect of any land transferred to the La
 
 - **(f)** sections 122 to 124, 124A, 125, 126, 127, 131, 132, 132A, and 133 to 151:
 
-- **(g)** sections 153 to 158, 160, 164A, 164B, 170, 170A, 170B, 171, 174, and 183.
+- **(g)** sections 153 to 158, 160, 164A, 164B, 170, 170A, 170B, 171, 174, and 183.”
 
-### 4
-
-### Post Office Act 1959
+### Part 4: Post Office Act 1959
 
 ## 18
 
@@ -126,7 +118,7 @@ The Post Office Act 1959 shall have effect as if this Act had effected the repea
 
 ## 19
 
-The definition of the term *officer* in section 3 of the Post Office Act 1959 shall have effect as if, after the words Post Office wherever they occur, there were inserted in each case the words New Zealand Post Limited, Telecom Corporation of New Zealand Limited, and Post Office Bank Limited, as the case may be.
+The definition of the term officer in section 3 of the Post Office Act 1959 shall have effect as if, after the words Post Office wherever they occur, there were inserted in each case the words New Zealand Post Limited, Telecom Corporation of New Zealand Limited, and Post Office Bank Limited, as the case may be.
 
 ## 20
 
@@ -140,21 +132,21 @@ Where the person for the time being holding the office of Director-General also 
 
 Section 8 of the Post Office Act 1959 shall have effect as if subsection (1) had been repealed, and the following subsection substituted:
 
-- **(1)** The Deputy Director-General shall perform all powers, functions, and duties in respect of which the Director-General has pursuant to section 7A of this Act notified the Postmaster-General of the Director-General's inability to act, and shall, under the control of the Director-General, have the control and general administration of the Post Office.
+- **(1)** The Deputy Director-General shall perform all powers, functions, and duties in respect of which the Director-General has pursuant to section 7A notified the Postmaster-General of the Director-General's inability to act, and shall, under the control of the Director-General, have the control and general administration of the Post Office.
 
 ## 22
 
-Section 11(2) of the Post Office Act 1959 shall have effect as if, after the words under his control, there were inserted the words or who is an officer or employee of the Public Service, and, for the purposes of Parts 10 and 11 of the Post Office Act 1959 and any regulations made thereunder, any reference to an officer of the Department or to an officer of the Post Office shall be deemed to include an officer or employee of the Public Service.
+Section 11(2) of the Post Office Act 1959 shall have effect as if, after the words under his control, there were inserted the words or who is an officer or employee of the Public Service, and, for the purposes of Parts 10 and 11 of the Post Office Act 1959 and any regulations made thereunder, any reference to an officer of the department or to an officer of the Post Office shall be deemed to include an officer or employee of the Public Service.
 
 ## 23
 
-Sections 12 to 15, 20, 40, 42, 46, 70, 74(1), 74(3), 75, 76, and 77(2) of the Post Office Act 1959 shall have effect as if every reference therein to the Post Office, Postmaster-General, or Director-General were a reference to New Zealand Post Limited.
+Sections 12 to 15, 20, 40, 42, 46, 70, 74(1), 74(3), 75, 76, and 77(2) of the Post Office Act 1959 shall have effect as if every reference therein to the Post Office, Postmaster-General, or Director-General were a reference to New Zealand Post Limited.”
 
 ## 24
 
-Section 12(1) of the Post Office Act 1959 shall have effect as if the definition of *postal authority* were repealed, and the following definition substituted:
+Section 12(1) of the Post Office Act 1959 shall have effect as if the definition of postal authority were repealed, and the following definition substituted:
 
-**Postal authority**, in respect of New Zealand, means New Zealand Post Limited and, in respect of any other country, means the person or organisation having responsibilities most closely approximate to those of New Zealand Post Limited.
+**postal authority**, in respect of New Zealand, means New Zealand Post Limited and, in respect of any other country, means the person or organisation having responsibilities most closely approximate to those of New Zealand Post Limited.
 
 ## 25
 
@@ -176,9 +168,9 @@ Section 41(1) of the Post Office Act 1959 shall have effect as if, for the words
 
 Section 74(3) of the Post Office Act 1959 shall have effect—
 
-- **(a)** As if for the words Post Office, there were substituted the words New Zealand Post Limited; and
+- **(a)** as if for the words Post Office, there were substituted the words New Zealand Post Limited; and
 
-- **(b)** As if the words out of the Post Office Account were omitted.
+- **(b)** as if the words out of the Post Office Account were omitted.
 
 ## 30
 
@@ -190,11 +182,11 @@ Section 106(3) of the Post Office Act 1959 shall have effect as if, before the w
 
 ## 32
 
-> Schedule 4 clause 32: repealed, on 1 April 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
+> Schedule 4 clause 32: repealed (with effect on 1 April 1987), on 1 July 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
 
 ## 33
 
-> Schedule 4 clause 33: repealed, on 1 April 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
+> Schedule 4 clause 33: repealed (with effect on 1 April 1987), on 1 July 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
 
 ## 34
 
@@ -202,7 +194,7 @@ Sections 85 and 111 of the Post Office Act 1959 shall have effect as if, after t
 
 ## 35
 
-> Schedule 4 clause 35: repealed, on 1 April 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
+> Schedule 4 clause 35: repealed (with effect on 1 April 1987), on 1 July 1987, by section 7(2) of the Post Office Bank Act 1987 (1987 No 114).
 
 ## 36
 
@@ -210,11 +202,11 @@ Section 147 of the Post Office Act 1959 shall have effect as if there were added
 
 ## 37
 
-Sections 152(5) and 153(2) of the Post Office Act 1959 shall have effect as if the words by the Postmaster General were omitted in each case.
+Sections 152(5) and 153(2) of the Post Office Act 1959 shall have effect as if the words by the Postmaster-General were omitted in each case.
 
 ## 38
 
-Sections 156 and 158 of the Post Office Act 1959 shall have effect as if every reference therein to the Post Office or Postmaster- General included a reference to Telecom Corporation of New Zealand Limited.
+Sections 156 and 158 of the Post Office Act 1959 shall have effect as if every reference therein to the Post Office or Postmaster-General included a reference to Telecom Corporation of New Zealand Limited.
 
 ## 39
 
@@ -222,9 +214,7 @@ Section 159 of the Post Office Act 1959 shall have effect as if—
 
 - **(a)** there were added to subsection (3) the following paragraph:
 
-  - **(c)** is of a kind specified by the Governor-General by Order in Council.
-
-  :
+- **(“(c))** is of a kind specified by the Governor-General by Order in Council.”:
 
 - **(b)** there were added the following subsection:
 
@@ -234,9 +224,9 @@ Section 159 of the Post Office Act 1959 shall have effect as if—
 
 The Post Office Act 1959 shall have effect as if, after section 163, there were inserted the following section:
 
-## 163A: Part XI to bind the Crown
+## 163A: Part 11 to bind the Crown
 
-This Part of this Act shall bind the Crown.
+This Part shall bind the Crown.
 
 ## 41
 
@@ -258,6 +248,8 @@ Section 245A of the Post Office Act 1959 (as inserted by section 11 of the Post 
 
 ### Other enactments
 
+> Heading: repealed, on 1 April 1993, pursuant to section 173(2) of the Electricity Act 1992 (1992 No 122).
+
 ## 43
 
 > Schedule 4 clause 43: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
@@ -265,7 +257,3 @@ Section 245A of the Post Office Act 1959 (as inserted by section 11 of the Post 
 ## 44
 
 > Schedule 4 clause 44: repealed, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
-
-## History
-
-- Schedule 4: repealed, on

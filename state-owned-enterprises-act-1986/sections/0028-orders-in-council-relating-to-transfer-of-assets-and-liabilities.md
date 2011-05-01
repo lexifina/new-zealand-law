@@ -1,10 +1,10 @@
 # Section 28: Orders in Council relating to transfer of assets and liabilities
 
-- **(1)** For the purpose of facilitating the transfer of assets and liabilities to a State enterprise pursuant to this Act, the Governor-General may from time to time, by Order in Council, do any one or more of the following:
+- **(1)** For the purpose of facilitating the transfer of assets and liabilities to a State enterprise pursuant to this Act, the Governor-General may from time to time, by Order in Council, do any 1 or more of the following:
 
-  - **(a)** vest in or impose on a State enterprise any asset or liability (other than land to which section 24(1) of this Act applies), or any class of any such asset or liability, that the State enterprise has agreed to have transferred to it:
+  - **(a)** vest in or impose on a State enterprise any asset or liability (other than land to which section 24(1) applies), or any class of any such asset or liability, that the State enterprise has agreed to have transferred to it:
 
-  - **(b)** vest land in a State enterprise for the purposes of section 24(1) of this Act:
+  - **(b)** vest land in a State enterprise for the purposes of section 24(1):
 
   - **(c)** declare that a reference to the Crown or a Minister, officer, employee, department, or instrument of the Crown in any or all regulations, orders, notices, or documents shall be deemed to be or to include a reference to a State enterprise specified in the order:
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 28(1)(e): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 28(1)(e): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

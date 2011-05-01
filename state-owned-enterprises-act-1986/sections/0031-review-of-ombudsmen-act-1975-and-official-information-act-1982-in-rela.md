@@ -1,7 +1,7 @@
 # Section 31: Review of Ombudsmen Act 1975 and Official Information Act 1982 in relation to State enterprises
 
-The effect of the Ombudsmen Act 1975 and the Official Information Act 1982 on the operation of State enterprises shall be reviewed after the 1st day of April 1989 by a select committee appointed by the House of Representatives for this purpose.
-The committee shall report to the House of Representatives before the 1st day of April 1990, and shall state in its report—
+The effect of the Ombudsmen Act 1975 and the Official Information Act 1982 on the operation of State enterprises shall be reviewed after 1 April 1989 by a select committee appointed by the House of Representatives for this purpose.
+The committee shall report to the House of Representatives before 1 April 1990, and shall state in its report—
 
 - **(a)** whether, in its view, either or both of those Acts should continue to apply to State enterprises; and
 

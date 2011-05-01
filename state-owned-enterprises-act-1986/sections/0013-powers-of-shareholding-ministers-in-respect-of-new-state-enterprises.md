@@ -2,15 +2,15 @@
 
 - **(1)** Notwithstanding any other provision of this Act or the rules of any company,—
 
-  - **(a)** the shareholding Ministers may from time to time, by written notice to the board, direct the board of a company named in Schedule 2 to this Act to include in, or omit from, a statement of corporate intent for that company any provision or provisions of a kind referred to in paragraphs (a) to (h) of section 14(2) of this Act; and
+  - **(a)** the shareholding Ministers may from time to time, by written notice to the board, direct the board of a company named in Schedule 2 to include in, or omit from, a statement of corporate intent for that company any provision or provisions of a kind referred to in paragraphs (a) to (h) of section 14(2); and
 
-  - **(b)** the shareholding Ministers may, by written notice to the board, determine the amount of dividend payable by any company named in Schedule 2 to this Act in respect of any financial year or years,—
+  - **(b)** the shareholding Ministers may, by written notice to the board, determine the amount of dividend payable by any company named in Schedule 2 in respect of any financial year or years,—
 
   and any board to whom such a notice is given shall comply with the notice.
 
 - **(2)** Before giving any notice under this section, the shareholding Ministers shall—
 
-  - **(a)** have regard to Part 1 of this Act; and
+  - **(a)** have regard to Part 1; and
 
   - **(b)** consult the board concerned as to the matters to be referred to in the notice.
 

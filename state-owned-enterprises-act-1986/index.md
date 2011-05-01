@@ -32,7 +32,7 @@
 - [Section 16: Half-yearly reports](sections/0016-half-yearly-reports.md)
 - [Section 17: Information to be laid before House of Representatives](sections/0017-information-to-be-laid-before-house-of-representatives.md)
 - [Section 18: Other information](sections/0018-other-information.md)
-- [Section 19: Auditor-General to be auditor of state enterprises and subsidiaries](sections/0019-auditor-general-to-be-auditor-of-state-enterprises-and-subsidiaries.md)
+- [Section 19: Auditor-General to be auditor of State enterprises and subsidiaries](sections/0019-auditor-general-to-be-auditor-of-state-enterprises-and-subsidiaries.md)
 - [Section 20: Protection from disclosure of sensitive information](sections/0020-protection-from-disclosure-of-sensitive-information.md)
 
 ### Part 4: Miscellaneous provisions
@@ -48,7 +48,7 @@
 - [Section 27A: District Land Registrar to register necessary memorial](sections/0027a-district-land-registrar-to-register-necessary-memorial.md)
 - [Section 27B: Resumption of land on recommendation of Waitangi Tribunal](sections/0027b-resumption-of-land-on-recommendation-of-waitangi-tribunal.md)
 - [Section 27C: Resumption of land to be effected under Public Works Act 1981](sections/0027c-resumption-of-land-to-be-effected-under-public-works-act-1981.md)
-- [Section 27D: Resumption of Wahi Tapu](sections/0027d-resumption-of-wahi-tapu.md)
+- [Section 27D: Resumption of wahi tapu](sections/0027d-resumption-of-wahi-tapu.md)
 - [Section 28: Orders in Council relating to transfer of assets and liabilities](sections/0028-orders-in-council-relating-to-transfer-of-assets-and-liabilities.md)
 - [Section 29: Interpretation relating to transfer of assets and liabilities](sections/0029-interpretation-relating-to-transfer-of-assets-and-liabilities.md)
 - [Section 29A: Further provision relating to transfer of Crown assets and liabilities](sections/0029a-further-provision-relating-to-transfer-of-crown-assets-and-liabilities.md)

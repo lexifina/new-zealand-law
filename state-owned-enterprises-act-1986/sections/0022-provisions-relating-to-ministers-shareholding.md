@@ -2,7 +2,7 @@
 
 - **(1)** Shares in a State enterprise held in the name of a person described as the Minister of Finance or the responsible Minister shall be held by the person for the time being holding the office of Minister of Finance or responsible Minister, as the case may be.
 
-- **(2)** Notwithstanding any other enactment or rule of law, it shall not be necessary to complete or register a transfer of shares of the kind referred to in subsection (1) of this section consequent upon a change in the person holding the office of Minister of Finance or responsible Minister, as the case may be.
+- **(2)** Notwithstanding any other enactment or rule of law, it shall not be necessary to complete or register a transfer of shares of the kind referred to in subsection (1) consequent upon a change in the person holding the office of Minister of Finance or responsible Minister, as the case may be.
 
 - **(3)** Each shareholding Minister may exercise all the rights and powers attaching to the shares in a State enterprise held by that Minister.
 

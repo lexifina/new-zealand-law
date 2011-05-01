@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 14: substituted, on 10 April 1992, by section 3(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 14: substituted, on 10 April 1992, by section 3(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).

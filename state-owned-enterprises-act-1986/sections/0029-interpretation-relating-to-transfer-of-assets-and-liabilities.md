@@ -1,6 +1,6 @@
 # Section 29: Interpretation relating to transfer of assets and liabilities
 
-- **(1)** In this section and in sections 23 to 28 and 29A of this Act, unless the context otherwise requires,—
+- **(1)** In this section and in sections 23 to 28 and 29A, unless the context otherwise requires,—
 
   **agreement** includes a deed, a contract, an agreement, an arrangement, and an understanding, whether oral or written, express or implied, and whether or not enforceable at law
 
@@ -20,15 +20,15 @@
 
   - **(g)** goodwill, and any business undertaking:
 
-  - **(h)** all natural gas, petroleum, and other hydrocarbons:
+  - **(h)** all natural gas, petroleum, and other hydrocarbons
 
-  **Liabilities** includes—
+  **liabilities** includes—
 
   - **(a)** liabilities and obligations under any Act or agreement; and
 
   - **(b)** deposits and other debt securities within the meaning of the Securities Act 1978; and
 
-  - **(c)** contingent liabilities:
+  - **(c)** contingent liabilities
 
   **rights** includes powers, privileges, interests, licences, approvals, consents, benefits, and equities of any kind, whether actual, contingent, or prospective
 
@@ -46,14 +46,14 @@
 
   - **(e)** in the case of liabilities, the assumption thereof by a State enterprise.
 
-- **(2)** In this section and in sections 23 to 28 of this Act, a reference to **transfer**, **authorise**, or **grant** includes entering into an agreement to transfer, authorise, or grant, as the case may be.
+- **(2)** In this section and in sections 23 to 28, a reference to **transfer**, **authorise**, or **grant** includes entering into an agreement to transfer, authorise, or grant, as the case may be.
 
-- **(3)** This section and sections 23 to 28 of this Act shall have effect, and assets and liabilities may be transferred pursuant to this Act, notwithstanding any restriction, prohibition, or other provision contained in any Act, rule of law, or agreement that would otherwise apply.
+- **(3)** This section and sections 23 to 28 shall have effect, and assets and liabilities may be transferred pursuant to this Act, notwithstanding any restriction, prohibition, or other provision contained in any Act, rule of law, or agreement that would otherwise apply.
 
 - **(4)** Nothing in this Act shall limit any powers or rights that the Crown or a Minister has other than pursuant to this Act.
 
 ## History
 
-- Section 29(1): amended, on 10 April 1992, by section 10(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Section 29(1) *assets* paragraph (e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 29(1) *transfer* paragraph (b): amended, on 10 April 1992, by section 10(2) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 29(1): amended, on 10 April 1992, by section 10(1) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 29(1) *assets* paragraph (e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 29(1) *transfer* paragraph (b): amended, on 10 April 1992, by section 10(2) of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).

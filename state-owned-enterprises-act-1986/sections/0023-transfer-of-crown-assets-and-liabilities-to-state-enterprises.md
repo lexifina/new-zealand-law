@@ -1,6 +1,6 @@
 # Section 23: Transfer of Crown assets and liabilities to State enterprises
 
-- **(1)** Notwithstanding any Act, rule of law, or agreement, the shareholding Ministers for a State enterprise named in Schedule 2 to this Act may, on behalf of the Crown, do any one or more of the following:
+- **(1)** Notwithstanding any Act, rule of law, or agreement, the shareholding Ministers for a State enterprise named in Schedule 2 may, on behalf of the Crown, do any 1 or more of the following:
 
   - **(a)** transfer to the State enterprise assets and liabilities of the Crown (being assets and liabilities relating to the activities to be carried on by the State enterprise):
 
@@ -12,14 +12,14 @@
 
   for such consideration, and on such terms and conditions, as the shareholding Ministers may agree with the State enterprise.
 
-- **(2)** The responsible Minister shall lay before the House of Representatives any contract or other document entered into pursuant to subsection (1) of this section within 12 sitting days after the date thereof.
+- **(2)** The responsible Minister shall lay before the House of Representatives any contract or other document entered into pursuant to subsection (1) within 12 sitting days after the date thereof.
 
 - **(3)** Assets that are fixed to, or are under or over, any land may be transferred to a State enterprise pursuant to this Act whether or not any interest in the land is also transferred.
   Where any such asset is so transferred, the asset and the land shall be regarded as separate assets each capable of separate ownership.
 
 - **(4)** Any asset or liability of the Crown may be transferred to a State enterprise pursuant to this Act whether or not any Act or agreement relating to the asset or liability permits such transfer or requires any consent to such a transfer.
 
-- **(5)** Where a transfer of the kind described in subsection (4) of this section takes place—
+- **(5)** Where a transfer of the kind described in subsection (4) takes place—
 
   - **(a)** the transfer shall not entitle any person to terminate, alter, or in any way affect the rights or liabilities of the Crown, or the State enterprise under any Act or agreement:
 
@@ -43,7 +43,7 @@
 
   - **(c)** the State enterprise carries on that activity or part of that activity whether or not it also carries on any other activity,—
 
-  the provision referred to in paragraph (b) of this subsection shall, notwithstanding the transfer of the assets to the State enterprise, continue in force in favour of the Crown as if the State enterprise was part of the Crown, the Crown continued to carry on the activity, and any loss suffered by the State enterprise was a loss suffered by the Crown and not, by reason only of having been suffered by the State enterprise, an indirect or a consequential loss or a loss suffered by a third party.
+  the provision referred to in paragraph (b) shall, notwithstanding the transfer of the assets to the State enterprise, continue in force in favour of the Crown as if the State enterprise was part of the Crown, the Crown continued to carry on the activity, and any loss suffered by the State enterprise was a loss suffered by the Crown and not, by reason only of having been suffered by the State enterprise, an indirect or a consequential loss or a loss suffered by a third party.
 
 - **(6B)** In any case where—
 
@@ -53,7 +53,7 @@
 
   - **(c)** the State enterprise carries on that activity or part of that activity whether or not it also carries on any other activity,—
 
-  the provision referred to in paragraph (b) of this subsection shall, notwithstanding the transfer of the assets to the State enterprise, continue in force in favour of the Crown as if the State enterprise was part of the Crown, the Crown continued to carry on the activity, and as if the occurrence of any such event referred to in the provision in relation to the State enterprise was the occurrence of the event in relation to the Crown.
+  the provision referred to in paragraph (b) shall, notwithstanding the transfer of the assets to the State enterprise, continue in force in favour of the Crown as if the State enterprise was part of the Crown, the Crown continued to carry on the activity, and as if the occurrence of any such event referred to in the provision in relation to the State enterprise was the occurrence of the event in relation to the Crown.
 
 - **(7)** Where—
 
@@ -72,7 +72,7 @@
 
 - **(8)** Where any land that is subject to any lease, licence, permit, or right, created on terms and conditions wholly or partly set out in any Act has been or is to be transferred to a State enterprise pursuant to this Act, the Governor-General may, by Order in Council, declare that such of the provisions of that Act as are specified in the order shall continue to apply in relation to the land and such licence, lease, permit or right.
 
-- **(8A)** Where an Order in Council is made under subsection (8) of this section, the provisions of the Act referred to in the order shall, with all necessary modifications, continue to apply in relation to the land and the terms or conditions of the lease, licence, permit or right subject to any agreement to—
+- **(8A)** Where an Order in Council is made under subsection (8), the provisions of the Act referred to in the order shall, with all necessary modifications, continue to apply in relation to the land and the terms or conditions of the lease, licence, permit or right subject to any agreement to—
 
   - **(a)** amend or revoke any such term or condition; or
 
@@ -86,16 +86,16 @@
 
 - **(9B)**
 
-- **(10)** Notwithstanding any other provision of this Act, where prior to the date on which this Act comes into force any Maori land was leased to the Crown under a lease administered by the Minister of Forests, the shareholding Ministers shall not, except with the consent of the lessor or where the lease so permits, transfer that leasehold interest to a State enterprise, but the shareholding Ministers may enter into an agreement with a State enterprise pursuant to subsection (1)(b) of this section to manage, on behalf of the Crown, its rights under that lease.
+- **(10)** Notwithstanding any other provision of this Act, where prior to the date on which this Act comes into force any Maori land was leased to the Crown under a lease administered by the Minister of Forests, the shareholding Ministers shall not, except with the consent of the lessor or where the lease so permits, transfer that leasehold interest to a State enterprise, but the shareholding Ministers may enter into an agreement with a State enterprise pursuant to subsection (1)(b) to manage, on behalf of the Crown, its rights under that lease.
 
 ## History
 
-- Section 23(1)(ba): inserted, on 1 April 1987, by section 6(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Section 23(5)(d): substituted, on 28 March 1990, by section 3 of the State-Owned Enterprises Amendment Act 1990 (1990 No 23).
-- Section 23(6A): inserted, on 4 July 1990, by section 2(1) of the State-Owned Enterprises Amendment Act 1990 (1990 No 83).
-- Section 23(6B): inserted, on 4 July 1990, by section 2(1) of the State-Owned Enterprises Amendment Act 1990 (1990 No 83).
-- Section 23(8): substituted, on 10 April 1992, by section 4 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
-- Section 23(8A): inserted, on 10 April 1992, by section 4 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 23(1)(ba): inserted (with effect on 1 April 1987), on 1 July 1987, by section 6(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 23(5)(d): substituted, on 28 March 1990, by section 3 of the State-Owned Enterprises Amendment Act 1990 (1990 No 23).
+- Section 23(6A): inserted, on 4 July 1990, by section 2(1) of the State-Owned Enterprises Amendment Act (No 3) 1990 (1990 No 83).
+- Section 23(6B): inserted, on 4 July 1990, by section 2(1) of the State-Owned Enterprises Amendment Act (No 3) 1990 (1990 No 83).
+- Section 23(8): substituted, on 10 April 1992, by section 4 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
+- Section 23(8A): inserted, on 10 April 1992, by section 4 of the State-Owned Enterprises Amendment Act 1992 (1992 No 27).
 - Section 23(9): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 23(9A): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 23(9B): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 23(9A): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 23(9B): repealed, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
