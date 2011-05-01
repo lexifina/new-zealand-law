@@ -2,11 +2,11 @@
 
 - **(1)** No person shall manufacture for the purposes of sale or import for sale or sell or offer or expose for sale or have in his possession for the purposes of sale any device or fitting or equipment which is or purports to be for use on or to be fitted to any motor vehicle or bicycle or for use by the driver of or any person in or on a motor vehicle or bicycle, if—
 
-  - **(a)** Under any provision of this Act or of any regulations under this Act the device or fitting or equipment is of a kind that requires the approval of the Agency before it is used on or fitted to a motor vehicle or bicycle or, as the case may be, used by the driver of or any person in or on a motor vehicle or bicycle; and
+  - **(a)** under any provision of this Act or of any regulations under this Act the device or fitting or equipment is of a kind that requires the approval of the Agency before it is used on or fitted to a motor vehicle or bicycle or, as the case may be, used by the driver of or any person in or on a motor vehicle or bicycle; and
 
-  - **(b)** That approval has not been given.
+  - **(b)** that approval has not been given.
 
-- **(2)** Notwithstanding subsection (1) of this section and notwithstanding that regulations made under this Act may permit the use of seat belts and child restraints that have not been approved by the Agency, no person shall manufacture for the purposes of sale, import for sale, sell, offer or expose for sale, or have in his possession for the purposes of sale any seat belt or child restraint which is or purports to be for use or fitting in any motor vehicle unless that seat belt or child restraint is for the time being approved by the Agency by notice in the *Gazette* pursuant to section 77B of this Act.
+- **(2)** Notwithstanding subsection (1) and notwithstanding that regulations made under this Act may permit the use of seat belts and child restraints that have not been approved by the Agency, no person shall manufacture for the purposes of sale, import for sale, sell, offer or expose for sale, or have in his possession for the purposes of sale any seat belt or child restraint which is or purports to be for use or fitting in any motor vehicle unless that seat belt or child restraint is for the time being approved by the Agency by notice in the *Gazette* pursuant to section 77B.
 
 ## History
 

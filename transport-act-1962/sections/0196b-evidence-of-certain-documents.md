@@ -2,11 +2,11 @@
 
 - **(1)** In any proceedings for an offence against this Act or the Road User Charges Act 1977, or any regulations made under this Act or that Act, a document purporting to be issued by an employee of the Agency authorised by the Agency for the purpose, and certified by that person to be a true copy of—
 
-  - **(a)** An application for a road user licence; or
+  - **(a)** an application for a road user licence; or
 
-  - **(b)** A road user licence; or
+  - **(b)** a road user licence; or
 
-  - **(c)** A certificate or other document issued under this Act or any regulations made under this Act—
+  - **(c)** a certificate or other document issued under this Act or any regulations made under this Act—
 
   shall, in the absence of evidence to the contrary, be sufficient evidence of the facts stated in the copy.
 

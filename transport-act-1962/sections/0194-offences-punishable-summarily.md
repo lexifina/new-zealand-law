@@ -2,11 +2,11 @@
 
 - **(1)** Save where otherwise expressly provided, every offence against this Act or against any regulations or bylaws under this Act shall be punishable on summary conviction.
 
-- **(2)** A District Court presided over by 2 or more Justices of the Peace or one or more Community Magistrates shall have jurisdiction in respect of the following offences, not being offences punishable by imprisonment:
+- **(2)** A District Court presided over by 2 or more Justices of the Peace or 1 or more Community Magistrates shall have jurisdiction in respect of the following offences, not being offences punishable by imprisonment:
 
-  - **(a)** Any summary offence under Part 4, Part 5, or Part 9 of this Act or under any regulations made under any of those Parts, not being regulations relating to heavy traffic:
+  - **(a)** any summary offence under Part 4, Part 5, or Part 9 or under any regulations made under any of those Parts, not being regulations relating to heavy traffic:
 
-  - **(b)** Any offence under any bylaw made under section 72 of this Act.
+  - **(b)** any offence under any bylaw made under section 72.
 
 ## History
 

@@ -6,9 +6,9 @@
 
   - **(b)**
 
-  - **(c)** Providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof:
+  - **(c)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof:
 
-  - **(d)** Prescribing fines, not exceeding $1000, for the breach of any regulations made under this Act.
+  - **(d)** prescribing fines, not exceeding $1,000, for the breach of any regulations made under this Act.
 
 - **(2)** Any regulations made under this Act may be so made that different regulations shall apply with respect to different classes of vehicles or harbour ferries or different classes of licensed services, or with respect to the same class of vehicles or harbour ferries or licensed services in different circumstances.
 
@@ -26,7 +26,7 @@
 
 - **(8)** The Minister, before recommending the making of any regulations under this section, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of any such regulations which relate to the transportation of hazardous substances or new organisms, and shall take into account any submissions made by that Authority.
 
-- **(9)** In subsection (8) of this section, **hazardous substances** and **new organisms** shall have the same meanings as in section 2 of the Hazardous Substances and New Organisms Act 1996.
+- **(9)** In subsection (8), **hazardous substances** and **new organisms** shall have the same meanings as in section 2 of the Hazardous Substances and New Organisms Act 1996.
 
 ## History
 

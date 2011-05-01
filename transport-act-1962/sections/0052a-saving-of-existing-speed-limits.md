@@ -1,12 +1,12 @@
 # Section 52A: Saving of existing speed limits
 
-- **(1)** All speed limits fixed by any Act, regulation, bylaw, or notice in the *Gazette* before the date on which section 4 of the Transport Amendment Act 1997 comes into force continue to have effect in relation to any road or locality to which they applied before that date until superseded in respect of that road or locality by a speed limit fixed on or after that date by—
+- **(1)** All speed limits fixed by any Act, regulation, bylaw, or notice in the *Gazette* before the date on which section 4 of the ransport Amendment Act 1997 comes into force continue to have effect in relation to any road or locality to which they applied before that date until superseded in respect of that road or locality by a speed limit fixed on or after that date by—
 
-  - **(a)** A controlling authority in accordance with any ordinary rule or emergency rule made under Part 2 of the Land Transport Act 1993; or
+  - **(a)** a controlling authority in accordance with any ordinary rule or emergency rule made under Part 2 of the Land Transport Act 1993; or
 
-  - **(b)** The Agency under any such rule; or
+  - **(b)** the Agency under any such rule; or
 
-  - **(c)** A Minister of the Crown by bylaw made under section 72(1)(j) of this Act.
+  - **(c)** a Minister of the Crown by bylaw made under section 72(1)(j).
 
 ## History
 

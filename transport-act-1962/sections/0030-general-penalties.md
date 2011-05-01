@@ -6,11 +6,11 @@
 
 - **(3)** On conviction of any person for an offence against or in respect of—
 
-  - **(a)** Any regulations made under section 243 of the Public Works Act 1981 (which relates to motorways); or
+  - **(a)** any regulations made under section 243 of the Public Works Act 1981 (which relates to motorways); or
 
   - **(b)**
 
-  - **(c)** Any bylaws made under section 72 of this Act,—
+  - **(c)** any bylaws made under section 72,—
 
   the Court may, if in its opinion the offence relates to road safety, order the person to be disqualified from holding or obtaining a driver licence for such period as the Court thinks fit, whether or not the Court imposes any other penalty for the offence.
 

@@ -1,24 +1,24 @@
 # Section 43: Entitlement to infringement fees
 
-- **(1)** Subject to subsection (3) of this section, all infringement fees received under section 42A by an enforcement authority or recovered under the Summary Proceedings Act 1957 shall be paid into the Crown Bank Account; except that the enforcement authority may retain such portion of the fees so received as the Minister of Finance from time to time approves as being the expenses incidental to their collection.
+- **(1)** Subject to subsection (3), all infringement fees received under section 42A by an enforcement authority or recovered under the Summary Proceedings Act 1957 shall be paid into the Crown Bank Account; except that the enforcement authority may retain such portion of the fees so received as the Minister of Finance from time to time approves as being the expenses incidental to their collection.
 
 - **(2)**
 
 - **(3)** A local authority that is an enforcement authority shall be entitled to retain—
 
-  - **(a)** All infringement fees received by it in respect of offences involving—
+  - **(a)** all infringement fees received by it in respect of offences involving—
 
-    - **(i)** Parking in breach of a bylaw of the local authority in any portion of a road where parking is for the time being governed by the location of parking meters placed pursuant to a bylaw of the local authority; or
+    - **(i)** parking in breach of a bylaw of the local authority in any portion of a road where parking is for the time being governed by the location of parking meters placed pursuant to a bylaw of the local authority; or
 
-    - **(ii)** Parking in any other portion of a road in breach of a bylaw of the local authority prohibiting parking for a period in excess of the period fixed by the bylaw where the infringement notice in respect of the offence was issued by an officer or other person appointed by that authority; and
+    - **(ii)** parking in any other portion of a road in breach of a bylaw of the local authority prohibiting parking for a period in excess of the period fixed by the bylaw where the infringement notice in respect of the offence was issued by an officer or other person appointed by that authority; and
 
-  - **(b)** All towage fees received by it; and
+  - **(b)** all towage fees received by it; and
 
-  - **(c)** Such portion of all other infringement fees received by it as the Minister of Finance from time to time approves.
+  - **(c)** such portion of all other infringement fees received by it as the Minister of Finance from time to time approves.
 
 - **(4)** The Commissioner shall from time to time, out of money appropriated by Parliament for the purpose, pay to a local authority such portion as the Minister of Finance from time to time approves, of the infringement fees (other than towage fees) received by the Commissioner in respect of other offences that involve breaches of the local authority's bylaws (not being offences that are also offences against an Act or regulation).
 
-- **(5)** For the purposes of subsections (3)(c) and (4) of this section, the Minister of Finance may approve different portions for different local authorities or enforcement authorities and different categories of infringement offences.
+- **(5)** For the purposes of subsections (3)(c) and (4), the Minister of Finance may approve different portions for different local authorities or enforcement authorities and different categories of infringement offences.
 
 - **(6)** For the purposes of this section the expression **local authority** includes an airport authority.
 

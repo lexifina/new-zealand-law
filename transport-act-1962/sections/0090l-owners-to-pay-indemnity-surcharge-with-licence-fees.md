@@ -1,6 +1,6 @@
 # Section 90L: Owners to pay indemnity surcharge with licence fees
 
-- **(1)** Every owner of a motor vehicle, on making application for a licence for that vehicle pursuant to Part 2 of this Act, shall pay, in addition to all other amounts payable under this or any other Act, to the Deputy Registrar the indemnity surcharge (if any) prescribed in respect of that motor vehicle pursuant to the provisions of this Part of this Act.
+- **(1)** Every owner of a motor vehicle, on making application for a licence for that vehicle pursuant to Part 2, shall pay, in addition to all other amounts payable under this or any other Act, to the Deputy Registrar the indemnity surcharge (if any) prescribed in respect of that motor vehicle pursuant to the provisions of this Part.
 
 - **(2)** No licence shall be issued for any period in respect of any motor vehicle unless and until the prescribed indemnity surcharge (if any) has been paid by or on behalf of the owner.
 

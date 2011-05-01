@@ -1,6 +1,6 @@
 # Section 90Q: Agency may inspect accounts
 
-The Agency may from time to time inspect the accounts relating to any claims year of any insurance company to which this Part of this Act applies, and the insurance company shall make available to the Agency all accounts and documents required by him for the inspection.
+The Agency may from time to time inspect the accounts relating to any claims year of any insurance company to which this Part applies, and the insurance company shall make available to the Agency all accounts and documents required by him for the inspection.
 
 ## History
 

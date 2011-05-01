@@ -2,25 +2,25 @@
 
 - **(1)** Notwithstanding any enactment or rule of law, any statement that is made to a constable or traffic officer by the driver of any passenger-service vehicle, any heavy motor vehicle, or any goods-service vehicle used for commercial purposes, that relates to—
 
-  - **(a)** The identity of the employer of that driver; or
+  - **(a)** the identity of the employer of that driver; or
 
-  - **(b)** Any matter that is or ought to be specified in any logbook—
+  - **(b)** any matter that is or ought to be specified in any logbook—
 
   may be given in evidence by that constable or traffic officer and shall be admissible in evidence in any proceedings for an offence against this Act as evidence of the matters referred to in the statement.
 
 - **(2)** Notwithstanding any enactment or rule of law, a statement that—
 
-  - **(a)** Is made by the driver of—
+  - **(a)** is made by the driver of—
 
-    - **(i)** A passenger service vehicle; or
+    - **(i)** a passenger service vehicle; or
 
-    - **(ii)** A heavy motor vehicle; or
+    - **(ii)** a heavy motor vehicle; or
 
-    - **(iii)** A goods service vehicle used for commercial purposes; and
+    - **(iii)** a goods service vehicle used for commercial purposes; and
 
-  - **(b)** Is made to an employee of the Agency authorised for the purpose in writing by the Agency; and
+  - **(b)** is made to an employee of the Agency authorised for the purpose in writing by the Agency; and
 
-  - **(c)** Relates to any matter that is or ought to be specified in any logbook—
+  - **(c)** relates to any matter that is or ought to be specified in any logbook—
 
   may be given in evidence by that authorised officer, and shall be admissible in any proceedings for an offence against this Act as evidence of the matters referred to in the statement.
 

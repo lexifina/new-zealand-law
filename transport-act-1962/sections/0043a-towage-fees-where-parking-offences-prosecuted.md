@@ -2,9 +2,9 @@
 
 - **(1)** Where, in proceedings in respect of a parking offence,—
 
-  - **(a)** The defendant is found guilty of, or pleads guilty to, the offence; and
+  - **(a)** the defendant is found guilty of, or pleads guilty to, the offence; and
 
-  - **(b)** The Court is satisfied that expenses have been incurred by an enforcement authority in respect of the movement or proposed movement under section 68B(1)(c) or section 68BA(2)(b) of this Act of the vehicle involved in the offence (whether or not the vehicle was in fact moved),
+  - **(b)** the Court is satisfied that expenses have been incurred by an enforcement authority in respect of the movement or proposed movement under section 68B(1)(c) or section 68BA(2)(b) of the vehicle involved in the offence (whether or not the vehicle was in fact moved),
 
   the Court shall order the defendant to pay, in addition to the fine (if any) and the costs (if any) ordered by the Court, the amount of the appropriate towage fee.
 

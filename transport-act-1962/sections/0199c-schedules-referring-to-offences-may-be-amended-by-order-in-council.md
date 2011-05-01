@@ -8,15 +8,15 @@
 
   - **(c)** subject to subsection (2), by adding any new item that relates to a regulation, bylaw, or rule.
 
-- **(2)** The amount of the infringement fee in respect of an offence that is added to Schedule 2 of this Act under subsection (1) may not exceed 50% of the maximum fine to which a person is liable if convicted of the offence.
+- **(2)** The amount of the infringement fee in respect of an offence that is added to Schedule 2 under subsection (1) may not exceed 50% of the maximum fine to which a person is liable if convicted of the offence.
 
 - **(2A)** An Order in Council under subsection (1) may substitute or add a reference to a rule even though a breach of that rule is, by virtue of any regulation, an offence against an Act (rather than an offence against the rule itself).
 
 - **(3)** Any order made under subsection (1) may—
 
-  - **(a)** Omit any Part of the relevant Schedule that relates only to regulations, bylaws, or rules (or any combination of those) and substitute a new Part or Parts; or
+  - **(a)** omit any Part of the relevant Schedule that relates only to regulations, bylaws, or rules (or any combination of those) and substitute a new Part or Parts; or
 
-  - **(b)** Omit the whole of the relevant Schedule and substitute a new Schedule—
+  - **(b)** omit the whole of the relevant Schedule and substitute a new Schedule—
 
   provided that any substantive differences between the new and former Parts or Schedules relate only to regulations, bylaws, or rules (or any combination of those) and are authorised by subsections (1) and (2).
 

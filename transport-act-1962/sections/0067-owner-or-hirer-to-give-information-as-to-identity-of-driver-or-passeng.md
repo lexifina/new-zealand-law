@@ -6,11 +6,11 @@
 
 - **(3)** Every person commits an offence who—
 
-  - **(a)** Fails to comply with subsection (1) or subsection (2) of this section; or
+  - **(a)** fails to comply with subsection (1) or subsection (2); or
 
-  - **(b)** Gives any information in response to a request made under either of these subsections knowing that the information is false or misleading.
+  - **(b)** gives any information in response to a request made under either of these subsections knowing that the information is false or misleading.
 
-- **(4)** Every person who commits an offence against subsection (3) of this section is liable on conviction to a fine not exceeding $2,000.
+- **(4)** Every person who commits an offence against subsection (3) is liable on conviction to a fine not exceeding $2,000.
 
 ## History
 

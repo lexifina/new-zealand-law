@@ -1,6 +1,6 @@
 # Section 90M: Change of ownership
 
-Every indemnity surcharge payment made by an owner under this Part of this Act in respect of any motor vehicle shall enure in favour of the owner thereof for the time being, notwithstanding any change in the ownership of the motor vehicle.
+Every indemnity surcharge payment made by an owner under this Part in respect of any motor vehicle shall enure in favour of the owner thereof for the time being, notwithstanding any change in the ownership of the motor vehicle.
 
 ## History
 

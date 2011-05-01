@@ -2,19 +2,19 @@
 
 - **(1)** Any employee of the Agency authorised by the Agency, or any constable or any traffic officer (being a traffic officer who is a non-sworn member of the Police) authorised by the Commissioner, may, at any reasonable time,—
 
-  - **(a)** Require the owner or person for the time being in charge of any vehicle to which section 79 of this Act applies to produce any current certificate of fitness or permit in his possession in respect of that vehicle:
+  - **(a)** require the owner or person for the time being in charge of any vehicle to which section 79 applies to produce any current certificate of fitness or permit in his possession in respect of that vehicle:
 
-  - **(b)** Stop, enter, and inspect any such vehicle while it is in use on any road:
+  - **(b)** stop, enter, and inspect any such vehicle while it is in use on any road:
 
-  - **(c)** Make any reasonable running test of the vehicle at the expense of the owner:
+  - **(c)** make any reasonable running test of the vehicle at the expense of the owner:
 
-  - **(d)** Require the owner or person for the time being in charge of the vehicle to provide reasonable assistance in the conduct of any such inspection or running test.
+  - **(d)** require the owner or person for the time being in charge of the vehicle to provide reasonable assistance in the conduct of any such inspection or running test.
 
 - **(2)** Every person commits an offence who—
 
-  - **(a)** Obstructs or hinders, or incites any person to obstruct or hinder, any employee of the Agency or any constable or any traffic officer who is a non-sworn member of the Police in the exercise of his powers under subsection (1) of this section:
+  - **(a)** obstructs or hinders, or incites any person to obstruct or hinder, any employee of the Agency or any constable or any traffic officer who is a non-sworn member of the Police in the exercise of his powers under subsection (1):
 
-  - **(b)** Fails to comply with any requirement under subsection (1) of this section.
+  - **(b)** fails to comply with any requirement under subsection (1).
 
 ## History
 

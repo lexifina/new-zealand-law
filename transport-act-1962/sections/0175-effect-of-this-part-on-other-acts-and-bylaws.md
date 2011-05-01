@@ -1,4 +1,4 @@
-# Section 175: Effect of this part on other Acts and bylaws
+# Section 175: Effect of this Part on other Acts and bylaws
 
 *[repealed]*
 

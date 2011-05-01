@@ -275,10 +275,6 @@
 
 ### Part 7: Road Traffic Safety Research Council
 
-> Part 7, comprising sections 91 to 186, was repealed, as from 1 November 1989, by section 69(1) Transport Services Licensing Act 1989 (1989 No 74).
-
-> A new Part 7, comprising sections 91 to 94, was inserted, as from 1 September 1990, by section 3 Ministry of Transport Act Repeal Act 1990 (1990 No 101).
-
 > Part 7, comprising sections 91 to 94, was repealed, as from 29 July 1995, by section 12(2) Transport Amendment Act 1995 (1995 No 44). *See* section 14 of that Act as to the transitional provisions.
 
 - [Section 91: Road Traffic Safety Research Council](sections/0091-road-traffic-safety-research-council.md) *(repealed)*
@@ -380,7 +376,7 @@
 - [Section 172: Admissibility of certain statements](sections/0172-admissibility-of-certain-statements.md) *(repealed)*
 - [Section 173: Marking and identification of goods](sections/0173-marking-and-identification-of-goods.md) *(repealed)*
 - [Section 174: Privilege of certain witnesses](sections/0174-privilege-of-certain-witnesses.md) *(repealed)*
-- [Section 175: Effect of this part on other Acts and bylaws](sections/0175-effect-of-this-part-on-other-acts-and-bylaws.md) *(repealed)*
+- [Section 175: Effect of this Part on other Acts and bylaws](sections/0175-effect-of-this-part-on-other-acts-and-bylaws.md) *(repealed)*
 - [Section 176: Enforcing orders for costs and expenses](sections/0176-enforcing-orders-for-costs-and-expenses.md) *(repealed)*
 - [Section 177: Application of fees and fines, and expenses of administration](sections/0177-application-of-fees-and-fines-and-expenses-of-administration.md) *(repealed)*
 - [Section 178: Regulations](sections/0178-regulations.md) *(repealed)*
@@ -394,8 +390,6 @@
 - [Section 186](sections/0186.md) *(repealed)*
 
 ### Part 8: Excise duty
-
-> Part 8 was substituted, as from 6 August 1982, by section 2 Transport Amendment Act (No 2) 1982 (1982 No 10).
 
 > Part 8 was repealed, as from 1 October 1989, by section 116(1) Transit New Zealand Act 1989 (1989 No 75).
 

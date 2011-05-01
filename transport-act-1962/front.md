@@ -4,4 +4,4 @@ An Act to consolidate and amend certain enactments of the Parliament of New Zeal
 
 > The long title was amended, as from 1 January 1987, pursuant to section 29(2) Constitution Act 1986 (1986 No 114) by substituting the words Parliament of New Zealand for the words General Assembly.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:
+Be it enacted by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:

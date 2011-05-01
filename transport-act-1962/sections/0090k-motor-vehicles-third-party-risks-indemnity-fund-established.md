@@ -4,11 +4,11 @@
 
 - **(2)** There shall be credited to the Fund—
 
-  - **(a)** All money paid into it in accordance with sections 90N and 90P of this Act; and
+  - **(a)** all money paid into it in accordance with sections 90N and 90P; and
 
-  - **(b)** All interest on money for the time being to the credit of the Fund.
+  - **(b)** all interest on money for the time being to the credit of the Fund.
 
-- **(3)** There shall be charged to the Fund all amounts required to be paid thereout in accordance with subsections (3) and (4) of section 90P of this Act.
+- **(3)** There shall be charged to the Fund all amounts required to be paid thereout in accordance with subsections (3) and (4) of section 90P.
 
 ## History
 

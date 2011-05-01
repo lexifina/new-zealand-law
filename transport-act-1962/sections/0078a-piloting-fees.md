@@ -1,8 +1,8 @@
 # Section 78A: Piloting fees
 
-- **(1)** In any case where the Agency gives written permission under any regulations made under this Part of this Act for the use on any road of any motor vehicle which, or the load of which, exceeds any maximum dimension prescribed by the regulations, he may, as a condition of that permission, require that the motor vehicle be used only under the supervision of one or more constables or traffic officers who are non-sworn members of the Police and that the person to whom the permission is given pay to the Commissioner such fee as the Commissioner fixes to cover the costs incurred by the Police in providing that supervision.
+- **(1)** In any case where the Agency gives written permission under any regulations made under this Part for the use on any road of any motor vehicle which, or the load of which, exceeds any maximum dimension prescribed by the regulations, he may, as a condition of that permission, require that the motor vehicle be used only under the supervision of one or more constables or traffic officers who are non-sworn members of the Police and that the person to whom the permission is given pay to the Commissioner such fee as the Commissioner fixes to cover the costs incurred by the Police in providing that supervision.
 
-- **(2)** Any fee payable to the Commissioner under subsection (1) of this section shall constitute a debt due to the Crown and may be recovered accordingly in any Court of competent jurisdiction.
+- **(2)** Any fee payable to the Commissioner under subsection (1) shall constitute a debt due to the Crown and may be recovered accordingly in any Court of competent jurisdiction.
 
 ## History
 

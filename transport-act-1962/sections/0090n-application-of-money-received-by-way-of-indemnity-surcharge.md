@@ -1,6 +1,6 @@
 # Section 90N: Application of money received by way of indemnity surcharge
 
-- **(1)** All money received by a Deputy Registrar by way of indemnity surcharge under this Part of this Act shall be paid into the Public Account for the credit of the Consolidated Account.
+- **(1)** All money received by a Deputy Registrar by way of indemnity surcharge under this Part shall be paid into the Public Account for the credit of the Consolidated Account.
 
 - **(2)** From the amount of every indemnity surcharge so received there shall be deducted such proportion or amount as may from time to time be prescribed in respect of administration expenses, and the residue shall, without further appropriation than this section, be paid into the Fund.
 

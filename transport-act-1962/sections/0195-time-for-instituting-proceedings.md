@@ -7,21 +7,21 @@
 
   - **(a)**
 
-> Paragraphs (a)-(c) were repealed, as from 30 April 1986, by section 58 Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
+> Paragraphs (a)–(c) were repealed, as from 30 April 1986, by section 58 Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
 
   - **(b)**
 
-> Paragraphs (a)-(c) were repealed, as from 30 April 1986, by section 58 Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
+> Paragraphs (a)–(c) were repealed, as from 30 April 1986, by section 58 Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
 
   - **(c)**
 
-> Paragraphs (a)-(c) were repealed, as from 30 April 1986, by section 58 Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
+> Paragraphs (a)–(c) were repealed, as from 30 April 1986, by section 58 Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
 
-  - **(d)** Section 35 of this Act (which relates to driving while disqualified or contrary to the terms of a limited licence):
+  - **(d)** section 35 (which relates to driving while disqualified or contrary to the terms of a limited licence):
 
-  - **(e)** Sections 70B and 70C and 70D of this Act (which relate to driving hours and to the keeping of logbooks by certain drivers):
+  - **(e)** sections 70B and 70C and 70D (which relate to driving hours and to the keeping of logbooks by certain drivers):
 
-  - **(f)** Regulations made pursuant to this Act relating to the issue of installation certificates and inspection certificates for alternative fuel systems.
+  - **(f)** regulations made pursuant to this Act relating to the issue of installation certificates and inspection certificates for alternative fuel systems.
 
 ## History
 

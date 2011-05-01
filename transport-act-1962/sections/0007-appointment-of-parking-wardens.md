@@ -2,7 +2,7 @@
 
 - **(1)** Any local authority may appoint any person to hold the office of parking warden.
 
-- **(2)** Every person who holds the office of parking warden at the commencement of this section is hereby deemed to have been appointed under the authority of subsection (1) of this section.
+- **(2)** Every person who holds the office of parking warden at the commencement of this section is hereby deemed to have been appointed under the authority of subsection (1).
 
 - **(3)** A parking warden may exercise the functions, duties, and powers of a parking warden conferred or imposed by or under this or any other Act only within the district or region of the local authority that appointed the parking warden.
 

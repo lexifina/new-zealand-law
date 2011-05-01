@@ -2,11 +2,11 @@
 
 - **(1)** A search warrant issued under section 198(1) of the Summary Proceedings Act 1957 in relation to any offence that involves road user charges matters may be directed—
 
-  - **(a)** To any traffic officer by name, being a traffic officer authorised by the Commissioner to execute search warrants; or
+  - **(a)** to any traffic officer by name, being a traffic officer authorised by the Commissioner to execute search warrants; or
 
-  - **(b)** Generally to every such traffic officer; or
+  - **(b)** generally to every such traffic officer; or
 
-  - **(c)** In the manner provided by section 198(2) of the Summary Proceedings Act 1957.
+  - **(c)** in the manner provided by section 198(2) of the Summary Proceedings Act 1957.
 
 - **(2)** Where any search warrant to which this section relates is directed to any traffic officer by name or generally to every traffic officer authorised to execute search warrants, the Summary Proceedings Act 1957 shall apply in all respects as if every reference therein to a constable included a traffic officer.
 

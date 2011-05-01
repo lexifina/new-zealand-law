@@ -2,7 +2,7 @@
 
 - **(1)** Except as provided in this section, this Act shall bind the Crown.
 
-- **(2)** No bylaw made by any local authority under section 72 of this Act shall bind the Crown.
+- **(2)** No bylaw made by any local authority under section 72 shall bind the Crown.
 
 - **(3)**
 

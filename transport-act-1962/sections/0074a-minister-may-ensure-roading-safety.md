@@ -2,7 +2,7 @@
 
 If at any time the Minister has cause to believe that any road is not in a safe condition the Minister may inquire into the circumstances, and if in the Minister's opinion the Agency or the territorial authority in control of the road has not carried out work which the Minister reasonably considers necessary and justified in the interests of public safety,—
 
-- **(a)** The Minister may in writing advise the Agency or the territorial authority of the need for such work; and
+- **(a)** the Minister may in writing advise the Agency or the territorial authority of the need for such work; and
 
 - **(b)** the Agency, or the territorial authority as the case may be, shall upon being so advised exercise its powers under that Act to remove the cause of danger to public safety.
 

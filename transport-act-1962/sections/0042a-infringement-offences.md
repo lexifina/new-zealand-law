@@ -8,29 +8,29 @@
 
 - **(3)** Where a constable or traffic officer has reason to believe that the user of a vehicle has committed an infringement offence,—
 
-  - **(a)** The user of the vehicle may be proceeded against for the alleged offence under the Summary Proceedings Act 1957 (except where the offence is an overloading offence); or
+  - **(a)** the user of the vehicle may be proceeded against for the alleged offence under the Summary Proceedings Act 1957 (except where the offence is an overloading offence); or
 
-  - **(b)** The constable or traffic officer may issue an *infringement notice* in respect of the alleged offence.
+  - **(b)** the constable or traffic officer may issue an *infringement notice* in respect of the alleged offence.
 
-- **(4)** Where a parking warden has reason to believe that the user of a vehicle has committed an infringement offence that may be enforced by a parking warden under section 68BA of this Act,—
+- **(4)** Where a parking warden has reason to believe that the user of a vehicle has committed an infringement offence that may be enforced by a parking warden under section 68BA,—
 
-  - **(a)** The user of the vehicle may be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
+  - **(a)** the user of the vehicle may be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
 
-  - **(b)** The parking warden may issue an infringement notice in respect of the alleged offence.
+  - **(b)** the parking warden may issue an infringement notice in respect of the alleged offence.
 
 - **(5)** Any sworn or non-sworn member of the Police or any officer (not necessarily the constable, traffic officer, parking warden, or officer who issued the infringement notice) may do any one or more of the following things:
 
-  - **(a)** Attach an infringement notice, or a copy thereof, to the vehicle to which the notice relates:
+  - **(a)** attach an infringement notice, or a copy thereof, to the vehicle to which the notice relates:
 
-  - **(b)** Deliver an infringement notice, or a copy thereof, personally to a person:
+  - **(b)** deliver an infringement notice, or a copy thereof, personally to a person:
 
-  - **(c)** Send an infringement notice, or a copy thereof, to a person by post addressed to the person at the person's last known place of residence or business.
+  - **(c)** send an infringement notice, or a copy thereof, to a person by post addressed to the person at the person's last known place of residence or business.
 
 - **(6)** For the purposes of the Summary Proceedings Act 1957—
 
-  - **(a)** Where an infringement notice, or a copy thereof, is attached to the vehicle to which the notice relates pursuant to subsection (5)(a) of this section, the notice or copy shall be deemed to have been served on every person liable in respect of the alleged offence and to have been served when the notice or copy was attached to the vehicle:
+  - **(a)** where an infringement notice, or a copy thereof, is attached to the vehicle to which the notice relates pursuant to subsection (5)(a), the notice or copy shall be deemed to have been served on every person liable in respect of the alleged offence and to have been served when the notice or copy was attached to the vehicle:
 
-  - **(b)** Where an infringement notice, or a copy thereof, is sent to a person by post addressed to the person at the person's last known place of residence or business pursuant to subsection (5)(c) of this section, the notice or copy shall be deemed to have been served on the person when it was so posted.
+  - **(b)** where an infringement notice, or a copy thereof, is sent to a person by post addressed to the person at the person's last known place of residence or business pursuant to subsection (5)(c), the notice or copy shall be deemed to have been served on the person when it was so posted.
 
 - **(7)** An infringement notice may be in the same form as an infringement notice under section 139(4) of the Land Transport Act 1998, so long as the associated reminder notice contains the details set out in section 140 of that Act; and those sections 139 and 140 apply with any necessary modifications for the purposes of this subsection.
 
@@ -42,15 +42,15 @@
 
 - **(10)** Where the infringement fee for an infringement offence for which an infringement notice has been issued is paid to the enforcement authority at the address for payment specified in the notice before or within 28 days after service of a reminder notice in respect of the offence pursuant to section 21 of the Summary Proceedings Act 1957, sections 44 to 51 of this Act shall apply as if—
 
-  - **(a)** The date on which the infringement notice was issued is the date on which the offence was committed; and
+  - **(a)** the date on which the infringement notice was issued is the date on which the offence was committed; and
 
-  - **(b)** A summary conviction in respect of the offence had been entered against the offender on the date of the payment of the infringement fee.
+  - **(b)** a summary conviction in respect of the offence had been entered against the offender on the date of the payment of the infringement fee.
 
 - **(11)** In any proceedings against any person for an offence in connection with the driving of a motor vehicle, a certificate purporting to be signed by an employee of the Authority or a member of the Police to the effect that the employee or member has checked the information stored in relation to driver history on such computer system as is for the time being maintained by any Government agency, (being the Police or the Authority or the Department for Courts) for the purposes of storing law enforcement information, and—
 
-  - **(a)** Has found a record to the effect that an infringement fee has been paid by that person in respect of an infringement offence; or
+  - **(a)** has found a record to the effect that an infringement fee has been paid by that person in respect of an infringement offence; or
 
-  - **(b)** Has found a record to the effect that a Court has made an order in respect of an infringement offence or a minor offence—
+  - **(b)** has found a record to the effect that a Court has made an order in respect of an infringement offence or a minor offence—
 
   shall, in the absence of evidence to the contrary and if a printout of the record is annexed to the certificate, be sufficient evidence of the matters contained in the certificate.
 
