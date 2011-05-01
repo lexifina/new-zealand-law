@@ -434,7 +434,7 @@ Regulation 8: omit registered owner of the vehicle and substitute registered per
 
 Regulation 8A: omit registered owner of the vehicle and substitute registered person.
 
-Part 1 of the notice in Schedule 4: omit Owner's name and substitute Registered person's name.
+Part 1 of the notice in Schedule 4: omit Owner's name and substitute Registered person's full name.
 
 Paragraph 12 of Part 2 of the notice in Schedule 4: omit the registered owner in each place where it appears and substitute the owner.
 
@@ -476,6 +476,8 @@ Item relating to the Transport (Vehicle and Driver Registration and Licensing) A
 
 | Land Transport Act 1998 | 242 | motor vehicles to be registered and licensed |
 | --- | --- | --- |
+
+> Schedule 2 Part 2 *Land Transport (Offences and Penalties) Regulations 1999*: amended, on 1 December 2009, by section 39(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 17).
 
 ### Part 3: Land Transport rules consequentially amended
 

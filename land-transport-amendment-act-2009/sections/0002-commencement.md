@@ -13,3 +13,4 @@
 ## History
 
 - Section 2(1): sections 5–23, 25, and 26 brought into force, on 1 November 2009, by the Land Transport Amendment Act 2009 Commencement Order 2009 (SR 2009/263).
+- Section 2(3): sections 32(2), (3), (5)–(15), and (18), 33, 34, and 35(1) and (4)–(8) brought into force, on 1 May 2011, by the Land Transport Amendment Act 2009 Commencement Order 2011 (SR 2011/78).
