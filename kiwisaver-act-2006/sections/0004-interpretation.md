@@ -8,7 +8,15 @@
 
   - **(b)** the person’s last known electronic address, if the person consents to notices under this Act being given to the person’s electronic address
 
+  **administration manager**,—
+
+  - **(a)** in relation to a restricted KiwiSaver scheme, means a person to whom the trustees have contracted some or all of the administration of the scheme; and
+
+  - **(b)** in relation to any other KiwiSaver scheme, means a person to whom the manager has contracted some or all of the administration of the scheme
+
   **automatic enrolment rules** means sections 10 to 21
+
+  **benefit** means a lump sum, allowance, refund, or other payment arising from membership of a KiwiSaver scheme
 
   **Commissioner** means the Commissioner of Inland Revenue as defined in section 3(1) of the Tax Administration Act 1994
 
@@ -34,7 +42,7 @@
 
   **default investment product**, in relation to a default KiwiSaver scheme, means the investment product specified as the default investment product of the scheme under an instrument of appointment to which section 177 applies
 
-  **default KiwiSaver provider** means a person that is appointed under section 177 as the provider of a default investment product of a default KiwiSaver scheme
+  **default KiwiSaver provider** means a manager that is appointed under section 177 as the provider of a default investment product of a default KiwiSaver scheme
 
   **default KiwiSaver scheme** means a scheme specified as the default KiwiSaver scheme under an instrument of appointment to which section 177 applies
 
@@ -120,7 +128,7 @@
 
   **fee subsidy** means a Crown subsidy for fees that are payable by a member or a class of members of a KiwiSaver scheme as prescribed under section 228(n) or (o)
 
-  **Government Actuary** includes any person authorised by delegation by the Government Actuary to exercise or perform any of the duties, functions, or powers of the Government Actuary
+  **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
   **gross salary or wages** means salary or wages before the deduction of tax (as tax is defined in section 3(1) of the Tax Administration Act 1994)
 
@@ -130,7 +138,7 @@
 
   **inactive account**, in relation to a member of a KiwiSaver scheme, means a member’s account in respect of which no contribution has been received for at least 2 years
 
-  **independent trustee**, in relation to a KiwiSaver scheme, means—
+  **independent trustee**, in relation to a restricted KiwiSaver scheme, means—
 
   - **(a)** a trustee, including a corporate trustee that is not a trustee corporation, that—
 
@@ -154,15 +162,23 @@
 
   **information pack** means an information pack that is supplied by the Commissioner under section 40 and contains the matters required by section 41
 
+  **investment manager**,—
+
+  - **(a)** in relation to a restricted KiwiSaver scheme, means a person to whom the trustees have contracted the investment of some or all of the funds of the scheme; and
+
+  - **(b)** in relation to any other KiwiSaver scheme, means a person to whom the manager has contracted the investment of some or all of the funds of the scheme
+
   **investment statement**, in relation to a KiwiSaver scheme, has the meaning given to it by section 38C of the Securities Act 1978
 
   **KiwiSaver deduction notice** means a notice given by an employee to his or her employer under section 22 or 34 that requires deductions of contributions to be made from his or her salary or wages
 
-  **KiwiSaver scheme** means a scheme that is registered in the KiwiSaver schemes register but does not include a scheme that is provisionally registered under section 137 or a scheme that is included in the register only under section 161
+  **KiwiSaver scheme** means a scheme that is registered in the KiwiSaver schemes register but does not include a scheme that is included in the register only under section 161
 
   **KiwiSaver scheme rules** means the provisions implied in the trust deed of a KiwiSaver scheme under section 126 and Schedule 1
 
   **KiwiSaver schemes register** means the register established under section 156
+
+  **manager** means the person designated or appointed under the trust deed as manager of a KiwiSaver scheme other than a restricted scheme
 
   **member**, in relation to a scheme, means a natural person who has been admitted to membership of the scheme and who is, or may become, entitled to benefits under the scheme
 
@@ -198,7 +214,13 @@
 
   **new employment** has the meaning given to it by sections 11 to 14
 
+  **New Zealand resident** means a person resident in New Zealand under section YD 1 or YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007
+
   **New Zealand superannuation qualification age** means the age specified in section 7(1) of the New Zealand Superannuation and Retirement Income Act 2001, irrespective of whether or not the particular person qualifies for New Zealand superannuation at that or any other age
+
+  **nominated person**, in relation to trustees, means a person nominated by the trustees and eligible to act as a nominated person under section 116H
+
+  **nominee**, in relation to a nominated person, means a person appointed by the nominated person and eligible to act as a nominee under section 116I
 
   **opt in** means to opt in to the overall KiwiSaver scheme as provided in sections 33 to 39
 
@@ -234,6 +256,8 @@
 
   **remittance certificate** means a PAYE payment form as defined in section YA 1 of the Income Tax Act 2007
 
+  **restricted KiwiSaver scheme** or **restricted scheme** means a KiwiSaver scheme identified as a restricted scheme on the KiwiSaver schemes register
+
   **salary or wages**, in relation to any person, means salary or wages as defined in section RD 5(1)(a) to (c) of the Income Tax Act 2007 (whether the salary or wages are primary or secondary employment earnings) except that, in this Act,—
 
   - **(a)** it excludes—
@@ -262,11 +286,11 @@
 
   **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-  **trust deed** includes—
+  **trust deed**, in relation to a KiwiSaver scheme or a registered superannuation scheme,—
 
-  - **(a)** a participation agreement and any other document that, under the terms of the relevant trust deed, forms part of or determines any of the terms of the trust deed; and
+  - **(a)** means the trust deed that sets out the trusts governing the scheme, as amended from time to time; and
 
-  - **(b)** in relation to a registered superannuation scheme or KiwiSaver scheme constituted under an Act of the Parliament of New Zealand, the documents governing the scheme
+  - **(b)** includes a participation agreement and any other document that, under the terms of the relevant trust deed, forms part of or determines a term of the trust deed
 
   **trustee corporation** —
 
@@ -276,11 +300,13 @@
 
   **trustees**,—
 
-  - **(a)** in relation to a scheme, means the persons who are designated as trustees in the trust deed of the scheme, or the successors of those trustees, and who have the responsibility for administering the trusts governing the scheme:
+  - **(a)** in relation to a restricted KiwiSaver scheme, means the independent trustee referred to in section 116A and any other trustee who is designated or appointed as trustee of the scheme under the trust deed or the successor of that person; and
 
-  - **(b)** in relation to a scheme constituted under an Act of the Parliament of New Zealand, means the person or persons appointed to administer the scheme
+  - **(b)** in relation to any other KiwiSaver scheme, means the person who is designated or appointed as trustee of the scheme under the trust deed or the successor of that person; and
 
-  **umbrella trust**, in relation to a KiwiSaver scheme, or a registered superannuation scheme, means an umbrella trust of the type referred to in section 148.
+  - **(c)** in relation to any other superannuation scheme, has the same meaning as in section 2(1) of the Superannuation Schemes Act 1989
+
+  **umbrella trust**, in relation to a KiwiSaver scheme, or a registered superannuation scheme, means an umbrella trust of the type referred to in section 148 as in force immediately before its repeal by section 35 of the KiwiSaver Amendment Act 2011.
 
 - **(2)** References in a provision to a period **after the Commissioner receives the first contribution** in respect of a person are references to the expiry of the relevant number of days or months after the date on which the first amount of contribution is received, or treated as received, by the Commissioner for the person in the current context of the provision, ignoring any earlier contribution received in a prior context (for example, a prior automatic enrolment and opt out of the person).
 
@@ -290,12 +316,15 @@
 
 ## History
 
+- Section 4(1) *administration manager*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *benefit*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *complying superannuation fund*: inserted, on 1 July 2007, by section 221 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 4(1) *complying superannuation fund*: amended, on 1 April 2008, pursuant to section ZA 1(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *Crown contribution*: substituted, on 1 July 2007, by section 58 of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *Crown contribution* paragraph (b): amended (with effect on 1 April 2008), on 6 October 2009, by section 715(2)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *deduction rate*: substituted, on 1 April 2008, by section 27(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *default KiwiSaver provider*: amended, on 1 May 2011, by section 4(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *defined benefit scheme member*: inserted, on 1 April 2008, by section 27(3) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer*: substituted (with effect on 1 July 2007), on 19 December 2007, by section 27(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employer* paragraph (b): amended, on 1 April 2008, by section 27(5)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
@@ -305,18 +334,28 @@
 - Section 4(1) *employer’s superannuation contribution*: inserted, on 1 April 2008, by section 27(7) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *employment*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *ESCT rules*: inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 4(1) *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 4(1) *guardian*: inserted, on 7 September 2010, by section 176(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 4(1) *independent trustee*: amended, on 1 May 2011, by section 4(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *independent trustee* paragraph (a)(i): amended, on 19 December 2007, by section 27(8)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (a)(ii): substituted, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (a)(iii): repealed, on 19 December 2007, by section 27(8)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (a)(viii): amended, on 19 December 2007, by section 27(8)(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *independent trustee* paragraph (b): amended (with effect on 1 July 2007), on 19 December 2007, by section 27(8)(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *investment manager*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *KiwiSaver scheme*: amended, on 1 May 2011, by section 4(3) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *KiwiSaver scheme*: amended, on 1 April 2008, by section 27(9) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4(1) *manager*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *New Zealand resident*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *nominated person*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *nominee*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *pay period*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *PAYE period*: substituted (with effect on 1 April 2009), on 6 October 2009, by section 715(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) *PAYE rules*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *private domestic worker*: substituted, on 1 April 2008, by section 27(12) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *remittance certificate*: substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *restricted KiwiSaver scheme* or *restricted scheme*: inserted, on 1 May 2011, by section 4(7) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(1) *salary or wages*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *salary or wages* paragraph (a): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *salary or wages* paragraph (a)(ib): inserted (with effect on 1 April 2008), on 29 May 2008, by section 58(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -324,4 +363,7 @@
 - Section 4(1) *salary or wages* paragraph (b): substituted, on 1 April 2008, by section 27(13)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) *SSCWT rules*: repealed, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 4(1) *tax file number*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) *trust deed*: substituted, on 1 May 2011, by section 4(4) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *trustees*: substituted, on 1 May 2011, by section 4(5) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 4(1) *umbrella trust*: amended, on 1 May 2011, by section 4(6) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 4(2): substituted, on 1 April 2008, by section 27(14) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

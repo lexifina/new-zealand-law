@@ -10,7 +10,7 @@
 
   - **(a)** apply despite anything to the contrary in a trust deed of a scheme or fund; and
 
-  - **(b)** are enforceable by a trustee, and by a member, of the scheme or fund.
+  - **(b)** are enforceable by a trustee, a manager, or a member of the scheme or fund.
 
 ## History
 
@@ -19,4 +19,5 @@
 - Section 128A(1): amended (with effect on 1 July 2007), on 19 December 2007, by section 73(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 128A(2): amended (with effect on 1 July 2007), on 19 December 2007, by section 73(b)(i) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 128A(2)(a): amended (with effect on 1 July 2007), on 19 December 2007, by section 73(b)(ii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 128A(2)(b): amended, on 1 May 2011, by section 23 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 128A(2)(b): amended (with effect on 1 July 2007), on 19 December 2007, by section 73(b)(iii) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

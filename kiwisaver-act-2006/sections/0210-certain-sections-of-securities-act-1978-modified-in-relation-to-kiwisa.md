@@ -6,15 +6,15 @@
 
   - **(b)** section 37A of the Securities Act 1978 (which relates to voidable irregular allotments of securities); or
 
-  - **(c)** section 38F(9)(b) of the Securities Act 1978 (which relates to the distribution of an investment statement); or
+  - **(c)** section 43D, 43F, 43G, 43I, or 43K of the Securities Act 1978 (which relate to various restrictions on the allotment of securities).
 
-  - **(d)** section 44(6)(b) of the Securities Act 1978 (which relates to the cancellation of the registration of a registered prospectus).
+  - **(d)**
 
 - **(2)** If this section applies,—
 
-  - **(a)** any resulting duty of the trustees (as issuer) or any other person to repay subscriptions or any other amount under section 37(5), 37(6), 37A(6), 37A(7), 38F(9)(b), 38F(13), 44(6)(b), or 44(7) of the Securities Act 1978 does not apply; but
+  - **(a)** any resulting duty of the trustees (as issuer in respect of a restricted KiwiSaver scheme), the manager (as issuer in respect of any other KiwiSaver scheme), or any other person to repay subscriptions or any other amount under section 37(5), 37(6), 37A(6), 37A(7), 43F(2)(b), 43G(3)(b) or (4)(b) of the Securities Act 1978 does not apply; but
 
-  - **(b)** the trustees must instead provide the Commissioner with a notice of—
+  - **(b)** the trustees or the manager (as the case may be) must instead provide the Commissioner with a notice of—
 
     - **(i)** the application of the relevant section or sections of the Securities Act 1978 in respect of the allotment of securities to that member; and
 
@@ -26,4 +26,9 @@
 
 ## History
 
+- Section 210(1)(c): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 210(1)(d): repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 210(2)(a): amended, on 1 May 2011, by section 52(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 210(2)(a): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 210(2)(b): amended, on 1 May 2011, by section 52(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 210(2)(b)(ii): amended, on 19 December 2007, by section 89 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

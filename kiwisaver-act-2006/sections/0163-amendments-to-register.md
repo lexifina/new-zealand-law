@@ -1,6 +1,6 @@
 # Section 163: Amendments to register
 
-The Government Actuary may, at any time, make any amendments to the register that are necessary—
+The FMA may, at any time, make any amendments to the register that are necessary—
 
 - **(a)** to keep the register accurate and up-to-date; or
 
@@ -12,5 +12,6 @@ The Government Actuary may, at any time, make any amendments to the register tha
 
 ## History
 
+- Section 163: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 163(a): substituted, on 1 April 2008, by section 82 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 163(b): repealed, on 1 April 2008, by section 82 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

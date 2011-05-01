@@ -8,8 +8,14 @@
 
   - **(a)** apply despite anything to the contrary in the trust deed; and
 
-  - **(b)** are enforceable by the trustees or any member of the scheme.
+  - **(b)** are enforceable by the trustees, the manager, or any member of the scheme.
 
-- **(4)** The provisions implied as KiwiSaver scheme rules under this section are in addition to the provisions implied in the trust deed of a KiwiSaver scheme by sections 8 to 10 of the Superannuation Schemes Act 1989 (as applied by section 120).
+- **(4)**
 
-- **(5)** Nothing in sections 8 to 10 of the Superannuation Schemes Act 1989 overrides the KiwiSaver scheme rules.
+- **(5)**
+
+## History
+
+- Section 126(3)(b): amended, on 1 May 2011, by section 21(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 126(4): repealed, on 1 May 2011, by section 21(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 126(5): repealed, on 1 May 2011, by section 21(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).

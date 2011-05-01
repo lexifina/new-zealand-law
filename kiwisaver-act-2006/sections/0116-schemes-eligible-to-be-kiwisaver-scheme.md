@@ -2,13 +2,7 @@
 
 - **(1)** A scheme is eligible to be a KiwiSaver scheme if—
 
-  - **(a)** it is—
-
-    - **(i)** established and governed by a trust deed that is interpreted and administered in accordance with New Zealand law; or
-
-    - **(ii)** in the case of a proposal under section 135 or 148, proposed to be established as a KiwiSaver scheme and governed under a trust deed that meets the criteria in subparagraph (i); or
-
-    - **(iii)** a scheme constituted under an Act of the Parliament of New Zealand; and
+  - **(a)** it is established and governed by a trust deed that is interpreted and administered in accordance with New Zealand law; and
 
   - **(b)** its principal purpose is to provide retirement benefits directly or indirectly to natural persons; and
 
@@ -16,16 +10,23 @@
 
   - **(d)** the benefits provided by the scheme are fully funded as they accrue; and
 
-  - **(e)** the scheme has at least 1 independent trustee; and
+  - **(e)** it has a manager; and
 
-  - **(f)** in the case of a scheme that is not constituted under an Act of the Parliament of New Zealand,—
+  - **(f)** it has a trustee.
 
-    - **(i)** it has at least 1 trustee who is a New Zealand resident; or
+- **(2)**
 
-    - **(ii)** if any of the trustees is a corporate trustee, at least 1 of the directors of the corporate trustee is a New Zealand resident.
-
-- **(2)** However, subsection (1)(e) does not apply in the case of a scheme that is, or is to be, registered under section 141 or 150 if the registered superannuation scheme in respect of which the proposal under section 135 or 148 is made was in existence before this section came into force.
-
-- **(3)** The provisions of the trust deed referred to in subsection (1)(a)(i) and (ii) may also govern a registered superannuation scheme.
+- **(3)** The provisions of the trust deed referred to in subsection (1)(a) may also govern a registered superannuation scheme.
 
 - **(4)** This section is subject to the requirement for registration under subpart 3.
+
+- **(5)** This section does not apply to a restricted KiwiSaver scheme.
+
+## History
+
+- Section 116(1)(a): substituted, on 1 May 2011, by section 11(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116(1)(e): substituted, on 1 May 2011, by section 11(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116(1)(f): substituted, on 1 May 2011, by section 11(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116(2): repealed, on 1 May 2011, by section 11(3) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116(3): amended, on 1 May 2011, by section 11(4) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 116(5): added, on 1 May 2011, by section 11(5) of the KiwiSaver Amendment Act 2011 (2011 No 8).

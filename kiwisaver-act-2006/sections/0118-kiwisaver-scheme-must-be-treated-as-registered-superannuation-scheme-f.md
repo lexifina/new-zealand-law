@@ -6,10 +6,16 @@
 
   - **(b)** a reference in an enactment to any person, right, obligation, duty, interest, property, funds, or any other matter that would apply in relation to a registered superannuation scheme applies with necessary modifications in relation to a KiwiSaver scheme.
 
-- **(2)** Despite subsection (1), but subject to subsection (3), a KiwiSaver scheme—
+- **(2)** Despite subsection (1), a KiwiSaver scheme—
 
-  - **(a)** must not be treated as a registered superannuation scheme for the purposes of this Act or the Superannuation Schemes Act 1989 except as provided in sections 119 to 123; and
+  - **(a)** must not be treated as a registered superannuation scheme for the purposes of this Act or the Superannuation Schemes Act 1989; and
 
   - **(b)** must instead be established, registered, and wound up in accordance with this Part and subject to the express provisions of this Part.
 
-- **(3)** This section is subject to sections 119 to 124.
+- **(3)**
+
+## History
+
+- Section 118(2): amended, on 1 May 2011, by section 15(1) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 118(2)(a): amended, on 1 May 2011, by section 15(2) of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 118(3): repealed, on 1 May 2011, by section 15(3) of the KiwiSaver Amendment Act 2011 (2011 No 8).

@@ -1,5 +1,7 @@
 # Section 132: Application for registration of scheme constituted under Act of Parliament
 
-- **(1)** The person appointed to administer any superannuation scheme that is constituted under an Act of the Parliament of New Zealand may apply to the Government Actuary for registration of the scheme under this Act.
+*[repealed]*
 
-- **(2)** Every such application must be accompanied by any documents governing the scheme (other than the Act of Parliament).
+## History
+
+- Section 132: repealed, on 1 May 2011, by section 32 of the KiwiSaver Amendment Act 2011 (2011 No 8).

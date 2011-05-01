@@ -1,3 +1,7 @@
 # Section 151: Date of registration
 
-The registration of a KiwiSaver scheme under section 150 must be treated as having taken effect on the date on which the Government Actuary enters the scheme as a KiwiSaver scheme in the KiwiSaver schemes register.
+*[repealed]*
+
+## History
+
+- Section 151: repealed, on 1 May 2011, by section 35 of the KiwiSaver Amendment Act 2011 (2011 No 8).

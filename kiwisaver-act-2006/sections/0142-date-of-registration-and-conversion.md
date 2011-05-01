@@ -1,9 +1,7 @@
 # Section 142: Date of registration and conversion
 
-- **(1)** The registration of a KiwiSaver scheme under section 141 must be treated as having taken effect on the later of—
+*[repealed]*
 
-  - **(a)** the date on which the Government Actuary enters the scheme as a KiwiSaver scheme in the KiwiSaver schemes register; or
+## History
 
-  - **(b)** the date of commencement of the automatic enrolment rules.
-
-- **(2)** A registered superannuation scheme that is subject to a proposal under section 135 is converted to a KiwiSaver scheme on the date registration of the scheme takes effect under this section.
+- Section 142: repealed, on 1 May 2011, by section 35 of the KiwiSaver Amendment Act 2011 (2011 No 8).

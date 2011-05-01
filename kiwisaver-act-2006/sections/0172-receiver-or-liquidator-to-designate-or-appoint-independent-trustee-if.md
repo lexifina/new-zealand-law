@@ -8,7 +8,7 @@
 
 - **(2)** The receiver or liquidator must be satisfied that, at all times, at least 1 of the trustees of the relevant KiwiSaver scheme is an independent person and, if the receiver or liquidator is not so satisfied, designate or appoint an independent person as trustee of the scheme.
 
-- **(3)** For the purposes of this section, a **relevant KiwiSaver scheme** is one in relation to which the employer is an employer contributor.
+- **(3)** For the purposes of this section, a **relevant KiwiSaver scheme** is a restricted scheme in relation to which the employer is an employer contributor.
 
 - **(4)** For the purposes of this section, **an independent person** is a person who—
 
@@ -21,3 +21,7 @@
   - **(a)** holds office as if he or she were designated or appointed under the trust deed of the scheme; and
 
   - **(b)** is entitled to be paid out of the assets of the scheme reasonable remuneration for, and any expenses reasonably incurred by that person in, acting in his or her capacity as a trustee of the scheme.
+
+## History
+
+- Section 172(3): amended, on 1 May 2011, by section 43 of the KiwiSaver Amendment Act 2011 (2011 No 8).
