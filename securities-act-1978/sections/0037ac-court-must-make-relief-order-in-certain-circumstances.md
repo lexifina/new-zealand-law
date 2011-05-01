@@ -12,7 +12,7 @@
 
   - **(e)** the issuer, if—
 
-    - **(i)** the contravention of section 37 was caused by a failure to comply with a condition of an exemption granted under section 5(5) or provided under section 5(3A) or 5A; and
+    - **(i)** the contravention of section 37 was caused by a failure to comply with a condition of an exemption granted under section 5(5) (as in force before its repeal) or under section 70B or of an exemption provided under section 5(3A) or 5A; and
 
     - **(ii)** the issuer has given notice of that contravention to the subscriber in accordance with sections 37AE and 37AF; and
 
@@ -28,5 +28,5 @@
 
 ## History
 
-- Section 37AC: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
-- Section 37AC(1)(e)(i): amended, on 9 April 2008, by section 5(2) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
+- Section 37AC: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37AC(1)(e)(i): substituted, on 1 May 2011, by section 15 of the Securities Amendment Act 2011 (2011 No 6).

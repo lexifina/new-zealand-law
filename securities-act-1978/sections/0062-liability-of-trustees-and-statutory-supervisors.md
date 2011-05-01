@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 62(1): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 62(1): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 62(3)(b): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 62(1): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 62(1): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 62(3)(b): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).

@@ -1,6 +1,6 @@
-# Section 2C: Meaning of *qualified auditor*
+# Section 2C: Meaning of qualified auditor
 
-- **(1)** For the purposes of this Act, a person is a qualified auditor only if—
+- **(1)** For the purposes of this Act, a person is a *qualified auditor* only if—
 
   - **(a)** the person is a chartered accountant (within the meaning of section 19 of the New Zealand Institute of Chartered Accountants Act 1996); or
 
@@ -30,6 +30,6 @@
 
 ## History
 
-- Section 2C: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2C: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).
 - Section 2C(1)(a): amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 2C(1)(b): amended, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).
+- Section 2C(1)(b): amended, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).

@@ -1,6 +1,6 @@
-# Section 2D: Meaning of *security*
+# Section 2D: Meaning of security
 
-- **(1)** In this Act, unless the context otherwise requires, the term **security** means any interest or right to participate in any capital, assets, earnings, royalties, or other property of any person; and includes—
+- **(1)** In this Act, unless the context otherwise requires, the term *security* means any interest or right to participate in any capital, assets, earnings, royalties, or other property of any person; and includes—
 
   - **(a)** an equity security; and
 
@@ -14,7 +14,7 @@
 
   - **(f)** any interest or right that is declared by regulations to be a security for the purposes of this Act; and
 
-  - **(g)** Any renewal or variation of the terms or conditions of any such interest or right;—
+  - **(g)** any renewal or variation of the terms or conditions of any such interest or right;—
 
   but does not include any such interest or right (other than a security referred to in paragraph (f) of this subsection) that is declared by regulations not to be a security for the purposes of this Act.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 2D: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2D: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).

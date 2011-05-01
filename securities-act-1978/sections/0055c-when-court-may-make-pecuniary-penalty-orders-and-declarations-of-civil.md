@@ -1,6 +1,6 @@
 # Section 55C: When Court may make pecuniary penalty orders and declarations of civil liability
 
-If the Commission applies for a pecuniary penalty order against a person under this Act, the Court—
+If the FMA applies for a pecuniary penalty order against a person under this Act, the Court—
 
 - **(a)** must determine whether there has been a civil liability event and whether the person is liable for a pecuniary penalty order for that civil liability event under sections 56 to 57A; and
 
@@ -16,4 +16,5 @@ If the Commission applies for a pecuniary penalty order against a person under t
 
 ## History
 
-- Section 55C: inserted, on 25 October 2006, by section 6(1) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 55C: inserted, on 25 October 2006, by section 6(1) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 55C: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

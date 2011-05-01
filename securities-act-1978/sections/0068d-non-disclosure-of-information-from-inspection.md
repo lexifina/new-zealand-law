@@ -1,15 +1,7 @@
 # Section 68D: Non-disclosure of information from inspection
 
-A person must not communicate to any other person any records or information acquired in the course of an inspection under section 67 except—
-
-- **(a)** in accordance with section 68B; or
-
-- **(b)** for the purposes of this Act, the Securities Markets Act 1988, the Takeovers Act 1993, or any of the other Acts listed in Schedule 1; or
-
-- **(c)** in accordance with the Official Information Act 1982 or the Privacy Act 1993; or
-
-- **(d)** in the course of criminal proceedings (but subject to the limitation in section 68B(1)(b)).
+*[repealed]*
 
 ## History
 
-- Section 68D: inserted, on 1 December 2002, by section 21 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 68D: repealed, on 1 May 2011, by section 41 of the Securities Amendment Act 2011 (2011 No 6).

@@ -20,5 +20,5 @@
 
 ## History
 
-- Section 40: substituted, on 1 September 1983, by section 20 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 40(1)(a): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 40: substituted, on 1 September 1983, by section 20 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 40(1)(a): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).

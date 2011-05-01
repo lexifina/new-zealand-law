@@ -1,6 +1,6 @@
-# Section 2B: Meaning of *due enquiry*
+# Section 2B: Meaning of due enquiry
 
-- **(1)** For the purposes of this Act, a person who is required to make due enquiry about a matter does not fail to do so if—
+- **(1)** For the purposes of this Act, a person who is required to make *due enquiry* about a matter does not fail to do so if—
 
   - **(a)** he or she receives information or advice about the matter from another person whom he or she believes on reasonable grounds is reliable and competent; and
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 2B: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2B: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).

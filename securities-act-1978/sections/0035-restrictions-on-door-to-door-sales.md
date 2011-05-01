@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 35(3): substituted, on 1 October 1997, by section 13 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 35(3): substituted, on 1 October 1997, by section 13 of the Securities Amendment Act 1996 (1996 No 100).

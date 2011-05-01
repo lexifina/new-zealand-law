@@ -18,6 +18,8 @@
 
   - **(ca)** prescribing, in respect of securities offered to the public, the kinds of information that must be sent to security holders periodically or on request; and different kinds of information may be prescribed in respect of different kinds of securities:
 
+  - **(cb)** prescribing, in respect of securities offered to the public, the documents, information, and other matters that must be made publicly available under section 54C, the times or events referred to in that section, and the manner of making the documents, information, and other matters publicly available (including prescribing the manner in which the documents, information, or matters are to be presented, calculated, or prepared); and different matters and requirements may be prescribed in respect of different kinds of securities or different classes of issuers or offerees:
+
   - **(d)** specifying obligations that are disclosure obligations for the purposes of this Act:
 
   - **(e)**
@@ -39,7 +41,7 @@
 - **(2)** The Governor-General may from time to time, by Order in Council, on the recommendation of the Minister in accordance with subsection (3), add to Schedule 2 to this Act any qualification.
   Any reference in this Act to Schedule 2 shall be construed as a reference to that Schedule with any additions made by any Order in Council for the time being in force under this subsection.
 
-- **(3)** The Minister must consult with the Commission before making a recommendation under subsection (1) or subsection (2).
+- **(3)** The Minister must consult with the FMA before making a recommendation under subsection (1) or subsection (2).
 
 - **(3A)**
 
@@ -47,17 +49,19 @@
 
 ## History
 
-- Section 70(1): amended, on 12 March 2009, by section 25(1) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 70(1)(b): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 70(1)(b): amended, on 2 September 1996, by section 37(1) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 70(1)(b)(ii): amended, on 2 September 1996, by section 37(2) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 70(1)(c): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 70(1)(c): amended, on 2 September 1996, by section 37(3) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 70(1)(ca): inserted, on 2 September 1996, by section 37(4) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 70(1)(d): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 70(1)(e): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 70(1)(f): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 70(2): amended, on 12 March 2009, by section 25(2) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 70(3): substituted, on 12 March 2009, by section 25(3) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 70(3A): repealed, on 21 December 1988, by section 51(1) of the Securities Amendment Act 1988 (1988 No 234).
-- Section 70(4): repealed, on 21 December 1988, by section 51(1) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 70(1): amended, on 12 March 2009, by section 25(1) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 70(1)(b): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(b): amended, on 2 September 1996, by section 37(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(b)(ii): amended, on 2 September 1996, by section 37(2) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(c): substituted, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(c): amended, on 2 September 1996, by section 37(3) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(ca): inserted, on 2 September 1996, by section 37(4) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 70(1)(cb): inserted, on 1 May 2011, by section 43(1) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70(1)(d): substituted, on 28 July 2009, by section 15 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 70(1)(e): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(1)(f): repealed, on 16 December 1982, by section 35 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 70(2): amended, on 12 March 2009, by section 25(2) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 70(3): substituted, on 12 March 2009, by section 25(3) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 70(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 70(3A): repealed, on 21 December 1988, by section 51(1) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 70(4): repealed, on 21 December 1988, by section 51(1) of the Securities Amendment Act 1988 (1988 No 234).

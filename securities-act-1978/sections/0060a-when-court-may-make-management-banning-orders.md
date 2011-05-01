@@ -2,7 +2,9 @@
 
 - **(1)** The Court may, on application by an entitled person, make a management banning order against a person (**A**) if—
 
-  - **(a)** A has been convicted of an offence against any of sections 58, 59, or 59A or a pecuniary penalty order has been made against A under this Act; or
+  - **(a)** A has been convicted of an offence against section 58 or 59 or a pecuniary penalty order has been made against A under this Act; or
+
+  - **(ab)** A has been convicted of an offence against section 51 or 61 of the Financial Markets Authority Act 2011; or
 
   - **(b)** A has, while a director of an incorporated or unincorporated body,—
 
@@ -14,7 +16,7 @@
 
 - **(2)** An **entitled person** is—
 
-  - **(a)** the Commission:
+  - **(a)** the FMA:
 
   - **(b)** the Registrar:
 
@@ -30,4 +32,7 @@
 
 ## History
 
-- Section 60A: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 60A: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 60A(1)(a): amended, on 1 May 2011, by section 35(1) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 60A(1)(ab): inserted, on 1 May 2011, by section 35(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 60A(2)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

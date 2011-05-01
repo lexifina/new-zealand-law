@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 65E: inserted, on 25 October 2006, by section 16 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 65E: inserted, on 25 October 2006, by section 16 of the Securities Amendment Act 2006 (2006 No 46).

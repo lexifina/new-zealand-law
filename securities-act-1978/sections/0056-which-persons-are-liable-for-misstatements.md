@@ -18,13 +18,13 @@
 
   - **(d)** the person is a promoter of the securities referred to in the advertisement or registered prospectus.
 
-- **(2)** No person shall be liable under subsection (1)(c) of this section in respect of any untrue statement included in a registered prospectus if he or she proves that, having consented to become a director of the issuer, he or she withdrew his or her consent before the distribution of the registered prospectus, and that he or she gave written notice of his or her withdrawal and the reason therefor to the Commission, and that the registered prospectus was distributed without his or her authority or consent.
+- **(2)** No person shall be liable under subsection (1)(c) of this section in respect of any untrue statement included in a registered prospectus if he or she proves that, having consented to become a director of the issuer, he or she withdrew his or her consent before the distribution of the registered prospectus, and that he or she gave written notice of his or her withdrawal and the reason therefor to the FMA, and that the registered prospectus was distributed without his or her authority or consent.
 
 - **(3)** No person shall be liable under subsection (1) of this section in respect of any untrue statement included in an advertisement or registered prospectus, as the case may be, if he or she proves that—
 
-  - **(a)** the advertisement was distributed or the prospectus was registered, as the case may be, without his or her knowledge or consent, and on becoming aware of its distribution or registration he or she forthwith gave notice to the trustee or statutory supervisor or unit trustee (if any), the Registrar, and the Commission that it was distributed or registered without his or her knowledge or consent, and also gave reasonable public notice that it was distributed or registered without his or her knowledge or consent; or
+  - **(a)** the advertisement was distributed or the prospectus was registered, as the case may be, without his or her knowledge or consent, and on becoming aware of its distribution or registration he or she promptly gave notice to the trustee, statutory supervisor, KiwiSaver trustee, unit trustee, or superannuation trustee (if any) and the FMA that it was distributed or registered without his or her knowledge or consent; or
 
-  - **(b)** after the distribution of the advertisement or the registration of the prospectus, as the case may be, and before the securities were subscribed for, he or she, on becoming aware of any untrue statement therein, withdrew his or her consent thereto and forthwith gave notice to the trustee or statutory supervisor or unit trustee (if any), the Registrar, and the Commission of the withdrawal and of the reason therefor, and also forthwith gave reasonable public notice of the withdrawal; or
+  - **(b)** after the distribution of the advertisement or the registration of the prospectus, as the case may be, and before the securities were subscribed for, he or she, on becoming aware of any untrue statement in the advertisement or the prospectus, withdrew his or her consent to the distribution or the registration and promptly gave notice to the trustee, statutory supervisor, KiwiSaver trustee, unit trustee, or superannuation trustee (if any) and the FMA of the withdrawal and of the reason for the withdrawal; or
 
   - **(ba)** (in the case of liability for a pecuniary penalty order) as regards every untrue statement not purporting to be made on the authority of an expert or of a public official document or statement, he or she had reasonable grounds to believe and did believe, up to the time of the distribution of the advertisement or registered prospectus, that the statement was true; or
 
@@ -52,20 +52,23 @@
 
 ## History
 
-- Section 56: substituted, on 1 September 1983, by section 27 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 56 heading: substituted, on 25 October 2006, by section 7(1) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 56(1): substituted, on 25 October 2006, by section 7(2) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 56(2): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(2): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(3): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(3): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(3)(a): amended, on 1 October 1997, by section 29 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 56(3)(b): amended, on 1 October 1997, by section 29 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 56(3)(ba): inserted, on 25 October 2006, by section 7(3) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 56(3)(c): amended, on 25 October 2006, by section 7(4) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 56(4): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(4): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(4): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(4): amended, on 3 May 2001, pursuant to section 5(f) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(5): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 56(5): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56: substituted, on 1 September 1983, by section 27 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 56 heading: substituted, on 25 October 2006, by section 7(1) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 56(1): substituted, on 25 October 2006, by section 7(2) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 56(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 56(2): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(2): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(3): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(3): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(3)(a): substituted, on 1 May 2011, by section 29 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 56(3)(a): amended, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 56(3)(b): substituted, on 1 May 2011, by section 29 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 56(3)(b): amended, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 56(3)(ba): inserted, on 25 October 2006, by section 7(3) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 56(3)(c): amended, on 25 October 2006, by section 7(4) of the Securities Amendment Act 2006 (2006 No 46).
+- Section 56(4): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(4): amended, on 3 May 2001, pursuant to section 5(f) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(5): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 56(5): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).

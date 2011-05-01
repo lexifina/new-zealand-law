@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a security—
 
-  - **(a)** that is exempted from the application of sections 33, 34, 37 to 38A, 38C to 44, and 44B to 59 of this Act by virtue of section 6(1) of this Act; and
+  - **(a)** that is exempted from the application of sections 33, 34, 37 to 38A, 38C to 43B, and 44B to 59 of this Act by virtue of section 6(1) of this Act; and
 
   - **(b)** that is not a security to which any of subsections (2), (2AA), (2A), or (3) of section 6of this Act applies; and
 
@@ -18,8 +18,9 @@
 
 ## History
 
-- Section 6A: substituted, on 1 July 1994, by section 2 of the Securities Amendment Act 1994 (1994 No 15).
-- Section 6A(1)(a): amended, on 1 October 1997, by section 8(1) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 6A(1)(b): amended, on 1 December 2002, by section 6(1) of the Securities Amendment Act 2002 (2002 No 43).
-- Section 6A(1)(b): amended, on 1 October 1997, by section 8(2) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 6A(1)(c): amended, on 1 December 2002, by section 6(2) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 6A: substituted, on 1 July 1994, by section 2 of the Securities Amendment Act 1994 (1994 No 15).
+- Section 6A(1)(a): amended, on 1 May 2011, by section 10 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 6A(1)(a): amended, on 1 October 1997, by section 8(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 6A(1)(b): amended, on 1 December 2002, by section 6(1) of the Securities Amendment Act 2002 (2002 No 43).
+- Section 6A(1)(b): amended, on 1 October 1997, by section 8(2) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 6A(1)(c): amended, on 1 December 2002, by section 6(2) of the Securities Amendment Act 2002 (2002 No 43).

@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 37B: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37B: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).

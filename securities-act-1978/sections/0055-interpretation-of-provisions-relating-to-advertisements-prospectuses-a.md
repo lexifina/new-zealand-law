@@ -20,4 +20,4 @@ For the purposes of this Act,—
 
 ## History
 
-- Section 55: substituted, on 1 October 1997, by section 28(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 55: substituted, on 1 October 1997, by section 28(1) of the Securities Amendment Act 1996 (1996 No 100).

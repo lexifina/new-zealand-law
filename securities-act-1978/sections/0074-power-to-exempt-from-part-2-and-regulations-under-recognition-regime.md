@@ -14,8 +14,9 @@
 
     - **(ii)** the interests of New Zealand investors; and
 
-  - **(b)** after consulting with the Commission.
+  - **(b)** after consulting with the FMA.
 
 ## History
 
-- Section 74: substituted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 74: substituted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 74(2)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

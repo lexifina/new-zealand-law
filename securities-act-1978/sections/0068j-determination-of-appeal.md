@@ -1,7 +1,7 @@
 # Section 68J: Determination of appeal
 
-The Court must determine the appeal by either dismissing the appeal or giving the directions or making the determination in the matter that it thinks fit.
+*[repealed]*
 
 ## History
 
-- Section 68J: inserted, on 1 December 2002, by section 21 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 68J: repealed, on 1 May 2011, by section 41 of the Securities Amendment Act 2011 (2011 No 6).

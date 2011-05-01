@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 54B: inserted, on 1 October 1997, by section 27 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 54B: inserted, on 1 October 1997, by section 27 of the Securities Amendment Act 1996 (1996 No 100).

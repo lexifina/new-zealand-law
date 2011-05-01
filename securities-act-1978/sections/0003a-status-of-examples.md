@@ -7,4 +7,4 @@
 
 ## History
 
-- Section 3A: inserted, on 28 July 2009, by section 6 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 3A: inserted, on 28 July 2009, by section 6 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).

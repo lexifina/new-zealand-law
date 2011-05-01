@@ -2,9 +2,9 @@
 
 - **(1)** This section applies to a contravention of section 37 in connection with the allotment of a security if that contravention is caused solely by a failure to comply, before this section comes into force, with—
 
-  - **(a)** any of the requirements in paragraph (d) of the definition of *Australian prospectus* in clause 3 of the Securities Act (Australian Unit Trusts) Exemption Notice 1995 (SR 1995/105); or
+  - **(a)** any of the requirements in paragraph (d) of the definition of Australian prospectus in clause 3 of the Securities Act (Australian Unit Trusts) Exemption Notice 1995 (SR 1995/105); or
 
-  - **(b)** any of the requirements in paragraph (d) of the definition of *Australian prospectus* in clause 4 of the Securities Act (Australian Unit Trusts) Exemption Notice 1996 (SR 1996/74); or
+  - **(b)** any of the requirements in paragraph (d) of the definition of Australian prospectus in clause 4 of the Securities Act (Australian Unit Trusts) Exemption Notice 1996 (SR 1996/74); or
 
   - **(c)** the condition in clause 5 of the Securities Act (Australian Unit Trusts) Exemption Notice 1997 (SR 1997/216); or
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 37AI: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37AI: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).

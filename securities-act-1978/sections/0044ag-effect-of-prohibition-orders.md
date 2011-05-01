@@ -1,6 +1,6 @@
 # Section 44AG: Effect of prohibition orders
 
-If the Commission makes a prohibition order,—
+If the FMA makes a prohibition order,—
 
 - **(a)** a person who is prohibited by that order from using a simplified disclosure prospectus must not, while the prohibition order is in force,—
 
@@ -14,4 +14,5 @@ If the Commission makes a prohibition order,—
 
 ## History
 
-- Section 44AG: inserted, on 28 July 2009, by section 12 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 44AG: inserted, on 28 July 2009, by section 12 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 44AG: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -10,7 +10,7 @@
 
 - **(2)** No person shall be convicted of an offence under subsection (1) of this section if the person proves either that the statement was immaterial or that he or she had reasonable grounds to believe, and did, up to the time of the distribution of the advertisement, believe that the statement was true.
 
-- **(3)** Subject to subsection (4) of this section, where a registered prospectus that includes an untrue statement is distributed, every person who signed the prospectus, or on whose behalf the registered prospectus was signed for the purposes of section 41(b) of this Act, commits an offence.
+- **(3)** Subject to subsection (4) of this section, where a registered prospectus that includes an untrue statement is distributed, every person who signed the prospectus, or on whose behalf the registered prospectus was signed for the purposes of section 41(1)(b) of this Act, commits an offence.
 
 - **(4)** No person shall be convicted of an offence under subsection (3) of this section if the person proves either that the statement was immaterial or that he or she had reasonable grounds to believe, and did, up to the time of the distribution of the prospectus, believe that the statement was true.
 
@@ -30,5 +30,6 @@
 
 ## History
 
-- Section 58: substituted, on 15 December 1994, by section 2(1) of the Securities Amendment Act (No 2) 1994 (1994 No 158).
-- Section 58(5): substituted, on 1 December 2002, by section 16 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 58: substituted, on 15 December 1994, by section 2(1) of the Securities Amendment Act (No 2) 1994 (1994 No 158).
+- Section 58(3): amended, on 1 May 2011, by section 32 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 58(5): substituted, on 1 December 2002, by section 16 of the Securities Amendment Act 2002 (2002 No 43).

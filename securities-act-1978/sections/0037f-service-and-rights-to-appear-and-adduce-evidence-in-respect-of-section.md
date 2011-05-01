@@ -6,11 +6,13 @@
 
   - **(b)** the security holder (being the person who would be the current security holder but for the application of section 37A(3)) or a representative defendant appointed by the Court:
 
-  - **(c)** the Commission:
+  - **(c)** the FMA:
 
   - **(d)** in the case of a participatory security, the statutory supervisor (if any):
 
   - **(e)** in the case of a debt security, the trustee (if any):
+
+  - **(ea)** in the case of an interest in a KiwiSaver scheme other than a restricted scheme, the KiwiSaver trustee:
 
   - **(f)** in the case of a unit in a unit trust, the unit trustee (if any):
 
@@ -28,4 +30,6 @@
 
 ## History
 
-- Section 37F: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37F: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37F(1)(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 37F(1)(ea): inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).

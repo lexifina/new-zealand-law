@@ -10,6 +10,6 @@
 
 ## History
 
-- Section 53E: inserted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 53E(2): repealed, on 15 April 2004, by section 20(1) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 53E(3): substituted, on 15 April 2004, by section 20(2) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 53E: inserted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 53E(2): repealed, on 15 April 2004, by section 20(1) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 53E(3): substituted, on 15 April 2004, by section 20(2) of the Securities Amendment Act 2004 (2004 No 31).

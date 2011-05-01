@@ -14,9 +14,11 @@
 
     - **(ii)** in the case of a debt security, the trustee (if any); and
 
+    - **(iia)** in the case of an interest in a KiwiSaver scheme other than a restricted scheme, the KiwiSaver trustee; and
+
     - **(iii)** in the case of a unit in a unit trust, the unit trustee (if any); and
 
-    - **(iv)** the Commission.
+    - **(iv)** the FMA.
 
 - **(2)** The issuer must comply with subsection (1)(a) to (d) within a consecutive period of 5 working days.
 
@@ -32,4 +34,6 @@
 
 ## History
 
-- Section 37AF: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37AF: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37AF(1)(d)(iia): inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 37AF(1)(d)(iv): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

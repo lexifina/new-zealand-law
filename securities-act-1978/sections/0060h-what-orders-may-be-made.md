@@ -20,6 +20,12 @@
 
     - **(ii)** if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the Court orders, of the property or of part of the property of that person:
 
+  - **(ga)** an order—
+
+    - **(i)** removing a person from being a manager of a scheme to which the investigation, prosecution, or proceedings referred to in section 60G(1) relates; and
+
+    - **(ii)** appointing another person as the manager of the scheme (with any powers that the court orders):
+
   - **(h)** if the relevant person is a natural person, an order requiring that person to deliver up to the Court his or her passport and any other documents that the Court thinks fit:
 
   - **(i)** if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the Court.
@@ -34,4 +40,5 @@
 
 ## History
 
-- Section 60H: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 60H: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 60H(1)(ga): inserted, on 1 May 2011, by section 38(1) of the Securities Amendment Act 2011 (2011 No 6).

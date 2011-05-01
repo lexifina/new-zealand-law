@@ -1,4 +1,4 @@
-# Section 38C: Meaning of *investment statement*
+# Section 38C: Meaning of investment statement
 
 In this Act, the term **investment statement** means a written document that—
 
@@ -8,4 +8,4 @@ In this Act, the term **investment statement** means a written document that—
 
 ## History
 
-- Section 38C: inserted, on 1 October 1997, by section 17 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 38C: inserted, on 1 October 1997, by section 17 of the Securities Amendment Act 1996 (1996 No 100).

@@ -4,4 +4,4 @@ Accounting records required by section 53 of this Act and the documents in respe
 
 ## History
 
-- Section 53B: inserted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 53B: inserted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).

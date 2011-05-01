@@ -4,4 +4,4 @@ A person may be liable for both a pecuniary penalty order and compensation for t
 
 ## History
 
-- Section 57B: inserted, on 25 October 2006, by section 10 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 57B: inserted, on 25 October 2006, by section 10 of the Securities Amendment Act 2006 (2006 No 46).

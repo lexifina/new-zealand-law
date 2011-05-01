@@ -1,11 +1,7 @@
 # Section 69P: Appeals to High Court on questions of law only
 
-- **(1)** Every decision of the Commission is final and binding on the parties to the proceedings.
-
-- **(2)** However, if a party to proceedings before the Commission considers that the decision of the Commission is wrong in law, the party may appeal to the High Court on a question of law only.
-
-- **(3)** This section does not apply to decisions that may be appealed under section 68G.
+*[repealed]*
 
 ## History
 
-- Section 69P: inserted, on 1 December 2002, by section 23 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 69P: repealed, on 1 May 2011, by section 41 of the Securities Amendment Act 2011 (2011 No 6).

@@ -18,9 +18,13 @@
 
   - **(b)** in respect of which that employer is required to incur in any financial year costs (by way of contributions, expense payments, or both) at least equal to the amount of the costs of administering the scheme in respect of that financial year that are not met in that year from any excess in the value of the scheme's assets over the value of the members' accrued benefits
 
-  **manager** means an administration manager or an investment manager (as those terms are defined in section 2(1) of the Superannuation Schemes Act 1989)
+  **manager**,—
 
-  **partner** means a civil union partner or de facto partner.
+  - **(a)** in relation to a KiwiSaver scheme other than a restricted scheme, has the same meaning as in section 4(1) of the KiwiSaver Act 2006; and
+
+  - **(b)** in relation to any other scheme, means an administration manager or an investment manager (as those terms are defined in section 2(1) of the Superannuation Schemes Act 1989)
+
+  **partner** means a civil union partner or de facto partner
 
   **specified date** means, in relation to an annual report for a financial year, the date on which the financial year ends
 
@@ -30,6 +34,7 @@
 
 ## History
 
-- Section 5C *employer superannuation scheme* paragraph (a)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 5C *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 5C: inserted, on 15 April 2004, by section 8 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 5C: inserted, on 15 April 2004, by section 8 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 5C(1) *employer superannuation scheme* paragraph (a)(ii): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 5C(1) *manager*: substituted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 5C(1) *partner*: inserted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

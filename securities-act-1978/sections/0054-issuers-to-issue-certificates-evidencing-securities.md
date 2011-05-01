@@ -4,7 +4,7 @@
 
 - **(2)** Every security or certificate sent to a security holder pursuant to this section shall be executed by or on behalf of the issuer of the security:
 
-  Provided that it shall be sufficient compliance with the provisions of this subsection requiring a security or certificate to be executed by any person if a facsimile of the required signature and seal (if any) is reproduced on the security or certificate.
+  provided that it shall be sufficient compliance with the provisions of this subsection requiring a security or certificate to be executed by any person if a facsimile of the required signature and seal (if any) is reproduced on the security or certificate.
 
 - **(3)** Nothing in this section applies to an issuer in respect of securities that are approved for transfer under, or in accordance with the rules of, a system that does not require a certificate for the transfer of securities.
 
@@ -20,6 +20,6 @@
 
 ## History
 
-- Section 54(1): amended, on 1 October 1997, by section 26 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 54(1): amended, on 1 October 1997, by section 26 of the Securities Amendment Act 1996 (1996 No 100).
 - Section 54(3): substituted, on 24 November 2009, by section 10 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
 - Section 54(4): substituted, on 24 November 2009, by section 10 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).

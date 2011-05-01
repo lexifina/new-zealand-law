@@ -48,6 +48,8 @@
 
   - **(c)** in the case of participatory securities, the statutory supervisor:
 
+  - **(ca)** in the case of interests in a KiwiSaver scheme other than a restricted scheme, the KiwiSaver trustee:
+
   - **(d)** in the case of units in a unit trust, the unit trustee.
 
 - **(9)** Every issuer shall send a notice to the Registrar of the place where its registers are kept and of any change in that place.
@@ -58,5 +60,6 @@
 
 ## History
 
-- Section 51: substituted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 51(11): amended, on 15 April 2004, by section 18 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 51: substituted, on 1 October 1997, by section 24 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 51(8)(ca): inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 51(11): amended, on 15 April 2004, by section 18 of the Securities Amendment Act 2004 (2004 No 31).

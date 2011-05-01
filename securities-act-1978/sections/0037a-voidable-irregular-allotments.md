@@ -10,9 +10,9 @@
 
       - **(A)** that simplified disclosure prospectus; and
 
-      - **(B)** every memorandum of amendments to that prospectus that is registered by the Registrar under section 43 before the time of allotment; or
+      - **(B)** every instrument that amends that prospectus that is registered under section 43 before the time of allotment; or
 
-    - **(ii)** the Commission made a delayed allotment order in relation to that simplified disclosure prospectus and the subscriber subscribed for the security before the delayed allotment order was made; or
+    - **(ii)** the FMA made a delayed allotment order in relation to that simplified disclosure prospectus and the subscriber subscribed for the security before the delayed allotment order was made; or
 
   - **(b)** at the time of allotment, the investment statement or registered prospectus relating to the security is known by the issuer of the security, or any director of the issuer, to be false or misleading in a material particular by reason of failing to refer, or give proper emphasis, to adverse circumstances (whether or not the investment statement or registered prospectus became so false or misleading as a result of a change of circumstances occurring after the date of the investment statement or registered prospectus); or
 
@@ -64,26 +64,28 @@
 
 - **(7)** If such subscriptions are not so repaid within one month after the date of the receipt by the issuer of notice under subsection (3) of this section, the issuer and all the directors thereof shall be jointly and severally liable to repay the subscriptions with interest at a rate prescribed from time to time by regulations made under this Act from the date on which such notice was received:
 
-  Provided that a director shall not be so liable if he or she proves that the default in the repayment of the subscriptions was not due to any misconduct or negligence on his or her part.
+  provided that a director shall not be so liable if he or she proves that the default in the repayment of the subscriptions was not due to any misconduct or negligence on his or her part.
 
 - **(8)**
 
 ## History
 
-- Section 37A: inserted, on 1 September 1983, by section 16 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 37A(1): substituted, on 1 October 1997, by section 15(1) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 37A(1)(a): amended, on 1 October 1997, by section 4(1)(a) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 37A(1)(ab): inserted, on 28 July 2009, by section 11(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 37A(1)(b): amended, on 1 October 1997, by section 4(1)(b) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 37A(1)(c)(i): amended, on 1 October 1997, by section 4(1)(a) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 37A(1)(c)(ii): amended, on 1 October 1997, by section 4(1)(a) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 37A(1AA): inserted, on 28 July 2009, by section 11(2) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 37A(1A): inserted, on 1 October 1997, by section 15(1) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 37A(1A): amended, on 1 October 1997, by section 4(2) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 37A(2): repealed, on 15 April 2004, by section 13(1) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 37A(3): amended, on 28 July 2009, by section 11(3) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
-- Section 37A(3): amended, on 1 October 1997, by section 15(2) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 37A(7): amended, on 1 October 1997, by section 4(3) of the Securities Amendment Act 1997 (1997 No 16).
-- Section 37A(7) proviso: amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 37A(7) proviso: amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 37A: inserted, on 1 September 1983, by section 16 of the Securities Amendment Act 1982 (1982 No 147).
+- Section 37A(1): substituted, on 1 October 1997, by section 15(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 37A(1)(a): amended, on 1 October 1997, by section 4(1)(a) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(1)(ab): inserted, on 28 July 2009, by section 11(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 37A(1)(ab)(i)(B): substituted, on 1 May 2011, by section 17 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 37A(1)(ab)(ii): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 37A(1)(b): amended, on 1 October 1997, by section 4(1)(b) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(1)(c)(i): amended, on 1 October 1997, by section 4(1)(a) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(1)(c)(ii): amended, on 1 October 1997, by section 4(1)(a) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(1AA): inserted, on 28 July 2009, by section 11(2) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 37A(1A): inserted, on 1 October 1997, by section 15(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 37A(1A): amended, on 1 October 1997, by section 4(2) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(2): repealed, on 15 April 2004, by section 13(1) of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37A(3): amended, on 28 July 2009, by section 11(3) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 37A(3): amended, on 1 October 1997, by section 15(2) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 37A(7): amended, on 1 October 1997, by section 4(3) of the Securities Amendment Act 1997 (1997 No 16).
+- Section 37A(7) proviso: amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 37A(7) proviso: amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 37A(8): repealed, on 1 January 2011, by section 58 of the Limitation Act 2010 (2010 No 110).

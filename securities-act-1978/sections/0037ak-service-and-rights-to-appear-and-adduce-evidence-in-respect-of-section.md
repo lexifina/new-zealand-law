@@ -12,7 +12,7 @@
 
   - **(b)** the security holder:
 
-  - **(c)** the Commission:
+  - **(c)** the FMA:
 
   - **(d)** any other person that the Court orders must be served with notice of the application.
 
@@ -24,11 +24,13 @@
 
   - **(c)** the security holder or a representative defendant appointed by the Court:
 
-  - **(d)** the Commission:
+  - **(d)** the FMA:
 
   - **(e)** in the case of a participatory security, the statutory supervisor (if any):
 
   - **(f)** in the case of a debt security, the trustee (if any):
+
+  - **(fa)** in the case of an interest in a KiwiSaver scheme other than a restricted scheme, the KiwiSaver trustee:
 
   - **(g)** in the case of a unit in a unit trust, the unit trustee (if any):
 
@@ -38,11 +40,13 @@
 
 - **(5)** If an issuer applies, in connection with a security, to the Court for the Court's approval for the purposes of section 37AE(4), the issuer must, as soon as practicable, serve notice of that application on the following persons:
 
-  - **(a)** the Commission:
+  - **(a)** the FMA:
 
   - **(b)** in the case of a participatory security, the statutory supervisor (if any):
 
   - **(c)** in the case of a debt security, the trustee (if any):
+
+  - **(ca)** in the case of an interest in a KiwiSaver scheme other than a restricted scheme, the KiwiSaver trustee:
 
   - **(d)** in the case of a unit in a unit trust, the unit trustee (if any):
 
@@ -64,4 +68,9 @@
 
 ## History
 
-- Section 37AK: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37AK: inserted, on 15 April 2004, by section 12 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37AK(2)(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 37AK(3)(d): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 37AK(3)(fa): inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
+- Section 37AK(5)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 37AK(5)(ca): inserted, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).

@@ -4,4 +4,4 @@ If conduct by a person constitutes grounds for making an order under any 1 or mo
 
 ## History
 
-- Section 60D: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 60D: inserted, on 25 October 2006, by section 13 of the Securities Amendment Act 2006 (2006 No 46).

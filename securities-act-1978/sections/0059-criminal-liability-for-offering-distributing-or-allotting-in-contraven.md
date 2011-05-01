@@ -20,8 +20,8 @@
 
 ## History
 
-- Section 59(1): amended, on 1 September 1983, by section 31(1) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 59(1)(d): amended, on 1 December 2002, by section 17 of the Securities Amendment Act 2002 (2002 No 43).
-- Section 59(1)(d): amended, on 3 May 2001, pursuant to section 5(f) of the Securities Amendment Act 2001 (2001 No 25).
-- Section 59(1)(d): amended, on 1 September 1983, by section 31(2) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 59(2)(b): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 59(1): amended, on 1 September 1983, by section 31(1) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 59(1)(d): amended, on 1 December 2002, by section 17 of the Securities Amendment Act 2002 (2002 No 43).
+- Section 59(1)(d): amended, on 3 May 2001, pursuant to section 5(f) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 59(1)(d): amended, on 1 September 1983, by section 31(2) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 59(2)(b): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).

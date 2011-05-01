@@ -12,4 +12,4 @@ In sections 61 to 61B,—
 
 ## History
 
-- Section 61C: inserted, on 15 April 2004, by section 23 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 61C: inserted, on 15 April 2004, by section 23 of the Securities Amendment Act 2004 (2004 No 31).

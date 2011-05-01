@@ -16,4 +16,4 @@ If the Court makes a relief order under section 37C or section 37D, the Court ma
 
 ## History
 
-- Section 37E: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 37E: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).

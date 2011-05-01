@@ -1,6 +1,6 @@
-# Section 2A: Meaning of *advertisement*
+# Section 2A: Meaning of advertisement
 
-- **(1)** In this Act, unless the context otherwise requires, **advertisement** means a form of communication—
+- **(1)** In this Act, unless the context otherwise requires, *advertisement* means a form of communication—
 
   - **(a)** that—
 
@@ -16,7 +16,9 @@
 
   - **(a)** a statement relating to an interest in a contributory mortgage required to be distributed to a person by regulations:
 
-  - **(b)** an investment statement.
+  - **(b)** an investment statement:
+
+  - **(c)** documents, information, and other matters required to be made publicly available under section 54C.
 
 - **(3)** None of the following is an advertisement:
 
@@ -30,7 +32,7 @@
 
 - **(4)** A communication is an advertisement whether or not consideration is to be, or has been, paid for the distribution of the communication.
 
-- **(5)** The definition of the term *advertisement* in this section does not apply to the term *advertisement* in section 3(1)(c) of this Act.
+- **(5)** The definition of the term advertisement in this section does not apply to the term advertisement in section 3(1)(c) of this Act.
 
 - **(6)** Where—
 
@@ -44,5 +46,6 @@
 
 ## History
 
-- Section 2A: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).
-- Section 2A(3)(b): repealed, on 15 April 2004, by section 4 of the Securities Amendment Act 2004 (2004 No 31).
+- Section 2A: inserted, on 1 October 1997, by section 4 of the Securities Amendment Act 1996 (1996 No 100).
+- Section 2A(2)(c): added, on 1 May 2011, by section 6 of the Securities Amendment Act 2011 (2011 No 6).
+- Section 2A(3)(b): repealed, on 15 April 2004, by section 4 of the Securities Amendment Act 2004 (2004 No 31).

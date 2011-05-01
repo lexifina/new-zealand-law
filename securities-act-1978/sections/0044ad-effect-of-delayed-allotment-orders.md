@@ -10,13 +10,13 @@
 
 - **(2)** If a person contravenes subsection (1), section 37(1A)(b) and (4) to (7) apply (which provide that an allotment of a security that is offered in a simplified disclosure prospectus in contravention of subsection (1) is invalid and of no effect).
 
-- **(3)** If the Commission makes a delayed allotment order and a subscriber has subscribed for a security that is offered in a simplified disclosure prospectus to which that delayed allotment order applies before the Commission made the delayed allotment order, section 37A(1)(ab)(ii) and (3) to (8) apply (which provide that an allotment of a security in those circumstances is voidable at the instance of the subscriber by notice in writing).
+- **(3)** If the FMA makes a delayed allotment order and a subscriber has subscribed for a security that is offered in a simplified disclosure prospectus to which that delayed allotment order applies before the FMA made the delayed allotment order, section 37A(1)(ab)(ii) and (3) to (8) apply (which provide that an allotment of a security in those circumstances is voidable at the instance of the subscriber by notice in writing).
 
 > Example
 >
 > Issuer A makes an offer of securities to the public for subscription in a simplified disclosure prospectus.
 > Tom subscribes for some of those securities.
-> After Tom has subscribed for the securities, the Commission makes a delayed allotment order that applies to the simplified disclosure prospectus.
+> After Tom has subscribed for the securities, the FMA makes a delayed allotment order that applies to the simplified disclosure prospectus.
 > Section 37A(1)(ab)(ii) and (3) to (8) apply.
 >
 > In these circumstances, Issuer A's options may include the following:
@@ -52,4 +52,6 @@
 
 ## History
 
-- Section 44AD: inserted, on 28 July 2009, by section 12 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 44AD: inserted, on 28 July 2009, by section 12 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
+- Section 44AD(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 44AD(3) example: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
