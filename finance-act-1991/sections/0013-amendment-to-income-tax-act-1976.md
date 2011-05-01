@@ -4,4 +4,4 @@
 
 ## History
 
-- This section came into force on 17 March 1992, pursuant to regulation 2 Finance Act Commencement Order (No 2) 1992 (SR 1992/20), and was repealed, as from 1 April 1995, by section YB 3(1) Income Tax Act 1994 (1994 No 164).
+- Section 13: repealed, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 3(1) of the Income Tax Act 1994 (1994 No 164).

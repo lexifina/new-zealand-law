@@ -11,7 +11,7 @@
 
 *Forestry Corporation of New Zealand Limited*
 
-- [Section 2: Addition to Schedules 1 and 2 to State-Owned Enterprises Act 1986](sections/0002-addition-to-schedules-1-and-2-to-state-owned-enterprises-act-1986.md)
+- [Section 2: Addition to Schedules 1 and 2 of State-Owned Enterprises Act 1986](sections/0002-addition-to-schedules-1-and-2-of-state-owned-enterprises-act-1986.md)
 - [Section 3: Consequential amendments](sections/0003-consequential-amendments.md)
 - [Section 4: Provision for Forestry Corporation of New Zealand Limited to cease to be State enterprise](sections/0004-provision-for-forestry-corporation-of-new-zealand-limited-to-cease-to.md)
 - [Section 5: Amendment to Ombudsmen Act 1975](sections/0005-amendment-to-ombudsmen-act-1975.md)
@@ -20,10 +20,10 @@
 
 *GCS Limited*
 
-- [Section 8: Amendment to Schedules 1 and 2 to State-Owned Enterprises Act 1986](sections/0008-amendment-to-schedules-1-and-2-to-state-owned-enterprises-act-1986.md) *(repealed)*
+- [Section 8: Amendment to Schedules 1 and 2 of State-Owned Enterprises Act 1986](sections/0008-amendment-to-schedules-1-and-2-of-state-owned-enterprises-act-1986.md) *(repealed)*
 - [Section 9: Consequential amendments](sections/0009-consequential-amendments.md)
 
-*Government Supply Brokerage Corporation (NZ) Limited*
+*Government Supply Brokerage Corporation (N.Z.) Limited*
 
 - [Section 10: Provision for Government Supply Brokerage Corporation (NZ) Limited to cease to be State enterprise](sections/0010-provision-for-government-supply-brokerage-corporation-nz-limited-to-ce.md)
 - [Section 11: Amendment to Ombudsmen Act 1975](sections/0011-amendment-to-ombudsmen-act-1975.md)
@@ -32,7 +32,7 @@
 
 *National Provident Management Company Limited*
 
-- [Section 14: Addition to Schedules 1 and 2 to State-Owned Enterprises Act 1986](sections/0014-addition-to-schedules-1-and-2-to-state-owned-enterprises-act-1986.md)
+- [Section 14: Addition to Schedules 1 and 2 of State-Owned Enterprises Act 1986](sections/0014-addition-to-schedules-1-and-2-of-state-owned-enterprises-act-1986.md)
 - [Section 15: Consequential amendments](sections/0015-consequential-amendments.md)
 - [Section 16: State Sector Act 1988 amended](sections/0016-state-sector-act-1988-amended.md)
 - [Section 17: Provision for National Provident Management Company Limited to cease to be State enterprise](sections/0017-provision-for-national-provident-management-company-limited-to-cease-t.md)
@@ -42,12 +42,12 @@
 
 *Timberlands West Coast Limited*
 
-- [Section 21: Addition to Schedules 1 and 2 to State-Owned Enterprises Act 1986](sections/0021-addition-to-schedules-1-and-2-to-state-owned-enterprises-act-1986.md)
+- [Section 21: Addition to Schedules 1 and 2 of State-Owned Enterprises Act 1986](sections/0021-addition-to-schedules-1-and-2-of-state-owned-enterprises-act-1986.md)
 - [Section 22: Consequential amendments](sections/0022-consequential-amendments.md)
 - [Section 23: Provision for Timberlands West Coast Limited to cease to be State enterprise](sections/0023-provision-for-timberlands-west-coast-limited-to-cease-to-be-state-ente.md)
 - [Section 24: Amendment to Ombudsmen Act 1975](sections/0024-amendment-to-ombudsmen-act-1975.md)
 - [Section 25: Amendment to Official Information Act 1982](sections/0025-amendment-to-official-information-act-1982.md)
-- [Section 26: Amendment to Income Tax Act 2004](sections/0026-amendment-to-income-tax-act-2004.md)
+- [Section 26: Amendment to Income Tax Act 2007](sections/0026-amendment-to-income-tax-act-2007.md)
 
 ### Part 2: Other substantive provisions
 

@@ -1,7 +1,15 @@
 # Schedule 2: Enactments amended
 
-*Made under Section 9(1)*
+*Made under s 9(1)*
 
-## History
+### Income Tax Act 1976 (1976 No 65) (RS Vol 12, p 1)
 
-- Items relating to the Ombudsman Act 1975, Official Information Act 1982, and the Income Tax Act 1976 were omitted, as from 29 December 1994, by sections 6(2), 7(2) and 8(2) Finance Act 1994 (1994 No 73). See regulation 2 Finance Act Commencement Order (No 2) 1994 (SR 1994/266).
+*Amendment(s) incorporated in the Act(s).*
+
+### Official Information Act 1982 (1982 No 156) (RS Vol 21, p 579)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Ombudsmen Act 1975 (1975 No 9) (RS Vol 21, p 657)
+
+*Amendment(s) incorporated in the Act(s).*
