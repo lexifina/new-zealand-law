@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Privacy Act 1993.
-The reprint incorporates all the amendments to the Act as at 1 April 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Financial Markets Authority Act 2011 (2011 No 5): section 82
+
 Electoral Referendum Act 2010 (2010 No 139): section 81(2)
 
 Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137): section 40(2)
@@ -101,6 +103,8 @@ Immigration Act 2009 (2009 No 51): section 406(1)
 Privacy Amendment Act 2009
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): section 861
+
+Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97): section 81
 

@@ -33,7 +33,7 @@
 | Insurance (Prudential Supervision) Act 2010 |  | Section 226 |
 | Land Transfer Act 1952 |  | Sections 33 and 50 |
 | Land Transfer Regulations 2002 |  | Regulation 31 |
-| Land Transport Act 1998 |  | Section 199 |
+| Land Transport Act 1998 |  | Sections 199 and 234 |
 | Limited Partnerships Act 2008 |  | Section 54 |
 | Local Electoral Act 2001 |  | Sections 38 and 109 |
 | Local Government (Rating) Act 2002 |  | Section 27 |
@@ -49,13 +49,18 @@
 | Registered Architects Act 2005 |  | Sections 18 to 23 |
 | Sale of Liquor Act 1989 |  | Sections 220 and 221 |
 | Secondhand Dealers and Pawnbrokers Act 2004 |  | Section 78 |
+| Securities Act 1978 |  | Section 43N |
 | Securities Act 1978 |  | Section 51 |
 | Social Workers Registration Act 2003 |  | Part 7 |
 | Te Ture Whenua Maori Act 1993 |  | Section 263 |
 | Trade Marks Act 2002 |  | Section 181 |
-| Transport (Vehicle and Driver Registration and Licensing) Act 1986 |  | Section 18 |
+|  |  |  |
 | Veterinarians Act 2005 |  | Section 22 |
 | Wine Act 2003 |  | Sections 17, 47, and 73 |
+
+> Schedule 2 Part 1: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+
+> Schedule 2 Part 1: amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 > Schedule 2 Part 1: amended, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115).
 
