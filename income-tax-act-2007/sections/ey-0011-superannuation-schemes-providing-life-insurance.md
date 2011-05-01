@@ -10,7 +10,7 @@
 
 ### Fund must be registered
 
-- **(3)** At all times in the income year, the fund must be registered by the Government Actuary under the Superannuation Schemes Act 1989.
+- **(3)** At all times in the income year, the fund must be registered under the Superannuation Schemes Act 1989.
 
 ### Trustee cannot be a life insurance company
 
@@ -44,15 +44,15 @@
 
 - **(8)** The fund must not have been established, and must not be being used at any time in the income year, in a way that has the effect of defeating the intent and application of the life insurance rules.
 
-### Government Actuary approval required
+### FMA approval required
 
-- **(9)** The trustee of the fund must have made a written application to the Government Actuary for, and the Government Actuary must have granted, approval that the fund is for the income year one that complies with subsections (3) to (8).
+- **(9)** The trustee of the fund must have made a written application to the FMA for, and the FMA must have granted, approval that the fund is for the income year one that complies with subsections (3) to (8).
 
 ### Exemptions to requirements of subsection (7)
 
 - **(10)** Subsection (7) does not apply if—
 
-  - **(a)** the Government Actuary is satisfied that, for the income year, subsection (7) would have been complied with but for the fund assets exceeding the accrued benefits from the fund:
+  - **(a)** the FMA is satisfied that, for the income year, subsection (7) would have been complied with but for the fund assets exceeding the accrued benefits from the fund:
 
   - **(b)** the fund is one referred to in subsection (5)(c) (which refers to funds related to the National Provident Fund).
 
@@ -60,9 +60,9 @@
 
 - **(11)** For the purposes of subsection (7), superannuation contributions that are merely nominal or that only meet the costs of administration and investment management are disregarded.
 
-### Notice by Government Actuary
+### Notice by FMA
 
-- **(12)** The Government Actuary must notify the trustee of a superannuation fund as soon as practicable after determining that—
+- **(12)** The FMA must notify the trustee of a superannuation fund as soon as practicable after determining that—
 
   - **(a)** the fund complies with subsections (3) to (8) for an income year:
 
@@ -70,7 +70,7 @@
 
 ### Objection under Superannuation Schemes Act
 
-- **(13)** A person dissatisfied with the Government Actuary’s decision can object under section 23 of the Superannuation Schemes Act 1989 and has no right of objection under the Tax Administration Act 1994.
+- **(13)** A person dissatisfied with the FMA's decision may appeal against the decision under section 23 of the Superannuation Schemes Act 1989 and has no right of objection under the Tax Administration Act 1994.
 
 ### Meaning of related by employment
 
@@ -84,10 +84,17 @@
 
 ## History
 
-- Section EY 11(5) heading: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 11(3): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(5) heading: substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 11(5): substituted (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 57(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11(9) heading: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(9): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(10)(a): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(11) heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(11): amended (with effect on 1 April 2008), on 6 October 2009, by section 188(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EY 11(12) heading: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(12): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(13): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11 list of defined terms *superannuation contribution*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 188(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

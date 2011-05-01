@@ -34,6 +34,6 @@
 ## History
 
 - Section HM 48: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section HM 48 heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 99(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 48(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 99(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section HM 48(1)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 99(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HM 48 heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 99(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 48(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 99(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 48(1)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 99(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

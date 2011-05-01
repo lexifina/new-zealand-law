@@ -34,7 +34,7 @@
 
     - **(ii)** may not remain a member for any reason, but this paragraph does not apply to a transfer under paragraphs (a), (b), and (d), or a withdrawal of some or all of an employee's superannuation accumulation under these rules; and
 
-  - **(d)** a transfer of an employee's superannuation accumulation to a KiwiSaver scheme, if the Government Actuary revokes approval of the superannuation fund as a complying superannuation fund and the accumulation is not transferred to another complying superannuation fund and is not subject to these rules.
+  - **(d)** a transfer of an employee's superannuation accumulation to a KiwiSaver scheme, if the FMA revokes approval of the superannuation fund as a complying superannuation fund and the accumulation is not transferred to another complying superannuation fund and is not subject to these rules.
 
 ### Notification
 
@@ -73,6 +73,8 @@
 ### Continuation as member
 
 - **(9)** The eighth requirement is that the rules commit an employee to continue to be a member unless otherwise provided by clauses 1 to 8.
+
+> Schedule 28: amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 28: amended (with effect on 1 April 2009), on 6 October 2009, by section 587 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 

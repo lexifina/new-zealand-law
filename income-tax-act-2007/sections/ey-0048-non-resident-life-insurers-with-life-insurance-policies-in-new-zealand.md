@@ -24,10 +24,10 @@
 
 ## History
 
-- Section EY 48(2) heading: substituted, on 21 December 2010, by section 60(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EY 48(2): amended, on 21 December 2010, by section 60(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 48(2) heading: substituted, on 21 December 2010, by section 60(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 48(2): amended, on 21 December 2010, by section 60(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EY 48(3) heading: substituted, on 1 July 2010, by section 193(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 48(3): substituted, on 1 July 2010, by section 193(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 48(4): amended, on 1 July 2010, by section 193(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 48 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 60(3)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
-- Section EY 48 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 60(3)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 48 list of defined terms *derived from New Zealand*: repealed, on 21 December 2010, by section 60(3)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EY 48 list of defined terms *source in New Zealand*: inserted, on 21 December 2010, by section 60(3)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -795,7 +795,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **complying fund rules** is defined in section RD 66 (Complying fund rules)
 
-**complying superannuation fund** means a superannuation fund that is approved as a complying superannuation fund by the Government Actuary under section 35 of the Superannuation Schemes Act 1989
+**complying superannuation fund** means a superannuation fund that is approved as a complying superannuation fund under section 35 of the Superannuation Schemes Act 1989
 
 **complying trust** is defined in section HC 10 (Complying trusts)
 
@@ -2174,6 +2174,8 @@ GST) the sum of the following amounts, as applicable:
 
 **flat-owning company** is defined in section CD 31(2) (Flat-owning companies) for the purposes of that section and section HA 6 (Corporate requirements)
 
+**FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
 **foreign attributed income** means a company’s income for the income year that is—
 
 - **(a)** attributed CFC income:
@@ -2438,7 +2440,7 @@ GST) the sum of the following amounts, as applicable:
 
 **group investment fund** means a group investment fund established under the—
 
-- **(a)** Public Trust Act 2001 ; or
+- **(a)** Public Trust Act 2001; or
 
 - **(b)** Trustee Companies Act 1967 ; or
 
@@ -6240,6 +6242,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *company* paragraph (ac): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *company* paragraph (ad): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *complying fund calculation period*: repealed, on 1 April 2009, by section 56(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
+- Section YA 1 *complying superannuation fund*: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section YA 1 *compulsory employer contribution*: inserted, on 1 April 2008, by section 135(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section YA 1 *consideration* paragraph (aa): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(28) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *consolidated FDP group*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(29) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6345,6 +6348,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *fixed-rate share* paragraph (g): substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *fixed-rate share* paragraph (g): added (with effect on 1 April 2008), on 6 October 2009, by section 557(76)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *fixed-rate share* paragraph (h): added (with effect on 1 April 2008), on 7 December 2009, by section 118(7) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section YA 1 *foreign corporate limited partnership*: inserted, on 1 April 2008, by section 23(6) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *foreign dividend*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(77) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *foreign dividend company*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(78) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

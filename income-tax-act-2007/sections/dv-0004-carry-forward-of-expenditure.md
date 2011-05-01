@@ -16,7 +16,7 @@
 
 ### KiwiSaver schemes
 
-- **(2)** For the avoidance of doubt, section 144 of the KiwiSaver Act 2006 applies to a registered superannuation scheme that converts to a KiwiSaver scheme for the purpose of determining if subsection (1)(c) applies.
+- **(2)**
 
 ### Surplus carried forward
 
@@ -75,6 +75,8 @@
 - Section DV 4(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DV 4(2) heading: repealed, on 1 May 2011, by section 56 of the Kiwisaver Amendment Act 2011 (2011 No 8).
+- Section DV 4(2): repealed, on 1 May 2011, by section 56 of the Kiwisaver Amendment Act 2011 (2011 No 8).
 - Section DV 4 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 103(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 103(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4 list of defined terms *portfolio tax rate entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

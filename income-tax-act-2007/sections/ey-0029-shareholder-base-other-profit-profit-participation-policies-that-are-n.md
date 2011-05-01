@@ -77,4 +77,4 @@
 ## History
 
 - Section EY 29: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by section 58(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by section 58(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

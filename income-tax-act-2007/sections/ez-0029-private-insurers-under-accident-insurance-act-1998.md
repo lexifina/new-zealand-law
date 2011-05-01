@@ -28,7 +28,7 @@
 
   - **(a)** an amount calculated by an actuary applying subsection (5) and adopted by the insurer for financial reporting purposes; or
 
-  - **(b)** if no such amount has been calculated, an amount determined by the Commissioner, who may seek the advice of the Government Actuary or any other actuary in determining it.
+  - **(b)** if no such amount has been calculated, an amount determined by the Commissioner, who may seek the advice of an actuary in determining it.
 
 ### Calculation or determination of reserve
 
@@ -46,3 +46,7 @@
   The general limitations still apply.
 
 *Defined in this Act: actuary, amount, Commissioner, deduction, general limitation, general permission, generally accepted accounting practice, pay, supplement, tax year*
+
+## History
+
+- Section EZ 29(4)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
