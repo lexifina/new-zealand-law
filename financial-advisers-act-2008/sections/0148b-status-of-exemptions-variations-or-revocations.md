@@ -4,7 +4,7 @@
 
 - **(2)** An exemption that is not a class exemption must, as soon as practicable after being granted, be—
 
-  - **(a)** published on an Internet site maintained by or on behalf of the Commission; and
+  - **(a)** published on an Internet site maintained by or on behalf of the FMA; and
 
   - **(b)** notified in the *Gazette*; and
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 148B: inserted, on 1 July 2010, by section 42 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 148B(2)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

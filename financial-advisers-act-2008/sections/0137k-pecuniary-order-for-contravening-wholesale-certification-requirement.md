@@ -1,6 +1,6 @@
 # Section 137K: Pecuniary order for contravening wholesale certification requirement
 
-- **(1)** The High Court may, on application by the Commission, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under section 5E.
+- **(1)** The High Court may, on application by the FMA, order a person to pay a pecuniary penalty to the Crown if the court is satisfied that the person has, without reasonable excuse, contravened a wholesale certification requirement under section 5E.
 
 - **(2)** The amount of the pecuniary penalty must not, in respect of each act or omission, exceed $100,000 in the case of an individual or $300,000 in the case of an entity.
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 137K: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137K(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -2,7 +2,7 @@
 
 - **(1)** A person affected may appeal to a District Court against any decision of—
 
-  - **(a)** the Commission to—
+  - **(a)** the FMA to—
 
     - **(i)** decline authorisation under section 55(4); or
 
@@ -22,5 +22,6 @@
 
 ## History
 
+- Section 138(1)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 138(1)(a)(ii): amended, on 28 July 2009, by section 13 of the Financial Advisers Amendment Act 2009 (2009 No 24).
 - Section 138(1)(a)(iv): amended, on 1 July 2010, by section 40 of the Financial Advisers Amendment Act 2010 (2010 No 40).

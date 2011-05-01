@@ -28,7 +28,7 @@
 
   - **(j)** disciplinary proceedings:
 
-  - **(k)** adverse findings by a court or the Commission:
+  - **(k)** adverse findings by a court or the FMA:
 
   - **(l)** bankruptcy or other insolvency proceedings:
 
@@ -39,3 +39,4 @@
 ## History
 
 - Section 23: substituted, on 1 July 2010, by section 11 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 23(2)(k): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

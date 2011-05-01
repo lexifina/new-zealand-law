@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
 **associated entity**, in relation to a QFE, means an entity that, under an approval given under section 67(4) or 71, is an associated entity of that QFE
 
-**authorised** means authorised by the Commission under section 55
+**authorised** means authorised by the FMA under section 55
 
 **authorised financial adviser** means a person described in section 51
 
@@ -120,10 +120,6 @@ In this Act, unless the context otherwise requires,—
 
 **college of education** has the same meaning as in section 159 of the Education Act 1989
 
-**Commission** means the Securities Commission established under the Securities Act 1978
-
-**Commissioner for Financial Advisers** or **Commissioner** means the person appointed under section 79(3)
-
 **conduct obligation** means,—
 
 - **(a)** in relation to a financial adviser, a QFE, or a member of a QFE group, an obligation described in section 32:
@@ -194,6 +190,8 @@ In this Act, unless the context otherwise requires,—
 
 **financial service** means a financial service as defined in section 5 of the FSP Act (but excluding financial services provided by a person to whom section 7(2) or (3) of that Act applies)
 
+**FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
 **FSP Act** means the Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
 **futures contract** has the same meaning as in section 37(1) of the Securities Markets Act 1988
@@ -232,7 +230,7 @@ In this Act, unless the context otherwise requires,—
 
 **on behalf of the business of another person** or **on behalf of another person's business** has the meaning set out in section 5I(1)
 
-**overseas regulator** means a body in another country with functions corresponding to those of the Commission under this Act
+**overseas regulator** means a body in another country with functions corresponding to those of the FMA under this Act
 
 **partner entity**, in relation to a QFE, means an entity that is part of the QFE
 
@@ -320,7 +318,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iii)** a life insurance policy (within the meaning of section 2(1) of the Securities Act 1978) issued before 1 January 2009
 
-**standard conditions** means standard terms and conditions for the time being approved by the Commission under section 147A or 147C and in force under section 147D
+**standard conditions** means standard terms and conditions for the time being approved by the FMA under section 147A or 147C and in force under section 147D
 
 **State services** has the meaning given to it in section 2 of the State Sector Act 1988
 
@@ -361,6 +359,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *approved dispute resolution scheme*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *approved rating agency*: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 5 *associated entity*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *authorised*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *authorised advertisement*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *bonus bond*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *broker*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -377,6 +376,8 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *client*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *client money*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *client property*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *Commission*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 5 *Commissioner for Financial Advisers* or *Commissioner*: repealed, on 1 May 2011, by section 5 of the Financial Advisers Amendment Act 2011 (2011 No 9).
 - Section 5 *conduct obligation*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *controlling owner*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *conveyancing practitioner*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -388,6 +389,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *financial adviser service*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *financial planning service*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *financial service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *incorporated law firm*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *investment-linked contract of insurance*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *investment planning service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -398,6 +400,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *nominated representative*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *non-profit organisation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *on behalf of the business of another person* or *on behalf of another person's business*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *overseas regulator*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *partner entity*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *personalised service*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *product provider*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
@@ -413,6 +416,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *retail client*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *security*: substituted, on 1 July 2010, by section 8(2) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *standard conditions*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 5 *standard conditions*: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 5 *statutory officer*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *trust account*: repealed, on 1 July 2010, by section 8(3) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 *trustee corporation*: inserted, on 1 July 2010, by section 8(1) of the Financial Advisers Amendment Act 2010 (2010 No 40).

@@ -89,6 +89,8 @@
 
 > Heading: substituted, on 1 July 2010, by section 19 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
+> Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
+
 
 *Disclosure obligations for personalised services for retail clients*
 
@@ -97,7 +99,7 @@
 - [Section 23: What financial adviser must disclose](sections/0023-what-financial-adviser-must-disclose.md)
 - [Section 24: Disclosure statement](sections/0024-disclosure-statement.md)
 - [Section 25: QFE must make disclosure before personalised service provided to retail client](sections/0025-qfe-must-make-disclosure-before-personalised-service-provided-to-retai.md)
-- [Section 26: Disclosure by qualifying financial entity](sections/0026-disclosure-by-qualifying-financial-entity.md)
+- [Section 26: Disclosure by qualifying financial entity](sections/0026-disclosure-by-qualifying-financial-entity.md) *(repealed)*
 - [Section 27: Disclosure must not be misleading, deceptive, or confusing](sections/0027-disclosure-must-not-be-misleading-deceptive-or-confusing.md)
 - [Section 28: Disclosure of additional information](sections/0028-disclosure-of-additional-information.md)
 - [Section 29: No compliance with disclosure obligations if disclosure out of date](sections/0029-no-compliance-with-disclosure-obligations-if-disclosure-out-of-date.md)
@@ -126,7 +128,7 @@
 - [Section 43: Protection of client’s money or property held on trust](sections/0043-protection-of-clients-money-or-property-held-on-trust.md) *(repealed)*
 - [Section 44: Meaning of received or held](sections/0044-meaning-of-received-or-held.md) *(repealed)*
 - [Section 45: Authorised financial adviser must comply with terms and conditions of his or her authorisation](sections/0045-authorised-financial-adviser-must-comply-with-terms-and-conditions-of.md)
-- [Section 45A: Authorised financial adviser may report breach of Act to Commission](sections/0045a-authorised-financial-adviser-may-report-breach-of-act-to-commission.md)
+- [Section 45A: Authorised financial adviser may report breach of Act to FMA](sections/0045a-authorised-financial-adviser-may-report-breach-of-act-to-fma.md)
 
 *Conduct obligations related to QFEs*
 
@@ -134,9 +136,9 @@
 - [Section 47: QFE or member of QFE group must not engage in misleading or deceptive conduct in relation to financial adviser service by employee, agent, or nominated representative](sections/0047-qfe-or-member-of-qfe-group-must-not-engage-in-misleading-or-deceptive.md)
 - [Section 48: Advertisement by QFE or member of QFE group in relation to financial adviser service must not be misleading, deceptive, or confusing](sections/0048-advertisement-by-qfe-or-member-of-qfe-group-in-relation-to-financial-a.md)
 
-*Commission's direction in respect of breach of disclosure or conduct obligation*
+*FMA's direction in respect of breach of disclosure or conduct obligation*
 
-- [Section 49: Commission may give financial adviser direction in respect of breach of disclosure or conduct obligation](sections/0049-commission-may-give-financial-adviser-direction-in-respect-of-breach-o.md)
+- [Section 49: FMA may give financial adviser direction in respect of breach of disclosure or conduct obligation](sections/0049-fma-may-give-financial-adviser-direction-in-respect-of-breach-of-discl.md)
 
 ### Part 3: Authorised financial advisers and qualifying financial entities
 
@@ -144,22 +146,24 @@
 
 #### Subpart 1: Authorised financial advisers
 
+> Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
+
 - [Section 51: Who is authorised financial adviser](sections/0051-who-is-authorised-financial-adviser.md)
 - [Section 52: Who may apply to be authorised](sections/0052-who-may-apply-to-be-authorised.md)
 - [Section 53: Application to be authorised](sections/0053-application-to-be-authorised.md)
 - [Section 54: Eligibility to be authorised](sections/0054-eligibility-to-be-authorised.md)
-- [Section 55: Commission must approve or decline application for authorisation](sections/0055-commission-must-approve-or-decline-application-for-authorisation.md)
+- [Section 55: FMA must approve or decline application for authorisation](sections/0055-fma-must-approve-or-decline-application-for-authorisation.md)
 - [Section 55A: Variation of terms and conditions and period of authorisation](sections/0055a-variation-of-terms-and-conditions-and-period-of-authorisation.md)
-- [Section 56: Commission must notify Registrar of authorisation](sections/0056-commission-must-notify-registrar-of-authorisation.md)
+- [Section 56: FMA must notify Registrar of authorisation](sections/0056-fma-must-notify-registrar-of-authorisation.md)
 - [Section 57: Termination of authorisation](sections/0057-termination-of-authorisation.md)
 - [Section 58: Renewal of authorisation](sections/0058-renewal-of-authorisation.md)
 
-*Commission’s powers in relation to default by authorised financial adviser*
+*FMA's powers in relation to default by authorised financial adviser*
 
-- [Section 59: Commission’s powers in relation to default by authorised financial adviser](sections/0059-commissions-powers-in-relation-to-default-by-authorised-financial-advi.md)
+- [Section 59: FMA's powers in relation to default by authorised financial adviser](sections/0059-fma-s-powers-in-relation-to-default-by-authorised-financial-adviser.md)
 - [Section 60: Reasonable opportunity to be heard](sections/0060-reasonable-opportunity-to-be-heard.md)
-- [Section 61: Commission may give authorised financial adviser direction](sections/0061-commission-may-give-authorised-financial-adviser-direction.md)
-- [Section 62: Other provisions concerning Commission’s powers in relation to default by authorised financial adviser](sections/0062-other-provisions-concerning-commissions-powers-in-relation-to-default.md)
+- [Section 61: FMA may give authorised financial adviser direction](sections/0061-fma-may-give-authorised-financial-adviser-direction.md)
+- [Section 62: Other provisions concerning FMA's powers in relation to default by authorised financial adviser](sections/0062-other-provisions-concerning-fma-s-powers-in-relation-to-default-by-aut.md)
 
 #### Subpart 2: Qualifying financial entities
 
@@ -169,15 +173,17 @@
 
 > Heading: inserted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
+> Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
+
 - [Section 63: What is qualifying financial entity (QFE)](sections/0063-what-is-qualifying-financial-entity-qfe.md)
 - [Section 64: Who may apply for QFE status](sections/0064-who-may-apply-for-qfe-status.md)
 - [Section 65: Application for QFE status](sections/0065-application-for-qfe-status.md)
 - [Section 66: Eligibility for QFE status](sections/0066-eligibility-for-qfe-status.md)
-- [Section 67: Commission must approve or decline application for QFE status](sections/0067-commission-must-approve-or-decline-application-for-qfe-status.md)
+- [Section 67: FMA must approve or decline application for QFE status](sections/0067-fma-must-approve-or-decline-application-for-qfe-status.md)
 - [Section 67A: Associated entities may be subject to special terms and conditions in certain cases](sections/0067a-associated-entities-may-be-subject-to-special-terms-and-conditions-in.md)
 - [Section 68: Determination of application](sections/0068-determination-of-application.md)
 - [Section 69: Name of QFE group](sections/0069-name-of-qfe-group.md)
-- [Section 70: Commission must notify Registrar of grant of QFE status](sections/0070-commission-must-notify-registrar-of-grant-of-qfe-status.md)
+- [Section 70: FMA must notify Registrar of grant of QFE status](sections/0070-fma-must-notify-registrar-of-grant-of-qfe-status.md)
 
 *Commission’s powers in relation to default by QFE*
 
@@ -190,20 +196,20 @@
 
 - [Section 75: Variation of terms and conditions and period of grant of QFE status](sections/0075-variation-of-terms-and-conditions-and-period-of-grant-of-qfe-status.md)
 - [Section 75A: Termination of QFE status](sections/0075a-termination-of-qfe-status.md)
-- [Section 75B: Commission may designate certain QFE products as beyond scope of QFE advisers](sections/0075b-commission-may-designate-certain-qfe-products-as-beyond-scope-of-qfe-a.md)
+- [Section 75B: FMA may designate certain QFE products as beyond scope of QFE advisers](sections/0075b-fma-may-designate-certain-qfe-products-as-beyond-scope-of-qfe-advisers.md)
 - [Section 75C: Renewal of QFE status](sections/0075c-renewal-of-qfe-status.md)
 
-*Commission's powers in relation to default by QFE or by members of QFE group*
+*FMA's powers in relation to default by QFE or by members of QFE group*
 
-- [Section 75D: Commission’s powers in relation to QFE default](sections/0075d-commissions-powers-in-relation-to-qfe-default.md)
+- [Section 75D: FMA's powers in relation to QFE default](sections/0075d-fma-s-powers-in-relation-to-qfe-default.md)
 - [Section 75E: Reasonable opportunity to be heard](sections/0075e-reasonable-opportunity-to-be-heard.md)
-- [Section 75F: Commission may give QFE direction](sections/0075f-commission-may-give-qfe-direction.md)
-- [Section 75G: Other provisions concerning Commission's powers in relation to QFE default](sections/0075g-other-provisions-concerning-commission-s-powers-in-relation-to-qfe-def.md)
+- [Section 75F: FMA may give QFE direction](sections/0075f-fma-may-give-qfe-direction.md)
+- [Section 75G: Other provisions concerning FMA's powers in relation to QFE default](sections/0075g-other-provisions-concerning-fma-s-powers-in-relation-to-qfe-default.md)
 
 *QFE’s obligations*
 
 - [Section 76: Ongoing obligations of QFEs and of partner entities](sections/0076-ongoing-obligations-of-qfes-and-of-partner-entities.md)
-- [Section 77: QFE must provide annual report to Commission](sections/0077-qfe-must-provide-annual-report-to-commission.md)
+- [Section 77: QFE must provide annual report to FMA](sections/0077-qfe-must-provide-annual-report-to-fma.md)
 
 ### Part 3A: Brokers' disclosure and conduct obligations
 
@@ -220,6 +226,8 @@
 > Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 > Heading: inserted, on 1 July 2010, by section 24 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 
 *Who is broker and what is broking service*
@@ -258,9 +266,9 @@
 
 - [Section 77U: Who is responsible for broker obligations](sections/0077u-who-is-responsible-for-broker-obligations.md)
 
-*Commission's direction in respect of breach of disclosure or conduct obligation*
+*FMA's direction in respect of breach of disclosure or conduct obligation*
 
-- [Section 77V: Commission may give broker direction in respect of breach of disclosure or conduct obligation](sections/0077v-commission-may-give-broker-direction-in-respect-of-breach-of-disclosur.md)
+- [Section 77V: FMA may give broker direction in respect of breach of disclosure or conduct obligation](sections/0077v-fma-may-give-broker-direction-in-respect-of-breach-of-disclosure-or-co.md)
 
 ### Part 4: How financial advisers and brokers are regulated
 
@@ -268,30 +276,35 @@
 
 - [Section 78: Outline of this Part](sections/0078-outline-of-this-part.md)
 
-#### Subpart 1: Commissioner for Financial Advisers, code of professional conduct, and code committee
+#### Subpart 1: Code of professional conduct and code committee
+
+> Subpart 1 heading: amended, on 1 May 2011, by section 7 of the Financial Advisers Amendment Act 2011 (2011 No 9).
+
+> Heading: repealed, on 1 May 2011, by section 8 of the Financial Advisers Amendment Act 2011 (2011 No 9).
 
 
 *Commissioner for Financial Advisers*
 
-- [Section 79: Commissioner for Financial Advisers](sections/0079-commissioner-for-financial-advisers.md)
-- [Section 80: Functions of Commissioner](sections/0080-functions-of-commissioner.md)
+- [Section 79: Commissioner for Financial Advisers](sections/0079-commissioner-for-financial-advisers.md) *(repealed)*
+- [Section 80: Functions of Commissioner](sections/0080-functions-of-commissioner.md) *(repealed)*
 
 *Code committee*
 
-- [Section 81: Commissioner must establish code committee](sections/0081-commissioner-must-establish-code-committee.md)
+- [Section 81: Establishment of code committee](sections/0081-establishment-of-code-committee.md)
 - [Section 82: Functions of code committee](sections/0082-functions-of-code-committee.md)
 - [Section 83: Membership of code committee](sections/0083-membership-of-code-committee.md)
 - [Section 84: Proceedings of code committee](sections/0084-proceedings-of-code-committee.md)
 - [Section 85: Certain provisions of Crown Entities Act 2004 apply to members of code committee](sections/0085-certain-provisions-of-crown-entities-act-2004-apply-to-members-of-code.md)
+- [Section 85A: Funding of code committee](sections/0085a-funding-of-code-committee.md)
 
 *Code of professional conduct for authorised financial advisers*
 
 - [Section 86: Content of code](sections/0086-content-of-code.md)
 - [Section 87: Code committee must prepare code](sections/0087-code-committee-must-prepare-code.md)
-- [Section 88: Commissioner’s approval of draft code](sections/0088-commissioners-approval-of-draft-code.md)
-- [Section 89: Commissioner may require revision or consultation](sections/0089-commissioner-may-require-revision-or-consultation.md)
-- [Section 90: Commissioner’s approval of revised draft code](sections/0090-commissioners-approval-of-revised-draft-code.md)
-- [Section 91: Deadline for Commissioner’s approval of draft code](sections/0091-deadline-for-commissioners-approval-of-draft-code.md)
+- [Section 88: FMA's approval of draft code](sections/0088-fma-s-approval-of-draft-code.md)
+- [Section 89: FMA may require revision or consultation](sections/0089-fma-may-require-revision-or-consultation.md)
+- [Section 90: FMA's approval of revised draft code](sections/0090-fma-s-approval-of-revised-draft-code.md)
+- [Section 91: Deadline for FMA's approval of draft code](sections/0091-deadline-for-fma-s-approval-of-draft-code.md)
 - [Section 92: Minister’s approval required](sections/0092-ministers-approval-required.md)
 - [Section 93: Deadline for Minister's approval of draft code](sections/0093-deadline-for-minister-s-approval-of-draft-code.md)
 - [Section 94: Code comes into force by *Gazette* notice](sections/0094-code-comes-into-force-by-gazette-notice.md)
@@ -306,7 +319,7 @@
 *Who deals with complaints*
 
 - [Section 96: Complaint about financial adviser](sections/0096-complaint-about-financial-adviser.md)
-- [Section 97: Investigation by Commission](sections/0097-investigation-by-commission.md)
+- [Section 97: Investigation by FMA](sections/0097-investigation-by-fma.md)
 
 *Complaint about authorised financial adviser*
 
@@ -329,6 +342,7 @@
 - [Section 111: Witnesses' fees, allowances, and expenses](sections/0111-witnesses-fees-allowances-and-expenses.md)
 - [Section 112: Protection for witnesses and counsel in disciplinary proceeding](sections/0112-protection-for-witnesses-and-counsel-in-disciplinary-proceeding.md)
 - [Section 113: Certain provisions of Crown Entities Act 2004 apply to members of disciplinary committee](sections/0113-certain-provisions-of-crown-entities-act-2004-apply-to-members-of-disc.md)
+- [Section 113A: Funding of disciplinary committee](sections/0113a-funding-of-disciplinary-committee.md)
 
 #### Subpart 3: Offences
 
@@ -351,7 +365,7 @@
 
 - [Section 114: Offence of providing financial adviser service without being permitted to do so](sections/0114-offence-of-providing-financial-adviser-service-without-being-permitted.md)
 - [Section 115: Offence of holding out as authorised financial adviser, financial planner, investment planner, or QFE](sections/0115-offence-of-holding-out-as-authorised-financial-adviser-financial-plann.md)
-- [Section 116: Offences in relation to employer or principal failing to maintain registration](sections/0116-offences-in-relation-to-employer-or-principal-failing-to-maintain-regi.md)
+- [Section 116: Offences in relation to employer or principal failing to maintain registration](sections/0116-offences-in-relation-to-employer-or-principal-failing-to-maintain-regi.md) *(repealed)*
 
 *Disclosure offences: Financial advisers, QFEs, and brokers*
 
@@ -371,7 +385,7 @@
 - [Section 124: Offence in relation to records of client’s money or property](sections/0124-offence-in-relation-to-records-of-clients-money-or-property.md) *(repealed)*
 - [Section 125: Offence of breaching restrictions on use of client’s money or property](sections/0125-offence-of-breaching-restrictions-on-use-of-clients-money-or-property.md) *(repealed)*
 - [Section 126: Offence of failing to comply with terms and conditions of authorisation](sections/0126-offence-of-failing-to-comply-with-terms-and-conditions-of-authorisatio.md)
-- [Section 127: Offence of failing to comply with Commission’s direction](sections/0127-offence-of-failing-to-comply-with-commissions-direction.md)
+- [Section 127: Offence of failing to comply with FMA's direction](sections/0127-offence-of-failing-to-comply-with-fma-s-direction.md)
 - [Section 128: Offence of contravening condition of disciplinary committee’s order](sections/0128-offence-of-contravening-condition-of-disciplinary-committees-order.md)
 
 *Offences: QFEs and QFE groups only*
@@ -379,7 +393,7 @@
 - [Section 129: Offence of failing to comply with terms and conditions of QFE status](sections/0129-offence-of-failing-to-comply-with-terms-and-conditions-of-qfe-status.md)
 - [Section 130: Offence of misleading or deceptive conduct in relation to financial adviser service by employee, agent, or nominated representative](sections/0130-offence-of-misleading-or-deceptive-conduct-in-relation-to-financial-ad.md)
 - [Section 131: Offence of misleading, etc, advertisement of financial adviser service by employee, agent, or nominated representative](sections/0131-offence-of-misleading-etc-advertisement-of-financial-adviser-service-b.md)
-- [Section 132: Offence of failing to comply with Commission’s direction](sections/0132-offence-of-failing-to-comply-with-commissions-direction.md)
+- [Section 132: Offence of failing to comply with FMA's direction](sections/0132-offence-of-failing-to-comply-with-fma-s-direction.md)
 - [Section 133: Offence of failing to comply with obligations in relation to authorised financial advisers](sections/0133-offence-of-failing-to-comply-with-obligations-in-relation-to-authorise.md)
 - [Section 134: Offence of failing to provide annual report](sections/0134-offence-of-failing-to-provide-annual-report.md)
 - [Section 134A: Defence to offences relating to entities in QFE groups](sections/0134a-defence-to-offences-relating-to-entities-in-qfe-groups.md)
@@ -391,16 +405,16 @@
 - [Section 134D: Offence of failing to account for client money and client property](sections/0134d-offence-of-failing-to-account-for-client-money-and-client-property.md)
 - [Section 134E: Offence in relation to records of client money and client property](sections/0134e-offence-in-relation-to-records-of-client-money-and-client-property.md)
 - [Section 134F: Offence of breaching restrictions on use of client money and client property](sections/0134f-offence-of-breaching-restrictions-on-use-of-client-money-and-client-pr.md)
-- [Section 134G: Offence of failing to comply with Commission’s direction](sections/0134g-offence-of-failing-to-comply-with-commissions-direction.md)
+- [Section 134G: Offence of failing to comply with FMA's direction](sections/0134g-offence-of-failing-to-comply-with-fma-s-direction.md)
 
 *Miscellaneous offences*
 
-- [Section 135: Offence of failing to comply with Commission's direction in respect of breach of disclosure or conduct obligation](sections/0135-offence-of-failing-to-comply-with-commission-s-direction-in-respect-of.md)
+- [Section 135: Offence of failing to comply with FMA's direction in respect of breach of disclosure or conduct obligation](sections/0135-offence-of-failing-to-comply-with-fma-s-direction-in-respect-of-breach.md)
 
 *Miscellaneous offences*
 
 - [Section 136: Offence of false declaration, etc, in support of application for authorisation or grant of QFE status](sections/0136-offence-of-false-declaration-etc-in-support-of-application-for-authori.md)
-- [Section 137: Failure to comply with summons by Commissioner to attend disciplinary committee hearing](sections/0137-failure-to-comply-with-summons-by-commissioner-to-attend-disciplinary.md)
+- [Section 137: Failure to comply with summons to attend disciplinary committee hearing](sections/0137-failure-to-comply-with-summons-to-attend-disciplinary-committee-hearin.md)
 
 #### Subpart 4: Injunctions, banning orders, and other remedies
 
@@ -416,11 +430,13 @@
 
 > Heading: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
+> Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
+
 
 *Injunctions*
 
 - [Section 137A: Injunctions against contraventions](sections/0137a-injunctions-against-contraventions.md)
-- [Section 137B: Undertaking as to damages not required by Commission](sections/0137b-undertaking-as-to-damages-not-required-by-commission.md)
+- [Section 137B: Undertaking as to damages not required by FMA](sections/0137b-undertaking-as-to-damages-not-required-by-fma.md)
 - [Section 137C: When court may make banning order](sections/0137c-when-court-may-make-banning-order.md)
 - [Section 137D: Terms of banning orders](sections/0137d-terms-of-banning-orders.md)
 - [Section 137E: Offence of contravening banning order](sections/0137e-offence-of-contravening-banning-order.md)
@@ -440,20 +456,24 @@
 
 *Temporary banning orders against financial adviser and broker*
 
-- [Section 137M: When Commission may make temporary banning orders for financial adviser services or broking services](sections/0137m-when-commission-may-make-temporary-banning-orders-for-financial-advise.md)
+- [Section 137M: When FMA may make temporary banning orders for financial adviser services or broking services](sections/0137m-when-fma-may-make-temporary-banning-orders-for-financial-adviser-servi.md)
 - [Section 137N: Terms of temporary banning order](sections/0137n-terms-of-temporary-banning-order.md)
 
-*Process for Commission's orders*
+*Process for FMA's orders*
 
-- [Section 137O: Commission must follow steps before making orders](sections/0137o-commission-must-follow-steps-before-making-orders.md)
-- [Section 137P: Commission may shorten steps for specified orders](sections/0137p-commission-may-shorten-steps-for-specified-orders.md)
-- [Section 137Q: Commission must give notice after making orders](sections/0137q-commission-must-give-notice-after-making-orders.md)
+- [Section 137O: FMA must follow steps before making orders](sections/0137o-fma-must-follow-steps-before-making-orders.md)
+- [Section 137P: FMA may shorten steps for specified orders](sections/0137p-fma-may-shorten-steps-for-specified-orders.md)
+- [Section 137Q: FMA must give notice after making orders](sections/0137q-fma-must-give-notice-after-making-orders.md)
 - [Section 137R: General provisions on temporary banning orders](sections/0137r-general-provisions-on-temporary-banning-orders.md)
-- [Section 137S: Offence of failing to comply with Commission's orders](sections/0137s-offence-of-failing-to-comply-with-commission-s-orders.md)
+- [Section 137S: Offence of failing to comply with FMA's orders](sections/0137s-offence-of-failing-to-comply-with-fma-s-orders.md)
 
 ### Part 5: General provisions
 
+> Heading: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+
 > Heading: inserted, on 1 July 2010, by section 41 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+
+> Heading: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
 
 *Appeal of decisions*
@@ -470,7 +490,7 @@
 
 *Securities Commission: General powers*
 
-- [Section 147: Commission may exercise powers under Securities Act 1978](sections/0147-commission-may-exercise-powers-under-securities-act-1978.md)
+- [Section 147: Commission may exercise powers under Securities Act 1978](sections/0147-commission-may-exercise-powers-under-securities-act-1978.md) *(repealed)*
 
 *Standard conditions for incorporation in authorisation and grants*
 
@@ -482,20 +502,20 @@
 
 *Exemptions*
 
-- [Section 148: Commission may grant exemptions](sections/0148-commission-may-grant-exemptions.md)
-- [Section 148A: Commission may vary or revoke exemption](sections/0148a-commission-may-vary-or-revoke-exemption.md)
+- [Section 148: FMA may grant exemptions](sections/0148-fma-may-grant-exemptions.md)
+- [Section 148A: FMA may vary or revoke exemption](sections/0148a-fma-may-vary-or-revoke-exemption.md)
 - [Section 148B: Status of exemptions, variations, or revocations](sections/0148b-status-of-exemptions-variations-or-revocations.md)
-- [Section 149: Commission must notify reasons for exemption other than class exemption](sections/0149-commission-must-notify-reasons-for-exemption-other-than-class-exemptio.md)
+- [Section 149: FMA must notify reasons for exemption other than class exemption](sections/0149-fma-must-notify-reasons-for-exemption-other-than-class-exemption.md)
 - [Section 150: Commission may vary or revoke exemption](sections/0150-commission-may-vary-or-revoke-exemption.md) *(repealed)*
 
 *Information sharing*
 
 - [Section 151: Information sharing](sections/0151-information-sharing.md)
 
-*Fees and levies*
+*Fees*
 
-- [Section 152: Commission's fees, charges, and costs](sections/0152-commission-s-fees-charges-and-costs.md)
-- [Section 153: Levy](sections/0153-levy.md)
+- [Section 152: FMA's fees, charges, and costs](sections/0152-fma-s-fees-charges-and-costs.md)
+- [Section 153: Levy](sections/0153-levy.md) *(repealed)*
 
 *Regulations*
 
@@ -513,7 +533,7 @@
 
 *Other legislation affected*
 
-- [Section 161A: Financial Service Providers (Registration and Dispute Resolution) Act 2008 amended](sections/0161a-financial-service-providers-registration-and-dispute-resolution-act-20.md)
+- [Section 161A: Financial Service Providers (Registration and Dispute Resolution) Act 2008 amended](sections/0161a-financial-service-providers-registration-and-dispute-resolution-act-20.md) *(repealed)*
 - [Section 162: KiwiSaver Act 2006 amended](sections/0162-kiwisaver-act-2006-amended.md)
 - [Section 163: Securities Act 1978 amended](sections/0163-securities-act-1978-amended.md)
 - [Section 164: Securities Markets Act 1988 amended](sections/0164-securities-markets-act-1988-amended.md)

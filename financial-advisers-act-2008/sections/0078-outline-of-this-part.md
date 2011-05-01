@@ -4,7 +4,7 @@
 
 - **(2)** Subpart 1 deals with—
 
-  - **(a)** the appointment and role of the Commissioner for Financial Advisers; and
+  - **(a)**
 
   - **(b)** the establishment of a code of professional conduct for authorised financial advisers; and
 
@@ -17,3 +17,7 @@
   - **(b)** the establishment of a disciplinary committee.
 
 - **(4)** Subpart 3 deals with offences under this Act.
+
+## History
+
+- Section 78(2)(a): repealed, on 1 May 2011, by section 6 of the Financial Advisers Amendment Act 2011 (2011 No 9).

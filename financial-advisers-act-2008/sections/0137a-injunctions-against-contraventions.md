@@ -1,6 +1,6 @@
 # Section 137A: Injunctions against contraventions
 
-- **(1)** The High Court may, on application by the Commission, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute a contravention of a provision of this Act if—
+- **(1)** The High Court may, on application by the FMA, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute a contravention of a provision of this Act if—
 
   - **(a)** the court is satisfied that the person has engaged in conduct of that kind; or
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 137A: inserted, on 1 July 2010, by section 39 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 137A(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

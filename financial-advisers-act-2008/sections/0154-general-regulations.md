@@ -52,7 +52,7 @@
 
 - **(3)** Regulations for the purposes of subsection (1) may make different provision for different classes of financial adviser or broker, financial adviser service or broking service, and client, and for different circumstances in which a financial adviser service or broking service is provided.
 
-- **(4)** The Minister must consult with the Commission before making a recommendation under subsection (1).
+- **(4)** The Minister must consult with the FMA before making a recommendation under subsection (1).
 
 - **(5)** The Minister must not recommend the making of regulations under subsection (1)(a) unless the Minister is satisfied that—
 
@@ -75,3 +75,4 @@
 ## History
 
 - Section 154: substituted, on 1 July 2010, by section 46 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 154(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -1,6 +1,6 @@
 # Section 66: Eligibility for QFE status
 
-- **(1)** The Commission may confer QFE status on a single entity applying under section 64(a) or on 2 or more entities applying under section 64(b) if it is satisfied that—
+- **(1)** The FMA may confer QFE status on a single entity applying under section 64(a) or on 2 or more entities applying under section 64(b) if it is satisfied that—
 
   - **(a)** each entity is registered or is entitled to be registered; and
 
@@ -14,7 +14,7 @@
 
     - **(iii)** maintain procedures to ensure that retail clients of the QFE receive adequate consumer protection.
 
-- **(2)** In determining under subsection (1)(c) whether clients receive adequate consumer protection, the Commission must, in relation to QFE advisers who provide personalised services that relate to category 1 products,—
+- **(2)** In determining under subsection (1)(c) whether clients receive adequate consumer protection, the FMA must, in relation to QFE advisers who provide personalised services that relate to category 1 products,—
 
   - **(a)** consider whether the clients will receive protection of a similar standard to that provided by advisers who are subject to the code; and
 
@@ -23,3 +23,5 @@
 ## History
 
 - Section 66: substituted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 66(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 66(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

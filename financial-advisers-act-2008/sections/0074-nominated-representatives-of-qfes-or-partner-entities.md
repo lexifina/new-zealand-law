@@ -14,7 +14,7 @@
 
 - **(3)** The nomination of an individual as nominated representative is terminated if the entity that nominated the individual—
 
-  - **(a)** gives written notice to the individual and to the Commission to that effect; or
+  - **(a)** gives written notice to the individual and to the FMA to that effect; or
 
   - **(b)** as a result of the termination of QFE status, ceases to be a QFE or part of a QFE.
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 74: substituted, on 1 July 2010, by section 23 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 74(3)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

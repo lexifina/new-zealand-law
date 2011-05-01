@@ -4,12 +4,17 @@
 
   - **(a)** either orally or in writing, made any declaration or representation knowing it to be false or misleading in a material particular; or
 
-  - **(b)** produced to the Commission or made use of any document knowing it to contain a declaration or representation referred to in paragraph (a); or
+  - **(b)** produced to the FMA or made use of any document knowing it to contain a declaration or representation referred to in paragraph (a); or
 
-  - **(c)** produced to the Commission or made use of any document knowing that it was not genuine.
+  - **(c)** produced to the FMA or made use of any document knowing that it was not genuine.
 
 - **(2)** A person who commits an offence under this section is liable on summary conviction to a fine,—
 
   - **(a)** in the case of an individual, not exceeding $100,000:
 
   - **(b)** in the case of an entity, not exceeding $300,000.
+
+## History
+
+- Section 136(1)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 136(1)(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -10,7 +10,7 @@
 
 - **(3)** Subject to subsection (4), sections 52 to 56 apply, with any necessary modifications, to an application for renewal of authorisation.
 
-- **(4)** In addition to the matters specified in section 54, the Commission must be satisfied that—
+- **(4)** In addition to the matters specified in section 54, the FMA must be satisfied that—
 
   - **(a)** the applicant for renewal of authorisation has complied with the Act, the terms and conditions of authorisation, and the minimum professional standards for authorised financial advisers prescribed by the code; or
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 58(4): substituted, on 1 July 2010, by section 22 of the Financial Advisers Amendment Act 2010 (2010 No 40).
+- Section 58(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

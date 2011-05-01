@@ -6,15 +6,15 @@
 
 - **(3)** In any case to which subsection (2) applies, the disciplinary committee may—
 
-  - **(a)** recommend that the Commission cancels A’s authorisation:
+  - **(a)** recommend that the FMA cancels A’s authorisation:
 
-  - **(b)** recommend that the Commission—
+  - **(b)** recommend that the FMA—
 
     - **(i)** cancels A’s authorisation; and
 
     - **(ii)** debars A for a specified period from applying to be re-authorised:
 
-  - **(c)** recommend that the Commission suspends A's authorisation for a period of no more than 12 months or until A meets specified conditions relating to the authorisation (but, in any case, not for a period of more than 12 months):
+  - **(c)** recommend that the FMA suspends A's authorisation for a period of no more than 12 months or until A meets specified conditions relating to the authorisation (but, in any case, not for a period of more than 12 months):
 
   - **(d)** censure A:
 
@@ -28,8 +28,15 @@
 
 - **(4)** No fine may be imposed under subsection (3)(g) in relation to an act or omission that constitutes an offence for which A has been convicted by a court.
 
-- **(5)** In any case to which subsection (2) applies, the disciplinary committee may order that A must pay costs and expenses of, and incidental to, the investigation by the Commission and the disciplinary committee’s proceeding.
+- **(5)** In any case to which subsection (2) applies, the disciplinary committee may order that A must pay costs and expenses of, and incidental to, the investigation by the FMA and the disciplinary committee’s proceeding.
 
 - **(6)** The disciplinary committee may publicly notify the action in any way that it thinks fit.
 
 - **(7)** This section applies whether or not A is an authorised financial adviser at the time of the complaint, the investigation, or the disciplinary proceeding.
+
+## History
+
+- Section 101(3)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101(3)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101(3)(c): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 101(5): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

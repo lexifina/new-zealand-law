@@ -1,11 +1,7 @@
 # Section 80: Functions of Commissioner
 
-The functions of the Commissioner are as follows:
+*[repealed]*
 
-- **(a)** to appoint members of the code committee:
+## History
 
-- **(b)** to review the code and propose changes to the code as required:
-
-- **(c)** to act as chairperson of the disciplinary committee:
-
-- **(d)** to exercise and perform such other functions, powers, and duties as are conferred or imposed on the Commissioner by or under this Act or any other enactment.
+- Section 80: repealed, on 1 May 2011, by section 8 of the Financial Advisers Amendment Act 2011 (2011 No 9).

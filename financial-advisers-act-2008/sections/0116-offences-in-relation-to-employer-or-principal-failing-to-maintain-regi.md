@@ -1,5 +1,7 @@
 # Section 116: Offences in relation to employer or principal failing to maintain registration
 
-- **(1)** A person who contravenes section 18(2)(a) commits an offence and is liable on summary conviction to a fine not exceeding $5,000.
+*[repealed]*
 
-- **(2)** A person who contravenes section 18(2)(b) commits an offence and is liable on summary conviction to a fine not exceeding $10,000.
+## History
+
+- Section 116: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
