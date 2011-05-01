@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Goods and Services Tax Act 1985.
-The eprint incorporates all the amendments to the Act as at 21 April 2011.
+The eprint incorporates all the amendments to the Act as at 1 May 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -43,6 +43,8 @@ Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 
 Tariff Amendment Act 2009 (2009 No 62): section 9(6)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 704–713
+
+Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 25–27
 

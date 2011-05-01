@@ -30,7 +30,7 @@
 
 - **(6)** For the purposes of this Act, every public authority is deemed to supply goods and services where, within the meaning of the Public Finance Act 1989, any amount is brought to charge by the public authority as revenue from the Crown for the supply of outputs.
 
-- **(6A)** For the purposes of this Act, any registration fee paid pursuant to section 7(3) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (and prescribed in Part 1 of Schedule 2 to that Act), and any annual licence fee paid pursuant to section 10(2) of that Act (and prescribed in Part 2 of Schedule 2 to that Act), shall be deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
+- **(6A)** For the purposes of this Act, any registration fee paid pursuant to section 243(1)(b)(i) of the Land Transport Act 1998 and any licence fees paid pursuant to section 244(2) of that Act are deemed to be consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 - **(6AB)** For the purposes of this Act, a levy that is paid to the New Zealand Fire Service Commission under section 48 of the Fire Service Act 1975 and is not a penalty surcharge or interest payable under that Act is treated as being consideration for a supply of services to the insured person in the course or furtherance of a taxable activity carried on by the Commission.
 
@@ -216,13 +216,7 @@
 - Section 5(3): amended, on 22 June 1987, by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 5(3A): repealed, by section 86(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(6A): inserted, on 3 December 1985, by section 5(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 5(6A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(6A): amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(6A): amended, on 10 April 1995, by section 3(2)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(6A): amended, on 1 October 1989, by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1993 (1993 No 131).
-- Section 5(6A): amended, on 1 October 1989, by section 116(4) of the Transit New Zealand Act 1989 (1989 No 75).
-- Section 5(6A): amended, on 1 April 1987, by section 16(4) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+- Section 5(6A): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(6AB): inserted, on 1 October 1986, by section 155 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 5(6AC): inserted (with effect on 1 July 2009), on 7 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 5(6B): substituted, on 26 April 1993, by section 3(1) of the Goods and Services Tax Amendment Act 1993 (1993 No 10), with respect to road user charges paid on or after that date.
