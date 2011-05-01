@@ -22,7 +22,7 @@
 
   - **(d)** in connection with any proceedings for an offence against this Part; or
 
-  - **(e)** to the Registrar of the Companies Office or the Securities Commission; or
+  - **(e)** to the Registrar of the Companies Office or the FMA; or
 
   - **(f)** to the trustee of the deposit taker to whom the information relates; or
 
@@ -45,3 +45,4 @@
 ## History
 
 - Section 157ZO: inserted, on 10 September 2008, by section 17 of the Reserve Bank of New Zealand Amendment Act 2008 (2008 No 59).
+- Section 157ZO(2)(e): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

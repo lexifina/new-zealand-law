@@ -44,6 +44,8 @@
 
   **financial year** has the meaning given to it by section 157
 
+  **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
   **foreign exchange** means—
 
   - **(a)** the bank notes or other currency, postal notes, or money orders of any country other than New Zealand:
@@ -136,7 +138,7 @@
 
   - **(e)** the powers referred to in paragraphs (b) to (d) under, or by virtue of, any trust, agreement, arrangement, or understanding relating to the specified security
 
-  **Registered bank** means a person whose name is entered in the register maintained under section 69 or who continues to be a registered bank by virtue of the provisions of section 76
+  **registered bank** means a person whose name is entered in the register maintained under section 69 or who continues to be a registered bank by virtue of the provisions of section 76
 
   **Reserve Bank** or **the Bank** means the Reserve Bank of New Zealand constituted under this Act
 
@@ -225,6 +227,7 @@
 - Section 2(1) *financial institution* paragraph (a): substituted, on 8 September 2010, by section 241(1) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) *financial institution* paragraph (d): amended, on 1 November 2006, by section 4 of the Reserve Bank of New Zealand Amendment Act 2006 (2006 No 51).
 - Section 2(1) *financial year*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
+- Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *holding company*: inserted, on 24 March 1995, by section 2 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
 - Section 2(1) *home country supervisor*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).
 - Section 2(1) *home jurisdiction*: inserted, on 21 August 2003, by section 3(1) of the Reserve Bank of New Zealand Amendment Act 2003 (2003 No 46).

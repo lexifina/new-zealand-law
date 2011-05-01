@@ -4,7 +4,7 @@
 
   - **(a)** consult with—
 
-    - **(i)** the Securities Commission; and
+    - **(i)** the FMA; and
 
     - **(ii)** registered banks that will be affected by any Order in Council made under that subsection; and
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 81A: inserted, on 24 March 1995, by section 7 of the Reserve Bank of New Zealand Amendment Act 1995 (1995 No 5).
+- Section 81A(1)(a)(i): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

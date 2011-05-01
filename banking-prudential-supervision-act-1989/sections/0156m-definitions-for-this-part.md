@@ -2,8 +2,6 @@
 
 - **(1)** In this Part, unless the context otherwise requires,—
 
-  **Commission** means the Securities Commission established under Part 1 of the Securities Act 1978
-
   **contact person**, in relation to a settlement system, means the person specified under section 156N(2)(d)
 
   **designated settlement system** means a settlement system that is declared to be a designated settlement system under section 156N
@@ -12,7 +10,7 @@
 
   - **(a)** the Bank; and
 
-  - **(b)** the Commission
+  - **(b)** the FMA
 
   **Minister responsible for the Securities Act 1978** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Securities Act 1978
 
@@ -107,3 +105,5 @@
 ## History
 
 - Section 156M: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156M(1) *Commission*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156M(1) *joint regulators* paragraph (b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

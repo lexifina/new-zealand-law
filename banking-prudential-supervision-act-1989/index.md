@@ -386,7 +386,7 @@
 *General*
 
 - [Section 156K: Exercise of powers under this Part](sections/0156k-exercise-of-powers-under-this-part.md)
-- [Section 156L: Commission may exercise powers under Securities Act 1978](sections/0156l-commission-may-exercise-powers-under-securities-act-1978.md)
+- [Section 156L: Limit on FMA's powers in relation to Bank](sections/0156l-limit-on-fma-s-powers-in-relation-to-bank.md)
 
 *Designation*
 

@@ -10,7 +10,7 @@
 
   - **(d)** anything in sections 156K, 156M, and 156ZB to 156ZQ that may or must be done by both of the joint regulators may or must be done by the Bank alone; and
 
-  - **(e)** except as set out in subsection (2), in performing its functions and duties and exercising its powers under sections 156K, 156M, and 156ZB to 156ZQ, the Bank does not have to consult with, advise, or give notice to, the Commission; and
+  - **(e)** except as set out in subsection (2), in performing its functions and duties and exercising its powers under sections 156K, 156M, and 156ZB to 156ZQ, the Bank does not have to consult with, advise, or give notice to, the FMA; and
 
   - **(f)** section 156L does not apply; and
 
@@ -18,7 +18,7 @@
 
   - **(h)** this Part must be interpreted with all necessary modifications in order to give effect to this section.
 
-- **(2)** However, if the Bank intends to recommend, in accordance with section 156ZD (applied as set out in subsection (1)), that a designated settlement system's designation is varied so that it is no longer specified to be a pure payment system, the Bank must consult with the Commission before making that recommendation.
+- **(2)** However, if the Bank intends to recommend, in accordance with section 156ZD (applied as set out in subsection (1)), that a designated settlement system's designation is varied so that it is no longer specified to be a pure payment system, the Bank must consult with the FMA before making that recommendation.
 
 - **(3)** This section ceases to apply to a designated settlement system if, in accordance with section 156ZD (applied as set out in subsection (1)), that settlement system's designation is varied so that it is no longer specified to be a pure payment system.
 
@@ -37,3 +37,5 @@
 ## History
 
 - Section 156P: substituted, on 24 November 2009, by section 6 of the Reserve Bank of New Zealand Amendment Act 2009 (2009 No 53).
+- Section 156P(1)(e): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 156P(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
