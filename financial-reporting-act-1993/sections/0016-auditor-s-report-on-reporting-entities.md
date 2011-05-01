@@ -18,9 +18,10 @@
 
 - **(1A)** Section 79 of the Insurance (Prudential Supervision) Act 2010 applies in respect of a reporting entity that is a licensed insurer.
 
-- **(2)** Where the auditor's report indicates that the requirements of this Act have not been complied with, the auditor must, within 7 working days after signing the report, send a copy of the report and a copy of the financial statements and any group financial statements to which it relates, to the Registrar who must, in turn, forthwith send copies of the report and statements to the Board and, if the reporting entity or group to which the report and statements relate is an issuer, to the Securities Commission.
+- **(2)** Where the auditor's report indicates that the requirements of this Act have not been complied with, the auditor must, within 7 working days after signing the report, send a copy of the report and a copy of the financial statements and any group financial statements to which it relates, to the Registrar who must, in turn, forthwith send copies of the report and statements to the Board and, if the reporting entity or group to which the report and statements relate is an issuer, to the FMA.
 
 ## History
 
 - Section 16(1A): inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 16(2): substituted, on 28 July 1997, by section 3 of the Financial Reporting Amendment Act (No 2) 1997 (1997 No 45).
+- Section 16(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -14,7 +14,7 @@
 - [Section 4A: Recipients of money from conduit issuers](sections/0004a-recipients-of-money-from-conduit-issuers.md)
 - [Section 4B: Exemption from being issuer under section 4(1)(ba)](sections/0004b-exemption-from-being-issuer-under-section-4-1-ba.md)
 - [Section 4C: Exemption may apply to accounting period before exemption is granted](sections/0004c-exemption-may-apply-to-accounting-period-before-exemption-is-granted.md)
-- [Section 4D: Securities Commission must notify reasons for exemption](sections/0004d-securities-commission-must-notify-reasons-for-exemption.md)
+- [Section 4D: FMA must notify reasons for exemption](sections/0004d-fma-must-notify-reasons-for-exemption.md)
 - [Section 5: Persons ceasing to be issuers during accounting period](sections/0005-persons-ceasing-to-be-issuers-during-accounting-period.md)
 - [Section 6: Certain persons not issuers](sections/0006-certain-persons-not-issuers.md)
 - [Section 6A: Meaning of exempt company](sections/0006a-meaning-of-exempt-company.md)
@@ -68,11 +68,13 @@
 
 ### Part 4: Miscellaneous
 
-- [Section 35A: Securities Commission may grant exemptions to directors of issuers that are incorporated or constituted outside New Zealand](sections/0035a-securities-commission-may-grant-exemptions-to-directors-of-issuers-tha.md)
+- [Section 35A: FMA may grant exemptions to directors of issuers that are incorporated or constituted outside New Zealand](sections/0035a-fma-may-grant-exemptions-to-directors-of-issuers-that-are-incorporated.md)
+- [Section 35AB: Transitional provision for exemptions granted by Securities Commission](sections/0035ab-transitional-provision-for-exemptions-granted-by-securities-commission.md)
+- [Section 35AC: Status and publication of exemptions under section 35A](sections/0035ac-status-and-publication-of-exemptions-under-section-35a.md)
 - [Section 35B: Registrar of Companies may grant exemptions to directors of overseas companies](sections/0035b-registrar-of-companies-may-grant-exemptions-to-directors-of-overseas-c.md)
 - [Section 35C: Consultation](sections/0035c-consultation.md)
 - [Section 35D: Exemption may apply to accounting period before exemption is granted](sections/0035d-exemption-may-apply-to-accounting-period-before-exemption-is-granted.md)
-- [Section 35E: Reasons for exemption must be notified](sections/0035e-reasons-for-exemption-must-be-notified.md)
+- [Section 35E: Reasons for exemption must be notified](sections/0035e-reasons-for-exemption-must-be-notified.md) *(repealed)*
 - [Section 36: Offences by directors of reporting entities](sections/0036-offences-by-directors-of-reporting-entities.md)
 - [Section 36A: Content of statements that contain prospective, summary, or interim financial information](sections/0036a-content-of-statements-that-contain-prospective-summary-or-interim-fina.md)
 - [Section 37: Offences by directors of exempt companies](sections/0037-offences-by-directors-of-exempt-companies.md)

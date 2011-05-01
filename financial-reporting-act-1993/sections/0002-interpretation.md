@@ -60,6 +60,8 @@
 
   **financial statements** has the meaning given to it by section 8
 
+  **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
   **generally accepted accounting practice** has the meaning given to it by section 3
 
   **group** means a group comprising a reporting entity and its subsidiaries
@@ -149,6 +151,7 @@
 - Section 2(1) *director* paragraph (d): amended, on 2 May 2008, by section 121(1) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) *director* paragraph (e): substituted, on 1 October 1997, by section 2 of the Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
 - Section 2(1) *exempt company*: substituted, on 22 November 2006, by section 4(1) of the Financial Reporting Amendment Act 2006 (2006 No 64).
+- Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *infringement fee*: inserted, on 18 June 2007, by section 4(2) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 2(1) *infringement notice*: inserted, on 18 June 2007, by section 4(2) of the Financial Reporting Amendment Act 2006 (2006 No 64).
 - Section 2(1) *infringement offence*: inserted, on 18 June 2007, by section 4(2) of the Financial Reporting Amendment Act 2006 (2006 No 64).

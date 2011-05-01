@@ -6,7 +6,7 @@
 
   - **(b)** if the liabilities of the issuer or the scheme are limited to a separate fund, financial statements in respect of both the scheme and that fund.
 
-- **(2)** For the purposes of this Act, a requirement on the trustees of a superannuation scheme that is registered under the Superannuation Schemes Act 1989 to prepare and register financial statements shall be construed as a requirement to prepare and register,—
+- **(2)** For the purposes of this Act, a requirement on the trustees of a superannuation scheme that is registered under the Superannuation Schemes Act 1989, including a restricted KiwiSaver scheme (within the meaning of the KiwiSaver Act 2006) but not any other KiwiSaver scheme, to prepare and register financial statements shall be construed as a requirement to prepare and register,—
 
   - **(a)** if the liabilities of the trustee and the scheme are not limited to a separate fund, financial statements in respect of the scheme; or
 
@@ -37,5 +37,6 @@
 ## History
 
 - Section 9A: inserted, on 1 October 1997, by section 5 of the Financial Reporting Amendment Act (No 2) 1996 (1996 No 103).
+- Section 9A(2): amended, on 1 May 2011, by section 56 of the KiwiSaver Amendment Act 2011 (2011 No 8).
 - Section 9A(4): added, on 1 May 2007, by section 109(2) of the Retirement Villages Act 2003 (2003 No 112).
 - Section 9A(5): added, on 1 May 2007, by section 109(2) of the Retirement Villages Act 2003 (2003 No 112).
