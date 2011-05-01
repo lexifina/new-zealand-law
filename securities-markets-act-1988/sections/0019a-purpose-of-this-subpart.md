@@ -4,9 +4,9 @@
 
 - **(2)** The following criteria are relevant to the implementation of that purpose (without limiting other relevant criteria):
 
-  - **(a)** providing an appropriate level of protection for investors:
+  - **(a)** promoting fair, orderly, and transparent listed markets:
 
-  - **(b)** seeking to maintain the integrity and international competitiveness of the New Zealand listed markets:
+  - **(b)** providing an appropriate level of protection for investors:
 
   - **(c)** ensuring that the benefits resulting from the continuous disclosure regime justify the costs, including the following costs:
 
@@ -18,9 +18,9 @@
 
   - **(e)** avoiding unfair advantages resulting from inappropriate disclosure of information to some, but not all, investors:
 
-  - **(f)** recognising the importance to the New Zealand listed markets of attracting and retaining public issuers:
+  - **(f)** recognising the importance to the New Zealand listed markets of attracting and retaining exchange participants and maintaining international competitiveness:
 
-  - **(g)** recognising the desirability of an effectively functioning framework of co-regulation of listed markets by registered exchanges and the Commission:
+  - **(g)**
 
   - **(h)** recognising the importance of maintaining international best practices for continuous disclosure in listed markets:
 
@@ -28,4 +28,8 @@
 
 ## History
 
-- Subpart 1 (comprising sections 19A to 19S) was inserted, as from 1 December 2002, by section 16 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 19A: inserted, on 1 December 2002, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 19A(2)(a): substituted, on 1 May 2011, by section 8(1) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 19A(2)(b): substituted, on 1 May 2011, by section 8(1) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 19A(2)(f): substituted, on 1 May 2011, by section 8(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 19A(2)(g): repealed, on 1 May 2011, by section 8(2) of the Securities Markets Amendment Act 2011 (2011 No 7).

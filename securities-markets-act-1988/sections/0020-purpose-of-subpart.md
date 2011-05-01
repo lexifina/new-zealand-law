@@ -4,6 +4,4 @@ The purpose of this subpart is to promote an informed market, and to deter insid
 
 ## History
 
-- Section 20: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Subsection (1)(b) was substituted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
-- Subsection (2)(b) was substituted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 20: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).

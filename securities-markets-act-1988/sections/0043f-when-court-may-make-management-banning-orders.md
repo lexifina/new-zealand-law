@@ -14,7 +14,7 @@
 
 - **(2)** An **entitled person** is—
 
-  - **(a)** the Commission:
+  - **(a)** the FMA:
 
   - **(b)** the Registrar of Companies:
 
@@ -31,3 +31,4 @@
 ## History
 
 - Section 43F: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43F(2)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

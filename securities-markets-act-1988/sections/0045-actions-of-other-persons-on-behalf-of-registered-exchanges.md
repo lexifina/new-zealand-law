@@ -10,4 +10,4 @@
 
 ## History
 
-- Part 4 (comprising sections 42 to 49) was inserted, as from 1 December 2002, by section 24 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 45: inserted, on 1 December 2002, by section 24 of the Securities Markets Amendment Act 2002 (2002 No 44).

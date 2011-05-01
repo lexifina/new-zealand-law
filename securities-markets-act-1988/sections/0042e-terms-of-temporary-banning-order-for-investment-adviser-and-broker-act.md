@@ -1,6 +1,6 @@
 # Section 42E: Terms of temporary banning order for investment adviser and broker activities
 
-A temporary banning order may prohibit or restrict the person from doing all or any of the following things, without the leave of the Commission, for a period stated in the order of 14 days or less:
+A temporary banning order may prohibit or restrict the person from doing all or any of the following things, without the leave of the FMA, for a period stated in the order of 14 days or less:
 
 - **(a)** giving investment advice to, or receiving investment money or investment property from, the public:
 
@@ -11,3 +11,4 @@ A temporary banning order may prohibit or restrict the person from doing all or 
 ## History
 
 - Section 42E: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section42E: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

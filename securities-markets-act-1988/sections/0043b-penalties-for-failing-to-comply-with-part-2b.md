@@ -8,13 +8,13 @@
 
   - **(b)** section 36B(1) (no operation of securities markets unless registered (if restriction applies)):
 
-  - **(c)** section 36G(1) (registered exchange must operate securities and futures markets in accordance with conduct rules that include required matters and have effect):
+  - **(c)** section 36FB(1) (no operation by registered exchange of unregistered market):
 
-  - **(d)** section 36P(1) (registered exchange must not operate new market if proposed conduct rules or changes not approved):
+  - **(d)** section 36G(1) (registered exchange must operate markets under market rules that comply with subpart 1A of Part 2B):
 
-  - **(e)** section 36Z (offence for breach of terms or conditions of authorisation).
+  - **(e)** section 36ZYB (offence for breach of terms or conditions of authorisation).
 
-- **(3)** A person who commits an offence against section 36Q(1) (conduct rules must be available for public inspection) is liable on summary conviction to a fine not exceeding $5,000.
+- **(3)** A person who commits an offence against section 36N (market rules must be available for public inspection) is liable on summary conviction to a fine not exceeding $5,000.
 
 - **(4)** A person who commits an offence against section 36U(1)(a) (effect of exceeding control limit) is liable on summary conviction to a fine not exceeding $1,000 for every day or part of a day during which the contravention occurs.
 
@@ -22,5 +22,7 @@
 
 - Section 43B: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 43B(1): amended, on 24 November 2009, by section 21(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 43B(2)(c): amended, on 24 November 2009, by section 21(2) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 43B(2)(d): amended, on 24 November 2009, by section 21(3) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 43B(2)(c): substituted, on 1 May 2011, by section 42(1) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 43B(2)(d): substituted, on 1 May 2011, by section 42(1) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 43B(2)(e): amended, on 1 May 2011, by section 42(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 43B(3): amended, on 1 May 2011, by section 42(3) of the Securities Markets Amendment Act 2011 (2011 No 7).

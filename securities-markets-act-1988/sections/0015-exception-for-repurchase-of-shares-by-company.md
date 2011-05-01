@@ -4,4 +4,4 @@ Section 13 does not apply to conduct in relation to the acquisition or redemptio
 
 ## History
 
-- Section 15: substituted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 15: substituted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).

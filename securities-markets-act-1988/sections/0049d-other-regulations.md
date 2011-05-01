@@ -18,18 +18,24 @@
 
 - **(2)** Without limiting subsection (1)(d), regulations made under that paragraph may—
 
-  - **(a)** authorise the Commission to require payment of fees and charges—
+  - **(a)** authorise the FMA to require payment of fees and charges—
 
-    - **(i)** in connection with the exercise by the Commission of any power or function conferred on it by or under this Act:
+    - **(i)** in connection with the exercise by the FMA of any power or function conferred on it by or under this Act:
 
-    - **(ii)** on an application to the Commission to exercise any power or function conferred on it by or under this Act:
+    - **(ii)** on an application to the FMA to exercise any power or function conferred on it by or under this Act:
 
-    - **(iii)** from a person for advice provided by the Commission to the Minister on the exercise of the Minister's powers or functions in connection with that person under this Act:
+    - **(iii)** from a person for advice provided by the FMA to the Minister on the exercise of the Minister's powers or functions in connection with that person under this Act:
 
-  - **(b)** authorise the Commission to require payment of any costs incurred by the Commission.
+  - **(b)** authorise the FMA to require payment of any costs incurred by the FMA.
 
-- **(3)** The Minister must consult with the Commission before making a recommendation under subsection (1).
+- **(3)** The Minister must consult with the FMA before making a recommendation under subsection (1).
 
 ## History
 
 - Section 49D: inserted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 49D(2)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 49D(2)(a)(i): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 49D(2)(a)(ii): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 49D(2)(a)(iii): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 49D(2)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 49D(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

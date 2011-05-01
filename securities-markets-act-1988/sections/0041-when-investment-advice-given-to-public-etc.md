@@ -4,8 +4,4 @@ For the purpose of this Part, in determining whether investment advice is given 
 
 ## History
 
-- Section 41: substituted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Subsection (1) was amended, as from 1 December 2002, by section 23(1) Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words on the recommendation of the Minister in accordance with subsection (2) for the words in accordance with the recommendation of the Commission.
-- Subsection (1)(g) was inserted, as from 1 December 2002, by section 23(2) Securities Markets Amendment Act 2002 (2002 No 44).
-- Subsection (1A) was inserted, as from 1 December 2002, by section 23(3) Securities Markets Amendment Act 2002 (2002 No 44).
-- Subsection (2) was substituted, as from 1 December 2002, by section 23(4) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 41: substituted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).

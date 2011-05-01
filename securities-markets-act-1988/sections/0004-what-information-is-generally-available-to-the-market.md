@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 4: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 4: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 4(3): amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).

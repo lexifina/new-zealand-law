@@ -12,10 +12,10 @@
 
   - **(b)** any other place in New Zealand, of which notice is given in accordance with subsection (5).
 
-- **(5)** If the register is not kept at the public issuer's registered office, or the place at which it is kept is changed, the public issuer must give written notice to the Registrar of Companies of the place at which it is kept within 10 working days of its first being kept elsewhere or its being moved.
+- **(5)** If the register is not kept at the public issuer's registered office, or the place at which it is kept is changed, the public issuer must give written notice to the Registrar of Companies of the place at which it is kept within 10 working days of its first being kept elsewhere or its being moved.
 
 - **(6)** This section and section 35D do not derogate from the Companies Act 1993 or any other enactment.
 
 ## History
 
-- Section 35C: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 35C: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).

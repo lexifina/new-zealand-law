@@ -8,7 +8,7 @@
 
   - **(b)** give written notice of the proposed recommendation to—
 
-    - **(i)** the Commission; and
+    - **(i)** the FMA; and
 
     - **(ii)** the relevant registered exchange; and
 
@@ -21,3 +21,4 @@
 ## History
 
 - Section 48G: inserted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 48G(2)(b)(i): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

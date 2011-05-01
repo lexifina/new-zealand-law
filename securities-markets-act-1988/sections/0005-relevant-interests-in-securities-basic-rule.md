@@ -18,9 +18,4 @@
 
 ## History
 
-- Section 5: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Subsection (1) was amended, as from 1 December 2002, by section 6(1) Securities Markets Amendment Act 2002 (2002 No 44) by inserting the words or other security after the words voting security in the first place where they occur.
-- Subsection (1)(a) to (f) were amended, as from 1 December 2002, by section 6(2) Securities Markets Amendment Act 2002 (2002 No 44) by omitting the word voting from each place where it occurs
-- Subsections (2), (3) and (4) were amended, as from 1 December 2002, by section 6(2) Securities Markets Amendment Act 2002 (2002 No 44) by omitting the word voting from each place where it occurs
-- Subsection (7)(a) to (c) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (7)(a) to (c) was substituted, as from 15 April 2004, by section 4 Securities Markets Amendment Act 2004 (2004 No 32).
+- Section 5: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).

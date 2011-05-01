@@ -6,7 +6,7 @@
 
 - **(3)** The Minister may not make a recommendation for the purposes of subsection (2) unless,—
 
-  - **(a)** if the body corporate is not the applicant or 1 of the applicants for the approval, he or she has consulted the body corporate on the application at least 30 days before making the recommendation; and
+  - **(a)** if the body corporate is not the applicant or 1 of the applicants for the approval, he or she has consulted the body corporate on the application at least 30 days before making the recommendation; and
 
   - **(b)** he or she is satisfied that it is in the public interest to make the recommendation.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section 20 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36V: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).

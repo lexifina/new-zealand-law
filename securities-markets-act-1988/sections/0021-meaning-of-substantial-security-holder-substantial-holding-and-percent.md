@@ -18,7 +18,4 @@
 
 ## History
 
-- Section 21: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Subsection (1)(b) was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44). by substituting the words this subpart for the words this part of this Act
-- Subsection (1)(d) was substituted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
-- Subsection (3)(b) was substituted, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 21: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).

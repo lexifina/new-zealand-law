@@ -26,4 +26,4 @@
 
 ## History
 
-- Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section 20 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 36S: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).

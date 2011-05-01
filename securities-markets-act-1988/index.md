@@ -18,7 +18,7 @@
 
 ### Part 1: Dealing misconduct
 
-> Part 1: substituted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Part 1: substituted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 
 #### Subpart 1: Insider conduct and market manipulation prohibitions
@@ -27,13 +27,13 @@
 
 > Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 
 *Insider conduct prohibited*
@@ -80,15 +80,15 @@
 
 #### Subpart 2: General dealing misconduct prohibition
 
-> Subpart 2: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Subpart 2: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 
 *General dealing misconduct prohibition*
@@ -118,18 +118,18 @@
 
 ### Part 2: Disclosure
 
-> This heading was substituted, as from 1 December 2002, by section 15 Securities Markets Amendment Act 2002 (2002 No 44). It previously read Disclosure of interests of substantial security holders in public issuers.
+> Part 2 heading: substituted, on 1 December 2002, by section 15 of the Securities Markets Amendment Act 2002 (2002 No 44).
 
 
 #### Subpart 1: Continuous disclosure by public issuers
 
-> Subpart 1 (comprising sections 19A to 19S) was inserted, as from 1 December 2002, by section 16 Securities Markets Amendment Act 2002 (2002 No 44).
+> Subpart 1: inserted, on 1 December 2002, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
 
-> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 
 *Purpose of this subpart*
@@ -169,11 +169,17 @@
 
 #### Subpart 2: Disclosure of relevant interests by directors and officers of public issuers
 
-> Subpart 2 (comprising sections 19T to 19ZF) was inserted, as from 3 May 2004, by section 16 Securities Markets Amendment Act 2002 (2002 No 44). *See* clause 2 Securities Markets Act Commencement Order 2004 (SR 2004/21).
+> Subpart 2: inserted, on 3 May 2004, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
 
-> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 3 May 2004, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
 
-> Heading: substituted, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 3 May 2004, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 3 May 2004, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+> Heading: substituted, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 
 *Directors' and officers' disclosure obligations*
@@ -187,7 +193,7 @@
 *Exemptions*
 
 - [Section 19X: Exemptions for directors or officers of co-operative companies](sections/0019x-exemptions-for-directors-or-officers-of-co-operative-companies.md)
-- [Section 19Y: Exemptions granted by Commission or regulations](sections/0019y-exemptions-granted-by-commission-or-regulations.md)
+- [Section 19Y: Exemptions granted by FMA or regulations](sections/0019y-exemptions-granted-by-fma-or-regulations.md)
 
 *Interests register*
 
@@ -207,17 +213,15 @@
 
 #### Subpart 3: Disclosure of interests of substantial security holders in public issuers
 
-> Subpart 3: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Subpart 3: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> This heading was inserted, as from 1 December 2002, by section 17 Securities Markets Amendment Act 2002 (2002 No 44).
+> Heading: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
-
-> Heading: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 - [Section 20: Purpose of subpart](sections/0020-purpose-of-subpart.md)
 - [Section 21: Meaning of substantial security holder, substantial holding, and percentage](sections/0021-meaning-of-substantial-security-holder-substantial-holding-and-percent.md)
@@ -240,9 +244,8 @@
 
 *Required disclosure obligations*
 
-- [Section 34: Commission may require persons to disclose to market relevant interests and powers to get relevant interests](sections/0034-commission-may-require-persons-to-disclose-to-market-relevant-interest.md)
+- [Section 34: FMA may require persons to disclose to market relevant interests and powers to get relevant interests](sections/0034-fma-may-require-persons-to-disclose-to-market-relevant-interests-and-p.md)
 - [Section 35: Public issuer may require registered holder to disclose relevant interests to it](sections/0035-public-issuer-may-require-registered-holder-to-disclose-relevant-inter.md)
-- [Section 35A: Evidence not otherwise admissible](sections/0035a-evidence-not-otherwise-admissible.md) *(repealed)*
 - [Section 35A: Public issuer may require person who has relevant interest to disclose information to it](sections/0035a-public-issuer-may-require-person-who-has-relevant-interest-to-disclose.md)
 - [Section 35B: Form and method of notice requiring disclosure](sections/0035b-form-and-method-of-notice-requiring-disclosure.md)
 
@@ -262,18 +265,24 @@
 - [Section 35J: Notice under this subpart not to affect incorporation of public issuer or constitute notice of trust](sections/0035j-notice-under-this-subpart-not-to-affect-incorporation-of-public-issuer.md)
 - [Section 36: Regulations for purpose of this subpart](sections/0036-regulations-for-purpose-of-this-subpart.md) *(repealed)*
 
-### Part 2B: Registered exchanges
+### Part 2B: Registered markets
 
-> Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section 20 Securities Markets Amendment Act 2002 (2002 No 44).
+> Part 2B: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
 
-> Part 2B heading: substituted, on 24 November 2009, by section 5 of the Securities Markets Amendment Act 2009 (2009 No 54).
+> Part 2B heading: substituted, on 1 May 2011, by section 11 of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 
-#### Subpart 1: Registration, conduct, and control of exchanges
+#### Subpart 1: Registration of markets
 
-> Part 2B (comprising sections 36A to 36ZX) was inserted, as from 1 December 2002, by section 20 Securities Markets Amendment Act 2002 (2002 No 44).
+> Subpart 1: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
 
-> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Subpart 1 heading: amended, on 1 May 2011, by section 12 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: substituted, on 1 May 2011, by section 15 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: inserted, on 1 May 2011, by section 15 of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 
 *Restrictions on activities relating to securities exchanges unless registered under this subpart*
@@ -282,28 +291,63 @@
 - [Section 36B: No operation of securities markets unless registered under this subpart (if restriction applies)](sections/0036b-no-operation-of-securities-markets-unless-registered-under-this-subpar.md)
 - [Section 36C: Power to apply and remove restriction on operating securities markets](sections/0036c-power-to-apply-and-remove-restriction-on-operating-securities-markets.md)
 - [Section 36D: Criteria and process for applying restriction on operating securities markets](sections/0036d-criteria-and-process-for-applying-restriction-on-operating-securities.md)
-- [Section 36E: Power to exempt securities markets and futures markets from this Part](sections/0036e-power-to-exempt-securities-markets-and-futures-markets-from-this-part.md)
+- [Section 36E: Power to exempt securities markets and futures markets from Part 2 and this Part](sections/0036e-power-to-exempt-securities-markets-and-futures-markets-from-part-2-and.md)
 
-*Registration of exchanges*
+*How to obtain registration of market*
 
-- [Section 36F: Registration of exchanges](sections/0036f-registration-of-exchanges.md)
+- [Section 36F: Application for market registration](sections/0036f-application-for-market-registration.md)
+- [Section 36FA: Notification of market registration](sections/0036fa-notification-of-market-registration.md)
 
-*Conduct rules of registered exchanges*
+*Restrictions on registered exchanges*
 
-- [Section 36G: Registered exchange must operate securities and futures markets in accordance with conduct rules that include required matters and have effect](sections/0036g-registered-exchange-must-operate-securities-and-futures-markets-in-acc.md)
-- [Section 36H: Required matters for conduct rules](sections/0036h-required-matters-for-conduct-rules.md)
-- [Section 36I: When conduct rules have no effect](sections/0036i-when-conduct-rules-have-no-effect.md)
-- [Section 36J: Registered exchange must provide proposed new conduct rules and changes to Minister](sections/0036j-registered-exchange-must-provide-proposed-new-conduct-rules-and-change.md)
-- [Section 36K: Disallowance process applies unless approval process applied](sections/0036k-disallowance-process-applies-unless-approval-process-applied.md)
-- [Section 36L: Disallowance process for proposed conduct rules and changes](sections/0036l-disallowance-process-for-proposed-conduct-rules-and-changes.md)
-- [Section 36M: Effect of disallowance](sections/0036m-effect-of-disallowance.md)
-- [Section 36N: Determination on whether or not to apply approval process to proposed conduct rules and changes](sections/0036n-determination-on-whether-or-not-to-apply-approval-process-to-proposed.md)
-- [Section 36O: Approval process for proposed conduct rules and changes](sections/0036o-approval-process-for-proposed-conduct-rules-and-changes.md)
-- [Section 36P: Registered exchange must not operate new market if proposed conduct rules or changes not approved](sections/0036p-registered-exchange-must-not-operate-new-market-if-proposed-conduct-ru.md)
+- [Section 36FB: No operation by registered exchange of unregistered market](sections/0036fb-no-operation-by-registered-exchange-of-unregistered-market.md)
+
+#### Subpart 1A: Market rules
+
+> Subpart 1A: inserted, on 1 May 2011, by section 16 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: substituted, on 1 May 2011, by section 16 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: inserted, on 1 May 2011, by section 16 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: inserted, on 1 May 2011, by section 16 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: inserted, on 1 May 2011, by section 16 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+- [Section 36FC: Purpose and criteria applying under this subpart](sections/0036fc-purpose-and-criteria-applying-under-this-subpart.md)
+
+*Key requirements*
+
+- [Section 36G: Registered markets must be operated under market rules that comply with this subpart](sections/0036g-registered-markets-must-be-operated-under-market-rules-that-comply-wit.md)
+- [Section 36H: Required matters for market rules](sections/0036h-required-matters-for-market-rules.md)
+- [Section 36I: When market rules have effect](sections/0036i-when-market-rules-have-effect.md)
+
+*Process for approving proposed market rules and changes to market rules*
+
+- [Section 36IA: Application of process for approving proposed market rules and changes](sections/0036ia-application-of-process-for-approving-proposed-market-rules-and-changes.md)
+- [Section 36J: Registered exchange must provide proposed changes to FMA](sections/0036j-registered-exchange-must-provide-proposed-changes-to-fma.md)
+- [Section 36K: Approval process for proposed market rules and changes](sections/0036k-approval-process-for-proposed-market-rules-and-changes.md)
+- [Section 36L: Approval of proposed market rules and changes](sections/0036l-approval-of-proposed-market-rules-and-changes.md)
+
+*Power to request changes to market rules*
+
+- [Section 36M: Power for FMA to request changes to market rules on certain matters](sections/0036m-power-for-fma-to-request-changes-to-market-rules-on-certain-matters.md)
+
+*Miscellaneous provisions on market rules*
+
+- [Section 36N: Market rules must be available for public inspection](sections/0036n-market-rules-must-be-available-for-public-inspection.md)
+- [Section 36O: Application of Acts relating to regulations to contractual market rules](sections/0036o-application-of-acts-relating-to-regulations-to-contractual-market-rule.md)
+- [Section 36P: Registered exchange must not operate new market if proposed conduct rules or changes not approved](sections/0036p-registered-exchange-must-not-operate-new-market-if-proposed-conduct-ru.md) *(repealed)*
 - [Section 36Q: Conduct rules must be available for public inspection](sections/0036q-conduct-rules-must-be-available-for-public-inspection.md)
-- [Section 36R: Application of Acts relating to regulations to conduct rules](sections/0036r-application-of-acts-relating-to-regulations-to-conduct-rules.md)
+- [Section 36R: Application of Acts relating to regulations to conduct rules](sections/0036r-application-of-acts-relating-to-regulations-to-conduct-rules.md) *(repealed)*
 
-*Control limits for registered exchanges*
+#### Subpart 1B: Control limits for registered exchanges
+
+> Heading: substituted, on 1 May 2011, by section 17 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: repealed, on 1 May 2011, by section 18 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 - [Section 36S: Power to impose control limits on registered exchanges](sections/0036s-power-to-impose-control-limits-on-registered-exchanges.md)
 - [Section 36T: Control limit not to be exceeded](sections/0036t-control-limit-not-to-be-exceeded.md)
@@ -313,9 +357,9 @@
 
 *Overseas exchanges*
 
-- [Section 36X: Overseas exchanges](sections/0036x-overseas-exchanges.md)
-- [Section 36Y: Revocation or amendment of authorisation](sections/0036y-revocation-or-amendment-of-authorisation.md)
-- [Section 36Z: Offence for breach of terms or conditions of authorisation](sections/0036z-offence-for-breach-of-terms-or-conditions-of-authorisation.md)
+- [Section 36X: Overseas exchanges](sections/0036x-overseas-exchanges.md) *(repealed)*
+- [Section 36Y: Revocation or amendment of authorisation](sections/0036y-revocation-or-amendment-of-authorisation.md) *(repealed)*
+- [Section 36Z: Offence for breach of terms or conditions of authorisation](sections/0036z-offence-for-breach-of-terms-or-conditions-of-authorisation.md) *(repealed)*
 
 *Enforcement of prohibition of certain statements relating to exchanges*
 
@@ -323,18 +367,56 @@
 - [Section 36ZB: Notice, submissions, and opportunity to be heard and represented on Commission's orders](sections/0036zb-notice-submissions-and-opportunity-to-be-heard-and-represented-on-comm.md) *(repealed)*
 - [Section 36ZC: Offence for contravening prohibition order](sections/0036zc-offence-for-contravening-prohibition-order.md) *(repealed)*
 
-#### Subpart 2: Monitoring of securities markets
+#### Subpart 2: Obligations and oversight in respect of registered markets
 
+> Subpart 2: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: substituted, on 1 May 2011, by section 19 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: inserted, on 1 May 2011, by section 20 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 1 May 2011, by section 22 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+
+*General obligations in respect of registered markets*
+
+- [Section 36Y: General obligations in respect of registered markets](sections/0036y-general-obligations-in-respect-of-registered-markets.md)
+- [Section 36YA: Registered exchange must give annual report to FMA](sections/0036ya-registered-exchange-must-give-annual-report-to-fma.md)
+- [Section 36YB: FMA may carry out general obligations review](sections/0036yb-fma-may-carry-out-general-obligations-review.md)
+- [Section 36YC: FMA must make written report on general obligations review](sections/0036yc-fma-must-make-written-report-on-general-obligations-review.md)
+- [Section 36YD: FMA may require registered exchange to submit action plan on failure to meet general obligations](sections/0036yd-fma-may-require-registered-exchange-to-submit-action-plan-on-failure-t.md)
+- [Section 36YE: Approval, amendment, or rejection of action plan](sections/0036ye-approval-amendment-or-rejection-of-action-plan.md)
+- [Section 36YF: Minister may give general obligation direction to registered exchange](sections/0036yf-minister-may-give-general-obligation-direction-to-registered-exchange.md)
 
 *Notification of disciplinary actions and suspected contraventions*
 
-- [Section 36ZD: Registered exchange must notify Commission of disciplinary actions and suspected contraventions](sections/0036zd-registered-exchange-must-notify-commission-of-disciplinary-actions-and.md)
+- [Section 36ZD: Registered exchange must notify FMA of disciplinary actions and suspected contraventions](sections/0036zd-registered-exchange-must-notify-fma-of-disciplinary-actions-and-suspec.md)
 - [Section 36ZE: When notification required](sections/0036ze-when-notification-required.md)
 - [Section 36ZF: Details and method of notification](sections/0036zf-details-and-method-of-notification.md)
 
+*Real-time surveillance information*
+
+- [Section 36ZFA: Registered exchange must ensure FMA has access to real-time trading and other information](sections/0036zfa-registered-exchange-must-ensure-fma-has-access-to-real-time-trading-an.md)
+
 *Disclosure of material information*
 
-- [Section 36ZG: Registered exchange must give Commission material information given to market participants](sections/0036zg-registered-exchange-must-give-commission-material-information-given-to.md)
+- [Section 36ZG: Registered exchange must give FMA material information given to market participants](sections/0036zg-registered-exchange-must-give-fma-material-information-given-to-market.md)
 - [Section 36ZH: When disclosure of material information required](sections/0036zh-when-disclosure-of-material-information-required.md)
 - [Section 36ZI: Form and method of disclosure](sections/0036zi-form-and-method-of-disclosure.md)
 
@@ -344,7 +426,7 @@
 
 *General information and assistance provisions*
 
-- [Section 36ZK: Registered exchange must give Commission or Takeovers Panel other information and assistance on request](sections/0036zk-registered-exchange-must-give-commission-or-takeovers-panel-other-info.md)
+- [Section 36ZK: Registered exchange must give FMA or Takeovers Panel other information and assistance on request](sections/0036zk-registered-exchange-must-give-fma-or-takeovers-panel-other-information.md)
 - [Section 36ZL: Power to disclose further information](sections/0036zl-power-to-disclose-further-information.md)
 
 *Notice and submissions on continuous disclosure determinations*
@@ -354,12 +436,12 @@
 
 *Directions to exchanges*
 
-- [Section 36ZO: Commission may give directions to registered exchanges](sections/0036zo-commission-may-give-directions-to-registered-exchanges.md)
+- [Section 36ZO: FMA may give directions to registered exchanges](sections/0036zo-fma-may-give-directions-to-registered-exchanges.md)
 - [Section 36ZP: Grounds for continuous disclosure direction](sections/0036zp-grounds-for-continuous-disclosure-direction.md)
 - [Section 36ZQ: Grounds for other directions](sections/0036zq-grounds-for-other-directions.md)
-- [Section 36ZR: Notice, opportunity for exchange to act, and submissions before Commission gives directions](sections/0036zr-notice-opportunity-for-exchange-to-act-and-submissions-before-commissi.md)
+- [Section 36ZR: Notice, opportunity for exchange to act, and submissions before FMA gives directions](sections/0036zr-notice-opportunity-for-exchange-to-act-and-submissions-before-fma-give.md)
 - [Section 36ZS: Limited notice and submissions for urgent continuous disclosure directions](sections/0036zs-limited-notice-and-submissions-for-urgent-continuous-disclosure-direct.md)
-- [Section 36ZT: Notice and opportunity to be heard and represented after Commission gives direction](sections/0036zt-notice-and-opportunity-to-be-heard-and-represented-after-commission-gi.md)
+- [Section 36ZT: Notice and opportunity to be heard and represented after FMA gives direction](sections/0036zt-notice-and-opportunity-to-be-heard-and-represented-after-fma-gives-dir.md)
 - [Section 36ZU: Effect of directions to exchanges](sections/0036zu-effect-of-directions-to-exchanges.md)
 - [Section 36ZV: Provisions as to directions](sections/0036zv-provisions-as-to-directions.md)
 
@@ -371,6 +453,14 @@
 
 - [Section 36ZX: Offence](sections/0036zx-offence.md)
 
+#### Subpart 3: Overseas exchanges
+
+> Subpart 3: added, on 1 May 2011, by section 28 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+- [Section 36ZY: Overseas exchanges](sections/0036zy-overseas-exchanges.md)
+- [Section 36ZYA: Revocation or amendment of authorisation](sections/0036zya-revocation-or-amendment-of-authorisation.md)
+- [Section 36ZYB: Offence for breach of terms or conditions of authorisation](sections/0036zyb-offence-for-breach-of-terms-or-conditions-of-authorisation.md)
+
 ### Part 3: Dealing in futures contracts
 
 - [Section 37: Interpretation of terms used in this Part](sections/0037-interpretation-of-terms-used-in-this-part.md)
@@ -378,19 +468,18 @@
 - [Section 37B: No operation of futures markets unless authorised under this Part (if restriction applies)](sections/0037b-no-operation-of-futures-markets-unless-authorised-under-this-part-if-r.md)
 - [Section 37C: Power to apply and remove restriction on operating futures markets](sections/0037c-power-to-apply-and-remove-restriction-on-operating-futures-markets.md)
 - [Section 37D: Criteria and process for applying restriction on operating futures markets](sections/0037d-criteria-and-process-for-applying-restriction-on-operating-futures-mar.md)
+- [Section 37E: No operation by authorised futures exchange of unauthorised futures market](sections/0037e-no-operation-by-authorised-futures-exchange-of-unauthorised-futures-ma.md)
 - [Section 38: Dealers in futures contracts to be authorised](sections/0038-dealers-in-futures-contracts-to-be-authorised.md)
 - [Section 39: Contravention of section 38 an offence](sections/0039-contravention-of-section-38-an-offence.md)
 - [Section 40: Effect of certain laws on authorised futures contracts and other contracts](sections/0040-effect-of-certain-laws-on-authorised-futures-contracts-and-other-contr.md)
 
 ### Part 4: Investment advisers and brokers
 
-> Part 4: substituted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Part 4: substituted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Part 4 (comprising sections 42 to 49) was inserted, as from 1 December 2002, by section 24 Securities Markets Amendment Act 2002 (2002 No 44).
+> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
-
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 > Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
@@ -458,46 +547,57 @@
 > Part 5: added, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 
-#### Subpart 1: Commission's enforcement powers
+#### Subpart 1: FMA's enforcement powers
 
 > Subpart 1: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Subpart 1 heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 > Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 > Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+> Heading: inserted, on 1 May 2011, by section 34 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+> Heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 
 *Prohibition and corrective orders*
 
-- [Section 42: When Commission may make prohibition and corrective orders](sections/0042-when-commission-may-make-prohibition-and-corrective-orders.md)
+- [Section 42: When FMA may make prohibition and corrective orders](sections/0042-when-fma-may-make-prohibition-and-corrective-orders.md)
 - [Section 42A: Terms of prohibition and corrective orders](sections/0042a-terms-of-prohibition-and-corrective-orders.md)
 
 *Disclosure orders*
 
-- [Section 42B: When Commission may make disclosure orders](sections/0042b-when-commission-may-make-disclosure-orders.md)
+- [Section 42B: When FMA may make disclosure orders](sections/0042b-when-fma-may-make-disclosure-orders.md)
 - [Section 42C: Terms of disclosure orders](sections/0042c-terms-of-disclosure-orders.md)
 
 *Temporary investment adviser and broker banning orders*
 
-- [Section 42D: When Commission may make temporary banning orders for investment adviser or broker activities](sections/0042d-when-commission-may-make-temporary-banning-orders-for-investment-advis.md)
+- [Section 42D: When FMA may make temporary banning orders for investment adviser or broker activities](sections/0042d-when-fma-may-make-temporary-banning-orders-for-investment-adviser-or-b.md)
 - [Section 42E: Terms of temporary banning order for investment adviser and broker activities](sections/0042e-terms-of-temporary-banning-order-for-investment-adviser-and-broker-act.md)
 
-*Process for Commission's orders*
+*Unsolicited offer orders*
 
-- [Section 42F: Commission must follow steps before making orders](sections/0042f-commission-must-follow-steps-before-making-orders.md)
-- [Section 42G: Commission may shorten steps for specified orders](sections/0042g-commission-may-shorten-steps-for-specified-orders.md)
-- [Section 42H: Commission must give notice after making orders](sections/0042h-commission-must-give-notice-after-making-orders.md)
+- [Section 42EA: When FMA may make unsolicited offer orders](sections/0042ea-when-fma-may-make-unsolicited-offer-orders.md)
+- [Section 42EB: Terms of unsolicited offer orders](sections/0042eb-terms-of-unsolicited-offer-orders.md)
+
+*Process for FMA's orders*
+
+- [Section 42F: FMA must follow steps before making orders](sections/0042f-fma-must-follow-steps-before-making-orders.md)
+- [Section 42G: FMA may shorten steps for specified orders](sections/0042g-fma-may-shorten-steps-for-specified-orders.md)
+- [Section 42H: FMA must give notice after making orders](sections/0042h-fma-must-give-notice-after-making-orders.md)
 
 *General provisions*
 
-- [Section 42I: General provisions on Commission's orders](sections/0042i-general-provisions-on-commission-s-orders.md)
-- [Section 42J: Offence of failing to comply with Commission's orders](sections/0042j-offence-of-failing-to-comply-with-commission-s-orders.md)
+- [Section 42I: General provisions on FMA's orders](sections/0042i-general-provisions-on-fma-s-orders.md)
+- [Section 42J: Offence of failing to comply with FMA's orders](sections/0042j-offence-of-failing-to-comply-with-fma-s-orders.md)
 
 #### Subpart 2: Court's enforcement powers
 
@@ -514,7 +614,7 @@
 
 - [Section 42K: What Court may injunct](sections/0042k-what-court-may-injunct.md)
 - [Section 42L: When Court may grant injunctions and interim injunctions](sections/0042l-when-court-may-grant-injunctions-and-interim-injunctions.md)
-- [Section 42M: Undertaking as to damages not required by Commission](sections/0042m-undertaking-as-to-damages-not-required-by-commission.md)
+- [Section 42M: Undertaking as to damages not required by FMA](sections/0042m-undertaking-as-to-damages-not-required-by-fma.md)
 
 *Corrective orders*
 
@@ -558,7 +658,7 @@
 - [Section 42W: Maximum amount of pecuniary penalty](sections/0042w-maximum-amount-of-pecuniary-penalty.md)
 - [Section 42X: Guidance for Court on how to determine gains made or losses avoided for purposes of maximum amount](sections/0042x-guidance-for-court-on-how-to-determine-gains-made-or-losses-avoided-fo.md)
 - [Section 42Y: Considerations for Court in determining pecuniary penalty](sections/0042y-considerations-for-court-in-determining-pecuniary-penalty.md)
-- [Section 42Z: Court must order that recovery from pecuniary penalty be applied to Commission's actual costs](sections/0042z-court-must-order-that-recovery-from-pecuniary-penalty-be-applied-to-co.md)
+- [Section 42Z: Court must order that recovery from pecuniary penalty be applied to FMA's actual costs](sections/0042z-court-must-order-that-recovery-from-pecuniary-penalty-be-applied-to-fm.md)
 
 *Compensatory orders*
 
@@ -642,7 +742,7 @@
 
 - [Section 43U: Time for laying information for summary offences](sections/0043u-time-for-laying-information-for-summary-offences.md)
 - [Section 43V: Evidence not otherwise admissible](sections/0043v-evidence-not-otherwise-admissible.md)
-- [Section 43W: Court may order payment of Commission's costs](sections/0043w-court-may-order-payment-of-commission-s-costs.md)
+- [Section 43W: Court may order payment of FMA'scosts](sections/0043w-court-may-order-payment-of-fma-scosts.md)
 - [Section 43X: Orders to secure compliance](sections/0043x-orders-to-secure-compliance.md)
 - [Section 43Y: Giving notice of applications for Court orders](sections/0043y-giving-notice-of-applications-for-court-orders.md)
 - [Section 43Z: General provisions as to Court's orders](sections/0043z-general-provisions-as-to-court-s-orders.md)
@@ -656,28 +756,40 @@
 
 > Heading: inserted, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
+> Heading: inserted, on 1 May 2011, by section 46 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
 > Heading: inserted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
+
+> Heading: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Heading: inserted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 
 *General provisions*
 
-- [Section 44: Commission may exercise powers under Securities Act 1978](sections/0044-commission-may-exercise-powers-under-securities-act-1978.md)
+- [Section 44: Commission may exercise powers under Securities Act 1978](sections/0044-commission-may-exercise-powers-under-securities-act-1978.md) *(repealed)*
 - [Section 45: Actions of other persons on behalf of registered exchanges](sections/0045-actions-of-other-persons-on-behalf-of-registered-exchanges.md)
-- [Section 46: Protection for acting on Commission directions](sections/0046-protection-for-acting-on-commission-directions.md)
+- [Section 46: Protection for acting on FMA directions](sections/0046-protection-for-acting-on-fma-directions.md)
 - [Section 47: Protection from liability for registered exchanges and others](sections/0047-protection-from-liability-for-registered-exchanges-and-others.md)
+- [Section 47AA: Protection from liability in connection with unsolicited offer obligations](sections/0047aa-protection-from-liability-in-connection-with-unsolicited-offer-obligat.md)
 
-*Exemptions granted and removed by Commission*
+*Appeals*
 
-- [Section 48: Exemptions granted by Commission](sections/0048-exemptions-granted-by-commission.md)
-- [Section 48A: Commission must notify reasons for exemption](sections/0048a-commission-must-notify-reasons-for-exemption.md)
-- [Section 48B: Commission may vary or revoke exemption](sections/0048b-commission-may-vary-or-revoke-exemption.md)
-- [Section 48C: Commission may designate persons as not exempt from disclosure obligations](sections/0048c-commission-may-designate-persons-as-not-exempt-from-disclosure-obligat.md)
-- [Section 48D: Requirements for Commission for designations of persons as not exempt](sections/0048d-requirements-for-commission-for-designations-of-persons-as-not-exempt.md)
+- [Section 47A: Appeals against decisions of FMA on questions of law only](sections/0047a-appeals-against-decisions-of-fma-on-questions-of-law-only.md)
+
+*Exemptions granted and removed by FMA*
+
+- [Section 48: Exemptions granted by FMA](sections/0048-exemptions-granted-by-fma.md)
+- [Section 48A: Status and publication of exemptions](sections/0048a-status-and-publication-of-exemptions.md)
+- [Section 48B: Variation or revocation of exemptions](sections/0048b-variation-or-revocation-of-exemptions.md)
+- [Section 48C: FMA may designate persons as not exempt from disclosure obligations](sections/0048c-fma-may-designate-persons-as-not-exempt-from-disclosure-obligations.md)
+- [Section 48D: Requirements for FMA for designations of persons as not exempt](sections/0048d-requirements-for-fma-for-designations-of-persons-as-not-exempt.md)
 
 *Regulations*
 
+- [Section 48DA: Definitions relating to unsolicited offer regulations and related provisions](sections/0048da-definitions-relating-to-unsolicited-offer-regulations-and-related-prov.md)
+- [Section 48DB: Regulations concerning unsolicited offer regulations](sections/0048db-regulations-concerning-unsolicited-offer-regulations.md)
+- [Section 48DC: Specific provisions for regulations concerning unsolicited offers](sections/0048dc-specific-provisions-for-regulations-concerning-unsolicited-offers.md)
 - [Section 48E: Regulations requiring continuous disclosure by public issuers](sections/0048e-regulations-requiring-continuous-disclosure-by-public-issuers.md)
 - [Section 48F: Requirements for regulations replacing continuous disclosure listing rules](sections/0048f-requirements-for-regulations-replacing-continuous-disclosure-listing-r.md)
 - [Section 48G: Ongoing requirements for continuous disclosure regulations](sections/0048g-ongoing-requirements-for-continuous-disclosure-regulations.md)
@@ -688,6 +800,6 @@
 - [Section 49D: Other regulations](sections/0049d-other-regulations.md)
 - [Section 49E: Breach of exemption conditions](sections/0049e-breach-of-exemption-conditions.md)
 - [Section 49F: Regulations or exemptions in respect of specified overseas jurisdictions](sections/0049f-regulations-or-exemptions-in-respect-of-specified-overseas-jurisdictio.md)
-- [Section 50](sections/0050.md) *(repealed)*
-- [Section 51](sections/0051.md) *(repealed)*
-- [Section 52](sections/0052.md) *(repealed)*
+- [Section 50: Disclosure of information relating to inspection](sections/0050-disclosure-of-information-relating-to-inspection.md) *(repealed)*
+- [Section 51: Regulations and Orders in Council](sections/0051-regulations-and-orders-in-council.md) *(repealed)*
+- [Section 52: Fees and charges](sections/0052-fees-and-charges.md) *(repealed)*

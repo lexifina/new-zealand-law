@@ -1,6 +1,6 @@
 # Section 42T: When Court may make pecuniary penalty orders and declarations of contravention
 
-- **(1)** If the Commission applies for a pecuniary penalty order against a person under this Act, the Court—
+- **(1)** If the FMA applies for a pecuniary penalty order against a person under this Act, the Court—
 
   - **(a)** must determine whether the person has contravened a civil remedy provision; and
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 42T: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 42T(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -12,7 +12,7 @@
 
   - **(a)** give at least 3 months' written notice of the proposed recommendation, and of the Minister's reasons for his or her opinion under subsection (2)(b), to—
 
-    - **(i)** the Commission; and
+    - **(i)** the FMA; and
 
     - **(ii)** the relevant registered exchange; and
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 48F: inserted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 48F(3)(a)(i): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

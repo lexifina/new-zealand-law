@@ -1,6 +1,6 @@
 # Section 43L: Terms of investment adviser or broker banning orders
 
-An investment adviser or broker banning order may prohibit or restrict the person from doing all or any of the following things, without the leave of the Court, for a period stated in the order of 10 years or less:
+An investment adviser or broker banning order may prohibit or restrict the person from doing all or any of the following things, without the leave of the Court, for a period stated in the order of 10 years or less:
 
 - **(a)** giving investment advice to, or receiving investment money or investment property from, the public:
 

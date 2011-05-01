@@ -6,6 +6,6 @@
 
 ## History
 
-- Subpart 2 (comprising sections 19T to 19ZF) was inserted, as from 3 May 2004, by section 16 Securities Markets Amendment Act 2002 (2002 No 44). *See* clause 2 Securities Markets Act Commencement Order 2004 (SR 2004/21).
-- Section 19ZD(1): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 19ZD(2): repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 19ZD: inserted, on 3 May 2004, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 19ZD(1): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 19ZD(2): repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).

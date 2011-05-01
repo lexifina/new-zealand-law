@@ -8,4 +8,4 @@ The purpose of this subpart is to promote good corporate governance, and to dete
 
 ## History
 
-- Section 19SA: inserted, on 29 February 2008, by section 7 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 19SA: inserted, on 29 February 2008, by section 7 of the Securities Markets Amendment Act 2006 (2006 No 47).

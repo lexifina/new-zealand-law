@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 5B: inserted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 5B: inserted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).

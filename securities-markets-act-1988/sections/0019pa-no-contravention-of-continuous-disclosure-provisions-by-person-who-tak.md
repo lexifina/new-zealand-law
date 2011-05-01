@@ -8,4 +8,4 @@ A person (**A**) does not, in relation to the contravention by a public issuer o
 
 ## History
 
-- Section 19PA: inserted, on 29 February 2008, by section 6 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 19PA: inserted, on 29 February 2008, by section 6 of the Securities Markets Amendment Act 2006 (2006 No 47).

@@ -10,5 +10,4 @@
 
 ## History
 
-- Section 35: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 35 was amended, as from 1 December 2002, by section 30 Securities Markets Amendment Act 2002 (2002 No 44) by substituting the words this subpart for the words this part of this Act.
+- Section 35: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).

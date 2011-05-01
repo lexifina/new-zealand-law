@@ -14,4 +14,4 @@ A person (**A**) need not comply with any of sections 22 to 25 in relation to a 
 
 ## History
 
-- Section 30: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 30: substituted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).

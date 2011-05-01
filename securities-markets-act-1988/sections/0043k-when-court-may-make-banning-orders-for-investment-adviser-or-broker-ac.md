@@ -1,6 +1,6 @@
 # Section 43K: When Court may make banning orders for investment adviser or broker activities
 
-The Court may, on application by the Commission or any other person, make an investment adviser or broker banning order against a person if the Court is satisfied that—
+The Court may, on application by the FMA or any other person, make an investment adviser or broker banning order against a person if the Court is satisfied that—
 
 - **(a)** the person has been convicted of an offence against Part 1 (dealing misconduct) or a pecuniary penalty order has been made against the person for a contravention of that Part; or
 
@@ -17,3 +17,4 @@ The Court may, on application by the Commission or any other person, make an inv
 ## History
 
 - Section 43K: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43K: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

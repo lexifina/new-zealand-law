@@ -28,8 +28,9 @@
 
 - **(2)** The further matters prescribed for disclosures required by section 22 or 25 may differ according to whether section 15(1)(a), (b), or (d) of the Securities Markets Amendment Act 2006 (which contains transitional provisions) applies to the disclosure or not.
 
-- **(3)** The Minister must consult with the Commission before making a recommendation under subsection (1).
+- **(3)** The Minister must consult with the FMA before making a recommendation under subsection (1).
 
 ## History
 
 - Section 49A: inserted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 49A(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

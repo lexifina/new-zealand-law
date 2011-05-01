@@ -12,4 +12,4 @@ A person must not do, or omit to do, anything if—
 
 ## History
 
-- Section 11B: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 11B: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).

@@ -4,5 +4,5 @@ For the purposes of this Act, **continuous disclosure provisions** means provisi
 
 ## History
 
-- Subpart 1 (comprising sections 19A to 19S) was inserted, as from 1 December 2002, by section 16 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 19D: inserted, on 1 December 2002, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 19D: amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).

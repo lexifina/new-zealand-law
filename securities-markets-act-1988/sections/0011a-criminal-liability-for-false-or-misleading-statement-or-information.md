@@ -4,4 +4,4 @@ A person who contravenes section 11 commits an offence (*see* section 43 for the
 
 ## History
 
-- Section 11A: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 11A: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).

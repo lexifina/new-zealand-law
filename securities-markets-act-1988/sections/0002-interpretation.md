@@ -28,6 +28,8 @@
 
   **authorised futures exchange** has the meaning set out in section 37(1)
 
+  **authorised futures market** has the meaning set out in section 37(1)
+
   **broker advertisement** means a form of communication that—
 
   - **(a)** refers to an investment broker or is reasonably likely to induce persons to seek an investment broker service; and
@@ -38,11 +40,9 @@
 
   **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
-  **business rules** means the rules made by a registered exchange that govern the conduct of—
+  **business rules** means the rules of a registered exchange for a registered market that relate to the matters set out in section 36H(1)(b), in the case of a securities market, or section 36H(2), in the case of a futures market
 
-  - **(a)** business on any securities markets or futures markets operated by the registered exchange:
-
-  - **(b)** persons authorised to undertake trading activities on any securities markets or futures markets operated by the registered exchange
+  **change**, in relation to the market rules for a registered market, has the meaning set out in section 36J(2)
 
   **chief executive** means the chief executive of the department that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -52,17 +52,9 @@
 
   **class**, in relation to securities, means a class of securities having attached to them identical rights, privileges, limitations, and conditions
 
-  **Commission** means the Securities Commission established under the Securities Act 1978
-
   **commodity** has, in Part 3, the meaning set out in section 37(1)
 
   **company** means a company, or an overseas company, within the meaning of section 2(1) of the Companies Act 1993
-
-  **conduct rules** means,—
-
-  - **(a)** in relation to a securities market, the business rules and listing rules of a registered exchange in relation to the securities market; and
-
-  - **(b)** in relation to a futures market, the business rules of a registered exchange in relation to the futures market
 
   **consideration** includes consideration other than money
 
@@ -92,7 +84,7 @@
 
   - **(f)** conspiring with any other person to contravene the provision
 
-  **control**, in subpart 1 of Part 2B, has the meaning set out in section 36S
+  **control**, in subpart 1B of Part 2B, has the meaning set out in section 36S
 
   **co-operative company** means a company that is registered as a co-operative company under the Co-operative Companies Act 1996
 
@@ -102,9 +94,9 @@
 
   **dealings in securities**, in subpart 2 of Part 1,—
 
-  - **(a)** means, in relation to the securities of a public issuer, any of the following steps:
+  - **(a)** means, in relation to securities listed on a registered market, any of the following steps:
 
-    - **(i)** acquiring or disposing of securities; or
+    - **(i)** acquiring or disposing of securities (and, in the case of a futures contract, these steps include acquiring or disposing of as defined in section 37(1)); or
 
     - **(ii)** offering securities for subscription and issuing and allotting securities; or
 
@@ -112,7 +104,7 @@
 
     - **(iv)** anything that is preparatory to, or related to, any dealings in securities (for example, giving investment advice) unless an exception applies to those dealings under that subpart; and
 
-  - **(b)** means, in relation to securities that are not listed on a registered exchange, any of the steps referred to in paragraph (a) taken in the course of business; but
+  - **(b)** means, in relation to securities that are not listed on a registered market, any of the steps referred to in paragraph (a) taken in the course of business; but
 
   - **(c)** excludes any dealings exempted by regulations made under section 49D
 
@@ -160,7 +152,15 @@
 
   - **(b)** making it known that an act will or will not be done
 
+  **exchange participant** means any of the following:
+
+  - **(a)** a public issuer:
+
+  - **(b)** a person authorised by a registered exchange to undertake trading activities on, or otherwise participate in, a registered market
+
   **exemption** means, in Part 5, in respect of an obligation or provision, an exemption granted by or under this Act from that obligation or provision (for example, a continuous disclosure obligation exemption is an exemption from a continuous disclosure obligation), and a reference to a person **contravening or complying with an exemption** is to a person contravening or complying with a term or condition of that exemption
+
+  **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
   **futures contract** has the meaning set out in section 37
 
@@ -248,15 +248,19 @@
 
   **investment property** and **property**, in relation to an investment broker, mean security certificates or other valuable property received from, or on account of, a member of the public in relation to acquiring or disposing of securities
 
-  **listed**, in relation to securities of a public issuer, means securities of the issuer that are approved for trading on the relevant registered exchange's securities market (and, for the avoidance of doubt, securities do not cease to be listed merely because trading in those securities is suspended)
+  **issuer** has the meaning set out in section 2(1) of the Securities Act 1978
 
-  **listing rules** means the rules made by a registered exchange that relate to—
+  **listed**, in relation to securities of a public issuer, means securities of the issuer that are approved for trading on a registered market (and, for the avoidance of doubt, securities do not cease to be listed merely because trading in those securities is suspended)
 
-  - **(a)** the governance of the persons who are parties to listing agreements with the registered exchange; and
-
-  - **(b)** the entry into, and revocation of, those listing agreements
+  **listing rules** means the rules of a registered exchange for a registered market that relate to the matters set out in section 36H(1)(a)
 
   **market manipulation prohibition** means either of sections 11 or 11B
+
+  **market rules** means the following rules for a registered market:
+
+  - **(a)** in relation to a securities market, the business rules and listing rules of a registered exchange for the securities market; and
+
+  - **(b)** in relation to a futures market, the business rules of a registered exchange for the futures market
 
   **material information** has the meaning set out in section 3, in relation to a public issuer, and in section 3A, in relation to a futures contract
 
@@ -294,23 +298,27 @@
 
   **public issuer** means—
 
-  - **(a)** a person who is a party to a listing agreement with a registered exchange:
+  - **(a)** a person who is a party to a listing agreement with a registered exchange in relation to a registered market (and includes a registered exchange that is listed on its own registered market):
 
-  - **(b)** a person who was previously a party to a listing agreement with a registered exchange, in respect of any action or event or circumstance to which this Act applied while the person was a party to a listing agreement with a registered exchange
+  - **(b)** a person to whom paragraph (a) previously applied, in respect of any action or event or circumstance to which this Act applied at that time
 
   **registered bank** has, in Part 3, the meaning set out in section 37(1)
 
-  **registered exchange** means,—
+  **registered exchange** means any of the following:
 
-  - **(a)** a body corporate registered under section 36F:
+  - **(a)** a person that holds a market registration under section 36F:
 
-  - **(b)** a body corporate that is treated as if it were registered as a registered exchange under section 36X(3):
+  - **(b)** a subsidiary of a person to which paragraph (a) applies (if the subsidiary operates the registered market):
 
-  - **(c)** a subsidiary of a registered exchange if the subsidiary operates a securities market:
+  - **(c)** a person that is treated as if it were a registered exchange under section 36ZY(4)
 
-  - **(d)** a subsidiary of a registered exchange in respect of futures markets if the subsidiary operates a futures market
+  **registered exchange's securities market** means a securities market that is a registered market
 
-  **registered exchange's securities market** means a securities market operated by a registered exchange
+  **registered market** means any of the following:
+
+  - **(a)** a securities or futures market that is registered under section 36F:
+
+  - **(b)** a securities or futures market that is treated as if it were a registered market under section 36ZY(4)
 
   **related** has the meaning set out in section 5B(2)
 
@@ -330,7 +338,7 @@
 
     - **(iii)** any renewal or variation of the terms or conditions of any existing security; but
 
-  - **(b)** in subpart 1 of Part 1, means a security (as defined in paragraph (a)) that has been allotted and is listed on a registered exchange's securities market or approved for trading on an authorised futures exchange; but excludes a previously allotted security to the extent that conduct in relation to that security is regulated by the Securities Act 1978 except section 6A; and
+  - **(b)** in subpart 1 of Part 1, means a security (as defined in paragraph (a)) that has been allotted and is listed on a registered market or approved for trading on an authorised futures market; but excludes a previously allotted security to the extent that conduct in relation to that security is regulated by the Securities Act 1978 except section 6A; and
 
   - **(c)** in subpart 2 of Part 1, means a security (as defined in paragraph (a)) and includes a futures contract; but excludes a security exempted from Part 2 of the Securities Act 1978 under any of paragraphs (b) to (h) of section 5(1) of that Act; and
 
@@ -372,13 +380,17 @@
 
   - **(b)** does not include acquire, or dispose of, by inheritance or gift
 
-  **trading day** means a day during which securities are traded on a registered exchange's securities market
+  **trading day** means a day during which securities are traded on a registered market
 
   **transacting shareholder** has the same meaning as in section 4 of the Co-operative Companies Act 1996
 
   **trustee corporation** means Public Trust or the Maori Trustee or any corporation authorised by any Act to administer the estates of deceased persons and other trust estates
 
   **voting right**, in subpart 1 of Part 2B, has the meaning set out in section 36S
+
+  **unsolicited offer** has the meaning set out in section 48DA(1)
+
+  **unsolicited offer obligation** means any provision of any regulations made under section 48DB that is stated by those regulations to be an unsolicited offer obligation
 
   **voting security**, in relation to a public issuer or other body,—
 
@@ -416,24 +428,47 @@
 
 - **(4)** A term that is defined to have a meaning when used in a particular Part or provision of this Act has the same meaning when it is used in the definition of any other term used in that Part or provision.
 
+- **(5)** For the purposes of this Act and every other enactment, unless the context otherwise requires, a person is a party to a listing agreement with a registered exchange if the person is party to that listing agreement in respect of a registered market of the registered exchange (or, in the case of a registered exchange, if the exchange is listed on its own registered market, whether or not under a listing agreement).
+
 ## History
 
 - Section 2: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 2(1) *business rules*: substituted, on 24 November 2009, by section 4(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 2(1) *conduct rules*: substituted, on 24 November 2009, by section 4(2) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *authorised futures market*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *business rules*: substituted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *change*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *Commission*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) *conduct rules*: repealed, on 1 May 2011, by section 4(1) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *control*: amended, on 1 May 2011, by section 4(3) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *dealings in securities* paragraph (a): amended, on 1 May 2011, by section 4(4) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *dealings in securities* paragraph (a)(i): amended, on 1 May 2011, by section 4(5) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *dealings in securities* paragraph (b): amended, on 1 May 2011, by section 4(6) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *director* paragraph (b): amended, on 2 May 2008, by section 121(4) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) *director* paragraph (c): amended, on 2 May 2008, by section 121(4) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 2(1) *director* paragraph (d): amended, on 2 May 2008, by section 121(4) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 2(1) *exchange participant*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *futures contract*: amended, on 24 November 2009, by section 4(3) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) *futures market*: inserted, on 24 November 2009, by section 4(4) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *issuer*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *listed*: amended, on 1 May 2011, by section 4(7) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *listed*: amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 2(1) *listing rules*: amended, on 24 November 2009, by section 4(5) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 2(1) *listing rules* paragraph (a): amended, on 24 November 2009, by section 4(5) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *listing rules*: substituted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *market rules*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *operate*: amended, on 24 November 2009, by section 4(6) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 2(1) *registered exchange* paragraph (d): added, on 24 November 2009, by section 4(7) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *public issuer* paragraph (a): amended, on 1 May 2011, by section 4(8) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *public issuer* paragraph (b): substituted, on 1 May 2011, by section 4(9) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *registered exchange*: substituted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *registered exchange's market*: repealed, on 24 November 2009, by section 4(8) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) *registered exchange's securities market*: inserted, on 24 November 2009, by section 4(8) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *registered exchange's securities market*: amended, on 1 May 2011, by section 4(10) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *registered market*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *securities exchange*: repealed, on 24 November 2009, by section 4(9) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *security* paragraph (b): amended, on 1 May 2011, by section 4(11) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *security* paragraph (b): amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *trading day*: amended, on 1 May 2011, by section 4(12) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *trading day*: amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Subsections (2) and (3) were inserted, as from 1 December 2002, by section 5(4) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2(1) *unsolicited offer*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *unsolicited offer obligation*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(2): added, on 1 December 2002, by section 5(4) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2(3): added, on 1 December 2002, by section 5(4) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 2(5): added, on 1 May 2011, by section 4(13) of the Securities Markets Amendment Act 2011 (2011 No 7).

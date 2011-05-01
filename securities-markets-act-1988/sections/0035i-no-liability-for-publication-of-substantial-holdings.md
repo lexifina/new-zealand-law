@@ -4,4 +4,4 @@ No public issuer is liable for any false or misleading information published und
 
 ## History
 
-- Section 35I: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 35I: inserted, on 29 February 2008, by section 11 of the Securities Markets Amendment Act 2006 (2006 No 47).

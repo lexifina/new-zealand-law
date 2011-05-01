@@ -22,9 +22,9 @@
 
   - **(d)** exempting (on terms and conditions, if any) classes of persons, classes of transactions, or classes of relevant interests, acquisitions, or disposals from compliance with any directors' and officers' disclosure obligation or obligations.
 
-- **(2)** The Minister must consult with the Commission before making a recommendation under subsection (1).
+- **(2)** The Minister must consult with the FMA before making a recommendation under subsection (1).
 
 ## History
 
 - Section 49: substituted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Part 4 (comprising sections 42 to 49) was inserted, as from 1 December 2002, by section 24 Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 49(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

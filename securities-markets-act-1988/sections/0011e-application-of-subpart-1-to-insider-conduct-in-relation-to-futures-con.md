@@ -1,6 +1,6 @@
 # Section 11E: Application of subpart 1 to insider conduct in relation to futures contract
 
-This subpart applies, with the following modifications and exceptions, to insider conduct in relation to a futures contract that is listed on an authorised futures exchange:
+This subpart applies, with the following modifications and exceptions, to insider conduct in relation to a futures contract that is listed on an authorised futures market:
 
 - **(a)** the term **information insider of a public issuer** must be read as information insider in relation to a futures contract:
 
@@ -26,4 +26,5 @@ This subpart applies, with the following modifications and exceptions, to inside
 
 ## History
 
-- Section 11E: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 11E: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 11E: amended, on 1 May 2011, by section 7 of the Securities Markets Amendment Act 2011 (2011 No 7).

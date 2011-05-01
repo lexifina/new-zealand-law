@@ -6,6 +6,4 @@
 
 ## History
 
-- Section 14: substituted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Paragraph (b) was amended, as from 3 May 2001, by section 6(4) Securities Amendment Act 2001 (2001 No 25) by adding the expression ; and.
-- Paragraph (c) was inserted, as from 3 May 2001, by section 6(4) Securities Amendment Act 2001 (2001 No 25).
+- Section 14: substituted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).

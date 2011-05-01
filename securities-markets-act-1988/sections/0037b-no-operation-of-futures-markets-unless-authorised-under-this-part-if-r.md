@@ -10,5 +10,5 @@
 
 ## History
 
-- Sections 37A to 37D were inserted, as from 1 December 2002, by section 4(2) Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 37B: inserted, on 1 December 2002, by section 4(2) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 37B(2): amended, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).

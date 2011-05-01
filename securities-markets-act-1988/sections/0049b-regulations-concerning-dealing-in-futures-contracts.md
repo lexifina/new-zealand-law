@@ -14,12 +14,14 @@
 
   - **(f)** providing for the protection of money deposited in clients' funds accounts and the investment of that money and property deposited in safe custody from claims against persons dealing in futures contracts:
 
-  - **(g)** providing for the Commission to carry out functions under the regulations, and its powers and procedures in doing so.
+  - **(g)** providing for the FMA to carry out functions under the regulations, and its powers and procedures in doing so.
 
 - **(2)** Without limiting subsection (1), regulations made under that subsection may also apply to persons acting on behalf of an authorised futures exchange in the same way that they apply to the authorised futures exchange.
 
-- **(3)** The Minister must consult with the Commission before making a recommendation under subsection (1).
+- **(3)** The Minister must consult with the FMA before making a recommendation under subsection (1).
 
 ## History
 
 - Section 49B: inserted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 49B(1)(g): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 49B(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

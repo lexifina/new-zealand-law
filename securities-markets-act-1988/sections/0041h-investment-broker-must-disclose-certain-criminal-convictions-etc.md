@@ -18,7 +18,7 @@
 
   - **(a)** make disclosure under subsection (1) for each principal officer of the investment broker; and
 
-  - **(b)** disclose whether, during the period of 5 years before the investment money or investment property is received, the investment broker has been placed in statutory management or receivership.
+  - **(b)** disclose whether, during the period of 5 years before the investment money or investment property is received, the investment broker has been placed in statutory management or receivership.
 
 ## History
 

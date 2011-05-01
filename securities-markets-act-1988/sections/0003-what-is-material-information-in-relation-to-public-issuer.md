@@ -8,4 +8,4 @@ For the purposes of this Act, unless the context otherwise requires, **material 
 
 ## History
 
-- Section 3: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 3: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).

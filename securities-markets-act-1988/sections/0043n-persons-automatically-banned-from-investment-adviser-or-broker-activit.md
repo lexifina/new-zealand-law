@@ -8,7 +8,7 @@
 
   - **(c)** the person has been convicted of a crime involving dishonesty as defined in section 2(1) of the Crimes Act 1961.
 
-- **(2)** The person must not, for the period of 5 years after the conviction or making of the order, without the leave of the Court,—
+- **(2)** The person must not, for the period of 5 years after the conviction or making of the order, without the leave of the Court,—
 
   - **(a)** give investment advice to, or receive investment money or investment property from, the public:
 
@@ -16,7 +16,7 @@
 
   - **(c)** be an employee or agent of an investment adviser or an investment broker in a capacity that allows the person to take part in the giving of investment advice to, or receiving investment money or investment property from, the public.
 
-- **(3)** A person who acts in contravention of this section commits an offence (*see* section 43E for the maximum penalty of 3 years' imprisonment and a $100,000 fine for an individual or a $300,000 fine for a body corporate).
+- **(3)** A person who acts in contravention of this section commits an offence (*see* section 43E for the maximum penalty of 3 years' imprisonment and a $100,000 fine for an individual or a $300,000 fine for a body corporate).
 
 ## History
 

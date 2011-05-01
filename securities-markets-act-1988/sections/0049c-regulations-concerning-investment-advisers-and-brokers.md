@@ -18,8 +18,9 @@
 
   - **(f)** prescribing a form for use as a disclosure statement.
 
-- **(2)** The Minister must consult with the Commission before making a recommendation under subsection (1).
+- **(2)** The Minister must consult with the FMA before making a recommendation under subsection (1).
 
 ## History
 
 - Section 49C: inserted, on 29 February 2008, by section 13 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 49C(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

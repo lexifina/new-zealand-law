@@ -1,6 +1,6 @@
 # Section 43E: Penalties for failing to comply with this Part
 
-- **(1)** An individual who commits an offence against either of the following sections is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
+- **(1)** An individual who commits an offence against either of the following sections is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 
   - **(a)** section 43H (offence of contravening management banning order):
 
@@ -20,8 +20,9 @@
 
   - **(c)** section 43T (offence of contravening orders to preserve assets to satisfy claims).
 
-- **(4)** A person who commits an offence against section 42J (offence of failing to comply with Commission's orders) is liable on summary conviction to a fine not exceeding $30,000.
+- **(4)** A person who commits an offence against section 42J (offence of failing to comply with FMA's orders) is liable on summary conviction to a fine not exceeding $30,000.
 
 ## History
 
 - Section 43E: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43E(4): amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).

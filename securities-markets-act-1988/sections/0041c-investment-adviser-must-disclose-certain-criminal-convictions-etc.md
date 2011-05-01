@@ -1,6 +1,6 @@
 # Section 41C: Investment adviser must disclose certain criminal convictions, etc
 
-- **(1)** An investment adviser must disclose whether, during the period of 5 years before the investment advice is given, the investment adviser—
+- **(1)** An investment adviser must disclose whether, during the period of 5 years before the investment advice is given, the investment adviser—
 
   - **(a)** has been convicted of an offence under this Act or the Securities Act 1978, or of a crime involving dishonesty (as defined in section 2(1) of the Crimes Act 1961); or
 
@@ -18,7 +18,7 @@
 
   - **(a)** make disclosure under subsection (1) for each principal officer of the investment adviser; and
 
-  - **(b)** disclose whether, during the period of 5 years before the investment advice is given, the investment adviser has been placed in statutory management or receivership.
+  - **(b)** disclose whether, during the period of 5 years before the investment advice is given, the investment adviser has been placed in statutory management or receivership.
 
 ## History
 
