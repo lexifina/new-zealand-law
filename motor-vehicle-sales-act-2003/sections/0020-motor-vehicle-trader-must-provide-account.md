@@ -6,4 +6,8 @@
 
   - **(b)** the manner in which the motor vehicle trader has applied the money.
 
-- **(2)** For the purposes of this section, a sale on consignment is completed regardless of the fact that a notice of change of ownership has yet to be given in accordance with section 20 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986.
+- **(2)** For the purposes of this section, a sale on consignment is completed regardless of the fact that a notice of change of ownership has yet to be given in accordance with section 247 of the Land Transport Act 1998.
+
+## History
+
+- Section 20(2): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).

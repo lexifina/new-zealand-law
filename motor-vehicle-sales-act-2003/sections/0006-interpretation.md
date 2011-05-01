@@ -104,7 +104,7 @@
 
   **mobility device** has the same meaning as in section 2(1) of the Land Transport Act 1998
 
-  **moped** has the meaning given to it by section 2(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+  **moped** has the same meaning as in section 233(1) of the Land Transport Act 1998
 
   **motor cycle**—
 
@@ -214,7 +214,7 @@
 
       - **(A)** the Transport Act 1962; or
 
-      - **(B)** the Transport (Vehicle and Driver Registration and Licensing) Act 1986; or
+      - **(B)** the Transport (Vehicle and Driver Registration and Licensing) Act 1986 or Part 17 of the Land Transport Act 1998; or
 
       - **(C)** any corresponding enactment of another country:
 
@@ -278,11 +278,13 @@
 - Section 6(1) *invalid carriage*: repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *licensed car wrecker*: inserted, on 1 October 2010, by section 4 of the Motor Vehicle Sales Amendment Act 2010 (2010 No 112).
 - Section 6(1) *mobility device*: inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 6(1) *moped*: substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) *motor cycle* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 6(1) *motor vehicle* paragraph (b)(i): repealed, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)(vi): amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)(vii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *motor vehicle* paragraph (b)(viii): added, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 6(1) *used motor vehicle* paragraph (a): amended, on 17 May 2005, by section 3(1) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
+- Section 6(1) *used motor vehicle* paragraph (a)(i)(B): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)(a) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).
 - Section 6(1) *used motor vehicle* paragraph (b): amended, on 17 May 2005, by section 3(2)(b) of the Motor Vehicle Sales Amendment Act 2005 (2005 No 61).

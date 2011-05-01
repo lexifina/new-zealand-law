@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Motor Vehicle Sales Act 2003.
-The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -85,6 +85,8 @@ Motor Vehicle Sales Amendment Act 2010
 Limitation Act 2010 (2010 No 110): section 58
 
 New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
+
+Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Policing Act 2008 (2008 No 72): section 116(a)(ii)
 

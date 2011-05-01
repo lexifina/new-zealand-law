@@ -305,7 +305,7 @@
 - [Section 120: Purpose of disclosure of Customs' information](sections/0120-purpose-of-disclosure-of-customs-information.md)
 - [Section 121: Customs must supply Customs' information to Registrar](sections/0121-customs-must-supply-customs-information-to-registrar.md)
 - [Section 122: Purpose of disclosure of information by Ministry of Transport](sections/0122-purpose-of-disclosure-of-information-by-ministry-of-transport.md)
-- [Section 123: Ministry of Transport must supply vehicle registration information to Registrar](sections/0123-ministry-of-transport-must-supply-vehicle-registration-information-to.md)
+- [Section 123: Registrar of Motor Vehicles must supply vehicle registration information to Registrar](sections/0123-registrar-of-motor-vehicles-must-supply-vehicle-registration-informati.md)
 
 *Inspection*
 
