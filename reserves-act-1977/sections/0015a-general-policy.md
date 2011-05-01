@@ -8,14 +8,14 @@
 
 - **(4)** For the purposes of this section, sections 17B (except subsections (1) and (2)) and 17N (except subsection (2)) of the Conservation Act 1987 shall, with any necessary modifications, apply with respect to such general policies, subject to the following provisions:
 
-  - **(a)** Where the draft policy relates solely to the implementation of this Act in relation to reserves administered by bodies other than the Department, the Minister may approve the draft without consulting the Authority; and, in that case,—
+  - **(a)** where the draft policy relates solely to the implementation of this Act in relation to reserves administered by bodies other than the Department, the Minister may approve the draft without consulting the Authority; and, in that case,—
 
-    - **(i)** The Director-General shall send the draft and the summary prepared under section 17B(3)(i) of that Act directly to the Minister; and
+    - **(i)** the Director-General shall send the draft and the summary prepared under section 17B(3)(i) of that Act directly to the Minister; and
 
-    - **(ii)** Paragraphs (j) to (l) of section 17B(3) of that Act shall not apply:
+    - **(ii)** paragraphs (j) to (l) of section 17B(3) of that Act shall not apply:
 
-  - **(b)** No such general policy shall restrict or affect the exercise of any legal right or power by any person other than the Minister or the Director-General or an administering body.
+  - **(b)** no such general policy shall restrict or affect the exercise of any legal right or power by any person other than the Minister or the Director-General or an administering body.
 
 ## History
 
-- Part 2A (comprising section 15A) was inserted, as from 10 April 1990, by section 94 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 15A: inserted, on 10 April 1990, by section 94 of the Conservation Law Reform Act 1990 (1990 No 31).

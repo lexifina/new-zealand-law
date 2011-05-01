@@ -23,13 +23,13 @@
 ### Part 2: Acquisition of land for reserves
 
 - [Section 12: Minister's powers](sections/0012-minister-s-powers.md)
-- [Section 13: Governor-General may declare reserve to be National reserve](sections/0013-governor-general-may-declare-reserve-to-be-national-reserve.md)
+- [Section 13: Governor-General may declare reserve to be national reserve](sections/0013-governor-general-may-declare-reserve-to-be-national-reserve.md)
 - [Section 14: Local authority may declare land vested in it to be a reserve](sections/0014-local-authority-may-declare-land-vested-in-it-to-be-a-reserve.md)
 - [Section 15: Exchange of reserves for other land](sections/0015-exchange-of-reserves-for-other-land.md)
 
 ### Part 2A: Policy
 
-> Part 2A, comprising section 15A, was inserted, as from 10 April 1990, by section 94 Conservation Law Reform Act 1990 (1990 No 31).
+> Part 2A: inserted, on 10 April 1990, by section 94 of the Conservation Law Reform Act 1990 (1990 No 31).
 
 - [Section 15A: General policy](sections/0015a-general-policy.md)
 
@@ -57,14 +57,14 @@
 - [Section 27: Cancelling vesting of reserves](sections/0027-cancelling-vesting-of-reserves.md)
 - [Section 28: Appointing a local authority to control and manage a reserve](sections/0028-appointing-a-local-authority-to-control-and-manage-a-reserve.md)
 - [Section 29: Appointing a voluntary organisation to control and manage a reserve](sections/0029-appointing-a-voluntary-organisation-to-control-and-manage-a-reserve.md)
-- [Section 30: Appointing a Board to control and manage a reserve](sections/0030-appointing-a-board-to-control-and-manage-a-reserve.md)
-- [Section 31: Term of office of members of Boards](sections/0031-term-of-office-of-members-of-boards.md)
-- [Section 32: Meetings of Boards](sections/0032-meetings-of-boards.md)
-- [Section 33: Form of contracts of Boards](sections/0033-form-of-contracts-of-boards.md)
-- [Section 34: Members of Boards not personally liable](sections/0034-members-of-boards-not-personally-liable.md)
-- [Section 35: Appointing Trustees to control and manage reserve vested in Crown](sections/0035-appointing-trustees-to-control-and-manage-reserve-vested-in-crown.md)
+- [Section 30: Appointing a board to control and manage a reserve](sections/0030-appointing-a-board-to-control-and-manage-a-reserve.md)
+- [Section 31: Term of office of members of boards](sections/0031-term-of-office-of-members-of-boards.md)
+- [Section 32: Meetings of boards](sections/0032-meetings-of-boards.md)
+- [Section 33: Form of contracts of boards](sections/0033-form-of-contracts-of-boards.md)
+- [Section 34: Members of boards not personally liable](sections/0034-members-of-boards-not-personally-liable.md)
+- [Section 35: Appointing trustees to control and manage reserve vested in Crown](sections/0035-appointing-trustees-to-control-and-manage-reserve-vested-in-crown.md)
 - [Section 36: Appointing Minister of the Crown to control and manage reserve](sections/0036-appointing-minister-of-the-crown-to-control-and-manage-reserve.md)
-- [Section 37: Administering body may control and manage more than one reserve](sections/0037-administering-body-may-control-and-manage-more-than-one-reserve.md)
+- [Section 37: Administering body may control and manage more than 1 reserve](sections/0037-administering-body-may-control-and-manage-more-than-1-reserve.md)
 - [Section 38: Control and management of land that is not a reserve](sections/0038-control-and-management-of-land-that-is-not-a-reserve.md)
 - [Section 39: Provision of technical assistance to administering body](sections/0039-provision-of-technical-assistance-to-administering-body.md)
 - [Section 39A: Annual financial statements](sections/0039a-annual-financial-statements.md)
@@ -103,7 +103,7 @@
 - [Section 58A: Leasing powers in respect of historic reserves](sections/0058a-leasing-powers-in-respect-of-historic-reserves.md)
 - [Section 59: Powers in respect of scientific reserves](sections/0059-powers-in-respect-of-scientific-reserves.md)
 - [Section 59A: Granting of concessions on reserves administered by Crown](sections/0059a-granting-of-concessions-on-reserves-administered-by-crown.md)
-- [Section 60: Powers in respect of Government purpose reserves](sections/0060-powers-in-respect-of-government-purpose-reserves.md)
+- [Section 60: Powers in respect of government purpose reserves](sections/0060-powers-in-respect-of-government-purpose-reserves.md)
 - [Section 61: Powers (including leasing) in respect of local purpose reserves](sections/0061-powers-including-leasing-in-respect-of-local-purpose-reserves.md)
 - [Section 61A: Leases in respect of reserves for aerodrome purposes](sections/0061a-leases-in-respect-of-reserves-for-aerodrome-purposes.md)
 - [Section 62: Powers of Commissioner](sections/0062-powers-of-commissioner.md)
@@ -184,7 +184,7 @@
 
 *Mining*
 
-- [Section 109: Application of Mining Act 1971 and Coal Mines Act 1979 to reserves](sections/0109-application-of-mining-act-1971-and-coal-mines-act-1979-to-reserves.md)
+- [Section 109: Application of Mining Act 1971 and Coal Mines Act 1925 to reserves](sections/0109-application-of-mining-act-1971-and-coal-mines-act-1925-to-reserves.md)
 
 *General provisions*
 

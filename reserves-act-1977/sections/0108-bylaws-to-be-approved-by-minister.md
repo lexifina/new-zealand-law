@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 27 December 1983, by section 14 Reserves Amendment Act 1983 (1983 No 43) by substituting the words under this Act by an administering body for the words by an administering body under this Act.
+- Section 108(1): amended, on 27 December 1983, by section 14 of the Reserves Amendment Act 1983 (1983 No 43).

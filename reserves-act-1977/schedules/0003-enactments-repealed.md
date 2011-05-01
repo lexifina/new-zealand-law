@@ -1,45 +1,47 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 125(1)*
+*Made under s 125(1)*
 
-1953, No 69–The Reserves and Domains Act 1953 (1957 Reprint, Vol 13, p 323.)
+### Counties Amendment Act 1972 (1972 No 132)
 
-1955, No 83–The Reserves and Domains Amendment Act 1955 (1957 Reprint, Vol 13, p 393.)
+*Amendment(s) incorporated in the Act(s).*
 
-1956, No 35–The Reserves and Domains Amendment Act 1956 (1957 Reprint, Vol 13, p 393.)
+### Litter Act 1968 (1968 No 134)
 
-1957, No 69–The Reserves and Domains Amendment Act 1957.
-(1957 Reprint, Vol 13, p 395.)
+*Amendment(s) incorporated in the Act(s).*
 
-1958, No 90–The Reserves and Domains Amendment Act 1958.
+### Mining Act 1971 (1971 No 25)
 
-1960, No 87–The Reserves and Domains Amendment Act 1960.
+*Amendment(s) incorporated in the Act(s).*
 
-1963, No 112–The Reserves and Domains Amendment Act 1963.
+### Reserves and Domains Act 1953 (1953 No 69) (1957 Reprint, Vol 13, p 323)
 
-1964, No 108–The Reserves and Domains Amendment Act 1964.
+### Reserves and Domains Amendment Act 1955 (1955 No 83) (1957 Reprint, Vol 13, p 393)
 
-1965, No 108–The Reserves and Domains Amendment Act 1965.
+### Reserves and Domains Amendment Act 1956 (1956 No 35) (1957 Reprint, Vol 13, p 393)
 
-1966, No 26–The Reserves and Domains Amendment Act 1966.
+### Reserves and Domains Amendment Act 1957 (1957 No 69) (1957 Reprint, Vol 13, p 395)
 
-1967, No 116–The Reserves and Domains Amendment Act 1967.
+### Reserves and Domains Amendment Act 1958 (1958 No 90)
 
-1968, No 126–The Reserves and Domains Amendment Act 1968.
+### Reserves and Domains Amendment Act 1960 (1960 No 87)
 
-1968, No 134–The Litter Act 1968:
-Section 17(2).
+### Reserves and Domains Amendment Act 1963 (1963 No 112)
 
-1969, No 105–The Reserves and Domains Amendment Act 1969.
+### Reserves and Domains Amendment Act 1964 (1964 No 108)
 
-1970, No 101–The Reserves and Domains Amendment Act 1970.
+### Reserves and Domains Amendment Act 1965 (1965 No 108)
 
-1971, No 25—The Mining Act 1971:
-So much of Schedule 1 as relates to the Reserves and Domains Act 1953.
+### Reserves and Domains Amendment Act 1966 (1966 No 26)
 
-1971, No 144–The Reserves and Domains Amendment Act 1971.
+### Reserves and Domains Amendment Act 1967 (1967 No 116)
 
-1972, No 99–The Reserves and Domains Amendment Act 1972.
+### Reserves and Domains Amendment Act 1968 (1968 No 126)
 
-1972, No 132–The Counties Amendment Act 1972:
-So much of Schedule 2 as relates to the Reserves and Domains Act 1953.
+### Reserves and Domains Amendment Act 1969 (1969 No 105)
+
+### Reserves and Domains Amendment Act 1970 (1970 No 101)
+
+### Reserves and Domains Amendment Act 1971 (1971 No 144)
+
+### Reserves and Domains Amendment Act 1972 (1972 No 99)

@@ -2,4 +2,4 @@
 
 - **(1)** This Act may be cited as the Reserves Act 1977.
 
-- **(2)** This Act shall come into force on the 1st day of April 1978.
+- **(2)** This Act shall come into force on 1 April 1978.

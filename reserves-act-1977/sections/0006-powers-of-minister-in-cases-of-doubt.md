@@ -6,4 +6,4 @@
 
 - **(3)** Where in any notice issued in the *Gazette* under this Act or under any Act repealed by this Act there has been made any error of description (whether with respect to the boundaries or area of the land to which the notice relates or with respect to classification or nomenclature, or otherwise howsoever), the Minister may revoke the notice, and may thereafter issue in its place a fresh notice with amended particulars and descriptions, or may by notice amend the original notice.
 
-- **(4)** Every notice of revocation or amendment issued under subsection (3) of this section shall, according to its tenor, take effect as from the date on which the original notice was intended to take effect or as from such other date as may be therein specified in that behalf.
+- **(4)** Every notice of revocation or amendment issued under subsection (3) shall, according to its tenor, take effect as from the date on which the original notice was intended to take effect or as from such other date as may be therein specified in that behalf.

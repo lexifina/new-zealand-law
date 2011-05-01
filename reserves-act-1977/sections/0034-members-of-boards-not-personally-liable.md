@@ -1,3 +1,3 @@
-# Section 34: Members of Boards not personally liable
+# Section 34: Members of boards not personally liable
 
-The members of any Board shall not be personally liable for any act done or omitted to be done in good faith in the course of the operations of the Board or for any debt or other liability lawfully incurred by the Board.
+The members of any board shall not be personally liable for any act done or omitted to be done in good faith in the course of the operations of the board or for any debt or other liability lawfully incurred by the board.

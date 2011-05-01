@@ -4,4 +4,4 @@ There may from time to time be appointed under the State Sector Act 1988 a suita
 
 ## History
 
-- The reference to the State Sector Act 1988 replaced a reference to the State Services Act 1962, as from 1 April 1988, pursuant to section 90(a) State Sector Act 1988 (1988 No 20).
+- Section 7: amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).

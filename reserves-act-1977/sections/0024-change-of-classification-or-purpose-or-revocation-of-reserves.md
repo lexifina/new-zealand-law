@@ -8,7 +8,7 @@
 
   then, subject to the succeeding provisions of this section, the Minister may, in his discretion, by notice in the *Gazette*, change the classification or purpose of the whole or part of the reserve, which thereafter shall be held and administered for that changed classification or purpose, or revoke the reservation of the whole or part of the land as a reserve:
 
-  provided that the classification of any Government purpose reserve for railway purposes shall not be changed and the reservation of the land or any part thereof as such a reserve shall not be revoked except with the consent of the Minister of Railways.
+  provided that the classification of any government purpose reserve for railway purposes shall not be changed and the reservation of the land or any part thereof as such a reserve shall not be revoked except with the consent of the Minister of Railways.
 
 - **(2)** Before any classification or purpose is changed or any reservation is revoked pursuant to subsection (1),—
 
@@ -45,9 +45,9 @@
 
 ## History
 
-- Section 24(1): amended, on 1 January 1980, by section 3(2) of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 24(2)(b): amended, on 1 January 1980, by section 8 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 24(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24(2)(c) proviso: added, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
-- Section 24(7): amended, on 1 April 1979, by section 3(5) of the Local Government Amendment Act 1978 (1978 No 43).
-- Section 24(7): amended, on 17 December 1997, by section 76(2) of the Resource Management Amendment Act 1997 (1997 No 104).
+- Section 24(1): amended, on 1 January 1980, by section 3(2) of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(2)(b): amended, on 1 January 1980, by section 8 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(2)(c): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 24(2)(c) proviso: added, on 1 January 1980, by section 9 of the Reserves Amendment Act 1979 (1979 No 63).
+- Section 24(7): amended, on 17 December 1997, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 24(7): amended, on 1 April 1979, by section 3(5) of the Local Government Amendment Act 1978 (1978 No 43).

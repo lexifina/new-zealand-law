@@ -4,4 +4,4 @@ An administering body (not being a local authority) may in any financial year ex
 
 ## History
 
-- Section 81 was amended, as from 17 May 2005, by section 4 Reserves Amendment Act 2005 (2005 No 68) by substituting the expression $500 for the expression $100.
+- Section 81: amended, on 17 May 2005, by section 4 of the Reserves Amendment Act 2005 (2005 No 68).

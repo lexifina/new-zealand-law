@@ -4,4 +4,4 @@ Nothing in this Act shall prevent any airport authority (as defined in the Airpo
 
 ## History
 
-- Section 61A was inserted, as from 1 January 1980, by section 20(1) Reserves Amendment Act 1979 (1979 No 63).
+- Section 61A: inserted, on 1 January 1980, by section 20(1) of the Reserves Amendment Act 1979 (1979 No 63).

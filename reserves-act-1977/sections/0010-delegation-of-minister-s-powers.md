@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may from time to time delegate any of his powers and functions under this Act (not being the power to approve any bylaw) to any individual, committee, body, local authority, or organisation, or to any officer or officers of the Department specified by the Minister, either as to matters within his jurisdiction generally, or in any particular case or matter, or any particular class of cases or matters, or in respect of any reserve or reserves.
 
-- **(2)** The officer or officers referred to in subsection (1) of this section may be an officer or officers referred to by name or the officer or officers who for the time being and from time to time hold specified positions in the Department.
+- **(2)** The officer or officers referred to in subsection (1) may be an officer or officers referred to by name or the officer or officers who for the time being and from time to time hold specified positions in the Department.
 
 - **(3)** Subject to any general or special directions given by the Minister, any person, committee, body, local authority, organisation, or officer to which or to whom any powers have been so delegated may exercise those powers in the same manner and with the same effect as if they had been directly conferred on that person, committee, body, local authority, organisation, or officer by this Act and not by delegation.
 

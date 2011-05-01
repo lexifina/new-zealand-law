@@ -8,10 +8,10 @@
 
 - **(4)** While any conservation management strategy affecting a reserve administered by the Department is in force, conservation management plans in respect of that reserve—
 
-  - **(a)** Shall not be required to be reviewed:
+  - **(a)** shall not be required to be reviewed:
 
-  - **(b)** May be revoked by the Director-General, after giving notice in accordance with section 119 of this Act; and section 120 of this Act shall, with any necessary modifications, apply with respect to every such notice.
+  - **(b)** may be revoked by the Director-General, after giving notice in accordance with section 119; and section 120 shall, with any necessary modifications, apply with respect to every such notice.
 
 ## History
 
-- Sections 40A and 40B were inserted, as from 10 April 1990, by section 96 Conservation Law Reform Act 1990 (1990 No 31).
+- Section 40A: inserted, on 10 April 1990, by section 96 of the Conservation Law Reform Act 1990 (1990 No 31).
