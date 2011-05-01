@@ -26,7 +26,7 @@ Except so far as may be expressly provided to the contrary in this Act or the In
 
 - **(h)** any valuation or apportionment made by the Valuer-General or a registered valuer under the Valuation of Land Act 1951 or the Income Tax Act 2007; or
 
-- **(i)** any determination of the Government Actuary under section EY 11 of the Income Tax Act 2007 in relation to the status of a superannuation fund under subsections (3) to (9) of that section; or
+- **(i)** any determination of the FMA under section EY 11 of the Income Tax Act 2007 in relation to the status of a superannuation fund under subsections (3) to (9) of that section; or
 
 - **(j)** any matter which by any provision in—
 
@@ -55,6 +55,7 @@ Except so far as may be expressly provided to the contrary in this Act or the In
 - Section 125(g): repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 105(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 125(h): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(h): amended, on 1 July 1998, by section 54(1) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 125(i): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 125(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 125(j)(i): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by section 113(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 125(j)(iii): substituted (with effect on 1 April 1995), on 2 September 1996, by section 42(b) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).

@@ -389,8 +389,8 @@
 - [Section 85E: Disclosure of information for assessment of levies](sections/0085e-disclosure-of-information-for-assessment-of-levies.md)
 - [Section 85F: Disclosure of information for verification of government screen production payment entitlement](sections/0085f-disclosure-of-information-for-verification-of-government-screen-produc.md)
 - [Section 85G: Disclosure of information in relation to Working for Families tax credits](sections/0085g-disclosure-of-information-in-relation-to-working-for-families-tax-cred.md)
-- [Section 85GB: Government Actuary to provide information to Commissioner for purpose of administration of KiwiSaver Act 2006](sections/0085gb-government-actuary-to-provide-information-to-commissioner-for-purpose.md)
-- [Section 85GC: Use of information supplied under section 85GB](sections/0085gc-use-of-information-supplied-under-section-85gb.md)
+- [Section 85GB: Government Actuary to provide information to Commissioner for purpose of administration of KiwiSaver Act 2006](sections/0085gb-government-actuary-to-provide-information-to-commissioner-for-purpose.md) *(repealed)*
+- [Section 85GC: Use of information supplied under section 85GB](sections/0085gc-use-of-information-supplied-under-section-85gb.md) *(repealed)*
 - [Section 85H: Disclosure of information for purposes of Parental Leave and Employment Protection Act 1987](sections/0085h-disclosure-of-information-for-purposes-of-parental-leave-and-employmen.md)
 - [Section 85I: Use of Parental Leave and Employment Protection Act 1987 and parental tax credit information to determine entitlement](sections/0085i-use-of-parental-leave-and-employment-protection-act-1987-and-parental.md)
 - [Section 85J: Disclosure of information for administration of Australian wine producer rebate](sections/0085j-disclosure-of-information-for-administration-of-australian-wine-produc.md)

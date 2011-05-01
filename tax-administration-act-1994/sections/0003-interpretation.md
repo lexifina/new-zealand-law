@@ -310,6 +310,8 @@
 
   **first payment period**, in section 47 and 173 of this Act, has the same meaning as in section YA 1 of the Income Tax Act 2007
 
+  **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
   **fringe benefit**, in section 22 of this Act, has the meaning given by section CX 2 of the Income Tax Act 2007
 
   **full and complete inspection**—
@@ -964,6 +966,7 @@
 - Section 3(1) *first PAYE period*: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *first payment period*: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *floating charge*: repealed, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).
+- Section 3(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 3(1) *foreign tax*: repealed, on 24 October 2001 (applying on first day of 2002–03 income years), by section 189(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) *fringe benefit*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *fringe benefit*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
