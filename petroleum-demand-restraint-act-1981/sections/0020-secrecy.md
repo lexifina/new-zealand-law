@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 20 was repealed, as from 1 April 1987, by section 25(1) Official Information Amendment Act 1987 (1987 No 8).
+- Section 20: repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).

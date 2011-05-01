@@ -14,8 +14,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 13 January 1984, by section 14 Local Government Amendment Act 1983 (1983 No 132) by inserting the words or any regional or united council or territorial authority within the meaning of the Local Government Act 1974.
-- Subsection (1) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84), by substituting the words or any local authority within the meaning of the Local Government Act 2002 for the words or any regional or united council or territorial authority within the meaning of the Local Government Act 1974. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Section 14(2) was amended, as from 13 January 1984, by section 14 Local Government Amendment Act 1983 (1983 No 132) by substituting the words under subsection (1) of this section for the words (being a person in the service of the Crown).
-- Note: the term united council was repealed, as from 1 November 1989, by section 2(17) Local Government Amendment Act (No 2) 1989 (1989 No 29).
-- Section 14(6): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 14(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 14(1): amended, on 13 January 1984, by section 14 of the Local Government Amendment Act 1983 (1983 No 132).
+- Section 14(2): amended, on 13 January 1984, by section 14 of the Local Government Amendment Act 1983 (1983 No 132).
+- Section 14(6): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).

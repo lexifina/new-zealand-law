@@ -10,8 +10,8 @@
 
 - **(5)** In this section **public notice** means a notice published—
 
-  - **(a)** In the *Gazette*; or
+  - **(a)** in the *Gazette*; or
 
-  - **(b)** In a newspaper circulating in the part of New Zealand to which the notice relates; or
+  - **(b)** in a newspaper circulating in the part of New Zealand to which the notice relates; or
 
-  - **(c)** In a radio or television broadcast made by the Broadcasting Corporation of New Zealand or other holder of a warrant under the Broadcasting Act 1976.
+  - **(c)** in a radio or television broadcast made by the Broadcasting Corporation of New Zealand or other holder of a warrant under the Broadcasting Act 1976.

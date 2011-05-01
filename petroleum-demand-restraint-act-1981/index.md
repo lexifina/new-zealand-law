@@ -8,7 +8,7 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 
-### Part : Petroleum demand restraint regulations
+*Petroleum demand restraint regulations*
 
 - [Section 4: Petroleum demand restraint regulations](sections/0004-petroleum-demand-restraint-regulations.md)
 - [Section 5: Restrictions on making of regulations](sections/0005-restrictions-on-making-of-regulations.md)
@@ -20,7 +20,7 @@
 - [Section 11: Certain stabilisation regulations to continue in force as petroleum demand restraint regulations](sections/0011-certain-stabilisation-regulations-to-continue-in-force-as-petroleum-de.md) *(repealed)*
 - [Section 12: Publication or notification in *Gazette* to be notice to all persons concerned](sections/0012-publication-or-notification-in-gazette-to-be-notice-to-all-persons-con.md)
 
-### Part : Miscellaneous provisions
+*Miscellaneous provisions*
 
 - [Section 13: Inquiries and investigations](sections/0013-inquiries-and-investigations.md)
 - [Section 14: Delegation of powers](sections/0014-delegation-of-powers.md)
@@ -31,7 +31,7 @@
 - [Section 19: Powers of enforcement officers](sections/0019-powers-of-enforcement-officers.md)
 - [Section 20: Secrecy](sections/0020-secrecy.md) *(repealed)*
 
-### Part : Legal proceedings
+*Legal proceedings*
 
 - [Section 21: Offences](sections/0021-offences.md)
 - [Section 22: Infringement offences and owner liability](sections/0022-infringement-offences-and-owner-liability.md)

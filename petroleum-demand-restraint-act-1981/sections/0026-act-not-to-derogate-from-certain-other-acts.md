@@ -8,11 +8,11 @@ Nothing in this Act shall derogate from the provisions of—
 
 - **(c)** the Civil Defence Emergency Management Act 2002; or
 
-- **(d)** The International Energy Agreement Act 1976.
+- **(d)** the International Energy Agreement Act 1976.
 
 ## History
 
-- Paragraph (a) was repealed, as from 1 September 1987, by section 2(c) Public Safety Conservation Act Repeal Act 1987 (1987 No 181).
-- Paragraph (b) was repealed, as from 1 July 1987, by section 3(2) Economic Stabilisation Act Repeal Act 1987 (1987 No 126).
-- Section 26 (that part before paragraph (a)) was amended by section 5(c) Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981 (1981 No 116) by omitting the words Except as provided in section 11 of this Act,.
-- Paragraph (c) was substituted, as from 1 December 2002, by section 117 Civil Defence Emergency Management Act 2002 (2002 No 33). *See* sections 118 to 121 of that Act as to the transitional provisions.
+- Section 26: amended, by section 5(c) of the Petroleum Demand Restraint (Regulations Validation and Revocation) Act 1981 (1981 No 116).
+- Section 26(a): repealed, on 1 September 1987, by section 2(c) of the Public Safety Conservation Act Repeal Act 1987 (1987 No 181).
+- Section 26(b): repealed, on 1 July 1987, by section 3(2) of the Economic Stabilisation Act Repeal Act 1987 (1987 No 126).
+- Section 26(c): substituted, on 1 December 2002, by section 117 of the Civil Defence Emergency Management Act 2002 (2002 No 33).

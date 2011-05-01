@@ -4,4 +4,4 @@ An enforcement officer under the Land Transport Act 1998, if for the time being 
 
 ## History
 
-- Section 19 was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
+- Section 19: substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
