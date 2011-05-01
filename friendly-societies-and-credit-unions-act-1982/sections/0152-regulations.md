@@ -6,6 +6,6 @@ The Governor-General may, from time to time by Order in Council, make regulation
 
 - **(b)** prescribing the proper allowances to be made by a credit union for contingent liability for loss in respect of any loan made by that credit union:
 
-- **(c)** prescribing, in respect of any fund or funds held, arranged, or established by any registered society or branch undertaking insurance or by an Association of credit unions, the amount or proportion of any such fund to be invested in New Zealand Government securities or local authority securities:
+- **(c)** prescribing, in respect of any fund or funds held, arranged, or established by any registered society or branch undertaking insurance or by an association of credit unions, the amount or proportion of any such fund to be invested in New Zealand Government securities or local authority securities:
 
 - **(d)** providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.

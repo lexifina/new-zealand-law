@@ -1,6 +1,6 @@
 # Section 64: Audit of exempt societies and branches
 
-- **(1)** Subject to any direction given by the Registrar under subsection (2) of this section, every exempt society or exempt branch shall, in each financial year, appoint at its option either—
+- **(1)** Subject to any direction given by the Registrar under subsection (2), every exempt society or exempt branch shall, in each financial year, appoint at its option either—
 
   - **(a)** a qualified auditor or qualified auditors; or
 
@@ -18,4 +18,8 @@
 
 ## History
 
-- Section 64: substituted, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 64(1): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 64(2): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 64(3): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 64(3)(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 64(3)(b): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

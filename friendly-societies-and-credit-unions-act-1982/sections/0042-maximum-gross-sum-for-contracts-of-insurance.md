@@ -2,7 +2,7 @@
 
 - **(1)** No member or person claiming through a member shall receive from any registered society or branch or from any registered society including its branches taken together more than $100,000 by way of gross sum together with any bonuses or additions declared upon assurances not exceeding that sum, or more than $5,000 a year by way of annuity together with any bonus or addition declared upon that annuity.
 
-- **(2)** The Governor-General may, from time to time by Order in Council, amend any amount specified in subsection (1) of this section as being a maximum gross sum of assurances or annuity.
+- **(2)** The Governor-General may, from time to time by Order in Council, amend any amount specified in subsection (1) as being a maximum gross sum of assurances or annuity.
 
 - **(3)** In this section, the term **assurance** includes all life and endowment assurance, and any assurance payable on the member's death provided by the society or branch in respect of any shares in or loans by a credit union.
 
@@ -10,9 +10,6 @@
 
 ## History
 
-- Section 42(1): amended, on 30 October 2008, by clause 3 of the Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008 (SR 2008/353).
-- Section 42(1): amended, on 5 August 2004, by clause 3 of the Friendly Societies and Credit Unions (Maximum Annuity) Order 2004 (SR 2004/210).
-- Section 42(1): amended, on 9 April 1998, by clause 2 of the Friendly Societies and Credit Unions Order 1998 (SR 1998/41).
-- Section 42(1): amended, by clause 2 of the Friendly Societies and Credit Unions Order 1990 (SR 1990/144).
-- Section 42(1): amended, by clause 2 of the Friendly Societies and Credit Unions Order 1987 (SR 1987/30).
-- Section 42(4): added, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 42(1): amended, on 30 October 2008, by clause 3 of the Friendly Societies and Credit Unions (Maximum Gross Sum) Order 2008 (SR 2008/353).
+- Section 42(1): amended, on 5 August 2004, by clause 3 of the Friendly Societies and Credit Unions (Maximum Annuity) Order 2004 (SR 2004/210).
+- Section 42(4): added, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

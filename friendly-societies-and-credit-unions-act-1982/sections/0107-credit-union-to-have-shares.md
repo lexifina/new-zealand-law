@@ -6,7 +6,7 @@
 
 - **(3)** The rules of a credit union may provide for a share to be held by 2 or more members jointly; but, for the purposes of this Act, one of those joint holders (to be ascertained in the manner provided in the rules) shall be deemed to be the member to whom the share was allotted and to whom the provisions of this Act apply accordingly.
 
-- **(4)** Subject to subsection (5) of this section, shares in a credit union shall be withdrawable; but a credit union shall not issue shares except on terms enabling it to require not less than 60 days' notice of withdrawal.
+- **(4)** Subject to subsection (5), shares in a credit union shall be withdrawable; but a credit union shall not issue shares except on terms enabling it to require not less than 60 days' notice of withdrawal.
 
 - **(5)** If a withdrawal of shares would reduce a member's paid-up shareholding in the credit union to less than his total liability (including any contingent liability) to the credit union whether as borrower, guarantor, or otherwise, then—
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 107(1): amended, on 17 December 1985, by section 2 of the Friendly Societies and Credit Unions Amendment (No 2) Act 1985 (1985 No 177).
+- Section 107(1): amended, on 17 December 1985, by section 2 of the Friendly Societies and Credit Unions Amendment Act (No 2) 1985 (1985 No 177).

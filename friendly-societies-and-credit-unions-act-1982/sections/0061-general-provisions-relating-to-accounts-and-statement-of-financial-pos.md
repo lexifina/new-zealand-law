@@ -12,7 +12,7 @@
 
   - **(b)** if it deals with any particular business or activity conducted by the society or branch, of the income and expenditure of the society or branch in respect of that business or activity for the period to which the account relates.
 
-- **(3)** Where that part of subsection (1)(a) of this section relating to 2 or more income and expenditure accounts applies, then, without prejudice to the application of subsection (2)(b) of this section to each income and expenditure account dealing with a particular business or activity conducted by a society or branch, the income and expenditure accounts in question, when considered together, shall give a true and fair view of the income and expenditure of the society or branch as a whole for the financial year to which they relate.
+- **(3)** Where that part of subsection (1)(a) relating to 2 or more income and expenditure accounts applies, then, without prejudice to the application of subsection (2)(b) to each income and expenditure account dealing with a particular business or activity conducted by a society or branch, the income and expenditure accounts in question, when considered together, shall give a true and fair view of the income and expenditure of the society or branch as a whole for the financial year to which they relate.
 
 - **(4)** Every statement of financial position of a registered society or branch shall give a true and fair view, as at the date of the statement of financial position, of the state of the affairs of the society or branch.
 
@@ -28,5 +28,9 @@
 
 ## History
 
-- Section 61 amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
-- Section 61(6): inserted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 61 heading: amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 61(1)(b): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 61(4): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 61(5): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 61(5)(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 61(6): added, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

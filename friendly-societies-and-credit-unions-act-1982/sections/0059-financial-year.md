@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 59(3): inserted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 59(3): added, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

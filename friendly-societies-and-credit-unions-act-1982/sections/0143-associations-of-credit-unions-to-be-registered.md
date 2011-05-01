@@ -1,24 +1,24 @@
 # Section 143: Associations of credit unions to be registered
 
-- **(1)** No credit union shall be a member of a formal body, whose objects include any of the objects of an Association under this section, unless that body is registered as an Association under this Part of this Act.
+- **(1)** No credit union shall be a member of a formal body, whose objects include any of the objects of an association under this section, unless that body is registered as an association under this Part.
 
-- **(2)** An Association of credit unions may be formed by 7 or more credit unions, in accordance with the provisions of this Part of this Act.
+- **(2)** An association of credit unions may be formed by 7 or more credit unions, in accordance with the provisions of this Part.
 
-- **(3)** The objects of an Association shall be such of the following, as may be authorised by the rules of the Association—
+- **(3)** The objects of an association shall be such of the following, as may be authorised by the rules of the association—
 
   - **(a)** to promote the interests of and strengthen co-operation among credit unions:
 
-  - **(b)** to render services to, and to act on behalf of, its component members in such ways as may be specified in or authorised by the rules of the Association:
+  - **(b)** to render services to, and to act on behalf of, its component members in such ways as may be specified in or authorised by the rules of the association:
 
   - **(c)** to encourage the formulation, adoption, and observance by credit unions of standards and conditions governing the carrying on of their business:
 
-  - **(d)** to supervise and examine the affairs of its component members, as may be provided for in the rules of the Association:
+  - **(d)** to supervise and examine the affairs of its component members, as may be provided for in the rules of the association:
 
   - **(e)** to provide any other services specified in subsection (4).
 
 - **(4)** Specified services for the purposes of subsection (3)(e) are—
 
-  - **(a)** receiving deposits or subscriptions (other than subscriptions solely of an annual or periodic nature to be used for the Association's purposes) from its component members for purposes specified in its rules:
+  - **(a)** receiving deposits or subscriptions (other than subscriptions solely of an annual or periodic nature to be used for the association's purposes) from its component members for purposes specified in its rules:
 
   - **(b)** making loans to its component members:
 
@@ -36,5 +36,5 @@
 
 ## History
 
-- Section 143(3)(e): substituted, on 22 November 2006, by section 12(1) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 143(4): substituted, on 22 November 2006, by section 12(2) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 143(3)(e): substituted, on 22 November 2006, by section 12(1) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 143(4): substituted, on 22 November 2006, by section 12(2) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

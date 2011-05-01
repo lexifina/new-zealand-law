@@ -26,7 +26,9 @@
 
 - **(12)** The inspection of the books and accounts of the credit union by every person having an interest in the funds of the credit union.
 
-- **(13)** The manner in which disputes of a kind referred to in section 78(2) must be settled.
+- **(13)** The manner in which disputes of a kind referred to in section 78(2) must be settled.
+
+> Schedule 4 clause 13: substituted, on 15 April 2004, by section 7 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
 
 - **(14)** Provision for the withdrawal of members from the credit union and for the claims of the representatives of deceased members or the trustees of the property of bankrupt members, and for the payment of nominees.
 
@@ -36,10 +38,8 @@
 
 - **(17)** Provision for the dissolution of the credit union, including provision requiring any assets remaining after the payment of debts, repayment of share capital, and discharge of other liabilities—
 
-  - **(a)** to be transferred to another credit union, or Association of credit unions; or
+  - **(a)** to be transferred to another credit union, or association of credit unions; or
 
   - **(b)** if not so transferred, to be applied for charitable purposes.
 
 - **(18)** Such other matters as may be specified by the Registrar.
-
-> Schedule 4, clause 13: substituted, on 15 April 2004, by section 7 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).

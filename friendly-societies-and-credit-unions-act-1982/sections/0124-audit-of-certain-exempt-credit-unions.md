@@ -1,6 +1,6 @@
 # Section 124: Audit of certain exempt credit unions
 
-- **(1)** Subject to any direction given by the Registrar under subsection (2) of this section, every credit union exempt under section 122(3) of this Act shall, in each financial year, appoint at its option either—
+- **(1)** Subject to any direction given by the Registrar under subsection (2), every credit union exempt under section 122(3) shall, in each financial year, appoint at its option either—
 
   - **(a)** a qualified auditor or qualified auditors; or
 
@@ -8,7 +8,7 @@
 
   to audit its accounts and statement of financial position for that year.
 
-- **(2)** The Registrar may give a direction in the case of any particular exempt credit union (whether exempt under subsection (3) or subsection (6) of section 122of this Act) in respect of the current financial year requiring it to appoint a qualified auditor or auditors to audit its accounts and statement of financial position for that year.
+- **(2)** The Registrar may give a direction in the case of any particular exempt credit union (whether exempt under subsection (3) or subsection (6) of section 122) in respect of the current financial year requiring it to appoint a qualified auditor or auditors to audit its accounts and statement of financial position for that year.
 
 - **(3)** The Registrar may also give a direction in the case of any particular exempt credit union in respect of any financial year before that in which the direction is given and did not appoint a qualified auditor or qualified auditors to audit its accounts and statement of financial position for that year—
 
@@ -18,4 +18,8 @@
 
 ## History
 
-- Section 124: substituted, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 124(1): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 124(2): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 124(3): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 124(3)(a): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 124(3)(b): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

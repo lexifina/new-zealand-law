@@ -4,7 +4,7 @@
 
   - **(a)** ordinary members:
 
-  - **(b)** non-qualifying members within the meaning of section 106(4) of this Act.
+  - **(b)** non-qualifying members within the meaning of section 106(4).
 
 - **(2)** The register shall show—
 

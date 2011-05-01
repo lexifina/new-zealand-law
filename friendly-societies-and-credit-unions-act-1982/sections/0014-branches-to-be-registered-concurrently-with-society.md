@@ -12,16 +12,16 @@
 
 - **(2)** The rules in respect of a branch shall either—
 
-  - **(a)** contain provisions in respect of the matters mentioned in Schedule 3 to this Act; or
+  - **(a)** contain provisions in respect of the matters mentioned in Schedule 3; or
 
-  - **(b)** accord with any model rules applicable to the branch as produced by the Registrar pursuant to section 9 of this Act.
+  - **(b)** accord with any model rules applicable to the branch as produced by the Registrar pursuant to section 9.
 
-- **(3)** If a branch does not have separate rules, provision in respect of the matters mentioned in Schedule 3 to this Act shall be made (with respect to the branch) in the rules of the society or branch of which that branch forms part.
+- **(3)** If a branch does not have separate rules, provision in respect of the matters mentioned in Schedule 3 shall be made (with respect to the branch) in the rules of the society or branch of which that branch forms part.
 
 - **(4)** No branch shall be registered unless its objects are identical with or comprised in the objects of the society of which it forms part.
 
-- **(5)** No society shall be registered until every branch of the society in being when the society makes application for registration is capable of being registered at the same time, and when the Registrar issues to the society an acknowledgment of registration under section 17 of this Act, he shall at the same time issue to each branch of that society a separate acknowledgment of registration.
+- **(5)** No society shall be registered until every branch of the society in being when the society makes application for registration is capable of being registered at the same time, and when the Registrar issues to the society an acknowledgment of registration under section 17, he shall at the same time issue to each branch of that society a separate acknowledgment of registration.
 
 ## History
 
-- Section 14(1)(d): amended, on 20 September 2007, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).
+- Section 14(1)(d): amended, on 20 September 2007, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2007 (2007 No 59).

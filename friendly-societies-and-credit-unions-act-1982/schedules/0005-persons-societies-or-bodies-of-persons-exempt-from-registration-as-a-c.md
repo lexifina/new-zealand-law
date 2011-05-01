@@ -2,6 +2,6 @@
 
 *Made under s 99(1)(a), (2)*
 
-The Public Service Investment Society Limited.
+The Public Service Investment Society Limited
 
-The Consumers' Co-operative Society (Manawatu) Limited.
+The Consumers' Co-operative Society (Manawatu) Limited

@@ -2,11 +2,11 @@
 
 - **(1)** All property belonging to a credit union shall vest in the trustees for the time being of the credit union for the use and benefit of its members, and of all persons claiming through the members according to the rules of the credit union.
 
-- **(1A)** However, regardless of the rules of a credit union, if a trustee has been appointed in respect of a security under section 33(2)(a) of the Securities Act 1978, then that trustee may exercise any rights it has under that Act in respect of the property of the credit union.
+- **(1A)** However, regardless of the rules of a credit union, if a trustee has been appointed in respect of a security under section 33(2)(a) of the Securities Act 1978, then that trustee may exercise any rights it has under that Act in respect of the property of the credit union.
 
-- **(2)** Upon the death, resignation, or removal of a trustee of a credit union the property vested in that trustee shall, without conveyance, transfer, or assignment, vest (subject to the same trusts) in the succeeding trustees of that credit union, either solely or together with any surviving or continuing trustees, and until the appointment of succeeding trustees pursuant to section 28(2) (as applied by section 104) of this Act, in the surviving or continuing trustees only, or in the executors or administrators of the last surviving or continuing trustee.
+- **(2)** Upon the death, resignation, or removal of a trustee of a credit union the property vested in that trustee shall, without conveyance, transfer, or assignment, vest (subject to the same trusts) in the succeeding trustees of that credit union, either solely or together with any surviving or continuing trustees, and until the appointment of succeeding trustees pursuant to section 28(2) (as applied by section 104), in the surviving or continuing trustees only, or in the executors or administrators of the last surviving or continuing trustee.
 
-- **(3)** For the purposes of this Part of this Act, the following provisions of this Act shall, as far as they are applicable and with any necessary modification, apply in respect of credit unions as if they were societies registered under Part 2 of this Act:
+- **(3)** For the purposes of this Part, the following provisions of this Act shall, as far as they are applicable and with any necessary modification, apply in respect of credit unions as if they were societies registered under Part 2:
 
   - **(a)** section 29(4) (which relates to the denoting of trustees by their official titles); and
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 112(1A): inserted, on 15 April 2004, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 112(1A): inserted, on 15 April 2004, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).

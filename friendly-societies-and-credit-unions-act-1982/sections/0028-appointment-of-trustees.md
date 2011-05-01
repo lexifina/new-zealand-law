@@ -2,7 +2,7 @@
 
 - **(1)** Every registered society and branch shall have 1 or more trustees, who shall from time to time be appointed by a resolution of a majority of the members entitled to vote who are present personally or by proxy (where proxies are allowed by the rules) at a meeting of the society or branch.
 
-- **(2)** As soon as practicable after any trustee of a registered society or branch dies, or resigns his office or is removed from office, a new trustee shall be appointed in his place in the manner prescribed by subsection (1) of this section.
+- **(2)** As soon as practicable after any trustee of a registered society or branch dies, or resigns his office or is removed from office, a new trustee shall be appointed in his place in the manner prescribed by subsection (1).
 
 - **(3)** A registered society or branch may at any time by resolution passed in the same manner remove any trustee and appoint a new trustee in his place.
 

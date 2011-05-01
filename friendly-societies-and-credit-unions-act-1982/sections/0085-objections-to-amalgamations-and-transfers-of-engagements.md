@@ -10,15 +10,15 @@
 
 - **(2)** Every objection under this section shall be made in writing to the Registrar.
 
-- **(3)** No objection under this section shall be made after the expiry of the period of 6 weeks beginning with the date on which the special resolution concerned is received by the Registrar pursuant to section 82(4) of this Act; but where such an objection is properly made, the special resolution shall not be registered until the expiry of the period of 6 weeks or the objection is finally determined or is withdrawn, whichever is the later.
+- **(3)** No objection under this section shall be made after the expiry of the period of 6 weeks beginning with the date on which the special resolution concerned is received by the Registrar pursuant to section 82(4); but where such an objection is properly made, the special resolution shall not be registered until the expiry of the period of 6 weeks or the objection is finally determined or is withdrawn, whichever is the later.
 
-- **(4)** Where an objection is made under this section, the Registrar shall have the same powers to hear and determine it as he has under section 79(2) of this Act in relation to a dispute; and he may either dismiss the objection or, after giving the objector and the registered society concerned an opportunity of being heard, and finding the objection to be justified, he may either—
+- **(4)** Where an objection is made under this section, the Registrar shall have the same powers to hear and determine it as he has under section 79(2) in relation to a dispute; and he may either dismiss the objection or, after giving the objector and the registered society concerned an opportunity of being heard, and finding the objection to be justified, he may either—
 
   - **(a)** so declare, but make no other declaration or order under this subsection; or
 
   - **(b)** declare the special resolution to be invalid; or
 
-  - **(c)** make such order as he thinks fit modifying the terms of the amalgamation or transfer and, where appropriate, specifying the steps which must be taken before the special resolution may be registered under section 82 of this Act,—
+  - **(c)** make such order as he thinks fit modifying the terms of the amalgamation or transfer and, where appropriate, specifying the steps which must be taken before the special resolution may be registered under section 82,—
 
   and he shall furnish a statement, either written or oral, of the reasons for any decision which he gives under this section.
 

@@ -8,7 +8,7 @@
 
   he may, by an instrument in writing sent to and registered by the Registrar, delegate his duties as trustee.
 
-- **(2)** A trustee may not delegate his duties under subsection (1) of this section unless—
+- **(2)** A trustee may not delegate his duties under subsection (1) unless—
 
   - **(a)** his co-trustees and the committee of management of the registered society or branch consent to the delegation; and
 

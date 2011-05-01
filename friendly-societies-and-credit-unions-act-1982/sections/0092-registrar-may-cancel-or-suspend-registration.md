@@ -20,9 +20,9 @@
 
 - **(3)** Before cancelling or suspending the registration of a society or branch under this section, the Registrar shall give to the society or, as the case may be, branch not less than 2 months' notice in writing, specifying briefly the reasons for the proposed cancellation or suspension, except no notice need be given in the case of—
 
-  - **(a)** a cancellation or suspension pursuant to subsection (1)(f) or (g) of this section; or
+  - **(a)** a cancellation or suspension pursuant to subsection (1)(f) or (g); or
 
-  - **(b)** the renewal of a suspension for a further period under subsection (1) of this section.
+  - **(b)** the renewal of a suspension for a further period under subsection (1).
 
 - **(4)** The Registrar shall consider any representations with respect to the proposed cancellation or suspension that may be made to him by the society or branch within the said period of 2 months or such further period as he may allow, and, if the society or branch so requests, shall afford it an opportunity of being heard by him within such period or further period allowed.
 
@@ -32,10 +32,10 @@
 
   - **(a)** within 1 month after receiving notice from the Registrar, appeal to the High Court from the cancellation of its registration:
 
-  - **(b)** within 1 month after receiving notice from the Registrar that its suspension has been renewed where such renewal will exceed a total term of suspension of 6 months, appeal to the High Court from that renewal.
+  - **(b)** within 1 month after receiving notice from the Registrar that its suspension has been renewed where such renewal will exceed a total term of suspension of 6 months, appeal to the High Court from that renewal.
 
-- **(7)** A society or branch whose registration has been cancelled under this section, and every registered branch of any such society or branch, shall from the time of the cancellation (but subject to the right of appeal given under subsection (6) of this section) be deemed to be no longer registered under this Act.
+- **(7)** A society or branch whose registration has been cancelled under this section, and every registered branch of any such society or branch, shall from the time of the cancellation (but subject to the right of appeal given under subsection (6)) be deemed to be no longer registered under this Act.
 
 - **(8)** Such cancellation shall not relieve any society or branch, or any officer, from any liability previously incurred, and any such liability may be enforced as if the cancellation had not taken place.
 
-- **(9)** A society whose registration has been suspended, and every registered branch thereof, shall during the period of suspension (but subject to the right of appeal given under subsection (6) of this section) absolutely cease to enjoy as such the privileges of a registered society or branch, but shall for all other purposes be deemed to continue to be a duly registered society or branch.
+- **(9)** A society whose registration has been suspended, and every registered branch thereof, shall during the period of suspension (but subject to the right of appeal given under subsection (6)) absolutely cease to enjoy as such the privileges of a registered society or branch, but shall for all other purposes be deemed to continue to be a duly registered society or branch.

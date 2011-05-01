@@ -10,8 +10,8 @@
 
   - **(d)** he has ceased to act as auditor of the society or branch by reason of death or incapacity.
 
-- **(2)** Where notice is given of an intended resolution to appoint at a general meeting some person or persons in place of a retiring auditor or auditors and the resolution cannot be proceeded with at the meeting because of the death or incapacity of that person or persons, or because he or they are ineligible for appointment as auditor or auditors of the society or branch for the current financial year (as the case may be), the retiring auditor shall not be automatically reappointed by virtue of subsection (1) of this section.
+- **(2)** Where notice is given of an intended resolution to appoint at a general meeting some person or persons in place of a retiring auditor or auditors and the resolution cannot be proceeded with at the meeting because of the death or incapacity of that person or persons, or because he or they are ineligible for appointment as auditor or auditors of the society or branch for the current financial year (as the case may be), the retiring auditor shall not be automatically reappointed by virtue of subsection (1).
 
 ## History
 
-- Section 65: substituted, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 65(1): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

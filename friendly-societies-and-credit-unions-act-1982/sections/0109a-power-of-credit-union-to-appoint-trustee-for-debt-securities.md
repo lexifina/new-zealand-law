@@ -4,4 +4,4 @@ Regardless of anything to the contrary in the rules of a credit union, a credit 
 
 ## History
 
-- Section 109A: inserted, on 15 April 2004, by section 4 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).
+- Section 109A: inserted, on 15 April 2004, by section 4 of the Friendly Societies and Credit Unions Amendment Act 2004 (2004 No 28).

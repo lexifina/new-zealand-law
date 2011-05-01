@@ -13,7 +13,7 @@
 - [Section 4: Deputy Registrar of Friendly Societies and Credit Unions](sections/0004-deputy-registrar-of-friendly-societies-and-credit-unions.md)
 - [Section 5: Registry Office and registers](sections/0005-registry-office-and-registers.md)
 - [Section 6: Appointment of officers and employees](sections/0006-appointment-of-officers-and-employees.md)
-- [Section 7: Functions of Registrar and Government Actuary](sections/0007-functions-of-registrar-and-government-actuary.md)
+- [Section 7: Functions of Registrar](sections/0007-functions-of-registrar.md)
 - [Section 8: Powers of inspection of records by Registrar](sections/0008-powers-of-inspection-of-records-by-registrar.md)
 - [Section 9: Registrar may publish statements, etc](sections/0009-registrar-may-publish-statements-etc.md)
 - [Section 10: Annual report](sections/0010-annual-report.md)
@@ -58,7 +58,7 @@
 
 *Membership and rights of members*
 
-- [Section 37: Members generally to have one vote only](sections/0037-members-generally-to-have-one-vote-only.md)
+- [Section 37: Members generally to have 1 vote only](sections/0037-members-generally-to-have-1-vote-only.md)
 - [Section 38: Members' subscriptions not generally recoverable](sections/0038-members-subscriptions-not-generally-recoverable.md)
 - [Section 39: Membership of minors](sections/0039-membership-of-minors.md)
 - [Section 40: Register of members](sections/0040-register-of-members.md)
@@ -117,7 +117,7 @@
 - [Section 78: Settlement of disputes generally](sections/0078-settlement-of-disputes-generally.md)
 - [Section 79: Reference of dispute to Registrar](sections/0079-reference-of-dispute-to-registrar.md)
 - [Section 80: Statement of case, etc, in settlement of dispute](sections/0080-statement-of-case-etc-in-settlement-of-dispute.md)
-- [Section 81: Reference of disputes to Court otherwise than under rules](sections/0081-reference-of-disputes-to-court-otherwise-than-under-rules.md)
+- [Section 81: Reference of disputes to court otherwise than under rules](sections/0081-reference-of-disputes-to-court-otherwise-than-under-rules.md)
 
 *Special resolutions*
 
@@ -150,7 +150,7 @@
 
 ### Part 3: Credit unions
 
-> Heading: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+> Heading: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 
 
 *Registration*
@@ -160,7 +160,7 @@
 - [Section 100: Society may register as credit union](sections/0100-society-may-register-as-credit-union.md)
 - [Section 101: Objects of credit union](sections/0101-objects-of-credit-union.md)
 - [Section 102: Qualifications for admission to membership of credit union](sections/0102-qualifications-for-admission-to-membership-of-credit-union.md)
-- [Section 103: Name to contain words *credit union*](sections/0103-name-to-contain-words-credit-union.md)
+- [Section 103: Name to contain words “credit union”](sections/0103-name-to-contain-words-credit-union.md)
 - [Section 104: Registration and rules of credit union](sections/0104-registration-and-rules-of-credit-union.md)
 - [Section 105: Effect of rules on members of credit union](sections/0105-effect-of-rules-on-members-of-credit-union.md)
 - [Section 106: Membership of credit union, voting rights](sections/0106-membership-of-credit-union-voting-rights.md)
@@ -227,14 +227,14 @@
 *Associations of credit unions*
 
 - [Section 143: Associations of credit unions to be registered](sections/0143-associations-of-credit-unions-to-be-registered.md)
-- [Section 144: Membership of Association](sections/0144-membership-of-association.md)
-- [Section 145: Application for registration of Association](sections/0145-application-for-registration-of-association.md)
-- [Section 146: Registration of Association](sections/0146-registration-of-association.md)
+- [Section 144: Membership of association](sections/0144-membership-of-association.md)
+- [Section 145: Application for registration of association](sections/0145-application-for-registration-of-association.md)
+- [Section 146: Registration of association](sections/0146-registration-of-association.md)
 
 ### Part 4: Miscellaneous provisions
 
 - [Section 147: Changes of name](sections/0147-changes-of-name.md)
-- [Section 148: Exemptions from customs duty](sections/0148-exemptions-from-customs-duty.md)
+- [Section 148: Exemptions from Customs duty](sections/0148-exemptions-from-customs-duty.md)
 - [Section 149: Recovery of costs, etc, awarded by Registrar](sections/0149-recovery-of-costs-etc-awarded-by-registrar.md)
 - [Section 150: Certain persons prohibited from managing societies or credit unions](sections/0150-certain-persons-prohibited-from-managing-societies-or-credit-unions.md)
 - [Section 151: Appeals](sections/0151-appeals.md)
@@ -252,8 +252,8 @@
 ### Schedules
 
 - [Schedule 1: Purposes for which friendly societies may be established](schedules/0001-purposes-for-which-friendly-societies-may-be-established.md)
-- [Schedule 2: Matters to be provided for by the rules of societies registered under Part 2 of this Act](schedules/0002-matters-to-be-provided-for-by-the-rules-of-societies-registered-under.md)
-- [Schedule 3: Matters to be provided for by the rules of or for branches registered under Part 2 of this Act](schedules/0003-matters-to-be-provided-for-by-the-rules-of-or-for-branches-registered.md)
+- [Schedule 2: Matters to be provided for by the rules of societies registered under Part 2](schedules/0002-matters-to-be-provided-for-by-the-rules-of-societies-registered-under.md)
+- [Schedule 3: Matters to be provided for by the rules of or for branches registered under Part 2](schedules/0003-matters-to-be-provided-for-by-the-rules-of-or-for-branches-registered.md)
 - [Schedule 4: Matters to be provided for in rules of credit unions](schedules/0004-matters-to-be-provided-for-in-rules-of-credit-unions.md)
 - [Schedule 5: Persons, societies, or bodies of persons exempt from registration as a credit union](schedules/0005-persons-societies-or-bodies-of-persons-exempt-from-registration-as-a-c.md)
 - [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md)

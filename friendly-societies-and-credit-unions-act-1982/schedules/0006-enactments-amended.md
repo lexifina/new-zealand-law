@@ -2,26 +2,30 @@
 
 *Made under s 161(1)*
 
-### Administration Act 1969 (1969 No 52)
+### Administration Act 1969 (1969 No 52)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Trade Unions Act 1908 (1908 No 196) (1957 Reprint, Vol 15, p 827)
+### Income Tax Act 1976 (1976 No 65)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Unit Trusts Act 1960 (1960 No 99)
+### Labour Department Act 1954 (1954 No 71) (RS Vol 7, p 521)
 
 *Amendment(s) incorporated in the Act(s).*
 
-> Schedule: amended by omitting the following items:
+### Land Tax Act 1976 (1976 No 64)
 
-> Labour Department Act 1954: omitted as from 16 October 1989 by section 2(2) Labour Department Act Repeal Act 1989 (1989 No 82).
+*Amendment(s) incorporated in the Act(s).*
 
-> Section 16(1) Trade Unions Act 1908: omitted as from 15 May 1991 by section 171 Employment Contracts Act 1991 (1991 No 22).
+### Stamp and Cheque Duties Act 1971 (1971 No 51)
 
-> Land Tax Act 1976: omitted as from 1 April 1990 by section 2(4)(a) Land Tax Amendment Act 1989 (1989 No 50), and as from 31 March 1992 by section 4(3) Land Tax Abolition Act 1990 (1990 No 92). *See* also section 5(b) Land Tax Abolition Act 1990 (1990 No 92) for the savings provisions.
+*Amendment(s) incorporated in the Act(s).*
 
-> Income Tax Act 1976: omitted as from 13 March 1992 by section 2(5) Income Tax Amendment Act 1992 (1992 No 1).
+### Trade Unions Act 1908 (1908 No 196) (1957 Reprint, Vol 15, p 827)
 
-> Stamp and Cheque Duties Act 1971: omitted, as from 1 April 1983, by section 6(2) Stamp and Cheque Duties Amendment Act 1983 (1983 No 39).
+*Amendment(s) incorporated in the Act(s).*
+
+### Unit Trusts Act 1960 (1960 No 99)
+
+*Amendment(s) incorporated in the Act(s).*

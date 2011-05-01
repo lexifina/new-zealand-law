@@ -28,14 +28,14 @@
 
 - **(4)** In subsection (3), **relative**, in relation to any person, means—
 
-  - **(a)** any current or former spouse, civil union partner or de facto partner of the person; and
+  - **(a)** any current or former spouse, civil union partner or de facto partner of the person; and
 
   - **(b)** any lineal ancestor, lineal descendant, brother, sister, uncle, aunt, nephew, niece, or first cousin of the person or of any current or former spouse, civil union partner, or de facto partner of the person; and
 
-  - **(c)** any current or former spouse, civil union partner, or de facto partner of any person referred to in paragraph (b).
+  - **(c)** any current or former spouse, civil union partner, or de facto partner of any person referred to in paragraph (b).
 
 ## History
 
-- Section 102(1): substituted, on 22 November 2006, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 102(2): substituted, on 22 November 2006, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 102(4): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 102(1): substituted, on 22 November 2006, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 102(2): substituted, on 22 November 2006, by section 5 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 102(4): substituted, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

@@ -1,6 +1,6 @@
 # Section 108: General prohibition on taking deposits
 
-- **(1)** Subject to section 109 of this Act, a credit union shall not accept a deposit from any person, except by way of subscription for its shares.
+- **(1)** Subject to section 109, a credit union shall not accept a deposit from any person, except by way of subscription for its shares.
 
 - **(2)** In this section, the term **deposit** means a sum of money paid on terms—
 
@@ -8,7 +8,7 @@
 
   - **(b)** which are not referable to the provision of property or services or to the giving of security.
 
-- **(3)** For the purposes of subsection (2)(b) of this section, money is paid on terms which are referable to the provision of property or services or to the giving of security only if—
+- **(3)** For the purposes of subsection (2)(b), money is paid on terms which are referable to the provision of property or services or to the giving of security only if—
 
   - **(a)** it is paid by way of advance or part-payment for the sale, hire, or other provision of property or services of any kind and is repayable only in the event that the property or services is or are not in fact sold, hired, or otherwise provided; or
 

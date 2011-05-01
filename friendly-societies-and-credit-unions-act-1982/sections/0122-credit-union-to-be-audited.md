@@ -2,28 +2,28 @@
 
 - **(1)** Subject to this section, every credit union shall, in each financial year, appoint a qualified auditor or qualified auditors to audit its accounts and statement of financial position for that year.
 
-- **(2)** Subsection (1) of this section shall not apply to a credit union if—
+- **(2)** Subsection (1) shall not apply to a credit union if—
 
   - **(a)** the receipts and payments of that credit union in respect of the preceding financial year did not, in the aggregate, exceed $20,000; and
 
   - **(b)** the value of its assets at the end of that year did not, in the aggregate, exceed $20,000.
 
-- **(3)** A credit union to which, by virtue of subsection (2) of this section, subsection (1) of this section does not apply in respect of any financial year shall, in this Part of this Act, be referred to as an exempt credit union in respect of that financial year.
+- **(3)** A credit union to which, by virtue of subsection (2), subsection (1) does not apply in respect of any financial year shall, in this Part, be referred to as an exempt credit union in respect of that financial year.
 
-- **(4)** For the purposes of subsection (3) of this section, where the preceding financial year of a credit union was greater than a period of 12 months, as provided under section 120 of this Act, the amount of $20,000 referred to in subsection (2) of this section shall be increased proportionately.
+- **(4)** For the purposes of subsection (3), where the preceding financial year of a credit union was greater than a period of 12 months, as provided under section 120, the amount of $20,000 referred to in subsection (2) shall be increased proportionately.
 
 - **(5)** The Governor-General, from time to time by Order in Council, may—
 
   - **(a)** substitute for any sum for the time being specified in this section, such sum as may be specified in the order; and
 
-  - **(b)** prescribe what receipts and payments of a credit union shall be taken into account for the purpose of subsection (2) of this section,—
+  - **(b)** prescribe what receipts and payments of a credit union shall be taken into account for the purpose of subsection (2),—
 
   and any such order may make different provision in relation to different cases or different circumstances.
 
-- **(6)** Any credit union which is audited under a programme approved by the Registrar (which approval may be reviewed, made subject to conditions, or withdrawn, at any time) and conducted by an Association of credit unions of which it is a member, shall be an exempt credit union to which subsection (1) of this section does not apply.
+- **(6)** Any credit union which is audited under a programme approved by the Registrar (which approval may be reviewed, made subject to conditions, or withdrawn, at any time) and conducted by an association of credit unions of which it is a member, shall be an exempt credit union to which subsection (1) does not apply.
 
-- **(7)** No Association of credit unions shall be an exempt credit union under this section.
+- **(7)** No association of credit unions shall be an exempt credit union under this section.
 
 ## History
 
-- Section 122: substituted, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).
+- Section 122(1): amended, on 1 October 1997, pursuant to section 6(1) of the Financial Reporting Amendment Act 1997 (1997 No 17).

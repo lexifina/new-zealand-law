@@ -1,6 +1,6 @@
 # Section 118: Disputes in relation to credit unions
 
-For the purposes of this Part of this Act, the following provisions of this Act shall, as far as they are applicable and with any necessary modification, apply in respect of credit unions as if they were societies registered under Part 2 of this Act:
+For the purposes of this Part, the following provisions shall, as far as they are applicable and with any necessary modification, apply in respect of credit unions as if they were societies registered under Part 2:
 
 - **(a)** section 78 (which relates to the settlement of disputes generally); and
 
@@ -8,4 +8,4 @@ For the purposes of this Part of this Act, the following provisions of this Act 
 
 - **(c)** section 80 (which authorises the statement of a case on a matter of law for the opinion of the High Court); and
 
-- **(d)** section 81 (which relates to the reference of disputes to Court).
+- **(d)** section 81 (which relates to the reference of disputes to court).

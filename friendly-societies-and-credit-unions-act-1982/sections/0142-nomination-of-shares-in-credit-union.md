@@ -1,8 +1,8 @@
 # Section 142: Nomination of shares in credit union
 
-- **(1)** Notwithstanding that, pursuant to section 107(2) of this Act, shares in a credit union are not transferable, a member of a credit union may, by writing under his hand delivered at or sent to the registered office of the credit union, or made in a register kept at that office, nominate a person or persons to receive any shares that the member may have in the credit union at his decease or any sum of money payable by the credit union at that time.
+- **(1)** Notwithstanding that, pursuant to section 107(2), shares in a credit union are not transferable, a member of a credit union may, by writing under his hand delivered at or sent to the registered office of the credit union, or made in a register kept at that office, nominate a person or persons to receive any shares that the member may have in the credit union at his decease or any sum of money payable by the credit union at that time.
 
-- **(2)** For the purposes of subsection (1) of this section, sections 43, 44, and 45 of this Act shall, as far as they are applicable and with any necessary modification, apply in respect of a credit union as if—
+- **(2)** For the purposes of subsection (1), sections 43, 44, and 45 shall, as far as they are applicable and with any necessary modification, apply in respect of a credit union as if—
 
   - **(a)** the references to societies were references to credit unions; and
 

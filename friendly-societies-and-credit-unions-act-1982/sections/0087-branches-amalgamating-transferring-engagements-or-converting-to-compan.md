@@ -1,8 +1,8 @@
 # Section 87: Branches amalgamating, transferring engagements, or converting to company
 
-- **(1)** For the purposes of this Part of this Act,—
+- **(1)** For the purposes of this Part,—
 
-  - **(a)** the provisions relating to amalgamation and the transfer of engagements shall, subject to subsection (2) of this section, apply to any registered branch of a society:
+  - **(a)** the provisions relating to amalgamation and the transfer of engagements shall, subject to subsection (2), apply to any registered branch of a society:
 
   - **(b)** the provisions relating to conversion to a company shall apply to any registered branch of a society,—
 

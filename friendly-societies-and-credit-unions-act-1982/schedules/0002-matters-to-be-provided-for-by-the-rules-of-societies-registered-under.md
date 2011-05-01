@@ -1,4 +1,4 @@
-# Schedule 2: Matters to be provided for by the rules of societies registered under Part 2 of this Act
+# Schedule 2: Matters to be provided for by the rules of societies registered under Part 2
 
 *Made under ss 12, 23*
 
@@ -8,8 +8,7 @@
 
 - **(3)** The whole of the objects for which the society is to be established, the purposes for which the funds of the society are to be applied, the terms of admission of members, the conditions under which any member may become entitled to any benefit assured by the society, and the fines and forfeitures to be imposed on any member and the consequences of non-payment of any subscription or fine.
 
-  NOTE:
-  The rules of a society need not contain tables in accordance with which obligations to provide benefits to members have been undertaken or policies of assurance have been issued by the society, if the rules of the society provide that no further obligations may be undertaken or (as the case may be) no further policies may be issued in accordance with any such tables.
+  *Note:* The rules of a society need not contain tables in accordance with which obligations to provide benefits to members have been undertaken or policies of assurance have been issued by the society, if the rules of the society provide that no further obligations may be undertaken or (as the case may be) no further policies may be issued in accordance with any such tables.
 
 - **(4)** The manner of holding meetings (and of giving notice, when required, of the business to be transacted at any meeting), provision for the calling of an annual general meeting, and the right of voting and the manner of making, altering, or rescinding rules.
 
@@ -25,7 +24,7 @@
 
 - **(10)** In the case of dividing societies, a provision for meeting all claims upon the society existing at the time of division before any such division takes place.
 
-- **(11)** The voluntary dissolution of the society by the consent of at least 75 percent of the number of its members.
+- **(11)** The voluntary dissolution of the society by the consent of at least 75% of the number of its members.
 
 - **(12)** The right of members of the society to apply to the Registrar for an investigation of the affairs of the society or for winding it up.
 

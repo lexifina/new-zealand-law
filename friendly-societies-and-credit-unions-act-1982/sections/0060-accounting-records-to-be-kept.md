@@ -6,7 +6,7 @@
 
   - **(b)** establish and maintain a satisfactory system of control of its accounting records, its cash holdings, and all its receipts and payments.
 
-- **(2)** For the purposes of subsection (1)(a) of this section, the accounting records must—
+- **(2)** For the purposes of subsection (1)(a), the accounting records must—
 
   - **(a)** correctly record and explain the transactions of the society or branch; and
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 60(2): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 60(2): substituted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

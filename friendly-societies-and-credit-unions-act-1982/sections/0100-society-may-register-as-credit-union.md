@@ -1,6 +1,6 @@
 # Section 100: Society may register as credit union
 
-Subject to this Act, a society may apply for registration as a credit union under this Part of this Act if—
+Subject to this Act, a society may apply for registration as a credit union under this Part if—
 
 - **(a)** the society has no fewer than 21 members who are—
 
@@ -10,13 +10,13 @@ Subject to this Act, a society may apply for registration as a credit union unde
 
   - **(iii)** incorporated societies registered under the Incorporated Societies Act 1908; and
 
-- **(b)** the rules of the society comply with section 104 of this Act; and
+- **(b)** the rules of the society comply with section 104; and
 
-- **(c)** the Registrar is satisfied that the only objects of the society are those of a credit union specified in section 101 of this Act; and
+- **(c)** the Registrar is satisfied that the only objects of the society are those of a credit union specified in section 101; and
 
 - **(d)** the rules of the society specify a common bond (as defined in section 102).
 
 ## History
 
-- Section 100(a): substituted, on 22 November 2006, by section 4(1) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 100(d): substituted, on 22 November 2006, by section 4(2) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 100(a): substituted, on 22 November 2006, by section 4(1) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 100(d): substituted, on 22 November 2006, by section 4(2) of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

@@ -4,4 +4,4 @@ Subject to this Act, a trustee may invest the funds of a registered society or b
 
 ## History
 
-- Section 52: substituted, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 52: substituted, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

@@ -1,8 +1,8 @@
 # Section 11: Societies which may be registered
 
-- **(1)** Subject to this Act, the following societies may be registered under this Part of this Act—
+- **(1)** Subject to this Act, the following societies may be registered under this Part—
 
-  - **(a)** societies (in this Act called friendly societies) established to provide by voluntary subscriptions of the members, with or without the aid of donations, for any of the purposes specified in Schedule 1 to this Act:
+  - **(a)** societies (in this Act called friendly societies) established to provide by voluntary subscriptions of the members, with or without the aid of donations, for any of the purposes specified in Schedule 1:
 
   - **(b)** societies (in this Act called benevolent societies) established for any benevolent or charitable purpose:
 
@@ -10,13 +10,13 @@
 
   - **(d)** societies (in this Act called specially authorised societies) established for any purpose which the Minister may, by notice in the *Gazette*, authorise as a purpose to which the provisions of this Act, or such of them as are specified in the notice, ought to be extended.
 
-- **(2)** No society or branch shall first be registered under this Part of this Act unless it consists of at least 7 adults.
+- **(2)** No society or branch shall first be registered under this Part unless it consists of at least 7 adults.
 
-- **(3)** No society or branch shall be registered under this Act which contracts with any person for the assurance of a gross sum or of an annuity in excess of the limits specified in section 42 of this Act.
+- **(3)** No society or branch shall be registered under this Act which contracts with any person for the assurance of a gross sum or of an annuity in excess of the limits specified in section 42.
 
 - **(3A)** Subsection (3) does not apply to a licensed insurer.
 
-- **(4)** In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)(d) of this section—
+- **(4)** In the case of specially authorised societies and their registered branches (if any) established pursuant to subsection (1)(d)—
 
   - **(a)** the rules shall bind the society or registered branch and its members, and all persons claiming through them respectively, to the same extent as if each member had subscribed his name and (where appropriate) affixed his seal, and there were in such rules a covenant on the part of himself, his executors and administrators, to conform to such rules subject to the provisions of this Act:
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 11(3A): inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 11(3A): inserted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

@@ -1,6 +1,6 @@
 # Section 125: General matters relating to auditors, the auditors' report, and auditors' rights of access
 
-- **(1)** For the purposes of this Part of this Act, the following provisions of this Act shall, as far as they are applicable and with the necessary modification, apply in respect of credit unions as if they were societies registered under Part 2 of this Act:
+- **(1)** For the purposes of this Part, the following provisions of this Act shall, as far as they are applicable and with the necessary modification, apply in respect of credit unions as if they were societies registered under Part 2:
 
   - **(a)** section 65 (which relates to the reappointment and removal of auditors):
 
@@ -12,8 +12,8 @@
 
   - **(e)** section 69 (which relates to auditors' rights of access to the accounting records of the credit union).
 
-- **(2)** Notwithstanding subsection (1) of this section, nothing in section 68 of this Act shall apply to a credit union which is an issuer within the meaning of section 4 of the Financial Reporting Act 1993.
+- **(2)** Notwithstanding subsection (1), nothing in section 68 shall apply to a credit union which is an issuer within the meaning of section 4 of the Financial Reporting Act 1993.
 
 ## History
 
-- Section 125(2): inserted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 125(2): added, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).

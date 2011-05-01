@@ -4,7 +4,7 @@
 
   - **(a)** becomes a person subject to a property order under the Protection of Personal and Property Rights Act 1988; or
 
-  - **(b)** has had issued in respect of his person a person subject to a property order under the Protection of Personal and Property Rights Act 1988; or
+  - **(b)** has had issued in respect of his person a property order under the Protection of Personal and Property Rights Act 1988; or
 
   - **(c)** has been adjudicated a bankrupt or is bound by a composition in favour of his creditors; or
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 30(1)(a): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
-- Section 30(1)(b): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 30(1)(a): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).
+- Section 30(1)(b): amended, on 1 October 1988, pursuant to section 117(3) of the Protection of Personal and Property Rights Act 1988 (1988 No 4).

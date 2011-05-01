@@ -6,7 +6,7 @@
 
 - **(3)** A person nominated under this section shall not at the date of the nomination be an officer or employee of the society or branch, unless that officer or employee is the spouse, civil union partner, de facto partner, father, mother, child, brother, sister, nephew, or niece of the nominator.
 
-- **(4)** A nomination so made may be revoked or varied by any similar document under the hand of the nominator delivered, sent or made as mentioned in subsection (1) of this section.
+- **(4)** A nomination so made may be revoked or varied by any similar document under the hand of the nominator delivered, sent or made as mentioned in subsection (1).
 
 - **(5)** The marriage or civil union of a member of the society or branch shall operate as a revocation of any nomination previously made by that member under this section.
 
@@ -16,9 +16,9 @@
 
 - **(8)** No person shall be capable of making separate and successive nominations in favour of different persons, and if successive nominations are so made by any person the earlier shall be deemed to be revoked by the later.
 
-- **(9)** The Governor-General may, from time to time by Order in Council, amend the amount specified in subsection (2) of this section as being the maximum amount that may be nominated under this section.
+- **(9)** The Governor-General may, from time to time by Order in Council, amend the amount specified in subsection (2) as being the maximum amount that may be nominated under this section.
 
 ## History
 
-- Section 43(3): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 43(5): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 43(3): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 43(5): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).

@@ -8,7 +8,7 @@
 
   - **(c)** the credit union has wilfully, and after notice from the Registrar, breached any of the provisions of this Act; or
 
-  - **(d)** the credit union has not commenced business within 1 year of registration or has voluntarily suspended business for more than 6 months; or
+  - **(d)** the credit union has not commenced business within 1 year of registration or has voluntarily suspended business for more than 6 months; or
 
   - **(e)** the credit union has fewer than 21 members; or
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 140(1): substituted, on 22 November 2006, by section 11 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
-- Section 140(1A): inserted, on 22 November 2006, by section 11 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 140(1): substituted, on 22 November 2006, by section 11 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).
+- Section 140(1A): inserted, on 22 November 2006, by section 11 of the Friendly Societies and Credit Unions Amendment Act 2006 (2006 No 65).

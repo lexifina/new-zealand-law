@@ -4,7 +4,7 @@
 
 - **(2)** Any person who has been convicted of an offence involving fraud or dishonesty and is liable on conviction with imprisonment for a term of 3 months or more and who, within a period of 5 years after his conviction, or if he is sentenced to imprisonment, after his release from prison, without the leave of the High Court is a committee member or trustee or promoter of, or is, whether directly or indirectly, concerned or takes part in the management of, a registered society or branch or credit union or in any business or activity undertaken by such society, branch, or credit union, he shall be guilty of an offence against this Act and shall be liable on summary conviction to a fine not exceeding $1,000 or to imprisonment for a term not exceeding 6 months or to both.
 
-- **(3)** A person intending to apply for the leave of the Court under this section shall give to the Registrar not less than 10 days' notice of his intention so to apply.
+- **(3)** A person intending to apply for the leave of the court under this section shall give to the Registrar not less than 10 days' notice of his intention so to apply.
 
 - **(4)** On the hearing of any application under this section, the Registrar may appear or be represented at the hearing of, and may oppose the granting of, the application.
 

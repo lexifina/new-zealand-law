@@ -1,6 +1,6 @@
 # Section 58: Public Trust or trustee company may hold securities and invest funds for societies
 
-- **(1)** Notwithstanding section 29 of this Act, any part of the funds of a registered society or of any branch of such a society, and any stocks, shares, or securities held by or on behalf of such a society or branch, may be transferred to the Public Trust or a trustee company if—
+- **(1)** Notwithstanding section 29, any part of the funds of a registered society or of any branch of such a society, and any stocks, shares, or securities held by or on behalf of such a society or branch, may be transferred to Public Trust or a trustee company if—
 
   - **(a)** Public Trust or the trustee company agrees to the transfer; and
 
@@ -12,6 +12,8 @@
 
 ## History
 
-- Section 58 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 58: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 58(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 58 heading: amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 58(1): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 58(1)(a): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 58(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 58(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

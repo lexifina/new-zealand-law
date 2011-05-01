@@ -1,6 +1,6 @@
 # Section 89: Registrar may appoint inspectors or call special meeting
 
-- **(1)** Subject to subsection (2) of this section, upon the application of—
+- **(1)** Subject to subsection (2), upon the application of—
 
   - **(a)** one-fifth of the whole number of members of a registered society which, including its branches, does not have more than 1 000 members; or
 
@@ -14,7 +14,7 @@
 
   - **(e)** do both of those things, whether on the same or on different occasions.
 
-- **(2)** Where an application is made under paragraph (a) or paragraph (b) of subsection (1) of this section by a society having branches, the Registrar shall confer with the central body of the society before proceeding further with the application.
+- **(2)** Where an application is made under paragraph (a) or paragraph (b) of subsection (1) by a society having branches, the Registrar shall confer with the central body of the society before proceeding further with the application.
 
 - **(3)** Where such an application is made by the requisite number of members, the following provisions shall apply:
 
@@ -26,9 +26,9 @@
 
   - **(d)** all expenses of and incidental to the investigation or meeting shall be defrayed by the applicants, or out of the funds of the society or branch, or by the members or officers or former members or officers of the society or branch, in such proportions as the Registrar may direct.
 
-- **(4)** Where acting under subsection (1) of this section of his own volition, the Registrar may direct that all or any of the expenses of and incidental or preliminary to the investigation or meeting shall be defrayed out of the funds of the society, or by the members or officers, or former members or officers, of the society in such proportions as he may direct.
+- **(4)** Where acting under subsection (1) of his own volition, the Registrar may direct that all or any of the expenses of and incidental or preliminary to the investigation or meeting shall be defrayed out of the funds of the society, or by the members or officers, or former members or officers, of the society in such proportions as he may direct.
 
-- **(5)** An inspector appointed under this section may examine or require the production of all or any accounting records or documents of the society or branch (and for that purpose the provisions of section 8 of this Act shall apply); and may examine on oath any of its officers, members, agents, and employees, and may administer an oath accordingly.
+- **(5)** An inspector appointed under this section may examine or require the production of all or any accounting records or documents of the society or branch (and for that purpose the provisions of section 8 shall apply); and may examine on oath any of its officers, members, agents, and employees, and may administer an oath accordingly.
 
 - **(6)** Notwithstanding anything in the rules of a society or branch, where a special meeting is called under this section—
 

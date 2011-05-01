@@ -12,12 +12,12 @@
 
   but shall not be obliged to make any investment that he considers to be of an undesirable nature or that he would otherwise regard as being imprudent.
 
-- **(3)** Before exercising any power of investment under this Act, a trustee shall obtain and consider proper advice as to whether or not the investment is authorised and is satisfactory after having regard to the matters referred to in subsection (2) of this section.
+- **(3)** Before exercising any power of investment under this Act, a trustee shall obtain and consider proper advice as to whether or not the investment is authorised and is satisfactory after having regard to the matters referred to in subsection (2).
 
-- **(4)** The trustee or trustees of a registered society or branch shall formulate, and from time to time review, a policy relating to the retention of investments and the circumstances under which investments should be realised or changed having regard to the matters referred to in subsection (2) of this section, and, in cases of doubt, shall obtain proper advice.
+- **(4)** The trustee or trustees of a registered society or branch shall formulate, and from time to time review, a policy relating to the retention of investments and the circumstances under which investments should be realised or changed having regard to the matters referred to in subsection (2), and, in cases of doubt, shall obtain proper advice.
 
-- **(5)** For the purposes of subsections (3) and (4) of this section but subject, in the case of real property, to section 52(2) of this Act, proper advice is the advice of a person who is reasonably believed by the trustee to be qualified to give it by reason of his profession or occupation and his personal expertise and experience in financial and investment matters, and may be given by a person notwithstanding that he gives it in the course of his employment as an officer or employee of the society or branch, or is a co-trustee.
+- **(5)** For the purposes of subsections (3) and (4) but subject, in the case of real property, to section 52(2), proper advice is the advice of a person who is reasonably believed by the trustee to be qualified to give it by reason of his profession or occupation and his personal expertise and experience in financial and investment matters, and may be given by a person notwithstanding that he gives it in the course of his employment as an officer or employee of the society or branch, or is a co-trustee.
 
 ## History
 
-- Section 49(2): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 49(2): amended, on 1 October 1988, by section 14(1) of the Trustee Amendment Act 1988 (1988 No 119).

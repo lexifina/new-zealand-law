@@ -1,6 +1,6 @@
 # Section 79: Reference of dispute to Registrar
 
-- **(1)** Notwithstanding anything to the contrary in the rules of any registered society or branch, any party to a dispute of a kind mentioned in section 78(2) of this Act may refer the dispute to the Registrar—
+- **(1)** Notwithstanding anything to the contrary in the rules of any registered society or branch, any party to a dispute of a kind mentioned in section 78(2) may refer the dispute to the Registrar—
 
   - **(a)** with the consent of the other party or parties to the dispute:
 
