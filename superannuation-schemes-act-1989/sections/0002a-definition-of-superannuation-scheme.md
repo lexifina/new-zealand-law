@@ -10,7 +10,7 @@
 
   - **(b)** does not include any scheme that is registered as a KiwiSaver scheme.
 
-- **(2)** In Acts other than this Act, **superannuation scheme** or **scheme** includes a KiwiSaver scheme to the extent set out in section 118 of the KiwiSaver Act 2006.
+- **(2)** In Acts other than this Act, **superannuation scheme or scheme** includes a KiwiSaver scheme to the extent set out in section 118 of the KiwiSaver Act 2006.
 
 ## History
 

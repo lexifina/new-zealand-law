@@ -14,7 +14,7 @@
 
     - **(v)** any circumstances which it would be reasonable to expect the trustees to foresee in which, given the nature of the scheme, any member could be expected to receive less from the scheme than the contributions made by the member:
 
-    - **(vi)** the member's right to request the information required to be supplied by section 17(b) of this Act:
+    - **(vi)** the member's right to request the information required to be supplied by section 17(b):
 
   - **(b)** be given a copy of the most recent annual report of the trustees, or, if there is no such report, be advised in writing of—
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 16(2): inserted, on 1 October 1997, by section 2 of the Superannuation Schemes Amendment Act 1996 (1996 No 102).
+- Section 16(2): added, on 1 October 1997, by section 2 of the Superannuation Schemes Amendment Act 1996 (1996 No 102).

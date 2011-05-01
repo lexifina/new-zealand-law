@@ -22,7 +22,7 @@
 
   **employer** means any person who pays, or is liable to pay, to any person (being an employee within the meaning of this subsection) any earnings as an employee
 
-  **Government Actuary** includes any person for the time being authorised by delegation by the Government Actuary to exercise or perform any of the powers or functions of the Government Actuary
+  **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
   **investment manager**, in relation to any superannuation scheme, means a person (if any) to whom the trustees have contracted the investment of some or all of the funds of the scheme
 
@@ -38,7 +38,7 @@
 
   **registered superannuation scheme** or **registered scheme** means a superannuation scheme that, for the time being, is registered under this Act
 
-  **solicitor** means a person enrolled as a barrister and solicitor of the Court under or by virtue of the Law Practitioners Act 1982
+  **solicitor** means a person enrolled as a barrister and solicitor of the court under or by virtue of the Law Practitioners Act 1982
 
   **superannuation scheme** or **scheme** has the meaning given to it in section 2A
 
@@ -54,12 +54,13 @@
 
 ## History
 
-- Section 2(1) *auditor*: substituted, on 1 October 1996, by section 23 of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
-- Section 2(1) *auditor*: amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
-- Section 2(1) *beneficiary*: substituted, on 1 August 1990, by section 2(1) and (2) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
+- Section 2(1) *auditor*: substituted, on 1 October 1996, by section 23 of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
+- Section 2(1) *auditor*: amended, on 7 July 2010, by section 10 of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 2(1) *beneficiary*: substituted, on 1 August 1990, by section 2(1) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
 - Section 2(1) *complying fund rules*: inserted, on 18 December 2006, by section 235 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 2(1) *KiwiSaver scheme*: inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 2(1) *member*: substituted, on 1 August 1990, by section 2(1) and (2) respectively, of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
-- Section 2(1) *participation agreement*: inserted, on 19 December 2007, by section 105 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 2(1) *superannuation scheme or scheme*: amended, on 1 August 1990, by section 2(3) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
-- Section 2(1) *superannuation scheme or scheme*: substituted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) *Government Actuary*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) *KiwiSaver scheme*: inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 2(1) *member*: substituted, on 1 August 1990, by section 2(2) of the Superannuation Schemes Amendment Act 1990 (1990 No 67).
+- Section 2(1) *participation agreement*: inserted, on 19 December 2007, by section 105 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 2(1) *superannuation scheme* or *scheme*: substituted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).

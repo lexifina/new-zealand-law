@@ -4,4 +4,4 @@ The trustees of every scheme that has been approved as a complying superannuatio
 
 ## History
 
-- Section 41: substituted, on 1 April 2008, by section 110(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 41: inserted, on 19 December 2007, by section 110(1) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

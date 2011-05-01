@@ -10,7 +10,7 @@
 
 - **(2)** The annual accounts in respect of the scheme need not be audited if—
 
-  - **(a)** the scheme is fully managed by an administration manager that provides to the Government Actuary annual audited accounts in respect of its total business; and
+  - **(a)** the scheme is fully managed by an administration manager that provides to the FMA annual audited accounts in respect of its total business; and
 
   - **(b)** that administration manager has prepared annual accounts in respect of the scheme that comply with generally accepted accounting practice (as defined in section 3 of the Financial Reporting Act 1993); and
 
@@ -27,4 +27,5 @@
 ## History
 
 - Section 13(1)(b): substituted, on 3 May 2001, by section 5(1) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 13(2)(a): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 13(2)(b): substituted, on 3 May 2001, by section 5(2) of the Superannuation Schemes Amendment Act 2001 (2001 No 26).

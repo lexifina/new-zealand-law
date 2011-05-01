@@ -10,7 +10,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Estate and Gift Duties Act 1968 (1968 No 35)
+### Estate and Gift Duties Act 1968 (1968 No 35) (Reprinted 1976, Vol 5, p 3585)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -18,11 +18,11 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Government Superannuation Fund Act 1956 (1956 No 47)
+### Government Superannuation Fund Act 1956 (1956 No 47) (RS Vol 21, p 209)
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Securities Act 1978 (1978 No 103) (RS Vol 15, p533)
+### Securities Act 1978 (1978 No 103) (RS Vol 15, p 533)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -34,8 +34,6 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Unit Trusts Act 1960 (1960 No 99)
+### Unit Trusts Act 1960 (1960 No 99) (RS Vol 10, p 953)
 
 *Amendment(s) incorporated in the Act(s).*
-
-> Schedule 4: amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).

@@ -1,11 +1,7 @@
 # Section 26: Secrecy
 
-No person, being—
+*[repealed]*
 
-- **(a)** the Government Actuary or a former Government Actuary; or
+## History
 
-- **(b)** an officer or employee in the service of the Government Actuary; or
-
-- **(c)** a person who was formerly in the service of the Government Actuary,—
-
-shall be required to produce in any Court or tribunal any book or document, or to divulge or communicate to any Court or tribunal any matter or thing coming under that person's notice in the performance of that person's duties, except when it is necessary to do so for the purposes of carrying into effect any provision of this Act or any regulations made under this Act.
+- Section 26: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

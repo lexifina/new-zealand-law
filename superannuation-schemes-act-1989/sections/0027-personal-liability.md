@@ -1,3 +1,7 @@
 # Section 27: Personal liability
 
-Neither the Government Actuary, nor any person in the service of the Government Actuary, shall be personally liable for any act done or omitted to be done by the Government Actuary or any such person in good faith in pursuance or intended pursuance of the functions or powers of the Government Actuary under this Act.
+*[repealed]*
+
+## History
+
+- Section 27: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

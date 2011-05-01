@@ -8,6 +8,5 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
-- Section 30(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 30(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 30(a): amended, on 1 August 1990, by section 3 of the Superannuation Amendment Act 1990 (1990 No 67).
-- Section 30(a): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

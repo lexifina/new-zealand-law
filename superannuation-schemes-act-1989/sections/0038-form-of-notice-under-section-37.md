@@ -8,7 +8,7 @@
 
   - **(c)** specify the effective date of the change; and
 
-  - **(d)** be given to the Government Actuary within 3 months of the later of—
+  - **(d)** be given to the FMA within 3 months of the later of—
 
     - **(i)** the effective date of the change; or
 
@@ -22,4 +22,5 @@
 
 ## History
 
-- Section 38: substituted, on 1 April 2008, by section 110(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 38: inserted, on 1 April 2008, by section 110(2) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 38(1)(d): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).

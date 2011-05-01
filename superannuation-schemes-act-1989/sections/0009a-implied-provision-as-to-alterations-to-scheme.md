@@ -6,7 +6,7 @@ There shall be implied in every trust deed of a registered superannuation scheme
 
 - **(b)** would have the effect of extending or varying or limiting the scope of the trust deed in any material particular—
 
-shall be effected otherwise than by way of amendment to the trust deed in accordance with section 12 of this Act.
+shall be effected otherwise than by way of amendment to the trust deed in accordance with section 12.
 
 ## History
 

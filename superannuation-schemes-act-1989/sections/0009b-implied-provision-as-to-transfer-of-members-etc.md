@@ -12,9 +12,9 @@
 
 - **(2A)** The persons referred to in subsection (2) are—
 
-  - **(a)** all members and beneficiaries of each registered superannuation scheme (other than those members and beneficiaries that, in the opinion of the Government Actuary, are not likely to be materially affected by the proposed transfer referred to in that subsection); and
+  - **(a)** all members and beneficiaries of each registered superannuation scheme (other than those members and beneficiaries that, in the opinion of the FMA, are not likely to be materially affected by the proposed transfer referred to in that subsection); and
 
-  - **(b)** the Government Actuary.
+  - **(b)** the FMA.
 
 - **(2B)** At least 1 month before the date by which the written consent of members and beneficiaries to a proposed transfer referred to in subsection (2) must be received by the trustees of each registered superannuation scheme affected,—
 
@@ -26,9 +26,9 @@
 
     - **(iii)** the date by which the written consent of members and beneficiaries to the proposed transfer must be received by the trustees; and
 
-    - **(iv)** the fact that a copy of the notice has been forwarded to the Government Actuary; and
+    - **(iv)** the fact that a copy of the notice has been forwarded to the FMA; and
 
-  - **(b)** the trustees must notify the Government Actuary in writing of—
+  - **(b)** the trustees must notify the FMA in writing of—
 
     - **(i)** the proposed transfer and its implications for members and beneficiaries; and
 
@@ -36,15 +36,15 @@
 
     - **(iii)** the date by which the written consent of members and beneficiaries to the proposed transfer must be received by the trustees.
 
-- **(3)** The giving of notice under subsection (2) of this section shall not derogate from the need to comply with any other provision of this Act.
+- **(3)** The giving of notice under subsection (2) shall not derogate from the need to comply with any other provision of this Act.
 
-- **(4)** For the purposes of section 20 of this Act, and without limiting the provisions of that section, it shall be a ground for the Government Actuary to have reasonable cause to believe that a particular registered scheme to which members are transferred fails to meet the requirements of this section if—
+- **(4)** For the purposes of section 20, and without limiting the provisions of that section, it shall be a ground for the FMA to have reasonable cause to believe that a particular registered scheme to which members are transferred fails to meet the requirements of this section if—
 
-  - **(a)** over any 12 month period, either—
+  - **(a)** over any 12-month period, either—
 
-    - **(i)** twenty percent or more of the members or beneficiaries of any other superannuation scheme are transferred to the particular registered scheme; or
+    - **(i)** 20% or more of the members or beneficiaries of any other superannuation scheme are transferred to the particular registered scheme; or
 
-    - **(ii)** the number of members or beneficiaries of the particular registered scheme is increased by 20 percent or more by reason of any transfer of members and beneficiaries from any other scheme; and
+    - **(ii)** the number of members or beneficiaries of the particular registered scheme is increased by 20% or more by reason of any transfer of members and beneficiaries from any other scheme; and
 
   - **(b)** the members and beneficiaries of the particular registered scheme have not been notified of the transfer, or any notification given has not adequately set out the implications of the transfer.
 
@@ -55,4 +55,10 @@
 - Section 9B: inserted, on 1 August 1990, by section 2 of the Superannuation Schemes Amendment Act (No 2) 1990 (1990 No 80).
 - Section 9B(1A): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 9B(2): substituted, on 3 May 2001, by section 3 of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
-- Section 9B(2A) and (2B): inserted, on 3 May 2001, by section 3 of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9B(2A): inserted, on 3 May 2001, by section 3 of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9B(2A)(a): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9B(2A)(b): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9B(2B): inserted, on 3 May 2001, by section 3 of the Superannuation Schemes Amendment Act 2001 (2001 No 26).
+- Section 9B(2B)(a)(iv): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9B(2B)(b): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 9B(4): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).

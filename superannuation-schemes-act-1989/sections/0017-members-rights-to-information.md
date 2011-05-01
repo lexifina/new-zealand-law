@@ -8,23 +8,23 @@
 
     - **(i)** to receive an estimate of the member's benefits:
 
-    - **(ii)** to look at, at any reasonable time, a copy of the trust deed, or a copy of any report of an actuarial examination required under section 15 of this Act:
+    - **(ii)** to look at, at any reasonable time, a copy of the trust deed, or a copy of any report of an actuarial examination required under section 15:
 
-    - **(iii)** to receive, upon payment of a reasonable fee, a copy of the trust deed or a copy of any such report.
+    - **(iii)** to receive, upon payment of a reasonable fee, a copy of the trust deed or a copy of any such report:
 
-    - **(iv)** to receive a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the value of the assets and liabilities of the scheme for the purposes of an actuarial examination required under section 15 of this Act.
+    - **(iv)** to receive a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the value of the assets and liabilities of the scheme for the purposes of an actuarial examination required under section 15:
 
     - **(v)** to receive a copy of the annual accounts and any auditor's report or, if that report is not required or produced, the certificates required by section 13(2).
 
-- **(2)** Nothing in this section limits sections 54A and 54B or any other provision of the Securities Act 1978.
+- **(2)** Nothing in this section limits sections 54A to 54C or any other provision of the Securities Act 1978.
 
-- **(3)** Each member of a registered superannuation scheme to which section 15 of this Act applies, who is considering a proposed change to the member's benefits, shall have the right, upon request, to receive—
+- **(3)** Each member of a registered superannuation scheme to which section 15 applies, who is considering a proposed change to the member's benefits, shall have the right, upon request, to receive—
 
   - **(a)** a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the benefits under consideration; and
 
   - **(b)** where different assumptions and bases of calculation have, within the last 12 months, been applied in determining benefits similar to those under consideration, a statement of the reasons why different assumptions and bases applied.
 
-- **(4)** For the purposes of subsection (3) of this section, **a proposed change** includes but is not limited to—
+- **(4)** For the purposes of subsection (3), **a proposed change** includes but is not limited to—
 
   - **(a)** an election to convert any benefit into a lump sum:
 
@@ -38,7 +38,9 @@
 
 ## History
 
-- Section 17(1)(b)(iv): inserted, on 2 September 1996, by section 2(1) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
-- Section 17(1)(b)(v): inserted, on 15 April 2004, by section 5 of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
-- Section 17(2): inserted by, on 1 October 1997, section 3 of the Superannuation Schemes Amendment Act 1996 (1996 No 102).
-- Section 17(3) and (4): inserted, on 2 September 1996, by section 2(2) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Section 17(1)(b)(iv): added, on 2 September 1996, by section 2(1) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Section 17(1)(b)(v): added, on 15 April 2004, by section 5 of the Superannuation Schemes Amendment Act 2004 (2004 No 33).
+- Section 17(2): added, on 1 October 1997, by section 3 of the Superannuation Schemes Amendment Act 1996 (1996 No 102).
+- Section 17(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 17(3): added, on 2 September 1996, by section 2(2) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).
+- Section 17(4): added, on 2 September 1996, by section 2(2) of the Superannuation Schemes Amendment Act (No 2) 1996 (1996 No 147).

@@ -16,7 +16,7 @@
 
 - **(d)** the name and address of any trustee who is a New Zealand resident:
 
-- **(e)** the name and address of the person to whom all correspondence from the Government Actuary should be sent:
+- **(e)** the name and address of the person to whom all correspondence from the FMA should be sent:
 
 - **(f)** the date upon which the financial year of the scheme ends:
 
@@ -28,6 +28,8 @@
 
   - **(ii)** the rates or amounts of contributions that are to be paid:
 
-- **(i)** a certificate by the trustees or the administration manager or a solicitor stating that the trust deed complies with section 7 of this Act, and does not contain any provision that is contrary to those implied by sections 8 to 10 of this Act:
+- **(i)** a certificate by the trustees or the administration manager or a solicitor stating that the trust deed complies with section 7, and does not contain any provision that is contrary to those implied by sections 8 to 10:
 
 - **(j)** a copy of the explanatory material that has been, or is intended to be, issued to members or potential members.
+
+> Schedule 1 clause (e): amended, on 1 May 2011, by section 85(1) of the Financial Markets Authority Act 2011 (2011 No 5).
