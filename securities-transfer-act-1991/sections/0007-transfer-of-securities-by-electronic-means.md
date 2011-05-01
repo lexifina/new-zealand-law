@@ -1,6 +1,6 @@
 # Section 7: Transfer of securities by electronic means
 
-- **(1)** The Governor-General may from time to time, on the advice of the Minister given in accordance with a recommendation of the Securities Commission, by Order in Council, approve a system or systems that is or that are wholly or partly electronic for the transfer of securities (as defined in section 2).
+- **(1)** The Governor-General may from time to time, on the advice of the Minister given in accordance with a recommendation of the Financial Markets Authority, by Order in Council, approve a system or systems that is or that are wholly or partly electronic for the transfer of securities (as defined in section 2).
 
 - **(2)** A system of transfer may be approved under this section by reference to the name of the system or any name by which it is commonly known.
 
@@ -10,12 +10,17 @@
 
 - **(5)** Securities (as defined in section 2) sold, given, or otherwise disposed of, whether in an authorised transaction or stock exchange transaction or otherwise may, whether or not they are fully paid up, be transferred in accordance with a system of transfer that is approved by the Governor-General by Order in Council under this section.
 
-- **(6)** The Commission shall not make a recommendation under subsection (1) unless—
+- **(6)** The Financial Markets Authority (**FMA**) must not make a recommendation under subsection (1) unless—
 
-  - **(a)** the Commission has done everything reasonably possible to consult with such persons and organisations or their representatives as the Commission considers will be substantially affected by any Order in Council made in accordance with the recommendation and those persons and organisations or their representatives have had the opportunity to comment to the Commission; and
+  - **(a)** the FMA has done everything reasonably possible to consult with the persons and organisations or their representatives that the FMA considers will be substantially affected by any Order in Council made in accordance with the recommendation, and those persons and organisations or their representatives have had the opportunity to comment to the FMA; and
 
-  - **(b)** the Commission has considered any such comments.
+  - **(b)** the FMA has considered those comments.
 
 - **(7)** A failure to comply with subsection (6) does not affect the validity of any Order in Council made under this section.
 
 - **(8)** Every Order in Council made under this section shall be deemed to be a regulation within the meaning of section 2 of the Regulations (Disallowance) Act 1989.
+
+## History
+
+- Section 7(1): amended, on 1 May 2011, by section 84(1) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 7(6): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
