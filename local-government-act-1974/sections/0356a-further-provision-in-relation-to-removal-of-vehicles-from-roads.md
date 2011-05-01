@@ -22,7 +22,7 @@
 
     - **(i)** store it for 10 days (the *10-day period*); and
 
-    - **(ii)** during that time, make reasonable efforts to notify the last registered owner of the vehicle—
+    - **(ii)** during that time, make reasonable efforts to notify the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle—
 
       - **(A)** that it has removed the vehicle; and
 
@@ -42,7 +42,7 @@
 
   - **(a)** dispose of it (by sale or otherwise) at any time after the 10-day period has expired; and
 
-  - **(b)** recover from the vehicle's last registered owner any costs incurred by the territorial authority as a result of removing, storing, and disposing of the vehicle (less any amount received on the disposal of it).
+  - **(b)** recover from the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle any costs incurred by the territorial authority as a result of removing, storing, and disposing of the vehicle (less any amount received on the disposal of it).
 
 - **(8)** A territorial authority may retain any proceeds from the disposal of a vehicle under this section that—
 
@@ -69,4 +69,6 @@
 ## History
 
 - Sections 356A and 356B were inserted, as from 28 June 2006, by section 5 Local Government Act 1974 Amendment Act 2006 (2006 No 27).
+- Section 356A(2)(b)(ii): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 356A(7)(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 356A(11) *territorial authority*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

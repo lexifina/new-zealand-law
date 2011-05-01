@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Local Government Act 1974.
-The eprint incorporates all the amendments to the Act as at 1 April 2011.
+The eprint incorporates all the amendments to the Act as at 1 May 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -32,6 +32,8 @@ Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): sect
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): section 27
 
 Customs and Excise Amendment Act 2009 (2009 No 61): section 11(4)
+
+Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Waste Minimisation Act 2008 (2008 No 89): section 61
 

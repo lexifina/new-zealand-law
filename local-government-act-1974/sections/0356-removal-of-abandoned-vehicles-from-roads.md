@@ -8,7 +8,7 @@
 
   - **(b)** no person shall remove the vehicle until a member of the Police has been notified of the proposal to move it:
 
-  - **(c)** the council shall make reasonable efforts to give notice to the last registered owner of the vehicle of its intention to sell the vehicle, and those efforts shall include,—
+  - **(c)** the council shall make reasonable efforts to give notice to the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle of its intention to sell the vehicle, and those efforts shall include,—
 
     - **(i)** in the case of a category A vehicle, taking practical steps to identify the owner of the vehicle by reference to chassis numbers or other numbers appearing on the vehicle:
 
@@ -32,9 +32,9 @@
 
 - **(3)** In the case of a category C vehicle, the provisions of subsection (2) shall apply with the following modifications:
 
-  - **(a)** the notice specified in paragraph (d) of that subsection shall not be given unless the vehicle has been stored for a period of 1 month and reasonable efforts to locate the last registered owner have been made by the council:
+  - **(a)** the notice specified in paragraph (d) of that subsection shall not be given unless the vehicle has been stored for a period of 1 month and reasonable efforts to locate the person last registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle have been made by the council:
 
-  - **(b)** in addition to specifying the matters set out in paragraph (f) of that subsection, the notice shall specify the name of the current registered owner and the last known address of that person:
+  - **(b)** in addition to specifying the matters set out in paragraph (f) of that subsection, the notice shall specify the name of the person currently registered under Part 17 of the Land Transport Act 1998 in respect of the vehicle and the last known address of that person:
 
   - **(c)** paragraph (c) of that subsection shall apply as if the vehicle were a category B vehicle.
 
@@ -63,5 +63,8 @@
 - Section 356 was substituted, as from 1 April 1993, by section 2(1) Local Government Amendment Act (No 3) 1992 (1992 No 113).
 - Subsection (2)(a) was amended, as from 28 June 2006, by section 4(1) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by substituting the words may, or may authorise any person to, for the words may authorise any person to.
 - Subsection (2)(b) was amended, as from 28 June 2006, by section 4(2) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by omitting the words authorised by the council.
+- Section 356(2)(c): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Subsection (2)(h) was amended, as from 28 June 2006, by section 4(3) Local Government Act 1974 Amendment Act 2006 (2006 No 27) by omitting the words by the council in the first place where it appears.
+- Section 356(3)(a): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 356(3)(b): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 356(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

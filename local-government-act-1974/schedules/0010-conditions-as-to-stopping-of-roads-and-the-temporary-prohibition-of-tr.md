@@ -102,7 +102,7 @@ Where any road or part of a road is closed under clause 11(e), the road or part 
 
 - **(c)** the Transport (Drivers Licensing) Regulations 1985:
 
-- **(d)** the Transport (Vehicle and Driver Registration and Licensing) Act 1986:
+- **(d)**
 
 - **(e)** the Transport (Vehicle Registration and Licensing) Notice 1986:
 
@@ -117,6 +117,8 @@ not to be a road; but nothing in this clause shall affect the status of the road
 > Paragraph (ea) was inserted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 
 > Paragraph (f) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the expression paragraphs (a) to (ea) for the expression paragraphs (a) to (e).
+
+> Schedule 10 clause 11C(d): repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 
 ## 12
 
