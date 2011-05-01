@@ -10,7 +10,7 @@
 
 - **(2)** The scheme of transfer shall be accompanied by a report thereon by an independent actuary.
 
-- **(3)** The Government Actuary may report to the Court on any scheme of transfer, and shall do so if the Court directs.
+- **(3)** The chief executive of the Ministry of Economic Development may report to the Court on any scheme of transfer, and shall do so if the Court directs.
 
 - **(4)** The judicial manager may, at any time after the expiration of the time for the making of submissions under section 40H(3) of this Act, apply to the Court for an order approving the scheme of transfer.
 
@@ -37,4 +37,5 @@
 ## History
 
 - Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section 18 Life Insurance Amendment Act 1983 (1983 No 50).
+- Section 40I(3): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Subsection (8) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16)

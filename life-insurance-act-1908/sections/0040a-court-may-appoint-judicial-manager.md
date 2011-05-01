@@ -8,7 +8,7 @@
 
   - **(a)** Any statement, or the report of any auditor accompanying such statement or abstract deposited with the chief executive of the Ministry of Economic Development under section 21 of this Act:
 
-  - **(b)** Any report made by the Government Actuary under section 22 of this Act:
+  - **(b)** Any report made by the chief executive of the Ministry of Economic Development to the Minister under section 22 of this Act:
 
   - **(c)** Any report made by an inspector appointed under section 422 of the Companies Act 1955:
 
@@ -21,3 +21,4 @@
 - Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section 18 Life Insurance Amendment Act 1983 (1983 No 50).
 - Subsection (3)(a) was amended, as from 1 October 1995, by section 10(3) Department of Justice (Restructuring) Act 1995 (1995 No 39) by substituting the words Secretary of Commerce for the words Secretary for Justice.
 - Subsection (3)(a) was amended, as from 6 September 2000, by section 8(1) Ministry of Economic Development Act 2000 (2000 No 28) by substituting the words chief executive of the Ministry of Economic Development for the words Secretary of Commerce.
+- Section 40A(3)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

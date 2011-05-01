@@ -35,7 +35,7 @@
 - [Section 19: Statement of life and annuity business](sections/0019-statement-of-life-and-annuity-business.md)
 - [Section 20: Forms may be altered](sections/0020-forms-may-be-altered.md)
 - [Section 21: Requirements as to statements and abstracts](sections/0021-requirements-as-to-statements-and-abstracts.md)
-- [Section 22: Statements and abstracts to be examined by Government Actuary](sections/0022-statements-and-abstracts-to-be-examined-by-government-actuary.md)
+- [Section 22: Statements and abstracts to be examined by chief executive](sections/0022-statements-and-abstracts-to-be-examined-by-chief-executive.md)
 - [Section 23: Copy of statement to be given to shareholders, etc](sections/0023-copy-of-statement-to-be-given-to-shareholders-etc.md)
 - [Section 24: List of shareholders](sections/0024-list-of-shareholders.md)
 - [Section 25: Deed of settlement to be printed](sections/0025-deed-of-settlement-to-be-printed.md)
