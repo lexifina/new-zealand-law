@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 2(1): sections 40 to 44, 92, and 103(1) and (2) brought into force, on 9 September 2004, by the Land Transport Management Act Commencement Order 2004 (SR 2004/237).
+- Section 2(1): sections 40–44, 92, and 103(1) and (2) brought into force, on 9 September 2004, by the Land Transport Management Act Commencement Order 2004 (SR 2004/237).

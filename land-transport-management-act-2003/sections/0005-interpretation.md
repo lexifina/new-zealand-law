@@ -82,12 +82,6 @@
 
   **excise-equivalent duty** means any excise-equivalent duty payable on motor spirits, compressed natural gas, or liquefied petroleum gas under the Customs and Excise Act 1996
 
-  **fees and charges**, when used in Part 2,—
-
-  - **(a)** means the fees and charges prescribed for the purposes of the Road User Charges Act 1977 and the fees and charges prescribed for the purposes of Part 1 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986; but
-
-  - **(b)** does not include any infringement fee (whether recovered by an enforcement authority or under the Summary Proceedings Act 1957) or any other fine or penalty
-
   **financial year** means a period of 12 months beginning on 1 July and ending on 30 June
 
   **GPS** means a government policy statement issued under section 86
@@ -212,8 +206,6 @@
 
   **regional transport committee** means a regional transport committee established under section 105
 
-  **registered owner**, in relation to a motor vehicle, means the person registered under the Transport (Vehicle and Driver Registration and Licensing) Act 1986 as the owner of the vehicle
-
   **registered service** has the same meaning as in section 4 of the Public Transport Management Act 2008
 
   **road**—
@@ -290,6 +282,7 @@
 - Section 5(1) *collecting body*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *combination of activities*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *entity*: repealed, on 1 August 2008, by section 6(2) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *fees and charges*: repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) *financial year*: substituted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *GPS*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *impact*: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -319,6 +312,7 @@
 - Section 5(1) *regional public transport plan*: inserted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 5(1) *regional transport committee*: inserted, on 1 August 2008, by section 6(3) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *regional transport committee*: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 5(1) *registered owner*: repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) *registered service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 5(1) *road* first definition paragraph (a): amended, on 1 August 2008, by section 6(8) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) *road* second definition: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Land Transport Management Act 2003.
-The reprint incorporates all the amendments to the Act as at 27 November 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 May 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -85,6 +85,8 @@ Local Government Act 2002 Amendment Act 2010 (2010 No 124): section 50
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): section 11(4)
+
+Land Transport Amendment Act 2009 (2009 No 17): section 35(4)
 
 Public Transport Management Act 2008 (2008 No 87): section 63(2)
 
