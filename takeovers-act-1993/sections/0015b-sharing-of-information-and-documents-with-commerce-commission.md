@@ -1,0 +1,17 @@
+# Section 15B: Sharing of information and documents with Commerce Commission
+
+- **(1)** The Panel may provide to the Commerce Commission any information, or a copy of any document, that the Panel—
+
+  - **(a)** holds in relation to the exercise of the Panel's powers, or the performance of its functions and duties; and
+
+  - **(b)** considers may assist the Commerce Commission in the exercise of the Commerce Commission's powers, or the performance of its functions and duties, in respect of the Fair Trading Act 1986.
+
+- **(2)** The Panel may use any information, or a copy of any document, provided to it by the Commerce Commission under section 48A of the Fair Trading Act 1986 in the Panel's exercise of its powers, or the performance of its functions and duties.
+
+- **(3)** This section applies despite anything to the contrary in any contract, deed, or document.
+
+- **(4)** Nothing in this section limits the Privacy Act 1993.
+
+## History
+
+- Section 15B: substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

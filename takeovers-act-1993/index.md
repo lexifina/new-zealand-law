@@ -25,8 +25,8 @@
 - [Section 13: Power to prohibit disclosure of information, documents, and evidence](sections/0013-power-to-prohibit-disclosure-of-information-documents-and-evidence.md) *(repealed)*
 - [Section 14: Delegation](sections/0014-delegation.md)
 - [Section 15: Powers](sections/0015-powers.md) *(repealed)*
-- [Section 15A: Sharing of information with Securities Commission](sections/0015a-sharing-of-information-with-securities-commission.md)
-- [Section 15B: Sharing of information with Commerce Commission](sections/0015b-sharing-of-information-with-commerce-commission.md)
+- [Section 15A: Sharing of information and documents with FMA](sections/0015a-sharing-of-information-and-documents-with-fma.md)
+- [Section 15B: Sharing of information and documents with Commerce Commission](sections/0015b-sharing-of-information-and-documents-with-commerce-commission.md)
 - [Section 16: Annual reports](sections/0016-annual-reports.md) *(repealed)*
 - [Section 17: Annual fee in respect of funding of Panel](sections/0017-annual-fee-in-respect-of-funding-of-panel.md)
 - [Section 17A: Panel deemed to be public authority](sections/0017a-panel-deemed-to-be-public-authority.md) *(repealed)*

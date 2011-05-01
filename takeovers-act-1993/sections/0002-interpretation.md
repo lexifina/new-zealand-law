@@ -24,6 +24,8 @@
 
   - **(c)** material subsequently derived from information recorded by that means
 
+  **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
+
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
   **overseas regulator** means a body in another country with functions corresponding to those of the Panel
@@ -41,8 +43,6 @@
   **registered exchange's securities market** has the meaning set out in section 2(1) of the Securities Markets Act 1988
 
   **Registrar** means a person who for the time being holds the office of Registrar of Companies or Deputy Registrar of Companies in accordance with the Companies Act 1993
-
-  **Securities Commission** means the Securities Commission established by section 9 of the Securities Act 1978
 
   **security**, in relation to a code company, means—
 
@@ -90,6 +90,7 @@
 - Section 2(1) *company*: substituted, on 25 October 2006, by section 4(1) of the Takeovers Amendment Act 2006 (2006 No 48).
 - Section 2(1) *court*: substituted, on 1 December 2002, by section 4(1) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) *document*: substituted, on 1 December 2002, by section 4(2) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *Minister*: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) *overseas regulator*: inserted, on 1 December 2002, by section 4(3) of the Takeovers Amendment Act 2002 (2002 No 45).
 - Section 2(1) *Panel*: substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
@@ -100,7 +101,7 @@
 - Section 2(1) *registered exchange's market*: repealed, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) *registered exchange's securities market*: inserted, on 24 November 2009, by section 23(1) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) *Registrar*: inserted, on 1 June 2001, by section 4 of the Takeovers Amendment Act 2001 (2001 No 30).
-- Section 2(1) *Securities Commission*: inserted, on 1 June 2001, by section 4 of the Takeovers Amendment Act 2001 (2001 No 30).
+- Section 2(1) *Securities Commission*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *security*: amended, on 7 July 2010, by section 4(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) *security* paragraph (b): amended, on 7 July 2010, by section 4(2) of the Takeovers Amendment Act 2010 (2010 No 88).
 - Section 2(1) *security* paragraph (c): amended, on 7 July 2010, by section 4(2) of the Takeovers Amendment Act 2010 (2010 No 88).
