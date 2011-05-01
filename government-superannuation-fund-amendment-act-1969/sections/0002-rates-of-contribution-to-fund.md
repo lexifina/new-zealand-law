@@ -46,7 +46,7 @@
 
 - Subsections (3) and (4) were amended, as from 1 October 1995, by substituting the word Superintendent for the word Board.
 - Subsection (5) was amended, as from 26 April 2005, by section 10(3) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words surviving spouse or partner for the words widow or dependent widower.
-- Subsection (5)(b) was amended, as from 20 April 1972, by section 2(2) Government Superannuation Fund Amendment Act 1972 (1972 No 33) by inserting the words and the Superannuation Amendment Act 1972. In this subsection the reference to the Government Superannuation Fund Amendment Act 1972 was substituted for a reference to the Superannuation Amendment Act 1972, as from 1 November 1976, pursuant to section 3(3) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
+- Subsection (5)﻿(b) was amended, as from 20 April 1972, by section 2(2) Government Superannuation Fund Amendment Act 1972 (1972 No 33) by inserting the words and the Superannuation Amendment Act 1972. In this subsection the reference to the Government Superannuation Fund Amendment Act 1972 was substituted for a reference to the Superannuation Amendment Act 1972, as from 1 November 1976, pursuant to section 3(3) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Subsection (6) was inserted, as from 27 November 1970, by section 4 Government Superannuation Fund Amendment Act 1970 (1970 No 116).
 - Subsection (6) was amended, as from 1 October 1995, by substituting the word Superintendent for the word Board.
 - Subsection (7) was inserted, as from 1 April 1975, by section 11 Government Superannuation Fund Amendment Act 1976 (1976 No 30).

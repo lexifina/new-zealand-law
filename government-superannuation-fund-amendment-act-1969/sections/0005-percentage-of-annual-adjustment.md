@@ -49,10 +49,10 @@
 - Section 5(1): substituted, on 1 April 2009, by section 3(2) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Subsection (1) was substituted, as from 15 April 1976, by section 12(1) Government Superannuation Fund Amendment Act 1976 (1976 No 30). *See* also section 12(4) of that Act.
 - Section 5(1A): substituted, on 1 April 2009, by section 3(2) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
-- Subsection (1A) was inserted, as from 20 April 1972, by section 5 Government Superannuation Fund Amendment Act 1972 (1972 No 33), and repealed, as from 1 April 1988, by section 2(2)(a) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Subsection (1A) was inserted, as from 20 April 1972, by section 5 Government Superannuation Fund Amendment Act 1972 (1972 No 33), and repealed, as from 1 April 1988, by section 2(2)﻿(a) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 5(1B): substituted, on 1 April 2009, by section 3(2) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Subsection (1B) was inserted, as from 20 April 1972, by section 5 Government Superannuation Fund Amendment Act 1972 (1972 No 33). This subsection was substituted, as from 25 December 1986, by section 33(3) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Subsection (1B) was repealed, as from 1 April 1988, by section 2(2)(a) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
+- Subsection (1B) was repealed, as from 1 April 1988, by section 2(2)﻿(a) Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 5(1C): substituted, on 1 April 2009, by section 3(2) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).
 - Subsection (1C) was inserted, as from 20 April 1972, by section 5 Government Superannuation Fund Amendment Act 1972 (1972 No 33) and repealed, as from 25 December 1986, by section 33(3) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Section 5(1D): inserted, on 1 April 2009, by section 3(2) of the Government Superannuation Fund Amendment Act 2009 (2009 No 2).

@@ -1,6 +1,6 @@
 # Section 9: Adjustments to annuities
 
-Where any annuity payable to a spouse or partner under section 45, section 79, or section 87 of this Act has ceased to be payable because of the marriage of that spouse or partner and has again become payable, any adjustments to the annuity shall be made as if it had been payable throughout the period during which it was not payable; but nothing in this section shall be construed so as to enable the payment of any adjustment in respect of any period during which the annuity was not payable under section 45, section 79, or section 87 of the principal Act.
+Where any annuity payable to a spouse or partner under section 45, section 79, or section 87 of the principal Act has ceased to be payable because of the marriage of that spouse or partner and has again become payable, any adjustments to the annuity shall be made as if it had been payable throughout the period during which it was not payable; but nothing in this section shall be construed so as to enable the payment of any adjustment in respect of any period during which the annuity was not payable under section 45, section 79, or section 87 of the principal Act.
 
 ## History
 

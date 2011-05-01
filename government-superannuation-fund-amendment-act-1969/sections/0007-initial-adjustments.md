@@ -4,7 +4,7 @@
 
   **Date of qualification**, in relation to any beneficiary, means his date of qualification as determined under the Third Schedule to this Act
 
-> Subsection (1) date of qualification: the proviso was amended, as from 27 November 1970, by sections 5(6) and 6(8) Government Superannuation Amendment Act 1970 (1970 No 116). It was further amended as from 1 January 1981, by section 6(2) Government Superannuation Fund Amendment Act 1980 (1980 No 163). It was further amended, as from 26 December 1986, by section 33(2) Government Superannuation Fund Amendment Act 1986 (1986 No 132). The proviso was omitted, as from 1 April 1988, by section 2(2)(a) Government Superannuation Amendment Act 1988 (1988 No 19).
+> Subsection (1) date of qualification: the proviso was amended, as from 27 November 1970, by sections 5(6) and 6(8) Government Superannuation Amendment Act 1970 (1970 No 116). It was further amended as from 1 January 1981, by section 6(2) Government Superannuation Fund Amendment Act 1980 (1980 No 163). It was further amended, as from 26 December 1986, by section 33(2) Government Superannuation Fund Amendment Act 1986 (1986 No 132). The proviso was omitted, as from 1 April 1988, by section 2(2)﻿(a) Government Superannuation Amendment Act 1988 (1988 No 19).
 
   **Qualifying year**, in relation to any beneficiary, means the financial year commencing on the 1st day of April and ending with the 31st day of March in which the date of qualification of the beneficiary falls.
 
@@ -31,9 +31,9 @@
 ## History
 
 - Subsection (4) was repealed by section 33(4) of the Government Superannuation Fund Amendment Act 1986.
-- Subsection (5) was repealed by section 2(2)(a) of 1988 No 19.
-- Subsection (6) was repealed by section 2(2)(a) of 1988 No 19.
-- Subsection (2), excluding the provisos, was substituted, as from 15 April 1976, section 13(1) Government Superannuation Fund Amendment Act 1976 (1976 No 30). The first proviso was amended, as from 15 April 1976, by section 13(2)(a) Government Superannuation Fund Amendment Act 1976 (1976 No 30), by substituting the word spouse for the words widow or dependent widower. The second proviso was amended, as from 15 April 1976, by section 13(2)(b) Government Superannuation Fund Amendment Act 1976 (1976 No 30) by substituting the word spouse for the words widow or the dependent widower. The third proviso was amended, as from 15 April 1976, by section 13(2)(c) Government Superannuation Fund Amendment Act 1976 (1976 No 30). The third proviso was omitted, as from 1 April 1988, by section 2(2)(a) Government Superannuation Amendment Act 1988 (1988 No 19).
+- Subsection (5) was repealed by section 2(2)﻿(a) of 1988 No 19.
+- Subsection (6) was repealed by section 2(2)﻿(a) of 1988 No 19.
+- Subsection (2), excluding the provisos, was substituted, as from 15 April 1976, section 13(1) Government Superannuation Fund Amendment Act 1976 (1976 No 30). The first proviso was amended, as from 15 April 1976, by section 13(2)﻿(a) Government Superannuation Fund Amendment Act 1976 (1976 No 30), by substituting the word spouse for the words widow or dependent widower. The second proviso was amended, as from 15 April 1976, by section 13(2)﻿(b) Government Superannuation Fund Amendment Act 1976 (1976 No 30) by substituting the word spouse for the words widow or the dependent widower. The third proviso was amended, as from 15 April 1976, by section 13(2)﻿(c) Government Superannuation Fund Amendment Act 1976 (1976 No 30). The third proviso was omitted, as from 1 April 1988, by section 2(2)﻿(a) Government Superannuation Amendment Act 1988 (1988 No 19).
 - Subsection (2) was amended, as from 26 April 2005, by section 4(1) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by inserting the words or partner after the word spouse.
 - Subsections (4) and (5) were inserted, as from 15 April 1976, by section 13(3) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Subsection (6) was inserted, as from 25 December 1986, by section 15(2) Government Superannuation Fund Amendment Act 1986 (1986 No 132).
