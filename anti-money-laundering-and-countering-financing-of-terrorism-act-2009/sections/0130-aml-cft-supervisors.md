@@ -4,7 +4,7 @@
 
   - **(a)** for banks, life insurers, and non-bank deposit takers, the Reserve Bank of New Zealand (*Reserve Bank*) is the relevant AML/CFT supervisor:
 
-  - **(b)** for issuers of securities, trustee companies, futures dealers, collective investment schemes, brokers, and financial advisers, the Securities Commission is the relevant AML/CFT supervisor:
+  - **(b)** for issuers of securities, trustee companies, futures dealers, collective investment schemes, brokers, and financial advisers, the Financial Markets Authority is the relevant AML/CFT supervisor:
 
   - **(c)** for casinos, non-deposit-taking lenders, money changers, and other reporting entities that are not covered by paragraph (a) or (b), the Department of Internal Affairs is the relevant AML/CFT supervisor.
 
@@ -23,3 +23,7 @@
 - **(4)** If the AML/CFT supervisors cannot agree on which AML/CFT supervisor is to be a reporting entity's supervisor under subsection (2) or (3), then the AML/CFT co-ordination committee must appoint the AML/CFT supervisor for that entity.
 
 - **(5)** A reporting entity may have only 1 AML/CFT supervisor.
+
+## History
+
+- Section 130(1)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

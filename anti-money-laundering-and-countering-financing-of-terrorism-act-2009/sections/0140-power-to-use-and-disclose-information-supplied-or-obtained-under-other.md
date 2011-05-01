@@ -12,6 +12,8 @@
 
   - **(d)** the Financial Advisers Act 2008:
 
+  - **(da)** the Financial Markets Authority Act 2011:
+
   - **(e)** the Financial Service Providers (Registration and Dispute Resolution) Act 2008:
 
   - **(f)** the Financial Transactions Reporting Act 1996:
@@ -29,3 +31,7 @@
   - **(l)** the Securities Markets Act 1988:
 
   - **(m)** the Terrorism Suppression Act 2002.
+
+## History
+
+- Section 140(2)(da): inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
