@@ -8,7 +8,7 @@
 
 - **(3)** Where a new trustee or a new manager of a unit trust is appointed at any time after the commencement of the trust, that trustee or manager shall give notice of the appointment to the District Registrar within 28 days after the date of the appointment.
 
-- **(4)** The documents lodged with the District Registrar pursuant to section 9 of this Act and the foregoing provisions of this section shall be open for public inspection on payment of the prescribed fee.
+- **(4)** The documents lodged with the District Registrar pursuant to section 9 and the foregoing provisions of this section shall be open for public inspection on payment of the prescribed fee.
 
 - **(5)** Every list, statement, summary, and document filed with the District Registrar under this section shall be verified by a statutory declaration made by a director of the company that is manager of the unit trust or by a responsible officer of the company.
 

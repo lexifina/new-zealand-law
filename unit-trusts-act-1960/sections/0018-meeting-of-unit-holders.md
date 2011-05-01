@@ -1,6 +1,6 @@
 # Section 18: Meeting of unit holders
 
-- **(1)** Where a meeting of the unit holders of any unit trust is held in accordance with subparagraph (i) of paragraph (d) of subsection (1) of section 12 of this Act, the meeting shall be under the chairmanship of a nominee of the trustee, and shall be conducted in accordance with any provisions in that connection in the trust deed and otherwise as directed by the Chairman of the meeting.
+- **(1)** Where a meeting of the unit holders of any unit trust is held in accordance with subparagraph (i) of paragraph (d) of subsection (1) of section 12, the meeting shall be under the chairmanship of a nominee of the trustee, and shall be conducted in accordance with any provisions in that connection in the trust deed and otherwise as directed by the Chairman of the meeting.
 
 - **(2)** A unit holder or unit holders holding not less than three-quarters of the value of the interests in the unit trust held by the unit holders who are present in person or by proxy at any such meeting and vote, and who hold not less than one-quarter of the value of all the interests in the unit trust held by unit holders, shall have the power by resolution to give such directions to the trustee of the unit trust as they think proper concerning the unit trust, being directions that are consistent with the provisions of the trust deed and this Act.
 

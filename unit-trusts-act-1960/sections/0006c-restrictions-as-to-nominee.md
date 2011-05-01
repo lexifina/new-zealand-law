@@ -1,10 +1,10 @@
 # Section 6C: Restrictions as to nominee
 
-A person must not be appointed nominee by a nominated person under section 6B if
+A person must not be appointed nominee by a nominated person under section 6B if—
 
-- **(a)** The person is the manager or proposed manager of the unit trust in respect of which the appointment relates; or
+- **(a)** the person is the manager or proposed manager of the unit trust in respect of which the appointment relates; or
 
-- **(b)** The persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominee are the same persons.
+- **(b)** the persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominee are the same persons.
 
 ## History
 

@@ -1,10 +1,10 @@
 # Section 6A: Restrictions as to nominated person
 
-A person must not be nominated by a trustee under section 6 if
+A person must not be nominated by a trustee under section 6 if—
 
-- **(a)** The person is the manager or proposed manager of the unit trust in respect of which the nomination relates; or
+- **(a)** the person is the manager or proposed manager of the unit trust in respect of which the nomination relates; or
 
-- **(b)** The persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominated person are the same persons.
+- **(b)** the persons who are deemed by section YC 1 of the Income Tax Act 2007 to control the manager or proposed manager and the persons who are deemed by that section to control the proposed nominated person are the same persons.
 
 ## History
 
