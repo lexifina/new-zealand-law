@@ -1,6 +1,6 @@
 # Section 15: Guarding of prime movers
 
-- **(1)** Subject to the provisions of subsection (3) of this section, every flywheel directly connected to any prime mover, and every moving part of any prime mover, shall be securely fenced.
+- **(1)** Subject to the provisions of subsection (3), every flywheel directly connected to any prime mover, and every moving part of any prime mover, shall be securely fenced.
 
 - **(2)** The head and tail race of every water wheel and of every water turbine shall be securely fenced.
 

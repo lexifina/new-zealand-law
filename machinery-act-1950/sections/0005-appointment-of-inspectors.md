@@ -6,5 +6,5 @@
 
 ## History
 
-- The reference to the Factories and Commercial Premises Act 1981 in subsection (2) was substituted, as from 1 February 1982, for a reference to the Factories Act 1946.
-- Subsection (2) was amended by section 3 of the Machinery Amendment Act 1969 by substituting the words every Inspector under the Construction Act 1959 for the words every Inspector of Scaffolding under the Scaffolding and Excavation Act 1922.
+- Section 5(2): amended, on 1 February 1982, pursuant to section 74 of the Factories and Commercial Premises Act 1981 (1981 No 25).
+- Section 5(2): amended, on 15 September 1969, by section 3 of the Machinery Amendment Act 1969 (1969 No 33).

@@ -6,5 +6,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 February 1982, by substituting section 58 of the Factories and Commercial Premises Act 1981 for section 17 of the Factories Act 1946.
-- Subsection (2) was repealed, as from 1 April 1993, by section 62(1) Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 24(2): repealed, on 1 April 1993, by section 62(1) of the Health and Safety in Employment Act 1992 (1992 No 96).

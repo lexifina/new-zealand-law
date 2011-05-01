@@ -4,4 +4,4 @@ Every person who forges or counterfeits any such certificate, or makes use of an
 
 ## History
 
-- Words were omitted by section 3(2) Machinery Amendment Act 1978.
+- Section 11: amended, on 20 October 1978, by section 3(2) of the Machinery Amendment Act 1978 (1978 No 105).

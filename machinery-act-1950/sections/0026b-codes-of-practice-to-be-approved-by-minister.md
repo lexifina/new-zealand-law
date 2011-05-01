@@ -4,23 +4,23 @@
 
 - **(2)** The Minister shall not approve any code of practice or any amendment or revocation of a code of practice unless—
 
-  - **(a)** Not less than one month has elapsed since the publication in the *Gazette* of a notice of the intention of the Secretary to apply for approval; and
+  - **(a)** not less than 1 month has elapsed since the publication in the *Gazette* of a notice of the intention of the Secretary to apply for approval; and
 
-  - **(b)** The Minister has consulted such persons as he considers will be affected thereby, or representatives of those persons, and they have had the opportunity to consider its possible effects and comment on those effects to the Minister; and
+  - **(b)** the Minister has consulted such persons as he considers will be affected thereby, or representatives of those persons, and they have had the opportunity to consider its possible effects and comment on those effects to the Minister; and
 
-  - **(c)** The Minister has considered any comments made to him concerning those effects.
+  - **(c)** the Minister has considered any comments made to him concerning those effects.
 
 - **(3)** When the Minister approves a code of practice, or any amendment or revocation of a code of practice, he shall—
 
-  - **(a)** Publish a notice of his approval in the *Gazette*; and
+  - **(a)** publish a notice of his approval in the *Gazette*; and
 
-  - **(b)** Cause that code of practice or amendment or revocation to be promulgated in such manner as he thinks fit.
+  - **(b)** cause that code of practice or amendment or revocation to be promulgated in such manner as he thinks fit.
 
-- **(4)** Publication in the *Gazette* of a notice under subsection (3)(a) of this section shall be conclusive evidence that the requirements of this section have been complied with in respect of the approval specified in the notice.
+- **(4)** Publication in the *Gazette* of a notice under subsection (3)(a) shall be conclusive evidence that the requirements of this section have been complied with in respect of the approval specified in the notice.
 
-- **(5)** Where any person is charged with an offence in respect of a failure to comply with any provision of this Act, the Court may, in determining whether that person has failed to comply with the provision, have regard to any code of practice in force pursuant to subsection (1) of this section at the time of the alleged failure relating to matters of the kind to which the provision relates.
+- **(5)** Where any person is charged with an offence in respect of a failure to comply with any provision of this Act, the court may, in determining whether that person has failed to comply with the provision, have regard to any code of practice in force pursuant to subsection (1) at the time of the alleged failure relating to matters of the kind to which the provision relates.
 
 ## History
 
-- Sections 26A to 26C were inserted by section 7 Machinery Amendment Act 1986.
-- Subsection (2)(a) was amended by section 2(3) Machinery Amendment Act 1988 (1989 No 88).
+- Section 26B: inserted, on 6 June 1986, by section 7 of the Machinery Amendment Act 1986 (1986 No 15).
+- Section 26B(2)(a): amended, on 16 October 1989, by section 2(3) of the Machinery Amendment Act 1989 (1989 No 88).

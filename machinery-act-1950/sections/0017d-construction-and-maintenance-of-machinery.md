@@ -4,4 +4,4 @@ All machinery shall be soundly constructed of proper materials, and shall be mai
 
 ## History
 
-- Section 17D was inserted by section 5(1) Machinery Amendment Act 1979.
+- Section 17D: inserted, on 14 December 1979, by section 5(1) of the Machinery Amendment Act 1979 (1979 No 145).
