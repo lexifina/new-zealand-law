@@ -6,4 +6,4 @@
 
   - **(b)** any receiver and manager appointed in respect of any such company shall continue to have, in respect of that company, the same powers and functions that he or she had before the repeal of that Act.
 
-- **(2)** This section shall apply unless an Order in Council has been made in respect of the company pursuant to section 75 of this Act.
+- **(2)** This section shall apply unless an Order in Council has been made in respect of the company pursuant to section 75.

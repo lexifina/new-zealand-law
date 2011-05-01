@@ -1,6 +1,6 @@
 # Section 6: Meaning of operating fraudulently or recklessly
 
-For the purposes of this Act, a corporation is operating fraudulently or recklessly if—
+For the purposes of this Act, a corporation is **operating fraudulently or recklessly** if—
 
 - **(a)** it contracts debts which the officers of the corporation did not, at the time the debts were contracted, honestly believe on reasonable grounds the corporation would be able to pay when they fell due for payment as well as all its other debts (including future and contingent debts); or
 

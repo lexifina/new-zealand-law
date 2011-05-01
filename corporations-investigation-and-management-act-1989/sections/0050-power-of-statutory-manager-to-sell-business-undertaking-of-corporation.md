@@ -14,10 +14,10 @@
 
   - **(e)** sell all or any of the shares of that body corporate or the whole or any part of the business undertaking of that body corporate to such person, and upon such terms and conditions, as the statutory manager thinks fit.
 
-- **(3)** The provisions of any agreement requiring any consent, licence, permission, or other authority shall not have any application in respect of any sale pursuant to this section, unless the Court, on application by any person who would be adversely affected, otherwise orders.
+- **(3)** The provisions of any agreement requiring any consent, licence, permission, or other authority shall not have any application in respect of any sale pursuant to this section, unless the court, on application by any person who would be adversely affected, otherwise orders.
 
 ## History
 
 - Section 50(2)(a): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 50(2)(b): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Section 50(2)(C): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+- Section 50(2)(d): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

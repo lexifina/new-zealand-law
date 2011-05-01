@@ -14,4 +14,8 @@
 
   - **(d)** to provide for the affairs of corporations to which this Act applies to be dealt with in a more orderly and expeditious way.
 
-- **(2)** The powers conferred on the Governor-General, the Minister, the Securities Commission, and the Registrar shall be exercised in accordance with the general objects of this Act.
+- **(2)** The powers conferred on the Governor-General, the Minister, the FMA, and the Registrar shall be exercised in accordance with the general objects of this Act.
+
+## History
+
+- Section 5(2): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

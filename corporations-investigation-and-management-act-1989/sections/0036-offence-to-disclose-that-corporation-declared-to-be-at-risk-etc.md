@@ -6,6 +6,11 @@
 
   - **(a)** to any professional or financial adviser of the corporation or associated person to which the notice relates:
 
-  - **(b)** with the written consent of the Registrar, for the purposes of the sale or other disposition, or the possible sale or other disposition, of the whole or any part of the capital or business undertaking of the corporation or associated person:
+  - **(b)** with the written consent of the Registrar or the FMA (as the case may be), for the purposes of the sale or other disposition, or the possible sale or other disposition, of the whole or any part of the capital or business undertaking of the corporation or associated person:
 
-  - **(c)** with the written consent of the Registrar, to any person who has a proper interest in knowing that the notice has been given.
+  - **(c)** with the written consent of the Registrar or the FMA (as the case may be), to any person who has a proper interest in knowing that the notice has been given.
+
+## History
+
+- Section 36(2)(b): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 36(2)(c): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

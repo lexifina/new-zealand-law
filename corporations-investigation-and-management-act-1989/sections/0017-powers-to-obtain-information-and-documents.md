@@ -2,7 +2,7 @@
 
 - **(1)** Where the Registrar is satisfied—
 
-  - **(a)** that any information supplied to the Registrar by a corporation or an associated person pursuant to this Part of this Act is false or misleading in a material particular; or
+  - **(a)** that any information supplied to the Registrar by a corporation or an associated person pursuant to this Part is false or misleading in a material particular; or
 
   - **(b)** that a corporation or an associated person has failed to comply with any requirement to supply information pursuant to section 9—
 

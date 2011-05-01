@@ -8,7 +8,7 @@
 
   - **(c)** supplies any information required to be supplied pursuant to section 21(1) which is false or misleading in a material particular.
 
-- **(2)** A corporation commits an offence against this Act, if, without lawful justification or excuse,—
+- **(2)** A corporation commits an offence against this Act if, without lawful justification or excuse,—
 
   - **(a)** it fails to comply with any requirement of a person appointed under section 19 to carry out an investigation; or
 

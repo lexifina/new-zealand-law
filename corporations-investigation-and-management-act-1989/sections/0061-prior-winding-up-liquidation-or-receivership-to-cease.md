@@ -12,4 +12,5 @@
 
 ## History
 
+- Section 61 heading: amended, on 1 July 1994, by section 7 of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
 - Section 61(1): substituted, on 1 July 1994, by section 7 of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).

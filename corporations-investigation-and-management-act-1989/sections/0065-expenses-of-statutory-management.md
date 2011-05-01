@@ -8,7 +8,7 @@
 
   - **(b)** any associated person of that corporation is also subject to statutory management under this Act,—
 
-  the Court may, if it considers it just and equitable to do so, order that any of those costs, charges, and expenses shall be payable out of the property of the associated person of the corporation.
+  the court may, if it considers it just and equitable to do so, order that any of those costs, charges, and expenses shall be payable out of the property of the associated person of the corporation.
 
 ## History
 

@@ -10,7 +10,7 @@
 - [Section 4: Application of Act](sections/0004-application-of-act.md)
 - [Section 5: General objects of Act](sections/0005-general-objects-of-act.md)
 - [Section 6: Meaning of operating fraudulently or recklessly](sections/0006-meaning-of-operating-fraudulently-or-recklessly.md)
-- [Section 7: No obligation on Registrar to supervise](sections/0007-no-obligation-on-registrar-to-supervise.md)
+- [Section 7: No obligation on Registrar or FMA to supervise](sections/0007-no-obligation-on-registrar-or-fma-to-supervise.md)
 - [Section 8: Consultation with Reserve Bank](sections/0008-consultation-with-reserve-bank.md)
 
 ### Part 1: Supply of information by, and investigation of affairs of, corporations
@@ -51,10 +51,10 @@
 
 ### Part 2: Corporations at risk
 
-- [Section 30: Registrar may declare corporation to be at risk](sections/0030-registrar-may-declare-corporation-to-be-at-risk.md)
-- [Section 31: Obligation to consult with Registrar](sections/0031-obligation-to-consult-with-registrar.md)
-- [Section 32: Power of Registrar to give advice and assistance](sections/0032-power-of-registrar-to-give-advice-and-assistance.md)
-- [Section 33: Power of Registrar to give directions to corporation declared to be at risk](sections/0033-power-of-registrar-to-give-directions-to-corporation-declared-to-be-at.md)
+- [Section 30: Registrar or FMA may declare corporation to be at risk](sections/0030-registrar-or-fma-may-declare-corporation-to-be-at-risk.md)
+- [Section 31: Obligation to consult with Registrar or FMA](sections/0031-obligation-to-consult-with-registrar-or-fma.md)
+- [Section 32: Power of Registrar or FMA to give advice and assistance](sections/0032-power-of-registrar-or-fma-to-give-advice-and-assistance.md)
+- [Section 33: Power of Registrar or FMA to give directions to corporation declared to be at risk](sections/0033-power-of-registrar-or-fma-to-give-directions-to-corporation-declared-t.md)
 - [Section 34: Period for which directions may apply](sections/0034-period-for-which-directions-may-apply.md)
 - [Section 35: Offence to contravene directions, etc](sections/0035-offence-to-contravene-directions-etc.md)
 - [Section 36: Offence to disclose that corporation declared to be at risk, etc](sections/0036-offence-to-disclose-that-corporation-declared-to-be-at-risk-etc.md)
@@ -88,9 +88,9 @@
 
 - [Section 56: Application of this Part to joint statutory managers, associated persons, and subsidiaries](sections/0056-application-of-this-part-to-joint-statutory-managers-associated-person.md)
 - [Section 57: Termination of appointment of statutory manager](sections/0057-termination-of-appointment-of-statutory-manager.md)
-- [Section 58: Statutory manager may apply to Court for directions](sections/0058-statutory-manager-may-apply-to-court-for-directions.md)
+- [Section 58: Statutory manager may apply to court for directions](sections/0058-statutory-manager-may-apply-to-court-for-directions.md)
 - [Section 59: Court may confer additional powers on statutory manager](sections/0059-court-may-confer-additional-powers-on-statutory-manager.md)
-- [Section 59A: Special considerations if insurer under Part 10 of Injury Prevention, Rehabilitation, and Compensation Act 2001 is subject to statutory management](sections/0059a-special-considerations-if-insurer-under-part-10-of-injury-prevention-r.md)
+- [Section 59A: Special considerations if insurer under Part 10 of Accident Compensation Act 2001 is subject to statutory management](sections/0059a-special-considerations-if-insurer-under-part-10-of-accident-compensati.md)
 - [Section 60: Advisory committees](sections/0060-advisory-committees.md)
 - [Section 61: Prior winding up, liquidation, or receivership to cease](sections/0061-prior-winding-up-liquidation-or-receivership-to-cease.md)
 - [Section 62: Termination of statutory management](sections/0062-termination-of-statutory-management.md)

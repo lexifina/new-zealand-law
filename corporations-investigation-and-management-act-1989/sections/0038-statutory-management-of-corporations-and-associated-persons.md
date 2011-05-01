@@ -1,6 +1,6 @@
 # Section 38: Statutory management of corporations and associated persons
 
-- **(1)** The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the Securities Commission,—
+- **(1)** The Governor-General may, from time to time, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the FMA,—
 
   - **(a)** declare that—
 
@@ -10,7 +10,7 @@
 
     is subject to statutory management; and
 
-  - **(b)** appoint one or more persons as statutory manager or statutory managers of that corporation or associated person.
+  - **(b)** appoint 1 or more persons as statutory manager or statutory managers of that corporation or associated person.
 
 - **(2)** Where an Order in Council is made under subsection (1), every subsidiary of a corporation declared to be subject to statutory management, except any subsidiary declared to be a subsidiary to which the order does not apply, shall be subject to statutory management, and the statutory manager or statutory managers so appointed shall be the statutory manager or statutory managers of every such subsidiary.
 
@@ -20,5 +20,6 @@
 
 ## History
 
+- Section 38(1): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 38(3): added, on 26 April 1999, by section 2 of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).
 - Section 38(4): added, on 26 April 1999, by section 2 of the Corporations (Investigation and Management) Amendment Act 1999 (1999 No 20).

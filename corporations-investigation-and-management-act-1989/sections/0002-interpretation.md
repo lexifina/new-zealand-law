@@ -4,19 +4,21 @@
 
   **corporation** means a body of persons, whether incorporated or not, and whether incorporated or established in New Zealand or elsewhere
 
-  **Court** means the High Court
+  **court** means the High Court
 
   **document** means a document in any form whether signed or initialled or otherwise authenticated by its maker or not; and includes—
 
   - **(a)** any writing on any material:
 
-  - **(b)** any information recorded or stored by means of any tape-recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
+  - **(b)** any information recorded or stored by means of any tape recorder, computer, or other device; and any material subsequently derived from information so recorded or stored:
 
   - **(c)** any label, marking, or other writing that identifies or describes any thing of which it forms part, or to which it is attached by any means:
 
   - **(d)** any book, map, plan, graph, or drawing:
 
-  - **(e)** any photograph, film, negative, tape, or other device in which one or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+  - **(e)** any photograph, film, negative, tape, or other device in which 1 or more visual images are embodied so as to be capable (with or without the aid of some other equipment) of being reproduced
+
+  **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
   **information** includes data, documents, and forecasts
 
@@ -34,17 +36,17 @@
 
   - **(b)** that person owns directly or indirectly,—
 
-    - **(i)** in the case of a corporation that is a company registered under the Companies Act 1955, 20 percent or more in nominal value of the equity share capital (as defined in section 158 of that Act) of the corporation; or
+    - **(i)** in the case of a corporation that is a company registered under the Companies Act 1955, 20% or more in nominal value of the equity share capital (as defined in section 158 of that Act) of the corporation; or
 
-    - **(ii)** in all other cases, 20 percent of the issued shares of the corporation, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
+    - **(ii)** in all other cases, 20% of the issued shares of the corporation, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
 
   - **(c)** the corporation directly or indirectly controls that person; or
 
   - **(d)** the corporation owns directly or indirectly,—
 
-    - **(i)** in the case of a person that is a company registered under the Companies Act 1955, 20 percent or more of the equity share capital (as defined in section 158 of the Companies Act 1955) of that person; or
+    - **(i)** in the case of a person that is a company registered under the Companies Act 1955, 20% or more of the equity share capital (as defined in section 158 of the Companies Act 1955) of that person; or
 
-    - **(ii)** in all other cases, 20 percent or more of the issued shares of that person, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital:
+    - **(ii)** in all other cases, 20% or more of the issued shares of that person, other than shares that carry no right to participate beyond a specified amount in a distribution of either profits or capital.
 
 - **(3)** For the purposes of Part 1 an **associated person** of a corporation also includes a person who is substantially indebted to the corporation.
 
@@ -52,6 +54,7 @@
 
 ## History
 
+- Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *Minister*: substituted, on 1 October 1995, by section 10(3) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) *subsidiary*: substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 2(2)(b): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

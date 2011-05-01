@@ -2,7 +2,7 @@
 
 In any case where it is declared, in a final decision given in any proceedings in respect of the exercise of any powers conferred by sections 19 to 21, that the exercise of any powers conferred by those sections is unlawful, to the extent to which the exercise of those powers is declared unlawful,—
 
-- **(a)** the Registrar shall ensure that forthwith after the decision of the Court is given—
+- **(a)** the Registrar shall ensure that forthwith after the decision of the court is given—
 
   - **(i)** any information obtained pursuant to section 21(1)(a), and any record of such information, is destroyed:
 

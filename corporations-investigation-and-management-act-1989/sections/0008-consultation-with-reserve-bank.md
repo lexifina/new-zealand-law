@@ -14,8 +14,9 @@
 
   - **(c)** giving a written notice to any licensed insurer or registered bank that it is considered to be a corporation at risk.
 
-- **(3)** The Securities Commission must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under section 38 in respect of any licensed insurer or registered bank.
+- **(3)** The FMA must consult with the Reserve Bank of New Zealand before making a recommendation to the Minister under section 38 in respect of any licensed insurer or registered bank.
 
 ## History
 
 - Section 8: substituted, on 1 February 2011, by section 241(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 8(3): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

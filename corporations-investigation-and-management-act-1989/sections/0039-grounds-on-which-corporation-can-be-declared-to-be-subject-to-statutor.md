@@ -1,6 +1,6 @@
 # Section 39: Grounds on which corporation can be declared to be subject to statutory management
 
-The Securities Commission shall not make a recommendation under section 38 in respect of a corporation unless it is satisfied on reasonable grounds—
+The FMA shall not make a recommendation under section 38 in respect of a corporation unless it is satisfied on reasonable grounds—
 
 - **(a)** that the corporation is, or may be, a corporation to which this Act applies; and
 
@@ -17,3 +17,7 @@ The Securities Commission shall not make a recommendation under section 38 in re
   - **(i)** preserving the interests of its members or creditors or beneficiaries or the public interest; or
 
   - **(ii)** enabling the affairs of the corporation to be dealt with in a more orderly or expeditious way.
+
+## History
+
+- Section 39: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).

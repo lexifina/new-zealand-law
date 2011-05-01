@@ -18,15 +18,15 @@
 
   - **(h)** exercise any right of set-off against that corporation.
 
-- **(2)** Notwithstanding the provisions of subsection (1), an action or proceeding may be commenced or continued against a corporation for the purpose of determining whether any right or liability exists if the leave of the statutory manager or the Court is first obtained.
+- **(2)** Notwithstanding the provisions of subsection (1), an action or proceeding may be commenced or continued against a corporation for the purpose of determining whether any right or liability exists if the leave of the statutory manager or the court is first obtained.
 
 - **(3)** Notwithstanding the provisions of subsection (1), a statutory manager of a corporation may waive the application in whole or in part of that subsection (except paragraph (c) of that subsection) to any creditor or class of creditors in respect of the whole or part of any claim of, or security held by, that creditor or class of creditors.
 
 - **(4)** Subject to the provisions of this Act, nothing in subsection (1) affects the existence of any security over the property of any corporation or its priority over other debts.
 
-- **(5)** Nothing in paragraph (a) of subsection (1) of this section limits or prevents any person commencing or continuing any action or other proceedings, including proceedings by way of counterclaim, against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
+- **(5)** Nothing in paragraph (a) of subsection (1) limits or prevents any person commencing or continuing any action or other proceedings, including proceedings by way of counterclaim, against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
 
-- **(6)** Nothing in paragraph (b) of subsection (1) of this section limits or prevents any person issuing any execution, attaching any debt, or otherwise enforcing or seeking to enforce any judgment or order obtained against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
+- **(6)** Nothing in paragraph (b) of subsection (1) limits or prevents any person issuing any execution, attaching any debt, or otherwise enforcing or seeking to enforce any judgment or order obtained against a corporation in respect of any contract entered into, or obligation incurred, by that corporation after the date on which, and the time at which, that corporation was declared to be subject to statutory management.
 
 - **(7)** In the case of a netting agreement to which sections 310A to 310O of the Companies Act 1993 or sections 255 to 263 of the Insolvency Act 2006 apply,—
 

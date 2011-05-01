@@ -4,7 +4,7 @@
 
 - **(2)** The functions of any such advisory committee shall be—
 
-  - **(a)** to advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part of this Act:
+  - **(a)** to advise the statutory manager on the conduct of the statutory management, including the exercise of the powers conferred by this Part:
 
   - **(b)** to do all such other things as may be specified by the Minister from time to time by notice in the *Gazette*.
 

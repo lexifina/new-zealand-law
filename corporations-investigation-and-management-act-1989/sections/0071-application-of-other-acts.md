@@ -19,6 +19,4 @@
 - Section 71: substituted, on 1 July 1994, by section 9 of the Corporations (Investigation and Management) Amendment Act 1993 (1993 No 113).
 - Section 71(4): repealed, on 1 July 1994, by section 4 of the Corporations (Investigation and Management) Amendment Act 1994 (1994 No 26).
 - Section 71(5): amended, on 18 June 2007, by section 17 of the Companies Amendment Act (No 2) 2006 (2006 No 62).
-- Section 71(7): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 71(7): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 71(7): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 71(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
