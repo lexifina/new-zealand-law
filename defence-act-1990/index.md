@@ -140,7 +140,7 @@
 - [Section 73A: Interpretation](sections/0073a-interpretation.md)
 - [Section 73B: Chief of Defence Force may establish superannuation schemes for members of Defence Force](sections/0073b-chief-of-defence-force-may-establish-superannuation-schemes-for-member.md)
 - [Section 73C: Requirements in respect of superannuation schemes for members of Defence Force](sections/0073c-requirements-in-respect-of-superannuation-schemes-for-members-of-defen.md)
-- [Section 73D: Chief of Defence Force to obtain confirmation from Government Actuary that scheme meets requirements of this Act](sections/0073d-chief-of-defence-force-to-obtain-confirmation-from-government-actuary.md)
+- [Section 73D: Chief of Defence Force to obtain confirmation from Government Actuary that scheme meets requirements of this Act](sections/0073d-chief-of-defence-force-to-obtain-confirmation-from-government-actuary.md) *(repealed)*
 - [Section 73E: Contributions to superannuation schemes](sections/0073e-contributions-to-superannuation-schemes.md)
 - [Section 73F: Chief of Defence Force may establish compulsory scheme for members of Armed Forces](sections/0073f-chief-of-defence-force-may-establish-compulsory-scheme-for-members-of.md)
 
