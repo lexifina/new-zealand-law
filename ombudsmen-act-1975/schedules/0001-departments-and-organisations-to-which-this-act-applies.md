@@ -346,6 +346,8 @@ The Environmental Risk Management Authority
 
 Families Commission
 
+Financial Markets Authority
+
 The Gambling Commission
 
 Genesis Power Limited.
@@ -506,8 +508,6 @@ Research and Education Advanced Network New Zealand Limited
 
 The Retirement Commissioner
 
-Securities Commission
-
 The Social Workers Registration Board
 
 Solid Energy New Zealand Limited
@@ -543,6 +543,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 1 Part 2: amended, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115)
 
