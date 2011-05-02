@@ -416,11 +416,15 @@
 
   - **(b)** as a self-employed person in any business, profession, trade, manufacture, or undertaking:
 
-  **part-time work-tested beneficiary** means a person—
+  **part-time work-tested beneficiary** means—
 
-  - **(a)** who is a work-tested spouse or partner or a work-tested domestic purposes beneficiary; and
+  - **(a)** a person with a youngest dependent child aged 6 or older, but under 18 years, and who is—
 
-  - **(b)** whose youngest dependent child is aged 6 years or older, but under 18 years
+    - **(i)** a work-tested spouse or partner; or
+
+    - **(ii)** a work-tested domestic purposes beneficiary; or
+
+    - **(b)** a person who is a work-tested sickness beneficiary
 
   **partner**, in the phrase spouse or partner and in related contexts, means a civil union partner or de facto partner
 
@@ -532,7 +536,9 @@
 
   - **(e)**
 
-  - **(f)** a work-tested domestic purposes beneficiary
+  - **(f)** a work-tested domestic purposes beneficiary; or
+
+  - **(g)** a work-tested sickness beneficiary
 
   **work-tested benefit** means—
 
@@ -552,13 +558,17 @@
 
     - **(iii)** an invalid's benefit; or
 
-  - **(f)** in relation to a work-tested domestic purposes beneficiary, a domestic purposes benefit under section 27B
+  - **(f)** in relation to a work-tested domestic purposes beneficiary, a domestic purposes benefit under section 27B; or
+
+  - **(g)** in relation to a work-tested sickness beneficiary, a sickness benefit
 
   **work-tested domestic purposes beneficiary** means a person—
 
   - **(a)** who has been granted a domestic purposes benefit under section 27B; and
 
   - **(b)** whose youngest dependent child is aged 6 years or older, but under 18 years, or is aged 18 years and is a child in respect of whom that benefit is paid, or continues to be paid, under section 63A
+
+  **work-tested sickness beneficiary** means a person granted a sickness benefit who is required under section 54DA(1) to comply with the work test
 
   **work-tested spouse or partner** means a person who—
 
@@ -778,10 +788,7 @@
 - Section 3(1) *partner*: amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *part-time work*: inserted, on 1 April 1997, by section 2(5) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) *part-time work*: amended, on 1 October 1998, by section 18(8) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 3(1) *part-time work-tested beneficiary*: substituted, on 24 September 2007, by section 22(1) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 3(1) *part-time work-tested beneficiary* paragraph (a): amended, on 27 September 2010, by section 4(7) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 3(1) *part-time work-tested beneficiary* paragraph (a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 3(1) *part-time work-tested beneficiary* paragraph (b): repealed, on 10 March 2003, by section 4(2) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 3(1) *part-time work-tested beneficiary*: substituted, on 2 May 2011, by section 4(15) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *pay day*: inserted, on 9 February 1977, by section 2(3) of the Social Security Amendment Act 1976 (1976 No 40).
 - Section 3(1) *pay day*: substituted, on 23 June 1987, pursuant to section 2(3)(b) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 3(1) *pay day*: substituted, on 1 April 1990, by section 37(1) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
@@ -852,14 +859,19 @@
 - Section 3(1) *work-tested beneficiary* paragraph (d): repealed, on 10 March 2003, by section 4(4) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *work-tested beneficiary* paragraph (e): repealed, on 24 September 2007, by section 22(2)(a) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *work-tested beneficiary* paragraph (f): added, on 27 September 2010, by section 4(9) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *work-tested beneficiary* paragraph (f): amended, on 2 May 2011, by section 4(16) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *work-tested beneficiary* paragraph (g): inserted, on 2 May 2011, by section 4(16) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested benefit*: substituted, on 1 October 1998, by section 18(2) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 3(1) *work-tested benefit* paragraph (b): repealed, on 10 March 2003, by section 4(5) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *work-tested benefit* paragraph (c): repealed, on 10 March 2003, by section 4(5) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *work-tested benefit* paragraph (d): repealed, on 24 September 2007, by section 22(2)(b) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 3(1) *work-tested benefit* paragraph (e): substituted, on 27 September 2010, by section 4(10) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested benefit* paragraph (f): added, on 27 September 2010, by section 4(10) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *work-tested benefit* paragraph (f): amended, on 2 May 2011, by section 4(17) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *work-tested benefit* paragraph (g): inserted, on 2 May 2011, by section 4(17) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested domestic purposes beneficiary*: repealed, on 10 March 2003, by section 4(6) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 3(1) *work-tested domestic purposes beneficiary*: substituted, on 27 September 2010, by section 4(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 3(1) *work-tested sickness beneficiary*: inserted, on 2 May 2011, by section 4(14) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 3(1) *work-tested spouse*: repealed, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *work-tested spouse or partner*: inserted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 3(1) *work-tested spouse or partner* paragraph (b): amended, on 27 September 2010, by section 4(11) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

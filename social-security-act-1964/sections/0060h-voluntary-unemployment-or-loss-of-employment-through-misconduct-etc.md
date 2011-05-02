@@ -24,6 +24,8 @@
 
   - **(a)** a person who is an applicant for a benefit if, on the grant of the benefit, he or she would be a work-tested beneficiary; or
 
+  - **(ab)** a person who is an applicant for a sickness benefit if the chief executive would be able to require him or her to comply with the work test under section 54DA(1) from the date on which the benefit is first paid; or
+
   - **(b)** a person who is the spouse or partner of an applicant for a married rate of benefit, if, on the grant of the benefit, he or she would be a work-tested spouse or partner; or
 
   - **(c)** a work-tested beneficiary.
@@ -66,6 +68,7 @@
 - Section 60H(1) *rate of the benefit*: repealed, on 1 October 1998, by section 4(1) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(1) *regular*: repealed, on 1 October 1998, by section 29(1)(b) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60H(2): substituted, on 1 October 1998, by section 29(2) of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60H(2)(ab): inserted, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60H(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 60H(4) and (5): substituted, on 1 October 1998, by section 4(2) of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 60H(5): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

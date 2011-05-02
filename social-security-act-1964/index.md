@@ -208,6 +208,7 @@
 - [Section 54B: Sickness benefit: medical examinations](sections/0054b-sickness-benefit-medical-examinations.md)
 - [Section 54C: Sickness benefit: payment](sections/0054c-sickness-benefit-payment.md) *(repealed)*
 - [Section 54D: Rates of sickness benefit](sections/0054d-rates-of-sickness-benefit.md)
+- [Section 54DA: Sickness beneficiary may be required to comply with work test](sections/0054da-sickness-beneficiary-may-be-required-to-comply-with-work-test.md)
 - [Section 54E: Obligations of spouse or partner of sickness beneficiary](sections/0054e-obligations-of-spouse-or-partner-of-sickness-beneficiary.md)
 - [Section 54F: Transfer from community wage to sickness benefit on 1 July 2001](sections/0054f-transfer-from-community-wage-to-sickness-benefit-on-1-july-2001.md)
 - [Section 55: Rates of sickness benefits](sections/0055-rates-of-sickness-benefits.md) *(repealed)*

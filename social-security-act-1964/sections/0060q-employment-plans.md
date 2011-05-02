@@ -64,7 +64,7 @@
 
     - **(iv)** a benefit under section 40 (the invalid's benefit); or
 
-    - **(v)** a benefit under section 54 (the sickness benefit); or
+    - **(v)** a benefit under section 54 (the sickness benefit), unless the person is a work-tested sickness beneficiary; or
 
   - **(b)** is the spouse or partner of a person who—
 
@@ -98,4 +98,5 @@
 - Section 60Q(4): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(6): substituted, on 24 September 2007, by section 30(3) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60Q(6)(a)(ii): substituted, on 27 September 2010, by section 12 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 60Q(6)(a)(v): amended, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60Q(7): added, on 24 September 2007, by section 30(3) of the Social Security Amendment Act 2007 (2007 No 20).

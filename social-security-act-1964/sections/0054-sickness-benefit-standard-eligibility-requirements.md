@@ -24,7 +24,7 @@
 
 - **(6)** For the purposes of subsection (1)(b), any payment made by a person to any other person who acts as his or her substitute during a period of sickness or injury may be treated as a loss of earnings by the first-mentioned person.
 
-- **(7)** A person who is granted a benefit under this section must—
+- **(7)** A person who is granted a benefit under this section (other than a person required to comply with the work test under section 54DA(1)) must—
 
   - **(a)** comply with a requirement under section 60Q; and
 
@@ -38,3 +38,4 @@
 - Section 54(2)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 54(3): substituted, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 54(7): added, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 54(7): amended, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

@@ -8,6 +8,10 @@
 
   - **(ba)** any claim for a sickness benefit is declined on medical grounds or on grounds relating to a person's capacity for work, or a person's sickness benefit is cancelled on medical grounds or on grounds relating to the person's capacity for work; or
 
+  - **(bab)** under section 54DA(1), the chief executive requires a sickness beneficiary to comply with the work test; or
+
+  - **(bac)** under section 54DA(3), the chief executive confirms a requirement under section 54DA(1) (that a sickness beneficiary complies with the work test); or
+
   - **(bb)**
 
   - **(c)**
@@ -47,6 +51,8 @@
 - Section 53A(1)(a): amended, on 1 September 1998, by section 12(4)(b) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 53A (1)(ba): substituted, on 1 October 1998, by section 23 Social Security Amendment Act 1998 (1998 No 19).
 - Section 53A(1)(ba): amended, on 1 July 2001, by section 15(1)(b) and (2) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 53A(1)(bab): inserted, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 53A(1)(bac): inserted, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 53A(1)(bb): repealed, on 8 March 2001, by section 4(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 53A(1)(c): repealed, on 30 June 1993, by section 5(3)(b) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 53A(1)(d): repealed, on 17 November 2000, by section 7(2) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
