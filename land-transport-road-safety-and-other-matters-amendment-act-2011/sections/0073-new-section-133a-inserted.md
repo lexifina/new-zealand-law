@@ -1,0 +1,41 @@
+# Section 73: New section 133A inserted
+
+The following section is inserted after section 133:
+
+## 133A: Owner liability for stationary vehicle offences
+
+- **(1)** Proceedings for a stationary vehicle offence may be taken against 1 or more of the following persons (whether or not, in the case of a person referred to in paragraph (b) or (c), the person is an individual or was the driver, person in charge, or user of the vehicle at the time the alleged offence was committed):
+
+  - **(a)** the person who allegedly committed the offence:
+
+  - **(b)** the person who, at the time of the alleged offence,—
+
+    - **(i)** was registered as the owner, or one of the owners, of the vehicle involved in the offence in a register kept under section 18 of the Transport (Vehicle and Driver Registration and Licensing) Act 1986; or
+
+    - **(ii)** was the registered person in respect of the vehicle under Part 17 of this Act:
+
+  - **(c)** the person who, at the time of the alleged offence, was lawfully entitled to possession of the vehicle involved in the offence (whether or not jointly with any other person).
+
+- **(2)** Subject to subsection (4), in any proceedings taken against a person under subsection (1)(b) or (c), in the absence of proof to the contrary, it must be presumed that—
+
+  - **(a)** the person was the driver, person in charge, and user of the vehicle at the time of the alleged offence (whether or not the person is an individual); and
+
+  - **(b)** the acts or omissions of the driver, person in charge, or user of the vehicle at that time were the acts or omissions of the first-mentioned person.
+
+- **(3)** It is a defence to proceedings taken against a person for a stationary vehicle offence if the person proves that another person has, by virtue of an order under the Summary Proceedings Act 1957, become liable to pay a fine or costs, or both, in respect of the offence.
+
+- **(4)** It is a defence to proceedings taken against a person under subsection (1)(b) or (c) if—
+
+  - **(a)** the person proves that, at the time the alleged offence was committed,—
+
+    - **(i)** he or she was not lawfully entitled to possession of the vehicle (either jointly with any other person or individually); or
+
+    - **(ii)** another person was unlawfully in charge of the vehicle; and
+
+  - **(b)** as soon as practicable after becoming aware of the alleged offence, he or she advised the enforcement authority in writing that, at the time the offence was committed, he or she was not lawfully entitled to possession of the vehicle or another person unlawfully had charge of the vehicle, as the case may be; and
+
+  - **(c)** he or she has done everything reasonably possible on his or her part to comply with all requests of the enforcement authority to supply to the enforcement authority information regarding the person lawfully entitled to possession, or the person who was in charge, of the vehicle at the time of the alleged offence.
+
+- **(5)** In the case of any stationary vehicle offence, any defence available under subsection (3) or (4) is in addition to and not in substitution for any defences available under the enactment creating the offence.
+
+.
