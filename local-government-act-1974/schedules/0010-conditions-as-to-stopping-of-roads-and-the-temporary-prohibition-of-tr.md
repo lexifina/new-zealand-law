@@ -96,7 +96,7 @@ Where any road or part of a road is closed under clause 11(e), the council or, w
 
 Where any road or part of a road is closed under clause 11(e), the road or part of a road shall be deemed for the purposes of—
 
-- **(a)** the Transport Act 1962 and any bylaws made under section 72 of that Act:
+- **(a)**
 
 - **(b)** the Traffic Regulations 1976:
 
@@ -117,6 +117,8 @@ not to be a road; but nothing in this clause shall affect the status of the road
 > Paragraph (ea) was inserted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 
 > Paragraph (f) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by substituting the expression paragraphs (a) to (ea) for the expression paragraphs (a) to (e).
+
+> Schedule 10 clause 11C(a): repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 > Schedule 10 clause 11C(d): repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 

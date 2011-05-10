@@ -1745,7 +1745,7 @@
 *Parking places and buildings and transport stations*
 
 - [Section 591: Provision of parking places and buildings and transport stations](sections/0591-provision-of-parking-places-and-buildings-and-transport-stations.md)
-- [Section 591A: Bylaws as to parking places and transport stations](sections/0591a-bylaws-as-to-parking-places-and-transport-stations.md)
+- [Section 591A: Bylaws as to parking places and transport stations](sections/0591a-bylaws-as-to-parking-places-and-transport-stations.md) *(repealed)*
 - [Section 592: Territorial authority may guarantee loans for parking buildings or parking spaces](sections/0592-territorial-authority-may-guarantee-loans-for-parking-buildings-or-par.md) *(repealed)*
 
 *Information centres and public relations offices*
@@ -2086,7 +2086,7 @@
 - [Section 682: General provisions as to bylaws](sections/0682-general-provisions-as-to-bylaws.md) *(repealed)*
 - [Section 683: Penalty for breach of bylaws](sections/0683-penalty-for-breach-of-bylaws.md) *(repealed)*
 - [Section 684AA: Certain provisions of Local Government Act 2002 to apply to bylaws made under this Act](sections/0684aa-certain-provisions-of-local-government-act-2002-to-apply-to-bylaws-mad.md)
-- [Section 684: Subject-matter of bylaws](sections/0684-subject-matter-of-bylaws.md)
+- [Section 684: Subject-matter of bylaws](sections/0684-subject-matter-of-bylaws.md) *(repealed)*
 - [Section 684A: Effect of Building Act 1991 on bylaws](sections/0684a-effect-of-building-act-1991-on-bylaws.md) *(repealed)*
 
 *Navigation bylaws*
