@@ -2,7 +2,9 @@
 
 *Made under s 2*
 
-Definitions—In this Schedule,—
+### Definitions
+
+In this schedule,—
 
 **axle** means 1 or more shafts, spindles, or bearings in the same vertical transverse plane by means of which, in conjunction with wheels mounted on those shafts, spindles, or bearings, a portion of the weight of the vehicle is transmitted to the roadway; and in particular—
 
@@ -24,24 +26,24 @@ Definitions—In this Schedule,—
 
 | *Class of motor vehicle* | *Vehicle type number* |  |  |
 | --- | --- | --- | --- |
-| 1. | Powered vehicles with 2 axles with: |  |  |
+| 1 | Powered vehicles with 2 axles with: |  |  |
 |  | (a) | 1 single-tyred spaced axle and 1 twin-tyred spaced axle | 2 |
 |  | (b) | any other configuration | 1 |
-| 2. | Powered vehicles with 3 axles with: |  |  |
+| 2 | Powered vehicles with 3 axles with: |  |  |
 |  | (a) | 1 single-tyred axle and 2 twin-tyred axles | 6 |
 |  | (b) | any other configuration | 5 |
-| 3. | Powered vehicles with 4 axles | 14 |  |
-| 4. | Powered vehicles with 5 or more axles | 19 |  |
-| 5. | Unpowered vehicles with 1 axle | 24 |  |
-| 6. | Unpowered vehicles with 2 axles with: |  |  |
+| 3 | Powered vehicles with 4 axles | 14 |  |
+| 4 | Powered vehicles with 5 or more axles | 19 |  |
+| 5 | Unpowered vehicles with 1 axle | 24 |  |
+| 6 | Unpowered vehicles with 2 axles with: |  |  |
 |  | (a) | single-tyred spaced axles | 27 |
 |  | (b) | twin-tyred close axles | 29 |
 |  | (c) | twin-tyred spaced axles | 30 |
 |  | (d) | any other configuration | 28 |
-| 7. | Unpowered vehicles with 3 axles with: |  |  |
+| 7 | Unpowered vehicles with 3 axles with: |  |  |
 |  | (a) | twin-tyred close axles | 33 |
 |  | (b) | any other configuration | 37 |
-| 8. | Unpowered vehicles with 4 or more axles | 43 |  |
+| 8 | Unpowered vehicles with 4 or more axles | 43 |  |
 
 ## History
 

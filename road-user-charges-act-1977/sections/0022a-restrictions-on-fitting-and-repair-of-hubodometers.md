@@ -11,10 +11,9 @@
 ## History
 
 - Section 22A: inserted, on 23 November 1979, by section 11(1) of the Road User Charges Amendment Act 1979 (1979 No 65).
+- Section 22A(1): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 22A(1): amended, on 28 October 1986, by section 13 of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 22A(2): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 22A(2): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
-- Section 22A(2): amended, on 30 April 1986, by section 56(2) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
-- Section 22A(3): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 22A(3): amended, on 1 April 1988, by section 4(1) of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 22A(4): substituted, on 1 April 1988, by section 4(2) of the Road User Charges Amendment Act 1988 (1988 No 46).

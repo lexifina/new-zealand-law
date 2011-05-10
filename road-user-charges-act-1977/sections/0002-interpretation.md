@@ -22,7 +22,7 @@
 
   - **(b)** any weight specified as the gross laden weight of the vehicle, or of a vehicle of that kind, by the Secretary for Transport, by notice in the *Gazette* or by notice to an owner of the vehicle:
 
-    provided that if, in respect of a motor vehicle, no evidence of any such weight has been adduced, the term **gross laden weight** means, in relation to that vehicle, the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry
+  provided that if, in respect of a motor vehicle, no evidence of any such weight has been adduced, the term **gross laden weight** means, in relation to that vehicle, the total of the unladen weight of the vehicle and the weight of the maximum load that the vehicle may safely carry
 
   **gross weight**, in relation to a motor vehicle, means the weight which is transmitted to the road surface through the axle or group of axles of the vehicle, and includes all weight exerted on that vehicle by any other vehicle:
 
@@ -49,8 +49,6 @@
   - **(a)** a vehicle that the Director has declared is not a motor vehicle under section 168A of the Land Transport Act 1998; or
 
   - **(b)** a mobility device as defined in section 2(1) of the Land Transport Act 1998
-
-  **motor spirits duty** has the same meaning as in section 187(1) of the Transport Act 1962 (as substituted by section 2 of the Transport Amendment Act 1975)
 
   **off-road motor vehicle** means a motor vehicle of a class specified in Schedule 2
 
@@ -104,7 +102,7 @@
 
   **vehicle type number**, in relation to a motor vehicle, means the number prescribed, in Schedule 2 (in the case of an off-road motor vehicle) or Schedule 1 (in the case of any other motor vehicle), as the vehicle type number for the class of motor vehicle to which the motor vehicle belongs
 
-  **weight**, in relation to an axle, a group of axles, or a motor vehicle, means the weight, or (as the case may be), the sum of the weights, recorded on a weighing device of a type approved by the Minister of Police for the purposes of the definition of the term **weight** in the Land Transport Act 1998, and used in a manner prescribed by the Minister of Police by notice in the Gazette for the purposes of that term under that Act
+  **weight**, in relation to an axle, a group of axles, or a motor vehicle, means the weight or (as the case may be), the sum of the weights, recorded on a weighing device of a type approved by the Minister of Police for the purposes of the definition of the term weight in the Land Transport Act 1998, and used in a manner prescribed by the Minister of Police by notice in the *Gazette* for the purposes of that term under that Act
 
   **year** means a period of 12 months ending with the last day of June.
 
@@ -125,17 +123,16 @@
 - Section 2(1) *Commissioner*: repealed, on 1 April 1988, by section 2(1) of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 2(1) *distance licence*: amended, on 1 April 1993, by section 2(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
 - Section 2(1) *distance to which the licence relates*: substituted, on 1 April 1993, by section 2(2) of the Road User Charges Amendment Act 1992 (1992 No 114).
-- Section 2(1) *gross laden weight*: amended, on 1 April 1982, by section 2(2) of the Road User Charges Amendment Act 1981 (1981 No 29).
+- Section 2(1) *gross laden weight* proviso: amended, on 1 April 1982, by section 2(2) of the Road User Charges Amendment Act 1981 (1981 No 29).
 - Section 2(1) *gross weight*: substituted, on 28 October 1986, by section 2(1) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 2(1) *issuing officer*: substituted, on 1 April 1988, by section 2(2) of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 2(1) *licence category*: repealed, on 21 October 1982, by section 3(5) of the Road User Charges Amendment Act 1982 (1982 No 29).
 - Section 2(1) *light electric motor vehicle*: inserted, on 11 August 2009, by section 4 of the Road User Charges Amendment Act 2009 (2009 No 27).
+- Section 2(1) *motor spirits duty*: repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *motor vehicle*: amended, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *motor vehicle* paragraph (a): inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *motor vehicle* paragraph (b): inserted, on 22 June 2005, by section 95(5) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *owner*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) *petrol*: substituted, on 1 October 1982, by section 4(1) of the Transport Amendment Act (No 2) 1982 (1982 No 10).
-- Section 2(1) *petrol* paragraph (a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 2(1) *petrol* paragraph (a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 2(1) *Registrar*: substituted, on 30 April 1997, by section 2(1) of the Road User Charges Amendment Act 1997 (1997 No 7).
 - Section 2(1) *registration plate*: substituted, on 30 April 1986, by section 56(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986 (1986 No 6).
 - Section 2(1) *registration plate*: amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -146,6 +143,5 @@
 - Section 2(1) *vehicle*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) *weight*: substituted, on 28 October 1986, by section 2(2) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 2(1) *weight*: amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
-- Section 2(1) *weight*: amended, on 30 April 1997, by section 2(2) of the Road User Charges Amendment Act 1997 (1997 No 7).
 - Section 2(1) *year*: amended, on 1 October 1989, by section 2 of the Road User Charges Amendment Act 1989 (1989 No 79).
 - Section 2(3): repealed, on 1 October 1989, by section 3(1) of the Road User Charges Amendment Act 1989 (1989 No 79).

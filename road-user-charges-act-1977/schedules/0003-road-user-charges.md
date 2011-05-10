@@ -4,6 +4,8 @@
 
 ### Part 1: Charge rates for distance licences
 
+> Schedule 3 Part 1: substituted, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+
 | *Maximum gross weight (in tonnes) to be specified in licence* |  | *Vehicle type number ($ per 1 000 kilometres or 621 miles of distance to which licence relates)* |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  |  |  |  |  |  |
@@ -128,31 +130,9 @@
 
 > Schedule 3 Part 1: amended, on 1 October 2010, by clause 4 of the Road User Charges (Rates) Order 2010 (SR 2010/243).
 
-> Schedule 3 Part 1: amended, on 1 October 2009, by clause 4 of the Road User Charges (Rates) Order 2009 (SR 2009/220).
-
-> Schedule 3 Part 1: amended, on 1 July 2008, by clause 4 of the Road User Charges (Rates) Order 2008 (SR 2008/178).
-
-> Schedule 3 Part 1: amended, on 1 April 2007, by clause 4 of the Road User Charges (Rates) Order (No 2) 2007 (SR 2007/82).
-
-> Schedule 3 Part 1: amended, on 1 April 2007, by clause 4 of the Road User Charges (Rates) Order 2007 (SR 2007/38).
-
-> Schedule 3 Part 1: amended, on 1 April 2006, by clause 4 of the Road User Charges (Rates) Order 2006 (SR 2006/31).
-
-> Schedule 3 Part 1: amended, on 1 April 2005, by clause 4 of the Road User Charges (Rates) Order 2005 (SR 2005/39).
-
-> Schedule 3 Part 1: amended, on 1 April 2002, by clause 7 of the Road User Charges (Rates) Order 2002 (SR 2002/48).
-
-> Schedule 3 Part 1: amended, on 1 July 1998, by clause 2 of the Road User Charges (Rates) Order 1998 (SR 1998/110).
-
-> Schedule 3 Part 1: amended, on 8 July 1996, by clause 2(1) of the Road User Charges (Rates) Order 1996 (SR 1996/138).
-
-> Schedule 3 Part 1: amended, on 1 July 1989, by clause 2 of the Road User Charges (Rates) Order 1989 (SR 1989/134).
-
-> Schedule 3 Part 1: amended, on 1 April 1987, by clause 2 of the Road User Charges (Rates) Order 1987 (SR 1987/65).
-
-> Schedule 3 Part 1: amended, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
-
 ### Part 2: Charge rates for supplementary licences
+
+> Schedule 3 Part 2: substituted, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
 
 | *Maximum gross weight (in tonnes) to be specified in licence* |  | *Vehicle type number ($ per 50 kilometres or 31 miles of distance to which licence relates)* |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -192,13 +172,12 @@
 | Incremental rate |  | 405.21 | 265.12 | 72.65 | 61.21 | 27.16 |
 | 50 |  | 6,870.81 | 4,498.00 | 1,237.92 | 1,044.21 | 467.50 |
 | Incremental rate |  | 736.72 | 481.98 | 131.98 | 111.18 | 49.26 |
-|  |  | *19* | *24* | *27* | *28* | *29* |
-| 1 |  | 2.15 | 0.80 | 0.76 | 0.76 | 0.75 |
-| 2 |  | 2.15 | 0.80 | 0.76 | 0.76 | 0.75 |
 
 | *Maximum gross weight (in tonnes) to be specified in licence* |  | *Vehicle type number ($ per 50 kilometres or 31 miles of distance to which licence relates)* |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 |  |  | *19* | *24* | *27* | *28* | *29* |
+| 1 |  | 2.15 | 0.80 | 0.76 | 0.76 | 0.75 |
+| 2 |  | 2.15 | 0.80 | 0.76 | 0.76 | 0.75 |
 | 3 |  | 2.25 | 1.21 | 1.00 | 0.98 | 0.94 |
 | 4 |  | 2.25 | 2.01 | 1.34 | 1.29 | 1.18 |
 | 5 |  | 2.25 | 3.51 | 1.88 | 1.77 | 1.48 |
@@ -232,7 +211,9 @@
 | Incremental rate |  | 11.71 | 1,335.25 | 374.60 | 305.60 | 136.83 |
 | 50 |  | 205.78 | 22,622.00 | 6,350.82 | 5,182.13 | 2,323.50 |
 | Incremental rate |  | 21.16 | 2,427.92 | 681.05 | 555.58 | 248.68 |
+
 |  |  | *30* | *33* | *37* | *43* |  |
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 |  | 0.75 | 0.75 | 0.75 | 0.75 |  |
 | 2 |  | 0.75 | 0.75 | 0.75 | 0.75 |  |
 | 3 |  | 0.95 | 0.92 | 0.92 | 0.92 |  |
@@ -256,10 +237,6 @@
 | 21 |  | 91.88 | 23.85 | 28.36 | 12.69 |  |
 | 22 |  | 110.04 | 28.09 | 33.53 | 14.69 |  |
 | 23 |  | 130.82 | 32.92 | 39.42 | 16.96 |  |
-
-| *Maximum gross weight (in tonnes) to be specified in licence* |  | *Vehicle type number ($ per 50 kilometres or 31 miles of distance to which licence relates)* |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  | *30* | *33* | *37* | *43* |  |
 | 24 |  | 154.48 | 38.41 | 46.11 | 19.53 |  |
 | 25 |  | 181.26 | 44.60 | 53.67 | 22.42 |  |
 | 26 |  | 211.44 | 51.57 | 62.18 | 25.66 |  |
@@ -275,35 +252,13 @@
 
 > Schedule 3 Part 2: amended, on 1 October 2010, by clause 5 of the Road User Charges (Rates) Order 2010 (SR 2010/243).
 
-> Schedule 3 Part 2: amended, on 1 October 2009, by clause 5 of the Road User Charges (Rates) Order 2009 (SR 2009/220).
-
-> Schedule 3 Part 2: amended, on 1 July 2008, by clause 5 of the Road User Charges (Rates) Order 2008 (SR 2008/178).
-
-> Schedule 3 Part 2: amended, on 1 April 2007, by clause 5 of the Road User Charges (Rates) Order (No 2) 2007 (SR 2007/82).
-
-> Schedule 3 Part 2: amended, on 1 April 2007, by clause 5 of the Road User Charges (Rates) Order 2007 (SR 2007/38).
-
-> Schedule 3 Part 2: amended, on 1 April 2006, by clause 5 of the Road User Charges (Rates) Order 2006 (SR 2006/31).
-
-> Schedule 3 Part 2: amended, on 1 April 2005, by clause 5 of the Road User Charges (Rates) Order 2005 (SR 2005/39).
-
-> Schedule 3 Part 2: amended, on 1 April 2002, by clause 7 of the Road User Charges (Rates) Order 2002 (SR 2002/48).
-
-> Schedule 3 Part 2: amended, on 1 July 1998, by clause 3 of the Road User Charges (Rates) Order 1998 (SR 1998/110).
-
-> Schedule 3 Part 2: amended, on 8 July 1996, by clause 2(1) of the Road User Charges (Rates) Order 1996 (SR 1996/138).
-
-> Schedule 3 Part 2: amended, on 1 July 1989, by clause 2 of the Road User Charges (Rates) Order 1989 (SR 1989/134).
-
-> Schedule 3 Part 2: amended, on 1 April 1987, by clause 2 of the Road User Charges (Rates) Order 1987 (SR 1987/65).
-
-> Schedule 3 Part 2: amended, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
-
 ### Part 3: Charge rates for time licences
+
+> Schedule 3 Part 3: substituted, on 1 April 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
 
 | *Maximum gross weight (in tonnes) to be specified in licence* | *Vehicle type number ($ per annum)* |  |  |
 | --- | --- | --- | --- |
-|  | *70-81* | *82-87* | *88-91* |
+|  | *70–81* | *82–87* | *88–91* |
 | 1 | 22.62 | 56.57 | 113.15 |
 | 2 | 25.27 | 63.17 | 126.35 |
 | 3 | 29.16 | 72.88 | 145.78 |
@@ -336,30 +291,22 @@
 | 30 | 664.88 | 1,662.21 | 3,324.42 |
 | Incremental rate | 30.97 | 77.42 | 154.84 |
 
-> Schedule 3 Part 3: amended, on 1 April 2002, by clause 7 of the Road User Charges (Rates) Order 2002 (SR 2002/48).
+> Schedule 3 Part 3: amended, on 1 April 2002, by clause 5 of the Road User Charges (Rates) Order 2002 (SR 2002/48).
 
-> Schedule 3 Part 3: amended, on 1 July 1998, by clause 4 of the Road User Charges (Rates) Order 1998 (SR 1998/110).
-
-> Schedule 3 Part 3: amended, on 8 July 1996, by clause 2(1) of the Road User Charges (Rates) Order 1996 (SR 1996/138).
-
-> Schedule 3 Part 3: amended, on 1 July 1989, by clause 2 of the Road User Charges (Rates) Order 1989 (SR 1989/134).
-
-> Schedule 3 Part 3: amended, on 1 April 1987, by clause 2 of the Road User Charges (Rates) Order 1987 (SR 1987/65).
-
-> Schedule 3 Part 3: amended, on 1 April 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+> Schedule 3 Part 3: amended, on 8 July 1996, by clause 2(1) of the Road User Charges (Rates) Order 1996 (SR 1996/138).
 
 ### Part 4: Miscellaneous provisions
 
+> Schedule 3 Part 4: substituted, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+
 ## 1: Definition of incremental rate
 
-In this Schedule, the term **incremental rate** means the incremental rate per tonne for maximum gross weights between the immediately preceding maximum gross weight and the immediately following gross weight (if any).
+In this schedule, the term **incremental rate** means the incremental rate per tonne for maximum gross weights between the immediately preceding maximum gross weight and the immediately following gross weight (if any).
 
 ## 2: Provisions relating to road user charges for time licences
 
 In calculating the road user charges payable in respect of a time licence for a period that has already commenced, the amount arrived at in accordance with Part 3 shall be reduced by one-third (in the case of a licence for a quarter) or one-twelfth (in the case of a licence for a year) for every whole month between the commencement of the period and the date of issue.
 
-> Schedule 3 Part 4: amended, on 1 July 1989, by clause 2 of the Road User Charges (Rates) Order 1989 (SR 1989/134).
+## History
 
-> Schedule 3 Part 4: amended, on 1 April 1987, by clause 2 of the Road User Charges (Rates) Order 1987 (SR 1987/65).
-
-> Schedule 3 Part 4: amended, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).
+- Schedule 3: substituted, on 1 February 1985, by section 3(1) of the Road User Charges Amendment Act (No 2) 1984 (1984 No 23).

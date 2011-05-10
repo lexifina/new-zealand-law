@@ -4,11 +4,11 @@
 
 - **(2)** In giving reasons for an assessment under this section a District Court Judge need not indicate how the assessment is calculated or what licences he considers ought to have been obtained.
 
-- **(3)** Every assessment made by a District Court Judge under this section shall be delivered by him in open Court.
+- **(3)** Every assessment made by a District Court Judge under this section shall be delivered by him in open court.
 
 - **(4)** A District Court Judge may, when delivering an assessment, state the date from which the amount of the assessment shall be payable to the chief executive pursuant to subsection (5), which date may be earlier than the date the assessment is so delivered.
 
-- **(5)** Where a District Court Judge makes an assessment under this section, the amount of the assessment shall, from the date the Judge delivers his assessment (or such other date, if any, as the Judge specifies pursuant to subsection (4)), be payable to the chief executive by the person specified in the chief executive's application under section 18A; and, until paid in full to the chief executive, the amount shall constitute a debt due to the Crown by the person and may be recovered accordingly in any Court of competent jurisdiction.
+- **(5)** Where a District Court Judge makes an assessment under this section, the amount of the assessment shall, from the date the Judge delivers his assessment (or such other date, if any, as the Judge specifies pursuant to subsection (4)), be payable to the chief executive by the person specified in the chief executive's application under section 18A; and, until paid in full to the chief executive, the amount shall constitute a debt due to the Crown by the person and may be recovered accordingly in any court of competent jurisdiction.
 
 ## History
 

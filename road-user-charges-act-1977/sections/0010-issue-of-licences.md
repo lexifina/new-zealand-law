@@ -2,7 +2,7 @@
 
 - **(1)** Every licence shall be in the prescribed form and colour and contain the prescribed information.
 
-- **(2)** No licence shall relate to more than one vehicle.
+- **(2)** No licence shall relate to more than 1 vehicle.
 
 - **(3)** Licences may be issued—
 

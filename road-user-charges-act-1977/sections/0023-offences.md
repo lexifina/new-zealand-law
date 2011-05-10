@@ -12,9 +12,9 @@
 
   - **(ca)** operates on a road any motor vehicle for which a licence is required that does not have such a licence displayed as required by section 19; or
 
-  - **(d)** displays or causes to be displayed on any motor vehicle anything (not being a licence) that is likely to be mistaken for a licence; or any licence that is not current (other than a licence that immediately precedes, or immediately follows the current licence) or is no longer valid or that does not relate to the motor vehicle; or
+  - **(d)** displays or causes to be displayed on any motor vehicle anything (not being a licence) that is likely to be mistaken for a licence; or any licence that is not current (other than a licence that immediately precedes, or immediately follows, the current licence) or is no longer valid or that does not relate to the motor vehicle; or
 
-  - **(e)** operates any motor vehicle that has displayed on it anything (not being a licence) that is likely to be mistaken for a licence, or any licence that is not current (other than a licence that immediately precedes, or immediately follows the current licence) or is no longer valid or that does not relate to the motor vehicle; or
+  - **(e)** operates any motor vehicle that has displayed on it anything (not being a licence) that is likely to be mistaken for a licence, or any licence that is not current (other than a licence that immediately precedes, or immediately follows, the current licence) or is no longer valid or that does not relate to the motor vehicle; or
 
   - **(ea)** fails without reasonable excuse to comply with any requirement made under section 17A(1); or
 
@@ -44,7 +44,7 @@
 
   the owner of the motor vehicle commits an offence against this Act, and is liable on summary conviction to a fine not exceeding $15,000.
 
-- **(2A)** It shall be a defence in proceedings for an offence against paragraph (d) or paragraph (e) or paragraph (eb) of subsection (1) of this section if the defendant produces proof of purchase of a licence under section 10(5).
+- **(2A)** It shall be a defence in proceedings for an offence against paragraph (d) or paragraph (e) or paragraph (eb) of subsection (1) if the defendant produces proof of purchase of a licence under section 10(5).
 
 - **(3)** It shall be a defence in proceedings for an offence of operating a motor vehicle on a road without the appropriate distance licence or supplementary licence if the defendant proves that—
 
@@ -52,7 +52,7 @@
 
   - **(b)** an appropriate licence covering the distance for which the motor vehicle was on a road in contravention of this Act was obtained for the motor vehicle forthwith after the commission of the alleged offence.
 
-- **(3A)** It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the reading of the distance recorder is more than the maximum reading specified in the licence displayed in the vehicle at the time of the offence, if the Court is satisfied that—
+- **(3A)** It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the reading of the distance recorder is more than the maximum reading specified in the licence displayed in the vehicle at the time of the offence, if the court is satisfied that—
 
   - **(a)** the reading of the distance recorder did not exceed by more than 500 kilometres that maximum reading; and
 
@@ -60,7 +60,7 @@
 
   - **(c)** as soon as reasonably practical after the offence was drawn to the attention of the defendant, a further licence was purchased specifying not less than the maximum gross weight of the motor vehicle and for a distance of not less than the amount by which the reading of the distance recorder exceeded the maximum reading of the licence displayed in the vehicle at the time of the offence.
 
-- **(3B)** It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the gross weight of that motor vehicle is more than the maximum gross weight specified in the licence carried or displayed on that motor vehicle, if the Court is satisfied that, having regard to the maximum gross weights specified in the licences carried or displayed on any other attached vehicles, and to the actual gross weights of those attached vehicles, sufficient payment has been made in total to cover the charges that apply for the actual loadings on the individual vehicles at the time of the offence.
+- **(3B)** It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the gross weight of that motor vehicle is more than the maximum gross weight specified in the licence carried or displayed on that motor vehicle, if the court is satisfied that, having regard to the maximum gross weights specified in the licences carried or displayed on any other attached vehicles, and to the actual gross weights of those attached vehicles, sufficient payment has been made in total to cover the charges that apply for the actual loadings on the individual vehicles at the time of the offence.
 
 - **(3C)** It shall be a defence in proceedings for an offence of operating a motor vehicle on a road when the distance licence carried or displayed on the motor vehicle specifies the wrong vehicle type number of that motor vehicle if the defendant proves that—
 
@@ -96,11 +96,11 @@
 
 - **(5)** Notwithstanding section 14 of the Summary Proceedings Act 1957, any information in respect of any offence against this Act or against any regulations made thereunder may be laid at any time within 2 years from the time when the matter of the information arose.
 
-- **(6)** Any offence against this Act that is specified in Part 4 of Schedule 2 to the Transport Act 1962 as an excess weight offence or a distance recorder offence or as an infringement offence under the Land Transport Act 1998 may be proceeded with as an infringement offence in accordance with section 42A of that Act or the Land Transport Act 1998.
+- **(6)** Any offence against this Act that is specified in Schedule 4 as an excess weight offence or a distance recorder offence or as an infringement offence under the Land Transport Act 1998 may be proceeded with as an infringement offence in accordance with the Land Transport Act 1998.
 
-- **(7)** For the avoidance of doubt, it is hereby declared that, in any proceedings for an offence of operating a motor vehicle on a road in contravention of section 5 or section 6, it is not necessary for the prosecution to prove that any licence required to be carried on the vehicle either had been or had not been displayed in accordance with section 19 of this Act.
+- **(7)** For the avoidance of doubt, it is hereby declared that, in any proceedings for an offence of operating a motor vehicle on a road in contravention of section 5 or section 6, it is not necessary for the prosecution to prove that any licence required to be carried on the vehicle either had been or had not been displayed in accordance with section 19.
 
-- **(8)** Where a person breaches the requirements of a licence in more than one particular, each such breach, to the extent that it constitutes an offence against this Act, constitutes a separate offence.
+- **(8)** Where a person breaches the requirements of a licence in more than 1 particular, each such breach, to the extent that it constitutes an offence against this Act, constitutes a separate offence.
 
 ## History
 
@@ -131,7 +131,6 @@
 - Section 23(3D): inserted, on 28 October 1986, by section 14(3) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 23(4): substituted, on 22 December 1980, by section 8 of the Road User Charges Amendment Act 1980 (1980 No 71).
 - Section 23(4A): inserted, on 22 December 1980, by section 8 of the Road User Charges Amendment Act 1980 (1980 No 71).
-- Section 23(6): added, on 1 October 1989, by section 14(6) of the Road User Charges Amendment Act 1989 (1989 No 79).
-- Section 23(6): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 23(6): substituted, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 23(7): added, on 29 July 1995, by section 2 of the Road User Charges Amendment Act 1995 (1995 No 46).
 - Section 23(8): added, on 30 April 1997, by section 3 of the Road User Charges Amendment Act 1997 (1997 No 7).

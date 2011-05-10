@@ -4,13 +4,13 @@
 
 - **(1A)** An Order in Council made under this section that increases all or any of the rates of road user charges specified in Schedule 3 comes into force 42 days after the date of its notification in the *Gazette*, or on any later date that may be specified in the order.
 
-- **(2)** Every Order in Council made under this section shall be laid before the House of Representatives not later than the sixteenth sitting day of the House of Representatives after the day on which it is made.
+- **(2)** Every Order in Council made under this section shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which it is made.
 
 - **(3)** Every Order in Council made under this section shall,—
 
-  - **(a)** where the Order in Council is made on or before the 30th day of June in any year, expire on the close of the 31st day of December of that year except so far as it is expressly validated or confirmed by Act of Parliament passed during that year; and
+  - **(a)** where the Order in Council is made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly validated or confirmed by Act of Parliament passed during that year; and
 
-  - **(b)** where the Order in Council is made on or after the 1st day of July in any year, expire on the close of the 31st day of December in the following year except so far as it is expressly validated or confirmed by Act of Parliament passed before the end of that following year.
+  - **(b)** where the Order in Council is made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly validated or confirmed by Act of Parliament passed before the end of that following year.
 
 - **(4)** If any Order in Council or any provision of any Order in Council expires by virtue of subsection (3), the road user charge rate or rates altered by that Order in Council or provision shall, from the expiry of that Order in Council or provision and until it is or they are again altered, be the same as it was or they were immediately before that Order in Council or provision came into force.
 

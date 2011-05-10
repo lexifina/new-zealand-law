@@ -13,6 +13,7 @@
 ## History
 
 - Section 15(1): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
-- Section 15(1): amended, on 28 October 1986, by section 5 of the Road User Charges Amendment Act 1986 (1986 No 77).
+- Section 15(1): amended, on 28 October 1986, by section 5(a) of the Road User Charges Amendment Act 1986 (1986 No 77).
+- Section 15(1): amended, on 28 October 1986, by section 5(b) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 15(2): amended, on 23 November 1979, by section 5(3) of the Road User Charges Amendment Act 1979 (1979 No 65).
 - Section 15(3): added, on 1 October 1989, by section 6 of the Road User Charges Amendment Act 1989 (1989 No 79).

@@ -13,6 +13,8 @@
 ## History
 
 - Section 18A: inserted, on 22 December 1980, by section 6 of the Road User Charges Amendment Act 1980 (1980 No 71).
+- Section 18A heading: amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 18A(1): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 18A(1)(b): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 18A(2): substituted, on 1 April 1993, by section 9 of the Road User Charges Amendment Act 1992 (1992 No 114).
 - Section 18A(3): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).

@@ -4,7 +4,7 @@
 
 - **(2)** Amounts to which this section applies must be paid to the relevant prescribed recipient.
 
-- **(3)** However, if there is no prescribed recipient to whom any amounts to which this section applies must be paid, those amounts must be paid into the Crown Bank Account.
+- **(3)** However, if there is no prescribed recipient to whom any amounts to which this section applies must be paid, those amounts must be paid into a Crown Bank Account.
 
 - **(4)** For the purposes of this section, **prescribed recipient** means the person who is specified in regulations made under this Act or any other enactment as the person to whom any amounts to which this section applies are payable.
 

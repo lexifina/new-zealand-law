@@ -40,17 +40,19 @@
 ## History
 
 - Section 17(1): substituted, on 23 November 1979, by section 7(2) of the Road User Charges Amendment Act 1979 (1979 No 65).
-- Section 17(1): amended, on 1 April 1986, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 17(1): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 17(1)(a): amended, on 28 October 1986, by section 8(a) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 17(1)(b): repealed, on 25 March 2002, by section 5(2)(a) of the Road User Charges Amendment Act 2002 (2002 No 4).
+- Section 17(1)(c): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 17(1)(c)(i): amended, on 28 October 1986, by section 8(b) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 17(1)(c)(ii): repealed, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
 - Section 17(1)(c)(iii): repealed, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
 - Section 17(1)(c)(iv): amended, on 28 October 1986, by section 8(b) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 17(1)(c)(v): repealed, on 1 April 1993, by section 7(1) of the Road User Charges Amendment Act 1992 (1992 No 114).
+- Section 17(1)(d): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
 - Section 17(1)(d): amended, on 28 October 1986, by section 8(d) of the Road User Charges Amendment Act 1986 (1986 No 77).
-- Section 17(2): amended, on 1 April 1986, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
-- Section 17(2): amended, on 23 November 1979, by section 7(2) of the Road User Charges Amendment Act 1979 (1979 No 65).
+- Section 17(2): amended, on 1 April 1988, by section 3 of the Road User Charges Amendment Act 1988 (1988 No 46).
+- Section 17(2): amended, on 23 November 1979, by section 7(3) of the Road User Charges Amendment Act 1979 (1979 No 65).
 - Section 17(3)(a): amended, on 25 March 2002, by section 5(2)(b) of the Road User Charges Amendment Act 2002 (2002 No 4).
 - Section 17(3)(b): amended, on 25 March 2002, by section 5(2)(c) of the Road User Charges Amendment Act 2002 (2002 No 4).
 - Section 17(4): added, on 1 October 1989, by section 8 of the Road User Charges Amendment Act 1989 (1989 No 79).

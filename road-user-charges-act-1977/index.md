@@ -23,7 +23,7 @@
 *Issue of licences*
 
 - [Section 8: Applications for licences](sections/0008-applications-for-licences.md)
-- [Section 9: Road User Charges](sections/0009-road-user-charges.md)
+- [Section 9: Road user charges](sections/0009-road-user-charges.md)
 - [Section 10: Issue of licences](sections/0010-issue-of-licences.md)
 - [Section 10A: Current licence to be delivered to purchaser on sale of vehicle](sections/0010a-current-licence-to-be-delivered-to-purchaser-on-sale-of-vehicle.md)
 - [Section 11: Issue of new licence where mistake made](sections/0011-issue-of-new-licence-where-mistake-made.md)
@@ -52,11 +52,12 @@
 - [Section 19: Display of licences](sections/0019-display-of-licences.md)
 - [Section 20: Power to alter rates of road user charges by Order in Council](sections/0020-power-to-alter-rates-of-road-user-charges-by-order-in-council.md)
 - [Section 21: Distance and supplementary licences for certain motor vehicles become invalid 1 month after road user charge rate increased](sections/0021-distance-and-supplementary-licences-for-certain-motor-vehicles-become.md)
-- [Section 21A: Additional charges for default in payment of amounts due](sections/0021a-additional-charges-for-default-in-payment-of-amounts-due.md)
+- [Section 21A: Additional charges for default in payment of amounts due under principal Act](sections/0021a-additional-charges-for-default-in-payment-of-amounts-due-under-princip.md)
 - [Section 22: Road user charges to be paid into national land transport fund](sections/0022-road-user-charges-to-be-paid-into-national-land-transport-fund.md)
 - [Section 22AA: Other amounts received under this Act](sections/0022aa-other-amounts-received-under-this-act.md)
 - [Section 22A: Restrictions on fitting and repair of hubodometers](sections/0022a-restrictions-on-fitting-and-repair-of-hubodometers.md)
 - [Section 22B: Restrictions on sale of hubodometers](sections/0022b-restrictions-on-sale-of-hubodometers.md)
+- [Section 22C: Removal and retention of hubodometers for enforcement purposes](sections/0022c-removal-and-retention-of-hubodometers-for-enforcement-purposes.md)
 - [Section 23: Offences](sections/0023-offences.md)
 - [Section 23A: Evidence in proceedings](sections/0023a-evidence-in-proceedings.md)
 - [Section 23B: Admissibility of certain statements](sections/0023b-admissibility-of-certain-statements.md)
@@ -65,6 +66,8 @@
 - [Section 24: Regulations and Orders in Council](sections/0024-regulations-and-orders-in-council.md)
 
 ### Part 2: Amendments to other Acts
+
+> Heading: repealed, on 1 October 1989, pursuant to section 116(1) of the Government Roading Powers Act 1989 (1989 No 75).
 
 
 *Amendments to Transport Act 1962*
@@ -90,3 +93,4 @@
 - [Schedule 1: Vehicle type numbers for distance and supplementary licences](schedules/0001-vehicle-type-numbers-for-distance-and-supplementary-licences.md)
 - [Schedule 2: Off-road motor vehicles](schedules/0002-off-road-motor-vehicles.md)
 - [Schedule 3: Road user charges](schedules/0003-road-user-charges.md)
+- [Schedule 4: Offences against Act](schedules/0004-offences-against-act.md)

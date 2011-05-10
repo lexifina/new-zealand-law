@@ -29,6 +29,7 @@
 - Section 19(1)(b): amended, on 28 October 1986, by section 11(b) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 19(1)(b)(i): amended, on 28 October 1986, by section 11(c) of the Road User Charges Amendment Act 1986 (1986 No 77).
 - Section 19(2): added, on 1 October 1989, by section 10(2) of the Road User Charges Amendment Act 1989 (1989 No 79).
+- Section 19(2): amended, on 1 July 1992, by section 36 of the Transport Amendment Act (No 2) 1992 (1992 No 67).
 - Section 19(3): added, on 1 April 1993, by section 10 of the Road User Charges Amendment Act 1992 (1992 No 114).
-- Section 19(3): amended, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
+- Section 19(3)(a): amended, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
 - Section 19(4): added, on 1 April 1993, by section 10 of the Road User Charges Amendment Act 1992 (1992 No 114).

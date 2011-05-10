@@ -1,6 +1,6 @@
-# Section 21A: Additional charges for default in payment of amounts due
+# Section 21A: Additional charges for default in payment of amounts due under principal Act
 
-- **(1)** Subject to subsection (3), if any debt due to the Crown by virtue of this Act (being a road user charge, administration fee, assessment under section 18C or section 18D, amount payable under section 8(3), or part thereof) is not paid to the Crown within 3 months of the date it first becomes due, an amount calculated in accordance with subsection (2) shall be added to the debt by way of an additional charge and may be recovered accordingly by the Crown from the person who owed the debt in any Court of competent jurisdiction.
+- **(1)** Subject to subsection (3), if any debt due to the Crown by virtue of this Act (being a road user charge, administration fee, assessment under section 18C or section 18D, amount payable under section 8(3), or part thereof) is not paid to the Crown within 3 months of the date it first becomes due, an amount calculated in accordance with subsection (2) shall be added to the debt by way of an additional charge and may be recovered accordingly by the Crown from the person who owed the debt in any court of competent jurisdiction.
 
 - **(2)** For the purposes of subsection (1), an additional charge shall be an amount equal to 10% of the debt.
 
