@@ -16,7 +16,7 @@
 
 - **(5)** Section 199(5) is repealed; and section 199(7) and (8) are consequentially amended by omitting any of subsections (4) to (6) and substituting in each case subsection (4) or (6).
 
-- **(6)** Section 199 is amended by adding the following subsections:
+- **(6)** Section 199 is amended by inserting the following subsections after subsection (8):
 
   - **(9)** The national register may, but need not, continue to show organ donor information, despite the repeals and revocations effected by sections 87 and 88 of the Human Tissue Act 2008, while that information continues to be shown on the relevant driver licence in accordance with section 28B.
 
@@ -27,3 +27,7 @@
     - **(b)** by the national register, under subsection (9).
 
   - **(11)** Subsection (10) overrides subsection (9).
+
+## History
+
+- Section 87(6): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
