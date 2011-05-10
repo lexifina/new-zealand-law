@@ -8,7 +8,7 @@
 
   - **(c)** to enter into any agreement with any individual workers or any society of workers employed in connection with such carriage of passengers or goods by water who are not bound by any such award or agreement or covered by the membership rule of a union registered under the Labour Relations Act 1987.
 
-- **(2)** Nothing in Part 7 , or in the State Services Conditions of Employment Act 1977, shall apply with respect to any master, officer, or seaman who is employed pursuant to this section, or with respect to any application for such employment made by any employee to whom the said Part 7 applies.
+- **(2)** Nothing in Part 7, or in the State Services Conditions of Employment Act 1977, shall apply with respect to any master, officer, or seaman who is employed pursuant to this section, or with respect to any application for such employment made by any employee to whom the said Part 7 applies.
 
 - **(3)**
 
@@ -26,11 +26,11 @@
 
 - **(5)** All persons employed under this section shall in the performance of their duties observe instructions issued from time to time by the Corporation with respect to those duties.
 
-- **(6)** In this section the terms *master*, *officer*, and *seaman* have the same meanings as in the Shipping and Seamen Act 1952.
+- **(6)** In this section the terms **master**, **officer**, and **seaman** have the same meanings as in the Shipping and Seamen Act 1952.
 
 ## History
 
-- Section 17(1)(b): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
-- Section 17(1)(c): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
-- Section 17(2): substituted, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
-- Section 17(3): repealed, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
+- Section 17(1)(b): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
+- Section 17(1)(c): substituted, on 1 August 1987, by section 3(1) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
+- Section 17(2): substituted, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).
+- Section 17(3): repealed, on 1 August 1987, by section 3(2) of the New Zealand Railways Corporation Amendment Act 1987 (1987 No 80).

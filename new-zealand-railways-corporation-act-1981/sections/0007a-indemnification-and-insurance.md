@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 7A: inserted, on 6 August 2010, by section 8 of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 7A: inserted, on 6 August 2010, by section 8 of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).

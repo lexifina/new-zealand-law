@@ -12,7 +12,7 @@
 
 - **(2)** For the purposes of subsection (1)(a) the expression **land** includes, whether together with or separately from the surface of the land,—
 
-  - **(a)** the whole or any portion of the air space above the land:
+  - **(a)** the whole or any portion of the airspace above the land:
 
   - **(b)** the whole or any portion of the subsoil.
 
@@ -38,8 +38,8 @@
 
 ## History
 
-- Heading to section 33: amended, on 22 October 2003, by section 3(1) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
-- Section 33(3)(b): substituted, on 22 October 2003, by section 3(2) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
-- Section 33(3)(c): inserted, on 22 October 2003, by section 3(2) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
-- Section 33(5): repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
-- Section 33(7): inserted, on 22 October 2003, by section 3(3) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
+- Section 33 heading: amended, on 22 October 2003, by section 3(1) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
+- Section 33(3) proviso paragraph (b): substituted, on 22 October 2003, by section 3(2) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
+- Section 33(3) proviso paragraph (c): added, on 22 October 2003, by section 3(2) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).
+- Section 33(5): repealed, on 29 June 1988, by section 209(1) of the Rating Powers Act 1988 (1988 No 97).
+- Section 33(7): added, on 22 October 2003, by section 3(3) of the New Zealand Railways Corporation Amendment Act 2003 (2003 No 88).

@@ -28,9 +28,10 @@
 
 ## History
 
-- Section 35(1): amended, on 6 August 2010, by section 9(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 35(1) proviso: repealed, on 6 August 2010, by section 9(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 35(2): amended, on 6 August 2010, by section 9(3) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 35(3): amended, on 6 August 2010, by section 9(4) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 35(4): amended on 1 April 1989, by section 25(2) of the Telecommunications Amendment Act 1988 (1988 No 164).
-- Section 35(6): added, on 6 August 2010, by section 9(5) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 35(1): amended, on 6 August 2010, by section 9(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 35(1) proviso: repealed, on 6 August 2010, by section 9(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 35(2): amended, on 6 August 2010, by section 9(3) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 35(3): amended, on 6 August 2010, by section 9(4) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 35(4): amended, on 1 April 1993, by section 173(2) of the Electricity Act 1992 (1992 No 122).
+- Section 35(4): amended, on 1 April 1989, by section 25(2) of the Telecommunications Amendment Act 1988 (1988 No 164).
+- Section 35(6): added, on 6 August 2010, by section 9(5) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).

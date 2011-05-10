@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 15(2): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 15(3): amended, on 6 August 2010, by section 5(2)(a) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 15(2): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 15(3): amended, on 6 August 2010, by section 5(2)(a) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).

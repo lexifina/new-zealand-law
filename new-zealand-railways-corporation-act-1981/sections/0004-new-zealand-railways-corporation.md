@@ -24,9 +24,9 @@
 
 ## History
 
-- Section 4(2): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
-- Section 4(3): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
-- Section 4(3): amended, on 6 August 2010, by section 6(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 4(6): substituted, on 6 August 2010, by section 6(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 4(7): substituted, on 6 August 2010, by section 6(3) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- The State Services Act 1962 and the State Services Conditions of Employment Act 1977 were repealed, as from 1 April 1988, by section 88(1) State Sector Act 1988 (1988 No 20).
+- Section 4(2): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 4(3): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 4(3): amended, on 6 August 2010, by section 6(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 4(6): substituted, on 6 August 2010, by section 6(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 4(7): substituted, on 6 August 2010, by section 6(3) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 4(9): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).

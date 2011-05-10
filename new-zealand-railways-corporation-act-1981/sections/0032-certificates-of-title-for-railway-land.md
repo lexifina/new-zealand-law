@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 32(1): amended, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 32(1): amended, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).

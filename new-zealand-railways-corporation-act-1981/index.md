@@ -65,6 +65,8 @@
 
 ### Part 4: Inquiries
 
+> Part 4: repealed, on 1 April 1993, pursuant to section 28(1) of the Railway Safety and Corridor Management Act 1992 (1992 No 111).
+
 - [Section 44: Appointment of Board of Inquiry as to matters affecting administration of railways](sections/0044-appointment-of-board-of-inquiry-as-to-matters-affecting-administration.md) *(repealed)*
 - [Section 45: Corporation inquiries](sections/0045-corporation-inquiries.md) *(repealed)*
 
@@ -86,6 +88,8 @@
 
 ### Part 6: Wellington to Johnsonville and Hutt Valley railways
 
+> Part 6: repealed, on 1 October 1989, by section 68(1) of the Transport Services Licensing Act 1989 (1989 No 74).
+
 - [Section 59: Application of this Part](sections/0059-application-of-this-part.md) *(repealed)*
 - [Section 60: Interpretation](sections/0060-interpretation.md) *(repealed)*
 - [Section 61: Restriction upon the carrying on of passenger services](sections/0061-restriction-upon-the-carrying-on-of-passenger-services.md) *(repealed)*
@@ -96,6 +100,12 @@
 
 ### Part 7: Staff administration
 
+> Heading: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+> Heading: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
+> Heading: repealed, on 10 November 1987, by section 20(3)(c) of the State Services Conditions of Employment Amendment Act 1987 (1987 No 17).
+
 - [Section 66: Appointment and dismissal of officers and employees of the Corporation](sections/0066-appointment-and-dismissal-of-officers-and-employees-of-the-corporation.md)
 - [Section 67: Salaries and conditions of employment](sections/0067-salaries-and-conditions-of-employment.md) *(repealed)*
 - [Section 68: Application of State Services Conditions of Employment Act 1977](sections/0068-application-of-state-services-conditions-of-employment-act-1977.md) *(repealed)*
@@ -104,14 +114,36 @@
 - [Section 71: Officers and employees of New Zealand Government Railways](sections/0071-officers-and-employees-of-new-zealand-government-railways.md) *(repealed)*
 - [Section 72: Superannuation of officers and employees](sections/0072-superannuation-of-officers-and-employees.md)
 - [Section 73: Classification of Corporation](sections/0073-classification-of-corporation.md) *(repealed)*
-- [Section 74: Compulsory membership of service organisations](sections/0074-compulsory-membership-of-service-organisations.md) *(repealed)*
+- [Section 74: Right of workers to become members of service organisations](sections/0074-right-of-workers-to-become-members-of-service-organisations.md) *(repealed)*
+- [Section 74A: Preference to be obtained only by virtue of service organisation membership clause](sections/0074a-preference-to-be-obtained-only-by-virtue-of-service-organisation-membe.md) *(repealed)*
+- [Section 74B: Obligatory rules concerning service organisation membership clauses](sections/0074b-obligatory-rules-concerning-service-organisation-membership-clauses.md) *(repealed)*
+- [Section 74C: Implementation of ballot where determinations contain service organisation membership clause](sections/0074c-implementation-of-ballot-where-determinations-contain-service-organisa.md) *(repealed)*
+- [Section 74D: Implementation of ballot where determinations do not contain service organisation membership clause](sections/0074d-implementation-of-ballot-where-determinations-do-not-contain-service-o.md) *(repealed)*
+- [Section 74E: Power to make consequential amendments to determination](sections/0074e-power-to-make-consequential-amendments-to-determination.md) *(repealed)*
+- [Section 74F: Explanatory note in relation to expiry of service organisation membership clause](sections/0074f-explanatory-note-in-relation-to-expiry-of-service-organisation-members.md) *(repealed)*
+- [Section 74G: Insertion of service organisation membership clause in determination to which 2 or more service organisations are parties](sections/0074g-insertion-of-service-organisation-membership-clause-in-determination-t.md) *(repealed)*
+- [Section 74H: Notice to Registrar](sections/0074h-notice-to-registrar.md) *(repealed)*
+- [Section 74I: Conduct of ballot](sections/0074i-conduct-of-ballot.md) *(repealed)*
+- [Section 74J: Restriction on issue of certificates](sections/0074j-restriction-on-issue-of-certificates.md) *(repealed)*
+- [Section 74K: Offences in relation to ballots](sections/0074k-offences-in-relation-to-ballots.md) *(repealed)*
+- [Section 74L: Applications for inquiries](sections/0074l-applications-for-inquiries.md) *(repealed)*
+- [Section 74M: Inquiries into ballots](sections/0074m-inquiries-into-ballots.md) *(repealed)*
+- [Section 74N: Ballot papers, etc, to be preserved](sections/0074n-ballot-papers-etc-to-be-preserved.md) *(repealed)*
+- [Section 74O: Enforcement of service organisation membership clauses](sections/0074o-enforcement-of-service-organisation-membership-clauses.md) *(repealed)*
+- [Section 74P: Application for exemption from membership of service organisation](sections/0074p-application-for-exemption-from-membership-of-service-organisation.md) *(repealed)*
+- [Section 74Q: Intervention by other service organisations or unions or central organisation of workers](sections/0074q-intervention-by-other-service-organisations-or-unions-or-central-organ.md) *(repealed)*
+- [Section 74R: Discrimination](sections/0074r-discrimination.md) *(repealed)*
+- [Section 74S: Right to become member of service organisation](sections/0074s-right-to-become-member-of-service-organisation.md) *(repealed)*
 - [Section 75: Method of appointment to Corporation](sections/0075-method-of-appointment-to-corporation.md) *(repealed)*
 - [Section 75A: Appointment of officers under contract](sections/0075a-appointment-of-officers-under-contract.md) *(repealed)*
 - [Section 76: Limiting power of making new appointments to Corporation](sections/0076-limiting-power-of-making-new-appointments-to-corporation.md) *(repealed)*
-- [Section 77: Officers may be transferred from State Services or Education service to Railways Corporation](sections/0077-officers-may-be-transferred-from-state-services-or-education-service-t.md) *(repealed)*
+- [Section 77: Officers may be transferred from State Services or education service to Railways Corporation](sections/0077-officers-may-be-transferred-from-state-services-or-education-service-t.md) *(repealed)*
 - [Section 78: Power to reappoint employees of service organisations](sections/0078-power-to-reappoint-employees-of-service-organisations.md) *(repealed)*
 - [Section 79: Effective date of appointments](sections/0079-effective-date-of-appointments.md) *(repealed)*
 - [Section 80: Annual determinations as to suitability for promotion](sections/0080-annual-determinations-as-to-suitability-for-promotion.md) *(repealed)*
+
+*Apprentices*
+
 - [Section 81: Engagement of apprentices](sections/0081-engagement-of-apprentices.md) *(repealed)*
 - [Section 82: Indentures of apprenticeship](sections/0082-indentures-of-apprenticeship.md) *(repealed)*
 - [Section 83: Transfer of apprentices](sections/0083-transfer-of-apprentices.md) *(repealed)*
@@ -144,7 +176,7 @@
 
 ### Part 8: New Zealand Railways Staff Welfare Society
 
-> Part 8: repealed, on 1 July 1999, by section 11 of the New Zealand Railways Staff Welfare Society Dissolution Act 1999 (1999 No 17).
+> Part 8: repealed, on 1 July 1999, by section 11 of the New Zealand Railways Staff Welfare Society Dissolution Act 1999 (1999 No 17).
 
 - [Section 103: Interpretation](sections/0103-interpretation.md) *(repealed)*
 - [Section 104: Constitution and membership of society](sections/0104-constitution-and-membership-of-society.md) *(repealed)*

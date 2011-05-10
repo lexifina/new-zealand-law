@@ -22,7 +22,7 @@
 
   - **(j)** the receipt or delivery of goods from or to any vessel lying at or adjacent to any such wharf, pier, jetty, berthage, or mooring; or
 
-  - **(k)** insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage *at declared value risk* (within the meaning of the Carriage of Goods Act 1979).
+  - **(k)** insurance (in addition to any other charges payable) in respect of goods carried or to be carried pursuant to a contract for carriage at declared value risk (within the meaning of the Carriage of Goods Act 1979).
 
 - **(2)** Notwithstanding anything in subsection (1), the Corporation, or any employee duly authorised by it, may from time to time fix special charges to be paid in lieu of the ordinary ones upon special occasions, or for such times as it thinks fit; and it shall not be necessary to publish these special charges in the *Gazette*.
 
@@ -52,7 +52,7 @@
 
     - **(ii)** in respect of goods held or stored by the Corporation as a warehouseman; or
 
-    - **(iii)** in respect of loss of or of damage or delay to goods while in the possession, custody, or control of any carrier other than the Corporation, or of any Harbour Board, warehouseman, or other person during transit; or
+    - **(iii)** in respect of loss of or of damage or delay to goods while in the possession, custody, or control of any carrier other than the Corporation, or of any harbour board, warehouseman, or other person during transit; or
 
     - **(iv)** in respect of goods consigned to or forwarded from a station where there is no stationmaster.
 

@@ -10,9 +10,9 @@
 
 - **(3)** Within 10 days after service of the notice the occupier or owner may apply to a District Court for an order setting aside the notice.
 
-- **(4)** On the hearing of the application, the Court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
+- **(4)** On the hearing of the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
 
-- **(5)** In the case of a notice which is not set aside, if the occupier or owner fails to do any such act in compliance therewith within one month after the service thereof, or, where the application has been heard, within one month after the giving of the decision of the Court, the Corporation may enter on the land and do that act and recover the cost from him.
+- **(5)** In the case of a notice which is not set aside, if the occupier or owner fails to do any such act in compliance therewith within 1 month after the service thereof, or, where the application has been heard, within 1 month after the giving of the decision of the court, the Corporation may enter on the land and do that act and recover the cost from him.
 
 - **(5A)** Any person entering on any land on behalf of the Corporation pursuant to this section shall carry identification and produce it on initial entry and, if requested, at any subsequent time.
 
@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 31(1): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
-- Section 31(5A): inserted, on 16 December 1983, by section 2 of the New Zealand Railways Corporation Amendment Act 1983 (1983 No 127).
-- Section 31(7): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
-- Section 31(9): inserted, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 31(1): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
+- Section 31(5A): inserted, on 16 December 1983, by section 2 of the New Zealand Railways Corporation Amendment Act (No 2) 1983 (1983 No 127).
+- Section 31(7): amended, on 1 April 1988, by section 3 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
+- Section 31(9): added, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

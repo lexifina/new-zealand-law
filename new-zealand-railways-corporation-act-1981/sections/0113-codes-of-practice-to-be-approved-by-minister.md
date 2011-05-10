@@ -4,7 +4,7 @@
 
 - **(2)** The Minister shall not approve any code of practice, or any amendment or revocation of a code of practice, unless—
 
-  - **(a)** not less than one month's notice of the Corporation's intention to apply for approval has been published in the *Gazette*; and
+  - **(a)** not less than 1 month's notice of the Corporation's intention to apply for approval has been published in the *Gazette*; and
 
   - **(b)** such persons or representatives of persons as the Minister considers will be affected thereby have had an opportunity to consider it and to comment thereon to the Minister.
 

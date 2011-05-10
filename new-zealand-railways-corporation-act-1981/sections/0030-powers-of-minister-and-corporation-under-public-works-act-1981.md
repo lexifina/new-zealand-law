@@ -18,5 +18,5 @@
 
 ## History
 
-- Section 30: substituted, on 1 April 1988, by section 2 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
-- Section 30 heading: amended, on 6 August 2010, by section 5(3) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 30: substituted, on 1 April 1988, by section 2 of the New Zealand Railways Corporation Amendment Act 1988 (1988 No 76).
+- Section 30 heading: amended, on 6 August 2010, by section 5(3) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).

@@ -11,6 +11,6 @@
 
 ## History
 
-- Section 36(3): amended, on 6 August 2010, by section 10(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 36(4): added, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
-- Section 36(4): amended, on 6 August 2010, by section 10(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 36(3): amended, on 6 August 2010, by section 10(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 36(4): added, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 36(4): amended, on 6 August 2010, by section 10(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).

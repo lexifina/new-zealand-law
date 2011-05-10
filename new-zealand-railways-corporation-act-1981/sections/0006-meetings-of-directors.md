@@ -4,7 +4,7 @@
 
 - **(2)** Subsequent meetings of the directors shall be held at such times and places as the directors from time to time appoint.
 
-- **(3)** Notwithstanding subsection (2) of this section, the chairperson, or a majority of the directors, may call a meeting of the directors.
+- **(3)** Notwithstanding subsection (2), the chairperson, or a majority of the directors, may call a meeting of the directors.
 
 - **(4)** At all meetings of the directors, a majority in number of the directors holding office shall constitute a quorum.
 
@@ -18,8 +18,8 @@
 
 ## History
 
-- Section 6(3): amended, on 6 August 2010, by section 7(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 6(4): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
-- Section 6(5): amended, on 6 August 2010, by section 7(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 6(5): amended, on 6 August 2010, by section 7(3) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 6(6): amended, on 6 August 2010, by section 7(4) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 6(3): amended, on 6 August 2010, by section 7(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 6(4): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 6(5): amended, on 6 August 2010, by section 7(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 6(5): amended, on 6 August 2010, by section 7(3) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
+- Section 6(6): amended, on 6 August 2010, by section 7(4) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).

@@ -12,4 +12,4 @@ The Corporation may agree on such terms and conditions as it thinks fit with any
 
 - **(e)** the Corporation may at any time, after giving 3 months' notice thereof to the owner or manager of the branch or siding, close or remove the connection with the railway:
 
-- **(f)** no compensation shall be payable to any person whatever for any loss or damage arising from the connection of any branch or siding with the railway being closed or removed under paragraph (d) or paragraph (e) of this section.
+- **(f)** no compensation shall be payable to any person whatever for any loss or damage arising from the connection of any branch or siding with the railway being closed or removed under paragraph (d) or paragraph (e).
