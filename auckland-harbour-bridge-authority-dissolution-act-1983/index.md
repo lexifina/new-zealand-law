@@ -25,4 +25,4 @@
 
 ### Schedules
 
-- [Schedule: North Auckland land registration district](schedules/schedule-north-auckland-land-registration-district.md)
+- [Schedule: North Auckland Land Registration District](schedules/schedule-north-auckland-land-registration-district.md)
