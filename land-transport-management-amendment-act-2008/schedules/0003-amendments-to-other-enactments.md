@@ -844,7 +844,7 @@ Section 396(5): omit Transit New Zealand and substitute New Zealand Transport Ag
 
 Part B of Schedule 7: omit Transit New Zealand from column 3 of the item relating to Kahutara and substitute New Zealand Transport Agency.
 
-Schedule 111: omit Transit New Zealand from column 3 of the item relating to Oaro and substitute New Zealand Transport Agency.
+*Item repealed*.
 
 ### Oaths and Declarations Act 1957 (1957 No 88)
 
@@ -3615,3 +3615,5 @@ Paragraph (b) of the definition of **miscellaneous vehicle** in Part 2A of Sched
 Clause 4 of Part 1 of Schedule 1: omit Transit New Zealand and substitute Government Roading Powers.
 
 Clause 6(c) of Part 2 of Schedule 1: omit Transit New Zealand and substitute the New Zealand Transport Agency.
+
+> Schedule 3 Part 1: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
