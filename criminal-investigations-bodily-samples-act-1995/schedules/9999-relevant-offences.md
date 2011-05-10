@@ -150,10 +150,13 @@
 | Receiving (if the value of the property does not exceed $1,000) |  | section 246 |
 | Threatening acts |  | section 308 |
 |  |  | *Land Transport Act 1998* |
-| Contravention of section 7 or section 22 involving injury or death |  | section 36 |
+| Contravention of section 7 or section 22 involving injury |  | section 36 |
+| Contravention of section 7 by causing death of another person |  | section 36AA |
 | Person in charge of motor vehicle causing injury or death |  | section 61 |
 |  |  | *Summary Offences Act 1981* |
 | Peeping or peering into dwellinghouse |  | section 30 |
+
+> Schedule Part 3: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 ## History
 
