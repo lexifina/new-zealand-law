@@ -2,9 +2,9 @@
 
 - **(1)** Auckland Transport has the following functions and powers in relation to the Auckland transport system:
 
-  - **(a)** the functions and powers of a local authority and an enforcement authority under the Transport Act 1962 for the purposes of prosecuting stationary vehicle offences:
+  - **(a)** the functions and powers of a local authority and an enforcement authority under the Land Transport Act 1998 for the purposes of prosecuting stationary vehicle offences:
 
-  - **(b)** the powers of a local authority under section 72 of the Transport Act 1962:
+  - **(b)** the powers of a local authority under the Land Transport Act 1998:
 
   - **(c)** the functions and powers of a council under Part 21 of the Local Government Act 1974, except—
 
@@ -28,7 +28,7 @@
 
 - **(2)** For the purposes of subsection (1), the enactments referred to in that subsection apply with any necessary modifications.
 
-- **(3)** For the purposes of subsection (1)(f), Auckland Transport may appoint persons to be enforcement officers in Auckland in relation to any offence against a bylaw made by Auckland Transport under the Transport Act 1962 in relation to a special vehicle lane, and, for that purpose,—
+- **(3)** For the purposes of subsection (1)(f), Auckland Transport may appoint persons to be enforcement officers in Auckland in relation to any offence against a bylaw made by Auckland Transport under the Land Transport Act 1998 in relation to a special vehicle lane, and, for that purpose,—
 
   - **(a)** section 177 of the Local Government Act 2002 applies to an appointment with any necessary modifications; and
 
@@ -41,3 +41,6 @@
 ## History
 
 - Section 46: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 46(1)(a): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 46(1)(b): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 46(3): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
