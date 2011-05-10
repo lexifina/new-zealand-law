@@ -24,7 +24,7 @@ In sections 30W to 30Y, unless the context otherwise requires,—
 
   - **(i)** a transport service licence under section 30U; or
 
-  - **(ii)** a transport service driver or other person under section 87D; or
+  - **(ii)**
 
 - **(f)** to disqualify—
 
@@ -42,4 +42,5 @@ In sections 30W to 30Y, unless the context otherwise requires,—
 
 - Section 30V: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30V *adverse decision*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30V *adverse decision* paragraph (e)(ii): repealed, on 10 May 2011, by section 15 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 30V *person on the basis of whose character the adverse decision arises*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

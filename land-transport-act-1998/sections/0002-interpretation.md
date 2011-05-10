@@ -6,6 +6,16 @@
 
   **Agency** means the New Zealand Transport Agency established under section 93 of the Land Transport Management Act 2003
 
+  **alcohol interlock device** means a device that—
+
+  - **(a)** is a part of the starting system of a motor vehicle; and
+
+  - **(b)** uses breathalyser technology to determine whether the starting system should start the motor vehicle; and
+
+  - **(c)** is, for the purposes of section 65A, approved by the Minister of Transport (after consulting the Science Minister) by notice in the *Gazette*
+
+  **alcohol interlock licence** means a driver licence issued to a person who has been authorised to obtain an alcohol interlock licence by an order of a court made under section 65A(2)
+
   **alternative fuel system** means a fuel storage and conducting system that is used to provide liquid petroleum gas, compressed natural gas, or any other pressurised liquid or gaseous fuel (other than petrol or diesel) for the purpose of propulsion of a vehicle
 
   **ambulance** means a motor vehicle designed and used principally for the carriage of sick or injured persons
@@ -21,6 +31,8 @@
   **approved health authority** means an institution approved by the Minister, with the agreement of the Minister of Health, for the purposes of section 209
 
   **approved laboratory** means a laboratory approved by the Science Minister, by notice in the *Gazette*, for the purposes of analysing blood specimens taken for the purposes of this Act
+
+  **approved provider**, in relation to alcohol interlock devices, means a person approved by the Agency to install, maintain, or remove alcohol interlock devices
 
   **approved taxi organisation** means a taxi organisation approved or deemed to be approved by the Agency under this Act, the regulations, or the rules
 
@@ -106,13 +118,11 @@
 
   - **(b)** the Agency, in the case of an infringement offence for which an infringement notice is issued by an employee of the Agency or on behalf of the Agency:
 
+  - **(ba)** an airport authority:
+
   - **(c)**
 
-  - **(d)** a local authority, in the case of an infringement offence—
-
-    - **(i)** that relates to the use of a special vehicle lane; and
-
-    - **(ii)** for which an infringement notice is issued by an employee of the local authority or on behalf of the local authority:
+  - **(d)** a local authority, in the case of an infringement offence for which an infringement notice is issued by an employee of the local authority or on behalf of the local authority:
 
   - **(e)** a public road controlling authority that is an enforcement authority for the purposes of an Order in Council made under section 46 of the Land Transport Management Act 2003, in the case of an infringement offence that is a toll offence
 
@@ -194,7 +204,13 @@
 
   **heavy motor vehicle** means a motor vehicle (other than a motorcar that is not used, kept, or available for the carriage of passengers for hire or reward) having a gross laden weight exceeding 3 500 kg
 
-  **hospital** means a licensed hospital as defined in section 2 of the Hospitals Act 1957
+  **heavy traffic** means—
+
+  - **(a)** the use of any heavy motor vehicle; or
+
+  - **(b)** any other traffic declared to be heavy traffic by the Agency by notice in the *Gazette*
+
+  **hospital** means a hospital care institution within the meaning of section 58(4) of the Health and Disability Services (Safety) Act 2001
 
   **image**, in relation to approved vehicle surveillance equipment, includes a photograph, an electronic form of information storage, and the display and transmission of any pictorial or digital information
 
@@ -202,11 +218,13 @@
 
   - **(a)** a moving vehicle offence:
 
+  - **(ab)** a stationary vehicle offence:
+
   - **(b)** an overloading offence:
 
   - **(ba)** an offence against this Act concerning logbooks that is committed by a transport service driver:
 
-  - **(c)** an infringement offence specified in Schedule 2 of the Transport Act 1962:
+  - **(c)** an infringement offence specified in regulations made under this Act:
 
   - **(ca)** a toll offence:
 
@@ -284,6 +302,26 @@
 
   - **(b)** a vehicle that the Agency has declared under section 168A(1) to be a mobility device
 
+  **moped**—
+
+  - **(a)** means a motor vehicle (other than a power-assisted pedal cycle) that has—
+
+    - **(i)** 2 wheels; and
+
+    - **(ii)** a maximum speed not exceeding 50 kilometres per hour; and
+
+    - **(iii)** either—
+
+      - **(A)** an engine cylinder capacity not exceeding 50 cc; or
+
+      - **(B)** a power source other than a piston engine; and
+
+  - **(b)** includes a motor vehicle running on 3 wheels if the vehicle—
+
+    - **(i)** was registered before paragraph (a) came into force; and
+
+    - **(ii)** falls within the definition of moped in section 2(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
+
   **motor vehicle**—
 
   - **(a)** means a vehicle drawn or propelled by mechanical power; and
@@ -308,13 +346,21 @@
 
     - **(viii)** a mobility device
 
+  **motorcycle**—
+
+  - **(a)** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and
+
+  - **(b)** includes a vehicle with motorcycle controls that is approved as a motorcycle by the Agency; but
+
+  - **(c)** does not include a moped
+
   **moving vehicle offence** means an offence detected by approved vehicle surveillance equipment that is—
 
   - **(a)** a speeding offence; or
 
   - **(b)** an offence in respect of the failure to comply with the directions given by a traffic signal; or
 
-  - **(c)** any offence against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or against the Transport Act 1962 or any regulations or bylaws made under that Act, that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
+  - **(c)** any offence against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986 that is declared by regulations under this Act to be a moving vehicle offence for the purposes of this definition; or
 
   - **(d)** a toll offence
 
@@ -346,7 +392,17 @@
 
   in which case **owner** means the person who, but for the bailment or letting on hire, would be lawfully entitled to possession of the motor vehicle; and *owned* and *ownership* have corresponding meanings
 
-  **parking warden** means a person appointed to hold the office of parking warden under section 7(1) of the Transport Act 1962
+  **parking** means,—
+
+  - **(a)** in relation to any portion of a road where parking is for the time being governed by the location of parking meters placed pursuant to a bylaw of a local authority, the stopping or standing of a vehicle on that portion of the road for any period exceeding 5 minutes:
+
+  - **(b)** in relation to any other portion of a road, the stopping or standing of a vehicle on that portion of the road
+
+  **parking offence** means an offence described in paragraph (a) of the definition of stationary vehicle offence
+
+  **parking warden** means a person appointed to hold the office of parking warden under section 128D
+
+  **parking warden** means a parking warden appointed under section 128D
 
   **participant**, in relation to the land transport system, means a person who does anything for which a land transport document is required
 
@@ -364,7 +420,7 @@
 
     - **(ii)** by a person or an organisation that is funded by another person or organisation specifically for the provision of transport; or
 
-    - **(iii)** in which the carriage of passengers is an integral part of, or reasonably necessary to provide, another service or activity (other than a transport service) for which payment is made
+    - **(iii)** in which the carriage of passengers is an integral part of, or reasonably necessary to provide, another service or activity (other than a transport service) for which payment is made; or
 
     - **(iv)** in which the carriage of passengers is made using the vehicle provided by one of the passengers and the driver is paid for the carriage; or
 
@@ -392,6 +448,8 @@
 
   **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
 
+  **permanent speed limit** means a maximum speed limit set by a regulation or rule made under this Act and that is in force except when a holiday, variable, minimum, or temporary speed limit is in force
+
   **positive evidential breath test** means an evidential breath test that indicates that the proportion of alcohol in the breath of the person who underwent the test,—
 
   - **(a)** in any case, exceeds 400 micrograms of alcohol per litre of breath; or
@@ -414,7 +472,7 @@
 
   **proceedings**, in relation to an infringement offence, means proceedings under the Summary Proceedings Act 1957; and includes the issue of an infringement notice under section 139
 
-  **qualifying bylaw** means a bylaw made by a road controlling authority under section 22AB(1)(b) of this Act, section 72(1)(d) of the Transport Act 1962, section 684(1)(13) of the Local Government Act 1974, or section 145 of the Local Government Act 2002 for the stated purpose of—
+  **qualifying bylaw** means a bylaw made by a road controlling authority under section 22AB(1)(a) of this Act, or section 145 of the Local Government Act 2002 for the stated purpose of—
 
   - **(a)** restricting or placing conditions on the racing of motor vehicles or any associated activities:
 
@@ -552,7 +610,7 @@
 
   - **(d)** a place to which the public have access, whether as of right or not; and
 
-  - **(e)** all bridges, culverts, ferries, and fords forming part of a road or street or motorway, or a place referred to in paragraph (d):
+  - **(e)** all bridges, culverts, ferries, and fords forming part of a road or street or motorway, or a place referred to in paragraph (d); and
 
   - **(f)** all sites at which vehicles may be weighed for the purposes of this Act or any other enactment
 
@@ -580,9 +638,19 @@
 
   **special vehicle lane** has the meaning given to it in clause 1.6 of the Land Transport (Road User) Rule 2004
 
-  **speed limit** means a speed limit set by or under this Act, the Transport Act 1962, the Local Government Act 1974, the Government Roading Powers Act 1989, or the rules
+  **speed limit** means a speed limit set by or under this Act, the Local Government Act 1974, the Government Roading Powers Act 1989, or the rules
 
   **speeding offence** means an offence which consists solely of exceeding a speed limit
+
+  **stationary vehicle offence** means—
+
+  - **(a)** parking in any portion of a road in breach of—
+
+    - **(i)** any Act or regulation; or
+
+    - **(ii)** any bylaw made under section 22AB(1)(m) to (o):
+
+  - **(b)** any offence specified as a stationary vehicle offence in regulations made under this Act
 
   **storage provider** means a person who stores vehicles impounded under this Act
 
@@ -601,6 +669,8 @@
   **toll** has the same meaning as in section 5 of the Land Transport Management Act 2003
 
   **toll offence** means an offence against section 54(1) of the Land Transport Management Act 2003
+
+  **towage fee**, in respect of a parking offence, means an amount specified as the towage fee in respect of that offence by the Secretary by notice in the *Gazette*; and, for the purposes of this definition, the Secretary may prescribe different rates of towage fees in respect of different classes of persons, vehicles, products, or any other property or item, or on the basis of different times of use, or different distances, or on any other differential basis
 
   **traction engine** means a vehicle that—
 
@@ -626,7 +696,7 @@
 
   - **(b)** does not include—
 
-    - **(i)** a rail service within the meaning of section 2(1) of the Transport Services Licensing Act 1989; and
+    - **(i)** licensed rail participants under the Railways Act 2005; and
 
     - **(ii)** any service specified as an exempt transport service in the regulations or the rules
 
@@ -646,7 +716,7 @@
 
   **transport service vehicle** means any goods service vehicle, passenger service vehicle, rental service vehicle, or vehicle recovery service vehicle; but does not include—
 
-  - **(a)** a rail service vehicle within the meaning of section 2(1) of the Transport Services Licensing Act 1989; or
+  - **(a)** a rail vehicle under the Railways Act 2005; or
 
   - **(b)** a vehicle running on self-laying tracks or rollers; or
 
@@ -656,7 +726,7 @@
 
   - **(e)** a vehicle listed as a farm vehicle in Part 1 of the Schedule of the Transit New Zealand (Apportionment and Refund of Excise Duty) Regulations 1998 or in any provisions made in substitution for that schedule; or
 
-  - **(f)** a tractor (being a motor vehicle designed principally for traction at speeds not exceeding 50 km per hour; or
+  - **(f)** a tractor (being a motor vehicle designed principally for traction at speeds not exceeding 50 km per hour); or
 
   - **(g)** a forklift (being a motor vehicle designed principally for lifting and stacking goods by means of 1 or more forks, tines, platens, or clamps); or
 
@@ -744,23 +814,31 @@
 
   - **(b)** in relation to the load on a vehicle, means the gross weight of the vehicle less its unladen weight
 
-  **work time** means all time spent performing work-related duties, including, but not limited to,—
+  **work time** includes (but is not limited to) all the time spent—
 
-  - **(a)** driving vehicles to which subpart 1 of Part 4B applies:
+  - **(a)** driving a vehicle to which section 30ZB(1) applies:
 
-  - **(b)** loading and unloading:
+  - **(b)** performing work-related duties, including (but not limited to)—
 
-  - **(c)** maintenance and cleaning of vehicles (other than unpaid cleaning outside working hours):
+    - **(i)** loading and unloading:
 
-  - **(d)** administration or recording:
+    - **(ii)** maintenance and cleaning of vehicles (other than unpaid cleaning outside working hours):
 
-  - **(e)** any paid employment (other than paid leave or paid breaks of at least 30 minutes duration), whether or not related to transport activities.
+    - **(iii)** administration or recording:
+
+  - **(c)** in any paid employment (other than paid leave or paid breaks of at least 30 minutes' duration), whether or not related to transport activities
+
+  **zero alcohol licence** means a licence that—
+
+  - **(a)** is issued to a person who is authorised to obtain the licence by a court order made under section 65B(2); and
+
+  - **(b)** authorises the person to drive on the condition that neither the person’s breath nor the person’s blood contains alcohol.
 
 - **(1A)** If a transport service includes the use of vehicles that are specified as exempt vehicles in the regulations or the rules, the operation of those vehicles is not to be treated as part of the operation of the service.
 
-- **(2)** A notice given by any Minister in the *Gazette* for any purpose specified in subsection (1) or in section 75A(5), and a corresponding notice given under any former enactment and continued in force by this Act, is a regulation for the purposes of the Acts and Regulations Publication Act 1989 and may be amended from time to time, or revoked, by the responsible Minister in the same manner.
+- **(2)** A notice or replacement notice given by any Minister in the *Gazette* for any purpose specified in subsection (1) or in section 75A(5), and a corresponding notice given under any former enactment and continued in force by this Act, is a regulation for the purposes of the Acts and Regulations Publication Act 1989 and may be amended from time to time, or revoked or replaced, by the responsible Minister in the same manner.
 
-- **(3)** A notice under subsection (1) that is given by the Minister of Police in the *Gazette* for the purposes of approving a kind of device or a test may—
+- **(3)** A notice or replacement notice under subsection (1) that is given by the Minister of Police in the *Gazette* for the purposes of approving a kind of device or a test may—
 
   - **(a)** define an approved device as a device that bears or is associated by its manufacturer with such trade name or number or other expression, or any combination of those things, as may be specified in the notice:
 
@@ -780,9 +858,18 @@
 
     - **(iii)** is issued by or on behalf of the manufacturer.
 
+- **(5)** Despite anything in subsection (1), for the purposes of any proceedings against an offence of failing to comply with work time restrictions or rest time requirements, where no continuous period of rest of least 10 hours is or has been taken, a cumulative work day is to be treated as a period that—
+
+  - **(a)** begins from the commencement of any work time; and
+
+  - **(b)** ends only after a continuous period of rest of at least 10 hours is taken.
+
 ## History
 
 - Section 2(1) *Agency*: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *alcohol interlock device*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *alcohol interlock licence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *approved provider*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *approved taxi organisation*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *approved taxi organisation*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -803,7 +890,9 @@
 - Section 2(1) *enforcement authority*: substituted, on 28 June 2006, by section 4(1) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) *enforcement authority*: amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *enforcement authority* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *enforcement authority* paragraph (ba): inserted, on 10 May 2011, by section 4(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *enforcement authority* paragraph (c): repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *enforcement authority* paragraph (d): substituted, on 10 May 2011, by section 4(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *enforcement officer* paragraph (a): amended, on 1 October 2008, pursuant to section 116(a)(vii) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *enforcement officer* paragraph (b): amended, on 1 October 2008, pursuant to section 116(d) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) *financial year*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -811,7 +900,11 @@
 - Section 2(1) *goods service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *goods service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *health practitioner*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *heavy traffic*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *hospital*: substituted, on 10 May 2011, by section 4(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *infringement offence* paragraph (ab): inserted, on 10 May 2011, by section 4(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement offence* paragraph (ba): inserted, on 1 October 2007, by section 4(6) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *infringement offence* paragraph (c): amended, on 10 May 2011, by section 4(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *infringement offence* paragraph (ca): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *invalid carriage*: repealed, on 22 June 2005, by section 4(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *land transport documents*: amended, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
@@ -834,11 +927,14 @@
 - Section 2(1) *Minister*: substituted, on 1 December 2004, by section 3(2) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *mobility device*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *mobility device* paragraph (b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *moped*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *motor vehicle* paragraph (c)(ii): repealed, on 22 June 2005, by section 4(9) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motor vehicle* paragraph (c)(vi): amended, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motor vehicle* paragraph (c)(vii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *motor vehicle* paragraph (c)(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *motor vehicle* paragraph (c)(viii): added, on 22 June 2005, by section 4(10) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *motorcycle*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *moving vehicle offence* paragraph (c): amended, on 10 May 2011, by section 4(6) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *moving vehicle offence* paragraph (c): amended, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *moving vehicle offence* paragraph (d): added, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *national land transport strategy* or *strategy*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -846,14 +942,22 @@
 - Section 2(1) *optometrist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *organised criminal activity*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *outputs*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *parking*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *parking offence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *parking warden*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 2(1) *parking warden*: amended, on 10 May 2011, by section 4(7) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *parking warden* second definition: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *passenger service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *passenger service* paragraph (b)(iii): amended, on 10 May 2011, by section 4(8) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *passenger service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
+- Section 2(1) *permanent speed limit*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *premises*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *prescription medicine*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *qualifying bylaw*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(a) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(b) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *qualifying drug*: inserted, on 1 November 2009, by section 4(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 2(1) *rail operator*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *rail participant*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
@@ -871,26 +975,33 @@
 - Section 2(1) *rental service licence*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rental service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *rest time*: inserted, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *road* paragraph (e): amended, on 10 May 2011, by section 4(11) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *Science Minister*: amended, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Section 2(1) *service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *service charter*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *small passenger service vehicle*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *special vehicle lane*: inserted, on 28 June 2006, by section 4(2) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
+- Section 2(1) *speed limit*: amended, on 10 May 2011, by section 4(12) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *speed limit*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *speed limit*: amended, on 19 December 2001, by section 4(3) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 2(1) *stationary vehicle offence*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *taxi*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *taxi service*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) *toll*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) *toll offence*: inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 2(1) *towage fee*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *traction engine*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *traction engine* paragraph (b): substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
 - Section 2(1) *Transit* and *Transit New Zealand*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *transport service*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *transport service* paragraph (b)(i): substituted, on 10 May 2011, by section 4(13) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *transport service driver*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service operator*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *transport service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *transport service vehicle* paragraph (a): substituted, on 10 May 2011, by section 4(14) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *transport service vehicle* paragraph (f): amended, on 10 May 2011, by section 4(15) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *unlicensed*: inserted, on 22 June 2005, by section 4(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle* paragraph (c)(iv): repealed, on 22 June 2005, by section 4(11) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle* paragraph (c)(viii): amended, on 22 June 2005, by section 4(12) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -899,6 +1010,11 @@
 - Section 2(1) *vehicle recovery service* paragraph (b)(vii): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *vehicle recovery service licence*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *vehicle recovery service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) *work time*: added, on 1 October 2007, by section 4(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 2(1) *work time*: substituted, on 10 May 2011, by section 4(16) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *zero alcohol licence*: added, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1A): inserted, on 1 October 2007, by section 4(13) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(2): amended, on 29 December 2001, by section 4(4) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 2(2): amended, on 10 May 2011, by section 4(19) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(2): amended, on 10 May 2011, by section 4(20) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(2): amended, on 29 December 2001, by section 4(4) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 2(3): amended, on 10 May 2011, by section 4(21) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(5): added, on 10 May 2011, by section 4(22) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

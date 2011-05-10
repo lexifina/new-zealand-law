@@ -6,7 +6,11 @@
 
 - **(3)** Section 14 of the Summary Proceedings Act 1957 does not apply to a prosecution for—
 
-  - **(a)** an offence against section 32 involving driving while disqualified or contrary to the conditions of a licence or limited licence; or
+  - **(a)** an offence against—
+
+    - **(i)** section 32 that involves driving while disqualified or contrary to the conditions of a licence, an alcohol interlock licence, a zero alcohol licence, or a limited licence; or
+
+    - **(ii)** section 44 that involves giving information that the person knows to be false or misleading; or
 
   - **(b)** an offence against this Act concerning—
 
@@ -14,8 +18,12 @@
 
     - **(ii)** logbooks under subpart 2 of Part 6B; or
 
+    - **(iia)** the chain of responsibility under Part 6C; or
+
     - **(iii)** the issue of installation certificates and inspection certificates for alternative fuel systems.
 
 ## History
 
+- Section 136(3)(a): substituted, on 10 May 2011, by section 74(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 136(3)(b): substituted, on 1 October 2007, by section 72 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 136(3)(b)(iia): inserted, on 10 May 2011, by section 74(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

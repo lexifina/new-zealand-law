@@ -14,34 +14,6 @@
 
   - **(d)** the Registrar
 
-  **moped**—
-
-  - **(a)** means a motor vehicle (other than a power-assisted pedal cycle) that has—
-
-    - **(i)** 2 wheels; and
-
-    - **(ii)** a maximum speed not exceeding 50 kilometres per hour; and
-
-    - **(iii)** either—
-
-      - **(A)** an engine cylinder capacity not exceeding 50 cc; or
-
-      - **(B)** a power source other than a piston engine; and
-
-  - **(b)** includes a motor vehicle running on 3 wheels if the vehicle—
-
-    - **(i)** was registered before paragraph (a) came into force; and
-
-    - **(ii)** falls within the definition of moped in section 2(1) of the Transport (Vehicle and Driver Registration and Licensing) Act 1986
-
-  **motorcycle**—
-
-  - **(a)** means a motor vehicle running on 2 wheels, or not more than 3 wheels when fitted with a sidecar; and
-
-  - **(b)** includes a vehicle with motorcycle controls that is approved as a motorcycle by the Agency; but
-
-  - **(c)** does not include a moped
-
   **ordinary plate** means a registration plate that must be displayed on a motor vehicle unless a personalised plate or a trade plate is issued for display on the motor vehicle
 
   **personal information** means the name and address (and, in the case of an individual, the date of birth and driver licence number) and any other information about a person registered or previously registered in respect of a motor vehicle
@@ -90,3 +62,5 @@
 
 - Section 233: added, on 29 June 2009, by section 32(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 233(1) *accident insurance levy*: amended, on 3 March 2010, pursuant to section 5(1)(b) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 233(1) *moped*: repealed, on 10 May 2011, by section 96(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 233(1) *motorcycle*: repealed, on 10 May 2011, by section 96(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -4,6 +4,8 @@
 
 - **(2)** The owner of the impounded vehicle is liable to pay the fees and charges for towage and storage that are prescribed or assessed in the manner specified by regulations made under section 167.
 
+- **(2A)** For the purposes of subsection (2), **owner**, in relation to an impounded vehicle, means the person who is the registered person in respect of the vehicle at the time that the vehicle is impounded.
+
 - **(3)** The fees and charges referred to in subsection (2) are recoverable from the owner of the impounded vehicle by the vehicle recovery service operator or storage provider.
 
 - **(3A)** The fees and charges referred to in subsection (2) are recoverable from the chief executive of the Ministry of Justice by the vehicle recovery service operator or storage provider if an impounded vehicle is seized or confiscated from impoundment under the Summary Proceedings Act 1957 or the Sentencing Act 2002.
@@ -26,6 +28,7 @@
 
 ## History
 
+- Section 97(2A): inserted, on 10 May 2011, by section 61 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 97(3): amended, on 1 December 2009, by section 24(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 97(3A): inserted, on 1 December 2009, by section 24(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 97(6): substituted, on 1 December 2009, by section 24(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

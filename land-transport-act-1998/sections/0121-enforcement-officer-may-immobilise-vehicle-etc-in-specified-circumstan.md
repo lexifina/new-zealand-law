@@ -1,4 +1,4 @@
-# Section 121: Enforcement officer may immobilise vehicle, etc, if driver incapable of proper control of vehicle
+# Section 121: Enforcement officer may immobilise vehicle, etc, in specified circumstances
 
 - **(1)** An enforcement officer may exercise all or any of the powers conferred by subsection (2) if he or she believes on reasonable grounds that—
 
@@ -32,5 +32,6 @@
 
 ## History
 
+- Section 121 heading: amended, on 10 May 2011, by section 70 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 121(1)(a)(i): substituted, on 1 November 2009, by section 23 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 121(1)(a)(ii): amended, on 1 October 2007, by section 68 of the Land Transport Amendment Act 2005 (2005 No 77).

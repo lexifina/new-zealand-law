@@ -4,7 +4,7 @@
 
   - **(a)** undergone an evidential breath test or blood test under this Act and been found,—
 
-    - **(i)** for an offence, where the person has previously been convicted of an offence against any of sections 56(1) or (2), 58(1), 60(1), or 61(1) or (2) within the last 4 years,—
+    - **(i)** for an offence, where the person has previously been convicted of an offence against any of sections 56(1) or (2), 57A, 58(1), 60(1), or 61(1) or (2) within the last 4 years,—
 
       - **(A)** to have a breath alcohol concentration exceeding 400 micrograms of alcohol per litre of breath; or
 
@@ -14,7 +14,7 @@
 
       - **(A)** to have a breath alcohol concentration exceeding 650 micrograms of alcohol per litre of breath; or
 
-      - **(B)** to have a blood alcohol concentration exceeding 130 milligrams of alcohol per 100 millilitres of blood; and
+      - **(B)** to have a blood alcohol concentration exceeding 130 milligrams of alcohol per 100 millilitres of blood; or
 
   - **(b)** failed or refused to undergo a blood test, after having been required or requested to do so under section 72 or section 73; or
 
@@ -66,9 +66,13 @@
 
   - **(b)** the result of the blood test is notified to the person before the close of the 28-day suspension period.
 
+- **(9)** For the purposes of this section, **driver licence** includes a foreign driver licence.
+
 ## History
 
 - Section 95(1)(a): substituted, on 16 January 2006, by section 49(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(1)(a)(i): amended, on 10 May 2011, by section 57(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 95(1)(a)(ii)(B): amended, on 10 May 2011, by section 57(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 95(1)(c): substituted, on 16 January 2006, by section 49(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 95(1A): inserted, on 29 December 2001, by section 10(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(1A): amended, on 16 January 2006, by section 49(3) of the Land Transport Amendment Act 2005 (2005 No 77).
@@ -76,3 +80,4 @@
 - Section 95(6)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 95(8): added, on 29 December 2001, by section 10(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
 - Section 95(8)(a): amended, on 16 January 2006, by section 49(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 95(9): added, on 10 May 2011, by section 57(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -40,7 +40,21 @@
 
     - **(ii)** in the case of a body corporate, may not exceed $50,000:
 
-  - **(i)** declaring which offences against regulations made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986, or against the Transport Act 1962 or any regulations or bylaws made under that Act, are moving vehicle offences for the purposes of this Act:
+  - **(i)** declaring which offences against any rules, regulations, or bylaws made under this Act or the Transport (Vehicle and Driver Registration and Licensing) Act 1986 are—
+
+    - **(i)** moving vehicle offences:
+
+    - **(ii)** stationary vehicle offences:
+
+    - **(iii)** special vehicle lane offences:
+
+  - **(ia)** specifying the criteria that—
+
+    - **(i)** a person must meet to install or remove an alcohol interlock device:
+
+    - **(ii)** a person with an alcohol interlock licence must meet to apply for the removal of an alcohol interlock device from the person's vehicle:
+
+  - **(ib)** specifying the circumstances in which the Agency may authorise the removal of an alcohol interlock device, whether or not the relevant person has met any criteria specified under paragraph (ia)(ii):
 
   - **(j)** specifying the matters for which fees or charges are to be paid under this Act or any other enactment concerning land transport:
 
@@ -80,7 +94,7 @@
 
     - **(iii)** an offence against section 33(1) (which relates to applying for or obtaining a driver licence while disqualified from doing so):
 
-    - **(iv)** a first or second offence against section 32(1) (which relates to offences involving driving while disqualified or contrary to a limited licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
+    - **(iv)** a first or second offence against section 32(1) (which relates to offences involving driving while disqualified or contrary to a limited licence or contrary to an alcohol interlock licence or a zero alcohol licence or while a licence is suspended or revoked) where the court does not order that the defendant be disqualified:
 
   - **(b)** is 50 demerit points in the case of any other offence.
 
@@ -89,9 +103,13 @@
 - Section 167(1)(e)(iii): amended, on 22 June 2005, by section 78(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(e)(iv): added, on 22 June 2005, by section 78(1) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(fa): inserted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 167(1)(i): substituted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(1)(ia): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(1)(ib): inserted, on 10 May 2011, by section 87(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(ma): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mb): inserted, on 1 October 2007, by section 78(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mc): inserted, on 1 November 2009, by section 25 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)(mc): amended, on 1 November 2009, by section 34 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 167(2)(a)(ii): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)(a)(ii): amended, on 1 November 2009, by section 39(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 167(2)(a)(iv): amended, on 10 May 2011, by section 87(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

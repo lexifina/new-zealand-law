@@ -22,13 +22,15 @@
 
   - **(c)** a constable.
 
-- **(5)** When either—
+- **(5)** The Agency must, subject to sections 82A, 83, and 105(6A) and as soon as practicable after being satisfied that a person is entitled to apply for and be granted a driver licence,—
 
-  - **(a)** the disqualification or suspension expires or is removed; or
+  - **(a)** issue a new driver licence to the person when the disqualification or suspension expires or is removed; or
 
-  - **(b)** a court authorises the issue of a limited licence,—
+  - **(b)** in the case where a court authorises the issue of an alcohol interlock licence, issue an alcohol interlock licence to the person; or
 
-  the Agency must, subject to section 83 and as soon as practicable after being satisfied that the holder is eligible to hold such a licence, return the licence to the holder or issue a new licence.
+  - **(c)** in the case where a court authorises the issue of a zero alcohol licence, issue a zero alcohol licence to the person; or
+
+  - **(d)** in the case where a court authorises the issue of a limited licence, issue a limited licence to the person.
 
 ## History
 
@@ -46,4 +48,4 @@
 - Section 30(4A)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30(4A)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 30(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30(5): substituted, on 10 May 2011, by section 14 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

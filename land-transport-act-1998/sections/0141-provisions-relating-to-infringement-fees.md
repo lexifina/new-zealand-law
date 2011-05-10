@@ -1,21 +1,35 @@
 # Section 141: Provisions relating to infringement fees
 
-- **(1)** The infringement fee payable in respect of an infringement offence is the appropriate infringement fee prescribed in respect of the relevant offence by or under this Act or the Transport Act 1962.
+- **(1)** The infringement fee payable in respect of an infringement offence is the appropriate infringement fee prescribed in respect of the relevant offence by or under this Act.
 
-- **(2)** If an infringement fee is paid to an enforcement authority other than the Police, the enforcement authority must give the Commissioner such particulars of the infringement and of the payment as the Commissioner requires.
+- **(2)** If an infringement fee is paid to an enforcement authority other than the Police, the enforcement authority must give the Commissioner the particulars of the infringement and of the payment that the Commissioner requires.
 
-- **(3)** All infringement fees received under this Act by an enforcement authority or recovered under the Summary Proceedings Act 1957 must be paid into a Crown Bank Account, except that the enforcement authority may retain such portion of the fees so received as the Minister of Finance from time to time approves as being the expenses incidental to their collection.
+- **(3)** Subject to subsections (4) and (5), all infringement fees received under this Act by an enforcement authority or recovered under the Summary Proceedings Act 1957 must be paid into a Crown Bank Account, except that the enforcement authority may retain any portion of the fees so received that the Minister of Finance from time to time approves as being the expenses incidental to their collection.
 
-- **(3A)** However, an enforcement authority that is the Agency or a local authority may also retain the portion of the infringement fees received by it under this Act—
+- **(4)** An enforcement authority that is the Agency or a local authority may retain the portion of the infringement fees received by it under this Act—
 
   - **(a)** that the Minister of Finance from time to time approves; and
 
-  - **(b)** that are fees received in respect of an infringement offence in relation to the use of a special vehicle lane.
+  - **(b)** that is received in respect of an infringement offence in relation to the use of a special vehicle lane.
 
-- **(4)** For the purposes of subsection (3), the Minister of Finance may approve the retention of different portions of different infringement fees.
+- **(5)** An enforcement authority that is a road controlling authority may retain—
+
+  - **(a)** all infringement fees that it receives in respect of offences that involve—
+
+    - **(i)** parking in breach of a bylaw of the road controlling authority on any portion of a road where parking is for the time being governed by the location of parking meters placed pursuant to a bylaw of the road controlling authority; or
+
+    - **(ii)** parking on any other portion of a road in breach of a bylaw of the road controlling authority that prohibits parking for a period in excess of the period fixed by the bylaw where the infringement notice in respect of the offence was issued by an officer or other person appointed by the road controlling authority; and
+
+  - **(b)** all towage fees received by it; and
+
+  - **(c)** the portion of all other infringement fees received by it that the Minister of Finance from time to time approves.
+
+- **(6)** The Commissioner must from time to time, out of money appropriated by Parliament for the purpose, pay to a road controlling authority the portions of the infringement fees (other than towage fees) that the Minister of Finance from time to time approves and that the Commissioner receives in respect of other offences that involve breaches of the road controlling authority's bylaws (not being offences that are also offences against an Act or a regulation).
+
+- **(7)** For the purposes of subsections (4) and (5), the Minister of Finance may approve the retention of different portions for road controlling authorities or enforcement authorities and different categories of infringement offences.
+
+- **(8)** For the purposes of this section, **road controlling authority** includes an airport authority.
 
 ## History
 
-- Section 141(3): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
-- Section 141(3A): inserted, on 28 June 2006, by section 5 of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
-- Section 141(3A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 141: substituted, on 10 May 2011, by section 77 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

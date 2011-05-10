@@ -24,7 +24,7 @@
 
   - **(c)** an enforcement officer suspects on reasonable grounds that the vehicle was about to be used in the commission of a crime; or
 
-  - **(d)** because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do any thing referred to in paragraph (b) or subparagraph (c).
+  - **(d)** because of the time of the day or the locality, it was impracticable to obtain a warrant without creating an opportunity for the person to do any thing referred to in paragraph (b) or (c).
 
 - **(4)** For the purposes of seizing and impounding a vehicle under section 96 or section 96A or section 123 in any case where subsection (3) does not apply, an enforcement officer may enter a building or place where a vehicle to which that section applies is being stored or kept only with the consent of the occupier or under a warrant issued under subsection (5).
 
@@ -43,5 +43,6 @@
 ## History
 
 - Section 119(3): amended, on 1 October 2007, by section 67(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 119(3)(d): amended, on 10 May 2011, by section 69 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 119(4): amended, on 1 October 2007, by section 67(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 119(5): amended, on 1 October 2007, by section 67(3) of the Land Transport Amendment Act 2005 (2005 No 77).

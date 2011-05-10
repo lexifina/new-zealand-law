@@ -2,7 +2,7 @@
 
 - **(1)** Without limiting the generality of section 167(1)(j), regulations may be made under that provision prescribing, or providing for the fixing of, fees and charges payable for all or any of the following purposes:
 
-  - **(a)** to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the Transport Act 1962, the Road User Charges Act 1977, the Railways Act 2005, the Government Roading Powers Act 1989, the Land Transport Management Act 2003, this Act, or any other enactment relating to land transport:
+  - **(a)** to provide funds for the establishment, maintenance, and operation of facilities, works, goods, and services under the Road User Charges Act 1977, the Railways Act 2005, the Government Roading Powers Act 1989, the Land Transport Management Act 2003, this Act, or any other enactment relating to land transport:
 
   - **(b)** to meet, or assist in meeting, the costs and expenses incurred by the Agency or the Crown in the exercise of functions or powers, or in the performance of duties, or the provision of services under any enactment specified in paragraph (a) or any other enactment relating to land transport:
 
@@ -34,6 +34,7 @@
 
 ## History
 
+- Section 168(1)(a): amended, on 10 May 2011, by section 88 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 168(1)(a): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 168(1)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 168(1)(a): amended, on 1 October 2007, by section 79(1) of the Land Transport Amendment Act 2005 (2005 No 77).

@@ -35,3 +35,16 @@
   - **(d)** in the case of a moving vehicle offence, the owner of the vehicle is responsible for moving vehicle offences committed with the vehicle unless one of the relevant statutory defences can be established.
 
 - **(5)** Different forms of infringement notices may be prescribed for different kinds of infringement offences.
+
+- **(6)** If a parking warden has reason to believe that the user of a vehicle has committed an infringement offence that may be enforced by a parking warden under section 128E,—
+
+  - **(a)** the user of the vehicle may be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
+
+  - **(b)** the parking warden may issue an infringement notice in respect of the alleged offence.
+
+- **(7)** For the purposes of any proceedings in respect of an infringement offence that is an offence against a bylaw made under section 9(1)(e) or (g) of the Airport Authorities Act 1966, **enforcement officer** includes officers appointed by an airport authority.
+
+## History
+
+- Section 139(6): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 139(7): added, on 10 May 2011, by section 75 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

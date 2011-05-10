@@ -10,6 +10,8 @@
 
     - **(ii)** undue hardship to a person other than the applicant (whether in relation to employment or otherwise); and
 
+  - **(ab)** the applicant meets the criteria specified in sections 103 and 104; and
+
   - **(b)** an order under this section is not contrary to the interests of public safety.
 
 - **(3)** In making an order under this section, the court—
@@ -34,7 +36,13 @@
 
   - **(b)** otherwise, a further application in respect of the same order may not be considered until at least 3 months after the date of that refusal.
 
-- **(6)** If the court makes an order under this section, the Agency must, despite anything in this Act to the contrary but otherwise subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the terms of the order.
+- **(6)** Subject to subsection (6A) and section 30(5), if the court makes an order under this section, the Agency must, despite anything in this Act to the contrary but otherwise subject to the provisions of this Act, issue to the person entitled to it a limited licence in accordance with the terms of the order.
+
+- **(6A)** If, after the court makes an order under this section, the Agency becomes aware that the applicant is not entitled to apply for or be granted a limited licence in accordance with sections 103 and 104, the Agency may—
+
+  - **(a)** decline to issue the limited licence; and
+
+  - **(b)** refer the applicant to the right of appeal under section 106.
 
 - **(7)** If the holder of a limited licence, or a person who is authorised to obtain a limited licence but has not become the holder of such a licence, is convicted of an offence for which an order of disqualification is imposed,—
 
@@ -48,6 +56,9 @@
 
 ## History
 
+- Section 105(2)(ab): inserted, on 10 May 2011, by section 66(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 105(6): amended, on 10 May 2011, by section 66(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 105(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 105(6A): inserted, on 10 May 2011, by section 66(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 105(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 105(9): added, on 22 June 2005, by section 59 of the Land Transport Amendment Act 2005 (2005 No 77).

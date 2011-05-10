@@ -4,7 +4,7 @@
 
 - **(2)** The national register must show for each driver licence the following information:
 
-  - **(a)** the holder's full name, address, date of birth, place of birth (if known to the Agency), and signature:
+  - **(a)** the holder's full name, address, gender, date of birth, place of birth (if known to the Agency), and signature:
 
   - **(b)** the number of the licence:
 
@@ -21,6 +21,8 @@
   - **(h)** information about any order of disqualification made against the holder of the licence under this Act or any former enactment:
 
   - **(i)** information about any court order under this Act or any former enactment authorising the issue of a limited licence to the holder (if the holder has been disqualified from holding or obtaining a driver licence):
+
+  - **(ia)** information about any court order under this Act authorising the issue of an alcohol interlock licence or zero alcohol licence to the holder:
 
   - **(j)** information about any order removing a disqualification imposed on the holder under this Act or any former enactment:
 
@@ -40,7 +42,7 @@
 
 - **(3)** The national register must also show information identifying whether a person is disqualified from holding or obtaining a driver licence.
 
-- **(4)** A person who applies to the Agency, pays the prescribed fee (if any), and obtains the consent of the holder of the driver licence concerned, is entitled to information about that driver licence that is referred to in subsection (2)(b).
+- **(4)** A person (being the licence holder or another person who obtains the consent of the licence holder) who applies to the Agency and pays the prescribed fee (if any), is entitled to information about the driver licence that is referred to in subsection (2)(b) or (p).
 
 - **(5)** A medical practitioner is entitled (without payment of a fee) to information about any driver licence holder referred to in subsection (2)(q).
 
@@ -58,19 +60,24 @@
 
 - **(8)** Information requested under any of subsections (4) to (6) may be given in writing or electronically or orally.
 
+- **(12)** For the purposes of this section, **driver licence** includes (but is not limited to) an alcohol interlock licence, a zero alcohol licence, and a limited licence.
+
 ## History
 
 - Section 199 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199(2)(a): amended, on 10 May 2011, by section 90(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(2)(c): substituted, on 16 January 2006, by section 82(1) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 199(2)(ia): inserted, on 10 May 2011, by section 90(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(2)(l): amended, on 1 October 2007, by section 82(2) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(2)(m): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 199(3): amended, on 1 December 2009, by section 35 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 199(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 199(4): substituted, on 10 May 2011, by section 90(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 199(5): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 199(6): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(6)(b): amended, on 16 January 2006, by section 82(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(7): amended, on 16 January 2006, by section 82(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 199(7)(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 199(8): amended, on 16 January 2006, by section 82(5) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 199(12): added, on 10 May 2011, by section 90(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

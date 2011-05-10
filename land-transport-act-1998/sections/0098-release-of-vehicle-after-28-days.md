@@ -36,15 +36,15 @@
 
   - **(b)** notify in writing every person with a security interest in the motor vehicle.
 
-- **(6)** Before removing a vehicle under subsection (1), a bailiff or constable executing a warrant to seize property under section 94 of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under section 132 of the Sentencing Act 2002, must—
+- **(7)** Before removing a vehicle under subsection (1), a bailiff or constable executing a warrant to seize property under section 94 of the Summary Proceedings Act 1957, or a Registrar, bailiff, or constable executing a warrant of confiscation under section 132 of the Sentencing Act 2002, must—
 
   - **(a)** pay any unpaid fees and charges referred to in section 97(2) related to the vehicle to be removed; or
 
   - **(b)** enter into an arrangement with the storage provider for the payment of any unpaid fees and charges that the owner of the impounded vehicle is liable to pay under section 97(2) in relation to the vehicle to be removed.
 
-- **(7)** For the purposes of subsection (6), **security interest** has the same meaning as in section 17 of the Personal Property Securities Act 1999.
+- **(8)** For the purposes of subsection (6), **security interest** has the same meaning as in section 17 of the Personal Property Securities Act 1999.
 
-- **(7)** Despite anything in subsections (1) to (6),—
+- **(9)** Despite anything in subsections (1) to (8),—
 
   - **(a)** in the case of a bailiff or constable executing a warrant to seize property under section 94 of the Summary Proceedings Act 1957, the period during which an impounded vehicle may be seized—
 
@@ -75,7 +75,11 @@
 - Section 98(4): amended, on 1 December 2009, by section 25(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 98(4)(a): amended, on 16 January 2006, by section 52 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 98(5): amended, on 1 December 2009, by section 25(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- First section 98(6): added, on 1 November 2009, by section 21 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Second section 98(6): added, on 1 December 2009, by section 25(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- First section 98(7): added, on 1 November 2009, by section 21 of the Land Transport Amendment Act 2009 (2009 No 17).
-- Second section 98(7): added, on 1 December 2009, by section 25(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 98(6): added, on 1 November 2009, by section 21 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 98(7): added, as section 98(6), on 1 December 2009, by section 25(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 98(7) subsection number: substituted, on 10 May 2011, by section 62(2)(a) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 98(8): added, as section 98(7), on 1 November 2009, by section 21 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 98(8) subsection number: substituted, on 10 May 2011, by section 62(2)(b) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 98(9): added, as section 98(7), on 1 December 2009, by section 25(5) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 98(9) subsection number: substituted, on 10 May 2011, by section 62(2)(c) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 98(9): amended, on 10 May 2011, by section 62(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

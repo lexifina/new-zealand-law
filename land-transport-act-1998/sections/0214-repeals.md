@@ -4,8 +4,8 @@
 
 - **(2)** The enactments specified in clauses 1 to 14 of Part 4 of Schedule 2 are repealed on such date or dates as may be appointed by Order in Council under section 1(3).
 
-- **(3)** The enactments specified in Part 5 of Schedule 2 are repealed on a date to be appointed by the Governor-General by Order in Council.
+- **(3)**
 
 ## History
 
-- Section 214(3): amended, on 29 June 2009, by section 27 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 214(3): repealed, on 10 May 2011, by section 94 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

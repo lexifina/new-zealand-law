@@ -46,6 +46,8 @@
 - [Section 14: False or misleading information not to be given](sections/0014-false-or-misleading-information-not-to-be-given.md)
 - [Section 15: Persons not to impersonate enforcement officers](sections/0015-persons-not-to-impersonate-enforcement-officers.md)
 - [Section 16: Heavy motor vehicles not to be overloaded](sections/0016-heavy-motor-vehicles-not-to-be-overloaded.md)
+- [Section 16A: Restriction of heavy traffic on roads](sections/0016a-restriction-of-heavy-traffic-on-roads.md)
+- [Section 16B: Interference with operation of speed measuring devices](sections/0016b-interference-with-operation-of-speed-measuring-devices.md)
 - [Section 17: Distance recorders not to be altered](sections/0017-distance-recorders-not-to-be-altered.md)
 - [Section 18: Doctors and optometrists to give Agency medical reports of persons unfit to drive](sections/0018-doctors-and-optometrists-to-give-agency-medical-reports-of-persons-unf.md)
 - [Section 19: Licences of certain persons subject to Mental Health (Compulsory Assessment and Treatment) Act 1992 to be suspended](sections/0019-licences-of-certain-persons-subject-to-mental-health-compulsory-assess.md)
@@ -71,6 +73,7 @@
 
 - [Section 23: Issue of driver licences](sections/0023-issue-of-driver-licences.md)
 - [Section 24: Agency may issue temporary driver licences](sections/0024-agency-may-issue-temporary-driver-licences.md)
+- [Section 24A: Authorised persons may request driver licences for certain persons](sections/0024a-authorised-persons-may-request-driver-licences-for-certain-persons.md)
 - [Section 25: Minimum age for driver licensing](sections/0025-minimum-age-for-driver-licensing.md)
 - [Section 26: Drivers may be tested and examined](sections/0026-drivers-may-be-tested-and-examined.md)
 - [Section 27: Suspension and revocation of licences](sections/0027-suspension-and-revocation-of-licences.md)
@@ -190,7 +193,8 @@
 
 - [Section 34: Contravention of section 6](sections/0034-contravention-of-section-6.md)
 - [Section 35: Contravention of section 7, or section 22 where no injury or death involved](sections/0035-contravention-of-section-7-or-section-22-where-no-injury-or-death-invo.md)
-- [Section 36: Contravention of section 7 or section 22 involving injury or death](sections/0036-contravention-of-section-7-or-section-22-involving-injury-or-death.md)
+- [Section 36: Contravention of section 7 or section 22 involving injury](sections/0036-contravention-of-section-7-or-section-22-involving-injury.md)
+- [Section 36AA: Contravention of section 7 by causing death of another person](sections/0036aa-contravention-of-section-7-by-causing-death-of-another-person.md)
 - [Section 36A: Contravention of section 22A](sections/0036a-contravention-of-section-22a.md)
 - [Section 36AB: Contravention of sections 7 and 114](sections/0036ab-contravention-of-sections-7-and-114.md)
 - [Section 36B: Contravention of section 22B or section 22C](sections/0036b-contravention-of-section-22b-or-section-22c.md)
@@ -226,6 +230,8 @@
 
 ### Part 6: Driving offences involving drink or drugs, and penalties and procedures
 
+> Heading: amended, on 10 May 2011, by section 29(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
 
 *Offences and penalties*
 
@@ -243,7 +249,7 @@
 
 - [Section 64: Defences](sections/0064-defences.md)
 
-*Repeat offences*
+*Repeat offences and certain first time offences*
 
 - [Section 65: Mandatory penalties for repeat offences involving use of alcohol or drugs](sections/0065-mandatory-penalties-for-repeat-offences-involving-use-of-alcohol-or-dr.md)
 
@@ -322,6 +328,7 @@
 
 - [Section 79T: Offence to cause or require driver to breach speed limits, maximum work time, or rest time requirements](sections/0079t-offence-to-cause-or-require-driver-to-breach-speed-limits-maximum-work.md)
 - [Section 79U: Offence to cause or require driver to breach maximum gross weight limits](sections/0079u-offence-to-cause-or-require-driver-to-breach-maximum-gross-weight-limi.md)
+- [Section 79V: Search warrants in relation to offences against section 79T or 79U](sections/0079v-search-warrants-in-relation-to-offences-against-section-79t-or-79u.md)
 
 ### Part 7: Disqualification, demerit points, licence suspension, and vehicle impoundment
 
@@ -339,8 +346,10 @@
 - [Section 80: General penalty of disqualification may be imposed if offence involves road safety](sections/0080-general-penalty-of-disqualification-may-be-imposed-if-offence-involves.md)
 - [Section 81: Provisions relating to mandatory disqualification](sections/0081-provisions-relating-to-mandatory-disqualification.md)
 - [Section 82: Effect of disqualification](sections/0082-effect-of-disqualification.md)
+- [Section 82A: Application for reinstatement if suspended for any period (other than under section 95), or disqualified for period not exceeding 12 months](sections/0082a-application-for-reinstatement-if-suspended-for-any-period-other-than-u.md)
+- [Section 82B: Transitional provision concerning application of section 82A](sections/0082b-transitional-provision-concerning-application-of-section-82a.md)
 - [Section 83: Holder to undergo approved tests or courses if disqualified for more than 1 year](sections/0083-holder-to-undergo-approved-tests-or-courses-if-disqualified-for-more-t.md)
-- [Section 84: New licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes](sections/0084-new-licence-or-endorsement-to-be-issued-if-disqualified-driver-qualifi.md)
+- [Section 84: New licence to be issued if disqualified driver qualifies for specified vehicle classes](sections/0084-new-licence-to-be-issued-if-disqualified-driver-qualifies-for-specifie.md)
 - [Section 85: When disqualification starts](sections/0085-when-disqualification-starts.md)
 - [Section 86: Term of disqualification if person already disqualified](sections/0086-term-of-disqualification-if-person-already-disqualified.md)
 - [Section 87: Particulars of court orders relating to disqualification to be sent to Agency and offender](sections/0087-particulars-of-court-orders-relating-to-disqualification-to-be-sent-to.md)
@@ -354,7 +363,7 @@
 *Suspension of transport service driver and other persons*
 
 - [Section 87D: Immediate suspension of transport service driver and other persons in interests of public safety](sections/0087d-immediate-suspension-of-transport-service-driver-and-other-persons-in.md)
-- [Section 87E: Procedure for suspending a person under section 87D](sections/0087e-procedure-for-suspending-a-person-under-section-87d.md)
+- [Section 87E: Procedure for suspending persons under section 87D](sections/0087e-procedure-for-suspending-persons-under-section-87d.md)
 - [Section 87F: Term of suspension](sections/0087f-term-of-suspension.md)
 
 *Effect of disqualification or suspension of transport service driver and other persons*
@@ -377,6 +386,7 @@
 *Mandatory suspension of driver licence*
 
 - [Section 95: Mandatory 28-day suspension of driver licence in certain circumstances](sections/0095-mandatory-28-day-suspension-of-driver-licence-in-certain-circumstances.md)
+- [Section 95A: Extension of 28-day suspension period of driver licence under section 95](sections/0095a-extension-of-28-day-suspension-period-of-driver-licence-under-section.md)
 
 *Impoundment of vehicles*
 
@@ -442,7 +452,7 @@
 
 - [Section 119: Powers of entry](sections/0119-powers-of-entry.md)
 - [Section 120: Arrest of persons for alcohol or drug-related offences, or assault on enforcement officer](sections/0120-arrest-of-persons-for-alcohol-or-drug-related-offences-or-assault-on-e.md)
-- [Section 121: Enforcement officer may immobilise vehicle, etc, if driver incapable of proper control of vehicle](sections/0121-enforcement-officer-may-immobilise-vehicle-etc-if-driver-incapable-of.md)
+- [Section 121: Enforcement officer may immobilise vehicle, etc, in specified circumstances](sections/0121-enforcement-officer-may-immobilise-vehicle-etc-in-specified-circumstan.md)
 - [Section 121A: Enforcement officer may give directions or immobilise vehicle if driver breaches certain licence conditions](sections/0121a-enforcement-officer-may-give-directions-or-immobilise-vehicle-if-drive.md)
 - [Section 122: Enforcement officer may seize and impound vehicle for up to 12 hours in emergency](sections/0122-enforcement-officer-may-seize-and-impound-vehicle-for-up-to-12-hours-i.md)
 - [Section 123: Enforcement officer may seize and impound vehicle for up to 7 days where serious accident or hit and run offence or for failure to stop](sections/0123-enforcement-officer-may-seize-and-impound-vehicle-for-up-to-7-days-whe.md)
@@ -457,6 +467,8 @@
 - [Section 128A: Enforcement officer's powers in respect of non-complying small passenger service vehicles](sections/0128a-enforcement-officer-s-powers-in-respect-of-non-complying-small-passeng.md)
 - [Section 128B: Enforcement officer's powers in respect of non-complying vehicle recovery service vehicles](sections/0128b-enforcement-officer-s-powers-in-respect-of-non-complying-vehicle-recov.md)
 - [Section 128C: Enforcement officer's powers in respect of certain motor vehicles subject to service inspection and certification requirements](sections/0128c-enforcement-officer-s-powers-in-respect-of-certain-motor-vehicles-subj.md)
+- [Section 128D: Appointment of parking wardens](sections/0128d-appointment-of-parking-wardens.md)
+- [Section 128E: Powers of parking wardens](sections/0128e-powers-of-parking-wardens.md)
 
 *Dangerous goods*
 
@@ -467,7 +479,8 @@
 
 ### Part 10: Proceedings enforcing responsibilities
 
-- [Section 133: Owner liability for moving vehicle offences](sections/0133-owner-liability-for-moving-vehicle-offences.md)
+- [Section 133: Owner liability for moving vehicle offences and special vehicle lane offences](sections/0133-owner-liability-for-moving-vehicle-offences-and-special-vehicle-lane-o.md)
+- [Section 133A: Owner liability for stationary vehicle offences](sections/0133a-owner-liability-for-stationary-vehicle-offences.md)
 - [Section 134: Strict liability for offences involving insecure loads and loads falling from vehicles](sections/0134-strict-liability-for-offences-involving-insecure-loads-and-loads-falli.md)
 
 *Commencement of proceedings*
@@ -483,6 +496,7 @@
 
 - [Section 138: Infringement offences](sections/0138-infringement-offences.md)
 - [Section 139: Issue of infringement notice](sections/0139-issue-of-infringement-notice.md)
+- [Section 139A: Towage fees if parking offences prosecuted](sections/0139a-towage-fees-if-parking-offences-prosecuted.md)
 - [Section 140: Reminder notices](sections/0140-reminder-notices.md)
 - [Section 141: Provisions relating to infringement fees](sections/0141-provisions-relating-to-infringement-fees.md)
 
@@ -503,6 +517,7 @@
 ### Part 11: Land transport subordinate legislation
 
 - [Section 152: Power of Minister to make ordinary rules](sections/0152-power-of-minister-to-make-ordinary-rules.md)
+- [Section 152A: Governor-General may make ordinary rules](sections/0152a-governor-general-may-make-ordinary-rules.md)
 - [Section 153: Rules concerning road user behaviour](sections/0153-rules-concerning-road-user-behaviour.md)
 - [Section 154: Rules concerning driver licensing](sections/0154-rules-concerning-driver-licensing.md)
 - [Section 155: Rules concerning vehicles](sections/0155-rules-concerning-vehicles.md)
@@ -520,7 +535,7 @@
 
 *General provisions concerning making of rules*
 
-- [Section 164: Matters to be taken into account in making rules](sections/0164-matters-to-be-taken-into-account-in-making-rules.md)
+- [Section 164: Matters to have regard to when making or recommending rules](sections/0164-matters-to-have-regard-to-when-making-or-recommending-rules.md)
 - [Section 165: Incorporation by reference](sections/0165-incorporation-by-reference.md)
 - [Section 166: Agency may grant exemptions](sections/0166-agency-may-grant-exemptions.md)
 
@@ -530,6 +545,7 @@
 - [Section 168: Regulations relating to fees and charges for land transport](sections/0168-regulations-relating-to-fees-and-charges-for-land-transport.md)
 - [Section 168A: Agency may declare that vehicle is mobility device or is not motor vehicle](sections/0168a-agency-may-declare-that-vehicle-is-mobility-device-or-is-not-motor-veh.md)
 - [Section 168B: Order in Council for certain land transport revenue](sections/0168b-order-in-council-for-certain-land-transport-revenue.md) *(repealed)*
+- [Section 168C: Piloting fees](sections/0168c-piloting-fees.md)
 
 ### Part 12: The Crown and land transport
 
@@ -636,8 +652,10 @@
 - [Section 220: Rules having effect under this Act](sections/0220-rules-having-effect-under-this-act.md)
 - [Section 221: Appointments](sections/0221-appointments.md)
 - [Section 222: Saving of certain land transport documents](sections/0222-saving-of-certain-land-transport-documents.md)
-- [Section 223: Transfer provisions for certain employees of Land Transport Safety Agency](sections/0223-transfer-provisions-for-certain-employees-of-land-transport-safety-age.md)
+- [Section 223: Transfer provisions for certain employees of Agency](sections/0223-transfer-provisions-for-certain-employees-of-agency.md)
 - [Section 224: Saving of certain notices issued by enforcement officers](sections/0224-saving-of-certain-notices-issued-by-enforcement-officers.md)
+- [Section 224A: Saving of certain directions given by parking wardens](sections/0224a-saving-of-certain-directions-given-by-parking-wardens.md)
+- [Section 224B: Savings of bylaws made under certain Acts](sections/0224b-savings-of-bylaws-made-under-certain-acts.md)
 - [Section 225: Savings relating to court orders, proceedings, etc](sections/0225-savings-relating-to-court-orders-proceedings-etc.md)
 - [Section 226: Saving of notices suspending driver licences](sections/0226-saving-of-notices-suspending-driver-licences.md)
 - [Section 227: Saving of demerit points](sections/0227-saving-of-demerit-points.md)

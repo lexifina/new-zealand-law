@@ -1,22 +1,51 @@
 # Section 165: Incorporation by reference
 
-- **(1)** The following may be incorporated by reference into a rule made by the Minister or the Agency:
+- **(1)** The following, whether in written or electronic form, may be incorporated by reference in a rule made by the Minister, the Governor-General, or the Agency:
 
   - **(a)** standards, requirements, or recommended practices of another State or an international organisation:
 
   - **(b)** standards, requirements, or rules of the New Zealand Standards Association, or a body or organisation outside New Zealand that has functions corresponding to the functions of the New Zealand Standards Council:
 
-  - **(c)** any other written material or document that, in the opinion of the Minister, is too large or impractical to be printed as part of the rule.
+  - **(c)** material formulated by a specialist public sector organisation or a specialist private sector organisation:
 
-- **(2)** Material incorporated in a rule by reference under subsection (1) forms part of the rule for all purposes, and, if any of that material is amended or replaced by the person or organisation originating the material, the amendment or new version forms part of the rule unless the rules otherwise provide.
+  - **(d)** any other material or document that, in the opinion of the Minister or the Agency, is too large or impractical to be printed as part of the rule.
 
-- **(3)** A rule may incorporate by reference different versions of any material referred to in subsection (1) and may specify the purposes for or extent to which each version applies.
+- **(2)** Material may be incorporated by reference in a rule—
 
-- **(4)** The Agency must make available for inspection free of charge, at the head office of the Agency, copies of all material incorporated in a rule by reference under subsection (1) and copies of all amendments deemed to be part of a rule.
+  - **(a)** in whole or in part; and
 
-- **(5)** No material incorporated in a rule by reference under subsection (1), or an amendment to such material, has effect until it is made available for inspection in accordance with subsection (4).
+  - **(b)** with modifications, additions, or variations specified in the rule.
+
+- **(3)** A copy of any material incorporated by reference in rules, including any amendment to, or replacement of, the material, must be—
+
+  - **(a)** certified as a correct copy of the material by the Minister or the Agency (as the case may be); and
+
+  - **(b)** retained by the Agency.
+
+- **(4)** Any material incorporated in a rule by reference under subsection (1) is to be treated for all purposes as forming part of the rule; and, unless otherwise provided in the rules, every amendment to any material incorporated by reference under subsection (1) that is made by the person or organisation originating the material is, subject to subsections (5) and (6), to be treated as being a part of the rule.
+
+- **(5)** The Agency must give notice on the Agency's Internet site stating—
+
+  - **(a)** that the material is incorporated in the rule and the date on which the rule was made; and
+
+  - **(b)** that the material is available for inspection during working hours, free of charge; and
+
+  - **(c)** the place where the material can be inspected; and
+
+  - **(d)** that copies of the material can be purchased; and
+
+  - **(e)** the place where the material can be purchased; and
+
+  - **(f)** if copies of the material are available in other ways, the details of where or how the material can be accessed or obtained.
+
+- **(6)** All material incorporated by reference under subsection (1) or (2) must be made available at the Agency for inspection by the public free of charge.
+
+- **(7)** The Acts and Regulations Publication Act 1989 does not apply to material incorporated by reference in a rule or to an amendment to, or a replacement of, that material.
+
+- **(8)** Nothing in section 4 of the Regulations (Disallowance) Act 1989 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
+
+- **(9)** Subsections (1) to (8) do not affect the application of sections 22 to 25 of the Standards Act 1988.
 
 ## History
 
-- Section 165(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 165(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 165: substituted, on 10 May 2011, by section 86 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

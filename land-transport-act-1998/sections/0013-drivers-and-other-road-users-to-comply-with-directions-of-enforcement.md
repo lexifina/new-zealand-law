@@ -1,6 +1,6 @@
 # Section 13: Drivers and other road users to comply with directions of enforcement officers, etc
 
-- **(1AA)** A person driving a motor vehicle that has a warning notice given under section 22AE attached to it must comply with that notice.
+- **(1AA)** A person driving a motor vehicle that has a warning notice given under section 22AF attached to it must comply with that notice.
 
 - **(1)** A person must comply with sections 68, 69, 70, 71A, 72, and 73 (which relate to the administration of breath screening tests, evidential breath tests, and blood tests).
 
@@ -19,6 +19,7 @@
 ## History
 
 - Section 13(1AA): inserted, on 1 December 2009, by section 6 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 13(1AA): amended, on 10 May 2011, by section 7 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 13(1): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 13(2): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 13(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).

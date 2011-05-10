@@ -12,7 +12,7 @@
 
   - **(e)** for an offence against section 42 (which relates to insecure loads on vehicles).
 
-- **(2)** An order may be made under section 105 authorising a person to drive a motor vehicle of a particular class only if the person held a driver licence for that class immediately before he or she was disqualified.
+- **(2)** An order may be made under section 105 authorising a person to drive a motor vehicle of a particular class only if the person held a driver licence or endorsement for that class immediately before he or she was disqualified.
 
 - **(3)** No order may be made under section 105 authorising a person to drive a motor vehicle—
 
@@ -25,4 +25,5 @@
 ## History
 
 - Section 104(1)(c): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 104(3): substituted, on 22 June 2005, by section 58 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 104(2): amended, on 10 May 2011, by section 65 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 104(3): substituted, on 22 June 2005, by section 58 of the Land Transport Amendment Act 2005 (2005 No 77).
