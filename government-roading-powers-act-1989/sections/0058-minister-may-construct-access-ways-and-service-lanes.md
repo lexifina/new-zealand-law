@@ -1,8 +1,8 @@
 # Section 58: Minister may construct access ways and service lanes
 
-- **(1)** Subject to subsection (2) of this section the Minister may, in accordance with the provisions of Part 21 of the Local Government Act 1974, from time to time lay out and construct proposed access ways and service lanes on land belonging to the Crown, and may in respect of such access ways and service lanes exercise all the powers, rights, duties, and authorities conferred on a council under that Part of that Act.
+- **(1)** Subject to subsection (2) the Minister may, in accordance with the provisions of Part 21 of the Local Government Act 1974, from time to time lay out and construct proposed access ways and service lanes on land belonging to the Crown, and may in respect of such access ways and service lanes exercise all the powers, rights, duties, and authorities conferred on a council under that Part.
 
-- **(2)** An access way or service lane shall not be laid out or constructed on any land under subsection (1) of this section without the written consent of—
+- **(2)** An access way or service lane shall not be laid out or constructed on any land under subsection (1) without the written consent of—
 
   - **(a)** the lessee or licensee, if the land is held under lease or licence:
 
@@ -10,7 +10,7 @@
 
   - **(c)** the Minister of Conservation, if the land is a public reserve or part of a public reserve:
 
-  - **(d)** the Minister in charge of any Department of State that administers the land:
+  - **(d)** the Minister in charge of any department of State that administers the land:
 
   - **(e)** the Minister of Lands, if the land is Crown land.
 

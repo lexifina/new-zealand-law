@@ -18,7 +18,7 @@
 - [Section 3D: Functions and powers of Board in relation to alternative forms of transport](sections/0003d-functions-and-powers-of-board-in-relation-to-alternative-forms-of-tran.md) *(repealed)*
 - [Section 3E: Board to have powers of natural person](sections/0003e-board-to-have-powers-of-natural-person.md) *(repealed)*
 - [Section 3F: Board to comply with policy directions](sections/0003f-board-to-comply-with-policy-directions.md) *(repealed)*
-- [Section 3G: Use of words *Transfund New Zealand*](sections/0003g-use-of-words-transfund-new-zealand.md) *(repealed)*
+- [Section 3G: Use of words Transfund New Zealand](sections/0003g-use-of-words-transfund-new-zealand.md) *(repealed)*
 - [Section 3H: Board to consider delegating or contracting out functions and powers](sections/0003h-board-to-consider-delegating-or-contracting-out-functions-and-powers.md) *(repealed)*
 - [Section 3I: Delegation of Board's functions or powers to employees of Board](sections/0003i-delegation-of-board-s-functions-or-powers-to-employees-of-board.md) *(repealed)*
 - [Section 3J: Delegation of Board's functions or powers to persons outside Board](sections/0003j-delegation-of-board-s-functions-or-powers-to-persons-outside-board.md) *(repealed)*
@@ -57,6 +57,16 @@
 
 > Part 2: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+
 
 *Land transport funding*
 
@@ -93,6 +103,7 @@
 - [Section 25: Interpretation](sections/0025-interpretation.md) *(repealed)*
 - [Section 26: Competitive pricing procedure](sections/0026-competitive-pricing-procedure.md) *(repealed)*
 - [Section 27: Expenditure subject to competitive pricing procedure](sections/0027-expenditure-subject-to-competitive-pricing-procedure.md) *(repealed)*
+- [Section 27A: Regional land transport committees](sections/0027a-regional-land-transport-committees.md) *(repealed)*
 - [Section 28: Special provisions relating to in-house professional services](sections/0028-special-provisions-relating-to-in-house-professional-services.md) *(repealed)*
 - [Section 29: Special provisions relating to minor and ancillary works during 1997 and 1998](sections/0029-special-provisions-relating-to-minor-and-ancillary-works-during-1997-a.md) *(repealed)*
 - [Section 30: Certain payments for minor and ancillary works deemed to comply with section 27](sections/0030-certain-payments-for-minor-and-ancillary-works-deemed-to-comply-with-s.md) *(repealed)*
@@ -106,6 +117,14 @@
 ### Part 3: Safety (administration) and roading programmes
 
 > Part 3: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+
+> Heading: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
 
 
 *Safety (administration) programme*
@@ -147,7 +166,7 @@
 *Roads*
 
 - [Section 44: Certain roads vested in Crown](sections/0044-certain-roads-vested-in-crown.md)
-- [Section 45](sections/0045.md) *(repealed)*
+- [Section 45: Provisions relating to construction of motorways to apply to roads constructed pursuant to middle line](sections/0045-provisions-relating-to-construction-of-motorways-to-apply-to-roads-con.md) *(repealed)*
 - [Section 46: Minister may make roads and declare Government or district roads](sections/0046-minister-may-make-roads-and-declare-government-or-district-roads.md)
 - [Section 47: Roads in areas where no territorial authority exists, etc](sections/0047-roads-in-areas-where-no-territorial-authority-exists-etc.md)
 - [Section 48: Powers of Minister over roads under Minister's control](sections/0048-powers-of-minister-over-roads-under-minister-s-control.md)
@@ -218,7 +237,7 @@
 
 ### Part 5: Excise duty
 
-> Part 5: repealed, on 9 September 2004, by section 44 of the Land Transport Management Act 2003 (2003 No 118)..
+> Part 5: repealed, on 9 September 2004, by section 44 of the Land Transport Management Act 2003 (2003 No 118).
 
 - [Section 99: Interpretation](sections/0099-interpretation.md) *(repealed)*
 - [Section 100: Apportionment of excise duty](sections/0100-apportionment-of-excise-duty.md) *(repealed)*

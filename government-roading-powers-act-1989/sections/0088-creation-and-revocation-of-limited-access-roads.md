@@ -11,13 +11,13 @@
 
 - **(5)** The Agency may from time to time, by notice in the *Gazette* and publicly notified, revoke the status of limited access road from any State highway or part of it—
 
-  - **(a)** which has been created a limited access road under either subsection (1) or subsection (2) of this section, but subject to section 96(1) of this Act; or
+  - **(a)** which has been created a limited access road under either subsection (1) or subsection (2), but subject to section 96(1); or
 
-  - **(b)** which has been created a limited access road under section 4 of the Public Works Act Amendment Act 1963, but subject to section 96(1) of this Act; or
+  - **(b)** which has been created a limited access road under section 4 of the Public Works Act Amendment Act 1963, but subject to section 96(1); or
 
-  - **(c)** whose administration has passed to the Agency under section 96(2) of this Act.
+  - **(c)** whose administration has passed to the Agency under section 96(2).
 
-- **(6)** Where any land becomes State highway by virtue of section 238(1)(c) of the Resource Management Act 1991 and section 60 of this Act, and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
+- **(6)** Where any land becomes State highway by virtue of section 238(1)(c) of the Resource Management Act 1991 and section 60, and such State highway is a limited access road, such land shall thereupon become part of the limited access road.
 
 ## History
 

@@ -1,14 +1,14 @@
 # Section 61: Powers and duties of Agency in relation to State highways
 
-- **(1)** Subject to section 62 of this Act, the Agency shall have the sole powers of control for all purposes, including construction and maintenance, of all State highways under this Act, and any such powers shall be exercisable only pursuant to this Act.
+- **(1)** Subject to section 62, the Agency shall have the sole powers of control for all purposes, including construction and maintenance, of all State highways under this Act, and any such powers shall be exercisable only pursuant to this Act.
 
 - **(2)** All rights and powers vested in any local authority under sections 331, 332, 334, 335, 337 to 341, and 353 of the Local Government Act 1974, and all rights and powers vested in any local authority in relation to roads under any other Act, may in respect of any State highway be exercised by the Agency.
 
 - **(2A)** For the purpose of erecting any swing gate or cattle stop across any State highway, the provisions of section 344 of the Local Government Act 1974 shall apply as if references in that section to the council were references to the Agency.
 
-- **(2B)** Any pilot of an overweight or over dimension vehicle for which a permit has been issued by the Agency under regulations made under the Transport Act 1962, or under regulations or rules made under the Land Transport Act 1998, who is authorised for the purpose by that permit, may stop other vehicles on any State highway under the control of the Agency where such action is necessary for the purposes of safety.
+- **(2B)** Any pilot of an overweight or over dimension vehicle for which a permit has been issued by the Agency under regulations or rules made under the Land Transport Act 1998, who is authorised for the purpose by that permit, may stop other vehicles on any State highway under the control of the Agency where such action is necessary for the purposes of safety.
 
-- **(3)** The Agency may from time to time, by notice in the *Gazette*, make bylaws with respect to any State highway on the subject-matters referred to in paragraphs (13) to (20), and (38) to (41A) of section 684(1)of the Local Government Act 1974.
+- **(3)** The Agency may from time to time, by notice in the *Gazette*, make bylaws with respect to any State highway on the subject matters referred to in paragraphs (13) to (20), and (38) to (41A) of section 684(1) of the Local Government Act 1974.
 
 - **(4)** The Agency shall have power to do all things necessary to construct and maintain in good repair any State highway, and in particular, but without limiting any power conferred on the Agency elsewhere in this Act, to do the following things:
 
@@ -32,7 +32,7 @@
 
   - **(j)** subject to this section, to enter on any land and make such ditches, drains, and conduits as may be required to drain water from any State highway, and to keep such ditches, drains, and conduits open at all times for the flow of water; and to erect floodgates therein and to open or close them as the Agency thinks fit, doing as little damage as possible:
 
-  - **(k)** to exercise the powers given by section 74 of this Act as if the State highway were a motorway:
+  - **(k)** to exercise the powers given by section 74 as if the State highway were a motorway:
 
   - **(l)** subject to this section, to enter on any land so as to gain access to other land for the purposes of this subsection:
 
@@ -42,9 +42,9 @@
 
 - **(5A)** Before exercising any power under subsection (4) that will or is likely to interfere with any pipe, line, or other work associated with wastewater or the supply of water, electricity, gas, or telecommunications, the Agency (or an officer of the Agency acting on the Agency's behalf) must give not less than 10 working days' notice in writing of the proposed interference to the owner of the pipe, line, or other work, except in the case of any emergency or danger.
 
-- **(6)** Entry shall not be made under subsection (4) of this section without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
+- **(6)** Entry shall not be made under subsection (4) without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
 
-- **(7)** Before entering on any land pursuant to any power conferred by subsection (4) of this section, the Agency or an officer of the Agency acting on the Authority's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
+- **(7)** Before entering on any land pursuant to any power conferred by subsection (4), the Agency or an officer of the Agency acting on the Agency's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
 
   - **(a)** a description of the land affected; and
 
@@ -58,13 +58,13 @@
 
   - **(f)** how and when entry is to be made; and
 
-  - **(g)** a statement of the owner's or occupier's rights under subsection (8) of this section; and
+  - **(g)** a statement of the owner's or occupier's rights under subsection (8); and
 
   - **(h)** the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-- **(8)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the Court may thereupon summon the Agency, through any officer, or the officer, to appear before the Court at a time and place to be named in the summons.
+- **(8)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the court may thereupon summon the Agency, through any officer, or the officer, to appear before the court at a time and place to be named in the summons.
 
-- **(9)** If it appears to the Court that the use proposed to be made of the land is unreasonable or unnecessary, the Court may—
+- **(9)** If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
   - **(a)** order that the land in question shall not be occupied or used, or shall not be occupied or used in the manner proposed; or
 
@@ -79,10 +79,12 @@
 - Section 61 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(2A) and (2B): inserted, on 29 July 1995, by section 7 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 61(2A): inserted, on 29 July 1995, by section 7 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 61(2A): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(2B): inserted, on 29 July 1995, by section 7 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 61(2B): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 61(2B): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(2B): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110),.
+- Section 61(2B): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 61(3): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(4): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(4)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

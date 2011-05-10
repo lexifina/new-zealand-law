@@ -20,13 +20,13 @@
 
   - **(c)** when and for how long such use is intended; and
 
-  - **(d)** a statement of the owner or occupier's rights under subsection (3) of this section; and
+  - **(d)** a statement of the owner or occupier's rights under subsection (3); and
 
   - **(e)** the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-- **(3)** The owner or occupier may, within 10 working days after receiving such a notice, and after giving notice to the engineer or other person of his or her intention to do so, apply to the District Court nearest to the land concerned for the issue of a summons requiring the engineer or other person to appear before the Court at a time and place to be named in the summons; and upon any such application the Court may issue a summons accordingly.
+- **(3)** The owner or occupier may, within 10 working days after receiving such a notice, and after giving notice to the engineer or other person of his or her intention to do so, apply to the District Court nearest to the land concerned for the issue of a summons requiring the engineer or other person to appear before the court at a time and place to be named in the summons; and upon any such application the court may issue a summons accordingly.
 
-- **(4)** If it appears to the Court that the use proposed to be made of the land is unreasonable or unnecessary, the Court may—
+- **(4)** If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
   - **(a)** order that the land in question shall not be occupied or used, or shall not be occupied or used in the manner proposed; or
 

@@ -2,9 +2,9 @@
 
 Every person commits an offence who—
 
-- **(a)** acts in contravention of or fails to comply in any respect with any provision of section 92 of this Act; or
+- **(a)** acts in contravention of or fails to comply in any respect with any provision of section 92; or
 
-- **(b)** fails to comply with any condition specified in any authorisation granted under section 91 or section 92 of this Act; or
+- **(b)** fails to comply with any condition specified in any authorisation granted under section 91 or section 92; or
 
 - **(c)** uses or makes any unauthorised crossing place on to a limited access road,—
 

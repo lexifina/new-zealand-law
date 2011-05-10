@@ -2,7 +2,7 @@
 
 - **(1)** All rights and powers vested in any local authority under sections 331, 332, 334, 335, 337 to 341, and 353 of the Local Government Act 1974, and all rights and powers vested in any local authority in relation to roads under any other Act, may, in respect of any Government road, be exercised by the Minister.
 
-- **(2)** The Minister may from time to time, by notice in the *Gazette*, make bylaws with respect to any Government road on the subject-matters referred to in paragraphs (13) to (20) and (38) to (41A) of section 684(1) of the Local Government Act 1974.
+- **(2)** The Minister may from time to time, by notice in the *Gazette*, make bylaws with respect to any Government road on the subject matters referred to in paragraphs (13) to (20) and (38) to (41A) of section 684(1) of the Local Government Act 1974.
 
 - **(3)** The Minister shall have power to do all things necessary to construct and maintain in good repair any road under the Minister's control, and in particular, but without limiting any power conferred on the Minister elsewhere in this Act, to do the following things:
 
@@ -26,7 +26,7 @@
 
   - **(j)** to enter on any land and make such ditches, drains, and conduits as may be required to drain water from any road, and to keep such ditches, drains, and conduits open at all times for the flow of water; and to erect floodgates therein and to open or close them as the Minister thinks fit, doing as little damage as possible:
 
-  - **(k)** to exercise the powers given by section 74 of this Act as if the road were a motorway:
+  - **(k)** to exercise the powers given by section 74 as if the road were a motorway:
 
   - **(l)** to enter on any land so as to gain access to other land for the purposes of this subsection:
 
@@ -34,9 +34,9 @@
 
 - **(3A)** Before exercising any power under subsection (3) that will or is likely to interfere with any pipe, line, or other work associated with wastewater or the supply of water, electricity, gas, or telecommunications, the Minister (or an officer of the Agency acting on the Minister's behalf) must give not less than 10 working days' notice in writing of the proposed interference to the owner of the pipe, line, or other work, except in the case of any emergency or danger.
 
-- **(4)** Entry shall not be made under subsection (3) of this section without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
+- **(4)** Entry shall not be made under subsection (3) without the consent of the owner or occupier, if the land is within the curtilage of a dwelling or other building, or is within a stockyard, orchard, vineyard, plant nursery, shelter belt, airstrip, garden, or shrubbery.
 
-- **(5)** Before entering on any land pursuant to any power conferred by subsection (3) of this section, the Minister or an officer of the Agency acting on the Minister's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
+- **(5)** Before entering on any land pursuant to any power conferred by subsection (3), the Minister or an officer of the Agency acting on the Minister's behalf shall (except in the case of any emergency or danger) give to the owner and to the occupier of the land not less than 10 working days' notice in writing of the intention to enter, and shall state in that notice—
 
   - **(a)** a description of the land affected; and
 
@@ -50,13 +50,13 @@
 
   - **(f)** how and when entry is to be made; and
 
-  - **(g)** a statement of the owner's or occupier's rights under subsection (6) of this section; and
+  - **(g)** a statement of the owner's or occupier's rights under subsection (6); and
 
   - **(h)** the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-- **(6)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the Court may thereupon summon the Minister or officer to appear before the Court at a time and place to be named in the summons.
+- **(6)** The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the District Court nearest to the land concerned, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
 
-- **(7)** If it appears to the Court that the use proposed to be made of the land is unreasonable or unnecessary, the Court may—
+- **(7)** If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
   - **(a)** order that the land in question shall not be occupied or used, or shall not be occupied or used in the manner proposed; or
 
@@ -70,7 +70,4 @@
 
 - Section 48(3A): inserted, on 6 August 2010, by section 22 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 48(5): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 48(5): amended, on 20 August 1993, by section 35(1) of the Land Transport Act 1993 (1993 No 88).
-- Section 48(5): amended, on 1 July 1996, by section 19(1) of the Transit New Zealand Amendment Act 1995 (1995 No 42).
-- Section 48(5): amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 48(8): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).

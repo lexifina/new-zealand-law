@@ -1,6 +1,6 @@
 # Section 68: Provision of other facilities
 
-- **(1)** Subject to section 17 of this Act, the Agency may—
+- **(1)** Subject to section 17, the Agency may—
 
   - **(a)** construct any vehicle parking place or parking building on land adjacent to, over, or under any State highway:
 

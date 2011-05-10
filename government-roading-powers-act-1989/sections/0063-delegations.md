@@ -1,6 +1,6 @@
 # Section 63: Delegations
 
-- **(1)** Any delegation by the Agency of its functions, duties, or powers under section 62 of this Act shall be effected by a resolution of the Agency, and may be either absolute or subject to such conditions as the Agency may by that or any subsequent resolution determine.
+- **(1)** Any delegation by the Agency of its functions, duties, or powers under section 62 shall be effected by a resolution of the Agency, and may be either absolute or subject to such conditions as the Agency may by that or any subsequent resolution determine.
 
 - **(2)** Any such delegation, and any such delegation made by the National Roads Board before the commencement of this Act, may at any time be revoked or varied by resolution of the Agency.
 
@@ -12,7 +12,7 @@
 
   - **(b)** neither the Agency nor the Crown shall be answerable for any act or default of the territorial authority in the exercise of any powers so delegated; and
 
-  - **(c)** the Agency shall not have power to exercise any of the powers so delegated without first revoking that delegation pursuant to subsection (2) of this section.
+  - **(c)** the Agency shall not have power to exercise any of the powers so delegated without first revoking that delegation pursuant to subsection (2).
 
 - **(5)** Any delegation by the National Roads Board to any person or body other than a territorial authority before the commencement of this Act is hereby revoked.
 

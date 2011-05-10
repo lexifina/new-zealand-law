@@ -2,7 +2,7 @@
 
 - **(1)** This Act may be cited as the Government Roading Powers Act 1989.
 
-- **(2)** This Act shall come into force on the 1st day of October 1989.
+- **(2)** This Act shall come into force on 1 October 1989.
 
 ## History
 

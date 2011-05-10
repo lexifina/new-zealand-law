@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 7E: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 7E: repealed, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).

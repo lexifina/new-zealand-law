@@ -4,7 +4,7 @@
 
 - **(2)** Any person aggrieved at—
 
-  - **(a)** the refusal of the Agency to request the Minister to issue a notice under subsection (1) of this section or at the refusal of the Minister to issue such a notice; or
+  - **(a)** the refusal of the Agency to request the Minister to issue a notice under subsection (1) or at the refusal of the Minister to issue such a notice; or
 
   - **(b)** any condition subject to which any such notice is issued—
 
@@ -15,5 +15,5 @@
 ## History
 
 - Section 93(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Environment Court in section 93(2): substituted, on 2 September 1996, for the words Planning Tribunal pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 93(2): amended, on 2 September 1996, pursuant to section 6(2)(a) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 93(2)(a): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

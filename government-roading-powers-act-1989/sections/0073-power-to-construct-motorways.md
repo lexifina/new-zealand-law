@@ -1,6 +1,6 @@
 # Section 73: Power to construct motorways
 
-Subject to the restrictions specified in this Part of this Act and subject to section 17 of this Act, the Agency may do the following things in respect of any motorway declared under this Act:
+Subject to the restrictions specified in this Part and subject to section 17, the Agency may do the following things in respect of any motorway declared under this Act:
 
 - **(a)** construct works of every description and material necessary to the making of the motorway:
 
@@ -22,13 +22,15 @@ Subject to the restrictions specified in this Part of this Act and subject to se
 
 - **(j)** construct such roads, service lanes, or access ways as the Agency thinks desirable for the purpose of giving access to any land whose access is severed by a motorway:
 
-- **(k)** exercise the powers, rights, duties, and liabilities vested in or imposed on the Minister as if the motorway were a Government road for the purposes of section 48 of this Act.
+- **(k)** exercise the powers, rights, duties, and liabilities vested in or imposed on the Minister as if the motorway were a Government road for the purposes of section 48.
 
 ## History
 
 - Section 73: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 73(a) and (b): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
-- Section 73(e) and (f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 73(b): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 73(d): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 73(e): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
+- Section 73(f): amended, on 1 October 1991, by section 362 of the Resource Management Act 1991 (1991 No 69).
 - Section 73(h): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 73(i): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 73(j): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

@@ -12,4 +12,3 @@ Where the Agency or any local authority is required under this Act to make any d
 
 - Section 105: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 105(b): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 105: amended, on 1 July 1996, by section 24 of the Transit New Zealand Amendment Act 1995 (1995 No 42).

@@ -4,7 +4,7 @@
 
 - **(2)** Any activity relating to a State highway or part of it that is the subject of a delegation under subsection (1) may be proposed for inclusion in the relevant regional land transport programme by the territorial authority to which a delegation has been made under this section, and included in the programme as if it were a State highway activity.
 
-- **(3)** Any delegation under subsection (1) of this section may be made only with the consent of the territorial authority concerned.
+- **(3)** Any delegation under subsection (1) may be made only with the consent of the territorial authority concerned.
 
 - **(4)**
 
@@ -18,5 +18,7 @@
 
 - Section 62(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 62(2): substituted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 62(4)–(6): repealed, on 29 July 1995, by section 9 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 62(4): repealed, on 29 July 1995, by section 9 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 62(5): repealed, on 29 July 1995, by section 9 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
+- Section 62(6): repealed, on 29 July 1995, by section 9 of the Transit New Zealand Amendment Act 1995 (1995 No 42).
 - Section 62(7): added, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).

@@ -1,4 +1,4 @@
-# Section 3G: Use of words *Transfund New Zealand*
+# Section 3G: Use of words Transfund New Zealand
 
 *[repealed]*
 

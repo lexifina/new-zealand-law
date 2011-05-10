@@ -6,7 +6,7 @@
 
   - **(b)** on the motorway as a result of any crash, breakdown, or other emergency; or
 
-  - **(c)** on the motorway in connection with any work that is authorised by the Agency or under any enactment to be carried out on the motorway or any work that is being carried out pursuant to a delegation granted by the Agency under section 62 of this Act; or
+  - **(c)** on the motorway in connection with any work that is authorised by the Agency or under any enactment to be carried out on the motorway or any work that is being carried out pursuant to a delegation granted by the Agency under section 62; or
 
   - **(d)** on the motorway for the purposes of enforcing any enactment.
 
@@ -20,11 +20,11 @@
 
     - **(i)** authorised by the Agency or under any enactment to be carried out on the motorway; or
 
-    - **(ii)** being carried out pursuant to a delegation by the Agency under section 62 of this Act; or
+    - **(ii)** being carried out pursuant to a delegation by the Agency under section 62; or
 
   - **(d)** it is expressly authorised by any enactment to be on a motorway.
 
-- **(3)** The owner or person in charge of any animal or thing which is on a motorway in breach of subsection (2) of this section shall be liable for any damage that may result from collision with or attempted avoidance of the animal or thing, unless the owner or person proves that the presence of the animal or thing on the motorway in breach of that subsection was not due to any negligence on his or her part.
+- **(3)** The owner or person in charge of any animal or thing which is on a motorway in breach of subsection (2) shall be liable for any damage that may result from collision with or attempted avoidance of the animal or thing, unless the owner or person proves that the presence of the animal or thing on the motorway in breach of that subsection was not due to any negligence on his or her part.
 
 ## History
 

@@ -8,7 +8,7 @@
 
   - **(c)** on any road (including any State highway) under the control of a local authority, without the consent of the local authority.
 
-- **(2)** Any consent under subsection (1) of this section may be given subject to such conditions as the Agency or the Minister or the local authority thinks fit for the protection and safety of the public or of the State highway, Government road, or road.
+- **(2)** Any consent under subsection (1) may be given subject to such conditions as the Agency or the Minister or the local authority thinks fit for the protection and safety of the public or of the State highway, Government road, or road.
 
 - **(2A)** The Agency and the Minister must each publish, on a publicly available Internet site, the criteria that the Agency and the Minister respectively will apply when considering whether to give consent under this section, and must apply those criteria when considering whether to give consent.
 
