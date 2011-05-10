@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- |
 |  | Class 1: | Fire insurance business. |  |  |
 |  | Class 2: | Employers' liability insurance business. |  |  |
-|  | Class 3: | Third party risks insurance business under Part 6A of the Transport Act 1962. |  |  |
+|  | Class 3: | Third party risks insurance business. |  |  |
 |  | Class 4: | All other kinds of insurance business, except- |  |  |
 |  | (a) | Life insurance, including endowment and annuity contracts; and |  |  |
 |  | (b) | Marine insurance; and |  |  |
@@ -43,5 +43,7 @@
 |  | Class 3 (subject to the provisions of section 5 of this Act) | 20,000 |  |  |
 
 > In clause 1, Part 6A of the Transport Act 1962, being the corresponding enactment in force, has been substituted for Part 5 of the repealed Transport Act 1949. *See* also Part 4 of the Accident Compensation Act 1972 (reprinted 1975, Vol 2, p 1505).
+
+> Schedule 1 clause 1: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 > Clause 3 was amended, as from 7 October 1955, by section 45(2) Mutual Insurance Act 1955 (1955 No 23) by inserting the words Subject to the provisions of the Mutual Insurance Act 1955.
