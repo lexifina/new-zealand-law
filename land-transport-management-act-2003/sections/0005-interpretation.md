@@ -214,9 +214,9 @@
 
   - **(b)** despite the terms of that definition, in subpart 2 of Part 2, includes a motorway as defined in that section; and
 
-  - **(c)** includes toll booths and other toll-related infrastructure on a road
+  - **(c)** includes toll booths and other toll-related infrastructure on a road; and
 
-  **road** includes a motorway
+  - **(d)** includes a motorway
 
   **road controlling authority**,—
 
@@ -314,8 +314,10 @@
 - Section 5(1) *regional transport committee*: amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *registered owner*: repealed, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 5(1) *registered service*: substituted, on 1 January 2009, by section 63(2) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 5(1) *road* first definition paragraph (a): amended, on 1 August 2008, by section 6(8) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(1) *road* second definition: inserted, on 1 August 2008, by section 6(4) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *road* paragraph (a): amended, on 1 August 2008, by section 6(8) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(1) *road* paragraph (c): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 5(1) *road* paragraph (d): added, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 5(1) *road* second definition: repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 5(1) *road controlling authority*: substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) *safety administration*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) *safety administration programme*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
