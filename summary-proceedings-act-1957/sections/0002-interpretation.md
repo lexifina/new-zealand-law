@@ -96,7 +96,7 @@
 
   **infringement notice** means a notice issued under—
 
-  - **(a)** section 42A of the Transport Act 1962; or
+  - **(a)**
 
   - **(b)** section 14 of the Litter Act 1979; or
 
@@ -164,6 +164,7 @@
 - Section 2(1) *committal for trial*: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 2(1) *constable*: substituted, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
 - Infringement notice: this definition was substituted, as from 1 July 1996, by section 79 Dog Control Act 1996 (1996 No 13).
+- Section 2(1) *infringement notice* paragraph (a): repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Infringement notice: paragraph (ba) of this definition was inserted, as from 18 June 2007, by section 22(2) Financial Reporting Amendment Act 2006 (2006 No 64). *See* section 23(3) and (4) of that Act regarding the accounting periods to which amendments apply. *See* clause 2(1) Financial Reporting Amendment Act 2006 Commencement Order 2007 (SR 2007/110).
 - Section 2(1) *infringement notice* paragraph (ca): inserted, on 4 May 2010, by section 18 of the Gas Amendment Act 2006 (2006 No 71).
 - Section 2(1) *infringement notice* paragraph (da): inserted, on 1 April 2010, by section 185 of the Plumbers, Gasfitters, and Drainlayers Act 2006 (2006 No 74).

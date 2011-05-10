@@ -62,7 +62,7 @@
 
 - **(12)** For the purposes of this section, the term **minor offence** means,—
 
-  - **(a)** in the case of a summary offence under the Transport Act 1962 or the Land Transport Act 1998, any summary offence under either of those Acts for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $2,000:
+  - **(a)** in the case of a summary offence under the Land Transport Act 1998, a summary offence under that Act for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $2,000:
 
   - **(b)** in any other case, means any summary offence for which the defendant is not liable on conviction to a sentence of imprisonment or to a fine exceeding $500.
 
@@ -88,5 +88,6 @@
 - Subsection (10)(b) was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
 - Subsection (12) was amended by section 17(2)(b) Transport Amendment Act 1980 (1980 No 96) by inserting the words ; but does not include a minor traffic offence, which were omitted, as from 1 November 1987, by section 4 Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Subsection (12) was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
+- Section 20A(12)(a): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Subsection (13) was substituted, as from 1 November 1989, by section 449 Children, Young Persons, and Their Families Act 1989.
 - Subsection (14) was amended by section 71(5) of this Act by substituting the reference to the Criminal Records kept pursuant to s 71 of this Act, for a reference to the Criminal Record Book.

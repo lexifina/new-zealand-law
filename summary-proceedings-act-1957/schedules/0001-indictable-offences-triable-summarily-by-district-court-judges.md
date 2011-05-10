@@ -308,15 +308,18 @@
 |  |  | 228A |  | Fraudulent removal of records |
 | Land Transport Act 1998 |  | 32(4) |  | Driving while disqualified or contrary to limited licence or while licence suspended or revoked |
 |  |  | 36(1) |  | Reckless or dangerous driving causing injury or death, or failing to stop and render assistance after person injured or killed |
+|  |  | 36AA |  | Causing death of another person |
 |  |  | 36A(1) (a) and (2) |  | Operating a motor vehicle in a race or unnecessary exhibition of speed or acceleration in contravention of section 22A(1), and by that act or omission causing an injury to or the death of another person |
 |  |  | 36A(1)(c) and (2) |  | Without reasonable excuse, operating a motor vehicle in a manner that causes it to undergo sustained loss of traction in contravention of section 22A(3), and by that act or omission causing an injury to or the death of another person |
 |  |  | 39(1) |  | Causing injury or death while carelessly using vehicle |
 |  |  | 56(4) |  | Contravening specified breath or blood-alcohol limit |
 |  |  | 58(3) |  | Driving while under influence of drink or drug to such an extent as to be incapable of proper control of vehicle |
 |  |  | 60(3) |  | Failing or refusing to allow blood specimen to be taken |
-|  |  | 61(1), (2) |  | Causing injury or death while in charge of vehicle and having breath or blood alcohol level over specified limit, or to such an extent as to be incapable of proper control of vehicle |
-|  |  | 62(1) |  | Causing injury or death while carelessly driving vehicle and under influence of drink or drug (other than an offence against section 61)Causing bodily injury or death by carelessly driving under influence of drink or drug or both |
-|  |  | 62(1A) |  | Causing bodily injury or death by driving impaired and with blood containing evidence of use of drugs or prescription medicine |
+|  |  | 61(1) |  | Causing bodily injury or death while in charge of a motor vehicle and having breath alcohol exceeding 400 micrograms of alcohol per litre of breath or blood alcohol exceeding 80 milligrams of alcohol per 100 millilitres of blood |
+|  |  | 61(2) |  | Causing bodily injury or death while in charge of a motor vehicle and while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle, or with blood containing evidence of the use of a controlled drug specified in Schedule 1 of the Misuse of Drugs Act 1975 (except thalidomide) |
+|  |  | 62(1) |  | Causing bodily injury or death while carelessly driving a motor vehicle (in a manner that is not an offence against section 61) and while under the influence of drink or a drug, or both, or with blood containing evidence of the use of a controlled drug specified in Schedule 1 of the Misuse of Drugs Act 1975 (except thalidomide) |
+|  |  |  |  |  |
+|  |  | 62(1B) |  | Causing bodily injury or death by driving or attempting to drive with blood containing evidence of use of qualifying drug |
 |  |  | 62(1B) |  | Causing bodily injury or death by driving or attempting to drive with blood containing evidence of use of drugs or prescription medicine |
 | Local Electoral Act 2001 |  | 123 and 124 |  | Offences in respect of official documents and voting offences |
 | Local Government Act 2002 |  | 232(2) |  | Wilful or malicious destruction, damage, stopping, obstruction, or interference with works or property vested in, or under the control of, a local authority |
@@ -390,6 +393,8 @@
 | Trade Unions Act 1908 |  | 29 |  | Circulating false copies of rules, etc |
 | Trustee Companies Management Act 1975 |  | 20 |  | Destroying or altering records |
 | Veterinary Surgeons Act 1956 |  | 22 |  | Offences as to registration |
+
+> Schedule 1 Part 2: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 > Schedule 1 Part 2: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
