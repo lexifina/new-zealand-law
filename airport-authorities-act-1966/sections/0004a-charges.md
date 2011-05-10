@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 4 was substituted, and sections 4A to 4C were inserted, as from 26 November 1998, by section 4 Airport Authorities Amendment Act 1997 (1997 No 90). *See* section 7 of that Act as to the transitional provisions.
-- Section 4A(4): added, on 14 October 2008, by section 32(2) of the Commerce Amendment Act 2008 (2008 No 70).
+- Section 4A: inserted, on 26 November 1998, by section 4(1) of the Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 4A(4): inserted, on 14 October 2008, by section 32(2) of the Commerce Amendment Act 2008 (2008 No 70).

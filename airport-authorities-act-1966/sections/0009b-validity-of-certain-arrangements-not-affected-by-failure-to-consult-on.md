@@ -4,4 +4,4 @@ A failure by a specified airport company to comply with section 4C does not affe
 
 ## History
 
-- Sections 9A to 9D were inserted, as from 26 November 1998, by section 6 Airport Authorities Amendment Act 1997 (1997 No 90).
+- Section 9B: inserted, on 26 November 1998, by section 6 of the Airport Authorities Amendment Act 1997 (1997 No 90).

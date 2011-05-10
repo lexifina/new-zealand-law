@@ -4,4 +4,4 @@ Every airport company shall, whenever requested to do so by any person, disclose
 
 ## History
 
-- Section 3BA was inserted, as from 1 September 1990, by section 101(3) Civil Aviation Act 1990 (1990 No 98).
+- Section 3BA: inserted, on 1 September 1990, by section 101(3) of the Civil Aviation Act 1990 (1990 No 98).

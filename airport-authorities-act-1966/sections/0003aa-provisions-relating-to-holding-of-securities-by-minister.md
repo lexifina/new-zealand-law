@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 3AA was inserted, as from 10 August 1992, by section 39 Civil Aviation Amendment Act 1992 (1992 No 75).
-- Subsection (1) was substituted, as from 1 February 1998, by section 3 Airport Authorities Amendment Act 1996 (1996 No 93). *See* clause 2 Airport Authorities Amendment Act Commencement Order 1997 (SR 1997/362).
+- Section 3AA: inserted, on 10 August 1992, by section 39 of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 3AA(1): replaced, on 1 February 1998, by section 3 of the Airport Authorities Amendment Act 1996 (1996 No 93).

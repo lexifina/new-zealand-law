@@ -12,6 +12,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by inserting the words or region. *See* sections 273 to 314 of that Act for the savings and transitional provisions.
-- Subsection (5) was amended, as from 18 December 1986, by section 3 Airport Authorities Amendment Act 1986 (1986 No 128) by inserting the words by a local authority.
-- Subsection (5) was repealed, as from 1 July 1998, by section 16(1) Local Government Amendment Act (No 3) 1996 (1996 No 83).
+- Section 3(1): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 3(5): repealed, on 1 July 1998, by section 16(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
