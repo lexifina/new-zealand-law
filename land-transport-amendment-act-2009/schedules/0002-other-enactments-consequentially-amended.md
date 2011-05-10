@@ -192,8 +192,6 @@ Second and third columns of the items relating to the Land Transport Act 1998 in
 
 |  | “62(1) |  | Causing bodily injury or death by carelessly driving under influence of drink or drug or both |
 | --- | --- | --- | --- |
-|  | “62(1A) |  | Causing bodily injury or death by driving impaired and with blood containing evidence of use of drugs or prescription medicine |
-|  | “62(1B) |  | Causing bodily injury or death by driving or attempting to drive with blood containing evidence of use of drugs or prescription medicine”. |
 
 ### Tauranga District Council (Route K Toll) Empowering Act 2000 (2000 No 1 (L))
 
@@ -256,6 +254,8 @@ Offence against—
   - **(i)** using or permitting to be used on a road a motor vehicle that has unauthorised, deceptive, or obscured registration plates or an unauthorised licence; or
 
   - **(ii)** failing to display the appropriate licence or registration plate.
+
+> Schedule 2 Part 1: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 ### Part 2: Regulations consequentially amended
 
