@@ -1,4 +1,4 @@
-# Christchurch-Lyttelton Road Tunnel Authority Dissolution Act 1978
+# Christchurch–Lyttelton Road Tunnel Authority Dissolution Act 1978
 
 - Act 1978 No 51
 
