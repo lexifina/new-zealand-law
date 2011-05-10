@@ -10,7 +10,7 @@
 
 - **(2)** The Minister may, if he thinks fit, require that any written information or particulars or any copies or extracts furnished under this section shall be verified by statutory declaration or otherwise as the Minister may require.
 
-- **(3)** Where any person is exercising any of the powers conferred by paragraphs (a) to (c) of subsection (1) of this section, he shall have with him, and shall produce if required to do so, evidence of—
+- **(3)** Where any person is exercising any of the powers conferred by paragraphs (a) to (c) of subsection (1), he shall have with him, and shall produce if required to do so, evidence of—
 
   - **(a)** his identity; and
 

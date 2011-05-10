@@ -1,6 +1,6 @@
 # Section 17: Power of entry
 
-- **(1)** Subject to subsection (2) of this section, a person authorised in writing by the Minister may enter any premises or vehicle of a retailer of petroleum products or engine fuel for the purpose of—
+- **(1)** Subject to subsection (2), a person authorised in writing by the Minister may enter any premises or vehicle of a retailer of petroleum products or engine fuel for the purpose of—
 
   - **(a)** securing compliance with any petroleum demand restraint regulations or with any direction, requisition, or condition given or imposed under them; or
 
@@ -10,13 +10,13 @@
 
   - **(d)** checking or verifying information and returns required for the purposes of the regulations.
 
-- **(2)** The power of entry set out in subsection (1) of this section—
+- **(2)** The power of entry set out in subsection (1)—
 
   - **(a)** shall not apply to premises used only as a dwelling; and
 
   - **(b)** may be exercised only at reasonable hours.
 
-- **(3)** Where any person is exercising any of the powers conferred by paragraphs (a) to (d) of subsection (1) of this section, he shall have with him, and shall produce if required to do so, evidence of—
+- **(3)** Where any person is exercising any of the powers conferred by paragraphs (a) to (d) of subsection (1), he shall have with him, and shall produce if required to do so, evidence of—
 
   - **(a)** his identity; and
 

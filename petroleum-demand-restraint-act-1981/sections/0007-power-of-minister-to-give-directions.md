@@ -6,13 +6,13 @@
 
   - **(b)** to any person carrying on an undertaking which involves the use of petroleum products or engine fuel, as to the use thereof by him, whether for purposes specified by the Minister or during periods specified by him or otherwise.
 
-- **(2)** Without restricting the generality of subsection (1)(b) of this section, petroleum demand restraint regulations may authorise the giving, for the purposes of those regulations, of a direction which—
+- **(2)** Without restricting the generality of subsection (1)(b), petroleum demand restraint regulations may authorise the giving, for the purposes of those regulations, of a direction which—
 
   - **(a)** prohibits or restricts the acquisition, supply, or distribution of petroleum products or engine fuel by or to persons specified by the Minister:
 
   - **(b)** requires the supply or distribution of petroleum products or engine fuel to persons specified by the Minister in accordance with requirements specified by him.
 
-- **(3)** For the purpose of subsection (1) of this section, **appropriate consultations** means such consultations as the Minister thinks practicable and appropriate—
+- **(3)** For the purpose of subsection (1), **appropriate consultations** means such consultations as the Minister thinks practicable and appropriate—
 
   - **(a)** with persons who appear to him to be representative of those suppliers of petroleum products or engine fuel who are likely, in his opinion, to be affected by the directions or with representatives of those persons; and
 

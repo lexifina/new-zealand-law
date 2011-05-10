@@ -12,9 +12,9 @@
 
   - **(b)** the regulations provide (to the extent that they are not administrative regulations) that they shall come into force on a date to be appointed by Order in Council.
 
-- **(2)** No Order in Council shall be made under any provision to which subsection (1)(b) of this section applies unless the Governor-General in Council is satisfied, in respect of the regulations to which the order relates, as to the matters specified in subparagraph (i) or subparagraph (ii) of subsection (1)(a) of this section, and so recites in the Order in Council.
+- **(2)** No Order in Council shall be made under any provision to which subsection (1)(b) applies unless the Governor-General in Council is satisfied, in respect of the regulations to which the order relates, as to the matters specified in subparagraph (i) or subparagraph (ii) of subsection (1)(a), and so recites in the Order in Council.
 
-- **(3)** Section 24 of the Interpretation Act 1999 has effect subject to subsections (1) and (2) of this section.
+- **(3)** Section 24 of the Interpretation Act 1999 has effect subject to subsections (1) and (2).
 
 ## History
 

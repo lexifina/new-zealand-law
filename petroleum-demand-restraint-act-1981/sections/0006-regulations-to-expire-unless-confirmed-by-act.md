@@ -4,7 +4,7 @@
 
 - **(2)** Subject to sections 9 and 10, all petroleum demand restraint regulations shall, while they continue in force, have the force of law.
 
-- **(3)** Unless otherwise provided, the repeal of any Act passed pursuant to subsection (1) of this section shall not, of itself, affect the validity of any regulation validated or confirmed by the Act repealed.
+- **(3)** Unless otherwise provided, the repeal of any Act passed pursuant to subsection (1) shall not, of itself, affect the validity of any regulation validated or confirmed by the Act repealed.
 
 ## History
 

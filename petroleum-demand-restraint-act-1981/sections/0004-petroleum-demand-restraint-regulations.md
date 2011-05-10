@@ -14,13 +14,13 @@
 
   - **(e)** enable coupons issued under any rationing scheme to be transferred, with or without consideration:
 
-  - **(f)** authorise the Secretary ... to buy and sell coupons issued under any rationing scheme:
+  - **(f)** authorise the Secretary to buy and sell coupons issued under any rationing scheme:
 
   - **(g)** provide for appeals against decisions made under the regulations:
 
   - **(h)** provide for exemptions from the regulations:
 
-  - **(i)** provide for the setting aside of reserve supplies of crude petroleum, condensate, or petroleum products or engine fuel or of any class of crude petroleum, condensate, or petroleum products:
+  - **(i)** provide for the setting aside of reserve supplies of crude petroleum, condensate, or petroleum products or engine fuel or of any class of crude petroleum, condensate, or petroleum products or engine fuel:
 
   - **(j)** provide for the appointment of officers and committees and other bodies (including tribunals), and define their functions and powers:
 
@@ -52,7 +52,7 @@
 
 - Section 4(2)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 4(2)(c): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 4(2)(f): amended, on 2 January 1990, by section 5 of the Ministry of Energy (Abolition) Act 1989 (1989 No 140).
+- Section 4(2)(f): amended, on 2 January 1990, by section 5 of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
 - Section 4(2)(i): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
 - Section 4(2)(ka): repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 4(4)(a): amended, on 1 October 2008, by section 17 of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
