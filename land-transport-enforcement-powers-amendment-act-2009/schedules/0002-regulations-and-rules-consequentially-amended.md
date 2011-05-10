@@ -163,49 +163,10 @@ Heading to regulation 3: omit *or renew* and substitute *, renew, or reinstate*.
 
 Regulation 3(1): omit or renewal and substitute , renewal, or reinstatement.
 
-Part 1 of Schedule: add:
-
-| 7. | 3(1)(a) | Fee to reinstate a licence | 65.00 |
-| --- | --- | --- | --- |
+*Item repealed.*
 
 ### Land Transport (Driver Licensing) Rule 1999 (SR 1999/100)
 
-Clause 11(1): omit or replace and substitute , replace, or reinstate.
+*Items repealed.*
 
-Clause 14: omit or replace and substitute , replace, or reinstate.
-
-Heading to clause 67A: insert *with respect to those who have been disqualified for more than 12 months* after *driver licence*.
-
-New clause 67B: insert after clause 67A:
-
-## 67B: Reinstatement of driver licence after end of suspension or disqualification for a period of not more than 12 months
-
-- **(1)** The Agency may, on the application of a person who has been disqualified for a period of not more than 12 months, or whose licence has been suspended due to demerit points, reinstate that person's licence.
-
-- **(2)** A person is entitled to have his or her driver licence reinstated if—
-
-  - **(a)** the person has served their disqualification or suspension, and there are no further subsequent periods of disqualification or suspension left to serve as of the date of application; and
-
-  - **(b)** the person complies with clause 67(2)(a); and
-
-  - **(c)** in the case of an applicant of 75 years of age or over, the person produces a medical certificate in accordance with clause 44; and
-
-  - **(d)** the person passes the on-road safety test, if referred for the test under clause 44B; and
-
-  - **(e)** in the case of an applicant for a licence of any of Classes 2, 3, 4, or 5, the person produces a medical certificate in accordance with clause 44.
-
-- **(3)** A reinstated driver licence may be issued with an expiry date that is 10 years after the expiry date of the licence being reinstated if—
-
-  - **(a)** the driver licence being reinstated is due to expire within 12 months of the date of the application, or has expired within the 5 years immediately preceding the date of application; and
-
-  - **(b)** the applicant will be younger than 64 years on the date that the licence is due to expire.
-
-- **(4)** The expiry date specified on the reinstated licence must be the date of the person’s 75th birthday if—
-
-  - **(a)** the driver licence being reinstated is due to expire within 12 months of the date of the application, or has expired within the 5 years immediately preceding the date of application; and
-
-  - **(b)** the applicant will be older than 64 years, but younger than 75 on the date that the licence is due to expire.
-
-- **(5)** If a driver licence being reinstated has expired for more than 5 years immediately preceding the date of application, clause 67A(2) to (6) apply.
-
-Clause 75(1): omit The Agency must and substitute The Agency may, on the application of the holder of a driver licence or a driver identification card,.
+> Schedule 2 Part 2: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

@@ -34,6 +34,6 @@ Section 13: new section 64(1A): omit 62(1A) and substitute 62(1B).
 
 ### Summary Proceedings Act 1957 (1957 No 87)
 
-Item relating to section 62(1A) of the Land Transport Act 1998 in Part 2 of Schedule 1: omit.
+*Items repealed.*
 
-Item relating to section 62(1B) of the Land Transport Act 1998 in Part 2 of Schedule 1: omit drugs or prescription medicine and substitute qualifying drug.
+> Schedule 1 Part 2: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

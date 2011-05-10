@@ -15,19 +15,19 @@
 - [Section 6: Drivers and other road users to comply with directions of enforcement officers, etc](sections/0006-drivers-and-other-road-users-to-comply-with-directions-of-enforcement.md)
 - [Section 7: Persons not to engage in unauthorised street or drag racing, or other related prohibited activities on roads](sections/0007-persons-not-to-engage-in-unauthorised-street-or-drag-racing-or-other-r.md)
 - [Section 8: New heading and sections 22AB to 22AF inserted](sections/0008-new-heading-and-sections-22ab-to-22af-inserted.md)
-- [Section 9: Certain driver licences have no effect](sections/0009-certain-driver-licences-have-no-effect.md)
-- [Section 10: Driver licences are property of Agency and are to be surrendered in certain circumstances](sections/0010-driver-licences-are-property-of-agency-and-are-to-be-surrendered-in-ce.md)
+- [Section 9: Certain driver licences have no effect](sections/0009-certain-driver-licences-have-no-effect.md) *(repealed)*
+- [Section 10: Driver licences are property of Agency and are to be surrendered in certain circumstances](sections/0010-driver-licences-are-property-of-agency-and-are-to-be-surrendered-in-ce.md) *(repealed)*
 - [Section 11: New section 36AB inserted](sections/0011-new-section-36ab-inserted.md)
 - [Section 12: Contravening notices, requirements, etc, given or imposed by enforcement officers](sections/0012-contravening-notices-requirements-etc-given-or-imposed-by-enforcement.md)
 - [Section 13: Driving while impaired and with blood that contains evidence of use of controlled drug or prescription medicine](sections/0013-driving-while-impaired-and-with-blood-that-contains-evidence-of-use-of.md)
 - [Section 14: Causing injury or death in circumstances to which section 61 does not apply](sections/0014-causing-injury-or-death-in-circumstances-to-which-section-61-does-not.md)
 - [Section 15: Defences](sections/0015-defences.md)
 - [Section 16: Circumstances in which certificate not admissible in proceedings](sections/0016-circumstances-in-which-certificate-not-admissible-in-proceedings.md)
-- [Section 17: Effect of disqualification](sections/0017-effect-of-disqualification.md)
-- [Section 18: New sections 82A and 82B inserted](sections/0018-new-sections-82a-and-82b-inserted.md)
+- [Section 17: Effect of disqualification](sections/0017-effect-of-disqualification.md) *(repealed)*
+- [Section 18: New sections 82A and 82B inserted](sections/0018-new-sections-82a-and-82b-inserted.md) *(repealed)*
 - [Section 19: Holder to undergo approved tests or courses if disqualified for more than 1 year](sections/0019-holder-to-undergo-approved-tests-or-courses-if-disqualified-for-more-t.md)
-- [Section 20: New licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes](sections/0020-new-licence-or-endorsement-to-be-issued-if-disqualified-driver-qualifi.md)
-- [Section 21: Suspension of licence or disqualification from driving under demerit points system](sections/0021-suspension-of-licence-or-disqualification-from-driving-under-demerit-p.md)
+- [Section 20: New licence or endorsement to be issued if disqualified driver qualifies for specified vehicle classes](sections/0020-new-licence-or-endorsement-to-be-issued-if-disqualified-driver-qualifi.md) *(repealed)*
+- [Section 21: Suspension of licence or disqualification from driving under demerit points system](sections/0021-suspension-of-licence-or-disqualification-from-driving-under-demerit-p.md) *(repealed)*
 - [Section 22: Vehicle seized and impounded for 28 days in certain circumstances](sections/0022-vehicle-seized-and-impounded-for-28-days-in-certain-circumstances.md)
 - [Section 23: Impoundment of vehicle used in transport service](sections/0023-impoundment-of-vehicle-used-in-transport-service.md)
 - [Section 24: Storage of impounded vehicles](sections/0024-storage-of-impounded-vehicles.md)

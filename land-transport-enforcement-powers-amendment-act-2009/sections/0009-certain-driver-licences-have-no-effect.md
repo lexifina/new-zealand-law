@@ -1,13 +1,7 @@
 # Section 9: Certain driver licences have no effect
 
-Section 29 is amended by repealing subsection (1) and substituting the following subsection:
+*[repealed]*
 
-- **(1)** A driver licence has no effect if—
+## History
 
-  - **(a)** a person is disqualified from holding, or unqualified to hold, a driver licence:
-
-  - **(b)** the licence is invalid or is issued invalidly:
-
-  - **(c)** the licence is revoked, cancelled, superseded, or replaced:
-
-  - **(d)** the licence is for the time being suspended under any Act.
+- Section 9: repealed (without coming into force), on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
