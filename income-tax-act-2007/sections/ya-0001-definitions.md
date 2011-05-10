@@ -541,7 +541,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** includes such a motor vehicle that has rear doors or collapsible rear seats:
 
-  - **(iii)** does not include a minibus, moped, motorcycle, or taxicab
+  - **(iii)** does not include a minibus, moped, motorcycle, or taxi
 
 **cash accounting method** is defined in section EG 2(4) (Adjustment for changes to accounting practice) for the purposes of that section
 
@@ -5799,7 +5799,9 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(b)** a provision of the Income Tax Act 1994 or Income Tax Act 2004
 
-**taxicab** is defined in section 2(1) of the Transport Act 1962
+**taxi** is defined in section 2(1) of the Land Transport Act 1998
+
+**taxicab**
 
 **taxpayer** means a person who is, or may be, liable to perform or comply with an obligation imposed by this Act
 
@@ -6227,6 +6229,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *cancellation*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(25) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *capital contribution*: substituted (with effect on 20 May 2010), on 28 May 2010, by section 96(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section YA 1 *capital contribution*: inserted, on 1 April 2008, by section 23(2) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *car*: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section YA 1 *charitable or other public benefit gift*: amended (with effect on 1 April 2008), on 7 September 2010, by section 117(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *charitable or other public benefit gift*: amended, on 6 January 2010, by section 557(26) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *charitable organisation* paragraph (a): amended, on 1 April 2008, by section 550(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6708,6 +6711,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *tax withheld*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(210) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *taxable distribution*: amended (with effect on 1 April 2008), on 7 December 2009, by section 118(32) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 *taxation law*: substituted (with effect on 30 June 2009), on 6 October 2009, by section 557(208) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *taxi*: inserted, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section YA 1 *taxicab*: repealed, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section YA 1 *technology*: inserted, on 1 April 2008, by section 550(63) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *telecommunications service*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(211) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *temporary building* paragraph (a): repealed, on 1 April 2011 (applying for the 2011–12 and later income years), by section 96(9) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

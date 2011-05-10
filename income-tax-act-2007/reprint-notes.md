@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 1 May 2011.
+The eprint incorporates all the amendments to the Act as at 10 May 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -25,6 +25,8 @@ For more information about eprints and officialisation, please *see* http://www.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
+
 Kiwisaver Amendment Act 2011 (2011 No 8): section 56
 
 Financial Markets Authority Act 2011 (2011 No 5): sections 82, 85(1)
@@ -35,13 +37,13 @@ Taxation (GST and Remedial Matters) Act 2010 (2010 No 130): sections 26–95, 9
 
 Governor-General Act 2010 (2010 No 122): sections 22–25
 
-Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 5–12, 14–93, 95–116, 117(2), (4)–(16), (18)–(35), 118–124
+Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109): sections 5–12, 14–93, 95–116, 117(2), (4)–(16), (18)–(35), 118–124
 
-Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): section 7
+Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): section 7
 
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
-Taxation (Budget Measures) Act 2010 (2010 No 27): sections 4–40 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 75, 76, 77, 78, 79, 80, 81–94, 96(2)–(5), (7)–(9), 97–99
+Taxation (Budget Measures) Act 2010 (2010 No 27): sections 4–40 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 75, 76, 77, 78, 79, 80, 81–94, 96(2)–(5), (7)–(9), 97–99
 
 Accident Compensation Amendment Act 2010 (2010 No 1): section 49
 
@@ -53,18 +55,18 @@ Immigration Act 2009 (2009 No 51): section 406(1)
 
 Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34): sections 4–594
 
-Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 4–22, 29– 31
+Taxation (Business Tax Measures) Act 2009 (2009 No 5): sections 4–22, 29– 31
 
-Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 5–14, 19, 20, 21, 22, 29(1), 31 33, 34, 35, 36, 37, 52–57
+Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105): sections 5–14, 19, 20, 21, 22, 29(1), 31 33, 34, 35, 36, 37, 52–57
 
-Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384): clause 3
+Income Tax (Minimum Family Tax Credit) Order 2008 (SR 2008/384): clause 3
 
-Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 68–76
+Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85): sections 68–76
 
-Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 5–8, 13–16, 20–52
+Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36): sections 5–8, 13–16, 20–52
 
-Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 4–26
+Taxation (Limited Partnerships) Act 2008 (2008 No 2): sections 4–26
 
-Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 123–137
+Taxation (KiwiSaver) Act 2007 (2007 No 110): sections 123–137
 
-Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): sections 307–562
+Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): sections 307–562
