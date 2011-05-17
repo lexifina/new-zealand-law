@@ -1,0 +1,7 @@
+# Section 2: Commencement
+
+- **(1)** Parts 1 and 2 of this Act come into force on the day after the date on which it receives the Royal assent.
+
+- **(2)** The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council; and 1 or more orders may be made bringing different provisions into force on different dates.
+
+- **(3)** Any provision that has not earlier been brought into force comes into force on 1 December 2012.
