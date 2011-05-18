@@ -302,9 +302,11 @@
 
 *Expiry of this subpart*
 
-- [Section 147: North Island](sections/0147-north-island.md)
-- [Section 148: South Island](sections/0148-south-island.md)
-- [Section 149: Expiry of subpart](sections/0149-expiry-of-subpart.md)
+- [Section 147: Minister to certify that market share thresholds met](sections/0147-minister-to-certify-that-market-share-thresholds-met.md)
+- [Section 148: Subpart ceases to apply to island that meets its market share threshold](sections/0148-subpart-ceases-to-apply-to-island-that-meets-its-market-share-threshol.md)
+- [Section 148A: Report required if not requested before 1 June 2015](sections/0148a-report-required-if-not-requested-before-1-june-2015.md)
+- [Section 148B: Procedure where market share threshold is met after report requested under section 148A](sections/0148b-procedure-where-market-share-threshold-is-met-after-report-requested-u.md)
+- [Section 149: Subpart expires if both islands meet their market share thresholds](sections/0149-subpart-expires-if-both-islands-meet-their-market-share-thresholds.md)
 - [Section 150: Transition](sections/0150-transition.md)
 
 #### Subpart 6: Taxation
