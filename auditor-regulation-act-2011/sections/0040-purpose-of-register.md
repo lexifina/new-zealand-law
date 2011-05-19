@@ -1,0 +1,15 @@
+# Section 40: Purpose of register
+
+The purpose of the register is—
+
+- **(a)** to enable any person to—
+
+  - **(i)** determine whether a person is a licensed auditor and, if so, the status and relevant history of the person's licence; and
+
+  - **(ii)** determine whether a partnership is a registered audit firm and, if so, the status and relevant history of the firm's registration; and
+
+  - **(iii)** choose a suitable person or audit firm to carry out an issuer audit; and
+
+  - **(iv)** know which licensed auditors have been disciplined within the last 7 years; and
+
+- **(b)** to assist any person in the exercise of the person’s powers or the performance of the person’s functions under this Act or any other enactment.

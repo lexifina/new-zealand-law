@@ -1,0 +1,31 @@
+# Section 21: Suspension of licences
+
+- **(1)** A relevant authority may suspend a licence issued to a person if the relevant authority is satisfied on reasonable grounds—
+
+  - **(a)** that the person—
+
+    - **(i)** has failed to comply with a condition of the licence; or
+
+    - **(ii)** has failed to comply with section 13, 85(3), or 86(3); or
+
+    - **(iii)** has not satisfied the requirements of a competence programme that he or she is required to complete (in the case of a licence issued under section 11) or has failed to comply with the requirements referred to in section 12(1)(c) (in the case of a licence issued under section 12); or
+
+  - **(b)** that 1 or more issuer audits carried out by the person are not being, or have not been, carried out—
+
+    - **(i)** in accordance with this Act or any other enactment that relates to the conduct of an issuer audit; or
+
+    - **(ii)** in accordance with auditing and assurance standards; or
+
+    - **(iii)** otherwise with reasonable care, diligence, and skill.
+
+- **(2)** A suspension under subsection (1) is for the period that the relevant authority thinks fit or until the person satisfies any requirements specified by the relevant authority.
+
+- **(3)** If a person's licence is suspended, the person is not a licensed auditor during the period for which the licence is suspended (but this does not prevent the Registrar from including information in the register in relation to the person).
+
+- **(4)** At the end of the period of suspension, the person's licence is immediately revived (unless there is some other ground to suspend or cancel the licence).
+
+- **(5)** A licence may also be—
+
+  - **(a)** treated as suspended under section 61:
+
+  - **(b)** suspended by the FMA under subpart 6 or 7.

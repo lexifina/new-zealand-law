@@ -1,0 +1,21 @@
+# Section 61: Effect of cancellation or suspension on licences issued and registrations authorised by accredited body or former accredited body
+
+- **(1)** If the accreditation of a person (**A**) is—
+
+  - **(a)** cancelled under section 59, each licence issued by A is treated as cancelled:
+
+  - **(b)** suspended under section 59, each licence issued by A is treated as suspended during the period in which A's accreditation is suspended.
+
+- **(2)** The FMA may order that subsection (1) does not apply in respect of 1 or more classes of licences.
+
+- **(3)** If 1 or more classes of licences issued by A continue in force as a result of an order under subsection (2), the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may perform regulatory functions in respect of those licences as if the other accredited body issued those licences (and that other accredited body may be the FMA acting under section 91).
+
+- **(4)** The FMA may authorise a person whose licence is suspended or cancelled under subsection (1) to act, or continue to act, in respect of an issuer audit under section 23.
+
+- **(5)** Subsection (1) is subject to subsections (2) and (4).
+
+- **(6)** If A was the relevant body under subpart 2 in respect of a registered audit firm,—
+
+  - **(a)** the cancellation or suspension of A's accreditation under section 59 does not result in the cancellation or suspension of the registration of the audit firm; but
+
+  - **(b)** the FMA may order, on the terms and conditions that it thinks fit, that another accredited body may act as the relevant body under that subpart (and that other accredited body may be the FMA acting under section 91).
