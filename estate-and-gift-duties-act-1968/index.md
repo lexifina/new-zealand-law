@@ -161,6 +161,7 @@
 - [Section 71: Exemptions for gifts up to $2,000 in any year](sections/0071-exemptions-for-gifts-up-to-2-000-in-any-year.md)
 - [Section 72: Exemption for gifts for maintenance or education of family](sections/0072-exemption-for-gifts-for-maintenance-or-education-of-family.md)
 - [Section 73: Exemption for gifts to charities and certain bodies](sections/0073-exemption-for-gifts-to-charities-and-certain-bodies.md)
+- [Section 73B: Exemption for certain gifts of trading stock](sections/0073b-exemption-for-certain-gifts-of-trading-stock.md)
 - [Section 74: Exemption for certain elections by members of group superannuation schemes](sections/0074-exemption-for-certain-elections-by-members-of-group-superannuation-sch.md)
 - [Section 74A: Exemption for gifts between members of consolidated group](sections/0074a-exemption-for-gifts-between-members-of-consolidated-group.md)
 - [Section 74B: Exemption for dividends](sections/0074b-exemption-for-dividends.md)
