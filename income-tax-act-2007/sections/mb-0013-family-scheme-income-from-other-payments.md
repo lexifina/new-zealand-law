@@ -52,7 +52,13 @@
 
   - **(p)** included in the family scheme income of the person under another section:
 
-  - **(q)** expressly excluded from the family scheme income of the person under another section.
+  - **(q)** expressly excluded from the family scheme income of the person under another section:
+
+  - **(r)** a payment—
+
+    - **(i)** to relieve the adverse effects of an event declared to be an emergency event by the Commissioner in a determination under section 91AAS of the Tax Administration Act 1994; and
+
+    - **(ii)** in the period set by the Commissioner in the determination as relating to the event.
 
 ### Exception for total value of payments less than threshold
 
@@ -63,3 +69,5 @@
 ## History
 
 - Section MB 13: added, on 1 April 2011, by section 112 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
+- Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).

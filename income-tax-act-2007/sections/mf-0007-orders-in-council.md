@@ -4,11 +4,17 @@
 
 - **(1)** The Governor-General may, by Order in Council,—
 
-  - **(a)** increase the amounts appearing as items in the formulas for family tax credit listed in section MD 3(3) (Calculation of family tax credit) by amounts that—
+  - **(a)** increase the amounts in section MD 3(4)(a)(i) and (b)(i) and (ii) (Calculation of family tax credit) by amounts that—
 
     - **(i)** correspond to the movement in the New Zealand Consumer Price Index that has not yet been taken into account by an increase:
 
     - **(ii)** are rounded up to the nearest whole dollar, without affecting the calculation of later increases made under this paragraph:
+
+  - **(ab)** increase the amount in—
+
+    - **(i)** section MD 3(4)(a)(ii) to equal the corresponding amount in section MD 3(4)(a)(i), if the amount in section MD 3(4)(a)(i) would otherwise be the greater:
+
+    - **(ii)** section MD 3(4)(b)(iii) to equal the corresponding amount in section MD 3(4)(b)(ii), if the amount in section MD 3(4)(b)(ii) would otherwise be the greater:
 
   - **(b)** increase the amounts appearing as items in the formula for the in-work tax credit set out in section MD 10(3) (Calculation of in-work tax credit):
 
@@ -44,6 +50,14 @@
 
     - **(ii)** the New Zealand Consumers Price Index all groups excluding cigarettes and other tobacco products, if the period ends after 28 April 2010.
 
+### Order in Council under subsection (1)(ab)
+
+- **(2C)** An Order in Council must be made under subsection (1)(ab) if an Order in Council under subsection (1)(a) would otherwise result in—
+
+  - **(a)** the amount in section MD 3(4)(a)(i) exceeding the amount in section MD 3(4)(a)(ii):
+
+  - **(b)** the amount in section MD 3(4)(b)(ii) exceeding the amount in section MD 3(4)(b)(iii).
+
 ### Timing of Order in Council
 
 - **(3)** An Order in Council made under this section must be made no later than 1 December in each year and must apply from 1 April following that date.
@@ -64,10 +78,12 @@
 
 ## History
 
+- Section MF 7(1)(a): substituted, on 24 May 2011, by section 6(1) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)(a): amended (with effect on 20 May 2010), on 28 May 2010, by section 94(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(a): amended, on 1 April 2008, by section 489(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MF 7(1)(a)(i): amended (with effect on 1 October 2008), on 21 December 2010, by section 114 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section MF 7(1)(a)(i): amended (with effect on 1 October 2008), on 21 December 2010, by section 114 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MF 7(1)(a)(i): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(1)(ab): inserted, on 24 May 2011, by section 6(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(1)(b): amended, on 1 April 2008, by section 489(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(1)(cb): inserted (with effect on 20 May 2010), on 28 May 2010, by section 94(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(1)(d): amended, on 1 April 2008, by section 489(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -76,6 +92,8 @@
 - Section MF 7(2)(b): amended (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(2B) heading: inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section MF 7(2B): inserted (with effect on 29 April 2010), on 28 May 2010 (applying for Working for Families entitlements for the 2011–12, 2012–13, and 2013–14 tax years), by section 94(5) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section MF 7(2C) heading: inserted, on 24 May 2011, by section 6(3) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MF 7(2C): inserted, on 24 May 2011, by section 6(3) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MF 7(4) heading: amended, on 1 April 2008, by section 489(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7(4): amended, on 1 April 2008, by section 489(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 7 list of defined terms *family support*: repealed, on 1 April 2008, by section 489(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -2,7 +2,7 @@
 
 ### Redundancy payments
 
-- **(1)** This subpart provides a tax credit for a person who derives a redundancy payment before 1 October 2010 for loss of employment.
+- **(1)** This subpart provides a tax credit for a person who derives a redundancy payment before 1 October 2011 for loss of employment.
 
 ### Exclusions
 
@@ -31,6 +31,7 @@
 ## History
 
 - Section ML 1: inserted, on 1 April 2008, by section 490 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 110).
+- Section ML 1(1): amended (with effect on 1 April 2011), on 24 May 2011, by section 8 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section ML 1(1): amended, on 1 October 2010, by section 10 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section ML 1(2)(b)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by section 369 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ML 1(2)(b)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 369 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

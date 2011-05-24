@@ -822,6 +822,8 @@
 - [Section CZ 20: Disposal of personal property lease asset under specified lease](sections/cz-0020-disposal-of-personal-property-lease-asset-under-specified-lease.md)
 - [Section CZ 21: Superannuation fund loans made to members before 1 April 1989](sections/cz-0021-superannuation-fund-loans-made-to-members-before-1-april-1989.md)
 - [Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006](sections/cz-0022-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
+- [Section CZ 23: Employee benefits for Canterbury earthquake relief: exempt income](sections/cz-0023-employee-benefits-for-canterbury-earthquake-relief-exempt-income.md)
+- [Section CZ 24: Employee benefits for Canterbury earthquake relief: not fringe benefits](sections/cz-0024-employee-benefits-for-canterbury-earthquake-relief-not-fringe-benefits.md)
 
 ### Part D: Deductions
 
@@ -2846,6 +2848,7 @@
 
 - [Section GZ 1: Limitation on section GB 20: petroleum mining arrangements](sections/gz-0001-limitation-on-section-gb-20-petroleum-mining-arrangements.md)
 - [Section GZ 2: Arrangements involving cancellation of conduit tax relief credits](sections/gz-0002-arrangements-involving-cancellation-of-conduit-tax-relief-credits.md)
+- [Section GZ 3: Donations of trading stock for relief of Canterbury earthquakes](sections/gz-0003-donations-of-trading-stock-for-relief-of-canterbury-earthquakes.md)
 
 ### Part H: Taxation of certain entities
 
