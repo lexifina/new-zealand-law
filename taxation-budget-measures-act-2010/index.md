@@ -1,4 +1,4 @@
-# Taxation (Budget Measures) Act 2010
+# Taxation (Budget Measures) Act 2010
 
 - Act 2010 No 27
 
@@ -128,7 +128,7 @@
 - [Section 92: Section MB 3 replaced](sections/0092-section-mb-3-replaced.md)
 - [Section 93: Section MB 3 replaced](sections/0093-section-mb-3-replaced.md)
 - [Section 94: Orders in Council](sections/0094-orders-in-council.md)
-- [Section 95: Subpart ML repealed](sections/0095-subpart-ml-repealed.md)
+- [Section 95: Subpart ML repealed](sections/0095-subpart-ml-repealed.md) *(repealed)*
 - [Section 96: Definitions](sections/0096-definitions.md)
 - [Section 97: Schedule 1—Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits: part A](sections/0097-schedule-1basic-tax-rates-income-tax-esct-rsct-rwt-and-attributed-frin.md)
 - [Section 98: Schedule 1—Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits: part D, table 3](sections/0098-schedule-1basic-tax-rates-income-tax-esct-rsct-rwt-and-attributed-frin.md)

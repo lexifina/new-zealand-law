@@ -50,7 +50,7 @@
 
   .
 
-- **(6)** The definition of **redundancy payment** is repealed.
+- **(6)**
 
 - **(7)** After the definition of **special corporate entity**, the following is inserted:
 
@@ -61,3 +61,7 @@
 - **(8)** In the definition of **temporary building**, paragraph (a) is repealed.
 
 - **(9)** Subsections (5), (7), and (8) apply for the 2011–12 and later income years.
+
+## History
+
+- Section 96(6): repealed, on 24 May 2011, by section 15 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
