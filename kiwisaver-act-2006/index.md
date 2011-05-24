@@ -504,6 +504,7 @@
 - [Section 234: Protection from non-compliance: Taxation (KiwiSaver) Act 2007](sections/0234-protection-from-non-compliance-taxation-kiwisaver-act-2007.md)
 - [Section 235: Protection from non-compliance: Taxation (Urgent Measures and Annual Rates) Act 2008](sections/0235-protection-from-non-compliance-taxation-urgent-measures-and-annual-rat.md)
 - [Section 236: Protection from non-compliance: Taxation (Budget Tax Measures) Act 2009](sections/0236-protection-from-non-compliance-taxation-budget-tax-measures-act-2009.md)
+- [Section 237: Protection from non-compliance: Taxation (Annual Rates and Budget Measures) Act 2011](sections/0237-protection-from-non-compliance-taxation-annual-rates-and-budget-measur.md)
 
 ### Schedules
 
