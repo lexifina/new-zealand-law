@@ -63,7 +63,7 @@ Goose—
 
 any bird of the genus *Anser*
 
-Canada goose (*Branta canadensis*): on Chatham Islands only
+Canada goose (*Branta canadensis*)
 
 Guineafowl (*Numida meleagris*)
 
@@ -146,6 +146,8 @@ Lizards—
 Rainbow skink (*Lampropholis delicata*)
 
 Red-eared slider turtle (*Trachemys scripta elegans*)
+
+> Schedule 5: amended, on 9 June 2011, by clause 4 of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 
 > Schedule 5: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 

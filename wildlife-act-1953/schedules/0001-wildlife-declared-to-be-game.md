@@ -4,8 +4,6 @@
 
 Black swan (*Cygnus atratus*) (except on Chatham Islands).
 
-Canada goose (*Branta canadensis*): except on Chatham Islands
-
 Chukar (*Alectoris chukar*): except on Chatham Islands
 
 Duck—
@@ -37,6 +35,8 @@ Bobwhite quail (*Colinus virginianus*): except on Chatham Islands
 Brown quail (*Coturnix ypsilophora*): except on Chatham Islands
 
 California quail (*Callipepla californica*): except on Chatham Islands
+
+> Schedule 1: amended, on 9 June 2011, by clause 3 of the Wildlife (Canada Goose) Order 2011 (SR 2011/128).
 
 > Schedule 1: amended, on 8 July 2010, by clause 3 of the Wildlife Order 2010 (SR 2010/159).
 
