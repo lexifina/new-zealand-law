@@ -1,6 +1,6 @@
 # Section 6: Deposit of unit plans under this Part
 
-- **(1)** No stage unit plan and no complete unit plan shall be deposited pursuant to this Part of this Act unless the certificate given under section 5(1)(g) of the principal Act includes a statement by the chief executive of the territorial authority in whose district the land is situated that the plan is consistent with the relevant proposed unit development plan.
+- **(1)** No stage unit plan and no complete unit plan shall be deposited pursuant to this Part of this Act unless the certificate given under section 5(1)﻿(g) of the principal Act includes a statement by the chief executive of the territorial authority in whose district the land is situated that the plan is consistent with the relevant proposed unit development plan.
 
 - **(2)** Every successive stage unit plan (except the first) and the complete unit plan relating to a development shall be deposited in substitution for, and under the same number as, the stage unit plan previously deposited in respect of that development.
 

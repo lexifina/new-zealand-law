@@ -8,7 +8,7 @@
 
     - **(ii)** On the cancellation of a stage unit plan, in accordance with sections 45 to 47 of the principal Act, on which the unit is shown as a future development unit:
 
-  - **(b)** The undivided share in the fee simple estate or, as the case may be, the estate as lessee or licensee in all the units to which the proprietor of the unit is contingently entitled by virtue of section 9(6)(c)(i) of this Act.
+  - **(b)** The undivided share in the fee simple estate or, as the case may be, the estate as lessee or licensee in all the units to which the proprietor of the unit is contingently entitled by virtue of section 9(6)﻿(c)﻿(i) of this Act.
 
 - **(2)** Subsections (3) to (6) of section 4 of the principal Act, with any necessary modifications, shall apply to and in respect of a stratum estate in a future development unit as if the unit were a principal unit.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Subsection (1)(b) was amended, as from 13 January 1981, by section 2 Unit Titles Amendment Act 1980 (1980 No 148) by inserting the words or, as the case may be, the estate.
+- Subsection (1)﻿(b) was amended, as from 13 January 1981, by section 2 Unit Titles Amendment Act 1980 (1980 No 148) by inserting the words or, as the case may be, the estate.

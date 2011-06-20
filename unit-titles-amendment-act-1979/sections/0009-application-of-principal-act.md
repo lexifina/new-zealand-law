@@ -28,7 +28,7 @@
 
     such shares to be in the proportion that the value of the future development unit (as determined pursuant to paragraph (a) of this subsection) bears to the value of the balance of the development (as so determined):
 
-  - **(d)** As between themselves, the persons who are entitled to one undivided share in the land by virtue of paragraph (c)(ii) of this subsection shall be so entitled in the same shares as, by virtue of section 9 of the principal Act, they were interested in the common property immediately before the cancellation of the plan.
+  - **(d)** As between themselves, the persons who are entitled to one undivided share in the land by virtue of paragraph (c)﻿(ii) of this subsection shall be so entitled in the same shares as, by virtue of section 9 of the principal Act, they were interested in the common property immediately before the cancellation of the plan.
 
 - **(7)** Subject to the additions, exclusions, and modifications set out in this Part of this Act, the provisions of the principal Act shall apply in respect of—
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Subsection (6)(a) was amended, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69) by omitting the words the Valuer-General or. *See* sections 55 to 63 for the savings and transitional provisions.
+- Subsection (6)﻿(a) was amended, as from 1 July 1998, by section 54(1) Ratings Valuations Act 1998 (1998 No 69) by omitting the words the Valuer-General or. *See* sections 55 to 63 for the savings and transitional provisions.

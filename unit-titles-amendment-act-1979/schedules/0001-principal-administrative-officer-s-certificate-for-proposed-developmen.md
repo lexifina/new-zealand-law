@@ -2,7 +2,7 @@
 
 *[repealed]*
 
-*Made under Section 5(3)(c)*
+*Made under Section 5(3)﻿(c)*
 
 ## History
 
