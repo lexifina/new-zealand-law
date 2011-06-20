@@ -68,7 +68,7 @@
 - [Section 50: Service of documents](sections/0050-service-of-documents.md)
 - [Section 51: Default by body corporate](sections/0051-default-by-body-corporate.md)
 - [Section 52: Powers of entry by local authority or public body](sections/0052-powers-of-entry-by-local-authority-or-public-body.md)
-- [Section 53](sections/0053.md) *(repealed)*
+- [Section 53: Stratum estate as trustee investment](sections/0053-stratum-estate-as-trustee-investment.md) *(repealed)*
 - [Section 54: Register of proprietors](sections/0054-register-of-proprietors.md)
 - [Section 55: Regulations](sections/0055-regulations.md)
 
@@ -90,4 +90,4 @@
 - [Schedule 1: Forms](schedules/0001-forms.md)
 - [Schedule 2: Rules that may be amended by unanimous resolution](schedules/0002-rules-that-may-be-amended-by-unanimous-resolution.md)
 - [Schedule 3: Rules that may be amended by resolution of body corporate](schedules/0003-rules-that-may-be-amended-by-resolution-of-body-corporate.md)
-- [Schedule 4: Chief executive's certificate for Unit Plan](schedules/0004-chief-executive-s-certificate-for-unit-plan.md)
+- [Schedule 4: Chief executive's certificate for unit plan](schedules/0004-chief-executive-s-certificate-for-unit-plan.md)

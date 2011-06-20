@@ -9,10 +9,10 @@
 
 - **(4)** The administrator may, in writing, delegate any of the powers so vested in him and at any time revoke any such delegation.
 
-- **(5)** The Court may, in its discretion on the application of the administrator or any other person referred to in subsection (1) of this section, remove or replace the administrator.
+- **(5)** The Court may, in its discretion on the application of the administrator or any other person referred to in subsection (1), remove or replace the administrator.
 
 - **(6)** On any application made under this section the Court may make such order for the payment of costs as it thinks fit.
 
-- **(7)** Nothing in this section shall permit an administrator to do anything which requires a unanimous resolution or prevent the passing of a unanimous resolution; but, without restricting the generality of subsection (3) of this section, the administrator shall, subject to any order of the Court, be entitled on his own initiative and to the exclusion of the body corporate to do any act which under the rules may be done by special resolution only.
+- **(7)** Nothing in this section shall permit an administrator to do anything which requires a unanimous resolution or prevent the passing of a unanimous resolution; but, without restricting the generality of subsection (3), the administrator shall, subject to any order of the Court, be entitled on his own initiative and to the exclusion of the body corporate to do any act which under the rules may be done by special resolution only.
 
 - **(8)** An administrator when appointed shall forthwith lodge with the Registrar a sealed copy of the order of the Court making the appointment.

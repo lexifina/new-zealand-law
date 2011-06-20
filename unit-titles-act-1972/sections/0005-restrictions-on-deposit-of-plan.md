@@ -2,31 +2,31 @@
 
 - **(1)** A unit plan may not be deposited—
 
-  - **(a)** While the certificate of title to any land to which it relates is limited in any manner referred to in Part 12 of the Land Transfer Act 1952:
+  - **(a)** while the certificate of title to any land to which it relates is limited in any manner referred to in Part 12 of the Land Transfer Act 1952:
 
-  - **(b)** While the land to which it relates is held in more than one certificate of title issued under the Land Transfer Act 1952:
+  - **(b)** while the land to which it relates is held in more than 1 certificate of title issued under the Land Transfer Act 1952:
 
-  - **(c)** Unless the land to which it relates is the whole of the land in a certificate of title issued under the Land Transfer Act 1952:
+  - **(c)** unless the land to which it relates is the whole of the land in a certificate of title issued under the Land Transfer Act 1952:
 
-  - **(d)** Until it has been approved by the Chief Surveyor appointed for the land district constituted under the Land Act 1948 in which the relevant land is situated:
+  - **(d)** until it has been approved by the Chief Surveyor appointed for the land district constituted under the Land Act 1948 in which the relevant land is situated:
 
   - **(e)**
 
-  - **(f)** Unless the grantor of the lease or licence if the land is held under a lease or licence, the registered proprietor of any mortgage or charge affecting the land or any part of it, and every caveator whose caveat against the land was lodged with the Registrar before deposit of the plan, have consented in writing to its being deposited:
+  - **(f)** unless the grantor of the lease or licence if the land is held under a lease or licence, the registered proprietor of any mortgage or charge affecting the land or any part of it, and every caveator whose caveat against the land was lodged with the Registrar before deposit of the plan, have consented in writing to its being deposited:
 
-    Provided that any such consent may be given by an agent duly authorised in writing:
+    provided that any such consent may be given by an agent duly authorised in writing:
 
-  - **(g)** Unless a certificate in the form set out in Schedule 4 to this Act has been given in writing by the chief executive of the territorial authority in whose district the land is situated to the effect that every building shown on the plan has been erected, and all other development work has been carried out, to the extent necessary to enable all the boundaries of every unit and the common property shown on the plan to be physically measured:
+  - **(g)** unless a certificate in the form set out in Schedule 4 has been given in writing by the chief executive of the territorial authority in whose district the land is situated to the effect that every building shown on the plan has been erected, and all other development work has been carried out, to the extent necessary to enable all the boundaries of every unit and the common property shown on the plan to be physically measured:
 
-  Provided that paragraphs (a), (b), and (c) of this subsection shall not prevent the deposit of a plan in any case where one certificate of title, not limited in any manner referred to in Part 12 of the Land Transfer Act 1952, can properly be issued for the land to which the plan relates.
+  provided that paragraphs (a), (b), and (c) shall not prevent the deposit of a plan in any case where 1 certificate of title, not limited in any manner referred to in Part 12 of the Land Transfer Act 1952, can properly be issued for the land to which the plan relates.
 
 - **(2)** The approval of a Chief Surveyor aforesaid endorsed on a unit plan shall have effect to—
 
-  - **(a)** Approve for the purposes of the Survey Regulations 1972 any survey definition incorporated in the plan:
+  - **(a)** approve for the purposes of the Survey Regulations 1972 any survey definition incorporated in the plan:
 
-  - **(b)** Approve for the purposes of this Act and the Land Transfer Act 1952 the definition of all the units and common property shown on the plan:
+  - **(b)** approve for the purposes of this Act and the Land Transfer Act 1952 the definition of all the units and common property shown on the plan:
 
-  - **(c)** Render the plan the property of the Crown.
+  - **(c)** render the plan the property of the Crown.
 
 - **(2A)**
 
@@ -34,7 +34,7 @@
 
 - **(2C)**
 
-- **(3)** Application to deposit a unit plan shall be made to the Registrar in form 1 in Schedule 1 to this Act by the registered proprietor of the land to which the plan relates.
+- **(3)** Application to deposit a unit plan shall be made to the Registrar in form 1 in Schedule 1 by the registered proprietor of the land to which the plan relates.
 
 ## History
 

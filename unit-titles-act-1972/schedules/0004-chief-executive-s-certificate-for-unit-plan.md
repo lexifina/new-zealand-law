@@ -1,8 +1,15 @@
-# Schedule 4: Chief executive's certificate for Unit Plan
+# Schedule 4: Chief executive's certificate for unit plan
 
-*Made under Section 5(1)(g)*
+*Made under s 5(1)(g)*
 
-PURSUANT to section 5(1)(g) of the Unit Titles Act 1972, I, ...................., the chief executive of the ................... territorial authority, hereby certify that every building shown on unit plan number................... has been erected, and all other development work has been carried out, to the extent necessary to enable all the boundaries of every unit and the common property shown on the plan to be physically measured. *I further certify that the said plan is consistent with proposed unit development plan number.................... ................... [chief executive] *To be included only where the certificate is given in respect of a stage unit plan under Part I of the Unit Titles Amendment Act 1979.]
+*Pursuant* to section 5(1)(g) of the Unit Titles Act 1972, I, ______, the chief executive of the ______ territorial authority, hereby certify that every building shown on unit plan number ______ has been erected, and all other development work has been carried out, to the extent necessary to enable all the boundaries of every unit and the common property shown on the plan to be physically measured.
+
+*I further certify that the said plan is consistent with proposed unit development plan number ______.
+
+______ Chief executive
+
+| *To be included only where the certificate is given in respect of a stage unit plan under Part 1 of the Unit Titles Amendment Act 1979. |
+| --- |
 
 ## History
 

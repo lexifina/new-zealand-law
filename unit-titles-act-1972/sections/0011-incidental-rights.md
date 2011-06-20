@@ -4,9 +4,9 @@
 
 - **(2)** The common property and each unit on a unit plan shall, by virtue of this section, have as appurtenant thereto—
 
-  - **(a)** A right to the full, free, and uninterrupted access and use of light to or for any windows, doors, or other apertures existing at the date of deposit of the plan and enjoyed at that date; and
+  - **(a)** a right to the full, free, and uninterrupted access and use of light to or for any windows, doors, or other apertures existing at the date of deposit of the plan and enjoyed at that date; and
 
-  - **(b)** A right to maintain overhanging eaves existing at the date of deposit of the plan—
+  - **(b)** a right to maintain overhanging eaves existing at the date of deposit of the plan—
 
   over the land and every part thereof.
 

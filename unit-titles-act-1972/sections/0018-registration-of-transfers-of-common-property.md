@@ -4,17 +4,17 @@
 
 - **(2)** Where any unit is subject to any existing registered mortgage, charge, lease, or sublease, the Registrar shall not register any transfer of the whole or any part or parts of the common property until there has been produced to him a consent in writing by every registered mortgagee, annuitant, lessee, and sublessee to the release of his interest in the land comprised in the transfer; and upon registration of the transfer each such consent shall operate as a discharge of the mortgage or charge, or a surrender of the lease or sublease, as to the land comprised in the transfer, as the case may be.
 
-- **(3)** The Registrar shall register any transfer to which subsection (1) of this section refers by—
+- **(3)** The Registrar shall register any transfer to which subsection (1) refers by—
 
-  - **(a)** Causing an appropriate memorial relating to the transfer to be noted on the new unit plan and on the supplementary record sheet; and
+  - **(a)** causing an appropriate memorial relating to the transfer to be noted on the new unit plan and on the supplementary record sheet; and
 
-  - **(b)** Issuing in the name of the transferee a certificate of title to the land transferred free from any incidental rights existing over the land by virtue of section 11 of this Act.
+  - **(b)** issuing in the name of the transferee a certificate of title to the land transferred free from any incidental rights existing over the land by virtue of section 11.
 
-- **(4)** Nothing in this section shall restrict section 20 of this Act.
+- **(4)** Nothing in this section shall restrict section 20.
 
 - **(5)** The foregoing provisions of this section shall apply to every case where any common property is taken by proclamation:
 
-  Provided that, if the body corporate so requests by notice in writing, the Chief Surveyor shall, at the expense of the Crown, prepare the new unit plan required by subsection (1) of this section.
+  provided that, if the body corporate so requests by notice in writing, the Chief Surveyor shall, at the expense of the Crown, prepare the new unit plan required by subsection (1).
 
 ## History
 

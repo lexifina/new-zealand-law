@@ -1,4 +1,4 @@
-# Section 53
+# Section 53: Stratum estate as trustee investment
 
 *[repealed]*
 

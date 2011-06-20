@@ -1,68 +1,68 @@
 # Schedule 2: Rules that may be amended by unanimous resolution
 
-*Made under Section 37*
+*Made under s 37*
 
-### Duties of proprietor
+### *Duties of proprietor*
 
 ## 1
 
 A proprietor shall—
 
-- **(a)** Permit the body corporate (or its agents or servants) at all reasonable hours to enter into and upon his unit for any of the following purposes, that is to say,—
+- **(a)** permit the body corporate (or its agents or servants) at all reasonable hours to enter into and upon his unit for any of the following purposes, that is to say,—
 
-  - **(i)** Viewing the condition thereof;
+  - **(i)** viewing the condition thereof;
 
-  - **(ii)** Maintaining, repairing, or renewing any pipes, conduits, wires, cables, or ducts for the time being in, upon, or passing through his unit and capable of being used in connection with the enjoyment of any other unit or common property;
+  - **(ii)** maintaining, repairing, or renewing any pipes, conduits, wires, cables, or ducts for the time being in, upon, or passing through his unit and capable of being used in connection with the enjoyment of any other unit or common property;
 
-  - **(iii)** Maintaining, repairing, or renewing any common property; and
+  - **(iii)** maintaining, repairing, or renewing any common property; and
 
-  - **(iv)** Ensuring that the rules are being observed:
+  - **(iv)** ensuring that the rules are being observed:
 
-- **(b)** Comply in all respects with all Acts, bylaws, and regulations for the time being in force in the area in which his unit is situated in so far as they relate to the use, occupation, or enjoyment of his unit:
+- **(b)** comply in all respects with all Acts, bylaws, and regulations for the time being in force in the area in which his unit is situated in so far as they relate to the use, occupation, or enjoyment of his unit:
 
-- **(c)** Forthwith and at all times carry out all work that may be ordered by any competent local authority or public body in respect of his unit to the satisfaction of that authority or body:
+- **(c)** forthwith and at all times carry out all work that may be ordered by any competent local authority or public body in respect of his unit to the satisfaction of that authority or body:
 
-- **(d)** Duly and punctually pay all rates, taxes, charges, and other outgoings from time to time payable in respect of his unit to any local authority or public body and all sums properly levied in respect of his unit by the body corporate:
+- **(d)** duly and punctually pay all rates, taxes, charges, and other outgoings from time to time payable in respect of his unit to any local authority or public body and all sums properly levied in respect of his unit by the body corporate:
 
-- **(e)** Repair and maintain his unit, and keep it in sufficiently good order, repair, and condition to ensure that no damage or harm shall ensue to the common property or any other unit in the building of which his unit forms part:
+- **(e)** repair and maintain his unit, and keep it in sufficiently good order, repair, and condition to ensure that no damage or harm shall ensue to the common property or any other unit in the building of which his unit forms part:
 
-- **(f)** Make no additions or structural alterations to the unit without the consent of the body corporate.
+- **(f)** make no additions or structural alterations to the unit without the consent of the body corporate.
 
-### Powers and duties of Body Corporate
+### *Powers and duties of Body Corporate*
 
 ## 2
 
 The body corporate shall—
 
-- **(a)** Repair and maintain all chattels, fixtures, and fittings (including stairs, lifts, elevators, and fire escapes) used, or intended, adapted, or designed for use, in connection with the common property or the enjoyment thereof:
+- **(a)** repair and maintain all chattels, fixtures, and fittings (including stairs, lifts, elevators, and fire escapes) used, or intended, adapted, or designed for use, in connection with the common property or the enjoyment thereof:
 
-- **(b)** Repair and maintain all pipes, wires, cables, ducts, and all other apparatus and equipment of whatsoever kind and wheresoever situate which may be reasonably necessary for the enjoyment of an incidental right which may from time to time exist by virtue of section 11 of the Unit Titles Act 1972:
+- **(b)** repair and maintain all pipes, wires, cables, ducts, and all other apparatus and equipment of whatsoever kind and wheresoever situate which may be reasonably necessary for the enjoyment of an incidental right which may from time to time exist by virtue of section 11 of the Unit Titles Act 1972:
 
-- **(c)** On request, produce to any unit proprietor, or a registered mortgagee of any unit, or any person authorised in writing by any unit proprietor or registered mortgagee of any unit, all policies of insurance effected by the body corporate under the provisions of section 15 of the Unit Titles Act 1972 and the receipt for the last premiums paid in respect thereof.
+- **(c)** on request, produce to any unit proprietor, or a registered mortgagee of any unit, or any person authorised in writing by any unit proprietor or registered mortgagee of any unit, all policies of insurance effected by the body corporate under the provisions of section 15 of the Unit Titles Act 1972 and the receipt for the last premiums paid in respect thereof.
 
 ## 3
 
 The body corporate may—
 
-- **(a)** Borrow any money necessary to enable it adequately to perform its duties or exercise its powers:
+- **(a)** borrow any money necessary to enable it adequately to perform its duties or exercise its powers:
 
-- **(b)** Invest any money for the time being held by it (whether in a fund established under section 15 of the Unit Titles Act 1972 or otherwise) in any of the modes of investment for the time being authorised by law for the investment of trust funds:
+- **(b)** invest any money for the time being held by it (whether in a fund established under section 15 of the Unit Titles Act 1972 or otherwise) in any of the modes of investment for the time being authorised by law for the investment of trust funds:
 
-- **(c)** Establish a current account at a bank, and nominate for the purposes of this paragraph 3 persons (including the secretary) of whom any 2 may operate the account:
+- **(c)** establish a current account at a bank, and nominate for the purposes of this paragraph 3 persons (including the secretary) of whom any 2 may operate the account:
 
-- **(d)** Enter into any agreement with a proprietor or an occupier of any unit for the provision of amenities or services by it to the unit or to the proprietor or occupier:
+- **(d)** enter into any agreement with a proprietor or an occupier of any unit for the provision of amenities or services by it to the unit or to the proprietor or occupier:
 
-- **(e)** Grant to a proprietor of a unit or to anyone claiming through him any special privilege (not being a lease) in respect of the enjoyment of part or parts of the common property:
+- **(e)** grant to a proprietor of a unit or to anyone claiming through him any special privilege (not being a lease) in respect of the enjoyment of part or parts of the common property:
 
-  Provided that any such grant shall be determinable by special resolution.
+  provided that any such grant shall be determinable by special resolution.
 
-### Committee of a body corporate
+### *Committee of a body corporate*
 
 ## 4
 
 Where there are more than 3 proprietors, the powers and duties of the body corporate shall be exercised and performed by a committee, subject to any restriction imposed or direction given at a general meeting of the body corporate:
 
-Provided that any expenditure of over $100, not being expenditure which the body corporate is legally obliged or previously authorised to incur, shall be referred to a general meeting; and if the share of the proprietor or proprietors of any principal unit in any expenditure that is referred to a general meeting exceeds $30, that expenditure shall not be incurred unless it is approved by at least a three-fourths majority of votes.
+provided that any expenditure of over $100, not being expenditure which the body corporate is legally obliged or previously authorised to incur, shall be referred to a general meeting; and if the share of the proprietor or proprietors of any principal unit in any expenditure that is referred to a general meeting exceeds $30, that expenditure shall not be incurred unless it is approved by at least a three-fourths majority of votes.
 
 ## 5
 
@@ -73,7 +73,7 @@ Thereafter the committee shall consist of such number of proprietors, not being 
 
 The members of the committee shall be elected at each annual general meeting, to hold office until the next annual general meeting:
 
-Provided that, unless the committee consists of all the proprietors, the body corporate may by resolution at an extraordinary general meeting remove any member of the committee before the expiration of his term of office and appoint another proprietor in his place to hold office until the next annual general meeting.
+provided that, unless the committee consists of all the proprietors, the body corporate may by resolution at an extraordinary general meeting remove any member of the committee before the expiration of his term of office and appoint another proprietor in his place to hold office until the next annual general meeting.
 
 ## 7
 
@@ -96,39 +96,39 @@ In the case of equality of votes the chairman for the time being of the meeting 
 
 Subject to any restriction imposed or direction given at a general meeting, the committee may—
 
-- **(a)** Meet for the conduct of business, adjourn, and otherwise regulate its meetings as it thinks fit:
+- **(a)** meet for the conduct of business, adjourn, and otherwise regulate its meetings as it thinks fit:
 
-  Provided that it shall meet when any member of the committee gives to the other members not less than 7 days' notice of a meeting proposed by him, specifying the reason for calling the meeting:
+  provided that it shall meet when any member of the committee gives to the other members not less than 7 days' notice of a meeting proposed by him, specifying the reason for calling the meeting:
 
-- **(b)** Employ for and on behalf of the body corporate such agents and servants as it thinks fit in connection with the control, management, and administration of the common property and the exercise and performance of the powers and duties of the body corporate:
+- **(b)** employ for and on behalf of the body corporate such agents and servants as it thinks fit in connection with the control, management, and administration of the common property and the exercise and performance of the powers and duties of the body corporate:
 
-- **(c)** From time to time elect one of its members to act as convener of the committee:
+- **(c)** from time to time elect one of its members to act as convener of the committee:
 
-- **(d)** Delegate to one or more of its members such of its powers and duties as it thinks fit, and at any time revoke the delegation:
+- **(d)** delegate to 1 or more of its members such of its powers and duties as it thinks fit, and at any time revoke the delegation:
 
-- **(e)** Whenever it thinks fit, convene an extraordinary general meeting of the body corporate.
+- **(e)** whenever it thinks fit, convene an extraordinary general meeting of the body corporate.
 
 ## 12
 
 The committee shall—
 
-- **(a)** Keep minutes of its proceedings:
+- **(a)** keep minutes of its proceedings:
 
-- **(b)** Cause minutes to be kept of general meetings of the body corporate, and include therein a record of all unanimous resolutions:
+- **(b)** cause minutes to be kept of general meetings of the body corporate, and include therein a record of all unanimous resolutions:
 
-- **(c)** Cause proper books of account to be kept in respect of all sums of money received and expended by it, and the matters in respect of which all such income and expenditure is received or incurred:
+- **(c)** cause proper books of account to be kept in respect of all sums of money received and expended by it, and the matters in respect of which all such income and expenditure is received or incurred:
 
-- **(d)** Prepare proper accounts relating to all money of the body corporate, and the income and expenditure thereof, and arrange for the accounts of the body corporate for each year to be duly audited by an independent auditor, for a copy of the duly audited annual accounts to be sent to each proprietor before each annual general meeting of the body corporate, and for the duly audited annual accounts to be presented to each annual general meeting of the body corporate:
+- **(d)** prepare proper accounts relating to all money of the body corporate, and the income and expenditure thereof, and arrange for the accounts of the body corporate for each year to be duly audited by an independent auditor, for a copy of the duly audited annual accounts to be sent to each proprietor before each annual general meeting of the body corporate, and for the duly audited annual accounts to be presented to each annual general meeting of the body corporate:
 
-- **(e)** On application by a proprietor or a mortgagee of a unit, or any person authorised in writing by either of them, make the books of account and all minutes available for inspection at all reasonable times:
+- **(e)** on application by a proprietor or a mortgagee of a unit, or any person authorised in writing by either of them, make the books of account and all minutes available for inspection at all reasonable times:
 
-- **(f)** Upon a requisition in writing made by proprietors entitled to 25 percent of the total unit entitlement of the units, convene an extraordinary general meeting of the body corporate.
+- **(f)** upon a requisition in writing made by proprietors entitled to 25% of the total unit entitlement of the units, convene an extraordinary general meeting of the body corporate.
 
 ## 13
 
 Except as provided in clause 9 of these rules, no act or proceeding of the committee or of any person acting as a member of the committee shall be invalidated in consequence of there being a vacancy in the number of the committee at the time of that act or proceeding, or of the subsequent discovery that there was some defect in the election or appointment of any person so acting, or that he was incapable of being or had ceased to be such a member.
 
-### General meetings of a body corporate
+### *General meetings of a body corporate*
 
 ## 14
 
@@ -143,13 +143,13 @@ All general meetings of the body corporate other than annual general meetings sh
 
 At least 7 days' notice of every general meeting of the body corporate specifying the place, the date, and the hour of the meeting, and the proposed agenda shall be given to all persons entitled to exercise a vote in accordance with the provisions of section 41 of the Unit Titles Act 1972 and of clause 23 of these rules:
 
-Provided that accidental omission to give such notice to anyone so entitled shall not invalidate any proceedings at any such meeting.
+provided that accidental omission to give such notice to anyone so entitled shall not invalidate any proceedings at any such meeting.
 
 ## 17
 
 Any notice required to be given under clause 16 of these rules shall be sufficiently given if delivered personally to the person concerned or if left, or sent by letter posted to the person concerned, at the last address of that person notified to the body corporate, or if no such address has been so notified at that person's last known place of residence:
 
-Provided that, if a proprietor advises the body corporate in writing that he requires notices sent to him by post to be sent by registered post, a notice thereafter sent to him by post shall not be sufficiently given unless it is sent by registered post.
+provided that, if a proprietor advises the body corporate in writing that he requires notices sent to him by post to be sent by registered post, a notice thereafter sent to him by post shall not be sufficiently given unless it is sent by registered post.
 
 ## 18
 
@@ -177,9 +177,9 @@ In the case of equality of votes the chairman for the time being of the meeting 
 
 Subject to the provisions of section 41 of the Unit Titles Act 1972, at any general meeting of the body corporate—
 
-- **(a)** Where a unanimous resolution is required each person who is a proprietor shall be entitled to exercise one vote:
+- **(a)** where a unanimous resolution is required each person who is a proprietor shall be entitled to exercise 1 vote:
 
-- **(b)** In all other cases one vote only shall be exercised in respect of each principal unit, and no separate vote may be exercised in respect of any accessory unit.
+- **(b)** in all other cases 1 vote only shall be exercised in respect of each principal unit, and no separate vote may be exercised in respect of any accessory unit.
 
 ## 24
 
@@ -193,9 +193,9 @@ Where a poll is not demanded, a declaration by the chairman that a resolution ha
 ## 26
 
 Any vote to be cast at a general meeting of the body corporate may be exercised personally or by proxy.
-Where 2 or more persons are jointly entitled to exercise one vote and wish to do so by proxy, that proxy shall be jointly appointed by them and may be one of them.
+Where 2 or more persons are jointly entitled to exercise 1 vote and wish to do so by proxy, that proxy shall be jointly appointed by them and may be one of them.
 A proxy shall be appointed in writing.
-If only one of those persons is present at a general meeting and they have not appointed a proxy as aforesaid, he or she may exercise the vote.
+If only 1 of those persons is present at a general meeting and they have not appointed a proxy as aforesaid, he or she may exercise the vote.
 
 ## 27
 
@@ -229,12 +229,12 @@ The secretary shall in each year prepare a statement of financial position showi
 
 > The words statement of financial position were substituted, as from 1 October 1997, for the words balance sheet pursuant to 6(1) Financial Reporting Amendment Act 1997 (1997 No 17).
 
-### Miscellaneous
+### *Miscellaneous*
 
 ## 32
 
 The common seal of the body corporate shall not be used without the authority of the committee of the body corporate previously given.
-Whenever the seal is affixed to any instrument, that instrument shall be attested by at least 2 members of the committee or, where an administrator has been appointed or there is only one proprietor, by the administrator or that proprietor.
+Whenever the seal is affixed to any instrument, that instrument shall be attested by at least 2 members of the committee or, where an administrator has been appointed or there is only 1 proprietor, by the administrator or that proprietor.
 
 ## 33
 
@@ -244,4 +244,4 @@ For the purposes of these rules a special resolution means a resolution proposed
 
 Where a resolution is proposed as a special resolution, the vote of the meeting shall be taken in the same way as if it had been proposed as an ordinary resolution and a poll had been demanded:
 
-Provided that a special resolution shall be deemed not to be carried unless persons entitled to exercise not less than three-fourths of the value of the votes and not less than three-fourths of the number of votes exercisable in respect of all the units vote in favour of it.
+provided that a special resolution shall be deemed not to be carried unless persons entitled to exercise not less than three-fourths of the value of the votes and not less than three-fourths of the number of votes exercisable in respect of all the units vote in favour of it.

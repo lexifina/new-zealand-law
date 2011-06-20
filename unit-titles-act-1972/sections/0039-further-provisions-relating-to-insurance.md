@@ -1,10 +1,10 @@
 # Section 39: Further provisions relating to insurance
 
-- **(1)** Nothing in section 15 or section 38 of this Act shall limit the right—
+- **(1)** Nothing in section 15 or section 38 shall limit the right—
 
-  - **(a)** Of a proprietor to effect a policy of insurance in respect of the destruction of or damage to his unit:
+  - **(a)** of a proprietor to effect a policy of insurance in respect of the destruction of or damage to his unit:
 
-  - **(b)** Of a mortgagee of a unit to require the proprietor, as a condition of the loan, to effect a policy of insurance (in this section referred to as a mortgage redemption policy) to indemnify the proprietor against liability to repay the whole or any part of the sum secured to the mortgagee in the event of the destruction or damage of the unit.
+  - **(b)** of a mortgagee of a unit to require the proprietor, as a condition of the loan, to effect a policy of insurance (in this section referred to as a **mortgage redemption policy**) to indemnify the proprietor against liability to repay the whole or any part of the sum secured to the mortgagee in the event of the destruction or damage of the unit.
 
 - **(2)** Any payment made under a mortgage redemption policy by the insurer shall be made to the mortgagees whose interests are noted on the policy in the order of their respective priorities.
 
