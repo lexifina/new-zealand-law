@@ -10,9 +10,11 @@
 
   - **(c)** A lease under which the lessor, or, where more persons than one are entitled as lessor, any of those persons is also entitled as lessee:
 
-  - **(d)** A lease to which Part 2 of the Unit Titles Act 1972 for the time being applies:
+  - **(d)** A lease to which Part 3 of the Unit Titles Act 2010 for the time being applies:
 
 > Subsection (1) lease: paragraph (b) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
+
+> Section 104A(1) *lease* paragraph (d): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
 
   **Lessor** and **lessee**, in relation to a lease of a dwellinghouse, have corresponding meanings, but also, in relation to a lease of any land, include the respective executors, administrators, successors in title, and assigns of the lessor and lessee.
 
