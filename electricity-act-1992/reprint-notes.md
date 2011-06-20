@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Electricity Act 1992.
-The reprint incorporates all the amendments to the Act as at 1 November 2010, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 20 June 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -83,6 +83,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 Electricity Industry Act 2010 (2010 No 116): sections 161–164
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): sections 14–16
+
+Unit Titles Act 2010 (2010 No 22): section 233(1)
 
 Electricity Amendment Act 2006 Commencement Order 2010
 

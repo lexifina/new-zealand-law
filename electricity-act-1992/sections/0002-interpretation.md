@@ -262,7 +262,7 @@
 
   - **(b)** includes the whole of the property, if the property is occupied wholly or partially by tenants or licensees of the owner or occupier:
 
-  - **(c)** includes the whole of any property that has been subdivided under the Unit Titles Act 1972
+  - **(c)** includes the whole of any property that has been subdivided under the Unit Titles Act 2010
 
   **specific agreement** may be an agreement—
 
@@ -272,7 +272,7 @@
 
     - **(ii)** any person with a greater interest in the property than the consumer (such as the consumer's landlord); or
 
-    - **(iii)** any body corporate under the Unit Titles Act 1972 or the registered proprietor of the land to which the unit plan relates; and
+    - **(iii)** any body corporate under the Unit Titles Act 2010 or the registered proprietor of the land to which the unit plan relates; and
 
   - **(b)** entered into by the electricity distributor or the electricity retailer; and
 
@@ -380,5 +380,7 @@
 - Section 2(1) *works* paragraph (b): substituted, on 1 November 2010, by section 162(2) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(2): repealed, on 1 April 2010, by section 6(9) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(3): substituted, on 8 August 2001, by section 7(3) of the Electricity Amendment Act 2001 (2001 No 40).
+- Section 2(3) *property* paragraph (c): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2011 No 22).
+- Section 2(3) *specific agreement* paragraph (a)﻿(iii): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2011 No 22).
 - Section 2(4): added, on 8 August 2001, by section 7(3) of the Electricity Amendment Act 2001 (2001 No 40).
 - Section 2(5): added, on 8 August 2001, by section 7(3) of the Electricity Amendment Act 2001 (2001 No 40).
