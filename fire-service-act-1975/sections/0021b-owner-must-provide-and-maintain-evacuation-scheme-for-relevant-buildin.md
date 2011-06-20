@@ -20,8 +20,9 @@
 
   **evacuation scheme** means an evacuation scheme that complies with regulations made under section 92(2)(nd)
 
-  **owner**, in relation to a building for which a unit plan within the meaning of section 2 of the Unit Titles Act 1972 has been deposited, means the body corporate.
+  **owner**, in relation to a building for which a unit plan within the meaning of section 5(1) of the Unit Titles Act 2010 has been deposited, means the body corporate.
 
 ## History
 
 - Section 21B: inserted, on 1 October 2006, by section 8 of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 21B(4) *owner*: amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
