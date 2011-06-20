@@ -6,4 +6,8 @@
 
 - **(3)** A reference to a certificate of title or duplicate certificate issued or capable of being issued to the registered proprietor of an estate or interest in any land must be read as a reference to the appropriate computer register.
 
-- **(4)** A reference to a certificate of title in section 7 and section 8 of the Unit Titles Act 1972 in relation to a stratum estate must be read as a reference to the appropriate computer register.
+- **(4)**
+
+## History
+
+- Section 20(4): repealed, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
