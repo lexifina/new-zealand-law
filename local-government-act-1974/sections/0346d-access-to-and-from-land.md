@@ -11,10 +11,11 @@
 
   - **(a)** 2 or more adjoining parcels of land, while remaining in 1 ownership; and
 
-  - **(b)** all parcels of land included in 1 unit title plan deposited in accordance with the Unit Titles Act 1972—
+  - **(b)** all parcels of land included in 1 unit title plan deposited in accordance with the Unit Titles Act 2010—
 
   to be a single parcel of land for the purposes of this section and of section 346E.
 
 ## History
 
 - Part 21 (comprising sections 315 to 361) was inserted, as from 1 April 1979, by section 2 Local Government Amendment Act 1978 (1978 No 43).
+- Section 346D(3)(b): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).

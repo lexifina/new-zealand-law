@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Local Government Act 1974.
-The eprint incorporates all the amendments to the Act as at 10 May 2011.
+The eprint incorporates all the amendments to the Act as at 20 June 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -32,6 +32,8 @@ Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): section 128
 Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37): section 113(1)
 
 Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99): section 27
+
+Unit Titles Act 2010 (2010 No 22): section 233(1)
 
 Customs and Excise Amendment Act 2009 (2009 No 61): section 11(4)
 
