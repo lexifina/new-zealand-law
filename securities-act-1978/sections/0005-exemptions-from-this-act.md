@@ -4,7 +4,7 @@
 
   - **(a)**
 
-  - **(b)** any estate or interest in land for which a separate certificate of title can be issued under the Land Transfer Act 1952 or the Unit Titles Act 1972, other than any such estate or interest that—
+  - **(b)** any estate or interest in land for which a separate certificate of title can be issued under the Land Transfer Act 1952 or the Unit Titles Act 2010, other than any such estate or interest that—
 
     - **(i)** forms part of a contributory scheme; and
 
@@ -219,6 +219,7 @@
 ## History
 
 - Section 5(1)(a): repealed, on 21 December 1988, by section 43(1) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 5(1)(b): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
 - Section 5(1)(d): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 5(1)(d): amended, on 28 July 2009, by section 7(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 - Section 5(1)(g): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
