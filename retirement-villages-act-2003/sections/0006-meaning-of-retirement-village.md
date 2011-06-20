@@ -22,7 +22,7 @@
 
 - **(4)** For the avoidance of doubt, the following are not retirement villages for the purposes of this Act:
 
-  - **(a)** owner-occupied residential units registered under the Unit Titles Act 1972 or owner-occupied cross-lease residential units that in either case do not provide services or facilities to their occupants beyond those commonly provided by—
+  - **(a)** owner-occupied residential units registered under the Unit Titles Act 2010 or owner-occupied cross-lease residential units that in either case do not provide services or facilities to their occupants beyond those commonly provided by—
 
     - **(i)** similar residential units that are not intended to provide accommodation predominantly for retired people and their spouses or partners; or
 
@@ -41,3 +41,7 @@
   - **(b)** a retirement village does not include any land or building that is under development as a retirement village, or as part of a retirement village, that is not occupied by any resident.
 
 - **(7)** This section must be read in conjunction with section 103 (which authorises the making of regulations declaring specified property, buildings, or other premises, or property, buildings, or other premises of a specified class, to be or not to be a retirement village for the purposes of this Act).
+
+## History
+
+- Section 6(4)(a): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
