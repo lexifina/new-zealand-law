@@ -8,7 +8,7 @@
 
   - **(c)** identify any special programmes offered by the school and the criteria on which students will be accepted onto any special programme.
 
-- **(2)** The procedures described in subsection (1)(b) must be consistent with section 11F and any relevant instructions issued by the Secretary under section 11G.
+- **(2)** The procedures described in subsection (1)﻿(b) must be consistent with section 11F and any relevant instructions issued by the Secretary under section 11G.
 
 ## History
 

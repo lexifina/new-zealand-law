@@ -12,7 +12,7 @@
 
     - **(ii)** subsection (2) applies as if paragraphs (a) to (c) were replaced with the words the likely number of places available and the significant pre-enrolment dates and procedures that will apply; and
 
-    - **(iii)** subsection (3)(b) does not apply; and
+    - **(iii)** subsection (3)﻿(b) does not apply; and
 
   - **(d)** in the case of a Kura Kaupapa Maori, the application of the sections must not result in inconsistency with section 155; and
 

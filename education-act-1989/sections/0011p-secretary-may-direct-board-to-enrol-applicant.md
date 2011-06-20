@@ -8,7 +8,7 @@
 
   - **(b)** the consequences of not giving the direction would be so disadvantageous to the applicant that overriding the enrolment scheme in this case is justified.
 
-- **(3)** The Secretary must not give a direction about a person under subsection (1) or subsection (2)(b) unless he or she has taken all reasonable steps to consult the person's parents, the board of the proposed school, and (if appropriate, having regard to the age and maturity of the person) the person.
+- **(3)** The Secretary must not give a direction about a person under subsection (1) or subsection (2)﻿(b) unless he or she has taken all reasonable steps to consult the person's parents, the board of the proposed school, and (if appropriate, having regard to the age and maturity of the person) the person.
 
 - **(4)** The Secretary may not direct the board of a Kura Kaupapa Maori, a designated character school, or an integrated school to enrol a person under this section unless the person's parents agree, and accept the special character of that school.
 

@@ -20,7 +20,7 @@
 
   - **(b)** by written notice to the board.
 
-- **(4)** Section 70(5) applies to a *Gazette* notice under subsection (3)(a).
+- **(4)** Section 70(5) applies to a *Gazette* notice under subsection (3)﻿(a).
 
 - **(5)** In relation to an integrated school, this section applies subject to the Private Schools Conditional Integration Act 1975 and to any integration agreement in force between the Minister and the proprietors of the school.
 

@@ -12,7 +12,7 @@
 
 - **(3)** If a student fails to comply with any condition imposed under this section in respect of the lifting or extension of his or her suspension, the principal may request the board to reconsider the action it took under this section in that case and the board may confirm or reverse its earlier decisions or may modify its earlier decisions by taking any action specified in any of paragraphs (a) to (c) of subsection (1).
 
-- **(4)** If the board has not sooner lifted or extended it or expelled the student under subsection (1)(c), the suspension of a student who is 16 or older ceases to have effect—
+- **(4)** If the board has not sooner lifted or extended it or expelled the student under subsection (1)﻿(c), the suspension of a student who is 16 or older ceases to have effect—
 
   - **(a)** at the close of the seventh school day after the day of the suspension; or
 

@@ -64,7 +64,7 @@
 
   **primary school** has the same meaning as in section 145(1)
 
-  **principal**, in relation to a school or institution, means the principal or other chief executive of the school or institution; and except in section 94(1)(c) includes an acting principal
+  **principal**, in relation to a school or institution, means the principal or other chief executive of the school or institution; and except in section 94(1)﻿(c) includes an acting principal
 
   **Review Office** means the Education Review Office
 
@@ -132,4 +132,4 @@
 - Section 92(1) *special institution* paragraph (c): amended, on 1 October 1999, by section 13 of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 92(1) *spouse*: repealed, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 92(1) *State school*: amended, on 20 May 2010, by section 24(4) of the Education Amendment Act 2010 (2010 No 25).
-- Section 92(2): repealed, on 1 January 1990, by section 15(5)(g) of the Education Amendment Act 1989 (1989 No 156).
+- Section 92(2): repealed, on 1 January 1990, by section 15(5)﻿(g) of the Education Amendment Act 1989 (1989 No 156).

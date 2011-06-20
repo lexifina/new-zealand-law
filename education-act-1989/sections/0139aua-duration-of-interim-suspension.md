@@ -28,11 +28,11 @@
 
 - **(6)** For the purposes of this section and section 139AU, a matter is concluded when the latest of the following occurs in relation to the complaint or report:
 
-  - **(a)** the Complaints Assessment Committee has carried out whatever action it decides to take under section 139AT(2)(a) to (d):
+  - **(a)** the Complaints Assessment Committee has carried out whatever action it decides to take under section 139AT(2)﻿(a) to (d):
 
-  - **(b)** the Complaints Assessment Committee has carried out whatever action it decides to take under section 139AV(2)(a) to (d):
+  - **(b)** the Complaints Assessment Committee has carried out whatever action it decides to take under section 139AV(2)﻿(a) to (d):
 
-  - **(c)** the Disciplinary Tribunal has carried out whatever action it decides to take under section 139AW(1)(a) to (i), if the Complaints Assessment Committee has referred the matter to the Disciplinary Tribunal under any of sections 139AT(3) or (4) or 139AV(3).
+  - **(c)** the Disciplinary Tribunal has carried out whatever action it decides to take under section 139AW(1)﻿(a) to (i), if the Complaints Assessment Committee has referred the matter to the Disciplinary Tribunal under any of sections 139AT(3) or (4) or 139AV(3).
 
 ## History
 

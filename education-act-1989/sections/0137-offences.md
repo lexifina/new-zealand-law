@@ -47,27 +47,27 @@
 ## History
 
 - Section 137(1): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(a): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(d): substituted, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(e): substituted, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(f): substituted, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(f): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(fa): inserted, on 21 December 2010, by section 20 of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 137(1)(fb): inserted, on 21 December 2010, by section 20 of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 137(1)(fc): inserted, on 21 December 2010, by section 20 of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 137(1)(g): repealed, on 1 February 2002, by section 34(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(h): added, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(h): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(h)(i): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(h)(ii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(h)(iii): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
-- Section 137(1)(h)(iii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(i): added, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(i): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
-- Section 137(1)(i): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(i)(i): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
-- Section 137(1)(i)(ii): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
-- Section 137(1)(i)(ii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(i)(iii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(a): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(d): substituted, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)﻿(e): substituted, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)﻿(f): substituted, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)﻿(f): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(fa): inserted, on 21 December 2010, by section 20 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 137(1)﻿(fb): inserted, on 21 December 2010, by section 20 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 137(1)﻿(fc): inserted, on 21 December 2010, by section 20 of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 137(1)﻿(g): repealed, on 1 February 2002, by section 34(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(h): added, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)﻿(h): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(h)﻿(i): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(h)﻿(ii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(h)﻿(iii): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
+- Section 137(1)﻿(h)﻿(iii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(i): added, on 1 January 1997, by section 10(3) of the Education Amendment Act 1996 (1996 No 98).
+- Section 137(1)﻿(i): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
+- Section 137(1)﻿(i): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(i)﻿(i): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
+- Section 137(1)﻿(i)﻿(ii): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
+- Section 137(1)﻿(i)﻿(ii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 137(1)﻿(i)﻿(iii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 137(2): added, on 1 February 2002, by section 34(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 137 compare note: repealed, on 20 May 2010, by section 36 of the Education Amendment Act 2010 (2010 No 25).

@@ -28,9 +28,9 @@
 
 - **(7)** For the purposes of section 222,—
 
-  - **(a)** a combined academic board established under subsection (1) must, in relation to each of the polytechnic councils concerned, be treated as if it were a committee appointed by the council under section 193(2)(i):
+  - **(a)** a combined academic board established under subsection (1) must, in relation to each of the polytechnic councils concerned, be treated as if it were a committee appointed by the council under section 193(2)﻿(i):
 
-  - **(b)** a combined academic board established under subsection (2) must be treated as if it were a committee appointed by the combined council concerned under section 193(2)(i).
+  - **(b)** a combined academic board established under subsection (2) must be treated as if it were a committee appointed by the combined council concerned under section 193(2)﻿(i).
 
 - **(8)** In relation to every polytechnic council for which a combined academic board is established (and to its polytechnic), a reference to the academic board of an institution in a provision of this Act other than this section is a reference to the combined academic board.
 

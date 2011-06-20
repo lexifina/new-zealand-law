@@ -50,5 +50,5 @@
 - Section 156C(2): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 156C(3): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
 - Section 156C(4): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 156C(4)(a): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
-- Section 156C(4)(a)(i): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 156C(4)﻿(a): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 156C(4)﻿(a)﻿(i): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).

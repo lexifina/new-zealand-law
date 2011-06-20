@@ -6,7 +6,7 @@
 
   - **(b)** the course is of less than 3 months' duration and is an exempt course, as provided for in subsection (2).
 
-- **(2)** The Qualifications Authority may, by notice in the *Gazette*, exempt courses of study or training for the purpose of subsection (1)(b).
+- **(2)** The Qualifications Authority may, by notice in the *Gazette*, exempt courses of study or training for the purpose of subsection (1)﻿(b).
 
 - **(3)** A notice under subsection (2)—
 

@@ -10,7 +10,7 @@
 
   on any terms and conditions the Minister agrees with the institution's chief executive.
 
-- **(2)** The Minister shall, within 12 sitting days after taking any action under subsection (1)(a) and (b), lay before the House of Representatives a copy of the document by which the action was taken.
+- **(2)** The Minister shall, within 12 sitting days after taking any action under subsection (1)﻿(a) and (b), lay before the House of Representatives a copy of the document by which the action was taken.
 
 - **(3)** Assets that are fixed to, or are under or over, any land may be transferred to an institution pursuant to this section whether or not any interest in the land is also transferred; but, where any such asset is so transferred, the asset and the land shall be regarded as separate assets each capable of separate ownership.
 

@@ -6,7 +6,7 @@
 
   - **(b)** provide the Secretary with a copy of the plan.
 
-- **(2)** A provider group that alters any plan provided to the Secretary under subsection (1)(b) must provide the Secretary with a copy of the changed plan as soon as practicable.
+- **(2)** A provider group that alters any plan provided to the Secretary under subsection (1)﻿(b) must provide the Secretary with a copy of the changed plan as soon as practicable.
 
 ## History
 

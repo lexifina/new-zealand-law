@@ -56,19 +56,19 @@
 
 - **(6)** The requirements of this section and section 87A as to annual financial statements also apply to a Crown entity subsidiary of a board as if the subsidiary were a board and with all necessary modifications.
 
-- **(7)** Subsection (2)(ca)(iv) and (v) applies in respect of each financial year that ends on or after 31 December 2004.
+- **(7)** Subsection (2)﻿(ca)﻿(iv) and (v) applies in respect of each financial year that ends on or after 31 December 2004.
 
 - **(8)** The rest of the amendments made to this section by Schedule 6 of the Crown Entities Act 2004 apply as provided in section 198 of that Act.
 
 ## History
 
-- Section 87(1): amended, on 25 October 2001, by section 23(1)(a) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(1): amended, on 25 October 2001, by section 23(1)﻿(a) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(2): added, on 8 July 2000, by section 6 of the Education Amendment Act 2000 (2000 No 21).
-- Section 87(2)(b): amended, on 25 October 2001, by section 23(1)(b) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(2)(c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(2)(ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 87(2)(d): added, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 87(2)(e): added, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(2)﻿(b): amended, on 25 October 2001, by section 23(1)﻿(b) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(2)﻿(c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(2)﻿(ca): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 87(2)﻿(d): added, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 87(2)﻿(e): added, on 25 October 2001, by section 23(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(3): added, on 25 October 2001, by section 23(3) of the Education Standards Act 2001 (2001 No 88).
 - Section 87(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 87(3A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

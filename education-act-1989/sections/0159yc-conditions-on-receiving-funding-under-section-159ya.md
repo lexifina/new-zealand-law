@@ -4,7 +4,7 @@
 
 - **(2)** The Commission may give funding approval subject to conditions, but only if the conditions are—
 
-  - **(a)** conditions the Minister has determined the Commission must attach to funding under section 159L(3)(d); or
+  - **(a)** conditions the Minister has determined the Commission must attach to funding under section 159L(3)﻿(d); or
 
   - **(b)** conditions that the Commission considers necessary to ensure that the specified outcomes in a plan that relate to tertiary education programmes and activities in relation to which funding is being given are being achieved or will be achieved.
 

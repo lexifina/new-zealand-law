@@ -93,11 +93,11 @@
 ## History
 
 - Section 171: added, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 171(2)(e): substituted, on 8 July 2000, by section 24(1) of the Education Amendment Act 2000 (2000 No 21).
-- Section 171(2)(ea): repealed, on 8 July 2000, by section 24(1) of the Education Amendment Act 2000 (2000 No 21).
-- Section 171(6)(a): repealed, on 25 October 2001, by section 44(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 171(6)(b): substituted, on 10 September 2008, by section 4(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 171(6)(ba): inserted, on 10 September 2008, by section 4(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 171(2)﻿(e): substituted, on 8 July 2000, by section 24(1) of the Education Amendment Act 2000 (2000 No 21).
+- Section 171(2)﻿(ea): repealed, on 8 July 2000, by section 24(1) of the Education Amendment Act 2000 (2000 No 21).
+- Section 171(6)﻿(a): repealed, on 25 October 2001, by section 44(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 171(6)﻿(b): substituted, on 10 September 2008, by section 4(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 171(6)﻿(ba): inserted, on 10 September 2008, by section 4(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 171(8): repealed, on 8 July 2000, by section 24(2) of the Education Amendment Act 2000 (2000 No 21).
 - Section 171(8A): repealed, on 8 July 2000, by section 24(2) of the Education Amendment Act 2000 (2000 No 21).
 - Section 171(12): added, on 1 March 2010, by section 9 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).

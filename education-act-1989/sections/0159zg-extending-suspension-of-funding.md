@@ -1,6 +1,6 @@
 # Section 159ZG: Extending suspension of funding
 
-- **(1)** The date on which a suspension ends under section 159ZF(4)(a) may be extended by the Commission.
+- **(1)** The date on which a suspension ends under section 159ZF(4)﻿(a) may be extended by the Commission.
 
 - **(2)** The Commission must advise an organisation of the following matters if it decides to extend the date on which a suspension will end:
 
@@ -10,9 +10,9 @@
 
 - **(3)** An extension of a suspension must be for a period that the Commission considers reasonable having considered—
 
-  - **(a)** the specific matters referred to in section 159ZF(2)(a); and
+  - **(a)** the specific matters referred to in section 159ZF(2)﻿(a); and
 
-  - **(b)** the action referred to in section 159ZF(4)(b).
+  - **(b)** the action referred to in section 159ZF(4)﻿(b).
 
 ## History
 

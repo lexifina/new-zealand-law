@@ -19,5 +19,5 @@
 ## History
 
 - Section 139AS: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AS(1)(a): amended, on 17 May 2006, by section 28(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AS(1)(b): repealed, on 17 May 2006, by section 28(2) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AS(1)﻿(a): amended, on 17 May 2006, by section 28(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AS(1)﻿(b): repealed, on 17 May 2006, by section 28(2) of the Education Amendment Act 2006 (2006 No 19).

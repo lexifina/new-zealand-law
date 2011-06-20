@@ -6,7 +6,7 @@
 
   - **(b)** that, on the date of its resumption pursuant to the Order in Council, that land or interest in land shall be no longer liable to resumption under section 212.
 
-- **(2)** Where any land or interest in land is to be resumed pursuant to subsection (1)(a),—
+- **(2)** Where any land or interest in land is to be resumed pursuant to subsection (1)﻿(a),—
 
   - **(a)** the institution shall transfer the land or interest in land to the Crown on the date specified in the Order in Council; and
 
@@ -20,7 +20,7 @@
 
 - **(4)** Upon its resumption pursuant to subsection (1), the land or interest in land shall be dealt with in accordance with an agreement made between the Crown and the relevant tribe or, if they fail to agree, in accordance with any recommendation of the Waitangi Tribunal pursuant to an application made under section 6 of the Treaty of Waitangi Act 1975.
 
-- **(5)** A resumption of land or of an interest in land pursuant to subsection (1)(a) is not a subdivision of land within the meaning of section 218 of the Resource Management Act 1991.
+- **(5)** A resumption of land or of an interest in land pursuant to subsection (1)﻿(a) is not a subdivision of land within the meaning of section 218 of the Resource Management Act 1991.
 
 ## History
 

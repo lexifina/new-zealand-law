@@ -14,7 +14,7 @@ A proposed plan must—
 
   - **(ii)** activities (including, without limitation, programmes and initiatives that will be undertaken by the organisation in order to build its capability) for which the organisation is seeking funding under section 159YA and specify the amount of funding sought in relation to those activities; and
 
-- **(e)** describe an organisation's proposed outcomes (including, without limitation, in relation to the tertiary education programmes and activities described in paragraph (d)(i) and (ii) in relation to which funding is sought) and the performance indicators that the organisation will use to measure whether those outcomes have been achieved; and
+- **(e)** describe an organisation's proposed outcomes (including, without limitation, in relation to the tertiary education programmes and activities described in paragraph (d)﻿(i) and (ii) in relation to which funding is sought) and the performance indicators that the organisation will use to measure whether those outcomes have been achieved; and
 
 - **(f)** set out a description of all tertiary education programmes run by the organisation other than those in relation to which funding is sought.
 

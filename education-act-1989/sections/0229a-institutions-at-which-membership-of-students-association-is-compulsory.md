@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to every institution at which membership of a students association is compulsory.
 
-- **(2)** The students association that, at the commencement of this section, is recognised by the council of the institution as being the institution's students association for the purpose of representation on the council, is the students association at that institution for the purposes of section 171(2)(e), this section, and sections 229B and 229C.
+- **(2)** The students association that, at the commencement of this section, is recognised by the council of the institution as being the institution's students association for the purpose of representation on the council, is the students association at that institution for the purposes of section 171(2)﻿(e), this section, and sections 229B and 229C.
 
 - **(3)** The council must, if asked to by the institution's student association, collect the membership fees of the association, but only if the association provides the council with—
 

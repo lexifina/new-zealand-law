@@ -20,7 +20,7 @@
 
   **criteria for registration**, in relation to a private school or proposed private school, means the criteria set out in section 35C
 
-  **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **domestic student**, at any time, means a person who is then—
 
@@ -186,7 +186,7 @@
 - Section 2(1) *tertiary component*: inserted, on 21 December 2010, by section 4 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 2(2): substituted, on 20 May 2010, by section 4(2) of the Education Amendment Act 2010 (2010 No 25).
 - Section 2(3): added, on 1 January 1990, by section 3(2) of the Education Amendment Act 1989 (1989 No 156).
-- Section 2(3)(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 2(3)﻿(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 2(4): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 2(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 2(5): added, on 1 January 2003, by section 4(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

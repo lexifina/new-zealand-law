@@ -20,9 +20,9 @@
 
   - **(e)** 1 person appointed by the Minister on the nomination of the New Zealand School Trustees Association.
 
-- **(1A)** The Minister must appoint one of the members appointed under subsection (1)(a) as chairperson, despite clause 1 of Schedule 5 of the Crown Entities Act 2004.
+- **(1A)** The Minister must appoint one of the members appointed under subsection (1)﻿(a) as chairperson, despite clause 1 of Schedule 5 of the Crown Entities Act 2004.
 
-- **(2)** The elected members of the Teachers Council must be elected in accordance with rules made under section 139AJ(1)(a) by registered teachers who each hold a current practising certificate.
+- **(2)** The elected members of the Teachers Council must be elected in accordance with rules made under section 139AJ(1)﻿(a) by registered teachers who each hold a current practising certificate.
 
 - **(3)** The first elections for the elected members must be held as soon as practicable after the commencement of this section but, until the date on which the elected members take office following those elections, the positions of the elected members must be filled by persons appointed by the Minister.
 
@@ -37,7 +37,7 @@
 ## History
 
 - Section 139AD: inserted, on 1 February 2002, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AD(1)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AD(1)﻿(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 139AD(1A): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 139AD(5): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 139AD(6): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -30,7 +30,7 @@
 
   - **(a)** the date when the purpose for which it was issued has been satisfied; or
 
-  - **(b)** the date specified as the date of expiry under subsection (3)(d).
+  - **(b)** the date specified as the date of expiry under subsection (3)﻿(d).
 
 ## History
 

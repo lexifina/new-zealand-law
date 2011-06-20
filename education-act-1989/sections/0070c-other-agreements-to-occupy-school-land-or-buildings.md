@@ -18,7 +18,7 @@
 
   - **(b)** specify conditions to which agreements, or specified types of agreements, are subject.
 
-- **(6)** Section 70(5) applies to a *Gazette* notice under subsection (5)(b).
+- **(6)** Section 70(5) applies to a *Gazette* notice under subsection (5)﻿(b).
 
 - **(7)** In relation to an integrated school, this section applies subject to the Private Schools Conditional Integration Act 1975 and to any integration agreement in force between the Minister and the proprietors of the school.
 

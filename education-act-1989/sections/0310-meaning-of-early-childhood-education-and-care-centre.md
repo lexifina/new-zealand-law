@@ -51,6 +51,6 @@
 ## History
 
 - Section 310: substituted, on 1 December 2008, by section 53 of the Education Amendment Act 2006 (2006 No 19).
-- Section 310(2)(ha): inserted, on 21 December 2010, by section 34(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 310(3)(a): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 310(3)(b)(i): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 310(2)﻿(ha): inserted, on 21 December 2010, by section 34(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 310(3)﻿(a): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 310(3)﻿(b)﻿(i): amended, on 21 December 2010, by section 34(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).

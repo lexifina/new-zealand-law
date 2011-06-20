@@ -62,7 +62,7 @@
 
 - **(8)** Information supplied by a private training establishment under subsection (7) must be in a form previously agreed between the private training establishment and the chief executive under the Privacy Act 1993 (or, where they are unable to agree, in a form settled by the Privacy Commissioner appointed under the Privacy Act 1993), and may include coded information.
 
-- **(9)** Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in section 226A of the Education Act 1989, the Commissioner, before seeking a report on any of the matters in section 104(2)(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 1964.
+- **(9)** Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in section 226A of the Education Act 1989, the Commissioner, before seeking a report on any of the matters in section 104(2)﻿(a), (d), or (e) from a private training establishment, must first seek a report on the matter from the department for the time being responsible for the administration of the Social Security Act 1964.
 
 ## History
 
@@ -70,10 +70,10 @@
 - Section 238B(1) *allowance*: amended, on 17 May 2006, by section 45 of the Education Amendment Act 2006 (2006 No 19).
 - Section 238B(1) *benefit*: amended, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 238B(1) *student loan* and *student loan scheme*: added, on 1 November 1999, by section 3(1) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(2)(a): amended, on 1 November 1999, by section 3(2)(a) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(2)(b): amended, on 1 November 1999, by section 3(2)(a) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(3)(a): amended, on 1 November 1999, by section 3(2)(b) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(3)(b): amended, on 1 November 1999, by section 3(2)(c) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(6)(c): amended, on 1 November 1999, by section 3(2)(d) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(6)(d): amended, on 1 November 1999, by section 3(2)(b) of the Education Amendment Act 1999 (1999 No 107).
-- Section 238B(6)(h): added, on 1 November 1999, by section 3(3) of the Education Amendment Act 1999 (1999 No 107).
+- Section 238B(2)﻿(a): amended, on 1 November 1999, by section 3(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
+- Section 238B(2)﻿(b): amended, on 1 November 1999, by section 3(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
+- Section 238B(3)﻿(a): amended, on 1 November 1999, by section 3(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
+- Section 238B(3)﻿(b): amended, on 1 November 1999, by section 3(2)﻿(c) of the Education Amendment Act 1999 (1999 No 107).
+- Section 238B(6)﻿(c): amended, on 1 November 1999, by section 3(2)﻿(d) of the Education Amendment Act 1999 (1999 No 107).
+- Section 238B(6)﻿(d): amended, on 1 November 1999, by section 3(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
+- Section 238B(6)﻿(h): added, on 1 November 1999, by section 3(3) of the Education Amendment Act 1999 (1999 No 107).

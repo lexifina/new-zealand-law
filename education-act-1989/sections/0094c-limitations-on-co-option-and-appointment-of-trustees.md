@@ -8,7 +8,7 @@
 
   - **(a)** approve a body corporate for the purpose of appointing a specified number of trustees to the board; or
 
-  - **(b)** modify an approval under section 94B(1)(a) by increasing the number of trustees a body corporate may appoint to the board,—
+  - **(b)** modify an approval under section 94B(1)﻿(a) by increasing the number of trustees a body corporate may appoint to the board,—
 
   if the effect of the appointment of the maximum number of trustees under such approvals would be that the board could have a number of parent representatives that was not greater than the total number of trustees co-opted by the board or appointed.
 

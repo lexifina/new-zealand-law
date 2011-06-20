@@ -213,7 +213,7 @@
 
 ### Part 6: Parent Advocacy Council
 
-> Part 6: repealed, on 1 October 1991, by section 2(3)(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).
+> Part 6: repealed, on 1 October 1991, by section 2(3)﻿(a) of the Education Amendment Act (No 2) 1991 (1991 No 90).
 
 - [Section 48: Interpretation](sections/0048-interpretation.md) *(repealed)*
 - [Section 49: Parent Advocacy Council](sections/0049-parent-advocacy-council.md) *(repealed)*
@@ -960,7 +960,7 @@
 
 ### Part 17: Education Review Office
 
-> Part 17: repealed, on 25 June 1993, by section 26(4)(b) of the Education Amendment Act 1993 (1993 No 51).
+> Part 17: repealed, on 25 June 1993, by section 26(4)﻿(b) of the Education Amendment Act 1993 (1993 No 51).
 
 - [Section 230: Review of institutions](sections/0230-review-of-institutions.md) *(repealed)*
 - [Section 231: Powers of Chief Review Officer](sections/0231-powers-of-chief-review-officer.md) *(repealed)*
@@ -976,6 +976,7 @@
 - [Section 236: Grant or refusal of application](sections/0236-grant-or-refusal-of-application.md)
 - [Section 236AA: Conditions on registration](sections/0236aa-conditions-on-registration.md)
 - [Section 236A: Information, withdrawals, and refunds](sections/0236a-information-withdrawals-and-refunds.md)
+- [Section 236AB: Refund requirements set by *Gazette* notice](sections/0236ab-refund-requirements-set-by-gazette-notice.md)
 - [Section 236B: Establishment to notify immigration officer if student withdraws from course](sections/0236b-establishment-to-notify-immigration-officer-if-student-withdraws-from.md)
 - [Section 236C: Fees for domestic students must not exceed maximums set in conditions of funding](sections/0236c-fees-for-domestic-students-must-not-exceed-maximums-set-in-conditions.md)
 - [Section 237: Cancellation of registration](sections/0237-cancellation-of-registration.md)

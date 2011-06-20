@@ -39,5 +39,5 @@
 - Section 260: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
 - Section 260(1): amended, on 1 January 2003, by section 39 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 260(2): amended, on 1 January 2003, by section 39 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 260(2)(a): amended, on 1 January 2003, by section 39 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 260(2)(b): amended, on 1 January 2003, by section 39 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 260(2)﻿(a): amended, on 1 January 2003, by section 39 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 260(2)﻿(b): amended, on 1 January 2003, by section 39 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

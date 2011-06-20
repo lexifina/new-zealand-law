@@ -8,7 +8,7 @@
 
   - **(c)** the board believes on reasonable grounds that the student has used a temporary residence within the school's home zone for the purpose of gaining enrolment at the school.
 
-- **(2)** On receipt of a review notice, a parent who wishes to rebut the board's view may make submissions to the board in whatever manner he or she considers appropriate, and the board must, in accordance with any guidelines issued under section 11G(3)(c), give the parent every reasonable opportunity to explain the situation.
+- **(2)** On receipt of a review notice, a parent who wishes to rebut the board's view may make submissions to the board in whatever manner he or she considers appropriate, and the board must, in accordance with any guidelines issued under section 11G(3)﻿(c), give the parent every reasonable opportunity to explain the situation.
 
 - **(3)** The board may exercise its power under section 11O(1A) to annul the student's enrolment if, no earlier than 10 school days after the date on which the review notice was sent, the board determines that the student has used a temporary residence within the school's home zone for the purpose of gaining enrolment at the school.
 

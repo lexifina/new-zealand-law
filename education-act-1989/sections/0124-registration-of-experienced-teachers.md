@@ -43,10 +43,10 @@
 ## History
 
 - Section 124(1): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 124(1)(c): substituted, on 23 July 1990, by section 26(4) of the Education Amendment Act 1990 (1990 No 60).
-- Section 124(1)(e)(ii): amended, on 23 July 1990, by section 25 of the Education Amendment Act 1990 (1990 No 60).
+- Section 124(1)﻿(c): substituted, on 23 July 1990, by section 26(4) of the Education Amendment Act 1990 (1990 No 60).
+- Section 124(1)﻿(e)﻿(ii): amended, on 23 July 1990, by section 25 of the Education Amendment Act 1990 (1990 No 60).
 - Section 124(2): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 124(3): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 124(3)(a): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 124(3)(b)(ii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 124(3)﻿(a): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 124(3)﻿(b)﻿(ii): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 124(4): repealed, on 25 June 1993, by section 10(3) of the Education Amendment Act 1993 (1993 No 51).

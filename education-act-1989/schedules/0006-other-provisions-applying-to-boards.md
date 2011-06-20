@@ -130,7 +130,7 @@ In clauses 1B to 1E, unless the context otherwise requires,—
 
 - **(1)** A board must comply with any whole of government direction given under section 107 of the Crown Entities Act 2004.
 
-- **(2)** The board may be dissolved under section 78I(1)(e) if it does not.
+- **(2)** The board may be dissolved under section 78I(1)﻿(e) if it does not.
 
 > Schedule 6 clause 1G: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 

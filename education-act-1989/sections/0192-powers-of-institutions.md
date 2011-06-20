@@ -52,9 +52,9 @@
 
   - **(b)** in any case, do not extend, without the consent of that Authority, to granting an award that is described as a degree or the description of which includes the words bachelor, master, or doctor.
 
-- **(9)** Subsection (8)(b) does not apply in relation to the granting of an award by a university.
+- **(9)** Subsection (8)﻿(b) does not apply in relation to the granting of an award by a university.
 
-- **(10)** Any consent by the Qualifications Authority under subsection (8)(b) may be withdrawn, after consultation with the council of the institution concerned, with effect from a date not earlier than 1 January next following the giving of notice of the withdrawal to that institution.
+- **(10)** Any consent by the Qualifications Authority under subsection (8)﻿(b) may be withdrawn, after consultation with the council of the institution concerned, with effect from a date not earlier than 1 January next following the giving of notice of the withdrawal to that institution.
 
 - **(11)** Nothing in this Act prevents an institution that was in existence immediately before the commencement of this section—
 
@@ -65,6 +65,6 @@
 ## History
 
 - Section 192: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 192(2)(aa): inserted, on 23 May 1998, by section 4(1) of the Education Amendment Act 1998 (1998 No 21).
-- Section 192(2)(b)(ii): amended, on 23 May 1998, by section 4(2) of the Education Amendment Act 1998 (1998 No 21).
-- Section 192(5)(b): amended, on 1 January 2008, by section 24 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 192(2)﻿(aa): inserted, on 23 May 1998, by section 4(1) of the Education Amendment Act 1998 (1998 No 21).
+- Section 192(2)﻿(b)﻿(ii): amended, on 23 May 1998, by section 4(2) of the Education Amendment Act 1998 (1998 No 21).
+- Section 192(5)﻿(b): amended, on 1 January 2008, by section 24 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).

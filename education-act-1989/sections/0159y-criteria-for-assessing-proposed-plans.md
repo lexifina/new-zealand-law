@@ -20,7 +20,7 @@
 
   - **(b)** amended by the Commission.
 
-- **(5)** The Commission must give public notice of a significant amendment made under subsection (4)(b).
+- **(5)** The Commission must give public notice of a significant amendment made under subsection (4)﻿(b).
 
 ## History
 

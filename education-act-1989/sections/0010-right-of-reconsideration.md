@@ -14,7 +14,7 @@
 
     - **(i)** until the Secretary has reconsidered and confirmed it; or
 
-    - **(ii)** where a requirement is made under subsection (4)(c), until that requirement has been considered by an arbitrator and the parent concerned has been told of the arbitrator's decision; and
+    - **(ii)** where a requirement is made under subsection (4)﻿(c), until that requirement has been considered by an arbitrator and the parent concerned has been told of the arbitrator's decision; and
 
   - **(b)** no offence is committed under section 9(3) for so long as the direction has not taken effect.
 
@@ -36,13 +36,13 @@
 
 - **(5)** Where—
 
-  - **(a)** a requirement has been made under subsection (4)(c) in respect of the result of the reconsideration by the Secretary of a direction under section 9(1); and
+  - **(a)** a requirement has been made under subsection (4)﻿(c) in respect of the result of the reconsideration by the Secretary of a direction under section 9(1); and
 
   - **(b)** 1 month after the Secretary notified the parent concerned of the name of a person to represent the Secretary in the appointment of an arbitrator, the Secretary's representative and a nominee of the parent have not appointed an arbitrator,—
 
   the direction shall forthwith take effect, and section 9(2) shall have effect accordingly.
 
-- **(6)** Where a parent makes a requirement under subsection (4)(c), the following provisions apply:
+- **(6)** Where a parent makes a requirement under subsection (4)﻿(c), the following provisions apply:
 
   - **(a)** the Secretary shall forthwith give the parent the names of 3 people:
 
@@ -96,8 +96,8 @@
 
 ## History
 
-- Section 10(3)(b): amended, on 23 July 1990, by section 5 of the Education Amendment Act 1990 (1990 No 60).
-- Section 10(6)(b): amended, on 28 February 2002, pursuant to section 95(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 10(6)(ma): inserted, on 19 December 1998, by section 4(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 10(6)(n): amended, on 19 December 1998, by section 4(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 10(3)﻿(b): amended, on 23 July 1990, by section 5 of the Education Amendment Act 1990 (1990 No 60).
+- Section 10(6)﻿(b): amended, on 28 February 2002, pursuant to section 95(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 10(6)﻿(ma): inserted, on 19 December 1998, by section 4(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 10(6)﻿(n): amended, on 19 December 1998, by section 4(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 10 compare note: repealed, on 20 May 2010, by section 7 of the Education Amendment Act 2010 (2010 No 25).

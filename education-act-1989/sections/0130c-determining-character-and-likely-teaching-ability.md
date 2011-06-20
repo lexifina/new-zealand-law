@@ -28,7 +28,7 @@
 
 - Section 130C: inserted, on 1 January 1997, by section 8 of the Education Amendment Act 1996 (1996 No 98).
 - Section 130C(1): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 130C(1)(e): substituted, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 130C(1)(f): substituted, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 130C(1)﻿(e): substituted, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 130C(1)﻿(f): substituted, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Sections 130C(2): added, on 1 February 2002, by section 31 of the Education Standards Act 2001 (2001 No 88).
 - Sections 130C(3): added, on 1 February 2002, by section 31 of the Education Standards Act 2001 (2001 No 88).

@@ -10,9 +10,9 @@
 
 - **(2)** A member of the council of an institution who was elected as mentioned in paragraph (c) or paragraph (d) of section 171(2) ceases to hold office as a member if he or she—
 
-  - **(a)** being a member referred to in section 171(2)(c), ceases to be a permanent member of the academic staff of the institution; or
+  - **(a)** being a member referred to in section 171(2)﻿(c), ceases to be a permanent member of the academic staff of the institution; or
 
-  - **(b)** being a member referred to in section 171(2)(d), ceases to be a permanent member of the general staff of the institution.
+  - **(b)** being a member referred to in section 171(2)﻿(d), ceases to be a permanent member of the general staff of the institution.
 
 - **(2A)** Subsection (2) does not apply to the council of a designated polytechnic.
 
@@ -50,8 +50,8 @@
 - Section 174(1): amended, on 1 March 2010, by section 12(1) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 174(1A): inserted, on 1 March 2010, by section 12(2) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 174(2A): inserted, on 1 March 2010, by section 12(3) of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
-- Section 174(3)(b): substituted, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 174(3)(ba): inserted, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 174(3)﻿(b): substituted, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 174(3)﻿(ba): inserted, on 10 September 2008, by section 4(5) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3A): inserted, on 10 September 2008, by section 4(6) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(3B): inserted, on 10 September 2008, by section 4(6) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 174(4): amended, on 10 September 2008, by section 4(7) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

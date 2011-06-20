@@ -46,7 +46,7 @@
 
   - **(b)** any other method provided for in the delegation.
 
-- **(8)** A delegation under subsection (4)(b) may be revoked at will by written notice of the delegate to the subdelegate.
+- **(8)** A delegation under subsection (4)﻿(b) may be revoked at will by written notice of the delegate to the subdelegate.
 
 - **(9)** The governing board may, by resolution, appoint committees—
 

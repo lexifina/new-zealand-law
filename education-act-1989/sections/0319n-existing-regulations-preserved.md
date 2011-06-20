@@ -10,9 +10,9 @@
 
 - **(2)** Despite subsection (1), the regulations referred to in subsection (1) are not to be treated as regulations made under section 317 (as inserted by section 53 of the Education Amendment Act 2006) for the purposes of the following provisions:
 
-  - **(a)** section 319K(1)(b), (2), and (5); and
+  - **(a)** section 319K(1)﻿(b), (2), and (5); and
 
-  - **(b)** section 319L(1)(b), (2), and (5); and
+  - **(b)** section 319L(1)﻿(b), (2), and (5); and
 
   - **(c)** section 319O(1).
 

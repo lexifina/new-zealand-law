@@ -12,7 +12,7 @@
 
     - **(ii)** the determination of questions arising in relation to the conduct or the result of such an election:
 
-  - **(d)** the persons who are to be regarded as being, or having been, students of the institution for the purposes of the election of a student member of the council or for the purposes of membership of the council as a student member and, in the case of an election of a student member to which section 171(8)(a) does not apply, any other matters relating to the election including the determination of questions arising in relation to the conduct or the result of the election:
+  - **(d)** the persons who are to be regarded as being, or having been, students of the institution for the purposes of the election of a student member of the council or for the purposes of membership of the council as a student member and, in the case of an election of a student member to which section 171(8)﻿(a) does not apply, any other matters relating to the election including the determination of questions arising in relation to the conduct or the result of the election:
 
   - **(e)** subject to Part 16, the enrolment of persons in courses of study or training of the institution or the admission of persons to examinations of the institution:
 
@@ -26,7 +26,7 @@
 
   - **(j)** any other matter required or permitted by this Act to be provided for by statutes.
 
-- **(2)** If the council of an institution makes a statute under subsection (1)(b) providing for the imposition of penalties upon staff or students of the institution, the statute shall provide for the council, if so requested by a member of the staff or a student upon whom a penalty is imposed, to review, or arrange for the review of, the amount of the penalty, the imposition of the penalty, or both.
+- **(2)** If the council of an institution makes a statute under subsection (1)﻿(b) providing for the imposition of penalties upon staff or students of the institution, the statute shall provide for the council, if so requested by a member of the staff or a student upon whom a penalty is imposed, to review, or arrange for the review of, the amount of the penalty, the imposition of the penalty, or both.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Section 222AB: Statutes relating to appointment of members by polytechnic councils
 
-- **(1)** Every polytechnic council must have in place statutes relating to the appointment of members under section 222AA(1)(b).
+- **(1)** Every polytechnic council must have in place statutes relating to the appointment of members under section 222AA(1)﻿(b).
 
 - **(2)** The statutes may (in respect of any of the 4 appointments it has power to make)—
 

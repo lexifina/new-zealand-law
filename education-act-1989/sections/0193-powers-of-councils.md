@@ -31,5 +31,5 @@
 ## History
 
 - Section 193: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 193(2)(e): substituted, on 23 May 1998, by section 5 of the Education Amendment Act 1998 (1998 No 21).
-- Section 193(2)(ea): inserted, on 23 May 1998, by section 5 of the Education Amendment Act 1998 (1998 No 21).
+- Section 193(2)﻿(e): substituted, on 23 May 1998, by section 5 of the Education Amendment Act 1998 (1998 No 21).
+- Section 193(2)﻿(ea): inserted, on 23 May 1998, by section 5 of the Education Amendment Act 1998 (1998 No 21).

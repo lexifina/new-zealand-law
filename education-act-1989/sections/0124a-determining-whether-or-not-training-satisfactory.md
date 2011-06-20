@@ -15,4 +15,4 @@
 - Section 124A: inserted, on 23 July 1990, by section 26(1) of the Education Amendment Act 1990 (1990 No 60).
 - Section 124A(1): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 124A(2): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 124A(2)(b): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 124A(2)﻿(b): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).

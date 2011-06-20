@@ -1,6 +1,6 @@
 # Section 139AZC: Complaints about competence
 
-- **(1)** A person who wishes to make a complaint about a teacher's competence must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)(a) to (d) applies.
+- **(1)** A person who wishes to make a complaint about a teacher's competence must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)﻿(a) to (d) applies.
 
 - **(2)** Any person (including a parent, employer, or member of the Teachers Council) may, at any time, make a written complaint to the Teachers Council about the competence of a teacher—
 

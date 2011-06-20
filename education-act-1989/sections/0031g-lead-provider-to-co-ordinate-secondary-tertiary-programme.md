@@ -20,7 +20,7 @@
 
   - **(f)** an employer providing work experience under the programme.
 
-- **(3)** The Secretary may withdraw his or her agreement under subsection (1)(a), or his or her approval under subsection (1)(b), by giving at least 6 months' notice in writing to the lead provider.
+- **(3)** The Secretary may withdraw his or her agreement under subsection (1)﻿(a), or his or her approval under subsection (1)﻿(b), by giving at least 6 months' notice in writing to the lead provider.
 
 ## History
 

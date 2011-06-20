@@ -30,7 +30,7 @@
 
   - **(b)** the Board continues in existence for the purpose only of complying with section 19 of that Act as that section applies by virtue of paragraph (a) of this subsection.
 
-- **(8)** The Authority shall give to the Board any assistance that the Board requires for the purpose of complying with section 19 of the Trades Certification Act 1966 as that section applies by virtue of subsection (7)(a) of this section and is responsible for paying any expenses incurred by the Board (including remuneration and expenses of members of the Board) in so complying.
+- **(8)** The Authority shall give to the Board any assistance that the Board requires for the purpose of complying with section 19 of the Trades Certification Act 1966 as that section applies by virtue of subsection (7)﻿(a) of this section and is responsible for paying any expenses incurred by the Board (including remuneration and expenses of members of the Board) in so complying.
 
 ## History
 

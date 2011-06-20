@@ -16,7 +16,7 @@
 
   - **(b)** in the case of a correspondence school, on the second Tuesday in July, unless the board, before 1 April in that year, fixes an earlier date for the election (being a date after 1 April).
 
-- **(4A)** The notice referred to in subsection (4)(a) may specify different ranges of dates, for elections under subsection (3), for boards that have, and for schools that have not, adopted staggered election cycles under section 101A.
+- **(4A)** The notice referred to in subsection (4)﻿(a) may specify different ranges of dates, for elections under subsection (3), for boards that have, and for schools that have not, adopted staggered election cycles under section 101A.
 
 - **(5)** If—
 
@@ -47,9 +47,9 @@
 - Section 101(1): substituted, on 8 July 2000, by section 14(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 101(2): substituted, on 8 July 2000, by section 14(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 101(4): substituted, on 17 May 2006, by section 12 of the Education Amendment Act 2006 (2006 No 19).
-- Section 101(4)(a): substituted, on 20 May 2010, by section 26(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 101(4)﻿(a): substituted, on 20 May 2010, by section 26(1) of the Education Amendment Act 2010 (2010 No 25).
 - Section 101(4A): inserted, on 20 May 2010, by section 26(2) of the Education Amendment Act 2010 (2010 No 25).
-- Section 101(5)(b): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 101(5)﻿(b): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 101(6): amended, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 101(10): added, on 8 July 2000, by section 14(2) of the Education Amendment Act 2000 (2000 No 21).
 - Section 101(10): amended, on 20 May 2010, by section 26(3) of the Education Amendment Act 2010 (2010 No 25).

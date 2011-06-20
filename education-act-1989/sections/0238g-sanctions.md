@@ -6,7 +6,7 @@
 
   - **(b)** the provider be suspended for a specified period as a signatory to the code.
 
-- **(2)** If it finds that a signatory to the code has committed a breach of the code other than a serious breach, the IEAA may impose an appropriate sanction (other than a sanction referred to in subsection (1)(a) or (b)) provided in the code.
+- **(2)** If it finds that a signatory to the code has committed a breach of the code other than a serious breach, the IEAA may impose an appropriate sanction (other than a sanction referred to in subsection (1)﻿(a) or (b)) provided in the code.
 
 - **(3)** If it considers that the sanction it has imposed on a provider under subsection (2) has not been complied with to its satisfaction, the IEAA can recommend to the review panel that—
 
@@ -16,7 +16,7 @@
 
 - **(4)** The review panel may—
 
-  - **(a)** impose the sanction referred to in subsection (1)(a) or (b) that is recommended by the IEAA; or
+  - **(a)** impose the sanction referred to in subsection (1)﻿(a) or (b) that is recommended by the IEAA; or
 
   - **(b)** substitute the other sanction referred to in subsection (1); or
 

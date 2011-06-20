@@ -30,7 +30,7 @@
 
   - **(b)** the Minister becomes, by force of this subsection, liable to pay and discharge all the debts, liabilities, and obligations of the council of the disestablished institution that existed immediately before its disestablishment.
 
-- **(7)** Where any real or personal property that was held by a disestablished institution on trust vests in the Minister under subsection (6)(a), the Minister may appoint another institution to be the trustee of that property.
+- **(7)** Where any real or personal property that was held by a disestablished institution on trust vests in the Minister under subsection (6)﻿(a), the Minister may appoint another institution to be the trustee of that property.
 
 - **(8)** Where any land vests in an institution or in the Minister under this section, the District Land Registrar for the land registration district in which the land is situated, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of this section.
 

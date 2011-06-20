@@ -16,7 +16,7 @@
 
   **chief executive**, in relation to an institution, means the person who, by whatever name the person is called, is the chief executive of the institution and includes a person for the time being performing the duties of the chief executive of the institution
 
-  **college of education** means, subject to subsection (3), a body referred to in section 162(1)(b) or a body established as a college of education under section 162(2)
+  **college of education** means, subject to subsection (3), a body referred to in section 162(1)﻿(b) or a body established as a college of education under section 162(2)
 
   **combined council** means a body constituted under section 222AM
 
@@ -60,7 +60,7 @@
 
   **functions**, except where the expression occurs in a provision setting out the functions of a body, includes duties
 
-  **funding approval** means a decision made by the Commission under section 159YA to fund (in whole or in part) some or all of the tertiary education programmes and activities described in an organisation's proposed plan under section 159P(d)(i) and (ii)
+  **funding approval** means a decision made by the Commission under section 159YA to fund (in whole or in part) some or all of the tertiary education programmes and activities described in an organisation's proposed plan under section 159P(d)﻿(i) and (ii)
 
   **give public notice** means to publish a notice in the *Gazette* that—
 
@@ -142,7 +142,7 @@
 
   **staff**, in relation to an institution, does not include the chief executive of the institution
 
-  **student member**, in relation to the council of an institution, means a member of that council referred to in section 171(2)(e)
+  **student member**, in relation to the council of an institution, means a member of that council referred to in section 171(2)﻿(e)
 
   **tertiary education provider** means all or any of the following, but does not include an industry training organisation:
 
@@ -156,7 +156,7 @@
 
   **tertiary education strategy** means the latest strategy document issued under section 159AA
 
-  **university** means, subject to subsection (3), a body referred to in section 162(1)(a) or a body established as a university under section 162(2)
+  **university** means, subject to subsection (3), a body referred to in section 162(1)﻿(a) or a body established as a university under section 162(2)
 
   **University Grants Committee** means the University Grants Committee established under Part 1 of the Universities Act 1961
 
@@ -219,7 +219,7 @@
 - Section 159(1) *tertiary education provider*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *tertiary education strategy*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *tertiary education strategy*: amended, on 1 January 2008, by section 6(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 159(2)(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 159(2)﻿(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 159(3): amended, on 1 January 2003, by section 7(6) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(4): added, on 1 January 2003, by section 7(7) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(4): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).

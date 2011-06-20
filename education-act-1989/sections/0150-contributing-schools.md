@@ -21,7 +21,7 @@
 ## History
 
 - Section 150: added, on 1 January 1990, by section 14 of the Education Amendment Act 1989 (1989 No 156).
-- Section 150(1): amended, on 20 June 1991, by section 10(1)(a) of the Education Amendment Act 1991 (1991 No 43).
-- Section 150(2): amended, on 20 June 1991, by section 10(1)(b) of the Education Amendment Act 1991 (1991 No 43).
+- Section 150(1): amended, on 20 June 1991, by section 10(1)﻿(a) of the Education Amendment Act 1991 (1991 No 43).
+- Section 150(2): amended, on 20 June 1991, by section 10(1)﻿(b) of the Education Amendment Act 1991 (1991 No 43).
 - Section 150(6): added, on 19 December 1998, by section 36 of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 150(7): added, on 19 December 1998, by section 36 of the Education Amendment Act (No 2) 1998 (1998 No 118).

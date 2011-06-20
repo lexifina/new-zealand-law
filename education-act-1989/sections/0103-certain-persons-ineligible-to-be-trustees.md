@@ -46,16 +46,16 @@
 
 ## History
 
-- Section 103(1)(a): repealed, on 8 July 2000, by section 17 of the Education Amendment Act 2000 (2000 No 21).
-- Section 103(1)(b): repealed, on 10 September 2008, by section 4(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 103(1)(c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(d): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
-- Section 103(1)(da): repealed, on 17 May 2006, by section 14(1) of the Education Amendment Act 2006 (2006 No 19).
-- Section 103(1)(db): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(dc): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(dd): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(de): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 103(1)(e): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 103(1)﻿(a): repealed, on 8 July 2000, by section 17 of the Education Amendment Act 2000 (2000 No 21).
+- Section 103(1)﻿(b): repealed, on 10 September 2008, by section 4(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 103(1)﻿(c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 103(1)﻿(d): substituted, on 25 October 2006, by section 25 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 103(1)﻿(da): repealed, on 17 May 2006, by section 14(1) of the Education Amendment Act 2006 (2006 No 19).
+- Section 103(1)﻿(db): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 103(1)﻿(dc): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 103(1)﻿(dd): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 103(1)﻿(de): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 103(1)﻿(e): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 103(2): repealed, on 8 July 2000, by section 17 of the Education Amendment Act 2000 (2000 No 21).
 - Section 103(2A): repealed, on 17 May 2006, by section 14(2) of the Education Amendment Act 2006 (2006 No 19).
 - Section 103(3): substituted, on 17 May 2006, by section 14(2) of the Education Amendment Act 2006 (2006 No 19).

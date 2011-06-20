@@ -1,6 +1,6 @@
 # Section 17C: Effect of suspension on school register
 
-- **(1)** The name of a student younger than 16 who has been suspended from a school under section 14 or excluded from a school under section 15(1)(c) must stay on the school's register until the earliest of the following days:
+- **(1)** The name of a student younger than 16 who has been suspended from a school under section 14 or excluded from a school under section 15(1)﻿(c) must stay on the school's register until the earliest of the following days:
 
   - **(a)** the day the student is enrolled at another registered school:
 
@@ -16,7 +16,7 @@
 
   - **(d)** 1 January after the student's 19th birthday.
 
-- **(3)** Subsection (2) applies to a student who is younger than 16 when suspended from a school under section 14 or excluded from a school under section 15(1)(c), and turns 16 while subject to the suspension or exclusion.
+- **(3)** Subsection (2) applies to a student who is younger than 16 when suspended from a school under section 14 or excluded from a school under section 15(1)﻿(c), and turns 16 while subject to the suspension or exclusion.
 
 ## History
 

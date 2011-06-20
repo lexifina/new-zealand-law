@@ -1,6 +1,6 @@
 # Section 126: Appeals from decisions of Teachers Council
 
-- **(1)** A person who is dissatisfied with all or any part of a decision of the Teachers Council under sections 122, 123, 124, 129(1)(a) or (b), or 130 (whether a decision to act or a decision to refuse to act) may, within 28 days of receiving notice of the decision from the Teachers Council or any longer period the court, on application made before or after the end of the period, allows, appeal to a District Court against the decision.
+- **(1)** A person who is dissatisfied with all or any part of a decision of the Teachers Council under sections 122, 123, 124, 129(1)﻿(a) or (b), or 130 (whether a decision to act or a decision to refuse to act) may, within 28 days of receiving notice of the decision from the Teachers Council or any longer period the court, on application made before or after the end of the period, allows, appeal to a District Court against the decision.
 
 - **(2)**
 

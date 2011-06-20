@@ -21,4 +21,4 @@
 ## History
 
 - Section 98(1): amended, on 20 May 2010, by section 25 of the Education Amendment Act 2010 (2010 No 25).
-- Section 98(2)(a): substituted, on 19 December 1998, by section 27 of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 98(2)﻿(a): substituted, on 19 December 1998, by section 27 of the Education Amendment Act (No 2) 1998 (1998 No 118).

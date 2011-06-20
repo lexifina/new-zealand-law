@@ -24,9 +24,9 @@
 
 ## History
 
-- Section 31(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 31(4): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 31(4): amended, on 1 January 1993, by section 5(2) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 31(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 31(5)(b): repealed, on 1 January 1992, by section 7 of the Education Amendment Act (No 4) 1991 (1991 No 136).
+- Section 31(5): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
+- Section 31(5)﻿(b): repealed, on 1 January 1992, by section 7 of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 31(7): amended, on 17 December 2008, by section 6 of the Education (National Standards) Amendment Act 2008 (2008 No 108).
 - Section 31(9): added, on 21 December 2010, by section 9 of the Education Amendment Act (No 3) 2010 (2010 No 134).

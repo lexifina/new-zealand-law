@@ -30,7 +30,7 @@
 
     - **(iv)** in complying with requirements for members to disclose interests.
 
-- **(2)** The fact that a member of the council of a designated polytechnic was appointed by the council in accordance with a statute providing for the appointment of a member (or 2 or more members) to represent the interests of a stated institution or of people or institutions of a stated description does not displace or limit the member's duty under subsection (1)(a)(ii) to act in the interests of the polytechnic as a whole.
+- **(2)** The fact that a member of the council of a designated polytechnic was appointed by the council in accordance with a statute providing for the appointment of a member (or 2 or more members) to represent the interests of a stated institution or of people or institutions of a stated description does not displace or limit the member's duty under subsection (1)﻿(a)﻿(ii) to act in the interests of the polytechnic as a whole.
 
 - **(3)** A member of the council of a designated polytechnic may disclose, make use of, or act on information to which subsection (4) applies if—
 

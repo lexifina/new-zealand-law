@@ -8,7 +8,7 @@
 
   - **(b)** exercise powers delegated to it by the council.
 
-- **(3)** The academic board shall be deemed for the purposes of section 222 to be a committee appointed by the council under section 193(2)(i).
+- **(3)** The academic board shall be deemed for the purposes of section 222 to be a committee appointed by the council under section 193(2)﻿(i).
 
 - **(4)** Without limiting the generality of subsection (1), the council of an institution shall not make any decision or statute in respect of any academic matter referred to in subsection (2) unless it has requested the advice of the academic board and considered any advice given by the academic board.
 

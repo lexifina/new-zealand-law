@@ -20,7 +20,7 @@
 
 - **(3)** The Secretary must not give a direction under subsection (2) unless he or she has also made all reasonable attempts to consult the student, the student's parents, the board, and any other person or organisation that, in the opinion of the Secretary, may be interested in, or able to advise on or help with, the student's education or welfare.
 
-- **(4)** A direction under subsection (2)(b) overrides section 11M.
+- **(4)** A direction under subsection (2)﻿(b) overrides section 11M.
 
 - **(5)** To the extent that there is any inconsistency between this section and a contract of enrolment at the school, this section prevails.
 

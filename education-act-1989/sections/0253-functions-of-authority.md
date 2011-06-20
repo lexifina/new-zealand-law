@@ -44,7 +44,7 @@
 
 - **(1A)** In this section, **institution** means an institution, government training establishment, registered establishment, or relevant school.
 
-- **(2)** Before establishing policies or criteria under subsection (1)(ca), (d), (e), or (ea) in respect of a class of institutions, the Authority shall—
+- **(2)** Before establishing policies or criteria under subsection (1)﻿(ca), (d), (e), or (ea) in respect of a class of institutions, the Authority shall—
 
   - **(a)** in the case of criteria or policies in respect of universities, consult the Vice-Chancellors Committee; and
 
@@ -58,27 +58,27 @@
 
   and may consult such other bodies as the Authority considers appropriate.
 
-- **(3)** The Authority shall cause the criteria established pursuant to subsection (1)(ca), (d), (e), and (ea) to be published in the *Gazette*.
+- **(3)** The Authority shall cause the criteria established pursuant to subsection (1)﻿(ca), (d), (e), and (ea) to be published in the *Gazette*.
 
 ## History
 
 - Section 253: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
-- Section 253(1)(a): amended, on 20 May 2010, by section 53(1) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(b): amended, on 20 May 2010, by section 53(2)(a) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(b): amended, on 20 May 2010, by section 53(2)(b) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(c): amended, on 20 May 2010, by section 53(3) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(c)(i): amended, on 19 December 1998, by section 45(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 253(1)(ca): inserted, on 1 January 2003, by section 33(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 253(1)(d): amended, on 20 May 2010, by section 53(4) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(e): amended, on 20 May 2010, by section 53(5) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(e): amended, on 25 October 2001, by section 51(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 253(1)(ea): inserted, on 1 January 2008, by section 35(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
-- Section 253(1)(f): amended, on 20 May 2010, by section 53(6) of the Education Amendment Act 2010 (2010 No 25).
-- Section 253(1)(f): amended, on 25 October 2001, by section 51(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 253(1)(g): substituted on 25 October 2001, by section 51(3) of the Education Standards Act 2001 (2001 No 88).
+- Section 253(1)﻿(a): amended, on 20 May 2010, by section 53(1) of the Education Amendment Act 2010 (2010 No 25).
+- Section 253(1)﻿(b): amended, on 20 May 2010, by section 53(2)﻿(a) of the Education Amendment Act 2010 (2010 No 25).
+- Section 253(1)﻿(b): amended, on 20 May 2010, by section 53(2)﻿(b) of the Education Amendment Act 2010 (2010 No 25).
+- Section 253(1)﻿(c): amended, on 20 May 2010, by section 53(3) of the Education Amendment Act 2010 (2010 No 25).
+- Section 253(1)﻿(c)﻿(i): amended, on 19 December 1998, by section 45(2) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 253(1)﻿(ca): inserted, on 1 January 2003, by section 33(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 253(1)﻿(d): amended, on 20 May 2010, by section 53(4) of the Education Amendment Act 2010 (2010 No 25).
+- Section 253(1)﻿(e): amended, on 20 May 2010, by section 53(5) of the Education Amendment Act 2010 (2010 No 25).
+- Section 253(1)﻿(e): amended, on 25 October 2001, by section 51(1) of the Education Standards Act 2001 (2001 No 88).
+- Section 253(1)﻿(ea): inserted, on 1 January 2008, by section 35(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 253(1)﻿(f): amended, on 20 May 2010, by section 53(6) of the Education Amendment Act 2010 (2010 No 25).
+- Section 253(1)﻿(f): amended, on 25 October 2001, by section 51(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 253(1)﻿(g): substituted on 25 October 2001, by section 51(3) of the Education Standards Act 2001 (2001 No 88).
 - Section 253(1A): inserted, on 20 May 2010, by section 53(7) of the Education Amendment Act 2010 (2010 No 25).
 - Section 253(2): amended, on 1 January 2008, by section 35(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 253(2): amended, on 1 January 2003, by section 33(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 253(2)(ab): inserted, on 1 January 2008, by section 35(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 253(2)﻿(ab): inserted, on 1 January 2008, by section 35(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 253(3): amended, on 1 January 2008, by section 35(4) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 253(3): amended, on 1 January 2003, by section 33(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

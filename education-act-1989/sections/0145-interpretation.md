@@ -60,4 +60,4 @@
 - Section 145(1) *Minister*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 145(1) *Ministry*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 145(1) *single sex school*: inserted, on 25 October 2001, by section 40 of the Education Standards Act 2001 (2001 No 88).
-- Section 145(2)(aa): inserted, on 20 June 1991, by section 9(3) of the Education Amendment Act 1991 (1991 No 43).
+- Section 145(2)﻿(aa): inserted, on 20 June 1991, by section 9(3) of the Education Amendment Act 1991 (1991 No 43).

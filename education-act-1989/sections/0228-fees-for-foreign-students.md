@@ -30,7 +30,7 @@
 
 - **(3)** Where a foreign student has after 31 December 1989 received tuition in a course of study or training at an institution without paying the full amounts required by paragraphs (a) and (b) of subsection (2) in respect of the course, the institution may, in any court of competent jurisdiction, recover the underpayment from the student, as a debt to the institution.
 
-- **(4)** In any year, the amount of any grant for an institution may be reduced from what it would otherwise have been by any amount by which (in the Secretary's opinion), by virtue of the fact that the full amount required by subsection (2)(a) in respect of a course of study or training at the institution in which a foreign student was enrolled has not been paid to the institution, the student's education has been subsidised by public money appropriated by Parliament.
+- **(4)** In any year, the amount of any grant for an institution may be reduced from what it would otherwise have been by any amount by which (in the Secretary's opinion), by virtue of the fact that the full amount required by subsection (2)﻿(a) in respect of a course of study or training at the institution in which a foreign student was enrolled has not been paid to the institution, the student's education has been subsidised by public money appropriated by Parliament.
 
 - **(5)** No grant shall be reduced under subsection (4) unless the Secretary has given to the council of the institution written notice of the circumstances taken into account when the proposed reduction was decided on.
 

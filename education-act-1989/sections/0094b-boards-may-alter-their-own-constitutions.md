@@ -38,17 +38,17 @@
 
   - **(a)** co-opted trustees for the time being holding office; and
 
-  - **(b)** trustees capable of being appointed pursuant to approvals under subsection (1)(c),—
+  - **(b)** trustees capable of being appointed pursuant to approvals under subsection (1)﻿(c),—
 
   all co-opted trustees shall then go out of office as if they had resigned.
 
-- **(6)** If, when any co-opted trustees have gone out of office under subsection (5) the number of trustees on the board concerned who are parent representatives is not more than the number of trustees capable of being appointed pursuant to approvals under subsection (1)(c),—
+- **(6)** If, when any co-opted trustees have gone out of office under subsection (5) the number of trustees on the board concerned who are parent representatives is not more than the number of trustees capable of being appointed pursuant to approvals under subsection (1)﻿(c),—
 
-  - **(a)** the approvals under subsection (1)(c) of the organisations by whom they may be appointed shall, starting with the most recent and continuing successively to the least recent, be deemed to have been withdrawn; and
+  - **(a)** the approvals under subsection (1)﻿(c) of the organisations by whom they may be appointed shall, starting with the most recent and continuing successively to the least recent, be deemed to have been withdrawn; and
 
   - **(b)** all trustees appointed by an organisation whose approval has been deemed to have been withdrawn shall then go out of office as if they had resigned,—
 
-  until the number of trustees who are parent representatives is more than the number of trustees capable of being appointed pursuant to approvals under subsection (1)(c).
+  until the number of trustees who are parent representatives is more than the number of trustees capable of being appointed pursuant to approvals under subsection (1)﻿(c).
 
 - **(7)**
 
@@ -59,8 +59,8 @@
 ## History
 
 - Section 94B: inserted, on 1 January 1992, by section 13 of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 94B(1)(g): repealed, on 8 July 2000, by section 12(1) of the Education Amendment Act 2000 (2000 No 21).
-- Section 94B(1)(h): repealed, on 8 July 2000, by section 12(2) of the Education Amendment Act 2000 (2000 No 21).
+- Section 94B(1)﻿(g): repealed, on 8 July 2000, by section 12(1) of the Education Amendment Act 2000 (2000 No 21).
+- Section 94B(1)﻿(h): repealed, on 8 July 2000, by section 12(2) of the Education Amendment Act 2000 (2000 No 21).
 - Section 94B(7): repealed, on 8 July 2000, by section 12(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 94B(8): amended, on 17 May 2006, by section 15(5) of the Education Amendment Act 2006 (2006 No 19).
 - Section 94B(8): amended, on 8 July 2000, by section 12(3) of the Education Amendment Act 2000 (2000 No 21).

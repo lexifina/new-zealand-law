@@ -12,7 +12,7 @@
 
   - **(d)** adopt the amendment by resolution of the school's board.
 
-- **(3)** A school may not adopt an amendment under subsection (2)(d) unless—
+- **(3)** A school may not adopt an amendment under subsection (2)﻿(d) unless—
 
   - **(a)** at least 1 month has passed since notice of the proposal was given; and
 

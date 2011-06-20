@@ -8,7 +8,7 @@
 
   - **(c)** remove any document described in paragraph (b), whether in its original form or as an electronic or paper copy.
 
-- **(2)** If any document is removed from premises under subsection (1)(c), the person who removes it must—
+- **(2)** If any document is removed from premises under subsection (1)﻿(c), the person who removes it must—
 
   - **(a)** leave at the premises a list of the documents removed; and
 

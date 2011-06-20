@@ -32,4 +32,4 @@
 
 - Section 91A: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
 - Section 91A(1) *application period*: amended, on 1 November 2009, pursuant to clause 3 of the Education (Extension of Application Period) Order 2009 (SR 2009/232).
-- Section 91A(2): repealed, on 15 July 1998, by section 2(2)(a) of the Education Amendment Act 1998 (1998 No 21).
+- Section 91A(2): repealed, on 15 July 1998, by section 2(2)﻿(a) of the Education Amendment Act 1998 (1998 No 21).

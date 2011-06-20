@@ -14,7 +14,7 @@
 
   - **(b)** either the student (in the case of a student who has turned 20) or the student's parents (in every other case); and
 
-  - **(c)** in the case of a student precluded under subsection (1)(b), the Medical Officer of Health,—
+  - **(c)** in the case of a student precluded under subsection (1)﻿(b), the Medical Officer of Health,—
 
   that the student has been precluded, and why.
 
@@ -46,11 +46,11 @@
 - Section 19(1): amended, on 19 December 1998, by section 9(a) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 19(2): amended, on 19 December 1998, by section 9(b) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 19(2): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(2)(c): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(2)﻿(c): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 19(3): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 19(3): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 19(4): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 19(4): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(5)(a)(i): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(5)(a)(ii): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 19(5)(b): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(5)﻿(a)﻿(i): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(5)﻿(a)﻿(ii): amended, on 19 December 1998, by section 9(d) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 19(5)﻿(b): amended, on 19 December 1998, by section 9(c) of the Education Amendment Act (No 2) 1998 (1998 No 118).

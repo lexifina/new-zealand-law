@@ -37,5 +37,5 @@
 ## History
 
 - Section 4: substituted, on 1 January 1992, by section 3(1) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 4(1)(b): amended, on 20 May 2010, by section 5 of the Education Amendment Act 2010 (2010 No 25).
+- Section 4(1)﻿(b): amended, on 20 May 2010, by section 5 of the Education Amendment Act 2010 (2010 No 25).
 - Section 4(5): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).

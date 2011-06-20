@@ -22,9 +22,9 @@
 
 - **(2)** Despite subsection (1), following a hearing that arises out of a report under section 139AP of the conviction of a teacher, the Disciplinary Tribunal may not do any of the things specified in paragraphs (d), (f), (h), or (i) of subsection (1).
 
-- **(3)** A fine imposed on a teacher, and a sum ordered to be paid to the Teachers Council under subsection (1)(i), are recoverable as debts due to the Teachers Council.
+- **(3)** A fine imposed on a teacher, and a sum ordered to be paid to the Teachers Council under subsection (1)﻿(i), are recoverable as debts due to the Teachers Council.
 
 ## History
 
 - Section 139AW: inserted, on 1 September 2004, by section 37(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AW(1)(g): substituted, on 17 May 2006, by section 32 of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AW(1)﻿(g): substituted, on 17 May 2006, by section 32 of the Education Amendment Act 2006 (2006 No 19).

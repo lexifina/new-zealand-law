@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 18: repealed, on 1 January 2003, by section 45(2)(c) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Schedule 18: repealed, on 1 January 2003, by section 45(2)﻿(c) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

@@ -24,9 +24,9 @@
 
 - **(5)** A suspension must be for a period that the Commission considers reasonable, having considered—
 
-  - **(a)** the specific matters referred to in subsection (2)(a); and
+  - **(a)** the specific matters referred to in subsection (2)﻿(a); and
 
-  - **(b)** the action referred to in subsection (4)(b).
+  - **(b)** the action referred to in subsection (4)﻿(b).
 
 ## History
 

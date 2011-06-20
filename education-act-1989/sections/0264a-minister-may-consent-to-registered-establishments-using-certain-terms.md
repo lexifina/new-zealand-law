@@ -25,6 +25,6 @@
 ## History
 
 - Section 264A: inserted, on 25 October 2001, by section 56 of the Education Standards Act 2001 (2001 No 88).
-- Section 264A(2)(ba): inserted, on 1 January 2003, by section 40(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 264A(2)﻿(ba): inserted, on 1 January 2003, by section 40(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 264A(4): added, on 1 January 2003, by section 40(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 264A(5): added, on 1 January 2003, by section 40(2) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

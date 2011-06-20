@@ -1,6 +1,6 @@
 # Section 159D: Composition of Commission
 
-- **(1)** The Commission comprises at least 6, but not more than 9, members appointed in accordance with section 28(1)(a) of the Crown Entities Act 2004 after consultation with the Minister of Maori Affairs.
+- **(1)** The Commission comprises at least 6, but not more than 9, members appointed in accordance with section 28(1)﻿(a) of the Crown Entities Act 2004 after consultation with the Minister of Maori Affairs.
 
 - **(2)** At least 2 months before appointing a member, the Minister must advertise his or her intention to appoint a member and must seek responses from interested persons.
 

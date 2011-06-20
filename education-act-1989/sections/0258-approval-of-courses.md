@@ -16,7 +16,7 @@
 
   - **(a)** there are inter-institutional procedures for the assessment and approval of courses of study or training; and
 
-  - **(b)** the procedures for assessment and approval conform to the criteria established under section 253(1)(d); and
+  - **(b)** the procedures for assessment and approval conform to the criteria established under section 253(1)﻿(d); and
 
   - **(c)** an application is made under subsection (2) in respect of a course that has been assessed and approved in accordance with the appropriate procedures,—
 
@@ -44,7 +44,7 @@
 - Section 258(1A): inserted, on 25 October 2001, by section 53(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 258(1A): amended, on 20 May 2010, by section 56 of the Education Amendment Act 2010 (2010 No 25).
 - Section 258(2): amended, on 25 October 2001, by section 53(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 258(6)(c): amended, on 25 June 1993, by section 17(1) of the Education Amendment Act 1993 (1993 No 51).
+- Section 258(6)﻿(c): amended, on 25 June 1993, by section 17(1) of the Education Amendment Act 1993 (1993 No 51).
 - Section 258(8): substituted, on 25 October 2001, by section 53(3) of the Education Standards Act 2001 (2001 No 88).
 - Section 258(9): amended, on 25 October 2001, by section 53(4) of the Education Standards Act 2001 (2001 No 88).
 - Section 258(9A): inserted, on 1 January 2003, by section 35(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

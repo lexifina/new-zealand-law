@@ -20,7 +20,7 @@
 
 - **(5)** Every certificate under subsection (1) shall state the grounds on which it was granted.
 
-- **(6)** No certificate granted under subsection (1)(b)(iii) shall specify an expiry day more than 7 school days after the day it is granted.
+- **(6)** No certificate granted under subsection (1)﻿(b)﻿(iii) shall specify an expiry day more than 7 school days after the day it is granted.
 
 - **(7)** No other certificate under subsection (1) shall specify an expiry day more than 1 year after the day it is granted.
 

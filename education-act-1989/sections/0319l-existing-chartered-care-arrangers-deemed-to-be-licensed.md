@@ -14,9 +14,9 @@
 
 - **(3)** Despite subsection (1), if subsection (4) applies, the Secretary may by written notice to the service provider who provides the home-based education and care service that is deemed to be licensed under subsection (1), declare that the service is no longer licensed under subsection (1) and the notice has effect accordingly.
 
-- **(4)** The Secretary may give a notice under subsection (3) only if the Secretary is satisfied that the service is not provided in a way that complies with the code of practice set out in the order referred to in section 319N(1)(c).
+- **(4)** The Secretary may give a notice under subsection (3) only if the Secretary is satisfied that the service is not provided in a way that complies with the code of practice set out in the order referred to in section 319N(1)﻿(c).
 
-- **(5)** The Secretary may, despite the fact that the service provider or service concerned does not meet the minimum requirements for the issue of a licence under regulations made under section 317 or the service concerned is not provided in a way that complies with the code of practice set out in the order referred to in section 319N(1)(c), issue to the service provider providing the service a transitional licence under those regulations that—
+- **(5)** The Secretary may, despite the fact that the service provider or service concerned does not meet the minimum requirements for the issue of a licence under regulations made under section 317 or the service concerned is not provided in a way that complies with the code of practice set out in the order referred to in section 319N(1)﻿(c), issue to the service provider providing the service a transitional licence under those regulations that—
 
   - **(a)** expires on a date specified in the licence (being a date that is not later than 18 months after the date of issue); and
 

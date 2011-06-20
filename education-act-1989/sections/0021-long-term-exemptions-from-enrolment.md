@@ -26,7 +26,7 @@
 
   - **(b)** considered a report on the matter from the Chief Review Officer,—
 
-  the Secretary is not satisfied of whichever of the grounds specified in subsection (1)(b) the certificate was originally granted on.
+  the Secretary is not satisfied of whichever of the grounds specified in subsection (1)﻿(b) the certificate was originally granted on.
 
 - **(8)** If the Secretary thinks any person exempted under subsection (1) would be better off getting special education, the Secretary may revoke the certificate and issue a direction under section 9.
 
@@ -34,17 +34,17 @@
 
 - **(9)** Every certificate of exemption under section 111 of the Education Act 1964 that was in force on 30 September 1989 shall be deemed to have been granted—
 
-  - **(a)** on the ground specified in subsection (1)(b)(i) if it was in fact granted—
+  - **(a)** on the ground specified in subsection (1)﻿(b)﻿(i) if it was in fact granted—
 
-    - **(i)** before 20 July 1987, under section 111(4)(a) of the Education Act 1964; or
+    - **(i)** before 20 July 1987, under section 111(4)﻿(a) of the Education Act 1964; or
 
-    - **(ii)** after 19 July 1987, under section 111(3)(a) of that Act; and
+    - **(ii)** after 19 July 1987, under section 111(3)﻿(a) of that Act; and
 
-  - **(b)** on the ground specified in subsection (1)(b)(ii) if it was in fact granted—
+  - **(b)** on the ground specified in subsection (1)﻿(b)﻿(ii) if it was in fact granted—
 
-    - **(i)** before 20 July 1987, under section 111(4)(b) of the Education Act 1964; or
+    - **(i)** before 20 July 1987, under section 111(4)﻿(b) of the Education Act 1964; or
 
-    - **(ii)** after 19 July 1987, under section 111(3)(b) of that Act;—
+    - **(ii)** after 19 July 1987, under section 111(3)﻿(b) of that Act;—
 
   and may be revoked under this section accordingly.
 

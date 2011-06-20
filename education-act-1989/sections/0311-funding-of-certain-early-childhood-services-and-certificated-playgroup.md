@@ -44,7 +44,7 @@
 
   - **(a)** where a grant has been paid subject to conditions, the conditions are complied with; and
 
-  - **(b)** if a grant has been paid to be used only for purposes specified by the Minister under subsection (5)(b), the grant is used only for those purposes.
+  - **(b)** if a grant has been paid to be used only for purposes specified by the Minister under subsection (5)﻿(b), the grant is used only for those purposes.
 
 ## History
 

@@ -20,7 +20,7 @@
 
 - Section 283H: inserted, on 25 June 1993, by section 23 of the Education Amendment Act 1993 (1993 No 51).
 - Section 283H(1): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 283H(3)(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 283H(3)(b)(i): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 283H(3)(b)(ii): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 283H(3)(c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 283H(3)﻿(a): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 283H(3)﻿(b)﻿(i): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 283H(3)﻿(b)﻿(ii): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 283H(3)﻿(c): substituted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

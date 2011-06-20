@@ -2,7 +2,7 @@
 
 - **(1AA)** In this section, **institution** means an institution, government training establishment, registered establishment, or relevant school.
 
-- **(1)** Every accreditation is subject to the condition that the institution will at all times comply with the relevant policies and criteria established by the Authority under section 253(1)(e) that are currently in force, except to the extent that the Authority exempts the institution, by a condition on the accreditation, from compliance.
+- **(1)** Every accreditation is subject to the condition that the institution will at all times comply with the relevant policies and criteria established by the Authority under section 253(1)﻿(e) that are currently in force, except to the extent that the Authority exempts the institution, by a condition on the accreditation, from compliance.
 
 - **(2)** When granting accreditation to an institution to provide an approved course of study or training, the Authority may impose conditions on the accreditation that are specific to the accreditation.
 

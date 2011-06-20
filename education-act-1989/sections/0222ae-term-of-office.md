@@ -12,7 +12,7 @@
 
 - **(4)** Notwithstanding subsection (3), if the term of office of a member of the council of a designated polytechnic expires before a successor is appointed, the member continues in office until the day on which the appointment of a successor takes effect.
 
-- **(5)** Subsection (4) does not apply to a member who was before 1 May 2011 appointed under section 222AA(1)(b).
+- **(5)** Subsection (4) does not apply to a member who was before 1 May 2011 appointed under section 222AA(1)﻿(b).
 
 ## History
 

@@ -12,9 +12,9 @@
 
 - **(3)** An offence against subsection (2) is punishable on summary conviction,—
 
-  - **(a)** in the case of an offence under subsection (2)(a), by a fine not exceeding $200 for every day or part of a day on which the offence took place; or
+  - **(a)** in the case of an offence under subsection (2)﻿(a), by a fine not exceeding $200 for every day or part of a day on which the offence took place; or
 
-  - **(b)** in the case of an offence under subsection (2)(b) or (c), by a fine not exceeding $200.
+  - **(b)** in the case of an offence under subsection (2)﻿(b) or (c), by a fine not exceeding $200.
 
 - **(4)** This section is subject to section 319O.
 

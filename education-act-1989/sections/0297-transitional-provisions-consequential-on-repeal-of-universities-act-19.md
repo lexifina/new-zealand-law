@@ -8,7 +8,7 @@
 
 - **(2)** Where any land vests in the Minister under subsection (1), the District Land Registrar for the land registration district in which the land is situated, on the deposit with him or her of such plans and documents as he or she may require, shall make such entries in the register, and generally do all such other things, as may be necessary to give full effect to the provisions of that subsection.
 
-- **(3)** The Minister may, by writing signed by the Minister, declare that a specified debt, liability, or obligation referred to in subsection (1)(b) is to be assumed by the Vice-Chancellors Committee or the Qualifications Authority and thereupon that debt, liability or obligation becomes a debt, liability or obligation of that Committee or Authority, as the case may be, and ceases to be a debt, liability or obligation of the Minister.
+- **(3)** The Minister may, by writing signed by the Minister, declare that a specified debt, liability, or obligation referred to in subsection (1)﻿(b) is to be assumed by the Vice-Chancellors Committee or the Qualifications Authority and thereupon that debt, liability or obligation becomes a debt, liability or obligation of that Committee or Authority, as the case may be, and ceases to be a debt, liability or obligation of the Minister.
 
 - **(4)** Any contract or other instrument (other than a contract of, or instrument relating to, employment) subsisting, or any proceeding pending, immediately before the commencement of this section to which the University Grants Committee was a party has effect after that commencement as if—
 
@@ -48,7 +48,7 @@
 
   - **(f)** the Universities Entrance Board continues in existence for the purpose only of furnishing a report in accordance with section 44 of that Act as that section applies by virtue of paragraph (b) of this subsection but any such report shall be furnished only to the Minister.
 
-- **(9)** The Secretary shall give to the University Grants Committee any assistance that is required for the purpose of complying with sections 18 and 25 of the Universities Act 1961 as those sections apply by virtue of subsection (8)(a) of this section and is responsible for paying any expenses incurred in respect of that compliance, including remuneration and expenses of members of the University Grants Committee.
+- **(9)** The Secretary shall give to the University Grants Committee any assistance that is required for the purpose of complying with sections 18 and 25 of the Universities Act 1961 as those sections apply by virtue of subsection (8)﻿(a) of this section and is responsible for paying any expenses incurred in respect of that compliance, including remuneration and expenses of members of the University Grants Committee.
 
 - **(10)** The Qualifications Authority shall give to the Curriculum Committee of the University Grants Committee and to the Universities Entrance Board any assistance that is required for the purpose of complying with sections 32 and 44 of the Universities Act 1961 as those sections apply by virtue of paragraph (a) or paragraph (b) of subsection (8) of this section, as the case may be, and is responsible for paying any expenses incurred in respect of that compliance, including remuneration and expenses of members of the Curriculum Committee or of the Universities Entrance Board.
 
@@ -57,4 +57,4 @@
 ## History
 
 - Section 297: added, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
-- Section 297(11): repealed, on 1 January 2003, by section 45(2)(b) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 297(11): repealed, on 1 January 2003, by section 45(2)﻿(b) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

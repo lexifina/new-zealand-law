@@ -10,11 +10,11 @@
 
   - **(b)** the Teachers Council is satisfied on reasonable grounds that the registration or authorisation was effected by mistake or obtained by fraud; or
 
-  - **(c)** the Disciplinary Tribunal has ordered, under section 139AW(1)(g), that the registration or limited authority to teach be cancelled; or
+  - **(c)** the Disciplinary Tribunal has ordered, under section 139AW(1)﻿(g), that the registration or limited authority to teach be cancelled; or
 
   - **(d)** the Teachers Council has ordered, under section 139AZCB(b), that the registration or limited authority to teach be cancelled.
 
-- **(2)** The Teachers Council may not cancel a teacher's registration or an authorised person's limited authority to teach under subsection (1)(a) or (b) without first—
+- **(2)** The Teachers Council may not cancel a teacher's registration or an authorised person's limited authority to teach under subsection (1)﻿(a) or (b) without first—
 
   - **(a)** taking all reasonable steps to ensure that the teacher or authorised person is given notice of the reasons for the proposed cancellation; and
 
@@ -33,5 +33,5 @@
 ## History
 
 - Section 129: substituted, on 17 May 2006, by section 23 of the Education Amendment Act 2006 (2006 No 19).
-- Section 129(1)(d): amended, on 21 December 2010, by section 18(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 129(1)﻿(d): amended, on 21 December 2010, by section 18(1) of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 129(4): amended, on 21 December 2010, by section 18(2) of the Education Amendment Act (No 3) 2010 (2010 No 134).

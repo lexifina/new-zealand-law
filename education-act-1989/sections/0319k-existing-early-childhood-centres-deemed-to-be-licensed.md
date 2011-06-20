@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsections (2), (3), and (6), every early childhood centre that, immediately before the commencement of this section, was licensed as an early childhood centre is deemed to be licensed as an early childhood education and care centre under this subsection, and continues to be so licensed—
 
-  - **(a)** for the relevant period, and in accordance with the regulations referred to in section 319N(1)(a) and (b); or
+  - **(a)** for the relevant period, and in accordance with the regulations referred to in section 319N(1)﻿(a) and (b); or
 
   - **(b)** if the service provider who operates that centre applies within the relevant period for a licence in accordance with regulations made under section 317, until that application is determined.
 
@@ -16,7 +16,7 @@
 
 - **(4)** The Secretary may give a notice under subsection (3) only if the Secretary is satisfied that the service provider or the centre—
 
-  - **(a)** does not comply with the regulations referred to in section 319N(1)(a) and (b); or
+  - **(a)** does not comply with the regulations referred to in section 319N(1)﻿(a) and (b); or
 
   - **(b)** does not comply with any conditions of the licence.
 
@@ -32,7 +32,7 @@
 
 - **(8)** Every early childhood centre must, while it is deemed to be licensed under subsection (1), be treated for the purposes of this Act as an early childhood centre licensed under regulations made under section 317 (as inserted by section 53 of the Education Amendment Act 2006).
 
-- **(9)** Subsections (1) to (6) do not limit any powers to cancel, suspend, or reclassify a licence conferred by the regulations referred to in section 319N(1)(a) and (b).
+- **(9)** Subsections (1) to (6) do not limit any powers to cancel, suspend, or reclassify a licence conferred by the regulations referred to in section 319N(1)﻿(a) and (b).
 
 - **(10)** In this section, **relevant period** means,—
 
@@ -40,7 +40,7 @@
 
     - **(i)** the date specified in the probationary licence as the date on which it expires; or
 
-    - **(ii)** if a full licence is obtained under the regulations referred to in section 319N(1)(a) and (b) before the expiry of that probationary licence, the date that is 6 years after the commencement of this section:
+    - **(ii)** if a full licence is obtained under the regulations referred to in section 319N(1)﻿(a) and (b) before the expiry of that probationary licence, the date that is 6 years after the commencement of this section:
 
   - **(b)** in relation to an early childhood centre for which a provisional or full licence was in force immediately before the commencement of this section, the date that is 6 years after the commencement of this section.
 

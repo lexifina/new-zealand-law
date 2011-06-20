@@ -8,7 +8,7 @@
 
 - **(2)** After the commencement of this section, existing Kura remain established as Kura Kaupapa Maori even if they would not be entitled to be established under new section 155.
 
-- **(3)** Subsections (6), (7)(a), and (9) of new section 155 apply to all existing Kura.
+- **(3)** Subsections (6), (7)﻿(a), and (9) of new section 155 apply to all existing Kura.
 
 - **(4)** In relation to an existing Kura other than one acknowledged under section 155E, the Minister may from time to time, after consultation with the board of the Kura, by notice in the *Gazette*, amend—
 

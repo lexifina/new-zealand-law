@@ -8,7 +8,7 @@
 
     - **(ii)** who has not since been registered again; or
 
-  - **(b)** any person whose practising certificate is suspended under section 139AW(1)(d); or
+  - **(b)** any person whose practising certificate is suspended under section 139AW(1)﻿(d); or
 
   - **(c)** any person whose authorisation has been cancelled, and who has not since—
 
@@ -16,7 +16,7 @@
 
     - **(ii)** been registered as a teacher; or
 
-  - **(d)** any person whose limited authority to teach is suspended under section 139AW(1)(d).
+  - **(d)** any person whose limited authority to teach is suspended under section 139AW(1)﻿(d).
 
 - **(2)** No employer shall continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if that person is not under the general supervision of a person who holds a practising certificate.
 
@@ -46,10 +46,10 @@
 - Section 120B(1): substituted, on 21 December 2010, by section 15 of the Education Amendment Act (No 3) 2010 (2010 No 134).
 - Section 120B(2): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(3): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(3)(a): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(3)(b): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(3)(c): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
-- Section 120B(3)(c): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 120B(3)﻿(a): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 120B(3)﻿(b): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
+- Section 120B(3)﻿(c): amended, on 1 December 2008, by section 57 of the Education Amendment Act 2006 (2006 No 19).
+- Section 120B(3)﻿(c): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
 - Section 120B(4): amended, on 1 February 2002, by section 82(2) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(4)(b): amended, on 17 May 2006, by section 18 of the Education Amendment Act 2006 (2006 No 19).
+- Section 120B(4)﻿(b): amended, on 17 May 2006, by section 18 of the Education Amendment Act 2006 (2006 No 19).
 - Section 120B(5): repealed, on 1 February 2002, by section 27 of the Education Standards Act 2001 (2001 No 88).

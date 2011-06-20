@@ -77,12 +77,12 @@
 - Section 307(1) *change in the recipient's circumstances*: inserted, on 20 May 2010, by section 64(3) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307(1) *non-recipient*: inserted, on 20 May 2010, by section 64(3) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307(1) *recipient*: amended, on 1 November 1999, by section 6(1) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(3)(a)(i): amended, on 1 November 1999, by section 6(2)(a) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(3)(a)(ii): amended, on 1 November 1999, by section 6(2)(b) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(3)(c)(i): amended, on 1 November 1999, by section 6(2)(a) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(3)(c)(ii): amended, on 1 November 1999, by section 6(2)(b) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(4)(a): amended, on 1 November 1999, by section 6(2)(a) of the Education Amendment Act 1999 (1999 No 107).
-- Section 307(4)(b): amended, on 1 November 1999, by section 6(2)(b) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(3)﻿(a)﻿(i): amended, on 1 November 1999, by section 6(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(3)﻿(a)﻿(ii): amended, on 1 November 1999, by section 6(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(3)﻿(c)﻿(i): amended, on 1 November 1999, by section 6(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(3)﻿(c)﻿(ii): amended, on 1 November 1999, by section 6(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(4)﻿(a): amended, on 1 November 1999, by section 6(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
+- Section 307(4)﻿(b): amended, on 1 November 1999, by section 6(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(5): substituted, on 1 November 1999, by section 6(3) of the Education Amendment Act 1999 (1999 No 107).
 - Section 307(5): amended, on 20 May 2010, by section 64(4) of the Education Amendment Act 2010 (2010 No 25).
 - Section 307(6): substituted, on 20 May 2010, by section 64(5) of the Education Amendment Act 2010 (2010 No 25).

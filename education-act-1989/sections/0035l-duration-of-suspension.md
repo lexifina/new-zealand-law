@@ -1,6 +1,6 @@
 # Section 35L: Duration of suspension
 
-- **(1)** Suspension under section 35J(2)(d) continues until the Secretary—
+- **(1)** Suspension under section 35J(2)﻿(d) continues until the Secretary—
 
   - **(a)** is satisfied that the managers of the school have complied with all requirements imposed by him or her under any of paragraphs (a) to (c) of section 35J(2); or
 

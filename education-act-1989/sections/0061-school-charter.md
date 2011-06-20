@@ -28,7 +28,7 @@
 
 - **(4)** A school charter must include the board's aims, objectives, directions, priorities, and targets in the following categories:
 
-  - **(a)** student achievement, including the assessment of students against any national standard published under section 60A(1)(ba):
+  - **(a)** student achievement, including the assessment of students against any national standard published under section 60A(1)﻿(ba):
 
   - **(b)** the board's activities aimed at meeting both general government policy objectives for all schools, being policy objectives set out or referred to in national education guidelines, and specific policy objectives applying to that school:
 
@@ -46,4 +46,4 @@
 
 - Section 61: substituted, on 25 October 2001, by section 14 of the Education Standards Act 2001 (2001 No 88).
 - Section 61(2): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 61(4)(a): amended, on 17 December 2008, by section 9 of the Education (National Standards) Amendment Act 2008 (2008 No 108).
+- Section 61(4)﻿(a): amended, on 17 December 2008, by section 9 of the Education (National Standards) Amendment Act 2008 (2008 No 108).

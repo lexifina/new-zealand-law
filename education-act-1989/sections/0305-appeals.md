@@ -26,9 +26,9 @@
 
 - **(3)** Where any person is aggrieved by—
 
-  - **(a)** the decision by the Secretary under subsection (2)(a) to confirm any decision relating to the person; or
+  - **(a)** the decision by the Secretary under subsection (2)﻿(a) to confirm any decision relating to the person; or
 
-  - **(b)** any decision relating to the person substituted by the Secretary under subsection (2)(b) for any other decision; or
+  - **(b)** any decision relating to the person substituted by the Secretary under subsection (2)﻿(b) for any other decision; or
 
   - **(c)** any decision relating to the person made by the Secretary (other than by an employee of the Ministry under delegation) to which subsection (1) applies—
 
@@ -49,5 +49,5 @@
 - Section 305: added, on 23 July 1990, by section 48 of the Education Amendment Act 1990 (1990 No 60).
 - Section 305(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 305(2A): inserted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 305(3)(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No  96).
+- Section 305(3)﻿(c): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No  96).
 - Section 305(5): amended, on 1 October 2003, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
