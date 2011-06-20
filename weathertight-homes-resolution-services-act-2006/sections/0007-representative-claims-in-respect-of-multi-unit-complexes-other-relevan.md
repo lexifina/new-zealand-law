@@ -26,10 +26,15 @@
 
   - **(c)** every reference in it to a party or parties included a reference to the representative of the owners of the dwellinghouses in the multi-unit complex or stand-alone complex concerned.
 
-- **(7)** Section 24 ensures that, except for the voting relief in sections 22 and 23, nothing in the Act limits any obligations of a body corporate or the obligations of any person under the rules or constitution of a body corporate or under any lease.
+- **(7)** Section 24 ensures that, except for the voting relief in sections 22 and 23, nothing in the Act limits any obligations of a body corporate or the obligations of any person under the Unit Titles Act 2010 or any body corporate operational rules made under that Act or under any lease.
 
-- **(8)** Under section 25, nothing in the voting relief provisions in sections 22 and 23 is to be taken into account when determining whether or not unit title rules are valid.
+- **(8)**
 
 - **(9)** Under section 56, the chief executive has power to terminate claims not pursued.
 
 - **(10)** This section is intended as a guide only.
+
+## History
+
+- Section 7(7): amended (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
+- Section 7(8): repealed (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).

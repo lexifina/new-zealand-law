@@ -46,7 +46,7 @@
 - [Section 22: How authority to bring representative claims in respect of dwellinghouses in multi-unit complexes to be obtained](sections/0022-how-authority-to-bring-representative-claims-in-respect-of-dwellinghou.md)
 - [Section 23: How administrative decisions relating to representative claims in respect of multi-unit complexes to be made](sections/0023-how-administrative-decisions-relating-to-representative-claims-in-resp.md)
 - [Section 24: Act does not generally limit or affect certain matters](sections/0024-act-does-not-generally-limit-or-affect-certain-matters.md)
-- [Section 25: Voting provisions not to affect validity of unit title rules](sections/0025-voting-provisions-not-to-affect-validity-of-unit-title-rules.md)
+- [Section 25: Voting provisions not to affect validity of unit title rules](sections/0025-voting-provisions-not-to-affect-validity-of-unit-title-rules.md) *(repealed)*
 
 *Changes in owners involved in claim under section 19 or 21*
 

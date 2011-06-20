@@ -172,7 +172,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** for the owners of dwellinghouses in a cross-lease complex, means any person (whether one of those owners or not) authorised (whether to replace another person earlier so authorised or not) under section 19 or 20, to take action under this Act in respect of dwellinghouses, common areas, or both, in that complex; and
 
-- **(c)** for the owners of dwellinghouses in a unit title complex, means the body corporate (within the meaning of the Unit Titles Act 1972) of the units and common property shown on the unit plan whose deposit created the stratum estates under which they are held; and
+- **(c)** for the owners of dwellinghouses in a unit title complex, means the body corporate (within the meaning of the Unit Titles Act 2010) of the units and common property shown on the unit plan whose deposit created the stratum estates under which they are held; and
 
 - **(d)** for the owners of dwellinghouses in a stand-alone complex, despite paragraphs (a) to (c), means any person authorised (whether to replace another person earlier so authorised or not) by or under section 21 to take action under this Act in respect of dwellinghouses in that complex
 
@@ -198,7 +198,7 @@ In this Act, unless the context otherwise requires,—
 
 **tribunal** means the Weathertight Homes Tribunal established by section 101
 
-**unit title complex** means a complex containing dwellinghouses held under stratum estates under the Unit Titles Act 1972
+**unit title complex** means a complex containing dwellinghouses held under stratum estates under the Unit Titles Act 2010
 
 **working day** means any day other than—
 
@@ -214,3 +214,5 @@ In this Act, unless the context otherwise requires,—
 - Section 8 *general damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *relevant mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
+- Section 8 *representative* paragraph (c): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
+- Section 8 *unit title complex*: amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).

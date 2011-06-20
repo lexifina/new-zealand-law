@@ -1,9 +1,7 @@
 # Section 25: Voting provisions not to affect validity of unit title rules
 
-- **(1)** In the determination of whether or not any rules of the body corporate of a unit title complex are valid, regard must not be had to—
+*[repealed]*
 
-  - **(a)** subsection (3), (5), or (6) of section 22; or
+## History
 
-  - **(b)** subsection (3), (4), or (7) of section 23.
-
-- **(2)** Subsection (1) applies to the body corporate of a unit title complex whether or not action has been taken under section 19 or 20 in respect of the unit title complex.
+- Section 25: repealed (subject to sections 220 and 233(2) of the Unit Titles Act 2010 which postpone their application in certain cases for up to 15 months from 1 July 2011 to 1 October 2012), on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
