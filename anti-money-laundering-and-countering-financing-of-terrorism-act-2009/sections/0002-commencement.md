@@ -9,3 +9,7 @@
 - **(4)** One or more Orders in Council may be made appointing different dates for the commencement of different provisions.
 
 - **(5)** However, section 162 may not be brought into force unless every provision of Part 2 has been brought into force.
+
+## History
+
+- Section 2: subpart 5 of Part 2 brought into force, on 30 June 2011, by clause 2(1) of the Anti-Money Laundering and Countering Financing of Terrorism Act Commencement Order 2011 (SR 2011/221).
