@@ -1,0 +1,49 @@
+# Section 21: New section 101 substituted
+
+Section 101 is repealed and the following section substituted:
+
+## 101: Regulations
+
+- **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that—
+
+  - **(a)** determine the amount of the minimum telecommunications revenue for the purposes of section 80:
+
+  - **(b)** prescribe the information that must be provided to the Commission under section 83(1)(a):
+
+  - **(c)** provide for the appointment of auditors who may make an auditor's report under section 83(1)(b) or 94D(1)(b):
+
+  - **(d)** prescribe requirements to which section 94D(1)(b)(i) applies:
+
+  - **(e)** provide for any methods for all or any of the following:
+
+    - **(i)** preparing a draft determination of the amount of qualified revenue referred to in section 85(1)(a):
+
+    - **(ii)** determining the amount of qualified revenue referred to in section 88(a):
+
+    - **(iii)** calculating the net cost under section 94D:
+
+    - **(iv)** preparing a draft determination of the net cost referred to in section 94G(a):
+
+    - **(v)** determining the net cost referred to in section 94K(1)(a).
+
+- **(2)** The Minister must not make a recommendation under subsection (1)(b) to (e) unless—
+
+  - **(a)** the Commission has consulted every liable person; and
+
+  - **(b)** the Commission has recommended that the regulations be made.
+
+- **(3)** The Minister must not recommend the making of regulations under subsection (1)(a) unless the Minister is satisfied that, if the regulations were made, the minimum telecommunications revenue under those regulations would not exceed the maximum telecommunications revenue threshold.
+
+- **(4)** In this section, **maximum telecommunications revenue threshold** means the amount calculated in accordance with the following formula:
+
+|  | a |  | × | c |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| b |  |  |  |  |  |  |
+
+  where—
+
+  - **(a)** is the CPI index number for the last quarter before the Minister's recommendation would be made
+
+  - **(b)** is the CPI index number for the last quarter before the date of commencement of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011
+
+  - **(c)** is $10 million.
