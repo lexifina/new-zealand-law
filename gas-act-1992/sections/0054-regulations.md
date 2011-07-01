@@ -114,7 +114,7 @@
 
 - **(5)** Notwithstanding section 1(3), and without limiting section 11 of the Interpretation Act 1999, no regulation made under this section may be expressed to come into force before 1 April 1993.
 
-- **(6)** The Minister, before recommending the making of any regulations under this section, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of such regulations and shall take into account any submissions made by that Authority.
+- **(6)** The Minister, before recommending the making of any regulations under this section, must consult the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011 about the contents of such regulations and shall take into account any submissions made by that Authority.
 
 ## History
 
@@ -134,3 +134,4 @@
 - Section 54(4): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
 - Section 54(5): amended, on 1 November 1999, pursuant to section 38(1) of the Interpretation Act 1999 (1999 No 85).
 - Section 54(6): added, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
+- Section 54(6): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
