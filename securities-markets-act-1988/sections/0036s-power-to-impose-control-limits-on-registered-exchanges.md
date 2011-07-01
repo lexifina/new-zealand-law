@@ -14,7 +14,7 @@
 
   **control**, in relation to a voting right, means having, directly or indirectly, effective control of the voting right
 
-  **voting right** means a currently exercisable right to cast a vote at meetings of members or shareholders of a body corporate, not being a right to vote that is exercisable only in 1 or more of the following circumstances
+  **voting right** means a currently exercisable right to cast a vote at meetings of members or shareholders of a body corporate, not being a right to vote that is exercisable only in 1 or more of the following circumstances:
 
   - **(a)** during a period in which a payment or distribution (or part of a payment or distribution) in respect of the security that confers the voting right is in arrears or some other default exists:
 

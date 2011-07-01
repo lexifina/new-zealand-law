@@ -6,7 +6,7 @@
 
 - **(3)** The Minister may not make a recommendation for the purposes of subsection (2) unless,—
 
-  - **(a)** if the body corporate is not the applicant or 1 of the applicants for the approval, he or she has consulted the body corporate on the application at least 30 days before making the recommendation; and
+  - **(a)** if the body corporate is not the applicant or one of the applicants for the approval, he or she has consulted the body corporate on the application at least 30 days before making the recommendation; and
 
   - **(b)** he or she is satisfied that it is in the public interest to make the recommendation.
 

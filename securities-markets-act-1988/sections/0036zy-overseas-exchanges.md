@@ -26,4 +26,4 @@
 
 ## History
 
-- Section36ZY: added, on 1 May 2011, by section 28 of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36ZY: inserted, on 1 May 2011, by section 28 of the Securities Markets Amendment Act 2011 (2011 No 7).

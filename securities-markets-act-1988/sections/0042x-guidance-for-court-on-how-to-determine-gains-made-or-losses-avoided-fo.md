@@ -1,4 +1,4 @@
-# Section 42X: Guidance for Court on how to determine gains made or losses avoided for purposes of maximum amount
+# Section 42X: Guidance for court on how to determine gains made or losses avoided for purposes of maximum amount
 
 - **(1)** For the purposes of section 42W(1)(b),—
 

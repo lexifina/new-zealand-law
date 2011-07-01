@@ -16,13 +16,13 @@
 
   - **(g)** an order appointing,—
 
-    - **(i)** if the relevant person is a natural person, a receiver or trustee, having any powers that the Court orders, of the property or of part of the property of that person; or
+    - **(i)** if the relevant person is a natural person, a receiver or trustee, having any powers that the court orders, of the property or of part of the property of that person; or
 
-    - **(ii)** if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the Court orders, of the property or of part of the property of that person:
+    - **(ii)** if the relevant person is a body corporate, a receiver or receiver and manager, having any powers that the court orders, of the property or of part of the property of that person:
 
-  - **(h)** if the relevant person is a natural person, an order requiring that person to deliver up to the Court his or her passport and any other documents that the Court thinks fit:
+  - **(h)** if the relevant person is a natural person, an order requiring that person to deliver up to the court his or her passport and any other documents that the court thinks fit:
 
-  - **(i)** if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the Court.
+  - **(i)** if the relevant person is a natural person, an order prohibiting that person from leaving New Zealand, without the consent of the court.
 
 - **(2)** A reference in subsection (1)(e) or (g) to property of a person includes a reference to property that the person holds otherwise than as sole beneficial owner, for example,—
 

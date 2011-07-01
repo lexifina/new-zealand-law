@@ -18,4 +18,4 @@ A registered exchange must,—
 
 ## History
 
-- Section 36Y: inserted, on 1 May 2011, by section 20 of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36Y: substituted, on 1 May 2011, by section 20 of the Securities Markets Amendment Act 2011 (2011 No 7).

@@ -1,14 +1,14 @@
-# Section 42ZA: When Court may make compensatory orders
+# Section 42ZA: When court may make compensatory orders
 
-- **(1)** The Court may make a compensatory order, on application by the FMA or any other person, if the Court is satisfied that—
+- **(1)** The court may make a compensatory order, on application by the FMA or any other person, if the court is satisfied that—
 
   - **(a)** there is a contravention of a civil remedy provision; and
 
   - **(b)** a person (the **aggrieved person**) has suffered, or is likely to suffer, loss or damage because of the contravention.
 
-- **(2)** The Court may make a compensatory order whether or not the aggrieved person is a party to the proceedings.
+- **(2)** The court may make a compensatory order whether or not the aggrieved person is a party to the proceedings.
 
-- **(3)** However, the Court must not make a compensatory order under this section for a contravention of an investment advisers' and brokers' disclosure obligation or exemption.
+- **(3)** However, the court must not make a compensatory order under this section for a contravention of an investment advisers' and brokers' disclosure obligation or exemption.
 
 ## History
 

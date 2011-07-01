@@ -1,6 +1,6 @@
-# Section 43F: When Court may make management banning orders
+# Section 43F: When court may make management banning orders
 
-- **(1)** The Court may, on application by an entitled person, make a management banning order against a person (**A**) if—
+- **(1)** The court may, on application by an entitled person, make a management banning order against a person (**A**) if—
 
   - **(a)** A has been convicted of an offence against Part 1 (dealing misconduct) or a pecuniary penalty order has been made against A for a contravention of that Part; or
 
@@ -10,7 +10,7 @@
 
     - **(ii)** if the incorporated or unincorporated body has so contravened, persistently failed to take all reasonable steps to obtain compliance with those Acts or the code; or
 
-  - **(c)** A has been prohibited in an overseas jurisdiction from carrying on activities that the Court is satisfied are substantially similar to any of the activities referred to in section 43G in connection with a contravention of any law relating to the trading of securities.
+  - **(c)** A has been prohibited in an overseas jurisdiction from carrying on activities that the court is satisfied are substantially similar to any of the activities referred to in section 43G in connection with a contravention of any law relating to the trading of securities.
 
 - **(2)** An **entitled person** is—
 

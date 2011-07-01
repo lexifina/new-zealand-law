@@ -1,4 +1,4 @@
-# Section 19P: Persons entitled to appear before Court
+# Section 19P: Persons entitled to appear before court
 
 *[repealed]*
 

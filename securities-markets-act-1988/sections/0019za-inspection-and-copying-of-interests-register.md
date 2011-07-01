@@ -4,7 +4,7 @@
 
 - **(2)** The interests register must be open for inspection between the hours of 9 am and 5 pm on each working day during the inspection period.
 
-- **(3)** In subsection (2), inspection period means the period commencing on the third working day after the day on which notice of intention to inspect is served on the public issuer by the person concerned and ending with the eighth working day after the day of service.
+- **(3)** In subsection (2), **inspection period** means the period commencing on the third working day after the day on which notice of intention to inspect is served on the public issuer by the person concerned and ending with the eighth working day after the day of service.
 
 - **(4)** A person may require a copy of, or extract from, an interests register to be sent to that person—
 

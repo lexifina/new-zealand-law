@@ -6,7 +6,7 @@
 
   - **(b)** that continuous disclosure provision relates to material information that is not generally available to the market; and
 
-  - **(c)** No regulations under section 48E declare that section 19C applies to that exchange.
+  - **(c)** no regulations under section 48E declare that section 19C applies to that exchange.
 
 - **(2)** The registered exchange must—
 

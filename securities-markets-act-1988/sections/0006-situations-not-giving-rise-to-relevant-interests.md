@@ -24,5 +24,4 @@
 
 - Section 6: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
 - Section 6(1)(b): amended, on 1 May 2011, by section 6 of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 6(1)(b): amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 6(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

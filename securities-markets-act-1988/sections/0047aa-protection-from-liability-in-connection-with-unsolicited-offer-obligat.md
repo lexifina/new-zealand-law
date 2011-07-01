@@ -10,7 +10,7 @@
 
   - **(a)** required by an unsolicited offer order made by the FMA; or
 
-  - **(b)** required by an order made by the Court under Part 5 in connection with a contravention of an unsolicited offer obligation or exemption; or
+  - **(b)** required by an order made by the court under Part 5 in connection with a contravention of an unsolicited offer obligation or exemption; or
 
   - **(c)** stated by the regulations made under section 48DB to be a protected act or omission for the purposes of this section.
 

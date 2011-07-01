@@ -10,17 +10,7 @@
 
   - **(c)** in Part 3, has the meaning set out in section 37(1)
 
-  **advertisement** means an advice advertisement, a broker advertisement, or a product advertisement
-
-  **advice advertisement** means a form of communication that—
-
-  - **(a)** contains or refers to investment advice or is reasonably likely to induce persons to seek investment advice; and
-
-  - **(b)** is authorised or instigated by, or on behalf of, an investment adviser or prepared with the co-operation of, or by arrangement with, an investment adviser; and
-
-  - **(c)** is to be, or has been, distributed to a person
-
-  **associated persons or persons associated with each other** has the meaning set out in subsection (2)
+  **associated persons** or **persons associated with each other** has the meaning set out in subsection (2)
 
   **authorised advertisement** has the same meaning as in section 2(1) of the Securities Act 1978
 
@@ -29,14 +19,6 @@
   **authorised futures exchange** has the meaning set out in section 37(1)
 
   **authorised futures market** has the meaning set out in section 37(1)
-
-  **broker advertisement** means a form of communication that—
-
-  - **(a)** refers to an investment broker or is reasonably likely to induce persons to seek an investment broker service; and
-
-  - **(b)** is authorised or instigated by, or on behalf of, an investment broker or prepared with the co-operation of, or by arrangement with, an investment broker; and
-
-  - **(c)** is to be, or has been, distributed to a person
 
   **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
@@ -88,7 +70,7 @@
 
   **co-operative company** means a company that is registered as a co-operative company under the Co-operative Companies Act 1996
 
-  **Court** means, in relation to any matter, the Court before which the matter is to be determined
+  **court** means, in relation to any matter, the court before which the matter is to be determined
 
   **deal**, in Part 3, in relation to a futures contract, has the meaning set out in section 37(5) and (6)
 
@@ -178,76 +160,6 @@
 
   **insider conduct prohibition** means any of sections 8C to 8E
 
-  **investment advice** and **advice**—
-
-  - **(a)** mean a recommendation, opinion, or guidance given to a member of the public in relation to acquiring or disposing of (or not acquiring or disposing of) securities; and
-
-  - **(b)** include any such recommendation, opinion, or guidance that is communicated by letter, newspaper, periodical, broadcasting, sound recording, television, cinematographic film, video, or any form of electronic or other means of communication; but—
-
-  - **(c)** do not include—
-
-    - **(i)** any such recommendation, opinion, or guidance given by a person whose principal occupation is that of a journalist and that is given in that person's capacity as a journalist; or
-
-    - **(ii)** any such guidance about the procedure for taking any of the steps referred to in paragraph (a); or
-
-    - **(iii)** any of the following:
-
-      - **(A)** a prospectus; or
-
-      - **(B)** an investment statement; or
-
-      - **(C)** an authorised advertisement; or
-
-      - **(D)** a bank disclosure statement; or
-
-      - **(E)** a document or documents issued in lieu of a prospectus or investment statement in accordance with an exemption under the Securities Act 1978
-
-  **investment adviser** and **adviser**—
-
-  - **(a)** mean a person (whether or not the person is also an investment broker) who, in the course of the person's business or employment, gives investment advice; and
-
-  - **(b)** if a person is giving investment advice in the course of his or her employment, include both that person and his or her employer; but
-
-  - **(c)** do not include an issuer or a promoter or a trustee (within the meaning of the Securities Act 1978 or the Unit Trusts Act 1960) or a statutory supervisor (within the meaning of the Securities Act 1978), of the particular securities to which the advice relates; but do include an employee or agent of, or person otherwise associated with, that issuer, promoter, trustee, or statutory supervisor if the employee, agent, or person associated falls within paragraph (a); and
-
-  - **(d)** do not include a person who only transmits investment advice relating to particular securities given by the issuer or a promoter or a trustee (within the meaning of the Securities Act 1978 or the Unit Trusts Act 1960) or a statutory supervisor (within the meaning of the Securities Act 1978) of those securities; and
-
-  - **(e)** do not include—
-
-    - **(i)** the offeror or target company in a takeover offer made under the takeovers code:
-
-    - **(ii)** an independent adviser in the exercise of that person's functions under the takeovers code
-
-  **investment advisers' disclosure obligations** means any of sections 41A to 41F and sections 41J to 41N and any regulations with which those sections require compliance, and **investment advisers' obligations** means those sections and regulations and sections 41O and 41S
-
-  **investment broker and broker**—
-
-  - **(a)** mean a person (whether or not the person is also an investment adviser) who, in the course of the person's business or employment, receives investment money or investment property; and
-
-  - **(b)** if a person is receiving such investment money or investment property in the course of his or her employment, include both that person and his or her employer; but
-
-  - **(c)** do not include, in relation to a security to which the investment money or investment property relates,—
-
-    - **(i)** an issuer or a trustee (within the meaning of the Securities Act 1978 or the Unit Trusts Act 1960); or
-
-    - **(ii)** a nominated person of a trustee (within the meaning of the Unit Trusts Act 1960); or
-
-    - **(iii)** a nominee of a nominated person of a trustee (within the meaning of the Unit Trusts Act 1960); or
-
-    - **(iv)** a statutory supervisor (within the meaning of the Securities Act 1978); or
-
-    - **(v)** a security registrar appointed by the issuer; and
-
-  - **(d)** do not include a person who only transmits investment money or investment property to a person to whom paragraph (c) applies without being able to apply the money or property for any other purpose
-
-  **investment brokers' disclosure obligations** means any of sections 41G to 41N and any regulations with which those sections require compliance, and **investment brokers' obligations** means those sections and regulations and sections 41O and 41S
-
-  **investment brokers service** means the receipt of investment money or investment property by an investment broker
-
-  **investment money and money**, in relation to an investment broker, mean any money received from, or on account of, a member of the public in relation to acquiring or disposing of securities
-
-  **investment property** and **property**, in relation to an investment broker, mean security certificates or other valuable property received from, or on account of, a member of the public in relation to acquiring or disposing of securities
-
   **issuer** has the meaning set out in section 2(1) of the Securities Act 1978
 
   **listed**, in relation to securities of a public issuer, means securities of the issuer that are approved for trading on a registered market (and, for the avoidance of doubt, securities do not cease to be listed merely because trading in those securities is suspended)
@@ -290,7 +202,7 @@
 
     - **(i)** contains or refers to an offer of securities (including derivatives) to the public for subscription, or is reasonably likely to induce persons to subscribe for those securities, being securities to which the communication relates and that have been, or are to be, offered to the public for subscription; and
 
-    - **(ii)** is authorised or instigated by, or on behalf of, an investment adviser or prepared with the cooperation of, or by arrangement with, an investment adviser; and
+    - **(ii)** is authorised or instigated by, or on behalf of, an investment adviser or prepared with the co-operation of, or by arrangement with, an investment adviser; and
 
     - **(iii)** is to be, or has been, distributed to a person; but
 
@@ -352,15 +264,9 @@
 
     - **(iv)** any power which may exist or arise at any time under any trust, agreement, arrangement, or understanding relating to the security to do anything described in subparagraphs (i) to (iii); and
 
-  - **(e)** in Part 4, means a security (as defined in paragraph (a)); but excludes—
+  - **(e)**
 
-    - **(i)** a security exempted from Part 2 of the Securities Act 1978 under any of paragraphs (b) to (h) of section 5(1) of that Act; and
-
-    - **(ii)** a call debt security as defined in regulations made under that Act; and
-
-    - **(iii)** a bank term deposit as defined in regulations made under this Act; and
-
-  - **(f)** in Part 5 has, when applied in relation to a contravention of a provision, the same meaning as *security* has in that provision
+  - **(f)** in Part 5 has, when applied in relation to a contravention of a provision, the same meaning as security has in that provision
 
   **subsidiary** has the same meaning as in sections 5 and 6 of the Companies Act 1993
 
@@ -384,13 +290,13 @@
 
   **transacting shareholder** has the same meaning as in section 4 of the Co-operative Companies Act 1996
 
-  **trustee corporation** means Public Trust or the Maori Trustee or any corporation authorised by any Act to administer the estates of deceased persons and other trust estates
-
-  **voting right**, in subpart 1 of Part 2B, has the meaning set out in section 36S
+  **trustee corporation** means Public Trust or the Māori Trustee or any corporation authorised by any Act to administer the estates of deceased persons and other trust estates
 
   **unsolicited offer** has the meaning set out in section 48DA(1)
 
   **unsolicited offer obligation** means any provision of any regulations made under section 48DB that is stated by those regulations to be an unsolicited offer obligation
+
+  **voting right**, in subpart 1 of Part 2B, has the meaning set out in section 36S
 
   **voting security**, in relation to a public issuer or other body,—
 
@@ -433,7 +339,10 @@
 ## History
 
 - Section 2: substituted, on 29 February 2008, by section 4 of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 2(1) *advertisement*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) *advice advertisement*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 2(1) *authorised futures market*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 2(1) *broker advertisement*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 2(1) *business rules*: substituted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *change*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *Commission*: repealed, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -449,9 +358,16 @@
 - Section 2(1) *FMA*: inserted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 2(1) *futures contract*: amended, on 24 November 2009, by section 4(3) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) *futures market*: inserted, on 24 November 2009, by section 4(4) of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *investment advice* and *advice*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) *investment adviser* and *adviser*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) *investment advisers' disclosure obligations* and *investment advisers’ obligations*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) *investment broker* and *broker*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) *investment brokers’ disclosure obligations* and *investment brokers’ obligations*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) *investment brokers' service*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) *investment money* and *money*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 2(1) *investment property* and *property*: repealed, on 1 July 2011, by section 164(2) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 2(1) *issuer*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *listed*: amended, on 1 May 2011, by section 4(7) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 2(1) *listed*: amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) *listing rules*: substituted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *market rules*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *operate*: amended, on 24 November 2009, by section 4(6) of the Securities Markets Amendment Act 2009 (2009 No 54).
@@ -464,11 +380,9 @@
 - Section 2(1) *registered market*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *securities exchange*: repealed, on 24 November 2009, by section 4(9) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 2(1) *security* paragraph (b): amended, on 1 May 2011, by section 4(11) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 2(1) *security* paragraph (b): amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *security* paragraph (e): repealed, on 1 July 2011, by section 164(3) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 2(1) *trading day*: amended, on 1 May 2011, by section 4(12) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 2(1) *trading day*: amended, on 24 November 2009, by section 22 of the Securities Markets Amendment Act 2009 (2009 No 54).
+- Section 2(1) *trustee corporation*: amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) *unsolicited offer*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 2(1) *unsolicited offer obligation*: inserted, on 1 May 2011, by section 4(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
-- Section 2(2): added, on 1 December 2002, by section 5(4) of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 2(3): added, on 1 December 2002, by section 5(4) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 2(5): added, on 1 May 2011, by section 4(13) of the Securities Markets Amendment Act 2011 (2011 No 7).

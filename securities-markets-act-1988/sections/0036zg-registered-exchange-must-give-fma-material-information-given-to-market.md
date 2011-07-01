@@ -8,4 +8,3 @@ If a registered exchange makes material information available to participants, o
 - Section 36ZG heading: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 36ZG: amended, on 1 May 2011, by section 23 of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 36ZG: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 36ZG: amended, on 24 November 2009, by section 14 of the Securities Markets Amendment Act 2009 (2009 No 54).

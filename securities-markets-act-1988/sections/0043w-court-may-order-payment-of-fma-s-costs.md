@@ -1,6 +1,6 @@
-# Section 43W: Court may order payment of FMA'scosts
+# Section 43W: Court may order payment of FMA's costs
 
-If the FMA brings proceedings under this Part and the Court makes any order against a person under this Part, the Court may also order that person to pay the FMA's costs and expenses in bringing the proceedings.
+If the FMA brings proceedings under this Part and the court makes any order against a person under this Part, the court may also order that person to pay the FMA's costs and expenses in bringing the proceedings.
 
 ## History
 

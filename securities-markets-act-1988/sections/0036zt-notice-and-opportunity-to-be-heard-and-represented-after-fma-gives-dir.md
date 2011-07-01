@@ -4,7 +4,7 @@ If a direction is given under section 36ZO, the FMA—
 
 - **(a)** must, as soon as reasonably practicable, give written notice to the registered exchange, and in the case of a direction to suspend the trading of securities or a class of securities, the public issuer or issuers concerned, of—
 
-  - **(i)** its opinion that the requirements of section 36ZP or section36ZQ are satisfied; and
+  - **(i)** its opinion that the requirements of section 36ZP or section 36ZQ are satisfied; and
 
   - **(ii)** the terms of the direction; and
 

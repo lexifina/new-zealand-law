@@ -6,4 +6,4 @@
 
 ## History
 
-- Section36ZFA: inserted, on 1 May 2011, by section 22 of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36ZFA: inserted, on 1 May 2011, by section 22 of the Securities Markets Amendment Act 2011 (2011 No 7).

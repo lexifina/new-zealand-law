@@ -1,6 +1,6 @@
-# Section 42K: What Court may injunct
+# Section 42K: What court may injunct
 
-The Court may, on application by the FMA or any other person, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute a contravention of a provision of this Act.
+The court may, on application by the FMA or any other person, grant an injunction restraining a person from engaging in conduct that constitutes or would constitute a contravention of a provision of this Act.
 
 ## History
 

@@ -6,9 +6,9 @@
 
   - **(a)** the person proves that the contravention occurred without the person's knowledge or without the person's knowledge of the order; or
 
-  - **(b)** the contravention was in respect of matters that, in the Court's opinion, were immaterial; or
+  - **(b)** the contravention was in respect of matters that, in the court's opinion, were immaterial; or
 
-  - **(c)** the Court thinks that the contravention, in the circumstances of the case, ought reasonably to be excused.
+  - **(c)** the court thinks that the contravention, in the circumstances of the case, ought reasonably to be excused.
 
 ## History
 

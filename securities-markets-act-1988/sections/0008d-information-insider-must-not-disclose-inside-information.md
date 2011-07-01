@@ -6,7 +6,7 @@ An information insider (**A**) of a public issuer must not directly or indirectl
 
 - **(b)** if B is already a holder of those securities, continue to hold them; or
 
-- **(c)** advise or encourage another person (C) to trade or hold them.
+- **(c)** advise or encourage another person (**C**) to trade or hold them.
 
 ## History
 

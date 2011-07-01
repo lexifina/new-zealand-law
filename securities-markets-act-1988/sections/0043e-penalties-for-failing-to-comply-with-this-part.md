@@ -2,7 +2,7 @@
 
 - **(1)** An individual who commits an offence against either of the following sections is liable on conviction on indictment to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or to both:
 
-  - **(a)** section 43H (offence of contravening management banning order):
+  - **(a)**
 
   - **(b)** section 43I (persons automatically banned from management).
 
@@ -14,9 +14,9 @@
 
 - **(3)** The sections are—
 
-  - **(a)** section 43M (offence of contravening investment adviser or broker banning order):
+  - **(a)**
 
-  - **(b)** section 43N (persons automatically banned from investment adviser or broker activities):
+  - **(b)**
 
   - **(c)** section 43T (offence of contravening orders to preserve assets to satisfy claims).
 
@@ -25,4 +25,7 @@
 ## History
 
 - Section 43E: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43E(1)(a): repealed, on 1 July 2011, by section 164(5) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 43E(3)(a): repealed, on 1 July 2011, by section 164(5) of the Financial Advisers Act 2008 (2008 No 91).
+- Section 43E(3)(b): repealed, on 1 July 2011, by section 164(5) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 43E(4): amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).

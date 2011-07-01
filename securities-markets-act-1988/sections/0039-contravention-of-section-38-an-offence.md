@@ -1,6 +1,6 @@
 # Section 39: Contravention of section 38 an offence
 
-Every person who contravenes section 38 commits an offence (*see* section 43C for the maximum penalties of 3 years imprisonment and a $100,000 fine for an individual and a $300,000 fine for a body corporate).
+Every person who contravenes section 38 commits an offence (*see* section 43C for the maximum penalties of 3 years' imprisonment and a $100,000 fine for an individual and a $300,000 fine for a body corporate).
 
 ## History
 

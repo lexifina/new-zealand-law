@@ -1,4 +1,4 @@
-# Section 43P: When Court may prohibit payment or transfer of money, securities, or other property
+# Section 43P: When court may prohibit payment or transfer of money, securities, or other property
 
 - **(1)** This section applies if—
 
@@ -8,7 +8,7 @@
 
   - **(c)** a civil proceeding has begun against a person under this Act.
 
-- **(2)** The Court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in section 43Q if the Court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
+- **(2)** The court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in section 43Q if the court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
 
 - **(3)** In this section and section 43Q,—
 

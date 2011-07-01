@@ -1,4 +1,4 @@
-# Section 18D: Powers of Court for proceedings exercising public issuer's right of action
+# Section 18D: Powers of court for proceedings exercising public issuer's right of action
 
 *[repealed]*
 

@@ -1,4 +1,4 @@
-# Section 19O: General provisions as to Court's orders
+# Section 19O: General provisions as to court's orders
 
 *[repealed]*
 

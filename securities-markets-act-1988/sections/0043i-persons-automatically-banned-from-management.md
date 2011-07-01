@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to a person if the person has been convicted of an offence against Part 1 (dealing misconduct) or a pecuniary penalty order has been made against the person for a contravention of that Part.
 
-- **(2)** The person must not, for the period of 5 years after the conviction or making of the order (without the leave of the Court) be a director or promoter of, or in any way (whether directly or indirectly) be concerned or take part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
+- **(2)** The person must not, for the period of 5 years after the conviction or making of the order (without the leave of the court) be a director or promoter of, or in any way (whether directly or indirectly) be concerned or take part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
 
 - **(2A)** The court may give leave for the purposes of subsection (2)—
 

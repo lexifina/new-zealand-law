@@ -1,6 +1,6 @@
 # Section 8A: Who is information insider
 
-- **(1)** A person is an information insider of a public issuer if that person—
+- **(1)** A person is an **information insider** of a public issuer if that person—
 
   - **(a)** has material information relating to the public issuer that is not generally available to the market; and
 

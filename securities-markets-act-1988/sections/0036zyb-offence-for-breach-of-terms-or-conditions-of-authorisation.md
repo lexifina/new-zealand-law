@@ -4,4 +4,4 @@ Every person who acts in contravention of a term or condition of an authorisatio
 
 ## History
 
-- Section36ZYB: added, on 1 May 2011, by section 28 of the Securities Markets Amendment Act 2011 (2011 No 7).
+- Section 36ZYB: inserted, on 1 May 2011, by section 28 of the Securities Markets Amendment Act 2011 (2011 No 7).

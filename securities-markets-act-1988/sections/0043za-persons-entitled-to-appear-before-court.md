@@ -1,6 +1,6 @@
-# Section 43ZA: Persons entitled to appear before Court
+# Section 43ZA: Persons entitled to appear before court
 
-The following persons are entitled to appear and be heard at the hearing of an application to the Court under this Part:
+The following persons are entitled to appear and be heard at the hearing of an application to the court under this Part:
 
 - **(a)** the applicant:
 
@@ -14,7 +14,7 @@ The following persons are entitled to appear and be heard at the hearing of an a
 
 - **(f)** a person directed to be given notice of the application:
 
-- **(g)** with the leave of the Court, any other person.
+- **(g)** with the leave of the court, any other person.
 
 ## History
 

@@ -12,11 +12,11 @@
 
   - **(a)** a prohibition or corrective order for a contravention of a market manipulation prohibition or exemption or the general dealing misconduct prohibition:
 
-  - **(b)** a prohibition or corrective order for an investment advisers' or brokers' obligation or exemption if that order is stated to apply for a period of 14 days or less:
+  - **(b)**
 
   - **(c)** a disclosure order for a contravention of a continuous disclosure obligation or exemption:
 
-  - **(d)** a temporary banning order.
+  - **(d)** a temporary banning order:
 
   - **(e)** an unsolicited offer order.
 
@@ -27,4 +27,5 @@
 - Section 42G(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 42G(1)(b): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 42G(2): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 42G(3)(b): repealed, on 1 July 2011, by section 164(5) of the Financial Advisers Act 2008 (2008 No 91).
 - Section 42G(3)(e): added, on 1 May 2011, by section 36 of the Securities Markets Amendment Act 2011 (2011 No 7).

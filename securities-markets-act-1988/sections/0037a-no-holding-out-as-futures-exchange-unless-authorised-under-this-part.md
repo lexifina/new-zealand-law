@@ -26,7 +26,7 @@
 
 ## History
 
-- Section 37A: inserted, on 1 December 2002, by section 4(2) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 37A: inserted, on 1 December 2002, by section 22 of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 37A(1)(b)(ii): amended, on 1 May 2011, by section 30(1) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37A(2): substituted, on 1 May 2011, by section 30(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37A(2A): inserted, on 1 May 2011, by section 30(2) of the Securities Markets Amendment Act 2011 (2011 No 7).

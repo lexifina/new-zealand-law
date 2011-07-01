@@ -20,7 +20,7 @@ This subpart applies, with the following modifications and exceptions, to inside
 
 - **(f)** the term **trade or hold securities of the public issuer** must be read as trade or hold the futures contract:
 
-- **(g)** section 8A(2) must be read as **A public issuer of a security underlying a futures contract may be an information insider in relation to that futures contract**:
+- **(g)** section 8A(2) must be read as A public issuer of a security underlying a futures contract may be an information insider in relation to that futures contract:
 
 - **(h)** all other necessary modifications.
 

@@ -7,4 +7,4 @@
 ## History
 
 - Section 36ZW: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
-- Section 36ZW: amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 36ZW(1): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

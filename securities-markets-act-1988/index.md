@@ -23,7 +23,7 @@
 
 #### Subpart 1: Insider conduct and market manipulation prohibitions
 
-> Subpart 1: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Subpart 1 heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 > Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
@@ -80,7 +80,7 @@
 
 #### Subpart 2: General dealing misconduct prohibition
 
-> Subpart 2: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Subpart 2 heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 > Heading: inserted, on 29 February 2008, by section 5 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
@@ -101,7 +101,7 @@
 - [Section 14: Exceptions for takeovers](sections/0014-exceptions-for-takeovers.md)
 - [Section 15: Exception for repurchase of shares by company](sections/0015-exception-for-repurchase-of-shares-by-company.md)
 - [Section 16: Exception for offers of securities to public](sections/0016-exception-for-offers-of-securities-to-public.md)
-- [Section 17: Exception for disclosure by investment advisers or brokers](sections/0017-exception-for-disclosure-by-investment-advisers-or-brokers.md)
+- [Section 17: Exception for disclosure by investment advisers or brokers](sections/0017-exception-for-disclosure-by-investment-advisers-or-brokers.md) *(repealed)*
 
 *Territorial scope*
 
@@ -109,7 +109,7 @@
 - [Section 18A: Commission may exercise public issuer's right of action](sections/0018a-commission-may-exercise-public-issuer-s-right-of-action.md) *(repealed)*
 - [Section 18B: Requirements for Commission exercising public issuer's right of action](sections/0018b-requirements-for-commission-exercising-public-issuer-s-right-of-action.md) *(repealed)*
 - [Section 18C: Procedural requirements for leave to exercise public issuer's right of action](sections/0018c-procedural-requirements-for-leave-to-exercise-public-issuer-s-right-of.md) *(repealed)*
-- [Section 18D: Powers of Court for proceedings exercising public issuer's right of action](sections/0018d-powers-of-court-for-proceedings-exercising-public-issuer-s-right-of-ac.md) *(repealed)*
+- [Section 18D: Powers of court for proceedings exercising public issuer's right of action](sections/0018d-powers-of-court-for-proceedings-exercising-public-issuer-s-right-of-ac.md) *(repealed)*
 - [Section 18E: Proceedings must not be settled, compromised, or discontinued without approval](sections/0018e-proceedings-must-not-be-settled-compromised-or-discontinued-without-ap.md) *(repealed)*
 
 *Liability under Fair Trading Act 1986*
@@ -124,6 +124,10 @@
 #### Subpart 1: Continuous disclosure by public issuers
 
 > Subpart 1: inserted, on 1 December 2002, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 1 December 2002, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
+
+> Heading: inserted, on 1 December 2002, by section 16 of the Securities Markets Amendment Act 2002 (2002 No 44).
 
 > Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
@@ -157,8 +161,8 @@
 - [Section 19L: Court may impose pecuniary penalties](sections/0019l-court-may-impose-pecuniary-penalties.md) *(repealed)*
 - [Section 19M: Court may make compensatory orders](sections/0019m-court-may-make-compensatory-orders.md) *(repealed)*
 - [Section 19N: Court may order payment of costs](sections/0019n-court-may-order-payment-of-costs.md) *(repealed)*
-- [Section 19O: General provisions as to Court's orders](sections/0019o-general-provisions-as-to-court-s-orders.md) *(repealed)*
-- [Section 19P: Persons entitled to appear before Court](sections/0019p-persons-entitled-to-appear-before-court.md) *(repealed)*
+- [Section 19O: General provisions as to court's orders](sections/0019o-general-provisions-as-to-court-s-orders.md) *(repealed)*
+- [Section 19P: Persons entitled to appear before court](sections/0019p-persons-entitled-to-appear-before-court.md) *(repealed)*
 - [Section 19PA: No contravention of continuous disclosure provisions by person who takes reasonable steps to ensure public issuer complies](sections/0019pa-no-contravention-of-continuous-disclosure-provisions-by-person-who-tak.md)
 
 *Regulations requiring continuous disclosure*
@@ -304,7 +308,7 @@
 
 #### Subpart 1A: Market rules
 
-> Subpart 1A: inserted, on 1 May 2011, by section 16 of the Securities Markets Amendment Act 2011 (2011 No 7).
+> Subpart 1A heading: inserted, on 1 May 2011, by section 16 of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 > Heading: substituted, on 1 May 2011, by section 16 of the Securities Markets Amendment Act 2011 (2011 No 7).
 
@@ -343,11 +347,9 @@
 
 #### Subpart 1B: Control limits for registered exchanges
 
-> Heading: substituted, on 1 May 2011, by section 17 of the Securities Markets Amendment Act 2011 (2011 No 7).
+> Subpart 1B heading: inserted, on 1 May 2011, by section 17 of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 > Heading: repealed, on 1 May 2011, by section 18 of the Securities Markets Amendment Act 2011 (2011 No 7).
-
-> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 - [Section 36S: Power to impose control limits on registered exchanges](sections/0036s-power-to-impose-control-limits-on-registered-exchanges.md)
 - [Section 36T: Control limit not to be exceeded](sections/0036t-control-limit-not-to-be-exceeded.md)
@@ -358,22 +360,16 @@
 *Overseas exchanges*
 
 - [Section 36X: Overseas exchanges](sections/0036x-overseas-exchanges.md) *(repealed)*
-- [Section 36Y: Revocation or amendment of authorisation](sections/0036y-revocation-or-amendment-of-authorisation.md) *(repealed)*
-- [Section 36Z: Offence for breach of terms or conditions of authorisation](sections/0036z-offence-for-breach-of-terms-or-conditions-of-authorisation.md) *(repealed)*
-
-*Enforcement of prohibition of certain statements relating to exchanges*
-
-- [Section 36ZA: Commission may make orders prohibiting statements relating to exchanges or requiring corrective statements](sections/0036za-commission-may-make-orders-prohibiting-statements-relating-to-exchange.md) *(repealed)*
-- [Section 36ZB: Notice, submissions, and opportunity to be heard and represented on Commission's orders](sections/0036zb-notice-submissions-and-opportunity-to-be-heard-and-represented-on-comm.md) *(repealed)*
-- [Section 36ZC: Offence for contravening prohibition order](sections/0036zc-offence-for-contravening-prohibition-order.md) *(repealed)*
 
 #### Subpart 2: Obligations and oversight in respect of registered markets
 
 > Subpart 2: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
 
-> Heading: substituted, on 1 May 2011, by section 19 of the Securities Markets Amendment Act 2011 (2011 No 7).
+> Subpart 2 heading: substituted, on 1 May 2011, by section 19 of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 > Heading: inserted, on 1 May 2011, by section 20 of the Securities Markets Amendment Act 2011 (2011 No 7).
+
+> Heading: repealed, on 29 February 2008, by section 14 of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 > Heading: inserted, on 1 December 2002, by section 20 of the Securities Markets Amendment Act 2002 (2002 No 44).
 
@@ -403,6 +399,13 @@
 - [Section 36YD: FMA may require registered exchange to submit action plan on failure to meet general obligations](sections/0036yd-fma-may-require-registered-exchange-to-submit-action-plan-on-failure-t.md)
 - [Section 36YE: Approval, amendment, or rejection of action plan](sections/0036ye-approval-amendment-or-rejection-of-action-plan.md)
 - [Section 36YF: Minister may give general obligation direction to registered exchange](sections/0036yf-minister-may-give-general-obligation-direction-to-registered-exchange.md)
+- [Section 36Z: Offence for breach of terms or conditions of authorisation](sections/0036z-offence-for-breach-of-terms-or-conditions-of-authorisation.md) *(repealed)*
+
+*Enforcement of prohibition of certain statements relating to exchanges*
+
+- [Section 36ZA: Commission may make orders prohibiting statements relating to exchanges or requiring corrective statements](sections/0036za-commission-may-make-orders-prohibiting-statements-relating-to-exchange.md) *(repealed)*
+- [Section 36ZB: Notice, submissions, and opportunity to be heard and represented on Commission's orders](sections/0036zb-notice-submissions-and-opportunity-to-be-heard-and-represented-on-comm.md) *(repealed)*
+- [Section 36ZC: Offence for contravening prohibition order](sections/0036zc-offence-for-contravening-prohibition-order.md) *(repealed)*
 
 *Notification of disciplinary actions and suspected contraventions*
 
@@ -455,7 +458,7 @@
 
 #### Subpart 3: Overseas exchanges
 
-> Subpart 3: added, on 1 May 2011, by section 28 of the Securities Markets Amendment Act 2011 (2011 No 7).
+> Subpart 3: inserted, on 1 May 2011, by section 28 of the Securities Markets Amendment Act 2011 (2011 No 7).
 
 - [Section 36ZY: Overseas exchanges](sections/0036zy-overseas-exchanges.md)
 - [Section 36ZYA: Revocation or amendment of authorisation](sections/0036zya-revocation-or-amendment-of-authorisation.md)
@@ -475,81 +478,81 @@
 
 ### Part 4: Investment advisers and brokers
 
-> Part 4: substituted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Part 4: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).
 
-> Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Heading: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).
 
 
 *Application of this Part*
 
-- [Section 41: When investment advice given to public, etc](sections/0041-when-investment-advice-given-to-public-etc.md)
+- [Section 41: When investment advice given to public, etc](sections/0041-when-investment-advice-given-to-public-etc.md) *(repealed)*
 
 *Disclosure by investment advisers*
 
-- [Section 41A: Investment advisers' disclosure obligation](sections/0041a-investment-advisers-disclosure-obligation.md)
-- [Section 41B: Investment adviser must disclose experience, qualifications, professional standing, etc](sections/0041b-investment-adviser-must-disclose-experience-qualifications-professiona.md)
-- [Section 41C: Investment adviser must disclose certain criminal convictions, etc](sections/0041c-investment-adviser-must-disclose-certain-criminal-convictions-etc.md)
-- [Section 41D: Investment adviser must disclose fees](sections/0041d-investment-adviser-must-disclose-fees.md)
-- [Section 41E: Investment adviser must disclose other interests and relationships](sections/0041e-investment-adviser-must-disclose-other-interests-and-relationships.md)
-- [Section 41F: Investment adviser must disclose details of securities about which advice given](sections/0041f-investment-adviser-must-disclose-details-of-securities-about-which-adv.md)
+- [Section 41A: Investment advisers' disclosure obligation](sections/0041a-investment-advisers-disclosure-obligation.md) *(repealed)*
+- [Section 41B: Investment adviser must disclose experience, qualifications, professional standing, etc](sections/0041b-investment-adviser-must-disclose-experience-qualifications-professiona.md) *(repealed)*
+- [Section 41C: Investment adviser must disclose certain criminal convictions, etc](sections/0041c-investment-adviser-must-disclose-certain-criminal-convictions-etc.md) *(repealed)*
+- [Section 41D: Investment adviser must disclose fees](sections/0041d-investment-adviser-must-disclose-fees.md) *(repealed)*
+- [Section 41E: Investment adviser must disclose other interests and relationships](sections/0041e-investment-adviser-must-disclose-other-interests-and-relationships.md) *(repealed)*
+- [Section 41F: Investment adviser must disclose details of securities about which advice given](sections/0041f-investment-adviser-must-disclose-details-of-securities-about-which-adv.md) *(repealed)*
 
 *Disclosure by investment brokers*
 
-- [Section 41G: Investment brokers' disclosure obligation](sections/0041g-investment-brokers-disclosure-obligation.md)
-- [Section 41H: Investment broker must disclose certain criminal convictions, etc](sections/0041h-investment-broker-must-disclose-certain-criminal-convictions-etc.md)
-- [Section 41I: Investment broker must disclose procedures for dealing with investment money or investment property](sections/0041i-investment-broker-must-disclose-procedures-for-dealing-with-investment.md)
+- [Section 41G: Investment brokers' disclosure obligation](sections/0041g-investment-brokers-disclosure-obligation.md) *(repealed)*
+- [Section 41H: Investment broker must disclose certain criminal convictions, etc](sections/0041h-investment-broker-must-disclose-certain-criminal-convictions-etc.md) *(repealed)*
+- [Section 41I: Investment broker must disclose procedures for dealing with investment money or investment property](sections/0041i-investment-broker-must-disclose-procedures-for-dealing-with-investment.md) *(repealed)*
 
 *Method of disclosure*
 
-- [Section 41J: How disclosure must be made](sections/0041j-how-disclosure-must-be-made.md)
+- [Section 41J: How disclosure must be made](sections/0041j-how-disclosure-must-be-made.md) *(repealed)*
 
 *Other requirements relating to disclosure*
 
-- [Section 41K: Disclosure must not be misleading](sections/0041k-disclosure-must-not-be-misleading.md)
-- [Section 41L: Disclosure of additional information](sections/0041l-disclosure-of-additional-information.md)
-- [Section 41M: No compliance with disclosure obligations if disclosure statement out of date](sections/0041m-no-compliance-with-disclosure-obligations-if-disclosure-statement-out.md)
-- [Section 41N: Advertisement must refer to disclosure statement](sections/0041n-advertisement-must-refer-to-disclosure-statement.md)
-- [Section 41O: Advertisement must not be deceptive, misleading, or confusing](sections/0041o-advertisement-must-not-be-deceptive-misleading-or-confusing.md)
+- [Section 41K: Disclosure must not be misleading](sections/0041k-disclosure-must-not-be-misleading.md) *(repealed)*
+- [Section 41L: Disclosure of additional information](sections/0041l-disclosure-of-additional-information.md) *(repealed)*
+- [Section 41M: No compliance with disclosure obligations if disclosure statement out of date](sections/0041m-no-compliance-with-disclosure-obligations-if-disclosure-statement-out.md) *(repealed)*
+- [Section 41N: Advertisement must refer to disclosure statement](sections/0041n-advertisement-must-refer-to-disclosure-statement.md) *(repealed)*
+- [Section 41O: Advertisement must not be deceptive, misleading, or confusing](sections/0041o-advertisement-must-not-be-deceptive-misleading-or-confusing.md) *(repealed)*
 
 *Offences*
 
-- [Section 41P: Offence for failure to comply with disclosure obligation](sections/0041p-offence-for-failure-to-comply-with-disclosure-obligation.md)
-- [Section 41Q: Offence of deceptive, misleading, or confusing disclosure](sections/0041q-offence-of-deceptive-misleading-or-confusing-disclosure.md)
-- [Section 41R: Offence of deceptive, misleading, or confusing advertisement](sections/0041r-offence-of-deceptive-misleading-or-confusing-advertisement.md)
-- [Section 41S: Recommending, or receiving money for, acquisition of securities prohibited if offer for subscription illegal](sections/0041s-recommending-or-receiving-money-for-acquisition-of-securities-prohibit.md)
-- [Section 41T: Defence of immateriality](sections/0041t-defence-of-immateriality.md)
+- [Section 41P: Offence for failure to comply with disclosure obligation](sections/0041p-offence-for-failure-to-comply-with-disclosure-obligation.md) *(repealed)*
+- [Section 41Q: Offence of deceptive, misleading, or confusing disclosure](sections/0041q-offence-of-deceptive-misleading-or-confusing-disclosure.md) *(repealed)*
+- [Section 41R: Offence of deceptive, misleading, or confusing advertisement](sections/0041r-offence-of-deceptive-misleading-or-confusing-advertisement.md) *(repealed)*
+- [Section 41S: Recommending, or receiving money for, acquisition of securities prohibited if offer for subscription illegal](sections/0041s-recommending-or-receiving-money-for-acquisition-of-securities-prohibit.md) *(repealed)*
+- [Section 41T: Defence of immateriality](sections/0041t-defence-of-immateriality.md) *(repealed)*
 
 *Territorial scope of this Part*
 
-- [Section 41U: Territorial scope](sections/0041u-territorial-scope.md)
+- [Section 41U: Territorial scope](sections/0041u-territorial-scope.md) *(repealed)*
 
 *Miscellaneous*
 
-- [Section 41V: No contracting out](sections/0041v-no-contracting-out.md)
-- [Section 41W: No liability under Fair Trading Act 1986 if not liable under this Part](sections/0041w-no-liability-under-fair-trading-act-1986-if-not-liable-under-this-part.md)
+- [Section 41V: No contracting out](sections/0041v-no-contracting-out.md) *(repealed)*
+- [Section 41W: No liability under Fair Trading Act 1986 if not liable under this Part](sections/0041w-no-liability-under-fair-trading-act-1986-if-not-liable-under-this-part.md) *(repealed)*
 
 ### Part 5: Enforcement and remedies
 
-> Part 5: added, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Part 5 heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 
 #### Subpart 1: FMA's enforcement powers
 
-> Subpart 1: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Subpart 1 heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 > Subpart 1 heading: amended, on 1 May 2011, by section 84(5) of the Financial Markets Authority Act 2011 (2011 No 5).
 
@@ -580,8 +583,8 @@
 
 *Temporary investment adviser and broker banning orders*
 
-- [Section 42D: When FMA may make temporary banning orders for investment adviser or broker activities](sections/0042d-when-fma-may-make-temporary-banning-orders-for-investment-adviser-or-b.md)
-- [Section 42E: Terms of temporary banning order for investment adviser and broker activities](sections/0042e-terms-of-temporary-banning-order-for-investment-adviser-and-broker-act.md)
+- [Section 42D: When FMA may make temporary banning orders for investment adviser or broker activities](sections/0042d-when-fma-may-make-temporary-banning-orders-for-investment-adviser-or-b.md) *(repealed)*
+- [Section 42E: Terms of temporary banning order for investment adviser and broker activities](sections/0042e-terms-of-temporary-banning-order-for-investment-adviser-and-broker-act.md) *(repealed)*
 
 *Unsolicited offer orders*
 
@@ -612,18 +615,18 @@
 
 *Injunctions*
 
-- [Section 42K: What Court may injunct](sections/0042k-what-court-may-injunct.md)
-- [Section 42L: When Court may grant injunctions and interim injunctions](sections/0042l-when-court-may-grant-injunctions-and-interim-injunctions.md)
+- [Section 42K: What court may injunct](sections/0042k-what-court-may-injunct.md)
+- [Section 42L: When court may grant injunctions and interim injunctions](sections/0042l-when-court-may-grant-injunctions-and-interim-injunctions.md)
 - [Section 42M: Undertaking as to damages not required by FMA](sections/0042m-undertaking-as-to-damages-not-required-by-fma.md)
 
 *Corrective orders*
 
-- [Section 42N: When Court may grant corrective orders](sections/0042n-when-court-may-grant-corrective-orders.md)
+- [Section 42N: When court may grant corrective orders](sections/0042n-when-court-may-grant-corrective-orders.md)
 - [Section 42O: Terms of corrective orders](sections/0042o-terms-of-corrective-orders.md)
 
 *Disclosure orders*
 
-- [Section 42P: When Court may make disclosure orders](sections/0042p-when-court-may-make-disclosure-orders.md)
+- [Section 42P: When court may make disclosure orders](sections/0042p-when-court-may-make-disclosure-orders.md)
 - [Section 42Q: Terms of disclosure orders](sections/0042q-terms-of-disclosure-orders.md)
 
 #### Subpart 3: Civil remedies
@@ -652,27 +655,27 @@
 
 *Pecuniary penalty orders and declarations of contravention*
 
-- [Section 42T: When Court may make pecuniary penalty orders and declarations of contravention](sections/0042t-when-court-may-make-pecuniary-penalty-orders-and-declarations-of-contr.md)
+- [Section 42T: When court may make pecuniary penalty orders and declarations of contravention](sections/0042t-when-court-may-make-pecuniary-penalty-orders-and-declarations-of-contr.md)
 - [Section 42U: Purpose and effect of declarations of contravention](sections/0042u-purpose-and-effect-of-declarations-of-contravention.md)
 - [Section 42V: What declarations of contravention must state](sections/0042v-what-declarations-of-contravention-must-state.md)
 - [Section 42W: Maximum amount of pecuniary penalty](sections/0042w-maximum-amount-of-pecuniary-penalty.md)
-- [Section 42X: Guidance for Court on how to determine gains made or losses avoided for purposes of maximum amount](sections/0042x-guidance-for-court-on-how-to-determine-gains-made-or-losses-avoided-fo.md)
-- [Section 42Y: Considerations for Court in determining pecuniary penalty](sections/0042y-considerations-for-court-in-determining-pecuniary-penalty.md)
+- [Section 42X: Guidance for court on how to determine gains made or losses avoided for purposes of maximum amount](sections/0042x-guidance-for-court-on-how-to-determine-gains-made-or-losses-avoided-fo.md)
+- [Section 42Y: Considerations for court in determining pecuniary penalty](sections/0042y-considerations-for-court-in-determining-pecuniary-penalty.md)
 - [Section 42Z: Court must order that recovery from pecuniary penalty be applied to FMA's actual costs](sections/0042z-court-must-order-that-recovery-from-pecuniary-penalty-be-applied-to-fm.md)
 
 *Compensatory orders*
 
-- [Section 42ZA: When Court may make compensatory orders](sections/0042za-when-court-may-make-compensatory-orders.md)
+- [Section 42ZA: When court may make compensatory orders](sections/0042za-when-court-may-make-compensatory-orders.md)
 - [Section 42ZB: Terms of compensatory orders](sections/0042zb-terms-of-compensatory-orders.md)
 
 *Civil remedy order for investment advisers' or brokers' disclosure obligations*
 
-- [Section 42ZC: When Court may make civil remedy order for investment advisers' or brokers' disclosure obligations](sections/0042zc-when-court-may-make-civil-remedy-order-for-investment-advisers-or-brok.md)
-- [Section 42ZD: Terms of civil remedy order for investment advisers' or brokers' disclosure obligations](sections/0042zd-terms-of-civil-remedy-order-for-investment-advisers-or-brokers-disclos.md)
+- [Section 42ZC: When court may make civil remedy order for investment advisers' or brokers' disclosure obligations](sections/0042zc-when-court-may-make-civil-remedy-order-for-investment-advisers-or-brok.md) *(repealed)*
+- [Section 42ZD: Terms of civil remedy order for investment advisers' or brokers' disclosure obligations](sections/0042zd-terms-of-civil-remedy-order-for-investment-advisers-or-brokers-disclos.md) *(repealed)*
 
 *Other civil remedy orders*
 
-- [Section 42ZE: When Court may make other civil remedy orders](sections/0042ze-when-court-may-make-other-civil-remedy-orders.md)
+- [Section 42ZE: When court may make other civil remedy orders](sections/0042ze-when-court-may-make-other-civil-remedy-orders.md)
 - [Section 42ZF: Terms of other civil remedy orders](sections/0042zf-terms-of-other-civil-remedy-orders.md)
 
 *Interrelationship of civil remedies*
@@ -687,7 +690,7 @@
 
 #### Subpart 4: Criminal offences and penalties
 
-> Subpart 4: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+> Subpart 4 heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
 > Heading: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
@@ -698,10 +701,10 @@
 - [Section 43A: Penalties for failing to comply with Part 2](sections/0043a-penalties-for-failing-to-comply-with-part-2.md)
 - [Section 43B: Penalties for failing to comply with Part 2B](sections/0043b-penalties-for-failing-to-comply-with-part-2b.md)
 - [Section 43C: Penalties for failing to comply with Part 3](sections/0043c-penalties-for-failing-to-comply-with-part-3.md)
-- [Section 43D: Penalties for failing to comply with Part 4](sections/0043d-penalties-for-failing-to-comply-with-part-4.md)
+- [Section 43D: Penalties for failing to comply with Part 4](sections/0043d-penalties-for-failing-to-comply-with-part-4.md) *(repealed)*
 - [Section 43E: Penalties for failing to comply with this Part](sections/0043e-penalties-for-failing-to-comply-with-this-part.md)
 
-#### Subpart 5: Other Court orders
+#### Subpart 5: Other court orders
 
 > Subpart 5: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
 
@@ -714,23 +717,23 @@
 
 *Management bans*
 
-- [Section 43F: When Court may make management banning orders](sections/0043f-when-court-may-make-management-banning-orders.md)
+- [Section 43F: When court may make management banning orders](sections/0043f-when-court-may-make-management-banning-orders.md)
 - [Section 43G: Terms of management banning orders](sections/0043g-terms-of-management-banning-orders.md)
 - [Section 43H: Offence of contravening management banning order](sections/0043h-offence-of-contravening-management-banning-order.md)
 - [Section 43I: Persons automatically banned from management](sections/0043i-persons-automatically-banned-from-management.md)
-- [Section 43J: Only one management ban may be made for same conduct](sections/0043j-only-one-management-ban-may-be-made-for-same-conduct.md)
+- [Section 43J: Only 1 management ban may be made for same conduct](sections/0043j-only-1-management-ban-may-be-made-for-same-conduct.md)
 
 *Investment adviser or broker bans*
 
-- [Section 43K: When Court may make banning orders for investment adviser or broker activities](sections/0043k-when-court-may-make-banning-orders-for-investment-adviser-or-broker-ac.md)
-- [Section 43L: Terms of investment adviser or broker banning orders](sections/0043l-terms-of-investment-adviser-or-broker-banning-orders.md)
-- [Section 43M: Offence of contravening investment adviser or broker banning order](sections/0043m-offence-of-contravening-investment-adviser-or-broker-banning-order.md)
-- [Section 43N: Persons automatically banned from investment adviser or broker activities](sections/0043n-persons-automatically-banned-from-investment-adviser-or-broker-activit.md)
+- [Section 43K: When court may make banning orders for investment adviser or broker activities](sections/0043k-when-court-may-make-banning-orders-for-investment-adviser-or-broker-ac.md) *(repealed)*
+- [Section 43L: Terms of investment adviser or broker banning orders](sections/0043l-terms-of-investment-adviser-or-broker-banning-orders.md) *(repealed)*
+- [Section 43M: Offence of contravening investment adviser or broker banning order](sections/0043m-offence-of-contravening-investment-adviser-or-broker-banning-order.md) *(repealed)*
+- [Section 43N: Persons automatically banned from investment adviser or broker activities](sections/0043n-persons-automatically-banned-from-investment-adviser-or-broker-activit.md) *(repealed)*
 - [Section 43O: General provisions for bans and banning orders](sections/0043o-general-provisions-for-bans-and-banning-orders.md)
 
 *Orders to preserve assets to satisfy claims*
 
-- [Section 43P: When Court may prohibit payment or transfer of money, securities, or other property](sections/0043p-when-court-may-prohibit-payment-or-transfer-of-money-securities-or-oth.md)
+- [Section 43P: When court may prohibit payment or transfer of money, securities, or other property](sections/0043p-when-court-may-prohibit-payment-or-transfer-of-money-securities-or-oth.md)
 - [Section 43Q: What orders may be made](sections/0043q-what-orders-may-be-made.md)
 - [Section 43R: Interim orders](sections/0043r-interim-orders.md)
 - [Section 43S: Relationship with other law](sections/0043s-relationship-with-other-law.md)
@@ -742,11 +745,11 @@
 
 - [Section 43U: Time for laying information for summary offences](sections/0043u-time-for-laying-information-for-summary-offences.md)
 - [Section 43V: Evidence not otherwise admissible](sections/0043v-evidence-not-otherwise-admissible.md)
-- [Section 43W: Court may order payment of FMA'scosts](sections/0043w-court-may-order-payment-of-fma-scosts.md)
+- [Section 43W: Court may order payment of FMA's costs](sections/0043w-court-may-order-payment-of-fma-s-costs.md)
 - [Section 43X: Orders to secure compliance](sections/0043x-orders-to-secure-compliance.md)
-- [Section 43Y: Giving notice of applications for Court orders](sections/0043y-giving-notice-of-applications-for-court-orders.md)
-- [Section 43Z: General provisions as to Court's orders](sections/0043z-general-provisions-as-to-court-s-orders.md)
-- [Section 43ZA: Persons entitled to appear before Court](sections/0043za-persons-entitled-to-appear-before-court.md)
+- [Section 43Y: Giving notice of applications for court orders](sections/0043y-giving-notice-of-applications-for-court-orders.md)
+- [Section 43Z: General provisions as to court's orders](sections/0043z-general-provisions-as-to-court-s-orders.md)
+- [Section 43ZA: Persons entitled to appear before court](sections/0043za-persons-entitled-to-appear-before-court.md)
 - [Section 43ZB: Knowledge of matters presumed if employee or agent knows matters](sections/0043zb-knowledge-of-matters-presumed-if-employee-or-agent-knows-matters.md)
 - [Section 43ZC: No pecuniary penalty and fine for same conduct](sections/0043zc-no-pecuniary-penalty-and-fine-for-same-conduct.md)
 
@@ -796,7 +799,7 @@
 - [Section 49: Regulations concerning directors' and officers' disclosure obligations](sections/0049-regulations-concerning-directors-and-officers-disclosure-obligations.md)
 - [Section 49A: Regulations concerning substantial holding disclosure](sections/0049a-regulations-concerning-substantial-holding-disclosure.md)
 - [Section 49B: Regulations concerning dealing in futures contracts](sections/0049b-regulations-concerning-dealing-in-futures-contracts.md)
-- [Section 49C: Regulations concerning investment advisers and brokers](sections/0049c-regulations-concerning-investment-advisers-and-brokers.md)
+- [Section 49C: Regulations concerning investment advisers and brokers](sections/0049c-regulations-concerning-investment-advisers-and-brokers.md) *(repealed)*
 - [Section 49D: Other regulations](sections/0049d-other-regulations.md)
 - [Section 49E: Breach of exemption conditions](sections/0049e-breach-of-exemption-conditions.md)
 - [Section 49F: Regulations or exemptions in respect of specified overseas jurisdictions](sections/0049f-regulations-or-exemptions-in-respect-of-specified-overseas-jurisdictio.md)

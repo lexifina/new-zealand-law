@@ -2,7 +2,7 @@
 
 A declaration of contravention must state the following:
 
-- **(a)** the Court that made the declaration; and
+- **(a)** the court that made the declaration; and
 
 - **(b)** the civil remedy provision to which the contravention relates or, if the contravention is of an exemption, both the term or condition contravened and the civil remedy provision to which the exemption relates; and
 

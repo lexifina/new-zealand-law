@@ -1,12 +1,7 @@
 # Section 41Q: Offence of deceptive, misleading, or confusing disclosure
 
-- **(1)** An investment adviser or an investment broker who makes disclosure that contravenes section 41K or 41L commits an offence (*see* section 43D for the maximum penalty of a $100,000 fine for an individual or a $300,000 fine for a body corporate).
-
-- **(2)** However, the adviser or the broker does not commit an offence under subsection (1) if the adviser or the broker proves that, at the time when the disclosure was made, the adviser or the broker believed on reasonable grounds that the disclosure was not deceptive, misleading, or confusing.
-
-- **(3)** The defence in subsection (2) does not prevent the FMA from making a prohibition or corrective order under section 42 or a disclosure order under section 42B, or the Court from granting an injunction under section 42K, or making a corrective order under section 42N or a disclosure order under section 42P.
+*[repealed]*
 
 ## History
 
-- Section 41Q: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
-- Section 41Q(3): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 41Q: repealed, on 1 July 2011, by section 164(4) of the Financial Advisers Act 2008 (2008 No 91).

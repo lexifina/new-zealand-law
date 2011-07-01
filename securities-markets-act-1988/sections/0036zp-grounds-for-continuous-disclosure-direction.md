@@ -6,7 +6,7 @@
 
   - **(a)** has regard to the purpose of subpart 1 of Part 2, the criteria stated in section 19A, and any other matters it considers relevant; and
 
-  - **(b)** is satisfied that 1 of the following grounds applies:
+  - **(b)** is satisfied that one of the following grounds applies:
 
     - **(i)** a public issuer has contravened a continuous disclosure obligation or a term or condition of a continuous disclosure exemption; or
 

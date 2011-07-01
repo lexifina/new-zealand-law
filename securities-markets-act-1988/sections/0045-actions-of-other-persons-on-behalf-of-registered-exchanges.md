@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 45: inserted, on 1 December 2002, by section 24 of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 45: substituted, on 1 December 2002, by section 24 of the Securities Markets Amendment Act 2002 (2002 No 44).

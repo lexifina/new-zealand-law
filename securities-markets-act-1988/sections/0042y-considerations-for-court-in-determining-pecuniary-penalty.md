@@ -1,6 +1,6 @@
-# Section 42Y: Considerations for Court in determining pecuniary penalty
+# Section 42Y: Considerations for court in determining pecuniary penalty
 
-In determining an appropriate pecuniary penalty, the Court must have regard to all relevant matters, including—
+In determining an appropriate pecuniary penalty, the court must have regard to all relevant matters, including—
 
 - **(a)** any purpose and criteria stated in this Act that apply to the civil remedy provision; and
 
@@ -12,7 +12,7 @@ In determining an appropriate pecuniary penalty, the Court must have regard to a
 
 - **(e)** the circumstances in which the contravention took place; and
 
-- **(f)** whether or not the person in contravention has previously been found by the Court in proceedings under this Act to have engaged in any similar conduct; and
+- **(f)** whether or not the person in contravention has previously been found by the court in proceedings under this Act to have engaged in any similar conduct; and
 
 - **(g)** the relationship of the parties to the transaction constituting the contravention.
 

@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 37C: inserted, on 1 December 2002, by section 4(2) of the Securities Markets Amendment Act 2002 (2002 No 44).
+- Section 37C: inserted, on 1 December 2002, by section 22 of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 37C(1)(c): amended, on 1 May 2011, by section 31(1) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37C(1)(c): amended, on 1 May 2011, by section 31(2) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37C(4): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

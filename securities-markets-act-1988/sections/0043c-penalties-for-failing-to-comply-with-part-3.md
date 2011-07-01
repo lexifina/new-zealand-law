@@ -10,7 +10,7 @@
 
   - **(a)** section 37A(1) (no holding out as futures exchange unless authorised):
 
-  - **(b)** section 37B(1) (no operation of futures markets unless authorised (if restriction applies)).
+  - **(b)** section 37B(1) (no operation of futures markets unless authorised (if restriction applies)):
 
   - **(c)** section 37E(1) (no operation by authorised futures exchange of unauthorised futures market).
 

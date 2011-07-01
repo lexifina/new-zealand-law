@@ -2,7 +2,7 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister in accordance with subsection (2), make regulations for the purpose of—
 
-  - **(a)** declaring any persons (whether described as a class or otherwise) not to be officers for the purpose of the definition of *officer* in section 2:
+  - **(a)** declaring any persons (whether described as a class or otherwise) not to be officers for the purpose of the definition of officer in section 2:
 
   - **(b)** prescribing further matters relating to a relevant interest, or acquisition or disposal of a relevant interest, that must be disclosed by directors and officers under subpart 2 of Part 2, which may include (without limitation):
 

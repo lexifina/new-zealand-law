@@ -90,7 +90,7 @@
 
   - **(d)** a forward interest rate contract to which a registered bank is a party.
 
-- **(3)** An agreement or option of the kind described in paragraphs (a), (b), (c), (d), (e) or (f) of the definition of the term futures contract in subsection (1) is a futures contract whether or not it—
+- **(3)** An agreement or option of the kind described in paragraphs (a), (b), (c), (d), (e), or (f) of the definition of the term futures contract in subsection (1) is a futures contract whether or not it—
 
   - **(a)** has any other effect; or
 
@@ -98,7 +98,7 @@
 
   - **(c)** is capable of being varied or discharged before the time fixed for performance.
 
-- **(4)** For the purposes of the definition of the term *futures contract* in subsection (1), **party**, in relation to an agreement, includes—
+- **(4)** For the purposes of the definition of the term futures contract in subsection (1), **party**, in relation to an agreement, includes—
 
   - **(a)** an assignee:
 
@@ -165,7 +165,10 @@
 - Section 37(1) *greenhouse gas*: inserted, on 24 November 2009, by section 19(6) of the Securities Markets Amendment Act 2009 (2009 No 54).
 - Section 37(1) *registered bank*: amended, on 3 June 1998, by section 2(1)(d) of the Securities Amendment Act 1998 (1998 No 59).
 - Section 37(2): amended, on 24 November 2009, by section 19(7) of the Securities Markets Amendment Act 2009 (2009 No 54).
-- Section 37(2): amended, on 3 June 1998, by section 2(2) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(2)(a): amended, on 3 June 1998, by section 2(2) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(2)(b): amended, on 3 June 1998, by section 2(2) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(2)(c): amended, on 3 June 1998, by section 2(2) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(2)(d): amended, on 3 June 1998, by section 2(2) of the Securities Amendment Act 1998 (1998 No 59).
 - Section 37(5)(e): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37(7): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37(7)(a): amended, on 24 November 2009, by section 19(8) of the Securities Markets Amendment Act 2009 (2009 No 54).
@@ -177,5 +180,5 @@
 - Section 37(8AB): inserted, on 1 May 2011, by section 29(4) of the Securities Markets Amendment Act 2011 (2011 No 7).
 - Section 37(8A): inserted, on 1 December 2002, by section 21(3) of the Securities Markets Amendment Act 2002 (2002 No 44).
 - Section 37(9): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 37(10): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 37(10): added, on 3 June 1998, by section 2(3) of the Securities Amendment Act 1998 (1998 No 59).
+- Section 37(10): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

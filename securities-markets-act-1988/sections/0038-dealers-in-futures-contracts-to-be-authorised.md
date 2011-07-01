@@ -8,7 +8,7 @@
 
 - **(1A)** However, a person who receives approval under subsection (1)(b) may carry on the business of dealing in futures contracts only if that dealing is subject to the regulation and oversight of the authorised futures exchange that approved the person.
 
-- **(2)** For the purposes of subsection (1)(a) of this section, any authorisation may be for—
+- **(2)** For the purposes of subsection (1)(a), any authorisation may be for—
 
   - **(a)** specified futures contracts:
 

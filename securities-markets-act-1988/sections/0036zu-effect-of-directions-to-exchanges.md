@@ -2,7 +2,7 @@
 
 - **(1)** A direction under section 36ZO has effect for the period specified in it (which may be up to 21 days) and, during that period, the registered exchange must comply with the direction and must not allow any trading to take place contrary to it.
 
-- **(2)** If the registered exchange fails to comply with the direction or the FMA considers that the direction should have effect for a period longer than 21 days, it may apply to the Court for, and the Court may make, an order that the registered exchange comply with the direction for the period that the Court thinks fit.
+- **(2)** If the registered exchange fails to comply with the direction or the FMA considers that the direction should have effect for a period longer than 21 days, it may apply to the court for, and the court may make, an order that the registered exchange comply with the direction for the period that the court thinks fit.
 
 ## History
 
