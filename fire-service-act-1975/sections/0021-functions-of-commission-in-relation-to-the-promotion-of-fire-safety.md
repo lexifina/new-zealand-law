@@ -1,6 +1,6 @@
 # Section 21: Functions of Commission in relation to the promotion of fire safety
 
-- **(1)** The Commission shall seek to achieve co-ordination between territorial authorities, government departments, the architectural profession, the engineering profession, the building industry, the chief executive of the department of State responsible for the administration of the Building Act 2004, the Standards Association of New Zealand, the Building Research Association of New Zealand, the Environmental Risk Management Authority, and other bodies and organisations in matters relating to the promotion of fire safety, whether by making contributions to their expenses or otherwise.
+- **(1)** The Commission shall seek to achieve co-ordination between territorial authorities, government departments, the architectural profession, the engineering profession, the building industry, the chief executive of the department of State responsible for the administration of the Building Act 2004, the Standards Association of New Zealand, the Building Research Association of New Zealand, the Environmental Protection Authority, and other bodies and organisations in matters relating to the promotion of fire safety, whether by making contributions to their expenses or otherwise.
 
 - **(2)** The functions of the Commission in relation to the promotion of fire safety shall include—
 
@@ -30,13 +30,13 @@
 
     - **(iii)** the protection of persons and property from the danger of fire or other emergency:
 
-    - **(iv)** the installation and maintenance of hand-operated fire fighting equipment, riser mains for fire service use, fire detection systems, automatic sprinkler and other fixed fire extinguishing systems, and manual fire alarm systems:
+    - **(iv)** the installation and maintenance of hand-operated firefighting equipment, riser mains for fire service use, fire detection systems, automatic sprinkler and other fixed fire extinguishing systems, and manual fire alarm systems:
 
   - **(b)** the fire safety provisions for any proposed building or for additions or alterations to any existing building:
 
   - **(c)** the packing, marking, handling, carriage, storage, and use of hazardous materials.
 
-- **(4A)** The Commission, before making any recommendation under subsection (4) that relates to a hazardous substance, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of such recommendation.
+- **(4A)** Before making any recommendation under subsection (4) that relates to hazardous substances, the Commission must consult the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011.
 
 - **(5)** Where a code of practice or standard is submitted pursuant to subsection (4) for the Minister's approval, the Minister may approve that code of practice or standard.
 
@@ -44,14 +44,13 @@
 
 ## History
 
+- Section 21(1): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 21(1): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
-- Section 21(1): amended, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 21(1): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(3): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
 - Section 21(3): amended, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(4): amended, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 21(4A): inserted, as section 21(5), on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 21(4A) subsection number: substituted, on 17 May 2005, by section 7 of the Fire Service Amendment Act 2005 (2005 No 52).
+- Section 21(4A): substituted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 21(5): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(6): added, on 1 July 1992, by section 92(1) of the Building Act 1991 (1991 No 150).
 - Section 21(6): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
