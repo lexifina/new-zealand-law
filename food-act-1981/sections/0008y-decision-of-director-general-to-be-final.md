@@ -1,6 +1,6 @@
 # Section 8Y: Decision of Director-General to be final
 
-The decision of the Director-General on any appeal under section 8V of this Act shall be final.
+The decision of the Director-General on any appeal under section 8V shall be final.
 
 ## History
 

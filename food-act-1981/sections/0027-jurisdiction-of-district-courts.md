@@ -1,6 +1,6 @@
 # Section 27: Jurisdiction of District Courts
 
-- **(1)** Subject to section 11AA of this Act, every offence against this Act or against any regulations made under this Act shall be punishable on summary conviction.
+- **(1)** Subject to section 11AA, every offence against this Act or against any regulations made under this Act shall be punishable on summary conviction.
 
 - **(2)** Notwithstanding anything in section 14 of the Summary Proceedings Act 1957, any information in respect of any offence against this Act or against any regulations made under this Act may be laid at any time within 1 year after the time when the matter of the information arose.
 

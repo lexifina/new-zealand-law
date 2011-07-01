@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may from time to time during the transition period, by notice published in the *Gazette*, declare, in respect of any food standards specified in the notice, that compliance with those food standards, during the transition period, is mandatory.
 
-- **(2)** A provision contained in any food standards and declaring that compliance with one or more provisions of those food standards, during the transition period, is mandatory, shall be deemed to be a declaration made under subsection (1) of this section.
+- **(2)** A provision contained in any food standards and declaring that compliance with 1 or more provisions of those food standards, during the transition period, is mandatory, shall be deemed to be a declaration made under subsection (1).
 
 - **(3)** The Minister may at any time, in like manner, amend or revoke any declaration made under this section.
 

@@ -1,6 +1,6 @@
 # Section 11A: Restriction on selling raw milk
 
-- **(1)** Except as provided in subsections (2) and (3) of this section, no person shall sell, resell, or buy any raw milk.
+- **(1)** Except as provided in subsections (2) and (3), no person shall sell, resell, or buy any raw milk.
 
 - **(2)** A milk producer may sell raw milk to any person if—
 
@@ -8,9 +8,9 @@
 
     - **(i)** at the producer's dairy premises; and
 
-    - **(ii)** in a quantity not exceeding 5 litres at any one time; and
+    - **(ii)** in a quantity not exceeding 5 litres at any one time; and
 
-  - **(b)** The person intends the milk for consumption by the person or the person's family;—
+  - **(b)** the person intends the milk for consumption by the person or the person's family;—
 
   and the person may buy it accordingly.
 
@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 11A: inserted, on 1 April 1988, by section 27(1) of the Milk Act 1988 (1988 No 13).
-- Section 11A(1): amended, on 1 June 2005, by section 10(2) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-- Section 11A(3): substituted, on 1 June 2005, by section 10(3) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
-- Section 11A(4): inserted, on 1 June 2005, by section 10(3) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 11A: inserted, on 1 April 1988, by section 27(1) of the Milk Act 1988 (1988 No 13).
+- Section 11A(1): amended, on 1 June 2005, by section 10(2) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 11A(3): substituted, on 1 June 2005, by section 10(3) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).
+- Section 11A(4): added, on 1 June 2005, by section 10(3) of the Animal Products (Ancillary and Transitional Provisions) Amendment Act 2005 (2005 No 27).

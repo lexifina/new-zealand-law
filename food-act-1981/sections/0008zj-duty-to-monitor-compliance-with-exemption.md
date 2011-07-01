@@ -1,8 +1,8 @@
 # Section 8ZJ: Duty to monitor compliance with exemption
 
-- **(1)** Where the Director-General grants an exemption under this Part of this Act, the Director-General shall have the function of monitoring compliance with that exemption.
+- **(1)** Where the Director-General grants an exemption under this Part, the Director-General shall have the function of monitoring compliance with that exemption.
 
-- **(2)** Where a territorial authority grants an exemption under this Part of this Act, that territorial authority shall have the function of monitoring compliance with that exemption.
+- **(2)** Where a territorial authority grants an exemption under this Part, that territorial authority shall have the function of monitoring compliance with that exemption.
 
 ## History
 

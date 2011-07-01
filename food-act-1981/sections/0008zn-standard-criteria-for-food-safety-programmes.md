@@ -8,13 +8,13 @@
 
   - **(b)** a particular person or group of persons within the food industry.
 
-- **(3)** Without limiting the generality of this section, guidelines may set standard criteria for a food safety programme in such manner as the Director-General thinks fit, including (without limitation) in any one or more of the following ways:
+- **(3)** Without limiting the generality of this section, guidelines may set standard criteria for a food safety programme in such manner as the Director-General thinks fit, including (without limitation) in any 1 or more of the following ways:
 
   - **(a)** by specifying those criteria in the guidelines:
 
   - **(b)** by setting out the criteria in the form of model provisions:
 
-  - **(c)** by incorporating material by reference in accordance with section 8ZO of this Act.
+  - **(c)** by incorporating material by reference in accordance with section 8ZO.
 
 - **(4)** For the purposes of this section, an application for an exemption is based on a particular food safety programme if the application relies on the adoption, by the applicant, of that food safety programme.
 

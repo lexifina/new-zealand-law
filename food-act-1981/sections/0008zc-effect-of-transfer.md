@@ -1,14 +1,14 @@
 # Section 8ZC: Effect of transfer
 
-- **(1)** Where a territorial authority transfers its functions, powers, and duties under section 8ZA of this Act, that territorial authority shall cease to be responsible for the exercise or performance of those functions, powers, and duties.
+- **(1)** Where a territorial authority transfers its functions, powers, and duties under section 8ZA, that territorial authority shall cease to be responsible for the exercise or performance of those functions, powers, and duties.
 
-- **(2)** Where functions, powers, and duties are transferred under section 8ZA of this Act to a territorial authority,—
+- **(2)** Where functions, powers, and duties are transferred under section 8ZA to a territorial authority,—
 
   - **(a)** that territorial authority shall be responsible for the exercise or performance of those functions, powers, and duties; and
 
   - **(b)** its functions, powers, and duties shall be deemed to be extended in such manner as may be necessary to enable it to undertake, exercise, and perform the functions, powers, and duties so transferred to it.
 
-- **(3)** Where functions, powers, and duties are transferred under section 8ZA of this Act to the Director-General,—
+- **(3)** Where functions, powers, and duties are transferred under section 8ZA to the Director-General,—
 
   - **(a)** the Director-General shall be responsible for the exercise or performance of those functions, powers, and duties; and
 

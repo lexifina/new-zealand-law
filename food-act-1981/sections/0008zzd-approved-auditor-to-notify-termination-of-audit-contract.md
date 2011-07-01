@@ -6,7 +6,7 @@ Where,—
 
 - **(b)** that person ceases to be the approved auditor in relation to that food safety programme (whether by reason of the termination of that contract or arrangement or for any other reason),—
 
-that person shall, within 14 days of so ceasing to be the approved auditor in relation to that food safety programme, notify the enforcement authority, in writing, of that fact.
+that person shall, within 14 days of so ceasing to be the approved auditor in relation to that food safety programme, notify the enforcement authority, in writing, of that fact.
 
 ## History
 

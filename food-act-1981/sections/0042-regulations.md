@@ -28,7 +28,7 @@
 
   - **(m)** prescribing the mode of labelling of any food sold in a package, and requiring any matter to be printed, embossed, impressed, branded, stamped, or otherwise marked on any food, or on any package containing any food, in such manner as may be prescribed:
 
-  - **(n)** prescribing the matter to be contained or not to be contained in any label for any of the purposes mentioned in paragraphs (j) to (m) of this subsection, and the nature and appearance of any package containing a particular kind of food:
+  - **(n)** prescribing the matter to be contained or not to be contained in any label for any of the purposes mentioned in paragraphs (j) to (m), and the nature and appearance of any package containing a particular kind of food:
 
   - **(o)** prescribing the matters to be contained or not to be contained in any advertisement, or otherwise regulating the contents of any such advertisements, relating to any food or appliance, or any class of food or appliances:
 
@@ -66,7 +66,7 @@
 
     - **(i)** in the case of an individual,—
 
-      - **(A)** in any case where the Court is satisfied that the individual intended to commit the offence, an amount not exceeding $5,000:
+      - **(A)** in any case where the court is satisfied that the individual intended to commit the offence, an amount not exceeding $5,000:
 
       - **(B)** in any other case, an amount not exceeding $3,000,—
 
@@ -74,7 +74,7 @@
 
     - **(ii)** in the case of a body corporate,—
 
-      - **(A)** in any case where the Court is satisfied that the body corporate intended to commit the offence, an amount not exceeding $20,000:
+      - **(A)** in any case where the court is satisfied that the body corporate intended to commit the offence, an amount not exceeding $20,000:
 
       - **(B)** in any other case, an amount not exceeding $5,000,—
 
@@ -82,15 +82,15 @@
 
   - **(zd)** providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for its due administration.
 
-- **(2)** The Minister may, by notice in the *Gazette*, vary for such period (not exceeding 12 months) as may be specified in the notice, any requirement imposed by any such regulations on any specified thing that may be contained in any food, or may, in like manner, permit the addition of a specified thing, or of a specified thing in any quantity or proportion to a food, or may vary any labelling requirement.
+- **(2)** The Minister may, by notice in the *Gazette*, vary for such period (not exceeding 12 months) as may be specified in the notice, any requirement imposed by any such regulations on any specified thing that may be contained in any food, or may, in like manner, permit the addition of a specified thing, or of a specified thing in any quantity or proportion to a food, or may vary any labelling requirement.
 
-- **(2A)** The Minister, before recommending the making of any regulation under subsection (1) of this section or before giving notice in the Gazette in accordance with subsection (2) of this section, shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996 about the contents of any such regulations or notice relating to the appearance in food of any substance with toxic properties.
+- **(2A)** The Minister, before recommending the making of any regulation under subsection (1) or before giving notice in the *Gazette* in accordance with subsection (2), must consult the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011 about the contents of any such regulations or notice relating to the appearance in food of any substance with toxic properties.
 
 - **(3)** Any regulations under this section may be made applicable either to foods generally or to specified foods only.
 
 - **(4)** Notwithstanding anything contained in any regulations made under this section, it shall be lawful for any person, at any time within 12 months after the date of the commencement of the regulations, to sell any food of which the sale is otherwise lawful, if he proves that at the said date the food was part of the existing stock-in-trade in New Zealand of any person carrying on business there, and that since the said date no act has been done whereby the food fails to conform to the regulations.
 
-- **(5)** For the purposes of subsection (4) of this section, any goods purchased before the said date for importation into New Zealand shall be deemed to be part of the purchaser's stock-in-trade in New Zealand.
+- **(5)** For the purposes of subsection (4), any goods purchased before the said date for importation into New Zealand shall be deemed to be part of the purchaser's stock-in-trade in New Zealand.
 
 - **(6)** Every reference in any regulations made under this section to the current edition of any specified publication shall be construed at any particular time as the latest edition of that publication available at that time, together with any amendments, additions, and deletions made to or from it up to that time.
 
@@ -101,11 +101,12 @@
 - Section 42(1)(f): amended, on 18 June 2002, by section 16(1)(a) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(g): amended, on 18 June 2002, by section 16(1)(a) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(i): substituted, on 1 July 2002, by Schedule 1 of the Food Amendment Act 2002 (2002 No 26).
-- Section 42(1)(j): amended, on 18 June 2002, by section 16(1)(c) Food Amendment Act 2002 (2002 No 26).
+- Section 42(1)(j): amended, on 18 June 2002, by section 16(1)(c) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(q): amended, on 18 June 2002, by section 16(1)(d) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(u): substituted, on 18 June 2002, by section 16(2) of the Food Amendment Act 2002 (2002 No 26).
 - Section 42(1)(y): amended, on 1 July 1996, by section 25(1) of the Food Amendment Act 1996 (1996 No 41).
 - Section 42(1)(zb): repealed, on 1 July 1996, by section 25(2) of the Food Amendment Act 1996 (1996 No 41).
 - Section 42(1)(zc): substituted, on 1 July 1996, by section 25(2) of the Food Amendment Act 1996 (1996 No 41).
 - Section 42(2A): inserted, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
-- Section 42(6): inserted, on 8 March 1985, by section 2 of the Food Amendment Act 1985 (1985 No 18).
+- Section 42(2A): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 42(6): added, on 8 March 1985, by section 2 of the Food Amendment Act 1985 (1985 No 18).

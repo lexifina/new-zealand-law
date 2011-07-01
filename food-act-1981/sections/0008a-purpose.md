@@ -1,6 +1,6 @@
 # Section 8A: Purpose
 
-The purpose of this Part of this Act is to facilitate a voluntary transition from compliance with the Food Hygiene Regulations 1974 (SR 1974/169) to the adoption, by the food industry, of food safety programmes.
+The purpose of this Part is to facilitate a voluntary transition from compliance with the Food Hygiene Regulations 1974 (SR 1974/169) to the adoption, by the food industry, of food safety programmes.
 
 ## History
 

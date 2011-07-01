@@ -1,8 +1,8 @@
 # Section 11D: Prescribed foods
 
-- **(1)** Without limiting the generality of section 11C of this Act, food standards may be issued under that section—
+- **(1)** Without limiting the generality of section 11C, food standards may be issued under that section—
 
-  - **(a)** declaring a food to be a prescribed food for the purposes of section 11P of this Act; and
+  - **(a)** declaring a food to be a prescribed food for the purposes of section 11P; and
 
   - **(b)** specifying the circumstances and conditions in which that food is to be or not to be a prescribed food.
 
@@ -12,7 +12,7 @@
 
   - **(b)** particular circumstances in which the food is dealt with,—
 
-  it is necessary or desirable that the provisions of section 11P of this Act apply in respect of the food in order to minimise the risk of illness or injury posed by the food.
+  it is necessary or desirable that the provisions of section 11P apply in respect of the food in order to minimise the risk of illness or injury posed by the food.
 
 ## History
 

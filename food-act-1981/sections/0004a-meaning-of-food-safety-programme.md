@@ -1,4 +1,4 @@
-# Section 4A: Meaning of *food safety programme*
+# Section 4A: Meaning of food safety programme
 
 - **(1)** In this Act, unless the context otherwise requires, **food safety programme** means a programme designed to identify and control food safety risk factors in order to establish and maintain food safety.
 

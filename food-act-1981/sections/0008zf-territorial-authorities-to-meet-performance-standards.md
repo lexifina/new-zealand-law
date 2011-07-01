@@ -1,6 +1,6 @@
 # Section 8ZF: Territorial authorities to meet performance standards
 
-Every territorial authority shall take all reasonable steps to ensure that it complies with the requirements of any performance standards for the time being in force under section 8ZE of this Act.
+Every territorial authority shall take all reasonable steps to ensure that it complies with the requirements of any performance standards for the time being in force under section 8ZE.
 
 ## History
 

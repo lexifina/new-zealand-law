@@ -14,17 +14,17 @@
 
   - **(f)** is false, or is likely to deceive a purchaser, with regard to the nature, quality, strength, purity, composition, origin, age, or effects of the food or of any ingredient or nutrient or other constituent of the food.
 
-- **(2)** For the purposes of subsection (1) of this section, any words, the inclusion of which in an advertisement are necessary in order to avoid a contravention of that subsection, shall, where they appear in an advertisement published by television or otherwise in a transitory manner on a screen, be disregarded unless they are exposed in clearly legible lettering for a length of time sufficient to enable them to be read by the ordinary viewer.
+- **(2)** For the purposes of subsection (1), any words, the inclusion of which in an advertisement are necessary in order to avoid a contravention of that subsection, shall, where they appear in an advertisement published by television or otherwise in a transitory manner on a screen, be disregarded unless they are exposed in clearly legible lettering for a length of time sufficient to enable them to be read by the ordinary viewer.
 
-- **(3)** Every individual who contravenes any of the provisions of subsection (1) of this section commits an offence and is liable,—
+- **(3)** Every individual who contravenes any of the provisions of subsection (1) commits an offence and is liable,—
 
-  - **(a)** in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
+  - **(a)** in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 
   - **(b)** in any other case, to a fine not exceeding $3,000.
 
-- **(4)** Every body corporate who contravenes any of the provisions of subsection (1) of this section commits an offence and is liable,—
+- **(4)** Every body corporate who contravenes any of the provisions of subsection (1) commits an offence and is liable,—
 
-  - **(a)** in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
+  - **(a)** in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 
   - **(b)** in any other case, to a fine not exceeding $5,000.
 
@@ -32,4 +32,4 @@
 
 - Section 11(1): substituted, on 1 July 1996, by section 6(1) of the Food Amendment Act 1996 (1996 No 41).
 - Section 11(3): substituted, on 1 July 1996, by section 6(2) of the Food Amendment Act 1996 (1996 No 41).
-- Section 11(4): inserted, on 1 July 1996, by section 6(2) of the Food Amendment Act 1996 (1996 No 41).
+- Section 11(4): added, on 1 July 1996, by section 6(2) of the Food Amendment Act 1996 (1996 No 41).

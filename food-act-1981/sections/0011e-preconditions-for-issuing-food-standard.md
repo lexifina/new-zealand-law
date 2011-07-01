@@ -8,7 +8,7 @@
 
   - **(c)** the desirability of maintaining consistency between New Zealand's food standards and those applying internationally:
 
-  - **(d)** New Zealand's obligations under any relevant international treaty, agreement, convention, or protocol, and, in particular, under the Australia-New Zealand Joint Food Standards Agreement:
+  - **(d)** New Zealand's obligations under any relevant international treaty, agreement, convention, or protocol, and, in particular, under the Australia - New Zealand Joint Food Standards Agreement:
 
   - **(e)** such other matters as the Minister considers appropriate.
 

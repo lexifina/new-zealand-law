@@ -1,6 +1,6 @@
 # Section 8F: Procedure where application made to Director-General
 
-On receiving an application made under section 8B of this Act, the Director-General, if he or she is satisfied—
+On receiving an application made under section 8B, the Director-General, if he or she is satisfied—
 
 - **(a)** that the applicant has adopted an appropriate food safety programme; and
 

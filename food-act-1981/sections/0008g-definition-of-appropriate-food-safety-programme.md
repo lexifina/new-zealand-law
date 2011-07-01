@@ -1,6 +1,6 @@
 # Section 8G: Definition of appropriate food safety programme
 
-A food safety programme is not appropriate, for the purposes of section 8F or section 8O of this Act, unless it complies, at a minimum, with the following requirements:
+A food safety programme is not appropriate, for the purposes of section 8F or section 8O, unless it complies, at a minimum, with the following requirements:
 
 - **(a)** the programme must be based on the principles of Hazard Analysis Critical Control Point (HACCP), as set out in the current edition of the *Codex Alimentarius*:
 

@@ -1,6 +1,6 @@
 # Section 8ZS: Director-General to maintain register of exemptions
 
-- **(1)** The Director-General shall cause to be kept and maintained a register in which is recorded, in respect of every exemption granted under this Part of this Act, the following particulars:
+- **(1)** The Director-General shall cause to be kept and maintained a register in which is recorded, in respect of every exemption granted under this Part, the following particulars:
 
   - **(a)** the name of the person to whom the exemption was granted:
 

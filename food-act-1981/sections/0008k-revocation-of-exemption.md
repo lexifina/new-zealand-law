@@ -1,8 +1,8 @@
 # Section 8K: Revocation of exemption
 
-- **(1)** Subject to subsection (3) of this section, the Director-General may at any time, by notice in writing to the holder of an exemption, revoke an exemption granted under section 8F of this Act.
+- **(1)** Subject to subsection (3), the Director-General may at any time, by notice in writing to the holder of an exemption, revoke an exemption granted under section 8F.
 
-- **(2)** Without limiting the generality of subsection (1) of this section, the Director-General may revoke an exemption if the Director-General is satisfied—
+- **(2)** Without limiting the generality of subsection (1), the Director-General may revoke an exemption if the Director-General is satisfied—
 
   - **(a)** that the holder of the exemption has failed to comply with any condition of the exemption; or
 

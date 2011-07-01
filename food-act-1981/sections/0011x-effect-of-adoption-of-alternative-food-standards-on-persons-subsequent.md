@@ -1,6 +1,6 @@
 # Section 11X: Effect of adoption of alternative food standards on persons subsequently selling food
 
-The fact that, by virtue of an election made by any person, any food standards apply, in accordance with section 11W of this Act, during the transition period, in respect of any food dealt with by that person does not require any other person (in this subsection referred to as the seller) who sells that food to comply with those food standards, if—
+The fact that, by virtue of an election made by any person, any food standards apply, in accordance with section 11W, during the transition period, in respect of any food dealt with by that person does not require any other person (in this subsection referred to as the *seller*) who sells that food to comply with those food standards, if—
 
 - **(a)** the first-mentioned person disposed of that food in a package; and
 

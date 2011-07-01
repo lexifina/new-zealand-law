@@ -1,6 +1,6 @@
 # Section 11W: Application of alternative food standards adopted during transition period
 
-- **(1)** Notwithstanding section 11S of this Act, where a person elects that alternative food standards are to apply, during the transition period, in respect of a particular food dealt with by that person, then, while that election has effect,—
+- **(1)** Notwithstanding section 11S, where a person elects that alternative food standards are to apply, during the transition period, in respect of a particular food dealt with by that person, then, while that election has effect,—
 
   - **(a)** those food standards shall apply, in accordance with the terms of the election, in respect of—
 
@@ -12,7 +12,7 @@
 
   - **(c)** this Act shall apply accordingly.
 
-- **(2)** Nothing in subsection (1) of this section limits or affects the liability of that person for any offence committed before that election takes effect.
+- **(2)** Nothing in subsection (1) limits or affects the liability of that person for any offence committed before that election takes effect.
 
 ## History
 

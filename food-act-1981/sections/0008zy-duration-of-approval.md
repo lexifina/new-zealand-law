@@ -1,6 +1,6 @@
 # Section 8ZY: Duration of approval
 
-- **(1)** The Director-General may specify in any approval granted under section 8ZV of this Act that the approval is to have effect indefinitely or for a stated period.
+- **(1)** The Director-General may specify in any approval granted under section 8ZV that the approval is to have effect indefinitely or for a stated period.
 
 - **(2)** Every such approval—
 
@@ -8,11 +8,11 @@
 
   - **(b)** shall continue in force until,—
 
-    - **(i)** it is revoked pursuant to section 8ZZ of this Act; or
+    - **(i)** it is revoked pursuant to section 8ZZ; or
 
     - **(ii)** in the case of an approval granted for a stated period, the expiry of that period; or
 
-    - **(iii)** it is surrendered pursuant to section 8ZZA of this Act.
+    - **(iii)** it is surrendered pursuant to section 8ZZA.
 
 ## History
 

@@ -2,9 +2,9 @@
 
 Where the Director-General—
 
-- **(a)** grants an exemption under this Part of this Act; or
+- **(a)** grants an exemption under this Part; or
 
-- **(b)** revokes an exemption under this Part of this Act,—
+- **(b)** revokes an exemption under this Part,—
 
 the Director-General shall, as soon as practicable, inform the relevant territorial authority of the grant or revocation of that exemption.
 

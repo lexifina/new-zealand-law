@@ -1,18 +1,18 @@
 # Section 8J: Duration of exemption
 
-- **(1)** The Director-General may specify in any exemption granted under section 8F of this Act that the exemption is to have effect indefinitely or for a stated period.
+- **(1)** The Director-General may specify in any exemption granted under section 8F that the exemption is to have effect indefinitely or for a stated period.
 
-- **(2)** Every exemption granted under section 8F of this Act—
+- **(2)** Every exemption granted under section 8F—
 
   - **(a)** shall come into force on the date of its issue; and
 
   - **(b)** shall continue in force until,—
 
-    - **(i)** it is revoked pursuant to section 8K of this Act; or
+    - **(i)** it is revoked pursuant to section 8K; or
 
     - **(ii)** in the case of an exemption granted for a stated period, the expiry of that period; or
 
-    - **(iii)** it is surrendered pursuant to section 8L of this Act.
+    - **(iii)** it is surrendered pursuant to section 8L.
 
 ## History
 

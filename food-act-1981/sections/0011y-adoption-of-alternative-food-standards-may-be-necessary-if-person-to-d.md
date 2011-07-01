@@ -2,7 +2,7 @@
 
 Where—
 
-- **(a)** any person deals with any food in any manner (other than in the manner permitted by section 11X of this Act); and
+- **(a)** any person deals with any food in any manner (other than in the manner permitted by section 11X); and
 
 - **(b)** that person can lawfully deal with that food under this Act in that manner only by complying with the provisions of alternative food standards (whether or not that person must also comply with any provision of the Food Regulations 1984 or any mandatory food standards),—
 

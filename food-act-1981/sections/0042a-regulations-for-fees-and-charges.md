@@ -20,7 +20,7 @@
 
 - **(1B)** Subsection (1) does not limit the power to make regulations conferred by section 42.
 
-- **(2)** Any regulations made under subsection (1) of this section may—
+- **(2)** Any regulations made under subsection (1) may—
 
   - **(a)** prescribe the matters in respect of which fees or charges, or both, are payable, which may include (without limitation)—
 
@@ -40,7 +40,7 @@
 
   - **(g)** prescribe any returns, and the conditions relating to such returns, to be made by persons by whom any fees or charges are payable.
 
-- **(3)** Any regulations made under subsection (1) of this section may—
+- **(3)** Any regulations made under subsection (1) may—
 
   - **(a)** prescribe different rates of fees or charges, or both; or
 

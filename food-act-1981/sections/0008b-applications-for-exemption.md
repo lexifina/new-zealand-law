@@ -1,6 +1,6 @@
 # Section 8B: Applications for exemption
 
-- **(1)** Subject to section 8C of this Act, any person may apply to the Director-General or the relevant territorial authority for an exemption from the provisions of the Food Hygiene Regulations 1974 in respect of any premises of the applicant, or any vehicle of the applicant, or both.
+- **(1)** Subject to section 8C, any person may apply to the Director-General or the relevant territorial authority for an exemption from the provisions of the Food Hygiene Regulations 1974 in respect of any premises of the applicant, or any vehicle of the applicant, or both.
 
 - **(2)** Every application for an exemption shall—
 
@@ -12,9 +12,9 @@
 
 - **(3)** For the purposes of this section, the *relevant territorial authority*, in relation to an application made under this section, is,—
 
-  - **(a)** where the application relates to any premises, the territorial authority that, under this Part of this Act, has the function of granting exemptions in respect of the district in which those premises are situated:
+  - **(a)** where the application relates to any premises, the territorial authority that, under this Part, has the function of granting exemptions in respect of the district in which those premises are situated:
 
-  - **(b)** where the application relates to a vehicle, any territorial authority that, under this Part of this Act, has the function of granting exemptions in respect of a district in which that vehicle operates.
+  - **(b)** where the application relates to a vehicle, any territorial authority that, under this Part, has the function of granting exemptions in respect of a district in which that vehicle operates.
 
 ## History
 

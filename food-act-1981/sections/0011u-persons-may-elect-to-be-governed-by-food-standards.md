@@ -16,7 +16,7 @@
 
 - **(3)** Any person who wishes to make an election shall record an entry in a register kept by that person for the purpose.
 
-- **(4)** Every such entry made pursuant to subsection (3) of this section—
+- **(4)** Every such entry made pursuant to subsection (3)—
 
   - **(a)** shall be in the prescribed form (if any); and
 

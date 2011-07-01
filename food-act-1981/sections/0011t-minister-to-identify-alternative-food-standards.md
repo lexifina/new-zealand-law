@@ -4,9 +4,9 @@
 
   - **(a)** any food standards are issued under this Act; and
 
-  - **(b)** it is intended that compliance with those food standards, during the transition period, is to be an alternative to compliance with one or more particular provisions of the Food Regulations 1984,—
+  - **(b)** it is intended that compliance with those food standards, during the transition period, is to be an alternative to compliance with 1 or more particular provisions of the Food Regulations 1984,—
 
-  those food standards shall contain a provision (in this section referred to as a declaring provision) stating that compliance with those food standards is to be an alternative to compliance with such provisions of the Food Regulations 1984 as are specified in the declaring provision.
+  those food standards shall contain a provision (in this section referred to as a *declaring provision*) stating that compliance with those food standards is to be an alternative to compliance with such provisions of the Food Regulations 1984 as are specified in the declaring provision.
 
 - **(2)** It shall not be necessary, for the purposes of this section, for a declaring provision to identify, in respect of each and every provision of any food standards, which provision of the Food Regulations 1984 is a superseded food regulation, as long as the declaring provision contains sufficient detail to enable a reasonable person to ascertain which provisions of the Food Regulations 1984 need not be complied with if those food standards are complied with.
 

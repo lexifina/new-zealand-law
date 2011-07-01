@@ -2,15 +2,15 @@
 
 Where a territorial authority—
 
-- **(a)** grants an exemption under this Part of this Act; or
+- **(a)** grants an exemption under this Part; or
 
-- **(b)** varies the terms or conditions of an exemption under this Part of this Act; or
+- **(b)** varies the terms or conditions of an exemption under this Part; or
 
-- **(c)** revokes an exemption under this Part of this Act; or
+- **(c)** revokes an exemption under this Part; or
 
-- **(d)** receives any notification under section 8ZR of this Act,—
+- **(d)** receives any notification under section 8ZR,—
 
-the territorial authority shall, as soon as practicable, forward to the Director-General such information as is reasonably necessary to enable the Director-General to comply with the requirements of section 8ZS of this Act in relation to that exemption.
+the territorial authority shall, as soon as practicable, forward to the Director-General such information as is reasonably necessary to enable the Director-General to comply with the requirements of section 8ZS in relation to that exemption.
 
 ## History
 

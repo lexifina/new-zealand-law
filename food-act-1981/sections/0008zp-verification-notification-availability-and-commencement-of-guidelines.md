@@ -20,11 +20,11 @@
 
     - **(ii)** for purchase by members of the public at a reasonable price.
 
-- **(3)** All guidelines issued under this Act shall come into force on the 28th day after the date of their notification in the *Gazette* or on such later day as may be specified for that purpose in the guidelines.
+- **(3)** All guidelines issued under this Act shall come into force on the 28th day after the date of their notification in the *Gazette* or on such later day as may be specified for that purpose in the guidelines.
 
-- **(4)** Subject to subsection (5) of this section, the provisions of this section apply, with all necessary modifications, in respect of any amendment or revocation of any guidelines.
+- **(4)** Subject to subsection (5), the provisions of this section apply, with all necessary modifications, in respect of any amendment or revocation of any guidelines.
 
-- **(5)** Nothing in subsection (3) of this section applies in respect of any amendment to any guidelines to correct any obvious mistake (including, without limitation, grammatical and typographical errors or omissions).
+- **(5)** Nothing in subsection (3) applies in respect of any amendment to any guidelines to correct any obvious mistake (including, without limitation, grammatical and typographical errors or omissions).
 
 ## History
 

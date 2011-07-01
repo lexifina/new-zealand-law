@@ -1,6 +1,6 @@
 # Section 11H: Further general provisions relating to food standards
 
-- **(1)** Any food standard may apply generally or in relation to any one or more of the following:
+- **(1)** Any food standard may apply generally or in relation to any 1 or more of the following:
 
   - **(a)** any specified food, person, activity, or matter:
 
@@ -8,7 +8,7 @@
 
   - **(c)** the same class of food, person, activity, or matter in different circumstances.
 
-- **(2)** Without limiting the generality of subsection (1)(b) of this section, a class of food may be defined by reference to the country, region, or locality in which the food is produced, or from which that food is imported or otherwise obtained.
+- **(2)** Without limiting the generality of subsection (1)(b), a class of food may be defined by reference to the country, region, or locality in which the food is produced, or from which that food is imported or otherwise obtained.
 
 - **(3)** No food standard shall be invalid because it—
 
@@ -16,7 +16,7 @@
 
   - **(b)** allows the Minister, the Director-General, or any other person to impose requirements as to the performance of any activities.
 
-- **(4)** Subject to section 11G(3) of this Act, the commencement of any food standard may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
+- **(4)** Subject to section 11G(3), the commencement of any food standard may be wholly suspended until it is applied by the Minister by notice in the *Gazette*.
 
 ## History
 

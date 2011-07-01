@@ -2,17 +2,17 @@
 
 - **(1)** A local authority inspector, and any other person assisting him and acting under his direct supervision, may at any reasonable time, within any district in which the inspector is employed,—
 
-  - **(a)** enter and inspect any premises (not being a dwellinghouse) or vehicle (including any fixtures, fittings, or appliances in the premises or vehicle) where the inspector reasonably believes that any article to which section 12 of this Act applies is, for the purposes of sale, prepared, processed, manufactured, packed, stored, carried, or delivered, or is sold:
+  - **(a)** enter and inspect any premises (not being a dwellinghouse) or vehicle (including any fixtures, fittings, or appliances in the premises or vehicle) where the inspector reasonably believes that any article to which section 12 applies is, for the purposes of sale, prepared, processed, manufactured, packed, stored, carried, or delivered, or is sold:
 
   - **(b)** open and examine any receptacle or package that the inspector reasonably believes contains any food or appliance:
 
-  - **(c)** examine any article to which section 12 of this Act applies:
+  - **(c)** examine any article to which section 12 applies:
 
-  - **(d)** seize and detain any food or appliance by means of or in relation to which the inspector reasonably believes an offence against any of paragraphs (a) to (d) of section 9(4) of this Act or against section 11Q of this Act or against any regulations made under this Act has been committed:
+  - **(d)** seize and detain any food or appliance by means of or in relation to which the inspector reasonably believes an offence against any of paragraphs (a) to (d) of section 9(4) or against section 11Q or against any regulations made under this Act has been committed:
 
-  - **(e)** take photographs of any premises or vehicle, or any article to which section 12 of this Act applies, or any other thing, where or by means of or in relation to which the inspector reasonably believes any such offence has been committed.
+  - **(e)** take photographs of any premises or vehicle, or any article to which section 12 applies, or any other thing, where or by means of or in relation to which the inspector reasonably believes any such offence has been committed.
 
-- **(2)** Section 12(3) of this Act, with all necessary modifications, shall apply in respect of the exercise by a local authority inspector of any powers under this section.
+- **(2)** Section 12(3), with all necessary modifications, shall apply in respect of the exercise by a local authority inspector of any powers under this section.
 
 - **(3)** Every local authority—
 

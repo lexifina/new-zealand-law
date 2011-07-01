@@ -8,9 +8,9 @@
 
   - **(c)** a reasonable opportunity to make written submissions in respect of the matter.
 
-- **(2)** Where a territorial authority refuses to grant an exemption, the territorial authority shall give written notice of its decision to the applicant, and shall inform the applicant of the applicant's right of appeal under section 8V of this Act.
+- **(2)** Where a territorial authority refuses to grant an exemption, the territorial authority shall give written notice of its decision to the applicant, and shall inform the applicant of the applicant's right of appeal under section 8V.
 
-- **(3)** Nothing in this section applies where a territorial authority is directed, pursuant to section 8O(4) of this Act, to refuse to grant an exemption.
+- **(3)** Nothing in this section applies where a territorial authority is directed, pursuant to section 8O(4), to refuse to grant an exemption.
 
 ## History
 

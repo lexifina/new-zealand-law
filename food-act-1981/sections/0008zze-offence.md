@@ -1,16 +1,16 @@
 # Section 8ZZE: Offence
 
-- **(1)** Every person commits an offence against this Act who fails to comply with the requirements of section 8ZZ(3) or section 8ZZD of this Act.
+- **(1)** Every person commits an offence against this Act who fails to comply with the requirements of section 8ZZ(3) or section 8ZZD.
 
-- **(2)** Every individual who commits an offence against subsection (1) of this section is liable,—
+- **(2)** Every individual who commits an offence against subsection (1) is liable,—
 
-  - **(a)** in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $2,000:
+  - **(a)** in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $2,000:
 
   - **(b)** in any other case, to a fine not exceeding $1,000.
 
-- **(3)** Every body corporate who commits an offence against subsection (1) of this section is liable,—
+- **(3)** Every body corporate who commits an offence against subsection (1) is liable,—
 
-  - **(a)** in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $10,000:
+  - **(a)** in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $10,000:
 
   - **(b)** in any other case, to a fine not exceeding $2,000.
 

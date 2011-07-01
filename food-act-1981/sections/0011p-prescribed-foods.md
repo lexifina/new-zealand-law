@@ -22,11 +22,11 @@
 
   - **(e)** all applicable food standards.
 
-- **(3)** Without limiting subsections (1) and (2) of this section, where,—
+- **(3)** Without limiting subsections (1) and (2), where,—
 
   - **(a)** in order to satisfy the requirements of either of those subsections, a person would normally be required to satisfy an officer with respect to compliance with the Food Hygiene Regulations 1974; and
 
-  - **(b)** by virtue of an exemption granted to that person under Part 1A of this Act, that person is exempt from compliance with those regulations,—
+  - **(b)** by virtue of an exemption granted to that person under Part 1A, that person is exempt from compliance with those regulations,—
 
   that person shall, in addition to satisfying that officer with respect to the other requirements of that subsection, also satisfy that officer, by the production of such evidence as the officer may reasonably require, that the person will comply in all respects with all relevant conditions of that exemption.
 

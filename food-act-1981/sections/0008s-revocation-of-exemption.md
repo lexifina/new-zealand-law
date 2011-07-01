@@ -1,8 +1,8 @@
 # Section 8S: Revocation of exemption
 
-- **(1)** Subject to subsection (3) of this section, a territorial authority may at any time, by notice in writing to the holder of an exemption, revoke an exemption granted by that territorial authority under section 8N of this Act.
+- **(1)** Subject to subsection (3), a territorial authority may at any time, by notice in writing to the holder of an exemption, revoke an exemption granted by that territorial authority under section 8N.
 
-- **(2)** Without limiting the generality of subsection (1) of this section, a territorial authority may revoke an exemption if the territorial authority is satisfied—
+- **(2)** Without limiting the generality of subsection (1), a territorial authority may revoke an exemption if the territorial authority is satisfied—
 
   - **(a)** that the holder of the exemption has failed to comply with any condition of the exemption; or
 

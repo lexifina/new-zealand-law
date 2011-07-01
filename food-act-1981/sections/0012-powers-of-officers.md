@@ -24,7 +24,7 @@
 
   - **(d)** examine any article to which this section applies:
 
-  - **(e)** subject to sections 20 and 21 of this Act, purchase or take samples of—
+  - **(e)** subject to sections 20 and 21, purchase or take samples of—
 
     - **(i)** any food that the officer reasonably believes to be intended for sale or to have been sold; or
 
@@ -46,7 +46,7 @@
 
     and direct the owner of the plant, machinery, equipment, or other article to refrain from using it and to detain it for such time as may be necessary to obtain results of analysis or (where analysis is not appropriate) to take any necessary remedial action, but in no case longer than 14 days:
 
-  - **(i)** seize and detain any article to which this section applies, not being an article of a kind referred to in paragraph (h)(i) of this subsection, by means of or in relation to which the officer reasonably believes an offence against this Act or against any regulations made under this Act has been committed:
+  - **(i)** seize and detain any article to which this section applies, not being an article of a kind referred to in paragraph (h)(i), by means of or in relation to which the officer reasonably believes an offence against this Act or against any regulations made under this Act has been committed:
 
   - **(j)** seize and detain any advertising material or labelling material that contravenes or does not comply with the requirements of this Act or any regulations or food standards made under this Act relating to advertisements or labels:
 

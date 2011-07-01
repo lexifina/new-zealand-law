@@ -2,9 +2,9 @@
 
 - **(1)** The Minister may at any time amend or revoke any food standard.
 
-- **(2)** Subject to subsection (3) of this section, the provisions of sections 11E to 11K of this Act shall apply in respect of any amendment or revocation of any food standard.
+- **(2)** Subject to subsection (3), the provisions of sections 11E to 11K shall apply in respect of any amendment or revocation of any food standard.
 
-- **(3)** Nothing in section 11E(2) of this Act applies in respect of any amendment to any food standard to correct any obvious mistake (including, without limitation, grammatical and typographical errors or omissions).
+- **(3)** Nothing in section 11E(2) applies in respect of any amendment to any food standard to correct any obvious mistake (including, without limitation, grammatical and typographical errors or omissions).
 
 ## History
 

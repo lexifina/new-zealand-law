@@ -2,7 +2,7 @@
 
 - **(1)** Any person who makes an election may at any time revoke that election by recording an entry to that effect in the register in which the election is recorded.
 
-- **(2)** Every such entry made pursuant to subsection (1) of this section—
+- **(2)** Every such entry made pursuant to subsection (1)—
 
   - **(a)** shall be in the prescribed form (if any); and
 

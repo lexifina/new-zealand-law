@@ -1,4 +1,4 @@
-# Section 4: What constitutes *sale*
+# Section 4: What constitutes sale
 
 - **(1)** In this Act, unless the context otherwise requires, **sell** means sell for human consumption or use; and includes—
 

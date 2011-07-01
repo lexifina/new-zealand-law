@@ -1,6 +1,6 @@
 # Section 11ZD: Register of elections
 
-- **(1)** During the transition period, and for a period of not less than 1 year after the expiry of the transition period, every person who makes an election shall cause to be kept and maintained a register in which is recorded—
+- **(1)** During the transition period, and for a period of not less than 1 year after the expiry of the transition period, every person who makes an election shall cause to be kept and maintained a register in which is recorded—
 
   - **(a)** the details of each such election made by that person; and
 
@@ -18,9 +18,9 @@
 
   - **(b)** permit the officer to examine the register; and
 
-  - **(c)** permit the officer to produce or make a print-out or copy of the register or any part of the register.
+  - **(c)** permit the officer to produce or make a printout or copy of the register or any part of the register.
 
-- **(4)** Section 12(3) of this Act applies, with all necessary modifications, in respect of the exercise by an officer of any powers under subsection (3) of this section.
+- **(4)** Section 12(3) applies, with all necessary modifications, in respect of the exercise by an officer of any powers under subsection (3).
 
 ## History
 

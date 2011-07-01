@@ -8,7 +8,7 @@
 
   no person shall sell any article under such a name or description as to lead an intending purchaser to believe that the intending purchaser is purchasing that kind of food unless the article complies with the standard.
 
-- **(2)** If a person sells an article to a purchaser in response to a request for a food of a kind for which a standard is prescribed by or under regulations made under this Act or by any food standard, the first-mentioned person shall be deemed to sell a food of that kind and under such description as is specified in subsection (1) of this section unless that person clearly notifies the purchaser at the time of sale that the article is not of that kind.
+- **(2)** If a person sells an article to a purchaser in response to a request for a food of a kind for which a standard is prescribed by or under regulations made under this Act or by any food standard, the first-mentioned person shall be deemed to sell a food of that kind and under such description as is specified in subsection (1) unless that person clearly notifies the purchaser at the time of sale that the article is not of that kind.
 
 - **(3)** Notwithstanding that a food otherwise complies with the standard prescribed for that kind of food by or under regulations made under this Act or by any food standard, it shall be deemed not to comply with that standard if anything has been added to it—
 
@@ -36,13 +36,13 @@
 
 - **(5)** Every individual who contravenes any of the provisions of this section commits an offence and is liable,—
 
-  - **(a)** in any case where the Court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
+  - **(a)** in any case where the court is satisfied that the individual intended to commit the offence, to a fine not exceeding $5,000:
 
   - **(b)** in any other case, to a fine not exceeding $3,000.
 
 - **(6)** Every body corporate who contravenes any of the provisions of this section commits an offence and is liable,—
 
-  - **(a)** in any case where the Court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
+  - **(a)** in any case where the court is satisfied that the body corporate intended to commit the offence, to a fine not exceeding $20,000:
 
   - **(b)** in any other case, to a fine not exceeding $5,000.
 

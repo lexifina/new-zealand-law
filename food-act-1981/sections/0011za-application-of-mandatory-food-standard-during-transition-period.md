@@ -1,6 +1,6 @@
 # Section 11ZA: Application of mandatory food standard during transition period
 
-Notwithstanding section 11S of this Act, where a mandatory food standard applies in respect of any food, then, during the transition period,—
+Notwithstanding section 11S, where a mandatory food standard applies in respect of any food, then, during the transition period,—
 
 - **(a)** that food standard shall apply, in accordance with the terms of that food standard, in respect of—
 

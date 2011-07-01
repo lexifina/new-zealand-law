@@ -1,6 +1,6 @@
 # Section 11B: Purposes of this Part
 
-The purposes of this Part of this Act are—
+The purposes of this Part are—
 
 - **(a)** to provide for greater flexibility in the regulatory arrangements relating to food manufactured or prepared for sale or sold in New Zealand, or imported into New Zealand, having due regard to the following matters:
 
@@ -12,7 +12,7 @@ The purposes of this Part of this Act are—
 
   - **(iv)** the need to give effect to New Zealand's obligations under any relevant international treaty, agreement, convention, or protocol; and
 
-- **(b)** in particular, to give effect to the Australia-New Zealand Joint Food Standards Agreement.
+- **(b)** in particular, to give effect to the Australia - New Zealand Joint Food Standards Agreement.
 
 ## History
 

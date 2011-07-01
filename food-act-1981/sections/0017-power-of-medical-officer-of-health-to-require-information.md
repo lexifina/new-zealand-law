@@ -1,6 +1,6 @@
-# Section 17: Power of Medical Officer of Health or the Director to require information
+# Section 17: Power of Medical Officer of Health to require information
 
-- **(1)** Without limiting section 12 of this Act, where the Medical Officer of Health or the Director reasonably suspects that any person is in possession—
+- **(1)** Without limiting section 12, where the Medical Officer of Health or the Director reasonably suspects that any person is in possession—
 
   - **(a)** of any food for the purpose of sale; or
 
@@ -20,7 +20,7 @@
 
 ## History
 
-- Section 17(1): amended, on 1 July 1996, by section 14 of the Food Amendment Act 1996 (1996 No 41).
 - Section 17(1): amended, on 1 July 2002, by Schedule 1 of the Food Amendment Act 2002 (2002 No 26).
+- Section 17(1): amended, on 1 July 1996, by section 14 of the Food Amendment Act 1996 (1996 No 41).
 - Section 17(2): amended, on 1 July 2002, by Schedule 1 of the Food Amendment Act 2002 (2002 No 26).
-- Section 17(4): repealed, on 1 April 1987, by section 6 of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 17(4): repealed, on 1 April 1987, by section 25(1) of the Official Information Amendment Act 1987 (1987 No 8).

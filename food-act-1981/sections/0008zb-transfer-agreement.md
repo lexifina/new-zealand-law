@@ -1,6 +1,6 @@
 # Section 8ZB: Transfer agreement
 
-A transfer of functions, powers, and duties under section 8ZA of this Act shall be made—
+A transfer of functions, powers, and duties under section 8ZA shall be made—
 
 - **(a)** by agreement between the territorial authorities concerned or, as the case requires, between the territorial authority concerned and the Director-General; and
 

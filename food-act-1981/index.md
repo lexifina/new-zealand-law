@@ -13,8 +13,8 @@
 *Application*
 
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
-- [Section 4: What constitutes *sale*](sections/0004-what-constitutes-sale.md)
-- [Section 4A: Meaning of *food safety programme*](sections/0004a-meaning-of-food-safety-programme.md)
+- [Section 4: What constitutes sale](sections/0004-what-constitutes-sale.md)
+- [Section 4A: Meaning of food safety programme](sections/0004a-meaning-of-food-safety-programme.md)
 - [Section 5: Food offered as prizes](sections/0005-food-offered-as-prizes.md)
 
 *Administration*
@@ -26,7 +26,7 @@
 
 ### Part 1A: Exemptions from Food Hygiene Regulations 1974
 
-> Part 1A: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+> Part 1A: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
 > Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
@@ -51,6 +51,15 @@
 > Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
 
 > Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+
+> Heading: inserted, on 1 July 1997, by section 3 of the Food Amendment Act (No 2) 1996 (1996 No 97).
+
+
+*Purpose*
 
 - [Section 8A: Purpose](sections/0008a-purpose.md)
 - [Section 8AA: Relationship between this Part and Animal Products Act 1999](sections/0008aa-relationship-between-this-part-and-animal-products-act-1999.md)
@@ -242,7 +251,7 @@
 - [Section 15: Seizure and destruction of decayed or putrified food](sections/0015-seizure-and-destruction-of-decayed-or-putrified-food.md)
 - [Section 15A: Power to issue search warrant even though offence not imprisonable](sections/0015a-power-to-issue-search-warrant-even-though-offence-not-imprisonable.md)
 - [Section 16: District Court may order return of property or compensation](sections/0016-district-court-may-order-return-of-property-or-compensation.md)
-- [Section 17: Power of Medical Officer of Health or the Director to require information](sections/0017-power-of-medical-officer-of-health-or-the-director-to-require-informat.md)
+- [Section 17: Power of Medical Officer of Health to require information](sections/0017-power-of-medical-officer-of-health-to-require-information.md)
 - [Section 18: Power to require name and address of seller](sections/0018-power-to-require-name-and-address-of-seller.md)
 - [Section 19: Source of information or reports need not be disclosed](sections/0019-source-of-information-or-reports-need-not-be-disclosed.md)
 - [Section 20: Procuring of samples for analysis](sections/0020-procuring-of-samples-for-analysis.md)

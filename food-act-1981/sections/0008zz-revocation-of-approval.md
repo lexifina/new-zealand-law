@@ -1,6 +1,6 @@
 # Section 8ZZ: Revocation of approval
 
-- **(1)** Subject to subsection (2) of this section, the Director-General may at any time, by notice in writing to the holder of an approval granted under section 8ZV of this Act, revoke that approval if the Director-General is satisfied—
+- **(1)** Subject to subsection (2), the Director-General may at any time, by notice in writing to the holder of an approval granted under section 8ZV, revoke that approval if the Director-General is satisfied—
 
   - **(a)** that the holder of the approval is not a fit and proper person to carry out audits of food safety programmes adopted by persons who hold exemptions; or
 

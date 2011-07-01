@@ -1,6 +1,6 @@
 # Section 8ZW: Integrity of audit process
 
-- **(1)** Without limiting subsection (3) of section 8ZV of this Act, in determining whether or not to grant an approval under that section, the Director-General shall take into account the need to ensure the integrity of the audit process, and, in particular, the need to ensure that—
+- **(1)** Without limiting subsection (3) of section 8ZV, in determining whether or not to grant an approval under that section, the Director-General shall take into account the need to ensure the integrity of the audit process, and, in particular, the need to ensure that—
 
   - **(a)** an approved auditor maintains an appropriate degree of impartiality and independence in carrying out the auditor's duties; and
 
@@ -12,7 +12,7 @@
 
     - **(iii)** any involvement, by the auditor, in the design or implementation of any food safety programme, other than involvement arising in the normal course of auditing a food safety programme.
 
-- **(2)** Without limiting section 8ZX of this Act, it shall be a condition of every approval granted under section 8ZV of this Act that the approved auditor must—
+- **(2)** Without limiting section 8ZX, it shall be a condition of every approval granted under section 8ZV that the approved auditor must—
 
   - **(a)** maintain an appropriate degree of impartiality and independence in carrying out the auditor's duties; and
 

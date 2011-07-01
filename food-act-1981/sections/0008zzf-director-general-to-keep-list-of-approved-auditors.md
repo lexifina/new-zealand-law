@@ -1,10 +1,10 @@
 # Section 8ZZF: Director-General to keep list of approved auditors
 
-- **(1)** The Director-General shall cause to be kept and maintained a list of every holder of an approval granted under section 8ZV of this Act.
+- **(1)** The Director-General shall cause to be kept and maintained a list of every holder of an approval granted under section 8ZV.
 
 - **(2)** The Director-General—
 
-  - **(a)** shall make the list maintained pursuant to subsection (1) of this section available for public inspection, without fee, during ordinary office hours at the head office of the Ministry at Wellington; and
+  - **(a)** shall make the list maintained pursuant to subsection (1) available for public inspection, without fee, during ordinary office hours at the head office of the Ministry at Wellington; and
 
   - **(b)** shall supply to any person, on request and without fee, a copy of that list.
 

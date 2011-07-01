@@ -1,6 +1,6 @@
 # Section 11N: Director-General not to delegate power to issue emergency food standards
 
-- **(1)** Notwithstanding anything in section 41 of the State Sector Act 1988, the Director-General shall not delegate to any other person the power conferred on the Director-General by section 11M of this Act.
+- **(1)** Notwithstanding anything in section 41 of the State Sector Act 1988, the Director-General shall not delegate to any other person the power conferred on the Director-General by section 11M.
 
 - **(2)** Nothing in this section limits section 40 of the State Sector Act 1988.
 

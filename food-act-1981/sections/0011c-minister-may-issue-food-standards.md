@@ -2,7 +2,7 @@
 
 - **(1)** The Minister may from time to time issue standards in respect of food manufactured or prepared for sale or sold in New Zealand, or imported into New Zealand.
 
-- **(2)** Without limiting the generality of subsection (1) of this section, standards may be issued under that subsection for the purposes of, or in relation to, all or any of the following:
+- **(2)** Without limiting the generality of subsection (1), standards may be issued under that subsection for the purposes of, or in relation to, all or any of the following:
 
   - **(a)** food safety:
 

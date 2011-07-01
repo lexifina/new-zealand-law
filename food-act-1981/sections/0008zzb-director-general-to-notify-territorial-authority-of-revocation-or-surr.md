@@ -1,6 +1,6 @@
 # Section 8ZZB: Director-General to notify territorial authority of revocation or surrender of approval
 
-Where an approval granted under section 8ZV of this Act is revoked or surrendered, the Director-General shall, as soon as practicable, notify that fact to every territorial authority.
+Where an approval granted under section 8ZV is revoked or surrendered, the Director-General shall, as soon as practicable, notify that fact to every territorial authority.
 
 ## History
 

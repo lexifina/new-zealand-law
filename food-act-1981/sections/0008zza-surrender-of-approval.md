@@ -1,8 +1,8 @@
 # Section 8ZZA: Surrender of approval
 
-- **(1)** Subject to this section, the holder of an approval granted under section 8ZV of this Act may at any time surrender that approval by notice in writing to that effect sent to the Director-General.
+- **(1)** Subject to this section, the holder of an approval granted under section 8ZV may at any time surrender that approval by notice in writing to that effect sent to the Director-General.
 
-- **(2)** The surrender shall take effect on the expiry of 3 months after the date of the receipt of the notice by the Director-General, or on such earlier date as the Director-General may approve.
+- **(2)** The surrender shall take effect on the expiry of 3 months after the date of the receipt of the notice by the Director-General, or on such earlier date as the Director-General may approve.
 
 - **(3)** On or before the surrender takes effect, the holder of the approval shall send the approval to the Director-General.
 

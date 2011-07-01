@@ -1,10 +1,10 @@
 # Section 8ZA: Transfer of functions
 
-- **(1)** Subject to subsections (2) and (3) of this section, a territorial authority that has functions, powers, and duties under this Part of this Act may, in accordance with this section, transfer those functions, powers, and duties to another territorial authority or to the Director-General.
+- **(1)** Subject to subsections (2) and (3), a territorial authority that has functions, powers, and duties under this Part may, in accordance with this section, transfer those functions, powers, and duties to another territorial authority or to the Director-General.
 
 - **(2)** A territorial authority may not transfer—
 
-  - **(a)** the duty conferred by section 8E(2) of this Act; or
+  - **(a)** the duty conferred by section 8E(2); or
 
   - **(b)** the power of transfer conferred by this section.
 
