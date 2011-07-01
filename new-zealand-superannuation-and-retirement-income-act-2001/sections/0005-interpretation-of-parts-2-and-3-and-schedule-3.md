@@ -38,7 +38,7 @@
 
   - **(a)** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and
 
-  - **(b)** includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard (within the meaning of section 2(1) of the Financial Reporting Act 1993).
+  - **(b)** includes an entity that is classified as a subsidiary in any relevant financial reporting standard (within the meaning of section 2(1) of the Financial Reporting Act 1993).
 
 - **(2)** In this Act, unless the context otherwise requires, the terms **Crown**, **Crown Bank Account**, **expenses**, **financial year**, **Government**, **public money**, and **Treasury** have the meanings given to them by section 2(1) of the Public Finance Act 1989.
 
@@ -46,4 +46,5 @@
 
 - Section 5(1) *board*: amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) *net cost*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 5(1) *subsidiary* paragraph (b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 5(2): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

@@ -8,7 +8,7 @@
 
   - **(a)** the entity is a subsidiary of the Fund; or
 
-  - **(b)** the Fund controls the entity within the meaning of any relevant approved financial reporting standard (within the meaning of section 2(1) of the Financial Reporting Act 1993); or
+  - **(b)** the Fund controls the entity within the meaning of any relevant financial reporting standard (within the meaning of section 2(1) of the Financial Reporting Act 1993); or
 
   - **(c)** the Fund can control directly or indirectly the composition of the board of the entity within the meaning of sections 7 and 8 of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
@@ -16,4 +16,5 @@
 
 ## History
 
+- Section 59(3)(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 59(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
