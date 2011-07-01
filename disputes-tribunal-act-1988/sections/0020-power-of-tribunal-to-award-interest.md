@@ -17,3 +17,4 @@
 ## History
 
 - Section 20(4): amended, on 19 December 2002, by section 6 of the Disputes Tribunals Amendment Act 2002 (2002 No 80).
+- Section 20(5): 5.0% per year prescribed as the rate for the purposes of section 20(5), on 1 July 2011, by clause 4 of the Disputes Tribunals (Prescribed Rate of Interest) Order 2011 (SR 2011/175).

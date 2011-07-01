@@ -10,7 +10,7 @@
 
     - **(ii)** not having lodged or attempted to lodge the claim pursuant to subparagraph (i), satisfies the Tribunal at a hearing—
 
-      that the claim is in the nature of a counterclaim by a respondent against an applicant; or
+    that the claim is in the nature of a counterclaim by a respondent against an applicant; or
 
   - **(c)** the claim is transferred to a Tribunal pursuant to section 37.
 
