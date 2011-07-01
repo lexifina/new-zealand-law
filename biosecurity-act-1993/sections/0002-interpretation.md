@@ -16,7 +16,7 @@
 
   **authorised person** means a person for the time being appointed an authorised person under section 103
 
-  **Authority** means the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996
+  **Authority** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
   **biosecurity clearance** means a clearance under section 26 for the entry of goods into New Zealand
 
@@ -276,7 +276,7 @@
 
 ## History
 
-- Section 2(1) *Authority*: inserted, on 29 July 1998, by section 128(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *Authority*: substituted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 2(1) *biosecurity control area*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *border infringement offence*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 2(1) *confine*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
