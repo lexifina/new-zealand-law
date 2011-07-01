@@ -1,7 +1,7 @@
 # Section 17: Certificates of Board
 
-Section 34(1) is amended by inserting the following paragraph after paragraph (b):
+*[repealed]*
 
-- **(ba)** the granting, amendment, or revocation of an exemption under section 29A or the accounting period or interim accounting period in relation to which an exemption under that section applies; or
+## History
 
-.
+- Section 17: repealed (without coming into force), on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).

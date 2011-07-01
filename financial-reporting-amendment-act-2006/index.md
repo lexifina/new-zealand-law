@@ -16,11 +16,11 @@
 - [Section 10: Obligation to prepare group financial statements](sections/0010-obligation-to-prepare-group-financial-statements.md)
 - [Section 11: New sections 19 and 19A substituted](sections/0011-new-sections-19-and-19a-substituted.md)
 - [Section 12: Fees](sections/0012-fees.md)
-- [Section 13: Functions of Board](sections/0013-functions-of-board.md)
-- [Section 14: New sections 29A to 29D inserted](sections/0014-new-sections-29a-to-29d-inserted.md)
-- [Section 15: Consultation](sections/0015-consultation.md)
-- [Section 16: New section 33 substituted](sections/0016-new-section-33-substituted.md)
-- [Section 17: Certificates of Board](sections/0017-certificates-of-board.md)
+- [Section 13: Functions of Board](sections/0013-functions-of-board.md) *(repealed)*
+- [Section 14: New sections 29A to 29D inserted](sections/0014-new-sections-29a-to-29d-inserted.md) *(repealed)*
+- [Section 15: Consultation](sections/0015-consultation.md) *(repealed)*
+- [Section 16: New section 33 substituted](sections/0016-new-section-33-substituted.md) *(repealed)*
+- [Section 17: Certificates of Board](sections/0017-certificates-of-board.md) *(repealed)*
 - [Section 18: New sections 35A to 35E inserted](sections/0018-new-sections-35a-to-35e-inserted.md)
 - [Section 19: Offences by directors of overseas companies and subsidiaries of overseas companies](sections/0019-offences-by-directors-of-overseas-companies-and-subsidiaries-of-overse.md)
 - [Section 20: New sections 41A to 41D inserted](sections/0020-new-sections-41a-to-41d-inserted.md)

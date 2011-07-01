@@ -1,7 +1,7 @@
 # Section 13: Functions of Board
 
-Section 24(1) is amended by inserting the following paragraph after paragraph (e):
+*[repealed]*
 
-- **(ea)** to grant exemptions under section 29A:
+## History
 
-.
+- Section 13: repealed (without coming into force), on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
