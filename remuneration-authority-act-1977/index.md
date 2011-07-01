@@ -26,7 +26,7 @@
 - [Section 16: Publication of determinations fixing Parliamentary salary and allowances](sections/0016-publication-of-determinations-fixing-parliamentary-salary-and-allowanc.md)
 - [Section 17: Provisions relating to Parliamentary and judicial superannuation](sections/0017-provisions-relating-to-parliamentary-and-judicial-superannuation.md)
 - [Section 17A: Obligation to consult before making determinations about Parliamentary salaries and allowances](sections/0017a-obligation-to-consult-before-making-determinations-about-parliamentary.md)
-- [Section 18: Criteria for Authority](sections/0018-criteria-for-authority.md)
+- [Section 18: Criteria of Authority](sections/0018-criteria-of-authority.md)
 - [Section 18A: Countervailing economic conditions](sections/0018a-countervailing-economic-conditions.md)
 - [Section 19: Frequency of adjustments](sections/0019-frequency-of-adjustments.md)
 - [Section 20: Interim adjustments](sections/0020-interim-adjustments.md) *(repealed)*
@@ -50,7 +50,7 @@
 ### Schedules
 
 - [Schedule 1: Corporations and bodies whose highest paid executive officers' remuneration is to be determined by Authority](schedules/0001-corporations-and-bodies-whose-highest-paid-executive-officers-remunera.md) *(repealed)*
-- [Schedule 2: University positions the salaries for which are to be determined by Higher Salaries Commission](schedules/0002-university-positions-the-salaries-for-which-are-to-be-determined-by-hi.md) *(repealed)*
+- [Schedule 2: University positions the remuneration for which is to be determined by Higher Salaries Commission](schedules/0002-university-positions-the-remuneration-for-which-is-to-be-determined-by.md) *(repealed)*
 - [Schedule 3: Local authorities whose chief executive officers' remuneration is to be determined by Higher Salaries Commission](schedules/0003-local-authorities-whose-chief-executive-officers-remuneration-is-to-be.md) *(repealed)*
 - [Schedule 4: Officers whose remuneration is to be determined by Authority](schedules/0004-officers-whose-remuneration-is-to-be-determined-by-authority.md)
 - [Schedule 5: Enactments amended](schedules/0005-enactments-amended.md)

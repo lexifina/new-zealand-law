@@ -1,10 +1,10 @@
 # Section 19: Frequency of adjustments
 
+- **(1A)** This section applies to determinations other than those under section 12(1)(b) or section 12(1)(ba) or section 12B(2).
+
 - **(1)** Subject to subsection (4), every determination shall specify the date on which it expires and shall continue in force at least until the close of that date.
   The Authority may issue separate determinations, at different times, for the different positions under the jurisdiction of the Authority.
   The Authority may make a determination before or after the date upon which that determination is to come into force.
-
-- **(1A)** This section applies to determinations other than those under section 12(1)(b) or section 12(1)(ba) or section 12B(2).
 
 - **(2)** No determination, or any part of it, shall come into force earlier than the date of the expiry of the currency of the existing determination being wholly or partially superseded by the first-mentioned determination.
 
@@ -23,8 +23,8 @@
 ## History
 
 - Section 19: substituted, on 1 April 1988, by section 8(1) of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
-- Section 19(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(1A): inserted, on 1 July 1992, by section 6 of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 19(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(4)(c): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 19(5): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

@@ -1,4 +1,4 @@
-# Schedule 2: University positions the salaries for which are to be determined by Higher Salaries Commission
+# Schedule 2: University positions the remuneration for which is to be determined by Higher Salaries Commission
 
 *[repealed]*
 

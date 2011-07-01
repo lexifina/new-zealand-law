@@ -16,4 +16,4 @@
 
 - Section 12A: inserted, on 11 November 1982, by section 3 of the Higher Salaries Commission Amendment Act 1982 (1982 No 40).
 - Section 12A(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 12(3): repealed, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 12A(3): repealed, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

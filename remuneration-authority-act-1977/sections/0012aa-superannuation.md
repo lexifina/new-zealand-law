@@ -26,5 +26,5 @@
 
 ## History
 
-- Section 12AA: inserted, on 1 July 1992, by section 2 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
+- Section 12AA: inserted (with effect on 1 July 1992), on 18 December 1992, by section 2 of the Higher Salaries Commission Amendment Act (No 2) 1992 (1992 No 130).
 - Section 12AA(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

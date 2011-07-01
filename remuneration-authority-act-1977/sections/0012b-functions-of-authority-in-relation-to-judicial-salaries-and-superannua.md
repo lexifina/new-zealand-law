@@ -22,7 +22,7 @@
 
   - **(a)** the superannuation rights and obligations of the judicial officers specified in subsection (1) who are contributors under Part 4 or Part 5 or Part 5A of the Government Superannuation Fund Act 1956, being rights fixed at the commencement of this Act by any of those Parts and other provisions of that Act; and
 
-  - **(b)** the superannuation rights and obligations of those judicial officers specified in subsection (1) who are not contributors under Part 4 or Part 5 or Part 5A of the Government Superannuation Fund Act 1956:
+  - **(b)** the superannuation rights and obligations of those judicial officers specified in subsection (1) who are not contributors under Part 4 or Part 5 or Part 5A of the Government Superannuation Fund Act 1956.
 
 - **(3)** The Authority shall, in making a determination under subsection (2)(b), determine—
 
@@ -45,13 +45,14 @@
 ## History
 
 - Section 12B: substituted, on 1 July 1992, by section 3(1) of the Higher Salaries Commission Amendment Act 1992 (1992 No 66).
+- Section 12B heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(1)(a): substituted, on 1 January 2004, by section 48(1) of the Supreme Court Act 2003 (2003 No 53).
 - Section 12B(1)(aa): inserted, on 1 July 2009, by section 35 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 12(1)(b): amended, on 2 September 1996, pursuant to section 6(2)(b) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 12B(1)(b): amended, on 2 September 1996, pursuant to section 6(2)(b) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 12B(1)(ba): inserted, on 1 July 2009, by section 87 of the Court Martial Act 2007 (2007 No 101).
 - Section 12B(1)(e): substituted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
-- Section 12B(1)(f): inserted, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
+- Section 12B(1)(f): added, on 1 July 2007, by section 146 of the Coroners Act 2006 (2006 No 38).
 - Section 12B(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 12B(2)(b): substituted, on 1 October 1995, by section 32(2) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
 - Section 12B(3): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

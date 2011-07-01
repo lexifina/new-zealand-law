@@ -1,6 +1,6 @@
 # Section 11: Staff of Authority
 
-There shall from time to time be appointed by the chief executive of the Department of Labour such employees of the Department as may be necessary to enable the Authority to exercise its functions and powers.
+There shall from time to time be appointed by the chief executive of the Department of Labour such employees of the department as may be necessary to enable the Authority to exercise its functions and powers.
 
 ## History
 

@@ -1,4 +1,4 @@
-# Section 18: Criteria for Authority
+# Section 18: Criteria of Authority
 
 - **(1)** In determining any remuneration under section 12(1)(a) or section 12B(1), or under any other enactment, the Authority shall have regard in particular to the following criteria:
 
@@ -21,4 +21,7 @@
 ## History
 
 - Section 18: substituted, on 1 April 1988, by section 7 of the Higher Salaries Commission Amendment Act 1988 (1988 No 24).
-- Section 18: amended, on 1 April 2003, pursuant to section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 18 heading: amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 18(1): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 18(2): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 18(2)(b): amended, on 1 April 2003, by section 3(2) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).

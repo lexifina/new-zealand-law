@@ -2,34 +2,74 @@
 
 *Made under s 33(1)*
 
-### Fees and Travelling Allowances Act 1951 (1951 No 79) (RS 1957 Vol 4, p 853)
+### Civil List Act 1950 (1950 No 99) (1957 Reprint, Vol 2, p 119)
 
 *Amendment(s) incorporated in the Act(s)*.
 
-> Parts of this Schedule have been repealed by the following enactments:
+### Consumer Council Act 1966 (1966 No 21)
 
-> Civil List Act 1979, section 26(1).
+*Amendment(s) incorporated in the Act(s)*.
 
-> Education Amendment Act 1990, section 50(5).
+### Fees and Travelling Allowances Act 1951 (1951 No 79) (1957 Reprint, Vol 4, p 853)
 
-> Health Service Personnel Act 1983, section 65(1).
+*Amendment(s) incorporated in the Act(s)*.
 
-> Higher Salaries Commission Amendment Act 1980, section 7(a).
+### Hospitals Act 1957 (1957 No 40) (Reprinted 1970, Vol 3, p 1865)
 
-> Higher Salaries Commission Amendment Act (No 2) 1985, section 9(3).
+*Amendment(s) incorporated in the Act(s)*.
 
-> Human Rights Act 1993, section 146.
+### Human Rights Commission Act 1977 (1977 No 49)
 
-> Labour Department Amendment Act 1979, section 2(3).
+*Amendment(s) incorporated in the Act(s)*.
 
-> Ministry of Energy Act 1977, section 21(2) (impliedly).
+### Labour Department Act 1954 (1954 No 71) (1957 Reprint, Vol 6, p 829)
 
-> New Zealand Import-Export Corporation Amendment Act Act 1987, section 3(3).
+*Amendment(s) incorporated in the Act(s)*.
 
-> Public Finance Act 1977, section 163(1) (impliedly).
+### Natural Gas Corporation Act 1967 (1967 No 41)
 
-> Reserve Bank of New Zealand Act 1989, section 3.
+*Amendment(s) incorporated in the Act(s)*.
 
-> Vocational Training Council Amendment Act 1981, section 4(2).
+### New Zealand Export-Import Corporation Act 1974 (1974 No 2)
 
-> Waterfront Industry Commission Amendment Act 1980, section 9(2).
+*Amendment(s) incorporated in the Act(s)*.
+
+### Ombudsmen Act 1975 (1975 No 9)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Public Finance Act 1977 (1977 No 65)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Public Revenues Act 1953 (1953 No 73) (Reprinted 1965, Vol 3, p 1547)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Race Relations Act 1971 (1971 No 150)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Reserve Bank of New Zealand Act 1964 (1964 No 134) (Reprinted 1974, Vol 3, p 2439)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### State Services Act 1962 (1962 No 132) (Reprinted 1971, Vol 4, p 2533)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Trades Certification Act 1966 (1966 No 6)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Universities Act 1961 (1961 No 54)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Vocational Training Council Act 1968 (1968 No 12)
+
+*Amendment(s) incorporated in the Act(s)*.
+
+### Waterfront Industry Act 1976 (1976 No 72)
+
+*Amendment(s) incorporated in the Act(s)*.
