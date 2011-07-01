@@ -1,6 +1,6 @@
 # Section 28: Delegation of functions or powers of appropriate Minister
 
-- **(1)** The appropriate Minister in relation to a Department may from time to time, either generally or particularly, delegate to the chief executive of that Department all or any of the Minister's functions and powers under this Act or any other Act, including functions or powers delegated to the Minister under this Act or any other Act.
+- **(1)** The appropriate Minister in relation to a department may from time to time, either generally or particularly, delegate to the chief executive of that department all or any of the Minister's functions and powers under this Act or any other Act, including functions or powers delegated to the Minister under this Act or any other Act.
 
 - **(2)** Every delegation under this section shall be in writing.
 

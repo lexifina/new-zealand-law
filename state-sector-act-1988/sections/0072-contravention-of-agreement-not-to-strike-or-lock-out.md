@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 72: repealed, on 15 May 1991, by section 7 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 72: repealed, on 15 May 1991, by section 7 of the State Sector Amendment Act 1991 (1991 No 31).

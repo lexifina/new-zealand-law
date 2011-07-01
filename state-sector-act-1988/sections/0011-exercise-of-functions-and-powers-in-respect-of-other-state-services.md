@@ -1,12 +1,12 @@
 # Section 11: Exercise of functions and powers in respect of other State services
 
-- **(1)** The Prime Minister may from time to time direct the Commissioner in writing, to carry out, in respect of any part of the State services that does not form part of the Public Service, any of the functions and powers conferred on the Commissioner by any provision of sections 6 to 10 of this Act.
+- **(1)** The Prime Minister may from time to time direct the Commissioner in writing, to carry out, in respect of any part of the State services that does not form part of the Public Service, any of the functions and powers conferred on the Commissioner by any provision of sections 6 to 10.
 
-- **(2)** Sections 6 to 10 of this Act shall apply, for the purposes of any direction under subsection (1) of this section, with all necessary modifications and as if the part of the State services to which the direction relates were a Department.
+- **(2)** Sections 6 to 10 shall apply, for the purposes of any direction under subsection (1), with all necessary modifications and as if the part of the State services to which the direction relates were a department.
 
 - **(3)** The Commissioner shall comply with that direction and shall have all necessary powers to enable the Commissioner to do so.
 
-- **(4)** The Commissioner may, if requested by the head of any part of the State services, and must, if requested by the Minister in charge of, or responsible for, any part of the State services, exercise in respect of that part of the State services any of the functions and powers that the Commissioner may exercise in respect of Departments under any provision of sections 6 to 8.
+- **(4)** The Commissioner may, if requested by the head of any part of the State services, and must, if requested by the Minister in charge of, or responsible for, any part of the State services, exercise in respect of that part of the State services any of the functions and powers that the Commissioner may exercise in respect of departments under any provision of sections 6 to 8.
 
 - **(5)** Nothing in this section—
 
@@ -14,11 +14,11 @@
 
   - **(b)** affects or prevents the exercise by any part of the State services that does not form part of the Public Service, or by any officer or employee of any such part of the State services, of any function or power conferred on or belonging to any such part of the State services or any such officer or employee.
 
-- **(6)** The Commissioner may, if requested by the head of any part of the State services that does not form part of the Public Service, or of any corporation listed in the Schedule 1 of the State-Owned Enterprises Act 1986, provide assistance in respect of the conditions of employment of its employees.
+- **(6)** The Commissioner may, if requested by the head of any part of the State services that does not form part of the Public Service, or of any corporation listed in Schedule 1 of the State-Owned Enterprises Act 1986, provide assistance in respect of the conditions of employment of its employees.
 
 ## History
 
-- Section 11: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 11(4): substituted, on 25 January 2005, by section 8(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 11(5)(a): amended, on 25 January 2005, by section 8(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 11(6): added, on 25 January 2005, by section 8(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 11: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 11(4): substituted, on 25 January 2005, by section 8(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 11(5)(a): amended, on 25 January 2005, by section 8(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 11(6): added, on 25 January 2005, by section 8(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

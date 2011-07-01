@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 77I: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+- Section 77I: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).

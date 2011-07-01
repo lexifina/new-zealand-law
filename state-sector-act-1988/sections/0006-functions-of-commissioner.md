@@ -10,7 +10,7 @@ The principal functions of the Commissioner are—
 
   - **(iii)** the co-ordination of the activities of departments and other agencies:
 
-- **(b)** to review the performance of each Department, including the discharge by the chief executive of his or her functions:
+- **(b)** to review the performance of each department, including the discharge by the chief executive of his or her functions:
 
 - **(c)** to appoint chief executives of departments and to negotiate their conditions of employment:
 
@@ -32,10 +32,10 @@ The principal functions of the Commissioner are—
 
 ## History
 
-- Section 6: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 6 heading: amended, on 25 January 2005, by section 5(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(a): substituted, on 25 January 2005, by section 5(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(d): substituted, on 25 January 2005, by section 5(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(h): substituted, on 25 January 2005, by section 5(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(ha): inserted, on 25 January 2005, by section 5(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 6(i): substituted, on 25 January 2005, by section 5(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 6 heading: amended, on 25 January 2005, by section 5(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(a): substituted, on 25 January 2005, by section 5(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(d): substituted, on 25 January 2005, by section 5(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(h): substituted, on 25 January 2005, by section 5(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(ha): inserted, on 25 January 2005, by section 5(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(i): substituted, on 25 January 2005, by section 5(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

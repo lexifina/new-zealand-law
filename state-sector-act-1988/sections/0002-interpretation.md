@@ -4,25 +4,25 @@ In this Act, unless the context otherwise requires,—
 
 **agency** does not include an agency in the private sector
 
-**applicable collective agreement** means the collective agreement that is binding on the relevant union and employer, at the relevant point of time in relation to an employee of the employer who is a member of the union.
+**applicable collective agreement** means the collective agreement that is binding on the relevant union and employer, at the relevant point of time in relation to an employee of the employer who is a member of the union
 
-**appropriate Minister**, in relation to a Department, means—
+**appropriate Minister**, in relation to a department, means—
 
-- **(a)** the Minister responsible for the Department; or
+- **(a)** the Minister responsible for the department; or
 
-- **(b)** where 2 or more Ministers are responsible for different functions of a Department, the Minister responsible for the relevant function of the Department:
+- **(b)** where 2 or more Ministers are responsible for different functions of a department, the Minister responsible for the relevant function of the department
 
 **chief executive**,—
 
-- **(a)** in relation to a Department, means, subject to section 44 of this Act, the person holding office under section 31 of this Act, as the chief executive of the Department:
+- **(a)** in relation to a department, means, subject to section 44, the person holding office under section 31, as the chief executive of the department:
 
-- **(b)** in relation to a tertiary education institution, means the person appointed as the chief executive of the institution:
+- **(b)** in relation to a tertiary education institution, means the person appointed as the chief executive of the institution
 
 **collective agreement** means an employment agreement that is binding on 1 or more employers and 2 or more employees
 
 **Commission** means the State Services Commission
 
-**Commissioner** means the State Services Commissioner appointed under section 3 of this Act
+**Commissioner** means the State Services Commissioner appointed under section 3
 
 **conditions of employment**—
 
@@ -32,7 +32,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(i)** allowances payable to employees serving outside New Zealand; or
 
-  - **(ii)** other conditions of service of employees serving outside New Zealand:
+  - **(ii)** other conditions of service of employees serving outside New Zealand
 
 **Crown entity**—
 
@@ -42,15 +42,15 @@ In this Act, unless the context otherwise requires,—
 
 **Crown Research Institute** means a Crown Research Institute formed under the Crown Research Institutes Act 1992, or a Crown entity subsidiary of a Crown Research Institute (within the meaning of Part 1 of the Crown Entities Act 2004)
 
-**Department** means any Department specified in Schedule 1 to this Act
+**department** means any department specified in Schedule 1
 
-**Deputy Commissioner** means the Deputy State Services Commissioner appointed under 1section 2 of this Act
+**Deputy Commissioner** means the Deputy State Services Commissioner appointed under section 12
 
 **education service** means—
 
 - **(a)** service in the employment of—
 
-  - **(i)** any state school; or
+  - **(i)** any State school; or
 
   - **(ii)** any integrated school within the meaning of the Private Schools Conditional Integration Act 1975; or
 
@@ -58,9 +58,9 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** any other educational institution for which a separate employer for the purposes of this Act is designated by any enactment or by the Minister:
 
-- **(b)** service as a registered teacher in the employment of any free kindergarten association that controls a free kindergarten within the meaning of section 120 of the Education Act 1989
+- **(b)** service as a registered teacher in the employment of any free kindergarten association that controls a free kindergarten within the meaning of section 120 of the Education Act 1989:
 
-- **(c)** service as a teacher in the employment of the Secretary under section 91N of the Education Act 1989.
+- **(c)** service as a teacher in the employment of the Secretary under section 91N of the Education Act 1989
 
 **employee**, in relation to the State services,—
 
@@ -90,7 +90,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(ii)** where no such person or body is so designated, means any person or body designated for that purpose by the Minister:
 
-- **(e)** in relation to the employment of a person as a teacher under section 91N of the Education Act 1989, means the Secretary (as defined in section 2(1) of that Act).
+- **(e)** in relation to the employment of a person as a teacher under section 91N of the Education Act 1989, means the Secretary (as defined in section 2(1) of that Act)
 
 **employment agreement** means a contract of service
 
@@ -98,27 +98,27 @@ In this Act, unless the context otherwise requires,—
 
 **lockout** has the meaning given to it by section 82 of the Employment Relations Act 2000
 
-**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
+**medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
 **Minister** means the Minister of State Services
 
-**Public Service** means the Public Service as defined in section 27 of this Act
+**Public Service** means the Public Service as defined in section 27
 
 **remuneration** includes—
 
 - **(a)** salary, wages, and other payments, whether in the form of bonuses or otherwise, in return for services; and
 
-- **(b)** benefits and other emoluments (whether in money or not) in return for services:
+- **(b)** benefits and other emoluments (whether in money or not) in return for services
 
-**state services**—
+**State services**—
 
-- **(a)** means all instruments of the Crown in respect of the Government of New Zealand, whether Departments, corporations, agencies, or other instruments; and
+- **(a)** means all instruments of the Crown in respect of the Government of New Zealand, whether departments, corporations, agencies, or other instruments; and
 
 - **(ab)** includes a Crown entity; and
 
 - **(ac)** includes a Crown Research Institute; and
 
-- **(b)** includes the Education service; but
+- **(b)** includes the education service; but
 
 - **(c)** does not include—
 
@@ -130,7 +130,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(iv)** any member of Parliament; or
 
-  - **(v)** any corporation listed in Schedule 1 to the State-Owned Enterprises Act 1986; or
+  - **(v)** any corporation listed in Schedule 1 of the State-Owned Enterprises Act 1986; or
 
   - **(vi)** any tertiary education institution
 
@@ -138,44 +138,44 @@ In this Act, unless the context otherwise requires,—
 
 **tertiary education institution** means an institution within the meaning of section 159(1) of the Education Act 1989
 
-**union** means a union registered under Part 4 of the Employment Relations Act 2000
+**union** means a union registered under Part 4 of the Employment Relations Act 2000.
 
 ## History
 
-- Section 2: substituted, on 15 May 1991, by section 2(1) of the State Sector Amendment Act 1991 (1991 No 31).
-- Section 2 *agency*: inserted, on 25 January 2005, by section 4(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *applicable collective agreement*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *applicable collective employment contract*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *chief executive* paragraph (b): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *collective agreement*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *collective employment contract*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24)
-- Section 2 *college of education*: repealed, on 25 January 2005, by section 17(a) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *Crown entity*: inserted, on 25 January 2005, by section 4(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *Crown Research Institute*: inserted, on 25 January 2005, by section 4(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *education service*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *education service* paragraph (a)(iii): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *education service* paragraph (b): amended, on 1 February 2001, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 2 *education service* paragraph (c): added, on 1 February 2001, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 2 *employee* paragraph (b)(ii): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *employer* paragraph (a)(ii): amended, on 22 October 2003, by section 3 of the State Sector Amendment Act (No 2) 2003 (2003 No 98).
-- Section 2 *employer* paragraph (b): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *employer* paragraph (b): amended, on 1 February 2001, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 2 *employer* paragraph (c): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *employer* paragraph (e): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 2 *employment agreement*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *employment contract*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *Health Service*: repealed, on 1 January 2001, by section 108 of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2 *individual employment agreement*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *individual employment contract*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *lockout*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 2 *polytechnic*: repealed, on 25 January 2005, by section 17(a) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *senior executive service*: repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *state services* paragraph (b): amended, on 1 January 2001, by section 108 of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2 *state services* paragraph (ab): inserted, on 25 January 2005, by section 4(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *state services* paragraph (ac): inserted, on 25 January 2005, by section 4(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *state services* paragraph (c)(vi): substituted, on 25 January 2005, by section 4(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *strike*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *tertiary education institution*: inserted, on 25 January 2005, by section 4(5) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 2 *union*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 2 *University*: repealed, on 25 January 2005, by section 17(a) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2: substituted, on 15 May 1991, by section 2(1) of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 2 *agency*: inserted, on 25 January 2005, by section 4(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *applicable collective agreement*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *applicable collective employment contract*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *chief executive* paragraph (b): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *collective agreement*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *collective employment contract*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *college of education*: repealed, on 25 January 2005, by section 17(a) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *Crown entity*: inserted, on 25 January 2005, by section 4(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *Crown Research Institute*: inserted, on 25 January 2005, by section 4(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *education service*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *education service* paragraph (a)(iii): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *education service* paragraph (b): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 2 *education service* paragraph (c): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 2 *employee* paragraph (b)(ii): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *employer* paragraph (a)(ii): amended, on 22 October 2003, by section 3 of the State Sector Amendment Act (No 2) 2003 (2003 No 98).
+- Section 2 *employer* paragraph (b): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *employer* paragraph (b): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 2 *employer* paragraph (c): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *employer* paragraph (e): added, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 2 *employment agreement*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *employment contract*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *health service*: repealed, on 1 January 2001, by section 108(a) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 *individual employment agreement*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *individual employment contract*: repealed, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *lockout*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2 *polytechnic*: repealed, on 25 January 2005, by section 17(a) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *senior executive service*: repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *State services* paragraph (ab): inserted, on 25 January 2005, by section 4(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *State services* paragraph (ac): inserted, on 25 January 2005, by section 4(3) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *State services* paragraph (b): amended, on 1 January 2001, by section 108(b) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2 *State services* paragraph (c)(vi): substituted, on 25 January 2005, by section 4(4) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *strike*: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *tertiary education institution*: inserted, on 25 January 2005, by section 4(5) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 2 *union*: inserted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 2 *university*: repealed, on 25 January 2005, by section 17(a) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

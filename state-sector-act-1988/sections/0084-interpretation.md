@@ -28,4 +28,4 @@ For the purposes of sections 84A and 84B,—
 
 ## History
 
-- Section 84: substituted, on 25 January 2005, by section 16(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 84: substituted, on 25 January 2005, by section 16(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

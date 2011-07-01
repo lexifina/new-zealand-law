@@ -4,4 +4,4 @@ Except as otherwise provided in this Act, the Employment Relations Act 2000 appl
 
 ## History
 
-- Section 67: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 67: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

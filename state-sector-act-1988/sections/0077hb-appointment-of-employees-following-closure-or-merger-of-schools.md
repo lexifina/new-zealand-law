@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 77HB: inserted, on 6 April 2004, by section 5 of the State Sector Amendment Act 2004 (2004 No 15).
+- Section 77HB: inserted, on 6 April 2004, by section 5 of the State Sector Amendment Act 2004 (2004 No 15).

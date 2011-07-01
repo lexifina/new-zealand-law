@@ -1,7 +1,7 @@
 # Section 46: Object
 
-The object of this Part is to establish the shared responsibility of the Commissioner and the chief executives of Departments of the Public Service for the development of senior leadership and management capability in the Public Service, so that there will be sufficient senior employees who are able to fill chief executive and other leadership and senior management positions in the Public Service.
+The object of this Part is to establish the shared responsibility of the Commissioner and the chief executives of departments of the Public Service for the development of senior leadership and management capability in the Public Service, so that there will be sufficient senior employees who are able to fill chief executive and other leadership and senior management positions in the Public Service.
 
 ## History
 
-- Section 46: substituted, on 25 January 2005, by section 9 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 46: substituted, on 25 January 2005, by section 9 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

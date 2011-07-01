@@ -1,6 +1,6 @@
 # Section 77IB: Appointment of chief executive
 
-- **(1)** Subject to section 77IC of this Act, each Council of a tertiary education institution shall appoint its chief executive in accordance with the provisions of this section.
+- **(1)** Subject to section 77IC, each Council of a tertiary education institution shall appoint its chief executive in accordance with the provisions of this section.
 
 - **(2)** Where there is a vacancy or an impending vacancy in the position of chief executive of a tertiary education institution, the Council of the institution shall notify the vacancy or impending vacancy in such manner as it thinks sufficient to enable suitably qualified persons to apply for the position.
 
@@ -22,7 +22,7 @@
 
   - **(d)** will manage the institution in a responsible manner that reflects the needs of academic freedom, accountability, and the proper use of resources; and
 
-  - **(e)** will maintain appropriate standards of integrity and conduct among employees and ensure the wellbeing of students attending the institution; and
+  - **(e)** will maintain appropriate standards of integrity and conduct among employees and ensure the well-being of students attending the institution; and
 
   - **(f)** will ensure that the institution is a good employer; and
 
@@ -30,8 +30,6 @@
 
 ## History
 
-- Section 77IB: inserted, on 19 December 1989, by section 22 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 77IB(1): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 77IB(1): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
-- Section 77IB(2): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 77IB(2): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 77IB: inserted, on 19 December 1989, by section 22 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 77IB(1): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77IB(2): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

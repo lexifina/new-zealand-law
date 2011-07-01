@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 77M: repealed, on 15 May 1991, by section 12 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 77M: repealed, on 15 May 1991, by section 12 of the State Sector Amendment Act 1991 (1991 No 31).

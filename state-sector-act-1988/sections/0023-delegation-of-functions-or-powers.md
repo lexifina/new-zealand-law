@@ -8,15 +8,15 @@
 
   - **(a)** the power to delegate under this section; or
 
-  - **(b)** the Commissioner's powers under sections 35 and 36 of this Act (which relate to the appointment and reappointment of chief executives); or
+  - **(b)** the Commissioner's powers under sections 35 and 36 (which relate to the appointment and reappointment of chief executives); or
 
-  - **(c)** the Commissioner's powers under section 39 of this Act (which relates to the removal from office of a chief executive); or
+  - **(c)** the Commissioner's powers under section 39 (which relates to the removal from office of a chief executive); or
 
   - **(d)**
 
   - **(e)**
 
-- **(4)** In any case where the Commissioner has, pursuant to subsection (1) of this section, delegated any of the functions or powers of the Commissioner to any person, that person may, with the prior approval in writing of the Commissioner, delegate such of those functions or powers as the Commissioner approves to any other person or to the holder for the time being of any specified office in the State services.
+- **(4)** In any case where the Commissioner has, pursuant to subsection (1), delegated any of the functions or powers of the Commissioner to any person, that person may, with the prior approval in writing of the Commissioner, delegate such of those functions or powers as the Commissioner approves to any other person or to the holder for the time being of any specified office in the State services.
 
 - **(5)** Subject to any general or special directions given or conditions imposed by the Commissioner, the person to whom any functions or powers are delegated under this section may exercise those functions or powers in the same manner and with the same effect as if they had been conferred on that person directly by this Act and not by delegation.
 
@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 23: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 23(3)(d): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 23(3)(e): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 23: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 23(3)(d): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 23(3)(e): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

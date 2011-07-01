@@ -8,7 +8,7 @@
 
 - **(2)** Regulations made under section 30K may apply sections 30H and 30I to things also coming into force, entered into, or created during a transitional period after the relevant name change, abolition, or transfer of functions that is specified in those regulations.
 
-- **(3)** To avoid doubt, sections 30H and 30I do not limit the need for a Department that has been established by an Act of Parliament to have its name changed, be abolished, or have statutory functions transferred by an Act of Parliament, and sections 30H and 30I apply in respect of that name change, abolition, or transfer only on and after that Act has given effect to it.
+- **(3)** To avoid doubt, sections 30H and 30I do not limit the need for a department that has been established by an Act of Parliament to have its name changed, be abolished, or have statutory functions transferred by an Act of Parliament, and sections 30H and 30I apply in respect of that name change, abolition, or transfer only on and after that Act has given effect to it.
 
 - **(4)** Sections 30H(1) and (2) and 30I(1) and (2) apply only on and after Schedule 1 is amended in respect of the relevant name change or abolition.
 
@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 30J: inserted, on 2 August 2003, by section 4 of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 30J: inserted, on 2 August 2003, by section 4 of the State Sector Amendment Act 2003 (2003 No 41).

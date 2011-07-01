@@ -1,8 +1,8 @@
 # Section 77C: Performance of teachers
 
-- **(1)** The chief executive of the Ministry of Education may from time to time, with the agreement of the State Services Commission, prescribe matters that are to be taken into account by employers in assessing the performance of teachers.
+- **(1)** The chief executive of the Ministry of Education may from time to time, with the agreement of the State Services Commissioner, prescribe matters that are to be taken into account by employers in assessing the performance of teachers.
 
-- **(2)** Before the chief executive of the Ministry of Education prescribes any matters under subsection (1) of this section, the chief executive of the Ministry shall consult with—
+- **(2)** Before the chief executive of the Ministry of Education prescribes any matters under subsection (1), the chief executive of the Ministry shall consult with—
 
   - **(a)** the New Zealand Teachers Council; and
 
@@ -18,9 +18,9 @@
 
 ## History
 
-- Section 77C: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
-- Section 77C(2)(a): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
-- Section 77C(4): added, on 19 December 1989, by section 20 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 77C(4): amended, on 17 May 2006, by section 58 of the Education Amendment Act 2006 (2006 No 19).
-- Section 77C(4): amended, on 25 January 2005, by section 17(c) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 77C(4): amended, on 23 July 1990, by section 50(1) of the Education Amendment Act 1990 (1990 No 60).
+- Section 77C: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+- Section 77C(1): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment (No 2) Act 1989 (1989 No 136).
+- Section 77C(2)(a): amended, on 1 February 2002, by section 83 of the Education Standards Act 2001 (2001 No 88).
+- Section 77C(4): added, on 19 December 1989, by section 20 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 77C(4): amended, on 17 May 2006, by section 58 of the Education Amendment Act 2006 (2006 No 19).
+- Section 77C(4): amended, on 25 January 2005, by section 17(c) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

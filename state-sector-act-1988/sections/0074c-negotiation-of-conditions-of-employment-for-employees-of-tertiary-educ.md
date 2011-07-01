@@ -15,10 +15,11 @@
 
 ## History
 
-- Section 74C: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
-- Section 74C(1): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 74C(2): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 74C(2): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 74C(2)(b): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 74C(3): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 74C(3): amended, on 25 January 2005, by section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 74C: inserted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 74C heading: amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 74C(1): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 74C(2): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 74C(2): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 74C(2)(b): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 74C(3): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 74C(3): amended, on 25 January 2005, pursuant to section 17(b) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

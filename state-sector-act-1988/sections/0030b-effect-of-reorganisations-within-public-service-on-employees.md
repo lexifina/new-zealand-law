@@ -1,6 +1,6 @@
 # Section 30B: Effect of reorganisations within Public Service on employees
 
-A transfer of functions from one Department (**Department A**) to another Department (**Department B**) does not transfer a chief executive or employee of Department A to Department B, despite sections 30H(2) and (3) and 30I(2) and (3).
+A transfer of functions from one department (**Department A**) to another department (**Department B**) does not transfer a chief executive or employee of Department A to Department B, despite sections 30H(2) and (3) and 30I(2) and (3).
 
 ## History
 

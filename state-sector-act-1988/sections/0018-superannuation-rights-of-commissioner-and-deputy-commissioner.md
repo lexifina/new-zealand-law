@@ -8,10 +8,10 @@ Where any person who is a contributor to the Government Superannuation Fund is a
 
 - **(c)** he or she has ceased to be a contributor to the Government Superannuation Fund; or
 
-- **(d)** he or she is not entitled under section 16(5) of this Act to a retiring allowance,—
+- **(d)** he or she is not entitled under section 16(5) to a retiring allowance,—
 
 be allowed to receive from the Fund an annual retiring allowance for the rest of his or her life computed in the manner prescribed by Part 2 or Part 2A of the Government Superannuation Fund Act 1956, notwithstanding that the Commissioner or Deputy Commissioner may not have attained the age or have had the length of service that would entitle him or her in accordance with the terms of that Act to a retiring allowance.
 
 ## History
 
-- Section 18: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 18: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

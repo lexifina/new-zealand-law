@@ -14,9 +14,9 @@
 
   - **(d)** that person resigns in writing under his or her hand addressed to the Governor-General.
 
-- **(2)** Notwithstanding anything in this section, the Commissioner or the Deputy Commissioner may act temporarily in any position in any Department or organisation of the State services that is for the time being vacant (including the position of chief executive of a Department).
+- **(2)** Notwithstanding anything in this section, the Commissioner or the Deputy Commissioner may act temporarily in any position in any department or organisation of the State services that is for the time being vacant (including the position of chief executive of a department).
 
 ## History
 
-- Section 17: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 17(2): amended, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 17: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 17(2): amended, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

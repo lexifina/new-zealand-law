@@ -18,8 +18,8 @@ An Act—
 
 - **(h)** to repeal the State Services Act 1962, the State Services Conditions of Employment Act 1977, and the Health Service Personnel Act 1983
 
-> Title paragraph (b): amended, on 25 January 2005, by section 3(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+> Title paragraph (b): amended, on 25 January 2005, by section 3(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
-> Title paragraph (d): amended, on 25 January 2005, by section 3(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+> Title paragraph (d): amended, on 25 January 2005, by section 3(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
-> Title paragraph (g): amended, on 25 January 2005, by section 3(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+> Title paragraph (g): amended, on 25 January 2005, by section 3(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

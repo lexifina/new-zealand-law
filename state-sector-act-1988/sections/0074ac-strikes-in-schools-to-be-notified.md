@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 74AC: inserted, on 6 April 2004, by section 4 of the State Sector Amendment Act 2004 (2004 No 15).
+- Section 74AC: inserted, on 6 April 2004, by section 4 of the State Sector Amendment Act 2004 (2004 No 15).

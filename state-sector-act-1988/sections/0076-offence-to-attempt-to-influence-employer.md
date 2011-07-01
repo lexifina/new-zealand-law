@@ -1,6 +1,6 @@
 # Section 76: Offence to attempt to influence employer
 
-- **(1)** Every person commits an offence against this section who directly or indirectly solicits or endeavours to influence, with respect to decisions on the matters described in section 77F of this Act, any employer or any other person or persons to whom the employer has, under this Act or any other Act, delegated powers.
+- **(1)** Every person commits an offence against this section who directly or indirectly solicits or endeavours to influence, with respect to decisions on the matters described in section 77F, any employer or any other person or persons to whom the employer has, under this Act or any other Act, delegated powers.
 
 - **(2)** Every person who commits an offence against this section is liable on summary conviction to a fine not exceeding $2,000.
 
@@ -10,5 +10,5 @@
 
 ## History
 
-- Section 76: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
-- Section 76(4): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+- Section 76: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
+- Section 76(4): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).

@@ -1,6 +1,6 @@
 # Section 77A: General principles
 
-- **(1)** Every employer in the Education service must—
+- **(1)** Every employer in the education service must—
 
   - **(a)** operate a personnel policy that complies with the principle of being a good employer; and
 
@@ -22,7 +22,7 @@
 
     - **(ii)** the employment requirements of the Maori people; and
 
-    - **(iii)** the need for greater involvement of the Maori people in the Education service; and
+    - **(iii)** the need for greater involvement of the Maori people in the education service; and
 
   - **(e)** opportunities for the enhancement of the abilities of individual employees; and
 
@@ -32,14 +32,14 @@
 
   - **(h)** recognition of the employment requirements of persons with disabilities.
 
-- **(3)** In addition to the requirements specified in subsections (1) and (2) of this section, each employer shall ensure that all employees maintain proper standards of integrity, conduct, and concern for—
+- **(3)** In addition to the requirements specified in subsections (1) and (2), each employer shall ensure that all employees maintain proper standards of integrity, conduct, and concern for—
 
   - **(a)** the public interest; and
 
-  - **(b)** the wellbeing of students attending the institution.
+  - **(b)** the well-being of students attending the institution.
 
 ## History
 
-- Section 77A: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
-- Section 77A(1): substituted, on 25 January 2005, by section 13(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 77A(2)(f): substituted, on 25 January 2005, by section 13(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77A: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+- Section 77A(1): substituted, on 25 January 2005, by section 13(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 77A(2)(f): substituted, on 25 January 2005, by section 13(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

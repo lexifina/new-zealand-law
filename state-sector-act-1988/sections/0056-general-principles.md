@@ -1,6 +1,6 @@
 # Section 56: General principles
 
-- **(1)** The chief executive of a Department must—
+- **(1)** The chief executive of a department must—
 
   - **(a)** operate a personnel policy that complies with the principle of being a good employer; and
 
@@ -32,12 +32,12 @@
 
   - **(h)** recognition of the employment requirements of persons with disabilities.
 
-- **(3)** In addition to the requirements, specified in subsections (1) and (2) of this section, each chief executive shall ensure that all employees maintain proper standards of integrity, conduct, and concern for the public interest.
+- **(3)** In addition to the requirements, specified in subsections (1) and (2), each chief executive shall ensure that all employees maintain proper standards of integrity, conduct, and concern for the public interest.
 
 - **(4)**
 
 ## History
 
-- Section 56(1): substituted, on 25 January 2005, by section 10(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 56(2)(f): substituted, on 25 January 2005, by section 10(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 56(4): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 56(1): substituted, on 25 January 2005, by section 10(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 56(2)(f): substituted, on 25 January 2005, by section 10(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 56(4): repealed, on 25 January 2005, by section 19(2) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

@@ -1,6 +1,6 @@
 # Section 31: Chief executives
 
-- **(1)** Each Department shall have, as its administrative head, a chief executive.
+- **(1)** Each department shall have, as its administrative head, a chief executive.
 
 - **(2)** Each chief executive shall be known—
 

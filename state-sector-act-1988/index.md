@@ -9,7 +9,9 @@
 
 ### Part 1: State Services Commissioner
 
-> Part 1: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+> Part 1: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+
+> Heading: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 - [Section 3: State Services Commissioner](sections/0003-state-services-commissioner.md)
 
@@ -44,15 +46,15 @@
 - [Section 27: Public Service defined](sections/0027-public-service-defined.md)
 - [Section 28: Delegation of functions or powers of appropriate Minister](sections/0028-delegation-of-functions-or-powers-of-appropriate-minister.md)
 - [Section 29: Revocation of delegations](sections/0029-revocation-of-delegations.md)
-- [Section 30: Annual reports of Departments](sections/0030-annual-reports-of-departments.md) *(repealed)*
+- [Section 30: Annual reports of departments](sections/0030-annual-reports-of-departments.md) *(repealed)*
 - [Section 30A: Amendment of Schedule 1 to reflect reorganisations within Public Service](sections/0030a-amendment-of-schedule-1-to-reflect-reorganisations-within-public-servi.md)
 - [Section 30B: Effect of reorganisations within Public Service on employees](sections/0030b-effect-of-reorganisations-within-public-service-on-employees.md)
-- [Section 30C: Application of employee provisions to reorganisations between Departments](sections/0030c-application-of-employee-provisions-to-reorganisations-between-departme.md)
-- [Section 30D: Application of employee provisions to transfers from Crown entities to Departments](sections/0030d-application-of-employee-provisions-to-transfers-from-crown-entities-to.md)
+- [Section 30C: Application of employee provisions to reorganisations between departments](sections/0030c-application-of-employee-provisions-to-reorganisations-between-departme.md)
+- [Section 30D: Application of employee provisions to transfers from Crown entities to departments](sections/0030d-application-of-employee-provisions-to-transfers-from-crown-entities-to.md)
 - [Section 30E: Restriction of compensation for technical redundancy arising from reorganisations](sections/0030e-restriction-of-compensation-for-technical-redundancy-arising-from-reor.md)
 - [Section 30F: Reappointment of employees following reorganisations](sections/0030f-reappointment-of-employees-following-reorganisations.md)
 - [Section 30G: Application of collective agreements to employees following reorganisations](sections/0030g-application-of-collective-agreements-to-employees-following-reorganisa.md)
-- [Section 30H: Consequential changes to references to Departments following reorganisations](sections/0030h-consequential-changes-to-references-to-departments-following-reorganis.md)
+- [Section 30H: Consequential changes to references to departments following reorganisations](sections/0030h-consequential-changes-to-references-to-departments-following-reorganis.md)
 - [Section 30I: Consequential changes to references to chief executives following reorganisations](sections/0030i-consequential-changes-to-references-to-chief-executives-following-reor.md)
 - [Section 30J: Application of consequential changes to references](sections/0030j-application-of-consequential-changes-to-references.md)
 - [Section 30K: Other saving and transitional matters arising from reorganisations within Public Service](sections/0030k-other-saving-and-transitional-matters-arising-from-reorganisations-wit.md)
@@ -78,7 +80,7 @@
 
 ### Part 4: Senior leadership and management capability in Public Service
 
-> Part 4: substituted, on 25 January 2005, by section 9 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+> Part 4: substituted, on 25 January 2005, by section 9 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
 - [Section 46: Object](sections/0046-object.md)
 - [Section 47: Responsibilities of Commissioner](sections/0047-responsibilities-of-commissioner.md)
@@ -99,12 +101,12 @@
 - [Section 57B: Breaches of minimum standards](sections/0057b-breaches-of-minimum-standards.md)
 - [Section 57C: Commissioner's powers when setting and enforcing minimum standards](sections/0057c-commissioner-s-powers-when-setting-and-enforcing-minimum-standards.md)
 - [Section 58: Equal employment opportunities](sections/0058-equal-employment-opportunities.md)
-- [Section 59: Employees of Departments](sections/0059-employees-of-departments.md)
+- [Section 59: Employees of departments](sections/0059-employees-of-departments.md)
 - [Section 60: Appointments on merit](sections/0060-appointments-on-merit.md)
 - [Section 61: Obligation to notify vacancies](sections/0061-obligation-to-notify-vacancies.md)
 - [Section 61A: Power to transfer employees](sections/0061a-power-to-transfer-employees.md)
 - [Section 61B: Protection of conditions of employment upon transfer of duties](sections/0061b-protection-of-conditions-of-employment-upon-transfer-of-duties.md)
-- [Section 61C: Union coverage where Department ceases to be part of Public Service](sections/0061c-union-coverage-where-department-ceases-to-be-part-of-public-service.md)
+- [Section 61C: Union coverage where department ceases to be part of Public Service](sections/0061c-union-coverage-where-department-ceases-to-be-part-of-public-service.md)
 - [Section 62: Acting appointments](sections/0062-acting-appointments.md)
 - [Section 63: Evidence of appointments](sections/0063-evidence-of-appointments.md)
 - [Section 64: Obligation to notify appointments](sections/0064-obligation-to-notify-appointments.md)
@@ -113,7 +115,9 @@
 
 ### Part 6: Application of Employment Relations Act 2000
 
-> Part 6: substituted, on 15 May 1991, by section 7 of the State Sector Amendment Act 1991 (1991 No 31).
+> Part 6: substituted, on 15 May 1991, by section 7 of the State Sector Amendment Act 1991 (1991 No 31).
+
+> Part 6 heading: substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 
 - [Section 67: Application to Public Service of Employment Relations Act 2000](sections/0067-application-to-public-service-of-employment-relations-act-2000.md)
 - [Section 68: Negotiation of conditions of employment](sections/0068-negotiation-of-conditions-of-employment.md)
@@ -124,7 +128,7 @@
 
 ### Part 7: Education service
 
-> Part 7: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
+> Part 7: substituted, on 15 May 1991, by section 9 of the State Sector Amendment Act 1991 (1991 No 31).
 
 - [Section 73: Application of Employment Relations Act 2000](sections/0073-application-of-employment-relations-act-2000.md)
 - [Section 74: Negotiation of conditions of employment](sections/0074-negotiation-of-conditions-of-employment.md)
@@ -142,9 +146,9 @@
 - [Section 77AA: Offence to attempt to influence employer](sections/0077aa-offence-to-attempt-to-influence-employer.md) *(repealed)*
 - [Section 77AB: Protection from liability](sections/0077ab-protection-from-liability.md) *(repealed)*
 
-### Part 7A: Personnel provisions in relation to Education service
+### Part 7A: Personnel provisions in relation to education service
 
-> Part 7A: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+> Part 7A: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
 
 - [Section 77A: General principles](sections/0077a-general-principles.md)
 - [Section 77B: Code of conduct](sections/0077b-code-of-conduct.md)
@@ -158,9 +162,9 @@
 - [Section 77HB: Appointment of employees following closure or merger of schools](sections/0077hb-appointment-of-employees-following-closure-or-merger-of-schools.md)
 - [Section 77I: Acting appointments](sections/0077i-acting-appointments.md)
 
-### Part 7B: Senior appointments in Education service
+### Part 7B: Senior appointments in education service
 
-> Part 7B: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
+> Part 7B: inserted, on 1 October 1989, by section 3 of the State Sector Amendment Act 1989 (1989 No 67).
 
 - [Section 77IA: Chief executives of institutions](sections/0077ia-chief-executives-of-institutions.md)
 - [Section 77IB: Appointment of chief executive](sections/0077ib-appointment-of-chief-executive.md)
@@ -180,7 +184,7 @@
 
 ### Part 8: Miscellaneous provisions
 
-> Heading: substituted, on 1 August 1990, by section 2 of the State Sector Amendment Act 1990 (1990 No 78).
+> Heading: inserted, on 1 August 1990, by section 2 of the State Sector Amendment Act 1990 (1990 No 78).
 
 - [Section 82: Medical examinations](sections/0082-medical-examinations.md)
 - [Section 83: Instructions](sections/0083-instructions.md)
@@ -192,7 +196,7 @@
 - [Section 84B: Contributions to superannuation schemes](sections/0084b-contributions-to-superannuation-schemes.md)
 - [Section 84C: Obligation to obtain confirmation from Government Actuary that scheme meets requirements](sections/0084c-obligation-to-obtain-confirmation-from-government-actuary-that-scheme.md) *(repealed)*
 - [Section 84D: Contributions to superannuation schemes](sections/0084d-contributions-to-superannuation-schemes.md) *(repealed)*
-- [Section 85: Offence to attempt to influence Commission or chief executive](sections/0085-offence-to-attempt-to-influence-commission-or-chief-executive.md)
+- [Section 85: Offence to attempt to influence Commissioner or chief executive](sections/0085-offence-to-attempt-to-influence-commissioner-or-chief-executive.md)
 - [Section 86: Protection from liability](sections/0086-protection-from-liability.md)
 - [Section 87: Amendments to other enactments](sections/0087-amendments-to-other-enactments.md)
 - [Section 88: Repeals and transitional provision](sections/0088-repeals-and-transitional-provision.md)

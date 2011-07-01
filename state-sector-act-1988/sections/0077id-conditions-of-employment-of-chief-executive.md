@@ -8,5 +8,5 @@
 
 ## History
 
-- Section 77ID: inserted, on 19 December 1989, by section 22 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- The reference in subsection (3) to the State Services Commissioner was substituted for a reference to the State Services Commission pursuant to section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 77ID: inserted, on 19 December 1989, by section 22 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 77ID(3): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

@@ -2,21 +2,21 @@
 
 - **(1)** For the purpose of carrying out the functions of the Commissioner, the Commissioner or any person specifically or generally authorised in writing in that behalf by the Commissioner, may from time to time—
 
-  - **(a)** enter the premises of any Department; or
+  - **(a)** enter the premises of any department; or
 
-  - **(b)** require the production of any information, documents, or files in the custody of any Department, and examine any such information, documents, or files; or
+  - **(b)** require the production of any information, documents, or files in the custody of any department, and examine any such information, documents, or files; or
 
-  - **(c)** require any member of the staff of any Department to answer questions for the purpose of enabling the Commissioner to carry out the functions assigned to the Commissioner.
+  - **(c)** require any member of the staff of any department to answer questions for the purpose of enabling the Commissioner to carry out the functions assigned to the Commissioner.
 
-- **(2)** Every written authorisation under subsection (1) of this section shall contain—
+- **(2)** Every written authorisation under subsection (1) shall contain—
 
   - **(a)** a reference to this section; and
 
   - **(b)** the full name of the authorised person; and
 
-  - **(c)** a statement of the powers conferred on the authorised person by subsection (1) of this section.
+  - **(c)** a statement of the powers conferred on the authorised person by subsection (1).
 
-- **(3)** The power to enter premises pursuant to subsection (1) of this section shall be subject to the following conditions:
+- **(3)** The power to enter premises pursuant to subsection (1) shall be subject to the following conditions:
 
   - **(a)** entry shall be made only by the Commissioner or by a person specifically or generally authorised in writing by the Commissioner:
 
@@ -28,9 +28,9 @@
 
     - **(i)** evidence of that person's identity; and
 
-    - **(ii)** either evidence that that person is the Commissioner or that person's written authorisation under subsection (1) of this section:
+    - **(ii)** either evidence that that person is the Commissioner or that person's written authorisation under subsection (1):
 
-  - **(e)** the person entering shall, on first entering the premises, and, if requested, at any subsequent time, produce to a representative of the Department the evidence referred to in paragraph (d) of this subsection.
+  - **(e)** the person entering shall, on first entering the premises, and, if requested, at any subsequent time, produce to a representative of the department the evidence referred to in paragraph (d).
 
 - **(4)** Every person shall have the same privileges in relation to—
 
@@ -40,9 +40,9 @@
 
   - **(c)** the answering of questions—
 
-  under this section as witnesses have in Courts of law.
+  under this section as witnesses have in courts of law.
 
-- **(5)** No person shall exercise any of the powers conferred by paragraphs (a) to (c) of subsection (1) of this section unless the Commissioner or that person has first given the chief executive of the Department the opportunity of consulting with the Commissioner or that person about the exercise of those powers.
+- **(5)** No person shall exercise any of the powers conferred by paragraphs (a) to (c) of subsection (1) unless the Commissioner or that person has first given the chief executive of the department the opportunity of consulting with the Commissioner or that person about the exercise of those powers.
 
 - **(6)** Nothing in this section derogates from any enactment that imposes a prohibition or restriction on—
 
@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 10: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 10: substituted, on 19 December 1989, by section 3 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

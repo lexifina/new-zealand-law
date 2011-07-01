@@ -14,4 +14,4 @@ Unless in any case the context otherwise requires, and subject to the provisions
 
 ## History
 
-- Section 90(c): amended, on 19 December 1989, pursuant to section 33(3) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 90(c): amended, on 19 December 1989, pursuant to section 33(3) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

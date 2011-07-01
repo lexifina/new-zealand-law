@@ -12,4 +12,4 @@ An employer in the State services may—
 
 ## History
 
-- Section 84A: substituted, on 25 January 2005, by section 16(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 84A: substituted, on 25 January 2005, by section 16(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

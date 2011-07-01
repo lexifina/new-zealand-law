@@ -4,4 +4,4 @@ A Council may reappoint its existing chief executive for a further term without 
 
 ## History
 
-- Section 77IC: inserted, on 19 December 1989, by section 22 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 77IC: inserted, on 19 December 1989, by section 22 of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

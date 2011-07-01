@@ -26,4 +26,4 @@ An employer in the State services may contribute to a superannuation scheme for 
 
 ## History
 
-- Section 84B: substituted, on 25 January 2005, by section 16(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 84B: substituted, on 25 January 2005, by section 16(1) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 57A: inserted, on 25 January 2005, by section 11 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 57A: inserted, on 25 January 2005, by section 11 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

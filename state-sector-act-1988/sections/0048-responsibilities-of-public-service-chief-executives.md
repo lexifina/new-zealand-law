@@ -1,8 +1,8 @@
 # Section 48: Responsibilities of Public Service chief executives
 
-- **(1)** Each chief executive of a Department of the Public Service is responsible for developing senior leadership and management capability in his or her Department and in doing so must have regard to any guidance by the Commissioner under section 47(1)(b).
+- **(1)** Each chief executive of a department of the Public Service is responsible for developing senior leadership and management capability in his or her department and in doing so must have regard to any guidance by the Commissioner under section 47(1)(b).
 
-- **(2)** Each chief executive of a Department of the Public Service must, in relation to the executive leadership programme,—
+- **(2)** Each chief executive of a department of the Public Service must, in relation to the executive leadership programme,—
 
   - **(a)** co-operate with the Commissioner in making employees available for selection for the executive leadership programme; and
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 48: substituted, on 25 January 2005, by section 9 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 48: substituted, on 25 January 2005, by section 9 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
