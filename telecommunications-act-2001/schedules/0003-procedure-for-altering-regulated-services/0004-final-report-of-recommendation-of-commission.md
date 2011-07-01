@@ -24,11 +24,15 @@
 
   - **(c)** the reasons for the Commission's recommendation; and
 
-  - **(d)** the views of 2 members of the Commission (other than the Telecommunications Commissioner) regarding the recommendation.
+  - **(d)** the majority view and any dissenting views of the members of the Commission regarding the recommendation.
 
 - **(4)** The Commission may, if it thinks fit, identify any recommendations included in the final report that it considers to be sufficiently related to each other that they ought to be considered together by the Minister.
+
+- **(5)** This clause is subject to section 156AP.
 
 ## History
 
 - Schedule 3 clause 4(1): amended, on 22 December 2006, by section 58 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 3 clause 4(3)(d): substituted, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Schedule 3 clause 4(4): added, on 22 December 2006, by section 58 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 3 clause 4(5): added, on 1 July 2011, by section 88 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

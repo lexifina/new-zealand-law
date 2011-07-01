@@ -4,8 +4,6 @@ In this Part, unless the context otherwise requires,—
 
 **Minister's determination** means a determination made under section 69F
 
-**Ministry** means the Ministry that is responsible for administering this Act
-
 **operational separation**—
 
 - **(a)** includes the way in which business units are managed or structured, and the type of relationships, dealings, and transactions the units have:
@@ -25,3 +23,4 @@ In this Part, unless the context otherwise requires,—
 ## History
 
 - Section 69C: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69C *Ministry*: repealed, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

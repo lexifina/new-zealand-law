@@ -6,7 +6,7 @@
 
   - **(a)** for a breach of a determination made under section 27 or a standard terms determination made under section 30M, enforce the enforceable matter only if it has received a complaint of the breach under section 156O; and
 
-  - **(b)** for a breach of a designated multinetwork service determination, an approved code, a registered undertaking, or a separation undertaking under Part 2A, enforce the enforceable matter on its own initiative (whether or not it has received a complaint of the breach under section 156O).
+  - **(b)** for a breach of a designated multinetwork service determination, an approved code, a registered undertaking, an undertaking under Part 2A or 4AA, enforce the enforceable matter on its own initiative (whether or not it has received a complaint of the breach under section 156O).
 
 - **(3)** An enforceable matter filed in the High Court under subsection (1) is enforceable as a judgment of the High Court in its civil jurisdiction.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 156P: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156P(2)(b): amended, on 1 July 2011, by section 87 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

@@ -2,12 +2,12 @@
 
 - **(1)** Despite anything to the contrary in section 70, any other enactment, or rule of law, an instrument of the kind referred to in subsection (2) is deemed to be a TSO instrument (**deemed TSO instrument**) for the purposes of this Part (as if that instrument had been declared to be a TSO instrument under section 70).
 
-- **(2)** Subsection (1) applies to—
+- **(2)** Subsection (1) applies to any other instrument that—
 
-  - **(a)** the original KSO:
+  - **(a)** includes or records provisions that state that the parties intend the instrument to be a deemed TSO instrument under this Act; and
 
-  - **(b)** any other instrument (**new KSO**) that—
+  - **(b)** is conditional on, or entered into as a consequence of, the structural separation of Telecom.
 
-    - **(i)** includes or records provisions that are stated in that instrument as operating in place of, and in addition to, the KSO; and
+## History
 
-    - **(ii)** is agreed, or consented to, before the commencement of this Act (even if the new KSO has effect after that date).
+- Section 71(2): substituted, on 1 July 2011, by section 8 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

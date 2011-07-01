@@ -1,7 +1,7 @@
 # Section 93D: Requirements for final TSO cost calculation determination
 
-In making a final TSO cost calculation determination of the matters referred to in section 93E(c), the Commission must consider the steps (if any) taken by the TSO provider between 15 working days before the date on which public notice is given under section 92(b) and 15 working days before the date on which public notice is given under section 93C(b) to remedy any non-compliance by the TSO provider with the TSO instrument.
+*[repealed]*
 
 ## History
 
-- Section 93D: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 93D: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

@@ -1,11 +1,7 @@
 # Section 93B: Conferences on draft TSO cost calculation determination
 
-The Commission may—
-
-- **(a)** hold conferences in relation to a draft TSO cost calculation determination; and
-
-- **(b)** invite to those conferences any person who has a material interest in a matter to be determined.
+*[repealed]*
 
 ## History
 
-- Section 93B: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 93B: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

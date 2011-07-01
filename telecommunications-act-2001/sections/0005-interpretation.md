@@ -40,7 +40,7 @@ In this Act, unless the context otherwise requires,—
 
 **computer record** has the meaning set out in section 116(2)
 
-**constitution of Telecom** means the constitution of Telecom Corporation of New Zealand Limited
+**CPI** means the Consumers Price Index (All Groups) published by Statistics New Zealand
 
 **deemed TSO instrument** has the meaning set out in section 71
 
@@ -70,6 +70,12 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** includes any lines that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 April 1989
 
+**existing residential line**—
+
+- **(a)** means a Telecom residential line (other than a party line or a second line) that was an active connection on 20 December 2001; and
+
+- **(b)** to avoid doubt, includes any such line that has been replaced or altered since 20 December 2001
+
 **existing works**—
 
 - **(a)** means any works relating to the provision of telecommunications under the Post Office Act 1959 (or any former Act) that were wholly or partly in existence, or for which work on the construction, erection, or laying commenced, before 1 January 1988; and
@@ -78,7 +84,9 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** does not include any works that, after that date, have been altered or moved or added to in a way that substantially alters their character or location, as the case may be
 
-**financial year**, in relation to a TSO provider, means a period of 12 months beginning on 1 July in any year and ending on 30 June in the following year during some or all of which a TSO provider supplies services under a TSO instrument
+**fibre-to-the-premises access network** has the meaning set out in section 156AB
+
+**financial year** means a period of 12 months beginning on 1 July in any year and ending on 30 June in the following year
 
 **fixed PDN**—
 
@@ -96,35 +104,9 @@ In this Act, unless the context otherwise requires,—
 
 **Forum** means the Telecommunications Industry Forum, which is a group that consists of at least 75% of all persons who are, for the time being, registered with the Commission for the purpose of voting on a draft code under clause 4 of Schedule 2
 
-**KSO**—
+**liability allocation determination** means a determination of the Commission prepared in accordance with section 87(1)(a)
 
-- **(a)** means the obligations that were set out in clause 5 of the First Schedule of the constitution of Telecom (as it read immediately before the commencement of this Act); and
-
-- **(b)** includes—
-
-  - **(i)** the letter of 1 October 1997 headed *TELECOM DIRECTORY ASSISTANCE PROPOSAL*, from the Minister of Finance to Telecom; and
-
-  - **(ii)** the letter of 15 September 1999 headed *TELECOM 0867 INITIATIVE*, from the Minister of Finance to Telecom; and
-
-  - **(iii)** the letter of 15 September 1999 headed *TELECOM 0867 INITIATIVE*, from Telecom to the Minister of Finance
-
-**liable person**, in relation to a TSO instrument, means (except when they are the TSO provider),—
-
-- **(a)** Telecom; and
-
-- **(b)** a person—
-
-  - **(i)** whose network is interconnected with a fixed PSTN operated by Telecom; and
-
-  - **(ii)** who provides a telecommunications service in New Zealand to end-users by means of some component of a PSTN that is operated by the person
-
-**liable person's TSO-qualified revenue** means the amount of revenue that, during the financial year, each liable person receives for supplying all or any of the following:
-
-- **(a)** telecommunications services by means of its PSTN:
-
-- **(b)** telecommunications services by means that rely primarily on the existence of its PSTN or any other PSTN:
-
-- **(c)** directory services in respect of PSTN numbers
+**liable person** means a person who provides a telecommunications service in New Zealand by means of some component of a PTN that is operated by the person
 
 **line**—
 
@@ -140,7 +122,13 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**net cost** means the unavoidable net incremental costs to an efficient service provider of providing the service required by the TSO instrument to commercially non-viable customers
+**Ministry** means the Ministry responsible for administering this Act
+
+**net cost**,—
+
+- **(a)** in relation to an instrument that is declared to be a TSO instrument under section 70, means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to commercially non-viable end-users; and
+
+- **(b)** in relation to a deemed TSO instrument, means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to all end-users connected to existing residential lines
 
 **network** means a system comprising telecommunication links to permit telecommunication
 
@@ -149,18 +137,6 @@ In this Act, unless the context otherwise requires,—
 - **(a)** section 105 to be a network operator for the purposes of this Act or any provision of this Act; or
 
 - **(b)** section 2A of the 1987 Act (as it read immediately before the commencement of this Act) to be a network operator for the purposes of that Act or any provision of that Act
-
-**original KSO**—
-
-- **(a)** means the constitution of Telecom; and
-
-- **(b)** includes—
-
-  - **(i)** the letter of 1 October 1997 headed *TELECOM DIRECTORY ASSISTANCE PROPOSAL*, from the Minister of Finance to Telecom; and
-
-  - **(ii)** the letter of 15 September 1999 headed *TELECOM 0867 INITIATIVE*, from the Minister of Finance to Telecom; and
-
-  - **(iii)** the letter of 15 September 1999 headed *TELECOM 0867 INITIATIVE*, from Telecom to the Minister of Finance
 
 **party** or **parties** means,—
 
@@ -186,9 +162,25 @@ In this Act, unless the context otherwise requires,—
 
 **PSTN** or **public switched telephone network** means a dial-up telephone network used, or intended for use, in whole or in part, by the public for the purposes of providing telecommunication between telephone devices
 
+**PTN** or **public telecommunications network**—
+
+- **(a)** means a network used, or intended to be used, in whole or in part, by the public for the purpose of telecommunication:
+
+- **(b)** includes—
+
+  - **(i)** a PSTN:
+
+  - **(ii)** a PDN
+
 **public notice** has the meaning set out in section 6
 
 **qualified auditor** means a person who is qualified for appointment as an auditor in accordance with any prescribed requirements or, if there are no prescribed requirements, any requirements of the Commission
+
+**qualified revenue** means the revenue (as determined in accordance with any specifications set by the Commission) that a liable person receives during a financial year for supplying either or both of the following (excluding any amount paid to the liable person by the Crown as compensation for the cost of complying with a TSO instrument that contains a specified amount):
+
+- **(a)** telecommunications services by means of its PTN:
+
+- **(b)** telecommunications services by means that rely primarily on the existence of its PTN or any other PTN
 
 **radio frequency** means electromagnetic waves of frequencies between 9 kilohertz and 3 000 gigahertz, propagated in space without artificial guide
 
@@ -202,7 +194,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(c)** all bridges, culverts, ferries, and fords that form part of any road, street, or any other place referred to in paragraph (a) or paragraph (b)
 
-**service provider** means a provider of a telecommunications service
+**service provider**, except in subpart 3 of Part 4 and Part 4AA, means a provider of a telecommunications service
 
 **specified amount** has the meaning set out in section 71A
 
@@ -236,25 +228,21 @@ In this Act, unless the context otherwise requires,—
 
 **TSO** or **telecommunications service obligations** means obligations in relation to a TSO instrument
 
+**TSO charges** means the amounts payable to a TSO provider by the Crown under section 94L(1)
+
 **TSO cost allocation determination** means a determination prepared by the Commission in accordance with sections 87 to 91
 
-**TSO cost calculation determination** means a determination prepared by the Commission in accordance with sections 92 to 93E
+**TSO cost calculation determination** means a determination of the Commission prepared in accordance with section 94J(1)(a)
 
-**TSO instrument** or **telecommunications service obligation instrument**—
+**TSO instrument** or **telecommunications service obligation instrument** means—
 
-- **(a)** means an instrument that is declared to be a TSO instrument under section 70; and
+- **(a)** an instrument that is declared to be a TSO instrument under section 70:
 
-- **(b)** to the extent that it applies, includes a deemed TSO instrument
+- **(b)** a deemed TSO instrument
 
 **TSO provider** or **telecommunications service obligation provider** means a provider of a telecommunications service under a TSO instrument
 
-**TSO provider's TSO-qualified revenue** means the amount of revenue that, during the financial year, each TSO provider receives for supplying all or any of the following:
-
-- **(a)** telecommunications services by means of its PSTN:
-
-- **(b)** telecommunications services by means that rely primarily on the existence of its PSTN or any other PSTN:
-
-- **(c)** directory services in respect of PSTN numbers
+**wireless works** means any works relating to the provision of any wireless or mobile telecommunications services
 
 **working day** means a day of the week other than—
 
@@ -278,18 +266,32 @@ In this Act, unless the context otherwise requires,—
 
 - Section 5 *access provider*: substituted, on 22 December 2006, by section 5(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 *access seeker*: substituted, on 22 December 2006, by section 5(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *constitution of Telecom*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *CPI*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *existing residential line*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *existing works*: substituted, on 17 May 2005, by section 3(1) of the Telecommunications Amendment Act 2005 (2005 No 70).
-- Section 5 *financial year*: substituted, on 22 December 2006, by section 5(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *liable person*: amended, on 22 December 2006, by section 5(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *liable person's TSO-qualified revenue*: inserted, on 22 December 2006, by section 5(5) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *fibre-to-the-premises access network*: inserted, on 1 July 2011, by section 88 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *financial year*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *KSO*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *liability allocation determination*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *liable person*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *liable person's TSO-qualified revenue*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 - Section 5 *local loop network*: repealed, on 22 December 2006, by section 5(6) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *Ministry*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *net cost*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *original KSO*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *party* or *parties*: substituted, on 22 December 2006, by section 5(7) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *PTN* or *public telecommunications network*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *qualified revenue*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *registered undertaking*: inserted, on 22 December 2006, by section 5(8) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *service provider*: amended, on 1 July 2011, by section 88 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *specified amount*: amended, on 22 December 2006, by section 5(9) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 *telecommunication*: substituted, on 17 May 2005, by section 3(2) of the Telecommunications Amendment Act 2005 (2005 No 70).
-- Section 5 *TSO cost allocation determination*: inserted, on 22 December 2006, by section 5(10) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *TSO cost calculation determination*: inserted, on 22 December 2006, by section 5(10) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSO charges*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *TSO cost calculation determination*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *TSO instrument* or *telecommunications service obligation instrument*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *TSO provider* or *telecommunications service obligation provider*: inserted, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 5 *TSO provider's TSO-qualified revenue*: inserted, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *TSO provider's TSO-qualified revenue*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *TSP* or *telecommunications service provider*: repealed, on 22 December 2006, by section 5(11) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *wireless works*: inserted, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

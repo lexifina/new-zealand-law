@@ -1,5 +1,7 @@
 # Section 156: Notices to be in writing
 
-- **(1)** Any notice that is required to be given to any person under this subpart must be in writing.
+*[repealed]*
 
-- **(2)** To avoid doubt, subsection (1) does not apply to notices given in any proceedings in a court.
+## History
+
+- Section 156: repealed, on 1 July 2011, by section 26(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

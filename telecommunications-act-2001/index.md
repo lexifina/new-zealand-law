@@ -307,7 +307,7 @@
 - [Section 69Y: Purpose](sections/0069y-purpose.md)
 - [Section 69Z: Parameters of Part](sections/0069z-parameters-of-part.md)
 - [Section 69ZA: Interpretation](sections/0069za-interpretation.md)
-- [Section 69ZB: Accounting separation of Telecom](sections/0069zb-accounting-separation-of-telecom.md)
+- [Section 69ZB: Accounting separation of Telecom](sections/0069zb-accounting-separation-of-telecom.md) *(repealed)*
 - [Section 69ZC: Information disclosure by all access providers](sections/0069zc-information-disclosure-by-all-access-providers.md)
 - [Section 69ZD: Miscellaneous provisions relating to Commission's information disclosure requirements](sections/0069zd-miscellaneous-provisions-relating-to-commission-s-information-disclosu.md)
 - [Section 69ZE: Publication of Commission's information disclosure requirements](sections/0069ze-publication-of-commission-s-information-disclosure-requirements.md)
@@ -322,79 +322,123 @@
 
 - [Section 70: Declaration of TSO instruments](sections/0070-declaration-of-tso-instruments.md)
 - [Section 71: Deemed TSO instrument](sections/0071-deemed-tso-instrument.md)
-- [Section 71A: TSO instrument or deemed TSO instrument may specify total amount payable by all liable persons](sections/0071a-tso-instrument-or-deemed-tso-instrument-may-specify-total-amount-payab.md)
-- [Section 72: New KSO does not alter or revoke constitution of Telecom](sections/0072-new-kso-does-not-alter-or-revoke-constitution-of-telecom.md)
-- [Section 73: When KSO part of original KSO ceases to have effect](sections/0073-when-kso-part-of-original-kso-ceases-to-have-effect.md)
+- [Section 71A: TSO instrument may specify total amount payable by the Crown](sections/0071a-tso-instrument-may-specify-total-amount-payable-by-the-crown.md)
+- [Section 72: New KSO does not alter or revoke constitution of Telecom](sections/0072-new-kso-does-not-alter-or-revoke-constitution-of-telecom.md) *(repealed)*
+- [Section 73: When KSO part of original KSO ceases to have effect](sections/0073-when-kso-part-of-original-kso-ceases-to-have-effect.md) *(repealed)*
 - [Section 74: Compliance with TSO instrument](sections/0074-compliance-with-tso-instrument.md)
-- [Section 75: Variation of TSO instrument or deemed TSO instrument](sections/0075-variation-of-tso-instrument-or-deemed-tso-instrument.md)
-- [Section 76: When instrument ceases to be TSO instrument or deemed TSO instrument](sections/0076-when-instrument-ceases-to-be-tso-instrument-or-deemed-tso-instrument.md)
-- [Section 77: Notification of TSO instrument or deemed TSO instrument](sections/0077-notification-of-tso-instrument-or-deemed-tso-instrument.md)
+- [Section 75: Variation of TSO instrument](sections/0075-variation-of-tso-instrument.md)
+- [Section 76: When instrument ceases to be TSO instrument](sections/0076-when-instrument-ceases-to-be-tso-instrument.md)
+- [Section 77: Notification of TSO instrument](sections/0077-notification-of-tso-instrument.md)
 - [Section 78: Application of Commerce Act 1986](sections/0078-application-of-commerce-act-1986.md)
 - [Section 79: When 2 or more bodies corporate must be treated as 1 person](sections/0079-when-2-or-more-bodies-corporate-must-be-treated-as-1-person.md)
 
-#### Subpart 2: Annual procedure for determining amounts payable by liable persons
+#### Subpart 2: Amounts payable by liable persons to the Crown
 
-> Heading: inserted, on 22 December 2006, by section 38 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Subpart 2 heading: substituted, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
-> Heading: substituted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: substituted, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
-> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
-> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
-> Heading: inserted, on 22 December 2006, by section 44 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
-> Heading: inserted, on 22 December 2006, by section 46 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Heading: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+
+*Annual procedure for determining amounts payable by liable persons to the Crown*
+
+- [Section 80: Interpretation](sections/0080-interpretation.md)
+
+*Requirement to produce certain information*
+
+- [Section 81: Subpart does not apply to certain liable persons](sections/0081-subpart-does-not-apply-to-certain-liable-persons.md)
+- [Section 82: Liable persons must produce information on qualified revenue](sections/0082-liable-persons-must-produce-information-on-qualified-revenue.md)
+
+*Net cost*
+
+- [Section 83: Liable persons must produce information for purposes of liability allocation determination](sections/0083-liable-persons-must-produce-information-for-purposes-of-liability-allo.md)
+- [Section 84: Commission to prepare draft liability allocation determination](sections/0084-commission-to-prepare-draft-liability-allocation-determination.md)
+
+*Amount of revenue received by liable persons in relation to TSO instrument*
+
+- [Section 85: Matters to be included in draft liability allocation determination](sections/0085-matters-to-be-included-in-draft-liability-allocation-determination.md)
+
+*General provision relating to TSO cost allocation determination and TSO cost calculation determination*
+
+- [Section 86: Conferences on draft liability allocation determination](sections/0086-conferences-on-draft-liability-allocation-determination.md)
+
+*TSO cost allocation determination*
+
+- [Section 87: Commission to prepare final liability allocation determination](sections/0087-commission-to-prepare-final-liability-allocation-determination.md)
+- [Section 88: Matters to be included in final liability allocation determination](sections/0088-matters-to-be-included-in-final-liability-allocation-determination.md)
+- [Section 89: Payment by liable persons to the Crown](sections/0089-payment-by-liable-persons-to-the-crown.md)
+
+*General matters*
+
+- [Section 90: Crown use of telecommunications development levy](sections/0090-crown-use-of-telecommunications-development-levy.md)
+- [Section 91: Commission must notify final liability allocation determination before notifying TSO cost calculation determination](sections/0091-commission-must-notify-final-liability-allocation-determination-before.md)
+
+*TSO cost calculation determination*
+
+- [Section 92: Annual telecommunications development levy may be reduced by Order in Council](sections/0092-annual-telecommunications-development-levy-may-be-reduced-by-order-in.md)
+
+#### Subpart 2A: TSO charges payable by the Crown
+
+> Subpart 2A: inserted, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: repealed, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 
 *Assessment of compliance*
 
-- [Section 80: Assessment of compliance with TSO instrument](sections/0080-assessment-of-compliance-with-tso-instrument.md)
-
-*Requirement to produce certain information*
-
-- [Section 81: Liable persons and TSO provider must produce certain information to Commission](sections/0081-liable-persons-and-tso-provider-must-produce-certain-information-to-co.md)
-- [Section 82: Offences](sections/0082-offences.md) *(repealed)*
-
-*Net cost*
-
-- [Section 83: Calculations of net cost and auditor's report must be given to Commission](sections/0083-calculations-of-net-cost-and-auditor-s-report-must-be-given-to-commiss.md)
-- [Section 84: Considerations for determining net cost](sections/0084-considerations-for-determining-net-cost.md)
-
-*Amount of revenue received by liable persons in relation to TSO instrument*
-
-- [Section 85: Considerations for determining which revenue basis to use](sections/0085-considerations-for-determining-which-revenue-basis-to-use.md)
-
-*General provision relating to TSO cost allocation determination and TSO cost calculation determination*
-
-- [Section 86: Commission may determine priority between preparation of TSO cost allocation determination and TSO cost calculation determination](sections/0086-commission-may-determine-priority-between-preparation-of-tso-cost-allo.md)
-
-*TSO cost allocation determination*
-
-- [Section 87: Commission to prepare draft TSO cost allocation determination](sections/0087-commission-to-prepare-draft-tso-cost-allocation-determination.md)
-- [Section 88: Matters to be included in draft TSO cost allocation determination](sections/0088-matters-to-be-included-in-draft-tso-cost-allocation-determination.md)
-- [Section 89: Conferences on draft TSO cost allocation determination](sections/0089-conferences-on-draft-tso-cost-allocation-determination.md)
-- [Section 90: Commission to prepare final TSO cost allocation determination](sections/0090-commission-to-prepare-final-tso-cost-allocation-determination.md)
-- [Section 91: Matters to be included in final TSO cost allocation determination](sections/0091-matters-to-be-included-in-final-tso-cost-allocation-determination.md)
-
-*TSO cost calculation determination*
-
-- [Section 92: Commission to prepare draft TSO cost calculation determination](sections/0092-commission-to-prepare-draft-tso-cost-calculation-determination.md)
-- [Section 93: Requirements for draft TSO cost calculation determination](sections/0093-requirements-for-draft-tso-cost-calculation-determination.md)
-- [Section 93A: Matters to be included in draft TSO cost calculation determination](sections/0093a-matters-to-be-included-in-draft-tso-cost-calculation-determination.md)
-- [Section 93B: Conferences on draft TSO cost calculation determination](sections/0093b-conferences-on-draft-tso-cost-calculation-determination.md)
-- [Section 93C: Commission to prepare final TSO cost calculation determination](sections/0093c-commission-to-prepare-final-tso-cost-calculation-determination.md)
-- [Section 93D: Requirements for final TSO cost calculation determination](sections/0093d-requirements-for-final-tso-cost-calculation-determination.md)
-- [Section 93E: Matters to be included in final TSO cost calculation determination](sections/0093e-matters-to-be-included-in-final-tso-cost-calculation-determination.md)
+- [Section 93: Assessment of compliance with TSO instrument](sections/0093-assessment-of-compliance-with-tso-instrument.md)
+- [Section 93A: Matters to be included in draft TSO cost calculation determination](sections/0093a-matters-to-be-included-in-draft-tso-cost-calculation-determination.md) *(repealed)*
+- [Section 93B: Conferences on draft TSO cost calculation determination](sections/0093b-conferences-on-draft-tso-cost-calculation-determination.md) *(repealed)*
+- [Section 93C: Commission to prepare final TSO cost calculation determination](sections/0093c-commission-to-prepare-final-tso-cost-calculation-determination.md) *(repealed)*
+- [Section 93D: Requirements for final TSO cost calculation determination](sections/0093d-requirements-for-final-tso-cost-calculation-determination.md) *(repealed)*
+- [Section 93E: Matters to be included in final TSO cost calculation determination](sections/0093e-matters-to-be-included-in-final-tso-cost-calculation-determination.md) *(repealed)*
 
 *Calculation of amount payable by liable person*
 
-- [Section 93F: Calculation of amount payable by liable person](sections/0093f-calculation-of-amount-payable-by-liable-person.md)
-- [Section 94: Payment by liable persons to TSO provider](sections/0094-payment-by-liable-persons-to-tso-provider.md)
+- [Section 93F: Calculation of amount payable by liable person](sections/0093f-calculation-of-amount-payable-by-liable-person.md) *(repealed)*
+
+*TSO provider may request TSO cost calculation determination*
+
+- [Section 94: TSO provider under TSO instrument without specified amount may request TSO cost calculation determination](sections/0094-tso-provider-under-tso-instrument-without-specified-amount-may-request.md)
 
 *Calculation of amount payable by TSO provider*
 
-- [Section 94A: TSO provider must meet residual amount from calculation of TSO charge](sections/0094a-tso-provider-must-meet-residual-amount-from-calculation-of-tso-charge.md)
+- [Section 94A: TSO provider who requests TSO cost calculation determination liable for costs in certain circumstances](sections/0094a-tso-provider-who-requests-tso-cost-calculation-determination-liable-fo.md)
+- [Section 94B: Withdrawal of request for TSO cost calculation determination](sections/0094b-withdrawal-of-request-for-tso-cost-calculation-determination.md)
+- [Section 94C: TSO charges deemed to be zero if TSO provider does not request TSO cost calculation determination](sections/0094c-tso-charges-deemed-to-be-zero-if-tso-provider-does-not-request-tso-cos.md)
+
+*Annual procedure for determining TSO charges payable by the Crown*
+
+- [Section 94D: Calculations of net cost and auditor's report must be given to Commission](sections/0094d-calculations-of-net-cost-and-auditor-s-report-must-be-given-to-commiss.md)
+- [Section 94E: Considerations for determining net cost](sections/0094e-considerations-for-determining-net-cost.md)
+- [Section 94F: Commission to prepare draft TSO cost calculation determination](sections/0094f-commission-to-prepare-draft-tso-cost-calculation-determination.md)
+- [Section 94G: Matters to be included in draft TSO cost calculation determination](sections/0094g-matters-to-be-included-in-draft-tso-cost-calculation-determination.md)
+- [Section 94H: Requirements for draft TSO cost calculation determination](sections/0094h-requirements-for-draft-tso-cost-calculation-determination.md)
+- [Section 94I: Conferences on draft TSO cost calculation determination](sections/0094i-conferences-on-draft-tso-cost-calculation-determination.md)
+- [Section 94J: Commission to prepare final TSO cost calculation determination](sections/0094j-commission-to-prepare-final-tso-cost-calculation-determination.md)
+- [Section 94K: Matters to be included in final TSO cost calculation determination](sections/0094k-matters-to-be-included-in-final-tso-cost-calculation-determination.md)
+- [Section 94L: Payment by the Crown to TSO provider](sections/0094l-payment-by-the-crown-to-tso-provider.md)
 
 #### Subpart 3: Remedies and miscellaneous
 
@@ -405,15 +449,17 @@
 - [Section 96: Power of court to grant relief in respect of TSO instrument](sections/0096-power-of-court-to-grant-relief-in-respect-of-tso-instrument.md)
 - [Section 97: Court must take public interest into account](sections/0097-court-must-take-public-interest-into-account.md)
 - [Section 98: Certain matters not to prevent making of order under section 96](sections/0098-certain-matters-not-to-prevent-making-of-order-under-section-96.md)
-- [Section 99: Amounts identifying particular TSOs in invoices not permitted](sections/0099-amounts-identifying-particular-tsos-in-invoices-not-permitted.md)
+- [Section 99: Amounts identifying particular TSOs in invoices not permitted](sections/0099-amounts-identifying-particular-tsos-in-invoices-not-permitted.md) *(repealed)*
 
 *Miscellaneous*
 
 - [Section 100: Right of appeal to High Court](sections/0100-right-of-appeal-to-high-court.md)
 - [Section 100A: Procedure for determinations](sections/0100a-procedure-for-determinations.md)
 - [Section 100B: Commission must include information about deemed TSO instrument in TSO cost calculation determinations](sections/0100b-commission-must-include-information-about-deemed-tso-instrument-in-tso.md)
-- [Section 100C: Duties of Commission in complying with section 100B](sections/0100c-duties-of-commission-in-complying-with-section-100b.md)
+- [Section 100BA: Commission must include information about spending of TSO charges paid in relation to deemed TSO instrument](sections/0100ba-commission-must-include-information-about-spending-of-tso-charges-paid.md)
+- [Section 100C: Duties of Commission in complying with sections 100B and 100BA](sections/0100c-duties-of-commission-in-complying-with-sections-100b-and-100ba.md)
 - [Section 101: Regulations](sections/0101-regulations.md)
+- [Section 101A: Review of local service TSO arrangements](sections/0101a-review-of-local-service-tso-arrangements.md)
 
 ### Part 4: Networks
 
@@ -456,6 +502,8 @@
 
 #### Subpart 2: Maintenance of networks
 
+> Heading: amended, on 1 July 2011, by section 26(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
 > Heading: inserted, on 6 August 2010, by section 12 of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 
 
@@ -463,6 +511,7 @@
 
 - [Section 117: Meaning of maintenance](sections/0117-meaning-of-maintenance.md)
 - [Section 118: Meaning of evidence of authority](sections/0118-meaning-of-evidence-of-authority.md)
+- [Section 118A: Notices under this subpart](sections/0118a-notices-under-this-subpart.md)
 - [Section 119: Criteria for setting reasonable conditions](sections/0119-criteria-for-setting-reasonable-conditions.md)
 
 *Rights of entry to land in respect of lines*
@@ -489,9 +538,9 @@
 - [Section 133: Production of authority](sections/0133-production-of-authority.md)
 - [Section 134: Costs of removal of trees, etc, in emergency](sections/0134-costs-of-removal-of-trees-etc-in-emergency.md)
 
-*Lines on roads*
+*Lines or wireless works on roads*
 
-- [Section 135: Construction or repair of lines on roads](sections/0135-construction-or-repair-of-lines-on-roads.md)
+- [Section 135: Construction or repair of lines or wireless works on roads](sections/0135-construction-or-repair-of-lines-or-wireless-works-on-roads.md)
 - [Section 136: Notice requirement](sections/0136-notice-requirement.md)
 - [Section 137: Network operator to be notified of conditions](sections/0137-network-operator-to-be-notified-of-conditions.md)
 - [Section 138: Failure to notify conditions](sections/0138-failure-to-notify-conditions.md)
@@ -516,7 +565,7 @@
 
 *Miscellaneous*
 
-- [Section 148: Alteration to line on road requested by owner](sections/0148-alteration-to-line-on-road-requested-by-owner.md)
+- [Section 148: Alteration to line or wireless works on road requested by owner](sections/0148-alteration-to-line-or-wireless-works-on-road-requested-by-owner.md)
 - [Section 149: Lines must not interfere with public traffic](sections/0149-lines-must-not-interfere-with-public-traffic.md)
 - [Section 150: Lines over navigable waters](sections/0150-lines-over-navigable-waters.md)
 - [Section 151: Network operator must avoid interference with traffic](sections/0151-network-operator-must-avoid-interference-with-traffic.md)
@@ -524,7 +573,140 @@
 - [Section 153: Charging for access to road reserve](sections/0153-charging-for-access-to-road-reserve.md)
 - [Section 154: Compensation](sections/0154-compensation.md)
 - [Section 155: Protection of existing works](sections/0155-protection-of-existing-works.md)
-- [Section 156: Notices to be in writing](sections/0156-notices-to-be-in-writing.md)
+
+#### Subpart 3: Access to multi-unit complexes to which fibre-to-the-premises is to be deployed
+
+> Subpart 3: added, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 23 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+- [Section 155A: Overview](sections/0155a-overview.md)
+- [Section 155B: Interpretation](sections/0155b-interpretation.md)
+
+*Statutory right of access to multi-unit complexes*
+
+- [Section 155C: Nature of statutory right of access to multi-unit complexes](sections/0155c-nature-of-statutory-right-of-access-to-multi-unit-complexes.md)
+- [Section 155D: Preconditions before statutory right of access to multi-unit complexes may be exercised](sections/0155d-preconditions-before-statutory-right-of-access-to-multi-unit-complexes.md)
+- [Section 155E: How statutory right of access to multi-unit complex must be exercised](sections/0155e-how-statutory-right-of-access-to-multi-unit-complex-must-be-exercised.md)
+
+*Process*
+
+- [Section 155F: Requirements in respect of preliminary notice](sections/0155f-requirements-in-respect-of-preliminary-notice.md)
+- [Section 155G: Opting out of providing access under subpart](sections/0155g-opting-out-of-providing-access-under-subpart.md)
+- [Section 155H: Requirements in respect of second notice](sections/0155h-requirements-in-respect-of-second-notice.md)
+- [Section 155I: Access orders from District Court](sections/0155i-access-orders-from-district-court.md)
+
+*Code*
+
+- [Section 155J: Preparation of Code](sections/0155j-preparation-of-code.md)
+- [Section 155K: Approval and status of Code](sections/0155k-approval-and-status-of-code.md)
+
+*Consumer complaints system*
+
+- [Section 155L: Compliance with rules and binding settlements](sections/0155l-compliance-with-rules-and-binding-settlements.md)
+- [Section 155M: Offence to fail to comply with District Court order](sections/0155m-offence-to-fail-to-comply-with-district-court-order.md)
+- [Section 156: Notices to be in writing](sections/0156-notices-to-be-in-writing.md) *(repealed)*
+
+### Part 4AA: Services provided using networks developed with Crown funding: Undertakings regime and Commerce Act 1986 authorisations
+
+> Part 4AA: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+
+#### Subpart 1: Preliminary provisions
+
+> Subpart 1: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+- [Section 156AA: Overview](sections/0156aa-overview.md)
+- [Section 156AB: Interpretation](sections/0156ab-interpretation.md)
+
+#### Subpart 2: Undertakings relating to networks developed with Crown funding as part of UFB initiative
+
+> Subpart 2: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+- [Section 156AC: Purposes](sections/0156ac-purposes.md)
+
+*Requirements for undertakings*
+
+- [Section 156AD: Main requirements for undertakings](sections/0156ad-main-requirements-for-undertakings.md)
+- [Section 156AE: Minister may determine further requirements for undertakings](sections/0156ae-minister-may-determine-further-requirements-for-undertakings.md)
+- [Section 156AF: Minister must issue and consult on draft determination](sections/0156af-minister-must-issue-and-consult-on-draft-determination.md)
+- [Section 156AG: Procedural requirements for determination](sections/0156ag-procedural-requirements-for-determination.md)
+
+*Process for submission and consideration of undertakings*
+
+- [Section 156AH: LFC must submit undertaking for approval by Minister](sections/0156ah-lfc-must-submit-undertaking-for-approval-by-minister.md)
+- [Section 156AI: Minister may approve or decline undertaking](sections/0156ai-minister-may-approve-or-decline-undertaking.md)
+
+*Implementation of undertakings*
+
+- [Section 156AJ: Implementation of undertaking](sections/0156aj-implementation-of-undertaking.md)
+- [Section 156AK: LFC must publish undertaking](sections/0156ak-lfc-must-publish-undertaking.md)
+
+*Variation and termination of undertakings*
+
+- [Section 156AL: Variation of undertaking](sections/0156al-variation-of-undertaking.md)
+- [Section 156AM: Procedure for variation of undertaking](sections/0156am-procedure-for-variation-of-undertaking.md)
+- [Section 156AN: Clarification of undertaking](sections/0156an-clarification-of-undertaking.md)
+- [Section 156AO: Termination of undertaking](sections/0156ao-termination-of-undertaking.md)
+
+*Effect of undertakings in relation to unbundling of certain services*
+
+- [Section 156AP: Commission may not recommend or investigate unbundling of point-to-multipoint layer 1 services](sections/0156ap-commission-may-not-recommend-or-investigate-unbundling-of-point-to-mul.md)
+
+*Enforcement of undertakings*
+
+- [Section 156AQ: Enforcement and remedies under Part 4A](sections/0156aq-enforcement-and-remedies-under-part-4a.md)
+- [Section 156AR: Power of court to grant relief in respect of undertakings](sections/0156ar-power-of-court-to-grant-relief-in-respect-of-undertakings.md)
+- [Section 156AS: Interrelationship of remedies](sections/0156as-interrelationship-of-remedies.md)
+
+#### Subpart 3: Information disclosure by LFCs with undertakings
+
+> Subpart 3: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+- [Section 156AT: Purpose](sections/0156at-purpose.md)
+- [Section 156AU: Commission must require disclosure by LFCs](sections/0156au-commission-must-require-disclosure-by-lfcs.md)
+- [Section 156AV: Further powers of Commission relating to information disclosure](sections/0156av-further-powers-of-commission-relating-to-information-disclosure.md)
+- [Section 156AW: Commission may publish reports, etc, on information collected](sections/0156aw-commission-may-publish-reports-etc-on-information-collected.md)
+
+#### Subpart 4: Undertakings relating to networks developed with Crown funding as part of Rural Broadband Initiative
+
+> Subpart 4: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+- [Section 156AX: Interpretation of this subpart](sections/0156ax-interpretation-of-this-subpart.md)
+- [Section 156AY: Requirements for undertakings under this subpart](sections/0156ay-requirements-for-undertakings-under-this-subpart.md)
+- [Section 156AZ: Application of provisions in subpart 1](sections/0156az-application-of-provisions-in-subpart-1.md)
+
+#### Subpart 5: Commerce Act 1986 authorisations in respect of Rural Broadband Initiative
+
+> Subpart 5: inserted, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+- [Section 156AZA: Restrictive trade practices authorisations in respect of Telecom and Vodafone participation in Rural Broadband Initiative](sections/0156aza-restrictive-trade-practices-authorisations-in-respect-of-telecom-and-v.md)
+
+#### Subpart 6: Commerce Act 1986 authorisations in respect of Ultra-fast Broadband Initiative
+
+> Subpart 6: added, on 1 July 2011, by section 81 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+- [Section 156AZB: Interpretation for this subpart](sections/0156azb-interpretation-for-this-subpart.md)
+- [Section 156AZC: Restrictive trade practices authorisations in respect of participation in Ultra-fast Broadband Initiative](sections/0156azc-restrictive-trade-practices-authorisations-in-respect-of-participation.md)
+- [Section 156AZD: Business acquisition authorisations in respect of participation in Ultra-fast Broadband Initiative](sections/0156azd-business-acquisition-authorisations-in-respect-of-participation-in-ult.md)
 
 ### Part 4A: Enforcement
 
@@ -564,9 +746,11 @@
 - [Section 156L: Pecuniary penalty](sections/0156l-pecuniary-penalty.md)
 - [Section 156M: Further penalty may be imposed for continuing breach](sections/0156m-further-penalty-may-be-imposed-for-continuing-breach.md)
 
-#### Subpart 2: Enforcement of determinations, approved codes, and registered undertakings
+#### Subpart 2: Enforcement of determinations, approved codes, and undertakings
 
 > Subpart 2: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+
+> Subpart 2 heading: amended, on 1 July 2011, by section 84 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 - [Section 156N: Interpretation](sections/0156n-interpretation.md)
 - [Section 156O: Complaints of breach of enforceable matter](sections/0156o-complaints-of-breach-of-enforceable-matter.md)
@@ -576,6 +760,7 @@
 
 ### Part 5: Miscellaneous
 
+- [Section 157AA: Minister must review regulatory framework](sections/0157aa-minister-must-review-regulatory-framework.md)
 - [Section 157: Regulations](sections/0157-regulations.md)
 - [Section 158: Enactments amended](sections/0158-enactments-amended.md)
 - [Section 159: Certain provisions in 1987 Act repealed](sections/0159-certain-provisions-in-1987-act-repealed.md)
@@ -588,4 +773,5 @@
 - [Schedule 2: Telecommunications access codes](schedules/0002-telecommunications-access-codes/index.md)
 - [Schedule 3: Procedure for altering regulated services](schedules/0003-procedure-for-altering-regulated-services/index.md)
 - [Schedule 3A: Undertakings](schedules/0003a-undertakings/index.md)
+- [Schedule 3B: Annual telecommunications development levy](schedules/0003b-annual-telecommunications-development-levy.md)
 - [Schedule 4: Enactments amended](schedules/0004-enactments-amended.md)

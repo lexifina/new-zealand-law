@@ -1,6 +1,6 @@
 # Section 69ZD: Miscellaneous provisions relating to Commission's information disclosure requirements
 
-- **(1)** The Commission may, in making requirements under section 69ZB or 69ZC—
+- **(1)** The Commission may, in making requirements under section 69ZC—
 
   - **(a)** prescribe the form and manner in which information must be disclosed:
 
@@ -29,3 +29,4 @@
 ## History
 
 - Section 69ZD: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 69ZD(1): amended, on 1 July 2011, by section 48 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

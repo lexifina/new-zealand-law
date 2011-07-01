@@ -10,4 +10,8 @@
 
   - **(a)** a network operator; or
 
-  - **(b)** any other person who provides a telecommunications service by means of a PSTN or PDN that is operated by the person.
+  - **(b)** any other person who provides a telecommunications service by means of a PTN that is operated by the person.
+
+## History
+
+- Section 106(4)(b): amended, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

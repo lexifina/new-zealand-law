@@ -8,4 +8,8 @@ A search warrant may be issued under section 98A(2) of the Commerce Act 1986, an
 
   - **(ii)** contravened section 103 (except subsection (1)(c)) of the Commerce Act 1986:
 
-- **(b)** obtaining information and documents that have been requested by the Commission under section 81(a) of this Act or section 98 of the Commerce Act 1986 and that have not been provided within the required time.
+- **(b)** obtaining information and documents that have been requested by the Commission under section 82(b) or 83(1)(a) of this Act or section 98 of the Commerce Act 1986 and that have not been provided within the required time.
+
+## History
+
+- Section 16(b): amended, on 1 July 2011, by section 6 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

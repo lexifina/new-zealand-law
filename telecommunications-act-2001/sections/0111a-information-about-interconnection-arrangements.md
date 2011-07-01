@@ -2,9 +2,9 @@
 
 - **(1)** A major supplier must make publicly available a copy of—
 
-  - **(a)** the procedures that apply to interconnection with a PSTN or PDN owned or operated by that supplier; and
+  - **(a)** the procedures that apply to interconnection with a PTN owned or operated by that supplier; and
 
-  - **(b)** all the applicable terms and conditions of supply for interconnection with that PSTN or PDN.
+  - **(b)** all the applicable terms and conditions of supply for interconnection with that PTN.
 
 - **(2)** In this section, **major supplier**—
 
@@ -17,3 +17,5 @@
 ## History
 
 - Section 111A: inserted, on 22 December 2006, by section 53 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 111A(1)(a): amended, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 111A(1)(b): amended, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

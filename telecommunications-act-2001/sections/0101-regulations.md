@@ -2,31 +2,48 @@
 
 - **(1)** The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that—
 
-  - **(a)** prescribe the information that must be provided to the Commission under section 81(a):
+  - **(a)** determine the amount of the minimum telecommunications revenue for the purposes of section 80:
 
-  - **(b)** provide for the appointment of auditors who may make an auditor's report under section 81(b) or section 83(b):
+  - **(b)** prescribe the information that must be provided to the Commission under section 83(1)(a):
 
-  - **(c)** prescribe any requirements to which section 81(b)(i) or section 83(b)(i) applies:
+  - **(c)** provide for the appointment of auditors who may make an auditor's report under section 83(1)(b) or 94D(1)(b):
 
-  - **(d)** provide for any methods for all or any of the following:
+  - **(d)** prescribe requirements to which section 94D(1)(b)(i) applies:
 
-    - **(i)** calculating the net cost under section 83:
+  - **(e)** provide for any methods for all or any of the following:
 
-    - **(ii)** preparing a draft determination of the net cost referred to in section 93E:
+    - **(i)** preparing a draft determination of the amount of qualified revenue referred to in section 85(1)(a):
 
-    - **(iii)** determining the net cost referred to in section 93E:
+    - **(ii)** determining the amount of qualified revenue referred to in section 88(a):
 
-    - **(iv)** preparing a draft determination of the amount of revenue referred to in section 88(1)(a) or (b):
+    - **(iii)** calculating the net cost under section 94D:
 
-    - **(v)** determining the amount of revenue referred to in section 91(1)(a) or (b).
+    - **(iv)** preparing a draft determination of the net cost referred to in section 94G(a):
 
-- **(2)** The Minister must not make a recommendation under subsection (1) unless—
+    - **(v)** determining the net cost referred to in section 94K(1)(a).
 
-  - **(a)** the Commission has consulted every liable person and the TSO provider under the relevant TSO instrument; and
+- **(2)** The Minister must not make a recommendation under subsection (1)(b) to (e) unless—
+
+  - **(a)** the Commission has consulted every liable person; and
 
   - **(b)** the Commission has recommended that the regulations be made.
 
+- **(3)** The Minister must not recommend the making of regulations under subsection (1)(a) unless the Minister is satisfied that, if the regulations were made, the minimum telecommunications revenue under those regulations would not exceed the maximum telecommunications revenue threshold.
+
+- **(4)** In this section, **maximum telecommunications revenue threshold** means the amount calculated in accordance with the following formula:
+
+|  | a |  | × | c |  |  |
+| --- | --- | --- | --- | --- | --- | --- |
+| b |  |  |  |  |  |  |
+
+  where—
+
+  - **(a)** is the CPI index number for the last quarter before the Minister's recommendation would be made
+
+  - **(b)** is the CPI index number for the last quarter before the date of commencement of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011
+
+  - **(c)** is $10 million.
+
 ## History
 
-- Section 101(1)(d): substituted, on 22 December 2006, by section 51(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 101(2)(a): amended, on 22 December 2006, by section 51(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 101: substituted, on 1 July 2011, by section 21 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

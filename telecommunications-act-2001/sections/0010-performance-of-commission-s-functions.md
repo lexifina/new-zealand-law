@@ -2,15 +2,23 @@
 
 - **(1)** Subject to subsection (2) and sections 15 and 17,—
 
-  - **(a)** the Telecommunications Commissioner and 2 other members of the Commission must—
+  - **(a)** the Telecommunications Commissioner and no fewer than 2 other members of the Commission must—
 
     - **(i)** make every determination in respect of a designated multinetwork service under section 39; and
 
     - **(ii)** make every pricing review determination under section 51; and
 
-    - **(iii)** make every determination in respect of a TSO instrument under section 90; and
+    - **(iii)** make every liability allocation determination under section 87; and
 
-  - **(b)** the Telecommunications Commissioner must report to the Minister about every alteration to Schedule 1 in any of the ways set out in sections 65 to 67, and the report must include the views of 2 other members of the Commission; and
+    - **(iv)** make every TSO cost calculation determination under section 94J; and
+
+  - **(ab)** the determinations referred to in paragraph (a) must, if the Telecommunications Commissioner and the other members of the Commission are not unanimous in their view, be made in accordance with the majority view; and
+
+  - **(b)** the Telecommunications Commissioner must report to the Minister about every proposed alteration to Schedule 1 in any of the ways set out in sections 66 and 67 following consideration by the Telecommunications Commissioner and no fewer than 2 other members of the Commission in accordance with clause 4 of Schedule 3, and—
+
+    - **(i)** the recommendation included in the final report to the Minister must be supported by the majority of the Telecommunications Commissioner and the other members of the Commission; and
+
+    - **(ii)** the final report must include the majority view and any dissenting views; and
 
   - **(c)** every function of the Commission under this Act (other than any of the functions set out in paragraphs (a) and (b)) must be performed—
 
@@ -30,6 +38,9 @@
 
 ## History
 
+- Section 10(1)(a): substituted, on 1 July 2011, by section 5 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 10(1)(ab): inserted, on 1 July 2011, by section 5 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 10(1)(b): substituted, on 1 July 2011, by section 5 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 10(1)(c)(ii): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 10(2)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 10(2)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

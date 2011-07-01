@@ -12,6 +12,9 @@
 
 - **(6)** The Commission must give public notice of the commencement of an investigation under this clause.
 
+- **(7)** This clause is subject to section 156AP.
+
 ## History
 
 - Schedule 3 clause 1: substituted, on 22 December 2006, by section 58 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Schedule 3 clause 1(7): added, on 1 July 2011, by section 88 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

@@ -2,9 +2,9 @@
 
 - **(1)** The Commission must include the information specified in subsection (2) in a—
 
-  - **(a)** draft TSO cost calculation determination under section 92 in relation to a deemed TSO instrument:
+  - **(a)** draft TSO cost calculation determination under section 94F in relation to a deemed TSO instrument:
 
-  - **(b)** final TSO cost calculation determination under section 93C in relation to a deemed TSO instrument.
+  - **(b)** final TSO cost calculation determination under section 94J in relation to a deemed TSO instrument.
 
 - **(2)** The information referred to in subsection (1) is as follows:
 
@@ -22,8 +22,11 @@
 
   - **(e)** any related information that is necessary to assist in understanding the information specified in paragraphs (a) to (d).
 
-- **(3)** The geographical areas referred to in subsection (2) must correspond to the areas that the Commission has identified in assessing, for the purpose of calculating the TSO net cost, the commercial viability of supplying the service to customers.
+- **(3)** The geographical areas referred to in subsection (2) must correspond to the areas that the Commission has identified in assessing, for the purpose of calculating the TSO net cost, the commercial viability of supplying the service to end-users.
 
 ## History
 
 - Section 100B: inserted, on 22 December 2006, by section 50 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 100B(1)(a): amended, on 1 July 2011, by section 18(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 100B(1)(b): amended, on 1 July 2011, by section 18(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 100B(3): amended, on 1 July 2011, by section 18(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

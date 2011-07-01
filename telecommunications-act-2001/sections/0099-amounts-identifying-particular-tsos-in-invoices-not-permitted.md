@@ -1,7 +1,7 @@
 # Section 99: Amounts identifying particular TSOs in invoices not permitted
 
-- **(1)** A liable person in relation to a TSO instrument may, without identifying a particular TSO, include in its invoices for any class of that liable person's customers, an item that relates to the amount allocated in respect of the TSO to which the TSO instrument applies.
+*[repealed]*
 
-- **(2)** If the liable person referred to in subsection (1) is a liable person in relation to more than 1 TSO instrument, and includes in its invoices for any class of that liable person's customers, an item that relates to the amount allocated in respect of the TSOs to which the relevant TSO instruments apply, the liable person must aggregate the charges for these items.
+## History
 
-- **(3)** To avoid doubt, if more than 1 TSO is to be charged to any class of customers of a liable person in relation to a TSO instrument, the liable person's invoices for each of those customers must not identify each TSO separately.
+- Section 99: repealed, on 1 July 2011, by section 16 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
