@@ -64,7 +64,7 @@
 
 - **(11)** Nothing in subsection (10) limits any method of proof of an approved code of practice or an amendment of an approved code of practice.
 
-- **(12)** Subject to subsection (13), an approved code of practice may incorporate, adopt, or apply, with or without modification, all or any part of any other document prepared or issued by any body or authority, including the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996.
+- **(12)** Subject to subsection (13), an approved code of practice may incorporate, adopt, or apply, with or without modification, all or any part of any other document prepared or issued by any body or authority, including the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011.
 
 - **(13)** The Minister shall not—
 
@@ -86,6 +86,7 @@
 - Section 20(1)(ac): inserted, on 18 March 1998, by section 3(1) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
 - Section 20(1)(ad): inserted, on 5 May 2003, by section 14(2) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 20(2): amended, on 18 March 1998, by section 3(2)(b) of the Health and Safety in Employment Amendment Act 1998 (1998 No 3).
+- Section 20(12): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Section 20(12): amended for all other purposes, on 2 July 2001, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 20(12): amended for those items relating to new organisms, on 29 July 1998, by section 149 of the Hazardous Substances and New Organisms Act 1996 (1996 No 30).
 - Section 20(13): amended, on 31 March 2005, by section 414 of the Building Act 2004 (2004 No 72).
