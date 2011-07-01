@@ -344,11 +344,13 @@ The amount of any pecuniary penalty imposed under section 156Q(2) must not excee
 
   - **(a)** a reasonable period of time has elapsed since the commencement of the Telecommunications Amendment Act 2006 to enable the telecommunications industry to establish its own complaints resolution system; and
 
-  - **(b)** either of the following applies:
+  - **(b)** any of the following applies:
 
     - **(i)** no industry-based complaints resolution system has been established during that period; or
 
-    - **(ii)** an industry-based complaints resolution system has been established during that period, but in the Minister's opinion it has failed to achieve the purpose of this Part set out in section 156U and the objectives of a consumer complaints system set out in section 156X.
+    - **(ii)** an industry-based complaints resolution system has been established during that period, but in the Minister's opinion it has failed to achieve the purpose of this Part set out in section 156U and the objectives of a consumer complaints system set out in section 156X; or
+
+    - **(iii)** the provisions are necessary to implement Government policy.
 
 - **(2)** The Minister may not recommend the making of an Order in Council under section 156S(1) unless the Minister is satisfied that appropriate consultation has been carried out in accordance with section 156ZJ.
 
@@ -364,13 +366,25 @@ The amount of any pecuniary penalty imposed under section 156Q(2) must not excee
 
   - **(c)** imposes a consumer complaints levy on applicable service providers to fund the costs of the consumer complaints adjudicator.
 
+## 156UA: Appointment of consumer complaints system
+
+- **(1)** The Minister may, by notice in the *Gazette*,—
+
+  - **(a)** appoint a system to be a consumer complaints system under this Part (with or without conditions) for a term specified by the Minister; and
+
+  - **(b)** set rules for the system; and
+
+  - **(c)** set rules about the funding of the system.
+
+- **(2)** To avoid doubt, this Part does not preclude the existence of 1 or more industry-based complaints resolution systems in addition to 1 or more systems appointed under this Part.
+
 ## 156V: Interpretation
 
 In this Part, unless the context otherwise requires,—
 
 **applicable service provider** means a service provider to whom a consumer complaints system applies
 
-**consumer** means a person who is an end-user of a telecommunications service
+**consumer** means a person who is an end-user of a telecommunications service, and includes an owner or occupier for the purposes of complaints under subpart 3 of Part 4
 
 **consumer complaints adjudicator** means the person or entity appointed under section 156Z
 
@@ -388,17 +402,29 @@ In this Part, unless the context otherwise requires,—
 
 ## 156X: Objectives of consumer complaints system
 
-A consumer complaints system has the following objectives:
+- **(1)** When considering appointing a system under this Part, the Minister must have regard to the following considerations in light of the principles listed in subsection (2):
 
-- **(a)** to ensure that complaints by consumers against applicable service providers are investigated in a fair, timely, and effective manner:
+  - **(a)** whether the system has an appropriate purpose:
 
-- **(b)** to ensure that, if possible in the circumstances, complaints are dealt with reasonably promptly:
+  - **(b)** whether the applicant has undertaken reasonable consultation on the system with members or potential members of the system, and persons (or their representatives) likely to be substantially affected by the system:
 
-- **(c)** to ensure that all reasonable steps are taken to investigate complaints:
+  - **(c)** whether the applicant's directors and senior managers are competent to manage a consumer complaints system:
 
-- **(d)** to ensure that complainants are advised of the progress in investigating their complaints:
+  - **(d)** whether the rules about the system are adequate and comply with the principles listed in subsection (2).
 
-- **(e)** to ensure that complaints are resolved satisfactorily and any remedies or sanctions imposed on the applicable service provider concerned are appropriate in the circumstances.
+- **(2)** The principles are as follows:
+
+  - **(a)** accessibility:
+
+  - **(b)** independence:
+
+  - **(c)** fairness:
+
+  - **(d)** accountability:
+
+  - **(e)** efficiency:
+
+  - **(f)** effectiveness.
 
 ## 156Y: Requirements for consumer complaints system
 
@@ -413,6 +439,36 @@ A consumer complaints system has the following objectives:
   - **(d)** comply with any other requirements prescribed by regulations made under this Act.
 
 - **(2)** A consumer complaints system may provide for the development of codes of practice relating to consumer complaints.
+
+- **(3)** Any codes of practice must be available for inspection by the public, free of charge,—
+
+  - **(a)** at the system's head office (during ordinary office hours); and
+
+  - **(b)** on an Internet site in an electronic form that is publicly available at all reasonable times.
+
+## 156YA: Obligation to publish rules
+
+The person responsible for an appointed consumer complaints system must make copies of the rules about the system available for inspection by the public, free of charge,—
+
+- **(a)** at the system's head office (during ordinary office hours); and
+
+- **(b)** on an Internet site in an electronic form that is publicly available (at all reasonable times).
+
+## 156YB: Duty to notify change to rules
+
+The person responsible for an appointed consumer complaints system must notify the Minister if the person wishes to change the rules about the system.
+
+## 156YC: Minister's consideration of change of rules
+
+- **(1)** After receiving a notification under section 156YB, the Minister may notify the person responsible for a system that the Minister—
+
+  - **(a)** approves the change; or
+
+  - **(b)** considers the proposed change is not adequate and does not comply with the principles listed in section 156X(2).
+
+- **(2)** If subsection (1)(b) applies, the rule change must not be made.
+
+- **(3)** If the Minister does not notify the person responsible for the system in accordance with subsection (1) within 45 working days of the notification of the change of rules, the change is treated as having been approved by the Minister.
 
 ### 2: Consumer complaints adjudicator
 
@@ -522,6 +578,8 @@ The functions and duties of the consumer complaints adjudicator are—
 
 - **(1)** A complainant or an applicable service provider may appeal to a District Court if the complainant or applicable service provider is dissatisfied with the consumer complaints adjudicator's final determination of a complaint.
 
+- **(1A)** For the avoidance of doubt, an appeal under subsection (1) cannot be made by either party after a binding settlement has been agreed to.
+
 - **(2)** An appeal under subsection (1) must be brought within 20 working days after the date of the final determination.
 
 - **(3)** In determining an appeal under subsection (1), the District Court has all the powers, duties, and functions the consumer complaints adjudicator had in relation to the matter concerned; and may—
@@ -599,3 +657,7 @@ The purpose of this subpart is to provide for the recovery from applicable servi
   - **(c)** adequate and appropriate consideration of submissions.
 
 - **(4)** A failure to comply with this section does not affect the validity of any Order in Council or regulations made.
+
+## History
+
+- Section 54: amended, on 1 July 2011, by section 26(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27)
