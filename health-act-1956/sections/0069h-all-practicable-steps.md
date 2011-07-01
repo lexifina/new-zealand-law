@@ -20,7 +20,7 @@
 
 - **(2)** To avoid doubt, a person required by this Part to take all practicable steps is required to take those steps only in respect of circumstances that the person knows or ought reasonably to know about.
 
-- **(3)** A person who wishes to rely on subsection (1)(a)(ii) as a reason for not taking any step or steps to achieve a result—
+- **(3)** A person who wishes to rely on subsection (1)﻿(a)﻿(ii) as a reason for not taking any step or steps to achieve a result—
 
   - **(a)** must keep a full and complete record of that person's financial position and those of any associated person (as defined in section YA 1 of the Income Tax Act 2007); and
 
@@ -32,4 +32,4 @@
 
 ## History
 
-- Section 69H: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69H: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

@@ -8,7 +8,7 @@
 
 - **(2)** Any person who accompanies or assists a drinking-water assessor or designated officer under this section may act only under the supervision or in accordance with the instructions of the assessor or officer.
 
-- **(3)** A drinking-water assessor or designated officer must take all practicable steps to ensure that any thing taken onto a property in reliance on subsection (1)(b) is—
+- **(3)** A drinking-water assessor or designated officer must take all practicable steps to ensure that any thing taken onto a property in reliance on subsection (1)﻿(b) is—
 
   - **(a)** free from contamination; and
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 69ZQ: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZQ: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

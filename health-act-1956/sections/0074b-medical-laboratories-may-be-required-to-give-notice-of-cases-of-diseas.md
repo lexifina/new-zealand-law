@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 74B to 74D were inserted, as from 19 December 2006, by section 9 Health Amendment Act 2006 (2006 No 86).
+- Section 74B: inserted, on 19 December 2006, by section 9 of the Health Amendment Act 2006 (2006 No 86).

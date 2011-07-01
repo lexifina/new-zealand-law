@@ -6,6 +6,4 @@
 
 ## History
 
-- Section 27A was inserted, as from 1 April 1970, by section 3(1) Health Amendment Act 1970 (1970 No 69).
-- Subsection (2) was substituted, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59)
-- Section 27A was substituted, as from 23 March 1987, by section 11(1) Health Amendment Act 1987 (1987 No 10).
+- Section 27A: replaced, on 23 March 1987, by section 11(1) of the Health Amendment Act 1987 (1987 No 10).

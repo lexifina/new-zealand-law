@@ -8,6 +8,4 @@
 
 ## History
 
-- Section 19 was amended, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59).
-- Section 19 was amended, as from 26 July 1988, by section 5(1) Health Amendment Act 1988 (1988 No 99).
-- Section 19 was substituted, as from 1 July 1993, by section 7(1) Health Amendment Act 1993 (1993 No 24).
+- Section 19: replaced, on 1 July 1993, by section 7(1) of the Health Amendment Act 1993 (1993 No 24).

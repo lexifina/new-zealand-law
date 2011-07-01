@@ -2,15 +2,15 @@
 
 - **(1)** Despite section 69ZP, a drinking-water assessor or designated officer—
 
-  - **(a)** must not exercise any power conferred by section 69ZP(1)(a) unless the drinking-water assessor or designated officer has taken all practicable steps to obtain the information sought from other sources (for example, the relevant regional council); and
+  - **(a)** must not exercise any power conferred by section 69ZP(1)﻿(a) unless the drinking-water assessor or designated officer has taken all practicable steps to obtain the information sought from other sources (for example, the relevant regional council); and
 
-  - **(b)** must not exercise any power conferred by section 69ZP(1)(g) unless he or she takes all practicable steps to ensure that—
+  - **(b)** must not exercise any power conferred by section 69ZP(1)﻿(g) unless he or she takes all practicable steps to ensure that—
 
     - **(i)** the power is exercised in the presence of a representative of the drinking-water supplier concerned; and
 
     - **(ii)** a duplicate sample is given to that representative or left at the premises; and
 
-  - **(c)** must not, in the case of a drinking-water assessor or designated officer who is not a medical officer of health, exercise any power conferred by section 69ZP(1)(a), unless that assessor or officer has obtained, in respect of the particular exercise of the power, the written approval of a medical officer of health; and
+  - **(c)** must not, in the case of a drinking-water assessor or designated officer who is not a medical officer of health, exercise any power conferred by section 69ZP(1)﻿(a), unless that assessor or officer has obtained, in respect of the particular exercise of the power, the written approval of a medical officer of health; and
 
   - **(d)** must, if a large drinking-water supplier considers that a proposed exercise of any power under section 69ZP will place its water supply at risk and advises the assessor or officer of that opinion in writing, consult with an expert nominated for the purpose by the Director-General, before exercising the power; and
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 69ZR: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZR: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

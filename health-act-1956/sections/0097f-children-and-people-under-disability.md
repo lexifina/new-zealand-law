@@ -8,4 +8,4 @@ Every person who has the custody or charge of a child or the role of providing d
 
 ## History
 
-- Sections 97A to 97G were inserted, as from 19 December 2006, by section 10(1) Health Amendment Act 2006 (2006 No 86).
+- Section 97F: inserted, on 19 December 2006, by section 10(1) of the Health Amendment Act 2006 (2006 No 86).

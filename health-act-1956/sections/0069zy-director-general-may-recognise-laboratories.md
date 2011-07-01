@@ -16,7 +16,7 @@
 
     - **(iii)** recognised by the International Organization for Standardization (**ISO**) or the International Electrotechnical Commission (**IEC**) as meeting the ISO/IEC 17025: 1999 (General requirements for the competence of testing and calibration laboratories) standard or an equivalent standard, for the purposes of this section; and
 
-  - **(b)** complies with any criteria for the recognition of laboratories that are specified in regulations made under section 69ZZY(1)(d).
+  - **(b)** complies with any criteria for the recognition of laboratories that are specified in regulations made under section 69ZZY(1)﻿(d).
 
 - **(3)** A laboratory may be recognised on whatever terms and conditions the Director-General considers appropriate (including, without limitation, terms enabling the Director-General to suspend or withdraw recognition in any specified circumstances).
 
@@ -40,4 +40,4 @@
 
 ## History
 
-- Section 69ZY: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZY: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

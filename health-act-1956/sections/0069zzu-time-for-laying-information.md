@@ -4,4 +4,4 @@ Despite section 14 of the Summary Proceedings Act 1957, an information in respec
 
 ## History
 
-- Section 69ZZU: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZU: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

@@ -8,4 +8,4 @@ A public health risk management plan approved under section 69Z or 69ZA remains 
 
 ## History
 
-- Section 69ZB: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZB: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

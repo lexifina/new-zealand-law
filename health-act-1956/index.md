@@ -10,9 +10,11 @@
 
 ### Part 1: Administration
 
-> The heading Ministry of Health was amended, as from 1 July 1993, by substituting the word Ministry for the word Department pursuant to section 3(a) Health Amendment Act 1993 (1993 No 24).
+> Heading: amended, on 1 July 1993, pursuant to section 38(3) of the Health Amendment Act 1993 (1993 No 24).
 
-> The heading Personal information was inserted, as from 26 July 1988, by section 6 Health Amendment Act 1988 (1988 No 99).
+> Heading: repealed, on 1 October 1988, by section 4(2) of the Health Amendment Act 1988 (1988 No 99).
+
+> Heading: inserted, on 26 July 1988, by section 6 of the Health Amendment Act 1988 (1988 No 99).
 
 
 *Ministry of Health*
@@ -28,31 +30,34 @@
 - [Section 5A: Deputy Directors-General and Assistant Directors-General of Health](sections/0005a-deputy-directors-general-and-assistant-directors-general-of-health.md) *(repealed)*
 - [Section 5B: Delegation of powers by Director-General](sections/0005b-delegation-of-powers-by-director-general.md) *(repealed)*
 - [Section 6: Other officers and employees](sections/0006-other-officers-and-employees.md) *(repealed)*
-- [Section 6A: Part-time Deputy Medical Officers of Health](sections/0006a-part-time-deputy-medical-officers-of-health.md) *(repealed)*
+- [Section 6A: Part-time deputy medical officers of health](sections/0006a-part-time-deputy-medical-officers-of-health.md) *(repealed)*
 - [Section 7: Principal functions of Department](sections/0007-principal-functions-of-department.md) *(repealed)*
-- [Section 7A: Medical Officers of Health and other officers](sections/0007a-medical-officers-of-health-and-other-officers.md)
+- [Section 7A: Medical officers of health and other officers](sections/0007a-medical-officers-of-health-and-other-officers.md)
 - [Section 8: Conservation of public health in areas outside jurisdiction of local authorities](sections/0008-conservation-of-public-health-in-areas-outside-jurisdiction-of-local-a.md)
 - [Section 9: Delegation of powers by Minister](sections/0009-delegation-of-powers-by-minister.md) *(repealed)*
-- [Section 9A: Advisory Committees and subcommittees](sections/0009a-advisory-committees-and-subcommittees.md) *(repealed)*
-- [Section 10: Annual Report](sections/0010-annual-report.md) *(repealed)*
+- [Section 9A: Advisory committees and subcommittees](sections/0009a-advisory-committees-and-subcommittees.md) *(repealed)*
+- [Section 10: Annual report](sections/0010-annual-report.md) *(repealed)*
+
+*Board of Health*
+
 - [Section 11: Board of Health](sections/0011-board-of-health.md) *(repealed)*
-- [Section 11A: Chairman and Deputy Chairman](sections/0011a-chairman-and-deputy-chairman.md) *(repealed)*
+- [Section 11A: Chairman and deputy chairman](sections/0011a-chairman-and-deputy-chairman.md) *(repealed)*
 - [Section 12: Remuneration and travelling allowances](sections/0012-remuneration-and-travelling-allowances.md) *(repealed)*
 - [Section 13: Meetings and procedure of Board](sections/0013-meetings-and-procedure-of-board.md) *(repealed)*
 - [Section 14: Seal of Board](sections/0014-seal-of-board.md) *(repealed)*
 - [Section 15: Secretary to Board](sections/0015-secretary-to-board.md) *(repealed)*
 - [Section 16: Functions of Board](sections/0016-functions-of-board.md) *(repealed)*
-- [Section 17: Board may be appointed as a Commission of Inquiry](sections/0017-board-may-be-appointed-as-a-commission-of-inquiry.md) *(repealed)*
+- [Section 17: Board may be appointed as a commission of inquiry](sections/0017-board-may-be-appointed-as-a-commission-of-inquiry.md) *(repealed)*
 - [Section 18: Committees of Board](sections/0018-committees-of-board.md) *(repealed)*
 - [Section 18A: Ad hoc subcommittees](sections/0018a-ad-hoc-subcommittees.md) *(repealed)*
 
 *Health districts*
 
 - [Section 19: Health districts](sections/0019-health-districts.md)
-- [Section 20: Medical Officer of Health for every health district](sections/0020-medical-officer-of-health-for-every-health-district.md) *(repealed)*
-- [Section 21: Evidence of authority of Medical Officer or Health Protection Officer](sections/0021-evidence-of-authority-of-medical-officer-or-health-protection-officer.md)
-- [Section 22: Certain officers to have functions of Medical Officers of health](sections/0022-certain-officers-to-have-functions-of-medical-officers-of-health.md)
-- [Section 22A: Powers of Departmental Officers under Factories and Commercial Premises Act 1981](sections/0022a-powers-of-departmental-officers-under-factories-and-commercial-premise.md) *(repealed)*
+- [Section 20: Medical officer of health for every health district](sections/0020-medical-officer-of-health-for-every-health-district.md) *(repealed)*
+- [Section 21: Evidence of authority of medical officer or health protection officer](sections/0021-evidence-of-authority-of-medical-officer-or-health-protection-officer.md)
+- [Section 22: Certain officers to have functions of medical officers of health](sections/0022-certain-officers-to-have-functions-of-medical-officers-of-health.md)
+- [Section 22A: Powers of departmental officers under Factories and Commercial Premises Act 1981](sections/0022a-powers-of-departmental-officers-under-factories-and-commercial-premise.md) *(repealed)*
 
 *Personal information*
 
@@ -68,6 +73,12 @@
 
 ### Part 2: Powers and duties of local authorities
 
+> Heading: amended, on 26 July 1988, pursuant to section 2(4) of the Health Amendment Act 1988 (1988 No 99).
+
+> Heading: repealed, on 1 April 1980, pursuant to section 9(1) of the Local Government Amendment Act 1979 (1979 No 59).
+
+> Heading: repealed, on 1 July 1993, by section 18 of the Health Amendment Act 1993 (1993 No 24).
+
 - [Section 23: General powers and duties of local authorities in respect of public health](sections/0023-general-powers-and-duties-of-local-authorities-in-respect-of-public-he.md)
 - [Section 24: Governor-General may exempt certain local authorities](sections/0024-governor-general-may-exempt-certain-local-authorities.md) *(repealed)*
 
@@ -78,9 +89,9 @@
 - [Section 27: Local authority may raise loans for sanitary works](sections/0027-local-authority-may-raise-loans-for-sanitary-works.md)
 - [Section 27A: Grants and subsidies for refuse disposal works, sewerage works, and water supplies](sections/0027a-grants-and-subsidies-for-refuse-disposal-works-sewerage-works-and-wate.md)
 
-*Appointment of Environmental Health Officers*
+*Appointment of environmental health officers*
 
-- [Section 28: Appointment of Environmental Health Officers by local authorities](sections/0028-appointment-of-environmental-health-officers-by-local-authorities.md)
+- [Section 28: Appointment of environmental health officers by local authorities](sections/0028-appointment-of-environmental-health-officers-by-local-authorities.md)
 
 *Nuisances*
 
@@ -105,13 +116,13 @@
 - [Section 41: Owners or occupiers may be required to cleanse premises](sections/0041-owners-or-occupiers-may-be-required-to-cleanse-premises.md)
 - [Section 42: Local authority may require repairs and issue closing order](sections/0042-local-authority-may-require-repairs-and-issue-closing-order.md)
 - [Section 43: Appeal against closing order](sections/0043-appeal-against-closing-order.md)
-- [Section 44: Issue of closing order by Medical Officer of Health](sections/0044-issue-of-closing-order-by-medical-officer-of-health.md)
+- [Section 44: Issue of closing order by medical officer of health](sections/0044-issue-of-closing-order-by-medical-officer-of-health.md)
 - [Section 45: Determination of closing order](sections/0045-determination-of-closing-order.md)
 - [Section 46: Closing order for premises owned by local authority](sections/0046-closing-order-for-premises-owned-by-local-authority.md)
 - [Section 47: Failure to comply with closing order](sections/0047-failure-to-comply-with-closing-order.md)
 - [Section 48: Local authority may require demolition](sections/0048-local-authority-may-require-demolition.md) *(repealed)*
 - [Section 49: District Court may make demolition order](sections/0049-district-court-may-make-demolition-order.md) *(repealed)*
-- [Section 50: Issue of requisition by Medical Officer of Health](sections/0050-issue-of-requisition-by-medical-officer-of-health.md) *(repealed)*
+- [Section 50: Issue of requisition by medical officer of health](sections/0050-issue-of-requisition-by-medical-officer-of-health.md) *(repealed)*
 - [Section 51: Enforcement of demolition order](sections/0051-enforcement-of-demolition-order.md) *(repealed)*
 - [Section 52: Offences in respect of requisition or demolition order](sections/0052-offences-in-respect-of-requisition-or-demolition-order.md) *(repealed)*
 - [Section 53: Restriction on use of materials for building](sections/0053-restriction-on-use-of-materials-for-building.md) *(repealed)*
@@ -122,14 +133,14 @@
 *Offensive trades*
 
 - [Section 54: Restrictions on carrying on offensive trade](sections/0054-restrictions-on-carrying-on-offensive-trade.md)
-- [Section 55: Appeal against decision of local authority or Medical Officer of Health](sections/0055-appeal-against-decision-of-local-authority-or-medical-officer-of-healt.md)
-- [Section 56](sections/0056.md) *(repealed)*
+- [Section 55: Appeal against decision of local authority or medical officer of health](sections/0055-appeal-against-decision-of-local-authority-or-medical-officer-of-healt.md)
+- [Section 56: Local authority to notify medical officer of health of registered chemical works](sections/0056-local-authority-to-notify-medical-officer-of-health-of-registered-chem.md) *(repealed)*
 
 *Animals*
 
 - [Section 57: Local authority may restrict keeping of animals](sections/0057-local-authority-may-restrict-keeping-of-animals.md) *(repealed)*
 - [Section 58: Restrictions on establishment of stock saleyards](sections/0058-restrictions-on-establishment-of-stock-saleyards.md)
-- [Section 59: Appeal against decision of local authority or Medical Officer of Health](sections/0059-appeal-against-decision-of-local-authority-or-medical-officer-of-healt.md)
+- [Section 59: Appeal against decision of local authority or medical officer of health](sections/0059-appeal-against-decision-of-local-authority-or-medical-officer-of-healt.md)
 
 *Pollution of watercourses, etc*
 
@@ -146,35 +157,38 @@
 - [Section 66: Penalties for breach of bylaws](sections/0066-penalties-for-breach-of-bylaws.md)
 - [Section 67: Mode of making bylaws](sections/0067-mode-of-making-bylaws.md)
 - [Section 68: Copies of bylaws to be available](sections/0068-copies-of-bylaws-to-be-available.md)
-- [Section 69: Duties and powers of Harbour Boards](sections/0069-duties-and-powers-of-harbour-boards.md) *(repealed)*
+
+*Duties and powers of harbour boards*
+
+- [Section 69: Duties and powers of harbour boards](sections/0069-duties-and-powers-of-harbour-boards.md) *(repealed)*
 
 ### Part 2A: Drinking water
 
-> Part 2A: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Part 2A: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
-> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+> Heading: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 
 - [Section 69A: Purpose](sections/0069a-purpose.md)
 
@@ -298,11 +312,11 @@
 
 ### Part 3: Infectious and notifiable diseases
 
-- [Section 70: Special powers of Medical Officer of Health](sections/0070-special-powers-of-medical-officer-of-health.md)
-- [Section 71: Powers of Medical Officer of Health on outbreak of infectious disease](sections/0071-powers-of-medical-officer-of-health-on-outbreak-of-infectious-disease.md)
-- [Section 71A: Power of members of police to assist Medical Officer of Health in relation to infectious diseases](sections/0071a-power-of-members-of-police-to-assist-medical-officer-of-health-in-rela.md)
-- [Section 72: Offences relating to obstructing Medical Officer of Health or people assisting Medical Officer of Health](sections/0072-offences-relating-to-obstructing-medical-officer-of-health-or-people-a.md)
-- [Section 73: Medical Officer of Health may cause sanitary works to be undertaken](sections/0073-medical-officer-of-health-may-cause-sanitary-works-to-be-undertaken.md)
+- [Section 70: Special powers of medical officer of health](sections/0070-special-powers-of-medical-officer-of-health.md)
+- [Section 71: Powers of medical officer of health on outbreak of infectious disease](sections/0071-powers-of-medical-officer-of-health-on-outbreak-of-infectious-disease.md)
+- [Section 71A: Power of constables to assist medical officer of health in relation to infectious diseases](sections/0071a-power-of-constables-to-assist-medical-officer-of-health-in-relation-to.md)
+- [Section 72: Offences relating to obstructing medical officer of health or people assisting medical officer of health](sections/0072-offences-relating-to-obstructing-medical-officer-of-health-or-people-a.md)
+- [Section 73: Medical officer of health may cause sanitary works to be undertaken](sections/0073-medical-officer-of-health-may-cause-sanitary-works-to-be-undertaken.md)
 - [Section 74: Medical practitioners to give notice of cases of notifiable disease](sections/0074-medical-practitioners-to-give-notice-of-cases-of-notifiable-disease.md)
 - [Section 74AA: Medical laboratories to give notice of cases of notifiable disease](sections/0074aa-medical-laboratories-to-give-notice-of-cases-of-notifiable-disease.md)
 - [Section 74A: National Cervical Screening Register](sections/0074a-national-cervical-screening-register.md) *(repealed)*
@@ -311,12 +325,12 @@
 - [Section 74D: Redirection of aircraft](sections/0074d-redirection-of-aircraft.md)
 - [Section 75: Duty of occupier of premises as to infectious disease](sections/0075-duty-of-occupier-of-premises-as-to-infectious-disease.md)
 - [Section 76: Duty of master of vessel in harbour as to infectious disease](sections/0076-duty-of-master-of-vessel-in-harbour-as-to-infectious-disease.md)
-- [Section 77: Medical Officer of Health may enter premises](sections/0077-medical-officer-of-health-may-enter-premises.md)
+- [Section 77: Medical officer of health may enter premises](sections/0077-medical-officer-of-health-may-enter-premises.md)
 - [Section 78: Director-General of Health may order post-mortem examination](sections/0078-director-general-of-health-may-order-post-mortem-examination.md)
 - [Section 79: Isolation of persons likely to spread infectious disease](sections/0079-isolation-of-persons-likely-to-spread-infectious-disease.md)
 - [Section 80: Offences in respect of infectious or communicable diseases](sections/0080-offences-in-respect-of-infectious-or-communicable-diseases.md)
 - [Section 81: Power of local authority to disinfect premises](sections/0081-power-of-local-authority-to-disinfect-premises.md)
-- [Section 82: Medical Officer of Health may order premises to be disinfected](sections/0082-medical-officer-of-health-may-order-premises-to-be-disinfected.md)
+- [Section 82: Medical officer of health may order premises to be disinfected](sections/0082-medical-officer-of-health-may-order-premises-to-be-disinfected.md)
 - [Section 83: Infected articles may be destroyed](sections/0083-infected-articles-may-be-destroyed.md)
 - [Section 84: Establishment of mortuaries and disinfecting stations](sections/0084-establishment-of-mortuaries-and-disinfecting-stations.md)
 - [Section 85: Notice of death from infectious disease](sections/0085-notice-of-death-from-infectious-disease.md)
@@ -334,7 +348,7 @@
 
 ### Part 3A: Trading in human blood and controlled human substance
 
-> Part 3A: repealed, on 1 November 2008, by section 93(2) of the Human Tissue Act 2008 (2008 No 28).
+> Part 3A: repealed, on 1 November 2008, by section 93(2) of the Human Tissue Act 2008 (2008 No 28).
 
 - [Section 92A: Interpretation](sections/0092a-interpretation.md) *(repealed)*
 - [Section 92B: Trading in own blood or controlled human substance prohibited](sections/0092b-trading-in-own-blood-or-controlled-human-substance-prohibited.md) *(repealed)*
@@ -351,7 +365,7 @@
 
 ### Part 4: Quarantine
 
-- [Section 93: Port Health Officers](sections/0093-port-health-officers.md) *(repealed)*
+- [Section 93: Port health officers](sections/0093-port-health-officers.md) *(repealed)*
 - [Section 94: Places of inspection for ships](sections/0094-places-of-inspection-for-ships.md)
 - [Section 95: Infected places](sections/0095-infected-places.md)
 - [Section 96: Ships and aircraft liable to quarantine](sections/0096-ships-and-aircraft-liable-to-quarantine.md)
@@ -359,7 +373,7 @@
 - [Section 97A: People liable to quarantine to comply with directions and supply information](sections/0097a-people-liable-to-quarantine-to-comply-with-directions-and-supply-infor.md)
 - [Section 97B: Detention of craft and people](sections/0097b-detention-of-craft-and-people.md)
 - [Section 97C: Lifting of detention of craft](sections/0097c-lifting-of-detention-of-craft.md)
-- [Section 97D: Powers and duties of Medical Officer of Health or Health Protection Officer in relation to quarantinable diseases](sections/0097d-powers-and-duties-of-medical-officer-of-health-or-health-protection-of.md)
+- [Section 97D: Powers and duties of medical officer of health or health protection officer in relation to quarantinable diseases](sections/0097d-powers-and-duties-of-medical-officer-of-health-or-health-protection-of.md)
 - [Section 97E: Surveillance of certain people liable to quarantine](sections/0097e-surveillance-of-certain-people-liable-to-quarantine.md)
 - [Section 97F: Children and people under disability](sections/0097f-children-and-people-under-disability.md)
 - [Section 97G: Offences against this Part](sections/0097g-offences-against-this-part.md)
@@ -382,7 +396,19 @@
 
 ### Part 4A: National Cervical Screening Programme
 
-> Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section 4 Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section 2(1) of that Act as to section 112C of this Act coming into force as from 1 July 2004. See sections 6 and 7 of that Act for transitional provisions relating to the National Cervical Screening Programme.
+> Part 4A: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+> Heading: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+> Heading: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+> Heading: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+> Heading: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+> Heading: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+
+> Heading: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
 
 - [Section 112A: Purpose](sections/0112a-purpose.md)
 - [Section 112B: Interpretation](sections/0112b-interpretation.md)
@@ -447,10 +473,12 @@
 
 ### Part 5: Air pollution
 
-- [Section 113](sections/0113.md) *(repealed)*
-- [Section 114](sections/0114.md) *(repealed)*
-- [Section 115](sections/0115.md) *(repealed)*
-- [Section 116](sections/0116.md) *(repealed)*
+> Part 5: repealed, on 1 April 1974, pursuant to section 56(2) of the Clean Air Act 1972 (1972 No 31).
+
+- [Section 113: Commencement of this Part](sections/0113-commencement-of-this-part.md) *(repealed)*
+- [Section 114: Inspection of chemical works](sections/0114-inspection-of-chemical-works.md) *(repealed)*
+- [Section 115: Duties of occupier of chemical works](sections/0115-duties-of-occupier-of-chemical-works.md) *(repealed)*
+- [Section 116: Duties of occupiers of fertiliser works and sulphuric acid works](sections/0116-duties-of-occupiers-of-fertiliser-works-and-sulphuric-acid-works.md) *(repealed)*
 
 ### Part 6: Regulations
 
@@ -461,20 +489,20 @@
 - [Section 120A: Regulations as to homes and day-care centres for aged persons](sections/0120a-regulations-as-to-homes-and-day-care-centres-for-aged-persons.md)
 - [Section 120B: Regulations as to camping grounds](sections/0120b-regulations-as-to-camping-grounds.md)
 - [Section 120C: Regulations as to housing improvement and overcrowding](sections/0120c-regulations-as-to-housing-improvement-and-overcrowding.md)
-- [Section 121: Regulations as to qualifications of Environmental Health Officers appointed by local authorities](sections/0121-regulations-as-to-qualifications-of-environmental-health-officers-appo.md)
+- [Section 121: Regulations as to qualifications of environmental health officers appointed by local authorities](sections/0121-regulations-as-to-qualifications-of-environmental-health-officers-appo.md)
 - [Section 121A: Regulations as to retention of health information](sections/0121a-regulations-as-to-retention-of-health-information.md)
 - [Section 122: Special provisions as to regulations](sections/0122-special-provisions-as-to-regulations.md)
 
 ### Part 7: Miscellaneous provisions
 
-- [Section 123: Powers of Board of Health on default by local authority](sections/0123-powers-of-board-of-health-on-default-by-local-authority.md)
+- [Section 123: Powers of Director-General on default by local authority](sections/0123-powers-of-director-general-on-default-by-local-authority.md)
 - [Section 123A: Mandamus](sections/0123a-mandamus.md)
-- [Section 124: Constitution and powers of Boards of Appeal](sections/0124-constitution-and-powers-of-boards-of-appeal.md)
+- [Section 124: Constitution and powers of boards of appeal](sections/0124-constitution-and-powers-of-boards-of-appeal.md)
 - [Section 125: Medical examination of children](sections/0125-medical-examination-of-children.md)
 - [Section 126: Infirm and neglected persons](sections/0126-infirm-and-neglected-persons.md)
 - [Section 126A: Persons attempting to commit suicide](sections/0126a-persons-attempting-to-commit-suicide.md) *(repealed)*
 - [Section 126B: Blood transfusions](sections/0126b-blood-transfusions.md) *(repealed)*
-- [Section 127: Attendance of Medical Officer of Health at meetings of local authorities](sections/0127-attendance-of-medical-officer-of-health-at-meetings-of-local-authoriti.md)
+- [Section 127: Attendance of medical officer of health at meetings of local authorities](sections/0127-attendance-of-medical-officer-of-health-at-meetings-of-local-authoriti.md)
 - [Section 128: Power of entry and inspection](sections/0128-power-of-entry-and-inspection.md)
 - [Section 128A: Building Act 2004](sections/0128a-building-act-2004.md)
 - [Section 129: Protection of persons acting under authority of Act](sections/0129-protection-of-persons-acting-under-authority-of-act.md)
@@ -502,10 +530,10 @@
 ### Schedules
 
 - [Schedule 1: Infectious diseases](schedules/0001-infectious-diseases.md)
-- [Schedule 2: Diseases notifiable to Medical Officer of Health (other than notifiable infectious diseases)](schedules/0002-diseases-notifiable-to-medical-officer-of-health-other-than-notifiable.md)
+- [Schedule 2: Diseases notifiable to medical officer of health (other than notifiable infectious diseases)](schedules/0002-diseases-notifiable-to-medical-officer-of-health-other-than-notifiable.md)
 - [Schedule 3: Offensive trades](schedules/0003-offensive-trades.md)
 - [Schedule 4: Chemical works](schedules/0004-chemical-works.md) *(repealed)*
 - [Schedule 5: Noxious or offensive gases](schedules/0005-noxious-or-offensive-gases.md) *(repealed)*
-- [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md) *(repealed)*
+- [Schedule 6: Enactments amended](schedules/0006-enactments-amended.md)
 - [Schedule 7: Enactments repealed](schedules/0007-enactments-repealed.md)
 - [Schedule 8: Regulations and notices revoked](schedules/0008-regulations-and-notices-revoked.md)

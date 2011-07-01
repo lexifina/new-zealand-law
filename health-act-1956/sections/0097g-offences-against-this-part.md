@@ -4,4 +4,4 @@ Every person who fails or refuses to comply with any of sections 97A(1), 97A(2),
 
 ## History
 
-- Sections 97A to 97G were inserted, as from 19 December 2006, by section 10(1) Health Amendment Act 2006 (2006 No 86).
+- Section 97G: inserted, on 19 December 2006, by section 10(1) of the Health Amendment Act 2006 (2006 No 86).

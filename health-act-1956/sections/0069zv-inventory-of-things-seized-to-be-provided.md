@@ -4,4 +4,4 @@ If any thing is seized by a drinking-water assessor or designated officer under 
 
 ## History
 
-- Section 69ZV: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZV: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

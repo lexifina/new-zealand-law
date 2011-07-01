@@ -12,7 +12,7 @@
 
     - **(ii)** of emergency repairs.
 
-- **(3)** Any restriction or interruption of the provision of drinking water by a networked supplier or a bulk supplier in reliance on subsection (2)(a) must not exceed 8 hours on any one occasion unless,—
+- **(3)** Any restriction or interruption of the provision of drinking water by a networked supplier or a bulk supplier in reliance on subsection (2)﻿(a) must not exceed 8 hours on any one occasion unless,—
 
   - **(a)** in the event of planned works,—
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 69S: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69S: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

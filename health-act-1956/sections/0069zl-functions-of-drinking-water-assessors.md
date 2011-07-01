@@ -32,10 +32,10 @@
 
     - **(ii)** any other functions and duties, in relation to the assessment of drinking water, that the Director-General specifies by notice in writing signed by the Director-General and given to the drinking-water assessor.
 
-- **(2)** The functions referred to in subsection (1)(e) and (f) do not apply in relation to any recognised laboratory.
+- **(2)** The functions referred to in subsection (1)﻿(e) and (f) do not apply in relation to any recognised laboratory.
 
-- **(3)** A notice under subsection (1)(j)(ii) is not a regulation for the purposes of the Regulations (Disallowance) Act 1989.
+- **(3)** A notice under subsection (1)﻿(j)﻿(ii) is not a regulation for the purposes of the Regulations (Disallowance) Act 1989.
 
 ## History
 
-- Section 69ZL: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZL: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

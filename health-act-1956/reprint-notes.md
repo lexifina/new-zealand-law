@@ -1,29 +1,25 @@
 # Health Act 1956: reprint notes
 
-### Contents
-
-- **(1)** General
-
-- **(2)** About this eprint
-
-- **(3)** List of amendments incorporated in this eprint (most recent first)
-
-### Notes
+### Reprints notes
 
 ### 1: General
 
-This is an eprint of the Health Act 1956.
-The eprint incorporates all the amendments to the Act as at 29 November 2010.
-The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Health Act 1956 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2: Legal status
 
-### 2: About this eprint
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment.
+Section 18 of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under section 17 of that Act.
+A printed version of the reprint produced directly from this official electronic version also has official status.
 
-This eprint has not been officialised.
-For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3: Editorial and format changes
 
-### 3: List of amendments incorporated in this eprint(most recent first)
+Editorial and format changes to reprints are made using the powers under sections 24 to 26 of the Legislation Act 2012.
+See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4: Amendments incorporated in this reprint
+
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
@@ -31,12 +27,148 @@ Health (Deferral of General Application of Sections 69S to 69ZC) Order 2009
 
 Health (Non-Seasonal Influenza) Order 2009
 
+Policing Act 2008 (2008 No 72): section 116(a)﻿(i), (ii)
+
 Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008
 
-Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
+Land Transport Management Amendment Act 2008 (2008 No 47): section 50(1)
 
-Human Tissue Act 2008 (2008 No 28): sections 92 and 93(2)
+Human Tissue Act 2008 (2008 No 28): sections 92, 93(2)
 
 Health (Drinking Water) Amendment Act 2007
 
+Infectious and Notifiable Diseases Order 2007
+
 Health Amendment Act 2006
+
+Coroners Act 2006 (2006 No 38): section 146
+
+Infectious and Notifiable Disease (*Enterobacter sakazakii* Invasive Disease) Order 2005 (SR 2005/168)
+
+Health Amendment Act 2005
+
+Relationships (Statutory References) Act 2005 (2005 No 3): section 7
+
+Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
+
+Care of Children Act 2004 (2004 No 90): section 151
+
+Building Act 2004 (2004 No 72): section 414
+
+Local Government Act 1974 Amendment Act 2004 (2004 No 64): section 21
+
+Corrections Act 2004 (2004 No 50): section 206
+
+Infectious and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8)
+
+Health (National Cervical Screening Programme) Amendment Act 2004
+
+Infectious and Notifiable Disease (SARS) Order 2003 (SR 2003/70)
+
+Health Practitioners Competence Assurance Act 2003 (2003 No 48): section 175(1)
+
+Local Government Act 2002 (2002 No 84): section 262
+
+Civil Defence Emergency Management Act 2002 (2002 No 33): section 117
+
+Sentencing Act 2002 (2002 No 9): section 186
+
+Local Government (Rating) Act 2002 (2002 No 6): section 138(1)
+
+Health and Disability Services (Safety) Act 2001 (2001 No 93): section 58(1)
+
+New Zealand Public Health and Disability Act 2000 (2000 No 91): section 111(1)
+
+Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): section 8(1)
+
+Interpretation Act 1999 (1999 No 85): section 38(1)
+
+Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96): section 11
+
+Health Amendment Act 1998
+
+Health and Disability Services Amendment Act 1998 (1998 No 74): section 5(4)
+
+Infectious and Notifiable Diseases Order 1996 (SR 1996/92)
+
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): section 149
+
+Medical Practitioners Act 1995 (1995 No 95): section 143(1)
+
+Health and Disability Services Amendment Act 1995 (1995 No 84): sections 3(3), 13
+
+Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31): sections 4(1)﻿(a), 6(1)﻿(b)
+
+Health Amendment Act (No 3) 1994 (1994 No 137)
+
+Health Amendment Act (No 2) 1994 (1994 No 133)
+
+Health Amendment Act (No 3) 1993 (1993 No 71)
+
+Health Amendment Act (No 2) 1993 (1993 No 32)
+
+Health Amendment Act 1993
+
+Health and Safety in Employment Act 1992 (1992 No 96): section 62(1)
+
+Building Act 1991 (1991 No 150): section 92(1)
+
+Civil Aviation Act 1990 (1990 No 98): section 101(1)
+
+Regulations (Disallowance) Act 1989 (1989 No 143): section 11
+
+Sale of Liquor Act 1989 (1989 No 63): section 230(2)
+
+Public Finance Act 1989 (1989 No 44): section 65R(3)
+
+Health Amendment Act 1988
+
+Health Amendment Act (No 2) 1987 (1987 No 194)
+
+Health Amendment Act 1987
+
+Health Amendment Act 1982 (1982 No 34)
+
+Clean Air Amendment Act 1982 (1982 No 31): section 27
+
+Summary Offences Act 1981 (1981 No 113): section 51(3)
+
+Public Works Act 1981 (1981 No 35): section 248(1)
+
+District Courts Amendment Act 1979 (1979 No 125): sections 2(3), 18(2)
+
+Judicature Amendment Act 1979 (1979 No 124): section 12
+
+Health Amendment Act 1979 (1979 No 64)
+
+Local Government Amendment Act 1979 (1979 No 59): sections 8(3), 9(1)
+
+Health Amendment Act 1978 (1978 No 96)
+
+Health Amendment Act 1976 (1976 No 91)
+
+Plumbers, Gasfitters, and Drainlayers Act 1976 (1976 No 69): section 68(2)
+
+Children and Young Persons Act 1974 (1974 No 72): section 109
+
+Health Amendment Act 1973 (1973 No 111)
+
+Health Amendment Act 1972 (1972 No 65)
+
+Clean Air Act 1972 (1972 No 31): section 56(1), (2), (4)
+
+Health Amendment Act 1971 (1971 No 100)
+
+Mental Health Act 1969 (1969 No 16): section 129(1)
+
+Health Amendment Act 1967 (1967 No 78)
+
+Health Amendment Act 1964 (1964 No 34)
+
+Health Amendment Act 1962 (1962 No 76)
+
+Health Amendment Act 1960 (1960 No 96)
+
+Offensive Trades Order 1959 (SR 1959/79): clause 2
+
+Health Act 1956 (1956 No 65): section 22J

@@ -1,6 +1,6 @@
 # Section 112ZK: Requirement to consult
 
-- **(1)** This section applies to regulations made under section 112ZF(1)(g) that—
+- **(1)** This section applies to regulations made under section 112ZF(1)﻿(g) that—
 
   - **(a)** incorporate standards by reference; or
 
@@ -38,7 +38,7 @@
 
 ## History
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section 4 Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section 2(1) of that Act as to section 112C of this Act coming into force as from 1 July 2004. See sections 6 and 7 of that Act for transitional provisions relating to the National Cervical Screening Programme.
-- Subsection (2)(d) was repealed, as from 14 April 2005, by section 3(1)(a) Health Amendment Act 2005 (2005 No 34).
-- Subsection (2)(e)(iii) was repealed, as from 14 April 2005, by section 3(1)(b) Health Amendment Act 2005 (2005 No 34).
-- Subsection (2A) was inserted, as from 14 April 2005, by section 3(2) Health Amendment Act 2005 (2005 No 34).
+- Section 112ZK: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZK(2)﻿(d): repealed, on 14 April 2005, by section 3(1)﻿(a) of the Health Amendment Act 2005 (2005 No 34).
+- Section 112ZK(2)﻿(e)﻿(iii): repealed, on 14 April 2005, by section 3(1)﻿(b) of the Health Amendment Act 2005 (2005 No 34).
+- Section 112ZK(2A): inserted, on 14 April 2005, by section 3(2) of the Health Amendment Act 2005 (2005 No 34).

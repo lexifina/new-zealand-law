@@ -56,15 +56,15 @@
 
     - **(iii)** require the provision of more information within a specified period; and
 
-  - **(b)** if the assessor issues a requirement under paragraph (a)(ii) or (iii), may, after any alteration to the public health risk management plan that is considered necessary by the assessor and made by agreement with the supplier or the water carrier, as the case may be, approve that plan.
+  - **(b)** if the assessor issues a requirement under paragraph (a)﻿(ii) or (iii), may, after any alteration to the public health risk management plan that is considered necessary by the assessor and made by agreement with the supplier or the water carrier, as the case may be, approve that plan.
 
-- **(6)** The period of 20 working days referred to in subsection (5)(a) ceases to run during any specified period referred to in subsection (5)(a)(ii) or (iii).
+- **(6)** The period of 20 working days referred to in subsection (5)﻿(a) ceases to run during any specified period referred to in subsection (5)﻿(a)﻿(ii) or (iii).
 
 - **(7)** If a drinking-water assessor does not approve a public health risk management plan, the assessor must notify the drinking-water supplier and give reasons for the non-approval.
 
 - **(8)** Every drinking-water supplier must—
 
-  - **(a)** take all practicable steps to ensure that the supplier's public health risk management plan is approved under subsection (5) within a 12-month period after the date on which this section begins to apply to the supplier (excluding any specified period referred to in subsection (5)(a)(ii) or (iii)):
+  - **(a)** take all practicable steps to ensure that the supplier's public health risk management plan is approved under subsection (5) within a 12-month period after the date on which this section begins to apply to the supplier (excluding any specified period referred to in subsection (5)﻿(a)﻿(ii) or (iii)):
 
   - **(b)** start to implement a public health risk management plan within 1 month after the date on which that risk management plan is approved under subsection (5).
 
@@ -72,4 +72,4 @@
 
 ## History
 
-- Section 69Z: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69Z: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

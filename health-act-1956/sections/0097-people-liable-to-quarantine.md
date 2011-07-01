@@ -2,7 +2,7 @@
 
 - **(1)** A person is liable to quarantine if he or she is on board, or disembarks from, a craft that is liable to quarantine.
 
-- **(2)** This subsection applies to a person liable to quarantine if the Medical Officer of Health believes or suspects, on reasonable grounds,—
+- **(2)** This subsection applies to a person liable to quarantine if the medical officer of health believes or suspects, on reasonable grounds,—
 
   - **(a)** that he or she is infected with a quarantinable disease; or
 
@@ -10,5 +10,4 @@
 
 ## History
 
-- Paragraph (c) was amended, as from 1 April 1983, by section 4(2) Health Amendment Act 1982 (1982 No 34) by omitting the words Port Health Officer or, in the case of an aircraft, by the.
-- Section 97 was substituted, as from 19 December 2006, by section 10(1) Health Amendment Act 2006 (2006 No 86).
+- Section 97: replaced, on 19 December 2006, by section 10(1) of the Health Amendment Act 2006 (2006 No 86).

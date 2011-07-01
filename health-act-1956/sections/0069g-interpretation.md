@@ -6,7 +6,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** the minimum quantity of drinking water that is required by the occupants of that property, on an ongoing basis, for their ordinary domestic and food preparation use and sanitary needs; or
 
-- **(b)** if regulations have been made under section 69ZZY(1)(a) prescribing the quantity of drinking water, or a formula for determining the quantity of drinking water, that is an adequate supply to a property, the amount specified in, or calculated according to the formula set out in, those regulations
+- **(b)** if regulations have been made under section 69ZZY(1)﻿(a) prescribing the quantity of drinking water, or a formula for determining the quantity of drinking water, that is an adequate supply to a property, the amount specified in, or calculated according to the formula set out in, those regulations
 
 **adverse aesthetic effect** means an effect on the colour, clarity, smell, taste, or general appearance of drinking water that exceeds any aesthetic guideline values set out in the drinking-water standards
 
@@ -50,7 +50,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** a characteristic or possible characteristic of water in circumstances where the extent to which any water exhibits that characteristic may be determined or estimated reasonably accurately
 
-**domestic and food preparation use**, in relation to water, means use for any of the following purposes
+**domestic and food preparation use**, in relation to water, means use for any of the following purposes:
 
 - **(a)** human consumption:
 
@@ -94,7 +94,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** standards issued or adopted under section 69O; or
 
-- **(b)** if section 14(5) of the Health (Drinking Water) Amendment Act 2007 applies, the Drinking-Water Standards for New Zealand 2000
+- **(b)** if section 14(5) of the Health (Drinking Water) Amendment Act 2007 applies, the *Drinking-Water Standards for New Zealand 2000*
 
 **drinking-water supplier** means a person who supplies drinking water to people in New Zealand or overseas from a drinking-water supply, and—
 
@@ -126,23 +126,23 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** includes, without limitation, a networked reticulation system, a well, a reservoir, or a tanker
 
-**large drinking-water supply** means a drinking-water supply that is used to supply drinking water to more than 10 000 people for at least 60 days per year
+**large drinking-water supply** means a drinking-water supply that is used to supply drinking water to more than 10 000 people for at least 60 days per year
 
 **maximum acceptable value**, in relation to a determinand, means a value stated in the drinking-water standards as the maximum extent to which drinking water may contain or exhibit that determinand without being likely to present a significant risk to an average person consuming that water over a lifetime
 
 **medical officer of health** includes any medical officer of health whose health district includes any place to which any intended action or other thing relates (whether or not the action or thing also has effect in another health district)
 
-**medium drinking-water supply** means a drinking-water supply that is used to supply drinking water to between 5 001 and 10 000 people (inclusive) for at least 60 days per year
+**medium drinking-water supply** means a drinking-water supply that is used to supply drinking water to between 5 001 and 10 000 people (inclusive) for at least 60 days per year
 
-**minor drinking-water supply** means a drinking-water supply that is used to supply drinking water to between 501 and 5 000 people (inclusive) for at least 60 days per year
+**minor drinking-water supply** means a drinking-water supply that is used to supply drinking water to between 501 and 5 000 people (inclusive) for at least 60 days per year
 
 **neighborhood drinking-water supply** means a drinking-water supply that is used to supply drinking water to—
 
 - **(a)** between 25 and 100 people (inclusive) for at least 60 days per year; or
 
-- **(b)** any number of persons for at least 60 days per year if
+- **(b)** any number of persons for at least 60 days per year if—
 
-  - **(i)** the number of those persons when multiplied by the number of days per year during which those persons receive water from that supply is 6 000 or greater; but
+  - **(i)** the number of those persons when multiplied by the number of days per year during which those persons receive water from that supply is 6 000 or greater; but
 
   - **(ii)** the number of those persons is not greater than 100 on 60 or more days in any year
 
@@ -230,11 +230,11 @@ In this Part, unless the context otherwise requires,—
 
 - **(a)** is used to supply drinking water to between 101 and 500 people (inclusive) for at least 60 days per year; and
 
-- **(b)** is not a drinking-water supply to which paragraph (a) or (b) of the definition of *neighbourhood drinking-water supply* applies
+- **(b)** is not a drinking-water supply to which paragraph (a) or (b) of the definition of neighbourhood drinking-water supply applies
 
-**specified drinking-water supplier** has the meaning set out in section 69J(1)(a)
+**specified drinking-water supplier** has the meaning set out in section 69J(1)﻿(a)
 
-**specified self-supplier** has the meaning set out in section 69J(1)(b)
+**specified self-supplier** has the meaning set out in section 69J(1)﻿(b)
 
 **temporary drinking-water supplier**—
 
@@ -282,4 +282,4 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Section 69G: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69G: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

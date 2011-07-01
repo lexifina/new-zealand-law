@@ -6,5 +6,5 @@
 
 ## History
 
-- Sections 3A to 3F were inserted, as from 22 January 1996, by section 13 Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsection (1) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words section 43 of the Public Finance Act 1989 for the words section 30(1) of the State Sector Act 1988.
+- Section 3C: inserted, on 22 January 1996, by section 13 of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 3C(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

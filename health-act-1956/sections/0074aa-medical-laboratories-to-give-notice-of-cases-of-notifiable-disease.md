@@ -2,7 +2,7 @@
 
 - **(1)** The person in charge of a medical laboratory must take all reasonably practicable steps to ensure that there are in place in it efficient systems for reporting to him or her (or to any other person for the time being in charge of it) the results of a test or other procedure undertaken in it that indicate that a person or thing is, has been, or may be or have been, infected with a notifiable disease.
 
-- **(2)** The person for the time being in charge of a medical laboratory to whom results are reported under subsection (1) (or who himself or herself becomes aware of results of a kind to which that subsection applies) must immediately tell the health practitioner for whom the test or other procedure concerned was undertaken, and the Medical Officer of Health, of the infectious nature of the disease concerned.
+- **(2)** The person for the time being in charge of a medical laboratory to whom results are reported under subsection (1) (or who himself or herself becomes aware of results of a kind to which that subsection applies) must immediately tell the health practitioner for whom the test or other procedure concerned was undertaken, and the medical officer of health, of the infectious nature of the disease concerned.
 
 - **(3)** A person who fails to comply with subsection (2)—
 
@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 74AA: inserted, on 18 December 2007, by section 8 of the Health Amendment Act 2006 (2006 No 86).
+- Section 74AA: inserted, on 18 December 2007, by section 8 of the Health Amendment Act 2006 (2006 No 86).

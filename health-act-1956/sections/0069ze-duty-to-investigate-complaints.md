@@ -8,4 +8,4 @@ Every drinking-water supplier who receives a complaint about the quality (includ
 
 ## History
 
-- Section 69ZE: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZE: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

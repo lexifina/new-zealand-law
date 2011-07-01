@@ -30,7 +30,7 @@
 
 ## History
 
-- Sections 22G to 22J were inserted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Subsection (1) was substituted, as from 22 January 1996, by section 3(3) Health and Disability Services Amendment Act 1995 (1995 No 84). *See* clause 2 Health and Disability Services Amendment Act Commencement Order 1995 (SR 1995/303).
-- Subsection (1) was substituted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Subsections (1) and (2) were substituted, and subsection (3) was inserted, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G: inserted, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 22G(1): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G(2): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22G(3): inserted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

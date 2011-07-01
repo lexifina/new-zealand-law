@@ -10,4 +10,4 @@ If any drinking-water supplier considers that its ability to maintain an adequat
 
 ## History
 
-- Section 69T: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69T: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

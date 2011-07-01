@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 38 was repealed, as from 1 April 1980, by section 9(1) Local Government Amendment Act 1979 (1979 No 59).
+- Section 38: repealed, on 1 April 1980, by section 9(1) of the Local Government Amendment Act 1979 (1979 No 59).

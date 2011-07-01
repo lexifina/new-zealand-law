@@ -34,11 +34,11 @@
 
 - **(3)** Every person who is required by a designated officer, under subsection (2), to take any action, or not to take any action, must comply with that requirement.
 
-- **(4)** Costs may not be recovered from a drinking-water supplier under subsection (2)(d) unless the emergency was caused or contributed to by the acts or omissions of that drinking-water supplier.
+- **(4)** Costs may not be recovered from a drinking-water supplier under subsection (2)﻿(d) unless the emergency was caused or contributed to by the acts or omissions of that drinking-water supplier.
 
-- **(5)** If a designated officer decides to recover costs from a drinking-water supplier under subsection (2)(d), that drinking-water supplier may appeal to the District Court against that decision.
+- **(5)** If a designated officer decides to recover costs from a drinking-water supplier under subsection (2)﻿(d), that drinking-water supplier may appeal to the District Court against that decision.
 
-- **(6)** If a drinking-water supplier appeals, under subsection (5), against a decision to recover costs from that drinking-water supplier, the Court must inquire into the circumstances of the emergency work and must determine—
+- **(6)** If a drinking-water supplier appeals, under subsection (5), against a decision to recover costs from that drinking-water supplier, the court must inquire into the circumstances of the emergency work and must determine—
 
   - **(a)** whether any costs are to be recovered from that drinking-water supplier; and
 
@@ -46,4 +46,4 @@
 
 ## History
 
-- Section 69ZZD: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZD: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

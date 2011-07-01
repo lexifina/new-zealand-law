@@ -24,16 +24,16 @@
 
   - **(d)** take appropriate measures to keep all specimens in a secure environment that will preserve their physical integrity, and return them to the person who supplied them as soon as they are no longer required for the purpose for which they were obtained; and
 
-  - **(e)** advise each person to whom the screening programme evaluator discloses evaluation material under subsection (2)(a) of the duties of the screening programme evaluator in relation to that information, and of the duties of that person under section 112Z.
+  - **(e)** advise each person to whom the screening programme evaluator discloses evaluation material under subsection (2)﻿(a) of the duties of the screening programme evaluator in relation to that information, and of the duties of that person under section 112Z.
 
 - **(4)** Every screening programme evaluator who is not an employee of the Ministry must—
 
   - **(a)** provide to the Director-General, as soon as practicable after completing an evaluation of a screening programme, a written report containing the results of that evaluation; and
 
-  - **(b)** provide to the Director-General, as soon as practicable after being requested by the Director-General to do so, a statutory declaration as to whether or not the requirements of subsection (3)(a) to (c) have been complied with, and, if not, to what extent they have not been complied with.
+  - **(b)** provide to the Director-General, as soon as practicable after being requested by the Director-General to do so, a statutory declaration as to whether or not the requirements of subsection (3)﻿(a) to (c) have been complied with, and, if not, to what extent they have not been complied with.
 
-- **(5)** Subsections (1) and (3)(a) and (c) are subject to section 112ZE.
+- **(5)** Subsections (1) and (3)﻿(a) and (c) are subject to section 112ZE.
 
 ## History
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section 4 Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section 2(1) of that Act as to section 112C of this Act coming into force as from 1 July 2004. See sections 6 and 7 of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112Y: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).

@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 112C was inserted, as from 1 July 2004, by section 4 Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112C: inserted, on 1 July 2004, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).

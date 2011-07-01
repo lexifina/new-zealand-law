@@ -1,55 +1,67 @@
 # Schedule 7: Enactments repealed
 
-*Made under Section 140(1)*
+*Made under s 140(1)*
 
-1911, No 6—The Mental Health Act 1911:
-Paragraph (a) of subsection (1) of section 41, and subsection (2) of that section, and section 78.
-(1931 Reprint, Vol V, pp 762, 775.)
+### Cemeteries Act 1908 (1908 No 19)
 
-1917, No 24—The Social Hygiene Act 1917.
-(1931 Reprint, Vol VI, p 1125.)
+*Amendment(s) incorporated in the Act(s).*
 
-1920, No 45—The Health Act 1920.
-(1931 Reprint Vol VI, p 1061.)
+### Cemeteries Amendment Act 1950 (1950 No 42)
 
-1921, No 5—The Finance Act 1921:
-Section 21.
-(1931 Reprint, Vol VI, p 1117.)
+*Amendment(s) incorporated in the Act(s).*
 
-1926, No 18—The Hospitals Act 1926:
-Section 100.
-(1931 Reprint, Vol III, p 768).
+### Fees and Travelling Allowances Act 1951 (1951 No 79)
 
-1938, No 7—The Social Security Act 1938:
-Subsection (2) of section 77.
+*Amendment(s) incorporated in the *Act(s)*.*
 
-1940, No 17—The Health Amendment Act 1940.
+### Finance Act 1921 (1921 No 5)(1931 Reprint, Vol VI, p 1117)
 
-1941, No 26—The Statutes Amendment Act 1941:
-Section 31.
+*Amendment(s) incorporated in the Act(s).*
 
-1943, No 20—The Statutes Amendment Act 1943:
-Section 15.
+### Health Act 1920 (1920 No 45)(1931 Reprint, Vol VI, p 1061)
 
-1945, No 40—The Statutes Amendment Act 1945:
-Section 32.
+### Health Amendment Act 1940 (1940 No 17)
 
-1947, No 52—The Health Amendment Act 1947.
+### Health Amendment Act 1947 (1947 No 52)
 
-1949, No 42—The Radioactive Substances Act 1949:
-Section 24.
+### Health Amendment Act 1951 (1951 No 44)
 
-1949, No 51—The Statutes Amendment Act 1949:
-Section 23.
+### Health Amendment Act 1954 (1954 No 55)
 
-1951, No 44—The Health Amendment Act 1951.
+### Hospitals Act 1926 (1926 No 18)(1931 Reprint, Vol III, p 768)
 
-1951, No 49—The Hospitals Amendment Act 1951:
-Section 7.
+*Amendment(s) incorporated in the Act(s).*
 
-1951, No 79—The Fees and Travelling Allowances Act 1951:
-So much of Schedule 2 as relates to the Health Act 1920.
+### Hospitals Amendment Act 1951 (1951 No 49)
 
-1954, No 55—The Health Amendment Act 1954.
+*Amendment(s) incorporated in the Act(s).*
 
-> Items 1908 No 19 and 1950 No 42 were omitted, as from 1 April 1965, by section 61(1) Burial and Cremation Act 1964 (1964 No 75).
+### Mental Health Act 1911 (1911 No 6)(1931 Reprint, Vol V, pp 762, 775)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Radioactive Substances Act 1949 (1949 No 42)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Social Hygiene Act 1917 (1917 No 24)(1931 Reprint, Vol VI, p 1125)
+
+### Social Security Act 1938 (1938 No 7) (Reprinted 1948, Vol II, p 1299)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1941 (1941 No 26)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1943 (1943 No 20)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1945 (1945 No 40)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1949 (1949 No 51)
+
+*Amendment(s) incorporated in the Act(s).*

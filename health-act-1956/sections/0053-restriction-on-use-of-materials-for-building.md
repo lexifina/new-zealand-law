@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 53 was repealed, as from 1 July 1993, by section 16 Health Amendment Act 1993 (1993 No 24).
+- Section 53: repealed, on 1 July 1993, by section 16 of the Health Amendment Act 1993 (1993 No 24).

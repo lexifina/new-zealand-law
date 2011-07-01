@@ -10,10 +10,10 @@
 
   - **(c)** has in place effective arrangements to avoid or manage any conflicts of interest that may arise.
 
-- **(3)** A drinking-water assessor that is an agency carries out the functions of a drinking-water assessor through those of its employees and contractors who are accredited in the manner referred to in subsection (2)(b), and those employees and contractors have all the powers of a drinking-water assessor.
+- **(3)** A drinking-water assessor that is an agency carries out the functions of a drinking-water assessor through those of its employees and contractors who are accredited in the manner referred to in subsection (2)﻿(b), and those employees and contractors have all the powers of a drinking-water assessor.
 
-- **(4)** No person appointed by the Director-General under subsection (1) to be a drinking-water assessor is, because of that appointment, employed in the public service for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
+- **(4)** No person appointed by the Director-General under subsection (1) to be a drinking-water assessor is, because of that appointment, employed in the Public Service for the purposes of the State Sector Act 1988 or the Government Superannuation Fund Act 1956.
 
 ## History
 
-- Section 69ZK: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZK: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

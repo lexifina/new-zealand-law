@@ -1,152 +1,234 @@
 # Schedule 1: Infectious diseases
 
-*Made under Section 2*
+*Made under s 2*
 
 ### Part 1: Notifiable infectious diseases
 
-### Section A—Infectious diseases notifiable to Medical Officer of Health and local authority
+### Section A: Infectious diseases notifiable to medical officer of health and local authority
 
-Acute gastroenteritis.
+Acute gastroenteritis
 
-Campylobacteriosis.
+Campylobacteriosis
 
-Cholera.
+Cholera
 
-Cryptosporidiosis.
+Cryptosporidiosis
 
-Giardiasis.
+Giardiasis
 
-Hepatitis A.
+Hepatitis A
 
-Legionellosis.
+Legionellosis
 
 Listeriosis
 
-Meningoencephalitis—primary amoebic.
+Meningoencephalitis—primary amoebic
 
-Salmonellosis.
+Salmonellosis
 
-Shigellosis.
+Shigellosis
 
-Typhoid and paratyphoid fever.
+Typhoid and paratyphoid fever
 
-Yersiniosis.
+Yersiniosis
 
-### Section B—Infectious diseases notifiable to Medical Officer of Health
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(a) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Acquired Immune Deficiency Syndrome
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(b) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Anthrax.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(c) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Arboviral diseases.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(d) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Brucellosis.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(e) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Creutzfeldt Jakob Disease and other spongiform encephalopathies.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(f) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Diphtheria.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(g) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Enterobacter sakazakii invasive disease
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(h) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Haemophilus influenza b.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(i) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Hepatitis B.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(j) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Hepatitis C.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(k) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Hepatitis (viral) not otherwise specified.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(l) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(m) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-Hydatid disease.
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(n) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(o) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(p) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(q) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(r) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(1)﻿(s) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section A: amended, on 6 June 1996, by clause 2(2) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+### Section B: Infectious diseases notifiable to medical officer of health
+
+Acquired Immunodeficiency Syndrome
+
+Anthrax
+
+Arboviral diseases
+
+Brucellosis
+
+Creutzfeldt Jakob Disease and other spongiform encephalopathies
+
+Diphtheria
+
+*Enterobacter sakazakii* invasive disease
+
+Haemophilus influenzae b
+
+Hepatitis B
+
+Hepatitis C
+
+Hepatitis (viral) not otherwise specified
+
+Highly Pathogenic Avian Influenza (including HPAI subtype H5N1)
+
+Hydatid disease
 
 Invasive pneumococcal disease
 
-Leprosy.
+Leprosy
 
-Leptospirosis.
+Leptospirosis
 
-Malaria.
+Malaria
 
-Measles.
+Measles
 
-Mumps.
+Mumps
+
+*Neisseria meningitidis* invasive disease
 
 Non-seasonal influenza (capable of being transmitted between human beings)
 
-Neisseria meningitidis invasive disease.
+Pertussis
 
-Pertussis.
+Plague
 
-Plague.
+Poliomyelitis
 
-Poliomyelitis.
+Rabies
 
-Rabies.
+Rheumatic fever
 
-Rheumatic fever.
+Rickettsial diseases
 
-Rickettsial diseases.
+Rubella
 
-Rubella.
+Severe Acute Respiratory Syndrome
 
-Severe Acute Respiratory Syndrome.
+Tetanus
 
-Tetanus.
+Viral heamorrhagic fevers
 
-Viral heamorrhagic fevers.
+Yellow fever
 
-Yellow fever.
+> Schedule 1 Part 1 Section B: amended, at 4 pm on 29 April 2009, by clause 3(a) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
 
-> This Schedule was substituted, as from 26 November 1982, by section 5 Health Amendment Act 1982 (1982 No 34).
+> Schedule 1 Part 1 Section B: amended, on 16 October 2008, by clause 3 of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
 
-> Section A of Part 1 was amended, as from 6 June 1996, by clause 2 Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 21 July 2005, by clause 3 of the Infectious and Notifiable Disease (*Enterobacter sakazakii* Invasive Disease) Order 2005 (SR 2005/168).
 
-> Section B of Part 1 was amended, as from 6 June 1996, by clause 3 Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 1 Section B: amended, on 12 February 2004, by clause 3 of the Infectious and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8).
 
-> Section B of Part 1 was amended, as from 1 September 1983, by the Infectious Diseases Order 1983 (SR 1983/146) by inserting the words Acquired Immune Deficiency Syndrome.
+> Schedule 1 Part 1 Section B: amended, on 1 April 2003, by clause 3 of the Infectious and Notifiable Disease (SARS) Order 2003 (SR 2003/70).
 
-> Section B of Part 1 was amended, as from 21 July 2005, by clause 3 Infectious and Notifiable Disease (Enterobacter sakazakii Invasive Disease) Order 2005 (SR 2005/168), by inserting the words Enterobacter sakazakii invasive disease.
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(a) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Section B of Part 1 was amended, as from 12 February 2004, by clause 3 Infections and Notifiable Disease (Highly Pathogenic Avian Influenza) Order 2004 (SR 2004/8) by inserting the words Highly Pathogenic Avian Influenza (including HPAI subtype H5N1).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(b) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Schedule 1 Part 1 section B Invasive pneumococcal disease: inserted, on 16 October 2008, by clause 3 of the Infectious and Notifiable Disease (Invasive Pneumococcal Disease) Order 2008 (SR 2008/312).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(c) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Schedule 1 Part 1 Section B Non-seasonal influenza inserted, at 4 pm on 29 April 2009, by clause 3(a) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(d) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Section B of Part 1 was amended, as from 4 September 1986, by clause 2 Infectious Diseases Order 1986 (SR 1986/195) by inserting the words Rheumatic fever.
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(e) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Section B of Part 1 was amended, as from 1 April 2003, by clause 3 Infections and Notifiable Disease (SARS) Order 2003 (SR 2003/70) by inserting the words Severe Acute Respiratory Syndrome.
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(f) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(g) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(h) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(i) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(j) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(1)﻿(k) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 1 Section B: amended, on 6 June 1996, by clause 3(2) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
 ### Part 2: Other infectious diseases
 
-Chancroid.
+Chancroid
 
-Gonorrhoeal infection.
+Gonorrhoeal infection
 
-Herpes simplex.
+Herpes simplex
 
-Impetigo contagiosa.
+Impetigo contagiosa
 
-Influenza.
+Influenza
 
-Non-specific urethritis.
+Non-specific urethritis
 
-Pediculosis.
+Pediculosis
 
-Scabies.
+Scabies
 
-Streptococcal infection Group A.
+Streptococcal infection group A
 
-Syphilis.
+Syphilis
 
-Varicella-zoster infection.
+Varicella-zoster infection
 
-Venereal granuloma.
+Venereal granuloma
 
-> This Schedule was substituted, as from 26 November 1982, by section 5 Health Amendment Act 1982 (1982 No 34).
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(a) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
-> Part 2 was amended, as from 6 June 1996, by clause 4 Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(b) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(c) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(d) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(e) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(f) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(g) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(h) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(i) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(j) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(k) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(l) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(m) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(n) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(1)﻿(o) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
+
+> Schedule 1 Part 2: amended, on 6 June 1996, by clause 4(2) of the Infectious and Notifiable Diseases Order 1996 (SR 1996/92).
 
 ### Part 3: Quarantinable infectious diseases
 
@@ -160,6 +242,10 @@ Venereal granuloma.
 
 - **(5)** non-seasonal influenza (capable of being transmitted between human beings)
 
-> Part 3 was inserted, as from 19 December 2006, by section 4(3) Health Amendment Act 2006 (2006 No 86).
+> Schedule 1 Part 3: inserted, on 19 December 2006, by section 4(3) of the Health Amendment Act 2006 (2006 No 86).
 
-> Schedule 1 Part 3 non-seasonal influenza: added, at 4 pm on 29 April 2009, by clause 3(b) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
+> Schedule 1 Part 3: amended, at 4 pm on 29 April 2009, by clause 3(b) of the Health (Non-Seasonal Influenza) Order 2009 (SR 2009/113).
+
+## History
+
+- Schedule 1: replaced, on 26 November 1982, by section 5 of the Health Amendment Act 1982 (1982 No 34).

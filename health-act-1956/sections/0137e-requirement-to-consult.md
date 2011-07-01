@@ -6,13 +6,13 @@
 
     - **(i)** regulations to be made under this Act that incorporate material by reference; or
 
-    - **(ii)** regulations under section 137B(c)(i) that state that an amendment to, or replacement of, material incorporated by reference in regulations has legal effect as part of the regulations; or
+    - **(ii)** regulations under section 137B(c)﻿(i) that state that an amendment to, or replacement of, material incorporated by reference in regulations has legal effect as part of the regulations; or
 
   - **(b)** the Director-General proposes to—
 
     - **(i)** issue a standard or other compliance document that incorporates material by reference; or
 
-    - **(ii)** publish, under section 137B(c)(ii), a notice in the *Gazette* that adopts an amendment to, or replacement of, material incorporated by reference in a standard or other compliance document.
+    - **(ii)** publish, under section 137B(c)﻿(ii), a notice in the *Gazette* that adopts an amendment to, or replacement of, material incorporated by reference in a standard or other compliance document.
 
 - **(2)** Before doing any of the things referred to in subsection (1), the Minister or, as the case may be, the Director-General must—
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Section 137E: inserted, on 1 July 2008, by section 10 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 137E: inserted, on 1 July 2008, by section 10 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

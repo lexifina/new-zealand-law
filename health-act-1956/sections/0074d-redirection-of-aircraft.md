@@ -1,8 +1,8 @@
 # Section 74D: Redirection of aircraft
 
-- **(1)** While an epidemic management notice providing for Medical Officers of Health to do so is in force, a Medical Officer of Health may by written or oral notice (in the case of an oral notice, whether given face-to-face or by radio) require the pilot in charge of an aircraft that has landed at a place in New Zealand to travel, as soon as practicable, to another stated place in New Zealand.
+- **(1)** While an epidemic management notice providing for medical officers of health to do so is in force, a medical officer of health may by written or oral notice (in the case of an oral notice, whether given face-to-face or by radio) require the pilot in charge of an aircraft that has landed at a place in New Zealand to travel, as soon as practicable, to another stated place in New Zealand.
 
-- **(2)** The Medical Officer of Health must not give the notice unless satisfied—
+- **(2)** The medical officer of health must not give the notice unless satisfied—
 
   - **(a)** that—
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 74B to 74D were inserted, as from 19 December 2006, by section 9 Health Amendment Act 2006 (2006 No 86).
+- Section 74D: inserted, on 19 December 2006, by section 9 of the Health Amendment Act 2006 (2006 No 86).

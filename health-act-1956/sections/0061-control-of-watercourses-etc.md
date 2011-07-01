@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 1 April 1980, by section 8(3) Local Government Amendment Act 1979 (1979 No 59).
+- Section 61(1): repealed, on 1 April 1980, by section 8(3) of the Local Government Amendment Act 1979 (1979 No 59).

@@ -2,8 +2,8 @@
 
 *[repealed]*
 
-*Made under Section 2*
+*Made under s 2*
 
 ## History
 
-- Schedule 5 was repealed, as from 1 April 1974, by section 56(2) Clean Air Act 1972 (1972 No 31).
+- Schedule 5: repealed, on 1 April 1974, by section 56(2) of the Clean Air Act 1972 (1972 No 31).

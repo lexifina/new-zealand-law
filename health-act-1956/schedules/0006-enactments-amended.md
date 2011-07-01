@@ -1,9 +1,11 @@
 # Schedule 6: Enactments amended
 
-*[repealed]*
+*Made under s 139*
 
-*Made under Section 139(1)*
+### Counties Act 1956 (1956 No 64)
 
-## History
+*Amendment(s) incorporated in the Act(s).*
 
-- Schedule 6 was impliedly repealed, as from 1 April 1980, by section 9(1) Local Government Amendment Act 1979 (1979 No 59).
+### Municipal Corporation Act 1954 (1954 No 76)
+
+*Amendment(s) incorporated in the Act(s).*

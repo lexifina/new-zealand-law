@@ -4,4 +4,4 @@ Nothing in section 4 of the Regulations (Disallowance) Act 1989 requires materia
 
 ## History
 
-- Section 137H: inserted, on 1 July 2008, by section 10 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 137H: inserted, on 1 July 2008, by section 10 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

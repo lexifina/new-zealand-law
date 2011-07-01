@@ -4,7 +4,7 @@
 
   - **(a)** regulating access to information held by the NCSP by persons researching cancer:
 
-  - **(b)** prohibiting the disclosure, under section 112J(1)(h), of information that relates to any class or classes of person specified in the regulations, including prohibiting the disclosure of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
+  - **(b)** prohibiting the disclosure, under section 112J(1)﻿(h), of information that relates to any class or classes of person specified in the regulations, including prohibiting the disclosure of that information without the approval of any person or group of persons or body or organisation specified in the regulations:
 
   - **(c)** imposing restrictions, in addition to those imposed by this Part, on the use, disclosure, and publication of information held by the NCSP:
 
@@ -34,7 +34,7 @@
 
   - **(c)** adequate and appropriate consideration of any submissions received.
 
-- **(3)** Subsection (2) does not apply to regulations made under subsection (1)(g) that—
+- **(3)** Subsection (2) does not apply to regulations made under subsection (1)﻿(g) that—
 
   - **(a)** incorporate standards by reference; or
 
@@ -42,4 +42,4 @@
 
 ## History
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section 4 Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section 2(1) of that Act as to section 112C of this Act coming into force as from 1 July 2004. See sections 6 and 7 of that Act for transitional provisions relating to the National Cervical Screening Programme.
+- Section 112ZF: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).

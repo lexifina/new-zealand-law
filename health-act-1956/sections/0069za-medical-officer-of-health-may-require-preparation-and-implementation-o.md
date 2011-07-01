@@ -26,7 +26,7 @@
 
   - **(c)** specify the date by which the supplier must implement an approved plan.
 
-- **(4)** The dates specified in accordance with subsection (3)(b) and (c) must be reasonable.
+- **(4)** The dates specified in accordance with subsection (3)﻿(b) and (c) must be reasonable.
 
 - **(5)** If a drinking-water supplier or temporary drinking-water supplier receives a notice under this section, that supplier must comply with that notice and the provisions of section 69Z(4) to (8) apply with any necessary modifications.
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 69ZA: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZA: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

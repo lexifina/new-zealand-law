@@ -1,6 +1,6 @@
 # Section 87: Compensation for persons injuriously affected
 
-- **(1)** Subject to the provisions of this section, in every case where any building, animal, or thing is destroyed by or by order of the Medical Officer of Health, or a Health Protection Officer, or any local authority, pursuant to the powers conferred by this Part of this Act, every person injuriously affected thereby shall be entitled to compensation.
+- **(1)** Subject to the provisions of this section, in every case where any building, animal, or thing is destroyed by or by order of the medical officer of health, or a health protection officer, or any local authority, pursuant to the powers conferred by this Part, every person injuriously affected thereby shall be entitled to compensation.
 
 - **(2)** The compensation shall not exceed the actual market value of the building, animal, or thing in respect of which the claim is made.
 
@@ -14,5 +14,5 @@
 
 ## History
 
-- The words a Health Protection Officer in subsection (1) were substituted, as from 26 July 1988, for the words an Inspector of Health pursuant to section 2(5) Health Amendment Act 1988 (1988 No 99).
-- Subs (6) amended by section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 87(1): amended, on 26 July 1988, pursuant to section 2(5) of the Health Amendment Act 1988 (1988 No 99).
+- Section 87(6): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).

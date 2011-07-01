@@ -8,4 +8,4 @@ The powers conferred by sections 70 and 71 and the powers conferred by this Part
 
 ## History
 
-- Section 112AA was inserted, as from 19 December 2006, by section 12 Health Amendment Act 2006 (2006 No 86).
+- Section 112AA: inserted, on 19 December 2006, by section 12 of the Health Amendment Act 2006 (2006 No 86).

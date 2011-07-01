@@ -4,10 +4,11 @@
 
 - **(2)** Pending the determination of any such application the closing order shall be deemed to be suspended.
 
-- **(3)** On the hearing of the application the Court, whose decision shall be final, may cancel the closing order, or may confirm it either absolutely or subject to such modifications and conditions as the Court thinks fit.
+- **(3)** On the hearing of the application the court, whose decision shall be final, may cancel the closing order, or may confirm it either absolutely or subject to such modifications and conditions as the court thinks fit.
 
-- **(4)** Every application to the Court under this section shall be made and dealt with by way of originating application, on notice, under the rules of procedure for the time being in force under the District Courts Act 1947, and the provisions of those rules shall apply accordingly.
+- **(4)** Every application to the court under this section shall be made and dealt with by way of originating application, on notice, under the rules of procedure for the time being in force under the District Courts Act 1947, and the provisions of those rules shall apply accordingly.
 
 ## History
 
-- The words District Court were substituted for the words Magistrates' Court, as from 1 April 1980, pursuant to section 18(2) District Courts Amendment Act 1979 (1979 No 125).
+- Section 43(1): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
+- Section 43(4): amended, on 1 April 1980, pursuant to section 2(3) of the District Courts Amendment Act 1979 (1979 No 125).

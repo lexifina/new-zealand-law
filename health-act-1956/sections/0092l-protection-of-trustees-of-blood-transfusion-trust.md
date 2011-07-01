@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 92L: repealed, on 1 November 2008, by section 93(2) of the Human Tissue Act 2008 (2008 No 28).
+- Section 92L: repealed, on 4 July 1998, by section 3 of the Health Amendment Act 1998 (1998 No 86).

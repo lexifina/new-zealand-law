@@ -20,7 +20,7 @@
 
 - **(2)** The standards are—
 
-  - **(a)** standards incorporated by reference in regulations made under section 112ZF(1)(g):
+  - **(a)** standards incorporated by reference in regulations made under section 112ZF(1)﻿(g):
 
   - **(b)** any amendment to, or replacement of, those standards that is incorporated in the regulations or the standards referred to in paragraph (a) with the amendments or replacement standards incorporated.
 
@@ -28,5 +28,5 @@
 
 ## History
 
-- Part 4A (comprising sections 112A to 112ZP) was inserted, as from 7 March 2005, by section 4 Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3). *See* section 2(1) of that Act as to section 112C of this Act coming into force as from 1 July 2004. See sections 6 and 7 of that Act for transitional provisions relating to the National Cervical Screening Programme.
-- Subsection (1) was substituted, as from 14 April 2005, by section 4 Health Amendment Act 2005 (2005 No 34).
+- Section 112ZL: inserted, on 7 March 2005, by section 4 of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZL(1): replaced, on 14 April 2005, by section 4 of the Health Amendment Act 2005 (2005 No 34).

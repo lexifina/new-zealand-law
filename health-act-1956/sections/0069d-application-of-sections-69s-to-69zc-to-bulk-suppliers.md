@@ -4,4 +4,4 @@ A bulk supplier must comply with sections 69S to 69ZC in respect of each supply 
 
 ## History
 
-- Section 69D: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69D: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

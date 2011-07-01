@@ -14,7 +14,7 @@
 
   - **(a)** regulations continuing the exemption are made under subsection (5); or
 
-  - **(b)** any appeal is lodged against the decision of the consent authority, in which case the exemption expires on the determination of the appeal or at the time specified by the Court that determines the appeal.
+  - **(b)** any appeal is lodged against the decision of the consent authority, in which case the exemption expires on the determination of the appeal or at the time specified by the court that determines the appeal.
 
 - **(5)** If any action has been exempted from Part 3 of the Resource Management Act 1991 under subsection (1) and the Minister considers that it is necessary to continue the action beyond the duration of the exemption in order to prevent, reduce, or eliminate the risk of harm to people arising from the drinking-water supplied to them,—
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 69ZZF: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZF: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

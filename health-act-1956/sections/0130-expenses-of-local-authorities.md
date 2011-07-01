@@ -8,4 +8,5 @@
 
 ## History
 
-- Subsections (2) and (3) were repealed, as from 1 July 2003, by section 138(1) Local Government (Rating) Act 2002 (2002 No 6). *See* section 138(2) of that Act for the savings provision that provides that the changes apply for the purpose of rating in a financial year that begins on or after 1 July 2003.
+- Section 130(2): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 130(3): repealed, on 1 July 2003, by section 138(1) of the Local Government (Rating) Act 2002 (2002 No 6).

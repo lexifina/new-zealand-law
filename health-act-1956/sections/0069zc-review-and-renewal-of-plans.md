@@ -6,7 +6,7 @@
 
   - **(b)** submit the existing, revised, or new plan to a drinking-water assessor under section 69Z(4).
 
-- **(2)** The provisions of section 69Z(4) to (8) and 69ZA apply in respect of any existing, revised, or new plan submitted to a drinking-water assessor under section 69Z(4), in accordance with this section.
+- **(2)** The provisions of sections 69Z(4) to (8) and 69ZA apply in respect of any existing, revised, or new plan submitted to a drinking-water assessor under section 69Z(4), in accordance with this section.
 
 - **(3)** This section does not apply in respect of any person who, as at the date when the relevant public health risk management plan expires, has ceased to be—
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 69ZC: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZC: inserted, on 1 July 2008, by section 7 of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).

@@ -6,21 +6,20 @@
 
 - **(3)** No information that would enable the identification of an individual may be provided under this section unless—
 
-  - **(a)** The individual consents to the provision of such information; or
+  - **(a)** the individual consents to the provision of such information; or
 
-  - **(b)** The identifying information is essential for the purposes for which the information is sought.
+  - **(b)** the identifying information is essential for the purposes for which the information is sought.
 
-- **(4)** For the purposes of subsection (3)(a) of this section, consent to the provision of information may be given—
+- **(4)** For the purposes of subsection (3)﻿(a), consent to the provision of information may be given—
 
-  - **(a)** By the individual personally, if he or she has attained the age of 16 years; or
+  - **(a)** by the individual personally, if he or she has attained the age of 16 years; or
 
-  - **(b)** By a representative of that individual.
+  - **(b)** by a representative of that individual.
 
 ## History
 
-- Sections 22B to 22F were inserted, as from 26 July 1988, by section 6 Health Amendment Act 1988 (1988 No 99).
-- Sections 22B to 22F were substituted, as from 1 July 1993, by section 2 Health Amendment Act (No 2) 1993 (1993 No 32).
-- Subsections (1) and (2) were substituted, as from 1 July 1998, by section 5(4) Health and Disability Services Amendment Act 1998 (1998 No 74).
-- Subsection (1) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words district health board for the words funder or any hospital and health service.
-- Subsection (1) was further amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the word services for the words health services or disability services.
-- Subsection (2) was amended, as from 1 January 2001, by section 111(1) New Zealand Public Health and Disability Act 2000 (2000 No 91) by substituting the words district health board for the words funder or hospital and health service.
+- Section 22D: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
+- Section 22D(1): replaced, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22D(1): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22D(2): replaced, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
+- Section 22D(2): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
