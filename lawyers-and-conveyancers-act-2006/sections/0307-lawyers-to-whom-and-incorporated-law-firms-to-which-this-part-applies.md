@@ -32,13 +32,13 @@
 
   - **(a)** in the course of his or her employment by a community law centre, provides to the public—
 
-    - **(i)** community services within the meaning of the Legal Services Act 2000; or
+    - **(i)** community legal services within the meaning of section 4(1) of the Legal Services Act 2011; or
 
-    - **(ii)** legal services under a scheme within the meaning of the Legal Services Act 2000; or
+    - **(ii)** legal services within the meaning of section 4(1) of the Legal Services Act 2011; or
 
-  - **(b)** acts as an employee of the Legal Services Agency; or
+  - **(b)** acts as an employee of the Ministry of Justice; or
 
-  - **(c)** provides legal services to the public under a scheme within the meaning of the Legal Services Act 2000; or
+  - **(c)** provides to the public legal services within the meaning of the Legal Services Act 2011; or
 
   - **(d)** provides to the public, in his or her capacity as an employee of Public Trust or of the Maori Trustee or of a trustee company, regulated services that his or her employer is entitled to provide to the public; or
 
@@ -48,6 +48,9 @@
 
 ## History
 
+- Section 307(4)(a): substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 307(4)(b): substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 307(4)(c): substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 307(4)(d): amended (with effect from 1 August 2008), on 4 August 2008, by section 9 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 307(4)(e): added (with effect from 1 August 2008), on 4 August 2008, by section 9 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 307(4)(f): added (with effect from 1 August 2008), on 4 August 2008, by section 9 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

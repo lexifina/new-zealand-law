@@ -10,7 +10,7 @@
 
   - **(d)** by a community law centre; or
 
-  - **(e)** by the Legal Services Agency; or
+  - **(e)** by the Ministry of Justice; or
 
   - **(f)** by Public Trust; or
 
@@ -80,6 +80,7 @@
 
 ## History
 
+- Section 9(1)(e): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 9(1)(h): amended (with effect from 1 August 2008), on 4 August 2008, by section 6(1) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 9(1)(i): added (with effect from 1 August 2008), on 4 August 2008, by section 6(1) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 9(1)(j): added (with effect from 1 August 2008), on 4 August 2008, by section 6(1) of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

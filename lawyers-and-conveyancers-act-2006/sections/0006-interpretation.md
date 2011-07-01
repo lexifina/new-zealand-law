@@ -24,7 +24,7 @@ In this Act, unless the context otherwise requires,—
 
   - **(v)** in the case of an Office of Parliament, the head of the office concerned
 
-**community law centre** means a community law centre within the meaning of section 85 of the Legal Services Act 2000 that is providing community legal services under a contract entered into by the Legal Services Agency pursuant to section 87 of that Act
+**community law centre** means a community law centre within the meaning of section 93 of the Legal Services Act 2011 that is providing community legal services under a contract entered into by the Secretary for Justice pursuant to section 94 of that Act
 
 **company** means a company within the meaning of the Companies Act 1993
 
@@ -442,6 +442,7 @@ whether of New Zealand or any other country
 
 ## History
 
+- Section 6 *community law centre*: substituted, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 - Section 6 *employee*: amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 6 *employer organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).
 - Section 6 *health professional organisation*: inserted (with effect from 1 August 2008), on 4 August 2008, by section 5 of the Lawyers and Conveyancers Amendment Act 2008 (2008 No 54).

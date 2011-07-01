@@ -11,3 +11,9 @@
   - **(c)** describe the right of review conferred by section 193; and
 
   - **(d)** state the period within which an application for a review of the determination or of any such order or both may be lodged (which period is prescribed by section 198(b)).
+
+- **(3)** If the person who is the subject of the determination is a provider under the Legal Services Act 2011, the Standards Committee must provide a written notice of the determination to the Secretary for Justice.
+
+## History
+
+- Section 158(3): added, on 1 July 2011, by section 140 of the Legal Services Act 2011 (2011 No 4).

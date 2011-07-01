@@ -17,3 +17,9 @@
 - **(3)** If the order filed is an order made under section 242(1)(c) or (d), that order must, until the expiry of the time allowed for appeal under section 253, or, if an appeal is commenced, until the determination of the appeal, take effect only as an order that the practitioner be suspended from practice as a barrister or as a barrister and solicitor or as a conveyancing practitioner, as the case may require.
 
 - **(4)** An order filed in the High Court under this section may be inspected by any person during office hours without payment of any fee.
+
+- **(5)** If the person who is the subject of the order is a provider under the Legal Services Act 2011, the chairperson of the Disciplinary Tribunal must give a copy of the order to the Secretary for Justice.
+
+## History
+
+- Section 255(5): added, on 1 July 2011, by section 143 of the Legal Services Act 2011 (2011 No 4).

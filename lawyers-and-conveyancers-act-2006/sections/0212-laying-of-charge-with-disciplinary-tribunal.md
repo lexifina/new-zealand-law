@@ -27,3 +27,9 @@
   - **(d)** as a conveyancing practitioner.
 
 - **(4)** The Legal Complaints Review Officer may not, under section 211, decide that a complaint or matter should be considered by the Disciplinary Tribunal unless he or she has given the person who would be the subject of the charge laid before the Disciplinary Tribunal a reasonable opportunity to be heard.
+
+- **(5)** If the Legal Complaints Review Officer decides to lay, or directs a Standards Committee to lay, a charge against a person who is a provider under the Legal Services Act 2011, the Legal Complaints Review Officer must give written notice of the decision to the Secretary for Justice.
+
+## History
+
+- Section 212(5): added, on 1 July 2011, by section 141 of the Legal Services Act 2011 (2011 No 4).
