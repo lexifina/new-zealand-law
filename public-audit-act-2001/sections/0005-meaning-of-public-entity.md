@@ -18,7 +18,7 @@
 
   - **(a)** the entity is a subsidiary of any of those other entities; or
 
-  - **(b)** the other entity or entities together control the entity within the meaning of any relevant approved financial reporting standard; or
+  - **(b)** the other entity or entities together control the entity within the meaning of any relevant financial reporting standard; or
 
   - **(c)** the other entity or entities can together control directly or indirectly the composition of the board of the entity within the meaning of sections 7 and 8 of the Companies Act 1993 (which, for the purposes of this paragraph, are to be read with all necessary modifications).
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 5(1)(b): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 5(2)(b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).

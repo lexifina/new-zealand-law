@@ -2,9 +2,9 @@
 
 In this Act, unless the context otherwise requires,—
 
-**approved financial reporting standard** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
-
 **appointed auditor** means an auditor appointed under either of section 32 or section 33
+
+**auditing and assurance standard** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
 
 **Auditor-General** means the Controller and Auditor-General appointed under section 7 and, in sections 21 and 24 to 30, includes every employee of the Controller and Auditor-General or every appointed auditor who has been authorised under this Act to act under the section concerned
 
@@ -38,6 +38,10 @@ In this Act, unless the context otherwise requires,—
 
 **entity** means any person, whether corporate or unincorporate
 
+**financial reporting standard** has the same meaning as in section 2(1) of the Financial Reporting Act 1993
+
+**issuer** has the same meaning as in section 4 of the Financial Reporting Act 1993
+
 **local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
 
 **office of Parliament** has the same meaning as in section 2(1) of the Public Finance Act 1989
@@ -50,8 +54,13 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** means a subsidiary within the meaning of sections 5 to 8 of the Companies Act 1993; and
 
-- **(b)** includes an entity that is classified as a subsidiary in any relevant approved financial reporting standard.
+- **(b)** includes an entity that is classified as a subsidiary in any relevant financial reporting standard.
 
 ## History
 
+- Section 4 *approved financial reporting standard*: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 4 *auditing and assurance standard*: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 4 *financial reporting standard*: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section 4 *issuer*: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 4 *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 4 *subsidiary* paragraph (b): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
