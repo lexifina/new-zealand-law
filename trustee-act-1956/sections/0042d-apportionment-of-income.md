@@ -8,4 +8,4 @@ Where any property settled by way of succession is employed in a business that t
 
 ## History
 
-- Sections 42A to 42D and heading were inserted by section 2 of the Trustee Amendment Act 1982.
+- Section 42D: inserted, on 11 December 1982, by section 2 of the Trustee Amendment Act 1982 (1982 No 50).

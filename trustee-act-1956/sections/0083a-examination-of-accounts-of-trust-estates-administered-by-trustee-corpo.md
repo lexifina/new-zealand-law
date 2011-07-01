@@ -4,4 +4,4 @@ In the case of any trust estate administered by a trustee corporation, a solicit
 
 ## History
 
-- Sections 83A and 83B were inserted by section 10(1) of the Trustee Amendment Act 1957.
+- Section 83A: inserted, on 18 October 1957 by section 10(1) of the Trustee Amendment Act 1957 (1957 No 37).

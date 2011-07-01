@@ -1,6 +1,6 @@
 # Section 41A: Conditional advances for maintenance, etc
 
-- **(1)** Where a power to pay or apply any property for the maintenance, education, advancement, or benefit of any person, or for any 1 or more of those purposes, is vested in a trustee, the trustee when exercising the power shall have, and be deemed always to have had, authority to impose on the person any condition, whether as to repayment, payment of interest, giving security, or otherwise.
+- **(1)** Where a power to pay or apply any property for the maintenance, education, advancement, or benefit of any person, or for any 1 or more of those purposes, is vested in a trustee, the trustee when exercising the power shall have, and be deemed always to have had, authority to impose on the person any condition, whether as to repayment, payment of interest, giving security, or otherwise.
   At any time after imposing any such condition, the trustee may, either wholly or in part, waive the condition or release any obligation undertaken or any security given by reason of the condition.
 
 - **(2)** In determining the amount or value of the property which a trustee who has imposed such a condition may pay or apply in exercise of the power, any money repaid to the trustee or recovered by him shall be deemed not to have been so paid or applied by the trustee.
@@ -11,4 +11,4 @@
 
 ## History
 
-- Section 41A was inserted by section 7 of the Trustee Amendment Act 1960.
+- Section 41A: inserted, on 25 October 1960, by section 7 of the Trustee Amendment Act 1960 (1960 No 101).

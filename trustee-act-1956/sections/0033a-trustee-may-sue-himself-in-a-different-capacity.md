@@ -2,8 +2,8 @@
 
 Notwithstanding any rule of law or practice to the contrary, a trustee of any property in that capacity may sue, and be sued by, himself in any other capacity whatsoever, including his personal capacity:
 
-provided that in every such case the trustee shall obtain the directions of the Court in which the proceedings are taken as to the manner in which the opposing interests are to be represented.
+provided that in every such case the trustee shall obtain the directions of the court in which the proceedings are taken as to the manner in which the opposing interests are to be represented.
 
 ## History
 
-- Section 33A was inserted by section 3 of the Trustee Amendment Act 1960.
+- Section 33A: inserted, on 25 October 1960, by section 3 of the Trustee Amendment Act 1960 (1960 No 101).

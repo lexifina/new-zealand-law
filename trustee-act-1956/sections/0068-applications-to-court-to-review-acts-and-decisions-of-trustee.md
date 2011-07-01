@@ -1,15 +1,15 @@
-# Section 68: Applications to Court to review acts and decisions of trustee
+# Section 68: Applications to court to review acts and decisions of trustee
 
-- **(1)** Any person who is beneficially interested in any trust property, and who is aggrieved by any act or omission or decision of a trustee in the exercise of any power conferred by this Act, or who has reasonable grounds to anticipate any such act or omission or decision of a trustee by which he will be aggrieved, may apply to the Court to review the act or omission or decision or to give directions in respect of the anticipated act or omission or decision; and the Court may require the trustee to appear before it, and to substantiate and uphold the grounds of the act or omission or decision that is being reviewed, and may make such order in the premises as the circumstances of the case may require:
+- **(1)** Any person who is beneficially interested in any trust property, and who is aggrieved by any act or omission or decision of a trustee in the exercise of any power conferred by this Act, or who has reasonable grounds to anticipate any such act or omission or decision of a trustee by which he will be aggrieved, may apply to the court to review the act or omission or decision or to give directions in respect of the anticipated act or omission or decision; and the court may require the trustee to appear before it, and to substantiate and uphold the grounds of the act or omission or decision that is being reviewed, and may make such order in the premises as the circumstances of the case may require:
 
   provided that no such order shall—
 
-  - **(a)** disturb any distribution of the trust property made without breach of trust before the trustee became aware of the making of the application to the Court:
+  - **(a)** disturb any distribution of the trust property made without breach of trust before the trustee became aware of the making of the application to the court:
 
   - **(b)** affect any right acquired by any person in good faith and for valuable consideration.
 
-- **(2)** Where any such application is made, the Court may,—
+- **(2)** Where any such application is made, the court may,—
 
   - **(a)** if any question of fact is involved, direct how the question shall be determined:
 
-  - **(b)** if the Court is being asked to make an order that may prejudicially affect the rights of any person who is not a party to the proceedings, direct that any such person shall be made a party to the proceedings.
+  - **(b)** if the court is being asked to make an order that may prejudicially affect the rights of any person who is not a party to the proceedings, direct that any such person shall be made a party to the proceedings.

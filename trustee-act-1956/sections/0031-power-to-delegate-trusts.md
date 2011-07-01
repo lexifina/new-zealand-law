@@ -8,7 +8,7 @@
 
   - **(c)** is or may be about to become temporarily incapable, by reason of physical infirmity, of performing all his duties as a trustee; or
 
-  - **(d)** expects that he may be from time to time temporarily incapable, by reason of physical infirmity, or performing all his duties as a trustee,—
+  - **(d)** expects that he may be from time to time temporarily incapable, by reason of physical infirmity, of performing all his duties as a trustee,—
 
   may, notwithstanding any rule of law or equity to the contrary, by power of attorney executed as a deed, delegate to any person the execution or exercise, during any period for which the trustee may be absent from New Zealand or incapable of performing all his duties as a trustee, of all or any trusts, powers, authorities, and discretions vested in him as such trustee, whether alone or jointly with any other person or persons:
 
@@ -18,15 +18,15 @@
 
 - **(3)** In any proceedings brought by any person beneficially interested under the trust against the donor of a power of attorney given under this section in respect of any act or default of the donee of the power it shall be a defence for the donor to prove that the donee was appointed by him in good faith and without negligence.
 
-- **(4)** All jurisdiction and powers of any Court shall apply to the donee of the power of attorney in the same manner, so far as respects the execution of the trust or the administration of the estate to which the power of attorney relates, as if the donee were acting in relation to the trust or estate in the same capacity as the donor of the power.
+- **(4)** All jurisdiction and powers of any court shall apply to the donee of the power of attorney in the same manner, so far as respects the execution of the trust or the administration of the estate to which the power of attorney relates, as if the donee were acting in relation to the trust or estate in the same capacity as the donor of the power.
 
 - **(5)** The power of attorney shall not come into operation unless and until the donor is out of New Zealand or is incapable of performing all his duties as a trustee, and unless the deed otherwise provides shall be deemed to be revoked by his return or by his recovery of that capacity, as the case may be.
 
-- **(6)** In favour of any person dealing with the donee of a power of attorney given under this section, any act done or instrument executed by the donee shall, notwithstanding that the power has never come into operation or has been revoked, whether by the Act of the donor of the power or by operation of law, be as valid and effectual as if the power had come into operation and remained unrevoked at the time when the act was done or the instrument executed, unless that person had at that time actual notice that the power had never come into operation or of the revocation of the power.
+- **(6)** In favour of any person dealing with the donee of a power of attorney given under this section, any act done or instrument executed by the donee shall, notwithstanding that the power has never come into operation or has been revoked, whether by the act of the donor of the power or by operation of law, be as valid and effectual as if the power had come into operation and remained unrevoked at the time when the act was done or the instrument executed, unless that person had at that time actual notice that the power had never come into operation or of the revocation of the power.
 
-- **(7)** Where the donee of any power of attorney relating to any trust or estate is not a corporation aggregate, a certificate in form 1 in Schedule 4, or to the like effect, shall, if given by the donee of the power of attorney, be taken to be conclusive evidence that the power of attorney has come into operation and that in any particular transaction the donee is acting in the execution of the trust or the administration of the estate.
+- **(7)** Where the donee of any power of attorney relating to any trust or estate is not a corporation aggregate, a certificate in form 1 of Schedule 4, or to the like effect, shall, if given by the donee of the power of attorney, be taken to be conclusive evidence that the power of attorney has come into operation and that in any particular transaction the donee is acting in the execution of the trust or the administration of the estate.
 
-- **(7A)** Where the donee of any power of attorney relating to any trust or estate is a corporation aggregate, a certificate in form 2 in Schedule 4, or to the like effect, if given by a director, manager, secretary, or other officer duly authorised in that behalf by the corporation, shall be taken to be conclusive evidence that the power of attorney has come into operation and that in any particular transaction the donee is acting in the execution of the trust or the administration of the estate.
+- **(7A)** Where the donee of any power of attorney relating to any trust or estate is a corporation aggregate, a certificate in form 2 of Schedule 4, or to the like effect, if given by a director, manager, secretary, or other officer duly authorised in that behalf by the corporation, shall be taken to be conclusive evidence that the power of attorney has come into operation and that in any particular transaction the donee is acting in the execution of the trust or the administration of the estate.
 
 - **(7B)** Where any such certificate relates to the execution of any instrument, it shall be sufficient if the certificate is endorsed on the instrument and signed by the donee of the power or by any of the persons specified in subsection (7A), as the case may be.
 
@@ -38,6 +38,9 @@
 
 ## History
 
-- Subsection (1) was substituted for the original subsection (1) by section 12(1) of the Trustee Amendment Act 1974.
-- Subsection (5) was amended, as from 6 April 1974, by section 12(2) Trustee Amendment Act 1974 by inserting the words unless the deed otherwise provides.
-- Subsection (7) was substituted, and subsections (7A) to (7C) were inserted, as from 1 October 1988, by section 9(1) Trustee Amendment Act 1988 (1988 No 119).
+- Section 31(1): replaced, on 6 April 1974, by section 12(1) of the Trustee Amendment Act 1974 (1974 No 15).
+- Section 31(5): amended, on 6 April 1974, by section 12(2) of the Trustee Amendment Act 1974 (1974 No 15).
+- Section 31(7): replaced, on 1 October 1988, by section 9(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 31(7A): inserted, on 1 October 1988, by section 9(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 31(7B): inserted, on 1 October 1988, by section 9(1) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 31(7C): inserted, on 1 October 1988, by section 9(1) of the Trustee Amendment Act 1988 (1988 No 119).

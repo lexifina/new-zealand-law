@@ -4,4 +4,5 @@ Where a trustee pays any premiums in respect of any policy of insurance he shall
 
 ## History
 
-- Section 34A was inserted by section 12(1) Trustee Amendment Act 1968.
+- Section 34A: inserted, on 15 November 1968, by section 12(1) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 34A: 5.0% prescribed as the rate for the purposes of section 34A, on 1 July 2011, by clause 4 of the Trustee (Prescribed Rate of Interest) Order 2011 (SR 2011/178).

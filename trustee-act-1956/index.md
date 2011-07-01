@@ -10,9 +10,14 @@
 
 - [Section 2: Interpretation and application](sections/0002-interpretation-and-application.md)
 - [Section 3: Act to bind Crown](sections/0003-act-to-bind-crown.md)
+
+### Part 2: Investment
+
+> Part 2 heading: replaced, on 1 October 1988, by section 3 of the Trustee Amendment Act 1988 (1988 No 119).
+
 - [Section 4: Authorised investments](sections/0004-authorised-investments.md) *(repealed)*
 - [Section 4A: Investments, loans, and advances](sections/0004a-investments-loans-and-advances.md) *(repealed)*
-- [Section 5: Purchase of redeemable stocks at a premium or discount](sections/0005-purchase-of-redeemable-stocks-at-a-premium-or-discount.md) *(repealed)*
+- [Section 5: Purchase of redeemable stock at a premium or discount](sections/0005-purchase-of-redeemable-stock-at-a-premium-or-discount.md) *(repealed)*
 - [Section 6: Trustee carrying on business may invest in shares in co-operative enterprises](sections/0006-trustee-carrying-on-business-may-invest-in-shares-in-co-operative-ente.md) *(repealed)*
 - [Section 7: Discretion of trustees](sections/0007-discretion-of-trustees.md) *(repealed)*
 - [Section 8: Power to retain investment which has ceased to be authorised](sections/0008-power-to-retain-investment-which-has-ceased-to-be-authorised.md) *(repealed)*
@@ -22,11 +27,6 @@
 - [Section 11A: Release of part of security](sections/0011a-release-of-part-of-security.md) *(repealed)*
 - [Section 12: Powers in relation to company securities](sections/0012-powers-in-relation-to-company-securities.md) *(repealed)*
 - [Section 13: Power to pay calls](sections/0013-power-to-pay-calls.md) *(repealed)*
-
-### Part 2: Investment
-
-> Part 2 (comprising sections 13A to 13Q) was substituted, as from 1 October 1988, for the original Part 2 (comprising sections 4 to 13) by section 3 Trustee Amendment Act 1988 (1988 No 119).
-
 - [Section 13A: Power to invest](sections/0013a-power-to-invest.md)
 - [Section 13B: Duty of trustee to invest prudently](sections/0013b-duty-of-trustee-to-invest-prudently.md)
 - [Section 13C: Duty of certain persons to exercise special skill](sections/0013c-duty-of-certain-persons-to-exercise-special-skill.md)
@@ -43,11 +43,13 @@
 - [Section 13N: Certain loans and investments by trustees not chargeable as breaches of trust](sections/0013n-certain-loans-and-investments-by-trustees-not-chargeable-as-breaches-o.md)
 - [Section 13O: Liability for loss by reason of improper secured investment](sections/0013o-liability-for-loss-by-reason-of-improper-secured-investment.md)
 - [Section 13P: Release of part of security](sections/0013p-release-of-part-of-security.md)
-- [Section 13Q: Power of Court to set off gains and losses arising from investment](sections/0013q-power-of-court-to-set-off-gains-and-losses-arising-from-investment.md)
+- [Section 13Q: Power of court to set off gains and losses arising from investment](sections/0013q-power-of-court-to-set-off-gains-and-losses-arising-from-investment.md)
 
 ### Part 3: General powers and indemnities of trustees
 
-> Heading: inserted, on 1 October 2007, by section 241 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+> Heading: inserted, on 11 December 1982, by section 2 of the Trustee Amendment Act 1982 (1982 No 50).
+
+> Heading: inserted, on 1 October 2007, by section 241 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 
 
 *General powers*
@@ -63,7 +65,7 @@
 - [Section 22: Protection of purchasers, etc, dealing with trustee](sections/0022-protection-of-purchasers-etc-dealing-with-trustee.md)
 - [Section 23: Devolution of powers or trusts](sections/0023-devolution-of-powers-or-trusts.md)
 - [Section 24: Power to insure](sections/0024-power-to-insure.md)
-- [Section 25: Application of insurance money where policy kept up under any trust power, or obligation](sections/0025-application-of-insurance-money-where-policy-kept-up-under-any-trust-po.md)
+- [Section 25: Application of insurance money where policy kept up under any trust, power, or obligation](sections/0025-application-of-insurance-money-where-policy-kept-up-under-any-trust-po.md)
 - [Section 25A: Power to treat share premium account distributions as income](sections/0025a-power-to-treat-share-premium-account-distributions-as-income.md)
 - [Section 26: Deposit of documents for safe custody](sections/0026-deposit-of-documents-for-safe-custody.md)
 - [Section 27: Reversionary interest](sections/0027-reversionary-interest.md)
@@ -80,7 +82,7 @@
 
 - [Section 34: Protection against liability in respect of rents and covenants](sections/0034-protection-against-liability-in-respect-of-rents-and-covenants.md)
 - [Section 34A: Trustee to have lien on policy money for premiums](sections/0034a-trustee-to-have-lien-on-policy-money-for-premiums.md)
-- [Section 35: Protection against creditors by means of advertisements](sections/0035-protection-against-creditors-by-means-of-advertisements.md)
+- [Section 35: Protection against creditors and others by means of advertisements](sections/0035-protection-against-creditors-and-others-by-means-of-advertisements.md)
 - [Section 36: Protection in regard to notice](sections/0036-protection-in-regard-to-notice.md)
 - [Section 37: Exoneration of trustees in respect of certain powers of attorney](sections/0037-exoneration-of-trustees-in-respect-of-certain-powers-of-attorney.md)
 - [Section 38: Implied indemnity of trustees](sections/0038-implied-indemnity-of-trustees.md)
@@ -111,18 +113,18 @@
 - [Section 43: Power of appointing new trustees](sections/0043-power-of-appointing-new-trustees.md)
 - [Section 44: Evidence as to a vacancy in a trust](sections/0044-evidence-as-to-a-vacancy-in-a-trust.md)
 - [Section 45: Retirement of trustee](sections/0045-retirement-of-trustee.md)
-- [Section 46: Discharge of trustee with assistance of Court or Registrar](sections/0046-discharge-of-trustee-with-assistance-of-court-or-registrar.md)
+- [Section 46: Discharge of trustee with assistance of court or Registrar](sections/0046-discharge-of-trustee-with-assistance-of-court-or-registrar.md)
 - [Section 47: Vesting of trust property in new or continuing trustees](sections/0047-vesting-of-trust-property-in-new-or-continuing-trustees.md)
 - [Section 48: Corporations acting as trustees](sections/0048-corporations-acting-as-trustees.md)
-- [Section 49: Advisory trustees may be appointed to assist responsible trustee](sections/0049-advisory-trustees-may-be-appointed-to-assist-responsible-trustee.md)
-- [Section 50: Custodian trustees](sections/0050-custodian-trustees.md)
+- [Section 49: Advisory trustees](sections/0049-advisory-trustees.md)
+- [Section 50: Remuneration of custodian trustees](sections/0050-remuneration-of-custodian-trustees.md)
 
-### Part 5: Powers of the Court
+### Part 5: Powers of the court
 
 
 *Appointment of new trustees*
 
-- [Section 51: Power of Court to appoint new trustees](sections/0051-power-of-court-to-appoint-new-trustees.md)
+- [Section 51: Power of court to appoint new trustees](sections/0051-power-of-court-to-appoint-new-trustees.md)
 
 *Vesting orders*
 
@@ -137,20 +139,20 @@
 - [Section 60: Vesting orders in respect of shares in ships and industrial property](sections/0060-vesting-orders-in-respect-of-shares-in-ships-and-industrial-property.md)
 - [Section 61: Vesting orders of charity property](sections/0061-vesting-orders-of-charity-property.md)
 - [Section 62: Orders made upon certain allegations to be conclusive evidence](sections/0062-orders-made-upon-certain-allegations-to-be-conclusive-evidence.md)
-- [Section 63](sections/0063.md) *(repealed)*
+- [Section 63: Orders liable to stamp duty](sections/0063-orders-liable-to-stamp-duty.md) *(repealed)*
 
 *Jurisdiction to make other orders*
 
-- [Section 64: Power of Court to authorise dealings with trust property and variations of trust](sections/0064-power-of-court-to-authorise-dealings-with-trust-property-and-variation.md)
-- [Section 64A: Power of Court to authorise variations of trust](sections/0064a-power-of-court-to-authorise-variations-of-trust.md)
-- [Section 64B: Powers of Court in respect of capital dividends](sections/0064b-powers-of-court-in-respect-of-capital-dividends.md)
-- [Section 65: Power of Court to direct sale or lease](sections/0065-power-of-court-to-direct-sale-or-lease.md) *(repealed)*
-- [Section 66: Right of trustee to apply to Court for directions](sections/0066-right-of-trustee-to-apply-to-court-for-directions.md)
-- [Section 67: Persons entitled to apply to Court](sections/0067-persons-entitled-to-apply-to-court.md)
-- [Section 68: Applications to Court to review acts and decisions of trustee](sections/0068-applications-to-court-to-review-acts-and-decisions-of-trustee.md)
-- [Section 69: Protection of trustee while acting under direction of Court](sections/0069-protection-of-trustee-while-acting-under-direction-of-court.md)
-- [Section 70: Powers of Court to give judgment in absence of a trustee](sections/0070-powers-of-court-to-give-judgment-in-absence-of-a-trustee.md)
-- [Section 71: Power of Court to charge costs on trust estate](sections/0071-power-of-court-to-charge-costs-on-trust-estate.md)
+- [Section 64: Power of court to authorise dealings with trust property](sections/0064-power-of-court-to-authorise-dealings-with-trust-property.md)
+- [Section 64A: Power of court to authorise variations of trust](sections/0064a-power-of-court-to-authorise-variations-of-trust.md)
+- [Section 64B: Powers of court in respect of capital dividends](sections/0064b-powers-of-court-in-respect-of-capital-dividends.md)
+- [Section 65: Power of court to direct sale or lease](sections/0065-power-of-court-to-direct-sale-or-lease.md) *(repealed)*
+- [Section 66: Right of trustee to apply to court for directions](sections/0066-right-of-trustee-to-apply-to-court-for-directions.md)
+- [Section 67: Persons entitled to apply to court](sections/0067-persons-entitled-to-apply-to-court.md)
+- [Section 68: Applications to court to review acts and decisions of trustee](sections/0068-applications-to-court-to-review-acts-and-decisions-of-trustee.md)
+- [Section 69: Protection of trustee while acting under direction of court](sections/0069-protection-of-trustee-while-acting-under-direction-of-court.md)
+- [Section 70: Powers of court to give judgment in absence of a trustee](sections/0070-powers-of-court-to-give-judgment-in-absence-of-a-trustee.md)
+- [Section 71: Power of court to charge costs on trust estate](sections/0071-power-of-court-to-charge-costs-on-trust-estate.md)
 - [Section 72: Commission](sections/0072-commission.md)
 - [Section 73: Power to relieve trustee from personal liability](sections/0073-power-to-relieve-trustee-from-personal-liability.md)
 - [Section 74: Power to make beneficiary indemnify for breach of trust](sections/0074-power-to-make-beneficiary-indemnify-for-breach-of-trust.md)
@@ -184,4 +186,4 @@
 - [Schedule 1: Other Acts authorising trustee investments](schedules/0001-other-acts-authorising-trustee-investments.md) *(repealed)*
 - [Schedule 2: Enactments repealed](schedules/0002-enactments-repealed.md)
 - [Schedule 3: Enactments amended](schedules/0003-enactments-amended.md)
-- [Schedule 4](schedules/0004.md)
+- [Schedule 4: Forms](schedules/0004-forms.md)

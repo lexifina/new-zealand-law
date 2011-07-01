@@ -16,10 +16,10 @@
 
   - **(f)** meeting any losses notwithstanding that under any rule of law or enactment or provision in the trust instrument to the contrary such losses should be borne or partly borne by income:
 
-  - **(g)** any purpose or other purpose to which or for which in the exercise of any power, trust, or authority conferred upon him by this Act or any other enactment, or rule of law or by the trust instrument creating the trust, or Court order the trustee may pay or apply the income or capital of the property or of any other assets held by him upon the same trusts.
+  - **(g)** any purpose or other purpose to which or for which in the exercise of any power, trust, or authority conferred upon him by this Act or any other enactment, or rule of law or by the trust instrument creating the trust, or court order the trustee may pay or apply the income or capital of the property or of any other assets held by him upon the same trusts.
 
 - **(3)** All income or profits reserved by the trustee under this section shall, subject to the provisions of this section, follow the destination of the capital of the property and shall be subject to all the trusts, powers, and provisions applicable thereto.
 
 ## History
 
-- Sections 42A to 42D and heading were inserted by section 2 of the Trustee Amendment Act 1982.
+- Section 42A: inserted, on 11 December 1982, by section 2 of the Trustee Amendment Act 1982 (1982 No 50).

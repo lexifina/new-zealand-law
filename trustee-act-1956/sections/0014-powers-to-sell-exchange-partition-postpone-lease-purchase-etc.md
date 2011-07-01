@@ -10,9 +10,9 @@
 
     provided that nothing in this paragraph shall permit a trustee to postpone the sale, calling in, or conversion of any property of a wasting or speculative nature for longer than is reasonably necessary to permit its prudent realisation:
 
-  - **(d)** let or sublet the property at a reasonable rent for any term not exceeding 1 year, or from year to year, or for a weekly, monthly, or other like tenancy, or at will:
+  - **(d)** let or sublet the property at a reasonable rent for any term not exceeding 1 year, or from year to year, or for a weekly, monthly, or other like tenancy, or at will:
 
-  - **(e)** grant a lease or sublease of the property for any term not exceeding 21 years to take effect in possession within 1 year next after the date of the grant of the lease or sublease at a reasonable rent, with or without a fine, premium, or foregift:
+  - **(e)** grant a lease or sublease of the property for any term not exceeding 21 years to take effect in possession within 1 year next after the date of the grant of the lease or sublease at a reasonable rent, with or without a fine, premium, or foregift:
 
     provided that where a fine, premium, or foregift is taken, the amount thereof shall be deemed to be part of and an accretion to the rental, and shall, as between the persons beneficially entitled to the rental, be considered as accruing from day to day and be apportioned over the term of the lease or sublease:
 
@@ -28,7 +28,7 @@
 
     - **(ii)** to facilitate or improve the carrying on of a business on the said other land, being a business that the trustee is empowered to carry on:
 
-  - **(b)** if the land being purchased has a dwellinghouse thereon and is required exclusively or principally as a home for the person entitled to the income of the money being expended in respect of the purchase
+  - **(b)** if the land being purchased has a dwellinghouse thereon and is required exclusively or principally as a home for the person entitled to the income of the money being expended in respect of the purchase.
 
 - **(2A)** Any trustee may erect a dwellinghouse on land that is subject to the same trusts as the money being expended in respect of the erection, or may purchase land in New Zealand and erect a dwellinghouse thereon, if the dwellinghouse and land are required exclusively or principally as a home for the person entitled to the income of the money being expended in respect of the erection or the purchase and erection, as the case may be.
 
@@ -44,7 +44,7 @@
 
 - **(5)** In exercising any power of leasing or subleasing conferred by this section or by the instrument (if any) creating the trust, a trustee may—
 
-  - **(a)** grant to the lessee or sublessee a right of renewal for 1 or more terms at a rent to be fixed or made ascertainable in a manner specified in the original lease or the original sublease, but so that the aggregate duration of the original and of the renewed terms shall not exceed the maximum single term that could be granted in exercise of the power:
+  - **(a)** grant to the lessee or sublessee a right of renewal for 1 or more terms at a rent to be fixed or made ascertainable in a manner specified in the original lease or the original sublease, but so that the aggregate duration of the original and of the renewed terms shall not exceed the maximum single term that could be granted in exercise of the power:
 
   - **(b)** subject to the provisions of this section, grant a lease with an optional or compulsory purchasing clause:
 
@@ -58,30 +58,30 @@
 
   - **(b)** in the case of an exchange, it is prudent for the trustee to make the exchange, having regard to the respective values (as so ascertained) of the pieces of land being exchanged, the interests of the beneficiaries to whom he is responsible, and all the circumstances of the case.
 
-- **(6A)** Where a person dies intestate as to any personal chattels within the meaning of the Administration Act 1969 and leaves a husband or wife, or civil union partner, or a surviving de facto partner (as defined in section 2(1) of that Act) entitled to succeed on the intestacy, the trustee of the intestate's estate must not, without the consent of the Court or of the husband or wife, civil union partner, or surviving de facto partner, sell those chattels, unless a sale is required for purposes of administration owing to want of other assets.
+- **(6A)** Where a person dies intestate as to any personal chattels within the meaning of the Administration Act 1969 and leaves a husband or wife, or civil union partner, or a surviving de facto partner (as defined in section 2(1) of that Act) entitled to succeed on the intestacy, the trustee of the intestate's estate must not, without the consent of the court or of the husband or wife, civil union partner, or surviving de facto partner, sell those chattels, unless a sale is required for purposes of administration owing to want of other assets.
 
-- **(6AA)** If there is more than 1 person whose consent would be required under subsection (6A), the consent of each of them is required.
+- **(6AA)** If there is more than 1 person whose consent would be required under subsection (6A), the consent of each of them is required.
 
 - **(6AB)** If, under a marriage settlement of land, there is a tenant for life in possession, a trustee may exercise a power conferred by subsection (1)(a) or (b) only at the request in writing of the tenant for life.
 
-- **(6B)** Where upon inquiry the Court is satisfied that a partition of the real estate of a deceased person would be advantageous to the parties interested therein, the Court may order a partition or may appoint 1 or more arbitrators to effect a partition, and to exercise in regard thereto, under its directions and control, such powers as it thinks fit; and if the report and final award of the arbitrator are approved by the Court, the trustee shall, by conveyance or transfer, give effect to the same accordingly.
+- **(6B)** Where upon inquiry the court is satisfied that a partition of the real estate of a deceased person would be advantageous to the parties interested therein, the court may order a partition or may appoint 1 or more arbitrators to effect a partition, and to exercise in regard thereto, under its directions and control, such powers as it thinks fit; and if the report and final award of the arbitrator are approved by the court, the trustee shall, by conveyance or transfer, give effect to the same accordingly.
 
-- **(7)** Where there is a power (statutory or otherwise) to postpone the sale of any land or investment that a trustee has a duty to see by reason only of a trust or direction for sale, then (subject to any express direction to the contrary in the instrument, if any, creating the trust) the trustee shall not be liable in any way merely for postponing the sale, in the exercise of his discretion, for an indefinite and unlimited period, whether or not that period exceeds the period during which the trust or direction for sale remains valid; nor shall a purchaser of the land or investment be concerned in any case with any directions respecting the postponement of a sale:
+- **(7)** Where there is a power (statutory or otherwise) to postpone the sale of any land or investment that a trustee has a duty to sell by reason only of a trust or direction for sale, then (subject to any express direction to the contrary in the instrument, if any, creating the trust) the trustee shall not be liable in any way merely for postponing the sale, in the exercise of his discretion, for an indefinite and unlimited period, whether or not that period exceeds the period during which the trust or direction for sale remains valid; nor shall a purchaser of the land or investment be concerned in any case with any directions respecting the postponement of a sale:
 
   provided that this subsection shall not apply to any property of a wasting or speculative nature.
 
 ## History
 
-- Subsection (2)(a) was substituted for the original paragraph (a) by section 2(1) of the Trustee Amendment Act 1977.
-- Subsection (2)(b) was amended by section 5(1) Trustee Amendment Act 1968 by omitting the words and the whole of that money is derived from the sale of another dwellinghouse and the land appurtenant thereto which the trustee had power to retain.
-- Subsection (2A) was inserted by section 4 of the Trustee Amendment Act 1957.
-- In subsection (2A) the words and if the whole of the money is derived from the sale of another dwellinghouse and the land appurtenant thereto which the trustee had power to retain were omitted by section 5(2) of the Trustee Amendment Act 1968.
-- Subsection (2B) was inserted by section 5(3) of the Trustee Amendment Act 1968.
-- Subsection (6) was substituted for the original subsection (6) by section 2(2) of the Trustee Amendment Act 1977.
-- Subsections (6A) and (6B) were inserted by section 6(2) of the Trustee Amendment Act 1968.
-- In subsection (6A), the Administration Act 1969 has been substituted for the repealed Administration Act 1952.
-- Subsection (6A) was substituted, and subsection (6AA) was inserted, as from 1 February 2002, by section 12 Administration Amendment Act 2001 (2001 No 6).
-- Section 14(6A): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Section 14(6AB): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
-- Subsection (7) was added by section 5 of the Trustee Amendment Act 1957.
-- Subsection (7) (that part before the proviso) was amended by section 4 of 1988 No 119.
+- Section 14(2)(a): replaced, on 28 August 1977, by section 2(1) of the Trustee Amendment Act 1977 (1977 No 21).
+- Section 14(2)(b): amended, on 15 November 1968, by section 5(1) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 14(2A): inserted, on 18 October 1957, by section 4 of the Trustee Amendment Act 1957 (1957 No 37).
+- Section 14(2A): amended, on 15 November 1968, by section 5(2) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 14(2B): inserted, on 15 November 1968, by section 5(3) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 14(6): replaced, on 28 August 1977, by section 2(2) of the Trustee Amendment Act 1977 (1977 No 21).
+- Section 14(6A): replaced, on 1 February 2002, by section 12(2) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 14(6A): amended, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 14(6AA): inserted, on 1 February 2002, by section 12(2) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 14(6AB): inserted, on 1 January 2008, by section 364(1) of the Property Law Act 2007 (2007 No 91).
+- Section 14(6B): inserted, on 15 November 1968, by section 6(2) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 14(7): inserted, on 18 October 1957, by section 5 of the Trustee Amendment Act 1957 (1957 No 37).
+- Section 14(7): amended, on 1 October 1988, by section 4 of the Trustee Amendment Act 1988 (1988 No 119).

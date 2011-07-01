@@ -12,4 +12,4 @@
 
 ## History
 
-- New section 32A was inserted by section 10 of 1988 No 119.
+- Section 32A: inserted, on 1 October 1988, by section 10 of the Trustee Amendment Act 1988 (1988 No 119).

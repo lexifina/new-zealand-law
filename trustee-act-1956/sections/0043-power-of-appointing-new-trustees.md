@@ -1,6 +1,6 @@
 # Section 43: Power of appointing new trustees
 
-- **(1)** Where a trustee (whether original or substituted, and whether appointed by the Court or otherwise)—
+- **(1)** Where a trustee (whether original or substituted, and whether appointed by the court or otherwise)—
 
   - **(a)** is dead; or
 
@@ -22,9 +22,9 @@
 
   - **(a)** the number of trustees may be increased; and
 
-  - **(b)** a separate set of trustees may be appointed for any part of the trust property held on trusts distinct from those relating to any other part, and whether or not new trustees are or are to be appointed for other parts of the trust property; and any existing trustee may be appointed or remain one of the separate set of trustees; or if only 1 trustee was originally appointed, then 1 separate trustee may be so appointed for the first-mentioned part; and
+  - **(b)** a separate set of trustees may be appointed for any part of the trust property held on trusts distinct from those relating to any other part, and whether or not new trustees are or are to be appointed for other parts of the trust property; and any existing trustee may be appointed or remain one of the separate set of trustees; or if only 1 trustee was originally appointed, then 1 separate trustee may be so appointed for the first-mentioned part; and
 
-  - **(c)** it shall not be obligatory to appoint more than 1 new trustee where only 1 trustee was originally appointed, or to fill up the original number of trustees where more than 2 trustees were originally appointed; but, except where only 1 trustee was originally appointed, a trustee shall not be discharged under this section unless there will be either a trustee corporation or at least 2 individuals to act as trustees to perform the trust; and
+  - **(c)** it shall not be obligatory to appoint more than 1 new trustee where only 1 trustee was originally appointed, or to fill up the original number of trustees where more than 2 trustees were originally appointed; but, except where only 1 trustee was originally appointed, a trustee shall not be discharged under this section unless there will be either a trustee corporation or at least 2 individuals to act as trustees to perform the trust; and
 
   - **(d)** any assurance or thing requisite for vesting the trust property, or any part thereof, jointly in the persons who are the trustees shall be executed or done.
 
@@ -34,7 +34,7 @@
 
   provided that a sole or last surviving executor intending to renounce, or all the executors where they all intend to renounce, shall have and shall be deemed always to have had power, at any time before renouncing probate, to exercise the power of appointment given by this section, or by any similar previous enactment, if willing to act for that purpose and without thereby accepting the office of executor.
 
-- **(5)** Where a sole trustee is or has been originally appointed to act in a trust, or where, in the case of any trust, there are not more than 3 trustees either original or substituted and whether appointed by the Court or otherwise, then and in any such case—
+- **(5)** Where a sole trustee is or has been originally appointed to act in a trust, or where, in the case of any trust, there are not more than 3 trustees either original or substituted and whether appointed by the court or otherwise, then and in any such case—
 
   - **(a)** the person or persons nominated for the purpose of appointing new trustees by the instrument, if any, creating the trust; or
 
@@ -46,7 +46,7 @@
 
   - **(a)** the trustee or trustees for the time being; or
 
-  - **(b)** the Court.
+  - **(b)** the court.
 
 - **(6)** Every new trustee appointed under this section as well before as after all the trust property becomes by law, or by assurance, or otherwise, vested in him, shall have the same powers, authorities, and discretions, and may in all respects act as if he had been originally appointed a trustee by the instrument, if any, creating the trust.
 
@@ -58,5 +58,7 @@
 
 ## History
 
-- In subsection (5) the words other than a trustee corporation were omitted, as indicated by the first set of points of omission, by section 13(a) of the Trustee Amendment Act 1968; the words (none of them being a trustee corporation) were omitted, as indicated by the second set of points of omission, by section 13(b) of that Act; and the proviso was added by section 13(c) of that Act.
-- Subs (9) was added by section 8 of the Trustee Amendment Act 1957.
+- Section 43(5): amended, on 15 November 1968, by section 13(a) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 43(5): amended, on 15 November 1968, by section 13(b) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 43(5) proviso: inserted, on 15 November 1968, by section 13(c) of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 43(9): inserted, on 18 October 1957, by section 8 of the Trustee Amendment Act 1957 (1957 No 37).

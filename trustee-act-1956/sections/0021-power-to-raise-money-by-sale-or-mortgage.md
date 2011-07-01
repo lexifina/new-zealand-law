@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was added by section 9 of the Trustee Amendment Act 1968.
+- Section 21(2): inserted, on 15 November 1968, by section 9 of the Trustee Amendment Act 1968 (1968 No 24).

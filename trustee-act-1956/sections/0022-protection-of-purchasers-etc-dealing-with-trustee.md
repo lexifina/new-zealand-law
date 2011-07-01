@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 22 was substituted for the original section 22 by section 10(1) of the Trustee Amendment Act 1968.
+- Section 22: replaced, on 15 November 1968, by section 10(1) of the Trustee Amendment Act 1968 (1968 No 24).

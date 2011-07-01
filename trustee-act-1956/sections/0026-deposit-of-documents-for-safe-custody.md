@@ -4,4 +4,4 @@ Subject to the provisions of section 13I, a trustee may deposit any documents he
 
 ## History
 
-- Section 26 was amended by section 7 of 1988 No 119.
+- Section 26: amended, on 1 October 1988, by section 7 of the Trustee Amendment Act 1988 (1988 No 119).

@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 39B was inserted by section 5(1) of the Trustee Amendment Act 1960.
+- Section 39B: inserted, on 25 October 1960, by section 5(1) of the Trustee Amendment Act 1960 (1960 No 101).

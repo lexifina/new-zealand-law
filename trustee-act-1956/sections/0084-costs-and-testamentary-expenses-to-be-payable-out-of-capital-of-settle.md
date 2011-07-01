@@ -1,10 +1,10 @@
 # Section 84: Costs and testamentary expenses to be payable out of capital of settled residuary estate of deceased
 
-- **(1)** Where, under the provisions of the will of a person dying after the commencement of this Act (in this section referred to as the deceased) any real or personal property included either by specific or general description in a residuary gift is settled by way of succession, no part of the income of that property shall be applicable in or towards the payment of the funeral, testamentary, and administration expenses, death duties, debts, legacies, and liabilities, or of the interest (if any) thereon up to the date of the death of the deceased:
+- **(1)** Where, under the provisions of the will of a person dying after the commencement of this Act (in this section referred to as the *deceased*) any real or personal property included either by specific or general description in a residuary gift is settled by way of succession, no part of the income of that property shall be applicable in or towards the payment of the funeral, testamentary, and administration expenses, death duties, debts, legacies, and liabilities, or of the interest (if any) thereon up to the date of the death of the deceased:
 
   provided that this subsection shall not apply to any commission which is payable to the trustee in respect of any such income or to any testamentary or administration expense which, apart from this subsection, would be payable wholly out of income.
 
-- **(2)** The income of the settled property shall be applicable in priority to any other assets in payment of the interest (if any) accruing due on the funeral, testamentary, and administration expenses,, debts, legacies, and liabilities, after the date of the death of the deceased and up to the payment thereof, and the balance of that income shall be payable to the person for the time being entitled to the income of the property.
+- **(2)** The income of the settled property shall be applicable in priority to any other assets in payment of the interest (if any) accruing due on the funeral, testamentary, and administration expenses, debts, legacies, and liabilities, after the date of the death of the deceased and up to the payment thereof, and the balance of that income shall be payable to the person for the time being entitled to the income of the property.
 
 - **(3)** Where, after the death of the deceased, income of assets comprised in the settled property which are ultimately applied in or towards payment of the funeral, testamentary, and administration expenses, death duties, debts, legacies, and liabilities arises pending that application, that income shall, for the purposes of this section, be deemed income of the residuary estate of the deceased.
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 24 May 1999, by section 17 Estate Duty Repeal Act 1999 (1999 No 64) by omitting the words death duties,.
-- Subsection (6) was inserted, as from 25 October 1960, by section 14 Trustee Amendment Act 1960 (1960 No 101).
+- Section 84(2): amended, on 24 May 1999, by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 84(6): inserted, on 25 October 1960, by section 14 of the Trustee Amendment Act 1960 (1960 No 101).

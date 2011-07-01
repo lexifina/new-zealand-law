@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 82 was repealed by section 4(2) of the Charitable Trusts Amendment Act 1963.
+- Section 82: repealed, on 2 October 1963, by section 4(2) of the Charitable Trusts Amendment Act 1963 (1963 No 21).

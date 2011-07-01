@@ -4,7 +4,7 @@ A trustee may at any time or times pay or apply any capital money or other capit
 
 provided that—
 
-- **(a)** except with the consent of the Court, the money or asset so paid or applied for the maintenance, education, advancement, or benefit of any person shall not exceed altogether in amount or value—
+- **(a)** except with the consent of the court, the money or asset so paid or applied for the maintenance, education, advancement, or benefit of any person shall not exceed altogether in amount or value—
 
   - **(i)** half of the presumptive or vested share or interest of that person in the trust property where the value of that share or interest exceeds $15,000 or such other amount as the Governor-General, by Order in Council, may for the time being prescribe in place of that amount; or
 
@@ -12,9 +12,9 @@ provided that—
 
 - **(b)** where that person or any other person is or becomes absolutely and indefeasibly entitled to the share of the trust property in which that person had a presumptive or vested interest when the money or asset was so paid or applied, that money or asset shall be brought into account as part of that share in the trust property; and
 
-- **(c)** no such payment or application shall be made so as to prejudice any person entitled to any prior life or other interest, whether vested or contingent, in the money or asset paid or applied unless that person is in existence and of full age and consents in writing to the payment or application, or unless the Court, on the application of the trustee, so orders.
+- **(c)** no such payment or application shall be made so as to prejudice any person entitled to any prior life or other interest, whether vested or contingent, in the money or asset paid or applied unless that person is in existence and of full age and consents in writing to the payment or application, or unless the court, on the application of the trustee, so orders.
 
 ## History
 
-- Para (a) of the proviso was substituted for the original paragraph (a) by section 4 of the Trustee Amendment Act 1977
-- Para (b) of the proviso was substituted for the original paragraph (b) by section 6 of the Trustee Amendment Act 1960.
+- Section 41 proviso paragraph (a): replaced, on 28 August 1977, by section 4 of the Trustee Amendment Act 1977 (1977 No 21).
+- Section 41 proviso paragraph (b): replaced, on 25 October 1960, by section 6 of the Trustee Amendment Act 1960 (1960 No 101).

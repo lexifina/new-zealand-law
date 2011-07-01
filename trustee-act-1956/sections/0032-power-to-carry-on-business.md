@@ -1,16 +1,16 @@
 # Section 32: Power to carry on business
 
-- **(1)** Subject to the provisions of any other Act, if at the time of his death any person (whether alone or in partnership) is engaged in carrying on a business, trade, or occupation, it shall be lawful for his trustee to continue to carry on the same in the same manner for any 1 or more of the following periods:
+- **(1)** Subject to the provisions of any other Act, if at the time of his death any person (whether alone or in partnership) is engaged in carrying on a business, trade, or occupation, it shall be lawful for his trustee to continue to carry on the same in the same manner for any 1 or more of the following periods:
 
   - **(a)** 2 years from the death of that person:
 
   - **(b)** such period as may be necessary or desirable for the winding up of the business:
 
-  - **(c)** such further period or periods as the Court may approve.
+  - **(c)** such further period or periods as the court may approve.
 
 - **(2)** In exercise of the powers conferred by this section or by the instrument creating the trust, a trustee may employ any part of the deceased's estate which is subject to the same trusts; and may from time to time increase or diminish the part of the estate so employed; and may purchase stock, machinery, implements, and chattels for the purposes of the business; and may employ such managers, agents, servants, clerks, workmen, and others as he thinks fit; and may at any time enter into a partnership agreement to take the place of any partnership agreement subsisting immediately before the death of the deceased or at any time thereafter.
 
-- **(3)** Application to the Court for leave to carry on a business may be made by the trustee or any person beneficially interested in the estate at any time, whether or not any previous authority to carry on the business has expired; and the Court may make such an order, or may order that the business be not carried on, or be carried on subject to conditions or may make such other order as in the circumstances seems proper.
+- **(3)** Application to the court for leave to carry on a business may be made by the trustee or any person beneficially interested in the estate at any time, whether or not any previous authority to carry on the business has expired; and the court may make such an order, or may order that the business be not carried on, or be carried on subject to conditions, or may make such other order as in the circumstances seems proper.
 
 - **(4)** Nothing in this section shall prejudice any other authority to do the acts thereby authorised to be done.
 

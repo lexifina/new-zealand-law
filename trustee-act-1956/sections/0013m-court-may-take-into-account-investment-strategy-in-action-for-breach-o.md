@@ -6,7 +6,7 @@ In considering whether a trustee is liable, in respect of any investment made by
 
 - **(b)** to exercise the care, diligence, and skill that a prudent person engaged in a profession, employment, or business that is or includes acting as a trustee or investing money on behalf of others would exercise in managing the affairs of others,—
 
-the Court may, if it thinks it appropriate, take into account—
+the court may, if it thinks it appropriate, take into account—
 
 - **(c)** whether the trust investments have been diversified, so far as is appropriate to the circumstances of the trust; and
 
@@ -14,4 +14,4 @@ the Court may, if it thinks it appropriate, take into account—
 
 ## History
 
-- Part 2 (comprising sections 13A to 13Q) was substituted, as from 1 October 1988, for the original Part 2 (comprising sections 4 to 13) by section 3 Trustee Amendment Act 1988 (1988 No 119).
+- Section 13M: inserted, on 1 October 1988, by section 3 of the Trustee Amendment Act 1988 (1988 No 119).

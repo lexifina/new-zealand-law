@@ -18,11 +18,11 @@
 
   - **(c)** a trustee may appoint a bank or solicitor to be his agent to receive and give a discharge for any money payable to the trustee under or by virtue of a policy of insurance, by permitting the bank or solicitor to have the custody of and to produce the policy of insurance with a receipt signed by the trustee, and a trustee shall not be chargeable with a breach of trust by reason only of his having made or concurred in making any such appointment:
 
-    provided that nothing in this subsection shall exempt a trustee from any liability which he would have incurred if this Act and any enactment replaced by this Act had not been passed, in case he permits any such money, valuable consideration, or property to remain in the hands or under the control of the bank or solicitor for a period longer than is reasonably necessary to enable the bank or solicitor, as the case may be, to pay or transfer the same to the trustee.
+  provided that nothing in this subsection shall exempt a trustee from any liability which he would have incurred if this Act and any enactment replaced by this Act had not been passed, in case he permits any such money, valuable consideration, or property to remain in the hands or under the control of the bank or solicitor for a period longer than is reasonably necessary to enable the bank or solicitor, as the case may be, to pay or transfer the same to the trustee.
 
 - **(4)** Subsection (3) shall apply whether the money or valuable consideration or property was or is received before or after the commencement of this Act.
 
 ## History
 
-- Subs (2A) was inserted, as from the commencement of the Trustee Companies Act 1967, by section 11 of the Trustee Amendment Act 1968.
-- In subsection (2A) the word corporation was substituted for the word company by section 11 of the Trustee Amendment Act 1974.
+- Section 29(2A): inserted (with effect on 26 October 1967), on 15 November 1968, by section 11 of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 29(2A)(b): amended, on 6 April 1974, by section 11 of the Trustee Amendment Act 1974 (1974 No 15).

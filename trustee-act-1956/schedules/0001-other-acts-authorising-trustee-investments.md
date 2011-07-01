@@ -6,4 +6,4 @@
 
 ## History
 
-- Schedule 1 was repealed by section 13 of 1988 No 119.
+- Schedule 1: repealed, on 1 October 1988, by section 13 of the Trustee Amendment Act 1988 (1988 No 119).

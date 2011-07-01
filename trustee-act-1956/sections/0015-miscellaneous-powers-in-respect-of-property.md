@@ -2,7 +2,7 @@
 
 - **(1)** Every trustee may exercise the following powers in respect of any property for the time being vested in him:
 
-  - **(a)** expend money subject to the same trusts for the repair, maintenance, upkeep, or renovation of the property, whether or not the work is necessary for the purpose of the salvage of the property; and (subject to the rules of law applicable in such cases and to any direction of the Court to the contrary) apportion the cost of the work between capital and income or otherwise among the persons entitled thereto in such manner as he considers equitable, with power, in any case where the whole or part of the cost of the work is charged to capital, to recoup capital from subsequent income if such a course would be equitable having regard to all the circumstances of the case:
+  - **(a)** expend money subject to the same trusts for the repair, maintenance, upkeep, or renovation of the property, whether or not the work is necessary for the purpose of the salvage of the property; and (subject to the rules of law applicable in such cases and to any direction of the court to the contrary) apportion the cost of the work between capital and income or otherwise among the persons entitled thereto in such manner as he considers equitable, with power, in any case where the whole or part of the cost of the work is charged to capital, to recoup capital from subsequent income if such a course would be equitable having regard to all the circumstances of the case:
 
   - **(b)** expend money subject to the same trusts in the improvement or development of the property or in improving his title to the property or his tenure thereof, whether by the acquisition of an interest in reversion or otherwise:
 
@@ -26,9 +26,9 @@
 
   - **(j)** appropriate any part of the property in or towards satisfaction of any legacy payable thereout or any share thereof (whether settled, contingent, or absolute) to which any person is entitled, and for that purpose value the whole or any part of the property in accordance with section 28:
 
-    provided that before any such appropriation is effectual notice thereof shall be given to all persons who are interested in the appropriation, and any such person may within 1 calendar month after receipt of the notice apply to the Court to vary the same, and the appropriation shall be conclusive save as otherwise directed by the Court:
+    provided that before any such appropriation is effectual notice thereof shall be given to all persons who are interested in the appropriation, and any such person may within 1 calendar month after receipt of the notice apply to the court to vary the same, and the appropriation shall be conclusive save as otherwise directed by the court:
 
-    provided also that where the person interested is out of the jurisdiction the said period of 1 month may be extended by the Court for such period as the Court thinks fit, on the application of the trustee or of any person interested:
+    provided also that where the person interested is out of the jurisdiction the said period of 1 month may be extended by the court for such period as the court thinks fit, on the application of the trustee or of any person interested:
 
   - **(k)** where provision is made in any instrument creating a trust for payment of an annuity or other periodical payment, and notwithstanding that the annuity or payment may by the instrument be charged upon the trust property or upon any part thereof, set aside and appropriate out of property available for payment of the annuity and invest a sum sufficient in the opinion of the trustee at the time of the appropriation to provide out of the income thereof the amount required to pay the annuity or periodical payment, and, after the appropriation shall have been made, the residue of the trust property and the income thereof shall no longer be liable for the annuity, and may be distributed forthwith in accordance with the trusts declared of and concerning the same:
 
@@ -39,8 +39,8 @@
 
 ## History
 
-- In subsection (1)(b) the words in square brackets were inserted by section 7 of the Trustee Amendment Act 1968.
-- In subsection (1)(b) a proviso was repealed, as from 8 August 1977, by section 3 of the Trustee Amendment Act 1977 (1977 No 21).
-- In subsection (1)(e), section 4 of the Fencing Act 1978 has been substituted, as from 1 April 1979, for section 6 of the repealed Fencing Act 1908.
-- The second proviso to subsection (1)(g) was substituted, as from 1 October 1988, by section 5 Trustee Amendment Act 1988 (1988 No 119).
-- Section 15(1)(j) first proviso: amended, on 10 September 2008, by section 22(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 15(1)(b): amended, on 15 November 1968, by section 7 of the Trustee Amendment Act 1968 (1968 No 24).
+- Section 15(1)(b) proviso: repealed, on 28 August 1977, by section 3 of the Trustee Amendment Act 1977 (1977 No 21).
+- Section 15(1)(e): amended, on 1 April 1979, pursuant to section 28(1) of the Fencing Act 1978 (1978 No 50).
+- Section 15(1)(j) first proviso: amended, on 10 September 2008, by section 22(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 15(1)(g) second proviso: replaced, on 1 October 1988, by section 5 of the Trustee Amendment Act 1988 (1988 No 119).

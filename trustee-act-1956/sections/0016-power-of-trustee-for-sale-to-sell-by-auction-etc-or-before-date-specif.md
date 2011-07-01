@@ -4,6 +4,6 @@
 
 - **(2)** A trust or power to sell or dispose of land includes a trust or power to sell or dispose of part thereof, whether the division is horizontal, vertical, or made in any other way; and also includes a trust or power to sell or dispose of any buildings, fixtures, timber, or other things affixed to the soil apart and separately from the land itself.
 
-- **(3)** In exercise of any power of sale in respect of several properties held under 1 lease, the trustee may sell the properties separately on the terms that one of the purchasers shall take an assignment of the lease and grant subleases to the other purchasers, and that if any part of the property is not sold the trustee shall retain the lease and grant subleases of the portions sold.
+- **(3)** In exercise of any power of sale in respect of several properties held under 1 lease, the trustee may sell the properties separately on the terms that one of the purchasers shall take an assignment of the lease and grant subleases to the other purchasers, and that if any part of the property is not sold the trustee shall retain the lease and grant subleases of the portions sold.
 
 - **(4)** Where a trustee may sell any property at a fixed or specified time pursuant to any trust or power vested in him, the trustee may, with the consent of the persons (if any) entitled to the possession thereof pending the sale of the property, sell the property at any time before the date originally appointed.

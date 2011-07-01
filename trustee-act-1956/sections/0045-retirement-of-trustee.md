@@ -2,7 +2,7 @@
 
 - **(1)** Where there are 2 or more trustees—
 
-  - **(a)** if one of them by deed declares that he is desirous of being discharged from the trust; and
+  - **(a)** if one of them by deed declares that he is desirous of being discharged from the trust, and
 
   - **(b)** if his co-trustees and such other person (if any) as is empowered to appoint trustees by deed consent to the discharge of the trustee, and to the vesting of the trust property in the co-trustees alone—
 
@@ -10,4 +10,4 @@
 
 - **(2)** Any assurance or thing requisite for vesting the trust property in the continuing trustees alone shall be executed and done.
 
-- **(3)** Except where only 1 trustee was originally appointed, a trustee shall not be discharged under subsection (1) unless there will be either a trustee corporation or at least 2 individuals to act as trustees to perform the trust.
+- **(3)** Except where only 1 trustee was originally appointed, a trustee shall not be discharged under subsection (1) unless there will be either a trustee corporation or at least 2 individuals to act as trustees to perform the trust.

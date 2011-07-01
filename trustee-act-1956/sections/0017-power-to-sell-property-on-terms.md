@@ -4,9 +4,9 @@
 
 - **(2)** The terms of deferred payment shall be such as a person acting with prudence would, if the property were his own, have accepted in the circumstances in order to sell the property to the best advantage, and, subject thereto, may provide for the payment of the purchase money or any part thereof under an agreement for sale or for the conveyance of the property sold and the securing of the unpaid purchase money by mortgage of the property sold.
 
-- **(3)** Whether the sale is made under the order of the Court or otherwise, the Court may make such order as it thinks fit as to the terms of deferred payment.
+- **(3)** Whether the sale is made under the order of the court or otherwise, the court may make such order as it thinks fit as to the terms of deferred payment.
 
-- **(4)** A trustee selling property on terms authorised by this section or by any order of the Court—
+- **(4)** A trustee selling property on terms authorised by this section or by any order of the court—
 
   - **(a)** is not, for the purposes of any provision of Part 2, or for the purposes of any consent or direction required by the instrument, if any, creating the trust, lending money or investing trust funds; and
 
@@ -16,5 +16,8 @@
 
 ## History
 
-- Subsections (1), (2), (4) and (5) were amended, as from 18 October 1957, by section 6 Trustees Amendment Act 1957 (1957 No 37) by substituting the word property for the word land.
-- Subsection (4) was substituted, and subsection (5) was repealed, as from 1 October 1988, by section 6 Trustee Amendment Act 1988 (1988 No 119).
+- Section 17 heading: amended, on 18 October 1957, by section 6 of the Trustee Amendment Act 1957 (1957 No 37).
+- Section 17(1): amended, on 18 October 1957, by section 6 of the Trustee Amendment Act 1957 (1957 No 37).
+- Section 17(2): amended, on 18 October 1957, by section 6 of the Trustee Amendment Act 1957 (1957 No 37).
+- Section 17(4): replaced, on 1 October 1988, by section 6 of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 17(5): repealed, on 1 October 1988, by section 6 of the Trustee Amendment Act 1988 (1988 No 119).

@@ -4,4 +4,4 @@ Subject to section 13D, where a trustee's profession, employment, or business is
 
 ## History
 
-- Part 2 (comprising sections 13A to 13Q) was substituted, as from 1 October 1988, for the original Part 2 (comprising sections 4 to 13) by section 3 Trustee Amendment Act 1988 (1988 No 119).
+- Section 13C: inserted, on 1 October 1988, by section 3 of the Trustee Amendment Act 1988 (1988 No 119).

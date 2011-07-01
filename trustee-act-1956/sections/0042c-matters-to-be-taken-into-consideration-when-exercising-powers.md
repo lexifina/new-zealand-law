@@ -8,4 +8,4 @@ In considering whether or not to exercise, or in what manner he should exercise,
 
 ## History
 
-- Sections 42A to 42D and heading were inserted by section 2 of the Trustee Amendment Act 1982.
+- Section 42C: inserted, on 11 December 1982, by section 2 of the Trustee Amendment Act 1982 (1982 No 50).

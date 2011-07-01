@@ -8,6 +8,6 @@
 
 ## History
 
-- Section 39A was inserted by section 7(1) of the Trustee Amendment Act 1957.
-- Subsection (1) was amended, as from 25 October 1960 by section 5(2) Trustee Amendment Act 1960 (1960 No 101), by inserting the words including an infant.
-- Subsection (3) was substituted, as from 1 May 2002, by section 191(1) Personal Property Securities Act 1999 (1999 No 126). *See* also Part 12 of that Act for transitional provisions.
+- Section 39A: inserted, on 18 October 1957, by section 7(1) of the Trustee Amendment Act 1957 (1957 No 37).
+- Section 39A(1): amended, on 25 October 1960, by section 5(2) of the Trustee Amendment Act 1960 (1960 No 101).
+- Section 39A(3): replaced, on 1 May 2002, by section 191(1) of the Personal Property Securities Act 1999 (1999 No 126).

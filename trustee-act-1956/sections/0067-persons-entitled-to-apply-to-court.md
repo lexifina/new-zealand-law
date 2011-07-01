@@ -1,4 +1,4 @@
-# Section 67: Persons entitled to apply to Court
+# Section 67: Persons entitled to apply to court
 
 - **(1)** An order under this Act for the appointment of a new trustee or concerning any property subject to a trust may be made on the application of any person beneficially interested in the property, whether under disability or not, or on the application of any person duly appointed trustee thereof or intended to be so appointed.
 
