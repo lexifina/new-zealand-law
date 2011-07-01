@@ -2,9 +2,9 @@
 
 - **(1)** Every person commits an offence who—
 
-  - **(a)** For the purpose of obtaining any rates rebate under this Act, for himself or for any other person, makes any statement or declaration knowing it to be false in any particular, or wilfully misleads or attempts to mislead any person concerned in the administration of this Act or any other person whatsoever; or
+  - **(a)** for the purpose of obtaining any rates rebate under this Act, for himself or for any other person, makes any statement or declaration knowing it to be false in any particular, or wilfully misleads or attempts to mislead any person concerned in the administration of this Act or any other person whatsoever; or
 
-  - **(b)** Refuses or fails to comply with any requirement under section 11 of this Act, or refuses or fails to answer any question put to him pursuant to that section, or knowingly gives any false or misleading answer to any such question.
+  - **(b)** refuses or fails to comply with any requirement under section 11, or refuses or fails to answer any question put to him pursuant to that section, or knowingly gives any false or misleading answer to any such question.
 
 - **(2)** Every person who commits an offence against this Act is liable on summary conviction before a District Court Judge to imprisonment for a term not exceeding 12 months or to a fine not exceeding $500, or to both.
 
@@ -12,6 +12,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 April 1977, by section 4(1)(a) Rates Rebate Amendment Act 1976 (1976 No 32) by omitting the words Without limiting the provisions of section 111 of the Crimes Act 1961 (which relates to false declarations.
-- Subsection (1) was further amended, as from 1 April 1977, by section 4(1)(b) Rates Rebate Amendment Act 1976 (1976 No 32) by inserting the words or declaration.
-- Subsection (2) was substituted, as from 1 April 1977, by section 4(2) Rates Rebate Amendment Act 1976 (1976 No 32). It was amended, as from 1 April 1980, by substituting the words District Court Judge for the words Magistrate pursuant to section 18 District Courts Amendment Act 1979 (1979 No 125).
+- Section 14(1): amended, on 1 April 1977, by section 4(1)(a) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 14(1)(a): amended, on 1 April 1977, by section 4(1)(b) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 14(2): replaced, on 1 April 1977, by section 4(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 14(2): amended, on 1 April 1980, pursuant to section 18(2) of the District Courts Amendment Act 1979 (1979 No 125).
