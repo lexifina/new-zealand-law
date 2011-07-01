@@ -273,6 +273,8 @@
 |  |  | 127(4) |  | Offence of exhibiting or displaying objectionable publication to person under age of 18 years knowing or having reasonable cause to believe that publication is objectionable |
 |  |  | 131A(1) |  | Offences relating to possession of objectionable publications and involving knowledge. |
 | Finance Act 1915 |  | 65 |  | Bribing officer of Customs, Officer accepting bribe or conniving at offence |
+| Financial Advisers Act 2008 |  | 137E |  | Contravening banning order |
+|  |  | 137J |  | Breaching orders |
 | Financial Reporting Act 1993 |  | 41 |  | False statements. |
 | Fisheries Act 1996 |  | 231(1) and (2) |  | Knowingly making a false or misleading statement or using a false document to obtain a benefit |
 |  |  | 233(1) |  | Knowingly receiving or possessing fish for sale or engaging in a commercial activity, otherwise than in accordance with the Act |
@@ -393,6 +395,8 @@
 | Trade Unions Act 1908 |  | 29 |  | Circulating false copies of rules, etc |
 | Trustee Companies Management Act 1975 |  | 20 |  | Destroying or altering records |
 | Veterinary Surgeons Act 1956 |  | 22 |  | Offences as to registration |
+
+> Schedule 1 Part 2: amended, on 1 July 2011, by section 50 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
 > Schedule 1 Part 2: amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 

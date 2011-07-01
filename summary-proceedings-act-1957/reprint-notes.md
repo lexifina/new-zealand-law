@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-It incorporates all the amendments to the Act as at 10 May 2011.
+It incorporates all the amendments to the Act as at 1 July 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -42,6 +42,8 @@ Limitation Act 2010 (2010 No 110): section 58
 Animal Welfare Amendment Act 2010 (2010 No 93): section 10(1)
 
 Summary Proceedings Amendment Act 2010
+
+Financial Advisers Amendment Act 2010 (2010 No 40): section 50
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
