@@ -4,4 +4,4 @@ The provisions of this Act are in addition to, and not in substitution for, the 
 
 ## History
 
-- Sections 3A to 3E were inserted, as from 8 July 2003, by section 9 Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
+- Section 3E: inserted, on 8 July 2003, by section 9 of the Imports and Exports (Restrictions) Amendment Act 2003 (2003 No 36).
