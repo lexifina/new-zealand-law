@@ -13,3 +13,4 @@
 
 - Section 18(1): amended, on 1 January 1986, by section 11(2) of the Judicature Amendment Act (No 2) 1985 (1985 No 112).
 - Section 18(2): repealed, on 24 May 1999 (applying on and after 24 May 1999), by section 15(1) of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 18(4): $18.10 is the fee payable to the Registrar for the purposes of section 18(4), on 1 July 2011, by regulation 2 of the Administration (Fee) Regulations 1997 (SR 1997/330).

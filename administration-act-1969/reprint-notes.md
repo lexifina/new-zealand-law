@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Administration Act 1969.
-The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -119,6 +119,8 @@ Employment Services and Income Support (Integrated Administration) Act 1998 (199
 Administration Amendment (No 2) Act 1998
 
 Administration Amendment Act 1998
+
+Administration (Fee) Regulations 1997 (SR 1997/330): regulation 2
 
 Government Superannuation Fund Amendment Act 1995 (1995 No 28): section 31
 

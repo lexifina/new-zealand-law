@@ -1,6 +1,6 @@
 # Section 68A: Interpretation
 
-In this Part, unless the context otherwise requires, the term **nomination** means the nomination by any person (in this Part referred to as the *nominator*), pursuant to any enactment, of any person or persons (in this Part referred to as the nominee or nominees) to whom any amount standing to the credit of the nominator in any account at the time of his death is to be paid on his death.
+In this Part, unless the context otherwise requires, the term **nomination** means the nomination by any person (in this Part referred to as the **nominator**), pursuant to any enactment, of any person or persons (in this Part referred to as the nominee or nominees) to whom any amount standing to the credit of the nominator in any account at the time of his death is to be paid on his death.
 
 ## History
 

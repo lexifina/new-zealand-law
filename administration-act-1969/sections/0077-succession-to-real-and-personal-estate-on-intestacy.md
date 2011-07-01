@@ -1,6 +1,6 @@
 # Section 77: Succession to real and personal estate on intestacy
 
-If a person (the *intestate*) dies intestate as to any real or personal estate and leaves the other person or people referred to in column 1 of the following table, that estate must be distributed in the manner or held on the trusts set out in column 2 of that table opposite the reference to the other person or people:
+If a person (the **intestate**) dies intestate as to any real or personal estate and leaves the other person or people referred to in column 1 of the following table, that estate must be distributed in the manner or held on the trusts set out in column 2 of that table opposite the reference to the other person or people:
 
 | *Person or people intestate leaves* | *How estate to be distributed* |  |  |
 | --- | --- | --- | --- |
