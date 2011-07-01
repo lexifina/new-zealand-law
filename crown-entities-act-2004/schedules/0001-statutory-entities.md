@@ -17,11 +17,11 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | District Health Boards |  |  |  |  |  |  |  |
 | Earthquake Commission |  |  |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |  |  |
+| Environmental Protection Authority |  |  |  |  |  |  |  |
 | Health Quality and Safety Commission |  |  |  |  |  |  |  |
 | Health Research Council of New Zealand |  |  |  |  |  |  |  |
 | Health Sponsorship Council |  |  |  |  |  |  |  |
 | Housing New Zealand Corporation |  |  |  |  |  |  |  |
-| Legal Services Agency |  |  |  |  |  |  |  |
 | Maritime Safety Authority of New Zealand |  |  |  |  |  |  |  |
 | New Zealand Antarctic Institute |  |  |  |  |  |  |  |
 | New Zealand Blood Service |  |  |  |  |  |  |  |
@@ -41,11 +41,15 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
+> Schedule 1 Part 1 Environmental Protection Authority: inserted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
 > Schedule 1 Part 1 Foundation for Research, Science, and Technology: repealed, on 1 February 2011, by section 18 of the Research, Science, and Technology Act 2010 (2010 No 131).
 
 > Schedule 1 Part 1 Health Quality and Safety Commission: inserted, on 9 November 2010, by section 28 of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 > Schedule 1 Part 1 Land Transport New Zealand: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+> Schedule 1 Part 1 Legal Services Agency: repealed, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
 > Schedule 1 Part 1 New Zealand Transport Agency: inserted, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -66,7 +70,6 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Arts Council of New Zealand Toi Aotearoa |  |  |  |  |  |  |  |
 | Broadcasting Commission |  |  |  |  |  |  |  |
 | Charities Commission |  |  |  |  |  |  |  |
-| Environmental Risk Management Authority |  |  |  |  |  |  |  |
 | Families Commission |  |  |  |  |  |  |  |
 | Government Superannuation Fund Authority |  |  |  |  |  |  |  |
 | Guardians of New Zealand Superannuation |  |  |  |  |  |  |  |
@@ -87,18 +90,20 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 
 > Schedule 1 Part 2 Charities Commission: inserted, on 1 July 2005, by section 76 of the Charities Act 2005 (2005 No 39).
 
+> Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
 ### Part 3: Independent Crown entities
 
 | *Name* |  | *Exemption from acquisition of securities, borrowing, guarantee, and derivative rules* |  | *Exemption from section 165 (net surplus payable to Crown)* |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
-| Accounting Standards Review Board |  |  |  |  |  |  |  |
 | Broadcasting Standards Authority |  |  |  |  |  |  |  |
 | Children's Commissioner |  |  |  |  |  |  |  |
 | Commerce Commission |  |  |  |  |  |  |  |
 | Drug Free Sport New Zealand |  |  |  |  |  |  |  |
 | Electricity Authority |  |  |  |  |  |  |  |
 | Electoral Commission |  |  |  |  |  |  |  |
+| External Reporting Board |  |  |  |  |  |  |  |
 | Financial Markets Authority |  |  |  |  |  |  |  |
 | Health and Disability Commissioner |  |  |  |  |  |  |  |
 | Human Rights Commission |  |  |  |  |  |  |  |
@@ -110,7 +115,11 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Takeovers Panel |  |  |  |  |  |  |  |
 | Transport Accident Investigation Commission |  |  |  |  |  |  |  |
 
-> Schedule 1 Part 3: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+> Schedule 1 Part 3 Accounting Standards Review Board: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+> Schedule 1 Part 3 External Reporting Board: inserted, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+> Schedule 1 Part 3 : amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
 
 > Schedule 1 Part 3: amended, on 21 December 2010, by section 16 of the New Zealand Productivity Commission Act 2010 (2010 No 136).
 
