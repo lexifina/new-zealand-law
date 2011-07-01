@@ -14,7 +14,7 @@
 
 - **(3)** Nothing in this section applies to unmarked plastic explosives—
 
-  - **(a)** that are manufactured or held in limited quantities for sole use in any of the following activities that are duly approved by the Environmental Risk Management Authority:
+  - **(a)** that are manufactured or held in limited quantities for sole use in any of the following activities that are duly approved by the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011:
 
     - **(i)** research, development, or testing of new or modified explosives; or
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 13B: inserted, on 17 February 2004, by section 5 of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 13B(3)(a): amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
