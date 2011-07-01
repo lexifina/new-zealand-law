@@ -15,6 +15,12 @@
 
 ### Part 2: Controls in respect of ozone depleting substances
 
+> Heading: inserted, on 1 July 2011, by section 8 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+
+> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+
+> Heading: inserted, on 1 July 2011, by section 11 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
+
 
 *Prohibitions*
 
@@ -24,7 +30,15 @@
 *Exemptions*
 
 - [Section 8: Exemptions](sections/0008-exemptions.md)
+- [Section 8A: Application for exemption](sections/0008a-application-for-exemption.md)
 - [Section 9: Consideration of application for exemption](sections/0009-consideration-of-application-for-exemption.md)
+
+*Permits*
+
+- [Section 9A: General requirements for permits](sections/0009a-general-requirements-for-permits.md)
+- [Section 9B: Refusal of permit to import substance](sections/0009b-refusal-of-permit-to-import-substance.md)
+- [Section 9C: Consideration of application for permit to import substance](sections/0009c-consideration-of-application-for-permit-to-import-substance.md)
+- [Section 9D: Conditions on permits to import substance](sections/0009d-conditions-on-permits-to-import-substance.md)
 
 *Codes of practice*
 
@@ -34,6 +48,16 @@
 
 - [Section 11: Accreditation of persons handling ozone depleting substances](sections/0011-accreditation-of-persons-handling-ozone-depleting-substances.md)
 - [Section 12: Industry may be required to prepare draft accreditation schemes](sections/0012-industry-may-be-required-to-prepare-draft-accreditation-schemes.md)
+
+*Forms*
+
+- [Section 12A: Environmental Protection Authority may approve forms](sections/0012a-environmental-protection-authority-may-approve-forms.md)
+
+*Register*
+
+- [Section 12B: Register](sections/0012b-register.md)
+- [Section 12C: Information to be included in register](sections/0012c-information-to-be-included-in-register.md)
+- [Section 12D: Environmental Protection Authority to allow New Zealand Customs Service access to register](sections/0012d-environmental-protection-authority-to-allow-new-zealand-customs-servic.md)
 
 *Offences and penalties*
 

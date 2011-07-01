@@ -1,6 +1,6 @@
 # Section 10: Codes of practice
 
-- **(1)** The Minister for the Environment may, by notice in writing, require any person whose business is or includes—
+- **(1)** The Minister may, by notice in writing, require any person whose business is or includes—
 
   - **(a)** the manufacture or use of any goods containing or designed to use, or manufactured using, controlled substances; or
 
@@ -19,3 +19,7 @@
   - **(c)** shall advise the recipient of the offences prescribed by subsection (3) and section 13.
 
 - **(3)** Any person or representative who fails, within 6 months after the date on which any such notice is sent to the person, to submit for approval a code of practice complying with the notice, commits an offence, and is liable on summary conviction to a fine not exceeding $1,000.
+
+## History
+
+- Section 10(1): amended, on 1 July 2011, by section 9 of the Ozone Layer Protection Amendment Act 2011 (2011 No 18).
