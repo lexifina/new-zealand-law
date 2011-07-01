@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Social Security Act 1964.
-The eprint incorporates all the amendments to the Act as at 2 May 2011.
+The eprint incorporates all the amendments to the Act as at 1 July 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -24,6 +24,8 @@ This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011
 
 Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16): clauses 4(1), 5(1)
 
@@ -37,8 +39,6 @@ Social Security Amendment Act (No 2) 2010
 
 Social Security Amendment Act 2010
 
-Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2010
-
 Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21): clauses 4 and 5
 
 Immigration Act 2009 (2009 No 51): section 406(1)
@@ -48,8 +48,6 @@ Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): section 10
 War Pensions Amendment Act 2009 (2009 No 41): section 8
 
 New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40): section 9
-
-Social Security (Long-Term Residential Care) Amendment Regulations (No 2) 2009
 
 Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27): clauses 3 and 4
 
