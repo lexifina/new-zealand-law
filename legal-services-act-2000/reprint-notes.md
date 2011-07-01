@@ -90,8 +90,6 @@ Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 209, 210
 
 Income Tax Act 2007 (2007 No 97): section ZA 2(1)
 
-Legal Services Amendment Act 2007
-
 Weathertight Homes Resolution Services Act 2006 (2006 No 84): section 127(4)
 
 Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34): section 5(2)(e)
