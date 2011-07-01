@@ -18,7 +18,7 @@
 
     - **(iv)** if copies of the material are made available under paragraph (c), the material is available in other ways and details of where or how it can be accessed or obtained.
 
-- **(2)** The chief executive must comply with subsection (1) as soon as practicable after an approved financial reporting standard is incorporated by reference under section 70AA(1)(b).
+- **(2)** The chief executive must comply with subsection (1) as soon as practicable after a financial reporting standard is incorporated by reference under section 70AA(1)(b).
 
 - **(3)** The material is—
 
@@ -35,3 +35,4 @@
 ## History
 
 - Section 70AAC: inserted, on 25 October 2006, by section 21 of the Securities Amendment Act 2006 (2006 No 46).
+- Section 70AAC(2): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).

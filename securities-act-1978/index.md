@@ -489,4 +489,4 @@
 ### Schedules
 
 - [Schedule 1: Acts to which section 67 applies](schedules/0001-acts-to-which-section-67-applies.md) *(repealed)*
-- [Schedule 2: Qualifications](schedules/0002-qualifications.md)
+- [Schedule 2: Qualifications](schedules/0002-qualifications/index.md)
