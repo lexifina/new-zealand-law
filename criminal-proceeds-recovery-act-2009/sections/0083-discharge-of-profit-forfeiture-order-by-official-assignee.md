@@ -4,7 +4,7 @@
 
   - **(a)** first, by paying the costs recoverable by the Official Assignee under section 87:
 
-  - **(b)** secondly, by paying to the Legal Services Agency the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
+  - **(b)** secondly, by paying to the Secretary for Justice the amount (if any) payable by way of legal aid granted to the former interest holder (less any contributions paid by the former interest holder):
 
   - **(c)** thirdly, by paying any outstanding fines and sentences of reparation imposed on the former interest holder:
 
@@ -31,3 +31,7 @@
 - **(4)** Subsection (1)(d)(ii) does not prevent the Official Assignee from recovering, by any lawful means, the balance of the maximum recoverable amount that remains due to the Crown, after the Crown is paid a sum less than the maximum recoverable amount under the provision.
 
 - **(5)** This section is subject to section 84 and any regulations made under section 173(d).
+
+## History
+
+- Section 83(1)(b): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
