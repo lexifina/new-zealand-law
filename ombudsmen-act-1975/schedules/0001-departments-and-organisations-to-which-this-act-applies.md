@@ -40,8 +40,6 @@ The Ministry of Education.
 
 The Ministry for the Environment.
 
-The Ministry of Fisheries.
-
 The Ministry of Foreign Affairs and Trade.
 
 The Ministry of Health.
@@ -75,6 +73,8 @@ The Ministry of Social Development.
 Statistics New Zealand.
 
 The Treasury.
+
+> Schedule 1 Part 1: amended, on 1 July 2011, by clause 3 of the Ombudsmen Act (Schedule 1—Ministry of Fisheries) Order 2011 (SR 2011/137).
 
 > Schedule 1 Part 1: amended, on 29 March 2011, by clause 3 of the Ombudsmen Act (Schedule 1—Canterbury Earthquake Recovery Authority) Order 2011 (SR 2011/66).
 
@@ -272,8 +272,6 @@ The Treasury.
 
 The Accident Compensation Corporation.
 
-Accounting Standards Review Board
-
 The Agricultural Pests Destruction Council.
 
 Airways Corporation of New Zealand Limited.
@@ -324,6 +322,8 @@ Crown Health Financing Agency
 
 Crown Research Institutes
 
+Dispute Resolution Services Limited
+
 District Health Boards
 
 District Health Boards New Zealand Incorporated
@@ -342,7 +342,9 @@ The Electricity Corporation of New Zealand
 
 Energy Efficiency and Conservation Authority
 
-The Environmental Risk Management Authority
+The Environmental Protection Authority
+
+External Reporting Board
 
 Families Commission
 
@@ -385,8 +387,6 @@ Law Commission
 Learning Media Limited
 
 Learning State Limited
-
-The Legal Services Agency
 
 The Maori Heritage Council
 
@@ -544,7 +544,15 @@ The Vice-Chancellors Committee.
 
 Te Waka Toi
 
+> Schedule 1 Part 2: amended, on 1 July 2011, by clause 3 of the Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011 (SR 2011/229).
+
+> Schedule 1 Part 2: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+> Schedule 1 Part 2: amended, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+
 > Schedule 1 Part 2: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+
+> Schedule 1 Part 2: amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
 
 > Schedule 1 Part 2: amended, on 1 April 2011, by section 121(1) of the Private Security Personnel and Private Investigators Act 2010 (2010 No 115)
 
