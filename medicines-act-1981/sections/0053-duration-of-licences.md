@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 18 September 2004, by section 16 Medicines Amendment Act 2003 (2003 No 50).
+- Section 53(1): substituted, on 18 September 2004, by section 16 of the Medicines Amendment Act 2003 (2003 No 50).

@@ -4,4 +4,4 @@
 
 - **(2)** Every licensee who is authorised by his licence to sell medicines elsewhere than in his regular business premises shall produce his licence for inspection whenever required by an officer to do so, or, if he is unable to do so, shall produce it at the office of the licensing authority within 24 hours thereafter.
 
-- **(3)** Every person commits an offence against this Act who contravenes subsection (1), or fails to produce his licence as required by subsection (2), of this section.
+- **(3)** Every person commits an offence against this Act who contravenes subsection (1), or fails to produce his licence as required by subsection (2).

@@ -2,7 +2,7 @@
 
 - **(1)** The Director-General, every Medical Officer of Health, and every other officer, shall exercise the powers and functions conferred on him by this Act subject to the direction and control of the Minister.
 
-- **(2)** Subject to subsection (1) of this section, each Medical Officer of Health employed in the Ministry of Health, and every other officer of the Ministry of Health, shall exercise the powers and functions conferred on him by this Act subject to the direction and control of the Director-General of Health and of every other officer of the Ministry of Health to whom he is subordinate.
+- **(2)** Subject to subsection (1), each Medical Officer of Health employed in the Ministry of Health, and every other officer of the Ministry of Health, shall exercise the powers and functions conferred on him by this Act subject to the direction and control of the Director-General of Health and of every other officer of the Ministry of Health to whom he is subordinate.
 
 - **(1A)**
 
@@ -10,6 +10,6 @@
 
 ## History
 
-- Subsection (2) was amended, as from 1 April 1984, by section 98 Area Health Boards 1983 (1983 No 134) by inserting the words or of any area health board.
-- Subsection (2) was further amended, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) 1993 (1993 No 23) by substituting the words Ministry wherever it appears, for the word Department.
-- Subsection (1A) was inserted, as from 1 April 1984, by section 98 Area Health Boards Act 1983 (1983 No 134) and repealed, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) 1993 (1993 No 23).
+- Section 16(2): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 16(2): amended, on 1 April 1984, by section 98 of the Area Health Boards 1983 (1983 No 134).
+- Section 16(1A): repealed, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).

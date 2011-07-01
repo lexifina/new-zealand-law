@@ -1,6 +1,6 @@
 # Section 55E: Restriction on individuals operating or holding majority interest in pharmacies
 
-- **(1)** No person, either alone or in partnership, may be granted a licence to operate a pharmacy, or hold a majority interest, in a pharmacy unless
+- **(1)** No person, either alone or in partnership, may be granted a licence to operate a pharmacy, or hold a majority interest, in a pharmacy unless—
 
   - **(a)** the person is a pharmacist; or
 
@@ -18,7 +18,7 @@
 
   **person** does not include a company
 
-  **pharmacist** includes the following persons
+  **pharmacist** includes the following persons:
 
   - **(a)** an administrator of the estate of a deceased pharmacist:
 
@@ -34,9 +34,9 @@
 
   - **(b)** subject to any conditions that the licensing authority imposes, the expiry of any extended period or periods permitted by the licensing authority.
 
-- **(5)** In this section and in section 55F, majority interest, in relation to a pharmacy, means an interest in the pharmacy of more than 50% of the value of the business or businesses undertaken in the pharmacy.
+- **(5)** In this section and in section 55F, **majority interest**, in relation to a pharmacy, means an interest in the pharmacy of more than 50% of the value of the business or businesses undertaken in the pharmacy.
 
 ## History
 
-- Sections 55A to 55G were inserted, as from 18 September 2004, by section 17 Medicines Amendment Act 2003 (2003 No 50).
-- Section 55E(3) *pharmacist* paragraph (b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).
+- Section 55E: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 55E(3) *pharmacist* paragraph (b): amended, on 3 December 2007, by section 445 of the Insolvency Act 2006 (2006 No 55).

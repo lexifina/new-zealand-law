@@ -2,9 +2,9 @@
 
 - **(1)** No person who is in possession or charge of any prescription medicine or restricted medicine shall put it—
 
-  - **(a)** In any cupboard, box, shelf, or other place of storage in which articles of food or drink are stored or kept for ready use; or
+  - **(a)** in any cupboard, box, shelf, or other place of storage in which articles of food or drink are stored or kept for ready use; or
 
-  - **(b)** In any place to which young children or unauthorised persons have ready access.
+  - **(b)** in any place to which young children or unauthorised persons have ready access.
 
 - **(2)** No person shall pack any medicine, or prepare it for use, in any room, or on any table or bench, that is used for the purpose of packing, preparing, or consuming any food or drink.
 

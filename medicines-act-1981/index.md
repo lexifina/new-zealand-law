@@ -6,9 +6,9 @@
 
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Meaning of *medicine*, *new medicine*, *prescription medicine*, and *restricted medicine*](sections/0003-meaning-of-medicine-new-medicine-prescription-medicine-and-restricted.md)
-- [Section 4: Meaning of **therapeutic purpose**](sections/0004-meaning-of-therapeutic-purpose.md)
-- [Section 5: Meaning of *selling by wholesale*, *selling by retail*, and *selling in circumstances corresponding to retail sale*](sections/0005-meaning-of-selling-by-wholesale-selling-by-retail-and-selling-in-circu.md)
+- [Section 3: Meaning of medicine, new medicine, prescription medicine, and restricted medicine](sections/0003-meaning-of-medicine-new-medicine-prescription-medicine-and-restricted.md)
+- [Section 4: Meaning of therapeutic purpose](sections/0004-meaning-of-therapeutic-purpose.md)
+- [Section 5: Meaning of selling by wholesale, selling by retail, and selling in circumstances corresponding to retail sale](sections/0005-meaning-of-selling-by-wholesale-selling-by-retail-and-selling-in-circu.md)
 - [Section 5A: Relationship with Hazardous Substances and New Organisms Act 1996](sections/0005a-relationship-with-hazardous-substances-and-new-organisms-act-1996.md)
 - [Section 5A: Meaning of holding an interest in a pharmacy](sections/0005a-meaning-of-holding-an-interest-in-a-pharmacy.md)
 - [Section 5B: Meaning of operating a pharmacy](sections/0005b-meaning-of-operating-a-pharmacy.md)
@@ -35,11 +35,11 @@
 
 ### Part 2: Dealings with medicines and medical devices
 
-> This heading was inserted, as from 30 October 2003, by section 5 Medicines Amendment Act (No 2) 2003 (2003 No 56).
+> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 
-> This heading was inserted, as from 30 October 2003, by section 5 Medicines Amendment Act (No 2) 2003 (2003 No 56).
+> Heading: inserted, on 30 October 2003, by section 5 of the Medicines Amendment Act (No 2) 2003 (2003 No 56).
 
-> Th section heading was inserted, as from 18 September 2004, by section 11 Medicines Amendment Act 2003 (2003 No 50).
+> Heading: inserted, on 18 September 2004, by section 11 of the Medicines Amendment Act 2003 (2003 No 50).
 
 - [Section 17: Manufacturers, wholesalers, packers of medicines, and operators of pharmacies to be licensed](sections/0017-manufacturers-wholesalers-packers-of-medicines-and-operators-of-pharma.md)
 - [Section 18: Sale of medicines by retail](sections/0018-sale-of-medicines-by-retail.md)
@@ -105,11 +105,13 @@
 - [Section 46: Custody of medicines](sections/0046-custody-of-medicines.md)
 - [Section 47: Storage and delivery of medicines](sections/0047-storage-and-delivery-of-medicines.md)
 - [Section 48: Powers of Minister to prohibit prescribing, etc](sections/0048-powers-of-minister-to-prohibit-prescribing-etc.md)
-- [Section 48A: Powers of Councils and Boards](sections/0048a-powers-of-councils-and-boards.md)
+- [Section 48A: Powers of councils and boards](sections/0048a-powers-of-councils-and-boards.md)
 - [Section 49: Restrictions on supply to particular persons](sections/0049-restrictions-on-supply-to-particular-persons.md)
 - [Section 49A: Statements regarding persons dependent on prescription medicines or restricted medicines](sections/0049a-statements-regarding-persons-dependent-on-prescription-medicines-or-re.md)
 
 ### Part 3: Provisions relating to licences
+
+> Heading: inserted, on 18 September 2004, by section 17 of the Medicines Amendment Act 2003 (2003 No 50).
 
 - [Section 50: Applications for licences](sections/0050-applications-for-licences.md)
 - [Section 51: Grant of licences](sections/0051-grant-of-licences.md)
@@ -119,7 +121,7 @@
 - [Section 55: Register of licences](sections/0055-register-of-licences.md)
 - [Section 55A: Additional criteria to be satisfied by pharmacy operators](sections/0055a-additional-criteria-to-be-satisfied-by-pharmacy-operators.md)
 - [Section 55B: Licensing authority may require further information](sections/0055b-licensing-authority-may-require-further-information.md)
-- [Section 55C: Mandatory condition of licence to operate pharmacy.](sections/0055c-mandatory-condition-of-licence-to-operate-pharmacy.md)
+- [Section 55C: Mandatory condition of licence to operate pharmacy](sections/0055c-mandatory-condition-of-licence-to-operate-pharmacy.md)
 
 *Restrictions on persons allowed to operate pharmacies*
 
@@ -171,7 +173,7 @@
 
 - [Section 88: Refusal of licensing authority to grant licence](sections/0088-refusal-of-licensing-authority-to-grant-licence.md)
 - [Section 89: Right of appeal to High Court](sections/0089-right-of-appeal-to-high-court.md)
-- [Section 90: Proceedings before Court](sections/0090-proceedings-before-court.md)
+- [Section 90: Proceedings before court](sections/0090-proceedings-before-court.md)
 - [Section 91: Further provisions relating to appeals](sections/0091-further-provisions-relating-to-appeals.md)
 - [Section 92: Court may state case for Court of Appeal](sections/0092-court-may-state-case-for-court-of-appeal.md)
 - [Section 93: Appeal to Court of Appeal in certain cases](sections/0093-appeal-to-court-of-appeal-in-certain-cases.md)
@@ -184,7 +186,7 @@
 
 ### Part 7A: Restrictions on specified biotechnical procedures
 
-> Part 7A (comprising sections 96A to 96J) was inserted, as from 28 May 2002, by section 6 Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+> Part 7A: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
 
 - [Section 96A: Interpretation](sections/0096a-interpretation.md)
 - [Section 96B: Restrictions on specified biotechnical procedures](sections/0096b-restrictions-on-specified-biotechnical-procedures.md)
@@ -202,7 +204,7 @@
 - [Section 97: Duty of officer to procure samples for analysis on request](sections/0097-duty-of-officer-to-procure-samples-for-analysis-on-request.md)
 - [Section 98: Statement by Director-General](sections/0098-statement-by-director-general.md)
 - [Section 99: Director-General to publish lists of general sale medicines](sections/0099-director-general-to-publish-lists-of-general-sale-medicines.md)
-- [Section 100: Power of Court to restrict publication of name of medicine](sections/0100-power-of-court-to-restrict-publication-of-name-of-medicine.md)
+- [Section 100: Power of court to restrict publication of name of medicine](sections/0100-power-of-court-to-restrict-publication-of-name-of-medicine.md)
 - [Section 101: Examination of Customs entries](sections/0101-examination-of-customs-entries.md)
 - [Section 102: Protection of persons acting under authority of Act](sections/0102-protection-of-persons-acting-under-authority-of-act.md)
 - [Section 103: Service of documents](sections/0103-service-of-documents.md)
@@ -220,7 +222,7 @@
 - [Section 112: Amendment of Consumer Information Act 1969](sections/0112-amendment-of-consumer-information-act-1969.md) *(repealed)*
 - [Section 113: Amendment of Ombudsmen Act 1975](sections/0113-amendment-of-ombudsmen-act-1975.md)
 - [Section 114: Transitional](sections/0114-transitional.md)
-- [Section 114A: Certain persons deemed to have licence to operate pharmacy](sections/0114a-certain-persons-deemed-to-have-licence-to-operate-pharmacy.md)
+- [Section 114A: Certain persons deemed to have licence to operate pharmacy](sections/0114a-certain-persons-deemed-to-have-licence-to-operate-pharmacy.md) *(repealed)*
 - [Section 114B: Expiry of section 114A](sections/0114b-expiry-of-section-114a.md)
 - [Section 115: Repeals](sections/0115-repeals.md)
 

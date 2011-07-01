@@ -18,4 +18,4 @@
 
 ## History
 
-- A second section 5A was inserted, as from 18 September 2004, by section 4 Medicines Amendment Act 2003 (2003 No 50).
+- Second section 5A: inserted, on 18 September 2004, by section 4 of the Medicines Amendment Act 2003 (2003 No 50).

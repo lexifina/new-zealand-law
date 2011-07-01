@@ -12,7 +12,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 8 March 1985, by section 3(2) Medicines Amendment Act 1985 (1985 No 29) by inserting the words or (as the case may require) the area health district.
-- Subsection (1) was amended, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) Act 1993 (1993 No 23) by omitting the words or (as the case may require) the area health district.
-- Subsection (1) was substituted, as from 18 September 2004, by section 13(1) Medicines Amendment Act 2003 (2003 No 50).
-- Subsections (4) and (5) were substituted, as from 18 September 2004, by section 13(2) Medicines Amendment Act 2003 (2003 No 50).
+- Section 50(1): substituted, on 18 September 2004, by section 13(1) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 50(4): substituted, on 18 September 2004, by section 13(2) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 50(5): substituted, on 18 September 2004, by section 13(2) of the Medicines Amendment Act 2003 (2003 No 50).

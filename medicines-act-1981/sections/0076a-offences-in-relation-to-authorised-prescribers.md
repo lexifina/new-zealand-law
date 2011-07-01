@@ -4,4 +4,4 @@ Every pharmacist, person licensed to operate a pharmacy, or operator or manager 
 
 ## History
 
-- Section 76A was inserted, as from 18 September 2004, by section 18 Medicines Amendment Act 2003 (2003 No 50).
+- Section 76A: inserted, on 18 September 2004, by section 18 of the Medicines Amendment Act 2003 (2003 No 50).

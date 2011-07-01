@@ -4,4 +4,4 @@ For the purposes of this Act, every officer shall have the right at all times, s
 
 ## History
 
-- This section was amended, as from 1 October 1996, by section 289(1) Customs and Excise Act 1996 (1996 No 27) by substituting the word Customs for the words Collector or other responsible officer of Customs in both places where they occurred.
+- Section 101: amended, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

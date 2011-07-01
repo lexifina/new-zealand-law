@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 112 was repealed, as from 1 May 1987, by section 49(2) Fair Trading Act 1986 (1986 No 121).
+- Section 112: repealed, on 1 May 1987, by section 49(2) of the Fair Trading Act 1986 (1986 No 121).

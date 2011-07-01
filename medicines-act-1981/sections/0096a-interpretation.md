@@ -8,29 +8,7 @@ In this Part, unless the context otherwise requires,—
 
 - **(b)** blood or body fluids
 
-**cloned human organism**
-
-> cloned human organism: this definition was repealed, as from 21 August 2005, by section 86(1) Human Assisted Reproductive Technology Act 2004 (2004 No 92). *See* section 86(3) of that Act as to applications made before that date.
-
-**cloning procedure**
-
-> cloning procedure: this definition was repealed, as from 21 August 2005, by section 86(1) Human Assisted Reproductive Technology Act 2004 (2004 No 92). *See* section 86(3) of that Act as to applications made before that date.
-
-**genetically modified embryo**
-
-> genetically modified embryo: this definition was repealed, as from 21 August 2005, by section 86(1) Human Assisted Reproductive Technology Act 2004 (2004 No 92). *See* section 86(3) of that Act as to applications made before that date.
-
-**genetically modified gamete**
-
-> genetically modified gamete: this definition was repealed, as from 21 August 2005, by section 86(1) Human Assisted Reproductive Technology Act 2004 (2004 No 92). *See* section 86(3) of that Act as to applications made before that date.
-
-**germ-cell genetic procedure**
-
-> germ-cell genetic procedure: this definition was repealed, as from 21 August 2005, by section 86(1) Human Assisted Reproductive Technology Act 2004 (2004 No 92). *See* section 86(3) of that Act as to applications made before that date.
-
 **specified biotechnical procedure** means any xenotransplantation
-
-> specified biotechnical procedure: this definition was substituted, as from 21 August 2005, by section 86(2) Human Assisted Reproductive Technology Act 2004 (2004 No 92). *See* section 86(3) of that Act as to applications made before that date.
 
 **xenotransplantation**—
 
@@ -40,4 +18,10 @@ In this Part, unless the context otherwise requires,—
 
 ## History
 
-- Part 7A (comprising sections 96A to 96J) was inserted, as from 28 May 2002, by section 6 Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96A: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
+- Section 96A *cloned human organism*: repealed, on 21 August 2005, by section 86(1) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
+- Section 96A *cloning procedure*: repealed, on 21 August 2005, by section 86(1) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
+- Section 96A *genetically modified embryo*: repealed, on 21 August 2005, by section 86(1) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
+- Section 96A *genetically modified gamete*: repealed, on 21 August 2005, by section 86(1) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
+- Section 96A *germ-cell genetic procedure*: repealed, on 21 August 2005, by section 86(1) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
+- Section 96A *specified biotechnical procedure*: substituted, on 21 August 2005, by section 86(2) of the Human Assisted Reproductive Technology Act 2004 (2004 No 92).
