@@ -49,21 +49,27 @@
 - [Section 20: Fees](sections/0020-fees.md)
 - [Section 21: Application of this Part to accounting periods ending before person becomes an issuer](sections/0021-application-of-this-part-to-accounting-periods-ending-before-person-be.md)
 
-### Part 3: Accounting Standards Review Board
+### Part 3: External Reporting Board
 
-- [Section 22: Establishment of Accounting Standards Review Board](sections/0022-establishment-of-accounting-standards-review-board.md)
+> Part 3: substituted, on 1 July 2011, by section 7 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+
+- [Section 22: Continuation of External Reporting Board](sections/0022-continuation-of-external-reporting-board.md)
 - [Section 23: Membership of Board](sections/0023-membership-of-board.md)
 - [Section 24: Functions of Board](sections/0024-functions-of-board.md)
-- [Section 25: Financial reporting standards may be submitted to Board for approval](sections/0025-financial-reporting-standards-may-be-submitted-to-board-for-approval.md)
+- [Section 25: Board must act independently](sections/0025-board-must-act-independently.md)
 - [Section 26: Consultation](sections/0026-consultation.md)
-- [Section 27: Approval of financial reporting standards](sections/0027-approval-of-financial-reporting-standards.md)
-- [Section 28: Revocation of approval](sections/0028-revocation-of-approval.md)
-- [Section 29: Public notice](sections/0029-public-notice.md)
-- [Section 30: Consultation](sections/0030-consultation.md)
-- [Section 31: Annual reports](sections/0031-annual-reports.md) *(repealed)*
-- [Section 32: Further provisions applying to Board](sections/0032-further-provisions-applying-to-board.md)
-- [Section 33: Disallowance of determinations by House of Representatives](sections/0033-disallowance-of-determinations-by-house-of-representatives.md)
-- [Section 34: Certificates of Board](sections/0034-certificates-of-board.md)
+- [Section 27: Financial reporting standards](sections/0027-financial-reporting-standards.md)
+- [Section 28: Miscellaneous matters relating to application of financial reporting standards](sections/0028-miscellaneous-matters-relating-to-application-of-financial-reporting-s.md)
+- [Section 29: Auditing and assurance standards](sections/0029-auditing-and-assurance-standards.md)
+- [Section 30: Revocation of standard](sections/0030-revocation-of-standard.md)
+- [Section 31: Public notice](sections/0031-public-notice.md)
+- [Section 32: Disallowance of instruments and determinations by House of Representatives](sections/0032-disallowance-of-instruments-and-determinations-by-house-of-representat.md)
+- [Section 33: Certificates of Board](sections/0033-certificates-of-board.md)
+- [Section 34: Tiers of financial reporting for different classes of reporting entities and other entities](sections/0034-tiers-of-financial-reporting-for-different-classes-of-reporting-entiti.md)
+- [Section 34A: Board must develop and implement strategy for tiers of financial reporting](sections/0034a-board-must-develop-and-implement-strategy-for-tiers-of-financial-repor.md)
+- [Section 34B: Process for preparing strategy for tiers of financial reporting](sections/0034b-process-for-preparing-strategy-for-tiers-of-financial-reporting.md)
+- [Section 34C: Minister may approve strategy](sections/0034c-minister-may-approve-strategy.md)
+- [Section 34D: Board may vary or replace strategy for tiers of financial reporting](sections/0034d-board-may-vary-or-replace-strategy-for-tiers-of-financial-reporting.md)
 - [Section 35: Amendment to Official Information Act 1982](sections/0035-amendment-to-official-information-act-1982.md) *(repealed)*
 
 ### Part 4: Miscellaneous
@@ -89,6 +95,8 @@
 - [Section 42: Time in which information may be laid](sections/0042-time-in-which-information-may-be-laid.md)
 - [Section 42A: Privacy Act 1993](sections/0042a-privacy-act-1993.md)
 - [Section 42B: Regulations](sections/0042b-regulations.md)
+- [Section 42C: Levies](sections/0042c-levies.md)
+- [Section 42D: Board must consult about request for appropriation](sections/0042d-board-must-consult-about-request-for-appropriation.md)
 - [Section 43: Administration of Act](sections/0043-administration-of-act.md)
 - [Section 44: Transitional provisions](sections/0044-transitional-provisions.md)
 - [Section 45: Repeals and revocations](sections/0045-repeals-and-revocations.md)
@@ -99,5 +107,5 @@
 
 ### Schedules
 
-- [Schedule 1: Provisions applying to Accounting Standards Review Board](schedules/0001-provisions-applying-to-accounting-standards-review-board.md)
+- [Schedule 1: Provisions applying to Accounting Standards Review Board](schedules/0001-provisions-applying-to-accounting-standards-review-board.md) *(repealed)*
 - [Schedule 2: Enactments amended](schedules/0002-enactments-amended.md)

@@ -2,40 +2,40 @@
 
 - **(1)** The Board has the following functions:
 
-  - **(a)** to review and, if it thinks fit, approve financial reporting standards submitted to it for approval for the purposes of—
+  - **(a)** to prepare and, if it thinks fit, issue financial reporting standards for the purposes of—
 
     - **(i)** this Act; or
 
-    - **(ia)** the Crown Entities Act 2004; or
+    - **(ii)** the Crown Entities Act 2004; or
 
-    - **(ii)** the Public Finance Act 1989; or
+    - **(iii)** the Public Finance Act 1989; or
 
-    - **(iia)** the Local Government Act 2002; or
+    - **(iv)** the Local Government Act 2002; or
 
-    - **(iii)** any Act that requires a person to comply with this Act as if that person were a reporting entity:
+    - **(v)** any Act that requires a person to comply with this Act as if that person were a reporting entity:
 
-  - **(b)** to review, and, if it thinks fit, approve amendments to any approved financial reporting standards:
+  - **(b)** to prepare and, if it thinks fit, issue auditing and assurance standards for—
 
-  - **(c)** to make recommendations in relation to the submission to it for approval of financial reporting standards or amendments to approved financial reporting standards:
+    - **(i)** the purposes of this Act; or
 
-  - **(d)** to give directions as to the accounting policies that have authoritative support within the accounting profession in New Zealand:
+    - **(ii)** the purposes of the Auditor Regulation Act 2011; or
 
-  - **(e)** to encourage the development of financial reporting standards, including financial reporting standards for different classes of reporting entity:
+    - **(iii)** the purposes of any enactment that requires a person to comply with those standards; or
 
-  - **(f)** to liaise with the Accounting Standards Board established by the Securities Commission Act 1989 of Australia with a view to harmonising New Zealand and Australian financial reporting standards.
+    - **(iv)** the purposes of any rules or codes of ethics of an association of accountants that require its members to comply with those standards; or
 
-- **(2)** For the avoidance of doubt, the function of the Board referred to in subsection (1)(a) includes the function of reviewing and, if the Board thinks fit, approving financial reporting standards submitted to it for approval that relate to prospective, summary, or interim financial information.
+    - **(v)** any other purpose approved by the Minister by notice in writing to the Board:
 
-- **(3)** Except as expressly provided otherwise in this or another Act, the Board must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
+  - **(c)** to develop and implement strategies for the issue of specified standards in order to provide a framework for the Board's overall direction in the setting of standards (including developing and implementing a strategy for tiers of financial reporting in accordance with sections 34 to 34D):
 
-  - **(a)** this Act; and
+  - **(d)** to give directions or guidance as to the accounting policies that have authoritative support within the accounting profession in New Zealand:
 
-  - **(b)** any other Act that expressly provides for the functions, powers, or duties of the Board (other than the Crown Entities Act 2004).
+  - **(e)** to prepare and, if it thinks fit, issue amendments to any specified standards:
+
+  - **(f)** to liaise with international or national organisations that exercise functions that correspond with, or are similar to, those conferred on the Board.
+
+- **(2)** For the avoidance of doubt, the function of the Board referred to in subsection (1)(a) includes the function of preparing and, if the Board thinks fit, issuing financial reporting standards that relate to prospective, summary, or interim financial information.
 
 ## History
 
-- Section 24(1)(a): substituted, on 7 August 1996, by section 3 of the Financial Reporting Amendment Act 1996 (1996 No 86).
-- Section 24(1)(a)(ia): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 24(1)(a)(iia): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 24(2): added, on 15 April 2004, by section 5 of the Financial Reporting Amendment Act 2004 (2004 No 27).
-- Section 24(3): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 24: substituted, on 1 July 2011, by section 7 of the Financial Reporting Amendment Act 2011 (2011 No 22).

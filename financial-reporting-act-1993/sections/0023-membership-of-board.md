@@ -1,15 +1,13 @@
 # Section 23: Membership of Board
 
-- **(1)** The Board shall consist of not less than 4 and not more than 7 members.
+- **(1)** The Board consists of no fewer than 4 and not more than 9 members.
 
-- **(2)**
+- **(2)** The Minister must not recommend a person for appointment as a member of the Board unless, in the opinion of the Minister, that person is qualified for appointment by reason of his or her knowledge of, or experience in, business, accounting, auditing, finance, economics, or law.
 
-- **(3)** The Minister shall not recommend a person for appointment as a member of the Board unless, in the opinion of the Minister, that person is qualified for appointment by reason of his or her knowledge of, or experience in, business, accounting, finance, economics, or law.
+- **(3)** Subsection (2) does not limit section 29 of the Crown Entities Act 2004.
 
-- **(4)** Subsection (3) does not limit section 29 of the Crown Entities Act 2004.
+- **(4)** Members of the External Reporting Board are the board for the purposes of the Crown Entities Act 2004.
 
 ## History
 
-- Section 23(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
-- Section 23(4): added, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 23: substituted, on 1 July 2011, by section 7 of the Financial Reporting Amendment Act 2011 (2011 No 22).
