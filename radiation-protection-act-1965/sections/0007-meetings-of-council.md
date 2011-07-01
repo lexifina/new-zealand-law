@@ -17,4 +17,4 @@
 
 ## History
 
-- A reference in subsection (5) to the Department of Health was replaced by a reference to the Ministry of Health pursuant to section 38(3) Health Amendment Act 1993 (1993 No 24).
+- Section 7(5): amended, on 1 July 1993, pursuant to section 38(3)(a) of the Health Amendment Act 1993 (1993 No 24).

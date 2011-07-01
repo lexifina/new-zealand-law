@@ -4,6 +4,6 @@
 
 - **(2)** Notice of every sale of irradiating apparatus, together with the name and address of the person to whom it is sold, shall forthwith be given to the Director-General by—
 
-  - **(a)** The person selling the apparatus if he is in New Zealand at the date of the sale; or
+  - **(a)** the person selling the apparatus if he is in New Zealand at the date of the sale; or
 
-  - **(b)** The person buying the apparatus in any other case.
+  - **(b)** the person buying the apparatus in any other case.

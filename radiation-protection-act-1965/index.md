@@ -9,9 +9,7 @@
 - [Section 3: Act to bind the Crown](sections/0003-act-to-bind-the-crown.md)
 - [Section 4: Delegation of powers by Director-General](sections/0004-delegation-of-powers-by-director-general.md)
 
-### Part : Radiation Protection Advisory Council
-
-> This heading was substituted, as from 23 December 1977, for the heading Radiological Advisory Council by section 2(3) Radiation Protection Amendment Act 1977 (1977 No 171).
+*Radiation Protection Advisory Council*
 
 - [Section 5: Radiation Protection Advisory Council](sections/0005-radiation-protection-advisory-council.md)
 - [Section 5A: Term of office](sections/0005a-term-of-office.md)
@@ -24,17 +22,17 @@
 - [Section 10: Functions of Council](sections/0010-functions-of-council.md)
 - [Section 11: Powers of Minister](sections/0011-powers-of-minister.md)
 
-### Part : Radioactive materials
+*Radioactive materials*
 
 - [Section 12: Control of manufacture, etc, of radioactive materials](sections/0012-control-of-manufacture-etc-of-radioactive-materials.md)
 - [Section 13: Control of use and administration of radioactive materials](sections/0013-control-of-use-and-administration-of-radioactive-materials.md)
 
-### Part : Irradiating apparatus
+*Irradiating apparatus*
 
 - [Section 14: Control of sale of irradiating apparatus](sections/0014-control-of-sale-of-irradiating-apparatus.md)
 - [Section 15: Control of use of irradiating apparatus](sections/0015-control-of-use-of-irradiating-apparatus.md)
 
-### Part : Licences
+*Licences*
 
 - [Section 16: Director-General may grant licences](sections/0016-director-general-may-grant-licences.md)
 - [Section 17: Conditions in licences](sections/0017-conditions-in-licences.md)
@@ -44,7 +42,7 @@
 - [Section 21: Renewal of licences](sections/0021-renewal-of-licences.md)
 - [Section 22: Licensees to notify changes of address](sections/0022-licensees-to-notify-changes-of-address.md)
 
-### Part : Miscellaneous provisions
+*Miscellaneous provisions*
 
 - [Section 23: Appeals](sections/0023-appeals.md)
 - [Section 24: Entry and inspection](sections/0024-entry-and-inspection.md)

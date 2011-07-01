@@ -6,10 +6,10 @@
 
 - **(3)** The Director-General may, if he thinks fit, refer any such application to the Council for its advice and recommendations thereon.
 
-- **(4)** Every licence granted under this section shall, unless previously cancelled under this Act, or unless some earlier expiry date is specified in the licence, continue in force for one year from the date on which it commences to have effect, but may from time to time be renewed pursuant to this Act.
+- **(4)** Every licence granted under this section shall, unless previously cancelled under this Act, or unless some earlier expiry date is specified in the licence, continue in force for 1 year from the date on which it commences to have effect, but may from time to time be renewed pursuant to this Act.
 
-- **(5)** Subject to section 23 of this Act, the decision of the Director-General on any application under this section shall be final.
+- **(5)** Subject to section 23, the decision of the Director-General on any application under this section shall be final.
 
 ## History
 
-- Subsection (4) was substituted, as from 1 April 1982, by section 3(1) Radiation Protection Amendment Act 1981 (1981 No 90).
+- Section 16(4): replaced, on 1 April 1982, by section 3(1) of the Radiation Protection Amendment Act 1981 (1981 No 90).

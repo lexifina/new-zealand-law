@@ -14,5 +14,4 @@
 
 ## History
 
-- Subsection (1) was amended by section 98 Area Health Boards Act 1983 by inserting or of any area health board.
-- Subsection (1) was further amended, as from 1 July 1993, by section 32 Health Reforms (Transitional Provisions) Act 1993 (1993 No 23) by substituting Ministry of Health for Department of Health or of any area health board.
+- Section 4(1): amended, on 1 July 1993, by section 32 of the Health Sector (Transfers) Act 1993 (1993 No 23).
