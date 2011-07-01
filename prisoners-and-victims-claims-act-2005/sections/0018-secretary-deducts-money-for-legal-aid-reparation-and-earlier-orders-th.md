@@ -4,11 +4,11 @@
 
   - **(a)** first, pay out of that money any sum necessary to satisfy fully any relevant charge—
 
-    - **(i)** in favour of the Legal Services Agency; and
+    - **(i)** in favour of the Secretary for Justice; and
 
     - **(ii)** on proceeds of proceedings relating to the specified claim, and to which a grant of legal aid relates; and
 
-    - **(iii)** arising by operation of section 32 of the Legal Services Act 2000; and
+    - **(iii)** arising by operation of section 36 of the Legal Services Act 2011; and
 
   - **(b)** second, pay out of that money any sum necessary to satisfy fully any amounts of reparation owed by the accused or the offender; and
 
@@ -45,3 +45,8 @@
   - **(b)** if the amount is to be paid in 1 lump sum, whether it is to be paid immediately or at some specified future date:
 
   - **(c)** if the amount is to be paid in instalments, the frequency and amounts of the instalments.
+
+## History
+
+- Section 18(1)(a)(i): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
+- Section 18(1)(a)(iii): amended, on 1 July 2011, by section 144 of the Legal Services Act 2011 (2011 No 4).
