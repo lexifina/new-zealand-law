@@ -12,7 +12,7 @@
 
   - **(e)** the Director of the Civil Aviation Authority shall ensure that the provisions of this Act are enforced in or on any aircraft:
 
-  - **(f)** the Director of Maritime Transport shall ensure that the provisions of this Act are enforced in or on any ship:
+  - **(f)** the Director of Maritime New Zealand shall ensure that the provisions of this Act are enforced in or on any ship:
 
   - **(g)** the chief executive of the Ministry of Health shall ensure that the provisions of this Act are enforced where it is necessary to protect public health:
 
@@ -22,9 +22,9 @@
 
     - **(ii)** may enforce the provisions of this Act in or on those premises specified in paragraphs (a) to (g) where the territorial authority is in or on those premises for the purposes of enforcing the provisions of the Resource Management Act 1991:
 
-    - **(iii)** shall ensure that the provisions of this Act are enforced in or on those premises specified in paragraphs (a) to (g), where the function, power, or duty is transferred to the territorial authority in accordance with section 98:
+    - **(iii)** shall ensure that the provisions of this Act are enforced in or on those premises specified in paragraphs (a) to (g), where the function, power, or duty is transferred to the territorial authority in accordance with section 98.
 
-    - **(iv)** shall ensure that the provisions of this Act are enforced in or on those premises specified in paragraphs (a) to (g) in respect of any substances to which Part 14 applies.
+    - **(iv)**
 
 - **(2)** The chief executive of a regional council may—
 
@@ -40,6 +40,7 @@
 - Section 97(1)(d): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 97(1)(d): amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 97(1)(e): amended, on 20 April 2010, by section 24 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 97(1)(f): amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 97(1)(f): amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 97(1)(h)(iii): amended, on 22 December 2005, by section 27(1) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).
+- Section 97(1)(h)(iv): repealed, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 97(2): added, on 22 December 2005, by section 27(2) of the Hazardous Substances and New Organisms (Approvals and Enforcement) Amendment Act 2005 (2005 No 123).

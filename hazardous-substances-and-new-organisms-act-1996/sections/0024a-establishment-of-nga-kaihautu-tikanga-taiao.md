@@ -1,7 +1,7 @@
 # Section 24A: Establishment of Nga Kaihautu Tikanga Taiao
 
-This section establishes a committee to be called Nga Kaihautu Tikanga Taiao.
+*[repealed]*
 
 ## History
 
-- Section 24A: inserted, on 30 October 2003, by section 11 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 24A: repealed, on 1 July 2011, by section 10 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).

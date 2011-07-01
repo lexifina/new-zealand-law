@@ -6,7 +6,7 @@
 
     - **(i)** the application is for one of the purposes specified in section 39(1); and
 
-    - **(ii)** after taking into account all the effects of the organism and any inseparable organism, including, but not limited to, the effects on the matters in section 43 (for applications made under section 40(1)(b)) or the matters in section 44 (for applications made under section 40(1)(a) or (c)), the beneficial effects of having the organism in containment outweigh the adverse effects of the organism and any inseparable organism; and
+    - **(ii)** after taking into account all the effects of the organism and any inseparable organism, including, but not limited to, the effects on the matters in section 43 (for application to develop a new organism in containment) or the matters in section 44 (for applications to import a new organism into, or field test a new organism in, containment), the beneficial effects of having the organism in containment outweigh the adverse effects of the organism and any inseparable organism; and
 
     - **(iii)** the Authority is satisfied that the organism can be adequately contained; or
 
@@ -31,6 +31,6 @@
 ## History
 
 - Section 45(1): amended, on 20 April 2010, by section 13 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
-- Section 45(1)(a)(ii): amended, on 30 October 2003, by section 26(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 45(1)(a)(ii): substituted, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 45(2): substituted, on 31 December 2000, by section 17 of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
 - Section 45(4): added, on 30 October 2003, by section 26(3) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

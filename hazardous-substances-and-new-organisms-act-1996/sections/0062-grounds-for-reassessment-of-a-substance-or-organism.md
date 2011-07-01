@@ -6,7 +6,7 @@
 
   - **(b)** the chief executive of the Authority—
 
-  may at any time request the Authority to decide whether there are grounds for reassessing any new organism in containment, any conditionally released new organism, any qualifying organism released with controls, or any hazardous substance where that organism or substance has previously been assessed by the Authority or where Parts 11 to 16 apply to that substance or organism.
+  may at any time request the Authority to decide whether there are grounds for reassessing any new organism in containment, any conditionally released new organism, any qualifying organism released with controls, or any hazardous substance where that organism or substance has previously been assessed by the Authority.
 
 - **(2)** Where any request has been made under subsection (1), the Authority may decide that grounds exist to reassess that substance or organism after taking into account that—
 
@@ -22,6 +22,7 @@
 
 ## History
 
+- Section 62(1): amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 62(1): amended, on 30 October 2003, by section 37(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 62(4): amended, on 20 April 2010, by section 16(a) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 62(4): amended, on 20 April 2010, by section 16(b) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).

@@ -1,6 +1,6 @@
 # Section 141: Procedure for making Orders in Council
 
-- **(1)** Before making any recommendation for the purpose of making any Order in Council under this Act (other than any Order in Council or part of an Order in Council made under section 9(1), section 55(7), section 140(1)(i), (j), (m), or (n), or section 140A, or section 160(1)(b), (c), or (d)), the Minister shall—
+- **(1)** Before making any recommendation for the purpose of making any Order in Council under this Act (other than any Order in Council or part of an Order in Council made under section 9(1), section 55(7), section 140(1)(i), (j), (m), or (n), or section 140A), the Minister shall—
 
   - **(a)** request the Authority to—
 
@@ -20,5 +20,6 @@
 
 ## History
 
+- Section 141(1): amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 141(1): amended, on 23 December 2004, by section 16 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 141(1): amended, on 7 May 1999, by section 15(1)(g) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).

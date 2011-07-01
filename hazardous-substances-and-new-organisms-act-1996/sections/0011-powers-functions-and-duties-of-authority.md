@@ -30,7 +30,7 @@
 
   - **(fc)** approve standards for containment facilities:
 
-  - **(g)** carry out any powers, functions, and duties conferred on it by or under this Act or any other enactment.
+  - **(g)** carry out any powers, functions, and duties conferred on it by or under this Act.
 
 - **(2)** The Authority must, before exercising the function specified in subsection (1)(fc), consult the persons whom the Authority considers are representative of the classes of person who are likely to have an interest in the standards.
 
@@ -42,6 +42,7 @@
 - Section 11(1)(fb): inserted, on 23 December 2004, by section 5 of the Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003 (2003 No 37).
 - Section 11(1)(fc): inserted, as section 11(1)(fb), on 30 October 2003, by section 7(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 11(1)(fc) paragraph number: substituted, on 20 September 2007, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2007 (2007 No 61).
+- Section 11(1)(g): amended, on 1 July 2011, by section 5 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 11(2): added, on 30 October 2003, by section 7(2) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 11(2): amended, on 20 April 2010, by section 6 of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 11(3): added, as section 11(2), on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

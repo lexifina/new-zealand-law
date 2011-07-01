@@ -8,9 +8,9 @@
 
   **amenity values** means those natural or physical qualities and characteristics of an area that contribute to people's appreciation of its pleasantness, aesthetic coherence, and cultural and recreational attributes
 
-  **approved form** means a form approved by the Authority under section 11(fa)
+  **approved form** means a form approved by the Authority under section 11(1)(fa)
 
-  **Authority** means the Environmental Risk Management Authority established under section 14
+  **Authority** or **EPA** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
 
   **bioaccumulation** means accumulation within the tissues of living organisms
 
@@ -394,6 +394,8 @@
 
 - Section 2(1) *aerodrome*: repealed, on 20 April 2010, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 2(1) *approved form*: inserted, on 31 December 2000, by section 3(1) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
+- Section 2(1) *approved form*: amended, on 1 July 2011, by section 12 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+- Section 2(1) *Authority* or *EPA*: substituted, on 1 July 2011, by section 4 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 - Section 2(1) *building*: amended, on 31 March 2005, pursuant to section 415(1) of the Building Act 2004 (2004 No 72).
 - Section 2(1) *conditional release approval*: substituted, on 20 April 2010, by section 4(2) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 2(1) *conditionally released new organism*: inserted, on 30 October 2003, by section 4(1) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).

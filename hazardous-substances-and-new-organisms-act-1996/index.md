@@ -28,13 +28,18 @@
 - [Section 12: Powers, functions, and duties of enforcement officers](sections/0012-powers-functions-and-duties-of-enforcement-officers.md)
 - [Section 13: General duty](sections/0013-general-duty.md)
 
-### Part 4: Environmental Risk Management Authority
+### Part 4: Administrative provisions
 
-- [Section 14: Establishment of Authority](sections/0014-establishment-of-authority.md)
-- [Section 15: Membership of Authority](sections/0015-membership-of-authority.md)
-- [Section 16: Eligibility for appointment as member of Authority](sections/0016-eligibility-for-appointment-as-member-of-authority.md)
+> Part 4 heading: substituted, on 1 July 2011, by section 6 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
+
+- [Section 14: Establishment of Authority](sections/0014-establishment-of-authority.md) *(repealed)*
+- [Section 15: Membership of Authority](sections/0015-membership-of-authority.md) *(repealed)*
+- [Section 16: Eligibility for appointment as member of Authority](sections/0016-eligibility-for-appointment-as-member-of-authority.md) *(repealed)*
 - [Section 17: Restriction on Ministerial direction](sections/0017-restriction-on-ministerial-direction.md)
-- [Section 18: Further provisions applying in respect of Authority](sections/0018-further-provisions-applying-in-respect-of-authority.md)
+- [Section 18: EPA may appoint committees](sections/0018-epa-may-appoint-committees.md)
+- [Section 18A: Committee may appoint and delegate functions to subcommittee](sections/0018a-committee-may-appoint-and-delegate-functions-to-subcommittee.md)
+- [Section 18B: Composition of subcommittee](sections/0018b-composition-of-subcommittee.md)
+- [Section 18C: Qualification for appointment to committee or subcommittee](sections/0018c-qualification-for-appointment-to-committee-or-subcommittee.md)
 - [Section 19: Delegation by Authority](sections/0019-delegation-by-authority.md)
 - [Section 20: Obligation to prepare and maintain register](sections/0020-obligation-to-prepare-and-maintain-register.md)
 - [Section 20A: Register of exposure limits for substances with toxic or ecotoxic properties](sections/0020a-register-of-exposure-limits-for-substances-with-toxic-or-ecotoxic-prop.md)
@@ -45,12 +50,12 @@
 
 ### Part 4A: Nga Kaihautu Tikanga Taiao
 
-> Part 4A: inserted, on 30 October 2003, by section 11 of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+> Part 4A: repealed, on 1 July 2011, by section 10 of the Hazardous Substances and New Organisms Amendment Act 2011 (2011 No 16).
 
-- [Section 24A: Establishment of Nga Kaihautu Tikanga Taiao](sections/0024a-establishment-of-nga-kaihautu-tikanga-taiao.md)
-- [Section 24B: Function of Nga Kaihautu Tikanga Taiao](sections/0024b-function-of-nga-kaihautu-tikanga-taiao.md)
-- [Section 24C: Appointment and remuneration of members and chair](sections/0024c-appointment-and-remuneration-of-members-and-chair.md)
-- [Section 24D: Review of terms of reference](sections/0024d-review-of-terms-of-reference.md)
+- [Section 24A: Establishment of Nga Kaihautu Tikanga Taiao](sections/0024a-establishment-of-nga-kaihautu-tikanga-taiao.md) *(repealed)*
+- [Section 24B: Function of Nga Kaihautu Tikanga Taiao](sections/0024b-function-of-nga-kaihautu-tikanga-taiao.md) *(repealed)*
+- [Section 24C: Appointment and remuneration of members and chair](sections/0024c-appointment-and-remuneration-of-members-and-chair.md) *(repealed)*
+- [Section 24D: Review of terms of reference](sections/0024d-review-of-terms-of-reference.md) *(repealed)*
 
 ### Part 5: Assessment of hazardous substances and new organisms
 
@@ -551,7 +556,7 @@
 ### Schedules
 
 - [Schedule 1AA: Stockholm Convention on Persistent Organic Pollutants](schedules/0001aa-stockholm-convention-on-persistent-organic-pollutants.md)
-- [Schedule 1: Provisions relating to Environmental Risk Management Authority](schedules/0001-provisions-relating-to-environmental-risk-management-authority.md)
+- [Schedule 1: Provisions relating to Environmental Risk Management Authority](schedules/0001-provisions-relating-to-environmental-risk-management-authority.md) *(repealed)*
 - [Schedule 2: Prohibited new organisms](schedules/0002-prohibited-new-organisms.md)
 - [Schedule 2A: Persistent organic pollutants](schedules/0002a-persistent-organic-pollutants.md)
 - [Schedule 3](schedules/0003.md)
