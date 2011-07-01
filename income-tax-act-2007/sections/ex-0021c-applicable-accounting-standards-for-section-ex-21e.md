@@ -46,7 +46,7 @@
 
 ### Generally accepted accounting practice without IFRS for CFC
 
-- **(6)** The interest holder may use generally accepted accounting practice in New Zealand for persons not required to use IFRS but required to comply with standards, other than IFRSs, approved by the Accounting Standards Review Board under the Financial Reporting Act 1993 (the *generally accepted accounting practice without IFRS*) for the CFC, if the interest holder or another person is a company resident in New Zealand that—
+- **(6)** The interest holder may use generally accepted accounting practice in New Zealand for persons not required to use IFRS but required to comply with standards, other than IFRSs, approved or issued under the Financial Reporting Act 1993 (the *generally accepted accounting practice without IFRS*) for the CFC, if the interest holder or another person is a company resident in New Zealand that—
 
   - **(a)** has no revenue under Financial Reporting Standard 34 and Financial Reporting Standard 35; and
 
@@ -133,3 +133,4 @@
 ## History
 
 - Section EX 21C: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21C(6): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).

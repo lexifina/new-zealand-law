@@ -6,7 +6,7 @@
 
   **development** is defined in paragraph 8 of the reporting standard
 
-  **new reporting standard** means the New Zealand Equivalent to International Accounting Standard 38, approved by the Accounting Standards Review Board, and as amended from time to time or an equivalent standard issued in its place
+  **new reporting standard** means the New Zealand Equivalent to International Accounting Standard 38, approved or issued under the Financial Reporting Act 1993, and as amended from time to time or an equivalent standard issued in its place
 
   **old reporting standard** means Financial Reporting Standard No 13 1995 (Accounting for Research and Development Activities) being the standard approved under the Financial Reporting Act 1993, or an equivalent standard issued in its place, that applies in the tax year in which the expenditure is incurred
 
@@ -28,6 +28,7 @@
 
 - Section DB 35(1): substituted, on 1 April 2008, by section 339 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 35(1) *new reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 12 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DB 35(1) *new reporting standard*: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section DB 35(1) *old reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 12 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) *reporting standard*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 12 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section DB 35(1) list of defined terms *new reporting standard*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

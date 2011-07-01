@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 24 May 2011.
+The eprint incorporates all the amendments to the Act as at 1 July 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -27,7 +27,9 @@ For more information about eprints and officialisation, please *see* http://www.
 
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): sections 4, 5, 7–9, 11(2)
 
-Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): section 6
+Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): sections 6, 7
+
+Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
 

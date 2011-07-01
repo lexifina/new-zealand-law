@@ -6,21 +6,21 @@
 
 ### Amount of credit for year
 
-- **(2)** The amount of the tax credit is an amount equal to a person's total member credit contributions for the year for all of their complying superannuation funds and KiwiSaver schemes up to a maximum amount of $1042.86.
+- **(2)** The amount of the tax credit is an amount equal to half of a person's total member credit contributions for the year for all of their complying superannuation funds and KiwiSaver schemes up to a maximum amount of $521.43.
 
 ### Part-year equivalents: amount of tax credit
 
 - **(3)** Despite subsection (2), if the person meets the requirements of section MK 2 for only part of the year, the amount of the tax credit is,—
 
-  - **(a)** for a person whose member credit contributions for the year are equal to or less than the part-year maximum amount calculated under subsection (4), an amount equal to their total contributions for the year; or
+  - **(a)** equal to half of their total member credit contributions for the year, if that amount is equal to or less than the part-year maximum amount calculated under subsection (4); or
 
-  - **(b)** for a person whose member credit contributions for the year are greater than the part-year maximum amount calculated under subsection (4), the part-year maximum amount.
+  - **(b)** equal to the part-year maximum amount calculated under subsection (4), if half of their total member credit contributions for the year is greater than the part-year maximum amount calculated under subsection (4).
 
 ### Part-year equivalents: maximum amount
 
 - **(4)** The part-year maximum amount referred to in subsection (3) is calculated using the formula—
 
-|  | $1042.86 × | days |  |
+|  | $521.43 × | days |  |
 | --- | --- | --- | --- |
 |  | 365. |  |  |
 
@@ -37,3 +37,8 @@
 ## History
 
 - Section MK 4: substituted, on 1 April 2008, by section 129 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 4(2): amended, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by section 7(1)(a) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(2): amended, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by section 7(1)(b) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(3)(a): substituted, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by section 7(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(3)(b): substituted, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by section 7(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
+- Section MK 4(4) formula: amended, on 1 July 2011 (applying for calculating a tax credit for the year starting on 1 July 2011 and later years), by section 7(3) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
