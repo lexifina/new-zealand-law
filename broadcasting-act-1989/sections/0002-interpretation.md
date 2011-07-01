@@ -36,8 +36,6 @@
 
   - **(b)** approved for the purposes of this Act under section 21(1)(g)
 
-  **approved financial reporting standard** has the meaning given to that term by section 2(1) of the Financial Reporting Act 1993
-
   **Authority** means the Broadcasting Standards Authority established by section 20
 
   **broadcaster** means, subject to subsection (2), a person who broadcasts programmes
@@ -94,7 +92,7 @@
 
   - **(b)** does not include any news or current affairs programme
 
-  **total revenue** means all income classified as revenue by the applicable financial reporting standard approved under section 24 of the Financial Reporting Act 1993
+  **total revenue** means all income classified as revenue by the applicable financial reporting standard issued under section 24 of the Financial Reporting Act 1993
 
   **transmit on demand** means the transmission of content, by any means, made on the demand of a particular person for reception by that person
 
@@ -117,7 +115,7 @@
 ## History
 
 - Section 2(1) *advertising programme*: substituted, on 8 July 1993, by section 2 of the Broadcasting Amendment Act 1993 (1993 No 69).
-- Section 2(1) *approved financial reporting standard*: inserted, on 1 July 1996, by section 2 of the Broadcasting Amendment Act 1996 (1996 No 53).
+- Section 2(1) *approved financial reporting standard*: repealed, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) *broadcaster*: substituted, on 28 August 1990, by section 3(1) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
 - Section 2(1) *content*: inserted, on 14 March 2008, by section 4 of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) *election programme*: inserted, on 20 December 2007, by section 4 of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
@@ -127,5 +125,6 @@
 - Section 2(1) *series*: inserted, on 1 July 1996, by section 2 of the Broadcasting Amendment Act 1996 (1996 No 53).
 - Section 2(1) *total operating revenue*: repealed, on 20 September 2007, by section 4(1) of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Section 2(1) *total revenue*: inserted, on 20 September 2007, by section 4(2) of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 2(1) *total revenue*: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 2(1) *transmit on demand*: inserted, on 14 March 2008, by section 4 of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(2): added, on 28 August 1990, by section 3(3) of the Broadcasting Amendment Act (No 2) 1990 (1990 No 103).
