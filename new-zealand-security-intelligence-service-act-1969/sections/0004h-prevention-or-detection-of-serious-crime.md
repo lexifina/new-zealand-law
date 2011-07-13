@@ -10,5 +10,5 @@
 
 ## History
 
-- Sections 4E to 4L were inserted, as from 1 September 1999, by section 6 New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91). *See* section 10 of that Act as to the transitional provisions relating to warrants. *See* section 11 of that Act as to the transitional provisions relating to statement on warrants.
-- Section 4H(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).
+- Section 4H: inserted, on 1 September 1999, by section 6 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
+- Section 4H(1): amended, on 1 October 2008, by section 130(1) of the Policing Act 2008 (2008 No 72).

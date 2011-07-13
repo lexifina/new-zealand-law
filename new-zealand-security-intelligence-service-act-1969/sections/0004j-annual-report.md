@@ -28,8 +28,8 @@
 
 ## History
 
-- Sections 4E to 4L were inserted, as from 1 September 1999, by section 6 New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91). *See* section 10 of that Act as to the transitional provisions relating to warrants. *See* section 11 of that Act as to the transitional provisions relating to statement on warrants.
-- Subsection (1) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by inserting the words as if it were an annual report under the Public Finance Act 1989.
-- Subsection (3)(c) was repealed, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113).
-- Subsection (4) was amended, as from 25 January 2005, by section 37(1) Public Finance Amendment Act 2004 (2004 No 113) by substituting the words section 45E(1)(c)(i) of the Public Finance Act 1989 for the expression (3)(c).
-- Subsection (5) was repealed, as from 2 April 2003, by section 29 Government Communications Security Bureau Act 2003 (2003 No 9).
+- Section 4J: inserted, on 1 September 1999, by section 6 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
+- Section 4J(1): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 4J(3)(c): repealed, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 4J(4): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 4J(5): repealed, on 2 April 2003, by section 29 of the Government Communications Security Bureau Act 2003 (2003 No 9).

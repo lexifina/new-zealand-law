@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 4AA was inserted, as from 1 September 1999, by section 4 New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
+- Section 4AA: inserted, on 1 September 1999, by section 4 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).

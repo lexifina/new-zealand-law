@@ -4,4 +4,4 @@ This Act shall bind the Crown.
 
 ## History
 
-- Section 2A was inserted, as from 2 July 1996, by section 3 New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).
+- Section 2A: inserted, on 2 July 1996, by section 3 of the New Zealand Security Intelligence Service Amendment Act 1996 (1996 No 48).

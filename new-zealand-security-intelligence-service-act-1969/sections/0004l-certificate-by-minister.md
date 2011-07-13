@@ -8,10 +8,12 @@
 
 - **(2)** Before giving the certificate under subsection (1), the Minister must review—
 
-  - **(a)** all interception warrants that were in force at any time during the period to which the annual report relates; and
+  - **(a)** all intelligence warrants that were in force at any time during the period to which the annual report relates; and
 
-  - **(b)** all warrants issued under section 4I that were in force at any time during the period to which the annual report relates.
+  - **(b)** all removal warrants that were in force at any time during the period to which the annual report relates.
 
 ## History
 
-- Sections 4E to 4L were inserted, as from 1 September 1999, by section 6 New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91). *See* section 10 of that Act as to the transitional provisions relating to warrants. *See* section 11 of that Act as to the transitional provisions relating to statement on warrants.
+- Section 4L: inserted, on 1 September 1999, by section 6 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
+- Section 4L(2)(a): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 4L(2)(b): amended, on 13 July 2011, by section 13 of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).

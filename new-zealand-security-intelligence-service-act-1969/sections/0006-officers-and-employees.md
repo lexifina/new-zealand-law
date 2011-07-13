@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (2) was repealed, as from 25 January 2005, by section 18 State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 6(2): repealed, on 25 January 2005, by section 18 of the State Sector Amendment Act (No 2) 2004 (2004 No 114).

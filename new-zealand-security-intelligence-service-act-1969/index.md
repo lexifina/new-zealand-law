@@ -9,43 +9,46 @@
 - [Section 2A: Act to bind the Crown](sections/0002a-act-to-bind-the-crown.md)
 - [Section 3: New Zealand Security Intelligence Service](sections/0003-new-zealand-security-intelligence-service.md)
 - [Section 4: Functions of New Zealand Security Intelligence Service](sections/0004-functions-of-new-zealand-security-intelligence-service.md)
+- [Section 4AAA: Principles underpinning performance of functions](sections/0004aaa-principles-underpinning-performance-of-functions.md)
 - [Section 4AA: Political neutrality of New Zealand Security Intelligence Service](sections/0004aa-political-neutrality-of-new-zealand-security-intelligence-service.md)
-- [Section 4A: Issue of interception warrant](sections/0004a-issue-of-interception-warrant.md)
+- [Section 4A: Issue of intelligence warrant](sections/0004a-issue-of-intelligence-warrant.md)
 - [Section 4AB: Removal of device or equipment after warrant ceases to be in force](sections/0004ab-removal-of-device-or-equipment-after-warrant-ceases-to-be-in-force.md) *(repealed)*
 
-### Part : Matters to be stated in interception warrants
+*Matters to be stated in intelligence warrants*
 
-- [Section 4B: Subject matter of interception warrant](sections/0004b-subject-matter-of-interception-warrant.md)
+- [Section 4B: Subject matter of intelligence warrant](sections/0004b-subject-matter-of-intelligence-warrant.md)
 - [Section 4BA: Duty to minimise impact of interception warrants on third parties](sections/0004ba-duty-to-minimise-impact-of-interception-warrants-on-third-parties.md) *(repealed)*
-- [Section 4C: Term of interception warrant](sections/0004c-term-of-interception-warrant.md)
-- [Section 4D: Persons acting under warrant](sections/0004d-persons-acting-under-warrant.md)
+- [Section 4C: Term of intelligence warrant](sections/0004c-term-of-intelligence-warrant.md)
+- [Section 4D: Persons acting under warrants](sections/0004d-persons-acting-under-warrants.md)
 
-### Part : Powers of persons acting under interception warrants
+*Powers of persons acting under intelligence warrants*
 
-> The heading Powers of persons acting under interception warrants was inserted, as from 1 September 1999, by section 6 New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
+- [Section 4E: Powers to give effect to intelligence warrants](sections/0004e-powers-to-give-effect-to-intelligence-warrants.md)
 
-- [Section 4E: Powers to give effect to warrant](sections/0004e-powers-to-give-effect-to-warrant.md)
+*Actions to mitigate impact of intelligence warrants*
 
-### Part : Actions to mitigate impact of interception warrants
-
-- [Section 4F: Duty to minimise impact of interception warrants on third parties](sections/0004f-duty-to-minimise-impact-of-interception-warrants-on-third-parties.md)
-- [Section 4G: Destruction of irrelevant records obtained by interception](sections/0004g-destruction-of-irrelevant-records-obtained-by-interception.md)
+- [Section 4F: Duty to minimise impact of intelligence warrants on third parties](sections/0004f-duty-to-minimise-impact-of-intelligence-warrants-on-third-parties.md)
+- [Section 4G: Destruction of irrelevant records obtained by interception or electronic tracking](sections/0004g-destruction-of-irrelevant-records-obtained-by-interception-or-electron.md)
 - [Section 4H: Prevention or detection of serious crime](sections/0004h-prevention-or-detection-of-serious-crime.md)
 
-### Part : Retrieval of previously installed devices
+*Retrieval of previously installed devices*
 
-- [Section 4I: Removal of devices after warrant ceases to be in force](sections/0004i-removal-of-devices-after-warrant-ceases-to-be-in-force.md)
+- [Section 4I: Issue of removal warrant](sections/0004i-issue-of-removal-warrant.md)
 
-### Part : Reporting by service
+*Reporting by Service*
 
 - [Section 4J: Annual report](sections/0004j-annual-report.md)
 - [Section 4K: Statement on warrants](sections/0004k-statement-on-warrants.md)
 - [Section 4L: Certificate by Minister](sections/0004l-certificate-by-minister.md)
+
+*Director of Security*
+
 - [Section 5: Director of Security](sections/0005-director-of-security.md)
+- [Section 5AA: Delegation of functions or powers](sections/0005aa-delegation-of-functions-or-powers.md)
+- [Section 5AAB: Effect of delegations](sections/0005aab-effect-of-delegations.md)
+- [Section 5AAC: Register of delegations involving warrants](sections/0005aac-register-of-delegations-involving-warrants.md)
 
-### Part : Commissioner of Security Warrants
-
-> The heading Commissioner of Security Warrants was inserted, as from 1 September 1999, by section 7 New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
+*Commissioner of Security Warrants*
 
 - [Section 5A: Commissioner of Security Warrants](sections/0005a-commissioner-of-security-warrants.md)
 - [Section 5B: Term of office](sections/0005b-term-of-office.md)
@@ -65,7 +68,7 @@
 - [Section 13: Personation](sections/0013-personation.md)
 - [Section 13A: Restriction on publication and broadcasting of information regarding staff](sections/0013a-restriction-on-publication-and-broadcasting-of-information-regarding-s.md)
 
-### Part : Commissioner of Security Appeals
+*Commissioner of Security Appeals*
 
 - [Section 14: Commissioner of Security Appeals](sections/0014-commissioner-of-security-appeals.md) *(repealed)*
 - [Section 15: Remuneration and travelling allowances of Commissioner](sections/0015-remuneration-and-travelling-allowances-of-commissioner.md) *(repealed)*

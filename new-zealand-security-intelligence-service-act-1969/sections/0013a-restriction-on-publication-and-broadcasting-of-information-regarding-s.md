@@ -8,8 +8,8 @@
 
 - **(2)** Nothing in this section shall restrict the broadcasting or reporting of proceedings in Parliament.
 
-- **(3)** The written consent of the Minister in relation to any proceedings in any Court may be filed in the Court, and when so filed shall be sufficient authority to all persons to act in accordance therewith.
+- **(3)** The written consent of the Minister in relation to any proceedings in any court may be filed in the court, and when so filed shall be sufficient authority to all persons to act in accordance therewith.
 
 ## History
 
-- Section 13A was inserted, as from 16 November 1977, by section 8 New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).
+- Section 13A: inserted, on 16 November 1977, by section 8 of the New Zealand Security Intelligence Service Amendment Act 1977 (1977 No 50).

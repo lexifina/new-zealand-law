@@ -2,4 +2,4 @@
 
 - **(1)** Subject to the provisions of this Act, there shall continue to be a New Zealand Security Intelligence Service.
 
-- **(2)** The New Zealand Security Intelligence Service to which this Act applies is hereby declared to be the same Service as the Service known as the New Zealand Security Service which was established on the 28th day of November, 1956.
+- **(2)** The New Zealand Security Intelligence Service to which this Act applies is hereby declared to be the same Service as the Service known as the New Zealand Security Service which was established on 28 November 1956.

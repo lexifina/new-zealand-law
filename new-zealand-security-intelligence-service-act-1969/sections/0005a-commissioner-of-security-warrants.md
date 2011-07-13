@@ -10,13 +10,13 @@
 
 - **(5)** The functions of the Commissioner are—
 
-  - **(a)** to advise the Minister on applications for domestic interception warrants:
+  - **(a)** to advise the Minister on applications for domestic intelligence warrants:
 
-  - **(b)** to consider with the Minister applications for domestic interception warrants:
+  - **(b)** to consider with the Minister applications for domestic intelligence warrants:
 
-  - **(c)** to deliberate with the Minister on applications for domestic interception warrants:
+  - **(c)** to deliberate with the Minister on applications for domestic intelligence warrants:
 
-  - **(d)** to issue domestic interception warrants jointly with the Minister in accordance with section 4A:
+  - **(d)** to issue domestic intelligence warrants jointly with the Minister in accordance with section 4A:
 
   - **(e)** to consider advice, given to the Commissioner under section 4F(3), concerning approvals to enter certain places:
 
@@ -24,4 +24,8 @@
 
 ## History
 
-- Sections 5A to 5G were inserted, as from 1 September 1999, by section 7 New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
+- Section 5A: inserted, on 1 September 1999, by section 7 of the New Zealand Security Intelligence Service Amendment Act (No 2) 1999 (1999 No 91).
+- Section 5A(5)(a): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 5A(5)(b): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 5A(5)(c): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
+- Section 5A(5)(d): amended, on 13 July 2011, by section 17(1) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
