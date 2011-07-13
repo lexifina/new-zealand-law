@@ -18,7 +18,7 @@
 
     - **(ii)** the propriety of particular activities of an intelligence and security agency:
 
-  - **(d)** without limiting the generality of paragraph (a), to review from time to time the effectiveness and appropriateness of the procedures adopted by the New Zealand Security Intelligence Service to ensure compliance with the provisions of sections 4A to 4G of the New Zealand Security Intelligence Service Act 1969 in relation to the issue and execution of interception warrants:
+  - **(d)** without limiting the generality of paragraph (a), to review from time to time the effectiveness and appropriateness of the procedures adopted by the New Zealand Security Intelligence Service to ensure compliance with the provisions of sections 4A to 4G of the New Zealand Security Intelligence Service Act 1969 in relation to the issue and execution of intelligence warrants:
 
   - **(da)** without limiting the generality of paragraph (a), to review the effectiveness and appropriateness of the procedures adopted by the Government Communications Security Bureau to ensure compliance with the provisions of Part 3 of the Government Communications Security Bureau Act 2003 in relation to the issue and execution of interception warrants and computer access authorisations:
 
@@ -46,5 +46,6 @@
 
 ## History
 
+- Section 11(1)(d): amended, on 13 July 2011, by section 17(2) of the New Zealand Security Intelligence Service Amendment Act 2011 (2011 No 28).
 - Section 11(1)(d): amended, on 1 September 1999, by section 8 of the New Zealand Security Intelligence Service Amendment (No 2) Act 1999 (1999 No 91).
 - Section 11(1)(da): inserted, on 2 April 2003, by section 28 of the Government Communications Security Bureau Act 2003 (2003 No 9).
