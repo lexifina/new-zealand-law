@@ -1,0 +1,9 @@
+# Section 14: New section 82 substituted
+
+Section 82 is repealed and the following section substituted:
+
+## 82: Financial capacity of defendant
+
+- **(1)** If a Court, on the determination of a complaint, proposes to order that the defendant pay a fine, the Court must take into account the defendant's financial capacity, and sections 41 to 43 of the Sentencing Act 2002 apply with any necessary modifications.
+
+- **(2)** If a Court is considering making an order under section 81(1)(a) or 83(1), or makes a direction under section 81(1)(b) of this Act or section 36(1)(c) of the Sentencing Act 2002, the Court may direct that the defendant make a declaration as to financial capacity (in which case sections 42 to 43 of the Sentencing Act 2002 apply with any necessary modifications).
