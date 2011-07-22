@@ -1,0 +1,17 @@
+# Section 11: New section 28A inserted
+
+The following section is inserted after section 28:
+
+## 28A: Arrangements conflicting with Act have no effect
+
+- **(1)** A term has no effect if—
+
+  - **(a)** it is expressed or implied in an arrangement of any kind in any form; and
+
+  - **(b)** compliance with it would limit or prevent compliance with section 28(1) or (2).
+
+- **(2)** The arrangement may be a contract, or a legally binding or other agreement, undertaking, or understanding.
+
+- **(3)** Subsection (2) does not limit subsection (1).
+
+- **(4)** A person who is, or is claiming through or under, a party to the arrangement may (regardless of whether it is a contract) seek relief under the Illegal Contracts Act 1970 (which applies with the necessary modifications) as if compliance with the term were performance, in a way that gives rise to illegality, of a provision of a contract.
