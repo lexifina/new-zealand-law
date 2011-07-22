@@ -1,0 +1,9 @@
+# Section 44: Transitional provisions
+
+- **(1)** Section 28I of the principal Act, as inserted by section 9 of this Act, does not apply in respect of any fine (as defined in section 79 of the Summary Proceedings Act 1957) that was imposed before the commencement of section 9 by a District Court in the exercise of its jurisdiction under Part 2A of the principal Act.
+
+- **(2)** A person affected by any order or direction that was made before the commencement of section 22 of this Act by a Registrar under section 84B of the principal Act (as it read immediately before that commencement) may, on and after that commencement, apply to a District Court Judge for a review of the order or direction under section 84N of the principal Act (as it read immediately before that commencement) as if this Act had not been enacted.
+
+- **(3)** If, before the commencement of section 14 of this Act, the examination of a judgment debtor had commenced under section 84B of the principal Act (as it read immediately before that commencement) as to the judgment debtor's means for satisfying the judgment debt, the District Court may, on and after that commencement, do any 1 or more of the things referred to in section 84E(1) of the principal Act (as it read immediately before that commencement) as if this Act had not been enacted.
+
+- **(4)** If, before the commencement of section 23 of this Act, a judgment debtor was examined under section 84B of the principal Act (as it read immediately before that commencement) as to the judgment debtor's means for satisfying the judgment debt, a judgment creditor may, on and after that commencement, apply for an order of community work under section 84O(1) of the principal Act (as it read immediately before that commencement) as if this Act had not been enacted.
