@@ -177,7 +177,7 @@
 
 - [Section 98: Infringement offences](sections/0098-infringement-offences.md)
 - [Section 99: Issue of infringement notice](sections/0099-issue-of-infringement-notice.md)
-- [Section 100: Reminder notices](sections/0100-reminder-notices.md)
+- [Section 100: Contents of infringement notices and reminder notices](sections/0100-contents-of-infringement-notices-and-reminder-notices.md)
 - [Section 101: Infringement fees](sections/0101-infringement-fees.md)
 - [Section 102: Appointment of enforcement officers](sections/0102-appointment-of-enforcement-officers.md)
 
