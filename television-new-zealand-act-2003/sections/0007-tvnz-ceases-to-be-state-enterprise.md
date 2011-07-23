@@ -1,3 +1,7 @@
 # Section 7: TVNZ ceases to be State enterprise
 
-On the day of commencement of this Act, TVNZ ceases to be a State enterprise subject to the State-Owned Enterprises Act 1986.
+*[repealed]*
+
+## History
+
+- Section 7: repealed, on 23 July 2011, by section 12(a) of the Television New Zealand Amendment Act 2011 (2011 No 52).
