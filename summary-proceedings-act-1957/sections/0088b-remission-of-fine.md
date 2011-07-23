@@ -1,20 +1,31 @@
 # Section 88B: Remission of fine
 
-- **(1)** The Registrar may make an order remitting any fine if—
+- **(1)** The Registrar may make an order remitting an amount of reparation if—
 
   - **(a)** the amount outstanding is $25 or less; and
 
-  - **(b)** the fine was imposed at least 3 years before the date on which the Registrar makes the order remitting the fine; and
+  - **(b)** the amount of reparation was imposed at least 3 years before the date on which the Registrar makes the order remitting it; and
 
-  - **(c)** in the case of a fine that includes reparation or compensation to another person, the Registrar has—
+  - **(c)** the Registrar has—
 
-    - **(i)** obtained the consent of the other person to remit the fine; or
+    - **(i)** obtained the consent of the person who suffered the harm, loss, or damage; or
 
-    - **(ii)** made reasonable efforts to find the other person and obtain his or her consent, and has not been able to find that person and obtain his or her consent.
+    - **(ii)** made reasonable efforts to find the person who suffered the harm, loss, or damage to obtain his or her consent, and has not been able to find that person and obtain his or her consent.
 
-- **(2)** The Registrar may make an order remitting any fine imposed by, or resulting from the enforcement of, an order deemed to have been made, or made, under section 21(5), (5A), or (9) if the Registrar is satisfied that the defendant is dead and that the fine cannot be recovered from the defendant's estate.
+- **(2)** The Registrar may make an order remitting any fine that does not include reparation if—
+
+  - **(a)** the amount outstanding is not greater than $50 or any other amount prescribed by regulations made under section 212; and
+
+  - **(b)** the fine was imposed at least 1 year before the date on which the Registrar makes the order remitting the fine.
+
+- **(3)** The Registrar may at any time make an order remitting any fine other than reparation if the Registrar is satisfied that the defendant is a deceased individual or a body corporate or an unincorporated body that has been wound up.
+
+- **(4)** For the purposes of subsections (1) to (3), court costs or other costs that are referable to any reparation must be excluded from that reparation.
+
+- **(5)** The Registrar may at any time make an order remitting any amount of court costs and costs associated with the enforcement of a fine, including court costs and costs associated with the enforcement of reparation or any offender levy.
+
+- **(6)** The Registrar may at any time make an order remitting any fine that is lower than the lowest amount expressed on any coin that is legal tender in New Zealand.
 
 ## History
 
-- Sections 88A and 88B were inserted, as from 1 November 1998, by section 25 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2) was inserted, as from 9 October 2006, by section 18 Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 88B: substituted, on 23 July 2011, by section 27 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

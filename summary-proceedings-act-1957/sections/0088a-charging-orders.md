@@ -12,4 +12,4 @@
 
 ## History
 
-- Sections 88A and 88B were inserted, as from 1 November 1998, by section 25 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 88A: inserted, on 1 November 1998, by section 25 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

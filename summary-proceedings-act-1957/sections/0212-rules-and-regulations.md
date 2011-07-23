@@ -10,7 +10,13 @@
 
   - **(c)** prescribing the fees, travelling allowances, and expenses payable to interpreters and to persons giving evidence in proceedings to which this Act applies:
 
+  - **(ca)** prescribing the fees and charges to be paid for the purposes of this Act:
+
   - **(d)** prescribing the solicitors' fees payable by parties in proceedings to which this Act applies:
+
+  - **(daa)** providing for documents to be sent in electronic form under section 24(1)(e) or 79A(1)(c), including (without limitation) provisions for the retention of records that evidence the fact that, and the date and time when, such documents were sent to electronic addresses:
+
+  - **(dab)** specifying, for the purposes of section 79A(1)(d), the kinds of documents that may be served by communicating their contents orally, and prescribing any conditions and restrictions for such communications and the ways in which such communications must be made, including any provisions for the recording of such communications and for the retention, custody, disclosure, use, and destruction of such recordings:
 
   - **(da)** prescribing requirements or other matters in relation to the provision of particulars of reminder notices in electronic form under section 21, and any matters in relation to the verification or processing of those particulars:
 
@@ -45,7 +51,10 @@
 ## History
 
 - Subsection (2)(b) was amended, as from 9 October 2006, by section 30(1) Summary Proceedings Amendment Act 2006 (2006 No 13) by inserting the words or any processes after the words any proceedings.
+- Section 212(2)(ca): inserted, on 23 July 2011, by section 45(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Subsection (2)(da) and (db) was inserted, as from 9 October 2006, by section 30(2) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 212(2)(daa): inserted, on 23 July 2011, by section 45(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 212(2)(dab): inserted, on 23 July 2011, by section 45(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 - Subsection (2)(ea) was inserted, as from 23 November 1973, by section 25 Summary Proceedings Amendment Act 1973 (1973 No 117).
 - Subsection (2)(eb) was inserted, as from 1 July 1996, by section 5 Summary Proceedings Amendment Act (No 2) 1995 (1995 No 87). *See* clause 2 Summary Proceedings Amendment Act Commencement Order (No 2) 1996 (SR 1996/147).
 - Subsection (2)(eb) was amended, as from 1 January 1998, by section 44 Harassment Act 1997 (1997 No 92) by inserting the words or the Harassment Act 1997.

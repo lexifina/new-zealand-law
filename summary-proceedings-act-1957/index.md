@@ -165,7 +165,7 @@
 - [Section 82: Statement of means](sections/0082-statement-of-means.md)
 - [Section 83: Order for immediate payment of fine](sections/0083-order-for-immediate-payment-of-fine.md)
 - [Section 84: Notice of fine](sections/0084-notice-of-fine.md)
-- [Section 85: Final notice of fine](sections/0085-final-notice-of-fine.md)
+- [Section 85: Final notice of fine](sections/0085-final-notice-of-fine.md) *(repealed)*
 - [Section 86: Extension of time to pay](sections/0086-extension-of-time-to-pay.md)
 - [Section 86A: Bailiff may arrange extension of time to pay](sections/0086a-bailiff-may-arrange-extension-of-time-to-pay.md)
 - [Section 86B: Registrar may vary, suspend, or cancel arrangement for extension of time to pay fine or attachment order](sections/0086b-registrar-may-vary-suspend-or-cancel-arrangement-for-extension-of-time.md)
@@ -188,6 +188,7 @@
 - [Section 90: Scale of imprisonment for non-payment of fine](sections/0090-scale-of-imprisonment-for-non-payment-of-fine.md)
 - [Section 91: Defendant on substituted sentence to be discharged on payment of fine](sections/0091-defendant-on-substituted-sentence-to-be-discharged-on-payment-of-fine.md)
 - [Section 92: Effect of warrant of commitment](sections/0092-effect-of-warrant-of-commitment.md)
+- [Section 92I: Regulations](sections/0092i-regulations.md)
 - [Section 93: Warrant to seize property](sections/0093-warrant-to-seize-property.md)
 - [Section 93A: Seizure and disposal of motor vehicles: application of sections 100A to 100Y instead of sections 94 to 100](sections/0093a-seizure-and-disposal-of-motor-vehicles-application-of-sections-100a-to.md)
 - [Section 94: Seizure and delivery of property](sections/0094-seizure-and-delivery-of-property.md)
