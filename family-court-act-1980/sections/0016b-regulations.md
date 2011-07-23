@@ -8,7 +8,7 @@
 
     - **(i)** the person otherwise responsible for payment of the fee is unable to pay or absorb the fee in whole or in part; or
 
-    - **(ii)** unless one or more of those powers are exercised in respect of a proceeding that concerns a matter of genuine public interest, the proceeding is unlikely to be commenced or continued:
+    - **(ii)** unless 1 or more of those powers are exercised in respect of a proceeding that concerns a matter of genuine public interest, the proceeding is unlikely to be commenced or continued:
 
   - **(c)** prescribing, for the purposes of the exercise of a power under paragraph (b), the criteria—
 
@@ -36,4 +36,4 @@
 
 ## History
 
-- Section 16B: inserted, on 18 May 2009, by section 9 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 16B: inserted, on 18 May 2009, by section 9 of the Family Courts Amendment Act 2008 (2008 No 78).

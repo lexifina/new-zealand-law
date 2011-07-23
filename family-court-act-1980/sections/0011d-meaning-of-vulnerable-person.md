@@ -18,8 +18,8 @@ For the purposes of section 11B, **vulnerable person** means—
 
 - **(h)** a person who has applied for a protection order under the Domestic Violence Act 1995, or in respect of whom a protection order has been made under that Act:
 
-- **(i)** a person whom the Court considers likely for any other reason to be particularly susceptible to any adverse consequences associated with the publication of a report of the proceedings that contains identifying information.
+- **(i)** a person whom the court considers likely for any other reason to be particularly susceptible to any adverse consequences associated with the publication of a report of the proceedings that contains identifying information.
 
 ## History
 
-- Section 11D: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11D: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).

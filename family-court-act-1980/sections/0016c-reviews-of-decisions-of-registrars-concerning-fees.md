@@ -1,6 +1,6 @@
 # Section 16C: Reviews of decisions of Registrars concerning fees
 
-- **(1)** Any person who is aggrieved by a decision of a Registrar or Deputy Registrar under regulations made under section 16B(1)(b) may apply to a Family Court Judge for a review of that decision.
+- **(1)** Any person who is aggrieved by a decision of a Registrar or Deputy Registrar under regulations made under section 16B(1)(b) may apply to a Family Court Judge for a review of that decision.
 
 - **(2)** An application under subsection (1) may be made within—
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 16C: inserted, on 18 May 2009, by section 9 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 16C: inserted, on 18 May 2009, by section 9 of the Family Courts Amendment Act 2008 (2008 No 78).

@@ -4,7 +4,7 @@
 
 - **(2)** Subsection (1) is subject to subsection (3).
 
-- **(3)** A person may not, without the leave of the Court, publish a report of proceedings in a Family Court that includes identifying information where—
+- **(3)** A person may not, without the leave of the court, publish a report of proceedings in a Family Court that includes identifying information where—
 
   - **(a)** a person under the age of 18 years—
 
@@ -42,7 +42,7 @@
 
   - **(b)** a publication of statistical information relating to the proceedings.
 
-- **(5)** The Court may grant leave under subsection (3) with or without conditions.
+- **(5)** The court may grant leave under subsection (3) with or without conditions.
 
 - **(6)** Every person who contravenes this section commits an offence against this Act and is liable on summary conviction,—
 
@@ -50,10 +50,10 @@
 
   - **(b)** in the case of a body corporate, to a fine not exceeding $10,000.
 
-- **(7)** Subsection (6) does not limit the power of a court to punish any contempt of Court.
+- **(7)** Subsection (6) does not limit the power of a court to punish any contempt of court.
 
 - **(8)** This section is subject to any other enactment relating to the publication or regulation of the publication of reports or particulars of a Family Court proceeding.
 
 ## History
 
-- Section 11B: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11B: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).

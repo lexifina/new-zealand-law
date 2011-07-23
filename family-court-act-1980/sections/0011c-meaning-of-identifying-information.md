@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 11C: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11C: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).

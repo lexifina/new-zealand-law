@@ -12,7 +12,7 @@
 - [Section 6: Principal Family Court Judge](sections/0006-principal-family-court-judge.md)
 - [Section 7: Acting Family Court Judges](sections/0007-acting-family-court-judges.md)
 - [Section 8: Counselling supervisors, counsellors, and other officers](sections/0008-counselling-supervisors-counsellors-and-other-officers.md)
-- [Section 9: Stationing of Judges and sittings of Courts](sections/0009-stationing-of-judges-and-sittings-of-courts.md)
+- [Section 9: Stationing of Judges and sittings of courts](sections/0009-stationing-of-judges-and-sittings-of-courts.md)
 - [Section 10: Avoidance of unnecessary formality](sections/0010-avoidance-of-unnecessary-formality.md)
 - [Section 11: Jurisdiction of Family Courts](sections/0011-jurisdiction-of-family-courts.md)
 - [Section 11A: Attendance at hearings](sections/0011a-attendance-at-hearings.md)

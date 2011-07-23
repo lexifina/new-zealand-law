@@ -16,9 +16,9 @@
 
   - **(f)** prescribe 1 or more methods for giving notice:
 
-  - **(g)** provide for the transfer of proceedings between Family Courts, or between a Family Court and any other Court:
+  - **(g)** provide for the transfer of proceedings between Family Courts, or between a Family Court and any other court:
 
-  - **(h))** provide for the keeping, searching, and transfer of records:
+  - **(h)** provide for the keeping, searching, and transfer of records:
 
   - **(i)** provide for any other matters in respect of which rules regulating the practice or procedure of Family Courts are contemplated or specifically authorised by this Act or a specified Act.
 
@@ -56,9 +56,9 @@
 
 ## History
 
-- Section 16A was inserted, as from 13 September 2002, by section 5 Family Courts Amendment Act 2000 (2000 No 65). *See* clause 2 Family Courts Amendment Act Commencement Order 2002 (SR 2002/254).
-- Section 16A(2)(b): repealed, on 18 May 2009, by section 8 of the Family Courts Amendment Act 2008 (2008 No 78).
-- Section 16A(4)(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Subsection (4)(da) was inserted, as from 26 April 2005, by section 46 Civil Union Act 2004 (2004 No 102).
-- Subsection (4)(i) was amended, as from 1 July 2005, by section 151 Care of Children Act 2004 (2004 No 90) by substituting the expression Care of Children Act 2004 for the expression Guardianship Act 1968.
-- Subsection (4)(l) was amended, as from 13 September 2002, by section 64(2) Property (Relationships) Amendment Act 2001 (2001 No 5) by substituting the expression Property (Relationships) Act 1976 for the expression Matrimonial Property Act 1976. *See* section 64(7) of that Act as to this amendment coming into force on the date that the Family Courts Amendment Act 2000 (2000 No 65) comes into force.
+- Section 16A: inserted, on 13 September 2002, by section 5 of the Family Courts Amendment Act 2000 (2000 No 65).
+- Section 16A(2)(b): repealed, on 18 May 2009, by section 8 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 16A(4)(b): amended, on 24 January 2009, by section 47 of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 16A(4)(da): inserted, on 26 April 2005, by section 46 of the Civil Union Act 2004 (2004 No 102).
+- Section 16A(4)(i): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
+- Section 16A(4)(l): amended, on 13 September 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).

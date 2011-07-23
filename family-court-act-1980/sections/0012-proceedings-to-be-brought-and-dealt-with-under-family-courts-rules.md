@@ -4,5 +4,4 @@ While any Family Courts Rules are in force, all proceedings in a Family Court (a
 
 ## History
 
-- Section 12 was amended, as from 1 October 1991, by section 23 District Courts Amendment Act 1991 (1991 No 61) by omitting the words by way of originating application.
-- Section 12 was substituted, as from 13 September 2002, by section 4 Family Courts Amendment Act 2000 (2000 No 65). *See* clause 2 Family Courts Amendment Act Commencement Order 2002 (SR 2002/254).
+- Section 12: substituted, on 13 September 2002, by section 4 of the Family Courts Amendment Act 2000 (2000 No 65).

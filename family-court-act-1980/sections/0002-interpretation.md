@@ -6,8 +6,8 @@ In this Act, unless the context otherwise requires,—
 
 **Family Court Judge** includes the Principal Family Court Judge
 
-**Family Courts Rules** means the rules made under section 16A.
+**Family Courts Rules** means the rules made under section 16A.
 
 ## History
 
-- Section 2 was substituted, as from 13 September 2002, by section 3 Family Courts Amendment Act 2000 (2000 No 65). *See* clause 2 Family Courts Amendment Act Commencement Order 2002 (SR 2002/254).
+- Section 2: substituted, on 13 September 2002, by section 3 of the Family Courts Amendment Act 2000 (2000 No 65).

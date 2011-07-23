@@ -2,7 +2,7 @@
 
 - **(1)** Unless the Act under which proceedings are brought provides otherwise, the only persons who may attend a hearing of proceedings in a Family Court are as follows:
 
-  - **(a)** officers of the Court:
+  - **(a)** officers of the court:
 
   - **(b)** parties to the proceedings:
 
@@ -28,14 +28,14 @@
 
   - **(c)** a support person whom the Judge permitted to be present under subsection (1)(f).
 
-- **(5)** Nothing in this section limits any other power of the Court—
+- **(5)** Nothing in this section limits any other power of the court—
 
   - **(a)** to hear proceedings in private; or
 
   - **(b)** to permit a McKenzie friend to be present; or
 
-  - **(c)** to exclude any person from the Court.
+  - **(c)** to exclude any person from the court.
 
 ## History
 
-- Section 11A: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
+- Section 11A: inserted, on 18 May 2009, by section 7 of the Family Courts Amendment Act 2008 (2008 No 78).
