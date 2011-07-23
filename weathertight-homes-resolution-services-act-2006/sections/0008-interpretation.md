@@ -22,7 +22,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** arbitration; and
 
-- **(b)** for the purposes of sections 84 and 105, proceedings before the tribunal under this Act or a member or under the Construction Contracts Act 2002
+- **(b)** for the purposes of sections 84, 105, 125G, and 125H, proceedings before the tribunal under this Act or a member or under the Construction Contracts Act 2002
 
 **claim** means a claim by the owner of a dwellinghouse that the owner believes—
 
@@ -210,6 +210,7 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
+- Section 8 *civil proceedings* paragraph (b): amended, on 23 July 2011, by section 6 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
 - Section 8 *damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *general damages*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).
 - Section 8 *mental distress*: inserted, on 29 August 2007, by section 6 of the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007 (2007 No 33).

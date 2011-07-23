@@ -214,6 +214,54 @@
 - [Section 124: Notifications to territorial authorities for land information memorandum purposes](sections/0124-notifications-to-territorial-authorities-for-land-information-memorand.md)
 - [Section 125: Rules of Court: District Courts](sections/0125-rules-of-court-district-courts.md)
 
+### Part 1A: Financial assistance package
+
+> Part 1A: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+
+> Heading: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+
+> Heading: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+
+> Heading: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+
+> Heading: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+
+> Heading: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+
+> Heading: inserted, on 23 July 2011, by section 7 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+
+
+*Preliminary*
+
+- [Section 125A: Purpose of this Part](sections/0125a-purpose-of-this-part.md)
+- [Section 125B: Interpretation](sections/0125b-interpretation.md)
+
+*Applications for financial assistance measures*
+
+- [Section 125C: Application for financial assistance measures](sections/0125c-application-for-financial-assistance-measures.md)
+- [Section 125D: Deadline for application for financial assistance measures](sections/0125d-deadline-for-application-for-financial-assistance-measures.md)
+
+*Assessments relating to applications for financial assistance measures*
+
+- [Section 125E: Assessors may prepare concise assessor's report relating to application for financial assistance measures and provide other advice or recommendation](sections/0125e-assessors-may-prepare-concise-assessor-s-report-relating-to-applicatio.md)
+
+*Restrictions on civil proceedings relating to financial assistance measures*
+
+- [Section 125F: Protection from liability](sections/0125f-protection-from-liability.md)
+- [Section 125G: Restriction on naming or joining contributing party or additional contributing party as defendant or third or subsequent party in certain civil proceedings, or otherwise seeking remedy or relief from them](sections/0125g-restriction-on-naming-or-joining-contributing-party-or-additional-cont.md)
+
+*Effect of contribution agreement on civil proceedings relating to dwellinghouse*
+
+- [Section 125H: Effect of contribution agreement on civil proceedings relating to dwellinghouse](sections/0125h-effect-of-contribution-agreement-on-civil-proceedings-relating-to-dwel.md)
+
+*Guarantees or indemnities may be given by Minister*
+
+- [Section 125I: Minister may give guarantee or indemnity](sections/0125i-minister-may-give-guarantee-or-indemnity.md)
+- [Section 125J: Minister of Finance may specify types of financial institutions and criteria](sections/0125j-minister-of-finance-may-specify-types-of-financial-institutions-and-cr.md)
+- [Section 125K: Minister of Finance may specify terms and conditions of guarantees or indemnities](sections/0125k-minister-of-finance-may-specify-terms-and-conditions-of-guarantees-or.md)
+- [Section 125L: Recovery of money paid under guarantee or indemnity](sections/0125l-recovery-of-money-paid-under-guarantee-or-indemnity.md)
+- [Section 125M: Payments in respect of guarantee or indemnity](sections/0125m-payments-in-respect-of-guarantee-or-indemnity.md)
+
 ### Part 2: Repeal, consequential amendments, and transitional provisions
 
 

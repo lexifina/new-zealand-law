@@ -39,6 +39,15 @@ In general terms, this Act provides for the following matters:
 
 - **(h)** subpart 9 of Part 1 sets out various miscellaneous matters that underpin the substantive provisions of Part 1:
 
+### Financial assistance package
+
+- **(ha)** Part 1A provides for certain matters relating to the provision of a package of financial assistance measures to facilitate the repair of leaky buildings:
+
 ### Repeals, transitional provisions, etc
 
 - **(i)** subparts 1 to 7 of Part 2 repeal the Weathertight Homes Resolution Services Act 2002, make consequential amendments, and specify how Part 1 applies to, and who is to deal with, claims under that former Act that have not been disposed of before the transition date.
+
+## History
+
+- Section 4(ha) heading: inserted, on 23 July 2011, by section 5 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 4(ha): inserted, on 23 July 2011, by section 5 of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
