@@ -12,15 +12,22 @@
 
 - **(4)** Demerit points recorded under subsection (1) have effect on and from the date of the commission of the offence for which the points are recorded.
 
-- **(5)** For the purposes of subsections (1) and (4), if an infringement fee is paid to the enforcement authority at the address for payment specified in the infringement notice before or within 28 days after service of a reminder notice for that offence or within 5 days after the expiry of that 28-day period, the following provisions apply to an infringement offence:
+- **(5)** For the purposes of subsections (1) and (4), the provisions of subsection (6) apply to an infringement offence in respect of which—
+
+  - **(a)** an infringement fee is paid to the enforcement authority, at the address for payment specified in the infringement notice, before a reminder notice is served or within 43 days after service of such a reminder notice; or
+
+  - **(b)** the enforcement authority enters into an arrangement to pay under section 21(3A) of the Summary Proceedings Act 1957.
+
+- **(6)** The provisions referred to in subsection (5) are as follows:
 
   - **(a)** the date on which the infringement notice was issued is to be treated as the date on which the offence was committed; and
 
-  - **(b)** a summary conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee.
+  - **(b)** a summary conviction for the offence is to be treated as having been entered against the offender on the date of the payment of the infringement fee or the date on which the arrangement to pay was entered into, as the case may be.
 
 ## History
 
 - Section 88 heading: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(1): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 88(2): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 88(5): substituted, on 16 January 2006, by section 46 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 88(5): substituted, on 23 July 2011, by section 6 of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 88(6): added, on 23 July 2011, by section 6 of the Land Transport Amendment Act 2011 (2011 No 31).

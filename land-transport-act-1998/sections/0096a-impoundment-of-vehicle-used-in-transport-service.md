@@ -78,7 +78,13 @@
 
   - **(a)** the Agency or the Police have decided finally that proceedings will not be taken against the transport service operator or the person who drove the vehicle in circumstances referred to in subsection (1) or such proceedings have been taken and the person is acquitted; and
 
-  - **(b)** the vehicle has not already been released.
+  - **(b)** the vehicle has not been—
+
+    - **(i)** released; or
+
+    - **(ii)** seized under the Summary Proceedings Act 1957; or
+
+    - **(iii)** confiscated under the Sentencing Act 2002.
 
 - **(7)** Nothing in subsection (1) authorises the seizure or impoundment of a trailer or any other vehicle without motive power that is being towed by or is attached to a motor vehicle.
 
@@ -95,3 +101,4 @@
 - Section 96A(4A): inserted, as section 96A(5), on 1 December 2009, by section 23(4) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96A(4A) subsection number: substituted, on 10 May 2011, by section 60 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 96A(6)(a): amended, on 1 August 2008, pursuant to clause 40(2) of Schedule 2 of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 96A(6)(b): substituted, on 23 July 2011, by section 9 of the Land Transport Amendment Act 2011 (2011 No 31).

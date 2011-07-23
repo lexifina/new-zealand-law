@@ -114,7 +114,13 @@
 
   - **(a)** the Police have decided finally that proceedings will not be taken against the person who drove the vehicle in circumstances referred to in subsection (1) or operated the vehicle in circumstances referred to in subsection (1A) or (1AA) or failed to stop in the circumstances referred to in subsection (1AB), or such proceedings have been taken and the person is acquitted; and
 
-  - **(b)** the vehicle has not already been released.
+  - **(b)** the vehicle has not been—
+
+    - **(i)** released; or
+
+    - **(ii)** seized under the Summary Proceedings Act 1957; or
+
+    - **(iii)** confiscated under the Sentencing Act 2002.
 
 - **(6A)** A vehicle to which a notice under this section relates must be released to the owner when the result of the blood test (if any) is notified to the person who drove the vehicle in circumstances referred to in subsection (1)(d) if—
 
@@ -158,6 +164,7 @@
 - Section 96(4A): inserted, on 1 December 2009, by section 22(6) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(6)(a): amended, on 1 December 2009, by section 22(7) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 96(6)(a): amended, on 2 May 2003, by section 8(4) of the Land Transport (Unauthorised Street and Drag Racing) Amendment Act 2003 (2003 No 11).
+- Section 96(6)(b): substituted, on 23 July 2011, by section 8 of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 96(6A): inserted, on 16 January 2006, by section 50(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(a): amended, on 16 January 2006, by section 50(4) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 96(8)(b): amended, on 16 January 2006, by section 50(5) of the Land Transport Amendment Act 2005 (2005 No 77).
