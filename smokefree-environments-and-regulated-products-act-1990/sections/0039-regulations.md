@@ -24,6 +24,10 @@
 
   - **(ia)** prescribing for the purposes of section 23(1)(a)(ii) requirements with which the exposure of tobacco products for sale in a retailer's place of business must comply:
 
+  - **(ik)** prescribing for the purposes of section 38A the infringement fee or infringement fees payable in respect of different kinds of infringement offences:
+
+  - **(il)** prescribing for the purposes of (and for the purposes of the procedure in section 21 of the Summary Proceedings Act 1957 as modified and applied by) section 38C the form of infringement notices and reminder notices for infringement offences, and any other particulars to be contained in infringement notices and reminder notices:
+
   - **(j)** providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Part or its due administration.
 
 - **(2)**
@@ -98,6 +102,8 @@
 - Section 39(1)(ga): amended, on 10 December 2004, by section 28(1)(d) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 39(1)(h): amended, on 10 December 2004, by section 28(1)(e) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 39(1)(ia): inserted, on 10 December 2004, by section 28(2) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 39(1)(ik): inserted, on 23 July 2011, by section 17(4) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 39(1)(il): inserted, on 23 July 2011, by section 17(4) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 39(2): repealed, on 29 July 1997, by section 14(4) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 39(3): added, on 10 December 2004, by section 28(3) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 39(4): added, on 10 December 2004, by section 28(3) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).

@@ -1,4 +1,4 @@
-# Section 36: Offences in respect of smoking products
+# Section 36: Offences in respect of tobacco products and herbal smoking products
 
 - **(1)** Every person who, without reasonable excuse, publishes any advertisement for a tobacco product in contravention of section 22 commits an offence and is liable,—
 
@@ -42,13 +42,19 @@
 
   - **(b)** permits a tobacco product or herbal smoking product to be sold by way of an automatic vending machine in a place to which members of the public have access.
 
-- **(6)** Every person commits an offence and is liable to a fine not exceeding $2,000 who—
+- **(6)** Every person who sells a tobacco product, or who having sold it delivers it or arranges for it to be delivered, in contravention of section 30(1) commits an offence and is liable,—
 
-  - **(a)** sells a tobacco product or herbal smoking product in contravention of section 30(1); or
+  - **(a)** in the case of a person who is a body corporate, to a fine not exceeding $10,000; and
 
-  - **(b)** supplies a tobacco product or herbal smoking product in a public place in contravention of section 30AA(1).
+  - **(b)** in the case of a person who is not a body corporate, to a fine not exceeding $5,000.
 
-- **(7)** Every retailer of tobacco products who fails, without reasonable excuse, to display the notice required by section 30(6) commits an offence and is liable to a fine not exceeding $2,000.
+- **(6A)** Every person who sells a herbal smoking product, or who having sold it delivers it or arranges for it to be delivered, in contravention of section 30(1) commits an offence and is liable to a fine not exceeding $2,000.
+
+- **(6B)** Every person who supplies a tobacco product or herbal smoking product in a public place in contravention of section 30AA(1) commits an offence and is liable to a fine not exceeding $2,000.
+
+- **(7)** Every person who offers a tobacco product or herbal smoking product for sale by retail and who fails, without reasonable excuse, to display in accordance with section 30(6) the point-of-sale purchase age information sign or signs required by section 30(6) commits an offence and is liable to a fine not exceeding $2,000.
+
+- **(7AAA)** Every person who offers a tobacco product or herbal smoking product for Internet sale (by retail or wholesale) and who fails, without reasonable excuse, to make visible in accordance with section 30(6A) the purchase age information or warnings required by section 30(6A) commits an offence and is liable to a fine not exceeding $2,000.
 
 - **(7AA)** Every person commits an offence who fails to comply with an order under section 30AB(2); and is liable,—
 
@@ -96,13 +102,16 @@
 
 ## History
 
-- Section 36 heading: amended, on 11 December 2003, by section 26(1) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 36 heading: amended, on 23 July 2011, by section 15(1) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 36(1A): inserted, on 11 December 2003, by section 26(2) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(4A): inserted, on 11 December 2003, by section 26(3) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(5A): inserted, on 10 December 2004, by section 26(4) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(5B): inserted, on 10 December 2004, by section 26(4) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 36(6): substituted, on 11 December 2003, by section 26(5) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
-- Section 36(7): substituted, on 29 July 1997, by section 12 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
+- Section 36(6): substituted, on 23 July 2011, by section 15(6) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(6A): inserted, on 23 July 2011, by section 15(6) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(6B): inserted, on 23 July 2011, by section 15(6) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(7): substituted, on 23 July 2011, by section 15(6) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
+- Section 36(7AAA): inserted, on 23 July 2011, by section 15(6) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
 - Section 36(7AA): inserted, on 10 March 2004, by section 26(6) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 36(7A): inserted, on 29 July 1997, by section 12 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 36(8): substituted, on 29 July 1997, by section 12 of the Smoke-free Environments Amendment Act 1997 (1997 No 32).

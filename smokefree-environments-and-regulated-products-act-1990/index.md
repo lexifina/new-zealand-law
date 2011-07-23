@@ -4,9 +4,10 @@
 
 ## Contents
 
-- [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
+- [Section 1: Title and commencement](sections/0001-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Act binds the Crown](sections/0003-act-binds-the-crown.md)
+- [Section 3A: Purposes of this Act](sections/0003a-purposes-of-this-act.md)
 
 ### Part 1: Smoke-free workplaces and public areas
 
@@ -55,13 +56,14 @@
 - [Section 26A: Exemption for multinational sporting events](sections/0026a-exemption-for-multinational-sporting-events.md)
 - [Section 27: Exemption for craft in emergencies](sections/0027-exemption-for-craft-in-emergencies.md)
 - [Section 28: Free distribution and rewards prohibited](sections/0028-free-distribution-and-rewards-prohibited.md)
+- [Section 28A: Arrangements conflicting with Act have no effect](sections/0028a-arrangements-conflicting-with-act-have-no-effect.md)
 - [Section 29: Tobacco product not to be advertised or labelled as suitable for chewing, etc](sections/0029-tobacco-product-not-to-be-advertised-or-labelled-as-suitable-for-chewi.md)
 
 *Sale and labelling*
 
 - [Section 29A: Sale of tobacco products with other products prohibited](sections/0029a-sale-of-tobacco-products-with-other-products-prohibited.md)
 - [Section 29B: Restriction on use of automatic vending machines](sections/0029b-restriction-on-use-of-automatic-vending-machines.md)
-- [Section 30: Sale of tobacco products and herbal smoking products to people under 18 prohibited](sections/0030-sale-of-tobacco-products-and-herbal-smoking-products-to-people-under-1.md)
+- [Section 30: Sale, and sellers' arranging or effecting delivery, of tobacco products and herbal smoking products to people under 18 prohibited](sections/0030-sale-and-sellers-arranging-or-effecting-delivery-of-tobacco-products-a.md)
 - [Section 30AA: Supplying tobacco products or herbal smoking products to people under 18 prohibited](sections/0030aa-supplying-tobacco-products-or-herbal-smoking-products-to-people-under.md)
 - [Section 30AB: Certain repeat offenders may be ordered not to sell tobacco products](sections/0030ab-certain-repeat-offenders-may-be-ordered-not-to-sell-tobacco-products.md)
 - [Section 30A: Restrictions on sale of certain tobacco products in small quantities](sections/0030a-restrictions-on-sale-of-certain-tobacco-products-in-small-quantities.md)
@@ -77,16 +79,21 @@
 
 *Offences*
 
-- [Section 36: Offences in respect of smoking products](sections/0036-offences-in-respect-of-smoking-products.md)
+- [Section 36: Offences in respect of tobacco products and herbal smoking products](sections/0036-offences-in-respect-of-tobacco-products-and-herbal-smoking-products.md)
 - [Section 36A: Toy tobacco products](sections/0036a-toy-tobacco-products.md)
 - [Section 37: Enforcement](sections/0037-enforcement.md)
 - [Section 38: Liability of employees, employers, agents, and principals](sections/0038-liability-of-employees-employers-agents-and-principals.md)
+- [Section 38A: Infringement offences](sections/0038a-infringement-offences.md)
+- [Section 38B: Commission of infringement offences](sections/0038b-commission-of-infringement-offences.md)
+- [Section 38C: Infringement notices](sections/0038c-infringement-notices.md)
+- [Section 38D: Payment of infringement fees](sections/0038d-payment-of-infringement-fees.md)
 
 *Miscellaneous provisions*
 
 - [Section 39: Regulations](sections/0039-regulations.md)
 - [Section 40: Transitional provisions](sections/0040-transitional-provisions.md)
 - [Section 41: Amendment, repeals, and revocations](sections/0041-amendment-repeals-and-revocations.md)
+- [Section 41AA: Purposes of Smoke-free Environments (Controls and Enforcement) Amendment Act 2011](sections/0041aa-purposes-of-smoke-free-environments-controls-and-enforcement-amendment.md)
 
 ### Part 2A: Powers of enforcement officers
 
