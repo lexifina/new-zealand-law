@@ -531,7 +531,7 @@
 - [Section 124A: Payment of supplementary assistance may be deemed an advance](sections/0124a-payment-of-supplementary-assistance-may-be-deemed-an-advance.md) *(repealed)*
 - [Section 125: Advances to beneficiaries and war pensioners for repair or maintenance of home, etc](sections/0125-advances-to-beneficiaries-and-war-pensioners-for-repair-or-maintenance.md) *(repealed)*
 - [Section 126: Cost of repair and replacement of artificial limbs](sections/0126-cost-of-repair-and-replacement-of-artificial-limbs.md)
-- [Section 126A: Information on beneficiaries and former beneficiaries may be disclosed to Department for Courts for fines enforcement purposes](sections/0126a-information-on-beneficiaries-and-former-beneficiaries-may-be-disclosed.md)
+- [Section 126A: Information on beneficiaries and former beneficiaries may be disclosed to Ministry of Justice for fines enforcement purposes](sections/0126a-information-on-beneficiaries-and-former-beneficiaries-may-be-disclosed.md)
 - [Section 126AB: Disclosure of personal information to Registrar-General for birth registration purposes](sections/0126ab-disclosure-of-personal-information-to-registrar-general-for-birth-regi.md)
 - [Section 126B: Certain grounds of discrimination in Human Rights Act 1993 not to apply](sections/0126b-certain-grounds-of-discrimination-in-human-rights-act-1993-not-to-appl.md)
 - [Section 127: Offences](sections/0127-offences.md)
