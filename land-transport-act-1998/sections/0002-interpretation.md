@@ -272,7 +272,7 @@
 
   **medical expenses** means the expenses incurred by a medical practitioner or medical officer in taking a blood specimen
 
-  **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Laboratory Science Board continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
+  **medical laboratory technologist** means a health practitioner who is, or is deemed to be, registered with the Medical Sciences Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medical laboratory science
 
   **medical officer** means—
 
@@ -920,6 +920,7 @@
 - Section 2(1) *logbook*: amended, on 1 October 2007, by section 4(8) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *medical expenses*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *medical laboratory technologist*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 2(1) *medical laboratory technologist*: amended, on 1 August 2011, by clause 8(2) of the Health Practitioners Competence Assurance (Designation of Anaesthetic Technology Services as Health Profession) Order 2011 (SR 2011/227).
 - Section 2(1) *medical officer*: substituted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) *member*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
