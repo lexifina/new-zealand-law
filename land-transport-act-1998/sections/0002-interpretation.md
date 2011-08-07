@@ -450,13 +450,13 @@
 
   **permanent speed limit** means a maximum speed limit set by a regulation or rule made under this Act and that is in force except when a holiday, variable, minimum, or temporary speed limit is in force
 
-  **positive evidential breath test** means an evidential breath test that indicates that the proportion of alcohol in the breath of the person who underwent the test,—
+  **positive**, in relation to an evidential breath test, means an evidential breath test that indicates,—
 
-  - **(a)** in any case, exceeds 400 micrograms of alcohol per litre of breath; or
+  - **(a)** in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, that the breath of the person who underwent the test contains alcohol; or
 
-  - **(b)** in the case of a person who is apparently younger than 20, exceeds 150 micrograms of alcohol per litre of breath;—
+  - **(b)** in the case of a person who is apparently younger than 20, that the breath of the person who underwent the test contains alcohol; or
 
-  and *positive*, in relation to an evidential breath test, has a corresponding meaning
+  - **(c)** in the case of any other person, that the proportion of alcohol in the breath of the person who underwent the test exceeds 400 micrograms of alcohol per litre of breath
 
   **premises**, in sections 130 and 131, includes a vehicle, rail vehicle, carriage, box, or receptacle; but does not include a dwelling or Maori reservation constituted by or under the Maori Affairs Act 1953 or Part 17 of Te Ture Whenua Maori Act 1993
 
@@ -954,6 +954,8 @@
 - Section 2(1) *passenger service vehicle*: substituted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *performance agreement*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) *permanent speed limit*: inserted, on 10 May 2011, by section 4(17) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *positive*: inserted, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *positive evidential breath test*: repealed, on 7 August 2011, by section 4(9) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *premises*: amended, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *prescription medicine*: inserted, on 1 November 2009, by section 5(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *qualifying bylaw*: inserted, on 1 December 2009, by section 4(1) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

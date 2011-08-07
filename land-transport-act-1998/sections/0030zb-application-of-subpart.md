@@ -1,33 +1,31 @@
 # Section 30ZB: Application of subpart
 
-- **(1)** This subpart applies if, in a cumulative work period,—
+- **(1)** This subpart applies if, in a cumulative work period, a driver drives a vehicle that—
 
-  - **(a)** a driver drives a vehicle that requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
+  - **(a)** requires a class 2, 3, 4, or 5 licence (as specified in the rules); or
 
-  - **(b)** a driver drives a vehicle that is used in—
+  - **(b)** is used in—
 
     - **(i)** a transport service (other than a rental service); or
 
     - **(ii)** circumstances in which that vehicle must, or ought to, be operated under a transport service licence; or
 
-  - **(c)** a driver drives a vehicle that is used to carry goods for hire or reward.
+  - **(c)** is used to carry goods for hire or reward.
 
-- **(2)** Despite subsection (1), this subpart—
+- **(2)** Subsection (1) applies whether or not the vehicle is—
 
-  - **(a)** applies whether or not the vehicle is—
+  - **(a)** engaged in any transport service; or
 
-    - **(i)** engaged in any transport service; or
+  - **(b)** carrying any load or passengers.
 
-    - **(ii)** carrying any load or passengers; but
+- **(3)** Subsection (1) does not apply to the driver of a goods service vehicle that—
 
-  - **(b)** does not apply to a driver of a goods service vehicle that—
+  - **(a)** requires a class 2 licence (as specified in the rules); and
 
-    - **(i)** requires a class 1 or class 2 licence (as specified in the rules); and
+  - **(b)** is used within a 50 km radius of the vehicle's normal base of operation; and
 
-    - **(ii)** is used within a 50 km radius of the vehicle's normal base of operation; and
-
-    - **(iii)** is not used for hire or reward.
+  - **(c)** is not used for hire or reward.
 
 ## History
 
-- Section 30ZB: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30ZB: substituted, on 7 August 2011, by section 17 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

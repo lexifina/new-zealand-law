@@ -22,17 +22,21 @@
 
 - **(3)** In any proceedings against any person for an offence against section 52(1)(c) arising out of circumstances in which an enforcement officer exercised powers under section 121(2) and in respect of which a breath screening test or an evidential breath test or a blood test was undergone by the person, it is no defence that—
 
-  - **(a)** the breath screening test or evidential breath test indicated that the proportion of alcohol in the person's breath did not exceed—
+  - **(a)** the breath screening test or evidential breath test indicated that,—
 
-    - **(i)** 150 micrograms of alcohol per litre of breath, in the case of a person apparently younger than 20; or
+    - **(i)** in the case of a person apparently younger than 20, the person’s breath did not contain alcohol; or
 
-    - **(ii)** 400 micrograms of alcohol per litre of breath, in any other case; or
+    - **(ii)** in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person's breath did not contain alcohol; or
 
-  - **(b)** any evidence given in respect of the results of a blood test indicates that the proportion of alcohol in the person's blood did not exceed—
+    - **(iii)** in any other case, the proportion of alcohol in the person’s breath did not exceed 400 micrograms of alcohol per litre of breath; or
 
-    - **(i)** 30 milligrams of alcohol per 100 millilitres of blood, in the case of a person apparently younger than 20; or
+  - **(b)** any evidence given in respect of the results of a blood test indicates that,—
 
-    - **(ii)** 80 milligrams of alcohol per 100 millilitres of blood, in any other case.
+    - **(i)** in the case of a person apparently younger than 20, the person’s blood did not contain alcohol; or
+
+    - **(ii)** in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person's blood did not contain alcohol; or
+
+    - **(iii)** in any other case, the proportion of alcohol in the person’s blood did not exceed 80 milligrams of alcohol per 100 millilitres of blood.
 
 - **(3A)** It is no defence to proceedings for an offence against section 60 (which relates to failing or refusing to supply a blood specimen) that—
 
@@ -60,5 +64,6 @@
 - Section 64(1A)(a)(ii): amended, on 1 November 2009, by section 15(2) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 64(1B): inserted, on 1 November 2009, by section 13 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 64(2): amended, on 29 December 2001, by section 5(1) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 64(3): substituted, on 7 August 2011, by section 28 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 64(3A): inserted, on 22 June 2005, by section 35 of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 64(4)(a): amended, on 29 December 2001, by section 5(2) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).

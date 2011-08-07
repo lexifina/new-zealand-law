@@ -313,6 +313,7 @@
 - [Section 79N: Failure to keep or produce records or comply with conditions of exemption or approval](sections/0079n-failure-to-keep-or-produce-records-or-comply-with-conditions-of-exempt.md)
 - [Section 79O: Failure to comply with prescribed work time restrictions or rest time requirements](sections/0079o-failure-to-comply-with-prescribed-work-time-restrictions-or-rest-time.md)
 - [Section 79P: Defences to work time offences](sections/0079p-defences-to-work-time-offences.md)
+- [Section 79PA: Matters to be taken into account in imposing penalty for offence against section 79O](sections/0079pa-matters-to-be-taken-into-account-in-imposing-penalty-for-offence-again.md)
 
 #### Subpart 2: Logbooks
 
@@ -633,6 +634,7 @@
 
 - [Section 208: Appointment of enforcement officers and dangerous goods enforcement officers](sections/0208-appointment-of-enforcement-officers-and-dangerous-goods-enforcement-of.md)
 - [Section 209: Taking of blood specimens for statistical or research purposes](sections/0209-taking-of-blood-specimens-for-statistical-or-research-purposes.md)
+- [Section 209AA: Expiry and repeal of section 209(2A) to (2C)](sections/0209aa-expiry-and-repeal-of-section-209-2a-to-2c.md)
 - [Section 209A: Analysing blood specimens for statistical or research purposes related to use of drugs or alcohol](sections/0209a-analysing-blood-specimens-for-statistical-or-research-purposes-related.md)
 - [Section 210: Service of notices](sections/0210-service-of-notices.md)
 - [Section 211: Commissioner to provide traffic accident reports](sections/0211-commissioner-to-provide-traffic-accident-reports.md)

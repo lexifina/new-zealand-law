@@ -8,10 +8,11 @@ A person may not drive or attempt to drive a motor vehicle while—
 
 - **(c)** if the person is younger than 20,—
 
-  - **(i)** the proportion of alcohol in the person's breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, exceeds 150 micrograms of alcohol per litre of breath; or
+  - **(i)** the person’s breath, as ascertained by an evidential breath test subsequently undergone by the person under section 69, contains alcohol; or
 
-  - **(ii)** the proportion of alcohol in the person's blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or section 73, exceeds 30 milligrams of alcohol per 100 millilitres of blood.
+  - **(ii)** the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken from the person under section 72 or 73, contains alcohol; or
 
 ## History
 
 - Section 11: amended, on 22 June 2005, by section 9 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 11(c): substituted, on 7 August 2011, by section 6(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

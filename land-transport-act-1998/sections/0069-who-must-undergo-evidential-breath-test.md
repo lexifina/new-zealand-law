@@ -1,10 +1,14 @@
 # Section 69: Who must undergo evidential breath test
 
-- **(1)** An enforcement officer may require a person to accompany an enforcement officer to a place where it is likely that the person can undergo an evidential breath test or a blood test (or both) when required to do so by the officer, if—
+- **(1)** An enforcement officer may require a person to accompany an enforcement officer to a place where it is likely that the person can undergo an evidential breath test or a blood test (or both) when required to do so by the officer, if,—
 
-  - **(a)** the person has undergone a breath screening test under section 68 and it appears to the officer that the test indicates that the proportion of alcohol in the person's breath exceeds 400 micrograms of alcohol per litre of breath; or
+  - **(a)** in the case of a person who holds an alcohol interlock licence or a zero alcohol licence, the person has undergone a breath screening test under section 68 and it appears to the officer that the breath of the person who underwent the test contains alcohol; or
 
-  - **(b)** it appears to the officer that the person is younger than 20 and that a breath screening test undergone by the person under section 68 indicates that there is some alcohol in the person's breath; or
+  - **(aa)** in the case of a person who is apparently younger than 20, the person has undergone a breath screening test under section 68 and it appears to the officer that the breath of the person who underwent the test contains alcohol; or
+
+  - **(ab)** in the case of any other person, the person has undergone a breath screening test under section 68 and it appears to the officer that the proportion of alcohol in the breath of the person who underwent the test exceeds 400 micrograms of alcohol per litre of breath; or
+
+  - **(b)**
 
   - **(c)** the person fails or refuses to undergo a breath screening test without delay after having been required to do so by the officer under section 68; or
 
@@ -37,3 +41,11 @@
 - **(6)** An enforcement officer may arrest without warrant a person who contravenes subsection (5).
 
 - **(7)** An enforcement officer may not require a person who is in a hospital or doctor's surgery as a result of an accident involving a motor vehicle to undergo an evidential breath test.
+
+## History
+
+- Section 69(1): amended, on 7 August 2011, by section 32(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(a): substituted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(aa): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(ab): inserted, on 7 August 2011, by section 32(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 69(1)(b): repealed, on 7 August 2011, by section 32(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

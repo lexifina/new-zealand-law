@@ -1,10 +1,10 @@
 # Section 30ZC: Limits on work time
 
-- **(1)** No driver may work for a period of time that—
+- **(1)** A driver subject to this subpart—
 
-  - **(a)** exceeds the work time restrictions specified in this section, the rules, or any variation granted under section 30ZA; or
+  - **(a)** may not exceed the work time restrictions specified in this section, the rules, or any variation granted under section 30ZA; and
 
-  - **(b)** fails to comply with the rest time requirements specified in this section, the rules, or any variation granted under section 30ZA.
+  - **(b)** must comply with the rest time requirements specified in this section, the rules, or any variation granted under section 30ZA.
 
 - **(2)** In any cumulative work day, a driver—
 
@@ -12,10 +12,12 @@
 
   - **(b)** must have at least 10 hours of continuous rest time.
 
-- **(3)** No driver may, in any cumulative work period, exceed 70 hours of work time.
+- **(3)** In any cumulative work period, a driver may not exceed 70 hours of work time.
 
-- **(4)** This section does not apply to a driver of an ambulance service, a fire brigade, or a rural fire party who is proceeding to or returning from an incident attended in response to a priority call specified in the rules.
+- **(4)** To avoid doubt, the rules may extend the limits for a cumulative work day or period for a specified activity or service.
+
+- **(5)** This section does not apply to a driver of an ambulance service, a fire brigade, or a rural fire party who is proceeding to or returning from an incident attended in response to a priority call specified in the rules.
 
 ## History
 
-- Section 30ZC: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30ZC: substituted, on 7 August 2011, by section 17 of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
