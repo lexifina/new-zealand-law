@@ -74,8 +74,6 @@
 
 **TCP** (1-[1-(2-thienyl)cyclohexyl]piperidine)
 
-**Thalidomide** (α-phthalimidoglutarimide)
-
 **TMA** (2-amino-1-(3,4,5-trimethoxyphenyl)propane).
 
 > Schedule 1 clause 1 *4-bromo-2,5-dimethoxyamphetamine*: repealed, on 2 September 1996, by section 6(1)(a) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
@@ -113,6 +111,8 @@
 > Schedule 1 clause 1 *TCP*: inserted, on 21 May 1981, by clause 2 of the Misuse of Drugs Order 1981 (SR 1981/114).
 
 > Schedule 1 clause 1 *Tetrahydrocannabinols*: repealed, on 2 September 1996, by section 6(1)(d) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
+
+> Schedule 1 clause 1 *Thalidomide*: repealed, on 9 August 2011, by section 7 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 1 clause 1 *TMA*: inserted, on 2 September 1996, by section 6(3) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 

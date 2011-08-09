@@ -4,7 +4,7 @@
 
   provided that this power shall not be exercised more than once in respect of any controlled drug so specified.
 
-- **(1A)** The Minister may from time to time, by notice in the *Gazette*, prohibit the import or supply of any class of pipe or other utensil, not being a needle or syringe, that may be used for administering any controlled drug or in the preparation of any controlled drug to be administered, either absolutely or subject to such conditions as the Minister thinks fit.
+- **(1A)** The Minister may from time to time, by notice in the *Gazette*, prohibit the importation, supply, possession for the purpose of sale or supply, or offering for sale of any class of pipe, other utensil, or identifiable component of a pipe or other utensil, not being a needle or syringe, that may be used for administering any controlled drug or in the preparation of any controlled drug to be administered, either absolutely or subject to such conditions as the Minister thinks fit.
 
 - **(2)** Every person commits an offence against this Act who,—
 
@@ -16,11 +16,11 @@
 
 - **(3)** Every person commits an offence against this Act who—
 
-  - **(a)** supplies a pipe or other utensil whose supply is absolutely prohibited by a notice issued under subsection (1A); or
+  - **(a)** supplies, possesses for the purpose of sale or supply, or offers for sale a pipe, other utensil, or identifiable component of a pipe or other utensil whose sale, possession for the purpose of sale or supply, or offering for sale (as the case may be) is absolutely prohibited by a notice issued under subsection (1A); or
 
-  - **(b)** supplies a pipe or other utensil otherwise than in accordance with any condition under which that pipe or utensil may, under a notice issued under subsection (1A), be supplied; or
+  - **(b)** supplies, possesses for the purpose of sale or supply, or offers for sale a pipe, other utensil, or identifiable component of a pipe or other utensil otherwise than in accordance with any condition under which that pipe, other utensil, or identifiable component of a pipe or other utensil may, under a notice issued under subsection (1A), be supplied, possessed for the purpose of sale or supply, or offered for sale (as the case may be); or
 
-  - **(c)** imports a pipe or other utensil otherwise than in accordance with any condition under which that pipe or utensil may, under a notice issued under subsection (1A), be imported.
+  - **(c)** imports a pipe, other utensil, or identifiable component of a pipe or other utensil otherwise than in accordance with any condition under which that pipe, other utensil, or identifiable component of a pipe or other utensil may, under a notice issued under subsection (1A), be imported.
 
 - **(4)** Subject to subsection (5), every person who commits an offence against subsection (3) is liable,—
 
@@ -42,8 +42,10 @@
 
 - Section 22 heading: amended, on 21 August 1997, by section 2 of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(1A): inserted, on 13 January 1988, by section 4(1) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 22(1A): amended, on 9 August 2011, by section 6(1)(a) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 22(1A): amended, on 9 August 2011, by section 6(1)(b) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(2): substituted, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
-- Section 22(3): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
+- Section 22(3): substituted, on 9 August 2011, by section 6(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 22(4): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(5): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).
 - Section 22(6): added, on 21 August 1997, by section 2(1) of the Misuse of Drugs Amendment Act 1997 (1997 No 57).

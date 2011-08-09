@@ -448,7 +448,7 @@ The following preparations and mixtures, namely:
 
 - **(c)** a hydroxy radical, attached to the carbon atom adjacent to the benzene ring:
 
-- **(d)** any combination of up to 5 alkyl radicals and/or alkoxy radicals and/or alkylamino radicals (each with up to 6 carbon atoms, including cyclic radicals) and/or halogen radicals and/or nitro radicals and/or amino radicals, attached to the benzene ring.
+- **(d)** any combination of up to 5 alkyl radicals and/or alkoxy radicals and/or alkylamino radicals and/or alkylthio radicals (each with up to 6 carbon atoms, including cyclic radicals) and/or halogen radicals and/or nitro radicals and/or amino radicals, attached to the benzene ring.
 
 *Pethidine analogues*, in which a 4-phenylpiperidine nucleus carries any of the following radicals, either alone or in combination:
 
@@ -491,5 +491,7 @@ The following preparations and mixtures, namely:
 - **(b)** 1 or 2 methyl groups, or an ethyl group, attached to the carbon atom adjacent to the amino nitrogen atom:
 
 - **(c)** any combination of up to 5 alkyl radicals and/or alkoxy radicals (each with up to 6 carbon atoms, including cyclic radicals) and/or halogen radicals, attached to the benzene ring.
+
+> Schedule 3 Part 7 *Amphetamine analogues* paragraph (d): amended, on 9 August 2011, by section 9(3) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 3 Part 7 *Fentanyl analogues* paragraph (c): amended, on 2 September 1996, by section 8(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
