@@ -4,7 +4,7 @@
 
   - **(a)** while under the influence of drink or a drug, or both, to such an extent as to be incapable of having proper control of the vehicle; or
 
-  - **(b)** if the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under section 73, contains evidence of the use of a controlled drug specified in Schedule 1 (except thalidomide) of the Misuse of Drugs Act 1975.
+  - **(b)** if the person’s blood, as ascertained from an analysis of a blood specimen subsequently taken under section 73, contains evidence of the use of a controlled drug specified in Schedule 1 of the Misuse of Drugs Act 1975.
 
 - **(1A)** To avoid doubt, subsection (1)(b) does not limit subsection (1)(a).
 
@@ -29,6 +29,7 @@
 ## History
 
 - Section 58(1): substituted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 58(1)(b): amended, on 9 August 2011, by section 12(3) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 58(1A): inserted, on 1 November 2009, by section 8 of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(3): amended, on 1 May 2011, by section 35(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 58(3): amended, on 16 January 2006, by section 32(1) of the Land Transport Amendment Act 2005 (2005 No 77).

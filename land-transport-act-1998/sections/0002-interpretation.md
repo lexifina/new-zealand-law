@@ -482,7 +482,7 @@
 
   - **(a)** means any substance, preparation, mixture, or article containing—
 
-    - **(i)** a controlled drug specified in Schedule 1 (except thalidomide), Schedule 2, or Part 1, 4, or 7 of Schedule 3 of the Misuse of Drugs Act 1975; and
+    - **(i)** a controlled drug specified in Schedule 1, Schedule 2, or Part 1, 4, or 7 of Schedule 3 of the Misuse of Drugs Act 1975; and
 
     - **(ii)** any of the following drugs:
 
@@ -962,6 +962,7 @@
 - Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(a) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(b) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *qualifying drug*: inserted, on 1 November 2009, by section 4(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 2(1) *qualifying drug* paragraph (a)(i): amended, on 9 August 2011, by section 12(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 2(1) *rail operator*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *rail participant*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *rail service operator*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
