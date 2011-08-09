@@ -8,7 +8,7 @@
 
 - **(4)** Any code of practice issued or approved by the Director-General of Health under subsection (1) may apply to all restricted substances, any class or description of restricted substances, or any particular restricted substance.
 
-- **(5)** The Director-General of Health, when issuing, approving, amending, or revoking a code of practice, must
+- **(5)** The Director-General of Health, when issuing, approving, amending, or revoking a code of practice, must—
 
   - **(a)** notify the issue, approval, amendment, or revocation of the code in the *Gazette* ; and
 

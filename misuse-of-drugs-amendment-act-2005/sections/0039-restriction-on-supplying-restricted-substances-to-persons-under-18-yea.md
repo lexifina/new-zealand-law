@@ -1,6 +1,6 @@
 # Section 39: Restriction on supplying restricted substances to persons under 18 years
 
-- **(1)** No person may supply a restricted substance to a person
+- **(1)** No person may supply a restricted substance to a person—
 
   - **(a)** who is under the age of 18 years; or
 

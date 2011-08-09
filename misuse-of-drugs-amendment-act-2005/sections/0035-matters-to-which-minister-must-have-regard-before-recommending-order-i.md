@@ -1,12 +1,12 @@
 # Section 35: Matters to which Minister must have regard before recommending Order in Council under section 33(1)
 
-- **(1)** Before recommending to the Governor-General that an Order in Council be made under section 33(1), the Minister must, in respect of each substance referred to in the proposed Order in Council,
+- **(1)** Before recommending to the Governor-General that an Order in Council be made under section 33(1), the Minister must, in respect of each substance referred to in the proposed Order in Council,—
 
   - **(a)** consult with, and consider any recommendations made by, the Expert Advisory Committee on Drugs, about the substance; and
 
   - **(b)** have regard to the matters set out in subsection (2).
 
-- **(2)** The matters that the Minister must have regard to, and on which the Expert Advisory Committee on Drugs must make recommendations, are
+- **(2)** The matters that the Minister must have regard to, and on which the Expert Advisory Committee on Drugs must make recommendations, are—
 
   - **(a)** the matters set out in section 4B(2) of the principal Act; and
 

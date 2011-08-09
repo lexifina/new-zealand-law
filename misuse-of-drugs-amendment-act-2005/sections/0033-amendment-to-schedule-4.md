@@ -1,6 +1,6 @@
 # Section 33: Amendment to Schedule 4
 
-- **(1)** The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend Schedule 4 by
+- **(1)** The Governor-General may, by Order in Council, in accordance with a recommendation of the Minister, amend Schedule 4 by—
 
   - **(a)** adding the name or description of any substance to Schedule 4, in order that it become a restricted substance; or
 
@@ -10,7 +10,7 @@
 
 - **(3)** Sections 5 to 10 of the Regulations (Disallowance) Act 1989 do not apply to an Order in Council made under subsection (1).
 
-- **(4)** The Governor-General may, by Order in Council,
+- **(4)** The Governor-General may, by Order in Council,—
 
   - **(a)** amend the name or description of any restricted substance named or described in Schedule 4, if the amendment is necessary for the purpose of making that name or description consistent with international scientific usage:
 

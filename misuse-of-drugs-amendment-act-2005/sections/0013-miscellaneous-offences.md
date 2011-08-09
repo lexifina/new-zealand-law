@@ -2,7 +2,7 @@
 
 - **(1)** Section 13(1) of the principal Act is amended by repealing paragraph (aa), and substituting the following paragraph:
 
-  - **(aa)** has in that person's possession for the purpose of committing an offence under this Act any needle or syringe
+  - **(aa)** has in that person's possession for the purpose of committing an offence under this Act any needle or syringe—
 
     - **(i)** that he or she obtained from a person (a **supplier**) who he or she could not have reasonably believed at the time of the acquisition was a pharmacist, pharmacy employee, approved medical practitioner, or an authorised representative; or
 
@@ -20,7 +20,7 @@
 
 - **(3)** Section 13 of the principal Act is amended by adding the following subsection:
 
-  - **(4)** For the purposes of this section, unless the context otherwise requires,
+  - **(4)** For the purposes of this section, unless the context otherwise requires,—
 
     **approved medical practitioner** means a medical practitioner who has been approved by the Director-General of Health under any regulations made under section 37 for the purposes of those regulations
 

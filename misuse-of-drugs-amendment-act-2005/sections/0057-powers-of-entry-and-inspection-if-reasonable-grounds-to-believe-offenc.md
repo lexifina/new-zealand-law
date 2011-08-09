@@ -1,6 +1,6 @@
 # Section 57: Powers of entry and inspection if reasonable grounds to believe offence committed under this Part
 
-- **(1)** An enforcement officer or a member of the police may enter a place if he or she has reasonable grounds to believe that
+- **(1)** An enforcement officer or a member of the police may enter a place if he or she has reasonable grounds to believe that—
 
   - **(a)** there is a restricted substance in that place; and
 
@@ -20,13 +20,13 @@
 
   - **(e)** exercise the powers given by section 58.
 
-- **(4)** Nothing in subsection (2) prevents a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection (3)
+- **(4)** Nothing in subsection (2) prevents a member of the police from entering a dwellinghouse or other residential accommodation and exercising the powers referred to in subsection (3)—
 
   - **(a)** with the consent of an occupier; or
 
   - **(b)** under authority given by or under an enactment (including another section of this Part, for example, pursuant to a warrant issued under subsection (5)).
 
-- **(5)** A District Court Judge may issue to a member of the police a warrant to enter any part of a dwellinghouse or other residential accommodation, if satisfied that there are reasonable grounds for believing that
+- **(5)** A District Court Judge may issue to a member of the police a warrant to enter any part of a dwellinghouse or other residential accommodation, if satisfied that there are reasonable grounds for believing that—
 
   - **(a)** there is a restricted substance in the dwellinghouse or residential accommodation; and
 
@@ -34,7 +34,7 @@
 
 - **(6)** A warrant issued under subsection (5) must state a period during which the warrant may be executed, which must not exceed 14 days from the date of its issue.
 
-- **(7)** An enforcement officer or a member of the police exercising powers under this section in respect of or in a place must,
+- **(7)** An enforcement officer or a member of the police exercising powers under this section in respect of or in a place must,—
 
   - **(a)** if a person in charge of the place is present on initial entry, identify himself or herself to the person in charge as an enforcement officer or a member of the police; and
 

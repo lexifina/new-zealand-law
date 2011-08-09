@@ -1,8 +1,8 @@
 # Section 31: Interpretation
 
-In this Part, unless the context otherwise requires,
+In this Part, unless the context otherwise requires,—
 
-**advertising**
+**advertising**—
 
 - **(a)** means any words, whether written, printed, or spoken, and any pictorial representation or design, used or appearing to be used to promote the sale of a substance (including, without limitation, any sign, publication, or leaflet); and
 
@@ -20,7 +20,7 @@ In this Part, unless the context otherwise requires,
 
 **retailer** means a person engaged in any business that includes the sale of restricted substances, at retail
 
-**sale**, in relation to a restricted substance, includes every method of disposition for valuable consideration, including, without limitation,
+**sale**, in relation to a restricted substance, includes every method of disposition for valuable consideration, including, without limitation,—
 
 - **(a)** bartering; and
 
@@ -30,11 +30,11 @@ In this Part, unless the context otherwise requires,
 
 - **(d)** wholesaling
 
-**substance**
+**substance**—
 
 - **(a)** means any mixture, preparation, or article that is manufactured for the primary purpose of being administered, ingested, inhaled, or injected in order to induce a psychoactive response; but
 
-- **(b)** does not include any
+- **(b)** does not include any—
 
   - **(i)** agricultural compound or veterinary medicine (as defined in section 2(1) of the Agricultural Compounds and Veterinary Medicines Act 1997):
 
@@ -44,17 +44,19 @@ In this Part, unless the context otherwise requires,
 
   - **(iv)** food (as defined in section 2 of the Food Act 1981):
 
-  - **(v)** hazardous substance (as defined in section 2(1) of the Hazardous Substances and New Organisms Act 1996):
+  - **(v)**
 
   - **(vi)** herbal remedy (as defined in section 2(1) of the Medicines Act 1981), medicine (as defined in section 3 of that Act), or related product (as defined in section 94 of that Act):
 
   - **(vii)** liquor (as defined in section 2 of the Sale of Liquor Act 1989):
 
-  - **(viii)** tobacco product or herbal smoking product (as defined in section 2(1) of the Smoke-free Environments Act 1990)
+  - **(viii)**
 
 **supply** means distribute or give, but does not include sell.
 
 ## History
 
-- Section 31 *manufacturer*: amended, on 1April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No34).
+- Section 31 *manufacturer*: amended, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 31 *manufacturer*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 31 *substance* paragraph (b)(v): repealed, on 9 August 2011, by section 15 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 31 *substance* paragraph (b)(viii): repealed, on 9 August 2011, by section 15 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
