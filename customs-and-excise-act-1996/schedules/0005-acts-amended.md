@@ -190,7 +190,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Niue Act 1966 (1966 No 38) (Reprinted 1976, Vol 5,  p 4005)
+### Niue Act 1966 (1966 No 38) (Reprinted 1976, Vol 5, p 4005)
 
 *Amendment(s) incorporated in the Act(s).*
 

@@ -8,7 +8,9 @@ Goods manufactured or produced wholly or in part by prison labour, or within or 
 
 Every article whose sale in New Zealand would be an offence against the Food Act 1981 or the Food (Safety) Regulations 2002.
 
-Every pipe or other utensil whose importation into New Zealand is absolutely prohibited by a notice issued under section 22(1A) of the Misuse of Drugs Act 1975.
+Every pipe, other utensil, or identifiable component of a pipe or other utensil whose importation into New Zealand is absolutely prohibited by a notice issued under section 22(1A) of the Misuse of Drugs Act 1975.
+
+> Schedule 1: amended, on 9 August 2011, by section 13(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 1: amended, on 6 March 2007, by section 35 of the Customs and Excise Amendment Act 2007 (2007 No 9).
 

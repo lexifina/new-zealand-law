@@ -348,11 +348,11 @@
 
   - **(c)** the expressions **percent volume** and **% vol** are used to express alcoholic strength in parts of alcohol per 100 parts of the mixture:
 
-  - **(d)** the term *per litre*, in respect of the levying of excise duty, for all excise items under the heading *Fuels* in Part A of the Excise and Excise-equivalent Duties Table, means the quantity of product expressed in litres at a temperature of 15°C:
+  - **(d)** the term **per litre**, in respect of the levying of excise duty, for all excise items under the heading *Fuels* in Part A of the Excise and Excise-equivalent Duties Table, means the quantity of product expressed in litres at a temperature of 15°C:
 
-  - **(e)** the term *per litre*, in respect of the levying of excise-equivalent duty, for all Tariff items under the heading *Fuels* in Part B of the Excise and Excise-equivalent Duties Table, means the quantity of product expressed in litres at a temperature of 15°C.
+  - **(e)** the term **per litre**, in respect of the levying of excise-equivalent duty, for all Tariff items under the heading *Fuels* in Part B of the Excise and Excise-equivalent Duties Table, means the quantity of product expressed in litres at a temperature of 15°C.
 
-- **(3)** For the purposes of paragraph (c)(ii) of the definition of manufacture in subsection (1), the term *ancillary process*, in relation to the manufacture of goods specified in the Excise and Excise-equivalent Duties Table that are neither tobacco nor a fuel, means 1 or more of the following processes:
+- **(3)** For the purposes of paragraph (c)(ii) of the definition of manufacture in subsection (1), the term **ancillary process**, in relation to the manufacture of goods specified in the Excise and Excise-equivalent Duties Table that are neither tobacco nor a fuel, means 1 or more of the following processes:
 
   - **(a)** filtering the goods, diluting the goods, or blending the goods with other goods (whether the other goods are the same as, similar to, or different from, the goods):
 

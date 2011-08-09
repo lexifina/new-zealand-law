@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Customs and Excise Act 1996.
-The reprint incorporates all the amendments to the Act as at 1 January 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 9 August 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,7 +80,9 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Limitation Act 2010 (2010 No 110): section 58
+Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54): section 13(2)
+
+Limitation Act 2010 (2010 No 110): section 58
 
 Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23): sections 8, 9
 
@@ -90,7 +92,7 @@ Tariff Amendment Act 2009 (2009 No 62): section 9(6)
 
 Customs and Excise Amendment Act 2009
 
-Immigration Act 2009 (2009 No 51): section 406(1)
+Immigration Act 2009 (2009 No 51): section 406(1)
 
 Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42): section 10
 
@@ -104,9 +106,9 @@ Criminal Proceeds (Recovery) Act 2009 (2009 No 8): sections 180–182
 
 Policing Act 2008 (2008 No 72): section 116(a)(i)
 
-Customs and Excise Amendment Act (No 3) 2008
+Customs and Excise Amendment Act (No 3) 2008
 
-Customs and Excise Amendment Act (No 2) 2008
+Customs and Excise Amendment Act (No 2) 2008
 
 Customs and Excise Amendment Act 2008
 
