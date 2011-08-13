@@ -1,19 +1,7 @@
 # Section 10: Authority to exceed net assets confirmed in Appropriation Act
 
-- **(1)** In this section,—
+*[repealed]*
 
-  **excess amount** means the amount by which the net asset holding of a department or an Office of Parliament, during the 2011/12 year, exceeds the projected balance for that department or Office of Parliament
+## History
 
-  **projected balance** means the projected balance of net assets at 30 June 2011 set out in column 9 of Schedule 4 of the Appropriation (2010/11 Supplementary Estimates) Act 2011.
-
-- **(2)** The amount of net asset holding in a department or an Office of Parliament during the 2011/12 year may exceed the projected balance for that department or Office of Parliament.
-
-- **(3)** However, the aggregate of the excess amounts for all departments and Offices of Parliament together with the total net asset holding of any department that is not listed in Schedule 4 of the Appropriation (2010/11 Supplementary Estimates) Act 2011 must not exceed $1,000 million.
-
-- **(4)** For the purposes of subsections (1) and (2), the amount of net asset holding in a department or an Office of Parliament does not include—
-
-  - **(a)** any operating surplus retained as agreed between the Minister and the responsible Minister for a department or an Office of Parliament in accordance with section 22(1) of the Public Finance Act 1989 that is not reflected in Schedule 4 of the Appropriation (2010/11 Supplementary Estimates) Act 2011; or
-
-  - **(b)** any remeasurement of a department’s or an Office of Parliament’s reported net asset holding as set out in section 22(2) of the Public Finance Act 1989 that is not reflected in Schedule 4 of the Appropriation (2010/11 Supplementary Estimates) Act 2011.
-
-- **(5)** Subsections (2) and (3) apply despite section 22(3) of the Public Finance Act 1989.
+- Section 10: repealed, on 13 August 2011, by section 3(1).
