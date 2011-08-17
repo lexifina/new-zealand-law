@@ -2,7 +2,7 @@
 
 - **(1)** The following persons may attend a hearing of an application under this Act:
 
-  - **(a)** officers of the Court:
+  - **(a)** officers of the court:
 
   - **(b)** parties to the proceedings:
 
@@ -28,14 +28,14 @@
 
   - **(b)** a support person whom the Judge permitted to be present under subsection (1)(f).
 
-- **(6)** Nothing in this section limits any other power of the Court—
+- **(6)** Nothing in this section limits any other power of the court—
 
   - **(a)** to hear proceedings in private; or
 
   - **(b)** to permit a McKenzie friend to be present; or
 
-  - **(c)** to exclude any person from the Court.
+  - **(c)** to exclude any person from the court.
 
 ## History
 
-- Section 22: substituted, on 18 May 2009, by section 4 of the Adoption Amendment Act 2008 (2008 No 73).
+- Section 22: replaced, on 18 May 2009, by section 4 of the Adoption Amendment Act 2008 (2008 No 73).

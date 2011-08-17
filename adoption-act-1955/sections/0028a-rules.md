@@ -1,6 +1,6 @@
 # Section 28A: Rules
 
-Rules may be made regulating the practice and procedure of Courts in proceedings under this Act,—
+Rules may be made regulating the practice and procedure of courts in proceedings under this Act,—
 
 - **(a)** in the case of the High Court, under section 51C of the Judicature Act 1908:
 
@@ -10,4 +10,4 @@ Rules may be made regulating the practice and procedure of Courts in proceedings
 
 ## History
 
-- Section 28A was inserted, as from 13 September 2002, by section 6 Family Courts Amendment Act 2000 (2000 No 65). *See* clause 2 Family Courts Amendment Act Commencement Order 2002 (SR 2002/254).
+- Section 28A: inserted, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).

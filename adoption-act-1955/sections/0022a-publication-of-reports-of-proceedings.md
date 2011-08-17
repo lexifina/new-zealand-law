@@ -4,8 +4,8 @@ Sections 11B to 11D of the Family Courts Act 1980 apply to the publication of a 
 
 - **(a)** in a Family Court:
 
-- **(b)** in any other court, in which case references in those sections to the Family Court or Court must be read as references to that other court.
+- **(b)** in any other court, in which case references in those sections to the Family Court or court must be read as references to that other court.
 
 ## History
 
-- Section 22A: inserted, on 18 May 2009, by section 4 of the Adoption Amendment Act 2008 (2008 No 73).
+- Section 22A: inserted, on 18 May 2009, by section 4 of the Adoption Amendment Act 2008 (2008 No 73).
