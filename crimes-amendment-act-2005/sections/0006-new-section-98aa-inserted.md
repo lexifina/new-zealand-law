@@ -76,9 +76,9 @@ The principal Act is amended by inserting, after section 98, the following secti
 
 - **(4)** For the purposes of paragraphs (b) and (c) of subsection (3), *sexual exploitation*, in relation to a person, does not include the recording or transmission of an artistic or cultural performance or display honestly undertaken primarily for purposes other than the exposure of body parts for the sexual gratification of viewers.
 
-- **(5)** For the purposes of subsection (3)(b), *sexual exploitation*, in relation to a person, does not include the taking or transmission of images of the person's genitalia, anus, or breasts for the purpose of depicting a medical condition, or a surgical or medical technique, for the instruction or information of health professionals.
+- **(5)** For the purposes of subsection (3)﻿(b), *sexual exploitation*, in relation to a person, does not include the taking or transmission of images of the person's genitalia, anus, or breasts for the purpose of depicting a medical condition, or a surgical or medical technique, for the instruction or information of health professionals.
 
-- **(6)** For the purposes of subsection (3)(b), *sexual exploitation*, in relation to a person, does not include the taking or transmission of images of the person's genitalia, anus, or breasts if the images are honestly intended—
+- **(6)** For the purposes of subsection (3)﻿(b), *sexual exploitation*, in relation to a person, does not include the taking or transmission of images of the person's genitalia, anus, or breasts if the images are honestly intended—
 
   - **(a)** to provide medical or health education; or
 

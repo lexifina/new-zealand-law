@@ -98,7 +98,7 @@ There is no presumption of law that a person is incapable of sexual connection b
 
     - **(ii)** he or she is induced to consent to do an indecent act himself or herself.
 
-- **(5)** The kinds of threat referred to in subsections (3) and (4)(a) are—
+- **(5)** The kinds of threat referred to in subsections (3) and (4)﻿(a) are—
 
   - **(a)** a threat that the person making the threat or some other person will commit an offence that—
 
@@ -192,7 +192,7 @@ There is no presumption of law that a person is incapable of sexual connection b
 
   - **(b)** at the time of taking the action, he or she intends—
 
-    - **(i)** to take in respect of the young person an action that, if taken in New Zealand, would be an offence against this Part, or against any of paragraphs (a)(i), (d)(i), (e)(i), (f)(i), of section 98AA(1); or
+    - **(i)** to take in respect of the young person an action that, if taken in New Zealand, would be an offence against this Part, or against any of paragraphs (a)﻿(i), (d)﻿(i), (e)﻿(i), (f)﻿(i), of section 98AA(1); or
 
     - **(ii)** that the young person should do on him or her an act the doing of which would, if he or she permitted it to be done in New Zealand, be an offence against this Part on his or her part.
 

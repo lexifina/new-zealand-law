@@ -4,11 +4,11 @@
 
 ### Armed Forces Discipline Act 1971 (1971 No 53)
 
-Omit from section 131A(1)(a)(iv) the words inducing sexual connection by coercion and substitute the words sexual connection with consent induced by certain threats.
+Omit from section 131A(1)﻿(a)﻿(iv) the words inducing sexual connection by coercion and substitute the words sexual connection with consent induced by certain threats.
 
 ### Bail Act 2000 (2000 No 38)
 
-Repeal section 10(2)(a) and substitute:
+Repeal section 10(2)﻿(a) and substitute:
 
 - **(a)** section 128B (sexual violation):
 
@@ -195,7 +195,7 @@ Omit from Part 2 of Schedule 1A the item relating to section 208 of the Crimes A
 
 ### Extradition Act 1999 (1999 No 55)
 
-Omit from section 101A(2)(g) the expression section 101B, and substitute the words sections 101B and 101C.
+Omit from section 101A(2)﻿(g) the expression section 101B, and substitute the words sections 101B and 101C.
 
 Insert, after section 101B:
 
@@ -207,9 +207,11 @@ Insert, after section 101B:
 
   - **(b)** every offence against section 144A of the Crimes Act 1961 is deemed to be an offence described in any extradition treaty concluded before the commencement of section 10 of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5); and
 
-  - **(c)** every offence against section 23(1) of the Prostitution Reform Act 2003 is deemed to be an offence described in any extradition treaty concluded before the commencement of section 10 of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5).
+  - **(c)** every offence against section 23(1) of the Prostitution Reform Act 2003 is deemed to be an offence described in any extradition treaty concluded before the commencement of section 10 of the Crimes Amendment Act 2005 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5); and
 
-- **(2)** A person whose surrender is sought from New Zealand in respect of an act that amounts to an offence deemed by subsection (1) to be an offence described in an extradition treaty is liable to be surrendered in accordance with this Act and the applicable extradition treaty, whether the act occurred before or after the commencement of section 10 of the Crimes Amendment Act 2005.
+  - **(d)** every offence against section 27A of the Adoption Act 1955 is deemed to be an offence described in any extradition treaty concluded before the commencement of section 6 of the Adoption Amendment Act 2011 and for the time being in force between New Zealand and any foreign country that is a party to the protocol referred to in subsection (5).
+
+- **(2)** A person whose surrender is sought from New Zealand in respect of an act that amounts to an offence deemed by subsection (1) to be an offence described in an extradition treaty is liable to be surrendered in accordance with this Act and the applicable extradition treaty, whether the act occurred before or after the commencement referred to in subsection (1)﻿(a), (b), (c), or (d), as the case requires.
 
 - **(3)** Subsection (2) does not apply in respect of an act that, had it occurred within the jurisdiction of New Zealand, would not, at the time that it occurred, have constituted an offence under New Zealand law.
 
@@ -223,7 +225,7 @@ Insert, after section 101B:
 
   - **(b)** an extradition treaty is in force between New Zealand and the foreign country; and
 
-  - **(c)** the the protocol referred to in subsection (5) extends to the territory.
+  - **(c)** the protocol referred to in subsection (5) extends to the territory.
 
 ### Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49)
 
@@ -345,7 +347,7 @@ Repeal section 107B(2) and substitute:
 
 ### Summary Proceedings Act 1957 (1957 No 87)
 
-Omit from section 185B(1)(d) the words inducing sexual connection by coercion and substitute the words sexual connection with consent induced by certain threats.
+Omit from section 185B(1)﻿(d) the words inducing sexual connection by coercion and substitute the words sexual connection with consent induced by certain threats.
 
 Omit from Part 1 of Schedule 1 the items relating to sections 130 to 142 of the Crimes Act 1961 and substitute:
 
@@ -364,3 +366,7 @@ Omit from Part 1 of Schedule 1 the items relating to sections 130 to 142 of the 
 | 138(1) | Exploitative sexual connection with person with significant impairment |
 | 138(2) | Attempted exploitative sexual connection with person with significant impairment |
 | 138(4) | Exploitative indecent act with person with significant impairment |
+
+> Schedule 1: amended, on 17 August 2011, pursuant to section 8(2) of the Adoption Amendment Act 2011 (2011 No 60).
+
+> Schedule 1: amended, on 17 August 2011, pursuant to section 8(3) of the Adoption Amendment Act 2011 (2011 No 60).
