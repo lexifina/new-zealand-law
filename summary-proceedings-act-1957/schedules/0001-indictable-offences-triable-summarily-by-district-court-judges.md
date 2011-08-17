@@ -179,6 +179,7 @@
 
 | *Title of Act* |  | *Section of Act* |  | *Offence* |
 | --- | --- | --- | --- | --- |
+| Adoption Act 1955 |  | 27A |  | Inducing consent to an adoption |
 | Animal Welfare Act 1999 |  | 28 |  | Wilful ill-treatment of animals |
 |  |  | 28A |  | Reckless ill-treatment of animals |
 | Antarctica (Environmental Protection) Act 1994 |  | Part 2 |  | Mineral resource activities in Antarctica |
@@ -395,6 +396,8 @@
 | Trade Unions Act 1908 |  | 29 |  | Circulating false copies of rules, etc |
 | Trustee Companies Management Act 1975 |  | 20 |  | Destroying or altering records |
 | Veterinary Surgeons Act 1956 |  | 22 |  | Offences as to registration |
+
+> Schedule 1 Part 2: amended, on 17 August 2011, by section 7(2) of the Adoption Amendment Act 2011 (2011 No 60).
 
 > Schedule 1 Part 2: amended, on 1 July 2011, by section 50 of the Financial Advisers Amendment Act 2010 (2010 No 40).
 
