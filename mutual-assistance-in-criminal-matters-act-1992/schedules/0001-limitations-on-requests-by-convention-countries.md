@@ -137,7 +137,10 @@
 |  | 10 |  | training prospective mercenary |
 |  | 11 |  | training mercenary |
 |  | 12 |  | mercenary taking part in hostilities or concerted act of violence |
-| 29The Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, adopted by the General Assembly of the United Nations at New York on 25 May 2000 |  | An offence—aagainst any of the following sections of the Films, Videos, and Publications Classification Act 1993:*section**subject matter*124(1)knowingly making or supplying objectionable publications, etc127(4)knowing exhibition to persons under 18129(3)knowing distribution of objectionable publication in public place131A(1)knowingly having possession of objectionable publication; and |  |
+| 29The Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography, adopted by the General Assembly of the United Nations at New York on 25 May 2000 |  | An offence against the following section of the Adoption Act 1955: |  |
+|  | *section* |  | *subject matter* |
+|  | 27A |  | Offence to induce consent |
+|  | An offence—aagainst any of the following sections of the Films, Videos, and Publications Classification Act 1993:*section**subject matter*124(1)knowingly making or supplying objectionable publications, etc127(4)knowing exhibition to persons under 18129(3)knowing distribution of objectionable publication in public place131A(1)knowingly having possession of objectionable publication; and |  |  |
 | *section* |  | *subject matter* |  |
 | 124(1) |  | knowingly making or supplying objectionable publications, etc |  |
 | 127(4) |  | knowing exhibition to persons under 18 |  |
@@ -169,6 +172,8 @@
 > Schedule 1 item 28: added, on 22 October 2004, by section 23 of the Mercenary Activities (Prohibition) Act 2004 (2004 No 69).
 
 > Schedule 1 item 29: added, on 22 February 2005, by section 45 of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+
+> Schedule 1 item 29: amended, on 17 August 2011, by section 9 of the Adoption Amendment Act 2011 (2011 No 60).
 
 > Schedule 1 item 30: added, on 20 November 2007, by section 48(2) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 
