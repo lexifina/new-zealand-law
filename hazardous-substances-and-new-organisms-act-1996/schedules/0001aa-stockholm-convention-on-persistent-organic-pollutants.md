@@ -637,7 +637,7 @@ IN WITNESS WHEREOF the undersigned, being duly authorized to that effect, have s
 
 Done at Stockholm on this twenty-second day of May, two thousand and one.
 
-### A: Elimination
+### Annex A: Elimination
 
 ### Part I
 
@@ -645,22 +645,40 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | --- | --- | --- |
 | Aldrin*CAS No: 309-00-2 | Production | None |
 | Use | Local ectoparasiticideInsecticide |  |
+| Alpha hexachlorocyclohexane*CAS No: 319-84-6 | Production | None |
+| Use | None |  |
+| Beta hexachlorocyclohexane*CAS No: 319-85-7 | Production | None |
+| Use | None |  |
 | Chlordane*CAS No: 57-74-9 | Production | As allowed for the Parties listed in the Register |
 | Use | Local ectoparasiticideInsecticideTermiticideTermiticide in buildings and damsTermiticide in roadsAdditive in plywood adhesives |  |
+| Chlordecone*CAS No: 143-50-0 | Production | None |
+| Use | None |  |
 | Dieldrin*CAS No: 60-57-1 | Production | None |
 | Use | In agricultural operations |  |
 | Endrin*CAS No: 72-20-8 | Production | None |
 | Use | None |  |
 | Heptachlor*CAS No: 76-44-8 | Production | None |
 | Use | TermiticideTermiticide in structures of housesTermiticide (subterranean)Wood treatmentIn use in underground cable boxes |  |
+| Hexabromobiphenyl*CAS No: 36355-01-8 | Production | None |
+| Use | None |  |
+| Hexabromodiphenyl ether* andheptabromodiphenyl ether* | Production | None |
+| Use | Articles in accordance with the provisions of Part IV of this Annex |  |
 | HexachlorobenzeneCAS No: 118-74-1 | Production | As allowed for the Parties listed in the Register |
 | Use | IntermediateSolvent in pesticideClosed system site limited intermediate |  |
+| Lindane*CAS No: 58-89-9 | Production | None |
+| Use | Human health pharmaceutical for control of head lice and scabies as second line treatment |  |
 | Mirex*CAS No: 2385-85-5 | Production | As allowed for the Parties listed in the Register |
 | Use | Termiticide |  |
-| Toxaphene*CAS No: 8001-35-2 | Production | None |
+| Pentachlorobenzene*CAS No: 608-93-5 | Production | None |
 | Use | None |  |
 | Polychlorinated Biphenyls (PCB)* | Production | None |
 | Use | Articles in use in accordance with the provisions of Part II of this Annex |  |
+| Technical endosulfan*CAS No: 115-29-7 and its related isomers* CAS No: 959-98-8 and CAS No: 33213-65-9 | Production | As allowed for the parties listed in the Register of Specific Exemptions |
+| Use | Crop-pest complexes as listed in accordance with the provisions of Part VI of this Annex |  |
+| Tetrabromodiphenyl ether* andpentabromodiphenyl ether* | Production | None |
+| Use | Articles in accordance with the provisions of Part IV of this Annex |  |
+| Toxaphene*CAS No: 8001-35-2 | Production | None |
+| Use | None |  |
 
 *Notes*:
 
@@ -679,7 +697,15 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
   Such production and use shall cease after a ten-year period, unless the Party concerned submits a new notification to the Secretariat, in which case the period will be extended for an additional ten years unless the Conference of the Parties, after a review of the production and use decides otherwise.
   The notification procedure can be repeated;
 
-- **(iv)** All the specific exemptions in this Annex may be exercised by Parties that have registered exemptions in respect of them in accordance with Article 4 with the exception of the use of polychlorinated biphenyls in articles in use in accordance with the provisions of Part II of this Annex, which may be exercised by all Parties.
+- **(iv)** All the specific exemptions in this Annex may be exercised by Parties that have registered exemptions in respect of them in accordance with Article 4 with the exception of the use of polychlorinated biphenyls in articles in use in accordance with the provisions of Part II, and the use of hexabromodiphenyl ether and heptabromodiphenyl ether in accordance with the provisions of Part IV, and the use of tetrabromodiphenyl ether and pentabromodiphenyl ether in accordance with the provisions of Part V of this Annex, which may be exercised by all Parties;
+
+- **(v)** Technical endosulfan (CAS No:115-29-7), its related isomers (CAS No: 959-98-8 and CAS No: 33213-65-9) and endosulfan sulfate (CAS No: 1031-07-8) were assessed and identified as persistent organic pollutants.
+
+> Schedule 1AA Annex A Part I table: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule 1AA Annex A Part I note (iv): substituted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+> Schedule A Annex A Part I note (v): added, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
 ### Part II: Polychlorinated biphenyls
 
@@ -714,16 +740,96 @@ Each Party shall:
 - **(h)** The reports described in subparagraph (g) shall, as appropriate, be considered by the Conference of the Parties in its reviews relating to polychlorinated biphenyls.
   The Conference of the Parties shall review progress towards elimination of polychlorinated biphenyls at five year intervals or other period, as appropriate, taking into account such reports.
 
-### B: Restriction
+### Part III: Definitions
+
+> Schedule 1AA Annex A Part III: added, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+For the purpose of this Annex:
+
+- **(a)** Hexabromodiphenyl ether and heptabromodiphenyl ether mean 2,2′,4,4′,5,5′-hexabromodiphenyl ether (BDE-153, CAS No: 68631-49-2), 2,2′,4,4′,5,6′-hexabromodiphenyl ether (BDE-154, CAS No: 207122-15-4), 2,2′,3,3′,4,5′,6-heptabromodiphenyl ether (BDE-175, CAS No: 446255-22-7), 2,2′,3,4,4′,5′,6-heptabromodiphenyl ether (BDE-183, CAS No: 207122-16-5) and other hexa- and heptabromodiphenyl ethers present in commercial octabromodiphenyl ether.
+
+- **(b)** Tetrabromodiphenyl ether and pentabromodiphenyl ether means 2,2′,4,4′-tetrabromodiphenyl ether (BDE-47, CAS No: 5436-43-1) and 2,2′,4,4′,5-pentabromodiphenyl ether (BDE-99, CAS No: 60348-60-9) and other tetra- and pentabromodiphenyl ethers present in commercial pentabromodiphenyl ether.
+
+### Part IV: Hexabromodiphenyl ether and heptabromodiphenyl ether
+
+> Schedule 1AA Annex A Part IV: added, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+## 1.
+
+A Party may allow recycling of articles that contain or may contain hexabromodiphenyl ether and heptabromodiphenyl ether, and the use and final disposal of articles manufactured from recycled materials that contain or may contain hexabromodiphenyl ether and heptabromodiphenyl ether, provided that:
+
+- **(a)** The recycling and final disposal is carried out in an environmentally sound manner and does not lead to recovery of hexabromodiphenyl ether and heptabromodiphenyl ether for the purpose of their reuse;
+
+- **(b)** The Party takes steps to prevent exports of such articles that contain levels/concentrations of hexabromodiphenyl ether and heptabromodiphenyl ether exceeding those permitted for the sale, use, import or manufacture of those articles within the territory of the Party; and
+
+- **(c)** The Party has notified the Secretariat of its intention to make use of this exemption.
+
+## 2.
+
+At its sixth ordinary meeting and at every second ordinary meeting thereafter the Conference of the Parties shall evaluate the progress that Parties have made towards achieving their ultimate objective of elimination of hexabromodiphenyl ether and heptabromodiphenyl ether contained in articles and review the continued need for this specific exemption.
+This specific exemption shall in any case expire at the latest in 2030.
+
+### Part V: Tetrabromodiphenyl ether and pentabromodiphenyl ether
+
+> Schedule 1AA Annex A Part V: added, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+## 1.
+
+A Party may allow recycling of articles that contain or may contain tetrabromodiphenyl ether and pentabromodiphenyl ether, and the use and final disposal of articles manufactured from recycled materials that contain or may contain tetrabromodiphenyl ether and pentabromodiphenyl ether, provided that:
+
+- **(a)** The recycling and final disposal is carried out in an environmentally sound manner and does not lead to recovery of tetrabromodiphenyl ether and pentabromodiphenyl ether for the purpose of their reuse;
+
+- **(b)** The Party does not allow this exemption to lead to the export of articles containing levels/concentrations of tetrabromodiphenyl ether and pentabromodiphenyl ether that exceed those permitted to be sold within the territory of the Party; and
+
+- **(c)** The Party has notified the Secretariat of its intention to make use of this exemption.
+
+## 2.
+
+At its sixth ordinary meeting and at every second ordinary meeting thereafter the Conference of the Parties shall evaluate the progress that Parties have made towards achieving their ultimate objective of elimination of tetrabromodiphenyl ether and pentabromodiphenyl ether contained in articles and review the continued need for this specific exemption.
+This specific exemption shall in any case expire at the latest in 2030.
+
+### Part VI: Technical endosulfan and its related isomers (endosulfan)
+
+> Schedule 1AA Annex A Part VI: added, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+The production and use of endosulfan shall be eliminated except for parties that have notified the Secretariat of their intention to produce and/or use it in accordance with Article 4 of the Convention.
+Specific exemptions may be available for the use of endosulfan for the following crop-pest complexes:
+
+| *Crop* |  | *Pest* |
+| --- | --- | --- |
+| Cotton |  | Cotton bollworms, pink bollworm, aphids, jassids, whiteflies, thrips, leafroller |
+| Jute |  | Bihar hairy caterpillar, yellow mite |
+| Coffee |  | Berry borer, stem borer |
+| Tea |  | Aphids, caterpillars, tea mosquito bugs, mealybugs, scale insects, thrips, flushworm, smaller green leaf hopper, tea geometrid |
+| Tobacco |  | Oriental tobacco bud worm, aphids |
+| Cow peas, beans, tomato |  | Whiteflies, aphids, leaf miner |
+| Okra, tomato, eggplant |  | Fruit and shoot borer, diamondback moth, aphids, jassids |
+| Onion, potato, chillies |  | Aphids, jassids |
+| Apple |  | Yellow aphids |
+| Mango |  | Hopper, fruit fly |
+| Gram, arhar |  | Aphids, caterpillars, pod borer, pea semilooper |
+| Maize |  | Aphids, stem borer, pink borer |
+| Paddy/rice |  | White jassids, stem borer, gall midge, rice hispa |
+| Wheat |  | Aphids, termites, pink borer |
+| Groundnuts |  | Aphids |
+| Mustard |  | Aphids, gall midge |
+
+### Annex B: Restriction
 
 ### Part I
 
-| Chemical | Activity | Acceptable purpose or specific exemption |
-| --- | --- | --- |
-| DDT(1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)CAS No: 50-29-3 | Production | *Acceptable purpose*:Disease vector control use in accordance with Part II of this Annex |
-| *Specific exemption*:Intermediate in production of dicofolIntermediate |  |  |
-| Use | *Acceptable purpose*:Disease vector control in accordance with Part II of this Annex |  |
-| *Specific exemption*:Production of dicofolIntermediate |  |  |
+| *Chemical* |  | *Activity* |  | *Acceptable purpose or specific exemption* |  |
+| --- | --- | --- | --- | --- | --- |
+| DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)CAS NO: 50-29-3 |  | Production |  | *Acceptable purpose*:Disease vector control use in accordance with Part II of this Annex |  |
+|  |  |  |  | *Specific exemption*:Intermediate in production of dicofolIntermediate |  |
+|  |  | Use |  | *Acceptable purpose*:Disease vector control in accordance with Part II of this Annex |  |
+|  |  |  |  | *Specific exemption*:Production of dicofolIntermediate |  |
+| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its saltsa and perfluorooctane sulfonyl fluoride (CAS No: 307-35-7) |  | Production |  | *Acceptable purpose*:In accordance with Part III of this Annex, production of other chemicals to be used solely for the uses below. Production for uses listed below. |  |
+|  |  |  |  |  |  |
+| aFor example: potassium perfluorooctane sulfonate (CAS No: 2795-39-3); lithium perfluorooctane sulfonate (CAS No: 29457-72-5); ammonium perfluorooctane sulfonate (CAS No: 29081-56-9); diethanolammonium perfluorooctane sulfonate (CAS No: 70225-14-8); tetraethylammonium perfluorooctane sulfonate (CAS No: 56773-42-3); didecyldimethylammonium perfluorooctane sulfonate (CAS No: 251099-16-8) |  |  |  | *Specific exemption*:As allowed for Parties listed in the Register |  |
+|  | Use |  | *Acceptable purpose*:In accordance with Part III of this Annex for the following acceptable purposes, or as an intermediate in the production of chemicals with the following acceptable purposes:Photo-imagingPhoto-resist and anti-reflective coatings for semi-conductorsEtching agent for compound semi-conductors and ceramic filtersAviation hydraulic fluidsMetal plating (hard metal plating) only in closed-loop systemsCertain medical devices (such as ethylene tetrafluoroethylene copolymer (ETFE) layers and radio-opaque ETFE production, in-vitro diagnostic medical devices, and CCD colour filters)Fire-fighting foamInsect baits for control of leaf-cutting ants from *Atta spp.* and *Acromyrmex spp.* |  |  |
+|  |  |  |  | *Specific exemption*:For the following specific uses, or as an intermediate in the production of chemicals with the following specific uses:Photo masks in the semiconductor and liquid crystal display (LCD) industriesMetal plating (hard metal plating)Metal plating (decorative plating)Electric and electronic parts for some colour printers and colour copy machinesInsecticides for control of red imported fire ants and termitesChemically driven oil productionCarpetsLeather and apparelTextiles and upholsteryPaper and packagingCoatings and coating additivesRubber and plastics |  |
+|  |  |  |  |  |  |
 
 *Notes*:
 
@@ -743,6 +849,8 @@ Each Party shall:
   The notification procedure can be repeated;
 
 - **(iv)** All the specific exemptions in this Annex may be exercised by Parties that have registered in respect of them in accordance with Article 4.
+
+> Schedule 1AA Annex B Part I table: substituted, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
 ### Part II: DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)
 
@@ -783,7 +891,67 @@ Each Party shall:
 - **(7.)** A Party may, at any time, withdraw its name from the DDT Registry upon written notification to the Secretariat.
   The withdrawal shall take effect on the date specified in the notification.
 
-### C: Unintentional production
+### Part III: Perfluorooctane sulfonic acid, its salts and perfluorooctane sulfonyl fluoride
+
+> Schedule 1AA Annex B Part III: added, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
+## 1.
+
+The production and use of perfluorooctane sulfonic acid (PFOS), its salts and perfluorooctane sulfonyl fluoride (PFOSF) shall be eliminated by all Parties except as provided in Part I of this Annex for Parties that have notified the Secretariat of their intention to produce and/or use them for acceptable purposes.
+A Register of Acceptable Purposes is hereby established and shall be available to the public.
+The Secretariat shall maintain the Register of Acceptable Purposes.
+In the event that a Party not listed in the Register determines that it requires the use of PFOS, its salts or PFOSF for the acceptable purposes listed in Part I of this Annex it shall notify the Secretariat as soon as possible in order to have its name added forthwith to the Register.
+
+## 2.
+
+Parties that produce and/or use these chemicals shall take into account, as appropriate, guidance such as that given in the relevant parts of the general guidance on best available techniques and best environmental practices given in Part V of Annex C of the Convention.
+
+## 3.
+
+Every four years, each Party that uses and/or produces these chemicals shall report on progress made to eliminate PFOS, its salts and PFOSF and submit information on such progress to the Conference of the Parties pursuant to and in the process of reporting under Article 15 of the Convention.
+
+## 4.
+
+With the goal of reducing and ultimately eliminating the production and/or use of these chemicals, the Conference of the Parties shall encourage:
+
+- **(a)** Each Party using these chemicals to take action to phase out uses when suitable alternatives substances or methods are available;
+
+- **(b)** Each Party using and/or producing these chemicals to develop and implement an action plan as part of the implementation plan specified in Article 7 of the Convention;
+
+- **(c)** The Parties, within their capabilities, to promote research on and development of safe alternative chemical and non-chemical products and processes, methods and strategies for Parties using these chemicals, relevant to the conditions of those Parties.
+  Factors to be promoted when considering alternatives or combinations of alternatives shall include the human health risks and environmental implications of such alternatives.
+
+## 5.
+
+The Conference of the Parties shall evaluate the continued need for these chemicals for the various acceptable purposes and specific exemptions on the basis of available scientific, technical, environmental and economic information, including:
+
+- **(a)** Information provided in the reports described in paragraph 3;
+
+- **(b)** Information on the production and use of these chemicals;
+
+- **(c)** Information on the availability, suitability and implementation of alternatives to these chemicals;
+
+- **(d)** Information on progress in building the capacity of countries to transfer safely to reliance on such alternatives.
+
+## 6.
+
+The evaluation referred to in the preceding paragraph shall take place no later than in 2015 and every four years thereafter, in conjunction with a regular meeting of the Conference of the Parties.
+
+## 7.
+
+Due to the complexity of the use and the many sectors of society involved in the use of these chemicals, there might be other uses of these chemicals of which countries are not presently aware.
+Parties which become aware of other uses are encouraged to inform the Secretariat as soon as possible.
+
+## 8.
+
+A Party may, at any time, withdraw its name from the Register of acceptable purposes upon written notification to the Secretariat.
+The withdrawal shall take effect on the date specified in the notification.
+
+## 9.
+
+The provisions of note (iii) of Part I of Annex B shall not apply to these chemicals.
+
+### Annex C: Unintentional production
 
 ### Part I: Persistent organic pollutants subject to the requirements of Article 5
 
@@ -791,11 +959,13 @@ This Annex applies to the following persistent organic pollutants when formed an
 
 | Chemical |
 | --- |
-| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)Hexachlorobenzene (HCB) (CAS No: 118-74-1)Polychlorinated biphenyls (PCB) |
+| Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF)Hexachlorobenzene (HCB) (CAS No: 118-74-1)Pentachlorobenzene (PeCB) (CAS No: 608-93-5)Polychlorinated biphenyls (PCB) |
+
+> Schedule 1AA Annex C Part I table: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
 ### Part II: Source categories
 
-Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polychlorinated biphenyls are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions.
+Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans are unintentionally formed and released from thermal processes involving organic matter and chlorine as a result of incomplete combustion or chemical reactions.
 The following industrial source categories have the potential for comparatively high formation and release of these chemicals to the environment:
 
 - **(a)** Waste incinerators, including co-incinerators of municipal, hazardous or medical waste or of sewage sludge;
@@ -814,9 +984,11 @@ The following industrial source categories have the potential for comparatively 
 
   - **(iv)** Secondary zinc production.
 
+> Schedule 1AA Annex C Part II: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+
 ### Part III: Source categories
 
-Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polychlorinated biphenyls may also be unintentionally formed and released from the following source categories, including:
+Hexachlorobenzene, pentachlorobenzene, polychlorinated biphenyls, and polychlorinated dibenzo-p-dioxins and dibenzofurans may also be unintentionally formed and released from the following source categories, including:
 
 - **(a)** Open burning of waste, including burning of landfill sites;
 
@@ -843,6 +1015,8 @@ Polychlorinated dibenzo-p-dioxins and dibenzofurans, hexachlorobenzene and polyc
 - **(l)** Smouldering of copper cables;
 
 - **(m)** Waste oil refineries.
+
+> Schedule 1AA Annex C Part III: amended, on 18 August 2011, by clause 3 of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
 
 ### Part IV: Definitions
 
@@ -924,7 +1098,7 @@ In determining best available techniques, special consideration should be given,
 
 The Conference of the Parties may develop guidance with regard to best environmental practices.
 
-### D: Information requirements and screening criteria
+### Annex D: Information requirements and screening criteria
 
 - **(1.)** A Party submitting a proposal to list a chemical in Annexes A, B and/or C shall identify the chemical in the manner described in subparagraph (a) and provide the information on the chemical, and its transformation products where relevant, relating to the screening criteria set out in subparagraphs (b) to (e):
 
@@ -968,7 +1142,7 @@ The Conference of the Parties may develop guidance with regard to best environme
 - **(3.)** The proposing Party shall, to the extent possible and taking into account its capabilities, provide additional information to support the review of the proposal referred to in paragraph 6 of Article 8.
   In developing such a proposal, a Party may draw on technical expertise from any source.
 
-### E: Information requirements for the risk profile
+### Annex E: Information requirements for the risk profile
 
 The purpose of the review is to evaluate whether the chemical is likely, as a result of its long-range environmental transport, to lead to significant adverse human health and/or environmental effects, such that global action is warranted.
 For this purpose, a risk profile shall be developed that further elaborates on, and evaluates, the information referred to in Annex D and includes, as far as possible, the following types of information:
@@ -994,7 +1168,7 @@ For this purpose, a risk profile shall be developed that further elaborates on, 
 
 - **(g)** Status of the chemical under international conventions.
 
-### F: Information on socio-economic considerations
+### Annex F: Information on socio-economic considerations
 
 An evaluation should be undertaken regarding possible control measures for chemicals under consideration for inclusion in this Convention, encompassing the full range of options, including management and elimination.
 For this purpose, relevant information should be provided relating to socio-economic considerations associated with possible control measures to enable a decision to be taken by the Conference of the Parties.
