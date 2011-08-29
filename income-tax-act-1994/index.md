@@ -42,9 +42,21 @@
 
 > Section CB 12(1D): inserted (with effect on 1 October 2001), on 6 October 2009, by section 847(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Section CB 17: inserted (with effect on 1 April 1995), on 29 August 2011, by section 219 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 > Section CG 15(2B): inserted (with effect from 1 April 1995), on 19 December 2007, by section 284(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Section CI 1(o)(vb): inserted (with effect on 1 October 2001), on 6 October 2009, by section 848(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Part D Subpart B heading: substituted (with effect on 1 April 1997), on 29 August 2011, by section 220 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Section DB 2: added (with effect on 1 April 1997), on 29 August 2011 (applying for the 1997–98 and later income years but only in relation to an amount of interest imposed under Part 7 of the Tax Administration Act 1994 that the person has treated as a deduction in a return of income that they have furnished on or before 24 November 2010 and in a notice of proposed adjustment that is issued on or before 24 November 2010), by section 221(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Section DL 1(16): added (with effect on 1 April 1995), on 29 August 2011, by section 222 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Section DL 1(17): added (with effect on 1 April 1995), on 29 August 2011, by section 222 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Section DL 1(18): added (with effect on 1 April 1995), on 29 August 2011, by section 222 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Section ED 4(3): amended (with effect on 1 January 2005), on 21 December 2010, by section 184 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
