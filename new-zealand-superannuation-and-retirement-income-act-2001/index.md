@@ -137,6 +137,8 @@
 
 > Heading: repealed, on 25 January 2005, pursuant to section 200 of the Crown Entities Act 2004 (2004 No 115).
 
+> Heading: repealed (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), pursuant to section 209 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 
 *Political commitment to New Zealand superannuation*
 
@@ -150,7 +152,7 @@
 
 *Taxation*
 
-- [Section 76: Taxation of Fund and Guardians](sections/0076-taxation-of-fund-and-guardians.md)
+- [Section 76: Taxation of Fund and Guardians](sections/0076-taxation-of-fund-and-guardians.md) *(repealed)*
 
 *Consequential amendments and revocation*
 
