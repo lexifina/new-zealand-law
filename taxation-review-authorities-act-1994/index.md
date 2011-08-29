@@ -24,7 +24,7 @@
 - [Section 12: Officers to maintain secrecy](sections/0012-officers-to-maintain-secrecy.md)
 - [Section 13: Functions of an Authority](sections/0013-functions-of-an-authority.md)
 - [Section 13A: General jurisdiction of Authorities](sections/0013a-general-jurisdiction-of-authorities.md)
-- [Section 13B: Small claims jurisdiction of Authorities](sections/0013b-small-claims-jurisdiction-of-authorities.md)
+- [Section 13B: Small claims jurisdiction of Authorities](sections/0013b-small-claims-jurisdiction-of-authorities.md) *(repealed)*
 - [Section 14: Seal](sections/0014-seal.md)
 - [Section 15: An Authority to be a commission of inquiry](sections/0015-an-authority-to-be-a-commission-of-inquiry.md)
 
