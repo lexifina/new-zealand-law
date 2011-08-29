@@ -34,7 +34,9 @@
 
     - **(vi)** portfolio investor allocated income:
 
-    - **(vii)** distributions from superannuation funds.
+    - **(vii)** distributions from superannuation funds:
+
+    - **(viii)** an amount of income under section CW 4 (Annuities under life insurance policies) or CX 34 (Superannuation fund deriving amount from life insurance policy).
 
 ### Entity shareholding investment requirement
 
@@ -100,6 +102,7 @@
 - Section HL 10(2)(b)(v): amended, on 1 October 2007, by section 20(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 10(2)(b)(vi): added, on 1 October 2007, by section 20(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 10(2)(b)(vii): added, on 1 October 2007, by section 20(2) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 10(2)(b)(viii): added (with effect on 1 October 2007), on 29 August 2011, by section 203 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HL 10(3)(a): substituted, on 1 October 2007, by section 20(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 10(3)(b): substituted, on 1 October 2007, by section 20(3) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 10(4): amended (with effect from 1 October 2007), on 19 December 2007, by section 113(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

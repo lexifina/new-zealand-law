@@ -74,7 +74,15 @@
 
 - **(12)** **Rebates** is the amount of rebates of fees paid or credited by the entity to the account of the investor as a member of the portfolio investor class on the day in the portfolio allocation period.
 
-*Defined in this Act: amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity, tax year*
+### Determining investors' prescribed investor rate
+
+- **(13)** For the purposes of determining the item *rate* in subsection (9), the taxable income of the investor does not include an amount that—
+
+  - **(a)** arises because their portfolio investor rate is lower than their prescribed investor rate; and
+
+  - **(b)** is treated as taxable income because section CX 44D (Portfolio investor allocated income and distributions of income by portfolio investment entities) does not apply.
+
+*Defined in this Act: amount, investor, portfolio allocation period, portfolio class taxable income, portfolio investor class, portfolio investor interest fraction, portfolio investor rate, portfolio tax rate entity, prescribed investor rate, tax year, taxable income*
 
 ## History
 
@@ -94,3 +102,7 @@
 - Section HL 20(11): added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12) heading: added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section HL 20(12): added, on 1 October 2007, by section 27(7) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section HL 20(13) heading:added, (with effect on 1 October 2007), on 29 August 2011, by section 204(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HL 20(13): added (with effect on 1 October 2007), on 29 August 2011, by section 204(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HL 20 list of defined terms *prescribed investor rate*: inserted (with effect on 1 October 2007), on 29 August 2011, by section 204(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HL 20 list of defined terms *taxable income*: inserted (with effect on 1 October 2007), on 29 August 2011, by section 204(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -20,6 +20,8 @@
 
   - **(e)** the amount of an imputation credit attached to a dividend that is paid to the Maori authority during the imputation year:
 
+  - **(eb)** the amount of an imputation credit attributed to it during the imputation year under section HL 27(7)(b):
+
   - **(f)** the amount of any dividend withholding payment credit attached to a dividend paid to the Maori authority during the imputation year at a time when the Maori authority is not a dividend withholding payment account company:
 
   - **(g)** an amount equal to any amount of a debit arising to the Maori authority credit account under section MK 5(1)(h) (which relates to debits arising in respect of Maori authority credits determined to have been the subject of an arrangement to obtain a tax advantage), to the extent that it is subsequently established that the relevant Maori authority credit should not have been determined to be the subject of such an arrangement:
@@ -34,6 +36,8 @@
 
   - **(c)** in the case of a credit referred to in subsection (1)(e) and (f), on the date the relevant dividend is paid:
 
+  - **(cb)** in the case of a credit referred to in subsection (1)(eb), on the day the amount is attributed:
+
   - **(d)** in the case of a credit referred to in subsection (1)(g), on the date that the relevant debit arose under section MK 5(2)(h):
 
   - **(e)** in the case of a credit referred to in subsection (1)(h), on the date that the resident withholding tax is deducted from the resident withholding income.
@@ -41,3 +45,5 @@
 ## History
 
 - Section MK 4(1)(b): amended, on 1 October 2007, by section 160(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section MK 4(1)(eb): inserted (with effect on 1 October 2007), on 29 August 2011, by section 205(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section MK 4(2)(cb): inserted (with effect on 1 October 2007), on 29 August 2011, by section 205(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

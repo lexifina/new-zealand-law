@@ -130,13 +130,17 @@
 
   - **(a)** the requirements of that continuity provision would not have been satisfied but for the application, in the case of any 1 or more voting or market value interests in the company and any period or periods of time, of either or both of subsections (5) and (6); and
 
-  - **(b)** the failure, but for that application, to meet those requirements was not by reason only of—
+  - **(b)** the failure, but for that concessionary application, to meet the requirements would have occurred in the absence of transactions of the following types:
 
-    - **(i)** the sale of shares in a company in the ordinary course of trading on a recognised exchange between persons; or
+    - **(i)** the sale of shares in a company in the ordinary course of trading on a recognised exchange between persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 10%, calculated before the application of sections OD 3(3)(d) and OD 4(3)(d):
 
-    - **(ii)** the redemption or other cancellation of shares in a company which is a unit trust that falls within any of paragraphs (a), (b), and (c) of the definition of the term *widely-held trust* in section OB 1, held by persons; or
+    - **(ii)** the redemption or other cancellation of shares in a company which is a unit trust that falls within any of paragraphs (a), (b), and (c) of the definition of the term **widely-held trust** in section OB 1, held by persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 10% calculated before the application of sections OD 3(3)(d) and OD 4(3)(d):
 
-    - **(iii)** the redemption or other cancellation of shares in a company which is a unit trust that falls within any of paragraphs (a), (b), and (c) of the definition of the term *widely-held trust* in section OB 1, which were acquired by the manager or trustee of the unit trust in the ordinary course of the manager's or trustee's activities in respect of the unit trust from persons—
+    - **(iii)** the redemption or other cancellation of shares in a company which is a unit trust that falls within any of paragraphs (a), (b), and (c) of the definition of the term **widely-held trust** in section OB 1, which were acquired by the manager or trustee of the unit trust in the ordinary course of the manager's or trustee's activities in respect of the unit trust from persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 10% calculated before the application of sections OD 3(3)(d) and OD 4(3)(d):
+
+    - **(iv)** the transfer of shares in a company other than in the ordinary course of trading on a recognised exchange between persons, each of which is not a company associated with the company and has a direct voting interest or direct market value interest of less than 5%, calculated before the application of sections OD 3(3)(d) and OD 4(3)(d):
+
+    - **(v)** the issue, redemption, or cancellation by a company, or the transfer to or from the company, or the transfer to an employee of the company from a trustee of a trust with no beneficiary other than the company and the company's employees, of shares in the company, or options over shares in the company, that in total for the company's income year would be a direct voting interest or direct market value interest of less than 5% if held by a single person; and
 
   whose direct voting interests or direct market value interests in the company or unit trust were at all relevant times interests to which subsection (5) applied; and
 
@@ -158,5 +162,6 @@
 
 ## History
 
-- Subsection (6F) was amended, as from 1 April 2005, by section 156(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting sections OD 3(3)(d), OD 4(3)(d), and OD 9 for sections OD 3(3)(b) and OD 4(3)(b) and (d). *See* section 156(2) and 156(3) of that Act as to the application of this amendment for a person as from the 2005–06 income year.
+- Subsection (6F) was amended, as from 1 April 2005, by section 156(1) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section OD 5(8)(b): substituted (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by section 206(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Subsection (10) was repealed, as from 3 April 2006, by section 195 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).

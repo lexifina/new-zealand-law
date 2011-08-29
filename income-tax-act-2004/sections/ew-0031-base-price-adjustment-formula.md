@@ -16,7 +16,7 @@
 ### Negative base price adjustment
 
 - **(4)** A base price adjustment, if negative, is expenditure incurred by the person in the income year for which the calculation is made.
-  The person is allowed a deduction for the expenditure under section DB 9 (Negative base price adjustment).
+  The person is allowed a deduction for the expenditure under sections DB 6 to DB 8 (which relate to deductions for interest) or, if none of those sections applies, under section DB 9 (Negative base price adjustment).
 
 ### Formula
 
@@ -67,6 +67,7 @@
 
 ## History
 
+- Section EW 31(4): amended (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by section 201(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 31(7): amended (with effect on 1 April 2007), on 6 October 2009, by section 789(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended (with effect on 1 April 2007), on 6 October 2009, by section 789(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended (with effect from 1 April 2007), on 19 December 2007, by section 73(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -460,6 +460,7 @@
 *Income from business or trade-like activities*
 
 - [Section CW 1: Forestry companies established by Crown, Maori owners, and holding companies buying land with standing timber from founders](sections/cw-0001-forestry-companies-established-by-crown-maori-owners-and-holding-compa.md)
+- [Section CW 1B: Treaty of Waitangi claim settlements: rights to take timber](sections/cw-0001b-treaty-of-waitangi-claim-settlements-rights-to-take-timber.md)
 - [Section CW 2: Forestry encouragement agreements](sections/cw-0002-forestry-encouragement-agreements.md)
 - [Section CW 3: Forestry companies and Maori investment companies](sections/cw-0003-forestry-companies-and-maori-investment-companies.md)
 - [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md) *(repealed)*
@@ -725,6 +726,8 @@
 
 #### Subpart DB: Specific rules for expenditure types
 
+> Heading: substituted (with effect on 1 April 2005), on 29 August 2011, by section 193 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 > This heading was inserted, as from 1 July 2006, by section 41 Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 > Heading: inserted, on 1 October 2007, by section 21 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -736,11 +739,12 @@
 > Heading: added, on 26 September 2008, by section 61 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
-*Taxes*
+*Taxes and other amounts*
 
 - [Section DB 1: Taxes, other than GST, and penalties](sections/db-0001-taxes-other-than-gst-and-penalties.md)
 - [Section DB 2: GST](sections/db-0002-gst.md)
 - [Section DB 3: Determining tax liabilities](sections/db-0003-determining-tax-liabilities.md)
+- [Section DB 3B: Use of money interest](sections/db-0003b-use-of-money-interest.md)
 - [Section DB 4: Chatham Islands dues](sections/db-0004-chatham-islands-dues.md)
 
 *Financing costs*
@@ -963,6 +967,7 @@
 - [Section DP 6: Land contouring: no deduction](sections/dp-0006-land-contouring-no-deduction.md)
 - [Section DP 7: Forestry business on land bought from Crown, Maori owners, or holding company: no deduction](sections/dp-0007-forestry-business-on-land-bought-from-crown-maori-owners-or-holding-co.md)
 - [Section DP 8: Cost of acquiring timber: forestry business on land bought from Crown, Maori owners, or holding company](sections/dp-0008-cost-of-acquiring-timber-forestry-business-on-land-bought-from-crown-m.md)
+- [Section DP 8B: Treaty of Waitangi claim settlements: rights to take timber](sections/dp-0008b-treaty-of-waitangi-claim-settlements-rights-to-take-timber.md)
 - [Section DP 9: Cost of acquiring timber or right to take timber: other cases](sections/dp-0009-cost-of-acquiring-timber-or-right-to-take-timber-other-cases.md)
 - [Section DP 10: Cost of timber](sections/dp-0010-cost-of-timber.md)
 
@@ -3510,6 +3515,7 @@
 - [Section YA 4: Saving of binding rulings](sections/ya-0004-saving-of-binding-rulings.md)
 - [Section YA 5: Saving of accrual determinations](sections/ya-0005-saving-of-accrual-determinations.md)
 - [Section YA 5B: Saving of effect of section 394L(4A) of Income Tax Act 1976](sections/ya-0005b-saving-of-effect-of-section-394l-4a-of-income-tax-act-1976.md)
+- [Section YA 5C: Saving effect of section DF 5 of Income Tax Act 1994](sections/ya-0005c-saving-effect-of-section-df-5-of-income-tax-act-1994.md)
 - [Section YA 6: Comparative tables of old and new provisions](sections/ya-0006-comparative-tables-of-old-and-new-provisions.md)
 
 ### Schedules

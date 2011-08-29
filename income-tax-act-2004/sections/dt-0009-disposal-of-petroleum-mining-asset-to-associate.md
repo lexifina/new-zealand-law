@@ -16,11 +16,7 @@
 
 ### No deduction
 
-- **(2)** The miner is denied a deduction for—
-
-  - **(a)** the amount that section EJ 14(2) (Disposal of petroleum mining asset to associate) prevents the miner from taking; and
-
-  - **(b)** the amount of the deduction allocated under section EJ 11 or EJ 11B to the income years after the income year in which the miner disposes of the asset.
+- **(2)** The miner is denied a deduction for the amount that section EJ 15(2) (Partnership interests and disposal of part of asset) prevents from being allocated to the income year in which the miner disposes of the asset.
 
 ### Link with subpart DA
 
@@ -31,4 +27,4 @@
 ## History
 
 - Section DT 9(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 766(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DT 9(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 766(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 9(2): substituted (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by section 197(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

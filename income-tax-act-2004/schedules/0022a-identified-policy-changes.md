@@ -16,6 +16,7 @@
 | CW 32(3) | The amounts excepted from the exemption are amounts that a local authority receives as a trustee |
 | CX 34(1) | The exclusion applies to life insurance policies offered or entered into in New Zealand |
 | DB 7(6) | A non-resident company that has a fixed establishment in New Zealand has a deduction for interest incurred on money borrowed to acquire shares in a group company |
+| DC 1 | A deduction related to lump sum payments on retirement is allocated to the income year in which payment is made. |
 | DD 2(6) | The limit on the deduction for entertainment expenditure applies to an area reserved for senior staff, rather than an area reserved for senior staff and their guests |
 | DE 12 | Inland Revenue mileage rates may be used to measure business use of a motor vehicle |
 | DO 4(2)(c) and (3)(c) | Expenditure on an asset deducted in the year of incurrence cannot also be deducted over the life of the asset |
@@ -28,6 +29,8 @@
 | EY 44(3) | The pre-existing life insurance business of the transferee is included in the opening actuarial reserves figure |
 | FC 21 | The recharacterisation of amounts derived from New Zealand , from the listed activities, does not apply to a New Zealand company that is under the control of non-residents. |
 | ND 1E(2) | A dividend payable to a shareholder by a company when the amount is applied under section ND 1E(1) by the shareholder against a loan from the company to the shareholder includes a dividend that is paid without any withholding of an amount of resident withholding tax or non-resident withholding tax. |
+
+> Schedule 22A: amended (with effect on 1 April 2005), on 29 August 2011 (applying for the 2005–06 and later income years), by section 208(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 22A: amended (with effect on 1 April 2005), on 21 December 2010 (applying for the 2005–06 and later income years), by section 170(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
