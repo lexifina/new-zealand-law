@@ -4,13 +4,13 @@
 
 - **(1)** A person is allowed a deduction for expenditure that they incur as the cost of revenue account property.
 
-### Portfolio investment entities
+### No deduction
 
 - **(2)** Despite subsection (1), a person is denied a deduction for expenditure incurred as the cost of revenue account property if—
 
   - **(a)**
 
-  - **(b)** section CX 55 (Proceeds from disposal of investment shares) applies to income derived by the person from the disposal of the revenue account property.
+  - **(b)** section CX 55, CX 56B, or CX 56C (which relate to portfolio investment income) applies to income derived by the person from the disposal of the revenue account property.
 
 ### Link with subpart DA
 
@@ -22,7 +22,8 @@
 
 ## History
 
+- Section DB 23(2) heading: substituted, on 29 August 2011, by section 15(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DB 23(2)(a): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 73(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 23(2)(a): substituted, on 1 April 2008, by section 337(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DB 23(2)(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 73(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DB 23(2)(b): amended, on 29 August 2011, by section 15(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DB 23 list of defined terms *portfolio investment entity*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 73(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

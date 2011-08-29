@@ -28,6 +28,12 @@ Milk powder buildings
 
 Temporary buildings
 
+Fish processing buildings
+
+Tannery buildings affected by acid
+
+> Schedule 39: amended (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 139(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 ## History
 
 - Schedule 39: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 99(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

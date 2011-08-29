@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An ICA company has an imputation credit for an amount of income tax or provisional tax paid.
+- **(1)** An ICA company has an imputation credit for an amount of income tax or provisional tax paid or an amount treated under section RC 32(5)(b) (Wholly-owned groups of companies) as a payment of provisional tax.
   Subsection (3) overrides this subsection.
 
 ### Table reference
@@ -35,7 +35,11 @@
 
 ### Credit date
 
-- **(4)** The credit date is the day the tax is paid.
+- **(4)** The credit date is—
+
+  - **(a)** for an amount of income tax or provisional tax paid other than an amount referred to in paragraph (b), the day the tax is paid:
+
+  - **(b)** for an amount treated under section RC 32(5)(b) as a payment of provisional tax, the day on which notice of the allocation of the tax is given to the Commissioner.
 
 ### Limitation on credits
 
@@ -45,11 +49,13 @@
 
 ## History
 
+- Section OB 4(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 112(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OB 4(3)(c): substituted, on 1 July 2010, by section 381(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(c): substituted (with effect on 1 April 2008), on 7 December 2009, by section 86 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section OB 4(3)(e): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): substituted (with effect on 1 April 2008), on 6 October 2009, by section 381(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4(3)(eb): inserted, on 1 April 2008, by section 494 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 4(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 112(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OB 4 list of defined terms *policyholder base income tax liability*: repealed, on 1 July 2010, by section 381(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms *schedular income tax liability*: inserted, on 1 July 2010, by section 381(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms *schedular policyholder base income*: inserted, on 1 July 2010, by section 381(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

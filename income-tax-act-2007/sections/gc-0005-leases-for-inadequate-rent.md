@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if and to the extent to which—
+- **(1)** This section applies in relation to leases of real and personal property if and to the extent to which—
 
   - **(a)** a property is leased; and
 
@@ -58,4 +58,5 @@
 
 ## History
 
+- Section GC 5(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 48(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section GC 5(5) *related company*: amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 245(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

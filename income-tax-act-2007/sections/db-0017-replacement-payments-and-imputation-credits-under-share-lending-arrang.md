@@ -10,4 +10,4 @@ A person is allowed a deduction for—
 
 ## History
 
-- Section DB 17 list of defined terms *portfolio investment-linked life fund*: inserted, on 1 April 2008, by section 337(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DB 17 list of defined terms *portfolio investment-linked life fund*: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

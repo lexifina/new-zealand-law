@@ -14,8 +14,16 @@
 - **(3)** To the extent to which the amount relates to an investor other than a zero-rated investor, the PIE has a tax credit under section LS 1 (Tax credits for multi-rate PIEs).
   The amount of the credit is calculated under section HM 47(5).
 
-*Defined in this Act: amount, calculation period, investor class, land loss, loss balance, pay, PIE, tax credit, zero-rated investor*
+### Foreign investment PIEs
+
+- **(4)** This section does not apply in relation to an investor who is a notified foreign investor in a foreign investment PIE.
+
+*Defined in this Act: amount, calculation period, foreign investment PIE, investor class, land loss, loss balance, notified foreign investor, pay, PIE, tax credit, zero-rated investor*
 
 ## History
 
 - Section HM 64: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 64(4) heading: added, on 29 August 2011, by section 84(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 64(4): added, on 29 August 2011, by section 84(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 64 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 84(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 64 list of defined terms *notified foreign investor*: inserted, on 29 August 2011, by section 84(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

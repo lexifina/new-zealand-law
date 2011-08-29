@@ -10,7 +10,7 @@
 
   - **(c)** the slice rule was used to determine the tax treatment of the proceeds from the redemption; and
 
-  - **(d)** the amount paid on subscription for a unit is less than the amount paid on redemption.
+  - **(d)** the amount of the available subscribed capital, calculated on a per unit basis, is greater than the proceeds from the redemption for the unit.
 
 ### Calculating opening balance
 
@@ -64,4 +64,6 @@
 
 ## History
 
+- Section OZ 5(1)(d): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 121(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OZ 5(6)(a): substituted (with effect on 30 June 2009), on 6 October 2009, by section 485(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OZ 5 compare note: amended (with effect on 1 April 2008), on 29 August 2011, by section 121(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

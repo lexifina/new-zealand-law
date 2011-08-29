@@ -12,7 +12,7 @@
 
 ### Table reference
 
-- **(2)** The imputation credit in subsection (1) is referred to table O19: imputation credits of consolidated imputation groups, row 17 (group company’s credit).
+- **(2)** The imputation credit in subsection (1) is referred to in table O19: imputation credits of consolidated imputation groups, row 17 (group company’s credit).
 
 ### Offsetting debits
 
@@ -35,3 +35,7 @@
 - **(4)** The credit date is the same as the debit date for the debit to the group account.
 
 *Defined in this Act: amount, company, consolidated imputation group, imputation credit, imputation credit account, imputation debit*
+
+## History
+
+- Section OP 22(2): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

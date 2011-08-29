@@ -59,7 +59,7 @@
 
   - **(a)** after 31 March 1988, it disposes of capital property for an amount of consideration that is more than the cost of the property to the company, including a disposal that the company is treated as making under section DB 26 (Amount from profit-making undertaking or scheme and not already in income) or DB 27 (Amount from major development or division and not already in income); the capital gain amount is the excess; or
 
-  - **(b)** after 31 March 1988, it receives a capital gain, including a gift, and no part is income of the company; the capital gain amount is the amount of the capital gain; or
+  - **(b)** after 31 March 1988, it receives a capital gain, including a gift, and no part is assessable income of the company; the capital gain amount is the amount of the capital gain; or
 
   - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 26(2)(b) and this section; or
 
@@ -147,10 +147,11 @@
 
 - **(18)** In this section, **capital property** means property of the company that is not revenue account property.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, dividend, income, liquidation, non-taxable bonus issue, ordering rule, pay, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amount, assessable income, available capital distribution amount, available subscribed capital, bonus issue, capital property, close company, company, dividend, income, liquidation, non-taxable bonus issue, ordering rule, pay, relative, resident in New Zealand, revenue account property, share, shareholder, tax year, trustee*
 
 ## History
 
+- Section CD 44(7)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 4(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CD 44(10B) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(10B): inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(10C) heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -167,4 +168,5 @@
 - Section CD 44(16): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(17) heading: repealed, on 1 April 2010 (applying for the 2010–11 and later income years), pursuant to section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 44(17): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 21(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 44 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 4(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CD 44 list of defined terms *related person*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -16,7 +16,7 @@
 ### Negative base price adjustment
 
 - **(4)** A base price adjustment, if negative, is expenditure incurred by the person in the income year for which the calculation is made.
-  The person is allowed a deduction for the expenditure under section DB 11 (Negative base price adjustment).
+  The person is allowed a deduction for the expenditure under sections DB 6 to DB 8 (which relate to deductions for interest) or, if none of those sections applies, under section DB 11 (Negative base price adjustment).
 
 ### Formula
 
@@ -33,9 +33,9 @@
 - **(7)** **Consideration** is all consideration that has been paid, and all consideration that is or will be payable, to the person for or under the financial arrangement, minus all consideration that has been paid, and all consideration that is or will be payable, by the person for or under the financial arrangement.
   For the purposes of this subsection, the following are ignored:
 
-  - **(a)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
+  - **(a)** non-contingent fees, if the relevant method is not the IFRS financial reporting method in section EW 15D:
 
-  - **(b)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D.
+  - **(b)** non-integral fees, if the relevant method is the IFRS financial reporting method in section EW 15D.
 
 ### Consideration in particular cases
 
@@ -67,11 +67,13 @@
 
 ## History
 
+- Section EW 31(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 34(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 31(7): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 31(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 147(1)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended (with effect on 1 April 2008), on 6 October 2009, by section 147(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31(7): amended, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 31(7)(a): added, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EW 31(7)(b): added, on 1 April 2008, by section 379(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 31(7)(a): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EW 31(7)(b): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 31(8): amended, on 26 September 2010, by section 41 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 31(9)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 147(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 31 list of defined terms *IFRS*: inserted, on 1 April 2008, by section 379(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

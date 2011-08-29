@@ -50,13 +50,13 @@
 
   - **(b)** is extinguished, if it is carried forward under section LK 4.
 
-### When liability payable
+### Date for payment
 
-- **(8)** The liability under subsection (7)(a) is treated as income tax payable 30 days after the later of the following dates:
+- **(8)** In subsection (7)(a), the date for payment is 30 days after the later of—
 
-  - **(a)** the date of the notice of assessment in relation to which the person has used the credit:
+  - **(a)** the date on which the person who paid the tax receives the refund:
 
-  - **(b)** the date on which the person who paid the tax, or a person associated with them, receives the refund.
+  - **(b)** the date of the notice of assessment in relation to which the person has used the credit.
 
 ### Associated persons
 
@@ -75,8 +75,8 @@
 - Section LK 1(6): added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(7): added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LK 1(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LK 1(8): added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LK 1(8) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 104(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section LK 1(8): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 104(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section LK 1(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1(9): added (with effect on 1 April 2008), on 6 October 2009, by section 340(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LK 1 list of defined terms *assessment*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 340(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

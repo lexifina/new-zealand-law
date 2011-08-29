@@ -30,13 +30,18 @@
 
   - **(c)** the creation of a forestry right as defined in section 2 of the Forestry Rights Registration Act 1983, other than a right in favour of the proprietor in relation to establishing, maintaining, and harvesting timber.
 
+- **(4B)** Subsection (2) does not apply if the amount of income of the person under section CB 24 would be exempt income under section CW 1B (Treaty of Waitangi claim settlements: rights to take timber) but for section CW 1B(3).
+
 ### Link with subpart DA
 
 - **(5)** This section supplements the general permission and overrides the capital limitation.
   The other general limitations still apply.
 
-*Defined in this Act: amount, capital limitation, cost of timber, deduction, dispose, general permission, income year, timber*
+*Defined in this Act: amount, capital limitation, cost of timber, deduction, dispose, exempt income, general permission, income, income year, timber*
 
 ## History
 
 - Section DP 11: substituted (with effect on 1 April 2008), on 7 December 2009, by section 15(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section DP 11(4): inserted (with effect on 1 April 2008), on 29 August 2011, by section 18(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DP 11 list of defined terms *exempt income*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 18(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DP 11 list of defined terms *income*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 18(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

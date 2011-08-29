@@ -6,7 +6,7 @@
 
   - **(a)** the item **peak holding differential** for the purposes of the formulas in sections EX 52(8), EX 53(10), and EX 56(15):
 
-  - **(b)** the item **average cost** for the purposes of the formulas in sections EX 52(8), EX 53(10) and EX 56(5) and (15):
+  - **(b)** the item **average cost** for the purposes of the formulas in sections EX 52(8), EX 52(12), EX 53(10) and EX 56(5) and (15):
 
   - **(c)** the item **increase** for the purposes of the formula in section EX 56(5).
 
@@ -51,3 +51,7 @@
 - **(6)** The item **increase**, for a person and an affected period, is the difference between the equivalent shareholding at the start of the affected period and the equivalent shareholding at the start of the period before the affected period.
 
 *Defined in this Act: amount, attributing interest, FIF, income year, share reorganisation, unit valuation period*
+
+## History
+
+- Section EX 54(1)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for income years beginning on or after 1 April 2008), by section 41(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

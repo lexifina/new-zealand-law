@@ -8,17 +8,20 @@
 
 - **(2)** The person meets the residence requirements of subsection (1) if the person—
 
-  - **(a)** is a New Zealand resident who has been both resident and present in New Zealand for a continuous period of 12 months at any time, and is tax resident and resident in New Zealand on the date on which a tax credit arises under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit); and
+  - **(a)** has been a New Zealand resident who has been both resident and present in New Zealand for a continuous period of 12 months at any time, and has been tax resident and resident in New Zealand on the date on which a tax credit arises under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit); and
 
   - **(b)** is not a transitional resident, and has not made an election under section HR 8(4) (Transitional residents), and is not the spouse, civil union partner, or de facto partner of a transitional resident.
 
 ### When child meets residence requirements
 
-- **(3)** The child meets the residence requirements of subsection (1) if the child is both resident and present in New Zealand for the entitlement period.
+- **(3)** The child meets the residence requirements of subsection (1) if the child is both a New Zealand resident and present in New Zealand for the entitlement period.
 
-*Defined in this Act: child, civil union partner, de facto partner, entitlement period, New Zealand, New Zealand resident, resident, spouse, tax credit, transitional resident*
+*Defined in this Act: child, civil union partner, de facto partner, entitlement period, New Zealand, New Zealand resident, spouse, tax credit, transitional resident*
 
 ## History
 
 - Section MC 5(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 354(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MC 5(2)(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 108(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section MC 5(2)(a): amended, on 1 April 2008, by section 459 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 5(3): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 108(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section MC 5 list of defined terms *resident*: repealed (with effect on 1 April 2008), on 29 August 2011, by section 108(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -40,9 +40,9 @@
 
 - **(6)** This section applies whether or not the CFC is a non-attributing Australian CFC under section EX 22 for the period.
 
-### Disclosure restrictions on grey list CFCs
+### Exclusion for insurance CFC meeting requirements of determination
 
-- **(7)**
+- **(7)** The CFC's FIF income or loss does not include income from an income interest of less than 10% in a FIF if the CFC meets the requirements of a determination made by the Commissioner under section 91AAQ of the Tax Administration Act 1994.
 
 *Defined in this Act: accounting period, amount, attributing interest, branch equivalent income, calculation method, CFC, company, FIF, FIF income, FIF loss, FIF rules, grey list, income interest, income year, loss*
 
@@ -51,5 +51,5 @@
 - Section EX 58(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 180(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 58(6) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 180(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 58(6): substituted (with effect on 30 June 2009), on 6 October 2009, by section 180(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 58(7) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 180(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 58(7): repealed (with effect on 30 June 2009), on 6 October 2009, by section 180(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 58(7) heading: substituted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 42(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 58(7): added (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 42(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

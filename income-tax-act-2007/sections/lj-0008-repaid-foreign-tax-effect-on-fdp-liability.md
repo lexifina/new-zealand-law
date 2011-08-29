@@ -36,9 +36,9 @@
 
 ### Date for payment
 
-- **(5)** For the purposes of subsection (4), the date for payment is the later of—
+- **(5)** In subsection (4), the date for payment is 30 days after the later of—
 
-  - **(a)** the date the person or company receives the refund:
+  - **(a)** the date on which the person or the company receives the refund:
 
   - **(b)** the date for payment of FDP to the Commissioner in relation to the foreign dividend received for which the recalculation is required.
 
@@ -51,3 +51,4 @@
 ## History
 
 - Section LJ 8: added (with effect on 1 April 2008), on 6 October 2009, by section 339(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 8(5): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 103(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

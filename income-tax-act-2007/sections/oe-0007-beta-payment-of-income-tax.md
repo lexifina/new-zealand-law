@@ -27,27 +27,37 @@
 
 ### Maximum amount
 
-- **(3B)** Despite subsection (3) and section OP 101(2) (Consolidated BETA payment of income tax), the amount that may be applied to satisfy the income tax liability must be no more than the amount calculated for the company that has the attributed CFC income under section OE 6(1), treating the item *debit balances* as zero.
+- **(3B)** Despite subsection (3) and section OP 101(2) (Consolidated BETA payment of income tax), the amount of BETA debits applied under elections under subsection (3) and section OP 101(2) relating to the attributed CFC income referred to in subsection (3) must be no more than the amount calculated under section OE 6(1) for the company that has the attributed CFC income, treating the item debit balances as zero.
 
 ### Credit
 
-- **(4)** The amount that is applied to satisfy the income tax liability is a branch equivalent tax credit in the branch equivalent tax account of the company that made the election under subsection (3).
+- **(4)**
 
 ### Table reference
 
-- **(5)** The branch equivalent tax credit in subsection (4) is referred to in table O7: branch equivalent tax credits, row 3 (payment of income tax).
+- **(5)** The branch equivalent tax credit in subsection (3), as limited by subsection (3B), is referred to in table O7: branch equivalent tax credits, row 3 (payment of income tax).
 
-### Unused portion treated as tax loss component
+### Excess amount treated as tax loss component
 
-- **(6)** If the amount that is applied to satisfy the income tax liability for attributed CFC income calculated under subsection (8) is more than the total income tax liability, the unused portion is treated as a tax loss component of the company of an amount calculated using the formula—
+- **(6)** If a company chooses under subsections (3) and (3B) to apply a debit amount that exceeds the total income tax liability for the attributed CFC income referred to in subsection (3), the excess amount is treated as an amount of tax loss component of the company having the attributed income calculated using the formula—
 
-### Definition of item in formula
+|  | debit applied – tax liability |  |
+| --- | --- | --- |
+|  | tax rate. |  |
 
-- **(7)** In the formula, **tax rate** is the basic rate of income tax set out in—
+### Definition of items in formula
 
-  - **(a)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), if the company is not a Maori authority; or
+- **(7)** In the formula,—
 
-  - **(b)** schedule 1, part A, clause 7, if the company is a Maori authority.
+  - **(a)** *debit applied* is the amount of the debit balance applied by the company under an election under subsections (3) and (3B):
+
+  - **(b)** *tax liability* is the total income tax liability for the attributed CFC income:
+
+  - **(c)** *tax rate* is the basic rate of income tax set out in—
+
+    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits), if the company is not a Maori authority; or
+
+    - **(ii)** schedule 1, part A, clause 7, if the company is a Maori authority.
 
 ### Income tax paid
 
@@ -66,7 +76,11 @@
 ## History
 
 - Section OE 7(2): amended, on 1 April 2008, by section 508(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OE 7(3B) heading: inserted, on 1 April 2008, by section 508(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OE 7(3B): inserted, on 1 April 2008, by section 508(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OE 7(4): amended, on 1 April 2008, by section 508(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section OE 7(7)(a): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 7(3B): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 115(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OE 7(4) heading: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to section 115(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OE 7(4): repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 115(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OE 7(5): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 115(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OE 7(6) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to section 115(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OE 7(6): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 115(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OE 7(7) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to section 115(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OE 7(7): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 115(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

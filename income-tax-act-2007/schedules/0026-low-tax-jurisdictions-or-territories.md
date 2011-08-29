@@ -50,7 +50,7 @@
 |  |  | (e) | companies deriving income or capital gains from the following operations: |  |
 |  |  |  | (i) | life assurance business with policyholders and annuitants who reside outside Ireland: |
 |  |  |  | (ii) | the management of the investments of 1 or more unit trusts where all the unit holders are resident outside Ireland: |
-|  |  | (f) | companies obtaining initial allowances or accelerated writing down allowances in respect of qualifying assets of financial-type operations carried out in the Shannon Free Airport Zone or any designated urban renewal area: |  |
+|  |  | (f) | companies obtaining initial allowances or accelerated writing down allowances for qualifying assets of financial-type operations carried out in the Shannon Free Airport Zone or any designated urban renewal area: |  |
 |  |  | (g) | companies undertaking administrative or liaison activities |  |
 | 4 | Fiji | (a) | companies obtaining relief or exemption from tax under the tax free zone or tax free factory scheme |  |
 | 5 | Kenya | (a) | companies having income granted exemption from tax under paragraph 11, schedule 1 of the Income Tax Act 1973 |  |
@@ -80,5 +80,11 @@
 |  |  | (c) | companies that are exempt from tax on the income of a shipping enterprise: |  |
 |  |  | (d) | companies that derive any income to which section 43E of the Income Tax Act applies (headquarters companies): |  |
 |  |  | (e) | companies that are incorporated in Singapore but not managed and controlled from Singapore and that derive any income from sources outside Singapore |  |
-| 11 | Samoa | (a) | companies that by virtue of section 28(a) of the Off-Shore Banking Act 1987 are exempt from income tax in respect of an offshore banking business conducted within Samoa: |  |
-|  |  | (b) | companies that by virtue of section 28(b) of the Off-Shore Banking Act 1987 are exempt from income tax in respect of dividends or earnings or interest derived in respect of shares or securities of a licensee under that Act |  |
+| 11 | Samoa | (a) | companies that by virtue of section 28(a) of the Off-Shore Banking Act 1987 are exempt from income tax in relation to an offshore banking business conducted within Samoa: |  |
+|  |  | (b) | companies that by virtue of section 28(b) of the Off-Shore Banking Act 1987 are exempt from income tax in relation to dividends or earnings or interest derived in relation to shares or securities of a licensee under that Act |  |
+
+> Schedule 26 Part B clause 3(f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 26 Part B clause 11(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 26 Part B clause 11(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

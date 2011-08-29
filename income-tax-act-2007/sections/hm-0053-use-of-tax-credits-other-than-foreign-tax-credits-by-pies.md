@@ -10,7 +10,9 @@
 
     - **(i)** a zero-rated investor:
 
-    - **(ii)** an exiting investor who is treated under section HM 61 as zero-rated.
+    - **(ii)** an exiting investor who is treated under section HM 61 as zero-rated:
+
+    - **(iii)** a notified foreign investor in a foreign investment PIE, in relation to a credit that is an imputation credit.
 
 ### Using tax credit to satisfy income tax liability
 
@@ -21,9 +23,14 @@
 
 - **(3)** The amount of the tax credit is the amount attributed.
 
-*Defined in this Act: amount, income tax liability, investor, investor class, multi-rate PIE, tax credit, tax year, zero-rated investor*
+*Defined in this Act: amount, foreign investment PIE, income tax liability, investor, investor class, imputation credit, multi-rate PIE, notified foreign investor, tax credit, tax year, zero-rated investor*
 
 ## History
 
 - Section HM 53: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 53(1)(b)(ii): amended, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 78(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 53(1)(b)(iii): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 78(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 53(2): amended (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 70(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 53 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 78(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 53 list of defined terms *imputation credit*: inserted, on 29 August 2011, by section 78(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 53 list of defined terms *notified foreign investor*: inserted, on 29 August 2011, by section 78(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

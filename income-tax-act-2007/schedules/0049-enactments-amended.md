@@ -269,7 +269,7 @@ Section 59(10)(d): section OD 7 of the Income Tax Act 2004, except that paragrap
 
 Section 2, definition of **hire purchase agreement**: section OB 1 of the Income Tax Act 2004; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (g) is replaced by section YA 1 of the Income Tax Act 2007; but includes an agreement that would be a hire purchase agreement but for the exclusion in paragraph (f).
 
-Section 2, definitions of **income year**, **New Zealand**, **provisional tax**, **tax file number**, and **tax year**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
+Section 2, definitions of **income year**, **New Zealand**, **provisional tax**, **tax file number**, and **tax year**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007 in each place where it appears.
 
 Section 2, the definition of **resident**: sections OE 1 and OE 2(1) of the Income Tax Act 2004 is replaced by sections YD 1 and YD 2 (excluding section YD 2(2)) of the Income Tax Act 2007.
 
@@ -295,7 +295,7 @@ Section 15E(3)(b): section OB 1 of the Income Tax Act 2004 is replaced by sectio
 
 Section 19D(2): section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
 
-Section 20A(1), definition of **taxable income**, **tax year**, and **taxpayer**: taxpayer have the same meaning as in section OB 1 of the Income Tax Act 2004 is replaced by **taxpayer** have the same meanings as in section YA 1 of the Income Tax Act 2007.
+Section 20A(1), definitions of **taxable income**, **tax year**, and **taxpayer**: taxpayer have the same meaning as in section OB 1 of the Income Tax Act 2004 is replaced by **taxpayer** have the same meanings as in section YA 1 of the Income Tax Act 2007 in each place where it appears.
 
 Section 21I(1) and (4):
 Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
@@ -401,8 +401,7 @@ Section 6, after the definition of **partner**: insert the following:
 
 .
 
-Section 6, definition of **private domestic worker**:
-NC 16 of the Income Tax Act 2004 is replaced by section RD 4 of the Income Tax Act 2007.
+Section 6, definition of **private domestic worker**: section NC 16 of the Income Tax Act 2004 is replaced by section RD 4 of the Income Tax Act 2007.
 
 Section 6, definition of **source deduction payment**: omit.
 
@@ -423,8 +422,7 @@ Section 11(1)(h)(i): after Income Tax Act 2004 insert or section DC 2 of the Inc
 
 Section 11(1)(h)(ii): after Income Tax Act 2004 insert or section DC 3 of the Income Tax Act 2007.
 
-Section 11(1)(h)(iii):
-FF 17 of the Income Tax Act 2004 is replaced by sections FB 11 and FB 12 of the Income Tax Act 2007.
+Section 11(1)(h)(iii): section FF 17 of the Income Tax Act 2004 is replaced by sections FB 11 and FB 12 of the Income Tax Act 2007.
 
 Section 11(2): **withholding payment** have the same meanings as in section OB 1 of the Income Tax Act 2004 is replaced by **schedular payment** have the same meanings as in section YA 1 of the Income Tax Act 2007.
 
@@ -504,7 +502,7 @@ Schedule 4, clause 22: is replaced by the following:
 Section 182(1): section OD 1 of the Income Tax Act 2004 is replaced by section YC 1 of the Income Tax Act 2007.
 
 Section 274(5)(b) to (d):
-Income Tax Act 2004 is replaced by Income Tax Act 2007.
+Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
 ### Insurance Companies Deposits Act 1953 (1953 No 50)
 
@@ -712,7 +710,7 @@ Schedule 2, clause 8(a): section IF 1(1)(a) of the Income Tax Act 2004 is replac
 
 Schedule 2, clause 8(b): section IG 1 of the Income Tax Act 2004 is replaced by section IA 6 of that Act.
 
-Schedule 2, clause 8(c): dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004 is replaced by FDP account, or branch equivalent tax account under OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of that Act.
+Schedule 2, clause 8(c): dividend withholding payment account, or branch equivalent tax account under section ME 5 or section MF 4 or section MG 5 of the Income Tax Act 2004 is replaced by FDP account, or branch equivalent tax account under under section OA 6(2), (3), or (5), as described in table O2, table O4, or table O8 of that Act.
 
 Schedule 2, clause 9(a):
 Income Tax Act 2004 is replaced by Income Tax Act 2007.
@@ -1028,7 +1026,7 @@ Section 17(4), definition of **widely-held company**: section OB 1 of the Income
 
 ### Te Arawa Lakes Settlement Act 2006 (2006 No 43)
 
-Section 84(2), definitions of **market value** and **voting interest**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007.
+Section 84(2), definitions of **market value** and **voting interest**: section OB 1 of the Income Tax Act 2004 is replaced by section YA 1 of the Income Tax Act 2007 in each place where it appears.
 
 ### Trustee Companies Management Act 1975 (1975 No 25)
 
@@ -1153,7 +1151,7 @@ Income Tax Act 2004 is replaced by Income Tax Act 2007.
 
 ### Hawke’s Bay Regional Council (Surplus Funds Distribution) Empowering Act 1999 (1999 No 4)
 
-Section 5(2): section ME 8 of the Income Tax Act 2004 is replaced by sections OB 60 and 61 of the Income Tax Act 2007.
+Section 5(2): section ME 8 of the Income Tax Act 2004 is replaced by sections OB 60 and OB 61 of the Income Tax Act 2007.
 
 ### Selwyn Plantation Board Empowering Act 1992 (1992 No 4)
 
@@ -1390,7 +1388,7 @@ Regulation 3(1A)(b): section GD 13 is replaced by sections GC 6 to GC 14.
 ### Taxation (Abated Interim Payments of Part KD Credit) Regulations 2002 (SR 2002/52)
 
 Regulation 1:
-Subpart KD replaced by subparts MA to MF and MZ.
+Subpart KD is replaced by subparts MA to MF and MZ.
 
 Regulation 3, heading and subclause (1): section KD 6(1)(b) of the Income Tax Act 2004 is replaced by section 80KN(1)(b) of the Tax Administration Act 1994.
 
@@ -1416,6 +1414,14 @@ Regulation 1(2)(a): after 2004, insert or the Income Tax Act 2007.
 
 Regulation 2, definition of *subvention payment*: section IG 1 of the Income Tax Act 2004 is replaced by sections IA 6 and IC 1 to IC 6 of the Income Tax Act 2007.
 
+> Schedule 49 *Goods and Services Tax Act 1985* section 2, definitions of *income year* (and following): item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 49 *Goods and Services Tax Act 1985* section 20A(1): item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation Act 2001* section 6, definition of *private domestic worker*: item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 49 *Injury Prevention, Rehabilitation, and Compensation Act 2001* section 11(1)(h)(iii): item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 > Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners’ Levy) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Earners' Levy) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -1423,6 +1429,16 @@ Regulation 2, definition of *subvention payment*: section IG 1 of the Income Tax
 > Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Self-Employed Work Account Levies) Regulations 2006*: item repealed, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 49 *Injury Prevention, Rehabilitation, and Compensation (Work Account Levies) Regulations 2007*: item inserted, on 1 April 2008, by section 560 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 49 *Insolvency Act 2006* section 274(5)(b) to (d): item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 49 *National Provident Fund Restructuring Amendment Act 1997* schedule 2, clause 8(c): item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 49 *Te Arawa Lakes Settlement Act 2006* section 84(2): item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 49 *Hawke's Bay Regional Council (Surplus Funds Distribution) Empowering Act 1999* section 5(2): item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 49 *Taxation (Abated Interim Payments of Part KD Credit) Regulations 2002* regulation 1: item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 ## History
 

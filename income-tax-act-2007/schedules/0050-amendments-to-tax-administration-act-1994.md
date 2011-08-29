@@ -1463,7 +1463,7 @@ HH 7 of the Income Tax Act 2004 is replaced by 93B in each place where it appear
 ### Section 61
 
 Section 61(1)(b) and proviso:
-Income Tax Act 2004 is replaced by Income Tax Act 2007.
+Income Tax Act 2004 is replaced by Income Tax Act 2007 in each place where it appears.
 
 ### Section 64
 
@@ -3528,6 +3528,8 @@ Schedule: add Income Tax Act 2007.
 > Schedule 50 section 33A(1)(a)(iiic): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 50 section 33C(1)(b): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 50 section 61: item amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 50 section 120KE(6)(a): item repealed, on 1 April 2008, by section 561 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 

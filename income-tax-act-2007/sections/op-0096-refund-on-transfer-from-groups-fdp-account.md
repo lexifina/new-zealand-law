@@ -13,4 +13,8 @@
 
 - **(3)** The Commissioner may apply the amount of the refund to pay an amount due under the Inland Revenue Acts.
 
-*Defined in this Act: amount, Commissioner, CTR account, consolidated FDP group*
+*Defined in this Act: amount, Commissioner, CTR account, consolidated FDP group, Inland Revenue Acts*
+
+## History
+
+- Section OP 96 list of defined terms *Inland Revenue Acts*: added (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

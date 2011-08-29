@@ -24,9 +24,13 @@
 
 - **(3)** The credit date for an amount transferred to a person's tax account is—
 
-  - **(a)** for a request made within the 60-day period referred to in section RP 17B(4) to (6), the date sought under subsection (2); or
+  - **(a)** for a transfer under section RP 17B(4)(a) or (b), the relevant instalment date set out in schedule 3, part A (Payment of provisional tax and terminal tax):
 
-  - **(b)** for any other case, the date on which the Commissioner receives the request for the transfer.
+  - **(b)** for a transfer under section RP 17B(4)(c), the date on which the person deposited the funds in a tax pooling account:
+
+  - **(c)** for a request made within the 60-day period referred to in section RP 17B(5) or (6), a date nominated that is no earlier than the original due date for the relevant period:
+
+  - **(d)** in any other case, the date on which the Commissioner receives the request for the transfer.
 
 ### Details
 
@@ -51,4 +55,4 @@
 - Section RP 19(1B) heading: inserted, on 6 October 2009, by section 553(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1B): inserted, on 6 October 2009, by section 553(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(2): amended, on 6 October 2009, by section 553(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RP 19(3): substituted, on 6 October 2009, by section 553(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 19(3): substituted, on 29 August 2011, by section 127 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

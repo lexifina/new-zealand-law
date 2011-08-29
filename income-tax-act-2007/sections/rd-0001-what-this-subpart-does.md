@@ -24,8 +24,9 @@ This subpart establishes and measures an employer’s liability under—
 
 - **(c)** the ESCT rules and RSCT rules by setting out the payments to which the rules apply and calculating the amounts of tax that must be withheld and paid to the Commissioner under the rules.
 
-*Defined in this Act: amount of tax, Commissioner, employee, employer, ESCT rules, FBT, FBT rules, fringe benefit, fringe benefit tax, pay, PAYE rules*
+*Defined in this Act: amount of tax, Commissioner, employee, employer, ESCT rules, FBT, FBT rules, fringe benefit, fringe benefit tax, pay, PAYE rules, RSCT rules*
 
 ## History
 
 - Section RD 1(c): amended, on 1 April 2008, by section 538 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RD 1 list of defined terms *RSCT rules*: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

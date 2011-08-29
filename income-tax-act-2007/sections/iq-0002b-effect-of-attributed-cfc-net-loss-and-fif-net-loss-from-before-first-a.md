@@ -1,4 +1,4 @@
-# Section IQ 2B: Attributed CFC net loss from tax year before first affected year
+# Section IQ 2B: Effect of attributed CFC net loss and FIF net loss from before first affected year
 
 ### When this section applies
 
@@ -8,7 +8,7 @@
 
   - **(b)** relates to a CFC or FIF that is resident in a country (the *jurisdiction*) in which the loss arose; and
 
-  - **(c)** is carried forward to a tax year (the *conversion year*) in which this section applies to the person.
+  - **(c)** is carried forward to a tax year (the *conversion year*) in which this section applies to the person or is made available to the person for the conversion year by another company in the same group.
 
 ### What this section does
 
@@ -20,7 +20,7 @@
 
     - **(ii)** is not available to the person to be carried forward as available BE loss for a later tax year:
 
-  - **(b)** the amount (the *equivalent CFC loss*) of attributed CFC net loss that, for the purposes of the rest of this subpart, is treated as arising on the last day of the conversion year.
+  - **(b)** the amount (the *equivalent CFC loss*) of attributed CFC net loss or FIF net loss that, for the purposes of the rest of this subpart, is treated as arising on the last day of the conversion year.
 
 ### Option: loss not carried forward
 
@@ -146,8 +146,13 @@
 
   - **(c)** are given an unqualified opinion or an opinion of equivalent standard in the country in which the accounts are prepared.
 
-*Defined in this Act: attributed CFC income, attributed CFC loss, branch equivalent income, branch equivalent loss, CFC, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
+*Defined in this Act: attributed CFC income, attributed CFC loss, branch equivalent income, branch equivalent loss, CFC, company, FIF net loss, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
 
 ## History
 
 - Section IQ 2B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 303(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IQ 2B heading: substituted (with effect on 30 June 2009), on 29 August 2011, by section 95(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2B(1)(c): substituted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 95(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2B(2)(b): amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 95(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2B list of defined terms *company*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 95(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2B list of defined terms *FIF net loss*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 95(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

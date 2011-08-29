@@ -13,9 +13,17 @@
 
 - **(3)** The second event is the loss or theft of an item of property, if the item is not recovered in the income year in which the loss or theft occurs.
 
-### Irreparable damage
+### Irreparable damage or damage rendering building or grandparented structure useless
 
-- **(4)** The third event is the irreparable damage of an item of property.
+- **(4)** The third event is—
+
+  - **(a)** the irreparable damage of an item of property that is not a building or grandparented structure; or
+
+  - **(b)** the damage of an item of property that is a building or grandparented structure, or of the neighbourhood of the building or grandparented structure, causing the building or grandparented structure to be—
+
+    - **(i)** useless for the purpose of deriving income; and
+
+    - **(ii)** demolished or abandoned for later demolition.
 
 ### Repossession
 
@@ -55,3 +63,5 @@
 ## History
 
 - Section EE 47(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 53(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 47(4) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 47(4): substituted (with effect on 4 September 2010), on 29 August 2011, by section 26 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

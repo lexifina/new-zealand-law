@@ -12,19 +12,11 @@
 
   - **(d)** the payer is not a company that can derive only exempt income; and
 
-  - **(e)** the requirements of subsections (2) to (6) are met.
+  - **(e)** the requirements of subsections (3) to (6) are met.
 
 ### Aligned balance dates
 
-- **(2)** At the time the dividend is derived,—
-
-  - **(a)** the recipient and the payer have income years that end on the same date; or
-
-  - **(b)** a difference in balance dates—
-
-    - **(i)** is necessary to avoid a material distortion in the net income of 1 of them because aspects of a single business cycle would otherwise be split between 2 income years; and
-
-    - **(ii)** is not part of a tax avoidance arrangement.
+- **(2)**
 
 ### Exclusion: dividends from council-controlled organisations
 
@@ -47,3 +39,9 @@
 - **(6)** The dividend must not be derived by a trustee in trust for a sickness, accident, or death benefit fund from a company registered as an insurer under the Accident Insurance Act 1998 that is under the control of the trustee.
 
 *Defined in this Act: amount, company, council-controlled organisation, deduction, dividend, exempt income, foreign company, friendly society, income year, local authority, net income, New Zealand, resident in New Zealand, sickness, accident, or death benefit fund, tax avoidance arrangement, trustee, wholly-owned group of companies*
+
+## History
+
+- Section CW 10(1)(e): amended, on 29 August 2011, by section 8(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CW 10(2) heading: repealed, on 29 August 2011, pursuant to section 8(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CW 10(2): repealed, on 29 August 2011, by section 8(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

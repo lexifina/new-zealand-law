@@ -26,7 +26,11 @@
 
   - **(c)** an investment in a non-resident land investment company in which the investor class has a voting interest of more than 20%.
 
-*Defined in this Act: amount, calculation period, investor class, investor interest, land, land investment company, land loss, loss balance, market value, multi-rate PIE, non-resident, pay, PIE, quarter, resident in New Zealand, share, tax loss, taxable income, voting interest*
+### Foreign investment PIEs
+
+- **(5)** This section does not apply in relation to an investor who is a notified foreign investor in a foreign investment PIE.
+
+*Defined in this Act: amount, calculation period, foreign investment PIE, investor class, investor interest, land, land investment company, land loss, loss balance, market value, multi-rate PIE, non-resident, notified foreign investor, pay, PIE, quarter, resident in New Zealand, share, tax loss, taxable income, voting interest*
 
 ## History
 
@@ -34,6 +38,10 @@
 - Section HM 65(3)(a): substituted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 73(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 65(4) heading: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 73(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 65(4): added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 73(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65(5) heading: added, on 29 August 2011, by section 85(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 65(5): added, on 29 August 2011, by section 85(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 65 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 85(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 65 list of defined terms *non-resident*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 73(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 65 list of defined terms *notified foreign investor*: inserted, on 29 August 2011, by section 85(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 65 list of defined terms *resident in New Zealand*: inserted (with effect on 1 April 2010), on 7 September 2010, by section 73(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HM 65 list of defined terms *voting interest*: added (with effect on 1 April 2010), on 7 September 2010, by section 73(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

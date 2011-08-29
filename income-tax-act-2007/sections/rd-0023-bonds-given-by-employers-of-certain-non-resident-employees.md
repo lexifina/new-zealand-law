@@ -20,7 +20,7 @@
 
 ### When subsection (3) no longer applies
 
-- **(4)** If the employee later becomes liable to pay income tax because of an event provided for in an arrangement made under section BH 1 (Double tax agreements) or section CW 19, the application of subsection (3) ends, and the employer or PAYE intermediary must withhold the amount of tax for a PAYE income payment made to the employee.
+- **(4)** If the employee later becomes liable to pay income tax because of an event provided for in an arrangement made under section BH 1 (Double tax agreements) or CW 19, the application of subsection (3) ends, and the employer or PAYE intermediary must withhold the amount of tax for a PAYE income payment made to the employee.
 
 ### Employee’s liability
 
@@ -32,3 +32,7 @@
 - **(6)** An amount paid to the Commissioner under subsection (5) is treated as the amount of tax for a PAYE income payment made on the date of the Commissioner’s notice. section 120U of the Tax Administration Act 1994 overrides this subsection.
 
 *Defined in this Act: amount, amount of tax, arrangement, Commissioner, double tax agreement, employee, employer, employer monthly schedule, exempt income, income tax, notify, pay, PAYE income payment, PAYE intermediary*
+
+## History
+
+- Section RD 23(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

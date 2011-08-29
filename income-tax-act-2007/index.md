@@ -338,6 +338,7 @@
 - [Section CG 3: Bad debt repayment](sections/cg-0003-bad-debt-repayment.md)
 - [Section CG 4: Recovered expenditure or loss](sections/cg-0004-recovered-expenditure-or-loss.md)
 - [Section CG 5: Recoveries or receipts by employers from superannuation schemes](sections/cg-0005-recoveries-or-receipts-by-employers-from-superannuation-schemes.md)
+- [Section CG 5B: Receipts from insurance, indemnity, or compensation for interruption or impairment of business activities](sections/cg-0005b-receipts-from-insurance-indemnity-or-compensation-for-interruption-or.md)
 - [Section CG 6: Receipts from insurance, indemnity, or compensation for trading stock](sections/cg-0006-receipts-from-insurance-indemnity-or-compensation-for-trading-stock.md)
 - [Section CG 7: Recoveries after deduction of payments under lease](sections/cg-0007-recoveries-after-deduction-of-payments-under-lease.md)
 - [Section CG 8: Capital contributions](sections/cg-0008-capital-contributions.md)
@@ -545,6 +546,7 @@
 *Income from business or trade-like activities*
 
 - [Section CW 1: Forestry companies established by the Crown, Maori owners, and holding companies buying land with standing timber from founders](sections/cw-0001-forestry-companies-established-by-the-crown-maori-owners-and-holding-c.md)
+- [Section CW 1B: Treaty of Waitangi claim settlements: rights to take timber](sections/cw-0001b-treaty-of-waitangi-claim-settlements-rights-to-take-timber.md)
 - [Section CW 2: Forestry encouragement agreements](sections/cw-0002-forestry-encouragement-agreements.md)
 - [Section CW 3: Forestry companies and Maori investment companies](sections/cw-0003-forestry-companies-and-maori-investment-companies.md)
 - [Section CW 3B: Pre-1990 forest land units: emissions trading scheme](sections/cw-0003b-pre-1990-forest-land-units-emissions-trading-scheme.md) *(repealed)*
@@ -822,7 +824,7 @@
 - [Section CZ 20: Disposal of personal property lease asset under specified lease](sections/cz-0020-disposal-of-personal-property-lease-asset-under-specified-lease.md)
 - [Section CZ 21: Superannuation fund loans made to members before 1 April 1989](sections/cz-0021-superannuation-fund-loans-made-to-members-before-1-april-1989.md)
 - [Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006](sections/cz-0022-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
-- [Section CZ 23: Employee benefits for Canterbury earthquake relief: exempt income](sections/cz-0023-employee-benefits-for-canterbury-earthquake-relief-exempt-income.md)
+- [Section CZ 23: Insurance or compensation for buildings replaced as revenue account property affected by Canterbury earthquakes](sections/cz-0023-insurance-or-compensation-for-buildings-replaced-as-revenue-account-pr.md)
 - [Section CZ 24: Employee benefits for Canterbury earthquake relief: not fringe benefits](sections/cz-0024-employee-benefits-for-canterbury-earthquake-relief-not-fringe-benefits.md)
 
 ### Part D: Deductions
@@ -837,6 +839,8 @@
 
 #### Subpart DB: Specific rules for expenditure types
 
+> Heading: substituted (with effect on 1 April 2008), on 29 August 2011, by section 12 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 > Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 80 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -848,12 +852,14 @@
 > Heading: added (with effect on 20 May 2010), on 28 May 2010 (applying for capital contributions derived after 20 May 2010), by section 76(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 
-*Taxes*
+*Taxes and other amounts*
 
 - [Section DB 1: Taxes, other than GST, and penalties](sections/db-0001-taxes-other-than-gst-and-penalties.md)
 - [Section DB 2: Goods and services tax](sections/db-0002-goods-and-services-tax.md)
 - [Section DB 3: Determining tax liabilities](sections/db-0003-determining-tax-liabilities.md)
+- [Section DB 3B: Use of money interest](sections/db-0003b-use-of-money-interest.md)
 - [Section DB 4: Chatham Islands dues](sections/db-0004-chatham-islands-dues.md)
+- [Section DB 4B: Fees to purchase funds in tax pooling accounts](sections/db-0004b-fees-to-purchase-funds-in-tax-pooling-accounts.md)
 
 *Financing costs*
 
@@ -951,6 +957,7 @@
 
 - [Section DB 53: Attributed PIE losses of certain investors](sections/db-0053-attributed-pie-losses-of-certain-investors.md)
 - [Section DB 54: Treatment of credits for investment fees](sections/db-0054-treatment-of-credits-for-investment-fees.md)
+- [Section DB 54B: Expenditure incurred by foreign investment PIEs](sections/db-0054b-expenditure-incurred-by-foreign-investment-pies.md)
 
 *Exempt income*
 
@@ -1105,6 +1112,7 @@
 - [Section DP 7: Land contouring: no deduction](sections/dp-0007-land-contouring-no-deduction.md)
 - [Section DP 8: Forestry business on land bought from the Crown, Maori owners, or holding company: no deduction](sections/dp-0008-forestry-business-on-land-bought-from-the-crown-maori-owners-or-holdin.md)
 - [Section DP 9: Cost of acquiring timber: forestry business on land bought from the Crown, Maori owners, or holding company](sections/dp-0009-cost-of-acquiring-timber-forestry-business-on-land-bought-from-the-cro.md)
+- [Section DP 9B: Treaty of Waitangi claim settlements: rights to take timber](sections/dp-0009b-treaty-of-waitangi-claim-settlements-rights-to-take-timber.md)
 - [Section DP 10: Cost of acquiring timber or right to take timber: other cases](sections/dp-0010-cost-of-acquiring-timber-or-right-to-take-timber-other-cases.md)
 - [Section DP 11: Cost of timber](sections/dp-0011-cost-of-timber.md)
 
@@ -1263,6 +1271,7 @@
 - [Section DZ 16: Geothermal wells between 31 March 2003 and 17 May 2006](sections/dz-0016-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
 - [Section DZ 17: Expenditure on improvements to aquacultural business before 1995–96 income year](sections/dz-0017-expenditure-on-improvements-to-aquacultural-business-before-199596-inc.md)
 - [Section DZ 18: Expenditure on improvements to forestry land before 1995–96 income year](sections/dz-0018-expenditure-on-improvements-to-forestry-land-before-199596-income-year.md)
+- [Section DZ 19: Attributed CFC loss carried back under section EZ 32C](sections/dz-0019-attributed-cfc-loss-carried-back-under-section-ez-32c.md)
 
 ### Part E: Timing and quantifying rules
 
@@ -1525,7 +1534,7 @@
 - [Section EF 3: Accident compensation levies and premiums](sections/ef-0003-accident-compensation-levies-and-premiums.md)
 - [Section EF 4: Use of money interest payable by Commissioner](sections/ef-0004-use-of-money-interest-payable-by-commissioner.md)
 - [Section EF 5: Use of money interest payable by person](sections/ef-0005-use-of-money-interest-payable-by-person.md)
-- [Section EF 6: Different tax years](sections/ef-0006-different-tax-years.md)
+- [Section EF 6: Different tax years](sections/ef-0006-different-tax-years.md) *(repealed)*
 
 #### Subpart EG: Recognition of accounting treatment
 
@@ -2259,6 +2268,7 @@
 - [Section EZ 21: Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995](sections/ez-0021-sections-ee-45-and-ee-47-permanent-removal-allowance-before-1-april-19.md)
 - [Section EZ 22: Base value and total deductions in section EE 56: before 1 April 1995](sections/ez-0022-base-value-and-total-deductions-in-section-ee-56-before-1-april-1995.md)
 - [Section EZ 23: Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005](sections/ez-0023-economic-rate-for-plant-or-equipment-acquired-before-1-april-2005-and.md)
+- [Section EZ 23B: Property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023b-property-acquired-after-depreciable-property-affected-by-canterbury-ea.md)
 
 *Definitions*
 
@@ -2278,6 +2288,7 @@
 - [Section EZ 31: Disclosure restrictions on grey list CFCs before 2011–12](sections/ez-0031-disclosure-restrictions-on-grey-list-cfcs-before-201112.md) *(repealed)*
 - [Section EZ 32: Terminating exemption for grey list FIF investing in Australasian listed equities](sections/ez-0032-terminating-exemption-for-grey-list-fif-investing-in-australasian-list.md)
 - [Section EZ 32B: Transitional rule for IFRS reporting](sections/ez-0032b-transitional-rule-for-ifrs-reporting.md) *(repealed)*
+- [Section EZ 32C: Treatment in section EX 20C of currency effects on CFC's borrowing](sections/ez-0032c-treatment-in-section-ex-20c-of-currency-effects-on-cfc-s-borrowing.md)
 
 *Old financial arrangements rules*
 
@@ -3245,6 +3256,8 @@
 
 > Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Heading: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 79(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 > Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -3264,6 +3277,7 @@
 - [Section HM 4: Who is an investor?](sections/hm-0004-who-is-an-investor.md)
 - [Section HM 5: What is an investor class?](sections/hm-0005-what-is-an-investor-class.md)
 - [Section HM 6: Intended effects for multi-rate PIEs and investors](sections/hm-0006-intended-effects-for-multi-rate-pies-and-investors.md)
+- [Section HM 6B: Optional look-through rules for PIEs](sections/hm-0006b-optional-look-through-rules-for-pies.md)
 
 **Entry rules**
 
@@ -3275,7 +3289,7 @@
 - [Section HM 9: Collective schemes](sections/hm-0009-collective-schemes.md)
 - [Section HM 10: Exclusion: life insurance business](sections/hm-0010-exclusion-life-insurance-business.md)
 - [Section HM 11: Investment types](sections/hm-0011-investment-types.md)
-- [Section HM 12: Income sources](sections/hm-0012-income-sources.md)
+- [Section HM 12: Income types](sections/hm-0012-income-types.md)
 - [Section HM 13: Maximum shareholdings in investments](sections/hm-0013-maximum-shareholdings-in-investments.md)
 - [Section HM 14: Minimum number of investors](sections/hm-0014-minimum-number-of-investors.md)
 - [Section HM 15: Maximum investor interests](sections/hm-0015-maximum-investor-interests.md)
@@ -3283,6 +3297,8 @@
 - [Section HM 17: Same rights to all investment proceeds](sections/hm-0017-same-rights-to-all-investment-proceeds.md)
 - [Section HM 18: Requirements for listed PIEs: unlisted companies](sections/hm-0018-requirements-for-listed-pies-unlisted-companies.md)
 - [Section HM 19: Requirements for listed PIEs: fully crediting distributions](sections/hm-0019-requirements-for-listed-pies-fully-crediting-distributions.md)
+- [Section HM 19B: Modified rules for foreign investment zero-rate PIEs](sections/hm-0019b-modified-rules-for-foreign-investment-zero-rate-pies.md)
+- [Section HM 19C: Modified rules for foreign investment variable-rate PIEs](sections/hm-0019c-modified-rules-for-foreign-investment-variable-rate-pies.md)
 - [Section HM 20: Re-entering as PIE: 5-year rule](sections/hm-0020-re-entering-as-pie-5-year-rule.md)
 
 *Exceptions*
@@ -3315,6 +3331,7 @@
 - [Section HM 34: Attribution periods](sections/hm-0034-attribution-periods.md)
 - [Section HM 35: Determining net amounts and taxable amounts](sections/hm-0035-determining-net-amounts-and-taxable-amounts.md)
 - [Section HM 35B: Treatment of certain provisions made by multi-rate PIEs](sections/hm-0035b-treatment-of-certain-provisions-made-by-multi-rate-pies.md)
+- [Section HM 35C: Determining amounts for notified foreign investors](sections/hm-0035c-determining-amounts-for-notified-foreign-investors.md)
 - [Section HM 36: Calculating amounts attributed to investors](sections/hm-0036-calculating-amounts-attributed-to-investors.md)
 - [Section HM 37: When income cannot be attributed](sections/hm-0037-when-income-cannot-be-attributed.md)
 - [Section HM 38: When superannuation fund investor has conditional entitlement](sections/hm-0038-when-superannuation-fund-investor-has-conditional-entitlement.md)
@@ -3328,6 +3345,7 @@
 - [Section HM 42B: Part-year tax calculations for PIEs under the exit calculation option for the 2010–11 tax year](sections/hm-0042b-part-year-tax-calculations-for-pies-under-the-exit-calculation-option.md)
 - [Section HM 43: Quarterly calculation option](sections/hm-0043-quarterly-calculation-option.md)
 - [Section HM 44: Provisional tax calculation option](sections/hm-0044-provisional-tax-calculation-option.md)
+- [Section HM 44B: NRWT calculation option](sections/hm-0044b-nrwt-calculation-option.md)
 - [Section HM 45: Voluntary payments](sections/hm-0045-voluntary-payments.md)
 - [Section HM 46: Calculation process](sections/hm-0046-calculation-process.md)
 - [Section HM 47: Calculation of tax liability or tax credit of multi-rate PIEs](sections/hm-0047-calculation-of-tax-liability-or-tax-credit-of-multi-rate-pies.md)
@@ -3345,6 +3363,15 @@
 - [Section HM 53: Use of tax credits other than foreign tax credits by PIEs](sections/hm-0053-use-of-tax-credits-other-than-foreign-tax-credits-by-pies.md)
 - [Section HM 54: Use of tax credits other than foreign tax credits by investors](sections/hm-0054-use-of-tax-credits-other-than-foreign-tax-credits-by-investors.md)
 - [Section HM 55: Tax credits for losses](sections/hm-0055-tax-credits-for-losses.md)
+
+*Special rules for foreign investment PIEs*
+
+- [Section HM 55C: Modified source rules](sections/hm-0055c-modified-source-rules.md)
+- [Section HM 55D: Requirements for investors in foreign investment PIEs](sections/hm-0055d-requirements-for-investors-in-foreign-investment-pies.md)
+- [Section HM 55E: Changes in status of investors in foreign investment PIEs](sections/hm-0055e-changes-in-status-of-investors-in-foreign-investment-pies.md)
+- [Section HM 55F: Treatment of income attributed to notified foreign investors](sections/hm-0055f-treatment-of-income-attributed-to-notified-foreign-investors.md)
+- [Section HM 55G: Allowable amounts and thresholds for income with New Zealand source](sections/hm-0055g-allowable-amounts-and-thresholds-for-income-with-new-zealand-source.md)
+- [Section HM 55H: Treatment when certain requirements for foreign investment PIEs not met](sections/hm-0055h-treatment-when-certain-requirements-for-foreign-investment-pies-not-me.md)
 
 **Prescribed and notified rates for investors in multi-rate PIEs**
 
@@ -3379,6 +3406,7 @@
 **Elections and consequences**
 
 - [Section HM 71: Choosing to become PIE](sections/hm-0071-choosing-to-become-pie.md)
+- [Section HM 71B: Choosing to become foreign investment PIE](sections/hm-0071b-choosing-to-become-foreign-investment-pie.md)
 - [Section HM 72: When elections take effect](sections/hm-0072-when-elections-take-effect.md)
 - [Section HM 73: Transition: provisional tax](sections/hm-0073-transition-provisional-tax.md)
 - [Section HM 74: Transition: entities with non-standard income years](sections/hm-0074-transition-entities-with-non-standard-income-years.md)
@@ -3386,6 +3414,8 @@
 - [Section HM 76: Transition: FDPA companies](sections/hm-0076-transition-fdpa-companies.md)
 
 #### Subpart HR: Other entities
+
+> Heading: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Heading: added (with effect on 1 April 2008), on 6 October 2009, by section 294(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -3401,6 +3431,7 @@
 - [Section HR 2: Group investment funds](sections/hr-0002-group-investment-funds.md)
 - [Section HR 3: Definitions for section HR 2: group investment funds](sections/hr-0003-definitions-for-section-hr-2-group-investment-funds.md)
 - [Section HR 4: Government Superannuation Fund](sections/hr-0004-government-superannuation-fund.md)
+- [Section HR 4B: Crown activities through New Zealand Superannuation Fund](sections/hr-0004b-crown-activities-through-new-zealand-superannuation-fund.md)
 
 *Airport operators*
 
@@ -3509,13 +3540,14 @@
 
 #### Subpart IQ: Attributed controlled foreign company net losses and foreign investment fund net losses
 
+- [Section IQ 1A: When this subpart applies](sections/iq-0001a-when-this-subpart-applies.md)
 - [Section IQ 1: General treatment](sections/iq-0001-general-treatment.md)
 - [Section IQ 1B: Losses carried forward to tax year](sections/iq-0001b-losses-carried-forward-to-tax-year.md)
 - [Section IQ 2: Ring-fencing cap on attributed CFC net losses](sections/iq-0002-ring-fencing-cap-on-attributed-cfc-net-losses.md)
-- [Section IQ 2B: Attributed CFC net loss from tax year before first affected year](sections/iq-0002b-attributed-cfc-net-loss-from-tax-year-before-first-affected-year.md)
+- [Section IQ 2B: Effect of attributed CFC net loss and FIF net loss from before first affected year](sections/iq-0002b-effect-of-attributed-cfc-net-loss-and-fif-net-loss-from-before-first-a.md)
 - [Section IQ 3: Ring-fencing cap on FIF net losses](sections/iq-0003-ring-fencing-cap-on-fif-net-losses.md)
 - [Section IQ 4: Group companies using attributed CFC net losses](sections/iq-0004-group-companies-using-attributed-cfc-net-losses.md)
-- [Section IQ 5: Group companies using FIF net losses](sections/iq-0005-group-companies-using-fif-net-losses.md)
+- [Section IQ 5: Group companies using FIF net losses](sections/iq-0005-group-companies-using-fif-net-losses.md) *(repealed)*
 - [Section IQ 6: Pre-consolidation losses: general treatment](sections/iq-0006-pre-consolidation-losses-general-treatment.md)
 - [Section IQ 7: When group membership lacking in loss period](sections/iq-0007-when-group-membership-lacking-in-loss-period.md)
 - [Section IQ 8: When group membership lacking in tax year of use](sections/iq-0008-when-group-membership-lacking-in-tax-year-of-use.md)
@@ -4186,6 +4218,8 @@
 
 > Table O4 row 9: substituted, on 1 July 2010, by section 420(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Table O4 row 10: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 > Table O4 row 13: amended (with effect on 1 April 2008), on 7 December 2009, by section 90 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 
@@ -4343,7 +4377,7 @@
 
 - [Section OE 6: BETA payment of income tax on foreign income](sections/oe-0006-beta-payment-of-income-tax-on-foreign-income.md)
 - [Section OE 7: BETA payment of income tax](sections/oe-0007-beta-payment-of-income-tax.md)
-- [Section OE 8: BETA unused amount of debit balance](sections/oe-0008-beta-unused-amount-of-debit-balance.md)
+- [Section OE 8: BETA unused amount of debit balance](sections/oe-0008-beta-unused-amount-of-debit-balance.md) *(repealed)*
 - [Section OE 9: BETA refund of FDP](sections/oe-0009-beta-refund-of-fdp.md)
 - [Section OE 10: BETA credit for loss of shareholder continuity](sections/oe-0010-beta-credit-for-loss-of-shareholder-continuity.md)
 - [Section OE 11: BETA final balance](sections/oe-0011-beta-final-balance.md)
@@ -4524,6 +4558,7 @@
 - [Section OK 4B: MACA expenditure on research and development](sections/ok-0004b-maca-expenditure-on-research-and-development.md)
 - [Section OK 5: MACA distribution with Maori authority credit](sections/ok-0005-maca-distribution-with-maori-authority-credit.md)
 - [Section OK 6: MACA dividend derived with imputation credit](sections/ok-0006-maca-dividend-derived-with-imputation-credit.md)
+- [Section OK 6B: MACA attributed PIE income with imputation credit](sections/ok-0006b-maca-attributed-pie-income-with-imputation-credit.md)
 - [Section OK 7: MACA dividend derived with FDP credit](sections/ok-0007-maca-dividend-derived-with-fdp-credit.md)
 - [Section OK 8: MACA resident withholding tax withheld](sections/ok-0008-maca-resident-withholding-tax-withheld.md)
 - [Section OK 9: MACA reversal of tax advantage arrangement](sections/ok-0009-maca-reversal-of-tax-advantage-arrangement.md)
@@ -4791,7 +4826,7 @@
 
 - [Section OP 100: Consolidated BETA payment of income tax on foreign income](sections/op-0100-consolidated-beta-payment-of-income-tax-on-foreign-income.md)
 - [Section OP 101: Consolidated BETA payment of income tax](sections/op-0101-consolidated-beta-payment-of-income-tax.md)
-- [Section OP 102: Consolidated BETA remaining debit balances](sections/op-0102-consolidated-beta-remaining-debit-balances.md)
+- [Section OP 102: Consolidated BETA remaining debit balances](sections/op-0102-consolidated-beta-remaining-debit-balances.md) *(repealed)*
 - [Section OP 103: Consolidated BETA refund of FDP](sections/op-0103-consolidated-beta-refund-of-fdp.md)
 - [Section OP 104: Consolidated BETA credit for loss of shareholder continuity](sections/op-0104-consolidated-beta-credit-for-loss-of-shareholder-continuity.md)
 
@@ -5367,7 +5402,8 @@
 - [Section RP 17B: Tax pooling accounts and their use](sections/rp-0017b-tax-pooling-accounts-and-their-use.md)
 - [Section RP 18: Deposits in tax pooling accounts](sections/rp-0018-deposits-in-tax-pooling-accounts.md)
 - [Section RP 19: Transfers from tax pooling accounts](sections/rp-0019-transfers-from-tax-pooling-accounts.md)
-- [Section RP 20: Refusals to transfer amounts](sections/rp-0020-refusals-to-transfer-amounts.md)
+- [Section RP 19B: Transfers for certain expected tax liabilities](sections/rp-0019b-transfers-for-certain-expected-tax-liabilities.md)
+- [Section RP 20: Declining, amending, or reversing transfers](sections/rp-0020-declining-amending-or-reversing-transfers.md)
 - [Section RP 21: Refunds from tax pooling accounts](sections/rp-0021-refunds-from-tax-pooling-accounts.md)
 
 #### Subpart RZ: Terminating provisions
@@ -5487,6 +5523,7 @@
 - [Section YD 1: Residence of natural persons](sections/yd-0001-residence-of-natural-persons.md)
 - [Section YD 2: Residence of companies](sections/yd-0002-residence-of-companies.md)
 - [Section YD 3: Country of residence of foreign companies](sections/yd-0003-country-of-residence-of-foreign-companies.md)
+- [Section YD 3B: Crown](sections/yd-0003b-crown.md)
 
 *Source*
 
@@ -5515,6 +5552,7 @@
 
 - [Section YZ 1: Source rule for interest](sections/yz-0001-source-rule-for-interest.md)
 - [Section YZ 2: Saving of effect of section 394L(4A) of Income Tax Act 1976](sections/yz-0002-saving-of-effect-of-section-394l-4a-of-income-tax-act-1976.md)
+- [Section YZ 3: Saving effect of section DF 5 of Income Tax Act 1994](sections/yz-0003-saving-effect-of-section-df-5-of-income-tax-act-1994.md)
 
 ### Part Z: Repeals, amendments, and savings
 

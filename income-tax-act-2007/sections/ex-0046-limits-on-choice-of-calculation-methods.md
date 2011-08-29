@@ -138,7 +138,7 @@
 
 - **(10)** For the purposes of subsections (6)(d) and (8)(a), a non-ordinary share in a foreign company is—
 
-  - **(a)** a fixed-rate foreign equity:
+  - **(a)** a fixed-rate share:
 
   - **(b)** a non-participating redeemable share:
 
@@ -193,7 +193,7 @@
 - Section EX 46(8)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(10)(a): substituted (with effect on 1 January 2009), on 6 October 2009, by section 173(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(10)(a): substituted (with effect on 30 June 2009), on 29 August 2011, by section 39(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 46(10)(c): substituted, on 1 April 2008, by section 392(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(10)(c)(i): amended (with effect on 1 April 2009), on 7 December 2009, by section 30 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 46(10)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 173(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

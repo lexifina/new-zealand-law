@@ -5,9 +5,9 @@
 - **(1)** This section applies if, through a change in circumstances, an amount derived by a trustee of a trust on a day in an income year is assessable income when it would not have been assessable income had it been derived before that day.
   Examples of a change in circumstances are—
 
-  - **(a)** a non-resident settlor becomes resident in New Zealand, section HC 30:
+  - **(a)** a non-resident settlor becomes resident in New Zealand, *see* section HC 30:
 
-  - **(b)** a charitable trust loses its charitable status, section HC 13.
+  - **(b)** a charitable trust loses its charitable status, *see* section HC 13.
 
 ### Person able to make choice
 
@@ -48,3 +48,8 @@
 - **(6)** For the purposes of subsections (1) and (3)(b), assessable income does not include an amount derived only as non-resident passive income.
 
 *Defined in this Act: amount, assessable income, business, charitable trust, consideration, depreciation loss, financial arrangement, financial arrangements rules, income, income tax, income tax liability, income year, non-resident, non-resident passive income, pay, resident in New Zealand, settlor, trustee, trustee income*
+
+## History
+
+- Section HC 31(1)(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HC 31(1)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

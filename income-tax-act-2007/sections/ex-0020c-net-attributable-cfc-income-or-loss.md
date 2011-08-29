@@ -16,7 +16,7 @@
 
 - **(2)** The amount of a CFC's net attributable CFC income or loss for an accounting period is calculated using the rules in section EX 21 and the formula—
 
-|  | attributable CFC – (limited funding costs × fraction) – other deductions. |  |
+|  | attributable CFC − (limited funding costs × fraction) − other deductions − later losses. |  |
 | --- | --- | --- |
 
 ### Definition of items in formula
@@ -97,6 +97,10 @@
 
   - **(c)** if consisting of deductions relating to financial arrangements not referred to in subsection (7)(a), relates to a financial arrangement referred to in section EX 20B(4).
 
+### Later losses
+
+- **(9B)** *Later losses* is the total amount of adjustments to the accounting period under section EZ 32C (Treatment in section EX 20C of currency effects on CFC's borrowing) for an accounting period and financial arrangements for which that section applies.
+
 ### Proportion by value of assets producing attributable CFC amount
 
 - **(10)** The amount referred to in subsection (8)(a) and (b)(i) is calculated using the formula—
@@ -128,5 +132,8 @@
 ## History
 
 - Section EX 20C: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20C(2) formula: substituted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009; and before 1 July 2013), by section 37(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20C(6)(c)(i): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 158(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20C(6)(c)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by section 24(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20C(9B) heading: inserted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009; and before 1 July 2013), by section 37(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 20C(9B): inserted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009; and before 1 July 2013), by section 37(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

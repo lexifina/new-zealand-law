@@ -42,7 +42,7 @@
 
 - **(3)**
 
-*Defined in this Act: amount, associated person, business, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, notify, return of income*
+*Defined in this Act: amount, associated person, business, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, notify, NZIAS 39, return of income*
 
 ## History
 
@@ -56,3 +56,4 @@
 - Section EW 15F(3) heading: repealed (with effect on 1 October 2008), on 6 October 2009, pursuant to section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(3): repealed (with effect on 1 October 2008), on 6 October 2009, by section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F list of defined terms *associated person*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F list of defined terms *NZIAS 39*: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

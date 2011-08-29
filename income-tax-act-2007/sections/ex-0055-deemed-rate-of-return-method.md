@@ -72,7 +72,7 @@
 
   - **(d)** **top-up amounts** is amounts, gains from holding or disposing of the interest, that are top-up FIF income in the year under section EX 60 or EX 61:
 
-  - **(e)** **gains** is the total of all amounts that the person derives during the year or the part of the income year from holding or disposing of the interest; the amounts including any foreign withholding tax or other tax that the person is allowed as a credit under section LJ 2 (Tax credits for foreign income tax).
+  - **(e)** **gains** is the total of all amounts that the person derives during the year or the part of the income year from holding or disposing of the interest; the amounts including any foreign withholding tax or other amount that the person is allowed as a credit under section LE 1 (Tax credits for imputation credits) or LJ 2 (Tax credits for foreign income tax).
 
 ### Closing book value zero if changing method
 
@@ -121,3 +121,7 @@
   - **(c)** the gain that the person derived from disposing of the interest or part-interest is not income, or is income only to the extent to which it gives rise to FIF income.
 
 *Defined in this Act: amount, attributing interest, calculation method, deemed rate of return method, FIF, FIF income, foreign withholding tax, income, income year, loss, market value, pay, tax*
+
+## History
+
+- Section EX 55(8)(e): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

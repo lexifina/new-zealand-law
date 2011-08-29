@@ -4,7 +4,7 @@
 
 ## 1: Taxable income: general
 
-To the extent to which a person does not have a basic rate under clauses 2 to 8, the basic rate of income tax for the person on each dollar of the person’s taxable income is calculated using the formula—
+To the extent to which a person does not have a basic rate under clauses 2 to 9, the basic rate of income tax for the person on each dollar of the person’s taxable income is calculated using the formula—
 
 - **(a)** **tax under table 1** means the total tax, calculated for each dollar in the person’s taxable income, using table 1:
 
@@ -18,6 +18,8 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 > | 4 | $70,001 upwards | 0.330 |
 > | How to use this table:Find the range in the second column for each dollar in the person's taxable income, and apply the relevant rate for the dollar in the third column. |  |  |
 
+> Schedule 1 Part A clause 1: amended (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 136(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 > Schedule 1 Part A table 1: substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by section 71(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 Part A table 1: substituted (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by section 71(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
@@ -28,7 +30,9 @@ To the extent to which a person does not have a basic rate under clauses 2 to 8,
 
 ## 2: Taxable income: companies
 
-To the extent to which a company does not have a basic rate under clauses 3 to 8, the basic rate of income tax for the company on each dollar of the company’s taxable income is 0.28.
+To the extent to which a company does not have a basic rate under clauses 3 to 9, the basic rate of income tax for the company on each dollar of the company’s taxable income is 0.28.
+
+> Schedule 1 Part A clause 2: amended (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 136(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 1 Part A clause 2: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 97(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
@@ -75,6 +79,12 @@ The basic rate of income tax for a person on each dollar of the person’s sched
 > Schedule 1 Part A clause 8: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 97(4) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
 > Schedule 1 part A clause 8: amended, on 1 July 2010, by section 577(1)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+## 9: Taxable income: New Zealand Superannuation Fund
+
+The basic rate of income tax on each dollar of taxable income derived by the Crown through the New Zealand Superannuation Fund is the rate applying to companies set out in clause 2.
+
+> Schedule 1 Part A clause 9: added (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 136(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 ### Part B: Low income amount
 
@@ -203,9 +213,9 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 | 3 | The payer of the interest— |  |  |  |
 |  | (a) | has been supplied with the tax file number of a person who is paid interest; and |  |  |
 |  | (b) | has received a payment rate election from the recipient of the interest,–– |  |  |
-|  |  | (i) | on or after 1 October 2010, choosing the 0.30 payment rate: |  |
-|  |  | (ii) | before 1 October 2010, choosing the 0.39 or 0.38 payment rate. | 0.30 |
-| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.30 |  |  |
+|  |  | (i) | on or after 1 October 2010, choosing the 0.33 payment rate: |  |
+|  |  | (ii) | before 1 October 2010, choosing the 0.39 or 0.38 payment rate. | 0.33 |
+| 4 | The payer of the interest has not been supplied with the tax file number of a person who is paid the interest. | 0.33 |  |  |
 | *How to use this table* |  |  |  |  |
 | Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
 |  |  |  |  |  |
@@ -222,9 +232,15 @@ However, this restriction does not apply if the trustee is a portfolio investmen
 
 > Schedule 1 Part D table 3 row 3: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
+> Schedule 1 Part D table 3 row 3(b)(i): amended (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 136(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 1 Part D table 3 row 3(b)(ii): amended (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 136(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 > Schedule 1 Part D table 3 row 3: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 122(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Schedule 1 Part D table 3 row 4: substituted, on 1 October 2010, by section 33 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+
+> Schedule 1 Part D table 3 row 4: amended (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by section 136(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 1 Part D table 3 row 4: amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 122(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -240,7 +256,7 @@ The payment rate for a payment of resident passive income that consists of a tax
 
 | *Row* | *Conditions* | *Payment rate* |  |
 | --- | --- | --- | --- |
-| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.38 payment rate in row 2. | 0.175 |  |
+| 1 | The Maori authority makes a taxable Maori authority distribution and does not meet the condition for the 0.33 payment rate in row 2. | 0.175 |  |
 | 2 | The Maori authority: |  |  |
 |  | (a) | makes a taxable Maori authority distribution that is more than $200; and |  |
 |  | (b) | does not have a record of the tax file number of the member to whom the distribution is made. | 0.33 |
@@ -250,6 +266,8 @@ The payment rate for a payment of resident passive income that consists of a tax
 | Find the applicable condition, in the middle column, in order to find the relevant rate to apply, in the right column. |
 
 > Schedule 1 Part D clause 6: amended (with effect on 1 April 2008), on 7 December 2009, by section 122(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
+> Schedule 1 Part D table 4 row 1: amended (with effect on 1 October 2010), on 29 August 2011, by section 136(8) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 1 Part D table 4 row 1: amended, on 1 April 2011, by section 136(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 

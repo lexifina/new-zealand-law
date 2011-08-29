@@ -6,7 +6,9 @@
 
   - **(a)** a zero-rated investor:
 
-  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated.
+  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated:
+
+  - **(c)** a notified foreign investor in a foreign investment PIE.
 
 ### Using tax credit to satisfy income tax liability
 
@@ -29,8 +31,12 @@
 
 - **(5)** For a multi-rate PIE that calculates its tax liability for a tax year using the quarterly calculation option under section HM 43, the amount may be used only for the relevant calculation period and later periods in the tax year, and in relation to different classes for the same investor.
 
-*Defined in this Act: amount, calculation period, income tax liability, investor, investor class, multi-rate PIE, PIE, quarter, tax credit, tax year, zero-rated investor*
+*Defined in this Act: amount, calculation period, foreign investment PIE, income tax liability, investor, investor class, multi-rate PIE, notified foreign investor, PIE, quarter, tax credit, tax year, zero-rated investor*
 
 ## History
 
 - Section HM 51: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 51(1)(b): amended, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 77(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 51(1)(c): added, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 77(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 51 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 77(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 51 list of defined terms *notified foreign investor*: inserted, on 29 August 2011, by section 77(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

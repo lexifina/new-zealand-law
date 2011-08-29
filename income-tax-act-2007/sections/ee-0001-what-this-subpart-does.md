@@ -30,7 +30,7 @@
 
   - **(c)** the item is disposed of or an event of a kind described in section EE 38 occurs; and
 
-  - **(d)** the amount of depreciation recovery income is calculated for the person, the item, and the income year under any of sections EE 22(5), EE 38(5), EE 48(1), EE 49(2), EE 51(3), and EE 52(3).
+  - **(d)** the amount of depreciation recovery income is calculated for the person, the item, and the income year under any of sections EE 22(5), EE 38(5), EE 48(1), EE 49(2), EE 51(3), EE 52(3), and EZ 23B(8) (Property acquired after depreciable property affected by Canterbury earthquakes).
 
 ### Amounts of loss incurred and income derived
 
@@ -53,3 +53,7 @@
 - **(6)** Subpart DE (Motor vehicle expenditure) and section EE 50 contain rules for calculating the amount of deduction available for depreciation loss in circumstances in which an item of property is only partly used or available for use in a way that satisfies the general permission.
 
 *Defined in this Act: amount, deduction, depreciable property, depreciation loss, depreciation recovery income, development, dispose, general permission, income, income year, own, property, research*
+
+## History
+
+- Section EE 1(3)(d): amended (with effect on 4 September 2010), on 29 August 2011, by section 23 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

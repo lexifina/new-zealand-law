@@ -26,11 +26,11 @@
 
 ### Date for payment
 
-- **(4)** In subsection (3), the date for payment is the later of—
+- **(4)** In subsection (3), the date for payment is 30 days after the later of—
 
   - **(a)** the date on which the person receives the refund:
 
-  - **(b)** 30 days after the date on which the person's return of income for the tax year is filed.
+  - **(b)** the date of the notice of assessment in relation to which the person has used the credit.
 
 ### Associated persons
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section LJ 7: substituted (with effect on 1 April 2008), on 6 October 2009, by section 339(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LJ 7(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 102(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

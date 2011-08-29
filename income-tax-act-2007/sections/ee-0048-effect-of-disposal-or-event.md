@@ -2,7 +2,7 @@
 
 ### Amount of depreciation recovery income
 
-- **(1)** For the purposes of section EE 44, if the consideration is more than the item’s adjusted tax value on the date on which the disposal or the event occurs, the lesser of the following amounts is the amount of depreciation recovery income derived by the person for the income year in which the disposal or the event occurs:
+- **(1)** For the purposes of section EE 44, if the consideration is more than the item’s adjusted tax value on the date on which the disposal or the event occurs, the lesser of the following amounts is the amount of depreciation recovery income derived by the person:
 
   - **(a)** the amount by which the consideration is more than the item’s adjusted tax value on the date on which the disposal or the event occurs; and
 
@@ -28,32 +28,42 @@
 
 ### Amount of depreciation loss
 
-- **(2)** For the purposes of section EE 44, if the consideration is less than the item’s adjusted tax value on the date on which the disposal or the event occurs, the person has an amount of depreciation loss, for the income year in which the disposal or the event occurs, that is the amount by which the consideration is less than the item’s adjusted tax value on that date.
+- **(2)** For the purposes of section EE 44, if the consideration is less than the item’s adjusted tax value on the date on which the disposal or the event occurs, the person has an amount of depreciation loss that is the amount by which the consideration is less than the item’s adjusted tax value on that date.
 
-### When this section does not apply
+### Income year of depreciation recovery income
+
+- **(2B)** The person derives the depreciation recovery income in the income year that is the earliest income year in which the consideration can be reasonably estimated.
+
+### When subsection (2) does not apply
 
 - **(3)** Subsection (2) does not apply if the item is a building unless—
 
-  - **(a)** the building has been irreparably damaged and rendered useless for the purpose of deriving income; and
+  - **(a)** the building or grandparented structure has been rendered useless for the purpose of deriving income, and demolished or abandoned for later demolition as a result of damage to the building or grandparented structure or of the neighbourhood of the building or grandparented structure; and
 
-  - **(b)** the damage occurs—
+  - **(b)**
 
-    - **(i)** in the 2005–06 income year or a later income year:
+  - **(c)** the damage is caused—
 
-    - **(ii)** as a result of the extreme climatic conditions that occurred during the month of February 2004 in New Zealand:
+    - **(i)** by a natural event not under the control of the person, an agent of the person, or an associated person; and
 
-    - **(iii)** as a result of the storm event that occurred during the month of July 2004 in the Bay of Plenty area; and
-
-  - **(c)** the damage is caused other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
+    - **(ii)** other than as a result of the action or failure to act of the person, an agent of the person, or an associated person.
 
 *Defined in this Act: acquire, adjusted tax value, amount, building, capital contribution, consideration, deduction, depreciation loss, depreciation recovery income, dispose, income, income year*
 
 ## History
 
+- Section EE 48(1): amended (with effect on 4 September 2010), on 29 August 2011, by section 27(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48(1)(b): substituted (with effect on 20 May 2010), on 28 May 2010, by section 80(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1B) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1B): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1C) heading: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48(1C): inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section EE 48(2): amended (with effect on 4 September 2010), on 29 August 2011, by section 27(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 48(2B) heading: inserted (with effect on 4 September 2010), on 29 August 2011, by section 27(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 48(2B): inserted (with effect on 4 September 2010), on 29 August 2011, by section 27(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 48(3) heading: substituted (with effect on 4 September 2010), on 29 August 2011, by section 27(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 48(3)(a): substituted (with effect on 4 September 2010), on 29 August 2011, by section 27(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 48(3)(b): repealed (with effect on 4 September 2010), on 29 August 2011, by section 27(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EE 48(3)(c): substituted (with effect on 4 September 2010), on 29 August 2011, by section 27(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 48 list of defined terms *building*: inserted (with effect on 30 July 2009), on 28 May 2010, by section 84 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 48 list of defined terms *capital contribution*: inserted (with effect on 20 May 2010), on 28 May 2010, by section 80(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

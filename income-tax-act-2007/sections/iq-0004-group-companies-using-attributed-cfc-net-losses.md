@@ -2,43 +2,50 @@
 
 ### What this section does
 
-- **(1)** This section supplements the general rules relating to the grouping of net losses when—
+- **(1)** This section supplements the general rules relating to the grouping of net losses when, for a tax year (the *current tax year*), a company (*company A*) that is part of a group of companies has an amount—
 
-  - **(a)** a company that is part of a group of companies (**company A**) has an attributed CFC net loss for a tax year or has an amount of attributed CFC net loss carried forward under section IQ 1B; and
+  - **(a)** of attributed CFC net loss for the current tax year or carried forward from an earlier tax year, or FIF net loss for the current tax year or carried forward from an earlier tax year; and
 
-  - **(b)** company A is not able to use the amount under section IQ 2.
+  - **(b)** remaining after section IQ 2 is applied for the current tax year and before any amount is made available to another company under this section.
 
-### General loss rules modified
+### Modifications to general rules for grouping net losses
 
-- **(2)** If the group of companies is a wholly-owned group of companies, subpart IC (Grouping tax losses) and section GB 4 (Arrangements for grouping tax losses: companies) apply to the attributed CFC net loss, and the part-year grouping rules in subpart IP (Meeting requirements for part-years) do not apply.
+- **(2)** For determining whether company A may make available an amount of attributed CFC net loss or FIF net loss to another company (*company B*) in the group of companies, the general rules relating to the grouping of net losses are modified as follows:
+
+  - **(a)** the group of companies must be a wholly-owned group of companies; and
+
+  - **(b)** subpart IC (Grouping tax losses) and section GB 4 (Arrangements for grouping tax losses: companies) apply as if an amount of attributed CFC net loss or FIF net loss were a tax loss component; and
+
+  - **(c)** subsection (3) overrides sections IC 5(1)(d) and IC 8 (which impose limits on the amount of transferred tax loss):
+
+  - **(d)** section IA 3(2) (Using tax losses in tax year) and subpart IP (Meeting requirements for part-years) do not apply.
 
 ### Ring-fencing cap rule modified
 
-- **(3)** If company A cannot use the maximum amount referred to in section IQ 2 before the excess is converted into a tax loss component under section IQ 2(3), company A may use the amount in the following way:
+- **(3)** The amount of attributed CFC net loss or FIF net loss that company A may make available to company B in the tax year is limited by the following:
 
-  - **(a)** the amount of the attributed CFC net loss together with any amount carried forward that company A may make available to another group company (*company B*) in the tax year may not be greater than the amount that company B would require as attributed CFC net loss from the same income year or income years to produce a reduction in company B's net income for the tax year equal to the total of—
+  - **(a)** the total amount made available by company A to group companies must not exceed the amount referred to in subsection (1); and
 
-    - **(i)** the amount of attributed CFC income that company B derives in the tax year from a CFC resident in the country in which the loss arose; and
+  - **(b)** the resulting reduction in company B's net income in the tax year must not exceed the total amount that company B derives in the tax year of attributed CFC income from CFCs, or FIF income calculated under the attributable FIF income method from FIFs, resident in the country or territory (the *jurisdiction*) in which the loss arose, reduced by the total of the following:
 
-    - **(ii)** the amount of FIF income calculated under the branch equivalent method that company B derives in the tax year from a FIF resident in the country in which the loss arose:
+    - **(i)** the total amount of the attributed CFC income or FIF income taken into account in calculating a deduction of company B under section DN 4 or DN 8 (which relate to ring-fencing caps on deductions):
 
-  - **(b)** the amount of company B’s attributed CFC income or FIF income may be taken into account only to the extent to which it has not been accounted for—
+    - **(ii)** the total amount of attributed CFC net loss or FIF net loss that company B derives in the tax year from CFCs or FIFs resident in the jurisdiction:
 
-    - **(i)** in calculating a deduction of company B under section DN 4 or DN 8 (which relate to ring-fencing caps on deductions); or
+    - **(iii)** the total amount of attributed CFC net loss or FIF net loss, from CFCs or FIFs resident in the jurisdiction, that company B carries forward to the tax year and is available tax loss for company B:
 
-    - **(ii)** in establishing company B’s entitlement to use an attributed CFC net loss under section IC 5 (Company B using company A’s tax loss) or this section:
+    - **(iv)** the total amount of attributed CFC net loss or FIF net loss, from CFCs or FIFs resident in the jurisdiction, that is made available to company B for the tax year under this section by a company other than company A.
 
-  - **(c)** if company A cannot use some of the amount referred to in paragraph (a) in the tax year because company B’s net income is insufficient, the surplus is no longer available to company A as an attributed CFC net loss, but becomes, for company B, a tax loss component under section IA 2(4) (Tax losses).
-
-*Defined in this Act: amount, attributed CFC income, attributed CFC net loss, branch equivalent method, CFC, company, deduction, FIF, FIF income, group of companies, net income, net loss, tax loss component, tax year, wholly-owned group of companies*
+*Defined in this Act: amount, attributed CFC income, attributed CFC net loss, available tax loss, branch equivalent method, CFC, company, deduction, FIF, FIF income, FIF net loss, group of companies, net income, net loss, tax loss component, tax year, wholly-owned group of companies*
 
 ## History
 
-- Section IQ 4(1)(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 64(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 4(1)(b): amended (with effect on 1 April 2008), on 7 December 2009, by section 64(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 4(2): amended (with effect on 1 April 2008), on 7 December 2009, by section 64(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 4(3): amended (with effect on 1 April 2008), on 7 December 2009, by section 64(4)(a) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 4(3)(a): amended (with effect on 1 April 2008), on 7 December 2009, by section 64(4)(b) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section IQ 4(3)(a): amended (with effect on 30 June 2009), on 6 October 2009, by section 305(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IQ 4(3)(b)(ii): amended (with effect on 1 April 2008), on 7 December 2009, by section 64(4)(c) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section IQ 4(1): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 97(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4(2) heading: substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to section 97(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4(2): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 97(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4(3): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 97(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4(3)(b): amended (with effect on 1 July 2011), on 29 August 2011 (applying for income years beginning on or after 1 July 2011), by section 97(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4(3)(b)(iii): amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 97(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4 list of defined terms *available tax loss*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 97(7) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 4 list of defined terms *FIF net loss*: inserted (with effect on 1 April 2008), on 29 August 2011, by section 97(6) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 4 list of defined terms *tax loss*: repealed (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

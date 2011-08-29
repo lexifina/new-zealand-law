@@ -132,7 +132,9 @@
 
   - **(c)** income from a supply of services performed in New Zealand that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(l):
 
-  - **(d)** income from a supply of telecommunications services that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(m) or (n).
+  - **(d)** income from a supply of telecommunications services that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(m) or (n):
+
+  - **(e)** attributed PIE income that is included in the attributable CFC amount for the accounting period under section EX 20B(3)(o).
 
 ### Removed passive
 
@@ -254,5 +256,6 @@
 
 - Section EX 21E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21E(7)(g)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(8)(e): added, on 29 August 2011, by section 38 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 21E(9)(d): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(10)(d)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

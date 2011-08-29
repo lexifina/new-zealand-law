@@ -102,7 +102,11 @@
 
   - **(b)** **interest** is the amount of the shareholding acquisition or increase:
 
-  - **(c)** **average cost** is the total amount of expenditure that the person incurs in acquiring or increasing the attributing interest in the FIF divided by the total for the income year of the shareholding increase in the interest for each acquisition or increase.
+  - **(c)** **average cost** is,—
+
+    - **(i)** if no share reorganisation occurs in the income year, the total amount of expenditure that the person incurs in acquiring or increasing the attributing interest in the FIF divided by the total for the income year of the shareholding increase in the interest for each acquisition or increase; or
+
+    - **(ii)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
 
 ### LIFO for identifying attributing interests disposed of
 
@@ -141,8 +145,7 @@
 - Section EX 52(12) formula: amended, on 1 April 2008, by section 394(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(13)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 177(8)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(13)(b): substituted, on 1 April 2008, by section 394(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 52(13)(c): added, on 1 April 2008, by section 394(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 52(13)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 177(8)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(13)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for income years beginning on or after 1 April 2008), by section 40(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 52(14B) heading: inserted, on 1 April 2008, by section 394(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14B): inserted, on 1 April 2008, by section 394(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

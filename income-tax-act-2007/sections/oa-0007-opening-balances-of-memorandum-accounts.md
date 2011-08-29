@@ -12,9 +12,9 @@
 
   - **(b)** for an FDP account, the first day of the tax year:
 
-  - **(c)** for CTR account, the first day of the tax year:
+  - **(c)** for a CTR account, the first day of the tax year:
 
-  - **(d)** for branch equivalent tax account—
+  - **(d)** for a branch equivalent tax account—
 
     - **(i)** of a BETA company, the first day of the tax year; or
 
@@ -43,5 +43,7 @@
 
 ## History
 
+- Section OA 7(2)(c): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OA 7(2)(d): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OA 7(2)(f): repealed, on 1 July 2010, by section 375(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 7 list of defined terms *policyholder credit account*: repealed, on 1 July 2010, by section 375(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

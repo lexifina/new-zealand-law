@@ -21,7 +21,12 @@
 
   - **(a)** the financial arrangement is treated under IFRSs by the person as a hedge of another financial arrangement; and
 
-  - **(b)** the person uses a method other than the IFRS financial reporting method for the other financial arrangement.
+  - **(b)** the person uses for the other financial arrangement a method that is neither of the following:
+
+    - **(i)** the IFRS financial reporting method:
+
+    - **(ii)** the method required under *Determination G29:
+      Agreements for sale and purchase of property denominated in foreign currency: exchange rate to determine the acquisition price and method for spreading income and expenditure*.
 
 ### Meaning of impaired credit adjustment
 
@@ -40,5 +45,6 @@
 - Section EW 15D(2)(ab): inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D(2B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15D(2B)(b): substituted (with effect on 1 April 2008), on 29 August 2011, by section 32 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EW 15D list of defined terms *derivative instrument*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15D list of defined terms *NZIAS 23*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 135(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

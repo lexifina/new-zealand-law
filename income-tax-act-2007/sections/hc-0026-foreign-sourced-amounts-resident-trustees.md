@@ -28,6 +28,10 @@
 
 ### Exception
 
-- **(4)** Subsection (3) does not apply to an offence under section 143A(1)(b) if the information is supplied to the Commissioner after the conviction is entered.
+- **(4)** Subsection (3) does not apply to an offence under section 143A(1)(b) of that Act if the information is supplied to the Commissioner after the conviction is entered.
 
 *Defined in this Act: Commissioner, exempt income, foreign-sourced amount, foreign trust, income year, New Zealand resident, qualifying resident foreign trustee, resident foreign trustee, settlor, superannuation fund, transitional resident, trustee*
+
+## History
+
+- Section HC 26(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -3,7 +3,7 @@
 ### Requirement for New Zealand group
 
 - **(1)** An excess debt entity must calculate the debt percentage of its New Zealand group under the rules set out in sections FE 14 to FE 16.
-  A natural person must calculate their debt percentage under the rules set out in sections FE 13 to FE 16 and FE 18.
+  A natural person or an excess debt entity must calculate their debt percentage under the rules set out in sections FE 13 to FE 16 and FE 18.
 
 ### Requirement for worldwide group
 
@@ -44,6 +44,7 @@
 
 ## History
 
+- Section FE 12(1): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 46(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section FE 12(1): amended (with effect on 30 June 2009), on 6 October 2009, by section 212(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 12(2): amended, on 1 April 2011 (applying for the 2011–12 and later income years), by section 89(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 12(2): amended (with effect on 30 June 2009), on 6 October 2009, by section 212(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

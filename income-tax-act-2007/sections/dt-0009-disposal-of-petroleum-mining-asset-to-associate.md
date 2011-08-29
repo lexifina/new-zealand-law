@@ -12,15 +12,11 @@
 
     - **(iii)** a person who holds the asset for a person associated with the miner; and
 
-  - **(b)** section EJ 16(2) (Disposal of petroleum mining asset to associate) prevents the miner from taking the full amount of a deduction allocated under section EJ 12 or EJ 12B (which relate to petroleum development expenditure) to the income year in which the miner disposes of the asset.
+  - **(b)** section EJ 16(2) (Disposal of petroleum mining asset to associate) prevents the miner from taking the full amount of a deduction allocated under section EJ 15 (Disposal of petroleum mining asset) to the income year in which the miner disposes of the asset.
 
 ### No deduction
 
-- **(2)** The miner is denied a deduction for—
-
-  - **(a)** the amount that section EJ 16(2) prevents the miner from taking; and
-
-  - **(b)** the amount of the deduction allocated under section EJ 12 or EJ 12B to the income years after the income year in which the miner disposes of the asset.
+- **(2)** The miner is denied a deduction for the amount that section EJ 16(2) prevents from being allocated to the income year in which the miner disposes of the asset.
 
 ### Link with subpart DA
 
@@ -30,5 +26,5 @@
 
 ## History
 
-- Section DT 9(1)(b): amended (with effect on 1 April 2008), on 6 October 2009, by section 100(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DT 9(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 100(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DT 9(1)(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 19(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section DT 9(2): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 19(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

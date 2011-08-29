@@ -18,12 +18,15 @@
 
   - **(a)** the investment is an arrangement under which the PIE is assured of receiving sufficient proceeds from the investments to repay each investor in the group an amount contributed to it; and:
 
-  - **(b)** the excess in any difference between the proportion for the investor and the average value for the group arises from differences between the notified tax rates of those investors in the group.
+  - **(b)** the excess in any difference between the proportion for the investor and the average value for the group arises from differences between the notified investor rates of those investors in the group.
 
-*Defined in this Act: arrangement, investor, investor class, pay*
+*Defined in this Act: arrangement, investor, investor class, notified investor rate, pay*
 
 ## History
 
 - Section HM 5: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 5(4)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by section 86(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 5(4)(b): amended (with effect on 1 April 2010), on 29 August 2011 (applying for the 2010–11 and later income years), by section 53(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 5 list of defined terms *investor interest*: repealed (with effect on 1 April 2010), on 21 December 2010, by section 86(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 5 list of defined terms *notified investor rate*: inserted (with effect on 1 April 2010), on 29 August 2011, by section 53(2)(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 5 list of defined terms *notified tax rate*: repealed (with effect on 1 April 2010), on 29 August 2011, by section 53(2)(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

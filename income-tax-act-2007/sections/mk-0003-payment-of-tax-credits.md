@@ -25,7 +25,7 @@
 
   - **(a)** to the person, if it would be impossible or impractical to pay it to the person's fund provider because either the person has no fund provider, or because the person has died or has suffered a serious illness as defined in schedule 1, clause 12(3) of the KiwiSaver Act 2006; or
 
-  - **(b)** to a fund provider (*provider B*) other than the fund provider referred to in subsections (2) and (3), if the fund provider asks for the payment to be made to provider B because the person is transferring or has transferred to provider B.
+  - **(b)** to a fund provider (*provider B*) other than the fund provider referred to in subsections (2) and (3), if the person is transferring or has transferred to provider B.
 
 *Defined in this Act: amount, Commissioner, complying superannuation fund, employer contribution, employer’s superannuation contribution, fund provider, KiwiSaver scheme, member credit contribution, pay, tax credit, trustee*
 
@@ -39,6 +39,7 @@
 - Section MK 3(4): substituted, on 1 April 2008, by section 128(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 3(5) heading: added, on 1 April 2008, by section 128(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 3(5): added, on 1 April 2008, by section 128(4) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 3(5)(b): amended, on 29 August 2011, by section 111 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section MK 3 list of defined terms *employer contribution*: inserted, on 1 April 2008, by section 128(5)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 3 list of defined terms *member credit contribution*: inserted, on 1 April 2008, by section 128(5)(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 3 list of defined terms *superannuation contribution*: repealed, on 1 April 2008, by section 128(5)(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

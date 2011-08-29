@@ -17,6 +17,10 @@
 ### Determining opening value
 
 - **(3)** The opening value of herd livestock in an income year is either its herd value for the income year or, if the person has adopted a herd value ratio, its herd value for the income year multiplied by its herd value ratio for the previous income year.
-  This subsection overrides DB 49(5) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
+  This subsection overrides section DB 49(3) (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
 *Defined in this Act: herd livestock, herd scheme, herd value, herd value ratio, income year*
+
+## History
+
+- Section EC 16(3): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 22(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
