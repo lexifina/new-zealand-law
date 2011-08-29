@@ -6,9 +6,9 @@
 
 - **(3)** The statement described in subsection (2) must be furnished to the Commissioner no later than—
 
-  - **(a)** the day that is 30 days after the last day for furnishing a return of income for the relevant tax year under section 37; or
+  - **(a)** the day that is 30 days after the last day for furnishing a return of income for the relevant tax year under section 37; or
 
-  - **(b)** the day that is 2 years after the last day for furnishing a return of income for the relevant tax year under section 37, if—
+  - **(b)** the day that is 2 years after the last day for furnishing a return of income for the relevant tax year under section 37, if—
 
     - **(i)** that tax year is the 2008–09 tax year; and
 
@@ -21,5 +21,5 @@
 - Section 68D: inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 209(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 68D(1): repealed (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 631(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 68D(2): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 631(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 68D(3)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 631(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 68D(3)﻿(b)﻿(i): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 631(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 68D(4): repealed (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 631(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

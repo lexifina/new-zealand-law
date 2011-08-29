@@ -10,7 +10,7 @@
 
 - **(5)** An application under subsection (1) must be made in the manner required by the Commissioner, be signed by the person, and be accompanied by any information the Commissioner requires, including—
 
-  - **(a)** the amount of a housekeeping payment under section LC 6 of that Act; and
+  - **(a)** the amount of a housekeeping payment under section LC 6 of that Act; and
 
   - **(b)** the amount of a charitable or other public benefit gift to which sections LD 1 to LD 3 of that Act apply.
 
@@ -25,11 +25,11 @@
 
   - **(b)** a trustee of a deceased person’s estate wishing to wind up the estate.
 
-- **(9)** Despite subsection (1), the Commissioner must not refund the amount of a tax credit unless the requirements of subsections (2) and (3) are met.
+- **(9)** Despite subsection (1), the Commissioner must not refund the amount of a tax credit unless the requirements of subsections (2) and (3) are met.
 
 - **(10)** When the Commissioner has considered an application, the Commissioner must notify the person of the amount of the tax credit under section LC 6 or sections LD 1 to LD 3 of that Act and of the amount of refund allowed.
 
-- **(11)** A tax credit may not be refunded to an absentee, a company, a public authority, a Maori authority, an unincorporated body, or a trustee liable for income tax under sections HC 16, HC 32, or HZ 2 of that Act.
+- **(11)** A tax credit may not be refunded to an absentee, a company, a public authority, a Maori authority, an unincorporated body, or a trustee liable for income tax under sections HC 16, HC 32, or HZ 2 of that Act.
 
 - **(12)** A refund under subsection (1) must be paid as if it were tax paid in excess.
 
@@ -41,9 +41,9 @@
 
 ## History
 
-- Section 41A: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 41A: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 41A(1): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(3): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 41A(5)(a): amended (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by section 136(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 41A(5)(b): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41A(5)﻿(a): amended (with effect on 1 April 2008), on 7 September 2010 (applying for 2008–09 and later income years), by section 136(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 41A(5)﻿(b): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41A(10): substituted (with effect on 1 April 2009), on 6 October 2009, by section 623(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

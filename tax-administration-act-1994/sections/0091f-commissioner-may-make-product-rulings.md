@@ -40,16 +40,16 @@
 
 ## History
 
-- Section 91F: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91F(3)(b): substituted, on 7 September 2010, by section 160(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91F(3)(bb): inserted, on 7 September 2010, by section 160(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91F(3)(c): added, on 20 May 1999 (applying on and after 20 May 1999), by section 89(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91F(4)(a): amended, on 7 September 2010, by section 160(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91F(4)(b): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 89(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91F(4)(d): substituted, on 23 September 1997, by section 76(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 91F(4)(e): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 89(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91F(4)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91F(4)(g): amended, on 26 November 1998, by section 30 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 91F(4)(h): added, on 26 November 1998, by section 30 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 91F(4)(h): amended, on 7 September 2010, by section 160(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91F(4)(h): amended (with effect on 17 October 2002), on 25 November 2003, by section 122 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 91F: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91F(3)﻿(b): substituted, on 7 September 2010, by section 160(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91F(3)﻿(bb): inserted, on 7 September 2010, by section 160(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91F(3)﻿(c): added, on 20 May 1999 (applying on and after 20 May 1999), by section 89(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)﻿(a): amended, on 7 September 2010, by section 160(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91F(4)﻿(b): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 89(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)﻿(d): substituted, on 23 September 1997, by section 76(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 91F(4)﻿(e): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 89(3) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91F(4)﻿(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91F(4)﻿(g): amended, on 26 November 1998, by section 30 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91F(4)﻿(h): added, on 26 November 1998, by section 30 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 91F(4)﻿(h): amended, on 7 September 2010, by section 160(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91F(4)﻿(h): amended (with effect on 17 October 2002), on 25 November 2003, by section 122 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

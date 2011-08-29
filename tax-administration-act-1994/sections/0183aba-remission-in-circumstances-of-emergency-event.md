@@ -20,21 +20,21 @@
 
 - **(4)** The Governor-General may from time to time by Order in Council—
 
-  - **(a)** declare an event that meets the requirements of paragraphs (a) and (b) of the definition of *emergency* in section 4 of the Civil Defence Emergency Management Act 2002, to be an emergency event:
+  - **(a)** declare an event that meets the requirements of paragraphs (a) and (b) of the definition of emergency in section 4 of the Civil Defence Emergency Management Act 2002, to be an emergency event:
 
   - **(b)** describe a class or classes of persons to whom a remission under this section is available in relation to the emergency event.
 
-- **(5)** An Order in Council (the *Order*) made under subsection (4) or this subsection—
+- **(5)** An Order in Council (the *order*) made under subsection (4) or this subsection—
 
-  - **(a)** may relate to an event that occurred after the commencement of this Act and before the commencement of the Order:
+  - **(a)** may relate to an event that occurred after the commencement of this Act and before the commencement of the order:
 
   - **(b)** expires, if not renewed under paragraph (c), after—
 
-    - **(i)** the period given in the Order, if such a period is given; or
+    - **(i)** the period given in the order, if such a period is given; or
 
-    - **(ii)** if no such period is given, 6 months from the promulgation of the Order:
+    - **(ii)** if no such period is given, 6 months from the promulgation of the order:
 
-  - **(c)** may be renewed or replaced from time to time by an Order in Council made before or after the date on which the Order would otherwise expire.
+  - **(c)** may be renewed or replaced from time to time by an Order in Council made before or after the date on which the order would otherwise expire.
 
 ## History
 

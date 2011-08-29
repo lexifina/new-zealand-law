@@ -2,7 +2,7 @@
 
 - **(1)** The Commissioner may write off outstanding tax that cannot be recovered.
 
-- **(1B)** The Commissioner may write off an amount of outstanding tax to the extent to which the amount––
+- **(1B)** The Commissioner may write off an amount of outstanding tax to the extent to which the amount—
 
   - **(a)** is outstanding from the 2008–09 tax year; and
 
@@ -10,13 +10,13 @@
 
   - **(c)** is outstanding due to amendments to the family scheme made by the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008.
 
-- **(1C)** The Commissioner must write off an amount, not exceeding $100, of outstanding tax to the extent to which the amount––
+- **(1C)** The Commissioner must write off an amount, not exceeding $100, of outstanding tax to the extent to which the amount—
 
   - **(a)** is outstanding from the 2008–09 tax year; and
 
   - **(b)** is tax payable under section MF 5(2) or MF 6(2) of the Income Tax Act 2007, or is otherwise the result of WFF tax credit overpayment or overcrediting.
 
-- **(1D)** The Commissioner must write off an amount, not exceeding $30, of outstanding tax to the extent to which the amount––
+- **(1D)** The Commissioner must write off an amount, not exceeding $30, of outstanding tax to the extent to which the amount—
 
   - **(a)** is outstanding from the 2010–11 tax year; and
 
@@ -62,8 +62,8 @@
 - Section 177C(1B): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1C): inserted (with effect on 1 April 2008), on 15 December 2008, by section 40 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 177C(1D): inserted (with effect on 1 April 2010), on 20 May 2010, by section 100 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 177C(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 177C(5B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 177C(5C): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5B): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(5C): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 177C(6): substituted, on 21 December 2004 (applying to tax that is written off on and after 21 December 2004), by section 135(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 177C(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 177C(6): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

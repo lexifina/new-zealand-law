@@ -2,7 +2,7 @@
 
 - **(1)** A person commits an offence against this Act if the person—
 
-  - **(a)** knowingly does not keep the books and documents required to be kept by a tax law; or
+  - **(a)** knowingly does not keep the documents required to be kept by a tax law; or
 
   - **(b)** knowingly does not provide information (including tax returns and tax forms) to the Commissioner or any other person when required to do so by a tax law; or
 
@@ -35,4 +35,5 @@
 ## History
 
 - Section 143B: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 143B(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 688(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 143B(1)﻿(a): amended, on 29 August 2011, by section 184 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 143B(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 688(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

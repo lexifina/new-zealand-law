@@ -1,8 +1,8 @@
 # Section 20F: Person must disclose tax contextual information from tax advice document
 
-- **(1)** An information holder who is required to disclose information relating to a person must disclose under subsection (2) a description of tax contextual information from a book or document that the person claims, under section 20D, to be a tax advice document for the person.
+- **(1)** An information holder who is required to disclose information relating to a person must disclose under subsection (2) a description of tax contextual information from a document that the person claims, under section 20D, to be a tax advice document for the person.
 
-- **(2)** A disclosure under subsection (1) of a description of tax contextual information from a book or document must be made—
+- **(2)** A disclosure under subsection (1) of a description of tax contextual information from a document must be made—
 
   - **(a)** if the requirement to disclose information is under section 16 or under section 16 and either of sections 16B and 16C, by the date that is determined by the Commissioner:
 
@@ -48,11 +48,11 @@
 
   - **(a)** section 111 of the Crimes Act 1961:
 
-  - **(b)** section 143(1)(b):
+  - **(b)** section 143(1)﻿(b):
 
-  - **(c)** section 143A(1)(b) or (c):
+  - **(c)** section 143A(1)﻿(b) or (c):
 
-  - **(d)** section 143B(1)(b) or (c):
+  - **(d)** section 143B(1)﻿(b) or (c):
 
   - **(e)** section 143H.
 
@@ -61,8 +61,10 @@
 ## History
 
 - Section 20F: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of the requirement is given after 21 June 2005), by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 20F(2)(a): amended, on 18 December 2006, by section 175 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 20F(2)(d): amended, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 20F(2)(e): added, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20F(1): amended, on 29 August 2011, by section 154(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20F(2): amended, on 29 August 2011, by section 154(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20F(2)﻿(a): amended, on 18 December 2006, by section 175 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 20F(2)﻿(d): amended, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20F(2)﻿(e): added, on 6 October 2009, by section 603(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20F(5): amended, on 6 October 2009, by section 603(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20F(6): added, on 6 October 2009, by section 603(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

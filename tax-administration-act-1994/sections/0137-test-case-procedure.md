@@ -2,7 +2,7 @@
 
 - **(1)** Where—
 
-  - **(a)** an objector has given notice under section 134 or section 136(2)(a) or section 136(3)(a) requiring or requesting that an objection be heard and determined by a Taxation Review Authority, or that a case be stated for the opinion of the High Court in respect of an objection; and
+  - **(a)** an objector has given notice under section 134 or section 136(2)﻿(a) or section 136(3)﻿(a) requiring or requesting that an objection be heard and determined by a Taxation Review Authority, or that a case be stated for the opinion of the High Court in respect of an objection; and
 
   - **(b)** the Commissioner considers that determination of the objection, whether on a question of law only or on both a question of fact and a question of law, is likely to be determinative of all or a substantial number of the issues involved in 1 or more other objections,—
 
@@ -14,7 +14,7 @@
 
   - **(b)** the leave of the High Court,—
 
-  and subsections (5) to (19) of section 136 shall apply in respect of any test case as if the Commissioner had determined to state the case under subsection (2)(b) of that section.
+  and subsections (5) to (19) of section 136 shall apply in respect of any test case as if the Commissioner had determined to state the case under subsection (2)﻿(b) of that section.
 
 - **(3)** The Commissioner may in relation to any objection, at any time after the objection has been lodged and before it has been determined by a Taxation Review Authority or the High Court, give notice to the objector that the objection will be stayed by reason of the taking of a test case on a similar objection or challenge before the High Court, if the Commissioner considers that the test case is likely to be determinative of all or a substantial number of the issues in the objection proposed to be stayed.
 
@@ -29,9 +29,9 @@
 
 - **(8)** Where an objection has been stayed, the objector, the Commissioner, or both of them, may at any time apply to the High Court for an order that the objection cease to be stayed.
 
-- **(9)** A stay under subsection (4) shall lapse on the expiry of 14 days following the day on which occurs any of the following:
+- **(9)** A stay under subsection (4) shall lapse on the expiry of 14 days following the day on which occurs any of the following:
 
-  - **(a)** the expiry of the 14-day period specified in subsection (6), where the objector has issued a notice under subsection (5) and the Commissioner has not within the 14-day period made an application under subsection (6):
+  - **(a)** the expiry of the 14-day period specified in subsection (6), where the objector has issued a notice under subsection (5) and the Commissioner has not within the 14-day period made an application under subsection (6):
 
   - **(b)** the making by the High Court of an order dismissing an application by the Commissioner under subsection (6):
 
@@ -61,5 +61,5 @@
 - Section 137(3): amended, on 1 October 1996, by section 41 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 137(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 137(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 137(9)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 137(10)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(9)﻿(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 137(10)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).

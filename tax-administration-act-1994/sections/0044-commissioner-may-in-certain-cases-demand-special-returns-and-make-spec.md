@@ -26,9 +26,9 @@
 
 ## History
 
-- Section 44(1)(d): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 44(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 44(1)(e): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(1)﻿(d): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 44(1)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 44(1)﻿(e): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 44(2): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 442(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 44(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 44(3): amended, on 1 October 1996, by section 10 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

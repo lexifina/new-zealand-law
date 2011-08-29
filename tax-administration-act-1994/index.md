@@ -88,23 +88,23 @@
 
 ### Part 3: Information, record-keeping, and returns
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: inserted (with effect on 6 January 2010), on 6 October 2009, by section 610 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 132(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 > Heading: repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 617(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 
 *Commissioner's powers to obtain information*
@@ -116,13 +116,13 @@
 - [Section 17A: Court orders for production of information or return](sections/0017a-court-orders-for-production-of-information-or-return.md)
 - [Section 18: Inquiry before a District Court Judge](sections/0018-inquiry-before-a-district-court-judge.md)
 - [Section 19: Inquiry by Commissioner](sections/0019-inquiry-by-commissioner.md)
-- [Section 20: Privilege for confidential communication between legal practitioners and their clients](sections/0020-privilege-for-confidential-communication-between-legal-practitioners-a.md)
+- [Section 20: Privilege for confidential communications between legal practitioners and their clients](sections/0020-privilege-for-confidential-communications-between-legal-practitioners.md)
 - [Section 20B: No requirement to disclose tax advice document](sections/0020b-no-requirement-to-disclose-tax-advice-document.md)
-- [Section 20C: Treatment of book or document](sections/0020c-treatment-of-book-or-document.md)
-- [Section 20D: Claim that book or document is tax advice document](sections/0020d-claim-that-book-or-document-is-tax-advice-document.md)
-- [Section 20E: Book or document or part of book or document included in tax advice document](sections/0020e-book-or-document-or-part-of-book-or-document-included-in-tax-advice-do.md)
+- [Section 20C: Treatment of document](sections/0020c-treatment-of-document.md)
+- [Section 20D: Claim that document is tax advice document](sections/0020d-claim-that-document-is-tax-advice-document.md)
+- [Section 20E: Document or part of document included in tax advice document](sections/0020e-document-or-part-of-document-included-in-tax-advice-document.md)
 - [Section 20F: Person must disclose tax contextual information from tax advice document](sections/0020f-person-must-disclose-tax-contextual-information-from-tax-advice-docume.md)
-- [Section 20G: Challenge to claim that book or document is tax advice document](sections/0020g-challenge-to-claim-that-book-or-document-is-tax-advice-document.md)
+- [Section 20G: Challenge to claim that document is tax advice document](sections/0020g-challenge-to-claim-that-document-is-tax-advice-document.md)
 - [Section 21: Information requisitions in relation to offshore payments](sections/0021-information-requisitions-in-relation-to-offshore-payments.md)
 
 *Taxpayer's obligations to keep records*
@@ -170,6 +170,7 @@
 - [Section 28: Recipient of resident passive income to provide tax file number when RWT not withheld](sections/0028-recipient-of-resident-passive-income-to-provide-tax-file-number-when-r.md)
 - [Section 28B: Notification of investors’ tax rates](sections/0028b-notification-of-investors-tax-rates.md)
 - [Section 28C: Person advising retirement savings scheme of retirement scheme prescribed rate](sections/0028c-person-advising-retirement-savings-scheme-of-retirement-scheme-prescri.md)
+- [Section 28D: Information required from notified foreign investors](sections/0028d-information-required-from-notified-foreign-investors.md)
 - [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
 - [Section 30: Statement to shareholder when FDP credit attached to dividend](sections/0030-statement-to-shareholder-when-fdp-credit-attached-to-dividend.md)
 - [Section 30A: Statement to shareholder when CTR credit attached to dividend](sections/0030a-statement-to-shareholder-when-ctr-credit-attached-to-dividend.md)
@@ -321,17 +322,17 @@
 
 ### Part 3B: Credits of tax
 
-> Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Part 3B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
-> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+> Heading: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 
 
 *Applying for payment by instalment*
@@ -376,6 +377,7 @@
 ### Part 4: Secrecy
 
 - [Section 81: Officers to maintain secrecy](sections/0081-officers-to-maintain-secrecy.md)
+- [Section 81BA: Government agency communication](sections/0081ba-government-agency-communication.md)
 - [Section 81B: Disclosure of information concerning tax advisor or person acting as tax agent](sections/0081b-disclosure-of-information-concerning-tax-advisor-or-person-acting-as-t.md)
 - [Section 82: Disclosure of information for matching purposes](sections/0082-disclosure-of-information-for-matching-purposes.md)
 - [Section 82A: Disclosure of information to prevent cessation of benefit payments](sections/0082a-disclosure-of-information-to-prevent-cessation-of-benefit-payments.md)
@@ -418,7 +420,7 @@
 - [Section 89C: Notices of proposed adjustment required to be issued by Commissioner](sections/0089c-notices-of-proposed-adjustment-required-to-be-issued-by-commissioner.md)
 - [Section 89D: Taxpayers and others with standing may issue notices of proposed adjustment](sections/0089d-taxpayers-and-others-with-standing-may-issue-notices-of-proposed-adjus.md)
 - [Section 89DA: Taxpayer may issue notice of proposed adjustment for taxpayer assessment](sections/0089da-taxpayer-may-issue-notice-of-proposed-adjustment-for-taxpayer-assessme.md)
-- [Section 89E: Election of small claims jurisdiction of Taxation Review Authority](sections/0089e-election-of-small-claims-jurisdiction-of-taxation-review-authority.md)
+- [Section 89E: Election of small claims jurisdiction of Taxation Review Authority](sections/0089e-election-of-small-claims-jurisdiction-of-taxation-review-authority.md) *(repealed)*
 - [Section 89F: Content of notice of proposed adjustment](sections/0089f-content-of-notice-of-proposed-adjustment.md)
 - [Section 89G: Issue of response notice](sections/0089g-issue-of-response-notice.md)
 - [Section 89H: Deemed acceptance](sections/0089h-deemed-acceptance.md)
@@ -432,14 +434,15 @@
 - [Section 89M: Disclosure notices](sections/0089m-disclosure-notices.md)
 - [Section 89N: Completing the disputes process](sections/0089n-completing-the-disputes-process.md)
 - [Section 89O: Test cases](sections/0089o-test-cases.md)
+- [Section 89P: Challenge notice for taxpayer-initiated disputes](sections/0089p-challenge-notice-for-taxpayer-initiated-disputes.md)
 
 ### Part 5: Determinations
 
-> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
+> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 
-> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
+> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 
-> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35)
+> Heading: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 
 > Heading: inserted, on 21 June 2005, by section 140 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 
@@ -508,13 +511,13 @@
 
 > Part 5A: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
-> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+> Heading: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 
 - [Section 91A: Purpose of this Part](sections/0091a-purpose-of-this-part.md)
 - [Section 91B: Interpretation](sections/0091b-interpretation.md)
@@ -714,7 +717,7 @@
 - [Section 138D: Challenge may in exceptional circumstances be commenced after response period](sections/0138d-challenge-may-in-exceptional-circumstances-be-commenced-after-response.md)
 - [Section 138E: Certain rights of challenge not conferred](sections/0138e-certain-rights-of-challenge-not-conferred.md)
 - [Section 138F: Challenging disputable decisions which are not assessments](sections/0138f-challenging-disputable-decisions-which-are-not-assessments.md)
-- [Section 138G: Effect of disclosure notice: exclusion of evidence](sections/0138g-effect-of-disclosure-notice-exclusion-of-evidence.md)
+- [Section 138G: Effect of disclosure notice](sections/0138g-effect-of-disclosure-notice.md)
 - [Section 138H: Application to strike out proceedings](sections/0138h-application-to-strike-out-proceedings.md)
 - [Section 138I: Payment of disputed tax](sections/0138i-payment-of-disputed-tax.md)
 - [Section 138J: Waiver of payment or security](sections/0138j-waiver-of-payment-or-security.md) *(repealed)*
@@ -722,7 +725,7 @@
 - [Section 138L: Challenging civil penalties](sections/0138l-challenging-civil-penalties.md)
 - [Section 138M: Wrong PAYE withholding determination a ground for challenge](sections/0138m-wrong-paye-withholding-determination-a-ground-for-challenge.md)
 - [Section 138N: Proceedings may be transferred to different hearing authorities](sections/0138n-proceedings-may-be-transferred-to-different-hearing-authorities.md)
-- [Section 138O: Transfer from small claims jurisdiction of Taxation Review Authority](sections/0138o-transfer-from-small-claims-jurisdiction-of-taxation-review-authority.md)
+- [Section 138O: Transfer from small claims jurisdiction of Taxation Review Authority](sections/0138o-transfer-from-small-claims-jurisdiction-of-taxation-review-authority.md) *(repealed)*
 - [Section 138P: Powers of hearing authority](sections/0138p-powers-of-hearing-authority.md)
 - [Section 138Q: Challenges designated as test cases](sections/0138q-challenges-designated-as-test-cases.md)
 - [Section 138R: Stay of proceedings for similar cases](sections/0138r-stay-of-proceedings-for-similar-cases.md)
@@ -862,7 +865,7 @@
 - [Section 170: Recovery of RWT](sections/0170-recovery-of-rwt.md)
 - [Section 171: Person failing to withhold RWT](sections/0171-person-failing-to-withhold-rwt.md)
 - [Section 172: Unpaid RWT constitutes charge on payer's property](sections/0172-unpaid-rwt-constitutes-charge-on-payer-s-property.md)
-- [Section 173: Overpayment of family credit of tax, etc](sections/0173-overpayment-of-family-credit-of-tax-etc.md) *(repealed)*
+- [Section 173: Overpayment of family tax credit, etc](sections/0173-overpayment-of-family-tax-credit-etc.md) *(repealed)*
 
 ### Part 10A: Tax recovery agreements
 
@@ -924,7 +927,7 @@
 - [Section 177C: Write-off of tax by Commissioner](sections/0177c-write-off-of-tax-by-commissioner.md)
 - [Section 177CA: Proof of debt](sections/0177ca-proof-of-debt.md)
 - [Section 177D: Relief to taxpayers to whom new start grants payable](sections/0177d-relief-to-taxpayers-to-whom-new-start-grants-payable.md)
-- [Section 178: Remission of additional tax imposed on underestimation](sections/0178-remission-of-additional-tax-imposed-on-underestimation.md) *(repealed)*
+- [Section 178: Remission of underestimation penalty tax](sections/0178-remission-of-underestimation-penalty-tax.md) *(repealed)*
 - [Section 179: Relief from additional tax or incremental tax](sections/0179-relief-from-additional-tax-or-incremental-tax.md) *(repealed)*
 - [Section 180: Remissions and refunds of imputation penalty tax](sections/0180-remissions-and-refunds-of-imputation-penalty-tax.md)
 - [Section 181: Remissions and refunds of FDP penalty tax](sections/0181-remissions-and-refunds-of-fdp-penalty-tax.md) *(repealed)*
@@ -932,7 +935,7 @@
 - [Section 181C: Remission of late payment penalties and interest incurred due to obligation to pay further income tax](sections/0181c-remission-of-late-payment-penalties-and-interest-incurred-due-to-oblig.md)
 - [Section 181D: Remission of late payment penalties and interest incurred due to obligation by Maori authority to pay further income tax](sections/0181d-remission-of-late-payment-penalties-and-interest-incurred-due-to-oblig.md)
 - [Section 182: Relief from additional tax incurred due to default in payment of tax](sections/0182-relief-from-additional-tax-incurred-due-to-default-in-payment-of-tax.md) *(repealed)*
-- [Section 183: Obligation to pay tax on foreign investment income able to be suspended](sections/0183-obligation-to-pay-tax-on-foreign-investment-income-able-to-be-suspende.md) *(repealed)*
+- [Section 183: Obligation to pay tax on foreign investment fund income able to be suspended](sections/0183-obligation-to-pay-tax-on-foreign-investment-fund-income-able-to-be-sus.md) *(repealed)*
 - [Section 183AA: Remission for GST transitional taxable periods](sections/0183aa-remission-for-gst-transitional-taxable-periods.md)
 - [Section 183A: Remission for reasonable cause](sections/0183a-remission-for-reasonable-cause.md)
 - [Section 183ABA: Remission in circumstances of emergency event](sections/0183aba-remission-in-circumstances-of-emergency-event.md)
@@ -940,6 +943,7 @@
 - [Section 183B: Cancellation of late payment penalties under instalment arrangement](sections/0183b-cancellation-of-late-payment-penalties-under-instalment-arrangement.md) *(repealed)*
 - [Section 183C: Cancellation of interest](sections/0183c-cancellation-of-interest.md)
 - [Section 183CA: Cancellation of interest charged on unpaid provisional tax](sections/0183ca-cancellation-of-interest-charged-on-unpaid-provisional-tax.md)
+- [Section 183CB: Cancellation of interest charged on payments under PAYE rules or provisional tax rules arising from work in Canterbury earthquake recovery programme](sections/0183cb-cancellation-of-interest-charged-on-payments-under-paye-rules-or-provi.md)
 - [Section 183D: Remission consistent with collection of highest net revenue over time](sections/0183d-remission-consistent-with-collection-of-highest-net-revenue-over-time.md)
 - [Section 183E: Remission of interest if unpaid tax remitted](sections/0183e-remission-of-interest-if-unpaid-tax-remitted.md)
 - [Section 183F: Small amounts of penalties and interest not to be charged](sections/0183f-small-amounts-of-penalties-and-interest-not-to-be-charged.md)
@@ -947,6 +951,7 @@
 - [Section 183H: Remission on application](sections/0183h-remission-on-application.md)
 - [Section 183I: Time when cancellation takes effect](sections/0183i-time-when-cancellation-takes-effect.md)
 - [Section 184: Refund of tax paid on income subsequently exempted by Order in Council](sections/0184-refund-of-tax-paid-on-income-subsequently-exempted-by-order-in-council.md)
+- [Section 184AA: Refund of tax: deductible amounts of interest](sections/0184aa-refund-of-tax-deductible-amounts-of-interest.md)
 - [Section 184A: Refund of tax paid in excess made by direct credit to bank account](sections/0184a-refund-of-tax-paid-in-excess-made-by-direct-credit-to-bank-account.md)
 - [Section 184B: Tax type that may be direct credited to bank account](sections/0184b-tax-type-that-may-be-direct-credited-to-bank-account.md)
 - [Section 185: Payment out of Crown Bank Account](sections/0185-payment-out-of-crown-bank-account.md)
@@ -1028,10 +1033,11 @@
 - [Section 225: Regulations](sections/0225-regulations.md)
 - [Section 225AA: Regulations: co-operative dairy and marketing companies](sections/0225aa-regulations-co-operative-dairy-and-marketing-companies.md)
 - [Section 225A: Power to make interim payments of WFF tax credit](sections/0225a-power-to-make-interim-payments-of-wff-tax-credit.md)
-- [Section 225B: Order in Council amending schedule 27](sections/0225b-order-in-council-amending-schedule-27.md)
-- [Section 225C: Order in Council amending schedule 38 of Income Tax Act 2007](sections/0225c-order-in-council-amending-schedule-38-of-income-tax-act-2007.md)
+- [Section 225B: Order in Council amending Schedule 27](sections/0225b-order-in-council-amending-schedule-27.md)
+- [Section 225C: Order in Council amending Schedule 38 of Income Tax Act 2007](sections/0225c-order-in-council-amending-schedule-38-of-income-tax-act-2007.md)
 - [Section 226: Power to extend time for doing anything under Act](sections/0226-power-to-extend-time-for-doing-anything-under-act.md)
 - [Section 226B: Business group amnesties](sections/0226b-business-group-amnesties.md)
+- [Section 226C: Secure credit or debit card payments and fees](sections/0226c-secure-credit-or-debit-card-payments-and-fees.md)
 
 ### Part 14: Transitional provisions and savings
 

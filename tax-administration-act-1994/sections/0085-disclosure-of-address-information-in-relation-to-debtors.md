@@ -37,8 +37,8 @@
 - Section 85(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 85(3): amended, on 21 December 2004, by section 93(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 85(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 85(6) *authorised officer*: amended, on 21 December 2004, by section 93(4)(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(6) *authorised officer*: amended, on 21 December 2004, by section 93(4)﻿(a) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 85(6) *authorised officer*: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 85(6) *debtor* paragraph (b): amended, on 17 September 1997, by section 2(a) of the Tax Administration Amendment Act 1997 (1997 No 70).
-- Section 85(6) *debtor* paragraph (c): added, on 17 September 1997, by section 2(b) of the Tax Administration Amendment Act 1997 (1997 No 70).
-- Section 85(6) *debtor* paragraph (d): added, on 21 December 2004, by section 93(4)(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 85(6) *debtor* paragraph (c): added, on 17 September 1997, by section 2(b) of the Tax Administration Amendment Act 1997 (1997 No 70).
+- Section 85(6) *debtor* paragraph (d): added, on 21 December 2004, by section 93(4)﻿(b) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

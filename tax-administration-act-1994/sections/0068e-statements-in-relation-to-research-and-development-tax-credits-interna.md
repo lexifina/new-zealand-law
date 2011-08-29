@@ -10,7 +10,7 @@
 
     - **(ii)** a later day allowed by the Commissioner, if the Commissioner considers that a failure to meet the requirements of subparagraph (i) is a result of simple oversight; or
 
-  - **(b)** the day that is 2 years after the latest day for a member of the group to furnish a return of income under section 37 for the relevant tax year if—
+  - **(b)** the day that is 2 years after the latest day for a member of the group to furnish a return of income under section 37 for the relevant tax year if—
 
     - **(i)** the tax year is the 2008–09 tax year; and
 

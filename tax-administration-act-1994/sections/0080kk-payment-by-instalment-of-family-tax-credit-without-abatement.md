@@ -18,16 +18,16 @@
 
     - **(ii)** a period of not more than 56 days, starting on the first day referred to in paragraph (a).
 
-- **(4)** Subsection (5) applies when the chief executive pays the family tax credit for part of the 56-day period referred to in subsection (3)(b)(ii).
+- **(4)** Subsection (5) applies when the chief executive pays the family tax credit for part of the 56-day period referred to in subsection (3)﻿(b)﻿(ii).
 
-- **(5)** The period referred to in subsection (3)(b)(ii) is reduced by the period for which the chief executive paid the family tax credit.
+- **(5)** The period referred to in subsection (3)﻿(b)﻿(ii) is reduced by the period for which the chief executive paid the family tax credit.
 
 ## History
 
-- Section 80KK: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KK: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 80KK heading: amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(1): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(2): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KK(3)(a)(ii): amended, on 1 April 2008, by section 212(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KK(3)﻿(a)﻿(ii): amended, on 1 April 2008, by section 212(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(4): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(5): amended, on 1 April 2008, by section 212(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

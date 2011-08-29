@@ -34,7 +34,7 @@
 
   - **(b)** an amount of reparation as defined in section 145D of the Sentencing Act 2002:
 
-  - **(c)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
+  - **(c)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
 
   - **(d)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies:
 
@@ -54,14 +54,14 @@
 
 - Section 85A: inserted, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 85A(1): amended, on 23 July 2011, by section 4(1) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(2): amended, on 23 July 2011, by section 4(2)(a) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(2): amended, on 23 July 2011, by section 4(2)(b) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(2): amended, on 23 July 2011, by section 4(2)﻿(a) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(2): amended, on 23 July 2011, by section 4(2)﻿(b) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(3): amended, on 23 July 2011, by section 4(3) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(4): substituted, on 23 July 2011, by section 4(4) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(4A): inserted, on 23 July 2011, by section 4(4) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) *authorised officer*: amended, on 23 July 2011, by section 4(5)(a) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) *authorised officer*: amended, on 23 July 2011, by section 4(5)(b) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(6) *authorised officer*: amended, on 23 July 2011, by section 4(5)﻿(a) of the Tax Administration Amendment Act 2011 (2011 No 49).
+- Section 85A(6) *authorised officer*: amended, on 23 July 2011, by section 4(5)﻿(b) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) *chief executive*: amended, on 23 July 2011, by section 4(6) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) *fines defaulter*: substituted, on 10 April 2006, by section 4(2) of the Tax Administration Amendment Act 2006 (2006 No 14).
-- Section 85A(6) *fines defaulter* paragraph (e): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 85A(6) *fines defaulter*: substituted, on 10 April 2006, by section 4(2) of the Tax Administration Amendment Act 2006 (2006 No 14).
+- Section 85A(6) *fines defaulter* paragraph (e): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
 - Section 85A(6) *fines defaulter information*: substituted, on 10 April 2006, by section 4(2) of the Tax Administration Amendment Act 2006 (2006 No 14).

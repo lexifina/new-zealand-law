@@ -6,7 +6,7 @@
 
   - **(b)** requesting to enter into an instalment arrangement with the Commissioner by telephone or in writing.
 
-- **(2)** The Commissioner may require a taxpayer, or a person on a taxpayer's behalf, to apply for financial relief under subsection (1)(a) by notice.
+- **(2)** The Commissioner may require a taxpayer, or a person on a taxpayer's behalf, to apply for financial relief under subsection (1)﻿(a) by notice.
 
 - **(3)** Upon receiving a request, the Commissioner may—
 

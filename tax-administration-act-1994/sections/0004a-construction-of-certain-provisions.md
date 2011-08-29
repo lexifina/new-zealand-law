@@ -38,7 +38,7 @@
 
   - **(d)** if the amount withheld or deducted described in paragraph (b) or paragraph (bb) is not paid to the Commissioner by the due date, the amount is deemed to be unpaid tax:
 
-  - **(e)** despite paragraph (d), and only for the purposes of Part 10B, the amount of tax deemed to be withheld referred to in paragraph (b) is treated as tax paid although it may not have been paid to the Commissioner by the due date.
+  - **(e)** despite paragraph (d), and only for the purposes of Part 10B, the amount of tax deemed to be withheld referred to in paragraph (b) is treated as tax paid although it may not have been paid to the Commissioner by the due date.
 
 - **(3)** References in this Act to tax liabilities for withholding or deducting an amount of tax, or making or accounting for amounts deducted or amounts withheld, under the PAYE rules, to the extent necessary, are also to be construed as including references to liabilities for withholding, deducting, making, or accounting for,—
 
@@ -56,7 +56,7 @@
 
   where the relevant liabilities arise or are to be performed at the same time as the tax liabilities under the PAYE rules.
 
-- **(4)** When a taxpayer has an obligation under any of sections RA 5, RA 6, RA 10, RA 15 to RA 19, RD 2, RD 4, RD 22, RE 20, RE 21, or RF 13 of the Income Tax Act 2007—
+- **(4)** When a taxpayer has an obligation under any of sections RA 5, RA 6, RA 10, RA 15 to RA 19, RD 2, RD 4, RD 22, RE 20, RE 21, or RF 13 of the Income Tax Act 2007—
 
   - **(a)** furnishes a return that shows a liability to pay tax under that section; and
 
@@ -79,27 +79,27 @@
 ## History
 
 - Section 4A: inserted, on 26 July 1996, by section 4 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 4A(1)(b)(ii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4A(1)(ca): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 4(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 4A(2)(a): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on and after 1 July 2009), by section 597(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4A(2)(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4A(2)(bb): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4A(2)(c): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on and after 1 July 2009), by section 597(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4A(2)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4A(2)(c): amended, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 4A(2)(c): amended, on 23 September 1997, by section 69(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 4A(2)(d): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 597(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4A(2)(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 597(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4A(2)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4A(2)(d): amended, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 4A(2)(d): amended, on 23 September 1997, by section 69(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 4A(2)(e): added (with effect on 1 April 2008), on 6 October 2009, by section 597(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4A(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 4A(3)(a): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 4A(3)(aa): inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 4A(3)(aa): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 4A(3)(bb): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
-- Section 4A(3)(bc): inserted, on 1 April 2008, by section 16 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section 4A(4): substituted, on 23 September 1997, by section 69(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 4A(4): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 597(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 4A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(1)﻿(b)﻿(ii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(1)﻿(ca): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 4(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 4A(2)﻿(a): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 597(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4A(2)﻿(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(2)﻿(bb): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(2)﻿(c): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 597(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4A(2)﻿(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(2)﻿(c): amended, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 4A(2)﻿(c): amended (with effect from 1 April 1997), on 23 September 1997, by section 69(1) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 4A(2)﻿(d): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 597(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4A(2)﻿(d): amended (with effect on 1 April 2008), on 6 October 2009, by section 597(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4A(2)﻿(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(2)﻿(d): amended, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 4A(2)﻿(d): amended (with effect from 1 April 1997), on 23 September 1997, by section 69(2) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 4A(2)﻿(e): added (with effect on 1 April 2008), on 6 October 2009, by section 597(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4A(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 4A(3)﻿(a): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 4A(3)﻿(aa): inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 4A(3)﻿(aa): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 4A(3)﻿(bb): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 4A(3)﻿(bc): inserted, on 1 April 2008, by section 16 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4A(4): substituted (with effect on 1 April 1997), on 23 September 1997, by section 69(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 4A(4): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 597(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 4A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

@@ -12,13 +12,13 @@
 
 - **(3)** In this section—
 
-  **chief executive** means the person appointed under section 13(1) of the New Zealand Film Commission Act 1978
+  **chief executive** means the person appointed under section 13(1) of the New Zealand Film Commission Act 1978
 
   **Commission** means the New Zealand Film Commission established by section 3 of the New Zealand Film Commission Act 1978
 
   **company** means a company to which the definition of government screen production payment in section YA 1 of the Income Tax Act 2007 refers.
 
-- **(4)** If any of the information specified in subsection (2) is not held by the department, the Commissioner may use any of the Commissioner's powers that are contained in Part 3 of this Act to obtain information.
+- **(4)** If any of the information specified in subsection (2) is not held by the department, the Commissioner may use any of the Commissioner's powers that are contained in Part 3 to obtain information.
 
 ## History
 
@@ -28,5 +28,5 @@
 - Section 85F(2): substituted, on 6 October 2009, by section 639(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 85F(3) *company*: amended (with effect on 6 October 2009), on 21 December 2010, by section 151 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 85F(3) *company*: amended, on 6 October 2009, by section 639(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 85F(3) *company*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 85F(3) *company*: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 85F(3) *large budget screen production grant*: repealed, on 6 October 2009, by section 639(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

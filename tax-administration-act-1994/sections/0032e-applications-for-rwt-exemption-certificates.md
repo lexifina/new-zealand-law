@@ -42,7 +42,7 @@
 
   - **(j)** a person in an accounting year who reasonably believes their annual gross income for the tax year that corresponds to the next accounting year will be more than $2,000,000:
 
-  - **(k)** a person who derives in a tax year an amount that is exempt income under sections CW 38(2), CW 39(2), CW 40 to CW 52, and CW 63 of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
+  - **(k)** a person who derives in a tax year an amount that is exempt income under sections CW 38(2), CW 39(2), CW 40 to CW 52, and CW 63 of the Income Tax Act 2007 in relation to their activities in the capacity in which they derive the exempt income:
 
   - **(kb)** a Board of Trustees that is constituted under Part 9 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 
@@ -60,10 +60,10 @@
 
 ## History
 
-- Section 32E: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 32E(2)(d): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 32E(2)(ec): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 32E(2)(ed): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 32E(2)(i)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 616(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 32E(2)(kb): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 32E(2)(kc): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 32E(2)﻿(d): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 32E(2)﻿(ec): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)﻿(ed): inserted, on 6 October 2009, by section 616(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)﻿(i)﻿(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 616(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 32E(2)﻿(kb): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E(2)﻿(kc): inserted, on 1 July 2008, by section 55 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

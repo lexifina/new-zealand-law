@@ -20,7 +20,7 @@
 
   - **(a)** the Commissioner may require the winding up immediately or may set another date for the winding up:
 
-  - **(b)** the Commissioner must give 30 days’ notice to the intermediary of any intended action using subsection (2)(d).
+  - **(b)** the Commissioner must give 30 days’ notice to the intermediary of any intended action using subsection (2)﻿(d).
 
 - **(4)** On the winding up of a tax pooling account, the Commissioner may refund the balance of the account to the former holder of the account, or may apply to a court for directions for the disposal of the balance of the account.
 

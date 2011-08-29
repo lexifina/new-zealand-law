@@ -8,7 +8,7 @@
 
     - **(i)** the permit; and
 
-    - **(ii)** any asset of the kind described in section CT 7(1)(b) or (c) of the Income Tax Act 2007; or
+    - **(ii)** any asset of the kind described in section CT 7(1)﻿(b) or (c) of the Income Tax Act 2007; or
 
   - **(c)** whether, and if so when, a permit has been relinquished; or
 
@@ -32,7 +32,7 @@
 
   - **(h)** in the absence of such agreement, by the Commissioner after consulting, if the Commissioner considers it necessary, with any organisation or person having relevant expertise or information.
 
-- **(1B)** For the purposes of subsection (1)(f), the Crown Minerals Act 1991 is used to determine by analogy the equivalents in the context of the relevant foreign regime for the licensing and conduct of petroleum mining operations of—
+- **(1B)** For the purposes of subsection (1)﻿(f), the Crown Minerals Act 1991 is used to determine by analogy the equivalents in the context of the relevant foreign regime for the licensing and conduct of petroleum mining operations of—
 
   - **(a)** obtaining a permit; or
 
@@ -58,14 +58,14 @@
 
 ## History
 
-- Section 91(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 91(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 450 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 91(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91(1)(b)(ii): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91(1)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 91(1B): inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 91(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(1)﻿(b)﻿(ii): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(1)﻿(b)﻿(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 91(1B): inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 91(3)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 91(4): repealed, on 1 October 1996, by section 13 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 91(5): repealed, on 1 October 1996, by section 13 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 91(7): repealed, on 1 October 1996, by section 13 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).

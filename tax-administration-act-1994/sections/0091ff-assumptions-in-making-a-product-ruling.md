@@ -8,7 +8,7 @@
 
 - **(2)** The Commissioner may not make assumptions about information which the applicant can provide.
 
-- **(3)** The Commissioner may make assumptions about the answer to a proscribed question, and making those assumptions is treated as not determining the proscribed question for the purposes of section 91F(4)(a).
+- **(3)** The Commissioner may make assumptions about the answer to a proscribed question, and making those assumptions is treated as not determining the proscribed question for the purposes of section 91F(4)﻿(a).
 
 ## History
 

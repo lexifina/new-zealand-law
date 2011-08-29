@@ -16,7 +16,7 @@
 
 - **(3)** If and to the extent that a taxpayer succeeds in objection proceedings, the Commissioner must, after the day of determination of final liability, refund or pay to, or apply on behalf of, the taxpayer—
 
-  - **(a)** the tax in dispute paid in accordance with subsection (2B); and
+  - **(a)** the tax in dispute paid in accordance with subsection (2B); and
 
   - **(b)** interest accrued on the tax in dispute under Part 7.
 
@@ -32,8 +32,8 @@
 - Section 128 heading: substituted, on 1 April 2003, by section 114(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 128(1): repealed, on 1 April 2003, by section 114(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 128(2B): inserted, on 1 April 2003, by section 114(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(3)(a): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 128(3)(b): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(3)﻿(a): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 128(3)﻿(b): substituted, on 1 April 2003, by section 114(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 128(5): added, on 8 September 1999 (applying on and after 1 April 1997), by section 72(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 128(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 128(5): amended, on 1 April 2003, by section 114(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

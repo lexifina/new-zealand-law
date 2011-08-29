@@ -1,8 +1,8 @@
 # Section 20B: No requirement to disclose tax advice document
 
-- **(1)** A person (called in this section and sections 20C to 20G an *information holder*) who is required under 1 or more of sections 16 to 19 or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a book or document that is a tax advice document for the person to whom the information relates.
+- **(1)** A person (called in this section and sections 20C to 20G an *information holder*) who is required under 1 or more of sections 16 to 19 or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
 
-- **(2)** A book or document is eligible to be a tax advice document for a person if the book or document—
+- **(2)** A document is eligible to be a tax advice document for a person if the document—
 
   - **(a)** is confidential; and
 
@@ -16,15 +16,15 @@
 
   - **(c)** is created for purposes that do not include a purpose of committing, or promoting or assisting the committing of, an illegal or wrongful act.
 
-- **(3)** A book or document is a *tax advice document* for a person if—
+- **(3)** A document is a *tax advice document* for a person if—
 
-  - **(a)** the book or document is eligible under subsection (2) to be a tax advice document for the person; and
+  - **(a)** the document is eligible under subsection (2) to be a tax advice document for the person; and
 
-  - **(b)** the person makes a claim, under section 20D, that the book or document is a tax advice document; and
+  - **(b)** the person makes a claim, under section 20D, that the document is a tax advice document; and
 
-  - **(c)** the person satisfies the requirements of sections 20E and 20F for the book or document.
+  - **(c)** the person satisfies the requirements of sections 20E and 20F for the document.
 
-- **(4)** A **tax advisor** is a natural person who is subject to the code of conduct and disciplinary process, referred to in subsection (5)(a)(ii) and (iii), of an approved advisor group.
+- **(4)** A **tax advisor** is a natural person who is subject to the code of conduct and disciplinary process, referred to in subsection (5)﻿(a)﻿(ii) and (iii), of an approved advisor group.
 
 - **(5)** An **approved advisor group** is a group that—
 
@@ -41,4 +41,10 @@
 ## History
 
 - Section 20B: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of requirement is given after 21 June 2005), by section 122(1) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20B(1): amended, on 29 August 2011, by section 150(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20B(1): amended, on 6 October 2009, by section 600(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20B(2): amended, on 29 August 2011, by section 150(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20B(3): amended, on 29 August 2011, by section 150(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20B(3)﻿(a): amended, on 29 August 2011, by section 150(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20B(3)﻿(b): amended, on 29 August 2011, by section 150(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20B(3)﻿(c): amended, on 29 August 2011, by section 150(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

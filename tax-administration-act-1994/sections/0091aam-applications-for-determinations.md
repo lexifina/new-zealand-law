@@ -24,7 +24,7 @@
 
     - **(ii)** the reasons for declining to issue the determination.
 
-- **(4)** Within 30 days of issuing a determination under section 91AAG(4) or revoking a determination under section 91AAG(7) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
+- **(4)** Within 30 days of issuing a determination under section 91AAG(4) or revoking a determination under section 91AAG(7) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
   - **(a)** gives notice that the determination has been issued; and
 

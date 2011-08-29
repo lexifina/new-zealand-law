@@ -1,6 +1,6 @@
 # Section 24K: Certain information required in returns
 
-- **(1)** This section applies for the purposes of sections RE 23 and RE 24 of the Income Tax Act 2007 when—
+- **(1)** This section applies for the purposes of sections RE 23 and RE 24 of the Income Tax Act 2007 when—
 
   - **(a)** an amount of tax for resident passive income paid in a tax year by a company is treated as an FDP credit:
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 24K: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 24K: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

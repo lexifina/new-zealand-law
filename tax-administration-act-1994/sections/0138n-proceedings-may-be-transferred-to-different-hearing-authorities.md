@@ -6,18 +6,11 @@
 
   - **(b)** the High Court may, of its own motion, transfer the challenge to a Taxation Review Authority.
 
-- **(2)** If a disputant commences a challenge in a Taxation Review Authority,—
-
-  - **(a)** the Commissioner may apply to—
-
-    - **(i)** the Authority to transfer a small claims challenge to the general jurisdiction of the Taxation Review Authority; or
-
-    - **(ii)** the High Court to have the challenge transferred to the High Court; or
-
-  - **(b)** the Authority may, of its own motion, transfer a small claims challenge to the general jurisdiction of the Taxation Review Authority or to the High Court.
+- **(2)** If a disputant commences a challenge in a Taxation Review Authority, the Commissioner may apply to the High Court to have the challenge transferred to the High Court.
 
 - **(3)** The High Court may order that any proceedings transferred to the High Court under this section are to be transferred into the Court of Appeal.
 
 ## History
 
 - Section 138N: inserted, on 1 October 1996, by section 42 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138N(2): substituted, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by section 180(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

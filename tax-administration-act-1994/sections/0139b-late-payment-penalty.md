@@ -28,7 +28,7 @@
 
     - **(i)** this subsection:
 
-    - **(ii)** subsection (2A)(a) or (2B) as they were before the enactment of section 243 of the Taxation (Business Taxation and Remedial Matters) Act 2007.
+    - **(ii)** subsection (2A)﻿(a) or (2B) as they were before the enactment of section 243 of the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 - **(2A)**
 
@@ -36,29 +36,29 @@
 
 - **(3)** An initial late payment penalty is added to the unpaid tax to which it relates—
 
-  - **(a)** on the day after the default date for the unpaid tax, if it is imposed under subsection (2)(a)(i):
+  - **(a)** on the day after the default date for the unpaid tax, if it is imposed under subsection (2)﻿(a)﻿(i):
 
-  - **(b)** at the end of the sixth day after the day referred to in paragraph (a), if it is imposed under subsection (2)(a)(ii).
+  - **(b)** at the end of the sixth day after the day referred to in paragraph (a), if it is imposed under subsection (2)﻿(a)﻿(ii).
 
 - **(3A)**
 
-- **(3B)** The part of an initial late payment penalty imposed under subsection (2)(a)(ii) is not to be added if the Commissioner has exercised powers available under section 157 of this Act or section 43 of the Goods and Services Tax Act 1985 or any similar tax law before the end of the 6th day after the day on which an initial late payment penalty is imposed under subsection (2)(a)(i) and has received the tax withheld or deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers.
+- **(3B)** The part of an initial late payment penalty imposed under subsection (2)﻿(a)﻿(ii) is not to be added if the Commissioner has exercised powers available under section 157 of this Act or section 43 of the Goods and Services Tax Act 1985 or any similar tax law before the end of the 6th day after the day on which an initial late payment penalty is imposed under subsection (2)﻿(a)﻿(i) and has received the tax withheld or deducted in accordance with the requirements of a notice issued as a result of the Commissioner exercising those powers.
 
 - **(4)** An incremental late payment penalty is to be added to the tax to pay to which it relates on the day after the last day of successive monthly intervals during which the tax to pay remains unpaid.
 
 - **(5)** If an incremental late payment penalty would, apart from this subsection, be added to any tax to pay on a date that does not exist in a month, the penalty is to be added to the tax to pay on the last day of the month.
 
-- **(5A)** An incremental late payment penalty is not to be added if, for a month during which the tax to pay remains unpaid, the Commissioner has exercised powers available under section 157 of this Act or section 43 of the Goods and Services Tax Act 1985 or any similar tax law and has received the tax withheld or deducted in accordance with the requirements for the month of a notice issued as a result of the Commissioner exercising those powers.
+- **(5A)** An incremental late payment penalty is not to be added if, for a month during which the tax to pay remains unpaid, the Commissioner has exercised powers available under section 157 of this Act or section 43 of the Goods and Services Tax Act 1985 or any similar tax law and has received the tax withheld or deducted in accordance with the requirements for the month of a notice issued as a result of the Commissioner exercising those powers.
 
 - **(5B)** A taxpayer is liable to pay a late payment penalty under subsection (2) in relation to a default date if—
 
-  - **(a)** the Commissioner has given the taxpayer a notice of a further date for the payment of unpaid tax under subsection (1)(c)(i); and
+  - **(a)** the Commissioner has given the taxpayer a notice of a further date for the payment of unpaid tax under subsection (1)﻿(c)﻿(i); and
 
   - **(b)** after giving the notice, the Commissioner becomes aware of a default by the taxpayer that arose before the date of the notice; and
 
-  - **(c)** the further date for payment referred to in paragraph (a)—
+  - **(c)** the further date for payment referred to in paragraph (a)—
 
-    - **(i)** falls outside the period referred to in subsection (1)(b); and
+    - **(i)** falls outside the period referred to in subsection (1)﻿(b); and
 
     - **(ii)** should have been given in relation to the default referred to in paragraph (b).
 
@@ -76,23 +76,22 @@
 
 - Section 139B: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139B(1): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139B(1)(b): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 139B(1)(b): amended, on 1 October 2010, by section 55(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 139B(1)(c): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 139B(1)(c): amended, on 1 October 2010, by section 55(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 139B(1)﻿(b): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 139B(1)﻿(b): amended, on 1 October 2010, by section 55(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 139B(1)﻿(c): amended (with effect on 1 October 2010), on 21 December 2010, by section 157(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 139B(1)﻿(c): amended, on 1 October 2010, by section 55(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 139B(2): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(2B): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3): substituted, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3A): repealed, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139B(3B): substituted, on 17 October 2002 (applying on and after 1 December 2002), by section 88(4) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 139B(3B): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(2)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139B(3B): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(2)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 139B(3B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139B(3B): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(2)﻿(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(3B): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by section 243(2)﻿(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(3B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 139B(5A): substituted, on 17 October 2002 (applying on and after 1 December 2002), by section 88(6) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 139B(5A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139B(5A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 139B(5B): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 139B(5C): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 139B(5C): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for unpaid tax that becomes due for payment on or after 1 April 2008), by section 672(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 139B(6): amended, on 17 October 2002 (applying on and after 1 December 2002), by section 88(7) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 139B(6)(c): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 672(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 139B(6)(c)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 139B(6)﻿(c): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for a tax position taken on or after 1 April 2008), by section 672(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

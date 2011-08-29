@@ -2,7 +2,7 @@
 
 - **(1)** Where the Commissioner gives an information requisition to any person and the requisition concerns, wholly or in part, a deduction claimed by a taxpayer in respect of any offshore payment of the taxpayer, and—
 
-  - **(a)** where the requisition was given to the taxpayer, the taxpayer fails to respond to the requisition, so far as that requisition relates to the offshore payment, within 90 days of the date of the mailing of the requisition; or
+  - **(a)** where the requisition was given to the taxpayer, the taxpayer fails to respond to the requisition, so far as that requisition relates to the offshore payment, within 90 days of the date of the mailing of the requisition; or
 
   - **(b)** where the requisition was given to a person other than the taxpayer, the person fails to respond to the requisition, so far as that requisition relates to the offshore payment, within 90 days of the date of the mailing of the requisition and the taxpayer fails to respond to the copy of the requisition required to be given to the taxpayer under subsection (6), so far as that requisition relates to the offshore payment, within 90 days of the date of the mailing of the copy of the requisition to the taxpayer,—
 
@@ -36,7 +36,7 @@
 
   - **(a)** any requisition; and
 
-  - **(b)** any notice given by the Commissioner under subsection (6)—
+  - **(b)** any notice given by the Commissioner under subsection (6)—
 
   that is given by the Commissioner to a person that is—
 
@@ -46,7 +46,7 @@
 
   shall be deemed to be given by the Commissioner to every partner in the partnership.
 
-- **(6)** A copy of every notice given under subsection (1) or subsection (2), if given to a person other than the taxpayer who has claimed a deduction in respect of an offshore payment, shall be given to the taxpayer who has claimed a deduction in respect of the offshore payment; and, for the purposes of section 14, every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the taxpayer.
+- **(6)** A copy of every notice given under subsection (1) or subsection (2), if given to a person other than the taxpayer who has claimed a deduction in respect of an offshore payment, shall be given to the taxpayer who has claimed a deduction in respect of the offshore payment; and, for the purposes of section 14, every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the taxpayer.
 
 - **(7)** For the purposes of this section, a response to a requisition or a copy of that response shall be deemed not to include an actual response which does not fulfil the requirements of the Commissioner under section 17 set out in the requisition.
 
@@ -56,7 +56,7 @@
 
   - **(a)** given by the Commissioner to the person giving notice of the exercise by the Commissioner of any power under section 17; and
 
-  - **(b)** requiring the person to furnish any information or produce for inspection any books or documents or verify by statutory declaration or otherwise any information or particulars as specified in the notice
+  - **(b)** requiring the person to furnish any information or produce for inspection any documents or verify by statutory declaration or otherwise any information or particulars as specified in the notice
 
   **offshore payment**, in relation to a taxpayer, means an amount of expenditure or loss incurred or purportedly incurred by the taxpayer on or after 1 August 1986 to—
 
@@ -73,12 +73,13 @@
 ## History
 
 - Section 21(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 21(1): amended, on 1 October 1996, by section 9(1)(a) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(1): amended, on 1 October 1996, by section 9(1)(b) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(1): amended, on 1 October 1996, by section 9(1)(c) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 21(1): amended, on 1 October 1996, by section 9(1)(d) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 21(1): amended, on 1 October 1996, by section 9(1)﻿(a) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 21(1): amended, on 1 October 1996, by section 9(1)﻿(b) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 21(1): amended, on 1 October 1996, by section 9(1)﻿(c) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 21(1): amended, on 1 October 1996, by section 9(1)﻿(d) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 21(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 21(2): amended, on 1 October 1996, by section 9(2) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(2): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 21(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 21(4): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -86,3 +87,4 @@
 - Section 21(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 21(8) *assessment*: repealed, on 1 October 1996, by section 9(3) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(8) *information requisition*, or *requisition*: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 21(8) *information requisition*, or *requisition* paragraph (b): amended, on 29 August 2011, by section 156 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

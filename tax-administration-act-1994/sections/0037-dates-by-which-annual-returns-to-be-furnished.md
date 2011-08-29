@@ -32,9 +32,9 @@
 
   - **(a)** where the return required to be furnished by any taxpayer is a return for a year ending on 31 March, the time for furnishing that return shall not be extended or further extended to a time later than the 31 March that immediately succeeds that 31 March:
 
-  - **(b)** where the return required to be furnished by any taxpayer is, by consent of the Commissioner under section 38, a return for a year ending with the date of the annual balance of the accounts of the taxpayer, the time for furnishing that return shall,—
+  - **(b)** where the return required to be furnished by any taxpayer is, by consent of the Commissioner under section 38, a return for a year ending with the date of the annual balance of the accounts of the taxpayer, the time for furnishing that return shall,—
 
-    - **(i)** where that date is between 30 September and the next succeeding 31 March, not be extended or further extended to a time later than the 31 March next succeeding the 31 March that immediately succeeds that date:
+    - **(i)** where that date is between 30 September and the next succeeding 31 March, not be extended or further extended to a time later than the 31 March next succeeding the 31 March that immediately succeeds that date:
 
     - **(ii)** where that date is between 31 March and the next succeeding 1 October, not be extended or further extended to a time later than the 31 March that immediately succeeds that date.
 
@@ -42,13 +42,13 @@
 
 ## History
 
-- Section 37(1)(a): repealed, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 14(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 37(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 37(1)﻿(a): repealed, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 14(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 37(1)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 37(3): amended, on 23 September 1997, by section 70 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 37(4): substituted, on 27 March 1998 (applying to 1997–98 and subsequent income years), by section 43(1) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 - Section 37(4A): substituted, on 20 May 1999 (applying on and after 20 May 1999), by section 66(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 37(4A): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 37(4A)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 37(4A)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 37(4A)﻿(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 37(4A)﻿(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 37(4B): inserted, on 19 December 2007, by section 200 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 37(6): repealed, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 14(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

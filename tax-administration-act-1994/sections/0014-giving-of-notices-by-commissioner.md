@@ -10,7 +10,7 @@
 
   - **(b)** a representative authorised to act on behalf of the person.
 
-- **(4)** The Commissioner may use the methods set out in subsections (5) to (8) to give the notice, subject to any conditions described in the subsection.
+- **(4)** The Commissioner may use the methods set out in subsections (5) to (8) to give the notice, subject to any conditions described in the subsection.
 
 - **(5)** The Commissioner may give the notice by personal delivery to an addressee that is not a corporate body.
 
@@ -31,9 +31,9 @@
 
 - **(10)** The following provisions apply if there is a conflict between this section and a provision in this or any other enactment:
 
-  - **(a)** if the conflict is between any of subsections (2), (7), and (8)(c) and another provision, subsection (2), (7), or (8)(c) prevails; and
+  - **(a)** if the conflict is between any of subsections (2), (7), and (8)﻿(c) and another provision, subsection (2), (7), or (8)﻿(c) prevails; and
 
-  - **(b)** if the conflict is between any of subsections (3) to (6), (8)(a) or (b), and (9) and another provision, the other provision prevails.
+  - **(b)** if the conflict is between any of subsections (3) to (6), (8)﻿(a) or (b), and (9) and another provision, the other provision prevails.
 
 ## History
 

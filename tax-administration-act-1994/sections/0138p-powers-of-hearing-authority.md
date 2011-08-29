@@ -20,9 +20,9 @@
 
 - **(5)** The time bars in sections 108, 108A, and 108B do not apply with respect to—
 
-  - **(a)** a determination of a hearing authority made under subsection (1)(a) or subsection (1B) of this section or an amendment made by the Commissioner to an assessment for the purpose of conforming to such a determination; or
+  - **(a)** a determination of a hearing authority made under subsection (1)﻿(a) or subsection (1B) of this section or an amendment made by the Commissioner to an assessment for the purpose of conforming to such a determination; or
 
-  - **(b)** an assessment made by a hearing authority under subsection (1)(b) of this section or the Commissioner under subsection (3) of this section.
+  - **(b)** an assessment made by a hearing authority under subsection (1)﻿(b) or the Commissioner under subsection (3).
 
 ## History
 
@@ -30,5 +30,5 @@
 - Section 138P(1B): inserted, on 26 March 2003 (applying to a challenge that is brought on or after 26 March 2003), by section 119(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 138P(3): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 138P(4): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 138P(5)(a): amended, on 26 March 2003 (applying to a challenge that is brought on or after 26 March 2003), by section 119(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 138P(5)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 138P(5)﻿(a): amended, on 26 March 2003 (applying to a challenge that is brought on or after 26 March 2003), by section 119(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 138P(5)﻿(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by section 236(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

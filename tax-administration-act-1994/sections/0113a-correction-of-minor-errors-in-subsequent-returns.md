@@ -10,7 +10,7 @@
 
 - **(2)** The Commissioner may allow the person to correct the error in the next return that is due after the discovery of the error.
 
-- **(3)** For the purposes of subsection (1)(c), the liability the person has for income tax, fringe benefit tax, or goods and services tax is treated separately.
+- **(3)** For the purposes of subsection (1)﻿(c), the liability the person has for income tax, fringe benefit tax, or goods and services tax is treated separately.
 
 ## History
 

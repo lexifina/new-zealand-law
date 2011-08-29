@@ -15,7 +15,7 @@
 
   - **(a)** a 2-month period starting on the date of issue of the initiating notice, unless paragraph (b) or (c) applies; or
 
-  - **(b)** for a notice of proposed adjustment to which paragraph (c) does not apply, a 4-month period starting on the date of issue of the initiating notice; or
+  - **(b)** for a notice of proposed adjustment to which paragraph (c) does not apply, a 4-month period starting on the date of issue of the initiating notice; or
 
   - **(c)** for a notice of proposed adjustment relating solely to the amount of a tax credit under section LH 2 of that Act, a period starting on the date the notice of proposed adjustment is received in an office of the department and ending on the later of—
 
@@ -25,7 +25,7 @@
 
 - **(5)** When the initiating notice is a disclosure notice, a notice issued by the Commissioner rejecting an adjustment proposed by a disputant, or a disputant's statement of position, the response period is a 2-month period starting on the date of issue of the initiating notice.
 
-- **(6)** For the purposes of subsections (3)(b) and (4)(c)(ii), if the taxpayer is a member of an internal software development group to which section 68E applies, the latest date for providing a return means the latest date for any member of the group.
+- **(6)** For the purposes of subsections (3)﻿(b) and (4)﻿(c)﻿(ii), if the taxpayer is a member of an internal software development group to which section 68E applies, the latest date for providing a return means the latest date for any member of the group.
 
 ## History
 

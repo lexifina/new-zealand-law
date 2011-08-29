@@ -10,7 +10,7 @@
 
   - **(b)** in all other cases, on the date the Commissioner notifies the taxpayer to be the due date for payment of the penalty.
 
-- **(2)** Subsection (1)(a) does not apply for a shortfall penalty assessed under section 141A if section 141A(5) determines the time at which liability for the shortfall penalty is treated as arising.
+- **(2)** Subsection (1)﻿(a) does not apply for a shortfall penalty assessed under section 141A if section 141A(5) determines the time at which liability for the shortfall penalty is treated as arising.
 
 ## History
 

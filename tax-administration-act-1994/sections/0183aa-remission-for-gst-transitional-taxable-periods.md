@@ -1,6 +1,6 @@
 # Section 183AA: Remission for GST transitional taxable periods
 
-- **(1)** This section applies to––
+- **(1)** This section applies to—
 
   - **(a)** a late filing penalty imposed under section 139AAA in respect of a GST return required to be furnished for a GST transitional taxable period:
 

@@ -72,13 +72,14 @@
 
 - **(15)** In this section—
 
-  **information** includes a book or document
+  **information** includes a document
 
   **taxpayer** includes a person (other than the Commissioner) referred to in subsection (2).
 
 ## History
 
 - Section 17A: inserted, on 1 October 1996, by section 7(1) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 17A(7)(b)(ii): amended, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iii): added, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 17A(7)(b)(iv): added, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)﻿(b)﻿(ii): amended, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)﻿(b)﻿(iii): added, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(7)﻿(b)﻿(iv): added, on 21 June 2005, by section 121 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(15) *information*: amended, on 29 August 2011, by section 147 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

@@ -8,9 +8,9 @@
 
 - **(1B)** A waiver under subsection (1) does not affect the application of a time bar to an assessment of the taxpayer by the Commissioner on a ground that was not identified and known to the taxpayer and the Commissioner before the time at which the time bar would have applied but for subsection (1).
 
-- **(2)** An agreement under subsection (1)(a) must be in the prescribed form and must be signed and delivered to the Commissioner before the expiry of the relevant 4-year period.
+- **(2)** An agreement under subsection (1)﻿(a) must be in the prescribed form and must be signed and delivered to the Commissioner before the expiry of the relevant 4-year period.
 
-- **(2B)** A notice under subsection (1)(b) must be given to the Commissioner before the expiry of the 12-month period referred to in subsection (1)(a).
+- **(2B)** A notice under subsection (1)﻿(b) must be given to the Commissioner before the expiry of the 12-month period referred to in subsection (1)﻿(a).
 
 - **(3)** Subsection (1) applies to—
 
@@ -22,7 +22,7 @@
 
   - **(d)** the time bar occurring under section 108(1) and (1A) (as amended by section 29 of the Tax Administration Amendment Act (No 2) 1996) after the period of 4 years from the end of the tax year in which the taxpayer provides a return of income; and
 
-  - **(e)** the time bar occurring under the former section 31 of the Goods and Services Tax Act 1985 (as that section applied on 30 September 1996) after the period of 4 years from the end of the month in which the GST return was provided or, as the case may be, the assessment made; and
+  - **(e)** the time bar occurring under the former section 31 of the Goods and Services Tax Act 1985 (as that section applied on 30 September 1996) after the period of 4 years from the end of the month in which the GST return was provided or, as the case may be, the assessment made; and
 
   - **(f)** the time bar occurring under section 108A(1) after the period of 4 years from the end of the GST return period in which the GST tax return was provided.
 
@@ -30,12 +30,12 @@
 
 ## History
 
-- Section 108B: substituted, on 20 May 1999, by section 101(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 108B(1): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 108B(1B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108B: substituted, on 20 May 1999 (applying on and after 1 October 1996), by section 101(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 108B(1): substituted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108B(1B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by section 116(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(2): amended, on 18 December 2006, by section 194(1) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 108B(2B): inserted, on 18 December 2006, by section 194(2) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 108B(3)(d): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 660(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 108B(3)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 108B(3)(f): amended, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 108B(3)(g): repealed, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108B(3)﻿(d): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 660(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 108B(3)﻿(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 108B(3)﻿(f): amended, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108B(3)﻿(g): repealed, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by section 116(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

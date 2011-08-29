@@ -2,7 +2,7 @@
 
 - **(1)** This section applies to persons who have effective look-through interests for a look-through company, and to their look-through company.
 
-- **(2)** The company must make a return of income that ignores subpart HB of the Income Tax Act 2007 and that includes––
+- **(2)** The company must make a return of income that ignores subpart HB of the Income Tax Act 2007 and that includes—
 
   - **(a)** the total amount of income derived by the company:
 

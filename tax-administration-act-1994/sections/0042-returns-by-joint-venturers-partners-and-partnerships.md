@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 42: substituted, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by section 29(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section 42: substituted, on 1 April 2008 (for a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, applying for income years starting on and after 1 April 2008), by section 29(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).

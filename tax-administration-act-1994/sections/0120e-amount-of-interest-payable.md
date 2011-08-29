@@ -8,6 +8,8 @@
 
   is calculated for each day in the interest period in accordance with the following formula:
 
+> t × r ÷ 365.
+
   where—
 
   - **(t)** is the unpaid tax or overpaid tax on which the interest is payable; and

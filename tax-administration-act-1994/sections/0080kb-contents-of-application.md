@@ -36,10 +36,10 @@
 
   - **(d)** in the case of a child that has died or is given up for adoption, a birth certificate or other evidence verifying the birth or existence of the child for whom an entitlement to a tax credit arises.
 
-- **(3)** Subsection (2)(a) does not apply if the Commissioner considers that the Commissioner has enough evidence of a signatory’s income from employment.
+- **(3)** Subsection (2)﻿(a) does not apply if the Commissioner considers that the Commissioner has enough evidence of a signatory’s income from employment.
 
-- **(4)** Subsection (2)(d) does not apply to an application made by a person who is an adoptive parent, as that term is defined in the Adoption Act 1955.
+- **(4)** Subsection (2)﻿(d) does not apply to an application made by a person who is an adoptive parent, as that term is defined in the Adoption Act 1955.
 
 ## History
 
-- Section 80KB: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KB: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

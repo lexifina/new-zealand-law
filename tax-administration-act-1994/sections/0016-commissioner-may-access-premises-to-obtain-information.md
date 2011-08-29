@@ -1,6 +1,6 @@
 # Section 16: Commissioner may access premises to obtain information
 
-- **(1)** Notwithstanding anything in any other Act, the Commissioner or any officer of the department authorised by the Commissioner in that behalf shall at all times have full and free access to all lands, buildings, and places, and to all books and documents, whether in the custody or under the control of a public officer or a body corporate or any other person whatever, for the purpose of inspecting any books and documents and any property, process, or matter which the Commissioner or officer considers necessary or relevant for the purpose of collecting any tax or duty under any of the Inland Revenue Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, or considers likely to provide any information otherwise required for the purposes of any of those Acts or any of those functions, and may, without fee or reward, make extracts from or copies of any such books or documents.
+- **(1)** Notwithstanding anything in any other Act, the Commissioner or any officer of the department authorised by the Commissioner in that behalf shall at all times have full and free access to all lands, buildings, and places, and to all documents, whether in the custody or under the control of a public officer or a body corporate or any other person whatever, for the purpose of inspecting any documents and any property, process, or matter which the Commissioner or officer considers necessary or relevant for the purpose of collecting any tax or duty under any of the Inland Revenue Acts or for the purpose of carrying out any other function lawfully conferred on the Commissioner, or considers likely to provide any information otherwise required for the purposes of any of those Acts or any of those functions, and may, without fee or reward, make extracts from or copies of any such documents.
 
 - **(2)** The occupier of land, or a building or place, that is entered or proposed to be entered by the Commissioner, or by an authorised officer, must—
 
@@ -41,10 +41,12 @@
 ## History
 
 - Section 16 heading: substituted, on 26 March 2003, by section 83(1) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(1): amended, on 29 August 2011, by section 143(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 16(1): amended, on 29 August 2011, by section 143(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 16(2): substituted, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(2A): inserted, on 26 March 2003, by section 83(2) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(3): amended, on 26 March 2003, by section 83(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(4): amended, on 26 March 2003, by section 83(4) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(5)(b): substituted, on 26 March 2003 (applying to a warrant issued on or after 15 May 2003), by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 16(5)(ba): inserted, on 26 March 2003 (applying to a warrant issued on or after 15 May 2003), by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(5)﻿(b): substituted, on 26 March 2003 (applying to a warrant issued on or after 15 May 2003), by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 16(5)﻿(ba): inserted, on 26 March 2003 (applying to a warrant issued on or after 15 May 2003), by section 83(5) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 16(7) *judicial officer*: amended, on 30 June 1998, by section 7 of the District Courts Amendment Act 1998 (1998 No 76).

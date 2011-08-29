@@ -1,6 +1,6 @@
 # Section 24O: Certain information required from agricultural, horticultural, or viticultural employers
 
-- **(1)** This section applies when an agricultural, horticultural, or viticultural employer makes a schedular payment for work done or services rendered in a class set out in schedule 4, part C, clause 1(b) of the Income Tax Act 2007.
+- **(1)** This section applies when an agricultural, horticultural, or viticultural employer makes a schedular payment for work done or services rendered in a class set out in Schedule 4, Part C, clause 1(b) of the Income Tax Act 2007.
 
 - **(2)** If the employer is required to provide an employer monthly schedule to the Commissioner for a particular period, and no amount of tax for the payment is required to be made because an exemption certificate or special tax rate certificate has been provided under section 24M or 24N, as applicable, the employer must include in the schedule the information set out in subsection (4).
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 24O: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 24O: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

@@ -12,7 +12,7 @@
 
   - **(e)** provide a draft ruling.
 
-- **(2)** If the Commissioner considers that it would be unreasonable to require the applicant to comply with any of the requirements in subsection (1)(d) or (1)(e), the Commissioner may waive those requirements.
+- **(2)** If the Commissioner considers that it would be unreasonable to require the applicant to comply with any of the requirements in subsection (1)﻿(d) or (1)﻿(e), the Commissioner may waive those requirements.
 
 ## History
 

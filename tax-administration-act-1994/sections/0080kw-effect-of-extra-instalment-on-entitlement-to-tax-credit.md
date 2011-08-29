@@ -16,9 +16,11 @@
 
   - **(a)** for the purposes of section MF 6 of the Income Tax Act 2007; and
 
-  - **(b)** when the person has received payments for the whole of a tax year in 27 instalments as described in subsection (1)(c)(i).
+  - **(b)** when the person has received payments for the whole of a tax year in 27 instalments as described in subsection (1)﻿(c)﻿(i).
 
 - **(3)** The person is entitled to a tax credit for the tax year of an amount calculated using the formula—
+
+> tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 - **(4)** In the formula in subsection (3),—
 
@@ -36,9 +38,11 @@
 
   - **(a)** for the purposes of section MF 6 of the Income Tax Act 2007; and
 
-  - **(b)** when the person has received payments for the whole of a tax year in 53 instalments as described in subsection (1)(c)(ii).
+  - **(b)** when the person has received payments for the whole of a tax year in 53 instalments as described in subsection (1)﻿(c)﻿(ii).
 
 - **(6)** The person is entitled to a tax credit for the tax year equal to an amount calculated using the formula—
+
+> (tax credit − parental tax credit) × 53 ÷ 52.
 
 - **(7)** In the formula in subsection (6),—
 
@@ -52,16 +56,16 @@
 
 ## History
 
-- Section 80KW: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 80KW(1)(a): amended, on 1 April 2008, by section 219(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 80KW(2)(b): substituted, on 1 April 2008, by section 219(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(2)(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 80KW(4)(a)(i): amended, on 1 April 2008, by section 219(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(4)(a)(ii): amended, on 1 April 2008, by section 219(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(5)(b): substituted, on 1 April 2008, by section 219(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(5)(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 80KW: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 80KW(1)﻿(a): amended, on 1 April 2008, by section 219(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(1)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 80KW(2)﻿(b): substituted, on 1 April 2008, by section 219(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(2)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 80KW(4)﻿(a)﻿(i): amended, on 1 April 2008, by section 219(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(4)﻿(a)﻿(ii): amended, on 1 April 2008, by section 219(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(5)﻿(b): substituted, on 1 April 2008, by section 219(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(5)﻿(b): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 80KW(6) formula: substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 80KW(7)(a)(i): amended, on 1 April 2008, by section 219(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(7)(a)(ii): amended, on 1 April 2008, by section 219(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 80KW(7)(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 80KW(7)﻿(a)﻿(i): amended, on 1 April 2008, by section 219(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(7)﻿(a)﻿(ii): amended, on 1 April 2008, by section 219(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KW(7)﻿(b): substituted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by section 637(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

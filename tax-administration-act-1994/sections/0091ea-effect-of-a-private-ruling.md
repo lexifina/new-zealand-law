@@ -16,7 +16,7 @@
 
 - Section 91EA: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91EA(1): amended, on 7 September 2010, by section 155(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91EA(1)(a): amended, on 7 September 2010, by section 155(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91EA(1)(b): amended, on 7 September 2010, by section 155(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EA(1)﻿(a): amended, on 7 September 2010, by section 155(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91EA(1)﻿(b): amended, on 7 September 2010, by section 155(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91EA(1A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by section 83(1) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EA(2): repealed, on 20 May 1999 (applying on and after 20 May 1999), by section 83(2) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).

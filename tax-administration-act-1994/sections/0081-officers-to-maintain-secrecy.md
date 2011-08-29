@@ -1,24 +1,48 @@
 # Section 81: Officers to maintain secrecy
 
-- **(1)** Every officer of the department—
+- **(1)** An Inland Revenue officer must maintain, and must assist in maintaining, the secrecy of all matters relating to the legislation described in subsection (1C), and the officer must not communicate any such matter, except for the purpose of carrying into effect that legislation or under subsection (1B).
 
-  - **(a)** shall maintain and aid in maintaining the secrecy of all matters relating to—
+- **(1B)** Despite subsection (1), an Inland Revenue officer may communicate a matter if—
 
-    - **(i)** the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department; and
+  - **(a)** the communication is for the purpose of executing or performing a duty of the Commissioner, or for the purpose of supporting the execution or performance of such a duty; and
 
-    - **(ii)** the Accident Compensation Act 1982 or Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998; and
+  - **(b)** the Commissioner considers that such communication is reasonable with regard to the relevant purpose described in paragraph (a), and with regard to the following:
 
-    - **(iia)** the Accident Compensation Act 2001 where the Commissioner is acting as agent for the collection of levies under section 219 and earner levies from employees under section 219 of that Act; and
+    - **(i)** the Commissioner's obligation at all times to use best endeavours to protect the integrity of the tax system; and
 
-    - **(iii)** the New Zealand Superannuation Act 1974,—
+    - **(ii)** the importance of promoting compliance by taxpayers, especially voluntary compliance; and
 
-    which come to the officer's knowledge, and shall not, either while the officer is or after the officer ceases to be an officer of the department, communicate any such matters to any person except for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) or any other enactment imposing taxes or duties payable to the Crown, or of carrying into effect the powers, duties, and functions of the Commissioner under the New Zealand Superannuation Act 1974; and
+    - **(iii)** any personal or commercial impact of the communication; and
 
-  - **(b)** shall, before the officer begins to perform any official duty as an officer of the department, make a declaration of fidelity and secrecy in the form prescribed by the Commissioner to maintain secrecy in conformity with this section, which declaration may be made before the Commissioner, or an officer of the department, or any other person authorised by or under the Oaths and Declarations Act 1957 to take statutory declarations.
+    - **(iv)** the resources available to the Commissioner; and
 
-- **(2)** Where, before the commencement of this Act, any officer of the department has made a declaration of fidelity or secrecy under subsection (1)(b) of section 13 of the Inland Revenue Department Act 1974, or was deemed by subsection (2) or subsection (2A) of that section to have made the declaration under that subsection (1)(b), that declaration shall, in either case, be deemed to be a declaration to maintain secrecy, as from the commencement of this Act, in accordance with this section.
+    - **(v)** the public availability of the information.
 
-- **(3)** Without limiting the generality of subsection (1), no officer of the department shall be required to produce in any court or tribunal any book or document or to divulge or communicate to any court or tribunal any matter or thing coming under the officer's notice in the performance of the officer's duties as an officer of the department, except when it is necessary to do so for the purpose of—
+- **(1C)** For the purposes of subsection (1), the legislation is—
+
+  - **(a)** the Inland Revenue Acts, or another Act that is or was administered by or in Inland Revenue:
+
+  - **(b)** the Accident Compensation Act 2001, the Injury Prevention, Rehabilitation, and Compensation Act 2001, the Accident Insurance Act 1998, the Accident Rehabilitation and Compensation Insurance Act 1992, or the Accident Compensation Act 1982:
+
+  - **(c)** the New Zealand Superannuation Act 1974:
+
+  - **(d)** any Act that imposes taxes or duties payable to the Crown.
+
+- **(1D)** For the purposes of subsection (1), before an Inland Revenue officer performs their first official duty as an officer, they must make a declaration of secrecy and fidelity in the form prescribed by the Commissioner.
+
+- **(1E)** The declaration may be made before—
+
+  - **(a)** the Commissioner; or
+
+  - **(b)** an officer of Inland Revenue; or
+
+  - **(c)** a person authorised by or under the Oaths and Declarations Act 1957 to take statutory declarations.
+
+- **(1F)** An Inland Revenue officer who has made a declaration of secrecy or fidelity under an earlier taxation secrecy or fidelity section corresponding to this one, or who was treated as making such a declaration, is treated as having made a declaration to maintain secrecy and fidelity under this section.
+
+- **(2)**
+
+- **(3)** Without limiting the generality of subsections (1) and (1B), no officer of the department shall be required to produce in any court or tribunal any document or to divulge or communicate to any court or tribunal any matter or thing coming under the officer's notice in the performance of the officer's duties as an officer of the department, except when it is necessary to do so for the purpose of—
 
   - **(a)** carrying into effect—
 
@@ -30,15 +54,15 @@
 
   - **(b)** carrying into effect the powers, duties, and functions of the Commissioner under the New Zealand Superannuation Act 1974.
 
-- **(4)** Nothing in subsection (1) or subsection (3) shall be deemed to prohibit the Commissioner from—
+- **(4)** Nothing in subsection (1), (1B) or (3) shall be deemed to prohibit the Commissioner from—
 
   - **(a)** communicating such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected indictable or summary offence, being a prosecution or an investigation in relation to any misappropriation or attempted misappropriation by any person in respect of money payable by the department to another person or by any person in respect of money entrusted to that person by, for, or on behalf of, another person for payment to the department:
 
     provided that no communication under this paragraph shall be made in respect of any person to whom any such money was payable, or by, or for, or on behalf of, whom any such money was entrusted, unless that person or that person's legal personal representative, or, where that person is a company, the authorised officer of that company, consents to the communication:
 
-  - **(b)** divulging or communicating any matter or thing or producing in any court any book or document, that the Commissioner considers desirable for the purposes of any investigation into any suspected offence or prosecution under the Crimes Act 1961, where the investigation or prosecution is in relation to any tax imposed or payable or any refund made or claimed under the Goods and Services Tax Act 1985, and any such matter or thing shall be deemed to be divulged or communicated and any such book or document shall be deemed to be produced for the purpose of carrying into effect the Goods and Services Tax Act 1985:
+  - **(b)** divulging or communicating any matter or thing or producing in any court any document, that the Commissioner considers desirable for the purposes of any investigation into any suspected offence or prosecution under the Crimes Act 1961, where the investigation or prosecution is in relation to any tax imposed or payable or any refund made or claimed under the Goods and Services Tax Act 1985, and any such matter or thing shall be deemed to be divulged or communicated and any such document shall be deemed to be produced for the purpose of carrying into effect the Goods and Services Tax Act 1985:
 
-  - **(c)** divulging or communicating any matter or thing to the Director of the Serious Fraud Office, or producing in any court any book or document, that the Commissioner considers desirable for the purposes of any investigation or prosecution in relation to any suspected inland revenue offence, and any such matter or thing shall be deemed to be divulged or communicated, and any such book or document shall be deemed to be produced, for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) of subsection (1)(a) or any other enactment imposing taxes or duties payable to the Crown:
+  - **(c)** divulging or communicating any matter or thing to the Director of the Serious Fraud Office, or producing in any court any document, that the Commissioner considers desirable for the purposes of any investigation or prosecution in relation to any suspected inland revenue offence, and any such matter or thing shall be deemed to be divulged or communicated, and any such document shall be deemed to be produced, for the purpose of carrying into effect the Acts referred to in subparagraphs (i), (ii), and (iia) of subsection (1)﻿(a) or any other enactment imposing taxes or duties payable to the Crown:
 
   - **(d)** communicating to any officer, being an employee of Statistics New Zealand, any information, being information—
 
@@ -84,11 +108,11 @@
 
     - **(iii)** the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in sections 280K and 280L of the Customs and Excise Act 1996:
 
-  - **(g)** communicating to any authorised person under section 62 of the Student Loan Scheme Act 1992 any information required for the purpose specified in subsection (2) or (2A) of that section:
+  - **(g)** communicating to any authorised person under section 62 of the Student Loan Scheme Act 1992 any information required for the purpose specified in subsection (2) or (2A) of that section:
 
   - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 62A of the Student Loan Scheme Act 1992 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 
-  - **(gc)** communicating to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)(b) of that section:
+  - **(gc)** communicating to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)﻿(b) of that section:
 
   - **(h)** communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner:
 
@@ -100,11 +124,11 @@
 
     - **(ii)** considers that it is reasonable and practicable to communicate that information:
 
-  - **(k)** communicating any information to any authorised officer of the government of any country or territory outside New Zealand where the application of a provision of any of the Inland Revenue Acts affecting the incidence of tax or duty is expressed to be conditional on the existence of a reciprocal law or concession in any such country or territory, or where under a provision in any of the Inland Revenue Acts a reciprocal arrangement has been made with the government of any such country or territory affecting the incidence of tax or duty:
+  - **(k)** communicating any information to any authorised officer of the Government of any country or territory outside New Zealand where the application of a provision of any of the Inland Revenue Acts affecting the incidence of tax or duty is expressed to be conditional on the existence of a reciprocal law or concession in any such country or territory, or where under a provision in any of the Inland Revenue Acts a reciprocal arrangement has been made with the Government of any such country or territory affecting the incidence of tax or duty:
 
-    provided that any such communication shall be limited to such information as is necessary to enable that government to give effect to the reciprocal law or concession or to the reciprocal arrangement:
+    provided that any such communication shall be limited to such information as is necessary to enable that Government to give effect to the reciprocal law or concession or to the reciprocal arrangement:
 
-  - **(l)** permitting a copy of, or details of and from, any book, document, or information (including details of taxes and duties paid and payable), in the possession of, or obtained by, or on behalf of, the Commissioner for the purposes of any of the Inland Revenue Acts, including all Acts (whether or not repealed) at any time administered by or in the department, or for the purpose of any other function lawfully conferred on the Commissioner, to be given to the person from whom, or on behalf of whom, or in relation to whom such book, document, or information is held or was obtained, or to the legal personal representative of that person or to the agent of that person or of that legal personal representative authorised in writing or in such other manner as the Commissioner prescribes in that behalf:
+  - **(l)** permitting a copy of, or details of and from, any document or information (including details of taxes and duties paid and payable), in the possession of, or obtained by, or on behalf of, the Commissioner for the purposes of any of the Inland Revenue Acts, including all Acts (whether or not repealed) at any time administered by or in the department, or for the purpose of any other function lawfully conferred on the Commissioner, to be given to the person from whom, or on behalf of whom, or in relation to whom such document or information is held or was obtained, or to the legal personal representative of that person or to the agent of that person or of that legal personal representative authorised in writing or in such other manner as the Commissioner prescribes in that behalf:
 
     provided that no information shall be given under this paragraph unless the Commissioner—
 
@@ -112,7 +136,7 @@
 
     - **(ii)** considers it reasonable and practicable to give that information:
 
-  - **(lb)** communicating, to a person who is named under section RP 18 of the Income Tax Act 2007 by an intermediary as being connected with a deposit to a tax pooling account, the details of the deposit that are connected with the person in the Commissioner's records:
+  - **(lb)** communicating, to a person who is named under section RP 18 of the Income Tax Act 2007 by an intermediary as being connected with a deposit to a tax pooling account, the details of the deposit that are connected with the person in the Commissioner's records:
 
   - **(lc)** communicating to a taxpayer whose return of income is being or has been prepared by another person as an agent of the taxpayer—
 
@@ -124,7 +148,7 @@
 
   - **(mb)** publishing a list of organisations that are approved organisations:
 
-  - **(mc)** publishing the name of a company that has given the Commissioner a notice under section EX 33B(1)(b) or (2)(b) of the Income Tax Act 2004:
+  - **(mc)** publishing the name of a company that has given the Commissioner a notice under section EX 33B(1)﻿(b) or (2)﻿(b) of the Income Tax Act 2004:
 
   - **(n)** communicating to any Registrar, in accordance with section 104A of the Summary Proceedings Act 1957, any information required under subsection (1) of that section:
 
@@ -164,46 +188,75 @@
 
 - **(7)** In this section **tax or duty**, **taxes or duties**, and **tax and duty** include any financial support within the meaning of the Child Support Act 1991 and any amount payable under the Student Loan Scheme Act 1992.
 
+- **(8)** In this section,—
+
+  - **(a)** *Inland Revenue officer*,—
+
+    - **(i)** means a person who is employed in the service of Inland Revenue; and
+
+    - **(ii)** includes—
+
+      - **(A)** a person employed in the service of the Government of an overseas country or territory who is for the time being attached or seconded to Inland Revenue:
+
+      - **(B)** a person formerly employed in the service of Inland Revenue:
+
+  - **(b)** **duty of the Commissioner** includes a power of the Commissioner and also a function of the Commissioner, as well as anything done within the law to—
+
+    - **(i)** administer the tax system:
+
+    - **(ii)** implement the tax system:
+
+    - **(iii)** improve, research, or reform the tax system.
+
 ## History
 
-- Section 81(1)(a): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 81(1)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 81(1)(a)(iia): inserted, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 81(1)(a)(iia): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 81(1)(a)(iia): amended, on 3 March 2010, by section 49 of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 81(1)(b): amended (with effect on 1 April 1995), on 2 September 1996, by section 44(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 81(3)(a)(ii): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 81(3)(a)(ii): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 81(3)(a)(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 81(4)(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 81(4)(d): amended, on 15 December 1994, pursuant to section 2(7) of the Statistics Amendment Act 1994 (1994 No 159).
-- Section 81(4)(eb): inserted, on 25 November 2003, by section 117(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)(f): amended (with effect on 21 December 2004), on 3 April 2006, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 81(4)(f)(ii): amended, on 26 September 2006, by section 51(1) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 81(4)(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 81(4)(fb): inserted, on 1 November 2006, by section 71 of the Charities Act 2005 (2005 No 39).
-- Section 81(4)(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81(4)(g): amended, on 7 March 2010, by section 29 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 81(4)(g): amended, on 26 November 1998, by section 27 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 81(4)(gb): inserted, on 28 March 2007, by section 44(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 81(4)(gc): inserted, on 1 December 2009, by section 216 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 81(4)(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 23(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 81(4)(lb): inserted, on 26 March 2003, by section 106 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 81(4)(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 81(4)(lc): inserted, on 19 December 2007, by section 220(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81(4)(m): added, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 81(4)(mb): inserted, on 1 October 2006, by section 230(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 81(4)(mc): inserted, on 1 April 2007, by section 189 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 81(4)(n): added, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 81(4)(o): added, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 81(4)(o): amended, on 21 December 2004, by section 91(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
-- Section 81(4)(p): substituted, on 6 October 2009, by section 638(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(q): added, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 81(4)(r): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 81(4)(s): added, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
-- Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(t): added (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 81(4)(u): added, on 21 December 2010, by section 150 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 81(7): added, on 23 September 1997, by section 71 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 81(1): substituted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(1B): inserted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(1C): inserted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(1D): inserted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(1E): inserted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(1F): inserted, on 29 August 2011, by section 162(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(2): repealed, on 29 August 2011, by section 162(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(3): amended, on 29 August 2011, by section 162(3)﻿(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(3): amended, on 29 August 2011, by section 162(3)﻿(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(3)﻿(a)﻿(ii): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 81(3)﻿(a)﻿(ii): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(3)﻿(a)﻿(ii): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 81(4): amended, on 29 August 2011, by section 162(4)﻿(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(4)﻿(b): amended, on 29 August 2011, by section 162(4)﻿(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(4)﻿(c): amended, on 29 August 2011, by section 162(4)﻿(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(4)﻿(c): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+- Section 81(4)﻿(d): amended, on 15 December 1994, pursuant to section 2(7) of the Statistics Amendment Act 1994 (1994 No 159).
+- Section 81(4)﻿(eb): inserted, on 25 November 2003, by section 117(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)﻿(f): amended (with effect on 21 December 2004), on 3 April 2006, by section 230(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 14(2) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 81(4)﻿(f)﻿(i): amended, on 21 December 2004, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 81(4)﻿(f)﻿(ii): amended, on 26 September 2006, by section 51(1) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 81(4)﻿(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 81(4)﻿(fb): inserted, on 1 November 2006, by section 71 of the Charities Act 2005 (2005 No 39).
+- Section 81(4)﻿(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81(4)﻿(g): amended, on 7 March 2010, by section 29 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 81(4)﻿(g): amended, on 26 November 1998, by section 27 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
+- Section 81(4)﻿(gb): inserted, on 28 March 2007, by section 44(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 81(4)﻿(gc): inserted, on 1 December 2009, by section 216 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 81(4)﻿(l): amended, on 29 August 2011, by section 162(4)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(4)﻿(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 23(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 81(4)﻿(lb): inserted, on 26 March 2003, by section 106 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 81(4)﻿(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 81(4)﻿(lc): inserted, on 19 December 2007, by section 220(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81(4)﻿(m): added, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 81(4)﻿(mb): inserted, on 1 October 2006, by section 230(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 81(4)﻿(mc): inserted, on 1 April 2007, by section 189 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 81(4)﻿(n): added, on 1 November 1998, by section 30 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 81(4)﻿(o): added, on 25 November 2003, by section 117(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)﻿(o): amended, on 21 December 2004, by section 91(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(4)﻿(p): substituted, on 6 October 2009, by section 638(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)﻿(q): added, on 21 June 2005, by section 133 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 81(4)﻿(r): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 81(4)﻿(s): added, on 26 September 2006, by section 51(2) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 81(4)﻿(s): amended, on 1 October 2008, pursuant to section 116(a)﻿(iii) of the Policing Act 2008 (2008 No 72).
+- Section 81(4)﻿(s)﻿(ii): amended (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)﻿(t): added (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 81(4)﻿(u): added, on 21 December 2010, by section 150 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 81(7): added (with effect on 1 April 1997), on 23 September 1997, by section 71 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 81(8): added, on 29 August 2011, by section 162(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

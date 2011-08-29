@@ -52,7 +52,7 @@
 
     - **(i)** of 30 days, unless subparagraph (ii) or (iii) applies; or
 
-    - **(ii)** allowed by the Commissioner of less than 30 days, if the Commissioner considers such a period is necessary to protect the integrity of the tax system; or
+    - **(ii)** allowed by the Commissioner of less than 30 days, if the Commissioner considers such a period is necessary to protect the integrity of the tax system; or
 
     - **(iii)** allowed by the Commissioner of more than 30 days, if the Commissioner considers such a period is appropriate in the circumstances.
 
@@ -87,4 +87,4 @@
 ## History
 
 - Section 34B: inserted, on 19 December 2007, by section 199 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 34B(2)(b)(iii): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 34B(2)﻿(b)﻿(iii): amended, on 1 July 2009, pursuant to section 30(2)﻿(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).

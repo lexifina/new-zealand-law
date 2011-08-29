@@ -17,4 +17,4 @@
 ## History
 
 - Section 40: substituted, on 7 October 1998 (applying on and after 1 April 1999), by section 16(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 40(2)(a): amended (with effect on 1 October 2007), on 7 September 2010, by section 135 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 40(2)﻿(a): amended (with effect on 1 October 2007), on 7 September 2010, by section 135 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

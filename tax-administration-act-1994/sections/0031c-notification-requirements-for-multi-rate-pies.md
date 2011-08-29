@@ -6,6 +6,10 @@
 - **(2)** For an exiting investor and a PIE that calculates and pays tax using the quarterly calculation option under section HM 43 of the Income Tax Act 2007, the notice must be provided for each calculation period in which the exit period falls.
   The notice must be given by the end of the month following the quarter in which the exit period ends.
 
+- **(2B)** Subsection (2C) applies when a PIE that calculates and pays tax using the quarterly calculation option makes a voluntary payment of tax under section HM 45 of that Act in relation to an exiting investor.
+
+- **(2C)** Despite subsection (2), the PIE may provide the notice referred to in subsection (2) by 30 June after the end of the tax year, as if it were a notice described in subsection (3).
+
 - **(3)** For an investor not referred to in subsection (2) who invests in a PIE that calculates and pays tax using the provisional tax calculation option under section HM 44 of that Act, the PIE must notify the investor—
 
   - **(a)** by 31 May after the end of the tax year, if the PIE is not a superannuation fund or retirement savings scheme and has an income year ending before 31 May; or
@@ -21,12 +25,26 @@
   - **(b)** by 30 June after the end of the tax year, if the PIE is a superannuation fund or retirement savings scheme.
 
 - **(5)** The PIE must, at least once in a tax year, ask an investor to provide their tax rate under sections HM 56 to HM 59 of that Act.
+  However, this subsection does not apply in relation to a foreign investment PIE and a notified foreign investor.
 
 - **(6)** The PIE must ask a person when they become an investor to provide their tax file number to the PIE.
   For each investor for whom no tax file number is held, the PIE must, at least once in a tax year, ask the investor to provide their tax file number.
 
+- **(7)** A foreign investment PIE must ask a person who is a notified foreign investor in the PIE at least once a year to confirm that—
+
+  - **(a)** their status requirements under section HM 55D(3) of the Income Tax Act 2007 are met; and
+
+  - **(b)** their information details required under section 28D(1) are unchanged.
+
+- **(8)** If the PIE receives no response to its request under subsection (7), they may continue to treat the investor as a notified foreign investor, if that is their existing treatment.
+
 ## History
 
 - Section 31C: inserted, on 1 April 2010 (applying for 2010–11 and later income years), by section 613(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 31C(2B): inserted, on 29 August 2011, by section 159(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 31C(2C): inserted, on 29 August 2011, by section 159(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 31C(3): substituted, on 1 April 2011, by section 144 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 31C(4): substituted, on 1 April 2011, by section 144 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 31C(5): amended, on 29 August 2011, by section 159(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 31C(7): added, on 29 August 2011, by section 159(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 31C(8): added, on 29 August 2011, by section 159(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

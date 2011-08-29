@@ -12,7 +12,7 @@
 
   - **(e)** when they are a company, is no longer registered in New Zealand.
 
-- **(2)** If the Commissioner revokes an approval under subsection (1)(b), the Commissioner must notify the person, and any employer for whom the person is a PAYE intermediary, of the revocation and its effective date.
+- **(2)** If the Commissioner revokes an approval under subsection (1)﻿(b), the Commissioner must notify the person, and any employer for whom the person is a PAYE intermediary, of the revocation and its effective date.
   The effective date must not be less than 14 days from the date of notification.
 
 - **(3)** A decision by the Commissioner under this section is not open to challenge.

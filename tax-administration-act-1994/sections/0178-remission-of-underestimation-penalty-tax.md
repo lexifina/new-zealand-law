@@ -1,4 +1,4 @@
-# Section 178: Remission of additional tax imposed on underestimation
+# Section 178: Remission of underestimation penalty tax
 
 *[repealed]*
 

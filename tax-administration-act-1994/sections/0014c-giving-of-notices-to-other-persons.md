@@ -24,12 +24,12 @@
 
 - **(9)** The following provisions apply if there is a conflict between this section and a provision in this or any other enactment:
 
-  - **(a)** if the conflict is between any of subsections (2), (6), and (7)(c) and another provision, subsection (2), (6), or (7)(c) prevails; and
+  - **(a)** if the conflict is between any of subsections (2), (6), and (7)﻿(c) and another provision, subsection (2), (6), or (7)﻿(c) prevails; and
 
-  - **(b)** if the conflict is between any of subsections (3) to (5), (7)(a) or (b), and (8) and another provision, the other provision prevails.
+  - **(b)** if the conflict is between any of subsections (3) to (5), (7)﻿(a) or (b), and (8) and another provision, the other provision prevails.
 
 ## History
 
 - Section 14C: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 14C(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 14C(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 14C(8): substituted (with effect on 1 April 2005), on 18 December 2006, by section 172 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

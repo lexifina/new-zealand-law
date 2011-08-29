@@ -1,4 +1,4 @@
-# Section 183: Obligation to pay tax on foreign investment income able to be suspended
+# Section 183: Obligation to pay tax on foreign investment fund income able to be suspended
 
 *[repealed]*
 

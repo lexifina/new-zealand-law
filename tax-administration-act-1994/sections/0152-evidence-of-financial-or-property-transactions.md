@@ -1,8 +1,8 @@
 # Section 152: Evidence of financial or property transactions
 
-- **(1)** A record, or entry in a record, made in the regular course of business by a person (not being a bank as defined in section 2 of the Banking Act 1982) in carrying on any business is admissible in any specified proceedings (as defined in subsection (16) of this section) as evidence of the transactions, dealings, matters, and amounts disclosed in that record or entry.
+- **(1)** A record, or entry in a record, made in the regular course of business by a person (not being a bank as defined in section 2 of the Banking Act 1982) in carrying on any business is admissible in any specified proceedings (as defined in subsection (16) of this section) as evidence of the transactions, dealings, matters, and amounts disclosed in that record or entry.
 
-- **(2)** Subject to this section, a copy of a record, or of an entry in a record, that would be admissible in evidence under subsection (1), or a copy of any such copy, is admissible as evidence of the record or entry and of the transactions, dealings, matters, and amounts disclosed in that record or entry, whether or not notice to produce the record or entry or copy has been given.
+- **(2)** Subject to this section, a copy of a record, or of an entry in a record, that would be admissible in evidence under subsection (1), or a copy of any such copy, is admissible as evidence of the record or entry and of the transactions, dealings, matters, and amounts disclosed in that record or entry, whether or not notice to produce the record or entry or copy has been given.
 
 - **(3)** The circumstances of the making of a record, entry, or copy that would be admissible in evidence under subsection (1) or subsection (2) does not affect its admissibility; but, in estimating the weight, if any, to be attached to it, regard is to be had to all the circumstances from which an inference can reasonably be drawn as to its accuracy or otherwise, and in particular to the question whether or not it was made contemporaneously with the occurrence or existence of the facts stated in it or within a reasonable time thereafter, and to the question of whether or not the maker had an incentive to conceal or misrepresent facts.
 
@@ -34,7 +34,7 @@
 
 - **(11)** Where, in any specified proceedings, the Commissioner intends to tender in evidence under this section a record or copy of a record or entry in a record or in a copy of a record, the Commissioner shall give to the other party or parties, as the case may be, notice of that intention not less than 7 days before the hearing, specifying the record or copy or entry intended to be tendered in evidence.
 
-- **(12)** Where a notice is given by the Commissioner under subsection (11), the other party or parties, as the case may be, may at any time before the hearing apply to the court for an order that a record or copy or entry specified in the notice is not to be admitted in evidence upon the ground that it is or is likely to be false or fraudulent or that for any other reason it is inexpedient in the interests of justice that the record or copy or entry should be admitted, and if the court is satisfied as to the grounds of the application it shall order accordingly.
+- **(12)** Where a notice is given by the Commissioner under subsection (11), the other party or parties, as the case may be, may at any time before the hearing apply to the court for an order that a record or copy or entry specified in the notice is not to be admitted in evidence upon the ground that it is or is likely to be false or fraudulent or that for any other reason it is inexpedient in the interests of justice that the record or copy or entry should be admitted, and if the court is satisfied as to the grounds of the application it shall order accordingly.
 
 - **(13)** Subsections (9) and (10), and also subsection (8) where an affidavit has been filed, shall, with the necessary modifications, apply with respect to the hearing of an application under subsection (12) as if it were the hearing of the information for the offence and as if the record or copy or entry had been tendered in evidence.
 
@@ -50,7 +50,7 @@
 
   - **(c)** all offences alleged to have been committed against any of the Inland Revenue Acts, or any former Inland Revenue Act which continues to apply by virtue of a provision of an Inland Revenue Act, whether before or after the date of the passing of this Act.
 
-- **(17)** This section does not apply in relation to offences against any of sections 143A(1)(b), 143B(1)(b), 143C(1), 143D(1), 143E(1), 143F(1), 143H(1), and 147(1).
+- **(17)** This section does not apply in relation to offences against any of sections 143A(1)﻿(b), 143B(1)﻿(b), 143C(1), 143D(1), 143E(1), 143F(1), 143H(1), and 147(1).
 
 - **(18)** In this section—
 

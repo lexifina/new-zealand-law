@@ -46,7 +46,7 @@
 
   - **(b)** make an assessment or amended assessment of the affected person for the income years referred to in paragraph (a).
 
-- **(8)** After an affected person gives a notice under subsection (5), the Commissioner must not, in relation to income years before the income years referred to in subsection (7)(a),—
+- **(8)** After an affected person gives a notice under subsection (5), the Commissioner must not, in relation to income years before the income years referred to in subsection (7)﻿(a),—
 
   - **(a)** begin an investigation of the income and deductions of the affected person relating to the affected business:
 
@@ -62,7 +62,7 @@
 
 - **(11)** The Commissioner must report in writing to the Minister on the results of a business group amnesty in a report accompanying a report under section 141L.
 
-- **(12)** The Minister must lay a copy of the report before the House of Representatives at the same time as the report under section 141L.
+- **(12)** The Minister must lay a copy of the report before the House of Representatives at the same time as the report under section 141L.
 
 ## History
 

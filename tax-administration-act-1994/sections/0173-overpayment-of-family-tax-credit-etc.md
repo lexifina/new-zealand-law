@@ -1,4 +1,4 @@
-# Section 173: Overpayment of family credit of tax, etc
+# Section 173: Overpayment of family tax credit, etc
 
 *[repealed]*
 

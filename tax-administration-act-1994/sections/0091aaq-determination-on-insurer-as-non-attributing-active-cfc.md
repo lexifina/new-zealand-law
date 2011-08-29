@@ -24,13 +24,13 @@
 
 - **(3)** A group of CFCs satisfies this subsection if—
 
-  - **(a)** the group is a group of companies that, before and after 30 June 2009,––
+  - **(a)** the group is a group of companies that, before and after 30 June 2009,—
 
     - **(i)** was controlled by a New Zealand resident; and
 
     - **(ii)** had, in a country or territory outside New Zealand, a business of insurance that is registered under the laws of the country or territory relating to the business of insurance; and
 
-  - **(b)** each CFC is––
+  - **(b)** each CFC is—
 
     - **(i)** controlled by a company resident in New Zealand that has a business of insurance registered and rated under the Insurance Companies (Ratings and Inspection) Act 1994 or that is in the same group of companies as such a company; and
 

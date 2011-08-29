@@ -6,7 +6,7 @@
 
   - **(a)** first, the company must subtract any overpayment of income tax for the 2010–11 or earlier income year in which the company was an ICA company:
 
-  - **(b)** secondly, the company must subtract––
+  - **(b)** secondly, the company must subtract—
 
     - **(i)** any payment for an income year after the 2010–11 income year:
 

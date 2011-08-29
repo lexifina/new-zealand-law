@@ -21,9 +21,9 @@
 ## History
 
 - Section 156A: inserted, on 26 July 1996, by section 44 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 156A(1)(a): substituted, on 6 October 2009, by section 689 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 156A(1)(b): substituted, on 6 October 2009, by section 689 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 156A(1)(c): added, on 6 October 2009, by section 689 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 156A(1)﻿(a): substituted, on 6 October 2009, by section 689 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 156A(1)﻿(b): substituted, on 6 October 2009, by section 689 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 156A(1)﻿(c): added, on 6 October 2009, by section 689 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 156A(2): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 156A(2): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 156A(2): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).

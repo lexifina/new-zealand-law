@@ -6,7 +6,7 @@
 
   - **(b)** the shortfall penalty is payable in respect of a temporary tax shortfall; and
 
-  - **(c)** the shortfall penalty would be reduced under section 141G or 141H in the absence of this section.
+  - **(c)** the shortfall penalty would be reduced under section 141G or 141H in the absence of this section.
 
 - **(2)** The shortfall penalty is reduced by—
 
@@ -24,4 +24,4 @@
 
 - Section 141J(1): substituted (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by section 258(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 141J(2): added (with effect on 17 May 2007), on 19 December 2007 (applying for voluntary disclosures made on or after 17 May 2007), by section 258(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 141J(3): repealed (with effect on 17 May 2007), on 6 October 2009 (applying for voluntary disclosures made on or after 17 May 2007), by section 684(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 141J(3): repealed (with effect on 17 May 2007), on 6 October 2009 (applying for voluntary disclosures made on or after 17 May 2007), by section 684(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

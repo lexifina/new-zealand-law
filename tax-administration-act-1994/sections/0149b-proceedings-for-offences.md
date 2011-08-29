@@ -2,7 +2,7 @@
 
 - **(1)** The offences specified in—
 
-  - **(a)** sections 143A(1)(d) and 143B(1) and (2); and
+  - **(a)** sections 143A(1)﻿(d) and 143B(1) and (2); and
 
   - **(b)** sections 147(1) and 148(1), where the principal offence is triable on indictment,—
 

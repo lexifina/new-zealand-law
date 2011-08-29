@@ -13,7 +13,7 @@
 
   - **(a)** for a return for each of the first 3 quarters of a tax year, 20 days after the end of the quarter:
 
-  - **(b)** for a return for the final quarter of a tax year, 31 May after the end of the quarter, unless subsection (4)(a) applies.
+  - **(b)** for a return for the final quarter of a tax year, 31 May after the end of the quarter, unless subsection (4)﻿(a) applies.
 
 - **(4)** If an employer chooses to pay FBT under sections RD 50 and RD 53 of the Income Tax Act 2007, and the result of the calculation is—
 
@@ -29,4 +29,4 @@
 
 ## History
 
-- Section 46B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 46B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
