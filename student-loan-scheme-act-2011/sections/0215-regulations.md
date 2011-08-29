@@ -1,0 +1,21 @@
+# Section 215: Regulations
+
+The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
+
+- **(a)** prescribing the amount of the annual repayment threshold, or a means by which it may be calculated or ascertained:
+
+- **(b)** specifying charitable organisations for the purposes of the definition of charity in section 4(1):
+
+- **(c)** prescribing the repayment percentage, or a means by which it may be calculated or ascertained:
+
+- **(d)** specifying further information requirements in accordance with section 10(2)(d), 13(i), or 16(2)(a)(viii):
+
+- **(e)** prescribing the amount of a student loan establishment fee charged under section 14, or a means by which it may be calculated or ascertained:
+
+- **(f)** prescribing the amount of a threshold or the amount of a repayment obligation that is to apply in place of those set out in section 110(2) to (4):
+
+- **(g)** prescribing the level of unpaid amount on which a borrower is liable to pay late payment interest under section 139(1), or a means by which it may be calculated or ascertained:
+
+- **(h)** prescribing the amount of an annual administration fee charged under section 189, or a means by which it may be calculated or ascertained:
+
+- **(i)** providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.

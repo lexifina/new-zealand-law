@@ -1,0 +1,30 @@
+# Schedule 2: Application of PAYE rules for purposes of section 70
+
+*Made under s 70*
+
+### PAYE rules apply to salary or wage deductions
+
+- **(1)** The PAYE rules apply for the purposes of section 70, as far as applicable and with all necessary modifications, as if—
+
+  - **((a))** every reference to income tax or tax were a reference to a salary or wage deduction; and
+
+  - **((b))** every reference to an amount of tax for a PAYE income payment that is withheld and paid to the Commissioner were a reference to a salary or wage deduction; and
+
+  - **((c))** every reference to a taxpayer or a person were a reference to a borrower; and
+
+  - **((d))** every reference to a tax code were a reference to, as applicable, the repayment code SL or STC, or the tax code SLCIR or SLBOR; and
+
+  - **((e))** every reference to basic tax rates were a reference to the repayment percentage.
+
+- **(2)** However,—
+
+  - **((a))** the following do not apply to salary or wage deductions:
+
+    - **((i))** sections BC 1, LA 6, RC 2(1), RC 6, RC 7, RC 16, RC 17, RD 8 to RD 10, RD 13B, RD 17(2) and (3), and RD 18 to RD 20 of the Income Tax Act 2007:
+
+    - **((ii))** sections 24K to 24M and 24O of the Tax Administration Act 1994; and
+
+  - **((b))** a salary or wage deduction must not be treated as part of, or included in, an amount of tax for a PAYE income payment that is withheld and paid to the Commissioner under the PAYE rules.
+
+|  | Compare: 1992 No 141 s 25 |
+| --- | --- |

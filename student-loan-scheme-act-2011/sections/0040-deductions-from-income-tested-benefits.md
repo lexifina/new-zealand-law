@@ -1,0 +1,25 @@
+# Section 40: Deductions from income-tested benefits
+
+- **(1)** This section applies if—
+
+  - **(a)** a borrower receives an income-tested benefit for a pay period; and
+
+  - **(b)** the equivalent gross amount of that income-tested benefit exceeds the pay period repayment threshold (calculated in accordance with section 37(4)) for that pay period.
+
+- **(2)** The chief executive—
+
+  - **(a)** must not make a salary or wage deduction from the income-tested benefit; and
+
+  - **(b)** must make a deduction from the income-tested benefit of an amount determined by the Commissioner in consultation with the chief executive.
+
+- **(3)** This section overrides sections 36(2), 38, and 39.
+
+- **(4)** In this section,—
+
+  **equivalent gross amount** means the sum of—
+
+  - **(a)** the amount of an income-tested benefit; and
+
+  - **(b)** any amount that was paid to the Commissioner in accordance with section 83A of the Social Security Act 1964 for income tax payable on that income-tested benefit
+
+  **income-tested benefit** means an income-tested benefit as defined in section YA 1 of the Income Tax Act 2007.

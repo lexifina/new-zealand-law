@@ -1,0 +1,27 @@
+# Clause 8: Condition to full-time overseas study under formal exchange programme or formal agreement application
+
+- **(1)** A borrower who makes an application under section 25(1)(h) must—
+
+  - **(a)** be undertaking study that—
+
+    - **(i)** the borrower is enrolled in with a New Zealand tertiary education provider; and
+
+    - **(ii)** if it is completed successfully, will count towards a qualification offered by a New Zealand tertiary education provider; and
+
+    - **(iii)** is assessed by the NZQA as being equivalent to level 7 or above on the New Zealand Register of Quality Assured Qualifications developed by the NZQA under section 253(1)(c) of the Education Act 1989; and
+
+    - **(iv)** is full-time and undertaken overseas as part of either—
+
+      - **(A)** a formal exchange programme approved by the New Zealand Government; or
+
+      - **(B)** a formal agreement between a New Zealand tertiary education provider and an overseas tertiary provider; and
+
+  - **(b)** provide the Commissioner with evidence from the borrower's New Zealand tertiary education provider verifying that the borrower's study meets the requirements of paragraph (a).
+
+- **(2)** In this clause, **overseas tertiary provider** means an institution or organisation that—
+
+  - **(a)** provides tertiary education or training; and
+
+  - **(b)** is based in a country other than New Zealand; and
+
+  - **(c)** is registered by an appropriate education authority in that country.

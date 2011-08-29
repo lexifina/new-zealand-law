@@ -1,0 +1,271 @@
+# Section 4: Interpretation
+
+- **(1)** In this Act, unless the context otherwise requires,—
+
+  **annual gross income** has the same meaning as in section BC 2 of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced income as if the borrower were a New Zealand resident
+
+  **annual repayment threshold** means—
+
+  - **(a)** $19,084 for the tax year commencing on 1 April 2012 and for each subsequent tax year to which regulations referred to in paragraph (b) do not apply; or
+
+  - **(b)** the amount prescribed by regulations for a tax year and subsequent tax years
+
+  **annual total deduction** has the same meaning as in section BC 3 of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced deductions that may be offset against the borrower's non-residents' foreign-sourced income as if the borrower were a New Zealand resident
+
+  **base interest rate** means the interest rate that applies for a tax year, calculated in accordance with the formula—
+
+> a% = b% + 0.74%
+
+  where—
+
+  - **(a%)** rounded to the nearest 1 decimal place is the interest rate for the relevant tax year
+
+  - **(b%)** is the average, rounded to the nearest 2 decimal places, of the monthly average 10-year government bond yield rates published by the Reserve Bank of New Zealand for the 5 years ending in December in the year that precedes the relevant tax year
+
+  **borrower** means a person who has received or been charged with a loan advance and who has not fully repaid his or her consolidated loan balance
+
+  **borrower deduction** means a deduction from a borrower's salary or wages in accordance with section 39
+
+  **challenge**, for the purposes of subpart 5 of Part 4, has the same meaning as in section 3(1) of the Tax Administration Act 1994
+
+  **charity** means a charitable organisation that is specified in regulations
+
+  **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964
+
+  **Commissioner** means the Commissioner of Inland Revenue as defined in section 3(1) of the Tax Administration Act 1994
+
+  **Commissioner deduction** means a deduction from a borrower's salary or wages in accordance with section 38
+
+  **consolidated loan balance** means the total amount incurred by a borrower and outstanding under the student loan scheme and this Act, consisting of—
+
+  - **(a)** the loan balance; and
+
+  - **(b)** any unpaid amount
+
+  **declaration of pre-taxed income** means a declaration in accordance with section 74
+
+  **employer** has the same meaning as in paragraphs (a) and (b) of the definition of *employer* in section YA 1 of the Income Tax Act 2007
+
+  **employer or PAYE intermediary** means an employer or a person acting as a PAYE intermediary for the employer
+
+  **excess repayment** has the meaning given to it in section 119
+
+  **extra pay** has the same meaning as in section RD 7 of the Income Tax Act 2007
+
+  **formally notify** has the meaning given to it in section 213
+
+  **income tax** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **inform** has the meaning given to it in section 210
+
+  **interim payment** means the amount that a borrower is obliged to pay towards, as applicable,—
+
+  - **(a)** the next tax year's pre-taxed repayment obligation in accordance with section 82 or 83 and section 84 or 85; or
+
+  - **(b)** the next tax year's other income repayment obligation in accordance with section 95 or 96 and section 97 or 98
+
+  **late filing penalty** means a penalty imposed under section 155
+
+  **late payment interest** means interest that a borrower is liable to pay under section 139(1)
+
+  **lender** means the Crown acting by and through the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the Social Security Act 1964
+
+  **loan advance** means all—
+
+  - **(a)** money that is advanced by the loan manager to a borrower under the student loan scheme; and
+
+  - **(b)** student loan establishment fees charged by the loan manager to the borrower under section 14; and
+
+  - **(c)** student loan establishment fees and any other type of fee charged by the loan manager to the borrower in accordance with a loan contract
+
+  **loan advance debt** means the debt created by the loan manager making or charging a loan advance to a borrower
+
+  **loan balance**—
+
+  - **(a)** means the following to the extent that they have not been repaid or paid:
+
+    - **(i)** loan advances; and
+
+    - **(ii)** loan interest that has been added to a borrower's loan balance under section 135(2); and
+
+    - **(iii)** late filing penalties; and
+
+    - **(iv)** student loan shortfall penalties; and
+
+    - **(v)** annual administration fees charged under section 63L of the Student Loan Scheme Act 1992 or section 189 of this Act; and
+
+    - **(vi)** an amount that is added to the loan balance in accordance with clause 6 of Schedule 6; but
+
+  - **(b)** does not include an unpaid amount
+
+  **loan contract** means any loan agreement or contract entered into by the lender and the borrower under the student loan scheme
+
+  **loan interest** means interest that a borrower is liable to pay under section 134(1)
+
+  **loan manager** means any person who is appointed by the lender to make, charge, and administer loan advances under the student loan scheme
+
+  **net income** means a borrower's net income calculated in accordance with the formula—
+
+> a = b − c
+
+  where—
+
+  - **(a)** is the borrower's net income
+
+  - **(b)** is the borrower's annual gross income
+
+  - **(c)** is the borrower's annual total deductions
+
+  however, if the sum of b − c is less than zero, then a must be treated as if it were zero
+
+  **New Zealand-based** has the meaning given to it in section 22
+
+  **New Zealand resident** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **non-resident** means a person who is not a New Zealand resident
+
+  **notify** has the meaning given to it in section 211
+
+  **notify a person in writing** has the meaning given to it in section 212
+
+  **other income**, in relation to a tax year, means,—
+
+  - **(a)** if a borrower is required to file a return of income for that tax year, the borrower's net income for that tax year other than from salary or wages or pre-taxed income:
+
+  - **(b)** if a borrower is required to provide details of his or her annual gross income and annual total deductions under section 114 for that tax year, the borrower's net income for that tax year other than from salary or wages or pre-taxed income
+
+  **other income repayment obligation** means the repayment obligation of a New Zealand-based borrower for the other income the borrower derives for a tax year, calculated in accordance with section 91
+
+  **overseas-based** has the meaning given to it in section 23
+
+  **overseas-based repayment obligation** means the repayment obligation of an overseas-based borrower under subpart 4 of Part 2
+
+  **pay period**, for a borrower who receives a payment of salary or wages, means the period for which that payment is payable
+
+  **PAYE intermediary** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **PAYE rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **pre-taxed income** means annual gross income derived from 1 or more of the following:
+
+  - **(a)** interest, as defined in section YA 1 of the Income Tax Act 2007:
+
+  - **(b)** a dividend, as defined in sections CD 3 to CD 20 of the Income Tax Act 2007:
+
+  - **(c)** a taxable Māori authority distribution, as defined in section HF 7 of the Income Tax Act 2007:
+
+  - **(d)** salary or wages from employment as a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007:
+
+  - **(e)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
+
+  **pre-taxed repayment obligation** means the repayment obligation of a New Zealand-based borrower for the pre-taxed income the borrower derives for a tax year, calculated in accordance with section 77 or 78
+
+  **primary employment earnings** has the same meaning as in section 3(1) of the Tax Administration Act 1994, except that it—
+
+  - **(a)** includes an extra pay paid to the borrower in the pay period; but
+
+  - **(b)** does not include—
+
+    - **(i)** salary or wages from employment as a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007:
+
+    - **(ii)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
+
+  **provisional tax** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **provisional tax rules** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **regulations** means regulations made under this Act
+
+  **remaining repayment** means the amount that a borrower is obliged to pay towards, as applicable,—
+
+  - **(a)** a pre-taxed repayment obligation in accordance with section 80 and section 81 or 85:
+
+  - **(b)** an other income repayment obligation in accordance with section 93 and section 94 or 98
+
+  **repayment obligation** means the requirements of so much of the following as applies to a borrower for a particular tax year:
+
+  - **(a)** standard deductions:
+
+  - **(b)** Commissioner deductions for the purposes set out in section 49(1)(a):
+
+  - **(c)** pre-taxed repayment obligation:
+
+  - **(d)** other income repayment obligation:
+
+  - **(e)** overseas-based repayment obligation
+
+  **repayment percentage** means 10% or any other rate prescribed by regulations
+
+  **return of income** means a return of income required under section 33 of the Tax Administration Act 1994
+
+  **salary or wage deduction** means—
+
+  - **(a)** a standard deduction:
+
+  - **(b)** a Commissioner deduction:
+
+  - **(c)** a borrower deduction
+
+  **salary or wages** has the same meaning as in section RD 5 of the Income Tax Act 2007, except that it—
+
+  - **(a)** includes an extra pay; but
+
+  - **(b)** does not include salary or wages from employment as—
+
+    - **(i)** a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007; or
+
+    - **(ii)** an election day worker, as defined in section YA 1 of the Income Tax Act 2007
+
+  **secondary employment earnings** has the same meaning as in section 3(1) of the Tax Administration Act 1994, except that it—
+
+  - **(a)** includes an extra pay; but
+
+  - **(b)** does not include—
+
+    - **(i)** salary or wages from employment as a casual agricultural employee, as defined in section YA 1 of the Income Tax Act 2007:
+
+    - **(ii)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
+
+  **significant over-deduction** means a standard deduction, from a borrower who does not derive other income in the tax year in which the deduction is made, that—
+
+  - **(a)** is more than the amount that is required to be deducted in accordance with section 37; and
+
+  - **(b)** exceeds the threshold determined by the Commissioner in accordance with section 63(1)
+
+  **significant under-deduction** means a standard deduction that—
+
+  - **(a)** either—
+
+    - **(i)** is required to be made but is not; or
+
+    - **(ii)** is less than the amount that is required to be deducted in accordance with section 37; and
+
+  - **(b)** exceeds the threshold determined by the Commissioner in accordance with section 63(1)
+
+  **special deduction rate** means a special deduction rate specified in a special deduction rate certificate that is issued in relation to a borrower under—
+
+  - **(a)** section 45 (special deduction rate certificate for unused repayment threshold); or
+
+  - **(b)** section 102 (special deduction rate certificate for lower repayment obligation); or
+
+  - **(c)** section 148 (special deduction rate certificate for hardship relief)
+
+  **standard deduction** means a deduction from a borrower's salary or wages in accordance with section 36(2)
+
+  **student loan** means any loan assistance provided to a borrower by means of a loan contract
+
+  **student loan scheme** means the scheme established by the Crown on 1 January 1992 to provide loan assistance to tertiary students, as amended from time to time
+
+  **student loan shortfall penalty** means a student loan shortfall penalty imposed on a borrower by the Commissioner under section 159
+
+  **tax file number** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **tax year** has the same meaning as in section YA 1 of the Income Tax Act 2007
+
+  **unpaid amount** has the meaning given to it in section 5.
+
+- **(2)** A reference to a borrower—
+
+  - **(a)** **estimating his or her pre-taxed repayment obligation** is a reference to a borrower making a fair and reasonable estimate of his or her pre-taxed repayment obligation for a tax year in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 86 and Schedule 3 of this Act; and
+
+  - **(b)** **estimating his or her other income repayment obligation** is a reference to a borrower making a fair and reasonable estimate of his or her other income repayment obligation for a tax year in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 99 and Schedule 4 of this Act.
