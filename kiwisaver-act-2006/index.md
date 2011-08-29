@@ -170,6 +170,7 @@
 - [Section 79: Information that Commissioner must supply to providers when paying contributions](sections/0079-information-that-commissioner-must-supply-to-providers-when-paying-con.md)
 - [Section 80: Refund by Commissioner of amounts paid in excess of required amount of deduction or if employee opts out](sections/0080-refund-by-commissioner-of-amounts-paid-in-excess-of-required-amount-of.md)
 - [Section 81: Refund by provider of amounts paid in excess of required amount of contribution](sections/0081-refund-by-provider-of-amounts-paid-in-excess-of-required-amount-of-con.md)
+- [Section 81B: Residual refunds](sections/0081b-residual-refunds.md)
 - [Section 82: Trustee investment rules do not apply to contributions in holding account](sections/0082-trustee-investment-rules-do-not-apply-to-contributions-in-holding-acco.md)
 - [Section 83: Unclaimed money held by Commissioner](sections/0083-unclaimed-money-held-by-commissioner.md)
 
