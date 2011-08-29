@@ -1,6 +1,6 @@
 # Section 3A: Meaning of input tax
 
-- **(1)** **input tax**, in relation to a registered person, means—
+- **(1)** **Input tax**, in relation to a registered person, means—
 
   - **(a)** tax charged under section 8(1) on a supply of goods or services acquired by the person:
 
@@ -74,10 +74,10 @@
 
 ## History
 
-- Section 3A: inserted, by section 85(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3A: inserted, on 10 October 2000 (applying to supplies made on and after 10 October 2000), by section 85(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3A(1)(a): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(1)(b): substituted, on 1 April 2011, by section 5(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 3A(2)(b)(i): substituted, on 25 November 2003, by section 143(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3A(2)(b)(i): substituted, on 25 November 2003, by section 143(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3A(2)(c): substituted, on 1 April 2011, by section 5(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3B): inserted, on 1 April 2011, by section 5(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3A(3C): inserted, on 1 April 2011, by section 5(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -1,14 +1,14 @@
-# Section 5: Meaning of term *supply*
+# Section 5: Meaning of term supply
 
 - **(1)** For the purposes of this Act, the term **supply** includes all forms of supply.
 
-- **(2)** For the purposes of this Act, where any goods acquired (whether in terms of a hire purchase agreement or otherwise) or produced by a person (that person being referred to hereafter in this subsection as the first person) are sold, under a power exercisable by another person (that person being referred to hereafter in this subsection as the second person), in or towards the satisfaction of a debt owed by the first person, those goods shall be deemed to be supplied in the course or furtherance of a taxable activity carried on by the first person (being deemed a registered person), unless—
+- **(2)** For the purposes of this Act, where any goods acquired (whether in terms of a hire purchase agreement or otherwise) or produced by a person (that person being referred to hereafter in this subsection as the *first person*) are sold, under a power exercisable by another person (that person being referred to hereafter in this subsection as the *second person*), in or towards the satisfaction of a debt owed by the first person, those goods shall be deemed to be supplied in the course or furtherance of a taxable activity carried on by the first person (being deemed a registered person), unless—
 
   - **(a)** the first person has furnished, to the second person, a statement in writing that the supply of those goods would not be a taxable supply if those goods were sold by the first person (notwithstanding that the first person may not be the owner of those goods), and stating fully the reasons why that supply would not be a taxable supply; or
 
-  - **(b)** where the second person has been unable to obtain the written statement referred to in paragraph (a) of this subsection, that person may determine, in relation to any reasonable information held, that the supply of those goods would not have been a taxable supply if those goods had been sold by the first person (notwithstanding that the first person may not be the owner of those goods).
+  - **(b)** where the second person has been unable to obtain the written statement referred to in paragraph (a), that person may determine, in relation to any reasonable information held, that the supply of those goods would not have been a taxable supply if those goods had been sold by the first person (notwithstanding that the first person may not be the owner of those goods).
 
-- **(3)** For the purposes of this Act, where a person ceases to be a registered person, any goods and services then forming part of the assets of a taxable activity carried on by that person shall be deemed to be supplied by that person in the course of that taxable activity at a time immediately before that person ceases to be a registered person, unless the taxable activity is carried on by another person who, pursuant to section 58 of this Act, is deemed to be a registered person.
+- **(3)** For the purposes of this Act, where a person ceases to be a registered person, any goods and services then forming part of the assets of a taxable activity carried on by that person shall be deemed to be supplied by that person in the course of that taxable activity at a time immediately before that person ceases to be a registered person, unless the taxable activity is carried on by another person who, pursuant to section 58, is deemed to be a registered person.
 
 - **(3A)**
 
@@ -16,7 +16,7 @@
 
 - **(5)** For the purposes of this Act, any contract that is a layby sale to which the Layby Sales Act 1971 applies shall not constitute a supply of goods and services unless the goods which are the subject of the contract are delivered to the buyer and the property therein is transferred to the buyer:
 
-  Provided that a supply of services shall, in respect of any such contract, be deemed to have taken place where—
+  provided that a supply of services shall, in respect of any such contract, be deemed to have taken place where—
 
   - **(a)** a layby sale is cancelled pursuant to the Layby Sales Act 1971; and
 
@@ -24,7 +24,7 @@
 
     - **(i)** retains any amount paid to the seller to recoup that seller's selling costs in respect of the layby sale; or
 
-    - **(ii)** recovers any amount (including, or in addition to, the amount referred to in subparagraph (i) of this paragraph) from the buyer,—
+    - **(ii)** recovers any amount (including, or in addition to, the amount referred to in subparagraph (i)) from the buyer,—
 
     pursuant to section 9(1)(b) of the Layby Sales Act 1971.
 
@@ -43,7 +43,7 @@
 
   - **(c)** a payment made by the Secretary to a funding recipient or territorial authority to fund waste minimisation activities in the community as described in section 30 of the Waste Minimisation Act 2008.
 
-- **(6B)** For the purposes of this Act, any amount of road user charge paid on or after the 26th day of April 1993 pursuant to section 9 of the Road User Charges Act 1977 shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
+- **(6B)** For the purposes of this Act, any amount of road user charge paid on or after 26 April 1993 pursuant to section 9 of the Road User Charges Act 1977 shall be deemed to be a consideration for a supply of services in the course or furtherance of a taxable activity carried on by the New Zealand Transport Agency.
 
 - **(6C)** For the purposes of this Act, the amount of any deposit specified in, and paid under, section 127A or section 144 or section 146F of the Electoral Act 1993 is deemed to be consideration (inclusive of tax) for a supply of services by the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of the Electoral Act 1993 in the course or furtherance of a taxable activity, and that supply is deemed to take place when and if the deposit is forfeited under section 127A(3) or section 144(3) or section 146F(3) of that Act.
 
@@ -57,21 +57,21 @@
 
   that payment shall be deemed to be consideration for a supply of goods and services by the person to whom or for whose benefit the payment is made in the course or furtherance of that person's taxable activity.
 
-- **(6E)** For the purposes of subsection (6D) of this section, the term **payment in the nature of a grant or subsidy**—
+- **(6E)** For the purposes of subsection (6D), the term **payment in the nature of a grant or subsidy**—
 
   - **(a)** includes—
 
     - **(i)** any suspensory loan or advance, when that loan or advance becomes non-repayable by reason of its conditions for non-repayment being satisfied; and
 
-    - **(ii)** any payment in the nature of a grant or subsidy of a kind that is declared by the Governor-General by Order in Council to be a taxable grant or subsidy for the purposes of subsection (6D) of this section, being a payment that, but for such declaration, would be excluded from this definition by virtue of paragraph (b)(ii) of this subsection:
+    - **(ii)** any payment in the nature of a grant or subsidy of a kind that is declared by the Governor-General by Order in Council to be a taxable grant or subsidy for the purposes of subsection (6D), being a payment that, but for such declaration, would be excluded from this definition by virtue of paragraph (b)(ii):
 
   - **(b)** does not include—
 
     - **(i)** any payment of a benefit paid under the Social Security Act 1964; or
 
-    - **(ii)** subject to paragraph (a)(ii) of this subsection, any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007) of the person; or
+    - **(ii)** subject to paragraph (a)(ii), any other payment made to a person where the payment is for the personal use and benefit of the person or, as the case may be, a relative (as defined in paragraphs (c) and (d) of the definition of that term in section YA 1 of the Income Tax Act 2007) of the person; or
 
-    - **(iii)** any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D) of this section.
+    - **(iii)** any payment of a kind that is declared by the Governor-General by Order in Council not to be a taxable grant or subsidy for the purposes of subsection (6D).
 
 - **(7)** For the purposes of this Act—
 
@@ -159,13 +159,13 @@
 
   - **(b)** in the course or furtherance of the registered person's taxable activity:
 
-  Provided that this subsection shall not apply in respect of any payment received pursuant to a contract of insurance where—
+  provided that this subsection shall not apply in respect of any payment received pursuant to a contract of insurance where—
 
-  - **(a)** the supply of that contract of insurance is not a supply charged with tax pursuant to section 8(1) of this Act; or
+  - **(a)** the supply of that contract of insurance is not a supply charged with tax pursuant to section 8(1); or
 
-  - **(b)** that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998) or the Accident Compensation Act 2001..
+  - **(b)** that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the Accident Compensation Act 2001).
 
-- **(13A)** For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of the Crown Bank Account under section 41 of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
+- **(13A)** For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of a Crown Bank Account under section 41 of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
 
 - **(13B)** For the purposes of this Act, where—
 
@@ -179,25 +179,29 @@
 
 - **(14B)** If part of a supply of an equity security or participatory security is the supply of a right to receive supplies of goods and services that are not exempt supplies, the supply of the right is treated as being a supply of goods and services made for a consideration.
 
-- **(15)** When a principal place of residence is included in a supply, the supply of the residence is deemed to be a separate supply from the supply of any other real property included in the supply.
+- **(15)** When either of the following supplies are included in a supply, they are deemed to be a separate supply from the supply of any other real property that is included in the supply:
 
-- **(16)** Where a registered person has claimed a deduction in accordance with section 20(3) of this Act in respect of the supply of a dwelling, any subsequent supply by the registered person of—
+  - **(a)** a supply of a principal place of residence:
+
+  - **(b)** a supply referred to in section 14(1)(d).
+
+- **(16)** Where a registered person has claimed a deduction in accordance with section 20(3) in respect of the supply of a dwelling, any subsequent supply by the registered person of—
 
   - **(a)** the dwelling; or
 
   - **(b)** any land or other part of the dwelling that has ceased or will by reason of the supply cease to be appurtenant to or enjoyed with the dwelling,—
 
-  will, for the avoidance of doubt but subject to subsections (17), (18), and (19)(b) of this section, be deemed to be a taxable supply.
+  will, for the avoidance of doubt but subject to subsections (17), (18), and (19)(b), be deemed to be a taxable supply.
 
 - **(17)**
 
-- **(18)** Where a registered person has claimed a deduction in accordance with section 20(3) of this Act in respect of a proportion of a dwelling, the supply of that dwelling shall be deemed to be a taxable supply only to the extent that the proportion claimed bears to the whole dwelling.
+- **(18)** Where a registered person has claimed a deduction in accordance with section 20(3) in respect of a proportion of a dwelling, the supply of that dwelling shall be deemed to be a taxable supply only to the extent that the proportion claimed bears to the whole dwelling.
 
-- **(19)** A registered person who has claimed a deduction in accordance with section 20(3) of this Act in respect of the supply of a dwelling that is not used by the person principally for the purpose of making taxable supplies may, by notification to the Commissioner in such form as the Commissioner may approve made before the 1st day of August 1996, elect to treat that dwelling as being supplied by the registered person in the taxable period in which that notification is given; in which case—
+- **(19)** A registered person who has claimed a deduction in accordance with section 20(3) in respect of the supply of a dwelling that is not used by the person principally for the purpose of making taxable supplies may, by notification to the Commissioner in such form as the Commissioner may approve made before 1 August 1996, elect to treat that dwelling as being supplied by the registered person in the taxable period in which that notification is given; in which case—
 
-  - **(a)** that supply will be treated by virtue of subsection (16) of this section as a taxable supply; but
+  - **(a)** that supply will be treated by virtue of subsection (16) as a taxable supply; but
 
-  - **(b)** without prejudice to the application of any other provision of this Act, subsection (16) of this section will not apply to any subsequent supply of the dwelling by the registered person.
+  - **(b)** without prejudice to the application of any other provision of this Act, subsection (16) will not apply to any subsequent supply of the dwelling by the registered person.
 
 - **(20)** A supply of services to which section 11A(1)(ma) applies is treated as the only supply of services for the consideration provided by the warrantor.
 
@@ -211,84 +215,70 @@
 
 ## History
 
-- Section 5(2): substituted, on 22 March 1989, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 5(2): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 5(3): amended, on 22 June 1987, by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
-- Section 5(3A): repealed, by section 86(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 5(2): substituted, on 19 December 1989, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 5(2): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 5(3): amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
+- Section 5(3A): repealed, on 10 October 2000 (applying on 10 October 2000), by section 86(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(6): substituted, on 10 April 1995, by section 3(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
 - Section 5(6A): substituted, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 5(6AB): inserted, on 1 October 1986, by section 155 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 5(6AC): inserted (with effect on 1 July 2009), on 7 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 5(6B): substituted, on 26 April 1993, by section 3(1) of the Goods and Services Tax Amendment Act 1993 (1993 No 10), with respect to road user charges paid on or after that date.
-- Section 5(6B): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 5(6B): amended, on 1 December 2004, by section 19(1) of the Land Transport Management Amendment Act 2004 (2004 No 97).
-- Section 5(6B): amended, on 10 April 1995, by section 3(2)(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(6C): substituted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 5(6CA): inserted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
-- Section 5(6D): inserted, on 1 October 1986, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
-- Section 5(6E): inserted, on 1 October 1986, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
-- Section 5(6E)(b)(i): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 5(6E)(b)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 5(6E)(b)(ii): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 5(6E)(b)(ii): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 5(7)(a): substituted, on 3 December 1985, by section 5(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 5(7)(a) proviso: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 5(7)(b): substituted, by section 86(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(7B): inserted, on 25 November 2003, by section 144(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 5(7C): inserted, on 25 November 2003, by section 144(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 5(7D): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
-- Section 5(7E): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
-- Section 5(8)(a): substituted, on 19 December 1989, by section 4(3) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 5(8)(a)(iii): amended, by section 3(3)(a) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(b)(i): substituted, on 19 December 1989, by section 4(4) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 5(8)(b)(ii): amended, on 19 December 1989, by section 4(5) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 5(8)(b)(i)(B): amended, by section 3(3)(b) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(b)(iv): inserted, on 15 December 1995, by section 2(2) of the Goods and Services Tax Amendment Act (No 4) 1995 (1995 No 83).
-- Section 5(8)(c): amended, by section 3(3)(c) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(c)(i): amended, by section 3(3)(d) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(c)(ii): amended, by section 3(3)(e) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8)(c)(iii): added, on 10 April 1995, by section 3(4) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 5(8): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 5(9): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
-- Section 5(10): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 5(11): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 5(11A): repealed, on 1 August 1990, by section 3(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 5(11B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 5(11C): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 5(11D): inserted, by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(11D): amended, by section 62(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11E): inserted, by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(11E): amended, by section 62(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11EA): inserted, by section 62(3) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11F): substituted, by section 62(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11G): substituted, by section 62(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11G): amended, by section 238(1)(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 5(11G)(a): amended, by section 238(1)(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 5(11G)(b): amended, by section 238(1)(c) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 5(11GA): inserted, by section 62(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 5(11H): inserted, by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(11I): inserted, by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(11I)(a): substituted, on 3 April 2006, by section 285(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 5(13): amended, by section 86(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(13): amended, on 3 December 1985, by section 5(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 5(13)(b): substituted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 5(13) proviso: amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 5(13) proviso: amended, by section 86(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 5(13) proviso: amended, on 1 April 1992, by section 178 of the Accident Rehabilitation and Compensation Insurance Act 1992 (1992 No 13).
-- Section 5(13) proviso: substituted, on 23 September 1987, by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1987 (1987 No 191).
-- Section 5(13) proviso (b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 5(13A): substituted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
-- Section 5(13B): inserted by section 52(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
-- Section 5(13B)(b): substituted, by section 86(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(6AB): inserted (with effect on 1 October 1986), on 21 June 2005, by section 155 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 5(6AC): inserted (with effect on 1 July 2009), on 8 December 2009, by section 147 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 5(6B): substituted, on 26 April 1993 (applying with respect to road user charges paid on or after 26 April 1993), by section 3(1) of the Goods and Services Tax Amendment Act 1993 (1993 No 10).
+- Section 5(6B): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 5(6C): substituted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 5(6CA): inserted, on 28 February 2002, by section 102(1) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 5(6D): inserted (with effect on 1 October 1986), on 28 June 1991, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
+- Section 5(6E): inserted (with effect on 1 October 1986), on 28 June 1991, by section 2(1) of the Goods and Services Tax Amendment Act (No 3) 1991 (1991 No 48).
+- Section 5(6E)(b)(i): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 5(6E)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 5(6E)(b)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 5(7)(a): substituted (with effect on 3 December 1985), on 8 August 1986, by section 5(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 5(7)(a) proviso: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 5(7)(b): substituted, on 10 October 2000 (applying on and after 1 November 1995), by section 86(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(7B): inserted, on 25 November 2003, by section 144(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 5(7C): inserted, on 25 November 2003, by section 144(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 5(7D): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+- Section 5(7E): repealed, on 6 August 2010, by section 5(2) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
+- Section 5(8): substituted, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 5(9): repealed, on 1 August 2003, by section 69(1) of the Racing Act 2003 (2003 No 3).
+- Section 5(10): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(11): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(11A): repealed, on 1 August 1990, by section 3(1) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 5(11B): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(11C): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 5(11D): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(11D): amended, on 27 March 2001 (applying on and after 10 October 2000), by section 62(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11E): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(11E): amended, on 27 March 2001 (applying on and after 10 October 2000), by section 62(2) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11EA): inserted, on 27 March 2001 (applying on and after 10 October 2000), by section 62(3) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11F): substituted, on 27 March 2001 (applying on and after 10 October 2000), by section 62(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11G): substituted, on 27 March 2001 (applying on and after 10 October 2000), by section 62(5) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11G): amended, on 24 October 2001 (applying on and after 10 October 2000), by section 238(1)(a) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 5(11G)(a): amended, on 24 October 2001 (applying on and after 10 October 2000), by section 238(1)(b) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 5(11G)(b): amended, on 24 October 2001 (applying on and after 10 October 2000), by section 238(1)(c) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 5(11GA): inserted, on 27 March 2001 (applying on and after 10 October 2000), by section 62(5) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 5(11H): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(11I): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(11I)(a): substituted, on 3 April 2006 (applying for supplies that are made on or after 3 April 2006), by section 285(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 5(13): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 86(5) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(13) proviso: substituted (with effect on 23 September 1987), on 11 December 1987 (applying to supplies made on or after 23 September 1987), by section 2(1) of the Goods and Services Tax Amendment Act (No 2) 1987 (1987 No 191).
+- Section 5(13) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by section 86(6) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 5(13) proviso paragraph (b): substituted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 5(13) proviso paragraph (b): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 5(13) proviso paragraph (b): amended, on 1 April 2002, by section 338 of the Accident Compensation Act 2001 (2001 No 49).
+- Section 5(13A): substituted, on 13 November 2003, by section 90 of the Land Transport Management Act 2003 (2003 No 118).
+- Section 5(13A): amended, on 25 January 2005, pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
+- Section 5(13B): inserted, on 2 September 1996 (applying to supplies made on or after 1 October 1986), by section 52(1) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 5(13B)(b): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 86(8) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(14): substituted, on 6 October 2009, by section 705 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 5(14B): inserted, on 3 April 2006, by section 285(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 5(15): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 5(16): added, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(14B): inserted, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by section 285(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 5(15): substituted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 236(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 5(16): added, on 12 December 1995, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
 - Section 5(17): repealed, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 5(18): added, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 5(19): added, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
-- Section 5(20): added, by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 5(21): added, by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 5(18): added, on 12 December 1995, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(19): added, on 12 December 1995, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 5(20): added, on 17 October 2002 (applying on and after 1 August 2002), by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 5(21): added, on 17 October 2002 (applying on and after 1 August 2002), by section 98(1) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 5(22): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(23): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 6(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -10,7 +10,7 @@
 
   - **(c)** a branch or division outside New Zealand is treated as being a non-resident; and
 
-  - **(d)** an activity earned on by a branch or division is treated as being carried on separately by the branch or division.
+  - **(d)** an activity carried on by a branch or division is treated as being carried on separately by the branch or division.
 
 - **(3)** For the purpose of this section, a head office of a company is a branch or division of the company.
 
@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 56B: inserted, on 1 January 2005, by section 165 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 56B: inserted, on 1 January 2005, by section 165 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

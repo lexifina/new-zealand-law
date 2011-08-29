@@ -7,7 +7,7 @@
 
 - **(3)** The extent to which the land is used for making taxable supplies is calculated as a percentage using the formula—
 
-|  | consideration for taxable supply | × 100. |
+|  | consideration for taxable supply | × 100 |
 | --- | --- | --- |
 | total consideration for supply |  |  |
 
@@ -31,7 +31,7 @@
 
 - **(7)** If a person is required to estimate the extent of taxable use of the land under this section and the land has at any time been used in a month solely for making non-taxable supplies, the person must calculate the percentage use for the adjustment period on a month by month basis, calculated using the formula—
 
-|  | months | × result under subsection (3). |
+|  | months | × result under subsection (3) |
 | --- | --- | --- |
 | total months |  |  |
 

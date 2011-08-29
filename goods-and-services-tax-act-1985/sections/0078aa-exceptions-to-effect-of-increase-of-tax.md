@@ -118,6 +118,6 @@
 
 ## History
 
-- Section 78AA: inserted, on 7 September 2010, by section 193 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 78AA: inserted, on 7 September 2010, by section 193 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 78AA(5): amended (with effect on 7 September 2010), on 21 December 2010, by section 23(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 78AA(12): amended (with effect on 7 September 2010), on 21 December 2010, by section 23(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

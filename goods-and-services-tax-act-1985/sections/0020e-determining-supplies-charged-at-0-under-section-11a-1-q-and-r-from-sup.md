@@ -8,4 +8,4 @@ If a person makes a return that includes a figure for the value of supplies char
 
 ## History
 
-- Section 20E: inserted, on 1 January 2005, by section 155 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122)
+- Section 20E: inserted, on 1 January 2005, by section 155 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

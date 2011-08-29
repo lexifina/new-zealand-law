@@ -1,14 +1,14 @@
 # Section 8: Imposition of goods and services tax on supply
 
-- **(1)** Subject to this Act, a tax, to be known as goods and services tax, shall be charged in accordance with the provisions of this Act at the rate of 15 percent on the supply (but not including an exempt supply) in New Zealand of goods and services, on or after the 1st day of October 1986, by a registered person in the course or furtherance of a taxable activity carried on by that person, by reference to the value of that supply.
+- **(1)** Subject to this Act, a tax, to be known as goods and services tax, shall be charged in accordance with the provisions of this Act at the rate of 15% on the supply (but not including an exempt supply) in New Zealand of goods and services, on or after 1 October 1986, by a registered person in the course or furtherance of a taxable activity carried on by that person, by reference to the value of that supply.
 
-- **(2)** For the purposes of this Act, goods and services shall be deemed to be supplied in New Zealand if the supplier is resident in New Zealand, and shall be deemed to be supplied outside New Zealand if the supplier is a non-resident:
+- **(2)** For the purposes of this Act, goods and services shall be deemed to be supplied in New Zealand if the supplier is resident in New Zealand, and shall be deemed to be supplied outside New Zealand if the supplier is a non-resident.
 
 - **(2B)** To the extent to which a supply of services consists of the facilitation of inbound tour operations, the supply is chargeable with tax under subsection (1), and section 11A does not apply to that part of the supply.
 
 - **(2C)** Despite subsection (2B), the part of the supply that consists of the facilitation of inbound tour operations is charged at the rate of 0% if—
 
-  - **(a)** a registered person supplies the services in the period from 1 July 2007 to 30 June 2008 (the *transitional period*); and
+  - **(a)** a registered person supplies the services in the period from 1 July 2007 to 30 June 2008 (the *transitional period*); and
 
   - **(b)** the consideration for the supply is an amount quantified—
 
@@ -72,27 +72,27 @@
 
 ## History
 
-- Section 8(1): amended, on 1 October 2010 (applying for supplies made on or after 1 October 2010), by section 45(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section 8(1): amended, on 1 July 1989, by section 15(1) of the Finance Act 1989 (1989 No 13).
-- Section 8(2): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(2) proviso: repealed, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(2B): inserted (with effect on 1 July 2007), on 7 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 8(2C): inserted (with effect on 1 July 2007), on 7 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 8(2D): inserted (with effect on 1 July 2007), on 7 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 8(2E): inserted (with effect on 1 July 2007), on 7 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 8(2F): inserted (with effect on 1 July 2007), on 7 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 8(3): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(3): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(4): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(4): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(4B): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(1): amended, on 20 May 2010 (applying to supplies made on or after 1 October 2010), by section 45(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 8(1): amended, on 1 July 1989 (applying to supplies made on or after 1 July 1989), by section 15(1) of the Finance Act 1989 (1989 No 13).
+- Section 8(2): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(2) proviso: repealed, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(2B): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2C): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2D): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2E): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2F): inserted (with effect on 1 July 2007), on 8 December 2009, by section 146 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(3): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(3): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(4): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(4): amended, on 25 November 2003, by section 146(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(4B): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4B)(b): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 7(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 8(4C): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(5): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(5): amended, on 1 January 2005, by section 146(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(6): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(6): amended, on 25 November 2003 by section 146(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(7): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(8): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 8(8): amended, on 25 November 2003 by section 146(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 8(9): substituted, on 25 November 2003 by section 146(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(4C): inserted, on 1 January 2005, by section 146(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(5): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(5): amended, on 1 January 2005, by section 146(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(6): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(6): amended, on 25 November 2003, by section 146(4) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(7): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(8): added, on 1 July 2003, by section 154 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(8): amended (with effect on 1 July 2003), on 25 November 2003, by section 146(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(9): substituted (with effect on 1 July 2003), on 25 November 2003, by section 146(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

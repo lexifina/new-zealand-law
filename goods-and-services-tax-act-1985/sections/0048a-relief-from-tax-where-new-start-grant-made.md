@@ -28,20 +28,16 @@
 
   - **(c)** that registered person has furnished all returns required under this Act,—
 
-  the Commissioner may, having regard to the matters referred to in section CX 48(4) and or EW 46(4) and (5) of the Income Tax Act 2007, remit in whole or in part any amount of tax payable by that registered person that relates to that taxable activity on that land.
+  the Commissioner may, having regard to the matters referred to in section CX 48(4) and (5) or EW 46(4) and (5) of the Income Tax Act 2007, remit in whole or in part any amount of tax payable by that registered person that relates to that taxable activity on that land.
 
 ## History
 
-- Section 48A was inserted, as from 4 November 1988, by section 9(1) Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- The heading to section 48A was amended, as from 1 February 2004, by section 156(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words in respect of drought relief with application as from the 2003–04 income year.
-- Subsection (1) was substituted, as from 1 February 2004, by section 156(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) with application as from the 2003–04 income year.
-- Section 48A(1): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (1) was amended, as from 4 November 1988, by section 13(1) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by inserting the words or, as the case may be, extreme rainfall relief.
-- Subsection (2) was amended, as from 4 November 1988, by section 13(2) Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152) by substituting the words may remit, in whole or in part, for the words shall remit.
-- Subsection (2)(c)(ii) was amended by section 108(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words , including its ending, whether premature or otherwise for the words (including its termination), with application as from 10 October 2000.
-- Section 48A(3): amended, on 1 April 2008, by section 278(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3) was amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words section EZ 9(3) of the Income Tax Act 1994 for the words section 64FB(3) of the Income Tax Act 1976.
-- Subsection (3) was amended, as from 1 February 2004, by section 156(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words section EZ 9(3) and (4) for the words section EZ 9(3) with application as from the 2003–04 income year.
-- Subsection (3) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting section CX 41B(4) and (5) or section EW 47B(4) and (5) of the Income Tax Act 2004 for section EZ 9(3) and (4) of the Income Tax Act 1994.
-- Section 48A(3)(a): amended, on 1 April 2008, by section 278(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Subsection (3)(b)(i) was amended by section 108(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words , including its ending, whether premature or otherwise for the words (including its termination), with application as from 10 October 2000.
+- Section 48A: inserted (with effect on 4 November 1988), on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 9(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 48A heading: amended (with effect on 1 February 2004), on 21 December 2004 (applying for the 2003–04 and subsequent income years), by section 156(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 48A(1): substituted (with effect on 1 February 2004), on 21 December 2004 (applying for the 2003–04 and subsequent income years), by section 156(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 48A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 48A(2): amended (with effect on 4 November 1988), on 19 December 1989, by section 13(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 48A(2)(c)(ii): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 108(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 48A(3): amended, on 1 April 2008, by section 278(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48A(3)(a): amended, on 1 April 2008, by section 278(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 48A(3)(b)(i): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 108(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

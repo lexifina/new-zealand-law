@@ -10,12 +10,27 @@
 
   - **(c)** they do not intend to use the land as a principal place of residence for them or a person associated with them under section 2A(1)(c).
 
+- **(2B)** For the purposes of subsection (2)(a), a recipient who is a registered person, or who expects to be a registered person, must provide their registration number to the supplier at or before the date of settlement.
+
 - **(3)** The supplier may rely on the information provided by the recipient in determining the tax treatment of the supply.
 
 - **(4)** For the purposes of section 5(2), the statement referred to in subsection (2) must be provided to the second person referred to in section 5(2).
 
 - **(5)** For the purposes of section 60B and a transaction that wholly or partly consists of land, subsection (2) is modified in relation to the nominated person so that the information provided by the recipient relates to their expectation of the nominated person's circumstances.
 
+- **(6)** When a supply is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal, the requirements of subsection (2) are met if the agent provides a statement in writing to the supplier as to whether, at the date of settlement, the principal as recipient—
+
+  - **(a)** is, or expects to be, a registered person; and
+
+  - **(b)** is acquiring the goods or services with the intention of using them for making taxable supplies; and
+
+  - **(c)** does not intend to use the land as a principal place of residence for them or a person associated with them under section 2A(1)(c).
+
+- **(7)** When a supply is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal, the agent must provide their registration number to the supplier at or before the date of settlement.
+
 ## History
 
 - Section 78F: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 24(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78F(2B): inserted, on 29 August 2011, by section 244(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 78F(6): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 244(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 78F(7): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 244(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

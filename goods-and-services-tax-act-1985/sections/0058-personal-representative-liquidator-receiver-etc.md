@@ -6,7 +6,7 @@
 
   - **(a)** the date on which some person other than the incapacitated person or the specified agent is registered in respect of the taxable activity; or
 
-  - **(b)** the date on which there is no longer a person acting as a specified agent in relation to the incapacitated person.
+  - **(b)** the date on which there is no longer a person acting as a specified agent in relation to the incapacitated person
 
   **incapacitated person** means a registered person who dies, or goes into liquidation or receivership, or becomes bankrupt or incapacitated
 
@@ -26,12 +26,12 @@
 
 ## History
 
-- Subsection (1) was substituted, as from 14 December 1992, by section 11(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
-- Subsection (1) was amended by section 112(1)(a) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) by substituting the words In this section and sections 46 and 55 for the words In this section,, with application as from 10 October 2000.
-- Subsection (1) agency period: paragraph (b) of this definition was substituted by section 112(1)(b) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (1A) was inserted, as from 14 December 1992, by section 11(1) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
-- Subsection (1A) was substituted, by section 112(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsections (1B) and (1CB) were inserted, by section 112(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (1C) was amended by section 166(1) Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122) by substituting the expression section 46(7) for the expression section 46(8) with application to deductions relating to supplies made in taxable periods beginning on or after 1 April 2002.
-- Subsection (1D) was inserted, by section 112(2) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
-- Subsection (3) was amended, as from 14 December 1992, by section 11(2) Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116) by substituting the words Any person who … of the mortgagor for the words Any person carrying on such taxable activity as aforesaid shall, within 21 days of commencing to do so.
+- Section 58(1): substituted, on 14 December 1992, by section 11(1) of the Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
+- Section 58(1): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 112(1)(a) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1) *agency period* paragraph (b): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 112(1)(b) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1A): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 112(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 112(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1C): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 112(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(1C): amended, on 25 November 2003 (applying to deductions relating to supplies made in taxable periods beginning on or after 1 April 2002), by section 166(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 58(1D): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 112(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(3): amended, on 14 December 1992, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).

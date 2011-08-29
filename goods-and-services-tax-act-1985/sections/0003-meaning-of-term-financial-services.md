@@ -1,6 +1,6 @@
-# Section 3: Meaning of term *financial services*
+# Section 3: Meaning of term financial services
 
-- **(1)** For the purposes of this Act, the term **financial services** means any one or more of the following activities:
+- **(1)** For the purposes of this Act, the term **financial services** means any 1 or more of the following activities:
 
   - **(a)** the exchange of currency (whether effected by the exchange of bank notes or coin, by crediting or debiting accounts, or otherwise):
 
@@ -16,7 +16,7 @@
 
   - **(g)** the renewal or variation of a debt security, equity security, participatory security, or credit contract:
 
-  - **(h)** the provision, taking, variation, or release of a guarantee, indemnity, security, or bond in respect of the performance of obligations under a cheque, credit contract, equity security, debt security, or participatory security, or in respect of the activities specified in paragraphs (b) to (g) of this subsection:
+  - **(h)** the provision, taking, variation, or release of a guarantee, indemnity, security, or bond in respect of the performance of obligations under a cheque, credit contract, equity security, debt security, or participatory security, or in respect of the activities specified in paragraphs (b) to (g):
 
   - **(i)** the provision, or transfer of ownership, of a life insurance contract or the provision of re-insurance in respect of any such contract:
 
@@ -34,7 +34,7 @@
 
   - **(ka)** the payment or collection of any amount of interest, principal, dividend, or other amount whatever in respect of any debt security, equity security, participatory security, credit contract, contract of life insurance, superannuation scheme, or futures contract:
 
-  - **(l)** agreeing to do, or arranging, any of the activities specified in paragraphs (a) to (ka) of this subsection, other than advising thereon:
+  - **(l)** agreeing to do, or arranging, any of the activities specified in paragraphs (a) to (ka), other than advising thereon:
 
   - **(m)** the investment in an entity, if—
 
@@ -64,9 +64,9 @@
 
   - **(c)** the maintenance of those customers' accounts; and
 
-  - **(d)** the provision of any ancillary services (such as network management, software support and development) supplied in relation to the services referred to in any of paragraphs (a), (b), and (c) of this definition,—
+  - **(d)** the provision of any ancillary services (such as network management, software support and development) supplied in relation to the services referred to in any of paragraphs (a), (b), and (c),—
 
-  but does not include the services referred to in paragraphs (a) to (d) of this definition where those services are supplied by a supplier of a financial service and are reasonably incidental and necessary to the supply of that financial service by that supplier of the financial service
+  but does not include the services referred to in paragraphs (a) to (d) where those services are supplied by a supplier of a financial service and are reasonably incidental and necessary to the supply of that financial service by that supplier of the financial service
 
   **life insurance contract** means a contract lawfully entered into to the extent that it places a sum or sums at risk upon the contingency of the termination or continuance of human life, marriage, civil union or de facto relationship, or the birth of a child, but not to the extent that it provides for entitlements under Schedule 1, Part 5 of the Accident Insurance Act 1998 (which relates to entitlements arising from fatal injuries)
 
@@ -74,7 +74,7 @@
 
   **superannuation scheme** means a superannuation scheme as defined in the Superannuation Schemes Act 1989.
 
-- **(3)** Notwithstanding subsection (2) of this section, the terms **debt security**, **equity security**, and **participatory security** do not include any of the following:
+- **(3)** Notwithstanding subsection (2), the terms **debt security**, **equity security**, and **participatory security** do not include any of the following:
 
   - **(a)** a life insurance contract or any other contract of insurance:
 
@@ -98,22 +98,21 @@
 
 ## History
 
-- Section 3(1)(k): substituted, by section 83(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(1)(kaa): inserted, by section 83(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(1)(ka): inserted, on 3 December 1985, by section 3(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 3(1)(l): amended, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81)
-- Section 3(1)(l): amended, on 3 December 1985, by section 3(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 3(1)(m): added, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 3(1)(n): added, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 3(2) *credit contract*: substituted, on 1 April 2005, by section 284(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(2) *general accounting and record package services*: inserted, on 19 December 1989, by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 3(2) *life insurance contract*: substituted by section 78(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 3(2) *life insurance contract*: amended, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 3(2) *life insurance contract*: amended, on 26 April 2005, by section 3(1) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
-- Section 3(2) *superannuation scheme*: substituted, on 1 July 1989, by section 2(3) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
-- Section 3(3)(b): repealed, on 3 April 2006, by section 284(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(3)(c): amended, on 1 July 1994, by section 142 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 3(3B): inserted, on 1 April 2005, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(3C): inserted, on 1 April 2005, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 3(4): substituted, by section 83(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(5): added, on 19 December 1989, by section 3(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 3(1)(k): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 84(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3(1)(kaa): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 84(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3(1)(ka): inserted (with effect on 3 December 1985), on 8 August 1986, by section 3(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 3(1)(l): amended, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1)(l): amended (with effect on 3 December 1985), on 8 August 1986, by section 3(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 3(1)(m): added, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1)(n): added, on 18 December 2006, by section 212 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(2) *credit contract*: substituted (with effect on 1 April 2005), on 3 April 2006, by section 284(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(2) *general accounting and record package services*: inserted, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 3(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 3(2) *life insurance contract*: substituted, on 8 September 1999 (applying on and after 1 April 1999), by section 78(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 3(2) *life insurance contract*: amended, on 1 April 2007, by section 3(2) of the Goods and Services Tax Amendment Act 2005 (2005 No 9).
+- Section 3(2) *superannuation scheme*: substituted, on 1 August 1990, by section 2(3) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 3(3)(b): repealed, on 3 April 2006 (applying for supplies of financial services that are made on or after 3 April 2006), by section 284(2) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(3)(c): amended (with effect on 1 July 1994), on 25 November 2003, by section 142 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(3B): inserted (with effect on 1 April 2005), on 3 April 2006, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(3C): inserted (with effect on 1 April 2005), on 3 April 2006, by section 284(3) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 3(4): substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 84(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 3(5): added, on 19 December 1989 (applying to supplies made on or after 19 December 1989), by section 3(2) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).

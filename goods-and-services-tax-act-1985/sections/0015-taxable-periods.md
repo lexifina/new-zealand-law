@@ -1,6 +1,6 @@
 # Section 15: Taxable periods
 
-- **(1)** A registered person's taxable period must be 1 of the following:
+- **(1)** A registered person's taxable period must be one of the following:
 
   - **(a)** a 6-month period, if subsection (2) applies:
 
@@ -8,7 +8,7 @@
 
   - **(c)** a 1-month period, if subsection (3) or (4) applies.
 
-- **(2)** A person's taxable period may be a 6-month period if
+- **(2)** A person's taxable period may be a 6-month period if—
 
   - **(a)** the person's taxable supplies in a 12-month period are no more, and are not likely to be more, than $500,000; and
 
@@ -18,11 +18,11 @@
 
 - **(4)** A person's taxable period must be a 1-month period if the person's taxable supplies in a 12-month period are more, or are likely to be more, than $24,000,000.
 
-- **(5)** For the purposes of subsections (2) and (4),
+- **(5)** For the purposes of subsections (2) and (4),—
 
   - **(a)** the 12-month period is a period that starts on the first day of a month and ends on the last day of a month:
 
-  - **(b)** the amount of a person's taxable supplies does not include the amount of taxable supplies arising as part of
+  - **(b)** the amount of a person's taxable supplies does not include the amount of taxable supplies arising as part of—
 
     - **(i)** the ending, including a premature ending, of a taxable activity carried on by the person:
 
@@ -34,5 +34,5 @@
 
 ## History
 
-- Section 15: substituted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 15(2)(a): amended, on 1 April 2009, by section 25 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 15: substituted, on 1 October 2007, by section 291(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 15(2)(a): amended, on 30 March 2009, by section 25 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).

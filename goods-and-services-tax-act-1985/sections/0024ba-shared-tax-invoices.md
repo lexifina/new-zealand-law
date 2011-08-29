@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 24BA: inserted, on 19 December 2007, by section 277 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 24BA: inserted, on 19 December 2007, by section 277 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

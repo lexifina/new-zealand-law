@@ -1,4 +1,4 @@
-# Section 21CB: Rate for change of use before 1 October 2010
+# Section 21CB: Rate for change of use before 1 October 2010
 
 *[repealed]*
 

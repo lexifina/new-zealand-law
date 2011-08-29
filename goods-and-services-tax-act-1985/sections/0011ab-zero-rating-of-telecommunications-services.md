@@ -8,6 +8,6 @@ A supply of services that is chargeable with tax under section 8 must be charged
 
 ## History
 
-- Section 11AB: inserted, on 1 July 2003, by section 157 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 11AB(a): amended, on 25 November 2003, by section 150(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 11AB(b): amended, on 1 July 2003, by section 150(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11AB: inserted, on 1 July 2003, by section 157 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 11AB(a): amended, on 25 November 2003, by section 150(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11AB(b): amended (with effect on 1 July 2003), on 25 November 2003, by section 150(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

@@ -11,7 +11,7 @@
 
   - **(b)** must be met for the 12-month period that ends with the month in which the supply of services under the loyalty transaction is made, and the operator must have reasonable grounds for believing the threshold will be met for the 12-month period that begins with the month in which that supply of services is made.
 
-- **(4)** The second requirement is that —
+- **(4)** The second requirement is that—
 
   - **(a)** the operator or an associated person must make supplies of goods or services in a business activity (the **main business activity**) that is an activity other than a business of operating a loyalty programme; and
 

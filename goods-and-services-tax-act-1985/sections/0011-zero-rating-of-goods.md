@@ -32,7 +32,7 @@
 
   - **(g)** subject to subsection (6), the goods are supplied by a supplier who is licensed under section 12 of the Customs and Excise Act 1996, if—
 
-    - **(i)** the supplier has been licensed by the Chief Executive of the New Zealand Customs Service to operate a sealed bag system; and
+    - **(i)** the supplier has been licensed by the chief executive of the New Zealand Customs Service to operate a sealed bag system; and
 
     - **(ii)** the goods are supplied in accordance with the sealed bag system; and
 
@@ -132,7 +132,7 @@
 
   - **(b)** due to the nature of the supply, it is not practicable for the supplier to export the goods, or a class of the goods, within 28 days beginning on the day of the time of supply.
 
-- **(6)** If subsection (1)(g) applies and the goods cannot be evidenced, as specified by the Chief Executive of the New Zealand Customs Service in accordance with the sealed bag system, as being exported within 28 days beginning on the day of the time of supply, despite subsection (1)(g), the supply must be charged with tax at the rate specified in section 8.
+- **(6)** If subsection (1)(g) applies and the goods cannot be evidenced, as specified by the chief executive of the New Zealand Customs Service in accordance with the sealed bag system, as being exported within 28 days beginning on the day of the time of supply, despite subsection (1)(g), the supply must be charged with tax at the rate specified in section 8.
 
 - **(7)** Subsection (1)(i) applies to the supply of a boat or an aircraft, if—
 
@@ -150,7 +150,7 @@
 
 - **(8B)** Whether a supply of goods is zero-rated under subsection (1)(mb) is determined at the time of settlement of the transaction relating to the supply.
 
-- **(8C)** Despite subsections (1)(mb) and (8B), a supplier may choose to apply the provisions of this Act applying before the changes made by the Taxation (GST and Remedial Matters) Act 2010 if they enter into a binding agreement before 1 April 2011 for which the time of supply is after that date.
+- **(8C)** Despite subsections (1)(mb) and (8B), a supplier may choose to apply the provisions of this Act applying before the changes made by the Taxation (GST and Remedial Matters) Act 2010 if they enter into a binding agreement before 1 April 2011 for which the time of supply is on or after that date.
 
 - **(9)** For the purpose of this section—
 
@@ -160,11 +160,11 @@
 
   - **(a)** goods that passengers and crew on board an aircraft or a ship have available to consume; and
 
-  - **(b)** goods necessary to operate or maintain an aircraft or a ship, including fuel and lubricants but excluding spare parts and equipment.
+  - **(b)** goods necessary to operate or maintain an aircraft or a ship, including fuel and lubricants but excluding spare parts and equipment
 
   **fishing ship** has the meaning set out in section 2 of the Maritime Transport Act 1994
 
-  **foreign-going ship** means a ship on a voyage, or going, to a destination outside New Zealand, other than a pleasure craft or a fishing ship.
+  **foreign-going ship** means a ship on a voyage, or going, to a destination outside New Zealand, other than a pleasure craft or a fishing ship
 
   **New Zealand fisheries waters** has the meaning set out in section 2 of the Fisheries Act 1996
 
@@ -174,36 +174,37 @@
 
   - **(a)** is licensed to operate an export warehouse; and
 
-  - **(b)** may, with the authorisation of the Chief Executive of the New Zealand Customs Service, and subject to any conditions that the Chief Executive may specify, supply goods in a sealed bag to individuals intending to travel overseas within 5 days beginning on the day of the time of supply; and
+  - **(b)** may, with the authorisation of the chief executive of the New Zealand Customs Service, and subject to any conditions that the chief executive may specify, supply goods in a sealed bag to individuals intending to travel overseas within 5 days beginning on the day of the time of supply; and
 
-  - **(c)** must provide evidence that the goods have been exported from New Zealand within 5 days beginning on the day of the time of supply, and if conditions have been specified by the Chief Executive of the New Zealand Customs Service, in accordance with those conditions.
+  - **(c)** must provide evidence that the goods have been exported from New Zealand within 5 days beginning on the day of the time of supply, and if conditions have been specified by the chief executive of the New Zealand Customs Service, in accordance with those conditions
 
   **ship** has the meaning set out in section 2 of the Maritime Transport Act 1994.
 
 ## History
 
-- Section 11: substituted, by section 90(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 11(1)(eb): inserted (with effect from 17 May 2007), on 19 December 2007, by section 273(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(1)(f): amended, by section 62(4) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 11(1)(j): substituted, on 3 April 2006, by section 288(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 11(1)(ka): inserted, by section 240(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 11(1)(l): substituted, by section 240(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 11(1)(l): amended (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(1)(l)(i): substituted (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(1)(l)(ii): substituted (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(1)(l)(iib): inserted (with effect from 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11: substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 90(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 11(1)(eb): inserted (with effect on 17 May 2007), on 19 December 2007, by section 273(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(f): amended, on 27 March 2001 (applying on and after 10 October 2000), by section 63(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
+- Section 11(1)(j): substituted, on 3 April 2006 (applying for supplies made on or after 19 May 2005), by section 288(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 11(1)(ka): inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(1) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(1)(l): substituted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(2) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(1)(l): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(i): substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(ii): substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(l)(iib): inserted (with effect on 24 October 2001), on 19 December 2007, by section 273(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 11(1)(n): amended, on 1 January 2009, by section 79(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 11(1)(n): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by section 79(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)(o): substituted (with effect on 1 July 2010), on 21 December 2010, by section 10(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(3B): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3C): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3D): inserted, on 6 October 2009, by section 709 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by section 273(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(4): amended (with effect from 17 May 2007), on 19 December 2007, by section 273(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(8B) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 11(8C) : inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 11(9) *consumable stores*: inserted, by section 240(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 11(9) *consumable stores* paragraph (a): amended (with effect from 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(9) *foreign-going ship*: substituted (with effect from 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 11(9) *pleasure craft*: amended, by section 240(5) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 11(9) *ship*: amended, by section 240(6) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by section 273(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by section 273(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(8B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 11(8C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 10(3) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 11(8C): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by section 238(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 11(9) *consumable stores*: inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(3) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(9) *consumable stores* paragraph (a): amended (with effect on 24 October 2001), on 19 December 2007, by section 273(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(9) *foreign-going ship*: substituted (with effect on 24 October 2001), on 19 December 2007, by section 273(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(9) *pleasure craft*: inserted, on 24 October 2001 (applying on and after 24 October 2001), by section 240(5) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 11(9) *ship*: added, on 24 October 2001 (applying on and after 24 October 2001), by section 240(6) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).

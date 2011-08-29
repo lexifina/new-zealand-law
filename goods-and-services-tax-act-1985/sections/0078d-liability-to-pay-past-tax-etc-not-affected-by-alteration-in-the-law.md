@@ -8,4 +8,4 @@ Except as otherwise expressly provided in any enactment, the repeal or amendment
 
 ## History
 
-- Sections 78C and 78D were inserted, as from 23 March 1989, by section 23 Finance Act 1989 (1989 No 13).
+- Section 78D: inserted, on 23 March 1989, by section 23 of the Finance Act 1989 (1989 No 13).

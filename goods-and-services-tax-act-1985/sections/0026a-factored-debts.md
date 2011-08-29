@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 26A: substituted, on 21 June 2005, by section 158 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 26A: substituted, on 21 June 2005, by section 158 of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).

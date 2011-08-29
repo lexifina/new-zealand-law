@@ -8,7 +8,9 @@
 
     - **(ii)** are part of a group of companies:
 
-    - **(iii)** would be a group of companies or part of a group of companies but for 1 or more of the companies being a multi-rate PIE; and
+    - **(iii)** would be a group of companies or part of a group of companies but for 1 or more of the companies being a multi-rate PIE:
+
+    - **(iv)** would be a group of companies or part of a group of companies but for 1 or more of the companies being a listed PIE; and
 
   - **(b)** the companies,—
 
@@ -16,21 +18,21 @@
 
     - **(ii)** in a 12-month period that includes the time, make a total value of taxable supplies to persons other than the companies that is at least 75% of the total value of all supplies made in that period by the companies to persons other than the companies.
 
-- **(2)** Where 2 or more companies apply to be members of a group of companies for the purposes of this section, and the Commissioner is satisfied that they are eligible to be members of a group of companies pursuant to subsection (1) of this section, they shall be members of a group of companies from the beginning of such taxable period as is determined by the Commissioner.
+- **(2)** Where 2 or more companies apply to be members of a group of companies for the purposes of this section, and the Commissioner is satisfied that they are eligible to be members of a group of companies pursuant to subsection (1), they shall be members of a group of companies from the beginning of such taxable period as is determined by the Commissioner.
 
-- **(3)** In any application made under subsection (2) of this section by 2 or more companies—
+- **(3)** In any application made under subsection (2) by 2 or more companies—
 
   - **(a)** one of the companies shall be nominated to be the representative member; and
 
   - **(b)** the company nominated under paragraph (a) must be a registered person.
 
-- **(4)** Where any companies are members of a group of companies, the representative member nominated under subsection (3) of this section may apply to the Commissioner for—
+- **(4)** Where any companies are members of a group of companies, the representative member nominated under subsection (3) may apply to the Commissioner for—
 
   - **(a)** a further company eligible to be a member of that group of companies to be a member of that group of companies; or
 
   - **(b)** one of the members of that group of companies to be excluded from that group of companies; or
 
-  - **(c)** another member of the group of companies to be nominated as the representative member, and the member nominated under subsection (3) of this section to no longer be the representative member; or
+  - **(c)** another member of the group of companies to be nominated as the representative member, and the member nominated under subsection (3) to no longer be the representative member; or
 
   - **(d)** that group of companies to no longer be a group of companies for the purposes of this section,—
 
@@ -38,11 +40,11 @@
 
 - **(4AA)**
 
-- **(4A)** The appointment of a *specified agent*, as defined in section 58(1), does not affect the membership of a group of companies.
+- **(4A)** The appointment of a specified agent, as defined in section 58(1), does not affect the membership of a group of companies.
 
 - **(5)** Where any member of a group of companies has ceased to be eligible to be a member of that group, and—
 
-  - **(a)** that member or the representative member of that group of companies notifies the Commissioner of that cessation pursuant to section 53(1)(d) of this Act; or
+  - **(a)** that member or the representative member of that group of companies notifies the Commissioner of that cessation pursuant to section 53(1)(d); or
 
   - **(b)** the Commissioner is otherwise satisfied that any member of a group of companies has ceased to be so eligible,—
 
@@ -54,9 +56,9 @@
 
   - **(a)** any taxable activity carried on by a member of the group shall be deemed to be carried on by the representative member and not to be carried on by any other member of the group; and
 
-  - **(b)** all members of the group shall have the same taxable period pursuant to sections 15 to 15E of this Act and the same accounting basis pursuant to section 19 or section 19A of this Act; and
+  - **(b)** all members of the group shall have the same taxable period pursuant to sections 15 to 15E and the same accounting basis pursuant to section 19 or section 19A; and
 
-  - **(c)** subject to paragraphs (db) and (dc) of this subsection, any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
+  - **(c)** subject to paragraphs (db) and (dc), any taxable supply of goods and services by a member of the group to another member of the group may be disregarded; and
 
   - **(d)** any other taxable supply of goods and services by a member of the group shall be deemed to be a taxable supply by the representative member; and
 
@@ -64,19 +66,19 @@
 
   - **(dab)** subject to paragraph (c), any supply of goods and services to a member of the group is a supply to the representative member; and
 
-  - **(db)** to the extent that goods and services acquired or produced or applied by any member of a group for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose other than that of making taxable supplies, that acquisition or production or application of those goods and services shall, for the purposes of section 21(1) of this Act, be deemed to have been made by the representative member of that group; and
+  - **(db)** to the extent that goods and services acquired or produced or applied by any member of a group for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose other than that of making taxable supplies, that acquisition or production or application of those goods and services shall, for the purposes of section 21(1), be deemed to have been made by the representative member of that group; and
 
-  - **(dc)** to the extent that goods and services acquired or produced on or after the 1st day of October 1986 by any member of a group other than for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose of making taxable supplies, that acquisition or production of those goods and services shall, for the purposes of section 21E, be deemed to have been made by the representative member of that group; and
+  - **(dc)** to the extent that goods and services acquired or produced on or after 1 October 1986 by any member of a group other than for the principal purpose of making taxable supplies are applied by the representative member of that group for a purpose of making taxable supplies, that acquisition or production of those goods and services shall, for the purposes of section 21E, be deemed to have been made by the representative member of that group; and
 
   - **(e)** any input tax paid or payable by a member of the group shall be deemed to be paid or payable by the representative member; and
 
-  - **(f)** any obligation on any member of the group, other than the representative member, pursuant to section 16 of this Act, shall be disregarded:
+  - **(f)** any obligation on any member of the group, other than the representative member, pursuant to section 16, shall be disregarded:
 
-  Provided that—
+  provided that—
 
   - **(g)** all members of the group shall remain liable jointly and severally for any tax payable by the representative member; and
 
-  - **(h)** the provisions of section 24, section 75, and Part 8 of this Act shall continue to apply to all such members of the group.
+  - **(h)** the provisions of section 24, section 75, and Part 8 shall continue to apply to all such members of the group.
 
 - **(7B)** Subsection (7), apart from paragraphs (b) and (e) to (h), does not apply to a group of companies in relation to a supply of services that is treated by section 8(4B) as being made in New Zealand.
 
@@ -86,40 +88,37 @@
 
   - **(b)** one person controls all of them; or
 
-  - **(c)** two or more persons carrying on a taxable activity in partnership control all of them,—
+  - **(c)** 2 or more persons carrying on a taxable activity in partnership control all of them,—
 
-  the Commissioner may deem those registered persons to be members of a group, and subsections (2) to (7) of this section shall apply as if every reference in the said subsections to a group of companies were a reference to that group, and as if every reference in the said subsections (2) to (7) to companies were a reference to the members of the group.
+  the Commissioner may deem those registered persons to be members of a group, and subsections (2) to (7) shall apply as if every reference in the said subsections to a group of companies were a reference to that group, and as if every reference in the said subsections (2) to (7) to companies were a reference to the members of the group.
 
 ## History
 
-- Section 55(1): substituted (with effect from 1 October 2007), on 19 December 2007, by section 279(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 55(1)(a): amended, on 1 April 2008, by section 279(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 55(1)(a): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 55(1)(a)(iii): amended, on 1 April 2010, by section 713 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 55(3): substituted, on 1 October 2001, by section 218(3) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4): amended, on 18 December 2006, by section 218(6)(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4): amended, on 1 October 2001, by section 218(4)(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4)(d): amended, on 18 December 2006, by section 218(6)(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4)(d): amended, on 1 October 2001, by section 218(4)(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4AA): repealed, on 18 December 2006, by section 218(7) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 55(4A): inserted, by section 110(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 55(5)(a): substituted, on 1 April 1997, by section 115 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 55(7): amended, on 1 January 2005, by section 164(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(b): amended, on 1 October 2007, by section 295 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 55(7)(b): amended, on 1 April 1991, by section 5(7) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
-- Section 55(7)(b): amended, on 17 March 1988, by section 2(6) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
-- Section 55(7)(c): substituted, on 22 March 1989, by section 10(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 55(7)(d): amended, on 1 January 2005, by section 164(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(da): inserted, on 3 December 1985, by section 29(3) of the Goods and Services Act Amendment Act 1986 (1986 No 43).
-- Section 55(7)(dab): inserted, on 1 January 2005, by section 164(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): inserted, on 22 March 1989, by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 55(7)(db): amended, on 25 November 2003, by section 164(4)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): amended, on 25 November 2003, by section 164(4)(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(db): amended, on 25 November 2003, by section 164(4)(c) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7)(dc): amended, by section 110(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 55(7)(dc): inserted, on 22 March 1989, by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
-- Section 55(7)(dc): amended, on 25 November 2003, by section 164(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(7B): inserted, on 1 January 2005, by section 164(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 55(8): amended, on 1 July 1994, by section 7 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
-- Section 55(8): amended, on 3 December 1985, by section 29(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 55(8)(c): amended, on 1 August 1990, by section 14 of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
+- Section 55(1): substituted (with effect on 1 October 2007), on 19 December 2007, by section 279(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 55(1)(a): amended, on 1 April 2008, by section 279(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 55(1)(a)(iii): amended, on 29 August 2011, by section 242 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 55(1)(a)(iv): added, on 29 August 2011, by section 242 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 55(3): substituted (with effect on 1 October 2001), on 18 December 2006, by section 218(3) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(4): amended, on 18 December 2006, by section 218(6)(b) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(4)(d): amended, on 18 December 2006, by section 218(6)(a) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(4AA): repealed, on 18 December 2006, by section 218(7) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 55(4A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 110(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 55(5)(a): substituted, on 23 September 1997, by section 115 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 55(7): amended, on 1 January 2005, by section 164(1) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)(b): amended, on 1 October 2007, by section 295 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 55(7)(b): amended, on 1 April 1991, by section 5(7) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
+- Section 55(7)(c): substituted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(1) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)(d): amended, on 1 January 2005, by section 164(2) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)(da): inserted (with effect on 3 December 1985), on 8 August 1986, by section 29(3) of the Goods and Services Act Amendment Act 1986 (1986 No 43).
+- Section 55(7)(dab): inserted, on 1 January 2005, by section 164(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)(db): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)(db): amended, on 25 November 2003, by section 164(4)(a) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)(db): amended, on 25 November 2003, by section 164(4)(b) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)(db): amended, on 25 November 2003, by section 164(4)(c) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)(dc): inserted, on 22 March 1989 (applying to supplies made on or after 22 March 1989), by section 10(2) of the Goods and Services Tax Amendment Act 1989 (1989 No 8).
+- Section 55(7)(dc): amended, on 25 November 2003, by section 164(5) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(7)(dc): amended, on 10 October 2000 (applying on and after 10 October 2000), by section 110(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 55(7B): inserted, on 1 January 2005, by section 164(6) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 55(8): amended (with effect on 1 July 1994), on 14 September 1994, by section 7 of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
+- Section 55(8): amended (with effect on 3 December 1985), on 8 August 1986, by section 29(4) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 55(8)(c): amended, on 1 August 1990, by section 14 of the Goods and Services Tax Amendment Act 1990 (1990 No 64).

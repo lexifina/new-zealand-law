@@ -4,4 +4,4 @@ In addition to the returns specified in sections 16, 17, and 19B, the Commission
 
 ## History
 
-- Section 18: amended, on 25 November 2003, by section 153 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 18: amended, on 25 November 2003, by section 153 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).

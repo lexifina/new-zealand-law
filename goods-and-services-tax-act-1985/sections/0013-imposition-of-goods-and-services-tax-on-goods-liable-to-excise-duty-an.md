@@ -1,7 +1,7 @@
-# Section 13: Imposition of goods and services tax on goods liable to excise duty and supplied at *in bond* prices
+# Section 13: Imposition of goods and services tax on goods liable to excise duty and supplied at in bond prices
 
 *[repealed]*
 
 ## History
 
-- Section 13: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 13: repealed, on 1 October 1996, by section 289(1) of the Customs and Excise Act 1996 (1996 No 27).

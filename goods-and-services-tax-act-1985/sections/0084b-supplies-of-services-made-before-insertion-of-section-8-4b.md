@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 84B was inserted, as from 25 November 2003, by section 169 Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Subsection (2) was amended, as from 21 December 2004, by section 162(1) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the services are performed for the words given by section 9 or sections 21 to 21H.
-- Subsection (3) was amended, as from 21 December 2004, by section 162(2) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by omitting the words the time given by.
-- Subsection (3)(a) was amended, as from 21 December 2004, by section 162(3) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the words the time the services are performed for the words section 9 or sections 21 to 21H.
+- Section 84B: inserted, on 25 November 2003, by section 169 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 84B(2): amended, on 21 December 2004, by section 162(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 84B(3): amended, on 21 December 2004, by section 162(2) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 84B(3)(a): amended, on 21 December 2004, by section 162(3) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).

@@ -4,10 +4,10 @@
 
 - **(2)** Subsection (1) does not apply to supplies made between telecommunications suppliers.
 
-- **(3)** If subsection (1) applies, the telecommunications supplier must satisfy subsection subsection (1) for all supplies of telecommunications services made for the type of service or the class of customer.
+- **(3)** If subsection (1) applies, the telecommunications supplier must satisfy subsection (1) for all supplies of telecommunications services made for the type of service or the class of customer.
 
 - **(4)** In this section, **address** means the physical residential or business address of a person to which invoices are sent, and does not include a post office box number.
 
 ## History
 
-- Section 8A: inserted, on 1 July 2003, by section 155 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8A: inserted, on 1 July 2003, by section 155 of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).

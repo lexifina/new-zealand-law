@@ -22,7 +22,7 @@
 
 - **(5)** Subsection (6) applies if—
 
-  - **(a)** a person (person A) enters into an arrangement on or after 22 August 1985 whereby a taxable activity formerly carried on by person A is carried on, in whole or in part, by another person (person B) or other persons; and
+  - **(a)** a person (person A) enters into an arrangement on or after 22 August 1985 whereby a taxable activity formerly carried on by person A is carried on, in whole or in part, by another person (person B) or other persons; and
 
   - **(b)** either—
 
@@ -52,4 +52,4 @@
 
 ## History
 
-- Section 76 was substituted, by section 116(1) Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39) with application as from 10 October 2000.
+- Section 76: substituted, on 10 October 2000 (applying on and after 10 October 2000), by section 116(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to this Act, for the purposes of this Act a supply of goods and services shall be deemed to take place at the earlier of the time an invoice is issued by the supplier or the recipient or the time any payment is received by the supplier, in respect of that supply.
 
-- **(2)** Notwithstanding anything in subsection (1) of this section, a supply of goods and services shall be deemed to take place—
+- **(2)** Notwithstanding anything in subsection (1), a supply of goods and services shall be deemed to take place—
 
   - **(a)** if the supply is an associated supply,—
 
@@ -10,19 +10,19 @@
 
     - **(ii)** in the case of a supply of goods which are not to be removed, at the time when they are made available to the recipient; and
 
-    - **(iii)** in the case of a supply of services, at the time the services are performed, unless subparagraph (iv) applies; and:
+    - **(iii)** in the case of a supply of services, at the time the services are performed, unless subparagraph (iv) applies; and
 
     - **(iv)** in the case of a supply of services that is treated by section 8(4B) as being made in New Zealand, at the end of the taxable period that includes the date that is 2 months after the first balance date of the recipient that follows the completion of the performance of the services:
 
-    Provided that this paragraph shall not apply in any case where an invoice is issued, or any payment is made, in respect of that supply, on or before the last day for furnishing the return in relation to the taxable period during which, but for this proviso, that supply would have been made:
+    provided that this paragraph shall not apply in any case where an invoice is issued, or any payment is made, in respect of that supply, on or before the last day for furnishing the return in relation to the taxable period during which, but for this proviso, that supply would have been made:
 
-  - **(b)** where that supply is a supply to which section 5(4) of this Act refers, on the day after the last day of the period during which the recipient may exercise the right under section 7 of the Door to Door Sales Act 1967 to cancel the agreement:
+  - **(b)** where that supply is a supply to which section 5(4) refers, on the day after the last day of the period during which the recipient may exercise the right under section 7 of the Door to Door Sales Act 1967 to cancel the agreement:
 
-  - **(c)** where that supply is a supply to which section 5(5) of this Act refers, at the time at which the property in the goods is transferred to the recipient:
+  - **(c)** where that supply is a supply to which section 5(5) refers, at the time at which the property in the goods is transferred to the recipient:
 
-    Provided that in any case in which a supply of services is deemed to take place pursuant to the proviso to that subsection, that supply of services shall be deemed to take place at the time that the layby sale is cancelled pursuant to the Layby Sales Act 1971:
+    provided that in any case in which a supply of services is deemed to take place pursuant to the proviso to that subsection, that supply of services shall be deemed to take place at the time that the layby sale is cancelled pursuant to the Layby Sales Act 1971:
 
-  - **(d)** where that supply is deemed to be made pursuant to section 5(8) of this Act, when and to the extent that the amount of the money is dealt with as specified in that section:
+  - **(d)** where that supply is deemed to be made pursuant to section 5(8), when and to the extent that the amount of the money is dealt with as specified in that section:
 
   - **(e)** if the supply is treated as having been made under section 5(10) on the date on which the first drawing or determination of a result of the gambling (including a New Zealand lottery) commences, provided that this paragraph does not apply to an instant game that is a *New Zealand lottery* or *gambling* played by means of a gaming machine (as those terms are defined in section 4(1) of the Gambling Act 2003):
 
@@ -36,7 +36,7 @@
 
 - **(2B)** If section 5(11H) applies, the excess consideration is treated as consideration in money for a supply that takes place at the time the token, stamp or voucher is issued.
 
-- **(3)** Notwithstanding anything in subsection (1) or subsection (2) of this section,—
+- **(3)** Notwithstanding anything in subsection (1) or subsection (2),—
 
   - **(a)** where goods are supplied under an agreement to hire, or where services are supplied under any agreement or enactment which provides for periodic payments, they shall be deemed to be successively supplied for successive parts of the period of the agreement or the enactment, and each of the successive supplies shall be deemed to take place when a payment becomes due or is received, whichever is the earlier:
 
@@ -46,7 +46,7 @@
 
     - **(ii)** goods and services supplied directly in the construction, major reconstruction, manufacture, or extension of a building or an engineering work are supplied pursuant to any agreement or enactment which provides for the consideration for that supply to become due and payable in instalments or periodically in relation to the progressive nature of that construction, manufacture, or extension—
 
-    those goods and services shall be deemed to be successively supplied, and each such successive supply shall be deemed to take place whenever any payment in respect of any supply becomes due, is received, or any invoice relating only to that payment is issued, whichever is the earlier:
+    those goods and services shall be deemed to be successively supplied, and each such successive supply shall be deemed to take place whenever any payment in respect of that supply becomes due, is received, or any invoice relating only to that payment is issued, whichever is the earlier:
 
   - **(b)** where goods and services are supplied under a hire purchase agreement, that supply shall be deemed to take place at the time the agreement is entered into:
 
@@ -60,9 +60,9 @@
 
 - **(5)**
 
-- **(6)** Subject to subsection (2)(a) of this section , where goods are supplied under an agreement, other than an agreement to hire (as defined in subsection (3)(c) of this section), and the goods or part of them are appropriated under that agreement by the recipient in circumstances where the whole of the consideration is not determined at the time they are appropriated, that supply shall be deemed to take place when and to the extent that any payment under the agreement is due or is received or an invoice relating to the supply is issued by the supplier or the recipient, whichever is the earlier.
+- **(6)** Subject to subsection (2)(a), where goods are supplied under an agreement, other than an agreement to hire (as defined in subsection (3)(c)), and the goods or part of them are appropriated under that agreement by the recipient in circumstances where the whole of the consideration is not determined at the time they are appropriated, that supply shall be deemed to take place when and to the extent that any payment under the agreement is due or is received or an invoice relating to the supply is issued by the supplier or the recipient, whichever is the earlier.
 
-- **(7)** Notwithstanding anything in this section, where any public authority is deemed to have supplied goods and services pursuant to section 5(6) of this Act, the supply shall, to the extent that the supply is brought to charge as revenue from the Crown, be deemed to take place in the taxable period in which the bringing to charge applies.
+- **(7)** Notwithstanding anything in this section, where any public authority is deemed to have supplied goods and services pursuant to section 5(6), the supply shall, to the extent that the supply is brought to charge as revenue from the Crown, be deemed to take place in the taxable period in which the bringing to charge applies.
 
 - **(8)** Despite subsection (1), if a local authority makes a supply to which section 5(7)(a) applies, the supply is treated as taking place on the earlier of the following dates:
 
@@ -70,7 +70,7 @@
 
   - **(b)** the date on which payment is required by the instalment notice:
 
-  - **(c)** the date on which payment is received
+  - **(c)** the date on which payment is received.
 
 - **(9)** Despite subsection (1), an operator of a loyalty programme who meets the requirements of section 11C may treat a supply of services in a loyalty transaction as taking place at the time at which the loyalty points are redeemed for reward.
   But this subsection does not apply to a token, stamp, or voucher to which section 5(11D) to (11H) applies.
@@ -83,32 +83,31 @@
 
 ## History
 
-- Section 9(1): amended, on 24 March 1988, by section 6(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 9(2)(a): amended, on 3 April 2006, by section 286 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 9(2)(a)(iii): amended, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 9(2)(a)(iv): added, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003.
-- Section 9(2)(d): substituted, on 3 December 1985, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(2)(e): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
-- Section 9(2)(g): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 9(1): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 6(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 9(2)(a): amended, on 3 April 2006, by section 286 of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 9(2)(a)(iii): amended, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 9(2)(a)(iv): added, on 1 January 2005, by section 147 of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 9(2)(d): substituted (with effect on 3 December 1985), on 8 August 1986, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(2)(e): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
+- Section 9(2)(g): substituted, on 1 July 2004, by section 374 of the Gambling Act 2003 (2003 No 51).
 - Section 9(2)(g): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 9(2)(h): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 9(2A): inserted, by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(2B): inserted, by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(3)(a): amended, on 3 December 1985, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(a): amended, on 3 December 1985, by section 7(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(aa): inserted, on 3 December 1985, by section 7(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(aa)(ii): amended, on 19 December 1989, by section 5 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
-- Section 9(3)(b): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 9(3)(b): amended, on 1 December 1985, by section 7(4)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(c)(i): amended, on 1 December 1985, by section 7(4)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(3)(c)(ii): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
-- Section 9(4): repealed, on 3 December 1985, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
-- Section 9(5): repealed, on 3 December 1985, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(2A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 9(2B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by section 88(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 9(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(a): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 7(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(aa)(ii): amended, on 19 December 1989, by section 5 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 9(3)(b): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 9(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(4)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(c)(i): amended (with effect on 3 December 1985), on 8 August 1986, by section 7(4)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(3)(c)(ii): amended, on 1 April 2005, by section 139 of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 9(4): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 9(5): repealed (with effect on 3 December 1985), on 8 August 1986, by section 7(5) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(6): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by section 8(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 9(6): amended, by section 88(2) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 9(6): amended, on 24 March 1988, by section 6(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
-- Section 9(7): added, on 1 July 1989, by section 86 of the Public Finance Act 1989 (1989 No 44).
-- Section 9(7): amended, on 10 April 1995, by section 4 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
-- Section 9(8): added, by section 88(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 9(6): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 6(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 9(7): added (with effect on 1 July 1989), on 26 July 1989 (applying to supplies made on or after 1 July 1989), by section 86(1) of the Public Finance Act 1989 (1989 No 44).
+- Section 9(7): amended, on 10 April 1995, by section 4 of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 9(8): added, on 10 October 2000 (applying on and after 10 October 2000), by section 88(3) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 9(9): added, on 6 October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 9(10): added, on 6 October 2009, by section 707 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -10,12 +10,12 @@
 
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 2A: Meaning of associated persons](sections/0002a-meaning-of-associated-persons.md)
-- [Section 3: Meaning of term *financial services*](sections/0003-meaning-of-term-financial-services.md)
+- [Section 3: Meaning of term financial services](sections/0003-meaning-of-term-financial-services.md)
 - [Section 3A: Meaning of input tax](sections/0003a-meaning-of-input-tax.md)
-- [Section 4: Meaning of term *open market value*](sections/0004-meaning-of-term-open-market-value.md)
-- [Section 5: Meaning of term *supply*](sections/0005-meaning-of-term-supply.md)
+- [Section 4: Meaning of term open market value](sections/0004-meaning-of-term-open-market-value.md)
+- [Section 5: Meaning of term supply](sections/0005-meaning-of-term-supply.md)
 - [Section 5B: Supply of certain imported services](sections/0005b-supply-of-certain-imported-services.md)
-- [Section 6: Meaning of term *taxable activity*](sections/0006-meaning-of-term-taxable-activity.md)
+- [Section 6: Meaning of term taxable activity](sections/0006-meaning-of-term-taxable-activity.md)
 - [Section 7: Act to bind Crown](sections/0007-act-to-bind-crown.md)
 
 ### Part 2: Imposition of tax
@@ -30,7 +30,7 @@
 - [Section 11B: Zero-rating of some supplies by territorial authorities, some supplies involving contributions to local authorities](sections/0011b-zero-rating-of-some-supplies-by-territorial-authorities-some-supplies.md)
 - [Section 11C: Treatment of supplies by operators of loyalty programmes](sections/0011c-treatment-of-supplies-by-operators-of-loyalty-programmes.md)
 - [Section 12: Imposition of goods and services tax on imports](sections/0012-imposition-of-goods-and-services-tax-on-imports.md)
-- [Section 13: Imposition of goods and services tax on goods liable to excise duty and supplied at *in bond* prices](sections/0013-imposition-of-goods-and-services-tax-on-goods-liable-to-excise-duty-an.md) *(repealed)*
+- [Section 13: Imposition of goods and services tax on goods liable to excise duty and supplied at in bond prices](sections/0013-imposition-of-goods-and-services-tax-on-goods-liable-to-excise-duty-an.md) *(repealed)*
 - [Section 14: Exempt supplies](sections/0014-exempt-supplies.md)
 
 ### Part 3: Returns and payment of tax
@@ -47,7 +47,7 @@
 - [Section 18: Other returns](sections/0018-other-returns.md)
 - [Section 19: Accounting basis](sections/0019-accounting-basis.md)
 - [Section 19A: Requirements for accounting on payments basis](sections/0019a-requirements-for-accounting-on-payments-basis.md)
-- [Section 19AB: Local authorities accounting on payments basis on and after 1 July 2001](sections/0019ab-local-authorities-accounting-on-payments-basis-on-and-after-1-july-200.md)
+- [Section 19AB: Local authorities accounting on payments basis on and after 1 July 2001](sections/0019ab-local-authorities-accounting-on-payments-basis-on-and-after-1-july-200.md)
 - [Section 19B: Particulars to be furnished and prepared where change in accounting basis](sections/0019b-particulars-to-be-furnished-and-prepared-where-change-in-accounting-ba.md)
 - [Section 19C: Tax payable, or refund, where change in accounting basis](sections/0019c-tax-payable-or-refund-where-change-in-accounting-basis.md)
 - [Section 19D: Invoice basis for supplies over $225,000](sections/0019d-invoice-basis-for-supplies-over-225-000.md)
@@ -60,14 +60,15 @@
 - [Section 20F: Election that sections 11A(1)(q) and (r) and 20C apply](sections/0020f-election-that-sections-11a-1-q-and-r-and-20c-apply.md)
 - [Section 21: Adjustments for apportioned supplies](sections/0021-adjustments-for-apportioned-supplies.md)
 - [Section 21A: When adjustments required](sections/0021a-when-adjustments-required.md)
-- [Section 21B: Adjustments when person becomes registered after acquiring goods and services](sections/0021b-adjustments-when-person-becomes-registered-after-acquiring-goods-and-s.md)
+- [Section 21B: Adjustments when person or partnership becomes registered after acquiring goods and services](sections/0021b-adjustments-when-person-or-partnership-becomes-registered-after-acquir.md)
 - [Section 21C: Adjustments for first and subsequent adjustment periods](sections/0021c-adjustments-for-first-and-subsequent-adjustment-periods.md)
-- [Section 21CB: Rate for change of use before 1 October 2010](sections/0021cb-rate-for-change-of-use-before-1-october-2010.md) *(repealed)*
+- [Section 21CB: Rate for change of use before 1 October 2010](sections/0021cb-rate-for-change-of-use-before-1-october-2010.md) *(repealed)*
 - [Section 21D: Calculating amount of adjustment](sections/0021d-calculating-amount-of-adjustment.md)
 - [Section 21E: Concurrent uses of land](sections/0021e-concurrent-uses-of-land.md)
 - [Section 21F: Treatment on disposal](sections/0021f-treatment-on-disposal.md)
 - [Section 21G: Definitions and requirements for apportioned supplies and adjustment periods](sections/0021g-definitions-and-requirements-for-apportioned-supplies-and-adjustment-p.md)
 - [Section 21H: Transitional accounting rules](sections/0021h-transitional-accounting-rules.md)
+- [Section 21HB: Transitional rule related to treatment of dwellings](sections/0021hb-transitional-rule-related-to-treatment-of-dwellings.md)
 - [Section 21I: Fringe benefits and entertainment expenses](sections/0021i-fringe-benefits-and-entertainment-expenses.md)
 - [Section 22: Goods and services acquired before incorporation](sections/0022-goods-and-services-acquired-before-incorporation.md)
 - [Section 23: Payment of tax](sections/0023-payment-of-tax.md)
@@ -83,7 +84,7 @@
 
 ### Part 4: Assessment of tax
 
-> Part 4: repealed, on 21 December 2004, by section 154(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+> Part 4: repealed, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by section 154(1) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 - [Section 27: Assessment of tax](sections/0027-assessment-of-tax.md) *(repealed)*
 - [Section 28: Validity of assessments not affected by failure to comply with Act](sections/0028-validity-of-assessments-not-affected-by-failure-to-comply-with-act.md) *(repealed)*
@@ -93,7 +94,7 @@
 
 ### Part 5: Objections
 
-> Part 5: repealed, on 1 October 1996, by section 8(1) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
+> Part 5: repealed, on 1 October 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 8(1) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 - [Section 32: Objections to certain decisions](sections/0032-objections-to-certain-decisions.md) *(repealed)*
 - [Section 33: Objections to assessments](sections/0033-objections-to-assessments.md) *(repealed)*
@@ -117,7 +118,7 @@
 
 - [Section 45: Refund of excess tax](sections/0045-refund-of-excess-tax.md)
 - [Section 46: Commissioner's right to withhold payments](sections/0046-commissioner-s-right-to-withhold-payments.md)
-- [Section 47: Tax paid in excess may be set off against tax payable when assessment re-opened](sections/0047-tax-paid-in-excess-may-be-set-off-against-tax-payable-when-assessment.md)
+- [Section 47: Tax paid in excess may be credited towards tax payable when assessment re-opened](sections/0047-tax-paid-in-excess-may-be-credited-towards-tax-payable-when-assessment.md)
 - [Section 48: Power of Commissioner in respect of small amounts](sections/0048-power-of-commissioner-in-respect-of-small-amounts.md) *(repealed)*
 - [Section 48A: Relief from tax where new start grant made](sections/0048a-relief-from-tax-where-new-start-grant-made.md)
 - [Section 49: Relief from additional tax](sections/0049-relief-from-additional-tax.md) *(repealed)*
@@ -142,12 +143,12 @@
 - [Section 60: Agents and auctioneers](sections/0060-agents-and-auctioneers.md)
 - [Section 60B: Nominated recipients of supplies](sections/0060b-nominated-recipients-of-supplies.md)
 - [Section 61: Liability for tax payable by company left with insufficient assets](sections/0061-liability-for-tax-payable-by-company-left-with-insufficient-assets.md)
-- [Section 61A: Company Amalgamations](sections/0061a-company-amalgamations.md)
+- [Section 61A: Company amalgamations](sections/0061a-company-amalgamations.md)
 - [Section 61B: Application of Part 9 of Tax Administration Act 1994](sections/0061b-application-of-part-9-of-tax-administration-act-1994.md) *(repealed)*
 
 ### Part 10: Penalties
 
-> Part 10 (comprising sections 62 to 74) was repealed by section 19(1) Goods and Services Tax Amendment Act 1996 (1996 No 59) with application to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing as from 1 April 1997. *See* section 19(2) of that Act as to the transitional provisions. See section 1(3) of that Act as to the application of this amendment in relation to other provisions of this Act.
+> Part 10: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by section 19(1) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 
 - [Section 62: Offences](sections/0062-offences.md) *(repealed)*
 - [Section 63: Officers and employees of corporate bodies](sections/0063-officers-and-employees-of-corporate-bodies.md) *(repealed)*
@@ -183,9 +184,9 @@
 
 ### Part 12: Transitional provisions
 
-- [Section 82: Registration of persons liable to be registered on 1 October 1986](sections/0082-registration-of-persons-liable-to-be-registered-on-1-october-1986.md) *(repealed)*
+- [Section 82: Registration of persons liable to be registered on 1 October 1986](sections/0082-registration-of-persons-liable-to-be-registered-on-1-october-1986.md) *(repealed)*
 - [Section 83: Deduction for sales tax](sections/0083-deduction-for-sales-tax.md) *(repealed)*
-- [Section 84: Supplies prior to 1 October 1986](sections/0084-supplies-prior-to-1-october-1986.md)
+- [Section 84: Supplies prior to 1 October 1986](sections/0084-supplies-prior-to-1-october-1986.md)
 - [Section 84B: Supplies of services made before insertion of section 8(4B)](sections/0084b-supplies-of-services-made-before-insertion-of-section-8-4b.md)
-- [Section 85: Certain contracts entered into on or before 20 August 1985](sections/0085-certain-contracts-entered-into-on-or-before-20-august-1985.md)
+- [Section 85: Certain contracts entered into on or before 20 August 1985](sections/0085-certain-contracts-entered-into-on-or-before-20-august-1985.md)
 - [Section 86: Alternative method of accounting for transitional supplies](sections/0086-alternative-method-of-accounting-for-transitional-supplies.md)
