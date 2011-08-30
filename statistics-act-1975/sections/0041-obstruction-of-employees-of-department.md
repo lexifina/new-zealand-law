@@ -1,3 +1,3 @@
-# Section 41: Obstruction of employees of Department
+# Section 41: Obstruction of employees of department
 
-Every person commits an offence who interferes with, hinders, or obstructs the Statistician or any employee of the Department in the exercise of any power conferred by this Act.
+Every person commits an offence who interferes with, hinders, or obstructs the statistician or any employee of the department in the exercise of any power conferred by this Act.

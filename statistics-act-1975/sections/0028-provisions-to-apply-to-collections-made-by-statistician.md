@@ -1,3 +1,3 @@
-# Section 28: Provisions to apply to collections made by Statistician
+# Section 28: Provisions to apply to collections made by statistician
 
-Unless specifically stated to the contrary, the provisions of this Part of this Act shall apply only to the statistics collected pursuant to this Act by the Statistician.
+Unless specifically stated to the contrary, the provisions of this Part shall apply only to the statistics collected pursuant to this Act by the statistician.

@@ -11,7 +11,7 @@
 
 - [Section 3: Official statistics and co-ordination](sections/0003-official-statistics-and-co-ordination.md)
 - [Section 4: Classes of official statistics](sections/0004-classes-of-official-statistics.md)
-- [Section 5: Necessity to inform Statistician of details of official statistics](sections/0005-necessity-to-inform-statistician-of-details-of-official-statistics.md)
+- [Section 5: Necessity to inform statistician of details of official statistics](sections/0005-necessity-to-inform-statistician-of-details-of-official-statistics.md)
 - [Section 6: Minister to approve all statistical surveys](sections/0006-minister-to-approve-all-statistical-surveys.md)
 - [Section 7: Periodic reviews](sections/0007-periodic-reviews.md)
 - [Section 8: Sampling](sections/0008-sampling.md)
@@ -21,7 +21,7 @@
 
 ### Part 2: Department and Government Statistician
 
-> Section 12, and the preceding heading DEPARTMENT OF STATISTICS AND GOVERNMENT STATISTICIAN, were substituted, as from 15 December 1994, by section 2(3) Statistics Amendment Act 1994 (1994 No 159).
+> Part 2 heading: replaced, on 15 December 1994, by section 2(3) of the Statistics Amendment Act 1994 (1994 No 159).
 
 - [Section 12: Department](sections/0012-department.md)
 - [Section 13: Office of Government Statistician](sections/0013-office-of-government-statistician.md)
@@ -44,33 +44,33 @@
 - [Section 26: Duty of occupier and other persons abiding in dwelling](sections/0026-duty-of-occupier-and-other-persons-abiding-in-dwelling.md)
 - [Section 27: Particulars of persons not abiding in any dwelling](sections/0027-particulars-of-persons-not-abiding-in-any-dwelling.md)
 
-### Part 4: Collection of statistics by the Department
+### Part 4: Collection of statistics by the department
 
-- [Section 28: Provisions to apply to collections made by Statistician](sections/0028-provisions-to-apply-to-collections-made-by-statistician.md)
+- [Section 28: Provisions to apply to collections made by statistician](sections/0028-provisions-to-apply-to-collections-made-by-statistician.md)
 - [Section 29: Forms](sections/0029-forms.md)
 - [Section 30: Delivery of schedules](sections/0030-delivery-of-schedules.md)
 - [Section 31: Onus to complete schedules](sections/0031-onus-to-complete-schedules.md)
 - [Section 32: Furnishing of information required in schedules](sections/0032-furnishing-of-information-required-in-schedules.md)
-- [Section 33: Questions asked by Statistician to be answered](sections/0033-questions-asked-by-statistician-to-be-answered.md)
+- [Section 33: Questions asked by statistician to be answered](sections/0033-questions-asked-by-statistician-to-be-answered.md)
 - [Section 34: Completion of schedules by New Zealand agents of overseas traders carrying on business in New Zealand](sections/0034-completion-of-schedules-by-new-zealand-agents-of-overseas-traders-carr.md)
 - [Section 35: Right of entry](sections/0035-right-of-entry.md)
 - [Section 36: Test purchases](sections/0036-test-purchases.md)
 - [Section 37: Security of information](sections/0037-security-of-information.md)
 - [Section 37A: Statistician authorised to disclose certain information](sections/0037a-statistician-authorised-to-disclose-certain-information.md)
 - [Section 37B: Disclosure of information collected jointly](sections/0037b-disclosure-of-information-collected-jointly.md)
-- [Section 37C: Disclosure of individual schedules to other Government Departments for bona fide research or statistical purposes](sections/0037c-disclosure-of-individual-schedules-to-other-government-departments-for.md)
+- [Section 37C: Disclosure of individual schedules to other government departments for bona fide research or statistical purposes](sections/0037c-disclosure-of-individual-schedules-to-other-government-departments-for.md)
 - [Section 37D: Disclosure of historical documents](sections/0037d-disclosure-of-historical-documents.md)
 - [Section 37DA: Disclosure of individual schedules for statistical purposes](sections/0037da-disclosure-of-individual-schedules-for-statistical-purposes.md)
 - [Section 37E: Security of recorded information](sections/0037e-security-of-recorded-information.md)
-- [Section 37F: Power of Statistician to release information to New Zealand Meat Producers Board](sections/0037f-power-of-statistician-to-release-information-to-new-zealand-meat-produ.md)
+- [Section 37F: Power of statistician to release information to New Zealand Meat Producers Board](sections/0037f-power-of-statistician-to-release-information-to-new-zealand-meat-produ.md)
 - [Section 38: Information is privileged](sections/0038-information-is-privileged.md)
 
 ### Part 5: Offences and penalties
 
 - [Section 39: Failure by enumerator, sub-enumerator, or agent to carry out duties](sections/0039-failure-by-enumerator-sub-enumerator-or-agent-to-carry-out-duties.md) *(repealed)*
 - [Section 40: Omission to carry out duty, false declaration, unlawful information, and improper divulging of information](sections/0040-omission-to-carry-out-duty-false-declaration-unlawful-information-and.md)
-- [Section 41: Obstruction of employees of Department](sections/0041-obstruction-of-employees-of-department.md)
-- [Section 42: Impersonation of employees of the Department](sections/0042-impersonation-of-employees-of-the-department.md)
+- [Section 41: Obstruction of employees of department](sections/0041-obstruction-of-employees-of-department.md)
+- [Section 42: Impersonation of employees of the department](sections/0042-impersonation-of-employees-of-the-department.md)
 - [Section 43: Neglect or refusal to supply particulars](sections/0043-neglect-or-refusal-to-supply-particulars.md)
 - [Section 44: False statement](sections/0044-false-statement.md)
 - [Section 45: Mutilation or defacement of schedules](sections/0045-mutilation-or-defacement-of-schedules.md)

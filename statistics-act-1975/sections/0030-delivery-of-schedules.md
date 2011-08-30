@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 30: substituted, on 7 July 2010, by section 9 of the Statistics Amendment Act 2010 (2010 No 86).
+- Section 30: replaced, on 7 July 2010, by section 9 of the Statistics Amendment Act 2010 (2010 No 86).
