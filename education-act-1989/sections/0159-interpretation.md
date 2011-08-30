@@ -4,15 +4,21 @@
 
   **academic year** means a period of 12 months commencing on 1 January
 
-  **accreditation** means accreditation under section 259
+  **accreditation** means an accreditation granted by the Qualifications Authority under section 250
 
-  **approval**, in relation to a course of study or training, means approval of the course as a whole under section 258, and *approved*, in relation to such a course, has a corresponding meaning
+  **approved programme** means a programme approved by the Qualifications Authority under section 249
 
-  **approved nationally recognised course** means a course of study or training that has been granted approval under section 258(10), other than an approval that has been withdrawn
+  **approved programme or training scheme** means an approved programme or approved training scheme
 
-  **assisted student** means a foreign student who is in New Zealand to study under an assistance programme administered by the New Zealand Government
+  **approved training scheme** means a training scheme approved by the Qualifications Authority under section 251
 
-  **award** includes a degree, diploma, certificate, or qualification
+  **award** means—
+
+  - **(a)** a certificate, diploma, degree, or other qualification that is listed on the Qualifications Framework; or
+
+  - **(b)** a certificate or other document granted in recognition of a student's achievement and completion of a training scheme; or
+
+  - **(c)** a certificate granted in recognition of a student's achievement in scholarship examinations at secondary education
 
   **chief executive**, in relation to an institution, means the person who, by whatever name the person is called, is the chief executive of the institution and includes a person for the time being performing the duties of the chief executive of the institution
 
@@ -26,8 +32,6 @@
 
   **council**, in relation to an institution, means the body that governs the institution in accordance with section 165
 
-  **course of study or training**, in relation to an institution, means a course of study or training leading to an award
-
   **designated polytechnic**,—
 
   - **(a)** after 28 February 2010 and before 1 May 2010, means a polytechnic designated for the purposes of Part 15A by the Governor-General by Order in Council:
@@ -40,13 +44,11 @@
 
   - **(b)** the holder of a residence class visa granted under the Immigration Act 2009 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or
 
-  - **(c)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not foreign students
+  - **(c)** a person of a class or description of persons required by the Minister, by notice in the *Gazette*, to be treated as if they are not international students
 
   **enrol** includes admit and **enrolment** and **enrolled** have corresponding meanings
 
   **equivalent full-time student formula** means the formula of that name that is based on the student workload that would normally be carried out by a full-time student in a single academic year
-
-  **exempt student** means a foreign student who is in New Zealand to study under an exchange programme approved by the New Zealand Government
 
   **existing institution** means—
 
@@ -55,8 +57,6 @@
   - **(b)** a body that was established immediately before the day on which the Education Amendment Act 1990 received the Royal assent, or is established on or after that day and before 1 January 1991, as a polytechnic, institute of technology, technical institute or community college under the Education Act 1964
 
   **existing non-university institution** means an existing institution other than a body specified in Part 1 of Schedule 13
-
-  **foreign student**, at any time, means a person who is not then a domestic student
 
   **functions**, except where the expression occurs in a provision setting out the functions of a body, includes duties
 
@@ -94,13 +94,13 @@
 
   - **(d)** a wananga
 
+  **international student** has the meaning given in section 2(1)
+
   **land** includes any legal or equitable estate or interest in, or right, power or privilege over, or in connection with, land
 
   **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
   **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
-
-  **nationally recognised award** means an award granted under section 263 in respect of any approved nationally recognised course of study or training
 
   **personal property** includes money
 
@@ -122,9 +122,13 @@
 
   **proceeding** means any legal or administrative proceeding, and includes an arbitration
 
+  **programme**, in relation to an institution within the meaning of section 249(1), means a programme of study or training leading to a qualification listed on the Qualifications Framework
+
   **proposed plan** means a proposed plan in relation to which an organisation is seeking funding approval
 
   **Qualifications Authority** means the New Zealand Qualifications Authority established by Part 20
+
+  **Qualifications Framework** means the framework referred to in section 248
 
   **reconstitution day**,—
 
@@ -155,6 +159,12 @@
   - **(d)** any other person or body that provides, or proposes to provide, tertiary education and that is funded through non-departmental output classes from Vote Education (for example, community education providers)
 
   **tertiary education strategy** means the latest strategy document issued under section 159AA
+
+  **training scheme** means study or training that—
+
+  - **(a)** leads to an award; but
+
+  - **(b)** does not, of itself, lead to an award of a qualification listed on the Qualifications Framework
 
   **university** means, subject to subsection (3), a body referred to in section 162(1)﻿(a) or a body established as a university under section 162(2)
 
@@ -190,35 +200,51 @@
 
 - Section 159: added, on 23 July 1990, by section 35 of the Education Amendment Act 1990 (1990 No 60).
 - Section 159(1): amended, on 1 January 2003, by section 7(1) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159(1) *accreditation*: substituted, on 25 October 2001, by section 82(1) of the Education Standards Act 2001 (2001 No 88).
-- Section 159(1) *association*: repealed, on1 January 2003, by section 7(5) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) *accreditation*: substituted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *approval*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *approved nationally recognised course*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *approved programme*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *approved programme or training scheme*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *approved training scheme*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *assisted student*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *association*: repealed, on 1 January 2003, by section 7(5) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *association of students*: repealed, on 8 July 2000, by section 26(6) of the Education Amendment Act 2000 (2000 No 21).
+- Section 159(1) *award*: substituted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *charter*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *Chief Review Officer*: repealed, on 25 June 1993, by section 26(1) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) *combined council*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *Commission*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *constitutents*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
+- Section 159(1) *course of study or training*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *designated polytechnic*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *domestic student*: substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 159(1) *domestic student*: amended, on 30 August 2011, by section 17(3) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *exempt student*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
+- Section 159(1) *foreign student*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *funding approval*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *give public notice*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *government training establishment*: substituted, on 25 June 1993, by section 13(1) of the Education Amendment Act 1993 (1993 No 51).
 - Section 159(1) *government training establishment* paragraph (a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
 - Section 159(1) *industry training organisation*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *institution* paragraph (ba): inserted, on 1 January 2003, by section 7(4) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 159(1) *international student*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *Minister*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).
 - Section 159(1) *Ministry*: substituted, on 1 January 1992, by section 2(5) of the Education Amendment Act No (4) 1991 (1991 No 136).
+- Section 159(1) *nationally recognised award*: repealed, on 30 August 2011, by section 17(1) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *New Zealand apprenticeship committee*: repealed, on 20 May 2010, by section 44 of the Education Amendment Act 2010 (2010 No 25).
 - Section 159(1) *plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *polytechnic council*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *profile*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *programme*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *proposed plan*: inserted, on 1 January 2008, by section 6(2) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *Qualifications Framework*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(1) *reconstitution day*: inserted, on 18 December 2009, by section 4 of the Education (Polytechnics) Amendment Act 2009 (2009 No 70).
 - Section 159(1) *specialist college*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *statement of tertiary education priorities*: repealed, on 1 January 2008, by section 6(1) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 159(1) *tertiary education provider*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *tertiary education strategy*: inserted, on 1 January 2003, by section 7(3) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(1) *tertiary education strategy*: amended, on 1 January 2008, by section 6(3) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159(1) *training scheme*: inserted, on 30 August 2011, by section 17(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 159(2)﻿(a): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 159(3): amended, on 1 January 2003, by section 7(6) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 159(4): added, on 1 January 2003, by section 7(7) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).

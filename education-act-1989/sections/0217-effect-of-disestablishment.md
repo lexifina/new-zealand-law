@@ -10,7 +10,7 @@
 
   - **(b)** otherwise, of such institution as the Secretary directs.
 
-- **(4)** A person who has partially completed a course at the disestablished institution leading to an award is entitled to enrol in a similar course at,—
+- **(4)** A person who has partially completed a programme at the disestablished institution leading to an award is entitled to enrol in a similar programme at,—
 
   - **(a)** if the institution is incorporated in another institution, the other institution; or
 
@@ -51,4 +51,5 @@
 ## History
 
 - Section 217: added, on 1 January 1991, by section 37 of the Education Amendment Act 1990 (1990 No 60).
+- Section 217(4): amended, on 30 August 2011, by section 21 of the Education Amendment Act 2011 (2011 No 66).
 - Section 217(10): amended, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).

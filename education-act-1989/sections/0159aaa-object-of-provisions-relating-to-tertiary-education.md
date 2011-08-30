@@ -14,9 +14,9 @@
 
   - **(f)** provides for a diversity of teaching and research that fosters, throughout the system, the achievement of international standards of learning and, as relevant, scholarship.
 
-- **(2)** In making decisions under this Part, Parts 13A to 18, and Part 19, and under the provisions of Parts 18A and 20 to 24 that relate to tertiary education, the Minister, the Commission, the Qualifications Authority, and Career Services must take into account the objects specified in subsection (1), so far as is practicable in the circumstances.
+- **(2)** In making decisions under this Part, Parts 13A to 18, and Part 19, and under the provisions of Parts 18A and 20 to 24 that relate to tertiary education, the Minister, the Commission, the Qualifications Authority, and Careers New Zealand must take into account the objects specified in subsection (1), so far as is practicable in the circumstances.
 
 ## History
 
 - Section 159AAA: inserted, on 1 January 2003, by section 6 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AAA(2): amended, on 1 January 2008, by section 5 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AAA(2): amended, on 30 August 2011, by section 16 of the Education Amendment Act 2011 (2011 No 66).

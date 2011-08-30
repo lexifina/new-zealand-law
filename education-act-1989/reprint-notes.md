@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education Amendment Act 2011
+
 Education Amendment Act (No 3) 2010
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18
@@ -31,7 +33,7 @@ Education (Polytechnics) Amendment Act 2009
 
 Immigration Act 2009 (2009 No 51): section 406(1)
 
-Education (Extension of Application Period) Order 2009 (SR 2009/232): clause 3
+Education (Extension of Application Period) Order 2009 (SR 2009/232): clause 3
 
 Education (National Standards) Amendment Act 2008
 

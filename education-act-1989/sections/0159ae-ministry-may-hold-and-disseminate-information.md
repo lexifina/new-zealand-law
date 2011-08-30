@@ -1,6 +1,6 @@
 # Section 159AE: Ministry may hold and disseminate information
 
-Any information collected and held by the Commission, the Qualifications Authority, or Career Services may be held by the Ministry on behalf of the relevant agency and be disclosed by the Ministry to—
+Any information collected and held by the Commission, the Qualifications Authority, or Careers New Zealand may be held by the Ministry on behalf of the relevant agency and be disclosed by the Ministry to—
 
 - **(a)** the agency on whose behalf it is held; and
 
@@ -9,4 +9,4 @@ Any information collected and held by the Commission, the Qualifications Authori
 ## History
 
 - Section 159AE: inserted, on 1 January 2003, by section 8 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 159AE: amended, on 1 January 2008, by section 11 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159AE: amended, on 30 August 2011, by section 19 of the Education Amendment Act 2011 (2011 No 66).

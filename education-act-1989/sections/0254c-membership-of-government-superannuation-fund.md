@@ -1,7 +1,7 @@
 # Section 254C: Membership of Government Superannuation Fund
 
-Employment in the service of the Authority is Government service within the meaning of the Government Superannuation Fund Act 1956.
+*[repealed]*
 
 ## History
 
-- Section 254C: inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 254C: repealed, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).

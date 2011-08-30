@@ -11,12 +11,12 @@
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 - [Section 3: Right to free primary and secondary education](sections/0003-right-to-free-primary-and-secondary-education.md)
 - [Section 3A: Restriction on attendance at certain schools](sections/0003a-restriction-on-attendance-at-certain-schools.md) *(repealed)*
-- [Section 4: Enrolment of foreign students](sections/0004-enrolment-of-foreign-students.md)
-- [Section 4A: Certain foreign students may enrol at State schools as of right](sections/0004a-certain-foreign-students-may-enrol-at-state-schools-as-of-right.md)
-- [Section 4B: Fees for foreign students](sections/0004b-fees-for-foreign-students.md)
-- [Section 4C: Minister may exempt certain foreign students from payment of fees](sections/0004c-minister-may-exempt-certain-foreign-students-from-payment-of-fees.md)
-- [Section 4D: Boards to reimburse the Crown for expenditure in respect of foreign students](sections/0004d-boards-to-reimburse-the-crown-for-expenditure-in-respect-of-foreign-st.md)
-- [Section 4E: Courses for foreign students](sections/0004e-courses-for-foreign-students.md)
+- [Section 4: Enrolment of international students](sections/0004-enrolment-of-international-students.md)
+- [Section 4A: Certain international students may enrol at State schools as of right](sections/0004a-certain-international-students-may-enrol-at-state-schools-as-of-right.md)
+- [Section 4B: Fees for international students](sections/0004b-fees-for-international-students.md)
+- [Section 4C: Minister may exempt certain international students from payment of fees](sections/0004c-minister-may-exempt-certain-international-students-from-payment-of-fee.md)
+- [Section 4D: Boards to reimburse the Crown for expenditure in respect of international students](sections/0004d-boards-to-reimburse-the-crown-for-expenditure-in-respect-of-internatio.md)
+- [Section 4E: Courses for international students](sections/0004e-courses-for-international-students.md)
 - [Section 5: Restrictions on enrolment at primary school](sections/0005-restrictions-on-enrolment-at-primary-school.md)
 - [Section 6: Restrictions on enrolment at secondary school](sections/0006-restrictions-on-enrolment-at-secondary-school.md)
 - [Section 7: Additional restrictions on enrolment at correspondence school](sections/0007-additional-restrictions-on-enrolment-at-correspondence-school.md)
@@ -122,7 +122,7 @@
 - [Section 31I: Entry into secondary-tertiary programme](sections/0031i-entry-into-secondary-tertiary-programme.md)
 - [Section 31J: Provider group or lead provider to notify student and parents about any school attendance requirement](sections/0031j-provider-group-or-lead-provider-to-notify-student-and-parents-about-an.md)
 - [Section 31K: Withdrawal from secondary-tertiary programme](sections/0031k-withdrawal-from-secondary-tertiary-programme.md)
-- [Section 31L: Foreign students and secondary-tertiary programmes](sections/0031l-foreign-students-and-secondary-tertiary-programmes.md)
+- [Section 31L: International students and secondary-tertiary programmes](sections/0031l-international-students-and-secondary-tertiary-programmes.md)
 - [Section 32: Hearings of proceedings may be private](sections/0032-hearings-of-proceedings-may-be-private.md)
 - [Section 33: Evidence of school roll, etc](sections/0033-evidence-of-school-roll-etc.md)
 - [Section 34: Burden of proof on parents](sections/0034-burden-of-proof-on-parents.md)
@@ -915,18 +915,21 @@
 - [Section 222E: Powers may be used concurrently](sections/0222e-powers-may-be-used-concurrently.md)
 - [Section 222F: Polytechnic council may request intervention](sections/0222f-polytechnic-council-may-request-intervention.md)
 
-### Part 16: Courses and students
+### Part 16: Programmes and students
 
 > Part 16: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
 
-- [Section 223: Courses](sections/0223-courses.md)
+> Part 16 heading: amended, on 30 August 2011, by section 22 of the Education Amendment Act 2011 (2011 No 66).
+
+- [Section 223: Programmes](sections/0223-programmes.md)
 - [Section 224: Enrolment of students](sections/0224-enrolment-of-students.md)
 - [Section 225: Records relating to students](sections/0225-records-relating-to-students.md)
 - [Section 226: Secretary may require information](sections/0226-secretary-may-require-information.md)
 - [Section 226A: Disclosure of enrolment information by institutions](sections/0226a-disclosure-of-enrolment-information-by-institutions.md)
 - [Section 226B: Offences concerning information requests](sections/0226b-offences-concerning-information-requests.md)
 - [Section 227: Fees for domestic students](sections/0227-fees-for-domestic-students.md)
-- [Section 228: Fees for foreign students](sections/0228-fees-for-foreign-students.md)
+- [Section 227A: Ministerial direction to institutions relating to compulsory student services fees](sections/0227a-ministerial-direction-to-institutions-relating-to-compulsory-student-s.md)
+- [Section 228: Fees for international students](sections/0228-fees-for-international-students.md)
 - [Section 228A: Tertiary institutions to give prospective students information about fees](sections/0228a-tertiary-institutions-to-give-prospective-students-information-about-f.md)
 - [Section 229: Fees payable to associations of students](sections/0229-fees-payable-to-associations-of-students.md) *(repealed)*
 
@@ -967,23 +970,99 @@
 
 ### Part 18: Private training establishments
 
-> Part 18: added, on 23 July 1990, by section 40 of the Education Amendment Act 1990 (1990 No 60).
+> Part 18: substituted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
 
-- [Section 232: Courses for foreign students to be quality assured unless exempt](sections/0232-courses-for-foreign-students-to-be-quality-assured-unless-exempt.md)
-- [Section 233: Provision of approved courses](sections/0233-provision-of-approved-courses.md)
-- [Section 234: Applications for registration](sections/0234-applications-for-registration.md)
-- [Section 235: Certain applications not to be considered](sections/0235-certain-applications-not-to-be-considered.md)
-- [Section 236: Grant or refusal of application](sections/0236-grant-or-refusal-of-application.md)
-- [Section 236AA: Conditions on registration](sections/0236aa-conditions-on-registration.md)
-- [Section 236A: Information, withdrawals, and refunds](sections/0236a-information-withdrawals-and-refunds.md)
-- [Section 236AB: Refund requirements set by *Gazette* notice](sections/0236ab-refund-requirements-set-by-gazette-notice.md)
-- [Section 236B: Establishment to notify immigration officer if student withdraws from course](sections/0236b-establishment-to-notify-immigration-officer-if-student-withdraws-from.md)
-- [Section 236C: Fees for domestic students must not exceed maximums set in conditions of funding](sections/0236c-fees-for-domestic-students-must-not-exceed-maximums-set-in-conditions.md)
-- [Section 237: Cancellation of registration](sections/0237-cancellation-of-registration.md)
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+
+
+*Interpretation*
+
+- [Section 232: Interpretation](sections/0232-interpretation.md)
+
+*Programmes and training schemes in which international students enrolled*
+
+- [Section 232A: Requirements that private training establishments must comply with before enrolling international students](sections/0232a-requirements-that-private-training-establishments-must-comply-with-bef.md)
+- [Section 232B: Exemptions](sections/0232b-exemptions.md)
+- [Section 232C: Requirement to be registered before providing approved programmes or training schemes](sections/0232c-requirement-to-be-registered-before-providing-approved-programmes-or-t.md)
+
+*Applications for registration*
+
+- [Section 232D: Applications for registration of private training establishments](sections/0232d-applications-for-registration-of-private-training-establishments.md)
+- [Section 232E: Authority may verify identity of governing members of private training establishment](sections/0232e-authority-may-verify-identity-of-governing-members-of-private-training.md)
+
+*Determination of application*
+
+- [Section 233: Grant or refusal of application](sections/0233-grant-or-refusal-of-application.md)
+- [Section 233A: Criteria for determining whether governing member of private training establishment is fit and proper person](sections/0233a-criteria-for-determining-whether-governing-member-of-private-training.md)
+
+*Conditions and other requirements of registration*
+
+- [Section 233B: Conditions of registration](sections/0233b-conditions-of-registration.md)
+- [Section 233C: Annual fee](sections/0233c-annual-fee.md)
+
+*Cancellation and lapse of registration*
+
+- [Section 233D: Cancellation of registration](sections/0233d-cancellation-of-registration.md)
+- [Section 233E: Effect of cancellation](sections/0233e-effect-of-cancellation.md)
+- [Section 234: Lapse of registration](sections/0234-lapse-of-registration.md)
+
+*Fees for domestic students*
+
+- [Section 234A: Fees for domestic students must not exceed maximums set in conditions of funding](sections/0234a-fees-for-domestic-students-must-not-exceed-maximums-set-in-conditions.md)
+
+*Information that must be given to prospective students*
+
+- [Section 234B: Information that private training establishments must give prospective students](sections/0234b-information-that-private-training-establishments-must-give-prospective.md)
+
+*Protection of student fees*
+
+- [Section 234C: Interpretation](sections/0234c-interpretation.md)
+- [Section 234D: Application of rules relating to student fee protection](sections/0234d-application-of-rules-relating-to-student-fee-protection.md)
+- [Section 234E: Student fees must be deposited with independent trustee](sections/0234e-student-fees-must-be-deposited-with-independent-trustee.md)
+- [Section 235: Refund entitlements of domestic students](sections/0235-refund-entitlements-of-domestic-students.md)
+- [Section 235A: Refund entitlements of international students](sections/0235a-refund-entitlements-of-international-students.md)
+- [Section 235B: Refund requirements set by *Gazette* notice](sections/0235b-refund-requirements-set-by-gazette-notice.md)
+- [Section 235C: Rules apply if students withdraw because of programme or training scheme closure](sections/0235c-rules-apply-if-students-withdraw-because-of-programme-or-training-sche.md)
+- [Section 235D: Ministerial direction to registered private training establishments relating to compulsory student services fees](sections/0235d-ministerial-direction-to-registered-private-training-establishments-re.md)
+
+*Information sharing with other government departments*
+
+- [Section 235E: Private training establishment to notify immigration officer if student withdraws from programme or training scheme](sections/0235e-private-training-establishment-to-notify-immigration-officer-if-studen.md)
+- [Section 235F: Disclosure of enrolment information by private training establishments](sections/0235f-disclosure-of-enrolment-information-by-private-training-establishments.md)
+- [Section 236: Offences concerning information requests](sections/0236-offences-concerning-information-requests.md)
+- [Section 236AA: Conditions on registration](sections/0236aa-conditions-on-registration.md) *(repealed)*
+
+*Student records*
+
+- [Section 236A: Duties of private training establishments to maintain student records](sections/0236a-duties-of-private-training-establishments-to-maintain-student-records.md)
+- [Section 236AB: Refund requirements set by *Gazette* notice](sections/0236ab-refund-requirements-set-by-gazette-notice.md) *(repealed)*
+- [Section 236B: Establishment to notify immigration officer if student withdraws from course](sections/0236b-establishment-to-notify-immigration-officer-if-student-withdraws-from.md) *(repealed)*
+- [Section 236C: Fees for domestic students must not exceed maximums set in conditions of funding](sections/0236c-fees-for-domestic-students-must-not-exceed-maximums-set-in-conditions.md) *(repealed)*
+- [Section 237: Cancellation of registration](sections/0237-cancellation-of-registration.md) *(repealed)*
 - [Section 238: Notice](sections/0238-notice.md) *(repealed)*
 - [Section 238A: Grants to private training establishments](sections/0238a-grants-to-private-training-establishments.md) *(repealed)*
-- [Section 238B: Disclosure of enrolment information by private training establishments](sections/0238b-disclosure-of-enrolment-information-by-private-training-establishments.md)
-- [Section 238C: Offences concerning information requests](sections/0238c-offences-concerning-information-requests.md)
+- [Section 238B: Disclosure of enrolment information by private training establishments](sections/0238b-disclosure-of-enrolment-information-by-private-training-establishments.md) *(repealed)*
+- [Section 238C: Offences concerning information requests](sections/0238c-offences-concerning-information-requests.md) *(repealed)*
 
 ### Part 18A: International students
 
@@ -993,6 +1072,7 @@
 
 - [Section 238D: Interpretation](sections/0238d-interpretation.md)
 - [Section 238E: Signatories to code may enrol persons as international students](sections/0238e-signatories-to-code-may-enrol-persons-as-international-students.md)
+- [Section 238EA: Obligation on provider to enrol person as international student](sections/0238ea-obligation-on-provider-to-enrol-person-as-international-student.md)
 - [Section 238F: Code](sections/0238f-code.md)
 - [Section 238G: Sanctions](sections/0238g-sanctions.md)
 - [Section 238H: Export education levy](sections/0238h-export-education-levy.md)
@@ -1012,52 +1092,157 @@
 
 ### Part 20: New Zealand Qualifications Authority
 
-> Part 20: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
+> Part 20: substituted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
 
-- [Section 246: Definitions](sections/0246-definitions.md)
-- [Section 247: Object](sections/0247-object.md)
-- [Section 248: Establishment of Authority](sections/0248-establishment-of-authority.md)
-- [Section 249: Constitution](sections/0249-constitution.md)
-- [Section 250: Committees](sections/0250-committees.md)
-- [Section 251: Delegation by Authority](sections/0251-delegation-by-authority.md)
-- [Section 252: Delegation by chief executive](sections/0252-delegation-by-chief-executive.md) *(repealed)*
-- [Section 253: Functions of Authority](sections/0253-functions-of-authority.md)
-- [Section 254: General powers of Authority](sections/0254-general-powers-of-authority.md)
-- [Section 254A: Child care allowances](sections/0254a-child-care-allowances.md)
-- [Section 254B: Chief executive](sections/0254b-chief-executive.md)
-- [Section 254C: Membership of Government Superannuation Fund](sections/0254c-membership-of-government-superannuation-fund.md)
-- [Section 254D: Employees transferring from other government employment](sections/0254d-employees-transferring-from-other-government-employment.md)
-- [Section 254E: Taxation](sections/0254e-taxation.md)
-- [Section 255: Power to obtain information](sections/0255-power-to-obtain-information.md)
-- [Section 255A: Compliance notices](sections/0255a-compliance-notices.md)
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+> Heading: inserted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).
+
+
+*Interpretation*
+
+- [Section 246: Interpretation](sections/0246-interpretation.md)
+
+*Functions of Qualifications Authority*
+
+- [Section 246A: Functions of Authority](sections/0246a-functions-of-authority.md)
+- [Section 247: Certain functions of Authority in relation to entrance to universities](sections/0247-certain-functions-of-authority-in-relation-to-entrance-to-universities.md)
+
+*New Zealand Qualifications Framework*
+
+- [Section 248: New Zealand Qualifications Framework](sections/0248-new-zealand-qualifications-framework.md)
+
+*Directory of Assessment Standards*
+
+- [Section 248A: Directory of Assessment Standards](sections/0248a-directory-of-assessment-standards.md)
+- [Section 248B: Standard-setting bodies](sections/0248b-standard-setting-bodies.md)
+
+*Approval of programmes*
+
+- [Section 249: Approval of programmes](sections/0249-approval-of-programmes.md)
+- [Section 249A: Conditions on programme approvals](sections/0249a-conditions-on-programme-approvals.md)
+
+*Accreditation to provide approved programmes*
+
+- [Section 250: Accreditation to provide approved programmes](sections/0250-accreditation-to-provide-approved-programmes.md)
+- [Section 250A: Conditions on accreditation](sections/0250a-conditions-on-accreditation.md)
+- [Section 250B: Lapse of accreditation](sections/0250b-lapse-of-accreditation.md)
+- [Section 250C: Withdrawal of accreditation](sections/0250c-withdrawal-of-accreditation.md)
+
+*Training schemes and consents to assess against standards*
+
+- [Section 251: Application for training scheme approval](sections/0251-application-for-training-scheme-approval.md)
+- [Section 251A: Conditions of training scheme approval](sections/0251a-conditions-of-training-scheme-approval.md)
+- [Section 251B: Withdrawal of training scheme approval](sections/0251b-withdrawal-of-training-scheme-approval.md)
+- [Section 251C: Lapse of training scheme approval](sections/0251c-lapse-of-training-scheme-approval.md)
+
+*Consent to assess against standards*
+
+- [Section 252: Consent to assess against standards](sections/0252-consent-to-assess-against-standards.md)
+- [Section 252A: Conditions](sections/0252a-conditions.md)
+- [Section 252B: When a consent expires or ceases to have effect](sections/0252b-when-a-consent-expires-or-ceases-to-have-effect.md)
+
+*Rules*
+
+- [Section 253: Rules](sections/0253-rules.md)
+
+*Functions and powers of Authority in relation to universities*
+
+- [Section 253A: Exercise of certain powers of Authority by Vice-Chancellors Committee](sections/0253a-exercise-of-certain-powers-of-authority-by-vice-chancellors-committee.md)
+
+*Granting of awards*
+
+- [Section 253B: Powers of Authority in granting of awards](sections/0253b-powers-of-authority-in-granting-of-awards.md)
+
+*Use of certain terms in name of registered establishment*
+
+- [Section 253C: Minister may consent to registered establishments using certain terms in their names](sections/0253c-minister-may-consent-to-registered-establishments-using-certain-terms.md)
+
+*Fees*
+
+- [Section 254: Fees](sections/0254-fees.md)
+
+*Enforcement powers of Authority*
+
+- [Section 254A: Power to obtain information](sections/0254a-power-to-obtain-information.md)
+- [Section 254B: Chief executive](sections/0254b-chief-executive.md) *(repealed)*
+- [Section 254C: Membership of Government Superannuation Fund](sections/0254c-membership-of-government-superannuation-fund.md) *(repealed)*
+- [Section 254D: Employees transferring from other government employment](sections/0254d-employees-transferring-from-other-government-employment.md) *(repealed)*
+- [Section 254E: Taxation](sections/0254e-taxation.md) *(repealed)*
+- [Section 255: Compliance notices](sections/0255-compliance-notices.md)
+- [Section 255A: Powers of entry and inspection](sections/0255a-powers-of-entry-and-inspection.md)
+
+*Research*
+
 - [Section 256: Research](sections/0256-research.md)
-- [Section 257: Entrance to universities](sections/0257-entrance-to-universities.md)
-- [Section 258: Approval of courses](sections/0258-approval-of-courses.md)
-- [Section 258A: Conditions on course approvals](sections/0258a-conditions-on-course-approvals.md)
-- [Section 259: Accreditation to provide approved courses](sections/0259-accreditation-to-provide-approved-courses.md)
-- [Section 259A: Conditions on accreditation to provide approved courses](sections/0259a-conditions-on-accreditation-to-provide-approved-courses.md)
-- [Section 260: Exercise of certain powers of Authority](sections/0260-exercise-of-certain-powers-of-authority.md)
-- [Section 261: Only accredited institutions to provide approved courses](sections/0261-only-accredited-institutions-to-provide-approved-courses.md)
-- [Section 262: Notice](sections/0262-notice.md)
-- [Section 263: Awards for approved nationally recognised courses](sections/0263-awards-for-approved-nationally-recognised-courses.md)
-- [Section 264: Applications for consents by Authority](sections/0264-applications-for-consents-by-authority.md)
-- [Section 264A: Minister may consent to registered establishments using certain terms in their names](sections/0264a-minister-may-consent-to-registered-establishments-using-certain-terms.md)
-- [Section 265: Examination and assessment](sections/0265-examination-and-assessment.md)
-- [Section 266: Fees](sections/0266-fees.md)
-- [Section 267: Saving of certain statutes, etc, of University of New Zealand](sections/0267-saving-of-certain-statutes-etc-of-university-of-new-zealand.md)
-- [Section 268: Powers of Minister](sections/0268-powers-of-minister.md)
 
-### Part 21: Skill New Zealand
+*Provisions relating to continuation, constitution, and operation of New Zealand Qualifications Authority*
 
-> Part 21: repealed, on 1 January 2003, by section 41 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- [Section 256A: Continuation of New Zealand Qualifications Authority](sections/0256a-continuation-of-new-zealand-qualifications-authority.md)
+- [Section 256B: Constitution](sections/0256b-constitution.md)
+- [Section 256C: Chief executive](sections/0256c-chief-executive.md)
+- [Section 256D: Delegation by Authority](sections/0256d-delegation-by-authority.md)
+- [Section 256E: Membership of Government Superannuation Fund](sections/0256e-membership-of-government-superannuation-fund.md)
+- [Section 256F: Child care allowances](sections/0256f-child-care-allowances.md)
+- [Section 256G: Taxation](sections/0256g-taxation.md)
+- [Section 257: Entrance to universities](sections/0257-entrance-to-universities.md) *(repealed)*
+- [Section 258: Approval of courses](sections/0258-approval-of-courses.md) *(repealed)*
+- [Section 258A: Conditions on course approvals](sections/0258a-conditions-on-course-approvals.md) *(repealed)*
+- [Section 259: Accreditation to provide approved courses](sections/0259-accreditation-to-provide-approved-courses.md) *(repealed)*
+- [Section 259A: Conditions on accreditation to provide approved courses](sections/0259a-conditions-on-accreditation-to-provide-approved-courses.md) *(repealed)*
+- [Section 260: Exercise of certain powers of Authority](sections/0260-exercise-of-certain-powers-of-authority.md) *(repealed)*
+- [Section 261: Only accredited institutions to provide approved courses](sections/0261-only-accredited-institutions-to-provide-approved-courses.md) *(repealed)*
+- [Section 262: Notice](sections/0262-notice.md) *(repealed)*
+- [Section 263: Awards for approved nationally recognised courses](sections/0263-awards-for-approved-nationally-recognised-courses.md) *(repealed)*
+- [Section 264: Applications for consents by Authority](sections/0264-applications-for-consents-by-authority.md) *(repealed)*
+- [Section 264A: Minister may consent to registered establishments using certain terms in their names](sections/0264a-minister-may-consent-to-registered-establishments-using-certain-terms.md) *(repealed)*
+- [Section 265: Examination and assessment](sections/0265-examination-and-assessment.md) *(repealed)*
+- [Section 266: Fees](sections/0266-fees.md) *(repealed)*
+- [Section 267: Saving of certain statutes, etc, of University of New Zealand](sections/0267-saving-of-certain-statutes-etc-of-university-of-new-zealand.md) *(repealed)*
+- [Section 268: Powers of Minister](sections/0268-powers-of-minister.md) *(repealed)*
 
-- [Section 269: Interpretation](sections/0269-interpretation.md) *(repealed)*
-- [Section 270: Agency continued for purposes of this Part](sections/0270-agency-continued-for-purposes-of-this-part.md) *(repealed)*
-- [Section 271: Function of Agency](sections/0271-function-of-agency.md) *(repealed)*
-- [Section 272: Continuation of Board](sections/0272-continuation-of-board.md) *(repealed)*
-- [Section 273: Charter of Agency](sections/0273-charter-of-agency.md) *(repealed)*
-- [Section 273A: Minister may require Board to negotiate document of accountability](sections/0273a-minister-may-require-board-to-negotiate-document-of-accountability.md) *(repealed)*
-- [Section 273B: Minister may prepare document where no agreement reached](sections/0273b-minister-may-prepare-document-where-no-agreement-reached.md) *(repealed)*
+### Part 21: Education New Zealand
+
+> Part 21: substituted, on 30 August 2011, by section 39 of the Education Amendment Act 2011 (2011 No 66).
+
+- [Section 269: Education New Zealand established](sections/0269-education-new-zealand-established.md)
+- [Section 269A: Interpretation](sections/0269a-interpretation.md)
+- [Section 270: Functions](sections/0270-functions.md)
+- [Section 271: International education strategy](sections/0271-international-education-strategy.md)
+- [Section 272: Membership of board of Education New Zealand](sections/0272-membership-of-board-of-education-new-zealand.md)
+- [Section 272A: Special advisers to the board](sections/0272a-special-advisers-to-the-board.md)
+- [Section 272B: International education stakeholder advisory committee](sections/0272b-international-education-stakeholder-advisory-committee.md)
+- [Section 273: Chief executive](sections/0273-chief-executive.md)
+- [Section 273A: Responsibilities of chief executive](sections/0273a-responsibilities-of-chief-executive.md)
+- [Section 273B: Superannuation](sections/0273b-superannuation.md)
 - [Section 273C: Contents of documents](sections/0273c-contents-of-documents.md) *(repealed)*
 - [Section 273D: Amendments to documents](sections/0273d-amendments-to-documents.md) *(repealed)*
 - [Section 273E: Revocation of documents](sections/0273e-revocation-of-documents.md) *(repealed)*
@@ -1065,19 +1250,19 @@
 - [Section 273G: Non-compliance with document](sections/0273g-non-compliance-with-document.md) *(repealed)*
 - [Section 273H: Minister may dismiss Board where non-compliance not rectified](sections/0273h-minister-may-dismiss-board-where-non-compliance-not-rectified.md) *(repealed)*
 - [Section 273I: Minister to publish certain documents and directions](sections/0273i-minister-to-publish-certain-documents-and-directions.md) *(repealed)*
-- [Section 274: Communication of government policy to the Board](sections/0274-communication-of-government-policy-to-the-board.md) *(repealed)*
+- [Section 274: Application of Part 2 of Commerce Act 1986](sections/0274-application-of-part-2-of-commerce-act-1986.md)
+- [Section 274A: Transfer of Ministry employees to Education New Zealand](sections/0274a-transfer-of-ministry-employees-to-education-new-zealand.md)
+- [Section 274B: No compensation for technical redundancy of employees of Education New Zealand Trust](sections/0274b-no-compensation-for-technical-redundancy-of-employees-of-education-new.md)
 - [Section 275: Power of Secretary to obtain information](sections/0275-power-of-secretary-to-obtain-information.md) *(repealed)*
 - [Section 276: Powers of Board](sections/0276-powers-of-board.md) *(repealed)*
 - [Section 277: Transitional provisions relating to Education and Training Support Agency](sections/0277-transitional-provisions-relating-to-education-and-training-support-age.md) *(repealed)*
 
-### Part 22: Career Services
+### Part 22: Careers New Zealand
 
-> Part 22: added, on 23 July 1990, by section 44 of the Education Amendment Act 1990 (1990 No 60).
-
-> Part 22 heading: substituted, on 1 August 2000, by clause 4(1) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
+> Part 22 heading: substituted, on 30 August 2011, by section 40 of the Education Amendment Act 2011 (2011 No 66).
 
 - [Section 278: Interpretation](sections/0278-interpretation.md)
-- [Section 279: Career Services is service for purposes of this Part](sections/0279-career-services-is-service-for-purposes-of-this-part.md)
+- [Section 279: Careers New Zealand is service for purposes of this Part](sections/0279-careers-new-zealand-is-service-for-purposes-of-this-part.md)
 - [Section 280: Functions of Service](sections/0280-functions-of-service.md)
 - [Section 281: Continuation of Board](sections/0281-continuation-of-board.md)
 - [Section 282: Duties of Board](sections/0282-duties-of-board.md)
@@ -1114,9 +1299,17 @@
 
 ### Part 24: Miscellaneous provisions
 
-> Part 24: added, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
+> Part 24: added, on 23 July 1990, by section 46 of the Education Amendment Act 1990 (1990 No 60).
 
-- [Section 292: Offences](sections/0292-offences.md)
+- [Section 292: Offences relating to use of certain terms](sections/0292-offences-relating-to-use-of-certain-terms.md)
+- [Section 292A: Offences relating to false representations](sections/0292a-offences-relating-to-false-representations.md)
+- [Section 292B: Liability of body corporate and directors in respect of false representations](sections/0292b-liability-of-body-corporate-and-directors-in-respect-of-false-represen.md)
+- [Section 292C: Offence to issue false qualifications and falsify records](sections/0292c-offence-to-issue-false-qualifications-and-falsify-records.md)
+- [Section 292D: Offence to fail to comply with section 236A (student records)](sections/0292d-offence-to-fail-to-comply-with-section-236a-student-records.md)
+- [Section 292E: Offence to provide or advertise cheating services](sections/0292e-offence-to-provide-or-advertise-cheating-services.md)
+- [Section 292F: Offences relating to enrolment of international students and registration of private training establishments](sections/0292f-offences-relating-to-enrolment-of-international-students-and-registrat.md)
+- [Section 292G: Offence to contravene requirements in section 234E relating to student fees](sections/0292g-offence-to-contravene-requirements-in-section-234e-relating-to-student.md)
+- [Section 292H: Injunctions and orders of High Court](sections/0292h-injunctions-and-orders-of-high-court.md)
 - [Section 293: Transitional provisions consequential on repeal of Adult Education Act 1963](sections/0293-transitional-provisions-consequential-on-repeal-of-adult-education-act.md)
 - [Section 294: Taxes and duties in relation to property of former National Council of Adult Education](sections/0294-taxes-and-duties-in-relation-to-property-of-former-national-council-of.md)
 - [Section 295: Transitional provisions consequential on repeal of Trades Certification Act 1966](sections/0295-transitional-provisions-consequential-on-repeal-of-trades-certificatio.md)

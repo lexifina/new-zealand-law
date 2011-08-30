@@ -60,7 +60,7 @@
 
   - **(a)** from granting during the 2 years following that commencement an award of a kind or description that the institution, or the governing body of that institution, was entitled to grant immediately before that commencement; or
 
-  - **(b)** from granting after that period an award to a person in consequence of the person's having completed a course of study or training that the person commenced to undertake before the end of that period.
+  - **(b)** from granting after that period an award to a person in consequence of the person's having completed a programme of study or training that the person commenced to undertake before the end of that period.
 
 ## History
 
@@ -68,3 +68,4 @@
 - Section 192(2)﻿(aa): inserted, on 23 May 1998, by section 4(1) of the Education Amendment Act 1998 (1998 No 21).
 - Section 192(2)﻿(b)﻿(ii): amended, on 23 May 1998, by section 4(2) of the Education Amendment Act 1998 (1998 No 21).
 - Section 192(5)﻿(b): amended, on 1 January 2008, by section 24 of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 192(11)﻿(b): amended, on 30 August 2011, by section 20 of the Education Amendment Act 2011 (2011 No 66).

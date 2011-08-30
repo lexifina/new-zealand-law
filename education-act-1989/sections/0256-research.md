@@ -1,7 +1,7 @@
 # Section 256: Research
 
-The Authority has power to carry out such research activities as it considers relevant to the performance of its functions.
+The Authority has power to carry out any research activities that it considers relevant to the performance of its functions.
 
 ## History
 
-- Section 256: added, on 23 July 1990, by section 42 of the Education Amendment Act 1990 (1990 No 60).
+- Section 256: substituted, on 30 August 2011, by section 38 of the Education Amendment Act 2011 (2011 No 66).

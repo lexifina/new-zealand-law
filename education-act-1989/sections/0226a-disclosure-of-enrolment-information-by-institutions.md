@@ -46,17 +46,17 @@
 
   - **(b)** their identification numbers (being either or both of the identification numbers referred to in subsection (5)):
 
-  - **(c)** details of their recognised courses of study or parts of the courses in which they are so enrolled, and details of the fees for those courses:
+  - **(c)** details of the education or training in which they are so enrolled, and details of the fees for that education or training:
 
-  - **(d)** if, during the specified period, they are enrolled for any such course or ceased to be so enrolled or ceased to be enrolled as students, the details of each such event and the respective dates on which the event occurred:
+  - **(d)** if, during the specified period, they are enrolled for any such education or training or ceased to be so enrolled or ceased to be enrolled as students, the details of each such event and the respective dates on which the event occurred:
 
-  - **(e)** details of their academic performance in any such course:
+  - **(e)** details of their academic performance in any such education or training:
 
   - **(f)** details of their citizenship or residency status in New Zealand:
 
   - **(g)** details of any allowances granted to the person by the institution on behalf of the Secretary in any academic year before the 1999 academic year:
 
-  - **(h)** details reasonably required by the chief executive for the administration of the student loan scheme.
+  - **(h)** details reasonably required by the chief executive for the administration of the student loan scheme or for the determination or provision of an allowance or a benefit.
 
 - **(7)** As soon as possible after the time or times specified in a requirement under subsection (3), an institution must supply the information required to the chief executive or any employee or agent of the department authorised by the chief executive to receive such information.
 
@@ -74,7 +74,10 @@
 - Section 226A(2)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(c) of the Education Amendment Act 1999 (1999 No 107).
-- Section 226A(6)﻿(c): amended, on 1 November 1999, by section 2(2)﻿(d) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)﻿(c): substituted, on 30 August 2011, by section 26(1) of the Education Amendment Act 2011 (2011 No 66).
+- Section 226A(6)﻿(d): amended, on 30 August 2011, by section 26(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)﻿(d): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)﻿(e): amended, on 30 August 2011, by section 26(2) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(6)﻿(h): added, on 1 November 1999, by section 2(3) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(6)﻿(h): amended, on 30 August 2011, by section 26(3) of the Education Amendment Act 2011 (2011 No 66).
 - Section 226A(9): amended, on 20 May 2010, by section 49 of the Education Amendment Act 2010 (2010 No 25).

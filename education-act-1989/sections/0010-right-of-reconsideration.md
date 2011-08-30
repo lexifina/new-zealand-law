@@ -4,7 +4,7 @@
 
   - **(a)** any direction under subsection (1) of section 9 relating to the person; or
 
-  - **(b)** if the person is not a foreign student, the Secretary's refusal to come to an agreement under that subsection relating to the person.
+  - **(b)** if the person is not an international student, the Secretary's refusal to come to an agreement under that subsection relating to the person.
 
 - **(2)** A requirement under subsection (1) shall be made to the Secretary in writing within 1 month of the direction or refusal concerned.
 
@@ -96,6 +96,7 @@
 
 ## History
 
+- Section 10(1)﻿(b): amended, on 30 August 2011, by section 12 of the Education Amendment Act 2011 (2011 No 66).
 - Section 10(3)﻿(b): amended, on 23 July 1990, by section 5 of the Education Amendment Act 1990 (1990 No 60).
 - Section 10(6)﻿(b): amended, on 28 February 2002, pursuant to section 95(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 10(6)﻿(ma): inserted, on 19 December 1998, by section 4(1) of the Education Amendment Act (No 2) 1998 (1998 No 118).

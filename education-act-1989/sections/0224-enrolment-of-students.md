@@ -2,63 +2,63 @@
 
 - **(1)** In this section,—
 
-  **eligible person**, in relation to a course of study or training at an institution, means a person who is eligible to be enrolled as a student in that course by virtue of subsection (2)
+  **eligible student**, in relation to a programme or training scheme at an institution, means a person who is eligible to be enrolled as a student in that programme or scheme by virtue of subsection (2)
 
   **year** means a period of 12 months commencing on 1 January.
 
-- **(2)** Subject to this section, a person is eligible to be enrolled as a student at any institution in a course of study or training provided by the institution if, and only if,—
+- **(2)** Subject to this section, a person is eligible to be enrolled as a student at any institution in a programme or training scheme provided by the institution if, and only if,—
 
-  - **(a)** 1 of the following subparagraphs applies:
+  - **(a)** either—
 
-    - **(i)** the person is a domestic student:
+    - **(i)** the person is a domestic student; or
 
-    - **(ii)** the person is an exempt student:
+    - **(ii)** the council of the institution consents; and
 
-    - **(iii)** the council of the institution consents; and
+  - **(b)** the person holds the minimum entry requirements for the programme or scheme as determined by the council; and
 
-  - **(b)** the person holds the minimum entry qualifications for the course determined by the council; and
-
-  - **(c)** the person has attained—
+  - **(c)** the person has attained,—
 
     - **(i)** if the institution has fixed a minimum age for enrolment at the institution, the age so fixed; and
 
-    - **(ii)** if the institution has fixed a minimum age for enrolment in the course, the age so fixed.
+    - **(ii)** if the institution has fixed a minimum age for enrolment in the programme or scheme, the age so fixed.
 
-- **(3)** Paragraphs (b) and (c) of subsection (2) do not apply to a person if—
+- **(3)** Subsection (2)﻿(b) and (c) do not apply to a person if—
 
   - **(a)** the person has attained the age of 20 years; or
 
-  - **(b)** the council of the institution is satisfied that the person is capable of undertaking the course of study or training concerned.
+  - **(b)** the council of the institution is satisfied that the person is capable of undertaking the programme or scheme concerned.
 
-- **(4)** Where an eligible person applies for enrolment in a course of study or training at an institution, the person is, subject to this section, entitled to be enrolled in that course.
+- **(4)** An eligible student who applies for enrolment in a programme or training scheme at an institution is, subject to this section, entitled to be enrolled in that programme or scheme.
 
-- **(5)** Where the council of an institution is satisfied that it is necessary to do so because of insufficiency of staff, accommodation, or equipment, the council may determine the maximum number of students who may be enrolled in a particular course of study or training at the institution in a particular year.
+- **(5)** If the council of an institution is satisfied that it is necessary to do so because of insufficiency of staff, accommodation, or equipment, the council may determine the maximum number of students who may be enrolled in a particular programme or training scheme at the institution in a particular year.
 
 - **(6)** Where—
 
-  - **(a)** the maximum number of persons who may be enrolled at an institution in a particular course in a particular year is determined by the council of the institution under subsection (5); and
+  - **(a)** the maximum number of students who may be enrolled at an institution in a particular programme or training scheme in a particular year is determined by the council of the institution under subsection (5); and
 
-  - **(b)** the number of eligible persons who apply for enrolment in that course in that year exceeds the maximum number so determined—
+  - **(b)** the number of eligible students who apply for enrolment in that programme or training scheme in that year exceeds the maximum number so determined,—
 
-  the council may, in the selection of the students to be enrolled, give preference to eligible persons who are included in a class of persons that is under-represented among the students undertaking the course.
+  the council may, in the selection of the students to be enrolled, give preference to eligible persons who are included in a class of persons that is under-represented among the students undertaking the programme or training scheme.
 
-- **(7)** The council of an institution shall not permit a foreign student to be enrolled at the institution in a course of study or training the duration of which will be or is likely to be not less than 3 months unless the course is an approved course and the institution is accredited to provide the course.
+- **(7)** The council of an institution must not permit the enrolment at the institution of an international student for all or part of a programme unless—
 
-- **(8)** The duration of a course of study or training for the purposes of subsection (7) is the period from and including the day on which the course starts to and including the day on which the course ends or is likely to end, as the case requires, irrespective of the number of days during that period on which study or training takes place or is proposed to take place.
+  - **(a)** the programme is approved by the Qualifications Authority and the institution is accredited to provide the programme; or
 
-- **(9)** Except as provided in subsection (11) or subsection (12), no foreign student other than an exempt student shall be enrolled at an institution if the student's enrolment at the institution would have the effect that a domestic student, or an exempt student, who is eligible to enrol at the institution and has applied for enrolment would not be able to be enrolled.
+  - **(b)** the programme is exempted under section 232B.
 
-- **(10)** Except as provided in subsection (11) or subsection (12), no foreign student other than an exempt student shall be enrolled in any course of study or training at an institution if the student's enrolment in that course would have the effect that a domestic student, or an exempt student, who is eligible to enrol in the course and has applied for enrolment in the course would not be able to be enrolled in it.
+- **(8)** The council of an institution must not permit the enrolment at the institution of an international student for all or part of a training scheme unless the scheme is an approved training scheme or exempted under section 232B.
 
-- **(11)** Any assisted student may be enrolled at an institution, or in a course of study or training at an institution, by agreement between the council and the chief executive of the Ministry of Foreign Affairs and Trade.
+- **(9)** Except as provided in subsection (11), no international student may be enrolled at an institution if the student's enrolment at the institution would have the effect that a domestic student who is eligible to enrol at the institution and has applied for enrolment would not be able to be enrolled.
 
-- **(12)** Notwithstanding that domestic students and exempt students may not be able to be enrolled at an institution or in a course of study or training at an institution, a foreign student who is not an exempt student may be enrolled at the institution, or in that course of study or training at the institution, if the enrolment is in a vacant place—
+- **(10)** Except as provided in subsection (11), no international student may be enrolled in any programme or training scheme at an institution if the student's enrolment in that programme or scheme would have the effect that a domestic student who is eligible to enrol in the programme or scheme and has applied for enrolment in the programme or scheme would not be able to be enrolled in it.
 
-  - **(a)** that the council of the institution established for foreign students; and
+- **(11)** Although domestic students may not be able to be enrolled at an institution or in a programme or training scheme at an institution, an international student may be enrolled at the institution, or in that programme or scheme at the institution, if the enrolment is in a vacant place—
 
-  - **(b)** whose continued availability is dependent on the fees payable by foreign students enrolled in it.
+  - **(a)** that the council of the institution established for international students; and
 
-- **(13)** Nothing in this section prevents the council of an institution from refusing to permit, or from cancelling, the enrolment of a person as a student at the institution, or in a particular course of study or training at the institution, on the ground that—
+  - **(b)** whose continued availability is dependent on the fees payable by international students enrolled in it.
+
+- **(12)** Nothing in this section prevents the council of an institution from refusing to permit, or from cancelling, the enrolment of a person as a student at the institution, or in a particular programme or scheme at the institution, on the ground that—
 
   - **(a)** the person is not of good character; or
 
@@ -68,9 +68,8 @@
 
   - **(d)** the person has made insufficient progress in the person's study or training after a reasonable trial at the institution or at another institution.
 
-- **(14)** The chief executive of an institution that provides approved courses of pre-service teacher-training shall ensure that the appropriate authorities of the institution liaise with the appropriate authorities of other institutions that provide such courses so as to establish common requirements to govern the selection of people for enrolment, and the enrolment of people, in those courses.
+- **(13)** The chief executive of an institution that provides approved programmes of pre-service teacher training must ensure that the appropriate authorities of the institution liaise with the appropriate authorities of other institutions that provide such programmes so as to establish common requirements to govern the selection of people for enrolment, and the enrolment of people, in those programmes.
 
 ## History
 
-- Section 224: added, on 1 January 1991, by section 38 of the Education Amendment Act 1990 (1990 No 60).
-- Section 224(11): amended, on 1 July 1993, pursuant to section 9(2) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 224: substituted, on 30 August 2011, by section 24 of the Education Amendment Act 2011 (2011 No 66).

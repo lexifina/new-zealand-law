@@ -4,7 +4,9 @@ The functions of the Committee are—
 
 - **(a)** to set up inter-university course approval and moderation procedures:
 
-- **(b)** to exercise in relation to universities under section 260 the powers of the Qualifications Authority under sections 255A, 258, 258A, 259, and 259A:
+- **(b)** to exercise in relation to universities in accordance with section 253A the powers of the Qualifications Authority under sections 249 to 251C, 254A(2)﻿(b), and 255:
+
+- **(ba)** to list university qualifications on the Qualifications Framework:
 
 - **(c)** to grant scholarships to students enrolled or proposing to enrol at universities out of money under its control on such terms as the Committee considers appropriate:
 
@@ -29,4 +31,5 @@ The functions of the Committee are—
 ## History
 
 - Section 241: added, on 23 July 1990, by section 41 of the Education Amendment Act 1990 (1990 No 60).
-- Section 241(b): amended, on 1 January 2003, by section 32 of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
+- Section 241(b): substituted, on 30 August 2011, by section 37 of the Education Amendment Act 2011 (2011 No 66).
+- Section 241(ba): inserted, on 30 August 2011, by section 37 of the Education Amendment Act 2011 (2011 No 66).

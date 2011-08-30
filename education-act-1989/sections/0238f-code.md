@@ -12,7 +12,7 @@
 
   - **(d)** requiring providers to review their own performance to ensure compliance with the code, and providing for the designation or appointment of an independent person or organisation to monitor the performance of providers to ensure compliance with the code:
 
-  - **(e)** establishing the IEAA to investigate and determine complaints from international students about alleged breaches of the code, after all internal grievance procedures have been exhausted, and to refer appropriate cases to the review panel; setting out rules of procedure or empowering the IEAA to regulate its own procedure; and, subject to section 238G, specifying the remedies and sanctions it may impose:
+  - **(e)** establishing the IEAA to investigate and determine complaints from international students or their authorised representatives about alleged breaches of the code, after all internal grievance procedures have been exhausted, to investigate and determine complaints from the administrator about alleged breaches of the code, and to refer appropriate cases to the review panel; setting out rules of procedure or empowering the IEAA to regulate its own procedure; and, subject to section 238G, specifying the remedies and sanctions it may impose:
 
   - **(f)** establishing the review panel to determine whether a signatory should be removed or suspended as a signatory to the code; setting out rules of procedure or empowering the review panel to regulate its own procedure; and, subject to section 238G, specifying the remedies and sanctions it may impose:
 
@@ -29,3 +29,5 @@
 ## History
 
 - Section 238F: inserted, on 25 October 2001, by section 48 of the Education Standards Act 2001 (2001 No 88).
+- Section 238F(2)﻿(e): amended, on 30 August 2011, by section 35(a) of the Education Amendment Act 2011 (2011 No 66).
+- Section 238F(2)﻿(e): amended, on 30 August 2011, by section 35(b) of the Education Amendment Act 2011 (2011 No 66).
