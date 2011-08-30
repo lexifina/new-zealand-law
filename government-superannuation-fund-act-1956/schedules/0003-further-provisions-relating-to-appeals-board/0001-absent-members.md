@@ -6,4 +6,5 @@
 
 ## History
 
-- Subclauses (1) and (2) were amended, as from 2 October 2001, by section 4(3)(a) Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the words Appeals Board for the word Board.
+- Schedule 3 clause 1(1): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 3 clause 1(2): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

@@ -8,5 +8,6 @@
 
 ## History
 
-- Sections 95A to 95D were inserted, as from 1 October 1995, by section 17 Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Subsections (1) and (2) were substituted, as from 2 October 2001, by section 19 Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 Government Superannuation Fund Amendment Act 2001, which allows the minister to enter into transitional agreements. See Part 2 of that Act as to various miscellaneous provisions.
+- Section 95D: inserted, on 1 October 1995, by section 17 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 95D(1): replaced, on 2 October 2001, by section 19 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 95D(2): replaced, on 2 October 2001, by section 19 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

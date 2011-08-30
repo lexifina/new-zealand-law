@@ -1,4 +1,4 @@
-# Schedule 4: Further provisions relating to board of government superannuation fund authority
+# Schedule 4: Further provisions relating to board of Government Superannuation Fund Authority
 
 *Made under s 15I*
 
@@ -66,11 +66,11 @@
 - [Clause 27: When member may rely on certain information and advice](0027-when-member-may-rely-on-certain-information-and-advice.md) *(repealed)*
 - [Clause 28: When clause 27 applies](0028-when-clause-27-applies.md) *(repealed)*
 
-*Procedure of board: general*
+*Procedure of board: General*
 
 - [Clause 29: Procedure generally](0029-procedure-generally.md) *(repealed)*
 
-*Procedure of board: meetings*
+*Procedure of board: Meetings*
 
 - [Clause 30: Ordinary meetings](0030-ordinary-meetings.md) *(repealed)*
 - [Clause 31: Special meetings](0031-special-meetings.md) *(repealed)*
@@ -111,4 +111,4 @@
 
 ## History
 
-- Schedule 4 was inserted, as from 2 October 2001, by section 7(3) Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Schedule 4: inserted, on 2 October 2001, by section 7(3) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

@@ -8,5 +8,5 @@
 
 ## History
 
-- Part 4 (comprising sections 72 to 74M) was substituted for the original Part 4(comprising sections 72 to 74), as from 1 January 1981, by section 2 Government Superannuation Fund Amendment Act 1980 (1980 No 163).
-- Subsection (1) was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
+- Section 74B: inserted, on 1 January 1981, by section 2 of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).
+- Section 74B(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

@@ -4,23 +4,23 @@
 
   - **(a)** a member; or
 
-  - **(b)** a person who has ceased to be a member on or after the 1st day of April 1987 but who—
+  - **(b)** a person who has ceased to be a member on or after 1 April 1987 but who—
 
-    - **(i)** is entitled to an annual retiring allowance under this Part of this Act; or
+    - **(i)** is entitled to an annual retiring allowance under this Part; or
 
-    - **(ii)** will, on attaining the age of 50, 55, or 60 years, become entitled to an annual retiring allowance under this Part of this Act.
+    - **(ii)** will, on attaining the age of 50, 55, or 60 years, become entitled to an annual retiring allowance under this Part.
 
-- **(2)** Where any person to whom this section applies dies on or after the 1st day of April 1987, whether before or after becoming entitled to an annual retiring allowance under this Part of this Act, and leaves a child or children under the age of 16 years, there shall be paid to or on behalf of every such child an allowance at the rate calculated under subsection (8) of this section until the child attains the age of 16 years.
+- **(2)** Where any person to whom this section applies dies on or after 1 April 1987, whether before or after becoming entitled to an annual retiring allowance under this Part, and leaves a child or children under the age of 16 years, there shall be paid to or on behalf of every such child an allowance at the rate calculated under subsection (8) until the child attains the age of 16 years.
 
-- **(3)** Where a child of a deceased person has attained the age of 16 years and would be entitled to an allowance under subsection (2) of this section if that child had not attained that age, the Authority may grant or continue an allowance to that child at such rate as the Authority may determine, not exceeding the rate calculated under subsection (8) of this section,—
+- **(3)** Where a child of a deceased person has attained the age of 16 years and would be entitled to an allowance under subsection (2) if that child had not attained that age, the Authority may grant or continue an allowance to that child at such rate as the Authority may determine, not exceeding the rate calculated under subsection (8),—
 
-  - **(a)** for assisting in the education of that child, up to the close of the 31st day of December of the year in which the child attains the age of 18 years:
+  - **(a)** for assisting in the education of that child, up to the close of 31 December of the year in which the child attains the age of 18 years:
 
   - **(b)** where the child has a physical or mental disability that prevents the child from earning a living, for such period as the Authority thinks fit.
 
 - **(4)** No allowance shall be paid to any child of a deceased person under this section if an allowance is already payable to that child under this section as the child of another person.
 
-- **(5)** Where an allowance is payable to any child under section 47 or section 61Q(3) of this Act and the child becomes entitled to an allowance under this section, the allowance payable under this section shall be paid, and the allowance payable under section 47 or section 61Q(3) of this Act shall cease.
+- **(5)** Where an allowance is payable to any child under section 47 or section 61Q(3) and the child becomes entitled to an allowance under this section, the allowance payable under this section shall be paid, and the allowance payable under section 47 or section 61Q(3) shall cease.
 
 - **(6)** Any money payable out of the Parliamentary Superannuation Account under this section to or on behalf of a child of a deceased person may, at the discretion of the Authority, be—
 
@@ -34,7 +34,9 @@
 
 - **(8)** The rate of the allowance payable each year to or on behalf of any child under this section shall be—
 
-  $1,000 x A --- B
+|  | $1,000 × | A |  |
+| --- | --- | --- | --- |
+|  | B |  |  |
 
   where—
 
@@ -44,10 +46,11 @@
 
 ## History
 
-- Part 6, comprising sections 82 to 88, was substituted, as from 1 April 1987, by section 2 Government Superannuation Fund Amendment Act 1987 (1987 No 187).
-- Subsection (1)(b)(ii) was amended, as from 8 May 1992, by section 9 Government Superannuation Fund Amendment Act 1992 (1992 No 40) by substituting the figure 50 for the figure 45.
-- Subsections (3) and (6) were amended, as from 1 October 1995, by section 30 Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word Superintendent for the word Board.
-- Subsections (3) and (6) were amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
-- Subsection (6)(c) was amended, as from 1 March 2002, by section 170(1) Public Trust Act 2001 (2001 No 100) by substituting the words Public Trust for the words the Public Trustee. *See* clause 2 Public Trust Act Commencement Order 2002 (SR 2002/11).
-- Subsection (7) was amended, as from 1 October 1995, by section 30 Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word Superintendent for the word Board.
-- Subsection (7) was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
+- Section 86E: inserted (with effect on 1 April 1987), on 29 October 1987, by section 2 of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
+- Section 86E(1)(b)(ii): amended, on 8 May 1992, by section 9 of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).
+- Section 86E(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 86E(3)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 86E(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 86E(6)(b): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 86E(6)(c): amended, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 86E(7): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

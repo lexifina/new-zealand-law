@@ -12,4 +12,4 @@ The board may delegate any of the functions or powers of the board or the Author
 
 ## History
 
-- Clause 39 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Schedule 4 clause 39: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -1,6 +1,6 @@
 # Section 82: Interpretation
 
-- **(1)** In this Part of this Act, unless the context otherwise requires,—
+- **(1)** In this Part, unless the context otherwise requires,—
 
   **member** means a member of the House of Representatives; and includes any person who is for the time being receiving a salary fixed by a determination made under section 16 of the Civil List Act 1979
 
@@ -8,15 +8,14 @@
 
   **salary**, in relation to a member, means the salary payable to that member under the Civil List Act 1979
 
-  **year** means a period of 12 months ending with the 31st day of December.
+  **year** means a period of 12 months ending with 31 December.
 
-- **(2)** For the purpose of computing the length of any period of service of any person as a member for the purposes of this Part of this Act,—
+- **(2)** For the purpose of computing the length of any period of service of any person as a member for the purposes of this Part,—
 
-  - **(a)** where any period of such service has commenced or ended before the 1st day of July in any year, it shall be deemed to have commenced or ended, as the case may be, at the beginning of that year:
+  - **(a)** where any period of such service has commenced or ended before 1 July in any year, it shall be deemed to have commenced or ended, as the case may be, at the beginning of that year:
 
-  - **(b)** where any period of such service has commenced or ended on or after the 1st day of July in any year, it shall be deemed to have commenced or ended, as the case may be, at the end of that year.
+  - **(b)** where any period of such service has commenced or ended on or after 1 July in any year, it shall be deemed to have commenced or ended, as the case may be, at the end of that year.
 
 ## History
 
-- Subsection (1) of the original section 82 was amended, as from 1 December 1961, by section 7 Superannuation Amendment Act 1961 (1961 No 111) by adding to the definition of the term member the words and includes any person who is for the time being receiving the salary of the Prime Minister or any other Minister of the Crown, or of a Parliamentary Under-Secretary, or of the Speaker or Chairman of Committees, or of the Leader or Deputy Leader of the Official Opposition, or of a Member of the House of Representatives.
-- Part 6, comprising sections 82 to 88, was substituted, as from 1 April 1987, by section 2 Government Superannuation Fund Amendment Act 1987 (1987 No 187).
+- Section 82: replaced (with effect on 1 April 1987), on 29 October 1987, by section 2 of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).

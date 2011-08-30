@@ -14,7 +14,6 @@
 
 ## History
 
-- Sections 15A to 15O were inserted, as from 2 October 2001, by section 7(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
-- Section 15D(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Subsection (2) was amended, as from 1 April 2005, by section YA 2 Income Tax Act 2004 (2004 No 35) by substituting the words Income Tax Act 2004 for the words Income Tax Act 1994.
-- Subsection (3) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words in accordance with section 112 of the Crown Entities Act 2004 after the words if the Minister so directs.
+- Section 15D: inserted, on 2 October 2001, by section 7(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 15D(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 15D(3): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

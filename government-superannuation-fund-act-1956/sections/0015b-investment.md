@@ -30,8 +30,10 @@
 
 ## History
 
-- Sections 15A to 15O were inserted, as from 2 October 2001, by section 7(1) Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
-- The heading to section 15B was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsections (1) to (3) were repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (5)(a) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words Crown entity before the word subsidiary.
-- Subsection (8) was inserted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Section 15B: inserted, on 2 October 2001, by section 7(1) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 15B heading: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15B(1): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15B(2): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15B(3): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15B(5)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 15B(8): inserted, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

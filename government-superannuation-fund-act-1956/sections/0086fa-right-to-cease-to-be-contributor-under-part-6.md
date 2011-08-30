@@ -1,6 +1,6 @@
 # Section 86FA: Right to cease to be contributor under Part 6
 
-Any contributor under this Part of this Act may, subject to regulations made under section 97 of this Act, elect to cease to be a contributor to the Parliamentary Superannuation Account and—
+Any contributor under this Part may, subject to regulations made under section 97, elect to cease to be a contributor to the Parliamentary Superannuation Account and—
 
 - **(a)** to leave the contributor's contributions in the Account and to receive—
 
@@ -14,4 +14,4 @@ Any contributor under this Part of this Act may, subject to regulations made und
 
 ## History
 
-- Section 86FA was inserted, as from 1 October 1995, by section 14 Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 86FA: inserted, on 1 October 1995, by section 14 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).

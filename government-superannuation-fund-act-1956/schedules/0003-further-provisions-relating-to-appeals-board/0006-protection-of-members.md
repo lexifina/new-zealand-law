@@ -4,4 +4,4 @@ No member of the Appeals Board who does any act in pursuance or intended pursuan
 
 ## History
 
-- Clause 6 was amended, as from 2 October 2001, by section 4(3)(a) Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the words Appeals Board for the word Board.
+- Schedule 3 clause 6: amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

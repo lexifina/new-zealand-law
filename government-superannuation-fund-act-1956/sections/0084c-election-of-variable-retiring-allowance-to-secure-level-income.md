@@ -2,7 +2,7 @@
 
 - **(1)** Subject to the provisions of this section, any person who becomes entitled to an annual retiring allowance payable out of the Parliamentary Superannuation Account may, with the consent of the Authority and within the time and in the manner prescribed by this section, elect to surrender from any specified date a specified portion of the annual retiring allowance which, but for that person's election that person would be entitled to receive from the Parliamentary Superannuation Account on ceasing to be a member, in order to provide for payment to that person from that Account of an increased annual retiring allowance up to that specified date.
 
-- **(2)** An election under this section may be for one reduction of the actual annual retiring allowance from one specified date or for successive reductions from 2 or more specified dates.
+- **(2)** An election under this section may be for 1 reduction of the actual annual retiring allowance from 1 specified date or for successive reductions from 2 or more specified dates.
 
 - **(3)** The maximum amount or proportion of the annual retiring allowance that any person who becomes entitled to an annual retiring allowance payable out of the Parliamentary Superannuation Account may surrender on making an election under this section shall be determined by the Authority.
 
@@ -16,6 +16,9 @@
 
 ## History
 
-- Part 6, comprising sections 82 to 88, was substituted, as from 1 April 1987, by section 2 Government Superannuation Fund Amendment Act 1987 (1987 No 187).
-- Subsections (1), and (3) to (5) were amended, as from 1 October 1995, by section 30 Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word Superintendent for the word Board.
-- Section 84C was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
+- Section 84C: inserted (with effect on 1 April 1987), on 29 October 1987, by section 2 of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
+- Section 84C(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 84C(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 84C(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 84C(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 84C(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

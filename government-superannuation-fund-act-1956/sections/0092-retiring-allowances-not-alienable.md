@@ -8,7 +8,6 @@
 
 ## History
 
-- Subsection (3) was inserted, as from 25 December 1986, by section 29 Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Subsection (3) was substituted, as from 1 April 1987, by section 6(1) Government Superannuation Fund Amendment Act 1987 (1987 No 187).
-- Subsection (3) was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47), by substituting the word Authority for the word Superintendent.
-- Subsection (3) was amended, as from 1 February 2002, by section 64(2) Property (Relationships) Amendment Act 2001 (2001 No 5) by substituting the expression Part 6 of the Property (Relationships) Act 1976 for the expression section 21 of the Matrimonial Property Act 1976.
+- Section 92(3): replaced (with effect on 1 April 1987), on 29 October 1987, by section 6(1) of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).
+- Section 92(3): amended, on 1 February 2002, by section 64(2) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 92(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

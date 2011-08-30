@@ -16,7 +16,7 @@
 
   the question shall be determined by the Authority.
 
-- **(2)** The Authority, in his or her discretion, may refuse any application for consent under this Act, or may grant any such application either wholly or partly and either unconditionally or upon or subject to such conditions as the Authority thinks fit, including conditions—
+- **(2)** The Authority, in its discretion, may refuse any application for consent under this Act, or may grant any such application either wholly or partly and either unconditionally or upon or subject to such conditions as the Authority thinks fit, including conditions—
 
   - **(a)** fixing or limiting the period or periods in respect of which a contributor is to be permitted to contribute to the Fund:
 
@@ -30,5 +30,9 @@
 
 ## History
 
-- Sections 18 to 19I were inserted, as from 1 October 1995, by section 4 Government Superannuation Fund Amendment Act 1995 (1995 No 28). *See* also section 24 of that Act for the transitional provisions.
-- Section 19E was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
+- Section 19E: inserted, on 1 October 1995, by section 4 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 19E heading: amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 19E(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 19E(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 19E(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 19E(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

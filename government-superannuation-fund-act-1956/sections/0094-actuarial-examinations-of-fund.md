@@ -26,7 +26,8 @@
 
 ## History
 
-- Section 94 was substituted, as from 1 October 1995, by section 16 Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 94(1): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 94(2): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Section 94(3): substituted, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 94: replaced, on 1 October 1995, by section 16 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 94(1): replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 94(2): replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 94(3): replaced, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 94(4): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

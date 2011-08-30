@@ -4,7 +4,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - **(a)**
 
-- **(b)** prescribing, for the purposes of all or any of sections 28(1)(b), 61R(1)(b), 71JA, 81OA, 86FA, and 88HA of this Act,—
+- **(b)** prescribing, for the purposes of all or any of sections 28(1)(b), 61R(1)(b), 71JA, 81OA, 86FA, and 88HA,—
 
   - **(i)** terms and conditions in relation to any election under any of those sections:
 
@@ -36,8 +36,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 ## History
 
-- Subsection (2)(ba) and (bb) were inserted, as from 1 August 1990, by section 13 Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
-- Section 97 was substituted, as from 1 October 1995, by section 18 Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Paragraph (a) was repealed, as from 2 October 2001, by section 20 Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Paragraph (ba) was inserted, as from 17 May 2005, by section 4 Government Superannuation Fund Amendment Act (No 2) 2005 (2005 No 55).
-- Paragraphs (c) and (d) were substituted, as from 2 October 2001, by section 20 Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 Government Superannuation Fund Amendment Act 2001, which allows the minister to enter into transitional agreements. See Part 2 of that Act as to various miscellaneous provisions.
+- Section 97: replaced, on 1 October 1995, by section 18 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 97(a): repealed, on 2 October 2001, by section 20 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 97(ba): inserted, on 17 May 2005, by section 4 of the Government Superannuation Fund Amendment Act (No 2) 2005 (2005 No 55).
+- Section 97(c): replaced, on 2 October 2001, by section 20 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 97(d): replaced, on 2 October 2001, by section 20 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

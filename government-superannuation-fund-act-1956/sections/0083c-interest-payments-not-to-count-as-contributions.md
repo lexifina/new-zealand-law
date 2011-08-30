@@ -4,4 +4,4 @@ Where any person is required or permitted to make payments to the Parliamentary 
 
 ## History
 
-- Part 6, comprising sections 82 to 88, was substituted, as from 1 April 1987, by section 2 Government Superannuation Fund Amendment Act 1987 (1987 No 187).
+- Section 83C: inserted (with effect on 1 April 1987), on 29 October 1987, by section 2 of the Government Superannuation Fund Amendment Act 1987 (1987 No 187).

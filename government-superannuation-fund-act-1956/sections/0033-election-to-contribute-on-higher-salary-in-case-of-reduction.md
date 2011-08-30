@@ -10,13 +10,11 @@
 
 ## History
 
-- Subsection (1) was amended, as from 22 October 1959, by section 8(1) Government Superannuation Fund Amendment Act 1959 (1959 No 85) by substituting the words his controlling authority immediately following the date of the reduction for the words the controlling authority.
-- Subsection (1) was amended, as from 1 October 1995, by section 30 Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word Superintendent for the word Board.
-- Subsection (1) was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
-- Subsection (1A) was inserted, as from 29 March 1985, by section 8 Government Superannuation Fund Amendment Act 1985 (1985 No 62).
+- Section 33(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 33(1): amended, on 22 October 1959, by section 8(1) of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
+- Section 33(1A): inserted, on 29 March 1985, by section 8 of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).
 - Section 33(1A): amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
-- Subsection (1A) was amended, as from 1 October 1995, by section 30 Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word Superintendent for the word Board.
-- Subsection (1A) was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
-- Subsections (2) and (3) were inserted, as from 22 October 1959, by section 8(2) Government Superannuation Fund Amendment Act 1959 (1959 No 85).
-- Subsection (3) was amended, as from 1 October 1995, by section 30 Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word Superintendent for the word Board.
-- Subsection (3) was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
+- Section 33(1A): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 33(2): inserted, on 22 October 1959, by section 8(2) of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
+- Section 33(3): inserted, on 22 October 1959, by section 8(2) of the Government Superannuation Fund Amendment Act 1959 (1959 No 85).
+- Section 33(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

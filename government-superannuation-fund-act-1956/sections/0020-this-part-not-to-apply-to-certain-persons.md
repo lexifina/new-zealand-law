@@ -1,27 +1,25 @@
 # Section 20: This Part not to apply to certain persons
 
-The provisions of this Part of this Act shall not apply to the following persons:
+The provisions of this Part shall not apply to the following persons:
 
-- **(a)** members of Parliament or Ministers of the Crown, except as provided in Part 6 of this Act:
+- **(a)** members of the Parliament of New Zealand or Ministers of the Crown, except as provided in Part 6:
 
-- **(b)** judges and the Solicitor-General except as provided in Part 4 and Part 5 of this Act:
+- **(b)** Judges and the Solicitor-General except as provided in Part 4 and Part 5:
 
 - **(c)**
 
-- **(d)** members of the regular forces except as provided in Parts 3 and 3A of this Act:
+- **(d)** members of the regular forces except as provided in Parts 3 and 3A:
 
 - **(e)** persons entitled under any other Act to receive pensions on retirement from the Government service:
 
 - **(f)** persons remunerated by fees or commission and not by wages or salary:
 
-- **(g)** persons contributing under Part 2A of this Act, except as provided in that part of this Act.
+- **(g)** persons contributing under Part 2A, except as provided in that Part.
 
 ## History
 
-- Paragraph (a) was amended, as from 1 January 1987, by section 29(2) Constitution Act 1986 (1986 No 114) by substituting the word Parliament for the words the General Assembly.
-- Paragraph (b) was substituted, as from 1 November 1976, by section 36(1) Government Superannuation Fund Amendment Act 1976 (1976 No 30).
-- Paragraph (b) was amended, as from 17 April 1978, by section 6(2) Industrial Relations Amendment Act 1977 (1977 No 108) by substituting the word Arbitration for the word Industrial.
-- Paragraph (b) was substituted, as from 1 January 1981, by section 6(1) Government Superannuation Fund Amendment Act 1980 (1980 No 163).
-- Paragraph (c) was repealed, as from 1 January 1981, by section 6(1) Government Superannuation Fund Amendment Act 1980 (1980 No 163).
-- Paragraph (d) was substituted, as from 25 December 1986, by section 6 Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Paragraph (g) was inserted, as from 29 March 1985, by section 3 Government Superannuation Fund Amendment Act 1985 (1985 No 62).
+- Section 20(a): amended, on 1 January 1987, pursuant to section 29(2) of the Constitution Act 1986 (1986 No 114).
+- Section 20(b): replaced, on 1 January 1981, by section 6(1) of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).
+- Section 20(c): repealed, on 1 January 1981, by section 6(1) of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).
+- Section 20(d): replaced, on 25 December 1986, by section 6 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 20(g): inserted, on 29 March 1985, by section 3 of the Government Superannuation Fund Amendment Act 1985 (1985 No 62).

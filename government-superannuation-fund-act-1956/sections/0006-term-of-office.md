@@ -1,6 +1,6 @@
 # Section 6: Term of office
 
-- **(1)** Subject to subsections (2) and (3) of this section, each member of the Appeals Board—
+- **(1)** Subject to subsections (2) and (3), each member of the Appeals Board—
 
   - **(a)** shall be appointed for a term not exceeding 3 years; and
 
@@ -12,5 +12,7 @@
 
 ## History
 
-- Sections 3 to 12 were substituted, as from 1 October 1995, by section 3(1) Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Section 6 was amended, as from 2 October 2001, by section 4(3)(a) Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the words Appeals Board for the word Board.
+- Section 6: replaced, on 1 October 1995, by section 3(1) of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 6(1): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 6(2): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 6(3): amended, on 2 October 2001, by section 4(3)(a) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

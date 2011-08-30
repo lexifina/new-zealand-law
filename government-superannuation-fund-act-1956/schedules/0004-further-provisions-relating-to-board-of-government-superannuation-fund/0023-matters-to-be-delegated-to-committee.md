@@ -12,4 +12,4 @@
 
 ## History
 
-- Clause 23 was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by substituting the words section 66 of the Crown Entities Act 2004 for the expression clause 22.
+- Schedule 4 clause 23(1): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

@@ -8,8 +8,8 @@ Every Judge who—
 
 - **(c)** satisfies the Governor-General in Council that he or she has become incapable of performing the duties of his or her office by reason of any permanent infirmity or other cause, and resigns his or her office,—
 
-shall be entitled to a retiring allowance in proportion to the amount of his or her salary at the time of retiring or resigning, computed in accordance with the provisions of section 81I of this Act.
+shall be entitled to a retiring allowance in proportion to the amount of his or her salary at the time of retiring or resigning, computed in accordance with the provisions of section 81I.
 
 ## History
 
-- Part 5A, comprising sections 81A to 81W, was inserted, as from 1 April 1988, by section 4 Government Superannuation Fund Amendment Act 1989 (1989 No 23).
+- Section 81H: inserted (with effect on 1 April 1988), on 8 May 1989, by section 4 of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).

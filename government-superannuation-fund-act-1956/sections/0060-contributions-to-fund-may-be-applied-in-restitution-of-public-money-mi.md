@@ -4,9 +4,9 @@
 
 - **(2)** If the Minister is satisfied that any such money is not required for any of the aforesaid purposes, he may direct that it be applied in whole or in part in restitution of the amount or value of the money or stores misappropriated or stolen.
 
-- **(3)** Every direction under this section shall be given effect to, notwithstanding anything to the contrary in section 92 of this Act.
+- **(3)** Every direction under this section shall be given effect to, notwithstanding anything to the contrary in section 92.
 
 ## History
 
-- Subsection (1) has been amended by substituting the Family Proceedings Act 1980 for the repealed Destitute Persons Act 1910.
-- Subsection (1) was amended, as from 26 April 2005, by section 8 Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words spouse or partner for the word wife.
+- Section 60(1): amended, on 26 April 2005, by section 8 of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 60(1): amended, on 1 October 1981, pursuant to section 189(3) of the Family Proceedings Act 1980 (1980 No 94).

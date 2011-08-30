@@ -1,6 +1,6 @@
 # Section 2C: Superannuation rights of certain former employees of Tokelau Public Service
 
-- **(1)** The Governor-General may from time to time, by Order in Council.—
+- **(1)** The Governor-General may from time to time, by Order in Council,—
 
   - **(a)** recognise as a public sector employer for the purposes of this Act any body, institution, or office, in Tokelau:
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- A second section 2C was inserted, as from 1 July 2001, by section 4 Tokelau Amendment Act 1999 (1999 No 49). *See* the Tokelau (Employer for Tokelau Public Service) Order 2001 (SR 2001/98), which had the effect of bringing sections 3 to 5 Tokelau Amendment Act 1999 into force.
+- Section 2C: inserted, on 1 July 2001, by section 4 of the Tokelau Amendment Act 1999 (1999 No 49).

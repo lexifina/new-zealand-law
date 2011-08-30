@@ -14,11 +14,11 @@
 
 - **(2)** In no case shall the retiring allowance computed under this section exceed two-thirds of the annual salary of the Judge at the date of his retirement or resignation.
 
-- **(3)** Subject to subsection (2) of this section and to sections 74F and 74G of this Act, the retiring allowance of a Judge shall be computed so that for each year of judicial service the Judge shall be entitled to receive the following proportions of his salary at the date of his retirement or resignation:
+- **(3)** Subject to subsection (2) and to sections 74F and 74G, the retiring allowance of a Judge shall be computed so that for each year of judicial service the Judge shall be entitled to receive the following proportions of his salary at the date of his retirement or resignation:
 
   - **(a)** where the Judge was under 42 years of age at the date of his first appointment, one thirty-third part of that salary for each year of judicial service and a proportionate part of that fraction of that salary for each part of a year of judicial service:
 
-  - **(b)** where the Judge was 42 years of age or over but under 50 years of age at the date of his first appointment, one thirtieth part of that salary for each year of judicial service and a proportionate part of that fraction of that salary for each part of a year of judicial service:
+  - **(b)** where the Judge was 42 years of age or over but under 50 years of age at the date of his first appointment, one-thirtieth part of that salary for each year of judicial service and a proportionate part of that fraction of that salary for each part of a year of judicial service:
 
   - **(c)** where the Judge was 50 years of age or over but under 54 years of age at the date of his first appointment, one twenty-seventh part of that salary for each year of judicial service and a proportionate part of that fraction of that salary for each part of a year of judicial service:
 
@@ -26,4 +26,4 @@
 
 ## History
 
-- Part 4 (comprising sections 72 to 74M) was substituted for the original Part 4(comprising sections 72 to 74), as from 1 January 1981, by section 2 Government Superannuation Fund Amendment Act 1980 (1980 No 163).
+- Section 74E: inserted, on 1 January 1981, by section 2 of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).

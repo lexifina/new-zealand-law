@@ -1,16 +1,16 @@
 # Section 88S: Entitlement to retiring allowance
 
-- **(1)** Every contributor to the Fund under this Part of this Act to whom this section applies who ceases to be employed in the Prisons Service, shall, subject to this Part of this Act, thereafter be entitled to receive an annual retiring allowance calculated under section 88T of this Act.
+- **(1)** Every contributor to the Fund under this Part to whom this section applies who ceases to be employed in the prisons service, shall, subject to this Part, thereafter be entitled to receive an annual retiring allowance calculated under section 88T.
 
-- **(2)** This section applies to all contributors under this Part of this Act who have attained the age of 58 years.
+- **(2)** This section applies to all contributors under this Part who have attained the age of 58 years.
 
-- **(3)** This section also applies to all contributors under this Part of this Act—
+- **(3)** This section also applies to all contributors under this Part—
 
-  - **(a)** who have made an election under section 61S(1)(d) of this Act (as applied by section 88Z of this Act) to receive a retiring allowance; or
+  - **(a)** who have made an election under section 61S(1)(d) (as applied by section 88Z) to receive a retiring allowance; or
 
-  - **(b)** who have made an initial election under section 61S(1)(d) of this Act and who die before making the further election provided for in that paragraph or before the date specified in that further election.
+  - **(b)** who have made an initial election under section 61S(1)(d) and who die before making the further election provided for in that paragraph or before the date specified in that further election.
 
-- **(4)** This section also applies to all contributors under this Part of this Act—
+- **(4)** This section also applies to all contributors under this Part—
 
   - **(a)** who have attained the age of 50 years; and
 
@@ -22,5 +22,5 @@
 
 ## History
 
-- Part 6B, comprising sections 88N to 88Z, was inserted, as from 25 December 1986, by section 23 Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Subsection (4) was amended, as from 19 December 1989, by section 33(1) State Sector Amendment Act (No 2) 1989 (1989 No 136) by substituting the reference to State Services Commissioner for a reference to the State Services Commission.
+- Section 88S: inserted, on 25 December 1986, by section 23 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 88S(4)(d): amended, on 19 December 1989, pursuant to section 33(1) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).

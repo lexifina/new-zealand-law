@@ -6,21 +6,13 @@
 
   **partner**, in relation to a contributor, means the person who was the contributor's civil union partner or de facto partner on the date of an election made by the contributor under this section
 
-> partner: this definition was inserted, as from 26 April 2005, by section 7(2) Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-
   **spouse**, in relation to a contributor, means the person who was the contributor's spouse on the date of an election made by the contributor under this section.
-
-> spouse: this definition was inserted, as from 26 April 2005, by section 7(2) Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-
-  **Widow**
-
-> Widow: this definition was repealed, as from 26 April 2005, by section 7(2) Government Superannuation Fund Amendment Act 2005 (2005 No 10).
 
 - **(2)**
 
 - **(3)** Subject to the provisions of this section, any contributor may, within the time and in the manner prescribed by this section, elect to surrender a specified portion of the retiring allowance which, but for his election, he would be entitled to receive from the Fund on his retirement, in order to provide for payment from the Fund to his spouse, partner, or approved dependant, after his death, of an annual allowance of an amount to be determined by the Authority:
 
-  Provided that in no case shall an annual allowance be granted to a spouse, partner, or approved dependant pursuant to an election under this section of an amount that, together with any annuity or allowance that the spouse, partner, or approved dependant is otherwise entitled to receive from the Fund by virtue of the relationship to the contributor, would exceed the rate of the reduced retiring allowance payable to the contributor pursuant to the election.
+  provided that in no case shall an annual allowance be granted to a spouse, partner, or approved dependant pursuant to an election under this section of an amount that, together with any annuity or allowance that the spouse, partner, or approved dependant is otherwise entitled to receive from the Fund by virtue of the relationship to the contributor, would exceed the rate of the reduced retiring allowance payable to the contributor pursuant to the election.
 
 - **(4)** An election by a contributor to surrender portion of his retiring allowance in accordance with this section may be—
 
@@ -28,7 +20,7 @@
 
   - **(b)** a contingent election to surrender portion of the retiring allowance in the event of the contributor surviving the spouse, partner, or approved dependant:
 
-  - **(c)** an absolute election, in accordance with paragraph (a) of this subsection, combined with a contingent election to surrender a further portion of the retiring allowance in the event of the contributor surviving the spouse, partner, or approved dependant.
+  - **(c)** an absolute election, in accordance with paragraph (a), combined with a contingent election to surrender a further portion of the retiring allowance in the event of the contributor surviving the spouse, partner, or approved dependant.
 
 - **(5)** The maximum amount or proportion of his retiring allowance that any contributor may surrender on making an election under this section may be fixed by regulations, and if not so fixed, may be determined by the Authority.
 
@@ -42,7 +34,7 @@
 
   - **(a)** the right of his spouse or partner to receive a refund in respect of his contributions to the Fund shall be deemed to have ceased and determined:
 
-  - **(b)** the right of his personal representatives to receive a refund in respect of his contributions to the Fund shall be deemed to have ceased and determined, except as otherwise provided in paragraph (c) of this subsection:
+  - **(b)** the right of his personal representatives to receive a refund in respect of his contributions to the Fund shall be deemed to have ceased and determined, except as otherwise provided in paragraph (c):
 
   - **(c)** on the death of the contributor or on the death of the spouse or partner or approved dependant, whichever is the later, the amount of the contributions of the contributor to the Fund, less any sums which the contributor has received out of the Fund in his lifetime, and less the amount of any annual allowance paid to the spouse or partner or approved dependant under this section, and less any sums which have been paid or may become payable in the future out of the Fund to or on behalf of any child or children of the contributor, shall be paid to the personal representatives of the deceased contributor in trust for the persons entitled thereto under his will or under the statutes relating to the distribution of intestates' estates, as the case may be.
 
@@ -52,27 +44,37 @@
 
 - **(11A)** Despite subsection (11), if the contributor marries or enters into a civil union or a de facto relationship while in receipt of a retiring allowance, he or she may make an election under this section in favour of his or her spouse or partner at any time within 3 months after the date on which he or she marries or enters into the civil union or the de facto relationship.
 
-- **(12)** Notwithstanding anything in subsection (11) of this section, but subject to the provisions of this subsection, any contributor who, by reason of age or length of service, is at any time entitled to retire on a retiring allowance or to give notice of his intention so to retire may, on production to the Authority of satisfactory medical evidence as to his health, make an election under this section at any time before his retirement.
+- **(12)** Notwithstanding anything in subsection (11), but subject to the provisions of this subsection, any contributor who, by reason of age or length of service, is at any time entitled to retire on a retiring allowance or to give notice of his intention so to retire may, on production to the Authority of satisfactory medical evidence as to his health, make an election under this section at any time before his retirement.
   No election shall be made under this subsection except with the concurrence of the controlling authority.
   Any election made under this subsection shall take effect on the retirement of the contributor, who shall not, on his retirement, be required to furnish any further medical evidence as to his health.
 
-- **(13)** An election made by a contributor under subsection (12) of this section shall not be revocable.
+- **(13)** An election made by a contributor under subsection (12) shall not be revocable.
   In the event of the death of any such contributor before he has become entitled to a retiring allowance, his election shall operate in favour of the spouse or partner or approved dependant as if the contributor had been in receipt of a retiring allowance at the date of his death.
 
 - **(14)**
 
 ## History
 
-- The heading was amended, as from 26 April 2005, by section 7(1) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words surviving spouses, partners, for the word widows. The heading previously read Annual allowances to widows or approved dependants in consideration of election to accept reduced retiring allowances.
-- Subsections (1), (3), (5), (6), 10, and (12) were amended, as from 1 October 1995, by section 30 Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word Superintendent for the word Board.
-- Subsections (1), (3), (5), (6), 10, and (12) were amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
-- Subsection (2) was repealed, as from 26 April 2005, by section 7(3) Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Subsection (3) was amended, as from 26 April 2005, by section 7(4) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words spouse, partner, for the word widow.
-- Subsection (4) was amended, as from 26 April 2005, by section 7(5) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words spouse, partner, for the word widow in both places where it appears.
-- Subsection (7) was amended, as from 26 April 2005, by section 7(6) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words spouse or partner for the word widow.
-- Subsection (8) was amended, as from 26 April 2005, by section 7(6) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words spouse or partner for the word widow.
-- Subsection (9) was amended, as from 26 April 2005, by section 7(6) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words spouse or partner for the word widow wherever it appears.
-- The proviso to subsection (11) was repealed, as from 26 April 2005, by section 7(7) Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Subsection (11A) was inserted, as from 26 April 2005, by section 7(8) Government Superannuation Fund Amendment Act 2005 (2005 No 10).
-- Subsection (13) was amended, as from 26 April 2005, by section 7(6) Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words spouse or partner for the word widow.
-- Subsection (14) was repealed, as from 15 October 1959, by section 2(3) Estate and Gift Duties Amendment Act 1959 (1959 No 43).
+- Section 48 heading: amended, on 26 April 2005, by section 7(1) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(1) *approved dependant*: amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 48(1) *partner*: inserted, on 26 April 2005, by section 7(2) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(1) *spouse*: inserted, on 26 April 2005, by section 7(2) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(1) *widow*: repealed, on 26 April 2005, by section 7(2) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(2): repealed, on 26 April 2005, by section 7(3) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(3): amended, on 26 April 2005, by section 7(4) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 48(3) proviso: amended, on 26 April 2005, by section 7(4) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(4)(b): amended, on 26 April 2005, by section 7(5) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(4)(c): amended, on 26 April 2005, by section 7(5) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(5): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 48(6): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 48(7): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(8): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(9)(a): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(9)(c): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(10): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 48(11) proviso: repealed, on 26 April 2005, by section 7(7) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(11A): inserted, on 26 April 2005, by section 7(8) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(12): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 48(13): amended, on 26 April 2005, by section 7(6) of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 48(14): repealed, on 15 October 1959, by section 2(3) of the Estate and Gift Duties Amendment Act 1959 (1959 No 43).

@@ -32,13 +32,8 @@
 
     - **(b)** the date on which a period of 20 years of service as a member was completed,—
 
-    precedes the 1st day of October 1999.
+    precedes 1 October 1999.
 
 ## History
 
-- The original section 84 was amended, as from 1 December 1961, by section 9(a) Superannuation Amendment Act 1961 (1961 No 111) by inserting, after the words nineteen hundred and forty-seven the words and before the passing of the Superannuation Amendment Act 1961.
-- The original section 84 was amended, as from 1 December 1961, by section 9(b) Superannuation Amendment Act 1961 (1961 No 111) by substituting the words until he dies or again becomes a member for the words for the rest of his life.
-- Subsections (2) to (4) were inserted, as from 1 December 1961, by section 9(b) Superannuation Amendment Act 1961 (1961 No 111).
-- Part 6, comprising sections 82 to 88, was substituted, as from 1 April 1987, by section 2 Government Superannuation Fund Amendment Act 1987 (1987 No 187).
-- Subsection (3) of the previous section 84 was substituted, and subsection (4) was inserted, as from 1 April 1990, by section 22 Government Superannuation Fund Amendment Act 1990 (1990 No 30).
-- Section 84 was substituted, as from 8 May 1992, by section 3(1) Government Superannuation Fund Amendment Act 1992 (1992 No 40).
+- Section 84: replaced, on 8 May 1992, by section 3(1) of the Government Superannuation Fund Amendment Act 1992 (1992 No 40).

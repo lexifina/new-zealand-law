@@ -1,11 +1,11 @@
 # Section 88V: Benefits on death of contributor
 
-Sections 61M, 61N, 61O, and 61Q of this Act shall apply in respect of contributors under this Part of this Act as if—
+Sections 61M, 61N, 61O, and 61Q shall apply in respect of contributors under this Part as if—
 
-- **(a)** the references in those sections to Government service included the Prisons Service:
+- **(a)** the references in those sections to Government service included the prisons service:
 
-- **(b)** the reference in section 61N(1)(b) to section 61T(2) were a reference to section 88Z of this Act.
+- **(b)** the reference in section 61N(1)(b) to section 61T(2) were a reference to section 88Z.
 
 ## History
 
-- Part 6B, comprising sections 88N to 88Z, was inserted, as from 25 December 1986, by section 23 Government Superannuation Fund Amendment Act 1986 (1986 No 132).
+- Section 88V: inserted, on 25 December 1986, by section 23 of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).

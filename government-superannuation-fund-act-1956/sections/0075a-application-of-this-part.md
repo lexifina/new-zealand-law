@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 75A was inserted, as from 1 January 1981, by section 3 Government Superannuation Fund Amendment Act 1980 (1980 No 163), and repealed, as from 1 April 1988, by section 3 Government Superannuation Fund Amendment Act 1989 (1989 No 23).
+- Section 75A: repealed (with effect on 1 April 1988), on 8 May 1989, by section 3 of the Government Superannuation Fund Amendment Act 1989 (1989 No 23).

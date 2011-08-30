@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 22BA was inserted, as from 25 December 1986, by section 7 Government Superannuation Fund Amendment Act 1986 (1986 No 132), and repealed, as from 1 August 1990, by section 4(1) Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
+- Section 22BA: repealed, on 1 August 1990, by section 4(1) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).

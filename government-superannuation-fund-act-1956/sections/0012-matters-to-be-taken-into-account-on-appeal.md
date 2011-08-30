@@ -10,5 +10,4 @@
 
 ## History
 
-- Sections 3 to 12 were substituted, as from 1 October 1995, by section 3(1) Government Superannuation Fund Amendment Act 1995 (1995 No 28)
-- Section 12 was substituted, as from 2 October 2001, by section 6 Government Superannuation Fund Amendment Act 2001 (2001 No 47). *See* section 2(3) and 2(4) of that Act for transitional provisions relating to the period between 21 August 2001 (the date the Government Superannuation Fund Amendment Act 2001 was assented) and 2 October 2001. *See* section 28 of that Act, which allows the Minister to enter into transitional agreements. *See* Part 2 of that Act as to various miscellaneous provisions.
+- Section 12: replaced, on 2 October 2001, by section 6 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

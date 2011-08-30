@@ -4,11 +4,13 @@
 
 - **(2)** Any increase granted under this section may commence at the time of the contributor's retirement or death or at any time thereafter, and may be granted for a specified period or otherwise as the Authority thinks fit; and every such increase may be varied or cancelled by the Authority at any time.
 
-- **(3)** In considering any application for any increase under this section the Authority shall take into consideration any amount paid by way of compensation, damages, pension or compassionate allowance out of the Public Account or from any other source in respect of the death or disablement of the contributor.
+- **(3)** In considering any application for any increase under this section the Authority shall take into consideration any amount paid by way of compensation, damages, pension or compassionate allowance out of a Crown Bank Account or from any other source in respect of the death or disablement of the contributor.
 
 ## History
 
-- Subsection (1) was substituted, as from 14 December 1962, by section 10 Government Superannuation Fund Amendment Act 1962 (1962 No 130).
-- Section 37 was amended, as from 1 October 1995, by section 30 Government Superannuation Fund Amendment Act 1995 (1995 No 28) by substituting the word Superintendent for the word Board.
-- Section 37 was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
-- Subsection (1) was amended, as from 26 April 2005, by section 5 Government Superannuation Fund Amendment Act 2005 (2005 No 10) by substituting the words a spouse or partner or for the words the widow or any dependent widower or other.
+- Section 37(1): replaced, on 14 December 1962, by section 10 of the Government Superannuation Fund Amendment Act 1962 (1962 No 130).
+- Section 37(1): amended, on 26 April 2005, by section 5 of the Government Superannuation Fund Amendment Act 2005 (2005 No 10).
+- Section 37(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 37(2): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 37(3): amended, on 25 January 2005, pursuant to section 83(7) of the Public Finance Act 1989 (1989 No 44).
+- Section 37(3): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

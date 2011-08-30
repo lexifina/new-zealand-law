@@ -1,6 +1,6 @@
 # Section 81OA: Right to cease to be contributor under Part 5A
 
-Any contributor under this Part of this Act may, subject to regulations made under section 97 of this Act, elect to cease to be a contributor to the Judges Superannuation Account and—
+Any contributor under this Part may, subject to regulations made under section 97, elect to cease to be a contributor to the Judges Superannuation Account and—
 
 - **(a)** to leave the contributor's contributions in the Account and to receive—
 
@@ -14,4 +14,4 @@ Any contributor under this Part of this Act may, subject to regulations made und
 
 ## History
 
-- Section 81OA was inserted, as from 1 October 1995, by section 13 Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 81OA: inserted, on 1 October 1995, by section 13 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).

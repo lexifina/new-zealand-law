@@ -1,12 +1,12 @@
 # Section 72: Interpretation
 
-In this Part of this Act, unless the context otherwise requires,—
+In this Part, unless the context otherwise requires,—
 
 **Judge** means—
 
 - **(a)** a Judge of the High Court appointed under section 4 of the Judicature Act 1908:
 
-- **(b)** a Judge of the Labour Court appointed under section 288 of the Labour Relations Act 1987:
+- **(b)** a Judge of the Employment Court appointed under section 200 of the Employment Relations Act 2000:
 
 - **(c)** a Judge of the Compensation Court appointed under section 41 of the Workers' Compensation Act 1956:
 
@@ -14,13 +14,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 - **(e)** a Chief Judge of the District Court appointed under section 5A of the District Courts Act 1947:
 
-- **(f)** a Judge of the District Court appointed under section 5 of the District Courts Act 1947:
-
-> Judge: amended, as from 1 August 1987, by section 359(f) Labour Relations Act 1987 (1987 No 77) by substituting the words a Judge of the Labour Court for the words a Judge of the Arbitration Court.
-
-> Judge: further amended, as from 1 August 1987, by section 358(1) Labour Relations Act 1987 (1987 No 77) by substituting the words section 288 of the Labour Relations Act 1987 for the words section 37 of the Industrial Relations Act 1973.
-
-> Judge: the reference to section 7 of Te Ture Whenua Maori Act 1993 was impliedly substituted, as from 1 July 1993, for a reference to section 16 of the Maori Affairs Act 1953 by section 362(2) Te Ture Whenua Maori Act 1993 (1993 No 4).
+- **(f)** a Judge of the District Court appointed under section 5 of the District Courts Act 1947
 
 **judicial service** means any service as a Judge; and where such service is not continuous shall be the aggregate of all such periods of service
 
@@ -28,20 +22,18 @@ In this Part of this Act, unless the context otherwise requires,—
 
 - **(a)** a Judge of the High Court appointed under section 11 of the Judicature Act 1908:
 
-- **(b)** a Judge of the Labour Court appointed under section 291 of the Labour Relations Act 1987:
+- **(b)** a Judge of the Employment Court appointed under section 207 of the Employment Relations Act 2000:
 
 - **(c)** a Judge of the Compensation Court appointed under section 43 of the Workers' Compensation Act 1956:
 
-- **(d)** a Judge of the Maori Land Court appointed under section 11 of Te Ture Whenua Maori Act 1993:
+- **(d)** a Judge of the Maori Land Court appointed under section 9 of Te Ture Whenua Maori Act 1993:
 
 - **(e)** a Judge of the District Court appointed under section 10 or section 10A of the District Courts Act 1947.
 
-> Temporary Judge: paragraph (b) amended, as from 1 August 1987, by section 359(f) Labour Relations Act 1987 (1987 No 77) by substituting the words a Judge of the Labour Court for the words a Judge of the Arbitration Court.
-
-> Temporary Judge: further amended, as from 1 August 1987, by section 358(1) Labour Relations Act 1987 (1987 No 77) by substituting the words section 291 of the Labour Relations Act 1987 for section 40 of the Industrial Relations Act 1973.
-
-> Temporary Judge: the reference to section 11 of Te Ture Whenua Maori Act 1993 was impliedly substituted, as from 1 July 1993, for a reference to section 16A of the Maori Affairs Act 1953 by section 362(2) Te Ture Whenua Maori Act 1993 (1993 No 4).
-
 ## History
 
-- Part 4 (comprising sections 72 to 74M) was substituted for the original Part 4 (comprising sections 72 to 74), as from 1 January 1981, by section 2 Government Superannuation Fund Amendment Act 1980 (1980 No 163).
+- Section 72: replaced, on 1 January 1981, by section 2 of the Government Superannuation Fund Amendment Act 1980 (1980 No 163).
+- Section 72 *Judge* paragraph (b): amended, on 2 October 2000, pursuant to section 241 of the Employment Relations Act 2000 (2000 No 24).
+- Section 72 *Judge* paragraph (d): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 72 *temporary Judge* paragraph (b): amended, on 2 October 2000, pursuant to section 241 of the Employment Relations Act 2000 (2000 No 24).
+- Section 72 *temporary Judge* paragraph (d): amended, on 1 July 1993, pursuant to section 362(2) of Te Ture Whenua Maori Act 1993 (1993 No 4).

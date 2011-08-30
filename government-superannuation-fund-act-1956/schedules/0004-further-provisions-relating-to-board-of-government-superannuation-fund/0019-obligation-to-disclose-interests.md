@@ -4,4 +4,4 @@ Section 66 of the Crown Entities Act 2004 does not apply to a person who is inte
 
 ## History
 
-- Clause 19 was substituted, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
+- Schedule 4 clause 19: replaced, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).

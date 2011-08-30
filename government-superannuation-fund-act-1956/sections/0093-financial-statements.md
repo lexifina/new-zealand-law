@@ -12,6 +12,5 @@
 
 ## History
 
-- The original section 93 was substituted, as from 1 July 1992, by section 23 Government Superannuation Fund Amendment Act (No 2) 1992 (1992 No 61).
-- Section 93 was substituted, as from 1 October 1995, by section 16 Government Superannuation Fund Amendment Act 1995 (1995 No 28).
-- Subsection (1) was amended, as from 2 October 2001, by section 21 Government Superannuation Fund Amendment Act 2001 (2001 No 47) by substituting the word Authority for the word Superintendent.
+- Section 93: replaced, on 1 October 1995, by section 16 of the Government Superannuation Fund Amendment Act 1995 (1995 No 28).
+- Section 93(1): amended, on 2 October 2001, by section 21 of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).

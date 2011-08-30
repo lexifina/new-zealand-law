@@ -4,4 +4,4 @@
 
 - **(2)** Any Order in Council under this section may be at any time amended or revoked by a subsequent Order in Council; and any such amending or revoking Order in Council may contain such transitional provisions as appear to the Governor-General to be necessary or expedient.
 
-- **(3)** Every Order in Council made under this section shall be laid before Parliament within 28 days after the date of the making thereof if Parliament is then in session and, if not, shall be laid before the Parliament within 28 days after the date of the commencement of the next ensuing session.
+- **(3)** Every Order in Council made under this section shall be laid before Parliament within 28 days after the date of the making thereof if Parliament is then in session and, if not, shall be laid before Parliament within 28 days after the date of the commencement of the next ensuing session.

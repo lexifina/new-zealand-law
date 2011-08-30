@@ -20,13 +20,13 @@
 
   - **(b)** this Act shall apply to that person in all respects as if service with any Crown Research Institute or Crown entity subsidiary of a Crown Research Institute were Government service.
 
-- **(4)** Except as provided in sections 61R and 61S of this Act, once any person to whom this section applies has ceased to be a contributor under this Act that person shall not be entitled to again become a contributor under this Act by virtue of any employment in any Crown Research Institute or Crown entity subsidiary of a Crown Research Institute.
+- **(4)** Except as provided in sections 61R and 61S, once any person to whom this section applies has ceased to be a contributor under this Act that person shall not be entitled to again become a contributor under this Act by virtue of any employment in any Crown Research Institute or Crown entity subsidiary of a Crown Research Institute.
 
 ## History
 
-- Section 2B was inserted, as from 1 July 1992, by section 46(1) Crown Research Institutes Act 1992 (1992 No 47).
-- Subsection (1)(a) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words Crown entity before the word subsidiary.
-- Subsection (2)(c) was substituted, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
-- Subsection (2)(c) was repealed, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115).
-- Subsection (3)(a) and (b) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words Crown entity before the word subsidiary.
-- Subsection (4) was amended, as from 25 January 2005, by section 200 Crown Entities Act 2004 (2004 No 115) by inserting the words Crown entity before the word subsidiary.
+- Section 2B: inserted, on 1 July 1992, by section 46(1) of the Crown Research Institutes Act 1992 (1992 No 47).
+- Section 2B(1)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2B(2)(c): repealed, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2B(3)(a): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2B(3)(b): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
+- Section 2B(4): amended, on 25 January 2005, by section 200 of the Crown Entities Act 2004 (2004 No 115).
