@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Ombudsmen Act 1975.
-The eprint incorporates all the amendments to the Act as at 1 July 2011.
+The eprint incorporates all the amendments to the Act as at 30 August 2011.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -24,6 +24,8 @@ This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Education Amendment Act 2011 (2011 No 66): section 49
 
 Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011
 

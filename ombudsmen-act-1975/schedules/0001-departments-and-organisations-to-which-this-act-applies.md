@@ -300,7 +300,7 @@ Broadcasting Standards Authority
 
 Building Practitioners Board
 
-Career Services
+Careers New Zealand
 
 Charities Commission.
 
@@ -333,6 +333,8 @@ Drinking-water assessors appointed under section 69ZK of the Health Act 1956
 Drug Free Sport New Zealand
 
 The Earthquake Commission
+
+Education New Zealand
 
 The Electoral Commission
 
@@ -543,6 +545,10 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 30 August 2011, by section 49(2) of the Education Amendment Act 2011 (2011 No 66).
+
+> Schedule 1 Part 2: amended, on 30 August 2011, by section 49(3) of the Education Amendment Act 2011 (2011 No 66).
 
 > Schedule 1 Part 2: amended, on 1 July 2011, by clause 3 of the Ombudsmen Act (Schedule 1—Dispute Resolution Services Limited) Order 2011 (SR 2011/229).
 
