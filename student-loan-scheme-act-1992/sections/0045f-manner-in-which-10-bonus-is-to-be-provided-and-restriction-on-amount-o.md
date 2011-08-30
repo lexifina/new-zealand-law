@@ -2,7 +2,11 @@
 
 - **(1)** If a borrower's IRD loan balance will be fully repaid as a result of it being reduced by a 10% bonus, that bonus must be credited to that borrower's IRD loan balance as at the date on which the final excess repayment was made.
 
-- **(2)** If a borrower's IRD loan balance will not be fully repaid as a result of it being reduced by a 10% bonus, that bonus must be credited to that borrower's IRD loan balance as at 1 April in the tax year that follows the tax year in respect of which the excess repayments were made.
+- **(2)** If a borrower's loan balance will not be fully repaid as a result of being reduced by a 10% bonus, that bonus must be credited to the borrower's loan balance with effect from—
+
+  - **(a)** 1 April in the tax year that follows the tax year for which the excess repayments were made; or
+
+  - **(b)** any other date that the Commissioner considers appropriate if the borrower dies or is declared bankrupt.
 
 - **(3)** Nothing in subsection (1) or (2) requires the Commissioner to credit a 10% bonus to a borrower's IRD loan balance before the Commissioner has determined that borrower's total excess repayments in respect of a tax year.
 
@@ -21,3 +25,4 @@
 ## History
 
 - Section 45F: inserted, on 1 April 2010, by section 4 of the Student Loan Scheme (Repayment Bonus) Amendment Act 2009 (2009 No 33).
+- Section 45F(2): substituted, on 30 August 2011, by section 222 of the Student Loan Scheme Act 2011 (2011 No 62).

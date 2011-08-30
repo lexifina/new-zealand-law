@@ -189,7 +189,7 @@
 - [Section 56: Excess repayments made by borrowers](sections/0056-excess-repayments-made-by-borrowers.md)
 - [Section 57: Election by overseas based borrower to receive refund or to apply overpayment to loan balance](sections/0057-election-by-overseas-based-borrower-to-receive-refund-or-to-apply-over.md)
 - [Section 57A: Application of sections 57B to 57D](sections/0057a-application-of-sections-57b-to-57d.md)
-- [Section 57B: No refunds for deductions or payments made prior to 1 April 2004](sections/0057b-no-refunds-for-deductions-or-payments-made-prior-to-1-april-2004.md)
+- [Section 57B: No refunds for deductions or payments made prior to 31 March 2006](sections/0057b-no-refunds-for-deductions-or-payments-made-prior-to-31-march-2006.md)
 - [Section 57C: Certain refunds not entitled to full interest write-off under section 38AK](sections/0057c-certain-refunds-not-entitled-to-full-interest-write-off-under-section.md)
 - [Section 57D: Commissioner's discretion in cases of significant financial hardship](sections/0057d-commissioner-s-discretion-in-cases-of-significant-financial-hardship.md)
 - [Section 58: Repayment obligation paid in excess may be set off against increased repayment obligation when assessments reopened](sections/0058-repayment-obligation-paid-in-excess-may-be-set-off-against-increased-r.md)
@@ -206,6 +206,19 @@
 - [Section 62B: Power of Commissioner to access arrival or departure information](sections/0062b-power-of-commissioner-to-access-arrival-or-departure-information.md)
 - [Section 63: Act to supplement loan contract](sections/0063-act-to-supplement-loan-contract.md)
 - [Section 63A: Loan contract enforceable against minor](sections/0063a-loan-contract-enforceable-against-minor.md)
+- [Section 63B: Initial disclosure](sections/0063b-initial-disclosure.md)
+- [Section 63C: Certain information must be disclosed in loan contract](sections/0063c-certain-information-must-be-disclosed-in-loan-contract.md)
+- [Section 63D: Method of informing borrowers](sections/0063d-method-of-informing-borrowers.md)
+- [Section 63E: Continuing disclosure of information](sections/0063e-continuing-disclosure-of-information.md)
+- [Section 63F: Content of information disclosed](sections/0063f-content-of-information-disclosed.md)
+- [Section 63G: Disclosure of changes to obligations under student loan contract](sections/0063g-disclosure-of-changes-to-obligations-under-student-loan-contract.md)
+- [Section 63H: Direct disclosure of information and changes](sections/0063h-direct-disclosure-of-information-and-changes.md)
+- [Section 63I: Public disclosure of changes](sections/0063i-public-disclosure-of-changes.md)
+- [Section 63J: Satisfaction of requirements to disclose](sections/0063j-satisfaction-of-requirements-to-disclose.md)
+- [Section 63K: Cap on student loan establishment fees](sections/0063k-cap-on-student-loan-establishment-fees.md)
+- [Section 63L: Annual administration fee](sections/0063l-annual-administration-fee.md)
+- [Section 63M: Student loan contracts are not credit contracts](sections/0063m-student-loan-contracts-are-not-credit-contracts.md)
+- [Section 63N: Commissioner may exercise rights in loan contracts to recall loans](sections/0063n-commissioner-may-exercise-rights-in-loan-contracts-to-recall-loans.md)
 
 ### Part 5: Challenges after transfer of loan balance to Commissioner
 
