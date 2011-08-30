@@ -76,7 +76,8 @@
 
 - [Section 32: Identifying particulars of person in custody](sections/0032-identifying-particulars-of-person-in-custody.md)
 - [Section 33: Identifying particulars for summons](sections/0033-identifying-particulars-for-summons.md)
-- [Section 34: Storage, etc, of identifying particulars on Police information recording system](sections/0034-storage-etc-of-identifying-particulars-on-police-information-recording.md)
+- [Section 34: Storage, etc, on Police information recording system of identifying particulars](sections/0034-storage-etc-on-police-information-recording-system-of-identifying-part.md)
+- [Section 34A: Outcomes authorising continued storage of certain particulars](sections/0034a-outcomes-authorising-continued-storage-of-certain-particulars.md)
 
 *Other Police powers*
 
