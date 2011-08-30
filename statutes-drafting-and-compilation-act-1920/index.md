@@ -14,6 +14,9 @@
 - [Section 7](sections/0007.md) *(repealed)*
 - [Section 8: Regulations](sections/0008-regulations.md)
 - [Section 8A: Power to authorise drafting and printing of Government Bills by Inland Revenue Department](sections/0008a-power-to-authorise-drafting-and-printing-of-government-bills-by-inland.md)
+- [Section 8B: Delegation of functions, responsibilities, duties, or powers](sections/0008b-delegation-of-functions-responsibilities-duties-or-powers.md)
+- [Section 8C: Absence or incapacity of Chief Parliamentary Counsel or vacancy](sections/0008c-absence-or-incapacity-of-chief-parliamentary-counsel-or-vacancy.md)
+- [Section 8D: Revocation of delegations](sections/0008d-revocation-of-delegations.md)
 - [Section 9: Repeals](sections/0009-repeals.md)
 
 ### Schedules
