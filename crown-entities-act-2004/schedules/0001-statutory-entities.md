@@ -11,11 +11,12 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | --- | --- | --- | --- | --- | --- | --- | --- |
 |  |  | s 161 | s 162 | s 163 | s 164 |  |  |
 | Accident Compensation Corporation |  |  |  |  |  |  |  |
-| Career Services |  |  |  |  |  |  |  |
+| Careers New Zealand |  |  |  |  |  |  |  |
 | Civil Aviation Authority of New Zealand |  |  |  |  |  |  |  |
 | Crown Health Financing Agency |  |  |  |  |  |  |  |
 | District Health Boards |  |  |  |  |  |  |  |
 | Earthquake Commission |  |  |  |  |  |  |  |
+| Education New Zealand |  |  |  |  |  |  |  |
 | Energy Efficiency and Conservation Authority |  |  |  |  |  |  |  |
 | Environmental Protection Authority |  |  |  |  |  |  |  |
 | Health Quality and Safety Commission |  |  |  |  |  |  |  |
@@ -37,7 +38,13 @@ A tick alongside the name of a statutory entity means that the statutory entity 
 | Sport and Recreation New Zealand |  |  |  |  |  |  |  |
 | Tertiary Education Commission |  |  |  |  |  |  |  |
 
+> Schedule 1 Part 1 Career Services: repealed, on 30 August 2011, by section 47(2) of the Education Amendment Act 2011 (2011 No 66).
+
+> Schedule 1 Part 1 Careers New Zealand: inserted, on 30 August 2011, by section 47(2) of the Education Amendment Act 2011 (2011 No 66).
+
 > Schedule 1 Part 1 Crown Health Financing Agency: inserted, on 17 May 2005, by section 5(2) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
+
+> Schedule 1 Part 1 Education New Zealand: inserted, on 30 August 2011, by section 47(3) of the Education Amendment Act 2011 (2011 No 66).
 
 > Schedule 1 Part 1 Electricity Commission: repealed, on 1 November 2010, by section 166 of the Electricity Industry Act 2010 (2010 No 116).
 
