@@ -114,15 +114,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 ## *6*
 
-Preparations of pseudoephedrine, its salts, isomers, esters, and ethers (if any), and the salts of its isomers, esters, and ethers (if any), being preparations—
-
-- **(a)** in solid or liquid form; and
-
-- **(b)** containing not more than 60 mg of pseudoephedrine per dosage unit; and
-
-- **(c)** containing either a single ingredient or being in combination with other pharmacologically active ingredients, being ingredients that are not named or described in Schedule 1 or 2 or in Parts 1, 2, 4, or 5 of this schedule.
-
-> Schedule 3 Part 3 clause 6: added, on 15 October 2004, by clause 3(1) of the Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order 2003 (SR 2003/354).
+> Schedule 3 Part 3 clause 6: repealed, on 8 September 2011, by section 9(1) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 ### Part 4
 
@@ -218,8 +210,6 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Diazepam**
 
-**Ephedrine**
-
 **Estazolam**
 
 **Ethchlorvynol** (ethyl-2-chlorovinylethynyl-carbinol)
@@ -280,8 +270,6 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Prazepam**
 
-**Pseudoephedrine** (other than a preparation referred to in clause 6 of Part 3)
-
 **SPA** ((−)-1-dimethylamino-1,2-diphenylethane)
 
 **Temazepam**
@@ -316,7 +304,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 > Schedule 3 Part 5 clause 1 *Diazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
-> Schedule 3 Part 5 clause 1 *Ephedrine*: inserted, on 15 October 2004, by clause 3(2) of the Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order 2003 (SR 2003/354).
+> Schedule 3 Part 5 clause 1 *Ephedrine*: repealed, on 8 September 2011, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 3 Part 5 clause 1 *Estazolam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
@@ -364,7 +352,7 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 > Schedule 3 Part 5 clause 1 *Prazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 
-> Schedule 3 Part 5 clause 1 *Pseudoephedrine*: inserted, on 15 October 2004, by clause 3(2) of the Misuse of Drugs (Classification of Ephedrine and Pseudoephedrine) Order 2003 (SR 2003/354).
+> Schedule 3 Part 5 clause 1 *Pseudoephedrine*: repealed, on 8 September 2011, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 3 Part 5 clause 1 *Temazepam*: inserted, on 1 January 1999, by clause 2 of the Misuse of Drugs Order 1998 (SR 1998/351).
 

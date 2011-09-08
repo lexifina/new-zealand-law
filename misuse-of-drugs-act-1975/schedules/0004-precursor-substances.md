@@ -10,8 +10,6 @@
 
 **N-acetylanthranilic acid**
 
-**Ephedrine**
-
 **Ergometrine**
 
 **Ergotamine**
@@ -28,13 +26,15 @@
 
 **Potassium permanganate**
 
-**Pseudoephedrine**
-
 **Safrole**.
 
 > Schedule 4 Part 1 clause 1 *Acetic anhydride*: inserted, on 22 June 2005, by section 21(a) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
+> Schedule 4 Part 1 clause 1 *ephedrine*: repealed, on 8 September 2011, by section 10 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+
 > Schedule 4 Part 1 clause 1 *Potassium permanganate*: inserted, on 22 June 2005, by section 21(a) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+
+> Schedule 4 Part 1 clause 1 *Pseudoephedrine*: repealed, on 8 September 2011, by section 10 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 ## *2*
 

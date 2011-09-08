@@ -86,6 +86,8 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 **DOET** (2-amino-1-(2,5-dimethoxy-4-ethylphenyl) propane)
 
+**Ephedrine**
+
 **N-ethyl MDA** (2-ethylamino-1-(3,4-methylenedioxyphenyl) propane)
 
 **N-ethylamphetamine** (2-ethylamino-1-phenylpropane)
@@ -112,11 +114,15 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 
 **Propylhexedrine** (1-cyclohexyl-2-methylaminopropane)
 
+**Pseudoephedrine**
+
 **Pyrovalerone** (1-(4-methylphenyl)-2-(1-pyrrolidinyl)-1-pentanone).
 
 > Schedule 2 Part 2 clause 1: substituted, on 13 January 1988, by section 9(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
 
 > Schedule 2 Part 2 clause 1 *Amphetamine*: repealed, on 9 September 2005, by clause 4(2) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2005 (SR 2005/175).
+
+> Schedule 2 Part 2 clause 1 *Ephedrine*: inserted, on 8 September 2011, by section 8 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 2 Part 2 clause 1 *N-ethyl MDA*: inserted, on 2 September 1996, by section 7(3) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
 
@@ -131,6 +137,8 @@ The substance gamma-hydroxybutyrate (**GHB**) (commonly known as fantasy) and—
 > Schedule 2 Part 2 clause 1 *4-methylthioamphetamine*: inserted, on 30 May 2003, by clause 5(3) of the Misuse of Drugs (Changes to Controlled Drugs) Order 2003 (SR 2003/47).
 
 > Schedule 2 Part 2 clause 1 *Norpseudoephedrine*: substituted, on 2 September 1996, by section 7(2) of the Misuse of Drugs Amendment Act 1996 (1966 No 133).
+
+> Schedule 2 Part 2 clause 1 *Pseudoephedrine*: inserted, on 8 September 2011, by section 8 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 ## *2*
 

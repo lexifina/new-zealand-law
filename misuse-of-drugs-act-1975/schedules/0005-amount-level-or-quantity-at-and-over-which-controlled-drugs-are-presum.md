@@ -25,6 +25,12 @@
 | mCPP (1-(meta-chlorophenyl)piperazine) or 1-(3-chlorophenyl)piperazine) |  | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | MBZP (1-methyl-4-benzylpiperazine) |  | 5 grams or 100 flakes, tablets, capsules, or other drug forms each containing some quantity of the drug |
 | Methamphetamine |  | 5 grams, whether or not contained in a substance, preparation, or mixture |
+| Ephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
+| Pseudoephedrine |  | 10 grams, whether or not contained in a substance, preparation, or mixture |
+
+> Schedule 5 clause 1 Ephedrine: added, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+
+> Schedule 5 clause 1 Pseudoephedrine: added, on 8 September 2011, by section 11 of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 
 > Schedule 5 clause 1 Amphetamine: inserted, on 9  September 2005, by clause 4 of the Misuse of Drugs (Presumption of Supply—Amphetamine) Order 2005 (SR 2005/174).
 
