@@ -8,7 +8,7 @@
 
   - **(a)** prescribing forms to be used for the purposes of any proceedings before the court:
 
-  - **(b)** prescribing the district or office in which proceedings are to be commenced, and the procedure to be adopted where proceedings are commenced on one district or office but should, under this Act or any other enactment or the rules, have been commenced in another district or office:
+  - **(b)** prescribing the district or office in which proceedings are to be commenced, and the procedure to be adopted where proceedings are commenced in one district or office but should, under this Act or any other enactment or the rules, have been commenced in another district or office:
 
   - **(c)** prescribing the circumstances in which proceedings may be transferred from one district to another, and the procedure consequent on such transfer:
 
@@ -43,4 +43,5 @@
 ## History
 
 - Section 95(3)(b): substituted, on 25 November 2004, by section 103(1) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 95(3)(b): amended, on 16 September 2011, by section 12 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 95(3)(m): amended, on 20 May 1999, by section 7 of the Stamp Duty Abolition Act 1999 (1999 No 61).

@@ -26,8 +26,16 @@
 
   - **(a)** if the alienation is by way of sale or gift, get the instrument confirmed by the court under Part 8; and
 
-  - **(b)** if the alienation is by way of lease, licence, forestry right, profit, mortgage, charge, or encumbrance, get a certificate of confirmation issued and noted by the Registrar under section 160.
+  - **(b)** for any other alienation (for example, a lease, licence, forestry right, easement, profit, mortgage, charge, or encumbrance, or a transfer or variation of any of those things), get a certificate of confirmation issued and noted by the Registrar under section 160.
+
+- **(4)** A person referred to in section 147(1)(a), (b), or (c) who executes or obtains any of the following instruments must send a copy of the instrument to the Registrar for noting, and the Registrar must note the contents of the instrument:
+
+  - **(a)** a transfer of anything to which subsection (3)(b) applies, if the transfer is not itself an instrument of alienation:
+
+  - **(b)** a discharge or surrender of anything to which subsection (3)(b) applies.
 
 ## History
 
 - Section 150C: inserted, on 1 July 2002, by section 24 of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 150C(3)(b): amended, on 16 September 2011, by section 10(1) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150C(4): added, on 16 September 2011, by section 10(2) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).

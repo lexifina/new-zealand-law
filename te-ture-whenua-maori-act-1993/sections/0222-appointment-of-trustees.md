@@ -10,7 +10,7 @@
 
   - **(d)** the Māori Trustee; or
 
-  - **(e)** Public Trust:
+  - **(e)** Public Trust; or
 
   - **(f)** a trustee company within the meaning of the Trustee Companies Act 1967.
 
@@ -30,3 +30,4 @@
 
 - Section 222(1)(d): amended, on 1 July 2009, pursuant to section 30(2)(a) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 222(1)(e): substituted, on 1 March 2002, by section 170(1) of the Public Trust Act 2001 (2001 No 100).
+- Section 222(1)(e): amended, on 16 September 2011, by section 12 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).

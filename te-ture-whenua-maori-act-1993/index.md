@@ -16,6 +16,8 @@
 
 > Heading: inserted, on 1 January 2005, by section 3 of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 
+> Heading: inserted, on 16 September 2011, by section 5 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+
 > Heading: inserted, on 13 December 2006, by section 10 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
 
 > Heading: inserted, on 13 December 2006, by section 11 of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
@@ -50,6 +52,7 @@
 - [Section 23: Power of court to authorise entry for erecting or repairing buildings, etc](sections/0023-power-of-court-to-authorise-entry-for-erecting-or-repairing-buildings.md)
 - [Section 24: Power of court to grant relief if building is on wrong land or encroachment exists](sections/0024-power-of-court-to-grant-relief-if-building-is-on-wrong-land-or-encroac.md)
 - [Section 24A: Powers of court under Contracts (Privity) Act 1982 and Contractual Remedies Act 1979](sections/0024a-powers-of-court-under-contracts-privity-act-1982-and-contractual-remed.md)
+- [Section 24B: Power to award interest on debt or damages](sections/0024b-power-to-award-interest-on-debt-or-damages.md)
 - [Section 25: Power of court to make order to restore effect of lost instruments of alienation](sections/0025-power-of-court-to-make-order-to-restore-effect-of-lost-instruments-of.md)
 - [Section 26: Jurisdiction of court under Fencing Act 1978](sections/0026-jurisdiction-of-court-under-fencing-act-1978.md)
 
@@ -86,6 +89,9 @@
 - [Section 26Z: Unsuccessful mediation](sections/0026z-unsuccessful-mediation.md)
 - [Section 26ZA: Orders and interim orders](sections/0026za-orders-and-interim-orders.md)
 - [Section 26ZB: Proceedings where additional members appointed](sections/0026zb-proceedings-where-additional-members-appointed.md)
+
+*Other provisions about jurisdiction and powers*
+
 - [Section 27: Governor-General may confer special jurisdiction](sections/0027-governor-general-may-confer-special-jurisdiction.md)
 - [Section 28: Additional members for purposes of court’s special jurisdiction](sections/0028-additional-members-for-purposes-of-courts-special-jurisdiction.md)
 - [Section 29: Reference to court for inquiry](sections/0029-reference-to-court-for-inquiry.md)

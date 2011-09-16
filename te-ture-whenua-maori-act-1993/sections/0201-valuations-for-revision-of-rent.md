@@ -27,3 +27,4 @@
 - Section 201(2A): inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201(2B): inserted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201(3): substituted, on 1 July 1998, by section 54(1) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 201 compare note: substituted, on 16 September 2011, by section 12 of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
