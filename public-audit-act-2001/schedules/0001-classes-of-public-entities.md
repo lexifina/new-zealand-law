@@ -26,8 +26,6 @@ Licensing trusts constituted by section 185 of the Sale of Liquor Act 1989 or sp
 
 Local authorities means local authorities as defined in section 5(1) of the Local Government Act 2002.
 
-Maori Trust Boards as defined in section 2 of the Maori Trust Boards Act 1955, but not subsidiaries of those Boards.
-
 Marketing authorities as defined in section 2 of the Primary Products Marketing Act 1953.
 
 Organisations named or described in Schedule 4 of the Public Finance Act 1989.
@@ -59,6 +57,8 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964.
 > Schedule 1 Local authorities: amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1 Local authority trading enterprises: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+
+> Schedule 1 Maori Trust Boards: repealed, on 16 September 2011, by section 8(2) of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
 
 > Schedule 1 Organisations: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 
