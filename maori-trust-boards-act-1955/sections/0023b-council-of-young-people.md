@@ -8,4 +8,4 @@
 
 ## History
 
-- New sections 23A and 23B and heading were inserted by section 2 of 1988 No 226.
+- Section 23B: inserted, on 18 January 1989, by section 2 of the Maori Trust Boards Amendment Act 1988 (1988 No 226).

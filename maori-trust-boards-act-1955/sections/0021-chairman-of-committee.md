@@ -1,5 +1,5 @@
-# Section 21: Chairman of Committee
+# Section 21: Chairman of committee
 
-The Chairman of a Committee may be appointed and removed by the Board:
+The Chairman of a committee may be appointed and removed by the Board:
 
-Provided that a Committee may at any meeting appoint one of its members to act in the absence of the Chairman from that meeting.
+provided that a committee may at any meeting appoint one of its members to act in the absence of the Chairman from that meeting.

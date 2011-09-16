@@ -9,6 +9,14 @@
 
 ### Part 1: Constitution of Maori Trust Boards
 
+> Heading: repealed, on 26 September 2006, pursuant to section 96(2) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
+
+> Heading: repealed, on 24 April 1996, pursuant to section 34(1) of the Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)).
+
+> Heading: repealed, on 30 April 1999, pursuant to section 28(4)(a) of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
+
+> Heading: amended, on 17 December 1971, pursuant to section 6(2) of the Lake Waikaremoana Act 1971 (1971 No 152).
+
 
 *Aorangi Maori Trust Board*
 
@@ -24,10 +32,7 @@
 
 *Ngaitahu Maori Trust Board*
 
-- [Section 6: Te Runanga o Ngai Tahu](sections/0006-te-runanga-o-ngai-tahu.md)
-
-*Ngati Whatua o Orakei Maori Trust Board*
-
+- [Section 6: Ngaitahu Maori Trust Board](sections/0006-ngaitahu-maori-trust-board.md) *(repealed)*
 - [Section 6A: Ngati Whatua o Orakei Maori Trust Board](sections/0006a-ngati-whatua-o-orakei-maori-trust-board.md)
 
 *Tainui Maori Trust Board*
@@ -41,10 +46,7 @@
 *Taranaki Maori Trust Board*
 
 - [Section 9: Taranaki Maori Trust Board](sections/0009-taranaki-maori-trust-board.md)
-
-*Tuhoe-Waikaremoana Maori Trust Board*
-
-- [Section 9A: Tuhoe-Waikaremoana Maori Trust Board](sections/0009a-tuhoe-waikaremoana-maori-trust-board.md)
+- [Section 9A: Tuhoe-Waikaremoana Maori Trust Board constituted](sections/0009a-tuhoe-waikaremoana-maori-trust-board-constituted.md)
 
 *Tuwharetoa Maori Trust Board*
 
@@ -60,6 +62,12 @@
 
 ### Part 2: General provisions relating to Maori Trust Boards
 
+> Heading: inserted, on 18 January 1989, by section 2 of the Maori Trust Boards Amendment Act 1988 (1988 No 226).
+
+> Heading: inserted, on 16 September 2011, by section 5 of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
+
+> Heading: inserted, on 16 September 2011, by section 7 of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
+
 - [Section 13: Boards to be bodies corporate](sections/0013-boards-to-be-bodies-corporate.md)
 - [Section 14: Membership of Boards](sections/0014-membership-of-boards.md)
 - [Section 15: Term of office of members](sections/0015-term-of-office-of-members.md)
@@ -71,9 +79,9 @@
 
 *Committees*
 
-- [Section 20: Board may appoint Committees](sections/0020-board-may-appoint-committees.md)
-- [Section 21: Chairman of Committee](sections/0021-chairman-of-committee.md)
-- [Section 22: Meetings of Committees](sections/0022-meetings-of-committees.md)
+- [Section 20: Board may appoint committees](sections/0020-board-may-appoint-committees.md)
+- [Section 21: Chairman of committee](sections/0021-chairman-of-committee.md)
+- [Section 22: Meetings of committees](sections/0022-meetings-of-committees.md)
 - [Section 23: Committee to be subject to control of Board](sections/0023-committee-to-be-subject-to-control-of-board.md)
 
 *Councils*
@@ -81,28 +89,38 @@
 - [Section 23A: Council of elders](sections/0023a-council-of-elders.md)
 - [Section 23B: Council of young people](sections/0023b-council-of-young-people.md)
 
+*Requirement for annual hui*
+
+- [Section 23C: Annual hui](sections/0023c-annual-hui.md)
+- [Section 23D: Notice of annual hui](sections/0023d-notice-of-annual-hui.md)
+
 *Functions and powers of Boards*
 
 - [Section 24: Functions of Board](sections/0024-functions-of-board.md)
-- [Section 24A: Additional grants and payments by Boards](sections/0024a-additional-grants-and-payments-by-boards.md)
+- [Section 24A: Powers of Maori Trust Boards](sections/0024a-powers-of-maori-trust-boards.md)
 - [Section 24B: Trusts for charitable purposes](sections/0024b-trusts-for-charitable-purposes.md)
-- [Section 24C: Boards may accept trusts](sections/0024c-boards-may-accept-trusts.md)
-- [Section 24D: Board may take part in Government schemes, etc.](sections/0024d-board-may-take-part-in-government-schemes-etc.md)
+- [Section 24C: Maori Trust Board may accept trusts](sections/0024c-maori-trust-board-may-accept-trusts.md)
+- [Section 24D: Board may take part in government schemes, etc](sections/0024d-board-may-take-part-in-government-schemes-etc.md)
 - [Section 24E: Board may be appointed in place of committee of management](sections/0024e-board-may-be-appointed-in-place-of-committee-of-management.md)
 - [Section 24F: Board may contract to provide services to other bodies](sections/0024f-board-may-contract-to-provide-services-to-other-bodies.md)
 - [Section 25: Loans by Board](sections/0025-loans-by-board.md)
-- [Section 25A: Boards may make trustee investments](sections/0025a-boards-may-make-trustee-investments.md)
+- [Section 25A: Powers of Maori Trust Boards](sections/0025a-powers-of-maori-trust-boards.md)
 - [Section 26: Power to acquire lands and to farm](sections/0026-power-to-acquire-lands-and-to-farm.md)
 - [Section 27: Power to borrow money and guarantee loans](sections/0027-power-to-borrow-money-and-guarantee-loans.md)
 
 *Accounts*
 
 - [Section 28: Bank accounts](sections/0028-bank-accounts.md)
-- [Section 29: Minister may authorise countersigning officer](sections/0029-minister-may-authorise-countersigning-officer.md) *(repealed)*
+- [Section 29: Minister may authorize countersigning officer](sections/0029-minister-may-authorize-countersigning-officer.md) *(repealed)*
 - [Section 30: Books of account](sections/0030-books-of-account.md)
-- [Section 30A: Auditor-General to be auditor of Board](sections/0030a-auditor-general-to-be-auditor-of-board.md)
-- [Section 31: Yearly statements of account and report](sections/0031-yearly-statements-of-account-and-report.md)
-- [Section 32: Statement of estimated receipts and of proposed payments of Board to be furnished to Minister](sections/0032-statement-of-estimated-receipts-and-of-proposed-payments-of-board-to-b.md)
+- [Section 30A: Auditor-General to be auditor of Board](sections/0030a-auditor-general-to-be-auditor-of-board.md) *(repealed)*
+
+*Annual reporting and other accountability requirements*
+
+- [Section 31: Annual report (including financial statements)](sections/0031-annual-report-including-financial-statements.md)
+- [Section 31A: Annual budget](sections/0031a-annual-budget.md)
+- [Section 31B: Audit requirements](sections/0031b-audit-requirements.md)
+- [Section 32: Annual report and budget must be provided to Minister](sections/0032-annual-report-and-budget-must-be-provided-to-minister.md)
 
 *Miscellaneous*
 
@@ -132,7 +150,7 @@
 - [Section 46: Invitation of nominations](sections/0046-invitation-of-nominations.md)
 - [Section 47: Making of nominations](sections/0047-making-of-nominations.md)
 - [Section 48: Necessity for elections](sections/0048-necessity-for-elections.md)
-- [Section 49: Names of persons elected to be transmitted to Secretary for Maori Affairs](sections/0049-names-of-persons-elected-to-be-transmitted-to-secretary-for-maori-affa.md)
+- [Section 49: Names of persons elected to be transmitted to chief executive of the Ministry of Maori Development](sections/0049-names-of-persons-elected-to-be-transmitted-to-chief-executive-of-the-m.md)
 
 *Election by postal ballot*
 
@@ -146,7 +164,7 @@
 
 - [Section 54: Election not invalid by reason of certain irregularities](sections/0054-election-not-invalid-by-reason-of-certain-irregularities.md)
 - [Section 55: Validation of certain irregularities](sections/0055-validation-of-certain-irregularities.md)
-- [Section 55A: Election may be declared invalid](sections/0055a-election-may-be-declared-invalid.md)
+- [Section 55A: Invalid elections](sections/0055a-invalid-elections.md)
 
 ### Part 4: Miscellaneous
 
@@ -155,4 +173,4 @@
 
 ### Schedules
 
-- [Schedule: Enactments repealed](schedules/schedule-enactments-repealed.md)
+- [Schedule : Enactments repealed](schedules/9999-enactments-repealed.md)

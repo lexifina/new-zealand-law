@@ -4,4 +4,4 @@ A Board may contract to provide administrative, secretarial, accounting, or othe
 
 ## History
 
-- New sections 24D, 24E and 24F was inserted by section 3 of 1988 No 226.
+- Section 24F: inserted, on 18 January 1989, by section 3 of the Maori Trust Boards Amendment Act 1988 (1988 No 226).

@@ -8,10 +8,13 @@
 
 - **(4)** Where beneficiaries of a Board are divided into different sections or divisions for the purposes of elections, the manner in which any such section or division is to be determined in cases where a Parliamentary roll is used shall be stated in all advertisements and notices relating to the elections issued by the Board.
 
-- **(5)** Where the beneficiaries of any Board are divided into sections or divisions for the purposes of elections, no person shall, except so far as may be prescribed by regulations under this Act, be eligible to belong to more than one section or division.
+- **(5)** Where the beneficiaries of any Board are divided into sections or divisions for the purposes of elections, no person shall, except so far as may be prescribed by regulations under this Act, be eligible to belong to more than 1 section or division.
 
-- **(6)** Where a person is qualified to belong to more than one section or division, he shall, when applying for enrolment, elect the section or division in which he wishes to be enrolled.
+- **(6)** Where a person is qualified to belong to more than 1 section or division, he shall, when applying for enrolment, elect the section or division in which he wishes to be enrolled.
 
 ## History
 
-- Subsections (3) to (6) were substituted for the original subsection (3) by section 4 of the Maori Trust Boards Amendment Act 1962
+- Section 42(3): replaced, on 5 December 1962, by section 4 of the Maori Trust Boards Amendment Act 1962 (1962 No 47).
+- Section 42(4): inserted, on 5 December 1962, by section 4 of the Maori Trust Boards Amendment Act 1962 (1962 No 47).
+- Section 42(5): inserted, on 5 December 1962, by section 4 of the Maori Trust Boards Amendment Act 1962 (1962 No 47).
+- Section 42(6): inserted, on 5 December 1962, by section 4 of the Maori Trust Boards Amendment Act 1962 (1962 No 47).

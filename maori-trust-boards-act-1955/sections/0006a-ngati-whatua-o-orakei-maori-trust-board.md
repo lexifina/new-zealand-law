@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 6A was inserted, as from 9 December 1991, by section 39 of 1991 No 122 (Orakei Act 1991).
+- Section 6A: inserted, on 9 December 1991, by section 39 of the Orakei Act 1991 (1991 No 122).

@@ -8,4 +8,4 @@
 
 - **(4)** All employees of a Board shall be paid such salaries, wages, or allowances as the Board from time to time determines:
 
-  Provided that the rate of remuneration of the Secretary shall be fixed only with the prior approval of the Minister.
+  provided that the rate of remuneration of the Secretary shall be fixed only with the prior approval of the Minister.

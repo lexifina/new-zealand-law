@@ -2,11 +2,11 @@
 
 - **(1)** The first meeting of any Board constituted after the commencement of this Act shall be held on a day to be appointed in that behalf by the Minister.
 
-- **(2)** Except as provided by subsection (1) of this section, meetings of each Board shall be held at such times and places as the Board from time to time appoints:
+- **(2)** Except as provided by subsection (1), meetings of each Board shall be held at such times and places as the Board from time to time appoints:
 
-  Provided that the first meeting of any Board following the triennial appointment of its members shall be held at such time and place as the Secretary, after consultation with a quorum of the members, appoints, being not later than 2 months after the date of the appointment of its members as aforesaid.
+  provided that the first meeting of any Board following the triennial appointment of its members shall be held at such time and place as the Secretary, after consultation with a quorum of the members, appoints, being not later than 2 months after the date of the appointment of its members as aforesaid.
 
-- **(3)** The Minister or the Chairman may at any time call a special meeting of a Board, and any 3 members of a Board may at any time by notice in writing request the Chairman to call a special meeting of the Board, and thereupon the Chairman shall call a special meeting of the Board, to be held no later than one month after the day he received the notice.
+- **(3)** The Minister or the Chairman may at any time call a special meeting of a Board, and any 3 members of a Board may at any time by notice in writing request the Chairman to call a special meeting of the Board, and thereupon the Chairman shall call a special meeting of the Board, to be held no later than 1 month after the day he received the notice.
 
 - **(4)** At all meetings of a Board a quorum shall consist of half of the number of members, or, where the number of members is not a multiple of 2, of half of the next highest number which is a multiple of 2.
 

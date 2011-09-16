@@ -8,19 +8,19 @@
 
   - **(a)** a person who is subject to a personal order or a property order made under the Protection of Personal and Property Rights Act 1988 or for whom a trustee corporation is acting as manager under section 32 or 33 of that Act; or
 
-  - **(b)** A bankrupt who has not obtained his order of discharge, or whose order of discharge is suspended for a term not yet expired, or is subject to conditions not yet fulfilled; or
+  - **(b)** a bankrupt who has not obtained his order of discharge, or whose order of discharge is suspended for a term not yet expired, or is subject to conditions not yet fulfilled; or
 
-  - **(c)** A person convicted of any offence punishable by imprisonment for a term of 6 months or longer, unless he has received a free pardon or has served his sentence or otherwise suffered the penalty imposed upon him.
+  - **(c)** a person convicted of any offence punishable by imprisonment for a term of 6 months or longer, unless he has received a free pardon or has served his sentence or otherwise suffered the penalty imposed upon him.
 
 - **(4)** No person shall be capable of being elected or appointed to be, or of being, a member of a Board unless he is, in relation to that Board, a beneficiary.
 
 - **(5)** Where the members of a Board are to be elected or appointed to represent different sections or divisions of the beneficiaries, no beneficiary shall be capable of being elected or appointed to be, or of being, a member representing a particular section or division unless he himself belongs to that section or division.
 
-- **(6)** Where a person is qualified to belong to more than one section or division of the beneficiaries, he shall not be capable of being elected or appointed to be, or of being, a member representing a section or division other than the one in which he elects to be enrolled in accordance with section 42(6) of this Act.
+- **(6)** Where a person is qualified to belong to more than 1 section or division of the beneficiaries, he shall not be capable of being elected or appointed to be, or of being, a member representing a section or division other than the one in which he elects to be enrolled in accordance with section 42(6).
 
 ## History
 
-- Section 14(3)(a): substituted, on 10 September 2008, by section 8(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- In subsection (3)(a) the Mental Health (Compulsory Assessment and Treatment) Act 1992 was substituted for the repealed Mental Health Act 1911.
-- In subsection (3)(a) the expression who is mentally disordered has been substituted for the expression of unsound mind pursuant to section 129(4) Mental Health Act 1969.
-- Subsections (4) to (6) were inserted by section 2(1) of 1983 No 19.
+- Section 14(3)(a): replaced, on 10 September 2008, by section 8(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 14(4): inserted, on 1 October 1983, by section 2(1) of the Maori Trust Boards Amendment Act 1983 (1983 No 19).
+- Section 14(5): inserted, on 1 October 1983, by section 2(1) of the Maori Trust Boards Amendment Act 1983 (1983 No 19).
+- Section 14(6): inserted, on 1 October 1983, by section 2(1) of the Maori Trust Boards Amendment Act 1983 (1983 No 19).

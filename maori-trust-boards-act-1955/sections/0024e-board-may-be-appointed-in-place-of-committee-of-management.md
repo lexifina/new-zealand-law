@@ -4,4 +4,4 @@ A Board may accept appointment by the Maori Land Court under section 61(6)(c) of
 
 ## History
 
-- New sections 24D, 24E and 24F were inserted by section 3 of 1988 No 226.
+- Section 24E: inserted, on 18 January 1989, by section 3 of the Maori Trust Boards Amendment Act 1988 (1988 No 226).
