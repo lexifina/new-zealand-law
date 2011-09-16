@@ -1,0 +1,3 @@
+# Section 21: Property not belonging to separate trust estates to be assets of General Reserve
+
+The Commissioner shall hold all the real and personal property vested in him, other than the real or personal property which, in accordance with the provisions of section 20, is held by the Commissioner on behalf of the several separate trust estates, as assets of the account established by the Commissioner and known as the General Reserve, and the proceeds of the realisation of any such property so held by the Commissioner, after the deduction therefrom of the costs of any such realisation, shall be added to and form part of the moneys in the General Reserve.
