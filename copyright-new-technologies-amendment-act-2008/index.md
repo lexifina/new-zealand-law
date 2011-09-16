@@ -54,7 +54,7 @@
 - [Section 45: New heading and new sections 82 to 84 substituted](sections/0045-new-heading-and-new-sections-82-to-84-substituted.md)
 - [Section 46: Incidental recording for purposes of broadcast or cable programme](sections/0046-incidental-recording-for-purposes-of-broadcast-or-cable-programme.md)
 - [Section 47: Section 86 repealed](sections/0047-section-86-repealed.md)
-- [Section 48: New sections 87 to 87B substituted](sections/0048-new-sections-87-to-87b-substituted.md)
+- [Section 48: New sections 87 to 87B substituted](sections/0048-new-sections-87-to-87b-substituted.md) *(repealed)*
 - [Section 49: Reception and retransmission of broadcast in cable programme service](sections/0049-reception-and-retransmission-of-broadcast-in-cable-programme-service.md)
 - [Section 50: New section 89 substituted](sections/0050-new-section-89-substituted.md)
 - [Section 51: Recording for archival purposes](sections/0051-recording-for-archival-purposes.md)
@@ -94,7 +94,7 @@
 - [Section 82: Recording of broadcasts and cable programmes by educational establishment](sections/0082-recording-of-broadcasts-and-cable-programmes-by-educational-establishm.md)
 - [Section 83: Use of recordings of spoken works in certain cases](sections/0083-use-of-recordings-of-spoken-works-in-certain-cases.md)
 - [Section 84: New section 187 substituted](sections/0084-new-section-187-substituted.md)
-- [Section 85: New sections 188 to 188B substituted](sections/0085-new-sections-188-to-188b-substituted.md)
+- [Section 85: New sections 188 to 188B substituted](sections/0085-new-sections-188-to-188b-substituted.md) *(repealed)*
 - [Section 86: Section 189 repealed](sections/0086-section-189-repealed.md)
 - [Section 87: New section 190 substituted](sections/0087-new-section-190-substituted.md)
 - [Section 88: New section 191 substituted](sections/0088-new-section-191-substituted.md)
