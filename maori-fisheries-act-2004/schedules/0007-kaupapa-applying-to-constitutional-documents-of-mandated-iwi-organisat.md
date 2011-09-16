@@ -27,6 +27,8 @@ All adult members of an iwi—
 
   - **(ii)** on amendments to the constitutional documents of the mandated iwi organisation; and
 
+  - **(iia)** on the recognition of a new mandated iwi organisation in place of the existing mandated iwi organisation; and
+
   - **(iii)** in relation to the disposal of income shares under section 70; and
 
   - **(iv)** in relation to the disposal of settlement quota under sections 159 and 162; and
@@ -61,13 +63,13 @@ All adult members of an iwi—
 
     - **(ii)** advice that a vote is to be taken to ratify the constitutional documents of the mandated iwi organisation; and
 
-- **(b)** a private notice, sent to every adult member on the register of iwi members, that gives—
+  - **(b)** a private notice, sent to every adult member on the register of iwi members, that gives—
 
-  - **(i)** the information required for the public notice; and
+    - **(i)** the information required for the public notice; and
 
-  - **(ii)** a copy of the ballot paper for the vote to be taken at the meeting; and
+    - **(ii)** a copy of the ballot paper for the vote to be taken at the meeting; and
 
-  - **(iii)** advice as to the address to which, and the date by which, the completed ballot paper must be returned.
+    - **(iii)** advice as to the address to which, and the date by which, the completed ballot paper must be returned.
 
 - **(3)** In the case of a general meeting of a mandated iwi organisation required by kaupapa 2 (which relates to elections), section 18 (which relates to changing a constitutional document), section 70 (which relates to the disposal of income shares), or by sections 159 or 162 (which relate to the conversion and disposal of settlement quota), the mandated iwi organisation—
 
@@ -77,11 +79,29 @@ All adult members of an iwi—
 
     - **(ii)** the matter or issues on which the vote is to be taken; and
 
-- **(b)** must give a private notice with the information required under subclause (2)(b) to any adult member of the iwi who,—
+  - **(b)** must give a private notice with the information required under subclause (2)(b) to any adult member of the iwi who,—
 
-  - **(i)** at the time of registering on the register of iwi members, made a written request to be sent a private notice and postal ballot papers for every meeting relating to 1 or more of the relevant provisions; or
+    - **(i)** at the time of registering on the register of iwi members, made a written request to be sent a private notice and postal ballot papers for every meeting relating to 1 or more of the relevant provisions; or
 
-  - **(ii)** whether or not on the register, makes a written request for a private notice in respect of a particular meeting.
+    - **(ii)** whether or not on the register, makes a written request for a private notice in respect of a particular meeting.
+
+- **(4)** However, in the case of a general meeting of a mandated iwi organisation required by section 18B(4) (which relates to recognition of a new organisation in place of the existing organisation), the meeting must be notified by both—
+
+  - **(a)** a public notice that includes—
+
+    - **(i)** the information required under subclause (1); and
+
+    - **(ii)** advice that a vote is to be taken to approve the proposal to have the new organisation recognised in place of the existing organisation; and
+
+    - **(iii)** if the new organisation seeks recognition by meeting the criteria in section 14, advice that a vote is to be taken to ratify the constitutional documents of the new organisation; and
+
+  - **(b)** a private notice, sent to every adult member on the register of iwi members, that includes—
+
+    - **(i)** the information required for the public notice; and
+
+    - **(ii)** a copy of the ballot paper for the vote or votes to be taken at the meeting; and
+
+    - **(iii)** advice as to the address to which, and the date by which, the completed ballot paper must be returned.
 
 ### *Iwi membership*
 
@@ -226,3 +246,7 @@ Every mandated iwi organisation must exercise strategic governance over—
     - **(A)** manage the sale of annual catch entitlements derived from the settlement quota held by asset-holding companies or their subsidiaries:
 
     - **(B)** reorganise the settlement quota held by asset-holding companies or their subsidiaries, as by buying and selling settlement quota in accordance with this Act.
+
+> Schedule 7 Kaupapa 2(a)(iia): inserted, on 16 September 2011, by section 9(1) of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
+> Schedule 7 Kaupapa 4(4): added, on 16 September 2011, by section 9(2) of the Maori Fisheries Amendment Act 2011 (2011 No 74).

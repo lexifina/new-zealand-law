@@ -33,6 +33,8 @@
 
 #### Subpart 3: Iwi organisations
 
+> Heading: inserted, on 16 September 2011, by section 4 of the Maori Fisheries Amendment Act 2011 (2011 No 74).
+
 
 *Mandated iwi organisations*
 
@@ -43,6 +45,16 @@
 - [Section 16: Functions and powers of asset-holding companies](sections/0016-functions-and-powers-of-asset-holding-companies.md)
 - [Section 17: Constitutional documents](sections/0017-constitutional-documents.md)
 - [Section 18: Changes to constitutional documents](sections/0018-changes-to-constitutional-documents.md)
+
+*New mandated iwi organisation may replace existing mandated iwi organisation*
+
+- [Section 18A: Interpretation](sections/0018a-interpretation.md)
+- [Section 18B: Requirements for recognition of new mandated iwi organisation](sections/0018b-requirements-for-recognition-of-new-mandated-iwi-organisation.md)
+- [Section 18C: Requirements relating to constitutional documents of new organisation](sections/0018c-requirements-relating-to-constitutional-documents-of-new-organisation.md)
+- [Section 18D: Proposed transfer date if recognition requirements met](sections/0018d-proposed-transfer-date-if-recognition-requirements-met.md)
+- [Section 18E: Recognition of new mandated iwi organisation and transfer of specified settlement assets](sections/0018e-recognition-of-new-mandated-iwi-organisation-and-transfer-of-specified.md)
+- [Section 18F: Certain effects of recognition of new organisation](sections/0018f-certain-effects-of-recognition-of-new-organisation.md)
+- [Section 18G: Remedy if specified settlement assets not transferred](sections/0018g-remedy-if-specified-settlement-assets-not-transferred.md)
 
 *Provisions allowing for reorganisation of specified mandated iwi organisations*
 
