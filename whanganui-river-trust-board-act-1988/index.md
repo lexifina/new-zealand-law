@@ -10,4 +10,4 @@
 - [Section 4: Whanganui River Maori Trust Board constituted](sections/0004-whanganui-river-maori-trust-board-constituted.md)
 - [Section 5: Membership of Board](sections/0005-membership-of-board.md)
 - [Section 6: Board to negotiate outstanding claims](sections/0006-board-to-negotiate-outstanding-claims.md)
-- [Section 7: Annual hui](sections/0007-annual-hui.md)
+- [Section 7: Annual hui](sections/0007-annual-hui.md) *(repealed)*
