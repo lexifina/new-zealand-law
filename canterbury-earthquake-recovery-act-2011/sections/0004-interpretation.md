@@ -22,7 +22,7 @@
 
   **council organisation** has the same meaning as in section 6 of the Local Government Act 2002
 
-  **dangerous building** has the same meaning as in sections 121 and 122 of the Building Act 2004, but with the modifications made by clause 7(1) of the Canterbury Earthquake (Building Act) Order 2010
+  **dangerous building** has the same meaning as in sections 121 and 122 of the Building Act 2004, but with the modifications made by clause 7(1) of the Canterbury Earthquake (Building Act) Order 2011
 
   **enactment** has the same meaning as in section 29 of the Interpretation Act 1999 and also includes any plan, programme, bylaw, or rule made under any Act
 
@@ -79,3 +79,7 @@
   - **(b)** includes a change or variation to any document mentioned in paragraph (a).
 
 - **(2)** In this Act, unless the context otherwise requires, **abatement notice**, **designation**, **enforcement order**, **heritage order**, **notice of requirement**, **resource consent**, and **rule** have the same meanings as in section 2(1) of the Resource Management Act 1991.
+
+## History
+
+- Section 4(1) *dangerous building*: amended, on 17 September 2011, by clause 20 of the Canterbury Earthquake (Building Act) Order 2011 (SR 2011/311).
