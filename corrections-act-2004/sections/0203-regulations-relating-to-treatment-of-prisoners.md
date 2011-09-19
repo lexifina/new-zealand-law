@@ -6,7 +6,7 @@ Regulations made under section 200(1)(d) may include (without limitation) provis
 
 - **(b)** requiring persons detained solely as a consequence of a warrant or other order issued under the Immigration Act 1987 to be treated as a prisoner on remand for the purposes of any specified provision:
 
-- **(c)** regulating the period during which the babies of female prisoners may be allowed to remain with their mothers in prison, and prescribing conditions relating to their care:
+- **(c)** prescribing conditions relating to the care of children of female prisoners who are allowed to remain with or visit their mothers in prison:
 
 - **(d)** regulating the appearance of prisoners (including the clothing to be worn by prisoners and the cutting of prisoners' hair):
 
@@ -19,3 +19,4 @@ Regulations made under section 200(1)(d) may include (without limitation) provis
 ## History
 
 - Section 203(a): amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 203(c): substituted, on 19 September 2011, by section 6 of the Corrections (Mothers with Babies) Amendment Act 2008 (2008 No 88).

@@ -168,6 +168,9 @@
 - [Section 79: Religious and spiritual needs](sections/0079-religious-and-spiritual-needs.md)
 - [Section 80: Needs relating to particular cultures](sections/0080-needs-relating-to-particular-cultures.md)
 - [Section 81: Working conditions](sections/0081-working-conditions.md)
+- [Section 81A: Request and approval for placement of child with mother](sections/0081a-request-and-approval-for-placement-of-child-with-mother.md)
+- [Section 81B: Parenting agreements](sections/0081b-parenting-agreements.md)
+- [Section 81C: Accommodation and feeding of children placed with their mothers](sections/0081c-accommodation-and-feeding-of-children-placed-with-their-mothers.md)
 
 *Living conditions*
 
