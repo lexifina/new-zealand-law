@@ -17,8 +17,6 @@
 
 > Heading: inserted, on 1 November 2010, by section 18 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
-> Heading: repealed, on 1 November 2010, by section 19 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
-
 > Heading: amended, on 1 November 2010, by section 26 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
 
@@ -51,9 +49,6 @@
 *Identification of local activities and allocation of funding*
 
 - [Section 18: Local activities must be identified in LTP and annual plan](sections/0018-local-activities-must-be-identified-in-ltp-and-annual-plan.md)
-
-*Local boards funding policy*
-
 - [Section 19: Local boards funding policy](sections/0019-local-boards-funding-policy.md)
 - [Section 19A: Estimated local board funding allocation must be included in LTP and annual plan](sections/0019a-estimated-local-board-funding-allocation-must-be-included-in-ltp-and-a.md)
 
@@ -245,6 +240,8 @@
 
 > Heading: added, on 1 November 2010, by section 31 of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 
+> Heading: added, on 20 September 2011, by section 4 of the Local Government (Auckland Council) Amendment Act 2011 (2011 No 78).
+
 
 *Substantive council-controlled organisations*
 
@@ -289,6 +286,10 @@
 *Representation on port company board*
 
 - [Section 106: Representation on port company board](sections/0106-representation-on-port-company-board.md)
+
+*Borrowing in foreign currency*
+
+- [Section 107: Borrowing in foreign currency](sections/0107-borrowing-in-foreign-currency.md)
 
 ### Schedules
 
