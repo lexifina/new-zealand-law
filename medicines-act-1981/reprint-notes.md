@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Medicines Act 1981.
-The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 22 September 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,11 +80,11 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Medicines (Deferral of Expiry of Part 7A) Order 2011 (SR 2011/283): clause 3
+
 Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
 
 Policing Act 2008 (2008 No 72): sections 116(a)(ii), 130(1)
-
-Medicines (Deferral of Expiry of Part 7A) Order 2008
 
 Property Law Act 2007 (2007 No 91): section 364(1)
 
