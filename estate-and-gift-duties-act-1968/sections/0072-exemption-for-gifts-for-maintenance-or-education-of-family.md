@@ -4,5 +4,5 @@ Where the Commissioner is satisfied that any gift is made for or towards the mai
 
 ## History
 
-- Section 72: amended, on 26 April 2005, by section 3(1) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
-- Section 72: amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 72: amended, on 1 April 2007, by section 3(2) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).
+- Section 72: amended, on 26 April 2005, by section 3(1) of the Estate and Gift Duties Amendment Act 2005 (2005 No 8).

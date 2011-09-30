@@ -14,4 +14,4 @@
 
 ## History
 
-- Sections 68B: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Sections 68B: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).

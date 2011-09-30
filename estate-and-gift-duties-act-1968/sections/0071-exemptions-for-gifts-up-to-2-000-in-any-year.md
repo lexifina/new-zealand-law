@@ -4,4 +4,5 @@ Where the Commissioner is satisfied that a gift, together with all other gifts m
 
 ## History
 
-- Section 71: amended, on 1 April 1984, by section 6(1)of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
+- Section 71 heading: amended, on 1 April 1984 (applying to all gifts made on or after that day), by section 6(1) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).
+- Section 71: amended, on 1 April 1984 (applying to all gifts made on or after that day), by section 6(1) of the Estate and Gift Duties Amendment Act 1983 (1983 No 3).

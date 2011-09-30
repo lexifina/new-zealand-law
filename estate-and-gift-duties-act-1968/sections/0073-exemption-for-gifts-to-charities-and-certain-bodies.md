@@ -1,8 +1,8 @@
 # Section 73: Exemption for gifts to charities and certain bodies
 
-- **(1)** Any gift creating a charitable trust, or establishing any society or institution exclusively for charitable purposes, or any gift in aid of any such trust, society, or institution, shall not constitute a dutiable gift if, at the time that the gift is made, the society, institution, or trustees of the trust is or are a **tax charity**, as that term is defined under section CW 41(5) of the Income Tax Act 2007.
+- **(1)** Any gift creating a charitable trust, or establishing any society or institution exclusively for charitable purposes, or any gift in aid of any such trust, society, or institution, shall not constitute a dutiable gift if, at the time that the gift is made, the society, institution, or trustees of the trust is or are a tax charity, as that term is defined under section CW 41(5) of the Income Tax Act 2007.
 
-- **(2)** Without limiting the provisions of subsection (1) of this section, the following classes of gifts shall not constitute dutiable gifts:
+- **(2)** Without limiting the provisions of subsection (1), the following classes of gifts shall not constitute dutiable gifts:
 
   - **(aa)** any gift required by an order of a court under the Law Reform (Testamentary Promises) Act 1949 or the Family Protection Act 1955:
 
@@ -12,7 +12,7 @@
 
   - **(ba)** any gift to the Museum of New Zealand Te Papa Tongarewa Board for the purposes of the Museum of New Zealand Te Papa Tongarewa Act 1992:
 
-  - **(c)** any gift to the Queen Elizabeth the Second Arts Council of New Zealand for the purposes of the Queen Elizabeth the Second Arts Council of New Zealand Act 1974:
+  - **(c)** any gift to the Arts Council of New Zealand Toi Aotearoa for the purposes of the Arts Council of New Zealand Toi Aotearoa Act 1994:
 
   - **(d)** any gift to the Health Research Council of New Zealand for the purposes of health research:
 
@@ -30,7 +30,7 @@
 
   - **(j)** any gift to the Queen Elizabeth the Second National Trust for the purposes of the Queen Elizabeth the Second National Trust Act 1977:
 
-  - **(jb)** any gift to a Board of Trustees that is constituted under Part 9 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
+  - **(jb)** any gift to a board of trustees that is constituted under Part 9 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 
   - **(jc)** any gift to a tertiary education institution that is established under Part 14 of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 
@@ -58,45 +58,41 @@
 
   - **(l)** any gift to the New Zealand Antarctic Institute for the purposes of the New Zealand Antarctic Institute Act 1996:
 
-  - **(m)** any gift to the trustee of the Tokelau International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
+  - **(m)** any gift to the trustee of the Tokelau International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
 
-  - **(n)** any gift to the trustee of the Niue International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
+  - **(n)** any gift to the trustee of the Niue International Trust Fund, as defined in section YA 1 of the Income Tax Act 2007, for the purposes of that trust:
 
   - **(o)** any gift to an organisation that is a donee organisation as defined in section YA 1 of the Income Tax Act 2007.
 
 ## History
 
-- Section 73(1): amended, on 1 July 2008, by section 57(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 73(1): amended, on 1 July 2008, by section 72 of the Charities Act 2005 (2005 No 39).
-- Section 73(2)(aa): inserted (with effect on 24 May 1999), on 7 September 2010, by section 195(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 73(2)(b): amended, on 1 April 1976, by section 23(a) of the Antiquities Act 1975 (1975 No 41) .
-- Section 73(2)(b): amended, on 1 April 1976, by section 23(b) of the Antiquities Act 1975 (1975 No 41).
-- Section 73(2)(b): amended, on 1 April 1976, by section 23(a) and (b) of the Antiquities Act 1975 (1975 No 41).
-- Section 73(2)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 73(2)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
-- Section 73(2)(ba): inserted, on 1 July 1992, by section 31 of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
-- Section 73(2)(c): substituted, on 1 April 1975, pursuant to section 46(1)(a) of the Queen Elizabeth the Second Arts Council of New Zealand Act 1974 (1974 No 67).
-- Section 73(2)(d): substituted, on 1 October 1990, by section 54 of the Health Research Council Act 1990 (1990 No 68).
-- Section 73(2)(da): inserted, on 1 April 1987, by section 35(5) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
-- Section 73(2)(da): amended, on 1 July 1992, by section 4(4) of the Sport, Fitness, and Leisure Amendment Act 1992 (1992 No 18).
-- Section 73(2)(e): amended on 1 October 1987, pursuant to section 5 of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
-- Section 73(2)(f): inserted, on 1 January 1969, by section 5(1) of the Estate and Gift Duties Amendment Act 1969 (1969 No 26).
-- Section 73(2)(g): repealed, on 1 April 1976, by section 93(1) of the Fire Service Act 1975 (1975 No 42).
-- Section 73(2)(h): inserted, on 1 January 1973, by section 34(3) of the New Zealand Council for Education Research Act 1972 (1972 No 35).
-- Section 73(2)(i): repealed, on 1 April 1987, by section 40(1)(c) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
-- Section 73(2)(j): inserted, on 21 December 1977, by section 30(4) of the Queen Elizabeth the Second National Trust Act 1977 (1977 No 102).
-- Section 73(2)(jb): inserted, on 1 July 2008, by section 57(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 73(2)(jc): inserted, on 1 July 2008, by section 57(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 73(2)(jd): inserted, on 7 September 2010, by section 195(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 73(2)(k): inserted, on 10 April 1995, by section 2 of the Estate and Gift Duties Amendment Act 1995 (1995 No 23).
-- Section 73(2)(ka): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 73(2)(kb): inserted (with effect on 1 July 2008), on 7 September 2010, by section 195(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 73(2)(l): inserted, on 1 July 1996, by section 18 of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
-- Section 73(2)(l): amended (with effect from 1 April 1999), on 19 December 2007, by section 269(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(m): substituted, on 1 April 2008, by section 269(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(m): added (with effect from 1 April 1999), on 19 December 2007, by section 269(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(m): amended (with effect from 1 April 2003), on 19 December 2007, by section 269(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(n): substituted, on 1 April 2008, by section 269(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(n): added (with effect from 1 April 2003), on 19 December 2007, by section 269(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 73(2)(n): amended (with effect on 1 April 2008), on 7 September 2010, by section 195(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 73(2)(o): added (with effect on 1 April 2008), on 7 September 2010, by section 195(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 73(1): amended, on 1 July 2008, by section 57(2) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 73(1): amended, on 1 July 2008, by section 72 of the Charities Act 2005 (2005 No 39).
+- Section 73(2)(aa): inserted (with effect on 24 May 1999), on 7 September 2010, by section 195(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 73(2)(a): amended, on 1 July 1993, pursuant to section 118(1) of the Historic Places Act 1993 (1993 No 38).
+- Section 73(2)(b): amended, on 1 November 2006, by section 35 of the Protected Objects Amendment Act 2006 (2006 No 37).
+- Section 73(2)(b): amended, on 1 April 1976, by section 23(b) of the Protected Objects Act 1975 (1975 No 41).
+- Section 73(2)(ba): inserted, on 1 July 1992, by section 31 of the Museum of New Zealand Te Papa Tongarewa Act 1992 (1992 No 19).
+- Section 73(2)(c): amended, on 1 July 1994, pursuant to section 33 of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Section 73(2)(c): amended, on 1 July 1994, pursuant to section 35 of the Arts Council of New Zealand Toi Aotearoa Act 1994 (1994 No 19).
+- Section 73(2)(d): replaced, on 1 October 1990, by section 54 of the Health Research Council Act 1990 (1990 No 68).
+- Section 73(2)(da): replaced, on 1 January 2003, by section 62 of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
+- Section 73(2)(e): amended, on 1 October 1987, pursuant to section 3 of the Patriotic and Canteen Funds Amendment Act 1987 (1987 No 4).
+- Section 73(2)(f): inserted (with effect on 1 January 1969), on 11 September 1969, by section 5(1) of the Estate and Gift Duties Amendment Act 1969 (1969 No 26).
+- Section 73(2)(g): repealed, on 1 April 1976, by section 93(1) of the Fire Service Act 1975 (1975 No 42).
+- Section 73(2)(h): inserted, on 1 January 1973, by section 34(3) of the New Zealand Council for Educational Research Act 1972 (1972 No 35).
+- Section 73(2)(i): repealed, on 1 April 1987, by section 40(1)(c) of the Sport, Fitness, and Leisure Act 1987 (1987 No 13).
+- Section 73(2)(j): inserted, on 21 December 1977, by section 30(4) of the Queen Elizabeth the Second National Trust Act 1977 (1977 No 102).
+- Section 73(2)(jb): inserted, on 1 July 2008, by section 57(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 73(2)(jc): inserted, on 1 July 2008, by section 57(3) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 73(2)(jd): inserted, on 7 September 2010, by section 195(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 73(2)(k): inserted, on 10 April 1995 (applying with respect to gifts made on or after that date), by section 2(1) of the Estate and Gift Duties Amendment Act 1995 (1995 No 23).
+- Section 73(2)(ka): inserted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 73(2)(kb): inserted (with effect on 1 July 2008), on 7 September 2010, by section 195(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 73(2)(l): inserted, on 1 July 1996, by section 18 of the New Zealand Antarctic Institute Act 1996 (1996 No 38).
+- Section 73(2)(l): amended (with effect on 1 April 1999), on 19 December 2007, by section 269(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(m): replaced, on 1 April 2008, by section 269(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(m): amended (with effect on 1 April 2003), on 19 December 2007, by section 269(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(n): replaced, on 1 April 2008, by section 269(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 73(2)(n): amended (with effect on 1 April 2008), on 7 September 2010, by section 195(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 73(2)(o): inserted (with effect on 1 April 2008), on 7 September 2010, by section 195(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

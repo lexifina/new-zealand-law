@@ -8,8 +8,8 @@
 
   - **(a)** is not treated as a contingency under this section; but
 
-  - **(b)** is taken into account in valuing the interest in accordance with Table C of Schedule 2.
+  - **(b)** is taken into account in valuing the interest in accordance with table C of Schedule 2.
 
 ## History
 
-- Section 68G: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 68G: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).

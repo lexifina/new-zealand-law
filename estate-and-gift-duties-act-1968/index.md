@@ -9,19 +9,19 @@
 
 ### Part 1: Estate duty
 
-> Part 1: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Part 1: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
-> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
-> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
-> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
-> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
-> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
-> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 
 *Imposition of estate duty*
@@ -73,9 +73,9 @@
 
 ### Part 2: Exemptions and reliefs from estate duty
 
-> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
-> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Heading: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 
 *Exemptions*
@@ -105,7 +105,7 @@
 
 ### Part 3: Assessment and collection of estate duty
 
-> Part 3: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Part 3: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
 
 - [Section 43: Custody and release of administration by Commissioner](sections/0043-custody-and-release-of-administration-by-commissioner.md) *(repealed)*
 - [Section 43A: Commissioner may defer payment of estate duty on certain mining ventures](sections/0043a-commissioner-may-defer-payment-of-estate-duty-on-certain-mining-ventur.md) *(repealed)*
@@ -151,9 +151,9 @@
 - [Section 68F: Valuation of annuities and life interests](sections/0068f-valuation-of-annuities-and-life-interests.md)
 - [Section 68G: Valuation of contingent interests](sections/0068g-valuation-of-contingent-interests.md)
 - [Section 69: Valuation of property subject to encumbrances](sections/0069-valuation-of-property-subject-to-encumbrances.md)
-- [Section 70: No deduction to be made in respect of benefit to donor](sections/0070-no-deduction-to-be-made-in-respect-of-benefit-to-donor.md)
+- [Section 70: No deduction to be made in respect of benefit to donor](sections/0070-no-deduction-to-be-made-in-respect-of-benefit-to-donor.md)
 
-### Part 5: Exemptions and relief from gift duty
+### Part 5: Exemptions and reliefs from gift duty
 
 
 *Exemptions*
@@ -200,7 +200,7 @@
 
 ### Part 7: Objections
 
-> Part 7: repealed, on 1 October 1996, by section 8(1) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
+> Part 7: repealed, on 1 October 1996, by section 8(1) of the Estate and Gift Duties Amendment Act 1996 (1996 No 62).
 
 - [Section 90: Objections to assessments](sections/0090-objections-to-assessments.md) *(repealed)*
 - [Section 90A: Application of Parts 4A and 8A of Tax Administration Act 1994](sections/0090a-application-of-parts-4a-and-8a-of-tax-administration-act-1994.md)
@@ -230,4 +230,4 @@
 
 ## Other content
 
-> Part 2: repealed, on 24 May 1999, by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).
+> Part 2: repealed, on 24 May 1999 (but continuing to apply to the estate of any person who died before 17 December 1992), by section 5 of the Estate Duty Repeal Act 1999 (1999 No 64).

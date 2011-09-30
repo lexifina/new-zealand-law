@@ -1,10 +1,10 @@
-# Section 70: No deduction to be made in respect of benefit to donor
+# Section 70: No deduction to be made in respect of benefit to donor
 
 - **(1)** For the purposes of this section—
 
   **ascertainable** means ascertainable as at the date of the disposition to the satisfaction of the Commissioner
 
-  **benefit or advantage** means any benefit or advantage whether charged upon or otherwise affecting the property comprised in the disposition or not, and whether—
+  **benefit or advantage** means any benefit or advantage, whether charged upon or otherwise affecting the property comprised in the disposition or not, and whether—
 
   - **(a)** by way of any estate or interest in the same or any other property; or
 
@@ -36,5 +36,5 @@
 
 - **(2)** Where any disposition of property is, in whole or in part, a dutiable gift, and is made in consideration of, or with the reservation of, any benefit or advantage to or in favour of the person making the disposition, no deduction or allowance shall be made in respect of that benefit or advantage in calculating the value of the dutiable gift.
 
-- **(3)** Notwithstanding anything in section 78 of this Act, the Commissioner may permit the cancellation or alteration of any instrument creating or evidencing a disposition of property to which this section applies, if application in writing is made by the parties to the instrument within 6 months after the date of the instrument, or within such extended time as the Commissioner thinks fit to allow in the special circumstances of the case.
-  On evidence to his satisfaction being produced of any such cancellation or alteration, the disposition shall not constitute a dutiable gift except to the extent to which the transaction as altered constitutes a dutiable gift.
+- **(3)** Notwithstanding anything in section 78, the Commissioner may permit the cancellation or alteration of any instrument creating or evidencing a disposition of property to which this section applies, if application in writing is made by the parties to the instrument within 6 months after the date of the instrument, or within such extended time as the Commissioner thinks fit to allow in the special circumstances of the case.
+  On evidence to his or her satisfaction being produced of any such cancellation or alteration, the disposition shall not constitute a dutiable gift except to the extent to which the transaction as altered constitutes a dutiable gift.

@@ -16,4 +16,4 @@
 
 ## History
 
-- Sections 87A: inserted, on 24 May 1999, by section 11 of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 87A: inserted, on 24 May 1999, by section 11 of the Estate Duty Repeal Act 1999 (1999 No 64).

@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 68C: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).
+- Section 68C: inserted, on 24 May 1999, by section 8 of the Estate Duty Repeal Act 1999 (1999 No 64).

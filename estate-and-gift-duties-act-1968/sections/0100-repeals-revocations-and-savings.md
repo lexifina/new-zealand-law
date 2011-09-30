@@ -1,10 +1,10 @@
 # Section 100: Repeals, revocations, and savings
 
-- **(1)** The enactments specified in Schedule 5 to this Act are hereby repealed.
+- **(1)** The enactments specified in Schedule 5 are hereby repealed.
 
 - **(2)** The following regulations are hereby revoked:
 
-  - **(a)** regulations under the Death Duties Act 1921 made by Order in Council on the 28th day of April 1926 and published in the *Gazette* of the 6th day of May 1926 at page 1195:
+  - **(a)** regulations under the Death Duties Act 1921 made by Order in Council on 28 April 1926 and published in the *Gazette* of 6 May 1926 at page 1195:
 
   - **(b)** the Death Duties Amending Regulations 1954.
 
@@ -12,6 +12,6 @@
 
 - **(4)** Notwithstanding the repeal by this Act of the Estate and Gift Duties Amendment Act 1961, subsection (3) of section 6 of the last-mentioned Act shall continue to apply, as if it had continued in force, with respect to payments to which it applied immediately before the commencement of this Act.
 
-- **(5)** In ascertaining the rate of gift duty in respect of a gift made before the 19th day of July 1968 (being the date of the commencement of the Estate and Gift Duties Amendment Act 1968), the value of any gift or gifts made after that date shall not be taken into account unless the value of the gift made before that date together with the value of all aggregated gifts (including the gift or gifts made after that date) exceeds $4000.
+- **(5)** In ascertaining the rate of gift duty in respect of a gift made before 19 July 1968 (being the date of the commencement of the Estate and Gift Duties Amendment Act 1968), the value of any gift or gifts made after that date shall not be taken into account unless the value of the gift made before that date together with the value of all aggregated gifts (including the gift or gifts made after that date) exceeds $4,000.
 
 - **(6)** All references in any enactment or in any deed, agreement, instrument, notice, or other document whatever to death duty or to death duties shall, in relation to the estate of a person dying after the commencement of this Act and unless the context otherwise requires, be deemed to be references to estate duty under this Act.
