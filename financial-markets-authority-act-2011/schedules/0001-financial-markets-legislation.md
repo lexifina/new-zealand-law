@@ -16,9 +16,13 @@ Securities Markets Act 1988
 
 Securities Transfer Act 1991
 
+Securities Trustees and Statutory Supervisors Act 2011
+
 Superannuation Schemes Act 1989
 
 Unit Trusts Act 1960
+
+> Schedule 1 Part 1: amended, on 1 October 2011, by section 60(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
 ### Part 2
 
