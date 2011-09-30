@@ -10,7 +10,11 @@
 
     - **(ii)** by postal ballot.
 
-- **(2)** However, subsection (1) does not apply to a transfer of settlement assets by the iwi aquaculture organisation or trustee if the settlement assets are transferred to a company under the Companies Act 1993 that is wholly owned by the iwi aquaculture organisation.
+- **(2)** However, subsection (1) does not apply to a transfer of settlement assets by the iwi aquaculture organisation or trustee if the settlement assets are transferred to a company under the Companies Act 1993 that is wholly owned by—
+
+  - **(a)** the iwi aquaculture organisation; or
+
+  - **(b)** the iwi aquaculture organisation and other iwi aquaculture organisations in the region, but only if the transfer is approved by the iwi aquaculture organisation before the settlement assets are transferred.
 
 - **(3)** A notice given under subsection (1)(a) must specify—
 
@@ -45,3 +49,7 @@
   - **(b)** complies with the constitutional documents of the iwi aquaculture organisation
 
   **member of an iwi** has the same meaning as in section 5 of the Maori Fisheries Act 2004.
+
+## History
+
+- Section 50(2): substituted, on 1 October 2011, by section 17 of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).

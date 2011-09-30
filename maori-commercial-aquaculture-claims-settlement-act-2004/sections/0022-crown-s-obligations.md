@@ -6,7 +6,7 @@
 
 - **(3)** Subsection (1) must be complied with in 1 or more of the following ways:
 
-  - **(a)** by the making of Orders in Council under section 25:
+  - **(a)**
 
   - **(b)** by purchasing and transferring to the trustee on or after 1 January 2008 established marine farms:
 
@@ -20,5 +20,6 @@
 
 ## History
 
+- Section 22(3)(a): repealed, on 1 October 2011, by section 9 of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 22(3)(ba): inserted, on 30 March 2010, by section 7(1) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
 - Section 22(3A): inserted, on 30 March 2010, by section 7(2) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).

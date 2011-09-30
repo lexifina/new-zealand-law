@@ -13,19 +13,21 @@
 - [Section 4: Interpretation](sections/0004-interpretation.md)
 - [Section 5: Meaning of settlement assets](sections/0005-meaning-of-settlement-assets.md)
 - [Section 6: Settlement of claims](sections/0006-settlement-of-claims.md)
+- [Section 6A: Relationship of Act to Marine and Coastal Area (Takutai Moana) Act 2011](sections/0006a-relationship-of-act-to-marine-and-coastal-area-takutai-moana-act-2011.md)
 
-*Allocation of authorisations to trustee for new space for aquaculture activities*
+*Provision and transfer of settlement assets to trustee that are representative of 20% of new space*
 
-- [Section 7: Purpose of sections 9 to 18](sections/0007-purpose-of-sections-9-to-18.md)
-- [Section 8: Sections 9 to 18 not to apply in certain cases](sections/0008-sections-9-to-18-not-to-apply-in-certain-cases.md)
-- [Section 9: Allocation of authorisations to trustee](sections/0009-allocation-of-authorisations-to-trustee.md)
-- [Section 10: Space to be allocated must be of economic size](sections/0010-space-to-be-allocated-must-be-of-economic-size.md)
-- [Section 11: Allocation of authorisations to trustee in relation to staged developments and harbours](sections/0011-allocation-of-authorisations-to-trustee-in-relation-to-staged-developm.md)
-- [Section 12: Appeal to Environment Court against regional council's decision](sections/0012-appeal-to-environment-court-against-regional-council-s-decision.md)
-- [Section 13: Certain provisions of Resource Management Act 1991 do not apply](sections/0013-certain-provisions-of-resource-management-act-1991-do-not-apply.md)
-- [Section 14: Application for coastal permits for occupation of new space subject to reservation relating to commercial fishing](sections/0014-application-for-coastal-permits-for-occupation-of-new-space-subject-to.md)
-- [Section 15: Time within which iwi aquaculture organisation may lodge aquaculture agreement](sections/0015-time-within-which-iwi-aquaculture-organisation-may-lodge-aquaculture-a.md)
-- [Section 16: When authorisations allocated to trustee lapse](sections/0016-when-authorisations-allocated-to-trustee-lapse.md)
+- [Section 7: Purpose of sections 8 to 18](sections/0007-purpose-of-sections-8-to-18.md)
+- [Section 8: Crown’s obligations apply on regional basis](sections/0008-crowns-obligations-apply-on-regional-basis.md)
+- [Section 9: Crown’s obligations in respect of new space](sections/0009-crowns-obligations-in-respect-of-new-space.md)
+- [Section 10: Regional agreements relating to new space](sections/0010-regional-agreements-relating-to-new-space.md)
+- [Section 11: Settlement in negotiation period](sections/0011-settlement-in-negotiation-period.md)
+- [Section 12: *Gazetting* space for settlement purposes](sections/0012-gazetting-space-for-settlement-purposes.md)
+- [Section 13: Allocation of authorisations in aquaculture settlement area](sections/0013-allocation-of-authorisations-in-aquaculture-settlement-area.md)
+- [Section 14: Preparation of plan](sections/0014-preparation-of-plan.md)
+- [Section 15: Review of plan](sections/0015-review-of-plan.md)
+- [Section 16: Response to review of plan](sections/0016-response-to-review-of-plan.md)
+- [Section 16A: When authorisations allocated to trustee lapse](sections/0016a-when-authorisations-allocated-to-trustee-lapse.md)
 - [Section 17: Expiry, lapsing, or cancellation of coastal permit to occupy space for aquaculture activities](sections/0017-expiry-lapsing-or-cancellation-of-coastal-permit-to-occupy-space-for-a.md)
 - [Section 18: Limitations on disposal of settlement assets](sections/0018-limitations-on-disposal-of-settlement-assets.md)
 
@@ -37,8 +39,8 @@
 - [Section 22: Crown's obligations](sections/0022-crown-s-obligations.md)
 - [Section 23: Preparation of plan](sections/0023-preparation-of-plan.md)
 - [Section 24: Review of plan](sections/0024-review-of-plan.md)
-- [Section 25: Additional allocation of space to iwi](sections/0025-additional-allocation-of-space-to-iwi.md)
-- [Section 26: Regional Council may retain proportion of tender remuneration](sections/0026-regional-council-may-retain-proportion-of-tender-remuneration.md)
+- [Section 25: Additional allocation of space to iwi](sections/0025-additional-allocation-of-space-to-iwi.md) *(repealed)*
+- [Section 26: Regional Council may retain proportion of tender remuneration](sections/0026-regional-council-may-retain-proportion-of-tender-remuneration.md) *(repealed)*
 - [Section 27: Purchase of coastal permits by the Crown](sections/0027-purchase-of-coastal-permits-by-the-crown.md)
 - [Section 28: Payment of financial equivalent](sections/0028-payment-of-financial-equivalent.md)
 - [Section 29: Purchase of coastal permits to occupy space for aquaculture activities, including purchase of improvements](sections/0029-purchase-of-coastal-permits-to-occupy-space-for-aquaculture-activities.md)

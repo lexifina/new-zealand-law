@@ -6,4 +6,8 @@
 
   - **(b)** the coastal permit expires, lapses, or is cancelled.
 
-- **(2)** The holder of the coastal permit is to be treated as if the holder holds an authorisation allocated under section 9 in relation to the space that was subject to the coastal permit.
+- **(2)** The holder of the coastal permit is to be treated as if the holder holds an authorisation allocated under section 44 of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 in relation to the space that was subject to the coastal permit.
+
+## History
+
+- Section 17(2): amended, on 1 October 2011, by section 8 of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).

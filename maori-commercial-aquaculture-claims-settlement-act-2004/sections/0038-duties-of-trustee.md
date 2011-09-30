@@ -26,9 +26,13 @@
 
 - **(2A)** The trustee may also enter into a regional agreement or otherwise agree to be bound by a regional agreement, and perform obligations and exercise rights under or in relation to the agreement.
 
-- **(3)** The reasonable costs and expenses of the trustee in performing its duties under subsection (1) or its obligations referred to in subsection (2A) are to be paid out of money appropriated by Parliament for that purpose.
+- **(2B)** The trustee, in performing its functions under section 35(e), must consult the iwi aquaculture organisations, mandated iwi organisations, and recognised iwi organisations of those iwi that it considers, on reasonable grounds, have an interest in the relevant region.
+
+- **(3)** The reasonable costs and expenses of the trustee in performing its duties under subsection (1) or its obligations referred to in subsections (2A) and (2B) are to be paid out of money appropriated by Parliament for that purpose.
 
 ## History
 
 - Section 38(2A): inserted, on 30 March 2010, by section 11(1) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+- Section 38(2B): inserted, on 1 October 2011, by section 14(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 38(3): amended, on 1 October 2011, by section 14(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 38(3): amended, on 30 March 2010, by section 11(2) of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).

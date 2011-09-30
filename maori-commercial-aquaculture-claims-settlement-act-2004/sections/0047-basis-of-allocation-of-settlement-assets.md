@@ -1,6 +1,10 @@
 # Section 47: Basis of allocation of settlement assets
 
-- **(1)** If by the end of the 12-month period specified in section 45(4) the iwi aquaculture organisations for a region have not made a written agreement for all of the settlement assets of the region, the trustee must determine, in accordance with this section and Schedule 1, settlement assets allocation entitlements for any settlement assets for which no written agreement has been made.
+- **(1)** The trustee must determine settlement assets allocation entitlements in accordance with this section and Schedule 1 if,—
+
+  - **(a)** by the end of the 12-month period specified in section 45(4A), the iwi aquaculture organisations have not made a written agreement; and
+
+  - **(b)** at any time after the end of the 12-month period specified in section 45(4A), an iwi aquaculture organisation notifies the trustee in writing that it does not intend to enter into a written agreement.
 
 - **(2)** When allocating coastal settlement assets, the trustee must allocate to each iwi the same proportion of settlement assets for the regional coastline that the iwi coastline bears to the total regional coastline as described in a settlement assets allocation entitlement determined in accordance with section 31 and Schedule 1.
 
@@ -16,4 +20,4 @@
 
 ## History
 
-- Section 47(1): substituted, on 30 March 2010, by section 13 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
+- Section 47(1): substituted, on 1 October 2011, by section 16 of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).

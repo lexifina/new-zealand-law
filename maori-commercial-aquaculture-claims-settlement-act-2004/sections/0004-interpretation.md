@@ -8,13 +8,15 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** does not include the transfer of those assets to the iwi aquaculture organisation
 
+**anticipated new space** means the amount of space in the coastal marine area that the Minister anticipates will become new space after the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011
+
 **aquaculture activities** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
 **aquaculture agreement** has the same meaning as in section 186ZD of the Fisheries Act 1996
 
-**aquaculture management area** has the same meaning as in section 2(1) of the Resource Management Act 1991
+**aquaculture settlement area** means space in the coastal marine area declared in a *Gazette* notice under section 12 to be an aquaculture settlement area
 
-**authorisation** has the same meaning as in section 165A of the Resource Management Act 1991
+**authorisation** has the same meaning as in section 165C of the Resource Management Act 1991
 
 **coastal marine area** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
@@ -24,55 +26,31 @@ In this Act, unless the context otherwise requires,—
 
 **commercial fishing** has the same meaning as in section 2(1) of the Fisheries Act 1996
 
+**iwi** has the same meaning as in the Maori Fisheries Act 2004
+
 **iwi aquaculture organisation** means an iwi aquaculture organisation recognised under section 33
 
-**new space**, in relation to an aquaculture management area,—
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-- **(a)** means—
+**new space**—
 
-  - **(i)** available space as defined in section 165A of the Resource Management Act 1991; and
+- **(a)** means space that, after the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011, first becomes subject to a coastal permit to occupy the space for the purpose of aquaculture activities that has commenced under section 116A of the Resource Management Act 1991; and
 
-  - **(ii)** space in the aquaculture management area that, at the date on which the relevant regional council identifies the new space under section 9(1), is subject to—
+- **(b)** does not include—
 
-    - **(A)** an application for occupation of the coastal marine area for the purpose of an aquaculture activity that was made after 31 December 2004 and before the close of 9 May 2006; or
+  - **(i)** space that is pre-commencement space as defined in section 20; or
 
-    - **(B)** an application to which section 150B(2) of the Resource Management Act 1991 applies; but
+  - **(ii)** space in respect of which a regional council is or was required to comply with sections 44B to 44D and, if necessary, section 44E of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
 
-- **(b)** does not include space that is pre-commencement space as defined in section 20; and
-
-- **(c)**
-
-- **(d)** does not include space in an aquaculture management area if, before the space is made available for applications for coastal permits or allocations of authorisations, the regional council complied with section 9(1); and
-
-- **(da)** does not include space in an aquaculture management area if the space is in a proposed regional coastal plan or in a proposed change to a regional coastal plan, and the space is in an aquaculture management area in the operative regional coastal plan; and
-
-- **(e)** does not include space in an aquaculture management area if—
-
-  - **(i)** the regional coastal plan provides for the space to be used only in emergencies; and
-
-  - **(ii)** the space may be used only by registered fish farmers who hold coastal permits to undertake aquaculture activities in the coastal marine area; and
-
-  - **(iii)** the space may be used by the fish farmers referred to in subparagraph (ii) only while the space to which their coastal permits relate cannot be used for aquaculture activities; but
-
-- **(f)** does include space if—
-
-  - **(i)** the space was in an aquaculture management area in a regional coastal plan; and
-
-  - **(ii)** the space was new space for the purposes of section 9(1); and
-
-  - **(iii)** authorisations and coastal permits have been allocated or granted in respect of the space, including the trustee; and
-
-  - **(iv)** the space subsequently ceases to be in an aquaculture management area; and
-
-  - **(v)** all coastal permits granted in respect of the space have expired and no further coastal permits have been granted in respect of the space; and
-
-  - **(vi)** the space is included in an aquaculture management area in a subsequent regional coastal plan
+  - **(iii)** any space that has been transferred to the trustee as a settlement asset before the commencement of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011
 
 **occupy** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
 **public notice** has the same meaning as in section 2(1) of the Resource Management Act 1991
 
 **recognised iwi organisation** has the same meaning as in section 5 of the Maori Fisheries Act 2004
+
+**region** means the region of a regional council or the district of a unitary authority under the Local Government Act 2002
 
 **regional agreement** means an agreement of a kind described in section 29A (whether entered into before, on, or after the date of commencement of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010)
 
@@ -100,12 +78,13 @@ In this Act, unless the context otherwise requires,—
 
 ## History
 
-- Section 4 *new space* paragraph (a)(ii): substituted, on 28 September 2008, by section 4(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
-- Section 4 *new space* paragraph (b): substituted, on 28 September 2008, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
-- Section 4 *new space* paragraph (c): repealed, on 28 September 2008, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
-- Section 4 *new space* paragraph (d): substituted, on 28 September 2008, by section 4(3) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
-- Section 4 *new space* paragraph (da): inserted, on 28 September 2008, by section 4(4) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
-- Section 4 *new space* paragraph (e)(iii): amended, on 28 September 2008, by section 4(5) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
-- Section 4 *new space* paragraph (f): added, on 28 September 2008, by section 4(5) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
+- Section 4 *anticipated new space*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *aquaculture management area*: repealed, on 1 October 2011, by section 4(1) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *aquaculture settlement area*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *authorisation*: substituted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *iwi*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *Minister*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *new space*: substituted, on 1 October 2011, by section 4(3) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
+- Section 4 *region*: inserted, on 1 October 2011, by section 4(2) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2011 (2011 No 69).
 - Section 4 *regional agreement*: inserted, on 30 March 2010, by section 5 of the Maori Commercial Aquaculture Claims Settlement (Regional Agreements) Amendment Act 2010 (2010 No 8).
 - Section 4 *regional council*: inserted, on 28 September 2008, by section 4(6) of the Maori Commercial Aquaculture Claims Settlement Amendment Act 2008 (2008 No 94).
