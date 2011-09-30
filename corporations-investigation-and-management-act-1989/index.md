@@ -20,8 +20,8 @@
 
 - [Section 9: Registrar of Companies may require corporation or associated person to supply information](sections/0009-registrar-of-companies-may-require-corporation-or-associated-person-to.md)
 - [Section 10: Requirement that information be audited](sections/0010-requirement-that-information-be-audited.md)
-- [Section 11: Disclosure of information to Registrar by trustees or statutory supervisors](sections/0011-disclosure-of-information-to-registrar-by-trustees-or-statutory-superv.md)
-- [Section 12: Trustee or statutory supervisor to inform corporation of intention to disclose](sections/0012-trustee-or-statutory-supervisor-to-inform-corporation-of-intention-to.md)
+- [Section 11: Disclosure of information to Registrar by statutory supervisor of retirement village](sections/0011-disclosure-of-information-to-registrar-by-statutory-supervisor-of-reti.md)
+- [Section 12: Trustee or statutory supervisor to inform corporation of intention to disclose](sections/0012-trustee-or-statutory-supervisor-to-inform-corporation-of-intention-to.md) *(repealed)*
 - [Section 13: Disclosure of information to Registrar by auditors](sections/0013-disclosure-of-information-to-registrar-by-auditors.md)
 - [Section 14: Registrar to inform corporation of intention to request information from auditor](sections/0014-registrar-to-inform-corporation-of-intention-to-request-information-fr.md)
 - [Section 15: Protection of trustees, statutory supervisors, and auditors](sections/0015-protection-of-trustees-statutory-supervisors-and-auditors.md)

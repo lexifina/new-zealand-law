@@ -1,3 +1,7 @@
 # Section 12: Trustee or statutory supervisor to inform corporation of intention to disclose
 
-Every trustee or statutory supervisor shall, before disclosing any information to the Registrar under section 11, take reasonable steps to inform the corporation of the intention to disclose information and the nature of that information.
+*[repealed]*
+
+## History
+
+- Section 12: repealed, on 1 October 2011, by section 59 of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
