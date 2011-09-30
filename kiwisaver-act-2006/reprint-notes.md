@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the KiwiSaver Act 2006.
-The reprint incorporates all the amendments to the Act as at 29 August 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 1 October 2011, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -83,6 +83,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 210, 211
 
 Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): section 15
+
+Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10): section 62
 
 KiwiSaver Amendment Act 2011
 
