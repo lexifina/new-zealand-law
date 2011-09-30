@@ -26,7 +26,7 @@
 - [Section 17: Restriction on registration of transfers of shares](sections/0017-restriction-on-registration-of-transfers-of-shares.md)
 - [Section 18: Remuneration](sections/0018-remuneration.md)
 - [Section 19: Review of charges](sections/0019-review-of-charges.md)
-- [Section 20: Local and special Board of Directors of trustee companies](sections/0020-local-and-special-board-of-directors-of-trustee-companies.md)
+- [Section 20: Local and special Boards of Directors of trustee companies](sections/0020-local-and-special-boards-of-directors-of-trustee-companies.md)
 - [Section 21: Delegations to local or special Board of Directors, etc](sections/0021-delegations-to-local-or-special-board-of-directors-etc.md)
 - [Section 22: Appointment of deputies of certain officers](sections/0022-appointment-of-deputies-of-certain-officers.md)
 - [Section 23: Judicial notice of certain seals, appointments, and signatures](sections/0023-judicial-notice-of-certain-seals-appointments-and-signatures.md)
@@ -36,7 +36,7 @@
 - [Section 27: Sale of goods by auction](sections/0027-sale-of-goods-by-auction.md)
 - [Section 28: Conditions on which tenant for life may be allowed into possession](sections/0028-conditions-on-which-tenant-for-life-may-be-allowed-into-possession.md)
 
-### Part 2: Group investment funds
+### Part 2: Group Investment Funds
 
 - [Section 29: Group Investment Funds](sections/0029-group-investment-funds.md)
 - [Section 30: Income and capital of Group Investment Fund](sections/0030-income-and-capital-of-group-investment-fund.md)
@@ -65,7 +65,7 @@
 - [Section 44: Application of this Part](sections/0044-application-of-this-part.md)
 - [Section 45: Certificate to accompany applications for and transfers of shares](sections/0045-certificate-to-accompany-applications-for-and-transfers-of-shares.md)
 - [Section 46: Voting at general meetings of shareholders](sections/0046-voting-at-general-meetings-of-shareholders.md)
-- [Section 47: Certificates for purposes of this Part of this Act not to constitute notice of any trust](sections/0047-certificates-for-purposes-of-this-part-of-this-act-not-to-constitute-n.md)
+- [Section 47: Certificates for purposes of this Part not to constitute notice of any trust](sections/0047-certificates-for-purposes-of-this-part-not-to-constitute-notice-of-any.md)
 
 ### Part 5: Miscellaneous provisions
 

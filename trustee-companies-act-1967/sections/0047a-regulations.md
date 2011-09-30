@@ -28,4 +28,4 @@
 
 ## History
 
-- Section 47A was inserted, as from 27 November 2002, by section 8 Trustee Companies Amendment Act 2002 (2002 No 48).
+- Section 47A: inserted, on 27 November 2002, by section 8 of the Trustee Companies Amendment Act 2002 (2002 No 48).

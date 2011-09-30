@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 43 was repealed, as from 1 January 1971, by section 84(1) Administration Act 1969 (1969 No 52).
+- Section 43: repealed, on 1 January 1971, by section 84(1) of the Administration Act 1969 (1969 No 52).

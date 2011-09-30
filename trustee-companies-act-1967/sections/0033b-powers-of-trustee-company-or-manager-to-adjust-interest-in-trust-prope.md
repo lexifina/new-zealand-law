@@ -4,4 +4,4 @@ Where any investments and funds comprising a Group Investment Fund are employed 
 
 ## History
 
-- Section 33B: inserted, on 1 October 2007, by section 244 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 33B: inserted, on 1 October 2007, by section 244 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

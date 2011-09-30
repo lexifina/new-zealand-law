@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 32 was substituted, as from 1 July 2003, by section 5(1) Trustee Companies Amendment Act 2002 (2002 No 48). *See* section 5(2) to (5) of that Act as to transitional provisions. *See* clause 2 Trustee Companies Amendment Act Commencement Order 2003 (SR 2003/120).
+- Section 32: replaced, on 1 July 2003, by section 5(1) of the Trustee Companies Amendment Act 2002 (2002 No 48).

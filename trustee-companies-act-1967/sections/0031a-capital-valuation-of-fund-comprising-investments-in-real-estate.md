@@ -6,12 +6,12 @@
 
 - **(3)** No investment in or withdrawal from such a Fund shall be made except—
 
-  - **(a)** On the day of the month as at which the determination is made or within 2 business days after it; and
+  - **(a)** on the day of the month as at which the determination is made or within 2 business days after it; and
 
-  - **(b)** On the basis of the valuation as at that date.
+  - **(b)** on the basis of the valuation as at that date.
 
-- **(4)** On a withdrawal from the Fund, income shall be allowed in accordance with paragraph (a) of section 30 of this Act, to the day as at which the determination is made.
+- **(4)** On a withdrawal from the Fund, income shall be allowed in accordance with paragraph (a) of section 30, to the day as at which the determination is made.
 
 ## History
 
-- Section 31 was substituted, and section 31A was inserted, as from 19 March 1990, by section 2 Trustee Companies Amendment Act 1990 (1990 No 16).
+- Section 31A: inserted, on 19 March 1990, by section 2 of the Trustee Companies Amendment Act 1990 (1990 No 16).

@@ -6,4 +6,4 @@
 
 - **(3)** Notwithstanding anything to the contrary in the Companies Act 1955 or any other enactment or rule of law, a trustee company may enter its own name, or the name of any company of which it is a subsidiary, in its register of shareholders in respect of any shares to which the trustee company is entitled in a fiduciary capacity; and the trustee company may hold any such shares:
 
-  Provided that no regard shall be had to this subsection in determining whether any such shares are an authorised investment in any case.
+  provided that no regard shall be had to this subsection in determining whether any such shares are an authorised investment in any case.

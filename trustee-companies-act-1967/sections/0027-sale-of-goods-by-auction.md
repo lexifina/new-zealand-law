@@ -4,4 +4,4 @@ Where any trustee company is realising the goods, chattels, and effects of any e
 
 ## History
 
-- Section 27 was amended, as from 27 November 2002, by section 4 Trustee Companies Amendment Act 2002 (2002 No 48) by substituting the words $5,000, or such higher amount as is prescribed by regulations, for the expression $500.
+- Section 27: amended, on 27 November 2002, by section 4 of the Trustee Companies Amendment Act 2002 (2002 No 48).
