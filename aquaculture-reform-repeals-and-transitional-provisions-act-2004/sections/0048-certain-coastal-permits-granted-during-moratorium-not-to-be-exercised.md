@@ -34,4 +34,8 @@
 
   - **(b)** the day after the date on which the regional council notifies the holder of the permit of the result of a review under subsection (4).
 
-- **(8)** Sections 357 and 358 of the principal Act apply to a decision by a regional council to amend conditions under subsection (4).
+- **(8)** Sections 357A, 357C, 357D, and 358 of the principal Act apply to a decision by a regional council to amend conditions under subsection (4).
+
+## History
+
+- Section 48(8): amended, on 1 October 2011, by section 27 of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).

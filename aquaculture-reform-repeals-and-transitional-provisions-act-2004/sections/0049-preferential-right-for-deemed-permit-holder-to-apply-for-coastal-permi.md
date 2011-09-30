@@ -4,7 +4,7 @@
 
   - **(a)** a person holds a lease or licence that is deemed to be a coastal permit by section 10; and
 
-  - **(b)** the deemed coastal permit relates to an area in an aquaculture management area; and
+  - **(b)**
 
   - **(c)** the person is giving effect to the deemed coastal permit.
 
@@ -26,4 +26,9 @@
 
   - **(e)** the coastal permit has been surrendered under section 138 of the principal Act.
 
-- **(4)** This section does not limit or affect section 124 of the principal Act.
+- **(4)** This section does not limit or affect section 165ZH of the principal Act.
+
+## History
+
+- Section 49(1)(b): repealed, on 1 October 2011, by section 28(1) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
+- Section 49(4): amended, on 1 October 2011, by section 28(2) of the Aquaculture Reform (Repeals and Transitional Provisions) Amendment Act 2011 (2011 No 67).
