@@ -1,7 +1,7 @@
 # Section 5: Restrictions as to trustee
 
-Every trustee of a unit trust shall be—
+*[repealed]*
 
-- **(a)** a trustee corporation within the meaning of the Trustee Act 1956; or
+## History
 
-- **(b)** a company or bank approved for that purpose by the Minister either generally or in respect of a particular unit trust.
+- Section 5: repealed, on 1 October 2011, by section 78 of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).

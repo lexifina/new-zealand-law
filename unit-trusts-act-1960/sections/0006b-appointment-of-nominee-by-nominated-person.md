@@ -6,4 +6,4 @@
 
 ## History
 
-- Sections 6A to 6C were inserted, as from 3 June 1998, by section 4 Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 6B: inserted, on 3 June 1998, by section 4 of the Unit Trusts Amendment Act 1998 (1998 No 64).

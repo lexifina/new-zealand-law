@@ -16,5 +16,5 @@
 
 ## History
 
-- Subsection (3) was substituted, as from 3 June 1998, by section 3 Unit Trusts Amendment Act 1998 (1998 No 64).
-- Section 3(4): substituted, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 3(3): replaced, on 3 June 1998, by section 3 of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 3(4): replaced, on 1 April 2010, by section 861 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

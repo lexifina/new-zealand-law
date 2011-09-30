@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was amended, as from 3 June 1998, by section 6 Unit Trusts Amendment Act 1998 (1998 No 64) by substituting the words a nominated person of the trustee or a nominee of a nominated person of the trustee for the words its nominated company.
+- Section 14(2): amended, on 3 June 1998, by section 6 of the Unit Trusts Amendment Act 1998 (1998 No 64).

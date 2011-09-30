@@ -1,6 +1,6 @@
 # Section 9: Copy of deed to be lodged with District Registrar
 
-- **(1)** Notwithstanding anything to the contrary in section 125 of the Companies Act 1955, or section 92 of the Companies Act 1993, as the case may be, the manager of each unit trust shall lodge an authenticated copy of the trust deed in respect thereof and of every amendment of that deed with the District Registrar.
+- **(1)** Notwithstanding anything to the contrary in section 125 of the Companies Act 1955 or section 92 of the Companies Act 1993, as the case may be, the manager of each unit trust shall lodge an authenticated copy of the trust deed in respect thereof and of every amendment of that deed with the District Registrar.
 
 - **(2)** Every such copy shall be authenticated by a director or responsible officer of the company that is trustee of the unit trust.
 
@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 July 1994, by section 2 Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16) by inserting the words or section 92 of the Companies Act 1993, as the case may be,.
+- Section 9(1): amended, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

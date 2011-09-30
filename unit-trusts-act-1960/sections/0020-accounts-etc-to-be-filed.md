@@ -14,8 +14,8 @@
 
 ## History
 
-- Subsection (1) was repealed, as from 15 April 2004, by section 4 Unit Trusts Amendment Act 2004 (2004 No 34).
-- Subsection (2) was amended, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106) by inserting the words , not being an issuer within the meaning of section 4 of the Financial Reporting Act 1993.
-- Subsection (2) was amended, as from 3 May 2001, by section 3 Unit Trusts Amendment Act 2001 (2001 No 27) by substituting the words , in relation to each unit trust, that is not for the words of each unit trust, not being.
-- Subsection (2A) was inserted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106).
-- Subsection (2A) was amended, as from 3 May 2001, by section 3 Unit Trusts Amendment Act 2001 (2001 No 27) by substituting the words , in relation to each unit trust, for the words of each unit trust.
+- Section 20(1): repealed, on 15 April 2004, by section 4 of the Unit Trusts Amendment Act 2004 (2004 No 34).
+- Section 20(2): amended, on 3 May 2001, by section 3(a) of the Unit Trusts Amendment Act 2001 (2001 No 27).
+- Section 20(2): amended, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 20(2A): inserted, on 1 July 1994, by section 49 of the Financial Reporting Act 1993 (1993 No 106).
+- Section 20(2A): amended, on 3 May 2001, by section 3(b) of the Unit Trusts Amendment Act 2001 (2001 No 27).

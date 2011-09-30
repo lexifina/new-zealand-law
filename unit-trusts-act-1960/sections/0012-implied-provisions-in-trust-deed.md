@@ -18,9 +18,18 @@
 
     - **(ii)** lay before the meeting copies of the last statements and summaries filed with the District Registrar in accordance with paragraph (b) of subsection (1) of section 20 and subsection (2) of that section.
 
-- **(2)** Every provision implied in the trust deed relating to any unit trust in accordance with this section shall be enforceable by the trustee or any unit holder of the unit trust.
+- **(1A)** A provision implied in a trust deed by regulations made under section 28(2)(e)—
+
+  - **(a)** does not apply to the extent that it is inconsistent with provisions implied in the trust deed by section 12(1); but
+
+  - **(b)** applies despite anything else to the contrary in the trust deed.
+
+- **(2)** Every provision implied in the trust deed relating to any unit trust in accordance with this section shall be enforceable by the trustee, the manager, or any unit holder of the unit trust.
 
 ## History
 
-- Subsection (1)(b)(i) and (ii) were amended, as from 3 June 1998, by section 5(a) Unit Trusts Amendment Act 1998 (1998 No 64) by omitting the words or to its nominated company.
-- Subsection (1)(b)(ii) was amended, as from 3 June 1998, by section 5(b) Unit Trusts Amendment Act 1998 (1998 No 64) by omitting the words or nominated company.
+- Section 12(1)(b)(i): amended, on 3 June 1998, by section 5(a) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 12(1)(b)(ii): amended, on 3 June 1998, by section 5(a) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 12(1)(b)(ii): amended, on 3 June 1998, by section 5(b) of the Unit Trusts Amendment Act 1998 (1998 No 64).
+- Section 12(1A): inserted, on 1 October 2011, by section 81(1) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 12(2): amended, on 1 October 2011, by section 81(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).

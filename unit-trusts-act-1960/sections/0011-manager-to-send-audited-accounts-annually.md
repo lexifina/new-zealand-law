@@ -12,5 +12,4 @@
 
 ## History
 
-- Section 11 was substituted, as from 1 July 1994, by section 49 Financial Reporting Act 1993 (1993 No 106).
-- Section 11 was substituted, as from 1 October 1997, by section 4 Unit Trusts Amendment Act 1996 (1996 No 101).
+- Section 11: replaced, on 1 October 1997, by section 4(1) of the Unit Trusts Amendment Act 1996 (1996 No 101).

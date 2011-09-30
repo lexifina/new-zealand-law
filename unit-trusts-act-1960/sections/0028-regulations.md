@@ -8,10 +8,22 @@
 
   - **(b)** prescribing the fees to be paid on the lodging or filing of any documents in respect of a unit trust with the Registrar or District Registrar, and on the inspection of any such documents:
 
-  - **(c)** prescribing the manner in which the accounts of the unit trust are to be kept.
+  - **(c)** prescribing the manner in which the accounts of the unit trust are to be kept:
 
-- **(3)**
+  - **(d)** prescribing information and other matters that must be included in a trust deed:
+
+  - **(e)** subject to subsection (3), prescribing provisions to be implied into a trust deed.
+
+- **(3)** A provision prescribed for the purposes of subsection (2)(e) may, without limitation, do any of the following:
+
+  - **(a)** specify the duties and powers of the trustee:
+
+  - **(b)** specify the duties of the manager:
+
+  - **(c)** provide for the trustee to have the power, exercisable with the consent of the manager (but without requiring the consent of unit holders), to make amendments to the trust deed that do not adversely affect the interests of unit holders.
 
 ## History
 
-- Subsection (3) was repealed, as from 19 December 1989, by section 11 of the Regulations (Disallowance) Act 1989.
+- Section 28(2)(d): inserted, on 1 October 2011, by section 84(1) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 28(2)(e): inserted, on 1 October 2011, by section 84(1) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
+- Section 28(3): replaced, on 1 October 2011, by section 84(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).

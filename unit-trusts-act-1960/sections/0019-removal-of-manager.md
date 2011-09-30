@@ -1,6 +1,6 @@
 # Section 19: Removal of manager
 
-- **(1)** The Court may, on the application of the trustee of a unit trust, or any unit holder, or of the FMA, order that the manager be removed from that office.
+- **(1)** The court may, on the application of the trustee of a unit trust, or any unit holder, or of the FMA, order that the manager be removed from that office.
 
 - **(2)** The manager of any unit trust shall cease to hold that office if—
 
@@ -8,7 +8,7 @@
 
   - **(b)** the unit holders, at a meeting held pursuant to section 18, so direct.
 
-- **(3)** If the Court orders the removal of the manager of any unit trust, or if any manager of a unit trust ceases to hold office under subsection (2), that manager shall immediately desist from all activities related to the unit trust.
+- **(3)** If the court orders the removal of the manager of any unit trust, or if any manager of a unit trust ceases to hold office under subsection (2), that manager shall immediately desist from all activities related to the unit trust.
 
 ## History
 
