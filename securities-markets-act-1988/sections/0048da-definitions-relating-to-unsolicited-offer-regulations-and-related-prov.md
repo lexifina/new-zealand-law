@@ -2,7 +2,7 @@
 
 - **(1)** For the purposes of this Act, an **unsolicited offer** means an offer to which all of the following apply:
 
-  - **(a)** the offer is to acquire a security, to acquire a power to dispose of a security, or to acquire another interest in or right attaching to a security, made by a person (*A*) to another person (*B*) (whether the acquisition is by A or an associated person of A):
+  - **(a)** the offer is to acquire a security, to acquire a power to dispose of a security, or to acquire another interest in or right attaching to a security, made by a person (**A**) to another person (**B**) (whether the acquisition is by A or an associated person of A):
 
   - **(b)** it is unsolicited by B:
 

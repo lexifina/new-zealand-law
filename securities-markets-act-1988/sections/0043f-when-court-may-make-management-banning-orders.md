@@ -6,7 +6,7 @@
 
   - **(b)** A has, while a director of an incorporated or unincorporated body,—
 
-    - **(i)** persistently contravened this Act, the Companies Act 1993, the Securities Act 1978, the Takeovers Act 1993, or the takeovers code; or
+    - **(i)** persistently contravened this Act, the Companies Act 1993, the Securities Act 1978, the Securities Trustees and Statutory Supervisors Act 2011, the Takeovers Act 1993, or the takeovers code; or
 
     - **(ii)** if the incorporated or unincorporated body has so contravened, persistently failed to take all reasonable steps to obtain compliance with those Acts or the code; or
 
@@ -31,4 +31,5 @@
 ## History
 
 - Section 43F: inserted, on 29 February 2008, by section 12(1) of the Securities Markets Amendment Act 2006 (2006 No 47).
+- Section 43F(1)(b)(i): amended, on 1 October 2011, by section 74(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 - Section 43F(2)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

@@ -8,8 +8,6 @@
 
 - **(4)** The percentage of securities that a person has in a class, for the purposes of this subpart, is calculated as follows:
 
-  number held total
-
   if—
 
   **number held** is the number of securities, in that class, in which the person has a relevant interest
