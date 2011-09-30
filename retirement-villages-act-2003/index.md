@@ -88,7 +88,7 @@
 
 *Statutory supervisors*
 
-- [Section 37: Registrar must approve statutory supervisor](sections/0037-registrar-must-approve-statutory-supervisor.md)
+- [Section 37: Registrar must approve statutory supervisor](sections/0037-registrar-must-approve-statutory-supervisor.md) *(repealed)*
 - [Section 38: Operator must appoint statutory supervisor](sections/0038-operator-must-appoint-statutory-supervisor.md)
 - [Section 39: Registrar's consent required for termination or non-renewal of appointment](sections/0039-registrar-s-consent-required-for-termination-or-non-renewal-of-appoint.md)
 - [Section 40: Operator must not indemnify or exempt statutory supervisor from liability](sections/0040-operator-must-not-indemnify-or-exempt-statutory-supervisor-from-liabil.md)
