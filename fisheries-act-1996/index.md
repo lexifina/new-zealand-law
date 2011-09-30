@@ -481,16 +481,20 @@
 
 - [Section 186C: Interpretation](sections/0186c-interpretation.md)
 
-#### Subpart 1: Aquaculture decisions in relation to aquaculture management areas
+#### Subpart 1: Aquaculture decisions in relation to coastal permits
 
 > Subpart 1: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
-- [Section 186D: Request for aquaculture decision](sections/0186d-request-for-aquaculture-decision.md)
+> Subpart 1 heading: amended, on 1 October 2011, by section 6 of the Fisheries Amendment Act 2011 (2011 No 68).
+
+- [Section 186D: Chief executive may seek information or consult certain persons for purposes of making aquaculture decision](sections/0186d-chief-executive-may-seek-information-or-consult-certain-persons-for-pu.md)
 - [Section 186E: Chief executive to make aquaculture decision](sections/0186e-chief-executive-to-make-aquaculture-decision.md)
-- [Section 186F: Aquaculture decisions must not be made in relation to certain areas](sections/0186f-aquaculture-decisions-must-not-be-made-in-relation-to-certain-areas.md)
-- [Section 186G: Matters to be considered before aquaculture decision made](sections/0186g-matters-to-be-considered-before-aquaculture-decision-made.md)
+- [Section 186F: Order in which requests for aquaculture decisions to be processed](sections/0186f-order-in-which-requests-for-aquaculture-decisions-to-be-processed.md)
+- [Section 186G: Provision of fisheries information relating to stock](sections/0186g-provision-of-fisheries-information-relating-to-stock.md)
+- [Section 186GA: Aquaculture decisions must not be made in relation to certain areas](sections/0186ga-aquaculture-decisions-must-not-be-made-in-relation-to-certain-areas.md)
+- [Section 186GB: Matters to be considered before aquaculture decision made](sections/0186gb-matters-to-be-considered-before-aquaculture-decision-made.md)
 - [Section 186H: Requirements for aquaculture decision](sections/0186h-requirements-for-aquaculture-decision.md)
-- [Section 186I: Appeal against aquaculture decision](sections/0186i-appeal-against-aquaculture-decision.md)
+- [Section 186I: Appeal against aquaculture decision](sections/0186i-appeal-against-aquaculture-decision.md) *(repealed)*
 - [Section 186J: Judicial review of aquaculture decision](sections/0186j-judicial-review-of-aquaculture-decision.md)
 
 #### Subpart 2: Fish farmers
@@ -527,19 +531,39 @@
 
 - [Section 186ZC: Alteration of Schedule 8A](sections/0186zc-alteration-of-schedule-8a.md)
 
-#### Subpart 4: Aquaculture agreements
+#### Subpart 4: Aquaculture agreements and compensation declarations
 
 > Subpart 4: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 
+> Subpart 4 heading: amended, on 1 October 2011, by section 12 of the Fisheries Amendment Act 2011 (2011 No 68).
+
+> Heading: inserted, on 1 October 2011, by section 24 of the Fisheries Amendment Act 2011 (2011 No 68).
+
+> Heading: inserted, on 1 October 2011, by section 24 of the Fisheries Amendment Act 2011 (2011 No 68).
+
 - [Section 186ZD: Interpretation](sections/0186zd-interpretation.md)
-- [Section 186ZE: Register of aquaculture agreements](sections/0186ze-register-of-aquaculture-agreements.md)
-- [Section 186ZF: Fishers whose consent is necessary for aquaculture agreement](sections/0186zf-fishers-whose-consent-is-necessary-for-aquaculture-agreement.md)
+- [Section 186ZE: Registers of aquaculture agreements, pre-request aquaculture agreements, and compensation declarations](sections/0186ze-registers-of-aquaculture-agreements-pre-request-aquaculture-agreements.md)
+- [Section 186ZF: Quota owners whose consent is necessary for aquaculture agreement](sections/0186zf-quota-owners-whose-consent-is-necessary-for-aquaculture-agreement.md)
 - [Section 186ZG: High Court may consent to aquaculture agreement on behalf of non-consenting persons](sections/0186zg-high-court-may-consent-to-aquaculture-agreement-on-behalf-of-non-conse.md)
 - [Section 186ZH: Lodging aquaculture agreements with chief executive for registration](sections/0186zh-lodging-aquaculture-agreements-with-chief-executive-for-registration.md)
+- [Section 186ZHA: Lodging compensation declarations with chief executive for registration](sections/0186zha-lodging-compensation-declarations-with-chief-executive-for-registratio.md)
 - [Section 186ZI: Period within which aquaculture agreements must be lodged for registration](sections/0186zi-period-within-which-aquaculture-agreements-must-be-lodged-for-registra.md)
+- [Section 186ZIA: Period within which compensation declaration must be lodged for registration](sections/0186zia-period-within-which-compensation-declaration-must-be-lodged-for-regist.md)
 - [Section 186ZJ: No proceedings to be taken against chief executive](sections/0186zj-no-proceedings-to-be-taken-against-chief-executive.md)
 - [Section 186ZK: Chief executive must notify regional council of certain matters](sections/0186zk-chief-executive-must-notify-regional-council-of-certain-matters.md)
 - [Section 186ZL: Memorials](sections/0186zl-memorials.md)
+
+*Pre-request aquaculture agreements*
+
+- [Section 186ZM: Pre-request aquaculture agreements](sections/0186zm-pre-request-aquaculture-agreements.md)
+
+*Compensation*
+
+- [Section 186ZN: Compensation to be provided by coastal permit holder to affected quota owners if aquaculture agreement not lodged](sections/0186zn-compensation-to-be-provided-by-coastal-permit-holder-to-affected-quota.md)
+- [Section 186ZO: Submission to arbitration](sections/0186zo-submission-to-arbitration.md)
+- [Section 186ZP: Arbitrator to determine preliminary question about economic value of proposed aquaculture activities](sections/0186zp-arbitrator-to-determine-preliminary-question-about-economic-value-of-p.md)
+- [Section 186ZQ: Determination of compensation](sections/0186zq-determination-of-compensation.md)
+- [Section 186ZR: Regulations relating to compensation](sections/0186zr-regulations-relating-to-compensation.md)
 
 ### Part 10: Recordkeeping, reporting, disposal of fish, and provisions relating to taking and possession of fish for purpose of sale
 

@@ -14,10 +14,12 @@
 
 - **(3)** In deciding whether to register an aquaculture agreement, the chief executive—
 
-  - **(a)** is entitled to rely on the information in the agreement as sufficient evidence that a fisher has consented under section 186ZF, unless the chief executive has notice of evidence to the contrary; and
+  - **(a)** is entitled to rely on the information in the agreement as sufficient evidence that a quota owner has consented under section 186ZF, unless the chief executive has notice of evidence to the contrary; and
 
-  - **(b)** is not required to verify the identity of a fisher appearing to consent in the agreement.
+  - **(b)** is not required to verify the identity of a quota owner appearing to consent in the agreement.
 
 ## History
 
 - Section 186ZH: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZH(3)(a): amended, on 1 October 2011, by section 17 of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZH(3)(b): amended, on 1 October 2011, by section 17 of the Fisheries Amendment Act 2011 (2011 No 68).

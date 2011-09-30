@@ -1,12 +1,12 @@
 # Section 186ZG: High Court may consent to aquaculture agreement on behalf of non-consenting persons
 
-- **(1)** A person wishing to lodge an aquaculture agreement with the chief executive may, for the purposes of section 186ZF(2)(a), (b), or (c), apply to the High Court for its consent to the lodging of the agreement.
+- **(1)** A person wishing to lodge an aquaculture agreement with the chief executive may, for the purposes of section 186ZF(2), apply to the High Court for its consent to the lodging of the agreement.
 
 - **(2)** The High Court must not give its consent unless it is satisfied that the applicant has offered sufficient compensation to each person who has not consented to the lodging of the aquaculture agreement,—
 
   - **(a)** in the case of persons holding quota shares, for the effect on their rights, as holders of the quota shares, of the proposed aquaculture activity:
 
-  - **(b)** in the case of permit holders, for the effect on their rights, of the proposed aquaculture activity, if the stocks or species concerned were to become subject to the quota management system and they held quota shares.
+  - **(b)**
 
 - **(3)** If the High Court gives its consent under subsection (2), the High Court may (with the agreement of the applicant) make such ancillary orders or give such directions as it thinks fit relating to the payment of compensation.
 
@@ -23,3 +23,5 @@
 ## History
 
 - Section 186ZG: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186ZG(1): amended, on 1 October 2011, by section 16(1) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZG(2) paragraph (b): repealed, on 1 October 2011, by section 16(2) of the Fisheries Amendment Act 2011 (2011 No 68).

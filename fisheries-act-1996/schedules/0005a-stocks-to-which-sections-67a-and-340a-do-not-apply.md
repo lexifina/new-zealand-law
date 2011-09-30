@@ -48,28 +48,6 @@ OYU5
 
 PHC1
 
-PAU1
-
-PAU2
-
-PAU3
-
-PAU4
-
-PAU5A
-
-PAU5B
-
-PAU5D
-
-PAU6
-
-PAU6A
-
-PAU7
-
-PAU10
-
 PPI1A
 
 QSC3
@@ -83,6 +61,12 @@ SCA7
 SCACS
 
 SFE17
+
+STN1
+
+> Schedule 5A: amended, on 1 October 2011, by clause 3 of the Fisheries (Schedule 5A) Order 2011 (SR 2011/293).
+
+> Schedule 5A: amended, on 1 October 2011, by clause 4 of the Fisheries (Schedules 5, 5A, and 6) Order 2010 (SR 2010/297).
 
 > Schedule 5A: amended, on 1 October 2004, by clause 4 of the Fisheries (Schedules 3, 5A, and 6) Order 2004 (SR 2004/278).
 

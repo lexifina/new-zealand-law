@@ -98,6 +98,8 @@
 
     - **(iv)** the circumstances in which the Minister or the chief executive may remit or waive payment of the whole or any part of the fees or charges:
 
+  - **(ma)** without limiting paragraph (m), prescribing fees and charges payable under this Act in respect of the functions of the chief executive in relation to aquaculture activities or proposed aquaculture activities in the coastal marine area:
+
   - **(n)** creating offences in respect of the contravention of, or non-compliance with, any regulations made under this Act; and providing for the imposition of fines not exceeding $100,000, including the imposition of different fines in respect of a first offence, a second offence, and subsequent offences:
 
   - **(na)** prescribing infringement offences against this Act (which offences may not be offences of taking or possession of fish by a commercial fisher):
@@ -157,6 +159,7 @@
 - Section 297(1)(hb): inserted, on 1 October 2004, by section 55(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 297(1)(i)(iii): substituted, on 9 September 1999, by section 66(2) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(m): substituted, on 9 September 1999, by section 66(3) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 297(1)(ma): inserted, on 1 October 2011, by section 25 of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 297(1)(na): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nb): inserted, on 9 September 1999, by section 66(4) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(nb): amended, on 1 October 2004, by section 55(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).

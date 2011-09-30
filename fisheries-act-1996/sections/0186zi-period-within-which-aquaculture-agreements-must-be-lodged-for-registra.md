@@ -2,19 +2,13 @@
 
 - **(1)** An aquaculture agreement must be lodged with the chief executive for registration—
 
-  - **(a)** on the approved form; and
+  - **(a)** on the approved form and be accompanied by the prescribed fee; and
 
-  - **(b)** within 6 months after,—
-
-    - **(i)** where an offer of authorisations is to be made under section 165E of the Resource Management Act 1991, the date referred to in section 186ZF(5); or
-
-    - **(ii)** where space in the coastal marine area is subject to applications to which section 165BC of the Resource Management Act 1991 applies, the date referred to in section 186ZF(6); or
-
-    - **(iii)** the date on which a notice of receipt is given under section 15(3) of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+  - **(b)** within 6 months after the notification of the reservation under section 186H(2)(a) in relation to the coastal permit concerned.
 
 - **(2)** However, the chief executive may give a person a further 3 months to lodge an aquaculture agreement if the chief executive is satisfied that—
 
-  - **(a)** the person has taken reasonable steps to obtain the consent of all the fishers whose consent is required; and
+  - **(a)** the person has taken reasonable steps to obtain the consents required; and
 
   - **(b)** the person requires further time to obtain all the consents.
 
@@ -28,11 +22,16 @@
 
   - **(a)** any extension of the time granted under subsection (2); and
 
-  - **(b)** the period beginning with the day on which an application to the High Court is made under section 186ZG(1) and ending on the day on which the High Court gives its decision.
+  - **(b)** the period beginning with the day on which an application to the High Court is made under section 186ZG(1) and ending on the day on which the High Court gives its decision; and
 
-- **(5)** This section applies subject to section 15 of the Maori Commercial Aquaculture Claims Settlement Act 2004.
+  - **(c)** the period beginning with the day on which proceedings are brought seeking judicial review of the chief executive's aquaculture decision and ending on the day on which the proceedings are finally disposed of.
+
+- **(5)**
 
 ## History
 
-- Section 186ZI: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 186ZI(1)(b): substituted, on 28 September 2008, by section 7 of the Fisheries Amendment Act (No 2) 2008 (2008 No 93).
+- Section 186ZI(1)(a): amended, on 1 October 2011, by section 19(1) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(1)(b): substituted, on 1 October 2011, by section 19(2) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(2)(a): amended, on 1 October 2011, by section 19(3) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(4)(c): added, on 1 October 2011, by section 19(4) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 186ZI(5): repealed, on 1 October 2011, by section 19(5) of the Fisheries Amendment Act 2011 (2011 No 68).

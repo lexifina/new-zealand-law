@@ -8,11 +8,9 @@
 
 - **(2)** Subsection (1) does not—
 
-  - **(a)** prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources in establishing an aquaculture management area under section 165C of the Resource Management Act 1991; or
+  - **(a)** prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources when carrying out its functions under section 30(1)(d) of the Resource Management Act 1991; or
 
-  - **(b)** apply to a regional coastal plan to the extent that it establishes an aquaculture management area; or
-
-  - **(c)** prevent any regional plan or coastal permit authorising the erection in the coastal marine area of a fish farm structure or other structure.
+  - **(b)** prevent any coastal permit authorising aquaculture activities from being granted.
 
 - **(3)** In this section—
 
@@ -24,7 +22,7 @@
 
   - **(c)** Maori non-commercial customary fishers:
 
-  - **(d)** fish farmers:
+  - **(d)**
 
   - **(e)** other fishers authorised under this Act to take fish, aquatic life, or seaweed
 
@@ -34,6 +32,7 @@
 
 ## History
 
-- Section 6(2): substituted, on 1 January 2005, by section 5(1) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 6(2): substituted, on 1 October 2011, by section 5(1) of the Fisheries Amendment Act 2011 (2011 No 68).
+- Section 6(3) *fishing sector* paragraph (d): repealed, on 1 October 2011, by section 5(2) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 6(3) *occupy*: amended, on 1 January 2005, by section 5(2) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 6(4): repealed, on 1 January 2005, by section 5(3) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).

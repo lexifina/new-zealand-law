@@ -1,17 +1,7 @@
 # Section 186I: Appeal against aquaculture decision
 
-- **(1)** The following persons may appeal to the High Court against an aquaculture decision:
-
-  - **(a)** the person who requested the aquaculture decision, being the regional council or the person specified in a notice given under section 165ZC of the Resource Management Act 1991:
-
-  - **(b)** any person consulted or who ought to have been consulted under section 186E(4):
-
-  - **(c)** any person who has an interest in the decision greater than the public generally.
-
-- **(2)** An appeal must be filed within 3 months after public notification of the aquaculture decision.
-
-- **(3)** The High Court may confirm or modify the aquaculture decision appealed against or substitute a different aquaculture decision.
+*[repealed]*
 
 ## History
 
-- Section 186I: inserted, on 1 January 2005, by section 8 of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186I: repealed, on 1 October 2011, by section 10 of the Fisheries Amendment Act 2011 (2011 No 68).
