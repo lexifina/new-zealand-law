@@ -31,7 +31,7 @@
 - [Section 9: Securities Commission](sections/0009-securities-commission.md) *(repealed)*
 - [Section 10: Functions of Commission](sections/0010-functions-of-commission.md) *(repealed)*
 - [Section 11: Membership of Commission](sections/0011-membership-of-commission.md) *(repealed)*
-- [Section 12: Appointment of member to exercise powers of Chairperson](sections/0012-appointment-of-member-to-exercise-powers-of-chairperson.md) *(repealed)*
+- [Section 12: Appointment of member to exercise powers of chairperson](sections/0012-appointment-of-member-to-exercise-powers-of-chairperson.md) *(repealed)*
 - [Section 13: Term of office of members](sections/0013-term-of-office-of-members.md) *(repealed)*
 - [Section 14: Remuneration of members](sections/0014-remuneration-of-members.md) *(repealed)*
 - [Section 14A: Travelling allowances and expenses](sections/0014a-travelling-allowances-and-expenses.md) *(repealed)*
@@ -50,7 +50,7 @@
 - [Section 20: Employees of Commission](sections/0020-employees-of-commission.md) *(repealed)*
 - [Section 21: Employment of experts](sections/0021-employment-of-experts.md) *(repealed)*
 - [Section 22: Superannuation or retiring allowances](sections/0022-superannuation-or-retiring-allowances.md) *(repealed)*
-- [Section 23: Application of certain acts to members and staff of Commission](sections/0023-application-of-certain-acts-to-members-and-staff-of-commission.md) *(repealed)*
+- [Section 23: Application of certain Acts to members and staff of Commission](sections/0023-application-of-certain-acts-to-members-and-staff-of-commission.md) *(repealed)*
 - [Section 24: Members of Commission and staff deemed to be officials](sections/0024-members-of-commission-and-staff-deemed-to-be-officials.md) *(repealed)*
 - [Section 25: Commission may state case for opinion of High Court](sections/0025-commission-may-state-case-for-opinion-of-high-court.md) *(repealed)*
 - [Section 26: Appeals to High Court on questions of law only](sections/0026-appeals-to-high-court-on-questions-of-law-only.md) *(repealed)*
@@ -90,15 +90,15 @@
 
 > Heading: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
 
-> Heading: amended, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
+> Heading: inserted, on 15 April 2004, by section 14 of the Securities Amendment Act 2004 (2004 No 31).
 
-> Heading: amended, on 1 October 1997, by section 16(1) of the Securities Amendment Act 1996 (1996 No 100).
+> Heading: substituted, on 1 October 1997, by section 16(1) of the Securities Amendment Act 1996 (1996 No 100).
 
 > Heading: inserted, on 1 October 1997, by section 17 of the Securities Amendment Act 1996 (1996 No 100).
 
-> Section 43C heading: inserted, on 1 May 2011, by section 21 of the Securities Amendment Act 2011 (2011 No 6).
+> Heading: inserted, on 1 May 2011, by section 21 of the Securities Amendment Act 2011 (2011 No 6).
 
-> Section 43F heading: inserted, on 1 May 2011, by section 21 of the Securities Amendment Act 2011 (2011 No 6).
+> Heading: inserted, on 1 May 2011, by section 21 of the Securities Amendment Act 2011 (2011 No 6).
 
 > Heading: inserted, on 28 July 2009, by section 12 of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
 
@@ -142,7 +142,7 @@
 
 *Discretionary relief orders*
 
-- [Section 37AH: When Court may make relief order in respect of section 37](sections/0037ah-when-court-may-make-relief-order-in-respect-of-section-37.md)
+- [Section 37AH: When court may make relief order in respect of section 37](sections/0037ah-when-court-may-make-relief-order-in-respect-of-section-37.md)
 
 *Transitional provision for relief orders*
 
@@ -150,7 +150,7 @@
 
 *Other orders in relation to section 37AH and section 37AI relief orders*
 
-- [Section 37AJ: Other orders that Court may make in relation to relief orders under section 37AH or section 37AI](sections/0037aj-other-orders-that-court-may-make-in-relation-to-relief-orders-under-se.md)
+- [Section 37AJ: Other orders that court may make in relation to relief orders under section 37AH or section 37AI](sections/0037aj-other-orders-that-court-may-make-in-relation-to-relief-orders-under-se.md)
 
 *Service, rights to appear, and other proceedings*
 
@@ -164,7 +164,7 @@
 
 *Discretionary relief orders*
 
-- [Section 37C: When Court may make relief order in respect of section 37A](sections/0037c-when-court-may-make-relief-order-in-respect-of-section-37a.md)
+- [Section 37C: When court may make relief order in respect of section 37A](sections/0037c-when-court-may-make-relief-order-in-respect-of-section-37a.md)
 
 *Transitional provision for relief orders*
 
@@ -172,7 +172,7 @@
 
 *Other orders*
 
-- [Section 37E: Other orders that Court may make in relation to relief orders under section 37C or section 37D](sections/0037e-other-orders-that-court-may-make-in-relation-to-relief-orders-under-se.md)
+- [Section 37E: Other orders that court may make in relation to relief orders under section 37C or section 37D](sections/0037e-other-orders-that-court-may-make-in-relation-to-relief-orders-under-se.md)
 
 *Service, rights to appear, and other proceedings*
 
@@ -197,7 +197,7 @@
 
 - [Section 39: Form and content of prospectus](sections/0039-form-and-content-of-prospectus.md)
 - [Section 40: Statement in prospectus by expert](sections/0040-statement-in-prospectus-by-expert.md)
-- [Section 41: Requirements relating to prospectuses delivered to registrar for Registration](sections/0041-requirements-relating-to-prospectuses-delivered-to-registrar-for-regis.md)
+- [Section 41: Requirements relating to prospectuses delivered to Registrar for registration](sections/0041-requirements-relating-to-prospectuses-delivered-to-registrar-for-regis.md)
 - [Section 42: Registration of prospectus](sections/0042-registration-of-prospectus.md)
 - [Section 43: Amendment of registered prospectus](sections/0043-amendment-of-registered-prospectus.md)
 - [Section 43A: Registrar not required to consider certain matters](sections/0043a-registrar-not-required-to-consider-certain-matters.md)
@@ -236,7 +236,7 @@
 
 - [Section 44B: FMA's powers in respect of contributory mortgages](sections/0044b-fma-s-powers-in-respect-of-contributory-mortgages.md)
 - [Section 44C: Powers and duties of persons appointed to act as broker](sections/0044c-powers-and-duties-of-persons-appointed-to-act-as-broker.md)
-- [Section 44D: Powers and duties of person appointed to act as director or secretary of Nominee Company](sections/0044d-powers-and-duties-of-person-appointed-to-act-as-director-or-secretary.md)
+- [Section 44D: Powers and duties of person appointed to act as director or secretary of nominee company](sections/0044d-powers-and-duties-of-person-appointed-to-act-as-director-or-secretary.md)
 
 *Trust deeds and deeds of participation*
 
@@ -247,14 +247,15 @@
 
 *Trustees and statutory supervisors*
 
-- [Section 48: Persons who may act as trustees and statutory supervisors](sections/0048-persons-who-may-act-as-trustees-and-statutory-supervisors.md)
-- [Section 49: Trustees and statutory supervisors may apply to Court for orders relating to securities](sections/0049-trustees-and-statutory-supervisors-may-apply-to-court-for-orders-relat.md)
+- [Section 48: Removal of trustees and statutory supervisors](sections/0048-removal-of-trustees-and-statutory-supervisors.md)
+- [Section 49: Trustees and statutory supervisors may apply to court for orders relating to securities](sections/0049-trustees-and-statutory-supervisors-may-apply-to-court-for-orders-relat.md)
 
 *Duties of auditors*
 
 - [Section 50: Duty of auditor to report to trustee or statutory supervisor](sections/0050-duty-of-auditor-to-report-to-trustee-or-statutory-supervisor.md)
 - [Section 50A: Duty of auditor to report to unit trustee](sections/0050a-duty-of-auditor-to-report-to-unit-trustee.md)
 - [Section 50B: Duty of auditor to report to KiwiSaver trustee](sections/0050b-duty-of-auditor-to-report-to-kiwisaver-trustee.md)
+- [Section 50C: Protection for auditors](sections/0050c-protection-for-auditors.md)
 
 *Obligations of issuers*
 
@@ -283,7 +284,7 @@
 
 - [Section 55A: Overview of civil liability](sections/0055a-overview-of-civil-liability.md)
 - [Section 55B: What are civil liability events](sections/0055b-what-are-civil-liability-events.md)
-- [Section 55C: When Court may make pecuniary penalty orders and declarations of civil liability](sections/0055c-when-court-may-make-pecuniary-penalty-orders-and-declarations-of-civil.md)
+- [Section 55C: When court may make pecuniary penalty orders and declarations of civil liability](sections/0055c-when-court-may-make-pecuniary-penalty-orders-and-declarations-of-civil.md)
 - [Section 55D: Purpose and effect of declarations of civil liability](sections/0055d-purpose-and-effect-of-declarations-of-civil-liability.md)
 - [Section 55E: What declarations of civil liability must state](sections/0055e-what-declarations-of-civil-liability-must-state.md)
 - [Section 55F: Amount of pecuniary penalty](sections/0055f-amount-of-pecuniary-penalty.md)
@@ -295,29 +296,29 @@
 *General provisions on civil liability remedies*
 
 - [Section 57B: Pecuniary penalty order and compensation order may be made for same conduct](sections/0057b-pecuniary-penalty-order-and-compensation-order-may-be-made-for-same-co.md)
-- [Section 57C: Only one pecuniary penalty order may be made for same conduct](sections/0057c-only-one-pecuniary-penalty-order-may-be-made-for-same-conduct.md)
+- [Section 57C: Only 1 pecuniary penalty order may be made for same conduct](sections/0057c-only-1-pecuniary-penalty-order-may-be-made-for-same-conduct.md)
 - [Section 57D: Standard of proof for civil remedies](sections/0057d-standard-of-proof-for-civil-remedies.md)
 - [Section 57E: Time limit for applying for civil remedies](sections/0057e-time-limit-for-applying-for-civil-remedies.md)
 
 *Criminal liability*
 
 - [Section 58: Criminal liability for misstatement in advertisement or registered prospectus](sections/0058-criminal-liability-for-misstatement-in-advertisement-or-registered-pro.md)
-- [Section 59: Criminal liability for offering, distributing, or allotting in contravention of this act](sections/0059-criminal-liability-for-offering-distributing-or-allotting-in-contraven.md)
+- [Section 59: Criminal liability for offering, distributing, or allotting in contravention of this Act](sections/0059-criminal-liability-for-offering-distributing-or-allotting-in-contraven.md)
 - [Section 59A: Criminal liability for delivering prospectus or amendment for registration that does not comply with various requirements](sections/0059a-criminal-liability-for-delivering-prospectus-or-amendment-for-registra.md)
 - [Section 60: Other offences](sections/0060-other-offences.md)
 
 *Management bans*
 
-- [Section 60A: When Court may make management banning orders](sections/0060a-when-court-may-make-management-banning-orders.md)
+- [Section 60A: When court may make management banning orders](sections/0060a-when-court-may-make-management-banning-orders.md)
 - [Section 60B: Terms of management banning orders](sections/0060b-terms-of-management-banning-orders.md)
 - [Section 60C: Offence of contravening management banning order](sections/0060c-offence-of-contravening-management-banning-order.md)
-- [Section 60D: Only one management banning order may be made for same conduct](sections/0060d-only-one-management-banning-order-may-be-made-for-same-conduct.md)
+- [Section 60D: Only 1 management banning order may be made for same conduct](sections/0060d-only-1-management-banning-order-may-be-made-for-same-conduct.md)
 - [Section 60E: Persons automatically banned from management](sections/0060e-persons-automatically-banned-from-management.md)
 - [Section 60F: General provisions for bans and banning orders](sections/0060f-general-provisions-for-bans-and-banning-orders.md)
 
 *Orders to preserve assets to satisfy claims*
 
-- [Section 60G: When Court may prohibit payment or transfer of money, securities, or other property](sections/0060g-when-court-may-prohibit-payment-or-transfer-of-money-securities-or-oth.md)
+- [Section 60G: When court may prohibit payment or transfer of money, securities, or other property](sections/0060g-when-court-may-prohibit-payment-or-transfer-of-money-securities-or-oth.md)
 - [Section 60H: What orders may be made](sections/0060h-what-orders-may-be-made.md)
 - [Section 60I: Interim orders](sections/0060i-interim-orders.md)
 - [Section 60J: Relationship with other law](sections/0060j-relationship-with-other-law.md)
@@ -327,18 +328,18 @@
 - [Section 61B: Permitted insurance for certain liability of directors and employees of issuer](sections/0061b-permitted-insurance-for-certain-liability-of-directors-and-employees-o.md)
 - [Section 61C: Interpretation for sections 61 to 61B](sections/0061c-interpretation-for-sections-61-to-61b.md)
 - [Section 62: Liability of trustees and statutory supervisors](sections/0062-liability-of-trustees-and-statutory-supervisors.md)
-- [Section 63: Power of Court to grant relief in certain cases](sections/0063-power-of-court-to-grant-relief-in-certain-cases.md)
+- [Section 63: Power of court to grant relief in certain cases](sections/0063-power-of-court-to-grant-relief-in-certain-cases.md)
 - [Section 63A: No liability under Fair Trading Act 1986 if not liable under this Act](sections/0063a-no-liability-under-fair-trading-act-1986-if-not-liable-under-this-act.md)
 - [Section 64: Time in which information may be laid](sections/0064-time-in-which-information-may-be-laid.md)
 - [Section 65: Saving of liability under general law](sections/0065-saving-of-liability-under-general-law.md)
 
 *Other general provisions*
 
-- [Section 65A: Jurisdiction of Courts in New Zealand](sections/0065a-jurisdiction-of-courts-in-new-zealand.md)
+- [Section 65A: Jurisdiction of courts in New Zealand](sections/0065a-jurisdiction-of-courts-in-new-zealand.md)
 - [Section 65B: Court may order payment of FMA's costs](sections/0065b-court-may-order-payment-of-fma-s-costs.md)
 - [Section 65C: Orders to secure compliance](sections/0065c-orders-to-secure-compliance.md)
-- [Section 65D: Giving notice of application for Court orders](sections/0065d-giving-notice-of-application-for-court-orders.md)
-- [Section 65E: General provisions as to Court's orders](sections/0065e-general-provisions-as-to-court-s-orders.md)
+- [Section 65D: Giving notice of application for court orders](sections/0065d-giving-notice-of-application-for-court-orders.md)
+- [Section 65E: General provisions as to court's orders](sections/0065e-general-provisions-as-to-court-s-orders.md)
 - [Section 65F: No pecuniary penalty and fine for same conduct](sections/0065f-no-pecuniary-penalty-and-fine-for-same-conduct.md)
 - [Section 65G: Appeals against decisions of FMA on questions of law only](sections/0065g-appeals-against-decisions-of-fma-on-questions-of-law-only.md)
 - [Section 65H: Power of Registrar to delegate](sections/0065h-power-of-registrar-to-delegate.md)
@@ -417,7 +418,7 @@
 
 *Miscellaneous provisions*
 
-- [Section 69S: Witnesses and counsel to have privileges of witnesses and counsel in Court](sections/0069s-witnesses-and-counsel-to-have-privileges-of-witnesses-and-counsel-in-c.md) *(repealed)*
+- [Section 69S: Witnesses and counsel to have privileges of witnesses and counsel in court](sections/0069s-witnesses-and-counsel-to-have-privileges-of-witnesses-and-counsel-in-c.md) *(repealed)*
 - [Section 69T: No privilege against self-incrimination](sections/0069t-no-privilege-against-self-incrimination.md) *(repealed)*
 - [Section 69U: Restrictions on use of self-incriminating statements obtained by summons](sections/0069u-restrictions-on-use-of-self-incriminating-statements-obtained-by-summo.md) *(repealed)*
 - [Section 69V: Limitation on disclosure of information obtained in Commission's operations](sections/0069v-limitation-on-disclosure-of-information-obtained-in-commission-s-opera.md) *(repealed)*
@@ -472,7 +473,7 @@
 
 #### Subpart 4: Enforcement of overseas pecuniary penalties under application regime
 
-> Subpart 4 heading: inserted, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
+> Subpart 4 heading: added, on 1 December 2002, by section 26 of the Securities Amendment Act 2002 (2002 No 43).
 
 - [Section 80: Enforcement of overseas pecuniary penalties under application regime](sections/0080-enforcement-of-overseas-pecuniary-penalties-under-application-regime.md)
 - [Section 81: Power to enforce overseas pecuniary penalties under application regime](sections/0081-power-to-enforce-overseas-pecuniary-penalties-under-application-regime.md)
@@ -489,4 +490,4 @@
 ### Schedules
 
 - [Schedule 1: Acts to which section 67 applies](schedules/0001-acts-to-which-section-67-applies.md) *(repealed)*
-- [Schedule 2: Qualifications](schedules/0002-qualifications/index.md)
+- [Schedule 2: Qualifications](schedules/0002-qualifications.md)

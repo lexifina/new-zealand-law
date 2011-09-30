@@ -2,15 +2,15 @@
 
 - **(1)** This section applies to a security—
 
-  - **(a)** that is exempted from the application of sections 33, 34, 37 to 38A, 38C to 43B, and 44B to 59 of this Act by virtue of section 6(1) of this Act; and
+  - **(a)** that is exempted from the application of sections 33, 34, 37 to 38A, 38C to 43B, and 44B to 59 by virtue of section 6(1); and
 
-  - **(b)** that is not a security to which any of subsections (2), (2AA), (2A), or (3) of section 6of this Act applies; and
+  - **(b)** that is not a security to which any of subsections (2), (2AA), (2A), or (3) of section 6 applies; and
 
   - **(c)** that is offered to the public.
 
-- **(2)** Subject to subsection (3) of this section, it is an implied term of every offer of a security to which this section applies, that, except to the extent disclosed for the purposes of the offer of the security, the offeror has no information in relation to the original allotter that is not publicly available and that would, or would be likely to, affect materially the price of the security if it were so disclosed.
+- **(2)** Subject to subsection (3), it is an implied term of every offer of a security to which this section applies, that, except to the extent disclosed for the purposes of the offer of the security, the offeror has no information in relation to the original allotter that is not publicly available and that would, or would be likely to, affect materially the price of the security if it were so disclosed.
 
-- **(3)** For the purposes of subsection (2) of this section, an offeror is not to be taken to have information in relation to the original allotter if—
+- **(3)** For the purposes of subsection (2), an offeror is not to be taken to have information in relation to the original allotter if—
 
   - **(a)** arrangements existed to ensure that no individual who took part in the decision to offer the securities to the public received, or had access to, that information or was influenced, in relation to that decision, by an individual who had that information; and
 

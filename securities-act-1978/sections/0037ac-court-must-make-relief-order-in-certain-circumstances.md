@@ -1,6 +1,6 @@
 # Section 37AC: Court must make relief order in certain circumstances
 
-- **(1)** The Court must make a relief order in respect of the application of section 37 to the allotment of the security if the application for that order is made by—
+- **(1)** The court must make a relief order in respect of the application of section 37 to the allotment of the security if the application for that order is made by—
 
   - **(a)** the subscriber; or
 
@@ -16,7 +16,7 @@
 
     - **(ii)** the issuer has given notice of that contravention to the subscriber in accordance with sections 37AE and 37AF; and
 
-    - **(iii)** the subscriber has not objected to the Court making a relief order by—
+    - **(iii)** the subscriber has not objected to the court making a relief order by—
 
       - **(A)** notifying the issuer in writing within 30 working days after the day on which the notice is given that the subscriber objects to the making of the relief order; and
 

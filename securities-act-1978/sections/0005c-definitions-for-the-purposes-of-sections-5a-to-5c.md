@@ -30,7 +30,7 @@
 
   **spouse** has the same meaning as in the Property (Relationships) Act 1976.
 
-- **(2)** For the purposes of the definition of *employer superannuation scheme*, the costs of administering a scheme do not include costs that are directly attributable to the management of the investments of the scheme.
+- **(2)** For the purposes of the definition of employer superannuation scheme, the costs of administering a scheme do not include costs that are directly attributable to the management of the investments of the scheme.
 
 ## History
 

@@ -1,6 +1,6 @@
 # Section 60K: Offence
 
-A person commits an offence who contravenes an order by the Court under section 60H or section 60I that is applicable to the person and is liable on conviction on indictment,—
+A person commits an offence who contravenes an order by the court under section 60H or section 60I that is applicable to the person and is liable on conviction on indictment,—
 
 - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 years or to a fine not exceeding $100,000, or both:
 

@@ -1,6 +1,6 @@
-# Section 37AJ: Other orders that Court may make in relation to relief orders under section 37AH or section 37AI
+# Section 37AJ: Other orders that court may make in relation to relief orders under section 37AH or section 37AI
 
-If the Court makes a relief order under section 37AH or section 37AI, the Court may—
+If the court makes a relief order under section 37AH or section 37AI, the court may—
 
 - **(a)** make the relief order subject to any terms and conditions that it thinks fit if the contravention of section 37 has materially prejudiced the interests of the subscriber; and
 
@@ -10,9 +10,9 @@ If the Court makes a relief order under section 37AH or section 37AI, the Court 
 
   - **(ii)** any person who has, at any time, been a security holder in relation to the security for any loss or damage suffered by the person that is caused by the contravention of section 37; and
 
-- **(c)** grant any mandatory, restrictive, or prohibitory injunction that the Court thinks fit; and
+- **(c)** grant any mandatory, restrictive, or prohibitory injunction that the court thinks fit; and
 
-- **(d)** make an order for any consequential relief that the Court thinks fit, unless the Court makes the relief order under section 37AI.
+- **(d)** make an order for any consequential relief that the court thinks fit, unless the court makes the relief order under section 37AI.
 
 ## History
 

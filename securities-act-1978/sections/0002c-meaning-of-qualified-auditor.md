@@ -10,11 +10,11 @@
 
     - **(i)** the association is, by notice in the *Gazette*, approved for the time being for the purposes of this Act by the Registrar; and
 
-    - **(ii)** the person is entitled to act as an auditor in the country, state, or territory in which the association is constituted; or
+    - **(ii)** the person is entitled to act as an auditor in the country, State, or territory in which the association is constituted; or
 
-  - **(d)** the person, not being a person referred to in paragraph (c) of this subsection, is—
+  - **(d)** the person, not being a person referred to in paragraph (c), is—
 
-    - **(i)** entitled to act as an auditor in a country, state, or territory outside New Zealand; and
+    - **(i)** entitled to act as an auditor in a country, State, or territory outside New Zealand; and
 
     - **(ii)** approved for the time being for the purposes of this Act by the Registrar by notice in the *Gazette*.
 
@@ -22,11 +22,11 @@
 
   - **(a)** the issuer, or a principal officer, officer, or employee of the issuer:
 
-  - **(b)** a person who is a partner of or in the employment of a person specified in paragraph (a) of this subsection:
+  - **(b)** a person who is a partner of or in the employment of a person specified in paragraph (a):
 
   - **(c)** a body corporate.
 
-- **(3)** A person is not qualified for appointment as auditor of an issuer of securities if the person is, by virtue of subsection (2) of this section, disqualified for appointment as auditor of a person that is the issuer's subsidiary or holding company or a subsidiary of the issuer's holding company, or would be so disqualified if that person were a company.
+- **(3)** A person is not qualified for appointment as auditor of an issuer of securities if the person is, by virtue of subsection (2), disqualified for appointment as auditor of a person that is the issuer's subsidiary or holding company or a subsidiary of the issuer's holding company, or would be so disqualified if that person were a company.
 
 ## History
 

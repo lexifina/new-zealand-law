@@ -2,7 +2,7 @@
 
 - **(1)** The maximum amount of a pecuniary penalty under this Act is $500,000 for an individual and $5,000,000 for a body corporate, for each civil liability event.
 
-- **(2)** In determining an appropriate pecuniary penalty, the Court must have regard to all relevant matters, including—
+- **(2)** In determining an appropriate pecuniary penalty, the court must have regard to all relevant matters, including—
 
   - **(a)** the nature and extent of the civil liability event; and
 
@@ -12,7 +12,7 @@
 
   - **(d)** the circumstances in which the civil liability event occurred; and
 
-  - **(e)** whether or not the person has previously been found by the Court in proceedings under this Act to have engaged in any similar conduct.
+  - **(e)** whether or not the person has previously been found by the court in proceedings under this Act to have engaged in any similar conduct.
 
 ## History
 

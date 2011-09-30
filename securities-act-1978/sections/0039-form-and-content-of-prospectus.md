@@ -4,7 +4,7 @@
 
   - **(a)** be in writing and be dated; and
 
-  - **(b)** specify any documents required by section 41 of this Act to be endorsed on or attached to the prospectus or registered prospectus for the purposes of that section; and
+  - **(b)** specify any documents required by section 41 to be endorsed on or attached to the prospectus or registered prospectus for the purposes of that section; and
 
   - **(c)** contain all information, statements, certificates, and other matters that it is required to contain by regulations made under this Act.
 

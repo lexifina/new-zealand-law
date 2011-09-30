@@ -12,13 +12,13 @@
 
   - **(e)** the condition in clause 6 of the Securities Act (Great Britain Collective Investment Schemes) Exemption Notice 1999 (SR 1999/420).
 
-- **(2)** The Court must, on the application of the issuer, make a relief order in respect of the application of section 37 to the allotment of the security if the contravention has not materially prejudiced the interests of the subscriber.
+- **(2)** The court must, on the application of the issuer, make a relief order in respect of the application of section 37 to the allotment of the security if the contravention has not materially prejudiced the interests of the subscriber.
 
-- **(3)** If the contravention has materially prejudiced the interests of the subscriber, the Court may make a relief order in respect of the application of section 37 to the allotment of the security if the Court considers that it is just and equitable to do so having regard to—
+- **(3)** If the contravention has materially prejudiced the interests of the subscriber, the court may make a relief order in respect of the application of section 37 to the allotment of the security if the court considers that it is just and equitable to do so having regard to—
 
   - **(a)** whether the subscriber has disposed of the security to any other person; and
 
-  - **(b)** any other matters that the Court thinks fit.
+  - **(b)** any other matters that the court thinks fit.
 
 - **(4)** An application under this section may be made in conjunction with an application under section 37AC or section 37AH.
 

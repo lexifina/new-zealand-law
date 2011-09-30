@@ -14,9 +14,9 @@
 
 - **(3)** No person may be convicted under subsection (1) for a contravention if—
 
-  - **(a)** the contravention was for matters that, in the opinion of the Court, were immaterial, or that otherwise, in the opinion of the Court, having regard to all the circumstances of the case, ought reasonably to be excused; or
+  - **(a)** the contravention was for matters that, in the opinion of the court, were immaterial, or that otherwise, in the opinion of the court, having regard to all the circumstances of the case, ought reasonably to be excused; or
 
-  - **(b)** in the case of a person other than the issuer, in the opinion of the Court dealing with the case, the contravention did not take place with the person's knowledge and consent.
+  - **(b)** in the case of a person other than the issuer, in the opinion of the court dealing with the case, the contravention did not take place with the person's knowledge and consent.
 
 ## History
 

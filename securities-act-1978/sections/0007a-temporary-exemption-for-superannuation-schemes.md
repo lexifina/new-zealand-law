@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 7A: repealed, on 1 October 1997, by section 9(1) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 7A: expired, on 14 September 2001, by section 7A(2).

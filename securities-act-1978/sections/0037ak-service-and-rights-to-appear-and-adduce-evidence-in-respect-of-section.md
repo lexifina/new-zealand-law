@@ -4,7 +4,7 @@
 
   - **(a)** the issuer:
 
-  - **(b)** any other person that the Court orders must be served with notice of the application.
+  - **(b)** any other person that the court orders must be served with notice of the application.
 
 - **(2)** If an application for an order is made under section 37AC(1)(c) or (d) in connection with a security, the applicant must, as soon as practicable, serve notice of the application on the following persons:
 
@@ -14,15 +14,15 @@
 
   - **(c)** the FMA:
 
-  - **(d)** any other person that the Court orders must be served with notice of the application.
+  - **(d)** any other person that the court orders must be served with notice of the application.
 
 - **(3)** If an application for an order is made under any of the provisions of sections 37AG to 37AI in connection with a security, the applicant must, as soon as practicable, serve notice of the application on the following persons (unless the person is the applicant):
 
   - **(a)** the issuer:
 
-  - **(b)** the subscriber or a representative defendant appointed by the Court:
+  - **(b)** the subscriber or a representative defendant appointed by the court:
 
-  - **(c)** the security holder or a representative defendant appointed by the Court:
+  - **(c)** the security holder or a representative defendant appointed by the court:
 
   - **(d)** the FMA:
 
@@ -34,11 +34,11 @@
 
   - **(g)** in the case of a unit in a unit trust, the unit trustee (if any):
 
-  - **(h)** any other person that the Court orders must be served with notice of the application.
+  - **(h)** any other person that the court orders must be served with notice of the application.
 
 - **(4)** For the purposes of subsection (3)(b), a notice of an application does not have to be served on a subscriber if, in connection with the security, the issuer has given the subscriber a notice in accordance with sections 37AE and 37AF and the subscriber has not objected to the making of a relief order in the manner referred to in section 37AE(2)(g) and (h).
 
-- **(5)** If an issuer applies, in connection with a security, to the Court for the Court's approval for the purposes of section 37AE(4), the issuer must, as soon as practicable, serve notice of that application on the following persons:
+- **(5)** If an issuer applies, in connection with a security, to the court for the court's approval for the purposes of section 37AE(4), the issuer must, as soon as practicable, serve notice of that application on the following persons:
 
   - **(a)** the FMA:
 
@@ -50,15 +50,15 @@
 
   - **(d)** in the case of a unit in a unit trust, the unit trustee (if any):
 
-  - **(e)** any other person that the Court orders must be served with notice of the application.
+  - **(e)** any other person that the court orders must be served with notice of the application.
 
-- **(6)** Despite subsections (1) to (5), the Court may, if it thinks fit, order that notice of an application does not have to be served on a person or a class of persons.
+- **(6)** Despite subsections (1) to (5), the court may, if it thinks fit, order that notice of an application does not have to be served on a person or a class of persons.
 
 - **(7)** If a person has been served, or should have been served, with notice of an application—
 
-  - **(a)** in accordance with subsections (1) to (3), the person may appear and be heard on the application and on any related matter, in person or by a barrister or solicitor, in the Court:
+  - **(a)** in accordance with subsections (1) to (3), the person may appear and be heard on the application and on any related matter, in person or by a barrister or solicitor, in the court:
 
-  - **(b)** in accordance with subsection (5), the person may appear and be heard in relation to the matters referred to in section 37AE(5), in person or by a barrister or solicitor, in the Court.
+  - **(b)** in accordance with subsection (5), the person may appear and be heard in relation to the matters referred to in section 37AE(5), in person or by a barrister or solicitor, in the court.
 
 - **(8)** A person has the right to adduce evidence and the right to cross-examine witnesses if the person appears under this section, unless the proceedings are by way of appeal.
 

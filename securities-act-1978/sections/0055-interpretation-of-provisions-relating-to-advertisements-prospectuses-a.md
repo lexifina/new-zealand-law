@@ -16,7 +16,7 @@ For the purposes of this Act,—
 
   - **(iii)** contained in any financial statements, report, memorandum, or document that accompany, or are incorporated by reference or referred to in, or distributed with, the advertisement or registered prospectus:
 
-- **(c)** a certificate registered under section 37A(1A) of this Act, and any financial statements that accompany that certificate, shall be deemed to be included in the registered prospectus to which the certificate relates.
+- **(c)** a certificate registered under section 37A(1A), and any financial statements that accompany that certificate, shall be deemed to be included in the registered prospectus to which the certificate relates.
 
 ## History
 

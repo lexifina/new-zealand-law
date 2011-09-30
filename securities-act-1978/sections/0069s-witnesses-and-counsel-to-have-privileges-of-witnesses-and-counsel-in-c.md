@@ -1,4 +1,4 @@
-# Section 69S: Witnesses and counsel to have privileges of witnesses and counsel in Court
+# Section 69S: Witnesses and counsel to have privileges of witnesses and counsel in court
 
 *[repealed]*
 

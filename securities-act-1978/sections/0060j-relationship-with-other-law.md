@@ -1,6 +1,6 @@
 # Section 60J: Relationship with other law
 
-- **(1)** Nothing in sections 60G to 60I affects the powers that the Court has apart from those sections.
+- **(1)** Nothing in sections 60G to 60I affects the powers that the court has apart from those sections.
 
 - **(2)** This section has effect subject to the Insolvency Act 1967.
 

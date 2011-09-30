@@ -1,6 +1,6 @@
 # Section 65C: Orders to secure compliance
 
-The Court may, for the purpose of securing compliance with any other order it makes under this Act, direct a person to do or refrain from doing a specified act.
+The court may, for the purpose of securing compliance with any other order it makes under this Act, direct a person to do or refrain from doing a specified act.
 
 ## History
 

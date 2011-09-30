@@ -30,7 +30,7 @@
 
   - **(b)** on which subsection (1)(b) to (d) was complied with by the issuer if subsection (3) applies.
 
-- **(5)** The form of the notice that is published under subsection (1)(b) and (c) must not contain any personal information (within the meaning of the Privacy Act 1993) unless the Court orders otherwise.
+- **(5)** The form of the notice that is published under subsection (1)(b) and (c) must not contain any personal information (within the meaning of the Privacy Act 1993) unless the court orders otherwise.
 
 ## History
 

@@ -14,9 +14,9 @@
 
   - **(d)** will enable the financial statements of the issuer or scheme, as the case may be, to be readily and properly audited.
 
-- **(2)** The accounting records referred to in subsection (1) of this section must be kept in a manner that will enable the financial statements of the issuer or scheme, as the case may be, to be readily and properly audited.
+- **(2)** The accounting records referred to in subsection (1) must be kept in a manner that will enable the financial statements of the issuer or scheme, as the case may be, to be readily and properly audited.
 
-- **(3)** Without limiting subsection (1) of this section, accounting records kept under that subsection shall contain, in respect of the issuer or scheme concerned,—
+- **(3)** Without limiting subsection (1), accounting records kept under that subsection shall contain, in respect of the issuer or scheme concerned,—
 
   - **(a)** entries of money received and spent each day and the matters to which those entries relate:
 

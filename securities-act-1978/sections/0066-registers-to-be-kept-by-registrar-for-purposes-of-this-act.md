@@ -6,7 +6,7 @@
 
 ## History
 
-- Section 66(1): amended, on 3 May 2001, pursuant to section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 66(1): amended, on 3 May 2001, by section 5(c) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 66(2): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 66(2): amended, on 15 April 2004, by section 24(1) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 66(2): amended, on 15 April 2004, by section 24(2) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 66(2): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).

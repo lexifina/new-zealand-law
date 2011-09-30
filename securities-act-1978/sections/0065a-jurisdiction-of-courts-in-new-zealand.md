@@ -1,4 +1,4 @@
-# Section 65A: Jurisdiction of Courts in New Zealand
+# Section 65A: Jurisdiction of courts in New Zealand
 
 The High Court has exclusive jurisdiction to hear and determine proceedings in New Zealand under this Act, other than proceedings for offences against Part 2.
 

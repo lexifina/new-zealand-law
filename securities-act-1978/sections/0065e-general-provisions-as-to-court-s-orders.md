@@ -1,8 +1,8 @@
-# Section 65E: General provisions as to Court's orders
+# Section 65E: General provisions as to court's orders
 
-- **(1)** An order under this Act may be made on the terms and conditions the Court thinks fit.
+- **(1)** An order under this Act may be made on the terms and conditions the court thinks fit.
 
-- **(2)** The Court may revoke, vary, or suspend an order made under this Act on the terms and conditions the Court thinks fit.
+- **(2)** The court may revoke, vary, or suspend an order made under this Act on the terms and conditions the court thinks fit.
 
 ## History
 

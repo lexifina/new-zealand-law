@@ -1,10 +1,10 @@
-# Section 65D: Giving notice of application for Court orders
+# Section 65D: Giving notice of application for court orders
 
-Before making an order under this Act, the Court may direct the person making the application for the order to—
+Before making an order under this Act, the court may direct the person making the application for the order to—
 
-- **(a)** give notice of the application to those persons the Court thinks fit:
+- **(a)** give notice of the application to those persons the court thinks fit:
 
-- **(b)** publish notice of the application in the manner the Court thinks fit.
+- **(b)** publish notice of the application in the manner the court thinks fit.
 
 ## History
 

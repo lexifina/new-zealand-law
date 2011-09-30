@@ -1,4 +1,4 @@
-# Section 12: Appointment of member to exercise powers of Chairperson
+# Section 12: Appointment of member to exercise powers of chairperson
 
 *[repealed]*
 

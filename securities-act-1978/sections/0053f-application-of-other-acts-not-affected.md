@@ -1,6 +1,6 @@
 # Section 53F: Application of other Acts not affected
 
-Nothing in sections 53 to 53E of this Act derogates from the Companies Act 1993 or any other enactment.
+Nothing in sections 53 to 53E derogates from the Companies Act 1993 or any other enactment.
 
 ## History
 

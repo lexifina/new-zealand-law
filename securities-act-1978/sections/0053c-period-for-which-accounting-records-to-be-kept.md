@@ -1,8 +1,8 @@
 # Section 53C: Period for which accounting records to be kept
 
-- **(1)** Accounting records kept under section 53A of this Act, or copies of them, shall be retained by the issuer for a period of at least 7 years after the date they are made or the date of completion of the transaction to which they relate, whichever is the later.
+- **(1)** Accounting records kept under section 53A, or copies of them, shall be retained by the issuer for a period of at least 7 years after the date they are made or the date of completion of the transaction to which they relate, whichever is the later.
 
-- **(2)** Nothing in subsection (1) of this section derogates from any other requirement to keep accounting records for a particular time.
+- **(2)** Nothing in subsection (1) derogates from any other requirement to keep accounting records for a particular time.
 
 ## History
 

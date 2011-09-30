@@ -1,12 +1,12 @@
-# Section 55C: When Court may make pecuniary penalty orders and declarations of civil liability
+# Section 55C: When court may make pecuniary penalty orders and declarations of civil liability
 
-If the FMA applies for a pecuniary penalty order against a person under this Act, the Court—
+If the FMA applies for a pecuniary penalty order against a person under this Act, the court—
 
 - **(a)** must determine whether there has been a civil liability event and whether the person is liable for a pecuniary penalty order for that civil liability event under sections 56 to 57A; and
 
 - **(b)** must make a declaration of civil liability if satisfied of those matters (*see* sections 55D and 55E); and
 
-- **(c)** may order the person to pay to the Crown a pecuniary penalty that the Court considers appropriate (*see* section 55F) if satisfied of those matters and that the civil liability event—
+- **(c)** may order the person to pay to the Crown a pecuniary penalty that the court considers appropriate (*see* section 55F) if satisfied of those matters and that the civil liability event—
 
   - **(i)** materially prejudices the interests of subscribers for the securities involved; or
 

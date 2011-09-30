@@ -1,6 +1,6 @@
 # Section 57D: Standard of proof for civil remedies
 
-The proceedings under sections 55A to 57A are civil proceedings and the usual rules of the Court and rules of evidence and procedure for civil proceedings apply (including the standard of proof).
+The proceedings under sections 55A to 57A are civil proceedings and the usual rules of the court and rules of evidence and procedure for civil proceedings apply (including the standard of proof).
 
 ## History
 

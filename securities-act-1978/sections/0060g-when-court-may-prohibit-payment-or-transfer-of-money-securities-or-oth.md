@@ -1,4 +1,4 @@
-# Section 60G: When Court may prohibit payment or transfer of money, securities, or other property
+# Section 60G: When court may prohibit payment or transfer of money, securities, or other property
 
 - **(1)** This section applies if—
 
@@ -24,7 +24,7 @@
 
   - **(d)** civil proceedings have begun against a person, being proceedings that, in connection with an offer of securities to the public or securities offered to the public, seek damages or other relief for fraud, negligence, default, breach of duty, or other misconduct.
 
-- **(2)** The Court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in section 60H if the Court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
+- **(2)** The court may, on application by the FMA or by an aggrieved person, make 1 or more of the orders listed in section 60H if the court considers it necessary or desirable to do so for the purpose of protecting the interests of an aggrieved person.
 
 - **(3)** In this section and section 60H,—
 

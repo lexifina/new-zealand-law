@@ -11,4 +11,4 @@ No advertisement shall contain a statement purporting to be made by an expert un
 ## History
 
 - Section 38A: inserted, on 1 September 1983, by section 18 of the Securities Amendment Act 1982 (1982 No 147).
-- Section 38A: amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 38A(a): amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).

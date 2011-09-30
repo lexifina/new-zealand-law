@@ -8,7 +8,7 @@
 
     - **(ii)** the proceeding is discontinued; or
 
-  - **(b)** any costs incurred by him or her in connection with an application under section 63 in which he or she is relieved from liability by the Court.
+  - **(b)** any costs incurred by him or her in connection with an application under section 63 in which he or she is relieved from liability by the court.
 
 - **(2)** This section does not limit section 162 of the Companies Act 1993.
 

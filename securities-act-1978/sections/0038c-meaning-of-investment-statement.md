@@ -2,7 +2,7 @@
 
 In this Act, the term **investment statement** means a written document that—
 
-- **(a)** contains or refers to one or more offers of securities to the public for subscription; and
+- **(a)** contains or refers to 1 or more offers of securities to the public for subscription; and
 
 - **(b)** states that it is an investment statement for the purposes of this Act.
 

@@ -1,6 +1,6 @@
 # Section 5: Exemptions from this Act
 
-- **(1)** Nothing in Part 2 of this Act shall apply in respect of—
+- **(1)** Nothing in Part 2 shall apply in respect of—
 
   - **(a)**
 
@@ -14,7 +14,7 @@
 
   - **(d)** any share in the share capital of a flat or office owning company (as defined in section 121A(1) of the Land Transfer Act 1952); or
 
-  - **(e)** any interest or right to participate in the capital, assets, earnings, royalties, or other property of any company, partnership, or other person whose sole undertaking is the practice, conduct, or operation of any one or more of the professions, occupations, or businesses that may in law be practised, conducted, or operated only by persons having or possessing qualifications specified in Schedule 2 to this Act; or
+  - **(e)** any interest or right to participate in the capital, assets, earnings, royalties, or other property of any company, partnership, or other person whose sole undertaking is the practice, conduct, or operation of any 1 or more of the professions, occupations, or businesses that may in law be practised, conducted, or operated only by persons having or possessing qualifications specified in Schedule 2; or
 
   - **(f)** a mortgage of land other than a contributory mortgage; or
 
@@ -38,7 +38,7 @@
 
 - **(2B)**
 
-- **(2C)** Nothing in sections 33(2), 37, 37A(1)(c) and (d), 39 to 43B, 45 to 52, 54, and 54B(3) of this Act shall apply in respect of any debt security the issuer of which is a registered bank.
+- **(2C)** Nothing in sections 33(2), 37, 37A(1)(c) and (d), 39 to 43B, 45 to 52, 54, and 54B(3) shall apply in respect of any debt security the issuer of which is a registered bank.
 
 - **(2CA)** Nothing in Part 2 (except sections 38B and 58) or the regulations applies to an advertisement made by or on behalf of an issuer that—
 
@@ -138,7 +138,7 @@
 
 - **(2CF)** For the purposes of subsection (2CE),—
 
-  **financial service provider** means a person whose principal business consists of 1 or more of the following
+  **financial service provider** means a person whose principal business consists of 1 or more of the following:
 
   - **(a)** the giving of investment advice:
 
@@ -160,7 +160,7 @@
 
   - **(c)** prescribing how gross income referred to in subsection (2CD) is to be calculated, either generally or in specified circumstances.
 
-- **(2D)** Nothing in sections 37A(1)(a) and 38C to 38E and 43F of this Act shall apply in respect of—
+- **(2D)** Nothing in sections 37A(1)(a) and 38C to 38E and 43F shall apply in respect of—
 
   - **(a)** an interest in a call debt security as defined in regulations made under this Act; or
 
@@ -172,15 +172,15 @@
 
 - **(2F)**
 
-- **(3)** Nothing in sections 33(2), 33(3), 34 to 37, 37A(1)(c) and (d) and (2), 39 to 43B, 44B to 54, and 57A to 65F of this Act shall apply in respect of any security the issuer of which is—
+- **(3)** Nothing in sections 33(2), 33(3), 34 to 37, 37A(1)(c) and (d) and (2), 39 to 43B, 44B to 54, and 57A to 65F shall apply in respect of any security the issuer of which is—
 
-  - **(a)** The Crown; or
+  - **(a)** the Crown; or
 
   - **(b)**
 
-  - **(c)** The National Provident Fund Board established by the National Provident Fund Act 1950; or
+  - **(c)** the National Provident Fund Board established by the National Provident Fund Act 1950; or
 
-  - **(d)** The Reserve Bank of New Zealand constituted under the Reserve Bank of New Zealand Act 1964; or
+  - **(d)** the Reserve Bank of New Zealand constituted under the Reserve Bank of New Zealand Act 1964; or
 
   - **(e)** Housing New Zealand Corporation established by the Housing Corporation Act 1974; or
 
@@ -202,9 +202,9 @@
 
 - **(3D)** The financial statements referred to in subsection (3B)(a) and (b) must, for the purposes of this Act, be treated as forming part of the investment statement relating to the debt securities.
 
-- **(4)** Nothing in sections 6, 33(3), 37, 37A, 38C to 38E, 39 to 43B, and 45 to 53 of this Act shall apply in respect of an interest in a contributory mortgage that is offered to the public for subscription by a contributory mortgage broker.
+- **(4)** Nothing in sections 6, 33(3), 37, 37A, 38C to 38E, 39 to 43B, and 45 to 53 shall apply in respect of an interest in a contributory mortgage that is offered to the public for subscription by a contributory mortgage broker.
 
-- **(4A)** Nothing in sections 33, 37, and 37A(1)(a) of this Act shall apply in respect of an adjustment under section HL 7(3) of the Income Tax Act 2004 of the portfolio investor interest of an investor by a portfolio investment entity.
+- **(4A)** Nothing in sections 33, 37, and 37A(1)(a) shall apply in respect of an adjustment under section HL 7(3) of the Income Tax Act 2004 of the portfolio investor interest of an investor by a portfolio investment entity.
 
 - **(4B)** The exemption in subsection (4A) does not apply if the portfolio investment entity has under section HL 7(4) of the Income Tax Act 2004 offered the investor a choice of the method of adjustment.
 
@@ -218,7 +218,7 @@
 
 ## History
 
-- Section 5(1)(a): repealed, on 21 December 1988, by section 43(1) of the Securities Amendment Act 1988 (1988 No 234).
+- Section 5(1)(a): repealed, on 1 July 1989, by section 43(1) of the Securities Markets Act 1988 (1988 No 234).
 - Section 5(1)(b): amended, on 20 June 2011, by section 233(1) of the Unit Titles Act 2010 (2010 No 22).
 - Section 5(1)(d): substituted, on 1 July 1994, by section 2 of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 5(1)(d): amended, on 28 July 2009, by section 7(1) of the Securities (Disclosure) Amendment Act 2009 (2009 No 23).
@@ -226,12 +226,11 @@
 - Section 5(1)(h): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 5(1)(h): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 5(1)(h): amended, on 15 April 2004, by section 7(1) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 5(1)(h): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
 - Section 5(1)(j): repealed, on 1 September 1983, by section 5(1) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 5(1)(k): inserted, on 1 May 2007, by section 110 of the Retirement Villages Act 2003 (2003 No 112).
-- Section 5(2): inserted, on 1 May 2011, by section 7(1) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 5(1)(k): added, on 1 May 2007, by section 110 of the Retirement Villages Act 2003 (2003 No 112).
+- Section 5(2): substituted, on 1 May 2011, by section 7(1) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2A): repealed, on 1 October 1997, by section 6(1) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 5(2B): repealed, on 1 October 1997, section 6(2) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 5(2B): repealed, on 1 October 1997, by section 6(2) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(2C): substituted, on 1 October 1997, by section 6(3) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(2C): amended, on 1 May 2011, by section 7(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2CA): inserted, on 15 April 2004, by section 7(2) of the Securities Amendment Act 2004 (2004 No 31).
@@ -253,21 +252,21 @@
 - Section 5(2D): amended, on 1 May 2011, by section 7(3) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(2E): repealed, on 15 April 2004, by section 7(3) of the Securities Amendment Act 2004 (2004 No 31).
 - Section 5(2F): repealed, on 15 April 2004, by section 7(3) of the Securities Amendment Act 2004 (2004 No 31).
-- Section 5(3): amended, on 1 May 2011, by section 7(4) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(3): amended, on 1 May 2011, by section 7(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 5(3): amended, on 1 May 2011, by section 7(4) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(3): amended, on 1 October 1997, by section 6(4) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(3): amended, on 1 September 1983, by section 5(4) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 5(3)(b): repealed, on 1 July 1998, by section 13(1) of the Local Government Amendment Act (No 3) 1996 (1996 No 83).
 - Section 5(3)(e): amended, on 1 July 2001, by section 24(1) of the Housing Corporation Amendment Act 2001 (2001 No 37).
-- Section 5(3)(f): repealed, on 9 October 1989, by section 20 of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
+- Section 5(3)(f): repealed, on 1 May 1990, by section 20 of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
 - Section 5(3A): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3A): amended, on 1 May 2011, by section 7(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(3B): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3C): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(3D): inserted, on 9 April 2008, by section 5(1) of the Securities (Local Authority Exemption) Amendment Act 2008 (2008 No 23).
 - Section 5(4): substituted, on 1 September 1983, by section 5(5) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 5(4): amended, on 1 May 2011, by section 7(5) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(4): amended, on 1 May 2011, by section 7(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 5(4): amended, on 1 May 2011, by section 7(5) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 5(4): amended, on 1 October 1997, by section 6(5) of the Securities Amendment Act 1996 (1996 No 100).
 - Section 5(4A): inserted, on 1 October 2007, by section 233 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 5(4B): inserted, on 1 October 2007, by section 233 of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).

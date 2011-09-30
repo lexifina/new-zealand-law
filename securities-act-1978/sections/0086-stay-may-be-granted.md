@@ -16,7 +16,7 @@
 
   - **(b)** may be made subject to other conditions, including as to the giving of security, that the High Court thinks fit.
 
-- **(3)** For the purposes of subsection (2)(a)(i), an appropriate application for relief is an application to set aside, vary, or appeal against the registered judgment that is made to a court or tribunal that has jurisdiction under the law in force in the place of rendition to grant the application.
+- **(3)** For the purposes of subsection (2)(a)(i), an **appropriate application for relief** is an application to set aside, vary, or appeal against the registered judgment that is made to a court or tribunal that has jurisdiction under the law in force in the place of rendition to grant the application.
 
 ## History
 

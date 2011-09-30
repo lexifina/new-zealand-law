@@ -12,9 +12,9 @@
 
 - **(2)** An investment statement may relate to any or all of the following:
 
-  - **(a)** one or more kinds of securities:
+  - **(a)** 1 or more kinds of securities:
 
-  - **(b)** one or more offers of or subscriptions for securities of a particular kind.
+  - **(b)** 1 or more offers of or subscriptions for securities of a particular kind.
 
 - **(3)** Unless this Act or regulations provide otherwise, nothing in this Act or in regulations limits the information, statements, or other matters that may be contained in an investment statement.
 

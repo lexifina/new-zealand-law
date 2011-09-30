@@ -1,6 +1,6 @@
 # Section 54: Issuers to issue certificates evidencing securities
 
-- **(1)** Every issuer of an equity security, a debt security, a unit, or a participatory security offered to the public shall send, or cause to be sent, to the security holder either the security or a certificate of the security within one month of the allotment, or receipt by or on behalf of the issuer of a registrable transfer, of the security.
+- **(1)** Every issuer of an equity security, a debt security, a unit, or a participatory security offered to the public shall send, or cause to be sent, to the security holder either the security or a certificate of the security within 1 month of the allotment, or receipt by or on behalf of the issuer of a registrable transfer, of the security.
 
 - **(2)** Every security or certificate sent to a security holder pursuant to this section shall be executed by or on behalf of the issuer of the security:
 

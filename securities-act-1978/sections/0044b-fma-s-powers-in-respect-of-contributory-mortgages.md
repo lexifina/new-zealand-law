@@ -34,13 +34,13 @@
 
   - **(b)** in the case of subsection (2)(d), the contributory mortgage broker and every director of the broker's nominee company.
 
-- **(3)** Where the FMA makes an order under subsection (2) of this section—
+- **(3)** Where the FMA makes an order under subsection (2)—
 
   - **(a)** it shall forthwith notify the broker of the order and the reasons therefor; and
 
   - **(b)** it may notify any other person or persons of the order and the reasons therefor.
 
-- **(4)** Any such order made by the FMA under subsection (2) of this section may be made upon such terms and conditions as the FMA sees fit and shall have effect according to its tenor.
+- **(4)** Any such order made by the FMA under subsection (2) may be made upon such terms and conditions as the FMA sees fit and shall have effect according to its tenor.
 
 ## History
 

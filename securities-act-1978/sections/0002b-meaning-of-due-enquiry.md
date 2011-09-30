@@ -12,7 +12,7 @@
 
   - **(c)** he or she has no reason to believe that the information or advice is or may be incorrect.
 
-- **(2)** Nothing in subsection (1) of this section limits the ways in which a person may make due enquiry about a matter.
+- **(2)** Nothing in subsection (1) limits the ways in which a person may make due enquiry about a matter.
 
 ## History
 

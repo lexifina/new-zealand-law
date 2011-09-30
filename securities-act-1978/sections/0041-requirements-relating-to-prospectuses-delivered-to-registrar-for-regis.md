@@ -1,10 +1,10 @@
-# Section 41: Requirements relating to prospectuses delivered to registrar for Registration
+# Section 41: Requirements relating to prospectuses delivered to Registrar for registration
 
 - **(1)** Every prospectus delivered to the Registrar for registration under this Act shall—
 
   - **(a)** have endorsed thereon or attached thereto—
 
-    - **(i)** any consent to the issue thereof required by section 40 of this Act from any person as an expert; and
+    - **(i)** any consent to the issue thereof required by section 40 from any person as an expert; and
 
     - **(ii)** all documents, information, certificates, and other matters required to be endorsed thereon or attached thereto for the purposes of this section by regulations made under this Act; and
 
@@ -18,5 +18,6 @@
 
 ## History
 
-- Section 41(1)(b): amended, on 3 May 2001, pursuant to section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 41(1)(b)(i): amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 41(1)(b)(ii): amended, on 3 May 2001, by section 5(d) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 41(2): added, on 1 May 2011, by section 20 of the Securities Amendment Act 2011 (2011 No 6).

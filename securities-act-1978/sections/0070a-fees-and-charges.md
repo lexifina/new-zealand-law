@@ -2,9 +2,9 @@
 
 - **(1)** The Governor-General may from time to time, by Order in Council, make regulations—
 
-  - **(a)** prescribing the amount to be paid on the registration of a prospectus under section 42 of this Act and different amounts may be prescribed in respect of different amounts of securities being offered; and
+  - **(a)** prescribing the amount to be paid on the registration of a prospectus under section 42 and different amounts may be prescribed in respect of different amounts of securities being offered; and
 
-  - **(b)** prescribing the amount to be paid on the registration of an instrument that amends a registered prospectus under section 43 of this Act and in the case of amendments increasing the amount of the securities being offered different amounts may be prescribed in respect of increases of different amounts; and
+  - **(b)** prescribing the amount to be paid on the registration of an instrument that amends a registered prospectus under section 43 and in the case of amendments increasing the amount of the securities being offered different amounts may be prescribed in respect of increases of different amounts; and
 
   - **(c)** prescribing the amount to be paid on the registration of any other information or document under this Act and different amounts may be prescribed in respect of different amounts of securities being offered, different kinds of securities, or different classes of issuers or offerees:
 
@@ -14,7 +14,7 @@
 
 - **(2)** The Governor-General may from time to time, by Order in Council, make regulations prescribing fees and charges to be paid for the purposes of this Act.
 
-- **(3)** Without limiting subsection (2) of this section, regulations may be made under that subsection—
+- **(3)** Without limiting subsection (2), regulations may be made under that subsection—
 
   - **(a)** prescribing fees and charges which the FMA may require to be paid to it—
 
@@ -26,11 +26,11 @@
 
 ## History
 
-- Section 70A: inserted, on 21 December 1988, by section 52 of the Securities Amendment Act 1988 (No 234).
+- Section 70A: inserted, on 21 December 1988, by section 52 of the Securities Markets Act 1988 (1988 No 234).
 - Section 70A(1)(b): amended, on 1 May 2011, by section 45(1) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(1)(b): amended, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70A(1)(c): inserted, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
-- Section 70A(1)(d): inserted, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70A(1)(c): added, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
+- Section 70A(1)(d): added, on 1 May 2011, by section 45(2) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(1A): inserted, on 1 May 2011, by section 45(3) of the Securities Amendment Act 2011 (2011 No 6).
 - Section 70A(3)(a): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 70A(3)(a)(i): amended, on 1 May 2011, by section 84(3) of the Financial Markets Authority Act 2011 (2011 No 5).

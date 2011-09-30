@@ -13,9 +13,8 @@
 ## History
 
 - Section 4(1): amended, on 1 September 1983, by section 4(a) of the Securities Amendment Act 1982 (1982 No 147).
-- Section 4(2): amended, on 3 May 2001, pursuant to section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
+- Section 4(2): amended, on 3 May 2001, by section 5(e) of the Securities Amendment Act 2001 (2001 No 25).
 - Section 4(2): amended, on 1 September 1983, by section 4(b) of the Securities Amendment Act 1982 (1982 No 147).
 - Section 4(3): amended, on 1 October 1997, by section 5(1) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 4(4): inserted, on 1 October 1997, by section 5(2) of the Securities Amendment Act 1996 (1996 No 100).
-- Section 4(5): inserted, on 15 April 2004, by section 6 of the Securities Amendment Act 2004 (2004 No 31).
-- Section 4(7): inserted, on 1 September 1983, by section 3(2) of the Securities Amendment Act 1982 (1982 No 147).
+- Section 4(4): added, on 1 October 1997, by section 5(2) of the Securities Amendment Act 1996 (1996 No 100).
+- Section 4(5): added, on 15 April 2004, by section 6 of the Securities Amendment Act 2004 (2004 No 31).

@@ -16,7 +16,7 @@
 
   - **(g)** any renewal or variation of the terms or conditions of any such interest or right;—
 
-  but does not include any such interest or right (other than a security referred to in paragraph (f) of this subsection) that is declared by regulations not to be a security for the purposes of this Act.
+  but does not include any such interest or right (other than a security referred to in paragraph (f)) that is declared by regulations not to be a security for the purposes of this Act.
 
 - **(2)** Where the terms of a security require or allow the subscriber to pay separate amounts of money at different times, each such payment shall, for the purposes of this Act, be treated as payment for the same security as each other payment.
 

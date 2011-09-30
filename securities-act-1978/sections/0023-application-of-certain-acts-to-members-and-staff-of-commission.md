@@ -1,4 +1,4 @@
-# Section 23: Application of certain acts to members and staff of Commission
+# Section 23: Application of certain Acts to members and staff of Commission
 
 *[repealed]*
 

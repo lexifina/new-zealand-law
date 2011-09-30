@@ -12,7 +12,7 @@
 
   - **(c)** a copy of any documents registered under this Act for the purpose of extending the period during which allotments may be made under the registered prospectus.
 
-- **(4)** The documents referred to in subsection (3) of this section must be sent to the security holder or prospective investor as soon as practicable but, in any event, within 5 working days of the issuer receiving the request.
+- **(4)** The documents referred to in subsection (3) must be sent to the security holder or prospective investor as soon as practicable but, in any event, within 5 working days of the issuer receiving the request.
 
 ## History
 

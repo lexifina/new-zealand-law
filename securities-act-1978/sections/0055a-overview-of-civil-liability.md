@@ -1,6 +1,6 @@
 # Section 55A: Overview of civil liability
 
-- **(1)** The following civil remedies are available from the Court under this Act if there is a civil liability event:
+- **(1)** The following civil remedies are available from the court under this Act if there is a civil liability event:
 
   - **(a)** a pecuniary penalty order and declaration of civil liability (on application by the FMA only) under section 55C:
 

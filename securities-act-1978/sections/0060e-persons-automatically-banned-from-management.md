@@ -6,9 +6,9 @@
 
   - **(b)** a pecuniary penalty order has been made against the person under this Act.
 
-- **(2)** The person must not, for the period of 5 years after the conviction or making of the order (without the leave of the Court) be a director or promoter of, or in any way (whether directly or indirectly) be concerned or take part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
+- **(2)** The person must not, for the period of 5 years after the conviction or making of the order (without the leave of the court) be a director or promoter of, or in any way (whether directly or indirectly) be concerned or take part in the management of, an incorporated or unincorporated body (other than an overseas company, or an incorporated or unincorporated body, that does not carry on business in New Zealand).
 
-- **(2A)** The Court may give leave for the purposes of subsection (2)—
+- **(2A)** The court may give leave for the purposes of subsection (2)—
 
   - **(a)** at the time of conviction or making of the order, or at any other time on the application of the relevant person:
 

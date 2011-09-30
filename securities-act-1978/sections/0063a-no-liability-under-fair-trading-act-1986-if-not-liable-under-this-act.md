@@ -4,4 +4,4 @@ A court hearing a proceeding brought against a person under the Fair Trading Act
 
 ## History
 
-- Section 63A: inserted, on 25 October 2006, by section 14 Securities Amendment Act 2006 (2006 No 46).
+- Section 63A: inserted, on 25 October 2006, by section 14 of the Securities Amendment Act 2006 (2006 No 46).

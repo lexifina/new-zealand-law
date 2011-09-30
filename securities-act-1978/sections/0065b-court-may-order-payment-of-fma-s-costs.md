@@ -1,6 +1,6 @@
 # Section 65B: Court may order payment of FMA's costs
 
-If the FMA brings or conducts proceedings under this Act and the Court makes any order against a person under this Act, the Court may also order that person to pay the FMA's costs and expenses in conducting the proceedings.
+If the FMA brings or conducts proceedings under this Act and the court makes any order against a person under this Act, the court may also order that person to pay the FMA's costs and expenses in conducting the proceedings.
 
 ## History
 

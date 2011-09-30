@@ -1,6 +1,6 @@
 # Section 53B: Accounting records to be in English
 
-Accounting records required by section 53 of this Act and the documents in respect of the business dealt with in those accounting records referred to in section 53A of this Act shall be kept either in written form in the English language or so as to enable the accounting records to be readily accessible and readily convertible into written form in the English language.
+Accounting records required by section 53 and the documents in respect of the business dealt with in those accounting records referred to in section 53A shall be kept either in written form in the English language or so as to enable the accounting records to be readily accessible and readily convertible into written form in the English language.
 
 ## History
 

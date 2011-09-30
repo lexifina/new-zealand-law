@@ -26,13 +26,13 @@
 
   - **(b)**
 
-  - **(c)** a statement or report made in accordance with section 3(7) of this Act:
+  - **(c)** a statement or report made in accordance with section 3(7):
 
   - **(d)** a disclosure statement published by a registered bank under section 81 of the Reserve Bank of New Zealand Act 1989.
 
 - **(4)** A communication is an advertisement whether or not consideration is to be, or has been, paid for the distribution of the communication.
 
-- **(5)** The definition of the term advertisement in this section does not apply to the term advertisement in section 3(1)(c) of this Act.
+- **(5)** The definition of the term advertisement in this section does not apply to the term advertisement in section 3(1)(c).
 
 - **(6)** Where—
 
