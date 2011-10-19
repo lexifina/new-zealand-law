@@ -35,3 +35,7 @@
   - **(b)** is subject to any prescribed exemptions made in accordance with section 402(l).
 
 - **(7)** However, the obligation in subsection (2) does not apply if the person, before arriving in New Zealand, has already allowed himself or herself to be photographed in accordance with section 99.
+
+## History
+
+- Section 104: not yet in force.

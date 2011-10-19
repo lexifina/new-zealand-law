@@ -27,3 +27,7 @@
   - **(c)** search for the person’s travel and identity documents.
 
 - **(4)** An immigration officer may retain any documents found in a search carried out under this section if retaining the documents is necessary for the purposes of administering this Act.
+
+## History
+
+- Section 283: not yet in force.

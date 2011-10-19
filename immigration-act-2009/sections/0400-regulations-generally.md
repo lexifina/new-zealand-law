@@ -35,3 +35,7 @@ The Governor-General may, by Order in Council, make regulations for 1 or more of
 - **(l)** exempting classes of persons from the requirement to allow biometric data to be collected from them:
 
 - **(m)** providing for such other matters as are contemplated by or necessary for giving effect to the provisions of this Act and for its due administration.
+
+## History
+
+- Section 400(l): not yet in force.

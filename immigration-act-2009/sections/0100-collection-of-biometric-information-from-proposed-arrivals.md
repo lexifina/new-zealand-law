@@ -17,3 +17,7 @@
   - **(b)** a foreign passport containing an endorsement of a type described in section 384; or
 
   - **(c)** a foreign passport containing a returning resident's visa (within the meaning of section 2(1) of the former Act).
+
+## History
+
+- Section 100: not yet in force.

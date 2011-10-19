@@ -31,3 +31,7 @@
   - **(c)** copy or require a person to provide a copy of any information or record that is required to be produced to the officer.
 
 - **(5)** An immigration officer may exercise the powers in subsection (4) at any reasonable time during which the education provider is open for business, whether by day or by night, without a warrant or any other authority other than this section.
+
+## History
+
+- Section 278: not yet in force.
