@@ -1,13 +1,7 @@
 # Section 74: Decision on papers
 
-- **(1)** If the Authority does not hold a hearing, it must determine the matters on the papers, after considering—
+*[expired]*
 
-  - **(a)** any reports and objections received in relation to it; and
+## History
 
-  - **(b)** the matters set out in section 69.
-
-- **(2)** The Authority must—
-
-  - **(a)** notify its decision within 5 working days of notifying the applicant that there would be no hearing; and
-
-  - **(b)** if a licence is granted, issue that licence.
+- Section 74: expired, on 31 October 2011, by section 9(1).

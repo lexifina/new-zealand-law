@@ -121,78 +121,120 @@
 
 ### Part 4: Procedures available in circumstances of urgency
 
+> Part 4: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
 
 *Purpose*
 
-- [Section 49: Purpose of this Part](sections/0049-purpose-of-this-part.md)
+- [Section 49: Purpose of this Part](sections/0049-purpose-of-this-part.md) *(repealed)*
 
 #### Subpart 1: Declarations of status as Rugby World Cup permitted activity and grant of urgent approvals
+
+> Subpart 1: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
 
 
 *Applications*
 
-- [Section 50: Applications for recommendation of Authority](sections/0050-applications-for-recommendation-of-authority.md)
+- [Section 50: Applications for recommendation of Authority](sections/0050-applications-for-recommendation-of-authority.md) *(repealed)*
 
 *Declaration of status as Rugby World Cup permitted activity*
 
-- [Section 51: Matters relevant to determination of application](sections/0051-matters-relevant-to-determination-of-application.md)
-- [Section 52: Power to declare Rugby World Cup permitted activities](sections/0052-power-to-declare-rugby-world-cup-permitted-activities.md)
-- [Section 53: Contents of regulations](sections/0053-contents-of-regulations.md)
+- [Section 51: Matters relevant to determination of application](sections/0051-matters-relevant-to-determination-of-application.md) *(repealed)*
+- [Section 52: Power to declare Rugby World Cup permitted activities](sections/0052-power-to-declare-rugby-world-cup-permitted-activities.md) *(repealed)*
+- [Section 53: Contents of regulations](sections/0053-contents-of-regulations.md) *(repealed)*
 
 *Grant of urgent approvals*
 
-- [Section 54: Recommendation of Authority](sections/0054-recommendation-of-authority.md)
-- [Section 55: Granting of urgent approvals](sections/0055-granting-of-urgent-approvals.md)
+- [Section 54: Recommendation of Authority](sections/0054-recommendation-of-authority.md) *(repealed)*
+- [Section 55: Granting of urgent approvals](sections/0055-granting-of-urgent-approvals.md) *(repealed)*
 
 #### Subpart 2: Miscellaneous provisions
+
+> Subpart 2: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
 
 
 *Effect of regulations*
 
-- [Section 56: Effect of declaration made by Order in Council](sections/0056-effect-of-declaration-made-by-order-in-council.md)
+- [Section 56: Effect of declaration made by Order in Council](sections/0056-effect-of-declaration-made-by-order-in-council.md) *(repealed)*
 
 *Effect of urgent approval*
 
-- [Section 57: Effect of urgent approval granted by Minister](sections/0057-effect-of-urgent-approval-granted-by-minister.md)
+- [Section 57: Effect of urgent approval granted by Minister](sections/0057-effect-of-urgent-approval-granted-by-minister.md) *(repealed)*
 
 *Monitoring, enforcement, and appeal rights*
 
-- [Section 58: Monitoring, enforcement, and appeals](sections/0058-monitoring-enforcement-and-appeals.md)
+- [Section 58: Monitoring, enforcement, and appeals](sections/0058-monitoring-enforcement-and-appeals.md) *(repealed)*
 
 *Offences and penalties*
 
-- [Section 59: Offences and penalties](sections/0059-offences-and-penalties.md)
+- [Section 59: Offences and penalties](sections/0059-offences-and-penalties.md) *(repealed)*
 
 ### Part 5: Rugby World Cup liquor licences
+
+> Part 5: expired, on 31 October 2011, by section 9(1).
 
 
 #### Subpart 1: Preliminary matters
 
-- [Section 60: Purpose](sections/0060-purpose.md)
-- [Section 61: Interpretation](sections/0061-interpretation.md)
+> Subpart 1: expired, on 31 October 2011, by section 9(1).
+
+- [Section 60: Purpose](sections/0060-purpose.md) *(repealed)*
+- [Section 61: Interpretation](sections/0061-interpretation.md) *(repealed)*
 
 #### Subpart 2: Rugby World Cup liquor licensing scheme
+
+> Subpart 2: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
 
 
 *Purpose and scope*
 
-- [Section 62: Purpose and scope of Rugby World Cup liquor licence](sections/0062-purpose-and-scope-of-rugby-world-cup-liquor-licence.md)
+- [Section 62: Purpose and scope of Rugby World Cup liquor licence](sections/0062-purpose-and-scope-of-rugby-world-cup-liquor-licence.md) *(repealed)*
 
 *Applications for Rugby World Cup liquor licences*
 
-- [Section 63: Who may apply for and hold Rugby World Cup liquor licence](sections/0063-who-may-apply-for-and-hold-rugby-world-cup-liquor-licence.md)
-- [Section 64: Applications for Rugby World Cup liquor licences](sections/0064-applications-for-rugby-world-cup-liquor-licences.md)
-- [Section 65: Applications under this Part and Part 3 for same activity or approval](sections/0065-applications-under-this-part-and-part-3-for-same-activity-or-approval.md)
-- [Section 66: Applications relating to specified geographic locations](sections/0066-applications-relating-to-specified-geographic-locations.md)
-- [Section 67: Reports to Authority](sections/0067-reports-to-authority.md)
+- [Section 63: Who may apply for and hold Rugby World Cup liquor licence](sections/0063-who-may-apply-for-and-hold-rugby-world-cup-liquor-licence.md) *(repealed)*
+- [Section 64: Applications for Rugby World Cup liquor licences](sections/0064-applications-for-rugby-world-cup-liquor-licences.md) *(repealed)*
+- [Section 65: Applications under this Part and Part 3 for same activity or approval](sections/0065-applications-under-this-part-and-part-3-for-same-activity-or-approval.md) *(repealed)*
+- [Section 66: Applications relating to specified geographic locations](sections/0066-applications-relating-to-specified-geographic-locations.md) *(repealed)*
+- [Section 67: Reports to Authority](sections/0067-reports-to-authority.md) *(repealed)*
 
 *Notice*
 
-- [Section 68: Public notice of applications](sections/0068-public-notice-of-applications.md)
+- [Section 68: Public notice of applications](sections/0068-public-notice-of-applications.md) *(repealed)*
 
 *Matters relevant to determining applications*
 
-- [Section 69: Matters relevant to objections and determinations](sections/0069-matters-relevant-to-objections-and-determinations.md)
+- [Section 69: Matters relevant to objections and determinations](sections/0069-matters-relevant-to-objections-and-determinations.md) *(repealed)*
 
 *Who may object*
 
@@ -200,60 +242,78 @@
 
 *Decisions on applications*
 
-- [Section 71: Grant of unopposed applications without hearing](sections/0071-grant-of-unopposed-applications-without-hearing.md)
-- [Section 72: Hearing in case of opposed licence](sections/0072-hearing-in-case-of-opposed-licence.md)
-- [Section 73: Right to appear and be heard](sections/0073-right-to-appear-and-be-heard.md)
-- [Section 74: Decision on papers](sections/0074-decision-on-papers.md)
-- [Section 75: Decision if hearing held](sections/0075-decision-if-hearing-held.md)
+- [Section 71: Grant of unopposed applications without hearing](sections/0071-grant-of-unopposed-applications-without-hearing.md) *(repealed)*
+- [Section 72: Hearing in case of opposed licence](sections/0072-hearing-in-case-of-opposed-licence.md) *(repealed)*
+- [Section 73: Right to appear and be heard](sections/0073-right-to-appear-and-be-heard.md) *(repealed)*
+- [Section 74: Decision on papers](sections/0074-decision-on-papers.md) *(repealed)*
+- [Section 75: Decision if hearing held](sections/0075-decision-if-hearing-held.md) *(repealed)*
 
 *Licences issued*
 
-- [Section 76: Issue of licence](sections/0076-issue-of-licence.md)
+- [Section 76: Issue of licence](sections/0076-issue-of-licence.md) *(repealed)*
 
 #### Subpart 3: Conditions of Rugby World Cup liquor licences
 
-- [Section 77: Conditions applying to all licences](sections/0077-conditions-applying-to-all-licences.md)
-- [Section 78: Other conditions of licences](sections/0078-other-conditions-of-licences.md)
-- [Section 79: Licences under this Part not to affect limitations under Gambling Act 2003](sections/0079-licences-under-this-part-not-to-affect-limitations-under-gambling-act.md)
+> Subpart 3: expired, on 31 October 2011, by section 9(1).
+
+- [Section 77: Conditions applying to all licences](sections/0077-conditions-applying-to-all-licences.md) *(repealed)*
+- [Section 78: Other conditions of licences](sections/0078-other-conditions-of-licences.md) *(repealed)*
+- [Section 79: Licences under this Part not to affect limitations under Gambling Act 2003](sections/0079-licences-under-this-part-not-to-affect-limitations-under-gambling-act.md) *(repealed)*
 
 #### Subpart 4: Management
 
-- [Section 80: Responsibility for management and compliance](sections/0080-responsibility-for-management-and-compliance.md)
-- [Section 81: Further application of Sale of Liquor Act 1989](sections/0081-further-application-of-sale-of-liquor-act-1989.md)
+> Subpart 4: expired, on 31 October 2011, by section 9(1).
+
+- [Section 80: Responsibility for management and compliance](sections/0080-responsibility-for-management-and-compliance.md) *(repealed)*
+- [Section 81: Further application of Sale of Liquor Act 1989](sections/0081-further-application-of-sale-of-liquor-act-1989.md) *(repealed)*
 
 #### Subpart 5: Enforcement, offences, penalties, and appeal rights
+
+> Subpart 5: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
+
+> Heading: expired, on 31 October 2011, by section 9(1).
 
 
 *Enforcement*
 
-- [Section 82: Powers of inspectors and constables in relation to licensed premises or areas](sections/0082-powers-of-inspectors-and-constables-in-relation-to-licensed-premises-o.md)
-- [Section 83: Variation, suspension, or cancellation of licence](sections/0083-variation-suspension-or-cancellation-of-licence.md)
-- [Section 84: Suspension or cancellation of licence without notice](sections/0084-suspension-or-cancellation-of-licence-without-notice.md)
-- [Section 85: Suspension of licence for public health or fire precaution requirements](sections/0085-suspension-of-licence-for-public-health-or-fire-precaution-requirement.md)
+- [Section 82: Powers of inspectors and constables in relation to licensed premises or areas](sections/0082-powers-of-inspectors-and-constables-in-relation-to-licensed-premises-o.md) *(repealed)*
+- [Section 83: Variation, suspension, or cancellation of licence](sections/0083-variation-suspension-or-cancellation-of-licence.md) *(repealed)*
+- [Section 84: Suspension or cancellation of licence without notice](sections/0084-suspension-or-cancellation-of-licence-without-notice.md) *(repealed)*
+- [Section 85: Suspension of licence for public health or fire precaution requirements](sections/0085-suspension-of-licence-for-public-health-or-fire-precaution-requirement.md) *(repealed)*
 
 *Enforcement of manager's certificate*
 
-- [Section 86: Suspension or cancellation of manager's certificate](sections/0086-suspension-or-cancellation-of-manager-s-certificate.md)
+- [Section 86: Suspension or cancellation of manager's certificate](sections/0086-suspension-or-cancellation-of-manager-s-certificate.md) *(repealed)*
 
 *Offences and penalties*
 
-- [Section 87: Offence of licensee in respect of manager](sections/0087-offence-of-licensee-in-respect-of-manager.md)
-- [Section 88: Offences by licensee or manager](sections/0088-offences-by-licensee-or-manager.md)
-- [Section 89: Offences by persons other than licensee or manager](sections/0089-offences-by-persons-other-than-licensee-or-manager.md)
-- [Section 90: Matters of evidence](sections/0090-matters-of-evidence.md)
-- [Section 91: Other provisions applying to offences and penalties under this Part](sections/0091-other-provisions-applying-to-offences-and-penalties-under-this-part.md)
+- [Section 87: Offence of licensee in respect of manager](sections/0087-offence-of-licensee-in-respect-of-manager.md) *(repealed)*
+- [Section 88: Offences by licensee or manager](sections/0088-offences-by-licensee-or-manager.md) *(repealed)*
+- [Section 89: Offences by persons other than licensee or manager](sections/0089-offences-by-persons-other-than-licensee-or-manager.md) *(repealed)*
+- [Section 90: Matters of evidence](sections/0090-matters-of-evidence.md) *(repealed)*
+- [Section 91: Other provisions applying to offences and penalties under this Part](sections/0091-other-provisions-applying-to-offences-and-penalties-under-this-part.md) *(repealed)*
 
 *Amendment to Sale of Liquor Act 1989*
 
-- [Section 92: Amendment to Sale of Liquor Act 1989](sections/0092-amendment-to-sale-of-liquor-act-1989.md)
+- [Section 92: Amendment to Sale of Liquor Act 1989](sections/0092-amendment-to-sale-of-liquor-act-1989.md) *(repealed)*
 
 *Infringement offences*
 
-- [Section 93: Infringement offences under this Part](sections/0093-infringement-offences-under-this-part.md)
+- [Section 93: Infringement offences under this Part](sections/0093-infringement-offences-under-this-part.md) *(repealed)*
 
 *Right of appeal on questions of law only*
 
-- [Section 94: Appeal](sections/0094-appeal.md)
+- [Section 94: Appeal](sections/0094-appeal.md) *(repealed)*
 
 ### Part 6: Miscellaneous
 

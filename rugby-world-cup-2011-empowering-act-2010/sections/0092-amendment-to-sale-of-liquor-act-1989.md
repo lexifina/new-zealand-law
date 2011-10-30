@@ -1,9 +1,7 @@
 # Section 92: Amendment to Sale of Liquor Act 1989
 
-- **(1)** This section amends the Sale of Liquor Act 1989.
+*[expired]*
 
-- **(2)** The following section is inserted above the Part 7 heading:
+## History
 
-## 136A: Offences under Part 5 of Rugby World Cup 2011 (Empowering) Act 2010
-
-To avoid doubt, an offence committed under Part 5 of the Rugby World Cup 2011 (Empowering) Act 2010 may be taken into account, if and to the extent that it is relevant, for the purposes of applying the provisions of this Act.
+- Section 92: expired, on 31 October 2011, by section 9(1).
