@@ -50,7 +50,15 @@
 
   **blood specimen** means a specimen of venous blood taken in accordance with normal medical procedures
 
+  **blood specimen collecting instrument** means—
+
+  - **(a)** a needle and syringe; or
+
+  - **(b)** an instrument of a kind designed for the taking of blood specimens approved by the Minister of Police (after consulting the Science Minister and the Minister of Transport) by notice in the *Gazette*
+
   **blood specimen collecting kit** means a package having endorsed on it or affixed to it or included in it a label indicating that it is a blood specimen collecting kit and that it has been supplied by or on behalf of a laboratory for the time being approved by the Science Minister, by notice in the *Gazette*, for the purpose of supplying or causing to be supplied blood specimen collecting kits
+
+  **blood specimen collecting procedure** means the taking of a blood specimen by a blood specimen collecting instrument in a manner prescribed by the Minister of Police by notice in the *Gazette*
 
   **blood test** means the analysis of a blood specimen
 
@@ -873,6 +881,8 @@
 - Section 2(1) *approved taxi organisation*: inserted, on 1 October 2007, by section 4(3) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) *approved taxi organisation*: amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) *Authority*: repealed, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) *blood specimen collecting instrument*: inserted, on 5 November 2011, by section 4(18) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) *blood specimen collecting procedure*: inserted, on 5 November 2011, by section 4(18) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *blood test*: amended, on 1 November 2009, by section 5(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *blood test fee*: amended, on 1 November 2009, by section 5(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 2(1) *Board* and *Transfund*: repealed, on 1 December 2004, by section 3(1) of the Land Transport Amendment Act 2004 (2004 No 96).
@@ -962,7 +972,7 @@
 - Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(a) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *qualifying bylaw*: amended, on 10 May 2011, by section 4(10)(b) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) *qualifying drug*: inserted, on 1 November 2009, by section 4(3) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
-- Section 2(1) *qualifying drug* paragraph (a)(i): amended, on 9 August 2011, by section 12(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 2(1) *qualifying drug* paragraph (a)(i): amended, on 9 August 2011, by section 12(2) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 2(1) *rail operator*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *rail participant*: inserted, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) *rail service operator*: repealed, on 20 July 2005, by section 103(3) of the Railways Act 2005 (2005 No 37).

@@ -91,14 +91,14 @@
 
 #### Subpart 1: Primary responsibilities of holders of transport service licences
 
-> Subpart 1 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 1: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30A: Requirements for vehicles](sections/0030a-requirements-for-vehicles.md)
 - [Section 30B: Provision of identification information in Braille](sections/0030b-provision-of-identification-information-in-braille.md)
 
 #### Subpart 2: Fit and proper person test
 
-> Subpart 2 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 2: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 > Heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
@@ -120,7 +120,7 @@
 
 #### Subpart 3: Licensing of transport services
 
-> Subpart 3 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 3: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30J: Transport service operators may not carry on certain transport services unless licensed to do so](sections/0030j-transport-service-operators-may-not-carry-on-certain-transport-service.md)
 - [Section 30K: Application for transport service licence](sections/0030k-application-for-transport-service-licence.md)
@@ -134,7 +134,7 @@
 
 #### Subpart 4: Revocation of transport service licences
 
-> Subpart 4 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 4: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30S: When Agency may revoke transport service licence](sections/0030s-when-agency-may-revoke-transport-service-licence.md)
 - [Section 30T: Procedure Agency must follow before revoking transport service licence](sections/0030t-procedure-agency-must-follow-before-revoking-transport-service-licence.md)
@@ -142,7 +142,7 @@
 
 #### Subpart 5: Adverse decisions
 
-> Subpart 5 heading: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 5: inserted, on 1 October 2007, by section 18 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30V: Interpretation](sections/0030v-interpretation.md)
 - [Section 30W: Agency to notify proposal to make adverse decision](sections/0030w-agency-to-notify-proposal-to-make-adverse-decision.md)
@@ -158,7 +158,7 @@
 
 #### Subpart 1: Work time
 
-> Subpart 1 heading: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 1: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30ZB: Application of subpart](sections/0030zb-application-of-subpart.md)
 - [Section 30ZC: Limits on work time](sections/0030zc-limits-on-work-time.md)
@@ -166,7 +166,7 @@
 
 #### Subpart 2: Logbooks
 
-> Subpart 2 heading: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 2: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30ZE: Application of subpart](sections/0030ze-application-of-subpart.md)
 - [Section 30ZF: Drivers must maintain logbooks](sections/0030zf-drivers-must-maintain-logbooks.md)
@@ -175,7 +175,7 @@
 
 #### Subpart 3: Evidence in proceedings
 
-> Subpart 3 heading: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 3: inserted, on 1 October 2007, by section 19 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 30ZI: Evidence in proceedings for offences against subpart 1 or subpart 2](sections/0030zi-evidence-in-proceedings-for-offences-against-subpart-1-or-subpart-2.md)
 
@@ -308,7 +308,7 @@
 
 #### Subpart 1: Work time
 
-> Subpart 1 heading: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 1: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 79N: Failure to keep or produce records or comply with conditions of exemption or approval](sections/0079n-failure-to-keep-or-produce-records-or-comply-with-conditions-of-exempt.md)
 - [Section 79O: Failure to comply with prescribed work time restrictions or rest time requirements](sections/0079o-failure-to-comply-with-prescribed-work-time-restrictions-or-rest-time.md)
@@ -317,7 +317,7 @@
 
 #### Subpart 2: Logbooks
 
-> Subpart 2 heading: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
+> Subpart 2: inserted, on 1 October 2007, by section 39 of the Land Transport Amendment Act 2005 (2005 No 77).
 
 - [Section 79Q: Failure to discharge duties regarding logbooks](sections/0079q-failure-to-discharge-duties-regarding-logbooks.md)
 - [Section 79R: Offences and proceedings concerning logbooks](sections/0079r-offences-and-proceedings-concerning-logbooks.md)

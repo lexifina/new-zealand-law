@@ -27,7 +27,7 @@
 ## History
 
 - Section 62(1): substituted, on 1 November 2009, by section 12(1) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 62(1)(b): amended, on 9 August 2011, by section 12(5) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
+- Section 62(1)(b): amended, on 9 August 2011, by section 12(5) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Section 62(1A): inserted, on 1 November 2009, by section 12(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 62(1B): inserted, on 1 November 2009, by section 12(1) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 62(1B)(c): substituted, on 1 November 2009, by section 14 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

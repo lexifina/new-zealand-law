@@ -61,8 +61,8 @@
 ## History
 
 - Section 105(2)(ab): inserted, on 10 May 2011, by section 66(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 105(6): substituted, on 23 July 2011, by section 11(1) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(6): substituted, on 23 July 2011, by section 11(1) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(6A): inserted, on 10 May 2011, by section 66(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 105(7)(a): amended, on 23 July 2011, by section 11(2) of the Land Transport Amendment Act 2011 (2011 No 31).
+- Section 105(7)(a): amended, on 23 July 2011, by section 11(2) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 105(8): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 105(9): added, on 22 June 2005, by section 59 of the Land Transport Amendment Act 2005 (2005 No 77).

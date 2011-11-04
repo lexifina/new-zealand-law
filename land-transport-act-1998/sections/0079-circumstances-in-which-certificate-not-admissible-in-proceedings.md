@@ -4,17 +4,17 @@
 
 - **(2)** No certificate referred to in section 75(5) (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, found to be in a blood specimen) is admissible in evidence in proceedings for an offence against this Act if—
 
-  - **(a)** application has been made in accordance with section 74 for 1 part of the blood specimen to be sent to a private analyst; and
+  - **(a)** application has been made in accordance with section 74 for the blood specimen to be sent to a private analyst; and
 
-  - **(b)** that part of the specimen has not been sent to the private analyst in compliance with the application;—
+  - **(b)** the specimen has not been sent to the private analyst in compliance with the application;—
 
   but this subsection does not apply in respect of a specimen destroyed under the authority of section 74(8) before the date of the application.
 
-- **(3)** No certificate referred to in subsection (5) or subsection (6) of section 75 (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, in a blood specimen, or to the sending of 1 part of a specimen to a private analyst) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that,—
+- **(3)** No certificate referred to in subsection (5) or subsection (6) of section 75 (which certificate is given by an approved analyst and relates to the presence or proportion of alcohol, a drug, or both, in a blood specimen, or to the sending of a specimen to a private analyst) is admissible in evidence in proceedings for an offence against this Act if the court, on application made by the defendant not less than 14 days before the hearing, orders that,—
 
   - **(a)** in the case of a certificate referred to in that subsection (5), the person who made the analysis or the approved analyst who gave the certificate ought to appear as a witness at the hearing; or
 
-  - **(b)** in the case of a certificate referred to in that subsection (6), the person who posted or delivered the part of the specimen, or the person who gave the part of the specimen to the courier, or the approved analyst who gave the certificate ought to appear as a witness at the hearing.
+  - **(b)** in the case of a certificate referred to in that subsection (6), the person who posted or delivered the specimen, or the person who gave the specimen to the courier, or the approved analyst who gave the certificate ought to appear as a witness at the hearing.
 
 - **(4)** The court may not make an order under subsection (3) unless the application made by the defendant under that subsection is accompanied by an affidavit, sworn by the private analyst who is specified in the defendant's application under section 74, to the effect that,—
 
@@ -30,7 +30,7 @@
 
   - **(c)** the blood specimen received by the private analyst relating to the defendant has been analysed and found to contain,—
 
-    - **(i)** in the case of a defendant who was younger than 20 at the time of the commission of the offence, not more than 30 milligrams of alcohol per 100 millilitres of blood; or
+    - **(i)** in the case of a defendant who (at the time of the commission of the offence) was younger than 20 or held an alcohol interlock licence or a zero alcohol licence, no alcohol; or
 
     - **(ii)** in any other case, not more than 80 milligrams of alcohol per 100 millilitres of blood; or
 
@@ -44,7 +44,12 @@
 
 - Section 79(1): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 79(2): amended, on 1 November 2009, by section 20(1) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 79(2)(a): amended, on 5 November 2011, by section 39(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79(2)(b): amended, on 5 November 2011, by section 39(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79(3): amended, on 5 November 2011, by section 39(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79(3): amended, on 1 November 2009, by section 20(2) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 79(3)(b): amended, on 5 November 2011, by section 39(4) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 79(4)(c)(i): substituted, on 5 November 2011, by section 39(5) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 79(4)(d): amended, on 1 November 2009, by section 20(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(4)(e): added, on 1 November 2009, by section 20(3) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 79(4)(e): amended, on 1 November 2009, by section 16 of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).

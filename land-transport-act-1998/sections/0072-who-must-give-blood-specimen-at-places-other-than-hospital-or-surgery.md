@@ -30,9 +30,9 @@
 
 - **(3)** If it is not practicable for a blood specimen to be taken from a person by a medical practitioner or medical officer at a place where the person has been required under this section to permit the taking of a blood specimen, the person must accompany an enforcement officer to any other place where it is likely that a blood specimen can be taken from the person by a medical practitioner or medical officer if the officer requires the person to do so.
 
-- **(4)** If a blood specimen taken under this section is insufficient to be divided into 2 parts in accordance with section 74(1),—
+- **(4)** If a blood specimen taken under this section is insufficient for the purposes of the relevant blood specimen collecting procedure,—
 
-  - **(a)** the person from whom the specimen was taken must permit a medical practitioner or medical officer to take a further blood specimen immediately after being requested to so by the medical practitioner or medical officer; and
+  - **(a)** the person from whom the specimen was taken must permit a medical practitioner or medical officer to take a further blood specimen immediately after being requested to do so by the medical practitioner or medical officer; and
 
   - **(b)** a further blood specimen so taken is to be treated as part of the original blood specimen taken from the person.
 
@@ -55,5 +55,7 @@
 - Section 72(1C): inserted, on 1 November 2009, by section 16(2) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 72(2): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(3): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 72(4): amended, on 5 November 2011, by section 33(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 72(4)(a): amended, on 5 November 2011, by section 33(2) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 72(4)(a): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 72(5)(b): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
