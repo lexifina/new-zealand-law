@@ -241,64 +241,110 @@
 - [Section 68A: Application of Schedule 3A](sections/0068a-application-of-schedule-3a.md)
 - [Section 69: Regulations](sections/0069-regulations.md)
 
-### Part 2A: Operational separation of Telecom
+### Part 2A: Structural separation of Telecom
 
-> Part 2A: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-
-> Heading: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+> Part 2A: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
 
-*Preliminary provisions*
+#### Subpart 1: Preliminary provisions
 
-- [Section 69A: Purposes](sections/0069a-purposes.md)
-- [Section 69B: Overview](sections/0069b-overview.md)
+> Subpart 1 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+- [Section 69A: Purpose of Part](sections/0069a-purpose-of-part.md)
+- [Section 69B: Interpretation](sections/0069b-interpretation.md)
+
+#### Subpart 2: Monitoring of shared assets, services, and systems
+
+> Subpart 2 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
 - [Section 69C: Interpretation](sections/0069c-interpretation.md)
+- [Section 69D: Meaning of arm's-length](sections/0069d-meaning-of-arm-s-length.md)
+- [Section 69E: Requirements for sharing arrangements](sections/0069e-requirements-for-sharing-arrangements.md)
+- [Section 69F: Commission must be notified of proposed and final sharing arrangements](sections/0069f-commission-must-be-notified-of-proposed-and-final-sharing-arrangements.md)
+- [Section 69G: Obligation to collect and retain information for monitoring purposes](sections/0069g-obligation-to-collect-and-retain-information-for-monitoring-purposes.md)
+- [Section 69H: Commission's monitoring, investigation, and enforcement powers](sections/0069h-commission-s-monitoring-investigation-and-enforcement-powers.md)
+- [Section 69I: Commission may give non-compliance notice](sections/0069i-commission-may-give-non-compliance-notice.md)
+- [Section 69J: Process for responding to non-compliance notice](sections/0069j-process-for-responding-to-non-compliance-notice.md)
+- [Section 69K: Commission may decide on appropriate enforcement action if non-compliance persists](sections/0069k-commission-may-decide-on-appropriate-enforcement-action-if-non-complia.md)
+- [Section 69L: Application of pecuniary penalty provisions](sections/0069l-application-of-pecuniary-penalty-provisions.md)
+- [Section 69M: Injunction may be granted by High Court](sections/0069m-injunction-may-be-granted-by-high-court.md)
+- [Section 69N: Minister may grant exemption from application of subpart](sections/0069n-minister-may-grant-exemption-from-application-of-subpart.md)
 
-*Requirements for separation plan*
+#### Subpart 3: Line of business restrictions
 
-- [Section 69D: Main requirements for separation plan](sections/0069d-main-requirements-for-separation-plan.md)
-- [Section 69E: Meaning of equivalence](sections/0069e-meaning-of-equivalence.md)
-- [Section 69F: Minister must determine further requirements for separation plan](sections/0069f-minister-must-determine-further-requirements-for-separation-plan.md)
-- [Section 69G: How Ministerial determination of further requirements may be made](sections/0069g-how-ministerial-determination-of-further-requirements-may-be-made.md)
+> Subpart 3 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
-*Process for settling separation plan*
+- [Section 69O: No participation in supply of retail services](sections/0069o-no-participation-in-supply-of-retail-services.md)
+- [Section 69P: Register of non-retail users](sections/0069p-register-of-non-retail-users.md)
+- [Section 69Q: Variations to, and removals from, register](sections/0069q-variations-to-and-removals-from-register.md)
+- [Section 69R: No services above layer 2](sections/0069r-no-services-above-layer-2.md)
+- [Section 69S: No end-to-end services](sections/0069s-no-end-to-end-services.md)
+- [Section 69T: Enforcement of breaches of sections 69O and 69S](sections/0069t-enforcement-of-breaches-of-sections-69o-and-69s.md)
+- [Section 69U: Application of line of business restrictions to related parties of Chorus](sections/0069u-application-of-line-of-business-restrictions-to-related-parties-of-cho.md)
+- [Section 69V: Injunctions may be granted by High Court for certain contraventions](sections/0069v-injunctions-may-be-granted-by-high-court-for-certain-contraventions.md)
 
-- [Section 69H: Preparation of draft separation plan](sections/0069h-preparation-of-draft-separation-plan.md)
-- [Section 69I: Minister must invite public comments on draft separation plan](sections/0069i-minister-must-invite-public-comments-on-draft-separation-plan.md)
-- [Section 69J: Amendment of separation plan after public comments](sections/0069j-amendment-of-separation-plan-after-public-comments.md)
-- [Section 69K: Minister may approve, or decline to approve, separation plan](sections/0069k-minister-may-approve-or-decline-to-approve-separation-plan.md)
-- [Section 69L: Minister may amend separation plan to give better effect to this Part](sections/0069l-minister-may-amend-separation-plan-to-give-better-effect-to-this-part.md)
-- [Section 69M: Failure to submit separation plan](sections/0069m-failure-to-submit-separation-plan.md)
+#### Subpart 4: Undertakings by Chorus
 
-*Implementation of separation plan*
+> Subpart 4 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
-- [Section 69N: Implementation of separation plan](sections/0069n-implementation-of-separation-plan.md)
-- [Section 69O: Telecom must publish separation plan](sections/0069o-telecom-must-publish-separation-plan.md)
-- [Section 69P: Employees](sections/0069p-employees.md)
+- [Section 69W: Purposes of subpart](sections/0069w-purposes-of-subpart.md)
+- [Section 69X: Overview](sections/0069x-overview.md)
+- [Section 69XA: Interpretation](sections/0069xa-interpretation.md)
+- [Section 69XB: Requirements for undertakings by Chorus relating to supply of certain wholesale telecommunications services](sections/0069xb-requirements-for-undertakings-by-chorus-relating-to-supply-of-certain.md)
+- [Section 69XC: Implementation of Chorus undertakings](sections/0069xc-implementation-of-chorus-undertakings.md)
+- [Section 69XD: Chorus must publish Chorus undertakings](sections/0069xd-chorus-must-publish-chorus-undertakings.md)
+- [Section 69XE: Variation of Chorus undertakings](sections/0069xe-variation-of-chorus-undertakings.md)
+- [Section 69XF: Termination of Chorus undertakings](sections/0069xf-termination-of-chorus-undertakings.md)
+- [Section 69XG: Enforcement of Chorus undertakings](sections/0069xg-enforcement-of-chorus-undertakings.md)
 
-*Statutory provisions for enforcement of separation plan*
+#### Subpart 5: Miscellaneous
 
-- [Section 69Q: Enforcement and remedies under Part 4A](sections/0069q-enforcement-and-remedies-under-part-4a.md)
-- [Section 69R: Power of court to grant relief in respect of separation undertakings](sections/0069r-power-of-court-to-grant-relief-in-respect-of-separation-undertakings.md)
-- [Section 69S: Interrelationship of remedies](sections/0069s-interrelationship-of-remedies.md)
+> Subpart 5 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
-*Variation of separation plan*
+> Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 
-- [Section 69T: Variation of separation plan](sections/0069t-variation-of-separation-plan.md)
-- [Section 69U: Variation by agreement](sections/0069u-variation-by-agreement.md)
-- [Section 69V: Variation by Minister](sections/0069v-variation-by-minister.md)
-- [Section 69W: Variation by Telecom](sections/0069w-variation-by-telecom.md)
-- [Section 69X: Commission may request variation](sections/0069x-commission-may-request-variation.md)
+> Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+> Heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+
+*Public Works Act 1981*
+
+- [Section 69XH: Application of Public Works Act 1981](sections/0069xh-application-of-public-works-act-1981.md)
+
+*Resource Management Act 1991 issues*
+
+- [Section 69XI: Requiring authority status under Resource Management Act 1991](sections/0069xi-requiring-authority-status-under-resource-management-act-1991.md)
+- [Section 69XJ: Designations under Resource Management Act 1991](sections/0069xj-designations-under-resource-management-act-1991.md)
+
+*Restrictive covenants*
+
+- [Section 69XK: Certain restrictive covenants](sections/0069xk-certain-restrictive-covenants.md)
+
+*Government Superannuation Fund Act 1956*
+
+- [Section 69XL: Protection of existing members of Government Superannuation Fund](sections/0069xl-protection-of-existing-members-of-government-superannuation-fund.md)
+
+#### Subpart 6: Taxation consequences of structural separation
+
+> Subpart 6 heading: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+
+- [Section 69XM: Interpretation in this subpart](sections/0069xm-interpretation-in-this-subpart.md)
+- [Section 69XN: Purpose](sections/0069xn-purpose.md)
+- [Section 69XO: Depreciation](sections/0069xo-depreciation.md)
+- [Section 69XP: Tax effect of distribution of ChorusCo shares](sections/0069xp-tax-effect-of-distribution-of-chorusco-shares.md)
+- [Section 69XQ: Goods and Services Tax Act 1985](sections/0069xq-goods-and-services-tax-act-1985.md)
+- [Section 69XR: Prepayments](sections/0069xr-prepayments.md)
+- [Section 69XS: Expenditure or loss incurred, and amounts derived](sections/0069xs-expenditure-or-loss-incurred-and-amounts-derived.md)
+- [Section 69XT: Bad debts](sections/0069xt-bad-debts.md)
+- [Section 69XU: Unpaid employment expenditure](sections/0069xu-unpaid-employment-expenditure.md)
+- [Section 69XV: Vesting of designated assets and liabilities](sections/0069xv-vesting-of-designated-assets-and-liabilities.md)
+- [Section 69XW: Revenue account property](sections/0069xw-revenue-account-property.md)
+- [Section 69XX: Leased assets](sections/0069xx-leased-assets.md)
+- [Section 69XY: Finance leases: financial arrangements rules](sections/0069xy-finance-leases-financial-arrangements-rules.md)
+- [Section 69XZ: Approved issuer levy and administrative status](sections/0069xz-approved-issuer-levy-and-administrative-status.md)
 
 ### Part 2B: Information disclosure requirements
 
@@ -432,6 +478,8 @@
 
 - [Section 94D: Calculations of net cost and auditor's report must be given to Commission](sections/0094d-calculations-of-net-cost-and-auditor-s-report-must-be-given-to-commiss.md)
 - [Section 94E: Considerations for determining net cost](sections/0094e-considerations-for-determining-net-cost.md)
+- [Section 94EA: Calculations of net revenue and auditor's report must be given to Commission](sections/0094ea-calculations-of-net-revenue-and-auditor-s-report-must-be-given-to-comm.md)
+- [Section 94EB: Considerations for determining net revenue](sections/0094eb-considerations-for-determining-net-revenue.md)
 - [Section 94F: Commission to prepare draft TSO cost calculation determination](sections/0094f-commission-to-prepare-draft-tso-cost-calculation-determination.md)
 - [Section 94G: Matters to be included in draft TSO cost calculation determination](sections/0094g-matters-to-be-included-in-draft-tso-cost-calculation-determination.md)
 - [Section 94H: Requirements for draft TSO cost calculation determination](sections/0094h-requirements-for-draft-tso-cost-calculation-determination.md)
@@ -445,7 +493,7 @@
 
 *Remedies*
 
-- [Section 95: Application of sections 96 to 98 to TSO instruments that are company constitutions](sections/0095-application-of-sections-96-to-98-to-tso-instruments-that-are-company-c.md)
+- [Section 95: Application of sections 96 to 98 to TSO instruments that are company constitutions](sections/0095-application-of-sections-96-to-98-to-tso-instruments-that-are-company-c.md) *(repealed)*
 - [Section 96: Power of court to grant relief in respect of TSO instrument](sections/0096-power-of-court-to-grant-relief-in-respect-of-tso-instrument.md)
 - [Section 97: Court must take public interest into account](sections/0097-court-must-take-public-interest-into-account.md)
 - [Section 98: Certain matters not to prevent making of order under section 96](sections/0098-certain-matters-not-to-prevent-making-of-order-under-section-96.md)

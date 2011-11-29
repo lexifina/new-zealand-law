@@ -24,7 +24,7 @@
 
     - **(i)** in the case of a complaint by a person referred to in subsection (1)(a), the purpose set out in section 18; and
 
-    - **(ii)** in the case of a complaint by a party relating to an undertaking under Part 2A, the purposes set out in section 69A; and
+    - **(ii)** in the case of a complaint by a party relating to an undertaking under Part 2A, the purpose set out in section 69W; and
 
     - **(iii)** in the case of a complaint by a party relating to an undertaking under Part 4AA, the purposes set out in section 156AC; and
 
@@ -40,5 +40,7 @@
 
 - Section 156O: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 156O(1): substituted, on 1 July 2011, by section 86(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156O(1)(b): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 67(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156O(4): substituted, on 1 July 2011, by section 86(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156O(4)(a)(ii): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 67(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156O(7): substituted, on 1 July 2011, by section 86(3) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

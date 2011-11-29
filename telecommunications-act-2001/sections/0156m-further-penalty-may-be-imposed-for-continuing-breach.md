@@ -4,6 +4,12 @@
 
   - **(a)** $500,000 for a breach referred to in section 156L(1)(a); and
 
+  - **(aa)** $500,000 for a breach referred to in section 69L; and
+
+  - **(ab)** $500,000 for a breach referred to in section 69T; and
+
+  - **(ac)** $50,000 for a breach referred to in section 156A(fa) or (fb); and
+
   - **(b)** $50,000 for a breach referred to in section 156A(g) in relation to an information disclosure requirement made under section 69ZC(4) or 69ZF(2); and
 
   - **(c)** $10,000 for any other case.
@@ -17,4 +23,7 @@
 ## History
 
 - Section 156M: inserted, on 22 December 2006, by section 54 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 156M(1)(aa): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 66 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156M(1)(ab): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 66 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 156M(1)(ac): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 66 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 156M(1)(b): amended, on 1 July 2011, by section 50 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

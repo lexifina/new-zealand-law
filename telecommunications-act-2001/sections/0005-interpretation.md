@@ -128,11 +128,15 @@ In this Act, unless the context otherwise requires,—
 
 - **(a)** in relation to an instrument that is declared to be a TSO instrument under section 70, means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to commercially non-viable end-users; and
 
-- **(b)** in relation to a deemed TSO instrument, means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to all end-users connected to existing residential lines
+- **(b)** in relation to a deemed TSO instrument that requires the supply of a service to end-users, means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to all end-users connected to existing residential lines; and
+
+- **(c)** in relation to a deemed TSO instrument that requires the supply of a wholesale service that is an input to a service supplied to end-users, means the unavoidable net incremental cost to an efficient service provider of providing the service required by the TSO instrument to another service provider for the purpose of making a retail service available to all end-users connected to existing residential lines
+
+**net revenue** means the range of direct and indirect revenues and associated benefits derived from providing telecommunications services to all end-users connected to existing residential lines, less the costs of providing those services to those end-users
 
 **network** means a system comprising telecommunication links to permit telecommunication
 
-**network operator** means Telecom and any person declared under—
+**network operator** means any person declared under—
 
 - **(a)** section 105 to be a network operator for the purposes of this Act or any provision of this Act; or
 
@@ -148,7 +152,7 @@ In this Act, unless the context otherwise requires,—
 
 **PDN** or **public data network** means a data network used, or intended for use, in whole or in part, by the public
 
-**price** includes—
+**price** (except in subpart 6 of Part 2A) includes—
 
 - **(a)** valuable consideration in any form, whether direct or indirect; and
 
@@ -280,8 +284,13 @@ In this Act, unless the context otherwise requires,—
 - Section 5 *local loop network*: repealed, on 22 December 2006, by section 5(6) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 5 *Ministry*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *net cost*: substituted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *net cost* paragraph (b): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 52(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *net cost* paragraph (c): added, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 52(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *net revenue*: inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 52(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 5 *network operator*: amended, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 63(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *original KSO*: repealed, on 1 July 2011, by section 4(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *party* or *parties*: substituted, on 22 December 2006, by section 5(7) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 5 *price*: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 62 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *PTN* or *public telecommunications network*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *qualified revenue*: inserted, on 1 July 2011, by section 4(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 5 *registered undertaking*: inserted, on 22 December 2006, by section 5(8) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

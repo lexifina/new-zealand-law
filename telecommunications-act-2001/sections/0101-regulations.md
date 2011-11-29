@@ -10,6 +10,8 @@
 
   - **(d)** prescribe requirements to which section 94D(1)(b)(i) applies:
 
+  - **(da)** prescribe requirements to which section 94EA(2)(b)(i) applies:
+
   - **(e)** provide for any methods for all or any of the following:
 
     - **(i)** preparing a draft determination of the amount of qualified revenue referred to in section 85(1)(a):
@@ -17,6 +19,8 @@
     - **(ii)** determining the amount of qualified revenue referred to in section 88(a):
 
     - **(iii)** calculating the net cost under section 94D:
+
+    - **(iiia)** calculating the net revenue under section 94EA:
 
     - **(iv)** preparing a draft determination of the net cost referred to in section 94G(a):
 
@@ -47,3 +51,5 @@
 ## History
 
 - Section 101: substituted, on 1 July 2011, by section 21 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 101(1)(da): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 59(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 101(1)(e)(iiia): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 59(2) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

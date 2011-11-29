@@ -8,6 +8,12 @@ A draft TSO cost calculation determination must include,—
 
   - **(ii)** would not, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of the TSO provider; and
 
+- **(ab)** if the TSO instrument does not contain a specified amount and is a deemed TSO instrument, the net revenue of all providers under deemed TSO instruments, excluding the provider whose net cost is set out in paragraph (a), and all material information that—
+
+  - **(i)** relates to the calculation of the net revenue; and
+
+  - **(ii)** would not, in the opinion of the Commission, be likely to unreasonably prejudice the commercial position of any TSO provider; and
+
 - **(b)** if the TSO instrument contains a specified amount, the dollar amount of the specified amount and all material information that—
 
   - **(i)** relates to the calculation of that amount; and
@@ -23,3 +29,4 @@ A draft TSO cost calculation determination must include,—
 ## History
 
 - Section 94G: inserted, on 1 July 2011, by section 15 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 94G(ab): inserted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 56 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).

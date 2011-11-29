@@ -16,7 +16,7 @@ In this Act,—
 
 - **(e)** provisions about altering regulated telecommunications services are set out in subpart 6 of Part 2 and Schedules 3 and 3A; and
 
-- **(ea)** provisions requiring the operational separation of Telecom are set out in Part 2A; and
+- **(ea)** provisions concerning the structural separation of Telecom are set out in Part 2A; and
 
 - **(eb)** provisions about the preparation and disclosure of information are set out in Part 2B; and
 
@@ -40,7 +40,7 @@ In this Act,—
 
 - Section 4(c)(ii): amended, on 22 December 2006, by section 4(1) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 4(e): amended, on 22 December 2006, by section 4(2) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 4(ea): inserted, on 22 December 2006, by section 4(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
+- Section 4(ea): substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 61 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 4(eb): inserted, on 22 December 2006, by section 4(3) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
 - Section 4(gaa): inserted, on 1 July 2011, by section 88 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
 - Section 4(ga): inserted, on 22 December 2006, by section 4(4) of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).

@@ -1,26 +1,37 @@
 # Section 69C: Interpretation
 
-In this Part, unless the context otherwise requires,—
+In this subpart, unless the context otherwise requires,—
 
-**Minister's determination** means a determination made under section 69F
+**arm's-length** has the meaning set out in section 69D
 
-**operational separation**—
+**executed**, in relation to a sharing arrangement or a material amendment to a sharing arrangement, means signed under the name of the relevant company by a person acting under the company's authority
 
-- **(a)** includes the way in which business units are managed or structured, and the type of relationships, dealings, and transactions the units have:
+**sharing arrangement**—
 
-- **(b)** does not include a requirement that any business unit must be operated by different owners:
+- **(a)** means an arrangement, agreement, contract, or understanding between Telecom and Chorus for the purpose of providing either or both with access to, or continued use of, a system, asset, or service that is owned or controlled by Telecom at the close of the day before separation day; and
 
-- **(c)** may include business units being operated in different companies but only if Telecom wishes
+- **(b)** includes an arrangement, agreement, contract, or understanding of the kind described in paragraph (a) that is conducted with or through a third party; but
 
-**publish** means to publish on an Internet website in an electronic form that is publicly accessible (at all reasonable times)
+- **(c)** does not include any of the following, or anything that is wholly in accordance with the following:
 
-**relevant services** means any telecommunications services, or types of telecommunications services, specified in a Minister's determination
+  - **(i)** the regulated terms of supply of a designated service or a specified service; or
 
-**separation plan** means the plan that is required under this Part
+  - **(ii)** a registered undertaking; or
 
-**separation undertaking** means any instrument that is designed to promote the purposes of this Part and that is identified as a separation undertaking in the separation plan approved under this Part.
+  - **(iii)** an undertaking under Part 4AA; or
+
+  - **(iv)** a deemed TSO instrument; or
+
+  - **(v)** an undertaking approved in accordance with subpart 4 of this Part (undertakings by Chorus); or
+
+  - **(vi)** an arrangement that is exempted under section 69N; or
+
+  - **(vii)** an arrangement that relates to ensuring compliance by Telecom, Chorus, or both with—
+
+    - **(A)** the duties imposed by the Telecommunications (Interception Capability) Act 2004 on a network operator (within the meaning of that Act); or
+
+    - **(B)** duties or requirements imposed by any other Act, interception warrant, or other lawful authority that relate to the interception of communications.
 
 ## History
 
-- Section 69C: inserted, on 22 December 2006, by section 32 of the Telecommunications Amendment Act (No 2) 2006 (2006 No 83).
-- Section 69C *Ministry*: repealed, on 1 July 2011, by section 26(1) of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
+- Section 69C: substituted, on 30 November 2011 (being the date of separation day, and an Order in Council (SR 2011/302) having been made under section 36), by section 51 of the Telecommunications (TSO, Broadband, and Other Matters) Amendment Act 2011 (2011 No 27).
