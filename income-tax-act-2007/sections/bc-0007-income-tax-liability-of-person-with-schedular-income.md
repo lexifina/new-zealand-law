@@ -26,4 +26,4 @@
 
 - Section BC 7(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 4(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BC 7(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 4(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section BC 7 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 4(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BC 7 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 4(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

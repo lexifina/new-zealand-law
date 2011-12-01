@@ -1,7 +1,5 @@
 # Section BC 8: Satisfaction of income tax liability
 
-### Flowchart B4: Satisfying income tax liability
-
 ### Use of tax credits
 
 - **(1)** Credits for tax paid, tax withheld, or other circumstances, calculated under Parts L (Tax credits and other credits) and M (Tax credits paid in cash), satisfy a person's income tax liability for a tax year as far as the credits extend.

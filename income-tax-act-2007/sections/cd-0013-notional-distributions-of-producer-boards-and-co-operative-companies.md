@@ -6,7 +6,7 @@
 
 ### Calculation: section OB 75
 
-- **(2)** The amount of the dividend is calculated under section OB 75 (Statutory producer boards’ notional distributions that are dividends).
+- **(2)** The amount of the dividend is calculated under section OB 75 (Statutory producer boards’ notional distributions that are dividends).
 
 ### Notional distributions of co-operative companies
 

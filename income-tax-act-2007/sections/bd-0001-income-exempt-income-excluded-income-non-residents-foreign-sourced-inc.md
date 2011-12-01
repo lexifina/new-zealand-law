@@ -1,4 +1,4 @@
-# Section BD 1: Income, exempt income, excluded income, nonresidents' foreign-sourced income, and assessable income
+# Section BD 1: Income, exempt income, excluded income, non-residents' foreign-sourced income, and assessable income
 
 ### Amounts of income
 
@@ -6,7 +6,7 @@
 
 ### Exempt income
 
-- **(2)** An amount of **income** of a person is **exempt income** if it is their exempt income under a provision in subpart CW (Exempt income) or CZ (Terminating provisions).
+- **(2)** An amount of income of a person is **exempt income** if it is their exempt income under a provision in subpart CW (Exempt income) or CZ (Terminating provisions).
 
 ### Excluded income
 

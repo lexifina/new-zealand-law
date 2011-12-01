@@ -4,6 +4,10 @@
 
 - **(1)** Under the **ordering rule**, the available subscribed capital per share is calculated for a share using the formula—
 
+|  | available subscribed capital of class |  |
+| --- | --- | --- |
+|  | shares being cancelled of class. |  |
+
 ### Definition of items in formula
 
 - **(2)** In the formula in subsection (1),—
@@ -15,6 +19,10 @@
 ### Slice rule
 
 - **(3)** Under the **slice rule**, the available subscribed capital per share is calculated for a share using the formula—
+
+|  | available subscribed capital of class |  |
+| --- | --- | --- |
+|  | shares of class. |  |
 
 ### Definition of items in formula
 

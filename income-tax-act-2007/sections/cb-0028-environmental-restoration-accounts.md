@@ -4,9 +4,17 @@
 
 - **(1)** A person who receives a refund for a tax year under section EK 12 (Refund if request or excess balance) derives for the person’s corresponding income year an amount of income calculated using the formula—
 
+|  | refund |  |
+| --- | --- | --- |
+|  | tax rate. |  |
+
 ### Income from transfer from environmental restoration account
 
 - **(2)** If there is a transfer from a person’s environmental restoration account under section EK 15, EK 16, or EK 19 (which relate to environmental restoration accounts), the person derives for the corresponding income year an amount of income calculated using the formula—
+
+|  | transfer |  |
+| --- | --- | --- |
+|  | tax rate. |  |
 
 ### Definitions of items in formulas
 

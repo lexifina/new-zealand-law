@@ -40,7 +40,7 @@
 
 #### Subpart BD: Income, deductions, and timing
 
-- [Section BD 1: Income, exempt income, excluded income, nonresidents' foreign-sourced income, and assessable income](sections/bd-0001-income-exempt-income-excluded-income-nonresidents-foreign-sourced-inco.md)
+- [Section BD 1: Income, exempt income, excluded income, non-residents' foreign-sourced income, and assessable income](sections/bd-0001-income-exempt-income-excluded-income-non-residents-foreign-sourced-inc.md)
 - [Section BD 2: Deductions](sections/bd-0002-deductions.md)
 - [Section BD 3: Allocation of income to particular income years](sections/bd-0003-allocation-of-income-to-particular-income-years.md)
 - [Section BD 4: Allocation of deductions to particular income years](sections/bd-0004-allocation-of-deductions-to-particular-income-years.md)
@@ -76,8 +76,6 @@
 > Heading: added, on 1 April 2008, by section 5(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 10 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: added, on 26 September 2008, by section 68 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 
 *Business generally*
@@ -5601,6 +5599,7 @@
 
 ## Other content
 
-### Flowchart B2: Calculating and satisfying income tax liabilities
+| *Flowchart B2: Calculating and satisfying income tax**liabilities* |
+| --- |
 
 > Flowchart B2: amended (with effect on 1 April 2008), on 7 December 2009, by section 4 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

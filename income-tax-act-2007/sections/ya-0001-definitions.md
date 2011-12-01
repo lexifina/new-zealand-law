@@ -1075,7 +1075,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(viii)** Watercare Services Limited and any subsidiaries it has: but
 
-- **(b)** does not include Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009) or Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004
+- **(b)** does not include Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009) or Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004 or the New Zealand Local Government Funding Agency Limited
 
 **counted associate** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
@@ -3274,7 +3274,9 @@ GST) the sum of the following amounts, as applicable:
 
   - **(vii)** Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
 
-  - **(viii)** other than for the purposes of section CW 39(4) (Local authorities), Auckland Regional Holdings as established by section 18 of the Local Government (Auckland) Amendment Act 2004
+  - **(viii)** other than for the purposes of section CW 39(4) (Local authorities), Auckland Regional Holdings as established by section 18 of the Local Government (Auckland) Amendment Act 2004:
+
+  - **(ix)** the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of section 6(1) of the Local Government Act 2002
 
 **logbook term** is defined in section DE 8 (Logbook term)
 
@@ -6318,6 +6320,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *convert*: substituted (with effect on 1 January 2009), on 6 October 2009, by section 557(32) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *convert*: inserted, on 26 September 2008, by section 76(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section YA 1 *cost of timber*: substituted (with effect on 1 April 2008), on 7 December 2009, by section 118(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 *council-controlled organisation* paragraph (b): amended, on 2 December 2011, by section 14(1) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 *council-controlled organisation* paragraph (b): amended, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section YA 1 *cover review period*: inserted, on 1 July 2010, by section 557(33) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *credit account continuity provisions* paragraph (c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 557(34) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6520,6 +6523,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *listed research provider*: repealed, on 1 October 2009, by section 20(4) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *loan* paragraph (b): amended (with effect on 30 June 2009), on 6 October 2009, by section 557(117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *local authority* paragraph (b)(vii): substituted, on 1 November 2010, by section 113(1) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section YA 1 *local authority* paragraph (b)(ix): added, on 2 December 2011, by section 14(2) of the Local Government Borrowing Act 2011 (2011 No 77).
 - Section YA 1 *look-through company*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(24) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *look-through company deduction*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(25) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *look-through counted owner*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(26) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

@@ -14,6 +14,6 @@
 
 ### Date on which some transferees acquire land
 
-- **(2)** For the purposes of sections CB 7 to CB 12 and CB 14, if the transferor and transferee are associated persons at the time of the transfer, the transferee is treated as having acquired the land on the date on which the transferor acquired it.
+- **(2)** For the purposes of sections CB 7 to CB 12and CB 14, if the transferor and transferee are associated persons at the time of the transfer, the transferee is treated as having acquired the land on the date on which the transferor acquired it.
 
 *Defined in this Act: amount, associated person, dispose, income, land*

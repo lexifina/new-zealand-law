@@ -93,7 +93,7 @@
 
     - **(ii)** issued under 1 of New Zealand’s Acts relating to co-operative companies; or
 
-    - **(iii)** subject to section FA 2 (Recharacterisation of certain debentures) and FZ 1 (Treatment of interest payable under debentures issued before certain date) or section FA 2B(2) (Stapled debt securities); or
+    - **(iii)** subject to sections FA 2 (Recharacterisation of certain debentures) and FZ 1 (Treatment of interest payable under debentures issued before certain date) or section FA 2B(2) (Stapled debt securities); or
 
     - **(iv)** a unit in a unit trust that is not a widely-held trust; and
 

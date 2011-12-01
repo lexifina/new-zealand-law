@@ -1,7 +1,5 @@
 # Section BC 6: Income tax liability of filing taxpayer
 
-### Flowchart B3: Calculating income tax liability
-
 ### Calculation of amount
 
 - **(1)** The income tax liability of a filing taxpayer for a tax year is the amount calculated by multiplying their taxable income for the tax year by the basic tax rate.

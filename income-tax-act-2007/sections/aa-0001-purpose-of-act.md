@@ -1,6 +1,6 @@
 # Section AA 1: Purpose of Act
 
-The main purpose of this Act are—
+The main purposes of this Act are—
 
 - **(a)** to define, and impose tax on, net income:
 
