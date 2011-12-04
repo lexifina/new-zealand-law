@@ -2,7 +2,7 @@
 
 Subject to section 72, in any criminal investigation in respect of an offence committed or believed to have been committed, a bodily sample may be taken from a suspect, for the purposes of that investigation, on behalf of any constable only if—
 
-- **(a)** the offence is an indictable offence; and
+- **(a)** the offence is an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule; and
 
 - **(b)** either,—
 
@@ -19,3 +19,4 @@ Subject to section 72, in any criminal investigation in respect of an offence co
 - Section 5 heading: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 5: amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).
 - Section 5: amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 5(a): amended, on 5 December 2011, by section 33 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

@@ -6,13 +6,13 @@ Subject to sections 60, 60A, and 62, the following information may be stored on 
 
   - **(i)** that person is convicted of the offence in respect of which the sample is taken, or of a related offence, (unless the conviction is subsequently quashed); and
 
-  - **(ii)** the offence of which the person is convicted is a relevant offence:
+  - **(ii)** the offence of which the person is convicted is an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule:
 
 - **(ab)** any DNA profile derived from a bodily sample taken from a person under Part 2B if—
 
-  - **(i)** that person is convicted of the triggering offence, or of a related relevant offence (unless the conviction is subsequently quashed); and
+  - **(i)** that person is convicted of the triggering offence, or of a related imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule (unless the conviction is subsequently quashed); and
 
-  - **(ii)** the offence of which the person is convicted is a relevant offence; and
+  - **(ii)** the offence of which the person is convicted is an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule; and
 
   - **(iii)** in the case of a person who was a young person on the date of the offence, a sentence of imprisonment or of a non-custodial nature is imposed for the offence or a Youth Court makes an order under section 283 of the Children, Young Persons, and Their Families Act 1989:
 
@@ -28,6 +28,9 @@ Subject to sections 60, 60A, and 62, the following information may be stored on 
 
 - Section 26: amended, on 6 September 2010, by section 8(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(a): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 26(a)﻿(ii): amended, on 5 December 2011, by section 45(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(ab): inserted, on 6 September 2010, by section 8(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26(ab)﻿(i): amended, on 5 December 2011, by section 45(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26(ab)﻿(ii): amended, on 5 December 2011, by section 45(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(ac): inserted, on 6 September 2010, by section 8(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 26(b): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).

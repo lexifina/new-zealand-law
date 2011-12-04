@@ -47,6 +47,19 @@
 
   - **(c)** in any other case (whether the person is a young person or of or over the age of 17 years), no fixed retention period is specified by this Act.
 
+- **(6)** The profile must be removed from the databank no later than 10 years after the date on which the person ceases to be subject to a sentence of imprisonment in respect of the offence, or, in any other case, no later than 10 years after the date of conviction, if—
+
+  - **(a)** either—
+
+    - **(i)** the person to whom the profile relates was a young person on the date of the offence referred to in section 26(a) or, as the case may be, section 26(ab), and a court imposed a community-based sentence in respect of the offence; or
+
+    - **(ii)** the person to whom the profile relates was of or over 17 years of age on the date of the offence referred to in section 26(a) or, as the case may be, section 26(ab); and
+
+  - **(b)** the conviction was for an offence that was not a relevant offence at the time of the conviction; and
+
+  - **(c)** the person has not been convicted of an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule since the date of the conviction.
+
 ## History
 
 - Section 26A: inserted, on 6 September 2010, by section 9 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 26A(6): added, on 5 December 2011, by section 46 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

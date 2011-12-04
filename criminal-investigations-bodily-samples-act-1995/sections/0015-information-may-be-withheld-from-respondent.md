@@ -1,6 +1,6 @@
 # Section 15: Information may be withheld from respondent
 
-- **(1)** Where an application is made under section 13, a High Court Judge may, on the *ex parte* application of the applicant, order that any information included in the application made under section 13 shall not be disclosed to the respondent, and that information is not required to be included in the notice given to the respondent pursuant to subsection (3)﻿(a) of that section.
+- **(1)** Where an application is made under section 13, a District Court Judge may, on the *ex parte* application of the applicant, order that any information included in the application made under section 13 shall not be disclosed to the respondent, and that information is not required to be included in the notice given to the respondent pursuant to subsection (3)﻿(a) of that section.
 
 - **(2)** On the hearing of any application made under section 13, the Judge may, on the application of the applicant, order that any evidence to be tendered on behalf of the applicant may be tendered in writing, and shall not be disclosed to the respondent.
   An application for such an order shall be heard in the absence of the respondent.
@@ -29,4 +29,5 @@
 
 ## History
 
+- Section 15(1): amended, on 5 December 2011, by section 38 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 15(3)﻿(a)﻿(i): amended, on 1 October 2008, pursuant to section 116(a)﻿(ii) of the Policing Act 2008 (2008 No 72).

@@ -28,7 +28,7 @@
 
   - **(g)** a statement that the sample, and any information derived from any analysis of the sample, will be held by or on behalf of the Police:
 
-  - **(h)** a statement that if the suspect is convicted of the offence in respect of which the order is made, or a related offence that is a relevant offence, information derived from any analysis of the sample will be held on a DNA profile databank:
+  - **(h)** a statement that if the suspect is convicted of the offence in respect of which the order is made, or a related offence that is an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule, information derived from any analysis of the sample will be held on a DNA profile databank:
 
   - **(i)** a reference to the provisions of section 60 relating to the destruction of the sample and of any information derived from any analysis of the sample:
 
@@ -45,3 +45,4 @@
 - Section 24(4)﻿(d): amended, on 15 April 2004, by section 17(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 24(4)﻿(e): substituted, on 15 April 2004, by section 17(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 24(4)﻿(f): substituted, on 15 April 2004, by section 17(6) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 24(4)﻿(h): amended, on 5 December 2011, by section 42 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

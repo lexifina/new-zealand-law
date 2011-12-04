@@ -89,11 +89,13 @@
 - [Section 24H: Withdrawal of consent](sections/0024h-withdrawal-of-consent.md)
 - [Section 24I: Buccal sample to be forwarded to approved agency as soon as practicable](sections/0024i-buccal-sample-to-be-forwarded-to-approved-agency-as-soon-as-practicabl.md)
 
-### Part 2B: Taking bodily sample from person arrested or intended to be charged with relevant offence
+### Part 2B: Taking bodily sample from person arrested or intended to be charged with imprisonable offence or offence listed in Part 3 of Schedule
 
 > Part 2B: inserted, on 6 September 2010, by section 7 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 
-- [Section 24J: Authority to take bodily sample from person of or over 17 years arrested or intended to be charged with relevant offence](sections/0024j-authority-to-take-bodily-sample-from-person-of-or-over-17-years-arrest.md)
+> Part 2B heading: amended, on 5 December 2011, by section 43 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+
+- [Section 24J: Authority to take bodily sample from person of or over 17 years arrested or intended to be charged with imprisonable offence or offence listed in Part 3 of Schedule](sections/0024j-authority-to-take-bodily-sample-from-person-of-or-over-17-years-arrest.md)
 - [Section 24K: Authority to take bodily sample from young person arrested or intended to be charged with relevant offence](sections/0024k-authority-to-take-bodily-sample-from-young-person-arrested-or-intended.md)
 - [Section 24L: Relationship to Part 2](sections/0024l-relationship-to-part-2.md)
 - [Section 24M: Information to be given to person](sections/0024m-information-to-be-given-to-person.md)

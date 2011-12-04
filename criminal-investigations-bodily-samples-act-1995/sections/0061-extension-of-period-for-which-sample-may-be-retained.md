@@ -1,6 +1,6 @@
 # Section 61: Extension of period for which sample may be retained
 
-- **(1)** On application in accordance with this section, a High Court Judge may,—
+- **(1)** On application in accordance with this section, a District Court Judge may,—
 
   - **(a)** in respect of a bodily sample taken under Part 2 and related records as described in section 60(1)﻿(b) and (c), extend the period specified in section 60(1)﻿(d); or
 
@@ -16,7 +16,7 @@
 
   - **(c)** shall be made *ex parte*.
 
-- **(3)** An extension or, as the case requires, a further extension of the relevant period may be granted under this section only if the High Court Judge is satisfied—
+- **(3)** An extension or, as the case requires, a further extension of the relevant period may be granted under this section only if the District Court Judge is satisfied—
 
   - **(a)** that the person from whom the bodily sample was taken has not been charged with the triggering offence, or a related relevant offence; and
 
@@ -49,8 +49,10 @@
 ## History
 
 - Section 61(1): substituted, on 6 September 2010, by section 21(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(1): amended, on 5 December 2011, by section 50(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(1A): inserted, on 6 September 2010, by section 21(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(2)﻿(a): amended, on 1 October 2008, pursuant to section 116(b) of the Policing Act 2008 (2008 No 72).
 - Section 61(3): substituted, on 6 September 2010, by section 21(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 61(3): amended, on 5 December 2011, by section 50(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(3A): inserted, on 6 September 2010, by section 21(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 61(5): amended, on 6 September 2010, by section 21(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

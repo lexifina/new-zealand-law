@@ -6,7 +6,7 @@ Subject to section 8, every notice given pursuant to section 6(2)﻿(a)—
 
 - **(b)** shall contain the following particulars:
 
-  - **(i)** a statement that it is believed that the suspect has or may have committed an indictable offence and is being requested to consent to the taking of a bodily sample:
+  - **(i)** a statement that it is believed that the suspect has or may have committed an imprisonable offence or offence against any of the provisions listed in Part 3 of the Schedule and is being requested to consent to the taking of a bodily sample:
 
   - **(ii)** a statement that there are reasonable grounds to believe that analysis of the sample would tend to confirm or disprove the suspect’s involvement in the commission of that offence:
 
@@ -20,7 +20,7 @@ Subject to section 8, every notice given pursuant to section 6(2)﻿(a)—
 
   - **(vii)** a statement that the sample will be analysed and may provide evidence that may be used in criminal proceedings:
 
-  - **(viii)** a statement that if the suspect refuses to consent to the taking of the sample, and there is good cause to suspect that the suspect committed the offence in respect of which the request is made, or a related offence, and that offence is a relevant offence, an application may be made to a High Court Judge for an order requiring the suspect to give a bodily sample:
+  - **(viii)** a statement that if the suspect refuses to consent to the taking of the sample, and there is good cause to suspect that the suspect committed the offence in respect of which the request is made, or a related offence, an application may be made to a District Court Judge for an order requiring the suspect to give a bodily sample:
 
   - **(ix)** a summary of the provisions of sections 48, 49, and 49A relating to the procedure for taking the sample:
 
@@ -30,7 +30,7 @@ Subject to section 8, every notice given pursuant to section 6(2)﻿(a)—
 
   - **(xii)** a statement that the sample, and any information derived from any analysis of the sample, will be held by or on behalf of the Police:
 
-  - **(xiii)** a statement that if the suspect is convicted of the offence in respect of which the sample is taken, or a related offence, and the offence of which the suspect is convicted is a relevant offence, information derived from any analysis of the sample will be held on a DNA profile databank:
+  - **(xiii)** a statement that if the suspect is convicted of the offence in respect of which the sample is taken, or a related offence, information derived from any analysis of the sample will be held on a DNA profile databank:
 
   - **(xiv)** a reference to the provisions of section 60 relating to the destruction of the sample and of any information derived from any analysis of the sample:
 
@@ -38,8 +38,12 @@ Subject to section 8, every notice given pursuant to section 6(2)﻿(a)—
 
 ## History
 
+- Section 7(b)﻿(i): amended, on 5 December 2011, by section 35(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 7(b)﻿(i): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 7(b)﻿(viii): amended, on 5 December 2011, by section 35(2)﻿(a) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 7(b)﻿(viii): amended, on 5 December 2011, by section 35(2)﻿(b) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 7(b)﻿(viii): amended, on 15 April 2004, by section 6 of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 7(b)﻿(ix): amended, on 15 April 2004, by section 10(1) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 7(b)﻿(x): substituted, on 15 April 2004, by section 10(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 7(b)﻿(xi): amended, on 15 April 2004, by section 10(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 7(b)﻿(xiii): amended, on 5 December 2011, by section 35(3) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).

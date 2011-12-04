@@ -52,6 +52,8 @@
 
   **detained under a sentence of imprisonment** has the meaning given to it by section 4A
 
+  **District Court**, in sections 6(2)﻿(b)﻿(vii), 7(b)﻿(viii), 13(1), 14(1)﻿(a), 15(1), 16(1), and 18(1) and (3)﻿(b)﻿(vii), includes a Youth Court if the suspect or respondent is subject to the Youth Court's jurisdiction
+
   **DNA profile**, in relation to any person, means information derived from an analysis of a sample of genetic material obtained from that person, being information—
 
   - **(a)** that is clearly identifiable as relating to that person; and
@@ -63,6 +65,8 @@
   **fingerprick sample** means a sample of capillary blood taken, in accordance with normal medical procedures, from the tip of a finger or thumb
 
   **forensic comparison** means the comparison of a DNA profile stored in a DNA profile databank with another DNA profile, where that comparison is undertaken for the purpose of confirming or disproving the involvement of any person in the commission of an offence
+
+  **imprisonable offence** means an offence punishable by a term of imprisonment; and includes an offence punishable by imprisonment for life
 
   **independent adult** has the meaning given to it in section 2A
 
@@ -174,7 +178,9 @@
 - Section 2(1) *databank compulsion notice hearing*: inserted, on 15 April 2004, by section 5(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *databank compulsion order*: repealed, on 15 April 2004, by section 5(4) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 - Section 2(1) *detained under a sentence of imprisonment*: inserted, on 15 April 2004, by section 5(5) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
+- Section 2(1) *District Court*: inserted, on 5 December 2011, by section 32 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *home detention*: repealed, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 2(1) *imprisonable offence*: inserted, on 5 December 2011, by section 32 of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *independent adult*: substituted, on 6 September 2010, by section 4(2) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
 - Section 2(1) *lawyer*: substituted, on 1 August 2008, by section 348 of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 2(1) *medical practitioner*: inserted, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
