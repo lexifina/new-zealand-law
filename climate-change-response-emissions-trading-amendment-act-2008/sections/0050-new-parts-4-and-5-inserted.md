@@ -2974,9 +2974,9 @@ Sections 169 to 176 do not affect the application of sections 22 to 25 of the St
 
 ## 182: Offsetting in relation to pre-1990 forest land
 
-- **(1)** A landowner of pre-1990 forest land (or, in the circumstances specified in section 180, a third party) who intends to carry out the activity in Part 1 of Schedule 3 may apply to the chief executive to offset the pre-1990 forest land proposed to be deforested with other forest land.
+- **(1)** A landowner of pre-1990 forest land (or, in the circumstances specified in section 180, a third party) who intends to carry out the activity in Part 1 of Schedule 3 may apply to the EPA to offset the pre-1990 forest land proposed to be deforested with other forest land.
 
-- **(2)** The chief executive—
+- **(2)** The EPA—
 
   - **(a)** must approve the offsetting of the pre-1990 forest land by other forest land (the **offsetting forest land**) if satisfied that—
 
@@ -2988,7 +2988,7 @@ Sections 169 to 176 do not affect the application of sections 22 to 25 of the St
 
 - **(3)** Despite anything in this Act,—
 
-  - **(a)** if the chief executive approves the offsetting of pre-1990 forest land, subject to complying with any conditions of the approval,—
+  - **(a)** if the EPA approves the offsetting of pre-1990 forest land, subject to complying with any conditions of the approval,—
 
     - **(i)** the pre-1990 forest land ceases to be pre-1990 forest land; and
 
@@ -4017,3 +4017,7 @@ Section 30H(1) and (3) do not apply to any regulations that—
 - **(4)** To avoid doubt, the *Gazette* notice in subsection (1) may not be treated as a regulation for the purposes of the Regulations (Disallowance) Act 1989 or the Acts and Regulations Publications Act 1989.
 
 - **(5)** To avoid doubt, any number of targets may be set using the process under this section.
+
+## History
+
+- Section 50: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
