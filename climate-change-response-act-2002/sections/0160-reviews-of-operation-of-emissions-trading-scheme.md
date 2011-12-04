@@ -1,6 +1,6 @@
 # Section 160: Reviews of operation of emissions trading scheme
 
-- **(1)** The Minister responsible for the administration of this Act must initiate a review of the operation and effectiveness of the emissions trading scheme established by this Act in each of the following periods:
+- **(1)** The Minister must initiate a review of the operation and effectiveness of the emissions trading scheme established by this Act in each of the following periods:
 
   - **(a)** the first commitment period and each subsequent commitment period (if any); and
 
@@ -14,7 +14,7 @@
 
 - **(3)** Despite anything in subsections (1) and (2),—
 
-  - **(a)** the Minister responsible for the administration of this Act must ensure that a review of the matters listed in subsection (5)(j) (an *allocation review*) is initiated and completed at least once in each of the following periods:
+  - **(a)** the Minister must ensure that a review of the matters listed in subsection (5)(j) (an *allocation review*) is initiated and completed at least once in each of the following periods:
 
     - **(i)** the 5-year period commencing on 1 January 2011; and
 
@@ -24,9 +24,9 @@
 
   - **(c)** the person conducting each allocation review may consider any other matter, including (but not limited to) the matters listed in subsection (5); and
 
-  - **(d)** if the person conducting an allocation review considers the matters specified in subsection (5) in the relevant period, that consideration satisfies the obligation of the Minister responsible for the administration of this Act under subsection (1).
+  - **(d)** if the person conducting an allocation review considers the matters specified in subsection (5) in the relevant period, that consideration satisfies the obligation of the Minister under subsection (1).
 
-- **(4)** For the avoidance of doubt, if a review initiated under subsection (1) results in the matters listed in subsection (5)(j) being reviewed in a period listed in subsection (3)(a), then the Minister responsible for the administration of this Act is not obliged under subsection (3) to ensure any further review of those matters is initiated in that period.
+- **(4)** For the avoidance of doubt, if a review initiated under subsection (1) results in the matters listed in subsection (5)(j) being reviewed in a period listed in subsection (3)(a), then the Minister is not obliged under subsection (3) to ensure any further review of those matters is initiated in that period.
 
 - **(5)** Without limiting the scope of the review, a review under subsection (1) must consider—
 
@@ -82,24 +82,33 @@
 
   - **(o)** the social, economic, and environmental effects of the emissions trading scheme established by this Act (other than those considered under paragraphs (a) to (n)); and
 
-  - **(p)** any other matter that the Minister responsible for the administration of this Act considers relevant.
+  - **(p)** any other matter that the Minister considers relevant.
 
-- **(6)** The Minister responsible for the administration of this Act must appoint a panel to conduct any review under subsection (1) and report in accordance with the terms of reference set by the Minister on the matters set out in this section.
+- **(6)** The Minister must appoint a panel to conduct any review under subsection (1) and report in accordance with the terms of reference set by the Minister on the matters set out in this section.
 
-- **(7)** Following the completion of each review under subsection (1), the Minister responsible for the administration of this Act must—
+- **(7)** Following the completion of each review under subsection (1), the Minister must—
 
   - **(a)** publish the report of the panel on the review; and
 
   - **(b)** present a copy of the report to the House of Representatives.
 
-- **(8)** If the panel recommends any change in relation to allocation to industry or agriculture that involves amending any Act or making or amending regulations under this Act, the Minister responsible for the administration of this Act must—
+- **(8)** If the panel recommends any change in relation to allocation to industry or agriculture that involves amending any Act or making or amending regulations under this Act, the Minister must—
 
   - **(a)** prepare a report that contains a response to the panel's recommendations for legislative change; and
 
   - **(b)** present a copy of his or her report to the House of Representatives.
 
-- **(9)** To avoid doubt, this section does not limit the ability of the Minister responsible for the administration of this Act to initiate reviews of the operation and effectiveness of the emissions trading scheme established by this Act at any time and may use any method of review (including, but not limited to, the method specified in this section).
+- **(9)** To avoid doubt, this section does not limit the ability of the Minister to initiate reviews of the operation and effectiveness of the emissions trading scheme established by this Act at any time and may use any method of review (including, but not limited to, the method specified in this section).
 
 ## History
 
 - Section 160: substituted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 160(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 160(3)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 160(3)(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 160(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 160(5)(p): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 160(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 160(7): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 160(8): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 160(9): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

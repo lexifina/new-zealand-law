@@ -16,7 +16,7 @@
 
   - **(a)** surrender or repay the units as required under the relevant section; and
 
-  - **(b)** pay to the chief executive an excess emissions penalty of $30 for each unit that,—
+  - **(b)** pay to the EPA an excess emissions penalty of $30 for each unit that,—
 
     - **(i)** if subsection (1)(a) applies, the person fails to surrender by the due date; or
 
@@ -24,7 +24,7 @@
 
     - **(iii)** if subsection (1)(c) applies, the person fails to repay by the due date.
 
-- **(3)** If a person is liable to an excess emissions penalty under subsection (2), the chief executive must give a notice to the person that,—
+- **(3)** If a person is liable to an excess emissions penalty under subsection (2), the EPA must give a notice to the person that,—
 
   - **(a)** if subsection (1)(a) or (c) applies,—
 
@@ -34,7 +34,7 @@
 
     - **(iii)** sets out the amount of the excess emissions penalty to which the person is liable under subsection (2)(b); and
 
-    - **(iv)** requires the person to surrender or repay the units specified in subparagraph (ii), and pay the penalty specified in subparagraph (iii) to the chief executive, within 20 working days of the date of the notice; and
+    - **(iv)** requires the person to surrender or repay the units specified in subparagraph (ii), and pay the penalty specified in subparagraph (iii) to the EPA, within 20 working days of the date of the notice; and
 
     - **(v)** advises that, unless both the units are surrendered or repaid and the penalty paid in full by the due date, interest on the amount of the penalty will accrue in accordance with section 137; or
 
@@ -48,8 +48,12 @@
 
     - **(iv)** advises that, unless both the units are surrendered or repaid and the penalty paid in full by the due date, interest on the amount of the penalty will accrue in accordance with section 137.
 
-- **(4)** The amount of the excess emissions penalty, together with any interest that accrues on that penalty, constitutes a debt due to the Crown and is recoverable by the chief executive in a court of competent jurisdiction.
+- **(4)** The amount of the excess emissions penalty, together with any interest that accrues on that penalty, constitutes a debt due to the Crown and is recoverable by the EPA in a court of competent jurisdiction.
 
 ## History
 
 - Section 134: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 134(2)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 134(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 134(3)(a)(iv): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 134(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

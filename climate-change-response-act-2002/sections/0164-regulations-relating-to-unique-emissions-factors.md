@@ -2,7 +2,7 @@
 
 If regulations made under section 163(1)(b) require emissions or removals to be calculated by reference to a default emissions factor, the Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
 
-- **(a)** providing for a process by which a participant may apply to the chief executive for approval to use a unique emissions factor:
+- **(a)** providing for a process by which a participant may apply to the EPA for approval to use a unique emissions factor:
 
 - **(b)** prescribing the information that must be collected to support an application for use of a unique emissions factor:
 
@@ -21,3 +21,4 @@ If regulations made under section 163(1)(b) require emissions or removals to be 
 ## History
 
 - Section 164: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 164(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -18,7 +18,7 @@
 
   - **(b)** the liability in respect of the deforestation must be calculated by reference to the age and forest species of the trees cleared 4 years, 10 years, or 20 years earlier, as the case may be.
 
-- **(3)** Nothing in this section limits the chief executive’s ability to exercise powers under section 121 in respect of the deforestation of a hectare of forest land whenever the chief executive considers that—
+- **(3)** Nothing in this section limits the EPA's ability to exercise powers under section 121 in respect of the deforestation of a hectare of forest land whenever the EPA considers that—
 
   - **(a)** the hectare has been converted to land that is not forest land; and
 
@@ -27,3 +27,4 @@
 ## History
 
 - Section 179: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 179(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

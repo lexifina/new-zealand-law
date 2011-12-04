@@ -48,13 +48,13 @@
 
   - **(b)** publish the determination in the *Gazette*; and
 
-  - **(c)** ensure that the determination is accessible via the Internet site of the department of the chief executive responsible for the administration of this Act; and
+  - **(c)** ensure that the determination is accessible via the Internet site of the EPA; and
 
   - **(d)** if New Zealand units are allocated to an applicant, direct the Registrar to transfer the allocated New Zealand units to the applicant's holding account in the amounts and on the date or dates specified in the determination.
 
 - **(9)** For the purposes of making a preliminary determination under subsection (5) or a final determination under subsection (7) in respect of a fishing allocation plan, the Minister may access, and rely on, the information set out in the quota register kept under Part 8 of the Fisheries Act 1996.
 
-- **(10)** To avoid doubt, and without limiting the powers conferred under sections 94 to 106, the chief executive or any other person with powers under sections 94 to 106 may exercise those powers for the purposes of ascertaining whether a person who applies for an allocation of New Zealand units or is allocated New Zealand units under an allocation plan is complying with, or has complied with,—
+- **(10)** To avoid doubt, and without limiting the powers conferred under sections 94 to 106, the EPA or any other person with powers under sections 94 to 106 may exercise those powers for the purposes of ascertaining whether a person who applies for an allocation of New Zealand units or is allocated New Zealand units under an allocation plan is complying with, or has complied with,—
 
   - **(a)** any requirement in this section or section 78 or 79; or
 
@@ -63,3 +63,5 @@
 ## History
 
 - Section 77: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 77(8)(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 77(10): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

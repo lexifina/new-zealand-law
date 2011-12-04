@@ -10,7 +10,7 @@
 
     - **(iii)** under section 187 or 191 during the period 1 January 2008 to 31 January 2013; or
 
-  - **(b)** the chief executive is required under section 123(4) or 189(7)(d) to arrange for the reimbursement of units because a person has surrendered too many units—
+  - **(b)** the EPA is required under section 123(4) or 189(7)(d) to arrange for the reimbursement of units because a person has surrendered too many units—
 
     - **(i)** for emissions from an activity listed in Part 1 of Schedule 3 or Part 1 of Schedule 4 in respect of any part of the period 1 January 2008 to 31 December 2012; or
 
@@ -20,7 +20,7 @@
 
 - **(2)** Despite anything in this Act, if this section applies, a person may satisfy the person's obligation to surrender, repay, or reimburse units by,—
 
-  - **(a)** in the case of a person other than the chief executive,—
+  - **(a)** in the case of a person other than the EPA,—
 
     - **(i)** surrendering or repaying the units in accordance with section 65(4), 118(5), 187, 189(8), 191, or 193 as applicable; or
 
@@ -32,7 +32,7 @@
 
       - **(B)** paying a sum of $25 for each unit that the person is liable to surrender or repay, but has not surrendered or repaid or will not surrender or repay in accordance with subsubparagraph (A), into a Crown bank account by the date or within the period by which the units are required to be surrendered or repaid; or
 
-  - **(b)** in the case of the chief executive,—
+  - **(b)** in the case of the EPA,—
 
     - **(i)** reimbursing a person with units in accordance with the procedure specified in section 124; or
 
@@ -51,3 +51,6 @@
 ## History
 
 - Section 222C: inserted, on 8 December 2009, by section 81 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 222C(1)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 222C(2)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 222C(2)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

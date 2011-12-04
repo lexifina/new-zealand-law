@@ -24,10 +24,11 @@ In order to recognise and respect the Crown’s responsibility to give effect to
 
 - **(h)** with respect to section 164 (which relates to regulations relating to unique emissions factors), before recommending the making of a regulation under section 164, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation:
 
-- **(i)** with respect to section 224 (which relates to the gazetting of targets), before the Minister responsible for the administration of this Act may set, amend, or revoke a target, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the target:
+- **(i)** with respect to section 224 (which relates to the gazetting of targets), before the Minister may set, amend, or revoke a target, the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the target:
 
 - **(j)** with respect to section 225 (which relates to regulations relating to targets), before recommending the making of a regulation under section 225(1), the Minister must consult, or be satisfied that the chief executive has consulted, representatives of iwi and Māori that appear to the Minister or chief executive likely to have an interest in the regulation.
 
 ## History
 
 - Section 3A: inserted, on 8 December 2009, by section 7 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 3A(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

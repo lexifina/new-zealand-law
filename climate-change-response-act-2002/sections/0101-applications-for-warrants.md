@@ -1,6 +1,6 @@
 # Section 101: Applications for warrants
 
-- **(1)** A District Court Judge, Justice of the Peace, Community Magistrate, or Registrar of any court who, on written application made on oath by an enforcement officer authorised by the chief executive, is satisfied that there are reasonable grounds to believe that there are in or on or under or over any land, premises, dwellinghouse, or marae any documents or other records or things (including samples) that may be evidence of the commission of an offence under section 129, 132, or 133 may issue a warrant authorising the entry and search of the land, premises, dwellinghouse, or marae.
+- **(1)** A District Court Judge, Justice of the Peace, Community Magistrate, or Registrar of any court who, on written application made on oath by an enforcement officer authorised by the EPA, is satisfied that there are reasonable grounds to believe that there are in or on or under or over any land, premises, dwellinghouse, or marae any documents or other records or things (including samples) that may be evidence of the commission of an offence under section 129, 132, or 133 may issue a warrant authorising the entry and search of the land, premises, dwellinghouse, or marae.
 
 - **(2)** Every search warrant may authorise the enforcement officer executing the warrant to do any of the following things:
 
@@ -27,4 +27,5 @@
 ## History
 
 - Section 101: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 101(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 101(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

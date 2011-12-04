@@ -70,7 +70,7 @@
 
   - **(a)** within 20 working days of the date of transmission of the transmitted interest,—
 
-    - **(i)** the transferor and transferee must notify the chief executive of the transmission; and
+    - **(i)** the transferor and transferee must notify the EPA of the transmission; and
 
     - **(ii)** the transferor must submit an emissions return as required by section 193 in relation to any affected carbon accounting areas; and
 
@@ -96,7 +96,7 @@
 
   - **(c)** signed by both the transferor and the transferee.
 
-- **(6)** Following receipt of a notice complying with subsection (5) and the emissions return required under section 193, the chief executive must take such of the following actions as are relevant:
+- **(6)** Following receipt of a notice complying with subsection (5) and the emissions return required under section 193, the EPA must take such of the following actions as are relevant:
 
   - **(a)** if the transferee is not already registered under section 57, enter the transferee's name on the register kept under section 57 as a participant in respect of an activity listed in Part 1 of Schedule 4 that is referred to in the fourth column of the table in subsection (1):
 
@@ -104,7 +104,7 @@
 
   - **(c)** if the transferor is registered under section 57 only in respect of carrying out the activity listed in Part 1 of Schedule 4 in respect of post-1989 forest land to which the transmitted interest relates, remove the transferor's name from the register in respect of that activity:
 
-  - **(d)** update the chief executive’s records under section 188(2) by—
+  - **(d)** update the EPA's records under section 188(2) by—
 
     - **(i)** removing the affected carbon accounting areas from the transferor’s record (if the transferor remains a participant only in respect of an activity listed in Part 1 of Schedule 4); and
 
@@ -112,16 +112,22 @@
 
     - **(iii)** recording the opening unit balance of any carbon accounting area referred to in subparagraph (ii), calculated in accordance with section 190(3)(a) or (c):
 
-  - **(e)** as applicable, give notice to the transferor and transferee of the action taken by the chief executive under paragraphs (a) to (d).
+  - **(e)** as applicable, give notice to the transferor and transferee of the action taken by the EPA under paragraphs (a) to (d).
 
 - **(7)** To avoid doubt,—
 
   - **(a)** for the purposes of section 54(4), a transferor continues to be liable in respect of any obligations that arose in relation to the carbon accounting area or part of the carbon accounting area while the transferor was a participant in respect of the post-1989 forest land to which the transmitted interest relates (for example, in respect of the submitting of returns and surrendering of units required under section 189); and
 
-  - **(b)** a transferor is not required to notify the chief executive separately under section 59 if the result of the transfer is that the transferor is ceasing to carry out the activity; and
+  - **(b)** a transferor is not required to notify the EPA separately under section 59 if the result of the transfer is that the transferor is ceasing to carry out the activity; and
 
-  - **(c)** the chief executive is not required to notify any person under section 188(6)(a) of the registration of the transferee under section 57 if that registration is in accordance with this section.
+  - **(c)** the EPA is not required to notify any person under section 188(6)(a) of the registration of the transferee under section 57 if that registration is in accordance with this section.
 
 ## History
 
 - Section 192: substituted, on 8 December 2009, by section 66 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 192(3)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(6)(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(6)(e): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(7)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 192(7)(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

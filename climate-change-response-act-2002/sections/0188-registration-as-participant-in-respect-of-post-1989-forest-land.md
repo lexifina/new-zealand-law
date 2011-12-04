@@ -18,7 +18,7 @@
 
   - **(d)** must be accompanied by any information prescribed by regulations made under this Act.
 
-- **(2)** The chief executive must, for every person who is a participant in respect of an activity listed in Part 1 of Schedule 4, keep a record of—
+- **(2)** The EPA must, for every person who is a participant in respect of an activity listed in Part 1 of Schedule 4, keep a record of—
 
   - **(a)** the carbon accounting area or areas in respect of which the person is a participant; and
 
@@ -26,13 +26,13 @@
 
 - **(3)** A person who is a participant in respect of an activity listed in Part 1 of Schedule 4—
 
-  - **(a)** may apply to the chief executive to—
+  - **(a)** may apply to the EPA to—
 
     - **(i)** add or remove any carbon accounting area or areas to or from the post-1989 forest land in respect of which the person is recorded as a participant; or
 
     - **(ii)** remove post-1989 forest land from any carbon accounting area or areas in respect of which the person is recorded as a participant; and
 
-  - **(b)** must, as soon as practicable, notify the chief executive if the person ceases to carry out the activity in respect of a carbon accounting area or any land in a carbon accounting area in respect of which the person is recorded as a participant.
+  - **(b)** must, as soon as practicable, notify the EPA if the person ceases to carry out the activity in respect of a carbon accounting area or any land in a carbon accounting area in respect of which the person is recorded as a participant.
 
 - **(4)** An application or a notice under subsection (3) must be—
 
@@ -40,17 +40,17 @@
 
   - **(b)** accompanied by any prescribed fee and any prescribed information.
 
-- **(5)** The chief executive may not add a carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant, unless satisfied that the person would (if appropriate) qualify to be registered as a participant in respect of that land under section 187.
+- **(5)** The EPA may not add a carbon accounting area to the post-1989 forest land in respect of which a person is recorded as a participant, unless satisfied that the person would (if appropriate) qualify to be registered as a participant in respect of that land under section 187.
 
-- **(6)** If the chief executive—
+- **(6)** If the EPA—
 
-  - **(a)** registers a person as a participant under section 57 in relation to an activity listed in Part 1 of Schedule 4, the chief executive must notify under section 57(6)(b),—
+  - **(a)** registers a person as a participant under section 57 in relation to an activity listed in Part 1 of Schedule 4, the EPA must notify under section 57(6)(b),—
 
     - **(i)** if section 187(1)(a) applies, any person with a registered forestry right or registered lease in respect of the post-1989 forest land; or
 
     - **(ii)** if section 187(1)(b) applies, the landowner of the post-1989 forest land; or
 
-  - **(b)** receives an application to add a carbon accounting area and is satisfied as to the matters specified in subsection (5), the chief executive must—
+  - **(b)** receives an application to add a carbon accounting area and is satisfied as to the matters specified in subsection (5), the EPA must—
 
     - **(i)** notify,—
 
@@ -62,9 +62,9 @@
 
     - **(iii)** notify the participant accordingly.
 
-- **(7)** If the chief executive receives—
+- **(7)** If the EPA receives—
 
-  - **(a)** an application under section 58 for the removal of a person’s name from the register as a participant in relation to an activity listed in Part 1 of Schedule 4, or is satisfied under section 59(2) that the person has ceased to carry out the activity, the chief executive must—
+  - **(a)** an application under section 58 for the removal of a person’s name from the register as a participant in relation to an activity listed in Part 1 of Schedule 4, or is satisfied under section 59(2) that the person has ceased to carry out the activity, the EPA must—
 
     - **(i)** notify under section 58(3)(c) or 59(2)(b),—
 
@@ -78,7 +78,7 @@
 
       - **(B)** as required under section 59(2):
 
-  - **(b)** an application to remove a carbon accounting area, or remove land from a carbon accounting area in respect of which a person is recorded as a participant, or a notification that the person has ceased to carry out the activity in respect of a carbon accounting area or part of a carbon accounting area, the chief executive must—
+  - **(b)** an application to remove a carbon accounting area, or remove land from a carbon accounting area in respect of which a person is recorded as a participant, or a notification that the person has ceased to carry out the activity in respect of a carbon accounting area or part of a carbon accounting area, the EPA must—
 
     - **(i)** notify,—
 
@@ -111,11 +111,21 @@
 - Section 188: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 188(1)(c): substituted, on 8 December 2009, by section 64(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(2): substituted, on 8 December 2009, by section 64(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(3)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(3)(a)(i): amended, on 8 December 2009, by section 64(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(3)(a)(ii): amended, on 8 December 2009, by section 64(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(3)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(3)(b): amended, on 8 December 2009, by section 64(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(6)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(6)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(6)(b)(ii): substituted, on 8 December 2009, by section 64(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(6)(b)(iii): added, on 8 December 2009, by section 64(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 188(7): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(7)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 188(7)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 188(7)(b)(ii): substituted, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(7)(b)(iii): added, on 8 December 2009, by section 64(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 188(8): substituted, on 8 December 2009, by section 64(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

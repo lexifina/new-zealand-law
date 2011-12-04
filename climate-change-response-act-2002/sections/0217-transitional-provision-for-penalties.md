@@ -20,7 +20,7 @@
 
     - **(ii)** any regulations setting out the data or other prescribed information to be collected in relation to an activity listed in Part 1 of Schedule 3 come into force:
 
-  - **(b)** if the emissions return of a participant to whom subsection (1) applies is amended by the chief executive under section 120, the participant—
+  - **(b)** if the emissions return of a participant to whom subsection (1) applies is amended by the EPA under section 120, the participant—
 
     - **(i)** is liable to surrender any units or additional units required to be surrendered under section 123(3); but
 
@@ -32,3 +32,4 @@
 
 - Section 217: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 217(1): substituted, on 8 December 2009, by section 76 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 217(2)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

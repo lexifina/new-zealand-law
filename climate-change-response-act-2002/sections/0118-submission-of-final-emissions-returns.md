@@ -2,7 +2,7 @@
 
 - **(1)** Subsection (2) applies to the following persons:
 
-  - **(a)** a person who the chief executive believes is about to—
+  - **(a)** a person who the EPA believes is about to—
 
     - **(i)** cease carrying out an activity listed in Schedule 3 or 4 in relation to which the person is a participant; and
 
@@ -14,7 +14,7 @@
 
   - **(d)** a participant who has become bankrupt or has been put into liquidation.
 
-- **(2)** The chief executive may, at any time, require a person to whom subsection (1) applies to submit a final emissions return in relation to a specified activity listed in Schedule 3 or 4.
+- **(2)** The EPA may, at any time, require a person to whom subsection (1) applies to submit a final emissions return in relation to a specified activity listed in Schedule 3 or 4.
 
 - **(3)** Any of the following persons may, at any time, submit a final emissions return in relation to a specified activity listed in Schedule 3 or 4:
 
@@ -34,7 +34,7 @@
 
   - **(a)** contain all of the information required in an annual emissions return under section 65(2), but only in respect of the following periods, as relevant:
 
-    - **(i)** if the return is submitted in response to a requirement of the chief executive under subsection (2), the period specified by the chief executive:
+    - **(i)** if the return is submitted in response to a requirement of the EPA under subsection (2), the period specified by the EPA:
 
     - **(ii)** if the return is made under subsection (3)(a) or (b), the period—
 
@@ -63,7 +63,10 @@
 ## History
 
 - Section 118: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 118(1)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 118(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 118(3)(a): substituted, on 8 December 2009, by section 37(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 118(4)(a): substituted, on 8 December 2009, by section 37(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 118(4)(a)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 118(6): added, on 8 December 2009, by section 37(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 118(7): added, on 8 December 2009, by section 37(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

@@ -6,11 +6,11 @@
 
   - **(b)** without reasonable excuse,—
 
-    - **(i)** fails to notify the chief executive under section 56 that the person is carrying out an activity listed in Schedule 3; or
+    - **(i)** fails to notify the EPA under section 56 that the person is carrying out an activity listed in Schedule 3; or
 
     - **(ii)** fails to submit an emissions return when required to do so under section 65, 118, 189, 191, or 193; or
 
-    - **(iia)** fails to comply with the requirements relating to the calculation of, application for, or notification of an annual allocation adjustment or closing allocation adjustment under section 83 or 84, including where required to comply with section 84(1)(a) to (c) by the chief executive under section 84(2)(c); or
+    - **(iia)** fails to comply with the requirements relating to the calculation of, application for, or notification of an annual allocation adjustment or closing allocation adjustment under section 83 or 84, including where required to comply with section 84(1)(a) to (c) by the EPA under section 84(2)(c); or
 
     - **(iii)** fails to keep records as required—
 
@@ -20,9 +20,9 @@
 
       - **(C)** by a pre-1990 forest land allocation plan; or
 
-    - **(iv)** fails to notify the chief executive of a matter that is required to be notified under section 112; or
+    - **(iv)** fails to notify the EPA of a matter that is required to be notified under section 112; or
 
-    - **(v)** fails to notify the chief executive, within the time required, of a matter required to be notified under section 84(2)(b) or 192(3).
+    - **(v)** fails to notify the EPA, within the time required, of a matter required to be notified under section 84(2)(b) or 192(3).
 
 - **(2)** Every person who is convicted of an offence against subsection (1) is liable on summary conviction,—
 
@@ -35,6 +35,10 @@
 ## History
 
 - Section 129: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 129(1)(b)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 129(1)(b)(iia): inserted, on 8 December 2009, by section 42(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 129(1)(b)(iia): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 129(1)(b)(iii): substituted, on 8 December 2009, by section 42(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 129(1)(b)(iv): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 129(1)(b)(v): substituted, on 8 December 2009, by section 42(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 129(1)(b)(v): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

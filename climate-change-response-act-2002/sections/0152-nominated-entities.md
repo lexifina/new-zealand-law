@@ -4,13 +4,13 @@
 
 - **(2)** No entity is at any time a nominated entity for a consolidated group unless, at the time, the entity is a member of the consolidated group.
 
-- **(3)** An entity that is a nominated entity for a consolidated group may give notice to the chief executive, in a form that the chief executive approves, that—
+- **(3)** An entity that is a nominated entity for a consolidated group may give notice to the EPA, in a form that the EPA approves, that—
 
   - **(a)** the entity is to cease to be the agent for the consolidated group; and
 
   - **(b)** another member entity is to become the agent for the consolidated group.
 
-- **(4)** If an entity gives notice under subsection (3), then, from the date of receipt by the chief executive of the notice, or from a later date that may be specified in the notice,—
+- **(4)** If an entity gives notice under subsection (3), then, from the date of receipt by the EPA of the notice, or from a later date that may be specified in the notice,—
 
   - **(a)** the notifying entity ceases to be the agent for the consolidated group; and
 
@@ -19,3 +19,5 @@
 ## History
 
 - Section 152: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 152(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 152(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

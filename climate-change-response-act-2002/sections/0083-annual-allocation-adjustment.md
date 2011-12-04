@@ -42,7 +42,7 @@
 
   - **(AA)** is the person’s annual allocation adjustment of units for the eligible industrial activity for the year
 
-  - **(PA)** is the person's provisional allocation for the eligible industrial activity notified by the chief executive under section 86B
+  - **(PA)** is the person's provisional allocation for the eligible industrial activity notified by the EPA under section 86B
 
   - **(FA)** is the person's final allocation entitlement for the eligible industrial activity for the year calculated under subsection (2).
 
@@ -64,13 +64,13 @@
 
     - **(i)** the person must record the adjustment for the year in the person's application for a provisional allocation for the following year; and
 
-    - **(ii)** subject to section 86B, the chief executive must deduct the number of units in the adjustment from the provisional allocation for the following year, unless the number of units in the provisional allocation is less than the adjustment, in which case the person must, within 20 working days of being notified of the shortfall in the number of units by the chief executive, repay the shortfall by transferring the relevant number of units to a Crown holding account designated by the chief executive; or
+    - **(ii)** subject to section 86B, the EPA must deduct the number of units in the adjustment from the provisional allocation for the following year, unless the number of units in the provisional allocation is less than the adjustment, in which case the person must, within 20 working days of being notified of the shortfall in the number of units by the EPA, repay the shortfall by transferring the relevant number of units to a Crown holding account designated by the EPA; or
 
   - **(b)** does not make an application for a provisional allocation for the same eligible industrial activity in the year following the year to which the annual allocation adjustment relates, then the person must—
 
-    - **(i)** by 30 April in the year following the year to which the annual allocation adjustment relates, notify the chief executive of the person’s annual allocation adjustment; and
+    - **(i)** by 30 April in the year following the year to which the annual allocation adjustment relates, notify the EPA of the person’s annual allocation adjustment; and
 
-    - **(ii)** by 31 May in the year following the year to which the annual allocation adjustment relates, repay the number of units in the annual allocation adjustment by transferring the units to a Crown holding account designated by the chief executive.
+    - **(ii)** by 31 May in the year following the year to which the annual allocation adjustment relates, repay the number of units in the annual allocation adjustment by transferring the units to a Crown holding account designated by the EPA.
 
 - **(7)** If a person is required to repay units under this section, then—
 
@@ -85,3 +85,7 @@
 ## History
 
 - Section 83: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 83(3) formula item PA: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 83(6)(a)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 83(6)(b)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 83(6)(b)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -2,7 +2,7 @@
 
 - **(1)** In any proceedings for an offence against this Part or Part 5, a certificate or document (including an electronic copy) of any of the following kinds is admissible in evidence and, in the absence of proof to the contrary, is sufficient evidence of the matter stated in the certificate or the document, as the case may require:
 
-  - **(a)** a certificate purporting to be signed by the chief executive, or by a delegate of the chief executive, to the effect that, at any specified date or period,—
+  - **(a)** a certificate purporting to be signed by a delegate of the EPA, to the effect that, at any specified date or period,—
 
     - **(i)** a named person is or was, or is not or was not, an enforcement officer or a person or organisation recognised under section 92; or
 
@@ -23,3 +23,4 @@
 ## History
 
 - Section 143: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 143(1)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

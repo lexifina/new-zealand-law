@@ -1,6 +1,6 @@
 # Section 161: Appointment and conduct of review panel
 
-- **(1)** When appointing members to a review panel under section 160, the Minister responsible for the administration of this Act must—
+- **(1)** When appointing members to a review panel under section 160, the Minister must—
 
   - **(a)** ensure that there are a minimum of 3 and a maximum of 7 members; and
 
@@ -18,7 +18,7 @@
 
 - **(2)** The Minister must, by written notice to the panel, specify the terms of reference for the review to be conducted by the panel.
 
-- **(3)** A review panel must complete a draft report on the review and provide the report to the Minister responsible for the administration of this Act at least 1 month before the date on which the review is required to be completed under section 160.
+- **(3)** A review panel must complete a draft report on the review and provide the report to the Minister at least 1 month before the date on which the review is required to be completed under section 160.
 
 - **(4)** The review panel must—
 
@@ -37,3 +37,5 @@
 ## History
 
 - Section 161: substituted, on 8 December 2009, by section 56 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 161(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 161(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

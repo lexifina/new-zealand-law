@@ -1,4 +1,4 @@
-# Section 115: Appeal from decisions of chief executive
+# Section 115: Appeal from decisions of EPA
 
 - **(1)** An applicant who is dissatisfied with an emissions ruling, or a decision to decline to make an emissions ruling, may, within 20 working days after the date on which notice of the ruling or decision is given, appeal to a District Court against the ruling or decision.
 
@@ -9,3 +9,4 @@
 ## History
 
 - Section 115: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 115 heading: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

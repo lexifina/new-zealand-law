@@ -1,8 +1,8 @@
 # Section 113: Correction of emissions rulings
 
-- **(1)** The chief executive may amend an emissions ruling to correct any error that the chief executive is satisfied is contained in the ruling.
+- **(1)** The EPA may amend an emissions ruling to correct any error that the EPA is satisfied is contained in the ruling.
 
-- **(2)** The chief executive must, as soon as practicable after making a correction, notify the applicant of the corrected ruling.
+- **(2)** The EPA must, as soon as practicable after making a correction, notify the applicant of the corrected ruling.
 
 - **(3)** The correction to a ruling applies to the applicant from the date on which notice of the corrected ruling is given to the applicant.
 
@@ -15,3 +15,5 @@
 ## History
 
 - Section 113: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 113(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 113(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

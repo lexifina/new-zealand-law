@@ -1,6 +1,6 @@
-# Section 89: Chief executive to publish certain information
+# Section 89: EPA to publish certain information
 
-- **(1)** The chief executive must publish the following information in accordance with subsection (2):
+- **(1)** The EPA must publish the following information in accordance with subsection (2):
 
   - **(a)** in respect of each activity listed in Schedule 3, the total number of participants—
 
@@ -32,26 +32,32 @@
 
   - **(i)** the total number of New Zealand units allocated under subpart 2 less any units repaid.
 
-- **(2)** The chief executive—
+- **(2)** The EPA—
 
   - **(a)** must publish the information specified in subsection (1) by 30 June in each year; and
 
-  - **(b)** may publish the information specified in subsection (1), in whole or in part, at any other time and in whatever manner and format that the chief executive considers appropriate.
+  - **(b)** may publish the information specified in subsection (1), in whole or in part, at any other time and in whatever manner and format that the EPA considers appropriate.
 
-- **(3)** The chief executive is not required to publish the information required under subsection (1)(e) in respect of an activity or the information required under subsection (1)(i) if the chief executive is satisfied that publishing the information would result in the disclosure of a participant’s individual emissions or an eligible person's own allocation, unless—
+- **(3)** The EPA is not required to publish the information required under subsection (1)(e) in respect of an activity or the information required under subsection (1)(i) if the EPA is satisfied that publishing the information would result in the disclosure of a participant’s individual emissions or an eligible person's own allocation, unless—
 
   - **(a)** the participant or eligible person to whom the information relates has consented to the publication of the information; or
 
   - **(b)** the information is already in the public domain.
 
-- **(4)** The chief executive is only required to publish the total quantity of emissions and the total quantity of removals in aggregate for the activities in Part 1 of Schedule 4.
+- **(4)** The EPA is only required to publish the total quantity of emissions and the total quantity of removals in aggregate for the activities in Part 1 of Schedule 4.
 
 ## History
 
 - Section 89: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 89 heading: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 89(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 89(1)(e): amended, on 8 December 2009, by section 34(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 89(1)(i): substituted, on 8 December 2009, by section 34(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 89(2): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 89(2)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 89(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 89(3): amended, on 8 December 2009, by section 34(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 89(3): amended, on 8 December 2009, by section 34(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 89(3)(a): amended, on 8 December 2009, by section 34(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 89(4): added, on 8 December 2009, by section 34(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 89(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

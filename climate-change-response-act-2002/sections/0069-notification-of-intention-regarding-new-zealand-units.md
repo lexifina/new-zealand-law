@@ -22,10 +22,11 @@
 
 - **(3)** The Minister must present a copy of the report under section 160(7)(b) to the House of Representatives before notice may be given under this section.
 
-- **(4)** The Minister must ensure that a copy of any notice given under subsection (1) is accessible via the Internet site of the department of the chief executive responsible for the administration of this Act.
+- **(4)** The Minister must ensure that a copy of any notice given under subsection (1) is accessible via the Internet site of the EPA.
 
 - **(5)** The Crown is not bound by any notice given under subsection (1) to make any decisions in relation to the issuing, sale, or allocation of New Zealand units.
 
 ## History
 
 - Section 69: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 69(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

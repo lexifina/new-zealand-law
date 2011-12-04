@@ -8,13 +8,13 @@
 
   - **(c)**
 
-  - **(ca)** prescribing a date by which an application to the chief executive must be submitted under section 183; and
+  - **(ca)** prescribing a date by which an application to the EPA must be submitted under section 183; and
 
   - **(d)** prescribing forest species that are tree weeds for the purposes of section 184; and
 
   - **(e)** prescribing criteria for carbon accounting areas; and
 
-  - **(f)** requiring notification by the chief executive of the status of forest land or any changes to the status of forest land under section 195; and
+  - **(f)** requiring notification by the EPA of the status of forest land or any changes to the status of forest land under section 195; and
 
   - **(g)** providing for the circumstances in which a notice of the status of forest land must be cancelled by the Registrar-General of Land, a Registrar of the Maori Land Court, or the Registrar of Deeds; and
 
@@ -41,6 +41,8 @@
 - Section 168: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 168(1)(c): repealed, on 8 December 2009, by section 59(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 168(1)(ca): inserted, on 1 July 2009, by section 4 of the Climate Change Response (Emissions Trading Forestry Sector) Amendment Act 2009 (2009 No 19).
+- Section 168(1)(ca): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 168(1)(ca): amended, on 8 December 2009, by section 59(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 168(1)(f): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 168(1)(h): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 168(1)(i): repealed, on 8 December 2009, by section 59(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

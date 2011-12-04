@@ -32,7 +32,7 @@
 
   - **(a)** publish a copy of the direction in the *Gazette*; and
 
-  - **(b)** ensure that the direction is accessible via the Internet site of the department of the chief executive responsible for the administration of this Act; and
+  - **(b)** ensure that the direction is accessible via the Internet site of the EPA; and
 
   - **(c)** present a copy of the direction to the House of Representatives.
 
@@ -41,3 +41,4 @@
 ## History
 
 - Section 68: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 68(4)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

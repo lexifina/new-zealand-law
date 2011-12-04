@@ -1,6 +1,6 @@
 # Section 17A: Power of Registrar to delegate
 
-- **(1)** The Registrar may, in writing, delegate to any person who is employed in the State services all or any of the functions, duties, and powers exercisable by the Registrar under this Act, except this power of delegation.
+- **(1)** The Registrar may, in writing, delegate to any person who is employed by the EPA or in the State services all or any of the functions, duties, and powers exercisable by the Registrar under this Act, except this power of delegation.
 
 - **(2)** Subject to any general or special directions given or conditions specified at any time by the Registrar, the person to whom any functions, duties, or powers are delegated under this section must perform and may exercise those functions, duties, and powers in the same manner and with the same effect as if they had been conferred on that person directly by a section of this Act and not by delegation.
 
@@ -17,3 +17,4 @@
 ## History
 
 - Section 17A: inserted, on 8 December 2009, by section 11 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 17A(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

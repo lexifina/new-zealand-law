@@ -14,7 +14,7 @@
 
 - **(2)** Each member of a consolidated group is jointly and severally liable to surrender the amount of units assessed in relation to the consolidated group in any year, and that joint and several liability is in substitution for any liability of those members under this Part or Part 5 individually in respect of units to be surrendered for that year (to the extent that the surrender obligation relates to a period when the entity is a member of the consolidated group).
 
-- **(3)** The liability of every member of the consolidated group to surrender units in respect of any year is met by the transfer of the units assessed in relation to the consolidated group from the consolidated group’s holding account to a surrender account designated by the chief executive.
+- **(3)** The liability of every member of the consolidated group to surrender units in respect of any year is met by the transfer of the units assessed in relation to the consolidated group from the consolidated group’s holding account to a surrender account designated by the EPA.
 
 - **(4)** Each member of a consolidated group is jointly entitled to any New Zealand units assessed in relation to the removal activities of the consolidated group in any year, and that joint entitlement is in substitution for any entitlement of those members under this Part or Part 5 individually in respect of units to be transferred for that year (to the extent that the entitlement relates to a period when the entity is a member of the consolidated group).
 
@@ -35,5 +35,6 @@
 ## History
 
 - Section 153: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 153(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 153(6)(a)(ii): amended, on 8 December 2009, by section 51(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 153(7): added, on 8 December 2009, by section 51(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

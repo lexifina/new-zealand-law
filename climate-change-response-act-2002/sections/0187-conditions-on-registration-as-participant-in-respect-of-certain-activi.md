@@ -16,7 +16,7 @@
 
 - **(2)** A person may not be registered as a participant under section 57 in respect of carrying out an activity listed in Part 1 of Schedule 4 in relation to exempt land that has been deforested unless the person—
 
-  - **(a)** has submitted an emissions return to the chief executive that—
+  - **(a)** has submitted an emissions return to the EPA that—
 
     - **(i)** records the emissions from the deforestation of the land—
 
@@ -49,5 +49,6 @@
 ## History
 
 - Section 187: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 187(2)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 187(3): amended, on 8 December 2009, by section 63(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 187(4): added, on 8 December 2009, by section 63(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).

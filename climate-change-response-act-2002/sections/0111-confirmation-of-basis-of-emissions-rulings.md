@@ -1,6 +1,6 @@
 # Section 111: Confirmation of basis of emissions rulings
 
-At any time after an emissions ruling is made, the chief executive may, by notice, require an applicant to satisfy the chief executive, within 20 working days after receipt of the notice, and in a manner that the chief executive considers appropriate, that—
+At any time after an emissions ruling is made, the EPA may, by notice, require an applicant to satisfy the EPA, within 20 working days after receipt of the notice, and in a manner that the EPA considers appropriate, that—
 
 - **(a)** the information on which the emissions ruling is based remains accurate; and
 
@@ -9,3 +9,4 @@ At any time after an emissions ruling is made, the chief executive may, by notic
 ## History
 
 - Section 111: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 111: amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

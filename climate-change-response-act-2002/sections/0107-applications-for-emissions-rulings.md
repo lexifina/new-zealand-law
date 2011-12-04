@@ -1,6 +1,6 @@
 # Section 107: Applications for emissions rulings
 
-- **(1)** A person may apply to the chief executive for an emissions ruling in respect of 1 or more of the following matters:
+- **(1)** A person may apply to the EPA for an emissions ruling in respect of 1 or more of the following matters:
 
   - **(a)** whether something that the person—
 
@@ -28,8 +28,10 @@
 
   - **(f)** be accompanied by the prescribed fee (if any).
 
-- **(3)** The chief executive may request any further information from an applicant that the chief executive considers necessary to assist in the consideration of the application.
+- **(3)** The EPA may request any further information from an applicant that the EPA considers necessary to assist in the consideration of the application.
 
 ## History
 
 - Section 107: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 107(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 107(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

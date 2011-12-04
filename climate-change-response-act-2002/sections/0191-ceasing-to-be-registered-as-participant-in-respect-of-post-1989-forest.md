@@ -2,7 +2,7 @@
 
 - **(1)** Subject to section 193, a person who is or was a participant in respect of an activity listed in Part 1 of Schedule 4—
 
-  - **(a)** must submit an emissions return to the chief executive within 20 working days of—
+  - **(a)** must submit an emissions return to the EPA within 20 working days of—
 
     - **(i)** being removed from the register in respect of that activity; or
 
@@ -99,3 +99,4 @@
 ## History
 
 - Section 191: substituted, on 8 December 2009, by section 66 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 191(1)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

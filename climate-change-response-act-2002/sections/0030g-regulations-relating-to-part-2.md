@@ -76,8 +76,11 @@
 
 - **(3)** Any regulation made under subsection (1)(b)(i) or (c) does not apply to the transfer of units that are held in an account in the Registry at the time that the regulation comes into force.
 
+- **(3A)** The amount of fees set under regulations made under subsection (1)(f) must not exceed the amount necessary to enable the recovery of the direct and indirect costs of the Registrar in performing his or her functions under this Part.
+
 - **(4)** Any regulations made under subsection (1) must be consistent with the Convention and the Protocol.
 
 ## History
 
 - Section 30G: inserted, on 26 September 2008, by section 34 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 30G(3A): inserted, on 5 December 2011, by section 9 of the Climate Change Response Amendment Act 2011 (2011 No 15).

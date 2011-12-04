@@ -1,14 +1,14 @@
 # Section 91: Approval of unique emissions factors
 
-- **(1)** The chief executive may approve the use by a participant of a unique emissions factor when calculating emissions or removals from an activity under section 62(b) if—
+- **(1)** The EPA may approve the use by a participant of a unique emissions factor when calculating emissions or removals from an activity under section 62(b) if—
 
   - **(a)** regulations made under section 164 provide a mechanism for participants to apply for approval to use a unique emissions factor for the activity; and
 
-  - **(b)** the chief executive is satisfied that the unique emissions factor that the participant has applied to use meets any requirements prescribed in regulations made under section 164.
+  - **(b)** the EPA is satisfied that the unique emissions factor that the participant has applied to use meets any requirements prescribed in regulations made under section 164.
 
 - **(2)** An approval under subsection (1)—
 
-  - **(a)** may be subject to the conditions that the chief executive considers appropriate; and
+  - **(a)** may be subject to the conditions that the EPA considers appropriate; and
 
   - **(b)** ceases to have effect on the earliest of the following dates:
 
@@ -18,7 +18,7 @@
 
     - **(iii)** the date on which any of the conditions to which the approval is subject cease to be met or complied with.
 
-- **(3)** If the chief executive approves the use of a unique emissions factor under subsection (1), the chief executive must—
+- **(3)** If the EPA approves the use of a unique emissions factor under subsection (1), the EPA must—
 
   - **(a)** notify the applicant of the approval; and
 
@@ -28,8 +28,13 @@
 
     - **(ii)** a description of the activity; and
 
-    - **(iii)** the details of the unique emissions factor the chief executive has approved the participant to use when calculating emissions or removals for the activity.
+    - **(iii)** the details of the unique emissions factor the EPA has approved the participant to use when calculating emissions or removals for the activity.
 
 ## History
 
 - Section 91: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 91(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 91(1)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 91(2)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 91(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 91(3)(b)(iii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

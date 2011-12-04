@@ -1,6 +1,6 @@
 # Section 151A: Addition of activities to consolidated groups
 
-- **(1)** A member of a consolidated group may elect to add to the activities in respect of which the member is treated as a member of the consolidated group by giving notice to the chief executive in the prescribed form.
+- **(1)** A member of a consolidated group may elect to add to the activities in respect of which the member is treated as a member of the consolidated group by giving notice to the EPA in the prescribed form.
 
 - **(2)** A notice given under subsection (1) must—
 
@@ -12,14 +12,18 @@
 
     - **(ii)** to the transfer to the consolidated group’s holding account, on behalf of the group, of any units to which the adding member may become entitled in respect of the activity or activities specified in the notice.
 
-- **(3)** The chief executive must acknowledge that the member has added the activity or activities specified in the notice under subsection (1) to the activities in respect of which the member is treated as a member of the consolidated group by giving notice to all members of the group within 1 month of the chief executive’s receipt of the notice.
+- **(3)** The EPA must acknowledge that the member has added the activity or activities specified in the notice under subsection (1) to the activities in respect of which the member is treated as a member of the consolidated group by giving notice to all members of the group within 1 month of the EPA's receipt of the notice.
 
 - **(4)** If a member has elected under subsection (1) to add to the activities in respect of which the member is treated as a member of the consolidated group, the activity or activities specified in the notice are added,—
 
-  - **(a)** if the notice of the election is received by the chief executive by 30 September in a year, on and after 1 January of that year:
+  - **(a)** if the notice of the election is received by the EPA by 30 September in a year, on and after 1 January of that year:
 
-  - **(b)** if the notice of the election is received by the chief executive after 30 September in a year, on and after 1 January of the next year.
+  - **(b)** if the notice of the election is received by the EPA after 30 September in a year, on and after 1 January of the next year.
 
 ## History
 
 - Section 151A: inserted, on 8 December 2009, by section 50 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 151A(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 151A(3): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 151A(4)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 151A(4)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -1,6 +1,6 @@
 # Section 21: Registration procedure for Kyoto units
 
-- **(1)** On receipt of a direction in relation to Kyoto units given by a Minister or chief executive authorised to give the direction under a provision of this Act, or an application for the registration of a transaction in relation to Kyoto units by an account holder that is completed to the satisfaction of the Registrar and in accordance with any regulations made under this Act, the Registrar must—
+- **(1)** On receipt of a direction in relation to Kyoto units given by the Minister authorised to give the direction under a provision of this Act or the EPA, or an application for the registration of a transaction in relation to Kyoto units by an account holder that is completed to the satisfaction of the Registrar and in accordance with any regulations made under this Act, the Registrar must—
 
   - **(a)** create a unique transaction number; and
 
@@ -12,7 +12,7 @@
 
     - **(ii)** send electronic notification that the transaction has been recorded in the unit register to,—
 
-      - **(A)** in the case of a direction, the Minister or chief executive who gave the direction and, if the direction specifies that Kyoto units are to be transferred to a holding account of an account holder other than the Crown, the account holder:
+      - **(A)** in the case of a direction, the Minister or the EPA who gave the direction and, if the direction specifies that Kyoto units are to be transferred to a holding account of an account holder other than the Crown, the account holder:
 
       - **(B)** in the case of an application, the account holder who submitted the application and the account holder specified in the application as the account holder to whose holding account Kyoto units are to be transferred.
 
@@ -24,7 +24,7 @@
 
   - **(c)** send electronic notification that the transaction has been recorded in the unit register to,—
 
-    - **(i)** in the case of a direction, the Minister or chief executive who gave the direction; or
+    - **(i)** in the case of a direction, the Minister or the EPA who gave the direction; or
 
     - **(ii)** in the case of an application, the account holder.
 
@@ -38,7 +38,7 @@
 
   - **(d)** send electronic notification that the transaction has been terminated to,—
 
-    - **(i)** in the case of a direction, the Minister or chief executive who gave the direction; or
+    - **(i)** in the case of a direction, the Minister or the EPA who gave the direction; or
 
     - **(ii)** in the case of an application, the account holder.
 
@@ -48,18 +48,21 @@
 
 - Section 21 heading: amended, on 26 September 2008, by section 23(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 21(1): substituted, on 19 November 2007, by section 16(1) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 21(1): amended, on 8 December 2009, by section 15(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 21(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 21(1): amended, on 26 September 2008, by section 23(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 21(1): amended, on 26 September 2008, by section 23(3) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 21(1)(a): amended, on 8 December 2009, by section 15(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 21(1)(b): substituted, on 26 September 2008, by section 23(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 21(1)(c): added, on 26 September 2008, by section 23(4) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(1)(c)(ii)(A): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 21(1)(c)(ii)(A): amended, on 8 December 2009, by section 15(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 21(2): substituted, on 26 September 2008, by section 23(5) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(2)(c)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 21(2)(c)(i): amended, on 8 December 2009, by section 15(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 21(3): amended, on 26 September 2008, by section 23(6) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 21(3): amended, on 26 September 2008, by section 23(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 21(3)(c): substituted, on 26 September 2008, by section 23(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 21(3)(d): added, on 26 September 2008, by section 23(8) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 21(3)(d)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 21(3)(d)(i): amended, on 8 December 2009, by section 15(5) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 21(4): amended, on 26 September 2008, by section 23(9) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

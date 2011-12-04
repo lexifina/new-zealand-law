@@ -1,6 +1,6 @@
 # Section 86: Applications for allocation of New Zealand units for industry and agriculture
 
-- **(1)** An eligible person who wishes to be allocated New Zealand units for an eligible industrial activity or eligible agricultural activity under this subpart must, unless this subpart otherwise provides, apply to the chief executive for an allocation—
+- **(1)** An eligible person who wishes to be allocated New Zealand units for an eligible industrial activity or eligible agricultural activity under this subpart must, unless this subpart otherwise provides, apply to the EPA for an allocation—
 
   - **(a)** no later than 30 April in the year to which it relates, if the application is for a provisional allocation for an eligible industrial activity in respect of a year; and
 
@@ -32,7 +32,7 @@
 
   - **(c)** be accompanied by—
 
-    - **(i)** any other information that the chief executive may require; and
+    - **(i)** any other information that the EPA may require; and
 
     - **(ii)** the prescribed fee (if any); and
 
@@ -41,3 +41,5 @@
 ## History
 
 - Section 86: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 86(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 86(2)(c)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

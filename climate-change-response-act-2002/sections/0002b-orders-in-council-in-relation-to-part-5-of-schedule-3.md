@@ -18,7 +18,7 @@
 
 - **(3)** Before recommending that an Order in Council be made under section 2A(8) or (9), the Minister must have regard to—
 
-  - **(a)** the need for the chief executive responsible for the administration of Parts 4 and 5 of this Act to be able to verify information contained in emissions returns of the persons who will become participants in respect of an activity listed in subpart 2 or 4 of Part 5 of Schedule 3 by operation of the order; and
+  - **(a)** the need for the EPA to be able to verify information contained in emissions returns of the persons who will become participants in respect of an activity listed in subpart 2 or 4 of Part 5 of Schedule 3 by operation of the order; and
 
   - **(b)** the likelihood that, as a result of becoming participants by operation of the order, persons carrying out an activity listed in subpart 2 or 4 of Part 5 of Schedule 3 will reduce their emissions; and
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 2B: inserted, on 8 December 2009, by section 5 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2B(3)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

@@ -1,6 +1,6 @@
 # Section 67: Retention of emissions records
 
-- **(1)** A participant must keep sufficient records to enable the chief executive to verify, in respect of any year in which the participant carries or carried out an activity listed in Schedule 3 or 4,—
+- **(1)** A participant must keep sufficient records to enable the EPA to verify, in respect of any year in which the participant carries or carried out an activity listed in Schedule 3 or 4,—
 
   - **(a)** the activities carried out by the participant; and
 
@@ -25,3 +25,4 @@
 ## History
 
 - Section 67: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 67(1): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

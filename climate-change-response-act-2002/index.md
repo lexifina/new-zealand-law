@@ -28,6 +28,13 @@
 - [Section 8A: Minister of Finance must publish directions](sections/0008a-minister-of-finance-must-publish-directions.md)
 - [Section 9: Minister of Finance may obtain information from inventory agency and Registrar](sections/0009-minister-of-finance-may-obtain-information-from-inventory-agency-and-r.md)
 
+#### Subpart 1A: Chief executive
+
+> Subpart 1A: inserted, on 5 December 2011, by section 6 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+
+- [Section 9A: Functions of chief executive](sections/0009a-functions-of-chief-executive.md)
+- [Section 9B: Delegation by chief executive](sections/0009b-delegation-by-chief-executive.md)
+
 #### Subpart 2: Registry
 
 > Heading: inserted, on 14 November 2006, by section 24 of the Climate Change Response Amendment Act 2006 (2006 No 59).
@@ -41,7 +48,7 @@
 
 *Registrar*
 
-- [Section 11: Appointment of Registrar](sections/0011-appointment-of-registrar.md)
+- [Section 11: EPA to appoint Registrar](sections/0011-epa-to-appoint-registrar.md)
 - [Section 12: Registrar responsible for Registry](sections/0012-registrar-responsible-for-registry.md)
 - [Section 13: Registrar may refuse access to, or suspend operation of, Registry](sections/0013-registrar-may-refuse-access-to-or-suspend-operation-of-registry.md)
 - [Section 14: Registrar must give effect to directions](sections/0014-registrar-must-give-effect-to-directions.md)
@@ -198,12 +205,12 @@
 - [Section 86B: Decisions on applications for allocations of New Zealand units to industry and agriculture](sections/0086b-decisions-on-applications-for-allocations-of-new-zealand-units-to-indu.md)
 - [Section 86C: Reconsideration of allocation decisions](sections/0086c-reconsideration-of-allocation-decisions.md)
 - [Section 86D: Retention of records and materials in relation to allocation](sections/0086d-retention-of-records-and-materials-in-relation-to-allocation.md)
-- [Section 86E: Minister or chief executive may require further information for purpose of carrying out functions under subpart](sections/0086e-minister-or-chief-executive-may-require-further-information-for-purpos.md)
+- [Section 86E: Minister or EPA or chief executive may require further information for purpose of carrying out functions under subpart](sections/0086e-minister-or-epa-or-chief-executive-may-require-further-information-for.md)
 - [Section 86F: Balance of units at end of true-up period or other balance date](sections/0086f-balance-of-units-at-end-of-true-up-period-or-other-balance-date.md)
 
-#### Subpart 3: Chief executive
+#### Subpart 3: Environmental Protection Authority
 
-> Subpart 3: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+> Subpart 3 heading: substituted, on 5 December 2011, by section 11 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
 > Heading: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
@@ -216,10 +223,11 @@
 
 *General administrative provisions*
 
-- [Section 87: Functions of chief executive](sections/0087-functions-of-chief-executive.md)
-- [Section 88: Directions to chief executive](sections/0088-directions-to-chief-executive.md)
-- [Section 89: Chief executive to publish certain information](sections/0089-chief-executive-to-publish-certain-information.md)
-- [Section 90: Chief executive may prescribe form of certain documents](sections/0090-chief-executive-may-prescribe-form-of-certain-documents.md)
+- [Section 87: Functions of EPA](sections/0087-functions-of-epa.md)
+- [Section 87A: Delegation by EPA](sections/0087a-delegation-by-epa.md)
+- [Section 88: Directions to EPA](sections/0088-directions-to-epa.md)
+- [Section 89: EPA to publish certain information](sections/0089-epa-to-publish-certain-information.md)
+- [Section 90: EPA may prescribe form of certain documents](sections/0090-epa-may-prescribe-form-of-certain-documents.md)
 - [Section 91: Approval of unique emissions factors](sections/0091-approval-of-unique-emissions-factors.md)
 - [Section 92: Recognition of verifiers](sections/0092-recognition-of-verifiers.md)
 
@@ -230,7 +238,7 @@
 - [Section 95: Power to inquire](sections/0095-power-to-inquire.md)
 - [Section 96: Inquiry before District Court Judge](sections/0096-inquiry-before-district-court-judge.md)
 - [Section 97: No criminal proceedings for statements under section 95 or 96](sections/0097-no-criminal-proceedings-for-statements-under-section-95-or-96.md)
-- [Section 98: Expenses in relation to inquiries by chief executive or District Court Judge](sections/0098-expenses-in-relation-to-inquiries-by-chief-executive-or-district-court.md)
+- [Section 98: Expenses in relation to inquiries](sections/0098-expenses-in-relation-to-inquiries.md)
 - [Section 99: Obligation to maintain confidentiality](sections/0099-obligation-to-maintain-confidentiality.md)
 - [Section 100: Power of entry for investigation](sections/0100-power-of-entry-for-investigation.md)
 - [Section 101: Applications for warrants](sections/0101-applications-for-warrants.md)
@@ -243,26 +251,26 @@
 *Emissions rulings*
 
 - [Section 107: Applications for emissions rulings](sections/0107-applications-for-emissions-rulings.md)
-- [Section 108: Matters in relation to which chief executive may decline to make emissions rulings](sections/0108-matters-in-relation-to-which-chief-executive-may-decline-to-make-emiss.md)
+- [Section 108: Matters in relation to which EPA may decline to make emissions rulings](sections/0108-matters-in-relation-to-which-epa-may-decline-to-make-emissions-rulings.md)
 - [Section 109: Making of emissions rulings](sections/0109-making-of-emissions-rulings.md)
 - [Section 110: Notice of emissions rulings](sections/0110-notice-of-emissions-rulings.md)
 - [Section 111: Confirmation of basis of emissions rulings](sections/0111-confirmation-of-basis-of-emissions-rulings.md)
-- [Section 112: Notifying chief executive of changes relevant to or failure to comply with emissions rulings](sections/0112-notifying-chief-executive-of-changes-relevant-to-or-failure-to-comply.md)
+- [Section 112: Notifying EPA of changes relevant to or failure to comply with emissions rulings](sections/0112-notifying-epa-of-changes-relevant-to-or-failure-to-comply-with-emissio.md)
 - [Section 113: Correction of emissions rulings](sections/0113-correction-of-emissions-rulings.md)
 - [Section 114: Cessation of emissions rulings](sections/0114-cessation-of-emissions-rulings.md)
-- [Section 115: Appeal from decisions of chief executive](sections/0115-appeal-from-decisions-of-chief-executive.md)
+- [Section 115: Appeal from decisions of EPA](sections/0115-appeal-from-decisions-of-epa.md)
 - [Section 116: Effect of emissions rulings](sections/0116-effect-of-emissions-rulings.md)
-- [Section 117: Chief executive may publish certain aspects of emissions rulings](sections/0117-chief-executive-may-publish-certain-aspects-of-emissions-rulings.md)
+- [Section 117: EPA may publish certain aspects of emissions rulings](sections/0117-epa-may-publish-certain-aspects-of-emissions-rulings.md)
 
 *Emissions returns*
 
 - [Section 118: Submission of final emissions returns](sections/0118-submission-of-final-emissions-returns.md)
 - [Section 119: Power to extend date for emissions returns](sections/0119-power-to-extend-date-for-emissions-returns.md)
-- [Section 120: Amendment to emissions returns by chief executive](sections/0120-amendment-to-emissions-returns-by-chief-executive.md)
+- [Section 120: Amendment to emissions returns by EPA](sections/0120-amendment-to-emissions-returns-by-epa.md)
 - [Section 121: Assessment if default made in submitting emissions return](sections/0121-assessment-if-default-made-in-submitting-emissions-return.md)
 - [Section 122: Amendment or assessment presumed to be correct](sections/0122-amendment-or-assessment-presumed-to-be-correct.md)
 - [Section 123: Effect of amendment or assessment](sections/0123-effect-of-amendment-or-assessment.md)
-- [Section 124: Reimbursement of units by chief executive](sections/0124-reimbursement-of-units-by-chief-executive.md)
+- [Section 124: Reimbursement of units by EPA](sections/0124-reimbursement-of-units-by-epa.md)
 - [Section 125: Repayment of units by persons in case of error](sections/0125-repayment-of-units-by-persons-in-case-of-error.md)
 - [Section 126: Obligation to surrender or repay units not suspended by review or appeal](sections/0126-obligation-to-surrender-or-repay-units-not-suspended-by-review-or-appe.md)
 - [Section 127: Time bar for amendment of emissions returns](sections/0127-time-bar-for-amendment-of-emissions-returns.md)
@@ -282,6 +290,7 @@
 - [Section 136: Additional penalty for knowing failure to comply](sections/0136-additional-penalty-for-knowing-failure-to-comply.md)
 - [Section 137: Interest for late payment](sections/0137-interest-for-late-payment.md)
 - [Section 138: Obligation to pay penalty not suspended by appeal](sections/0138-obligation-to-pay-penalty-not-suspended-by-appeal.md)
+- [Section 138A: Penalties to be paid into Crown account](sections/0138a-penalties-to-be-paid-into-crown-account.md)
 - [Section 139: Liability of body corporate](sections/0139-liability-of-body-corporate.md)
 - [Section 140: Liability of directors and managers of companies](sections/0140-liability-of-directors-and-managers-of-companies.md)
 - [Section 141: Liability of companies and persons for actions of director, agent, or employee](sections/0141-liability-of-companies-and-persons-for-actions-of-director-agent-or-em.md)
@@ -300,8 +309,8 @@
 
 > Subpart 6: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
-- [Section 147: Giving of notices by chief executive](sections/0147-giving-of-notices-by-chief-executive.md)
-- [Section 148: Giving of notices to chief executive](sections/0148-giving-of-notices-to-chief-executive.md)
+- [Section 147: Giving of notices by EPA](sections/0147-giving-of-notices-by-epa.md)
+- [Section 148: Giving of notices to EPA](sections/0148-giving-of-notices-to-epa.md)
 - [Section 149: Sharing information](sections/0149-sharing-information.md)
 - [Section 150: Formation of consolidated group](sections/0150-formation-of-consolidated-group.md)
 - [Section 151: Changes to consolidated groups](sections/0151-changes-to-consolidated-groups.md)
@@ -402,7 +411,7 @@
 > Subpart 2: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 - [Section 198: Registration as participant by purchasers of jet fuel](sections/0198-registration-as-participant-by-purchasers-of-jet-fuel.md)
-- [Section 199: Historical information sufficient to satisfy chief executive](sections/0199-historical-information-sufficient-to-satisfy-chief-executive.md)
+- [Section 199: Historical information sufficient to satisfy EPA](sections/0199-historical-information-sufficient-to-satisfy-epa.md)
 - [Section 200: Effect of purchasing less than the threshold level of obligation jet fuel](sections/0200-effect-of-purchasing-less-than-the-threshold-level-of-obligation-jet-f.md)
 - [Section 201: Effect of registration by purchasers of jet fuel](sections/0201-effect-of-registration-by-purchasers-of-jet-fuel.md)
 - [Section 202: Activities added to Part 2 of Schedule 3](sections/0202-activities-added-to-part-2-of-schedule-3.md)
@@ -418,7 +427,7 @@
 - [Section 207: Obligation with respect to mining coal](sections/0207-obligation-with-respect-to-mining-coal.md)
 - [Section 208: Purchase of coal or natural gas from certain related companies of Part 3 of Schedule 3 participant](sections/0208-purchase-of-coal-or-natural-gas-from-certain-related-companies-of-part.md)
 - [Section 209: Registration as participant by purchasers of coal or natural gas](sections/0209-registration-as-participant-by-purchasers-of-coal-or-natural-gas.md)
-- [Section 210: Historical information sufficient to satisfy chief executive](sections/0210-historical-information-sufficient-to-satisfy-chief-executive.md)
+- [Section 210: Historical information sufficient to satisfy EPA](sections/0210-historical-information-sufficient-to-satisfy-epa.md)
 - [Section 211: Effect of purchasing less than threshold level of coal or natural gas](sections/0211-effect-of-purchasing-less-than-threshold-level-of-coal-or-natural-gas.md)
 - [Section 212: Effect of registration by purchasers of coal or natural gas](sections/0212-effect-of-registration-by-purchasers-of-coal-or-natural-gas.md)
 

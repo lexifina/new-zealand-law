@@ -8,17 +8,17 @@
 
   - **(c)** if the closing allocation adjustment is—
 
-    - **(i)** a negative number, apply to the chief executive under section 86 for an allocation of the number of units in the closing allocation adjustment:
+    - **(i)** a negative number, apply to the EPA under section 86 for an allocation of the number of units in the closing allocation adjustment:
 
-    - **(ii)** a positive number, notify the chief executive of the person's closing allocation adjustment and repay the number of units in the closing allocation adjustment by transferring the units to a Crown holding account designated by the chief executive.
+    - **(ii)** a positive number, notify the EPA of the person's closing allocation adjustment and repay the number of units in the closing allocation adjustment by transferring the units to a Crown holding account designated by the EPA.
 
 - **(2)** For the purposes of subsection (1), a person who has received a provisional allocation for an eligible industrial activity in respect of a year and who temporarily does not carry out the activity—
 
   - **(a)** is not immediately to be treated as having ceased to carry out the activity; but
 
-  - **(b)** must, if the person does not carry out the activity for a period of 3 months in the year, notify the chief executive as soon as practicable after the expiry of that 3-month period of that fact; and
+  - **(b)** must, if the person does not carry out the activity for a period of 3 months in the year, notify the EPA as soon as practicable after the expiry of that 3-month period of that fact; and
 
-  - **(c)** must, if given notice by the chief executive (following receipt of the person’s notice under paragraph (b)) that the chief executive is satisfied that the person has ceased to carry out the activity for the year and that the person is required to comply with subsection (1), within 20 working days of the date of the chief executive’s notice, comply with subsection (1).
+  - **(c)** must, if given notice by the EPA (following receipt of the person’s notice under paragraph (b)) that the EPA is satisfied that the person has ceased to carry out the activity for the year and that the person is required to comply with subsection (1), within 20 working days of the date of the EPA's notice, comply with subsection (1).
 
 - **(3)** Subject to subsection (4), an eligible person who has complied with subsection (1) during the year in which the person ceased to carry out the eligible industrial activity—
 
@@ -49,3 +49,7 @@
 ## History
 
 - Section 84: substituted, on 8 December 2009, by section 32 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 84(1)(c)(i): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 84(1)(c)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 84(2)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 84(2)(c): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

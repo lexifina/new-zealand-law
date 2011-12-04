@@ -52,9 +52,7 @@
 
   **certified emission reduction unit** means a unit derived from a clean development mechanism project, issued by the CDM registry, and designated as a certified emission reduction unit by the CDM registry
 
-  **chief executive**, in relation to a Part or subpart, means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of the Part or subpart
-
-  **chief executive responsible for the administration of this Act** means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of this Act
+  **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of this Act
 
   **clean development mechanism project** means a project undertaken under Article 12 of the Protocol for the benefit of a Party not listed in Annex I of the Convention
 
@@ -186,6 +184,8 @@
 
   **entity**, in relation to a group, means a reporting entity or reporting entity’s subsidiary, within the meaning of section 2(1) of the Financial Reporting Act 1993
 
+  **Environmental Protection Authority** or **EPA** means the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011
+
   **executive board** means the board established under Article 12(4) of the Protocol
 
   **exempt land**—
@@ -260,7 +260,7 @@
 
   **international transaction log** means an international log established and maintained by the Secretariat to confirm the validity of transactions, including the issue and transfer of Kyoto units between registries and between accounts in the Registry
 
-  **inventory agency** means the chief executive of the department that is, with the authority of the Prime Minister, responsible for the administration of Part 3
+  **inventory agency** means the chief executive
 
   **joint implementation project** means a project aimed at reducing the human-induced emissions of greenhouse gases by sources or enhancing the human-induced removals by sink activities of a Party listed in Annex I of the Convention that is undertaken under Article 6 of the Protocol
 
@@ -310,9 +310,7 @@
 
   **mining** has the same meaning as in section 2(1) of the Crown Minerals Act 1991
 
-  **Minister**, in relation to a Part of this Act, means the Minister who is, under the authority of any warrant or under the authority of the Prime Minister, responsible for the administration of the Part
-
-  **Minister responsible for the administration of this Act** means the Minister who is, under the authority of any warrant or under the authority of the Prime Minister, responsible for the administration of this Act
+  **Minister** means the Minister who is, under the authority of any warrant or under the authority of the Prime Minister, responsible for the administration of this Act
 
   **natural gas** means—
 
@@ -425,6 +423,8 @@
     - **(ii)** includes a lease registered under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002:
 
   - **(b)** in relation to a lease in respect of land that is not registered under the Land Transfer Act 1952, means a lease registered under the Deeds Registration Act 1908
+
+  **Registrar** means the person appointed under section 11
 
   **Registry** means the Registry established in New Zealand for the purpose set out in section 10
 
@@ -590,9 +590,8 @@
 - Section 4(1) *carry-over*: amended, on 26 September 2008, by section 6(6)(b) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *carry-over*: amended, on 1 August 2003, by section 5(1)(a) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *certified emission reduction unit*: amended, on 26 September 2008, by section 6(7) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *chief executive*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *chief executive*: amended, on 8 December 2009, by section 8(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Section 4(1) *chief executive responsible for the administration of this Act*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *chief executive*: substituted, on 5 December 2011, by section 4(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 4(1) *chief executive responsible for the administration of this Act*: repealed, on 5 December 2011, by section 4(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *clean development mechanism project*: amended, on 1 August 2003, by section 5(1)(b) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *clear*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *coal*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -622,6 +621,7 @@
 - Section 4(1) *emissions*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *emissions return*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *entity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Environmental Protection Authority* or *EPA*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *executive board*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *exempt land*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *exotic forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -646,7 +646,7 @@
 - Section 4(1) *indigenous forest species*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *initial assigned amount*: amended, on 26 September 2008, by section 6(13) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *international transaction log*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *inventory agency*: substituted, on 26 September 2008, by section 6(14) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *inventory agency*: substituted, on 5 December 2011, by section 4(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *Kyoto units*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *landowner*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1): *local authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
@@ -657,8 +657,8 @@
 - Section 4(1) *member*: inserted, on 8 December 2009, by section 8(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 4(1) *merchantable timber*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *mining*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *Minister*: substituted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section 4(1) *Minister responsible for the administration of this Act*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Minister*: substituted, on 5 December 2011, by section 4(4) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 4(1) *Minister responsible for the administration of this Act*: repealed, on 5 December 2011, by section 4(4) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *Minister responsible for the inventory agency*: repealed, on 26 September 2008, by section 6(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *Minister responsible for the Registry*: repealed, on 26 September 2008, by section 6(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *natural gas*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -682,6 +682,7 @@
 - Section 4(1) *recycle*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *registered forestry right*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *registered lease*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 4(1) *Registrar*: inserted, on 5 December 2011, by section 4(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 4(1) *relevant commitment period*: inserted, on 1 August 2003, by section 5(2) of the Climate Change Response Amendment Act 2006 (2006 No 59).
 - Section 4(1) *relevant commitment period* paragraph (b): amended, on 26 September 2008, by section 6(17) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 4(1) *removal activity*: inserted, on 26 September 2008, by section 6(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

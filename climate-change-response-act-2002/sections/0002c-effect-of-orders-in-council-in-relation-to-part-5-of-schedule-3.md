@@ -32,8 +32,9 @@
 
   - **(a)** section 54(4) applies, with any necessary modifications, to any person who has ceased, by operation of the provision, to be a participant in respect of that activity; and
 
-  - **(b)** the person is not required to comply with section 59, but the chief executive may, for the purposes of section 59(2), determine that the person has ceased to carry out the activity.
+  - **(b)** the person is not required to comply with section 59, but the EPA may, for the purposes of section 59(2), determine that the person has ceased to carry out the activity.
 
 ## History
 
 - Section 2C: inserted, on 8 December 2009, by section 5 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 2C(5)(b): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

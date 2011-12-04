@@ -4,13 +4,13 @@
 
   - **(a)** prescribing the data or other information that must be collected under section 62(a) in respect of an activity, and, if relevant, the mechanism or method by which the data or information must be collected; and
 
-  - **(ab)** authorising, in respect of an activity listed in Part 1 of Schedule 3 or Part 1 of Schedule 4, the chief executive to specify the location where, and the device by which, the data or other information prescribed in accordance with paragraph (a) must be collected; and
+  - **(ab)** authorising, in respect of an activity listed in Part 1 of Schedule 3 or Part 1 of Schedule 4, the EPA to specify the location where, and the device by which, the data or other information prescribed in accordance with paragraph (a) must be collected; and
 
   - **(b)** prescribing a methodology or methodologies for calculating emissions or removals from an activity for the purposes of section 62(b); and
 
-  - **(c)** prescribing the data or other information, or the calculations of emissions or removals, that must be verified by a person or organisation recognised by the chief executive under section 92; and
+  - **(c)** prescribing the data or other information, or the calculations of emissions or removals, that must be verified by a person or organisation recognised by the EPA under section 92; and
 
-  - **(d)** authorising the chief executive to issue guidelines or standards by notice in the *Gazette* in relation to the data or information prescribed under paragraph (a), and providing that compliance with the guidelines or standards is to be treated as compliance with the relevant requirements in the regulations; and
+  - **(d)** authorising the EPA to issue guidelines or standards by notice in the *Gazette* in relation to the data or information prescribed under paragraph (a), and providing that compliance with the guidelines or standards is to be treated as compliance with the relevant requirements in the regulations; and
 
   - **(e)** prescribing, for the purposes of section 92,—
 
@@ -26,11 +26,11 @@
 
     - **(iv)** the period for which a person or organisation may be recognised, and the process for the renewal of recognition; and
 
-    - **(v)** conditions of recognition, which may include (but are not limited to) ongoing competency and professional standard requirements, membership of a professional body, and the provision of reports to the chief executive; and
+    - **(v)** conditions of recognition, which may include (but are not limited to) ongoing competency and professional standard requirements, membership of a professional body, and the provision of reports to the EPA; and
 
     - **(vi)** the procedure for, and circumstances in which, recognition may be suspended or revoked; and
 
-    - **(vii)** fees for recognition of a person or organisation, which may vary depending on the class of persons or organisations, or the type of verification in respect of which recognition is sought.
+    - **(vii)** fees to enable the recovery of the direct and indirect costs of the EPA in recognising a person or organisation, which may vary depending on the class of persons or organisations, or the type of verification in respect of which recognition is sought.
 
 - **(2)** A regulation made under subsection (1) may apply—
 
@@ -50,7 +50,7 @@
 
     - **(ii)** are associated with a product or other thing that is the subject of the activity; and
 
-  - **(b)** may require the use of a computer programme available via the Internet site of the department of the chief executive; and
+  - **(b)** may require the use of a computer programme available via the Internet site of the EPA; and
 
   - **(c)** must not cover any emissions in respect of which another person is required to surrender units or any removals of greenhouse gases in respect of which another person is entitled to a transfer of New Zealand units under this Act.
 
@@ -62,3 +62,9 @@
 
 - Section 163: added, on 26 September 2008, by section 50 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 163(1)(ab): inserted, on 8 December 2009, by section 57 of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 163(1)(ab): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 163(1)(c): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 163(1)(d): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 163(1)(e)(v): amended, on 5 December 2011, by section 18(1) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 163(1)(e)(vii): amended, on 5 December 2011, by section 18(2) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 163(4)(b): amended, on 5 December 2011, by section 18(3) of the Climate Change Response Amendment Act 2011 (2011 No 15).

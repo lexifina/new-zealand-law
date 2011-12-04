@@ -20,7 +20,7 @@
 
 - **(4)** A person who was a participant under subsection (1) continues to be a participant for the purposes of this Act in respect of any obligations (including, but not limited to, the obligation to retain records in accordance with section 67), or entitlements under section 64, arising in respect of an activity listed in Schedule 3 or 4 that the person carried out while a participant.
 
-- **(5)** The chief executive must ensure that the registers, or the information contained in the registers, kept for the purposes of section 56 or 57 are open for public inspection, without fee, on the Internet site of the department of the chief executive, and in any other form that the chief executive considers appropriate.
+- **(5)** The EPA must ensure that the registers, or the information contained in the registers, kept for the purposes of section 56 or 57 are open for public inspection, without fee, on the EPA's Internet site and in any other form the EPA considers appropriate.
 
 ## History
 
@@ -29,3 +29,4 @@
 - Section 54(1)(b)(ii): amended, on 8 December 2009, by section 22(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 54(2): amended, on 8 December 2009, by section 22(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 54(4): amended, on 8 December 2009, by section 22(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 54(5): substituted, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

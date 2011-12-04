@@ -20,7 +20,7 @@
 
 - **(3)** To avoid doubt, interest accrues under subsection (2) even if the amount of the excess emissions penalty in a penalty notice has been paid in full if the associated requirement to surrender or repay units or to transfer units to a Crown holding account under section 136 (or to pay any associated debt under section 159) has not been met in full.
 
-- **(4)** Despite anything in this section, the chief executive may remit any amount of interest that has accrued under this section, if the chief executive is satisfied that—
+- **(4)** Despite anything in this section, the EPA may remit any amount of interest that has accrued under this section, if the EPA is satisfied that—
 
   - **(a)** the failure of the person to comply with the requirement to surrender or repay units or to transfer units to a Crown holding account under section 136 and pay the penalty in full arises as a result of an event or a circumstance beyond the control of that person; and
 
@@ -28,17 +28,17 @@
 
   - **(c)** the person corrected the failure to comply as soon as practicable.
 
-- **(5)** Without limiting the chief executive’s discretion under subsection (4), an event or circumstance may include—
+- **(5)** Without limiting the EPA’s discretion under subsection (4), an event or circumstance may include—
 
   - **(a)** an accident or a disaster; or
 
   - **(b)** illness or emotional or mental distress.
 
-- **(6)** Despite anything in this section, the chief executive may remit part of an amount of interest that has accrued under this section if the chief executive is satisfied that it would be manifestly unfair or unjust to impose the full amount.
+- **(6)** Despite anything in this section, the EPA may remit part of an amount of interest that has accrued under this section if the EPA is satisfied that it would be manifestly unfair or unjust to impose the full amount.
 
 - **(7)** For the purposes of this section, an **event or circumstance** does not include—
 
-  - **(a)** an act or omission of an agent of a person, unless the chief executive is satisfied that the act or omission was caused by an event or circumstance beyond the control of the agent—
+  - **(a)** an act or omission of an agent of a person, unless the EPA is satisfied that the act or omission was caused by an event or circumstance beyond the control of the agent—
 
     - **(i)** that could not have been anticipated; and
 
@@ -52,4 +52,8 @@
 - Section 137(1): substituted, on 8 December 2009, by section 46(1) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 137(2)(b): substituted, on 8 December 2009, by section 46(2) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 137(3): substituted, on 8 December 2009, by section 46(3) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 137(4): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 137(4)(a): substituted, on 8 December 2009, by section 46(4) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 137(5): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 137(6): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 137(7)(a): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).

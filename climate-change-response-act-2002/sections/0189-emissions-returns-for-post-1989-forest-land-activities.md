@@ -120,7 +120,7 @@
 
   - **(c)** liable to surrender more units for emissions from the carbon accounting area in respect of the return submitted under subsection (4) than the net number of units already surrendered in respect of returns under subsection (3), the person is liable to surrender the number of units that is the difference between the net number surrendered and the number assessed as being required to be surrendered under the return under subsection (4); or
 
-  - **(d)** liable to surrender fewer units for emissions from the carbon accounting area in respect of the return submitted under subsection (4) than the net number of units already surrendered in respect of returns under subsection (3), the chief executive must arrange for reimbursement to the person, in accordance with section 124, of the number of units that is the difference between the net number surrendered and the number assessed as being required to be surrendered under the return under subsection (4).
+  - **(d)** liable to surrender fewer units for emissions from the carbon accounting area in respect of the return submitted under subsection (4) than the net number of units already surrendered in respect of returns under subsection (3), the EPA must arrange for reimbursement to the person, in accordance with section 124, of the number of units that is the difference between the net number surrendered and the number assessed as being required to be surrendered under the return under subsection (4).
 
 - **(7A)** Subsections (6) and (7) apply to a return submitted under subsection (4A) as if it were a return submitted under subsection (4).
 
@@ -136,7 +136,7 @@
 
     - **(i)** surrender units, surrender those units within 20 working days of submitting the emissions return; or
 
-    - **(ii)** repay units, repay those units, by transferring the number of units required to be transferred, within 60 working days of submitting the emissions return, to a Crown holding account designated by the chief executive, and the provisions of sections 134 and 135 apply, with any necessary modifications, as if—
+    - **(ii)** repay units, repay those units, by transferring the number of units required to be transferred, within 60 working days of submitting the emissions return, to a Crown holding account designated by the EPA, and the provisions of sections 134 and 135 apply, with any necessary modifications, as if—
 
       - **(A)** the units the person is required to repay were units transferred to the person in error; and
 
@@ -173,4 +173,6 @@
 - Section 189(5): substituted, on 8 December 2009, by section 65(6) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(6)(b)(ii): amended, on 8 December 2009, by section 65(7) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(6)(b)(ii): amended, on 8 December 2009, by section 65(8) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 189(7)(d): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 189(7A): inserted, on 8 December 2009, by section 65(9) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 189(8)(d)(ii): amended, on 5 December 2011, by section 19 of the Climate Change Response Amendment Act 2011 (2011 No 15).
