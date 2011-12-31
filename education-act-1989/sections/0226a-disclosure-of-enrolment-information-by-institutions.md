@@ -70,7 +70,7 @@
 - Section 226A(1) *allowance*: amended, on 17 May 2006, by section 44 of the Education Amendment Act 2006 (2006 No 19).
 - Section 226A(1) *benefit*: amended, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 226A(1) *student loan* and *student loan scheme*: added, on 1 November 1999, by section 2(1) of the Education Amendment Act 1999 (1999 No 107).
-- Section 226A(2)﻿(a): amended, on 1  November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(2)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(2)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(c) of the Education Amendment Act 1999 (1999 No 107).

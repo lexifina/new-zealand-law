@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Education (Freedom of Association) Amendment Act 2011
+
 Education Amendment Act 2011
 
 Education Amendment Act (No 3) 2010
@@ -151,6 +153,6 @@ Education Amendment Act 1990
 
 Education Amendment Act 1989
 
-Education Act 1989 (1989 No 80): sections 9(8), 162(1)﻿(b)
+Education Act 1989 (1989 No 80): section 9(8)
 
 Public Finance Act 1989 (1989 No 44): section 65R(3)

@@ -12,11 +12,7 @@
 
   - **(d)** at least 1, but not more than 3, permanent members of the general staff of the institution elected by the permanent members of that staff:
 
-  - **(e)** at least 1, but not more than 3, persons who must be appointed,—
-
-    - **(i)** in the case of an institution at which membership of a students association is compulsory, in accordance with the constitution or rules of the association; or
-
-    - **(ii)** in any other case, following an election (conducted in accordance with statutes made by the council) by the students at the institution:
+  - **(e)** at least 1, but not more than 3, persons who must be appointed following an election (conducted in accordance with statutes made by the council) by the students at the institution:
 
   - **(ea)**
 
@@ -93,7 +89,7 @@
 ## History
 
 - Section 171: added, on 23 July 1990, by section 37 of the Education Amendment Act 1990 (1990 No 60).
-- Section 171(2)﻿(e): substituted, on 8 July 2000, by section 24(1) of the Education Amendment Act 2000 (2000 No 21).
+- Section 171(2)﻿(e): replaced, on 1 January 2012, by section 5 of the Education (Freedom of Association) Amendment Act 2011 (2011 No 80).
 - Section 171(2)﻿(ea): repealed, on 8 July 2000, by section 24(1) of the Education Amendment Act 2000 (2000 No 21).
 - Section 171(6)﻿(a): repealed, on 25 October 2001, by section 44(1) of the Education Standards Act 2001 (2001 No 88).
 - Section 171(6)﻿(b): substituted, on 10 September 2008, by section 4(4) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).

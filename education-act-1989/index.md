@@ -939,10 +939,11 @@
 
 > Heading: repealed, on 20 May 2010, pursuant to section 50 of the Education Amendment Act 2010 (2010 No 25).
 
-- [Section 229A: Institutions at which membership of students association is compulsory](sections/0229a-institutions-at-which-membership-of-students-association-is-compulsory.md)
-- [Section 229B: Initiating change relating to compulsory membership of students association](sections/0229b-initiating-change-relating-to-compulsory-membership-of-students-associ.md)
-- [Section 229C: Council to conduct vote on issue of compulsory membership of students association](sections/0229c-council-to-conduct-vote-on-issue-of-compulsory-membership-of-students.md)
-- [Section 229D: Sections 229A to 229C apply to private training establishments](sections/0229d-sections-229a-to-229c-apply-to-private-training-establishments.md)
+- [Section 229A: Membership of students association voluntary](sections/0229a-membership-of-students-association-voluntary.md)
+- [Section 229B: Undue influence](sections/0229b-undue-influence.md)
+- [Section 229C: Complaints](sections/0229c-complaints.md)
+- [Section 229CA: Students association membership fees](sections/0229ca-students-association-membership-fees.md)
+- [Section 229D: Sections 229A to 229CA apply to private training establishments](sections/0229d-sections-229a-to-229ca-apply-to-private-training-establishments.md)
 - [Section 229E: Councils to conduct referenda](sections/0229e-councils-to-conduct-referenda.md) *(repealed)*
 - [Section 229F: Voting slip](sections/0229f-voting-slip.md) *(repealed)*
 - [Section 229G: Disclosure, refund, and fixing of compulsory fees](sections/0229g-disclosure-refund-and-fixing-of-compulsory-fees.md) *(repealed)*
