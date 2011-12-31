@@ -85,4 +85,4 @@
 
 - [Clause 41: General savings provision](0041-general-savings-provision.md)
 - [Clause 42: Matters continued by this Act have effect until replaced or revoked](0042-matters-continued-by-this-act-have-effect-until-replaced-or-revoked.md)
-- [Clause 43: Transitional regulations](0043-transitional-regulations.md)
+- [Clause 43: Transitional regulations](0043-transitional-regulations.md) *(repealed)*
