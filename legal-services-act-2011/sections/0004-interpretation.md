@@ -48,7 +48,7 @@
 
   - **(a)** proceedings on an application made under any of section 54, 68, or 121 of the Sentencing Act 2002:
 
-  - **(b)** proceedings before a District Court Judge under section 88 of the Summary Proceedings Act 1957:
+  - **(b)** proceedings before a District Court Judge under sections 88 to 88AG of the Summary Proceedings Act 1957:
 
   - **(c)** proceedings for contempt under section 84O of the District Courts Act 1947:
 
@@ -169,3 +169,7 @@
 - **(4)** In this Act, a reference to an application by a person or a grant to a person includes a reference to an application made by one person on behalf of another, or a grant made in respect of a person other than the person to whom the grant is made.
 
 - **(5)** In this Act, and in any regulations made under it, references to such things as fees, charges, disbursements, grants, and rates are references to those things exclusive of GST.
+
+## History
+
+- Section 4(1) *criminal proceedings* paragraph (b): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
