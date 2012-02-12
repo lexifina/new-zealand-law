@@ -105,10 +105,10 @@
 
 *Enforcement of fines*
 
-- [Section 43: Enforcement of fines imposed in High Court](sections/0043-enforcement-of-fines-imposed-in-high-court.md)
-- [Section 44: Enforcement of fines imposed in District Court](sections/0044-enforcement-of-fines-imposed-in-district-court.md)
+- [Section 43: Enforcement of fines](sections/0043-enforcement-of-fines.md)
+- [Section 44: Enforcement of fines imposed in District Court](sections/0044-enforcement-of-fines-imposed-in-district-court.md) *(repealed)*
 - [Section 45: Fine imposed in District Court may be enforced in High Court](sections/0045-fine-imposed-in-district-court-may-be-enforced-in-high-court.md)
-- [Section 46: Garnishee proceedings](sections/0046-garnishee-proceedings.md)
+- [Section 46: Garnishee proceedings](sections/0046-garnishee-proceedings.md) *(repealed)*
 
 *Parole*
 
