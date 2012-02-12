@@ -4,9 +4,9 @@ The following section is inserted after section 167:
 
 ## 167A: Financing change statement consequential on sale effected by court under certain enactments
 
-- **(1)** This section applies to any personal property (the *personal property*) that—
+- **(1)** This section applies to any personal property (the **personal property**) that—
 
-  - **(a)** falls within the collateral description included in a registered financing statement (the *applicable financing statement*); and
+  - **(a)** falls within the collateral description included in a registered financing statement (the **applicable financing statement**); and
 
   - **(b)** has been sold or disposed of under—
 
