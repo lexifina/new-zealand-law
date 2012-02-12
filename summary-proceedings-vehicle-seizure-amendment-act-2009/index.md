@@ -13,4 +13,4 @@
 - [Section 7: Sections 94A and 94B repealed](sections/0007-sections-94a-and-94b-repealed.md)
 - [Section 8: New heading and sections 100A to 100Y inserted](sections/0008-new-heading-and-sections-100a-to-100y-inserted.md)
 - [Section 9: Transitional provisions relating to Transport (Vehicle and Driver Registration and Licensing) Act 1986](sections/0009-transitional-provisions-relating-to-transport-vehicle-and-driver-regis.md)
-- [Section 10: Transitional provisions relating to pre-commencement fines and warrants](sections/0010-transitional-provisions-relating-to-pre-commencement-fines-and-warrant.md)
+- [Section 10: Transitional provisions relating to pre-commencement fines and warrants](sections/0010-transitional-provisions-relating-to-pre-commencement-fines-and-warrant.md) *(repealed)*
