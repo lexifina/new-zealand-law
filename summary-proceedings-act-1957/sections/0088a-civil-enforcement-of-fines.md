@@ -1,0 +1,17 @@
+# Section 88A: Civil enforcement of fines
+
+- **(1)** If, under section 88AE(1)(g), a District Court Judge gives a direction in relation to 1 or more fines, the District Court is deemed to have made, in its civil jurisdiction, an order that the defendant pay the Registrar the total amount of that fine or those fines.
+
+- **(2)** The order deemed to have been made under subsection (1) may be enforced as if that order were a final order for the payment of money and as if the Registrar were the relevant judgment creditor.
+
+- **(3)** The Registrar may take steps, under section 66 of the District Courts Act 1947, to have the order deemed to have been made under subsection (1) removed into the High Court.
+
+- **(4)** Action to enforce the order deemed to have been made under subsection (1) must be taken—
+
+  - **(a)** under the District Courts Act 1947 and the District Courts Rules 2009 unless that order is removed into the High Court; or
+
+  - **(b)** under the High Court Rules if that order is removed into the High Court.
+
+## History
+
+- Section 88A: replaced, on 13 February 2012, by section 27 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

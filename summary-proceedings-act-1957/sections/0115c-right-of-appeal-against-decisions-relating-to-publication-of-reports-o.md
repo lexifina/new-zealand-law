@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 115C was inserted by section 2(1) Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 115C: inserted, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 191).

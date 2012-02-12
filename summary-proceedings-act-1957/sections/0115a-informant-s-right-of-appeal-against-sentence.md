@@ -23,9 +23,8 @@
 
 ## History
 
-- Section 115A was inserted by section 5(1) Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 115A: inserted, by section 5(1) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 - Section 115A(1A): inserted, on 26 June 2008, by section 10 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Subsection (2) proviso was inserted by section 13 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (2A) was inserted, as from 18 October 2002, by section 32 Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word Superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 115A(2) proviso: inserted, by section 13 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 115A(2A): inserted, on 18 October 2002, by section 32 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 115A(3): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

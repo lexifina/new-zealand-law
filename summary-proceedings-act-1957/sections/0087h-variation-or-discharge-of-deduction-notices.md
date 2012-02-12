@@ -6,8 +6,9 @@
 
 - **(3)** If the Court is satisfied that an error has been made and that the notice ought to be varied or discharged, the Court may vary or discharge the notice, and make any other orders that it considers just in the circumstances.
 
-- **(4)** The variation or discharge takes effect when notice of it is served on the bank or defendant (as the case may be) in accordance with section 87J.
+- **(4)** The variation or discharge takes effect when notice of it is served on the bank or defendant (as the case may be).
 
 ## History
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by section 23 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87H: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87H(4): amended, on 13 February 2012, by section 11 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

@@ -10,7 +10,6 @@ A Court presided over by 1 or more Community Magistrates has, in exercising any 
 
 ## History
 
-- Sections 9A to 9G were inserted, as from 30 June 1998, by section 3(1) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Sections 9D and 9E were substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
-- The heading to section 9E was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by inserting the expression , Sentencing Act 2002, after the expression Criminal Justice Act 1985. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Paragraph (c) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by inserting the expression , the Sentencing Act 2002, after the expression Criminal Justice Act 1985. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 9E: substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 9E heading: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 9E(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

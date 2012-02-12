@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 122 was repealed, as from 17 December 1985, by section 3 Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).
+- Section 122: repealed, on 17 December 1985, by section 3 of the Summary Proceedings Amendment Act (No 5) 1985 (1985 No 191).

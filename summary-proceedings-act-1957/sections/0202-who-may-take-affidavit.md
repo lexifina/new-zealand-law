@@ -4,4 +4,4 @@ An affidavit required for the purposes of this Act may be sworn or affirmed befo
 
 ## History
 
-- Section 202 was amended, as from 30 June 1998, by section 51 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
+- Section 202: amended, on 30 June 1998, by section 51 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

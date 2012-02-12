@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 114B was inserted, as from 30 June 1998, by section 25 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 114B: inserted, on 30 June 1998, by section 25 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

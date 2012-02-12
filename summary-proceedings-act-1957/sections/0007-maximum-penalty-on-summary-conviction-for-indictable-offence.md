@@ -22,5 +22,4 @@
 
 ## History
 
-- The original section 7 was amended by section 2(1) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words not exceeding $1,000 for the words not exceeding $400. These words were further substituted, as from 1 May 1981, by the words not exceeding $4,000 by section 5(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Section 7 was substituted, as from 2 September 1996, by section 2 Summary Proceedings Amendment Act (No 2) 1996 (1996 No 146).
+- Section 7: substituted, on 2 September 1996, by section 2 of the Summary Proceedings Amendment Act (No 2) 1996 (1996 No 146).

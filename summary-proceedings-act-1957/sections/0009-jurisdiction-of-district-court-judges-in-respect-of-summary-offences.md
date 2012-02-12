@@ -6,5 +6,4 @@
 
 ## History
 
-- Subsection (3)(b) of the original section 9 was substituted, as from 1 November 1987, by section 3 Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 9 was substituted, and sections 9A to 9G were inserted, as from 30 June 1998, by section 3(1) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9: substituted, on 30 June 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

@@ -22,6 +22,6 @@
 
 ## History
 
-- Section 46A was inserted, as from 1 November 1998, by section 7 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (1)(a)(ii) was amended, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38) by substituting the words section 28 of the Bail Act 2000 for the expression section 46(2). *See* section 75 of that Act as to the savings provisions.
-- Subsection (1)(a)(iii) was amended, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38) by substituting the expression 46(2) for the expression 46(3). *See* section 75 of that Act as to the savings provisions.
+- Section 46A: inserted, on 1 November 1998, by section 7 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 46A(1)(a)(ii): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 46A(1)(a)(iii): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).

@@ -10,5 +10,5 @@
 
 ## History
 
-- Sections 9A to 9G were inserted, as from 30 June 1998, by section 3(1) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Subsection (2A) was inserted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 9F: inserted, on 30 June 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9F(2A): inserted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

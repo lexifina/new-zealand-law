@@ -1,21 +1,29 @@
 # Section 81: Time to pay or payment by instalments
 
-- **(1)** Where a fine is payable, the Court may make an order doing either or both of the following:
+- **(1)** If a fine is payable, the Court may—
 
-  - **(a)** allowing a greater time than 28 days for payment:
+  - **(a)** make an order doing either or both of the following:
 
-  - **(b)** allowing payment to be made by instalments.
+    - **(i)** allowing a greater time than 28 days for payment:
 
-- **(1A)** Where a levy is payable under section 105B of the Sentencing Act 2002, an order made under subsection (1)—
+    - **(ii)** allowing payment to be made by instalments; or
 
-  - **(a)** must require payment of the levy; and
+  - **(b)** direct the Registrar to determine whether to enter into an arrangement with the defendant allowing greater time to pay or to pay by instalments, or both, under section 86.
 
-  - **(b)** must not result in amounts owed by an offender being paid in a different order of priority to that set out in section 105C of the Sentencing Act 2002.
+- **(2)** If an amount of reparation or an offender levy (whenever imposed) is payable, an order made under subsection (1)(a) or an arrangement entered into under section 86—
 
-- **(2)** Where a fine may be paid by instalments and default is made in the payment of any instalment, proceedings may be taken as if default had been made in the payment of all instalments then remaining unpaid.
+  - **(a)** must include payment of—
+
+    - **(i)** the reparation:
+
+    - **(ii)** the levy; and
+
+  - **(b)** must not result in amounts owed by a defendant being paid in a different order of priority to that set out in section 86E.
+
+- **(3)** The Court may take into account information received from any source about the defendant's financial capacity before making an order under subsection (1)(a).
+
+- **(4)** If the Court makes an order under subsection (1)(a) and the Court is subsequently satisfied either that the defendant provided false or misleading information about the defendant's financial capacity before the order was made or that the defendant's financial capacity has changed significantly since the order was made, the Court may, after giving the defendant the opportunity to be heard, vary, suspend, or cancel the order.
 
 ## History
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by section 14 Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Section 81(1A): inserted, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 81: replaced, on 13 February 2012, by section 13 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

@@ -11,4 +11,4 @@
 
 ## History
 
-- Subsection (2)(a) was amended, as from 1 April 1996, by section 2(2) Summary Proceedings Amendment Act 1995 (1995 No 64) by substituting the words found guilty for the word convicted. *See* clause 2 Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
+- Section 44(2)(a): amended, on 1 April 1996, by section 2(2) of the Summary Proceedings Amendment Act 1995 (1995 No 64).

@@ -50,7 +50,4 @@
 
 ## History
 
-- Section 78B was inserted, as from 1 April 1985, by section 4(1) Summary Proceedings Amendment Act 1985 (1985 No 51), and was substituted, as from 1 November 1987, by section 11 Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (2) was amended, as from 1 September 1993, by section 11(1) Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting references to the Registrar in the three places where they occur.
-- Subsections (3) and (4) were substituted, as from 1 September 1993, by section 11(2) Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Section 78B was substituted, as from 9 October 2006, by section 9 Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 78B: substituted, on 9 October 2006, by section 9 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

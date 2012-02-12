@@ -11,7 +11,10 @@
 
 ## History
 
-- Subsection (1) was amended by section 2(3) Summary Proceedings Amendment Act 1985 (1985 No 191) by inserting the words Subject to subsection (1A) of this section,, and by section 13(a) Summary Proceedings Amendment Act 1976 (1976 No 169) by substituting the words 28 days after the defendant has been sentenced or otherwise dealt with or the order has been made for the words 10 days after he has been sentenced or otherwise dealt with or the order has been made or, in the case of an appeal under section 115A of this Act, within 28 days after the person convicted has been sentenced.
-- Subsection (1A) was inserted by section 2(4) Summary Proceedings Amendment Act 1985 (1985 No 191), and amended by section 12 Summary Proceedings Amendment Act 1991 (1991 No 105) by omitting the words or section 115D (as inserted, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act (No 2) 1987 (1987 No 172)).
+- Section 116(1): amended, by section 2(3) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
 - Section 116(1A): amended, on 29 June 2009, by section 40(1) of the Criminal Disclosure Act 2008 (2008 No 38).
-- Subsection (3) was amended by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43) by inserting the words and also for the words 28 days, and by section 13(b) Summary Proceedings Amendment Act 1976 (1976 No 169) by omitting the words for the words 10 days and the words and also (as inserted by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43)). Subsection (3) was amended by section 2(5) Summary Proceedings Amendment Act 1985 (1985 No 191) by inserting the words , and subsection (1A) of this section shall be read as if for the words 3 days there were substituted the words 10 days.
+- Section 116(1A): amended, by section 12 of the Summary Proceedings Amendment Act 1991 (1991 No 105).
+- Section 116(1A): inserted, by section 2(4) of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 116(3): amended, by section 2(5)of the Summary Proceedings Amendment Act 1985 (1985 No 191).
+- Section 116(3): amended, by section 13(b) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 116(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).

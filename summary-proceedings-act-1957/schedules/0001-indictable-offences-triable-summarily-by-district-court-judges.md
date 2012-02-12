@@ -143,11 +143,11 @@
 
 > Schedule 1 Part 1 section 219: item omitted, on 26 June 2008, by section 14(4)(a) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Schedule 1 Part 1 section 219, 223(a) to (c): item inserted, on 26 June 2008, by section 14(4)(a) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Schedule 1 Part 1 section 219, 223(a): item inserted, on 26 June 2008, by section 14(4)(a) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Schedule 1 Part 1 section 220, 223(a) to (c): item inserted, on 26 June 2008, by section 14(4)(a) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Schedule 1 Part 1 section 220, 223(b): item inserted, on 26 June 2008, by section 14(4)(a) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Schedule 1 Part 1 section 221, 223(a) to (c): item inserted, on 26 June 2008, by section 14(4)(a) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
+> Schedule 1 Part 1 section 221, 223(c): item inserted, on 26 June 2008, by section 14(4)(a) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
 > Schedule 1 Part 1 section 232(2): item inserted, on 26 June 2008, by section 14(4)(b) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
@@ -167,13 +167,13 @@
 
 > Schedule 1 Part 1 section 270: item omitted, on 26 June 2008, by section 14(4)(i) of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 
-> Part 1 was amended, as from 1 October 2003, by section 34 Crimes Amendment Act 2003 (2003 No 39) by substituting the heading and all the items under the heading relating to Part 10 of the Crimes Act 1961.
+> Schedule 1 Part 1: amended, on 1 October 2003, by section 34 of the Crimes Amendment Act 2003 (2003 No 39).
 
-> Part 1 was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting in the item relating to section 119 of the Crimes Act 1961 the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+> Schedule 1 Part 1: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 
-> Part 1 was amended, as from 20 May 2005, by section 10 Crimes Amendment Act 2005 (2005 No 41) by substituting the items relating to sections 130 to 142 of the Crimes Act 1961.
+> Schedule 1 Part 1: amended, on 20 May 2005, by section 10 of the Crimes Amendment Act 2005 (2005 No 41).
 
-> Part 1 was amended, as from 5 December 2006, by section 4 Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75) by inserting the items relating to ss 216H, 216I, and 216J of the Crimes Act 1961.
+> Schedule 1 Part 1: amended, on 5 December 2006, by section 4 of the Crimes (Intimate Covert Filming) Amendment Act 2006 (2006 No 75).
 
 ### Part 2: Indictable offences under other enactments
 

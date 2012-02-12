@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 69 was substituted, and section 69AA was inserted, as from 15 December 1994, by section 4(1) Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 69AA: inserted, on 15 December 1994, by section 4(1) of the Summary Proceedings Amendment Act 1994 (1994 No 161).

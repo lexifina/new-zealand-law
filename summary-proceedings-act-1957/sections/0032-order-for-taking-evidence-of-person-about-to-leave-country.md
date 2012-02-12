@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 September 1993, by section 8 Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting references to the Registrar in both places where they occur.
-- Subsection (2) was amended, as from 30 June 1998, by section 10 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
+- Section 32(1): amended, on 1 September 1993, by section 8 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 32(2): amended, on 30 June 1998, by section 10 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

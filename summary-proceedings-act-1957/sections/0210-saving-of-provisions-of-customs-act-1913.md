@@ -4,4 +4,4 @@
 
 ## History
 
-- Section 210 was repealed by section 311(1) Customs Act 1966 (1966 No 19).
+- Section 210: repealed, by section 311(1) of the Customs Act 1966 (1966 No 19).

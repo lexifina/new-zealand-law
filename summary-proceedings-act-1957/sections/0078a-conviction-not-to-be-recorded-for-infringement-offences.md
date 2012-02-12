@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 78A was inserted, as from 1 November 1981, by section 18(1) Transport Amendment Act 1980 (1980 No 96), and was substituted, as from 1 November 1987, by section 10 Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 78A: substituted, on 1 November 1987, by section 10 of the Summary Proceedings Amendment Act 1987 (1987 No 165).

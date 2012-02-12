@@ -8,5 +8,5 @@
 
 ## History
 
-- Subsection (2) was amended, as from 30 June 1998, by section 12 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
+- Section 45(2): amended, on 30 June 1998, by section 12 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 45(3): repealed, on 29 June 2009, by section 4 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

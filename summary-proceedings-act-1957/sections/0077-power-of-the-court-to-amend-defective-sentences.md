@@ -6,5 +6,5 @@
 
 ## History
 
-- Subsection (1) was amended by section 7 Summary Proceedings Amendment Act 1961 (1961 No 44) by substituting the words imposes a sentence or makes an order that is not within the jurisdiction of the Court to impose or make for the words imposes a sentence that is not within the jurisdiction of the Court to impose, and by section 71(5) of this Act by substituting the reference to the Criminal Records, etc, for a reference to the Criminal Record Book.
-- Subsection (1) was amended, as from 30 June 1998, by section 20 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or by one or more Community Magistrates.
+- Section 77(1): amended, on 30 June 1998, by section 20 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 77(1): amended, by section 7 of the Summary Proceedings Amendment Act 1961 (1961 No 44).

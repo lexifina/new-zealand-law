@@ -41,16 +41,17 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 1 November 1998, by section 10(1) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2) was substituted by section 10 Summary Proceedings Amendment Act 1973 (1973 No 117), and the words in the High Court (as amended by section 12 Judicature Amendment Act 1979) were omitted by section 8(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Subsection (2) was amended, as from 1 November 1998, by section 10(2) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91) by inserting the words or section 66A(1).
+- Section 66(1A): inserted, on 1 November 1998, by section 10(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 66(2): substituted, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words in the High Court (as amended by section 12 Judicature Amendment Act 1979) were omitted by section 8(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(2): substituted, by section 10 of the Summary Proceedings Amendment Act 1973 (1973 No 117), and the words in the High Court (as amended by section 12 Judicature Amendment Act 1979) were omitted by section 8(1) Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(2): amended, on 1 November 1998, by section 10(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
 - Section 66(5A): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(5B): inserted, on 26 June 2008, by section 8 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
 - Section 66(6): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Subsection (6) was amended by section 20(1) Summary Proceedings Amendment Act 1976 (1976 No 169) by inserting the words section 153A or.
-- Subsection (6) was amended, as from 20 May 1981, by section 8(2) Summary Proceedings Amendment Act 1980 (1980 No 84) by omitting the words to the High Court (as amended by section 12 Judicature Amendment Act 1979 (1979 No 124).
-- The proviso to subsection (6) was inserted, as from 16 October 1964, by section 5(1) Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6): amended, on 20 May 1981, by section 8(2) of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 66(6): amended, by section 20(1) of the Summary Proceedings Amendment Act 1976 (1976 No 169).
 - Section 66(6) proviso: amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- The proviso to subsection (6) was amended, as from 30 June 1998, by section 17 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or one or more Community Magistrates.
-- Subsection (6A) was inserted, as from 16 October 1964, by section 5(2) Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6) proviso: amended, on 30 June 1998, by section 17 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 66(6) proviso: inserted, on 16 October 1964, by section 5(1) of the Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 66(6A): inserted, on 16 October 1964, by section 5(2) of the Summary Proceedings Amendment Act 1964 (1964 No 22).
 - Section 66(6A): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

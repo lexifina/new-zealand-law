@@ -74,20 +74,18 @@
 
 ## History
 
-- Section 20A was substituted by section 7(1) Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (1) was amended, as from 30 June 1998, by section 6(1) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
-- Subsection (3)(c)(ii) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110), by substituting the words the Land Transport Act 1998 for the words the Transport Act 1962.
-- Subsection (3)(d) was amended by section 150(1) Criminal Justice Act 1985 (1985 No 120) by substituting the words section 19 of the Criminal Justice Act 1985 for the words section 42 of the Criminal Justice Act 1954.
-- Subsection (3)(d) was substituted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (6)(c) was amended by section 150(1) Criminal Justice Act 1985 (1985 No 120) by substituting the words section 19 of the Criminal Justice Act 1985 for the words section 42 of the Criminal Justice Act 1954.
-- Subsection (6)(c) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting the words section 106 of the Sentencing Act 2002 for the words section 19 of the Criminal Justice Act 1985. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (7) was amended by section 2 Summary Proceedings Amendment Act 1975 (1975 No 105) by substituting the words in the first set of double square brackets for the words Unless, before the date specified in the notice referred to in subsection (2) of this section, the defendant indicates in accordance with subsection (5) of this section that he wishes to deny the charge or to appear before the Court for that or any other purpose or pleads guilty in writing in accordance with section 41 of this Act.
-- Subsection (7) was amended, as from 30 June 1998, by section 6(2) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
-- Subsection (8) was substituted, as from 30 June 1998, by section 6(3) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Subsection (9) was amended, as from 1 July 1993, by section 129(1) Privacy Act 1993 (1993 No 28) by omitting the words , and the Wanganui Computer Centre Act 1976 (as inserted by section 17(2)(a) Transport Amendment Act 1980 (1980 No 96): *See* section 1(2) of the Act and SR 1981/294.
-- Subsection (10)(b) was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
-- Subsection (12) was amended by section 17(2)(b) Transport Amendment Act 1980 (1980 No 96) by inserting the words ; but does not include a minor traffic offence, which were omitted, as from 1 November 1987, by section 4 Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (12) was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
+- Section 20A: substituted, by section 7(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 20A(1): amended, on 30 June 1998, by section 6(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 20A(3)(c)(ii): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 20A(3)(d): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 20A(6)(c): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 20A(6)(c): amended, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 20A(7): amended, on 30 June 1998, by section 6(2) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 20A(7): amended, by section 2 of the Summary Proceedings Amendment Act 1975 (1975 No 105).
+- Section 20A(8): substituted, on 30 June 1998, by section 6(3) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 20A(9): amended, on 1 July 1993, by section 129(1) of the Privacy Act 1993 (1993 No 28).
+- Section 20A(10)(b): substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 20A(12): substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 20A(12)(a): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Subsection (13) was substituted, as from 1 November 1989, by section 449 Children, Young Persons, and Their Families Act 1989.
-- Subsection (14) was amended by section 71(5) of this Act by substituting the reference to the Criminal Records kept pursuant to s 71 of this Act, for a reference to the Criminal Record Book.
+- Section 20A(13): substituted, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989.
+- Section 20A(14): amended, by section 71(5) of this Act.

@@ -12,5 +12,6 @@
 
 ## History
 
-- Subsection (4) was amended by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting in two places the words or employee.
-- Subsection (5) was inserted, as from 1 November 1987, by section 8 Summary Proceedings Amendment Act 1987 (1987 No 165) and amended by section 21 Weights and Measures Amendment Act 1991 (1991 No 9) by inserting the words or employee.
+- Section 37(4): amended, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 37(5): inserted, on 1 November 1987, by section 8 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 37(5): amended, by section 21 of the Weights and Measures Amendment Act 1991 (1991 No 9).

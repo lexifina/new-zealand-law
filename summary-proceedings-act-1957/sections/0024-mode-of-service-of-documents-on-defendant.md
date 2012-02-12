@@ -26,14 +26,14 @@
 
 ## History
 
-- Subsection (1)(c) was amended by section 3(1) Summary Proceedings Amendment Act 1985 (1985 No 51) by inserting the word ; or, which was repealed, as from 1 November 1987, by section 18 Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 24(1)(c): amended, by section 3(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
 - Section 24(1)(d): substituted, on1 November 1987, by section 6 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 - Section 24(1)(d): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 24(1)(d): amended, on 1 May 2011, by section 35(4) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Subsection (1)(d) was amended, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110) by inserting the words the Land Transport Act 1998,.
-- Subsection (1) proviso was amended, as from 30 June 1998, by section 8 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
-- Subsection (1A) was inserted, as from 18 October 2002, by section 30 Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
-- Subsection (2) was amended, as from 1 January 2002, by section 69 Human Rights Amendment Act 2001 (2001 No 96) by inserting the words de facto partner of the same or different sex, after the word husband.
-- Subsection (2) was amended, as from 26 April 2005, by section 7 Relationships (Statutory References) Act 2005 (2005 No 3) by substituting the words civil union partner, de facto partner for the words de facto partner of the same or different sex.
-- Subsection (3) was substituted by section 2(2) Summary Proceedings Amendment Act 1968 (1968 No 108).
-- Subsection (3) was amended by section 3(2) Summary Proceedings Amendment Act 1985 (1985 No 51) by inserting the words or paragraph (d).
+- Section 24(1)(d): amended, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 24(1) proviso: amended, on 30 June 1998, by section 8 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 24(1A): inserted, on 18 October 2002, by section 30 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 24(2): amended, on 1 January 2002, by section 69 of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 24(2): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 24(3): substituted, by section 2(2) of the Summary Proceedings Amendment Act 1968 (1968 No 108).
+- Section 24(3): amended, by section 3(2) of the Summary Proceedings Amendment Act 1985 (1985 No 51).

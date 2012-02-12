@@ -6,6 +6,6 @@
 
 ## History
 
-- Section 77A was inserted by section 2 Summary Proceedings Amendment Act 1967 (1967 No 33).
-- Subsection (1) was amended by section 71(5) of this Act by substituting the reference to the Criminal Records kept pursuant to section 71 of this Act for a reference to the Criminal Record Book.
-- Subsection (2) was inserted, as from 18 October 2002, by section 31 Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).
+- Section 77A: inserted, by section 2 of the Summary Proceedings Amendment Act 1967 (1967 No 33).
+- Section 77A(1): amended, by section 71(5) of this Act.
+- Section 77A(2): inserted, on 18 October 2002, by section 31 of the Crown Organisations (Criminal Liability) Act 2002 (2002 No 37).

@@ -46,15 +46,13 @@
 
 ## History
 
-- The original section 137 (that part before paragraph (a)) was amended, as from 1 January 1970, by section 5(2) Summary Proceedings Amendment Act 1969 by substituting either party for the defendant.
-- Section 137 was substituted, as from 1 September 1993, by section 23 Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsection (1)(a) was substituted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 137: substituted, on 1 September 1993, by section 23 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 137(1)(a): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 137(1)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (2)(a) was substituted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 137(2)(a): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 137(2)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (3)(a) was substituted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 137(3)(a): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
 - Section 137(3)(a): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (4) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting community work for periodic detention. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (4) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting community work centre for periodic detention centre. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (5) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting controlling officer of the probation area for Manager Community Corrections of the district. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (5)(b) was substituted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
+- Section 137(4): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 137(5): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 137(5)(b): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).

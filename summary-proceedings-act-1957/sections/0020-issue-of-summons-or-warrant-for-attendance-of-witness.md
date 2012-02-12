@@ -34,15 +34,13 @@
 
 ## History
 
-- Subsection (1) was amended, as from 30 June 1998, by section 5 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
+- Section 20(1): amended, on 30 June 1998, by section 5 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 - Section 20(1A): inserted, on 29 June 2009, by section 40(1) of the Criminal Disclosure Act 2008 (2008 No 38).
-- Subsection (3) was amended, as from 20 May 1981, by section 7 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression 15 kilometres for the expression 10 miles.
-- Subsection (4) was amended, as from 1 September 1993, by section 3 Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting the words or Registrar.
-- Subsections (4A) and (4B) were inserted, as from 23 November 1973, by section 6(1) Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsections (4A) and (4B) were substituted, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act 1987 (1987 No 172).
-- Subsection (4B) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words a prisoner for the words an inmate. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (4C) and (4D) were inserted, as from 23 November 1973, by section 6(1) Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsections (4C) and (4D) were substituted, as from 1 August 1987, by section 8(2) Summary Proceedings Amendment Act 1987 (1987 No 172).
-- Subsection (4D)(d) was amended by section 2 Summary Proceedings Amendment Act 1991 (1991 No 105) by inserting the words appearance or.
-- Subsection (4D) was substituted, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
-- Subsection (5) was inserted by section 5 Summary Proceedings Amendment Act 1961 (1961 No 44), and was amended, as from 20 May 1981, by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression $300 for the expression $40.
+- Section 20(3): amended, on 20 May 1981, by section 7 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 20(4): amended, on 1 September 1993, by section 3 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 20(4A): substituted, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).
+- Section 20(4B): substituted, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).
+- Section 20(4B): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 20(4C): substituted, on 1 August 1987, by section 8(2) of the Summary Proceedings Amendment Act 1987 (1987 No 172).
+- Section 20(4D): substituted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 20(5): inserted, by section 5 of the Summary Proceedings Amendment Act 1961 (1961 No 44).

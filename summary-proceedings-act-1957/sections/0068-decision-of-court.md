@@ -10,4 +10,4 @@
 
 ## History
 
-- Subsection (4) was amended by section 71(5) of this Act by substituting the reference to the Criminal Records kept pursuant to s 71 of this Act for a reference to the Criminal Record Book.
+- Section 68(4): amended, by section 71(5) of this Act.

@@ -29,6 +29,6 @@
 
 ## History
 
-- Subsection (1) was amended, as from 30 June 1998, by section 50(a) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
-- Subsection (1A) was inserted, as from 22 February 2005, by section 23(5) Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
-- Subsection (6) was amended, as from 30 June 1998, by section 50(b) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words Community Magistrate,.
+- Section 198(1): amended, on 30 June 1998, by section 50(a) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 198(1A): inserted, on 22 February 2005, by section 23(5) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 198(6): amended, on 30 June 1998, by section 50(b) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

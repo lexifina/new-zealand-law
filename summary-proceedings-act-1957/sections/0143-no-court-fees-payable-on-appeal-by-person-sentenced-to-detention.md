@@ -4,4 +4,4 @@ Where any party to an appeal has been sentenced to detention under the convictio
 
 ## History
 
-- Section 143 was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words any party to an appeal for the words an appellant, and by substituting the word the for the word his.
+- Section 143: amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).

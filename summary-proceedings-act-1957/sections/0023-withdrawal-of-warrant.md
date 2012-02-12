@@ -10,5 +10,5 @@
 
 ## History
 
-- Subsection (1) amended, as from 30 June 1998, by section 7 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
-- Subsection (2) was inserted, as from 1 November 1998, by section 4 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 23(1): amended, on 30 June 1998, by section 7 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 23(2): inserted, on 1 November 1998, by section 4 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

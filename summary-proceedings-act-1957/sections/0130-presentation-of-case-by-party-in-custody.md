@@ -13,9 +13,9 @@
 
 ## History
 
-- Subsection (2) was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words by the informant against the sentence passed on the conviction or by the person convicted against a conviction and the sentence passed on the conviction or against the conviction only, the person convicted, for the words against a conviction and the sentence passed on the conviction or against the conviction only, the appellant, and by section 5(2) of that Act by substituting the words the person convicted is detained for the words the appellant is detained.
-- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word Superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (2) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (3) was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by inserting the words by the person convicted, and was amended, as from 1 September 1993, by section 22 Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting the words or of any appeal made under section 115D of this Act.
-- Subsection (4) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word Superintendent in both places it appeared. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsections (4) and (5) were amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 130(2): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 130(2): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 130(3): amended, on 1 September 1993, by section 22 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 130(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 130(4): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
+- Section 130(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

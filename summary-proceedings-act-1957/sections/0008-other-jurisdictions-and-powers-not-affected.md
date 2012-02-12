@@ -24,8 +24,8 @@
 
 ## History
 
-- Subsection (1)(a) was amended by section 4(1)(a) Summary Proceedings Amendment Act 1961 (1961 No 44) by substituting the words subsection (3) of section 345 of the Crimes Act 1961 for the words section 369 or subsection (2) of section 407 of the Crimes Act 1908.
-- Subsection (1)(c) was substituted, as from 1 May 1981, by section 6 Summary Proceedings Amendment Act 1980 (1980 No 84).
-- Subsection (1)(e) was amended, as from 1 April 1975, by section 110(3) Children and Young Persons Act 1974 (1974 No 72), by substituting the words Children and Young Persons Court established under section 20 of the Children and Young Persons Act 1974 for the words Children's Court under the Child Welfare Act 1925.
-- Subsection (1)(e) was substituted, as from 1 November 1989, by section 449 Children, Young Persons, and Their Families Act 1989 (1989 No 24).
-- Subsection (2) was amended by section 4(1)(b) Summary Proceedings Amendment Act 1961 (1961 No 44) by substituting the words the Crimes Act 1961, and the provisions of sections 357 to 359 for the words the Crimes Act 1908, and the provisions of sections 402 to 404.
+- Section 8(1)(a): amended, by section 4(1)(a) ofthe Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 8(1)(c): substituted, on 1 May 1981, by section 6 of the Summary Proceedings Amendment Act 1980 (1980 No 84).
+- Section 8(1)(e): amended, on 1 April 1975, by section 110(3) of the Children and Young Persons Act 1974 (1974 No 72).
+- Section 8(1)(e): substituted, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 8(2): amended, by section 4(1)(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).

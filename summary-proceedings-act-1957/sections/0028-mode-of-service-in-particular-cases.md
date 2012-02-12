@@ -12,6 +12,4 @@
 
 ## History
 
-- Subsection (5) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the words a prisoner for the words an inmate. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (5) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word prison for the words penal institution. For consistency, the word prison was editorially substituted for the word institution *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
-- Subsection (5) was amended, as from 1 June 2005, by section 206 Corrections Act 2004 (2004 No 50) by substituting the word manager for the word Superintendent. *See* clause 2 Corrections Act Commencement Order 2005 (SR 2005/52).
+- Section 28(5): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

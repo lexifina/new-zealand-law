@@ -16,6 +16,6 @@
 
 ## History
 
-- Subsection (1A) was inserted, as from 1 April 1996, by section 3 Summary Proceedings Amendment Act 1995 (1995 No 64). *See* clause 2 Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Subsection (1B) was inserted, as from 1 November 1998, by section 5 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2) was repealed by section 14(2) Costs in Criminal Cases Act 1967 (1967 No 129).
+- Section 36(1A): inserted, on 1 April 1996, by section 3 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
+- Section 36(1B): inserted, on 1 November 1998, by section 5 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 36(2): repealed, by section 14(2) of the Costs in Criminal Cases Act 1967 (1967 No 129).

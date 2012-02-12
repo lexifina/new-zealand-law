@@ -6,6 +6,6 @@
 
 ## History
 
-- Subsection (1) was amended by section 22 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression $500 for the expression $100.
-- Subsection (1) was amended, as from 30 June 1998, by section 48 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
-- Subsection (1) was amended, as from 20 May 2004, by section 7 Summary Proceedings Amendment Act 2004 (2004 No 47), by omitting the words District Court Judge or in each place they occur.
+- Section 196(1): amended, on 20 May 2004, by section 7 of the Summary Proceedings Amendment Act 2004 (2004 No 47).
+- Section 196(1): amended, on 30 June 1998, by section 48 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 196(1): amended, by section 22 of the Summary Proceedings Amendment Act 1980 (1980 No 84).

@@ -4,8 +4,9 @@ A person commits an offence and is liable on summary conviction to a fine not ex
 
 - **(a)** fails to make any deduction required by a deduction notice; or
 
-- **(b)** fails, after making a deduction, to pay the amount deducted to the Registrar within the time specified in the notice.
+- **(b)** fails, after making a deduction, to pay the amount deducted in accordance with section 208 within the time specified in the notice.
 
 ## History
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by section 23 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87G: inserted, on 1 November 1998, by section 23 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87G(b): amended, on 13 February 2012, by section 23 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

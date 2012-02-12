@@ -8,4 +8,4 @@ In any proceedings, a computer printout of the particulars of a reminder notice 
 
 ## History
 
-- Section 21A was inserted, as from 1 March 2007, by section 7 Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21A: inserted, on 1 March 2007, by section 7 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

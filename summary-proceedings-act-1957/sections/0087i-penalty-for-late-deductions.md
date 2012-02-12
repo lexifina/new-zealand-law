@@ -6,7 +6,7 @@
 
   - **(b)** pay the full amount or part of the amount required by the notice to the Registrar by the time specified in the notice,—
 
-  the bank is liable to pay to the Registrar a penalty calculated in accordance with subsection (2).
+  the bank is liable to pay in accordance with section 208 a penalty calculated in accordance with subsection (2).
 
 - **(2)** The penalty referred to in subsection (1) must be calculated as follows:
 
@@ -22,8 +22,10 @@
 
 - **(4)** If the Registrar decides to remit the whole or part of any penalty and any amount of the penalty has been paid under this section, the Registrar may refund any excess.
 
-- **(5)** Any amount payable to the Registrar under subsection (1) is a debt due to the Crown and may be recovered from the bank by the Crown in any Court of competent jurisdiction.
+- **(5)** Any amount payable under subsection (1) is a debt due to the Crown and may be recovered from the bank by the Crown in any Court of competent jurisdiction.
 
 ## History
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by section 23 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87I: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87I(1): amended, on 13 February 2012, by section 24(1) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87I(5): amended, on 13 February 2012, by section 24(2) of the Summary Proceedings Amendment Act 2011 (2011 No 32).

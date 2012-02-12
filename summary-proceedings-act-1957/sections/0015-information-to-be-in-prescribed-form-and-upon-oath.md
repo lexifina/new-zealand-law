@@ -6,4 +6,4 @@
 
 ## History
 
-- Subsection (2) was inserted, as from 15 December 1994, by section 2 Summary Proceedings Amendment Act 1994 (1994 No 161).
+- Section 15(2): inserted, on 15 December 1994, by section 2 of the Summary Proceedings Amendment Act 1994 (1994 No 161).

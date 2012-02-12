@@ -20,9 +20,7 @@
 
 ## History
 
-- The original subsection (1) was amended, as from 27 November 1970, by section 2(1) Summary Proceedings Amendment Act 1970 (1970 No 103) by inserting the words or, in the case of a summons to the defendant, or any other document which is required to be served on the defendant, in proceedings for an offence against the Transport Act 1962 or any regulations or bylaws under that Act, by any of the aforesaid persons or by a traffic officer within the meaning of that Act.
-- The original subsection (2) was amended, as from 1 April 1985, by section 3(3) Summary Proceedings Amendment Act 1985 (1985 No 51) by inserting, after the word registered, the words or ordinary.
-- Section 25 was substituted, as from 1 November 1987, by section 7 Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1)(a) was substituted, as from 1 September 1993, by section 4 Summary Proceedings Amendment Act 1993 (1993 No 47).
-- Subsection (1)(d) was substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
+- Section 25: substituted, on 1 November 1987, by section 7 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 25(1)(a): substituted, on 1 September 1993, by section 4 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 25(1)(d): substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
 - Section 25(1)(d): amended, on 10 May 2011, by section 100(3) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).

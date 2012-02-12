@@ -18,4 +18,4 @@
 
 ## History
 
-- Sections 200A to 200P were inserted, as from 31 October 2003, by section 4 Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200M: inserted, on 31 October 2003, by section 4 of the Summary Proceedings Amendment Act 2003 (2003 No 110).

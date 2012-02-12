@@ -1,6 +1,6 @@
 # Section 102B: Proceedings against Bailiffs acting under warrants
 
-- **(1)** No proceeding may be commenced against a bailiff for anything done under a warrant issued under section 88, unless—
+- **(1)** No proceeding may be commenced against a bailiff for anything done under a warrant for arrest issued under section 88(4) or a computer printout that, under section 88AA, constitutes a warrant for arrest, unless—
 
   - **(a)** a demand for inspection of the warrant and for a copy of the warrant is made or left at the office of the Court by the party intending to bring the proceeding, or by his or her solicitor or agent; and
 
@@ -14,4 +14,5 @@
 
 ## History
 
-- Sections 102A and 102B were inserted, as from 1 November 1998, by section 26 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Sections 102B: inserted, on 1 November 1998, by section 26 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 102B(1): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

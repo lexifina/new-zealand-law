@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 9 was substituted, and sections 9A to 9G were inserted, as from 30 June 1998, by section 3(1) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 9G: inserted, on 30 June 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

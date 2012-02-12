@@ -54,6 +54,7 @@
 
 *Service of documents*
 
+- [Section 23A: Service of documents: sections 24 to 29 not to apply to Part 3](sections/0023a-service-of-documents-sections-24-to-29-not-to-apply-to-part-3.md)
 - [Section 24: Mode of service of documents on defendant](sections/0024-mode-of-service-of-documents-on-defendant.md)
 - [Section 25: Who may serve documents on defendant](sections/0025-who-may-serve-documents-on-defendant.md)
 - [Section 26: Mode of service of documents on person other than defendant](sections/0026-mode-of-service-of-documents-on-person-other-than-defendant.md)
@@ -153,25 +154,46 @@
 
 ### Part 3: Enforcement of fines
 
-> The original Part 3 (sections 79 to 105) and the previous heading ENFORCEMENT OF PENALTIES, was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
+> Part 3: substituted, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
-> Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by section 14 Summary Proceedings Amendment Act 1987 (1987 No 165).
+> Part 3 header: substituted, pursuant to 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
 
-> Heading: inserted, on 1 December 2009, by section 8 of the Summary Proceedings (Vehicle Seizure) Amendment Act 2009 (2009 No 38).
+> Heading: inserted, on 13 February 2012, by section 10 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+> Heading: inserted, on 13 February 2012, by section 31 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+> Heading: inserted, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+> Heading: inserted, on 13 February 2012, by section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+
+> Heading: repealed, on 13 February 2012, pursuant to section 32 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
 
 - [Section 79: Interpretation](sections/0079-interpretation.md)
+
+*Service under this Part*
+
+- [Section 79A: Service of documents under this Part](sections/0079a-service-of-documents-under-this-part.md)
+- [Section 79B: Service provisions modified in special cases](sections/0079b-service-provisions-modified-in-special-cases.md)
+- [Section 79C: Manner of notification not requiring particular document](sections/0079c-manner-of-notification-not-requiring-particular-document.md)
+- [Section 79D: Proof of service or notification](sections/0079d-proof-of-service-or-notification.md)
 - [Section 80: Fines generally payable within 28 days](sections/0080-fines-generally-payable-within-28-days.md)
 - [Section 81: Time to pay or payment by instalments](sections/0081-time-to-pay-or-payment-by-instalments.md)
-- [Section 82: Statement of means](sections/0082-statement-of-means.md)
+- [Section 82: Financial capacity of defendant](sections/0082-financial-capacity-of-defendant.md)
 - [Section 83: Order for immediate payment of fine](sections/0083-order-for-immediate-payment-of-fine.md)
 - [Section 84: Notice of fine](sections/0084-notice-of-fine.md)
 - [Section 85: Final notice of fine](sections/0085-final-notice-of-fine.md) *(repealed)*
-- [Section 86: Extension of time to pay](sections/0086-extension-of-time-to-pay.md)
-- [Section 86A: Bailiff may arrange extension of time to pay](sections/0086a-bailiff-may-arrange-extension-of-time-to-pay.md)
-- [Section 86B: Registrar may vary, suspend, or cancel arrangement for extension of time to pay fine or attachment order](sections/0086b-registrar-may-vary-suspend-or-cancel-arrangement-for-extension-of-time.md)
-- [Section 87: Action where fine not paid or where arrangement or attachment order cancelled](sections/0087-action-where-fine-not-paid-or-where-arrangement-or-attachment-order-ca.md)
+- [Section 86: Registrar may arrange extension of time to pay](sections/0086-registrar-may-arrange-extension-of-time-to-pay.md)
+- [Section 86A: Registrar may vary, suspend, or cancel arrangement for extension of time to pay fine or attachment order](sections/0086a-registrar-may-vary-suspend-or-cancel-arrangement-for-extension-of-time.md)
+- [Section 86B: Determinations affecting attachment orders](sections/0086b-determinations-affecting-attachment-orders.md)
+- [Section 86C: Bailiff may arrange extension of time to pay](sections/0086c-bailiff-may-arrange-extension-of-time-to-pay.md)
+- [Section 86D: Bailiff may vary, suspend, or cancel arrangement for extension of time to pay fine](sections/0086d-bailiff-may-vary-suspend-or-cancel-arrangement-for-extension-of-time-t.md)
+- [Section 86E: Priority of payments received from defendant](sections/0086e-priority-of-payments-received-from-defendant.md)
+- [Section 86F: Manner in which amounts of reparation must be applied in cases involving same offence](sections/0086f-manner-in-which-amounts-of-reparation-must-be-applied-in-cases-involvi.md)
+- [Section 86G: Manner in which amounts of reparation must be applied in cases involving different offences](sections/0086g-manner-in-which-amounts-of-reparation-must-be-applied-in-cases-involvi.md)
+- [Section 86H: No Crown liability for error, etc, in applying payments of amounts of reparation](sections/0086h-no-crown-liability-for-error-etc-in-applying-payments-of-amounts-of-re.md)
+- [Section 87: Action if fine or instalment not paid or if arrangement or attachment order cancelled](sections/0087-action-if-fine-or-instalment-not-paid-or-if-arrangement-or-attachment.md)
 - [Section 87AA: Power to obtain information in respect of beneficiaries](sections/0087aa-power-to-obtain-information-in-respect-of-beneficiaries.md)
-- [Section 87A: Publication of name of fines defaulter](sections/0087a-publication-of-name-of-fines-defaulter.md)
+- [Section 87A: Publication of name of fine defaulter](sections/0087a-publication-of-name-of-fine-defaulter.md)
 - [Section 87B: Deduction of fines](sections/0087b-deduction-of-fines.md)
 - [Section 87C: Revocation of deduction notices](sections/0087c-revocation-of-deduction-notices.md)
 - [Section 87D: Fine to be treated as being paid](sections/0087d-fine-to-be-treated-as-being-paid.md)
@@ -180,54 +202,78 @@
 - [Section 87G: Offences in relation to deduction notices](sections/0087g-offences-in-relation-to-deduction-notices.md)
 - [Section 87H: Variation or discharge of deduction notices](sections/0087h-variation-or-discharge-of-deduction-notices.md)
 - [Section 87I: Penalty for late deductions](sections/0087i-penalty-for-late-deductions.md)
-- [Section 87J: Giving of notices](sections/0087j-giving-of-notices.md)
-- [Section 88: Action where fine remains unpaid](sections/0088-action-where-fine-remains-unpaid.md)
-- [Section 88A: Charging orders](sections/0088a-charging-orders.md)
+- [Section 87J: Giving of notices](sections/0087j-giving-of-notices.md) *(repealed)*
+- [Section 88: Actions if fine remains unpaid](sections/0088-actions-if-fine-remains-unpaid.md)
+- [Section 88AA: Form and execution of warrant for arrest](sections/0088aa-form-and-execution-of-warrant-for-arrest.md)
+- [Section 88AB: Provisions for defendant arrested under warrant for arrest issued for purpose of section 88(2)(a)](sections/0088ab-provisions-for-defendant-arrested-under-warrant-for-arrest-issued-for.md)
+- [Section 88AC: Provisions for defendant arrested under warrant for arrest issued for purpose of section 88(3)](sections/0088ac-provisions-for-defendant-arrested-under-warrant-for-arrest-issued-for.md)
+- [Section 88AD: Powers of Registrar in relation to defendant brought before Registrar](sections/0088ad-powers-of-registrar-in-relation-to-defendant-brought-before-registrar.md)
+- [Section 88AE: Powers of District Court Judge or Community Magistrate after considering report of Registrar under section 88AD](sections/0088ae-powers-of-district-court-judge-or-community-magistrate-after-consideri.md)
+- [Section 88AF: Further provisions relating to powers of District Court Judge or Community Magistrate in section 88AE](sections/0088af-further-provisions-relating-to-powers-of-district-court-judge-or-commu.md)
+- [Section 88AG: Power of District Court Judge or Community Magistrate to order return of defendant](sections/0088ag-power-of-district-court-judge-or-community-magistrate-to-order-return.md)
+- [Section 88A: Civil enforcement of fines](sections/0088a-civil-enforcement-of-fines.md)
 - [Section 88B: Remission of fine](sections/0088b-remission-of-fine.md)
 - [Section 89: Rights of representation and appeal](sections/0089-rights-of-representation-and-appeal.md)
 - [Section 90: Scale of imprisonment for non-payment of fine](sections/0090-scale-of-imprisonment-for-non-payment-of-fine.md)
 - [Section 91: Defendant on substituted sentence to be discharged on payment of fine](sections/0091-defendant-on-substituted-sentence-to-be-discharged-on-payment-of-fine.md)
 - [Section 92: Effect of warrant of commitment](sections/0092-effect-of-warrant-of-commitment.md)
+
+*Disclosure of default balances to certain authorised persons*
+
+- [Section 92A: Interpretation](sections/0092a-interpretation.md)
+- [Section 92B: Purpose of disclosure and use of information](sections/0092b-purpose-of-disclosure-and-use-of-information.md)
+- [Section 92C: Access codes](sections/0092c-access-codes.md)
+- [Section 92D: Recognised user may submit fine status query](sections/0092d-recognised-user-may-submit-fine-status-query.md)
+- [Section 92E: Fine status response by chief executive](sections/0092e-fine-status-response-by-chief-executive.md)
+- [Section 92F: Disclosure and use of fine status response restricted](sections/0092f-disclosure-and-use-of-fine-status-response-restricted.md)
+- [Section 92G: Query subject to be notified of proposed combination of information](sections/0092g-query-subject-to-be-notified-of-proposed-combination-of-information.md)
+- [Section 92H: Monitoring and audits by chief executive](sections/0092h-monitoring-and-audits-by-chief-executive.md)
 - [Section 92I: Regulations](sections/0092i-regulations.md)
-- [Section 93: Warrant to seize property](sections/0093-warrant-to-seize-property.md)
+
+*Written cautions in case of certain traffic fines*
+
+- [Section 93: Written caution to person holding interest in motor vehicle](sections/0093-written-caution-to-person-holding-interest-in-motor-vehicle.md)
 - [Section 93A: Seizure and disposal of motor vehicles: application of sections 100A to 100Y instead of sections 94 to 100](sections/0093a-seizure-and-disposal-of-motor-vehicles-application-of-sections-100a-to.md)
-- [Section 94: Seizure and delivery of property](sections/0094-seizure-and-delivery-of-property.md)
+- [Section 94: Review of written caution](sections/0094-review-of-written-caution.md)
 - [Section 94A: Personal property securities register to be checked](sections/0094a-personal-property-securities-register-to-be-checked.md) *(repealed)*
 - [Section 94B: Immobilisation of motor vehicles](sections/0094b-immobilisation-of-motor-vehicles.md) *(repealed)*
-- [Section 95: Sale of property seized](sections/0095-sale-of-property-seized.md)
-- [Section 96: Claims to property seized](sections/0096-claims-to-property-seized.md)
-- [Section 97: Procedure where property seized subject to hire purchase agreement, bill of sale, etc](sections/0097-procedure-where-property-seized-subject-to-hire-purchase-agreement-bil.md)
-- [Section 98: Application of proceeds of sale](sections/0098-application-of-proceeds-of-sale.md)
-- [Section 99: Compensation to third party with interest in property sold](sections/0099-compensation-to-third-party-with-interest-in-property-sold.md)
-- [Section 100: Return of property on payment of fine](sections/0100-return-of-property-on-payment-of-fine.md)
+- [Section 95: Written caution of no effect if fine quashed or set aside](sections/0095-written-caution-of-no-effect-if-fine-quashed-or-set-aside.md)
+- [Section 96: Challenge of seizure by persons treated as substitutes](sections/0096-challenge-of-seizure-by-persons-treated-as-substitutes.md)
+
+*Seizure, release, and sale of property*
+
+- [Section 97: Purposes of sections 98 to 100T](sections/0097-purposes-of-sections-98-to-100t.md)
+- [Section 98: Warrant to seize property](sections/0098-warrant-to-seize-property.md)
+- [Section 99: Seizure of property](sections/0099-seizure-of-property.md)
+- [Section 100: Seizure of motor vehicles impounded under Land Transport Act 1998](sections/0100-seizure-of-motor-vehicles-impounded-under-land-transport-act-1998.md)
 
 *Seizure, release, and sale of motor vehicles*
 
-- [Section 100A: Interpretation](sections/0100a-interpretation.md)
-- [Section 100B: Purpose of sections 100C to 100Y](sections/0100b-purpose-of-sections-100c-to-100y.md)
-- [Section 100C: Written caution to person holding interest in motor vehicle](sections/0100c-written-caution-to-person-holding-interest-in-motor-vehicle.md)
-- [Section 100D: Review of written caution](sections/0100d-review-of-written-caution.md)
-- [Section 100E: Written caution of no effect if fine quashed or set aside](sections/0100e-written-caution-of-no-effect-if-fine-quashed-or-set-aside.md)
-- [Section 100F: Seizure of motor vehicles](sections/0100f-seizure-of-motor-vehicles.md)
-- [Section 100G: Seizure of motor vehicles impounded under Land Transport Act 1998](sections/0100g-seizure-of-motor-vehicles-impounded-under-land-transport-act-1998.md)
-- [Section 100H: Seizure not precluded by low value or low interest](sections/0100h-seizure-not-precluded-by-low-value-or-low-interest.md)
-- [Section 100I: Seized motor vehicle to be retained by or for Registrar](sections/0100i-seized-motor-vehicle-to-be-retained-by-or-for-registrar.md)
-- [Section 100J: Immobilisation of motor vehicles](sections/0100j-immobilisation-of-motor-vehicles.md)
-- [Section 100K: Personal property securities register to be checked](sections/0100k-personal-property-securities-register-to-be-checked.md)
-- [Section 100L: Release of vehicles if fine and other costs paid or if certain appeals successful](sections/0100l-release-of-vehicles-if-fine-and-other-costs-paid-or-if-certain-appeals.md)
-- [Section 100M: Sale of motor vehicle seized](sections/0100m-sale-of-motor-vehicle-seized.md)
-- [Section 100N: Registrar must defer sale if storage costs paid](sections/0100n-registrar-must-defer-sale-if-storage-costs-paid.md)
-- [Section 100O: Application of proceeds of sale](sections/0100o-application-of-proceeds-of-sale.md)
-- [Section 100P: Remission of fine and costs of sale in certain cases](sections/0100p-remission-of-fine-and-costs-of-sale-in-certain-cases.md)
-- [Section 100Q: Release of motor vehicle to certain owners](sections/0100q-release-of-motor-vehicle-to-certain-owners.md)
-- [Section 100R: Challenge of seizure by persons treated as substitutes](sections/0100r-challenge-of-seizure-by-persons-treated-as-substitutes.md)
-- [Section 100S: Determination of claim by owners](sections/0100s-determination-of-claim-by-owners.md)
-- [Section 100T: Lessor under leasing agreement may apply to Registrar](sections/0100t-lessor-under-leasing-agreement-may-apply-to-registrar.md)
-- [Section 100U: Claims by creditors](sections/0100u-claims-by-creditors.md)
-- [Section 100V: Certain payments required before release to lessor or creditor takes effect](sections/0100v-certain-payments-required-before-release-to-lessor-or-creditor-takes-e.md)
-- [Section 100W: Application of proceeds of sale by creditor](sections/0100w-application-of-proceeds-of-sale-by-creditor.md)
-- [Section 100X: Failure by creditor to sell or account for proceeds](sections/0100x-failure-by-creditor-to-sell-or-account-for-proceeds.md)
-- [Section 100Y: Compensation to person with interest in motor vehicle sold](sections/0100y-compensation-to-person-with-interest-in-motor-vehicle-sold.md)
+- [Section 100A: Seizure of motor vehicle not precluded by low value or low interest](sections/0100a-seizure-of-motor-vehicle-not-precluded-by-low-value-or-low-interest.md)
+- [Section 100B: Seized property to be retained by or for Registrar](sections/0100b-seized-property-to-be-retained-by-or-for-registrar.md)
+- [Section 100C: Immobilisation of motor vehicles](sections/0100c-immobilisation-of-motor-vehicles.md)
+- [Section 100D: Personal property securities register to be checked](sections/0100d-personal-property-securities-register-to-be-checked.md)
+- [Section 100E: Release of property if fine and other costs paid or if certain appeals successful](sections/0100e-release-of-property-if-fine-and-other-costs-paid-or-if-certain-appeals.md)
+- [Section 100F: Release of property to certain owners](sections/0100f-release-of-property-to-certain-owners.md)
+- [Section 100G: Determination of claim by owners](sections/0100g-determination-of-claim-by-owners.md)
+- [Section 100H: Lessor may apply to Registrar](sections/0100h-lessor-may-apply-to-registrar.md)
+- [Section 100I: What happens if lessor does not apply to Registrar before property sold or disposed of](sections/0100i-what-happens-if-lessor-does-not-apply-to-registrar-before-property-sol.md)
+- [Section 100J: Claims by secured parties](sections/0100j-claims-by-secured-parties.md)
+- [Section 100K: Certification of default balance](sections/0100k-certification-of-default-balance.md)
+- [Section 100L: Sale of secured property by secured party or by Court](sections/0100l-sale-of-secured-property-by-secured-party-or-by-court.md)
+- [Section 100M: Certain payments required before release to lessor or secured party takes effect](sections/0100m-certain-payments-required-before-release-to-lessor-or-secured-party-ta.md)
+- [Section 100N: Application of proceeds of sale by secured party](sections/0100n-application-of-proceeds-of-sale-by-secured-party.md)
+- [Section 100O: Failure by secured party to sell or account for proceeds](sections/0100o-failure-by-secured-party-to-sell-or-account-for-proceeds.md)
+- [Section 100P: Sale or disposal of property seized](sections/0100p-sale-or-disposal-of-property-seized.md)
+- [Section 100Q: Registrar must defer sale if storage costs paid](sections/0100q-registrar-must-defer-sale-if-storage-costs-paid.md)
+- [Section 100R: Application of proceeds of sale](sections/0100r-application-of-proceeds-of-sale.md)
+- [Section 100S: Remission of fine and costs of sale in certain cases involving motor vehicles](sections/0100s-remission-of-fine-and-costs-of-sale-in-certain-cases-involving-motor-v.md)
+- [Section 100T: Compensation to person with interest in property sold](sections/0100t-compensation-to-person-with-interest-in-property-sold.md)
+- [Section 100U: Claims by creditors](sections/0100u-claims-by-creditors.md) *(repealed)*
+- [Section 100V: Certain payments required before release to lessor or creditor takes effect](sections/0100v-certain-payments-required-before-release-to-lessor-or-creditor-takes-e.md) *(repealed)*
+- [Section 100W: Application of proceeds of sale by creditor](sections/0100w-application-of-proceeds-of-sale-by-creditor.md) *(repealed)*
+- [Section 100X: Failure by creditor to sell or account for proceeds](sections/0100x-failure-by-creditor-to-sell-or-account-for-proceeds.md) *(repealed)*
+- [Section 100Y: Compensation to person with interest in motor vehicle sold](sections/0100y-compensation-to-person-with-interest-in-motor-vehicle-sold.md) *(repealed)*
 - [Section 101: Offence to interfere with or rescue property seized](sections/0101-offence-to-interfere-with-or-rescue-property-seized.md)
 - [Section 102: Protection of Registrar, Bailiff, etc](sections/0102-protection-of-registrar-bailiff-etc.md)
 - [Section 102A: Resisting or obstructing Bailiffs](sections/0102a-resisting-or-obstructing-bailiffs.md)
@@ -235,13 +281,14 @@
 - [Section 103: Effect of attachment order](sections/0103-effect-of-attachment-order.md)
 - [Section 104: Attachment order to be served on employer](sections/0104-attachment-order-to-be-served-on-employer.md)
 - [Section 104A: Power to obtain information in respect of employers](sections/0104a-power-to-obtain-information-in-respect-of-employers.md)
-- [Section 105: Operation of attachment order](sections/0105-operation-of-attachment-order.md)
+- [Section 105: Content of attachment orders](sections/0105-content-of-attachment-orders.md)
 - [Section 106: Liability of employer](sections/0106-liability-of-employer.md)
 - [Section 106A: Wrongful treatment of employee](sections/0106a-wrongful-treatment-of-employee.md)
 - [Section 106B: Extent to which attachment orders bind the Crown](sections/0106b-extent-to-which-attachment-orders-bind-the-crown.md)
 - [Section 106C: Statement of salary or wages paid](sections/0106c-statement-of-salary-or-wages-paid.md)
 - [Section 106D: Transfer of enforcement to another District Court](sections/0106d-transfer-of-enforcement-to-another-district-court.md)
-- [Section 106E: Restrictions on alternative sentences](sections/0106e-restrictions-on-alternative-sentences.md)
+- [Section 106E: Restrictions on substituted sentences](sections/0106e-restrictions-on-substituted-sentences.md)
+- [Section 106EA: Defendant may be arrested for assessment of financial capacity](sections/0106ea-defendant-may-be-arrested-for-assessment-of-financial-capacity.md)
 - [Section 106F: Review of Registrar's decision](sections/0106f-review-of-registrar-s-decision.md)
 
 ### Part 4: Appeals
@@ -521,7 +568,7 @@
 
 > This heading was substituted for the heading PROTECTION OF DISTRICT COURT JUDGES AND JUSTICES, as from 30 June 1998, by section 44 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
 
-> This heading was substituted for the heading Protection of District Court Judges, Justices, and Community Magistrates, as from 20 May 2004, by section 3 Summary Proceedings Amendment Act 2004 (2004 No 47).
+> Heading: substituted, on 20 May 2004, by section 3 of the Summary Proceedings Amendment Act 2004 (2004 No 47).
 
 - [Section 193: No action against Justice unless act in excess of jurisdiction or without jurisdiction](sections/0193-no-action-against-justice-unless-act-in-excess-of-jurisdiction-or-with.md)
 - [Section 194: No action against Justice or Community Magistrate to be brought in District Court](sections/0194-no-action-against-justice-or-community-magistrate-to-be-brought-in-dis.md)
@@ -532,7 +579,7 @@
 
 ### Part 8: General provisions
 
-> This heading was inserted, as from 31 October 2003, by section 4 Summary Proceedings Amendment Act 2003 (2003 No 110).
+> Section 200 heading: inserted, on 31 October 2003, by section 4 of the Summary Proceedings Amendment Act 2003 (2003 No 110).
 
 
 *Search*
@@ -573,6 +620,7 @@
 - [Section 207: Payment and recovery of fees](sections/0207-payment-and-recovery-of-fees.md)
 - [Section 208: Payment of money to department](sections/0208-payment-of-money-to-department.md)
 - [Section 209: Act not to apply to Youth Court unless provided](sections/0209-act-not-to-apply-to-youth-court-unless-provided.md)
+- [Section 209A: Chief executive of Ministry of Justice may approve forms](sections/0209a-chief-executive-of-ministry-of-justice-may-approve-forms.md)
 - [Section 210: Saving of provisions of Customs Act 1913](sections/0210-saving-of-provisions-of-customs-act-1913.md) *(repealed)*
 - [Section 211: Rules for proceedings on appeal](sections/0211-rules-for-proceedings-on-appeal.md)
 - [Section 212: Rules and regulations](sections/0212-rules-and-regulations.md)

@@ -16,7 +16,8 @@
 
 ## History
 
-- Subsection (1)(a) was amended, as from 30 June 1998, by section 4(1) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
-- Subsection (1)(b) was amended, as from 30 June 1998, by section 4(2)(a) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or any Community Magistrate.
-- Subsection (1)(b)(i) and (ii) were amended, as from 30 June 1998, by section 4(2)(b) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
-- Subsection (2) was inserted by section 2(1) Summary Proceedings Amendment Act 1968 (1968 No 108).
+- Section 19(1)(a): amended, on 30 June 1998, by section 4(1) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 19(1)(b): amended, on 30 June 1998, by section 4(2)(a) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 19(1)(b)(i): amended, on 30 June 1998, by section 4(2)(b) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 19(1)(b)(ii): amended, on 30 June 1998, by section 4(2)(b) of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 19(2): inserted, by section 2(1) of the Summary Proceedings Amendment Act 1968 (1968 No 108).

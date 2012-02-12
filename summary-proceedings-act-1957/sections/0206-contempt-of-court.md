@@ -12,5 +12,6 @@ any constable or officer of the Court, with or without the assistance of any oth
 
 ## History
 
-- Section 206 was amended by section 3(a) and (b) Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131) by substituting the expression 3 months for the expression 10 days, and by substituting the expression $1,000 for the expression $150 (as substituted by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84)).
-- Section 206 was amended, as from 30 June 1998, by section 52 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
+- Section 206: amended, on 30 June 1998, by section 52 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
+- Section 206: amended, by section 3(a) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).
+- Section 206: amended, by section 3(b) of the Summary Proceedings Amendment Act (No 2) 1982 (1982 No 131).

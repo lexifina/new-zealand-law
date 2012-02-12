@@ -16,4 +16,6 @@
 
 ## History
 
-- Subsections (4) to (6) were repealed, as from 1 January 2004, by section 47 Supreme Court Act 2003 (2003 No 53). *See* sections 50 to 55 of that Act for the transitional and savings provisions.
+- Section 144A(4): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
+- Section 144A(5): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).
+- Section 144A(6): repealed, on 1 January 2004, by section 47 of the Supreme Court Act 2003 (2003 No 53).

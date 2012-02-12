@@ -6,4 +6,4 @@
 
 ## History
 
-- Section 205 was substituted, as from 1 November 1989, by section 449 Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 205: substituted, on 1 November 1989, by section 449 of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).

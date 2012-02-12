@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 45A was inserted by section 3 Summary Proceedings Amendment Act 1991 (1991 No 62).
-- Subsection (2)(a) was amended, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38) by substituting the words section 34 of the Bail Act 2000 for the words section 50A of this Act. *See* section 75 of that Act as to the savings provisions.
-- Subsection (4) was inserted, as from 1 April 1996, by section 6(1) Summary Proceedings Amendment Act 1995 (1995 No 64). *See* clause 2 Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
-- Subsection (4)(a) was amended, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38) by substituting the words section 21 of the Bail Act 2000 for the words section 51 of this Act.
+- Section 45A: inserted, by section 3 of the Summary Proceedings Amendment Act 1991 (1991 No 62).
+- Section 45A(2)(a): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 45A(4): inserted, on 1 April 1996, by section 6(1) of the Summary Proceedings Amendment Act 1995 (1995 No 64)..
+- Section 45A(4)(a): amended, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).

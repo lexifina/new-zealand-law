@@ -30,7 +30,7 @@
 
   - **(m)** any fine or any other money payable on any conviction or order made by a Court may be paid, or may be accepted by any person authorised to accept that payment:
 
-  - **(n)** any act necessary to give effect to a direction under section 88(3)(fa):
+  - **(n)** any act necessary to give effect to a direction under section 88AE(1)(g):
 
   - **(na)** an informant may provide particulars of a reminder notice under section 21:
 
@@ -41,12 +41,13 @@
 ## History
 
 - Section 203(2)(h): amended, on 29 June 2009, by section 15 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).
-- Subsection (2)(i) was amended, as from 18 September 2004, by section 175(1) Health Practitioners Competence Assurance Act 2003 (2003 No 48) by omitting the word registered. *See* sections 178 to 227 of that Act as to the transitional provisions.
-- Subsection (2)(j) was inserted by section 18 Summary Proceedings Amendment Act 1976 (1976 No 169).
-- Subsection (2)(k) was inserted by section 17(4) Transport Amendment Act 1980 (1980 No 96), and repealed, as from 1 November 1987, by section 12 Summary Proceedings Amendment Act 1987 (1987 No 165).
-- A new subsection (2)(k) was inserted, as from 10 December 1988, by section 18(2) Transport Amendment Act (No 2) 1988 (1988 No 170).
-- Subsection (2)(l) to (n) was inserted, as from 9 October 2006, by section 28(1) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2)(na) was inserted, as from 1 March 2007, by section 28(2) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2)(o) was inserted, as from 9 October 2006, by section 28(1) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (3) was amended by section 24 Summary Proceedings Amendment Act 1980 (1980 No 84) by substituting the expression $150 for the expression $20 (as substituted by section 7 Decimal Currency Act 1964 (1964 No 27)).
-- Subsection (3) was substituted, as from 9 October 2006, by section 28(3) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(i): amended, on 18 September 2004, by section 175(1) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 203(2)(j): inserted, by section 18 of the Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 203(2)(k): inserted, on 10 December 1988, by section 18(2) of the Transport Amendment Act (No 2) 1988 (1988 No 170).
+- Section 203(2)(l): inserted, on 9 October 2006, by section 28(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(m): inserted, on 9 October 2006, by section 28(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(n): inserted, on 9 October 2006, by section 28(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(n): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 203(2)(na): inserted, on 1 March 2007, by section 28(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(2)(o): inserted, on 9 October 2006, by section 28(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 203(3): substituted, on 9 October 2006, by section 28(3) of the Summary Proceedings Amendment Act 2006 (2006 No 13).

@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 19A was inserted by section 5 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (1) was substituted by section 2 Summary Proceedings Amendment Act 1976 (1976 No 169).
+- Section 19A: inserted, by section 5 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 19A(1): substituted, by section 2 of the Summary Proceedings Amendment Act 1976 (1976 No 169).

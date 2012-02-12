@@ -23,5 +23,5 @@
 
 ## History
 
-- Subsection (7) proviso was inserted, as from 23 November 1973, by section 11 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (1A) was inserted, as from 1 November 1998, by section 12 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 67 proviso: inserted, on 23 November 1973, by section 11 of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 67(1A): inserted, on 1 November 1998, by section 12 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

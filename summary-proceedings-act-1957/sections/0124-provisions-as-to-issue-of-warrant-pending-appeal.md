@@ -16,24 +16,38 @@
 
 - **(4)** Except as provided in subsection (1) or in any other enactment, no warrant or order shall be issued or take effect in execution of any determination in respect of which a notice of appeal has been filed until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution.
 
-- **(5)** Where any warrant to seize is issued before a notice of intention to appeal is filed, then—
+- **(5)** If a warrant to seize property is issued before a notice of intention to appeal is filed and—
 
-  - **(a)** if the warrant has not been executed, it shall be suspended until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution:
+  - **(a)** the warrant has not been executed, it must be suspended until the appeal has been determined or, as the case may be, until the District Court Judge or Justice or Justices have certified that it has not been prosecuted, or the Registrar of the High Court has certified that it has been dismissed for non-prosecution:
 
-  - **(b)** if the warrant has been executed, any goods that have been seized but not sold shall be returned to the owner.
+  - **(b)** the warrant has been executed,—
+
+    - **(i)** any seized property that has not been sold, assigned, applied, released, or otherwise disposed of must be retained while the appeal is pending; or
+
+    - **(ii)** if the seized property has been sold but the proceeds of the sale have not been applied in accordance with section 100N or 100R, the proceeds must be retained while the appeal is pending.
+
+- **(6)** If, on the determination of the appeal or the issue of a certificate described in subsection (5)(a), the determination in respect of which the warrant was issued continues in effect, the property must be dealt with, and any fees and costs payable under an enactment in respect of the property are payable, as if the notice of appeal had not been given.
+
+- **(7)** If, on the determination of the appeal, the determination in respect of which the warrant was issued is set aside or quashed, the owner—
+
+  - **(a)** is entitled to—
+
+    - **(i)** the return of the property if the property has been retained in accordance with subsection (5)(b)(i); or
+
+    - **(ii)** the proceeds of any sale if the proceeds have been retained in accordance with subsection (5)(b)(ii); and
+
+  - **(b)** is not liable for any fees and costs payable under an enactment in respect of the property.
 
 ## History
 
-- Subsections (1) and (3) were amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting either party appeals for the defendant appeals.
+- Section 124(1): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
 - Section 124(3): amended, on 1 October 2007, by section 58 of the Sentencing Amendment Act 2007 (2007 No 27).
-- Subsection (3) was amended by section 150(1) Criminal Justice Act 1985 (1985 No 120) by substituting sentenced the defendant to supervision, the term of the sentence for released the defendant on probation, the term of probation.
-- Subsection (3A) was inserted by section 15 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (3A) was amended by section 29(1) Criminal Justice Amendment Act 1980 (1980 No 21) by inserting (including any period of probation ordered as part of the sentence).
-- Subsection (3A) was amended by section 150(1) Criminal Justice Act 1985 (1985 No 120) by omitting (including any period of probation ordered as part of the sentence).
-- Subsection (3A) was substituted, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3B) was inserted by section 31(1) Criminal Justice Amendment Act 1980 (1980 No 21).
-- Subsection (3B) was repealed, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3C) was inserted by section 150(1) Criminal Justice Act 1985 (1985 No 120).
-- Subsection (3C) was repealed, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3D) was inserted by section 3 Summary Proceedings Amendment Act 1989 (1989 No 21).
-- Subsection (5) was amended, as from 9 October 2006, by section 26 Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting warrant to seize for warrant of distress.
+- Section 124(3): amended, by section 150(1) of the Criminal Justice Act 1985 (1985 No 120).
+- Section 124(3): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).
+- Section 124(3A): substituted, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3B): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3C): repealed, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 124(3D): inserted, by section 3 of the Summary Proceedings Amendment Act 1989 (1989 No 21).
+- Section 124(5): replaced, on 13 February 2012, by section 42 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 124(6): inserted, on 13 February 2012, by section 42 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 124(7): inserted, on 13 February 2012, by section 42 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

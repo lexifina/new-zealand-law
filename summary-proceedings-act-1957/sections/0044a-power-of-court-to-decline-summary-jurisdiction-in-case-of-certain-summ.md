@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 44A was inserted, as from 1 April 1996, by section 5 Summary Proceedings Amendment Act 1995 (1995 No 64). *See* clause 2 Summary Proceedings Amendment Act Commencement Order 1996 (SR 1996/27).
+- Section 44A: inserted, on 1 April 1996, by section 5 of the Summary Proceedings Amendment Act 1995 (1995 No 64).

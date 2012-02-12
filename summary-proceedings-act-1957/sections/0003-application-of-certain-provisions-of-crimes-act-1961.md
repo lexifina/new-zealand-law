@@ -56,7 +56,7 @@
 
 ## History
 
-- Section 3 was substituted by section 2 Summary Proceedings Amendment Act 1961 (1961 No 44).
-- Subsection (1)(i) was repealed, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
-- Subsection (1)(jj) was inserted by section 3(1) Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Subsection (1)(k) was repealed, as from 1 August 2007, by section 215 Evidence Act 2006 (2006 No 69). *See* clause 2(2) Evidence Act 2006 Commencement Order 2007 (SR 2007/190).
+- Section 3: substituted, by section 2 of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 3(1)(i): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 3(1)(jj): inserted, by section 3(1) of the Summary Proceedings Amendment Act 1973 (1973 No 117).
+- Section 3(1)(k): repealed, on 1 August 2007, by section 215 of the Evidence Act 2006 (2006 No 69).

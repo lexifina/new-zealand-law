@@ -24,5 +24,5 @@
 
 ## History
 
-- Subsection (3) was amended by section 6(a) Summary Proceedings Amendment Act 1961 (1961 No 44) by inserting the words file it in the office of the Court in which the notice of appeal was filed, and the Registrar shall as soon as practicable.
-- Subsection (8) was amended by section 6(b) Summary Proceedings Amendment Act 1961 (1961 No 44) by substituting the words file a case for the words submit a case to the Magistrate or Justice or Justices.
+- Section 107(3): amended, by section 6(a) of the Summary Proceedings Amendment Act 1961 (1961 No 44).
+- Section 107(8): amended, by section 6(b) of the Summary Proceedings Amendment Act 1961 (1961 No 44).

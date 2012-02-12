@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-The eprint incorporates all the amendments to the Act as at 17 August 2011.
+The eprint incorporates all the amendments to the Act as at 13 February 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -25,9 +25,11 @@ For more information about eprints and officialisation, please *see* http://www.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Summary Proceedings Amendment Act 2011 Commencement Order 2011
+
 Adoption Amendment Act 2011 (2011 No 60): section 7(2)
 
-Summary Proceedings Amendment Act 2011 (2011 No 32): sections 3, 17, 27, 31, 45
+Summary Proceedings Amendment Act 2011
 
 Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): section 100(3)
 

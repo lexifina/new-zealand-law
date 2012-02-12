@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 46 was substituted, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
+- Section 46: substituted, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
 - Section 46(3): substituted, on 29 June 2009, by section 5 of the Summary Proceedings Amendment Act (No 2) 2008 (2008 No 41).

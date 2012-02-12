@@ -26,5 +26,4 @@
 
 ## History
 
-- Section 9 was substituted, and sections 9A to 9G were inserted, as from 30 June 1998, by section 3(1) Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).
-- Sections 9D and 9E were substituted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
+- Section 9D: substituted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).

@@ -12,6 +12,7 @@
 
 ## History
 
-- Subsection (1) was amended, as from 1 September 1993, by section 7 Summary Proceedings Amendment Act 1993 (1993 No 47) by inserting references to the Registrar in both places where they occur.
-- Subsection (1A) was inserted by section 2 Summary Proceedings Amendment Act 1964 (1964 No 22) and was amended by section 7 Land Transport Act 1993 (1993 No 88) by inserting references to the Registrar in both places where they occur.
-- Subsection (2) was amended, as from 30 June 1998, by section 9 Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77) by inserting the words or Community Magistrate.
+- Section 31(1): amended, on 1 September 1993, by section 7 of the Summary Proceedings Amendment Act 1993 (1993 No 47).
+- Section 31(1A): inserted, by section 2 of the Summary Proceedings Amendment Act 1964 (1964 No 22).
+- Section 31(1A): amended, by section 7 of the Land Transport Act 1993 (1993 No 88).
+- Section 31(2): amended, on 30 June 1998, by section 9 of the Summary Proceedings Amendment Act (No 2) 1998 (1998 No 77).

@@ -42,6 +42,6 @@
 
 ## History
 
-- Subsection (2A) was inserted by section 3 Criminal Justice Amendment Act 1969 (1969 No 17).
-- Subsection (2A) was amended by section 150(1) Summary Proceedings Amendment Act 1985 (1985 No 120) by substituting the words sections 115, 117, and 119 of the Criminal Justice Act 1985 for the words sections 39G, 39I, and 39K of the Criminal Justice Act 1954.
-- Subsection (2A) was amended, as from 1 September 2004, by section 51 Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115) by substituting the words sections 23 to 26, 28, and 33 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 for the words sections 115, 117, and 119 of the Criminal Justice Act 1985. *See* clause 2 Criminal Procedure (Mentally Impaired Persons) Act Commencement Order 2004 (SR 2004/147).
+- Section 121(2A): inserted, by section 3 of the Criminal Justice Amendment Act 1969 (1969 No 17).
+- Section 121(2A): amended, on 1 September 2004, by section 51 of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
+- Section 121(2A): amended, by section 150(1) of the Summary Proceedings Amendment Act 1985 (1985 No 120).

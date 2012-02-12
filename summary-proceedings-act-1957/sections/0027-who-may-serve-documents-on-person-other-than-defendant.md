@@ -4,4 +4,4 @@ Every summons calling on any person to appear as a witness, and every other docu
 
 ## History
 
-- Section 27 was amended, as from 1 September 1993, by section 5 Summary Proceedings Amendment Act 1993 (1993 No 47) by substituting the words sworn or non-sworn member of the Police for the word constable.
+- Section 27: amended, on 1 September 1993, by section 5 of the Summary Proceedings Amendment Act 1993 (1993 No 47).

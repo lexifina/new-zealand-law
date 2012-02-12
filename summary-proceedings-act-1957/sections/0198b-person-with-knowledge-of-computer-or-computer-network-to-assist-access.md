@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 198B was inserted, as from 31 October 2003, by section 3 Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 198B: inserted, on 31 October 2003, by section 3 of the Summary Proceedings Amendment Act 2003 (2003 No 110).

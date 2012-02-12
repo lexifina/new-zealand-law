@@ -8,4 +8,4 @@
 
 ## History
 
-- Subsection (1) was amended by section 7(2) Summary Proceedings Amendment Act 1973 (1973 No 117) by inserting the words , subject to section 20A of this Act,, which were in turn substituted by section 17(1) Transport Amendment Act 1980 (1980 No 96) by the words , subject to sections 20A and 21 of this Act,.
+- Section 12(1): amended, by section 7(2) of the Summary Proceedings Amendment Act 1973 (1973 No 117).

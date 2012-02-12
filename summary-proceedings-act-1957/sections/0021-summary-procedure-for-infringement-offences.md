@@ -138,26 +138,26 @@
 
 ## History
 
-- Section 21 was repealed, as from 17 December 1976, by section 4(1) Summary Proceedings Amendment Act 1976 (1976 No 169).
-- Section 21 was inserted, as from 1 November 1981, by section 16 Transport Amendment Act 1980 (1980 No 84).
-- Subsections (2) and (3) were substituted, as from 1 April 1985, by section 2(1) Summary Proceedings Amendment Act 1985 (1985 No 51).
-- Subsection (5) was amended, as from 1 April 1985, by section 2(2) Summary Proceedings Amendment Act 1985 (1985 No 51) by substituting 14 days for 35 days.
-- Subsections (5A) and (5B) were inserted, as from 1 November 1998, by section 3(2) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Section 21 was substituted, as from 1 November 1987, by section 5 Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1)(b) was amended, as from 1 March 2007, by section 6(1) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting providing particulars of a reminder notice in accordance with subsections (4) and (4A), or by filing a notice of hearing in a Court for filing in a Court a copy of a reminder notice, or a notice of hearing. *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (2) was amended, as from 9 October 2006, by section 5(1) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting that contains for in the prescribed form containing.
-- Subsection (2AA) was inserted, as from 9 October 2006, by section 5(2) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2A) was inserted, as from 1 March 1999, by section 215(1) Land Transport Act 1998 (1998 No 110).
-- Subsection (2A) was amended, as from 9 October 2006, by section 5(3) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting any Act or in any regulations made under that Act is to be treated as containing substantially the same particulars as the relevant infringement notice under that Act or those regulations for the Land Transport Act 1998 is to be treated as containing substantially the same particulars as the relevant infringement notice under that Act.
-- Subsection (3) was amended, as from 9 October 2006, by section 5(4) Summary Proceedings Amendment Act 2006 (2006 No 13) by adding and the full address at which the reminder notice was served.
-- Subsection (3) was substituted, as from 1 March 2007, by section 6(2) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (3A) was inserted, as from 1 November 1998, by section 3(1) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (3A)(a) was amended, as from 1 March 2007, by section 6(3) Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting provided particulars of a reminder notice under subsection (3), in accordance with subsections (4) and (4A) for filed in a Court a copy of a reminder notice under subsection (3). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
-- Subsections (3B) to (3D) were inserted, as from 1 November 1998, by section 3(1) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (3D) was amended, as from 9 October 2006, by section 5(5) Summary Proceedings Amendment Act 2006 (2006 No 13) by inserting and the full address at which the reminder notice was served, after service of the reminder notice,.
-- Subsection (3D) was substituted, as from 1 March 2007, by section 6(4) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (4) was substituted, as from 1 March 2007, by section 6(5) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
-- Subsections (4A) to (4D) were inserted, as from 1 March 2007, by section 6(5) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
-- Subsections (5) and (5A) were substituted, as from 1 March 2007, by section 6(5) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (5AB) was inserted, as from 1 March 2007, by section 6(5) Summary Proceedings Amendment Act 2006 (2006 No 13). *See* section 39 of that Act for the transitional provision relating to filing of reminder notices.
-- Subsection (13) was inserted, as from 1 November 1998, by section 3(3) Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21: inserted, on 1 November 1981, by section 16 Transport Amendment Act 1980 (1980 No 84).
+- Section 21(1)(b): amended, on 1 March 2007, by section 6(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(2): substituted, on 1 April 1985, by section 2(1) of the Summary Proceedings Amendment Act 1985 (1985 No 51).
+- Section 21(2): amended, on 9 October 2006, by section 5(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(2AA): inserted, on 9 October 2006, by section 5(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(2A): inserted, on 1 March 1999, by section 215(1) of the Land Transport Act 1998 (1998 No 110).
+- Section 21(2A): amended, on 9 October 2006, by section 5(3) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3): substituted, on 1 March 2007, by section 6(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3A): inserted, on 1 November 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21(3A)(a): amended, on 1 March 2007, by section 6(3) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(3B): inserted, on 1 November 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21(3C): inserted, on 1 November 1998, by section 3(1) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21(3D): substituted, on 1 March 2007, by section 6(4) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4): substituted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4A): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4B): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4C): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(4D): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(5): substituted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(5A): substituted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(5AB): inserted, on 1 March 2007, by section 6(5) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 21(5B): inserted, on 1 November 1998, by section 3(2) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 21(13): inserted, on 1 November 1998, by section 3(3) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).

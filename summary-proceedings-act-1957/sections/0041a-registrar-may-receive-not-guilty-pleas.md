@@ -22,5 +22,5 @@
 
 ## History
 
-- Section 41A was inserted, as from 1 November 1998, by section 6 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2)(b)(i) was substituted, as from 1 February 2001, by section 128 Legal Services Act 2000 (2000 No 42).
+- Section 41A: inserted, on 1 November 1998, by section 6 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 41A(2)(b)(i): substituted, on 1 February 2001, by section 128 of the Legal Services Act 2000 (2000 No 42).

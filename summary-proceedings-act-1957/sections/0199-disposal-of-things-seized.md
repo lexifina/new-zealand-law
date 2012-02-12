@@ -32,4 +32,4 @@
 
 ## History
 
-- Subsection (4)(a) was amended by substituting the reference to the Crimes Act 1961 for a reference to the Criminal Appeal Act 1945.
+- Section 199(4)(a): amended, by substituting the reference to the Crimes Act 1961 for a reference to the Criminal Appeal Act 1945.

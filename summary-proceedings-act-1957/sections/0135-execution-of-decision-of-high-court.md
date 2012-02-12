@@ -27,12 +27,10 @@
 
 ## History
 
-- The item relating to the modified section 135 was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting the words section 91 of the Sentencing Act 2002 for the words section 143 of the Criminal Justice Act 1985. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions.
-- Subsection (2) was amended by section 71(5) of this Act by substituting the reference to the Criminal Records kept pursuant to section 71 of this Act for a reference to the Criminal Record Book.
-- Subsection (3) was amended by section 150(1) Criminal Justice Act 1985 (1985 No 120) by substituting the words section 143 of the Criminal Justice Act 1985 for the words section 50 of the Criminal Justice Act 1954.
-- Subsection (3) was amended, as from 30 June 2002, by section 186 Sentencing Act 2002 (2002 No 9), by substituting the words section 91 of the Sentencing Act 2002 for the words section 143 of the Criminal Justice Act 1985. *See* sections 148 to 160 Sentencing Act 2002 (2002 No 9) for the savings and transitional provisions. See clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
-- Subsection (3) third proviso was inserted by section 15 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
-- Subsection (3) third proviso was repealed, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
-- Subsections (3A) and (3B) were inserted by section 15 Summary Proceedings Amendment Act (No 2) 1991 (1991 No 105).
-- Subsections (3A) and (3B) were repealed, as from 1 January 2001, by section 74(2) Bail Act 2000 (2000 No 38). *See* section 75 of that Act as to the savings provisions.
-- Subsection (4) was amended by section 5(2) Summary Proceedings Amendment Act 1969 (1969 No 43) by substituting the words a party to an appeal and that party (in two places) for the words the appellant.
+- Section 135 *modified*: amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9.
+- Section 135(2): amended, by section 71(5) of this Act.
+- Section 135(3): amended, on 30 June 2002, by section 186 of the Sentencing Act 2002 (2002 No 9).
+- Section 135(3) third proviso: repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 135(3A): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 135(3B): repealed, on 1 January 2001, by section 74(2) of the Bail Act 2000 (2000 No 38).
+- Section 135(4): amended, by section 5(2) of the Summary Proceedings Amendment Act 1969 (1969 No 43).

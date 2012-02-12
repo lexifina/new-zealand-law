@@ -1,16 +1,24 @@
 # Section 87B: Deduction of fines
 
-- **(1)** If—
+- **(1)** This section applies if—
 
-  - **(a)** a fine is payable by a defendant and the defendant is, by virtue of an order made under section 81(1) or section 83(1) or an arrangement made under section 86 or section 86A or a direction given under section 88(3)(fb), ordered to pay the fine immediately or allowed a greater time for payment or allowed to make payment by instalments; and
+  - **(a)** a fine is payable by a defendant; and
 
-  - **(b)** the defendant either—
+  - **(b)** the defendant is, by virtue of an order made under section 81(1)(a) or 83(1), an arrangement made under section 86 or 86C, or a direction given under section 88AE(1)(h),—
 
-    - **(i)** fails to comply with the order or arrangement or direction; or
+    - **(i)** ordered to pay the fine immediately; or
 
-    - **(ii)** refuses, without reasonable excuse, to enter into such an arrangement,—
+    - **(ii)** allowed a greater time for payment; or
 
-    the Registrar may issue, in writing, a deduction notice requiring a bank to deduct the amount due from a sum that is payable or becomes payable to the defendant, until the deduction notice is revoked in accordance with section 87C or discharged under section 87H.
+    - **(iii)** allowed to pay by instalments; and
+
+  - **(c)** the defendant either—
+
+    - **(i)** fails to comply with the order, arrangement, direction, or condition; or
+
+    - **(ii)** refuses, without reasonable excuse, to enter into an arrangement.
+
+- **(1A)** The Registrar may issue a deduction notice requiring a bank to deduct the amount due from a sum that is payable or becomes payable to the defendant, until the deduction notice is revoked in accordance with section 87C or discharged under section 87H.
 
 - **(2)** The Registrar must specify in the deduction notice—
 
@@ -24,9 +32,9 @@
 
 - **(2A)** The deduction notice issued by the Registrar must specify that if on any occasion the amount of a deduction required to be made is greater than the amount that is payable or becomes payable to the defendant, the amount to be deducted on that occasion is the amount that is payable or becomes payable to the defendant.
 
-- **(3)** The Registrar must issue a copy of the deduction notice to the defendant at his or her usual or last known place of residence or business.
+- **(3)** The Registrar must give the defendant a copy of the deduction notice.
 
-- **(4)** Every bank to which a deduction notice is issued must, on request, issue to the defendant a statement in writing of any amount deducted, and of the purpose for which the deduction was made.
+- **(4)** Every bank to which a deduction notice is issued must, on request, give the defendant a statement in writing of any amount deducted, and of the purpose for which the deduction was made.
 
 - **(5)** If any question arises in any case as to the priority to be accorded to deduction notices issued under this section, the following have priority over those deduction notices:
 
@@ -46,7 +54,11 @@
 
 ## History
 
-- Sections 87B to 87J were inserted, as from 1 November 1998, by section 23 Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
-- Subsection (2)(b) was substituted, as from 9 October 2006, by section 15(1) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2)(ba) was inserted, as from 9 October 2006, by section 15(1) Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Subsection (2A) was inserted, as from 9 October 2006, by section 15(2) Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B: inserted, on 1 November 1998, by section 23 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 87B(1): replaced, on 13 February 2012, by section 22 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87B(1A): inserted, on 13 February 2012, by section 22 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87B(2)(b): substituted, on 9 October 2006, by section 15(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Secton 87B(2)(ba): inserted, on 9 October 2006, by section 15(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B(2A): inserted,on 9 October 2006, by section 15(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 87B(3): replaced, on 13 February 2012, by section 11 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 87B(4): amended, on 13 February 2012, by section 11 of the Summary Proceedings Amendment Act 2011 (2011 No 32).

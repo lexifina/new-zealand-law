@@ -10,7 +10,9 @@
 
 - **(3)** All sums so deducted are hereby deemed to have been paid by the defendant in satisfaction of the defendant's liability to pay the fine.
 
-- **(4)** Where a defendant in respect of whom an attachment order is in force leaves or is dismissed from the employment of the employer, the employer shall within 7 days notify the Registrar of the Court in which the attachment order was issued.
+- **(4)** If the defendant gives notice of resignation, or is given notice of dismissal, from the employment of the employer to whom the attachment order relates, the employer must, within 7 days after receiving or giving the notice, notify the Registrar of the Court in which the attachment order was issued of the date of the last day of the defendant's employment.
+
+- **(4A)** If the employer to whom the attachment order relates ceases to pay salary or wages to the defendant for a reason other than the defendant's dismissal or resignation from the employment of the employer, the employer must, within 7 days after ceasing to pay the salary or wages, notify the Registrar of the Court in which the attachment order was issued of the day on which the salary or wages ceased to be paid.
 
 - **(5)** Where the employer makes default in the payment of any money in satisfaction of any such charge, that money shall become a debt due by the employer to the Crown, and may be recovered by the Crown by action in any Court of competent jurisdiction.
 
@@ -18,6 +20,7 @@
 
 ## History
 
-- The original Part 3 (sections 79 to 105) was substituted, and section 106 was repealed, as from 23 November 1973, by section 12 Summary Proceedings Amendment Act 1973 (1973 No 117).
-- Part 3 (sections 79 to 106F) was substituted, as from 1 November 1987, by section 14 Summary Proceedings Amendment Act 1987 (1987 No 165).
-- Subsection (1)(b) was amended, as from 9 October 2006, by section 23 Summary Proceedings Amendment Act 2006 (2006 No 13) by substituting the words a person, or into a trust account, in accordance with section 208 for the words the Registrar specified in the attachment order.
+- Section 106: substituted, on 1 November 1987, by section 14 of the Summary Proceedings Amendment Act 1987 (1987 No 165).
+- Section 106(1)(b): amended, on 9 October 2006, by section 23 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 106(4): replaced, on 13 February 2012, by section 37 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 106(4A): inserted, on 13 February 2012, by section 37 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
