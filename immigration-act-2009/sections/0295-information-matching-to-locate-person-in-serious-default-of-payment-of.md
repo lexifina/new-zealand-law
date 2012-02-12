@@ -34,27 +34,25 @@
 
 - **(4)** In this section and section 296, unless the context otherwise requires,—
 
+  **amount of reparation** has the same meaning as in section 79 of the Summary Proceedings Act 1957
+
   **authorised officer** means an officer, employee, or agent of the responsible department who is authorised by the chief executive of that department to supply information to or receive information from the chief executive of the Department in accordance with this section
 
   **fine** means—
 
-  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957 or an amount of reparation:
+  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
 
-  - **(b)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
+  - **(b)** a fine to which section 19 of the Crimes Act 1961 applies:
 
-  - **(c)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies:
+  - **(c)** a fine to which section 43 or 45 of the Misuse of Drugs Amendment Act 1978 applies:
 
-  - **(d)** any levy payable under the Sentencing Act 2002
+  - **(d)** a fine to which section 28I of the District Courts Act 1947 applies:
+
+  - **(e)** any amount payable under section 138A(1) of the Sentencing Act 2002
 
   **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole or any part of any fine
 
   **identifying information** means personal information that identifies an individual, which may include the individual’s passport number
-
-  **reparation** means—
-
-  - **(a)** any amount that is required to be paid under a sentence of reparation; or
-
-  - **(b)** any amount that is required to be paid under any order of reparation as defined in section 145D of the Sentencing Act 2002
 
   **serious default**, in relation to a person, means that—
 
@@ -67,3 +65,9 @@
   - **(b)** a warrant to arrest the person has been issued in respect of the non-payment of the whole, or of any part, of any amount referred to in paragraph (a); and
 
   - **(c)** the warrant has not been withdrawn or executed.
+
+## History
+
+- Section 295(4) *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Immigration Amendment Act 2011 (2011 No 39).
+- Section 295(4) *fine*: replaced, on 13 February 2012, by section 4(1) of the Immigration Amendment Act 2011 (2011 No 39).
+- Section 295(4) *reparation*: repealed, on 13 February 2012, by section 4(2) of the Immigration Amendment Act 2011 (2011 No 39).
