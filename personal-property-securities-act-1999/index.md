@@ -337,6 +337,7 @@
 - [Section 165: Procedure where non-compliance with demand and no court order in cases not involving security trust deed](sections/0165-procedure-where-non-compliance-with-demand-and-no-court-order-in-cases.md)
 - [Section 166: Consequences of non-receipt, and receipt, of court order in cases not involving security trust deed](sections/0166-consequences-of-non-receipt-and-receipt-of-court-order-in-cases-not-in.md)
 - [Section 167: Secured party may obtain court order in cases not involving security trust deed](sections/0167-secured-party-may-obtain-court-order-in-cases-not-involving-security-t.md)
+- [Section 167A: Financing change statement consequential on sale effected by court under certain enactments](sections/0167a-financing-change-statement-consequential-on-sale-effected-by-court-und.md)
 - [Section 168: Procedure where non-compliance with demand and security trust deed involved](sections/0168-procedure-where-non-compliance-with-demand-and-security-trust-deed-inv.md)
 - [Section 169: No fee for compliance with demand](sections/0169-no-fee-for-compliance-with-demand.md)
 - [Section 169A: Restoration of registration](sections/0169a-restoration-of-registration.md)
