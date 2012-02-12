@@ -56,21 +56,21 @@
 
 - **(5)** In this section,—
 
+  **amount of reparation** has the same meaning as in section 79 of the Summary Proceedings Act 1957
+
   **bailiff** means a bailiff of the District Court or of the High Court
 
   **fine** means—
 
-  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957 or an amount of reparation:
+  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
 
-  - **(b)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
+  - **(b)** a fine to which section 19 of the Crimes Act 1961 applies:
 
-  - **(c)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies
+  - **(c)** a fine to which section 43 or 45 of the Misuse of Drugs Amendment Act 1978 applies:
 
-  **reparation** means—
+  - **(d)** a fine to which section 28I of the District Courts Act 1947 applies:
 
-  - **(a)** any amount that is required to be paid under a sentence of reparation; or
-
-  - **(b)** any amount that is required to be paid under any order of reparation as defined in section 145D of the Sentencing Act 2002.
+  - **(e)** any amount payable under section 138A(1) of the Sentencing Act 2002
 
 ## History
 
@@ -89,3 +89,6 @@
 - Section 103(3): amended, on 1 April 2005, by section 24(4) of the Taxation (Working for Families) Act 2004 (2004 No 52).
 - Section 103(3): amended, on 30 June 1993, by section 2(3)(b) of the Privacy Amendment Act 1993 (1993 No 59).
 - Section 103(5): added, on 10 April 2006, by section 4(3) of the Privacy Amendment Act 2006 (2006 No 11).
+- Section 103(5) *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Privacy Amendment Act 2011 (2011 No 44).
+- Section 103(5) *fine*: replaced, on 13 February 2012, by section 4(1) of the Privacy Amendment Act 2011 (2011 No 44).
+- Section 103(5) *reparation*: repealed, on 13 February 2012, by section 4(2) of the Privacy Amendment Act 2011 (2011 No 44).
