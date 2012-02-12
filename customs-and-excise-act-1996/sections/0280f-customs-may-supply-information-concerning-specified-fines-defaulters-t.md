@@ -20,7 +20,11 @@
 
 - **(3)** In this section,—
 
-  **fine** means a fine within the meaning of that term in section 280C, other than a fine imposed by, or resulting from the enforcement of, an order made or deemed to have been made under section 21(5), (5A), or (9) of the Summary Proceedings Act 1957
+  **fine** means a fine within the meaning of that term in section 280C, other than—
+
+  - **(a)** a fine imposed by, or resulting from the enforcement of, an order made or deemed to have been made under section 21(5), (5A), or (9) of the Summary Proceedings Act 1957; or
+
+  - **(b)** any amount payable under section 138A(1) of the Sentencing Act 2002
 
   **specified fines defaulter** means a person—
 
@@ -35,3 +39,4 @@
 ## History
 
 - Section 280F: inserted, on 10 April 2006, by section 4 of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280F(3) *fine*: replaced, on 13 February 2012, by section 5 of the Customs and Excise Amendment Act 2011 (2011 No 36).

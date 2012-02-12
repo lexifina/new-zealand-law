@@ -2,6 +2,8 @@
 
 In sections 280D and 280E, unless the context otherwise requires,—
 
+**amount of reparation** has the same meaning as in section 79 of the Summary Proceedings Act 1957
+
 **authorised officer**—
 
 - **(a)** means any officer, employee, or agent of the Department who is authorised by the chief executive of the Department to supply information to, or receive information from, the chief executive of the Customs under sections 280D; and
@@ -12,23 +14,19 @@ In sections 280D and 280E, unless the context otherwise requires,—
 
 **fine** means—
 
-- **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957 or an amount of reparation:
+- **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
 
-- **(b)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
+- **(b)** a fine to which section 19 of the Crimes Act 1961 applies:
 
-- **(c)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies:
+- **(c)** a fine to which section 43 or 45 of the Misuse of Drugs Amendment Act 1978 applies:
 
-- **(d)** a levy payable under section 105B of the Sentencing Act 2002
+- **(d)** a fine to which section 28I of the District Courts Act 1947 applies:
+
+- **(e)** any amount payable under section 138A(1) of the Sentencing Act 2002
 
 **fines enforcement action** includes the execution of a warrant to arrest a person in respect of the non-payment of the whole, or of any part, of any fine
 
 **identifying information** means personal information that identifies an individual, which may include the individual's passport number
-
-**reparation** means—
-
-- **(a)** any amount that is required to be paid under a sentence of reparation; or
-
-- **(b)** any amount that is required to be paid under any order of reparation as defined in section 145D of the Sentencing Act 2002
 
 **serious default**, in relation to a person, means that—
 
@@ -45,5 +43,7 @@ In sections 280D and 280E, unless the context otherwise requires,—
 ## History
 
 - Section 280C: inserted, on 10 April 2006, by section 4 of the Customs and Excise Amendment Act 2006 (2006 No 7).
+- Section 280C *amount of reparation*: inserted, on 13 February 2012, by section 4(3) of the Customs and Excise Amendment Act 2011 (2011 No 36).
 - Section 280C *authorised officer* paragraph (b): amended, on 8 December 2009, by section 24 of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 280C *fine* paragraph (d): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 280C *fine*: replaced, on 13 February 2012, by section 4(1) of the Customs and Excise Amendment Act 2011 (2011 No 36).
+- Section 280C *reparation*: repealed, on 13 February 2012, by section 4(2) of the Customs and Excise Amendment Act 2011 (2011 No 36).
