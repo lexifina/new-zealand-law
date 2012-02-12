@@ -22,4 +22,8 @@
 
   - **(b)** the employee may recover his or her costs.
 
-- **(4)** In this section, **court process** includes a computer printout to which section 88 or 93 of the Summary Proceedings Act 1957 applies.
+- **(4)** In this section, **court process** includes a computer printout to which section 88AA or 98 of the Summary Proceedings Act 1957 applies.
+
+## History
+
+- Section 44(4): amended, on 13 February 2012, by section 26 of the Summary Proceedings Amendment Act 2011 (2011 No 32).
