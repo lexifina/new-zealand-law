@@ -1,3 +1,7 @@
 # Section 2: Commencement
 
 This Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more orders may be made bringing different provisions into force on different dates.
+
+## History
+
+- Section 2: sections 3 and 4 brought into force, on 13 February 2012, by the Privacy Amendment Act 2011 Commencement Order 2011 (SR 2011/391).
