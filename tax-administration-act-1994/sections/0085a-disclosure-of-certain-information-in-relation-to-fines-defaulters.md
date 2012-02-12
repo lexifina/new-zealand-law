@@ -30,15 +30,15 @@
 
   **fines defaulter** means any person who is in default in the payment of—
 
-  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
+  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
 
-  - **(b)** an amount of reparation as defined in section 145D of the Sentencing Act 2002:
+  - **(b)** a fine to which section 19 of the Crimes Act 1961 applies:
 
-  - **(c)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies:
+  - **(c)** a fine to which section 43 or 45 of the Misuse of Drugs Amendment Act 1978 applies:
 
-  - **(d)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies:
+  - **(d)** a fine to which section 28I of the District Courts Act 1947 applies:
 
-  - **(e)** a levy payable under section 105B of the Sentencing Act 2002
+  - **(e)** any amount payable under section 138A(1) of the Sentencing Act 2002
 
   **fines defaulter information**—
 
@@ -62,6 +62,5 @@
 - Section 85A(6) *authorised officer*: amended, on 23 July 2011, by section 4(5)﻿(a) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) *authorised officer*: amended, on 23 July 2011, by section 4(5)﻿(b) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) *chief executive*: amended, on 23 July 2011, by section 4(6) of the Tax Administration Amendment Act 2011 (2011 No 49).
-- Section 85A(6) *fines defaulter*: substituted, on 10 April 2006, by section 4(2) of the Tax Administration Amendment Act 2006 (2006 No 14).
-- Section 85A(6) *fines defaulter* paragraph (e): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 85A(6) *fines defaulter*: replaced, on 13 February 2012, by section 4(7) of the Tax Administration Amendment Act 2011 (2011 No 49).
 - Section 85A(6) *fines defaulter information*: substituted, on 10 April 2006, by section 4(2) of the Tax Administration Amendment Act 2006 (2006 No 14).

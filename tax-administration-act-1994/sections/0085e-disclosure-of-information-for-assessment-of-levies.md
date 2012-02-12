@@ -30,7 +30,7 @@
 
   **earnings as a shareholder-employee** has the meaning given to it by section 15 of the Accident Compensation Act 2001
 
-  **earnings as an employee, employer, private domestic worker**, and **self-employed person** have the meanings given to them by section 6 of the Accident Compensation Act 2001.
+  **earnings as an employee, employer, private domestic worker,** and **self-employed person** have the meanings given to them by section 6 of the Accident Compensation Act 2001.
 
 ## History
 
