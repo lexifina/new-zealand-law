@@ -69,7 +69,7 @@ In this Part, unless the context otherwise requires,—
 - Section 136: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 136 *contracted care provider*: inserted, on 22 November 2006, by section 6(2) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 136 *contracted care services*: substituted, on 22 November 2006, by section 6(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Section 136 *cost of contracted care services*: substituted, on 22 November 2006, by section 6(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 136 *cost of contracted care services*: replaced, on 22 November 2006, by section 6(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 136 *personal allowance*: inserted, on 22 November 2006, by section 6(2) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 136 *resident assessed as requiring care* paragraph (b): amended, on 22 November 2006, by section 6(3) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Section 136 *section 88 notice*: inserted, on 22 November 2006, by section 6(2) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

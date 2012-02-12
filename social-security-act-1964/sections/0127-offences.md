@@ -6,7 +6,7 @@ Every person who makes any statement knowing it to be false in any material part
 
 - **(b)** any exemption from any obligation under this Act; or
 
-- **(c)** any payment from the Crown Bank Account in accordance with this Act; or
+- **(c)** any payment from a Crown Bank Account in accordance with this Act; or
 
 - **(d)** any entitlement card issued under regulations made pursuant to section 132A; or
 
@@ -24,6 +24,7 @@ commits an offence and shall be liable on summary conviction to imprisonment for
 - Section 127(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
 - Section 127(a): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 127(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 127(c): amended, on 25 January 2005 pursuant to section 65R(3) of the Public Finance Act 1989 (1989 No 44).
 - Section 127(c): substituted, on 30 June 1993, by section 29(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 127(d): inserted, on 30 June 1993, by section 29(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 127(e): substituted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).

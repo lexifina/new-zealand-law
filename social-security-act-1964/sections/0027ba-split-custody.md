@@ -18,7 +18,7 @@
 
   - **(c)** the parent who is the principal caregiver in respect of the youngest child, if neither parent was the principal caregiver in respect of the children before they began living apart, or the chief executive is unable to ascertain which parent was the principal caregiver in respect of the children immediately before they began living apart.
 
-- **(3)** This section shall not apply where each parent has become the principal caregiver in respect of at least 1 child under 1 or more orders made by a Court of competent jurisdiction, and about the role of providing day-to-day care for children.
+- **(3)** This section shall not apply where each parent has become the principal caregiver in respect of at least 1 child under 1 or more orders made by a court of competent jurisdiction, and about the role of providing day-to-day care for children.
 
 - **(4)** This section shall apply only to a person who applies for a domestic purposes benefit on or after 1 October 1991, or where the Department was not notified before 1 October 1991 that each parent was the principal caregiver in respect of 1 or more of the children.
 
@@ -26,7 +26,7 @@
 
   - **(a)** born of their relationship; or
 
-  - **(b)** adopted by the parents or by 1 of the parents during their marriage or civil union or de facto relationship.
+  - **(b)** adopted by the parents or by one of the parents during their marriage or civil union or de facto relationship.
 
 ## History
 

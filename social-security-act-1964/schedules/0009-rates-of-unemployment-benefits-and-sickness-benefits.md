@@ -2,7 +2,7 @@
 
 *Made under ss 60JA, 99*
 
-| 1. | (aa) | To a single beneficiary under the age of 20 who is— |  | $134.26 a week, subject to Income Test 3. |  |
+| 1 | (aa) | To a single beneficiary under the age of 20 who is— |  | $134.26 a week, subject to Income Test 3. |  |
 | --- | --- | --- | --- | --- | --- |
 |  |  | (i) | Living with a parent (as that term is defined in section 3(1)); and |  |  |
 |  |  | (ii) | Whose benefit commenced on or after 1 July 1998. |  |  |
@@ -16,10 +16,10 @@
 |  | (h) |  |  |  |  |
 |  | (i) |  |  |  |  |
 |  | (j) |  |  |  |  |
-| 2. |  | Maximum increase in respect of a housekeeper |  | $167.83 a week. |  |
-| 3. |  |  |  |  |  |
-| 4. |  |  |  |  |  |
-| 5. |  | Special rate of benefit for persons to whom section 99(4) applies |  | $167.83 a week, subject to Income Test 4 |  |
+| 2 |  | Maximum increase in respect of a housekeeper |  | $167.83 a week. |  |
+| 3 |  |  |  |  |  |
+| 4 |  |  |  |  |  |
+| 5 |  | Special rate of benefit for persons to whom section 99(4) applies |  | $167.83 a week, subject to Income Test 4 |  |
 
 > Schedule 9 clause 1(aa): amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
 

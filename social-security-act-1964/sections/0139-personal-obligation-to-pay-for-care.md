@@ -15,4 +15,4 @@
 ## History
 
 - Section 139: inserted, on 1 July 2005, by section 5 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 139(1): substituted, on 22 November 2006, by section 8 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Section 139(1): replaced, on 22 November 2006, by section 8 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).

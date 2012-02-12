@@ -18,13 +18,15 @@
 
   **fine** means—
 
-  - **(a)** a fine within the meaning of Part 3 of the Summary Proceedings Act 1957, or an amount of reparation as defined in section 145D of the Sentencing Act 2002:
+  - **(a)** a fine within the meaning of section 79 of the Summary Proceedings Act 1957:
 
-  - **(ab)** a fine to which any of sections 43 to 46 of the Misuse of Drugs Amendment Act 1978 applies:
+  - **(b)** a fine to which section 19 of the Crimes Act 1961 applies:
 
-  - **(b)** a fine or other sum of money to which any of sections 19 to 19E of the Crimes Act 1961 applies.
+  - **(c)** a fine to which section 43 or 45 of the Misuse of Drugs Amendment Act 1978 applies:
 
-  - **(c)** a levy payable under section 105B of the Sentencing Act 2002.
+  - **(d)** a fine to which section 28I of the District Courts Act 1947 applies:
+
+  - **(e)** any amount payable under section 138A(1) of the Sentencing Act 2002.
 
 - **(2)** The purpose of this section is to facilitate the disclosure of information by the department to the Ministry of Justice for the purpose of enabling the Ministry of Justice to locate any beneficiary who is in default in the payment of any fine.
 
@@ -40,12 +42,9 @@
 
 - Section 126A: inserted, on 3 September 1996, by section 2 of the Social Security Amendment Act (No 4) 1996 (1996 No 145).
 - Section 126A heading: amended, on 23 July 2011, by section 4(1) of the Social Security Amendment Act 2011 (2011 No 48).
-- Sections126A: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 126A(1)*fine* paragraph (a): amended, on 9 October 2006, by section 37(1) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Sections126A(1)*fine* paragraph (ab): inserted, on 9 October 2006, by section 37(2) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 126A(1) *fine* paragraph (c): added, on 1 July 2010, by section 10 of the Sentencing (Offender Levy) Amendment Act 2009 (2009 No 42).
+- Section 126A: amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(1) *chief executive*: repealed, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- 
+- Section 126A(1) *fine*: replaced, on 13 February 2012, by section 4(2) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(2): amended, on 23 July 2011, by section 4(3) of the Social Security Amendment Act 2011 (2011 No 48).
 - Section 126A(3): substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 126A(3): amended, on 23 July 2011, by section 4(4) of the Social Security Amendment Act 2011 (2011 No 48).

@@ -18,7 +18,7 @@
 
   - **(c)** either the beneficiary or the chief executive or any officer of the Department, acting for and on behalf of the beneficiary, may institute and prosecute proceedings under Part 7 of the Family Proceedings Act 1980 (as preserved by section 259(1) of the Child Support Act 1991) for the enforcement of the maintenance order.
 
-- **(3)** While any maintenance debt remains payable, the chief executive shall be served with all proceedings instituted under the Family Proceedings Act 1980 in relation to the maintenance order, by the delivery of a true copy of all documents filed in the proceedings to the relevant office of the Department nearest to the Court in which the proceedings are filed.
+- **(3)** While any maintenance debt remains payable, the chief executive shall be served with all proceedings instituted under the Family Proceedings Act 1980 in relation to the maintenance order, by the delivery of a true copy of all documents filed in the proceedings to the relevant office of the Department nearest to the court in which the proceedings are filed.
   The chief executive or any officer of the Department shall, without special appointment, be entitled to appear and be heard in those proceedings.
 
 ## History

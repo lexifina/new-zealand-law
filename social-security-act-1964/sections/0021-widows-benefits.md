@@ -2,11 +2,11 @@
 
 - **(1)** Subject to the provisions of this Act,—
 
-  - **(a)** every widow who is the mother of one or more dependent children; and
+  - **(a)** every widow who is the mother of 1 or more dependent children; and
 
   - **(b)** every widow (not being a widow to whom paragraph (a) applies) who satisfies the following conditions, namely:
 
-    - **(i)** that she has had one or more children; and
+    - **(i)** that she has had 1 or more children; and
 
     - **(ii)** that the duration of her marriage (or, if she was married more than once, the aggregate of the periods of the duration of her marriages) was not less than 15 years, or, in the alternative, that the aggregate of the periods of the duration of her marriage or marriages and any subsequent period during which she had the care and control of at least one of her children under 16 years of age was not less than 15 years; and
 
@@ -71,11 +71,10 @@
 - Section 21(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 21(1)(a): amended, on 1 January 1984, by section 3(1) of the Social Security Amendment Act 1983 (1983 No 138).
 - Section 21(2): substituted, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 21(2A): inserted, on 1 April 1997, by section 5 of the Social Security Amendment Act 1996 (1996 No 20).
-- Subsection (2A): substituted, on 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 21(2A): substituted, on 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 21(2B): repealed, on 10 March 2003, by section 6 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Subsection (2C): repealed, on 10 March 2003, by section 6 Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Subsection (2D): repealed, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 21(2C): repealed, on 10 March 2003, by section 6 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 21(2D): repealed, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 21(3): repealed, on 2 July 2007, by section 5 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 21(4): repealed, on 2 July 2007, by section 5 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 21(5): repealed, on 1 April 1990, by section 37(2) of the Social Welfare (Transitional Provisions) 1990 (1990 No 26).

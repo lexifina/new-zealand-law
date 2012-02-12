@@ -12,7 +12,7 @@
 
   - **(c)** meets the residential requirements in section 74AA; and
 
-  - **(d)** is in 1 of the situations described in subsections (3) to (6).
+  - **(d)** is in one of the situations described in subsections (3) to (6).
 
 - **(3)** The first situation is that the person—
 

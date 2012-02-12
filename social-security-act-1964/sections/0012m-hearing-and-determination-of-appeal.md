@@ -12,7 +12,7 @@
 
 - **(4)** The Authority shall also have regard to any report lodged by the chief executive under section 12K and to any matters referred to therein and to any evidence tendered thereon, whether or not such matters would be otherwise admissible in evidence.
 
-- **(5)** In the exercise of its powers under this section the Authority may receive as evidence any statement, document, information, or matter which in the opinion of the Authority may assist it to deal with the matters before it, whether or not the same would be admissible in a Court of Law.
+- **(5)** In the exercise of its powers under this section the Authority may receive as evidence any statement, document, information, or matter which in the opinion of the Authority may assist it to deal with the matters before it, whether or not the same would be admissible in a court of law.
 
 - **(6)** The Authority shall, within the scope of its jurisdiction, be deemed to be a Commission of Inquiry under the Commissions of Inquiry Act 1908, and subject to the provisions of this Act, all the provisions of the Act, except sections 2, 10, 11, and 12, shall apply accordingly.
 

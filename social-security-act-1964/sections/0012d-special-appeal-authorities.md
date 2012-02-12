@@ -1,6 +1,6 @@
 # Section 12D: Special Appeal Authorities
 
-- **(1)** In addition to the Appeal Authority established by section 12A, there may from time to time be established in accordance with this section one or more Special Authorities each of which shall be known as a Special Social Security Appeal Authority.
+- **(1)** In addition to the Appeal Authority established by section 12A, there may from time to time be established in accordance with this section 1 or more Special Authorities each of which shall be known as a Special Social Security Appeal Authority.
 
 - **(2)** Every Special Social Security Appeal Authority shall consist of 3 persons appointed by the Governor-General on the recommendation of the Minister given after consultation with the Minister of Justice, and those members shall hold office during the pleasure of the Governor-General.
 

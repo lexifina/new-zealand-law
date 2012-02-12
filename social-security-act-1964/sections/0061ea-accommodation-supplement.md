@@ -41,7 +41,7 @@
 - Section 61EA(3): amended, on 1 April 2005, by section 9(b) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61EA(3): amended, on 15 April 2005, by section 5 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61EA(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 61EA(4)(b): amended, on 1 October 1998, by regulation 49 of the Student Allowances Regulations 1998.
+- Section 61EA(4)(b): amended, on 1 October 1998, by regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
 - Section 61EA(4)(c): substituted, on 1 July 2005, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61EA(4)(d): amended, on 1 July 1995, by section 14(1)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 61EA(4)(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

@@ -54,7 +54,7 @@
 
   - **(b)** the chief executive may pay the benefit, or the benefit without the reduction, on the condition that the person will repay the amount to which he or she would not be entitled but for this paragraph, if—
 
-    - **(i)** a Court, person, or body authorised by law to determine the matter determines the misconduct to be proved; and
+    - **(i)** a court, person, or body authorised by law to determine the matter determines the misconduct to be proved; and
 
     - **(ii)** the chief executive, in his or her discretion, so directs.
 

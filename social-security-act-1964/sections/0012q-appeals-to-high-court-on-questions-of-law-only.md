@@ -25,7 +25,7 @@
 ## History
 
 - Section 12Q: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 12Q heading: words substituted, on 1 April 1980, by section (12) of the Judicature Amendment Act 1979 (1979 No 124).
-- Section 12Q(1): words substituted, on 1 April 1980, by section (12) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q heading: words substituted, on 1 April 1980, by section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q(1): words substituted, on 1 April 1980, by section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 12Q(2): repealed, on 15 August 1991, by section 3(4) of the Judicature Amendment Act 1991 (1991 No 60)
-- Section 12Q(6): words substituted, on 1 April 1980, by section (12) of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 12Q(6): words substituted, on 1 April 1980, by section 12 of the Judicature Amendment Act 1979 (1979 No 124).
