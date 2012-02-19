@@ -1,0 +1,17 @@
+# Section 2: Commencement
+
+- **(1)** Sections 26, 29, 30(1)(b), 31, 32, and 33 come into force on the earlier of the following:
+
+  - **(a)** a date to be fixed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made bringing these provisions into force on different dates:
+
+  - **(b)** 1 November 2012.
+
+- **(2)** Section 30(1)(a) comes into force on 1 July 2012.
+
+- **(3)** Schedule 1, in relation to a species listed in that schedule, comes into force on the earlier of the following:
+
+  - **(a)** the date to be fixed by the Governor-General by Order in Council made under section 67(1) in relation to the species:
+
+  - **(b)** 1 March 2013.
+
+- **(4)** The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
