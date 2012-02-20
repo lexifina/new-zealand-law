@@ -58,7 +58,7 @@
 
   - **(b)** strays while being lawfully captured, conveyed, or held in captivity, for the purposes of farming,—
 
-  shall remain the property of the owner if that deer is identified in accordance with an identification system registered under section 3 of the Animal Identification Act 1993 or in accordance with an identification system approved under section 50 of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act.
+  shall remain the property of the owner if that deer is identified in accordance with an identification system approved under the National Animal Identification and Tracing Act 2012 or in accordance with an identification system approved under section 50 of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act.
 
 - **(9)** Notwithstanding subsection (8), the following provisions apply in relation to any deer on Crown-owned land:
 
@@ -78,5 +78,6 @@
 
 - Section 12A: substituted, on 25 November 1994, by section 5(1) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 12A(2A): inserted, on 1 October 1997, by section 7(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
+- Section 12A(8): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 12A(8): amended, on 7 May 1999, by section 4 of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 12A(11): added, on 1 October 1997, by section 7(2) of the Wild Animal Control Amendment Act 1997 (1997 No 80).

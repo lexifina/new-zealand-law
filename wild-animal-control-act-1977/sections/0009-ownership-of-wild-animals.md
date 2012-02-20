@@ -16,7 +16,7 @@
 
   - **(d)** identified in accordance with an identification system—
 
-    - **(i)** registered under section 3 of the Animal Identification Act 1993; or
+    - **(i)** approved under the National Animal Identification and Tracing Act 2012; or
 
     - **(ii)** approved under section 50 of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act.
 
@@ -35,6 +35,7 @@
 ## History
 
 - Section 9(2): substituted, on 7 May 1999, by section 3 of the Wild Animal Control Amendment Act 1999 (1999 No 52).
+- Section 9(2)(d)(i): replaced, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 9(3)(c): amended, on 1 September 1990, pursuant to section 101(1) of the Civil Aviation Act 1990 (1990 No 98).
 - Section 9(3)(c): amended, on 1 January 1981, pursuant to section 14 of the Trespass Act 1980 (1980 No 65).
 - Section 9(4): substituted, on 19 October 1978, by section 2 of the Wild Animal Control Amendment Act 1978 (1978 No 135).

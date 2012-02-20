@@ -8,7 +8,7 @@
 
   - **(c)** any wild animal for the purposes of operating a safari park.
 
-- **(2)** Notwithstanding anything to the contrary in this section, any person may muster, herd, drive, capture, or convey any wild goat without a permit where the purpose of the mustering, herding, driving, capturing, or conveying of the animal is the immediate slaughter thereof, or the branding thereof as provided for pursuant to section 3 of the Animal Identification Act 1993.
+- **(2)** Notwithstanding anything to the contrary in this section, any person may muster, herd, drive, capture, or convey any wild goat without a permit where the purpose of the mustering, herding, driving, capturing, or conveying of the animal is the immediate slaughter thereof, or the identification of it under the National Animal Identification and Tracing Act 2012.
 
 - **(3)** For the purposes of subsection (1), the following permits and licences shall be effective in relation to any specified wild animal:
 
@@ -71,7 +71,7 @@
 - Section 12(1): amended, on 14 December 1979, by section 4(1) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 12(1)(b): substituted, on 1 October 1997, by section 6(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 12(1)(c): added, on 1 October 1997, by section 6(1) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
-- Section 12(2): amended, on 25 November 1994, by section 4(1) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 12(2): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 12(3)(a): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 12(3)(b): amended, on 1 July 1995, pursuant to section 6(1)(a) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Section 12(3)(b): amended, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).

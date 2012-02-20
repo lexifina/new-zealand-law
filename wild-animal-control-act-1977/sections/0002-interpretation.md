@@ -116,7 +116,7 @@
 
       - **(A)** held behind effective fences or otherwise constrained; and
 
-      - **(B)** identified in accordance with an identification system registered under section 3 of the Animal Identification Act 1993 or in accordance with an identification system approved under section 50 of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act:
+      - **(B)** identified in accordance with an animal identification device approved under the National Animal Identification and Tracing Act 2012 or in accordance with an identification system approved under section 50 of the Biosecurity Act 1993 and approved by the Director-General for the purposes of this Act:
 
     - **(iv)** any pig that is living in a wild state and is not being herded or handled as a domestic animal or kept within an effective fence or enclosure for farming purposes:
 
@@ -163,6 +163,7 @@
 - Section 2(1) *wild animal* paragraph (a)(ii): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 2(1) *wild animal* paragraph (a)(ii): amended, on 1 October 1997, by section 2(6) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) *wild animal* paragraph (a)(iii): substituted, on 25 November 1994, by section 2(2) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
+- Section 2(1) *wild animal* paragraph (a)(iii)(B): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 2(1) *wild animal* paragraph (a)(iii)(B): amended, on 7 May 1999, by section 2 of the Wild Animal Control Amendment Act 1999 (1999 No 52).
 - Section 2(1) *wild animal* paragraph (c): amended, on 12 October 1982, by section 3(1) of the Wild Animal Control Amendment Act 1982 (1982 No 26).
 - Section 2(1) *wild animal recovery operation*: added, on 1 October 1999, by section 2(7) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
