@@ -418,6 +418,8 @@ The Museum of New Zealand Te Papa Tongarewa Board
 
 The National Animal Ethics Advisory Committee
 
+National Animal Identification and Tracing Organisation
+
 The National Animal Welfare Advisory Committee
 
 National Pacific Radio Trust
@@ -545,6 +547,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 
 > Schedule 1 Part 2: amended, on 30 August 2011, by section 49(2) of the Education Amendment Act 2011 (2011 No 66).
 
