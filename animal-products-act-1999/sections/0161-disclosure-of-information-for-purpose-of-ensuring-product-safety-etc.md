@@ -42,7 +42,7 @@
 
     - **(viii)** the Biosecurity Act 1993:
 
-    - **(viiia)** the Animal Identification Act 1993:
+    - **(viiia)** the National Animal Identification and Tracing Act 2012:
 
     - **(viiib)** the Hazardous Substances and New Organisms Act 1996:
 
@@ -73,7 +73,7 @@
 - Section 161(5)(a)(ii): repealed, on 1 June 2005, by section 24(a) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(iva): inserted, on 1 June 2005, by section 24(b) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(ivb): inserted, on 1 June 2005, by section 24(b) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 161(5)(a)(viiia): inserted, on 1 June 2005, by section 24(c) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 161(5)(a)(viiia): replaced, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 161(5)(a)(viiib): inserted, on 1 June 2005, by section 24(c) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(xia): inserted, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
 - Section 161(5)(a)(xib): inserted, on 1 June 2005, by section 24(d) of the Animal Products Amendment Act 2005 (2005 No 26).
