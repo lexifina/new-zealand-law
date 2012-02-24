@@ -2,7 +2,7 @@
 
 - **(1)** Every marriage solemnised by a marriage celebrant shall be solemnised at a place described in the marriage licence issued in respect of that marriage.
 
-- **(2)** Subject to subsection (3) of this section every such marriage shall take place between the persons named in the licence according to such form and ceremony as they may think fit to adopt, and shall be solemnised in the presence of a marriage celebrant and 2 or more witnesses.
+- **(2)** Subject to subsection (3), every such marriage shall take place between the persons named in the licence according to such form and ceremony as they may think fit to adopt, and shall be solemnised in the presence of a marriage celebrant and 2 or more witnesses.
 
 - **(3)** During the solemnisation of every such marriage each party must say to the other—
 
@@ -32,9 +32,9 @@
 
 ## History
 
-- The original subsection (3) was amended, as from 18 October 1978, by section 2 Marriage Amendment Act 1978 (1978 No 107) by omitting the words I call on the people present here to witness that.
-- This section was substituted, as from 1 January 1977, by section 6 Marriage Amendment Act 1976 (1976 No 8).
-- Subsection (2) was amended, as from 15 December 1994, by section 2(1) Marriage Amendment Act 1994 (1994 No 153) by omitting the words with open doors.
-- Subsection (2) was further amended, as from 7 May 1999, by section 3 Marriage Amendment Act 1999 (1999 No 38) by omitting the words at any time between 6 a.m. and 10 p.m..
-- Subsection (3) was amended, as from 18 October 1978, by section 2 Marriage Amendment Act 1978 (1978 No 107) by omitting the words I call on the people present here to witness that.
-- Subsection (3) was substituted and subsection (4) and (5) were inserted, as from 1 January 2002, by section 59 Human Rights Amendment Act 2001 (2001 No 96).
+- Section 31: replaced, on 1 January 1977, by section 6 of the Marriage Amendment Act 1976 (1976 No 8).
+- Section 31(2): amended, on 7 May 1999, by section 3 of the Marriage Amendment Act 1999 (1999 No 38).
+- Section 31(2): amended, on 15 December 1994, by section 2(1) of the Marriage Amendment Act 1994 (1994 No 153).
+- Section 31(3): replaced, on 1 January 2002, by section 59 of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 31(4): inserted, on 1 January 2002, by section 59 of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 31(5): inserted, on 1 January 2002, by section 59 of the Human Rights Amendment Act 2001 (2001 No 96).

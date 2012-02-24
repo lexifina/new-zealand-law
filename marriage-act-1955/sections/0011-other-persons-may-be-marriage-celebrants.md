@@ -24,4 +24,4 @@
 
 ## History
 
-- Section 11: substituted, on 7 July 2010, by section 4 of the Marriage Amendment Act 2010 (2010 No 71).
+- Section 11: replaced, on 7 July 2010, by section 4 of the Marriage Amendment Act 2010 (2010 No 71).

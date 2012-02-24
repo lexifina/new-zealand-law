@@ -4,4 +4,4 @@ A service marriage shall be deemed to have been and to be as valid as if it had 
 
 ## History
 
-- This section was substituted, as from 1 September 1995, by section 94 Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
+- Section 44: replaced, on 1 September 1995, by section 94 of the Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16).

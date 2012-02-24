@@ -4,4 +4,4 @@ With his prior consent, notice of an intended marriage may be given to the Regis
 
 ## History
 
-- This section was inserted, as from 1 January 1977, by section 8 Marriage Amendment Act 1976 (1976 No 8).
+- Section 33A: inserted, on 1 January 1977, by section 8 of the Marriage Amendment Act 1976 (1976 No 8).

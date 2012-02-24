@@ -1,24 +1,23 @@
-# Schedule 4: Enactments ceasing to have effect in New Zealand
+# Schedule 4: Enactments ceasing to have effect in New Zealand
 
-*Made under Section 67(2)*
+*Made under s 67(2)*
 
 ### Enactments of the Parliament of England
 
-28 Hen VIII, ch 16—The Ecclesiastical Licences Act 1536.
+### An Act for the repeal of a statute touching precontract 1548 (2 & 3 Edw VI, c 23)
 
-32 Hen VIII, ch 38—The Marriage Act 1540.
+### Ecclesiastical Licences Act 1536 (28 Hen VIII, c 16)
 
-2 & 3 Edw.
-VI, ch 23—An Act for the repeal of a statute touching precontract 1548.
+### Marriage Act 1540 (32 Hen VIII, c 38)
 
 ### Enactments of the Parliament of the United Kingdom
 
-12 & 13 Vict., ch 68—The Consular Marriage Act 1849.
+### Consular Marriage Act 1849 (12 & 13 Vict, c 68)
 
-28 & 29 Vict., ch 64—The Colonial Marriages Act 1865.
+### Colonial Marriages Act 1865 (28 & 29 Vict, c 64)
 
-31 & 32 Vict., ch 61—The Consular Marriage Act 1868.
+### Consular Marriage Act 1868 (31 & 32 Vict, c 61)
 
-53 & 54 Vict., ch 47—The Marriage Act 1890.
+### Foreign Marriage Act 1891 (54 & 55 Vict, c 74)
 
-54 & 55 Vict., ch 74—The Foreign Marriage Act 1891.
+### Marriage Act 1890 (53 & 54 Vict, c 47)

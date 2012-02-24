@@ -22,4 +22,4 @@
 
 ## History
 
-- Sections 32A to 32E were inserted, as from 1 January 2002, by section 61 Human Rights Amendment Act 2001 (2001 No 96).
+- Section 32C: inserted, on 1 January 2002, by section 61 of the Human Rights Amendment Act 2001 (2001 No 96).

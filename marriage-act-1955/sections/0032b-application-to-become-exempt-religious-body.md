@@ -4,7 +4,7 @@
 
 - **(2)** An application made under subsection (1) must be accompanied by—
 
-  - **(a)** a statement signed by the chief office bearer and 10 members of the religious body setting out—
+  - **(a)** a statement signed by the chief office bearer and 10 members of the religious body setting out—
 
     - **(i)** the beliefs and objects of the organisation; and
 
@@ -16,7 +16,7 @@
 
 - **(3)** In the case of a religious body whose rules and procedures or tenets do not recognise any chief office bearer, the statement referred to in subsection (2)(a) need only be signed by 10 members of the body.
 
-- **(4)** The statement referred to in subsection 2(a) (whether signed by the persons referred to in that subsection or the persons referred to in subsection (3)) is invalid unless—
+- **(4)** The statement referred to in subsection (2)(a) (whether signed by the persons referred to in that subsection or the persons referred to in subsection (3)) is invalid unless—
 
   - **(a)** each signatory is of or over 18 years and includes in the statement his or her age and address; and
 
@@ -24,4 +24,4 @@
 
 ## History
 
-- Sections 32A to 32E were inserted, as from 1 January 2002, by section 61 Human Rights Amendment Act 2001 (2001 No 96).
+- Section 32B: inserted, on 1 January 2002, by section 61 of the Human Rights Amendment Act 2001 (2001 No 96).

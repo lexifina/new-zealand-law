@@ -10,4 +10,4 @@
 
 ## History
 
-- Section 64A was inserted, as from 13 September 2002, by section 6 Family Courts Amendment Act 2000 (2000 No 65). *See* clause 2 Family Courts Amendment Act Commencement Order 2002 (SR 2002/254).
+- Section 64A: inserted, on 13 September 2002, by section 6 of the Family Courts Amendment Act 2000 (2000 No 65).

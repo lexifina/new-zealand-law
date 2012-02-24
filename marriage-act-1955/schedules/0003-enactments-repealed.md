@@ -1,56 +1,55 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 67(1)*
+*Made under s 67(1)*
 
-1908, No 113—The Marriage Act 1908.
-(1931 Reprint, Vol III, p 826).
+### Child Welfare Amendment Act 1948 (1948 No 48)
 
-1912, No 24—The Marriage Amendment Act 1912.
-(1931 Reprint, Vol III, p 845).
+*Amendment(s) incorporated in the Act(s).*
 
-1915, No 25—The Marriage Amendment Act 1915.
-(1931 Reprint, Vol II, p 845).
+### Guardianship of Infants Act 1926 (1926 No 32) (Reprint of Statutes, Vol III, p 1132)
 
-1919, No 27—The Marriage Amendment Act 1919.
-(1931 Reprint, Vol III, p 847).
+*Amendment(s) incorporated in the Act(s).*
 
-1920, No 65—The Marriage Amendment Act 1920.
-(1931 Reprint, Vol III, p 848).
+### Guardianship of Infants Amendment Act 1927 (1927 No 30) (Reprint of Statutes, Vol III, p 1134)
 
-1926, No 32—The Guardianship of Infants Act 1926:
-Section 8 and Schedule.
-(1931 Reprint, Vol III, p 1132).
+*Amendment(s) incorporated in the Act(s).*
 
-1926, No 41—The Marriage Amendment Act 1926.
-(1931 Reprint, Vol III, p 849).
+### Marriage Act 1908 (1908 No 113) (Reprint of Statutes, Vol III, p 826)
 
-1927, No 15—The Marriage Amendment Act 1927.
-(1931 Reprint, Vol III, p 850).
+### Marriage Amendment Act 1912 (1912 No 24) (Reprint of Statutes, Vol III, p 845)
 
-1927, No 30—The Guardianship of Infants Amendment Act 1927:
-Section 2.
-(1931 Reprint, Vol III, p 1134).
+### Marriage Amendment Act 1915 (1915 No 25) (Reprint of Statutes, Vol III, p 845)
 
-1933, No 5—The Marriage Amendment Act 1933.
+### Marriage Amendment Act 1919 (1919 No 27) (Reprint of Statutes, Vol III, p 847)
 
-1939, No 39—The Statutes Amendment Act 1939:
-Section 41.
+### Marriage Amendment Act 1920 (1920 No 65) (Reprint of Statutes, Vol III, p 848)
 
-1940, No 18—The Statutes Amendment Act 1940:
-Section 30.
+### Marriage Amendment Act 1926 (1926 No 41) (Reprint of Statutes, Vol III, p 849)
 
-1941, No 26—The Statutes Amendment Act 1941:
-Section 47.
+### Marriage Amendment Act 1927 (1927 No 15) (Reprint of Statutes, Vol III, p 850)
 
-1946, No 8—The Marriage Amendment Act 1946.
+### Marriage Amendment Act 1933 (1933 No 5)
 
-1947, No 60—The Statutes Amendment Act 1947:
-Sections 39, 40, and 41.
+### Marriage Amendment Act 1946 (1946 No 8)
 
-1948, No 48—The Child Welfare Amendment Act 1948:
-Section 8.
+### Marriage Amendment Act 1951 (1951 No 18)
 
-1951, No 18—The Marriage Amendment Act 1951.
+### Statutes Amendment Act 1939 (1939 No 39)
 
-1952, No 41—The Summary Jurisdiction Act 1952:
-So much of the Schedule as relates to the Marriage Act 1908.
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1940 (1940 No 18)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1941 (1941 No 26)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Statutes Amendment Act 1947 (1947 No 60)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Summary Jurisdiction Act 1952 (1952 No 41)
+
+*Amendment(s) incorporated in the Act(s).*

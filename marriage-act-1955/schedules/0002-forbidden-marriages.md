@@ -1,169 +1,173 @@
 # Schedule 2: Forbidden marriages
 
-*Made under Section 15(1)*
+*Made under s 15(1)*
 
-## 1: A man may not marry his
+## 1
 
-- **(1)** Grandmother:
+A man may not marry his—
 
-- **(2)** Grandfather's wife:
+- **(1)** grandmother:
 
-- **(3)** Wife's grandmother:
+- **(2)** grandfather's wife:
 
-- **(4)** Father's sister:
+- **(3)** wife's grandmother:
 
-- **(5)** Mother's sister:
+- **(4)** father's sister:
 
-- **(6)** Mother:
+- **(5)** mother's sister:
 
-- **(7)** Stepmother:
+- **(6)** mother:
 
-- **(8)** Wife's mother:
+- **(7)** stepmother:
 
-- **(9)** Daughter:
+- **(8)** wife's mother:
 
-- **(10)** Wife's daughter:
+- **(9)** daughter:
 
-- **(11)** Sons' wife:
+- **(10)** wife's daughter:
 
-- **(12)** Sister:
+- **(11)** son's wife:
 
-- **(13)** Son's daughter:
+- **(12)** sister:
 
-- **(14)** Daughter's daughter
+- **(13)** son's daughter:
 
-- **(15)** Son's son's wife:
+- **(14)** daughter's daughter
 
-- **(16)** Daughter's son's wife:
+- **(15)** son's son's wife:
 
-- **(17)** Wife's son's daughter:
+- **(16)** daughter's son's wife:
 
-- **(18)** Wife's daughter's daughter:
+- **(17)** wife's son's daughter:
 
-- **(19)** Brother's daughter:
+- **(18)** wife's daughter's daughter:
 
-- **(20)** Sister's daughter.
+- **(19)** brother's daughter:
 
-## 2: A woman may not marry her
+- **(20)** sister's daughter.
 
-- **(1)** Grandfather:
+## 2
 
-- **(2)** Grandmother's husband:
+A woman may not marry her—
 
-- **(3)** Husband's grandfather:
+- **(1)** grandfather:
 
-- **(4)** Father's brother:
+- **(2)** grandmother's husband:
 
-- **(5)** Mother's brother:
+- **(3)** husband's grandfather:
 
-- **(6)** Father:
+- **(4)** father's brother:
 
-- **(7)** Stepfather:
+- **(5)** mother's brother:
 
-- **(8)** Husband's father:
+- **(6)** father:
 
-- **(9)** Son:
+- **(7)** stepfather:
 
-- **(10)** Husband's son:
+- **(8)** husband's father:
 
-- **(11)** Daughter's husband:
+- **(9)** son:
 
-- **(12)** Brother:
+- **(10)** husband's son:
 
-- **(13)** Son's son:
+- **(11)** daughter's husband:
 
-- **(14)** Daughter's son:
+- **(12)** brother:
 
-- **(15)** Son's daughter's husband:
+- **(13)** son's son:
 
-- **(16)** Daughter's daughter's husband:
+- **(14)** daughter's son:
 
-- **(17)** Husband's son's son:
+- **(15)** son's daughter's husband:
 
-- **(18)** Husband's daughter's son:
+- **(16)** daughter's daughter's husband:
 
-- **(19)** Brother's son:
+- **(17)** husband's son's son:
 
-- **(20)** Sister's son.
+- **(18)** husband's daughter's son:
+
+- **(19)** brother's son:
+
+- **(20)** sister's son.
 
 ## 3
 
-The foregoing provisions of this Schedule with respect to any relationship shall apply whether the relationship is by the whole blood or by the half blood.
+The foregoing provisions of this schedule with respect to any relationship shall apply whether the relationship is by the whole blood or by the half blood.
 
-> Clause 3 was amended, as from 1 January 1970, by section 12(2) Status of Children Act 1969 (1969 No 18) by omitting the words and whether the relationship is legitimate or illegitimate.
+> Schedule 2 clause 3: amended, on 1 January 1970, by section 12(2) of the Status of Children Act 1969 (1969 No 18).
 
 ## 4
 
-In this Schedule, unless the context otherwise requires, the term **wife** means a former wife, whether she is alive or deceased, and whether her marriage was terminated by death or divorce or otherwise; and the term **husband** has a corresponding meaning.
+In this schedule, unless the context otherwise requires, the term **wife** means a former wife, whether she is alive or deceased, and whether her marriage was terminated by death or divorce or otherwise; and the term **husband** has a corresponding meaning.
 
 ## 5
 
 A man may not marry his—
 
-- **(1)** Grandmother's civil union partner
+- **(1)** grandmother's civil union partner
 
-- **(2)** Grandfather's civil union partner
+- **(2)** grandfather's civil union partner
 
-- **(3)** Mother's civil union partner
+- **(3)** mother's civil union partner
 
-- **(4)** Father's civil union partner
+- **(4)** father's civil union partner
 
-- **(5)** Son's civil union partner
+- **(5)** son's civil union partner
 
-- **(6)** Daughter's civil union partner
+- **(6)** daughter's civil union partner
 
-- **(7)** Grandson's civil union partner
+- **(7)** grandson's civil union partner
 
-- **(8)** Granddaughter's civil union partner
+- **(8)** granddaughter's civil union partner
 
-- **(9)** Civil union partner's grandmother
+- **(9)** civil union partner's grandmother
 
-- **(10)** Civil union partner's mother
+- **(10)** civil union partner's mother
 
-- **(11)** Civil union partner's daughter
+- **(11)** civil union partner's daughter
 
-- **(12)** Civil union partner's granddaughter.
+- **(12)** civil union partner's granddaughter.
 
-> Clauses 5 to 8 were inserted, as from 26 April 2005, by section 5 Marriage Amendment Act 2005 (2005 No 15).
+> Schedule 2 clause 5: inserted, on 26 April 2005, by section 5 of the Marriage Amendment Act 2005 (2005 No 15).
 
 ## 6
 
 A woman may not marry her—
 
-- **(1)** Grandmother's civil union partner
+- **(1)** grandmother's civil union partner
 
-- **(2)** Grandfather's civil union partner
+- **(2)** grandfather's civil union partner
 
-- **(3)** Mother's civil union partner
+- **(3)** mother's civil union partner
 
-- **(4)** Father's civil union partner
+- **(4)** father's civil union partner
 
-- **(5)** Son's civil union partner
+- **(5)** son's civil union partner
 
-- **(6)** Daughter's civil union partner
+- **(6)** daughter's civil union partner
 
-- **(7)** Granddaughter's civil union partner
+- **(7)** granddaughter's civil union partner
 
-- **(8)** Grandson's civil union partner
+- **(8)** grandson's civil union partner
 
-- **(9)** Civil union partner's grandfather
+- **(9)** civil union partner's grandfather
 
-- **(10)** Civil union partner's father
+- **(10)** civil union partner's father
 
-- **(11)** Civil union partner's son
+- **(11)** civil union partner's son
 
-- **(12)** Civil union partner's grandson.
+- **(12)** civil union partner's grandson.
 
-> Clauses 5 to 8 were inserted, as from 26 April 2005, by section 5 Marriage Amendment Act 2005 (2005 No 15).
+> Schedule 2 clause 6: inserted, on 26 April 2005, by section 5 of the Marriage Amendment Act 2005 (2005 No 15).
 
 ## 7
 
 In this schedule, the term **civil union partner** means a former civil union partner whether he or she is alive or deceased, and whether the civil union was terminated by death or dissolution or otherwise.
 
-> Clauses 5 to 8 were inserted, as from 26 April 2005, by section 5 Marriage Amendment Act 2005 (2005 No 15).
+> Schedule 2 clause 7: inserted, on 26 April 2005, by section 5 of the Marriage Amendment Act 2005 (2005 No 15).
 
 ## 8
 
 In this schedule, a reference to a stepfather or stepmother is a reference to a relationship established by marriage.
 
-> Clauses 5 to 8 were inserted, as from 26 April 2005, by section 5 Marriage Amendment Act 2005 (2005 No 15).
+> Schedule 2 clause 8: inserted, on 26 April 2005, by section 5 of the Marriage Amendment Act 2005 (2005 No 15).
