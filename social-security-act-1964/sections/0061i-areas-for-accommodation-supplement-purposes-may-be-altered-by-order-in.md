@@ -17,5 +17,5 @@
 ## History
 
 - Section 61I: inserted, on 1 October 1996, by section 2 of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
-- Section 61I(1): substituted, on 1 April 2005, by section 13(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61I(1): replaced, on 1 April 2005, by section 13(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61I(3): inserted, on 1 April 2005, by section 13(2) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).

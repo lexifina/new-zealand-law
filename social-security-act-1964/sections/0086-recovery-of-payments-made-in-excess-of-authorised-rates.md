@@ -90,14 +90,14 @@
 
 ## History
 
-- Section 86(1): substituted, on 26 September 2002, by section 22(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(1A): substituted, on 26 September 2002, by section 22(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(1B): substituted, on 26 September 2002, by section 22(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1): replaced, on 26 September 2002, by section 22(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1A): replaced, on 26 September 2002, by section 22(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(1B): replaced, on 26 September 2002, by section 22(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1C): repealed, on 26 September 2002, by section 22(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1D): repealed, on 26 September 2002, by section 22(1) of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1E): repealed, on 30 April 2007, by section 23(2) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(1F): repealed, on 30 April 2007, by section 23(2) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 86(2): substituted, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 86(2): replaced, on 30 June 1993, by section 25(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86(2): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 86(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 86(2): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
@@ -115,6 +115,6 @@
 - Section 86(5): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(6): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 86(7): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 86(9A): substituted, on 26 September 2002, by section 22(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
+- Section 86(9A): replaced, on 26 September 2002, by section 22(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(9B): inserted, on 26 September 2002, by section 22(4) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 86(10): repealed, on 1 April 1991, by section 36 of the Social Security Amendment Act 1991 (1991 No 1).

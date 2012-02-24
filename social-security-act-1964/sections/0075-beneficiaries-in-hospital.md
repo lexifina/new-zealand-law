@@ -26,10 +26,10 @@
 
 ## History
 
-- Section 75: substituted, on 28 September 1982, by section 12(1) of the Social Security Amendment Act 1982 (1982 No 16).
+- Section 75: replaced, on 28 September 1982, by section 12(1) of the Social Security Amendment Act 1982 (1982 No 16).
 - Section 75: amended, on 15 November 2000, by section 3(3) of the Social Security Amendment Act 2000 (2000 No 81).
 - Section 75: amended, on 15 November 2000, by section 3(4) of the Social Security Amendment Act 2000 (2000 No 81).
-- Section 75(1): substituted, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Section 75(1): replaced, on 1 October 2002 by section 58(1) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 75(1): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 75(2): amended, on 1 April 1991, by section 30 of the Social Security Amendment Act 1991 (1991 No 1).
 - Section 75(2): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
@@ -38,7 +38,7 @@
 - Section 75(2): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(2): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(2): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 75(3): substituted, on 6 November 1985, by section 17(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+- Section 75(3): replaced, on 6 November 1985, by section 17(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 75(3): amended, on 1 April 1990, by section 14(14) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 75(3): amended, on 30 June 1993, by section 18 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 75(3): amended, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91) .
@@ -46,7 +46,7 @@
 - Section 75(4)(a): amended, on 10 September 2008, by section 18(2) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 75(4)(a): amended, on 6 November 1985, by section 17(2)(a) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 - Section 75(4)(b): repealed, on 10 September 2008, by section 18(3) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 75(5): substituted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 75(5): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(5): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(7): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 75(7): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).

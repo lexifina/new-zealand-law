@@ -15,7 +15,7 @@
 
 > Schedule 3 item 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 3 item 1: substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 3 item 1: replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 3 item 2: amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
 

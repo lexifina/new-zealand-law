@@ -18,7 +18,7 @@
 
 > Heading : repealed, on 1 July 1992, by section 7(1) of the Social Security Amendment (No 5) Act 1991 (1991 No 143).
 
-> Heading: substituted, on 1 September 1998, by section 12(5) of the Social Security Amendment Act 1998 (1998 No 19).
+> Heading: replaced, on 1 September 1998, by section 12(5) of the Social Security Amendment Act 1998 (1998 No 19).
 
 > Heading: inserted, on 1 September 1998, by section 13 of the Social Security Amendment Act 1998 (1998 No 19).
 
@@ -34,7 +34,7 @@
 
 > Heading: inserted, on 2 July 1975, by section 10(1) of the Social Security Amendment Act 1975 (1975 No 123).
 
-> Heading: substituted, on 1 April 2006, by section 10 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Heading: replaced, on 1 April 2006, by section 10 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Heading: inserted, on 4 October 2004, by section 11(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -433,9 +433,9 @@
 
 ### Part 2: Unemployment benefit and work testing
 
-> Part 2: substituted, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
+> Part 2: replaced, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
 
-> Part 2 heading: substituted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
+> Part 2 heading: replaced, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
 
 > Heading : inserted, on 1 July 2001, by section 19 of the Social Security Amendment Act 2001 (2001 No 1).
 

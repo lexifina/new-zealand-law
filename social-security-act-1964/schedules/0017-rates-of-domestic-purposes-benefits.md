@@ -68,7 +68,7 @@
 
 > Schedule 17 clause 8: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 17: substituted, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
+> Schedule 17: replaced, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
 
 > Schedule 17: amended, on 1 April 1997, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1997 (SR 1997/36).
 
@@ -86,7 +86,7 @@
 
 > Schedule 17 clauses 1 to 8: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
 
-> Schedule 17 clause 3: substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 17 clause 3: replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 17 clauses 1 to 3 and 5 to 7: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
 

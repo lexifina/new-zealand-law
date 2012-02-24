@@ -12,6 +12,6 @@ The payment of a benefit under this Act shall not operate—
 
 ## History
 
-- Section 84A: substituted, on 1 July 1992, by section 12(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
+- Section 84A: replaced, on 1 July 1992, by section 12(1) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
 - Section 84A: amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 84A(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

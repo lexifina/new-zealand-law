@@ -11,7 +11,7 @@
 ## History
 
 - Section 27H: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27H(1): substituted,, on 23 June 1987, by section 12(1) of the Social Security Amendment Act 1987 (1987 No 106).
+- Section 27H(1): replaced,, on 23 June 1987, by section 12(1) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 27H(1): amended, on 25 July 1990, by section 4(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 - Section 27H(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 27H(1): amended, on 1 February 1999, by section 63 of the Social Security Amendment Act 1998 (1998 No 19).

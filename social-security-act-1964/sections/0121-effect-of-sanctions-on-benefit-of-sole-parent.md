@@ -8,5 +8,5 @@ Where under section 60H or section 117 the payment of a benefit of a person who 
 
 ## History
 
-- Section 121: substituted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 121: replaced, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 121: amended, on 1 July 2001, by section 43(7) of the Social Security Amendment Act 2001 (2001 No 1).

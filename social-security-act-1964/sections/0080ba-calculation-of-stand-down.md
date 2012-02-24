@@ -35,7 +35,7 @@
 - Section 80BA: inserted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 80BA(1A): inserted, on 1 May 2005, by section 10(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 80BA(3)(b): amended, on 3 June 1998, by section 9(1) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
-- Section 80BA(4): substituted, on 1 April 1997, by section 20(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 80BA(4): replaced, on 1 April 1997, by section 20(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 80BA(4)(a)(i): amended, on 3 June 1998, by section 9(2)(a) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(a)(ii): amended, on 3 June 1998, by section 9(2)(a) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(b): amended, on 3 June 1998, by section 9(2)(b) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).

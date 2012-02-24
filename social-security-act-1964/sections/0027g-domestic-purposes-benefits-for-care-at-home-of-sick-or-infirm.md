@@ -23,7 +23,7 @@
 ## History
 
 - Section 27G: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27G(2): substituted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 27G(2): replaced, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 27G(2A): inserted, on 2 July 2007, by section 7 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 27G(3): amended, on 23 June 1987, pursuant to section 2(3)(d) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 27G(3): amended, on 1 October 1998, pursuant to section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).

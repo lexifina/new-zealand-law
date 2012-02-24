@@ -12,7 +12,7 @@ If a child dies the chief executive may, in the chief executive's discretion, pa
 
 ## History
 
-- Section 61DD: substituted, on 1 August 1991, by section 16(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 61DD: replaced, on 1 August 1991, by section 16(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DD: amended, on 1 April 2011 (applying only in respect of people who die on or after 1 April 2011), by clause 4(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
 - Section 61DD: amended, on 1 April 2010 (applying only in respect of persons who die on or after 1 April 2010), by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Section 61DD: amended, on 1 April 2009, by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).

@@ -58,5 +58,5 @@
 
 ## History
 
-- Section 61G: substituted, on 1 April 2006, by section 10 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61G: replaced, on 1 April 2006, by section 10 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Section 61G(7) *tax credit*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

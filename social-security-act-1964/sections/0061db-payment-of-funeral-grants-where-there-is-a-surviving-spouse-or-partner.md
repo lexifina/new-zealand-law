@@ -20,7 +20,7 @@ the chief executive may, in the chief executive's discretion, pay a funeral gran
 
 ## History
 
-- Section 61DB: substituted, on 1 August 1991, by section 16(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 61DB: replaced, on 1 August 1991, by section 16(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DB heading: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61DB: amended, on 1 April 2010 (applying only in respect of persons who die on or after 1 April 2010), by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 - Section 61DB: amended, on 1 April 2009, by clause 3(1) of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).

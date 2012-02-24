@@ -47,9 +47,9 @@
 ## History
 
 - Section 83A: inserted, on 15 April 2005, by section 12 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 83A(4)(b)(iii): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 83A(4)(b)(iv): added, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(4)(b)(iii): replaced, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(4)(b)(iv): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 83A(6) *income-tested benefit*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 83A(6) *source deduction payment*: amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 83A(6) *specified provision* paragraph (d): substituted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 83A(6) *specified provision* paragraph (e): added, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) *specified provision* paragraph (d): replaced, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
+- Section 83A(6) *specified provision* paragraph (e): inserted, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

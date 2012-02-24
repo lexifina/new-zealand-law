@@ -154,11 +154,11 @@
 
 > Schedule 18 Part 1 clause 1 *Area 1*: inserted, on 1 October 1996, by section 3(1) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
-> Schedule 18 Part 1 clause 1 *Area 1*: substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 Part 1 clause 1 *Area 1*: replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 1 clause 1 *Area 2*: inserted, on 1 October 1996, by section 3(1) of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 
-> Schedule 18 Part 1 clause 1 *Area 2*: substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 Part 1 clause 1 *Area 2*: replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 1 clause 1 *Area 3*: inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -200,15 +200,15 @@
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (e): amended, on 1 January 1998, by section10(1) of the Social Security Amendment Act (No 3) 1997 (1997 No 23).
 
-> Schedule 18 part 1 clause 1 *base rate* paragraph (e): substituted, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 part 1 clause 1 *base rate* paragraph (e): replaced, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 part 1 clause 1 *base rate* paragraph (f): substituted, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 part 1 clause 1 *base rate* paragraph (f): replaced, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (e)(ii): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (e)(ii): amended (with effect from 1 April 2007), on 19 December 2007, by section 300 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 18 part 1 clause 1 *base rate* paragraph (g): substituted, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 part 1 clause 1 *base rate* paragraph (g): replaced, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 part 1 clause 1 *base rate* paragraph (g): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
@@ -234,9 +234,9 @@
 
 > Schedule 18 part 1 clause 2(a): repealed, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Clause 2(b): substituted, on 1 July 1996, by section 41(1) Social Security Amendment Act 1996 (1996 No 20).
+> Clause 2(b): replaced, on 1 July 1996, by section 41(1) Social Security Amendment Act 1996 (1996 No 20).
 
-> Schedule 18 part 1 clause 2(b): substituted, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 part 1 clause 2(b): replaced, on 1 October 2004, by section 19 of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 part 1 clause 2(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 
@@ -252,7 +252,7 @@
 
 - **(4A)** In determining the base rate in relation to a person in respect of any period that is wholly or partly within the period commencing on 1 October 2010 and ending on the close of 31 March 2011, the chief executive must, under paragraph (b) or (d) or (e)(ii) or (g)(ii) of the definition of base rate in clause 1, use the applicable annual rate, or as the case requires, the maximum annual rate of family tax credit in force immediately before 1 October 2010 as if sections 61 to 63 of the Taxation (Budget Measures) Act 2010 had not been enacted.
 
-> Schedule 18 Part 1 clause 4A: added (with effect on 20 May 2010), on 28 May 2010, by section 3(2) of the Social Security Amendment Act 2010 (2010 No 30).
+> Schedule 18 Part 1 clause 4A: inserted (with effect on 20 May 2010), on 28 May 2010, by section 3(2) of the Social Security Amendment Act 2010 (2010 No 30).
 
 ### Part 2: Rates of accommodation supplement
 
@@ -276,7 +276,7 @@
 
 > Schedule 18 Part 2 clause 1(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 1(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 Part 2 clause 1(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 2 clause 1(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -294,7 +294,7 @@
 
 > Schedule 18 Part 2 clause 2(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 2(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 Part 2 clause 2(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 2 clause 2(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -306,7 +306,7 @@
 
 > Schedule 18 Part 2 clause 3(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 3(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 Part 2 clause 3(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 2 clause 3(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -318,7 +318,7 @@
 
 > Schedule 18 Part 2 clause 4(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 4(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 Part 2 clause 4(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 2 clause 4(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -332,7 +332,7 @@
 
 > Schedule 18 Part 2 clause 5(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 5(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 Part 2 clause 5(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 2 clause 5(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -344,7 +344,7 @@
 
 > Schedule 18 Part 2 clause 6(b): amended, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
-> Schedule 18 Part 2 clause 6(c): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 18 Part 2 clause 6(c): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 18 Part 2 clause 6(d): inserted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
@@ -358,4 +358,4 @@
 
 ## History
 
-- Schedule 18: substituted, on 1 July 1993, by section 34(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Schedule 18: replaced, on 1 July 1993, by section 34(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).

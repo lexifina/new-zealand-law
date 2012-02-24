@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 102: substituted, on 27 September 2010, by section 20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 102(1): substituted, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 102: replaced, on 27 September 2010, by section 20 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 102(1): replaced, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

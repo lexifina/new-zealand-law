@@ -29,7 +29,7 @@
 
 > Schedule 26 clause 3: amended, on 1 April 2009, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2009 (SR 2009/27).
 
-> Schedule 26: substituted, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
+> Schedule 26: replaced, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
 
 > Schedule 26: amended, on 1 April 1997, by regulation 3 Social Security (Rates of Benefits and Allowances) Order 1997 (SR 1997/36).
 

@@ -12,7 +12,7 @@
 
 ## History
 
-- Section 79: substituted, on 12 December 1985, by section 18 of the Social Security Amendment Act 1985 (1985 No 159).
+- Section 79: replaced, on 12 December 1985, by section 18 of the Social Security Amendment Act 1985 (1985 No 159).
 - Section 79(1): amended, on 7 July 2010, by section 12(1) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 79(1): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 79(1)(a): amended, on 7 July 2010, by section 12(2) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).

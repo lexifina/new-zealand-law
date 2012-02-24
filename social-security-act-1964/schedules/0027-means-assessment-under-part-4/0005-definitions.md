@@ -45,11 +45,11 @@ but does not include the following
 ## History
 
 - Schedule 27 Part 3 *income* paragraph (a):amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 *income* paragraph (c): substituted, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 *income* paragraph (d): substituted, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 *income* paragraph (c): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 *income* paragraph (d): replaced, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 *income* paragraph (e): repealed, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 *income* paragraph (i): amended, on 22 November 2006, by section 20 of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 *income-from-assets exemption*: substituted, on 22 November 2006, by section 19(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 Part 3 *income-from-assets exemption*: replaced, on 22 November 2006, by section 19(1) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 - Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (a): amended, on 1 July 2011, by regulation 3(a) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
 - Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (b): amended, on 1 July 2011, by regulation 3(b) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).
 - Schedule 27 Part 3 clause 5 *income-from-assets exemption* paragraph (c): amended, on 1 July 2011, by regulation 3(c) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2011 (SR 2011/179).

@@ -48,5 +48,5 @@
 - Section 80BD(4)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 80BD(5)(a): repealed, on 26 September 2002, by section 18(a) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 80BD(5)(b): amended, on 26 September 2002, by section 18(b) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
-- Section 80BD(6): substituted, on 24 September 2007, by section 37 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 80BD(6): replaced, on 24 September 2007, by section 37 of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 80BD(6A): inserted, on 24 September 2007, by section 37 of the Social Security Amendment Act 2007 (2007 No 20).

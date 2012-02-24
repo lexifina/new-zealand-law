@@ -32,5 +32,5 @@
 
 - Section 27BA: inserted, on 1 October 1991 by section 5(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 27BA(3): amended, on 1 July 2005, by section 151 of the Care of Children Act 2004 (2004 No 90).
-- Section 27BA(5): substituted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 27BA(5): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27BA(5)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).

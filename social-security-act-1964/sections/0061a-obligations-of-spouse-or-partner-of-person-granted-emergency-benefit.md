@@ -30,4 +30,4 @@
 - Section 61A(1)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61A(1)(b): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61A(1A): inserted, on 27 September 2010, by section 13 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 61A(2): substituted, on 24 September 2007, by section 34 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 61A(2): replaced, on 24 September 2007, by section 34 of the Social Security Amendment Act 2007 (2007 No 20).

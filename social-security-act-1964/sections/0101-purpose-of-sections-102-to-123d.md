@@ -12,4 +12,4 @@ The purpose of sections 102 to 123D is—
 
 ## History
 
-- Section 101: substituted, on 27 September 2010, by section 19 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 101: replaced, on 27 September 2010, by section 19 of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

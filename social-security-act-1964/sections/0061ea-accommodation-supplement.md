@@ -30,11 +30,11 @@
 
 ## History
 
-- Section 61EA: substituted, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 61EA: replaced, on 1 July 1993, by section 10(1) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 61EA: amended, on 15 November 2000, by section 3(3) of the Social Security Amendment Act 2000 (2000 No 81).
 - Section 61EA: amended, on 15 November 2000, by section 3(4) of the Social Security Amendment Act 2000 (2000 No 81).
 - Section 61EA(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 61EA(2): substituted, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
+- Section 61EA(2): replaced, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61EA(2A): inserted, on 17 November 2000, by section 7(1) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
 - Section 61EA(2A): amended, on 1 July 2006, by section 5(2)(h) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
 - Section 61EA(3): amended, on 1 April 2005, by section 9(a) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -42,9 +42,9 @@
 - Section 61EA(3): amended, on 15 April 2005, by section 5 of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 61EA(3): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EA(4)(b): amended, on 1 October 1998, by regulation 49 of the Student Allowances Regulations 1998 (SR 1998/277).
-- Section 61EA(4)(c): substituted, on 1 July 2005, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 61EA(4)(c): replaced, on 1 July 2005, by section 4(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 61EA(4)(d): amended, on 1 July 1995, by section 14(1)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 61EA(4)(d): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 61EA(4)(e): inserted, on 1 July 1995, by section 14(1)(b) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 61EA(4)(e)(i): substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 61EA(4)(e)(ii): substituted, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 61EA(4)(e)(i): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 61EA(4)(e)(ii): replaced, on 1 January 2001, by section 111(1) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).

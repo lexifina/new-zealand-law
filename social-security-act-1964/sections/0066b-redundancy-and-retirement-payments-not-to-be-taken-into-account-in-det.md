@@ -4,5 +4,5 @@ In computing the income of any person for the purpose of determining the rate of
 
 ## History
 
-- Section 66B: substituted, on 1 January 1994, by section 3 of the Social Security Amendment Act 1993 (1993 No 14).
+- Section 66B: replaced, on 1 January 1994, by section 3 of the Social Security Amendment Act 1993 (1993 No 14).
 - Section 66B: amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).

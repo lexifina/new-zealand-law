@@ -23,13 +23,13 @@
 
 > Schedule 16 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 16: substituted, on 10 March 2003, by section 30 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+> Schedule 16: replaced, on 10 March 2003, by section 30 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 
 > Schedule 16 clauses 1(a), 1(b), and 2: amended, on 1 April 2003, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2003 (SR 2003/44).
 
 > Schedule 16 clauses 1(a), 1(b), and 2: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
 
-> Schedule 16 clause 1: substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 16 clause 1: replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 16 clauses 1 and 2: amended, on 1 April 2005, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2005 (SR 2005/42).
 

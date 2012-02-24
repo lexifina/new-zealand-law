@@ -36,6 +36,6 @@
 - A New section 54: inserted, on 1 July 2001, by section 14 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 54(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 54(2)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 54(3): substituted, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
-- Section 54(7): added, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 54(3): replaced, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 54(7): inserted, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 54(7): amended, on 2 May 2011, by section 8(2) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

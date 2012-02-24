@@ -36,7 +36,7 @@
 
 - **(6)** The chief executive must convert an assessment made under clauses 3 to 5 to a weekly amount.
 
-> Schedule 30 clause 1(c)(i): substituted, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
+> Schedule 30 clause 1(c)(i): replaced, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
 
 > Schedule 30 clause 1(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 

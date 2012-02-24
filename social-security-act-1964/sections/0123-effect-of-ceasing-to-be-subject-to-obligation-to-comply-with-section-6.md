@@ -24,7 +24,7 @@
 
 ## History
 
-- Section 123: substituted, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
+- Section 123: replaced, on 1 October 1998, by section 7 of the Social Security (Work Test) Amendment Act 1998 (1998 No 94).
 - Section 123 heading: amended, on 24 September 2007, by section 42(6) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 123(1)(a): amended, on 1 July 2001, by section 39(1) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 123(1)(b)(ia): inserted, on 1 July 2001, by section 39(2) of the Social Security Amendment Act 2001 (2001 No 1).

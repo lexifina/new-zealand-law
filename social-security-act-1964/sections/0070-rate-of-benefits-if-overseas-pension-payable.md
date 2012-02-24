@@ -58,8 +58,8 @@
 
 ## History
 
-- Section 70: substituted by section 23 of the Social Security Amendment Act 1972 (1972 No 133) and section 13(1) of the Social Security Amendment Act 1975 (1975 No 123).
-- Section 70(1)(a): substituted, on 12 December 1985, by section 16(1) of the Social Security Amendment (No 2) Act 1985 (1985 No 159).
+- Section 70: replaced by section 23 of the Social Security Amendment Act 1972 (1972 No 133) and section 13(1) of the Social Security Amendment Act 1975 (1975 No 123).
+- Section 70(1)(a): replaced, on 12 December 1985, by section 16(1) of the Social Security Amendment (No 2) Act 1985 (1985 No 159).
 - Section 70(1): amended, on 1 April 1994, by section 5 of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
 - Section 70(1): amended, on 2 October 1996, by section 4(1) of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
 - Section 70(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -68,9 +68,9 @@
 - Section 70(1): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
 - Section 70(1)(a): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 70(1)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 70(1) proviso: substituted, on 12 December 1985, by section 16(2) of the Social Security Amendment (No 2) Act 1985 (1985 No 159).
+- Section 70(1) proviso: replaced, on 12 December 1985, by section 16(2) of the Social Security Amendment (No 2) Act 1985 (1985 No 159).
 - Section 70(1) proviso: amended by section 2(3)(b) of the Social Security Amendment Act 1987 (1987 No 106).
-- Section 70(1) proviso paragraph (a): substituted, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
+- Section 70(1) proviso paragraph (a): replaced, on 1 July 1999, by section 415(1) of the Accident Insurance Act 1998 (1998 No 114).
 - Section 70(1) proviso paragraph (a): amended, on 1 April 2002, by section 337(1) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 70(1A): inserted, on 5 January 2010, by section 9 of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
 - Section 70(1B): inserted, on 5 January 2010, by section 8 of the War Pensions Amendment Act 2009 (2009 No 41).

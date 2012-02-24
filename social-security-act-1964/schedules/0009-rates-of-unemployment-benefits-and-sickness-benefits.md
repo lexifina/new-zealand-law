@@ -93,7 +93,7 @@
 
 > Schedule 9 clause 5: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 9: substituted, on 1 April 1989, by section 36(1) of the Finance Act 1989 (1989 No 13).
+> Schedule 9: replaced, on 1 April 1989, by section 36(1) of the Finance Act 1989 (1989 No 13).
 
 > Schedule 9 clause 1(e) and (f): amended, on 1 April 1990, by section 14(17)(a) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
@@ -103,7 +103,7 @@
 
 > Schedule 9: amended, on 1 April 1990, by regulation 2 of the Social Security (Rates of Benefits) Order (SR 1990/64).
 
-> Schedule 9 heading: substituted, on 1 December 1990, by section 22(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
+> Schedule 9 heading: replaced, on 1 December 1990, by section 22(1) of the Social Security Amendment Act (No 2) 1990 (1990 No 74).
 
 > Schedule 9: amended, on 1 March 1991, by section 40(2) of the Social Security Amendment Act 1991 (1991 No 1).
 
@@ -127,7 +127,7 @@
 
 > Schedule 9 clause 6: inserted, on 1 July 1995, by section 38 of the Social Security Amendment Act 1996 (1996 No 20).
 
-> Schedule 9: substituted, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
+> Schedule 9: replaced, on 1 July 1996, by section 39 of the Social Security Amendment Act 1996 (1996 No 20).
 
 > Schedule 9: amended, on 1 April 1997, by regulation 3 of the Social Security (Rates of Benefits and Allowances) Order 1997 (SR 1997/36).
 
@@ -149,7 +149,7 @@
 
 > Schedule 9 clause 5: amended, on 1 January 1998, by section 10(1) of theSocial Security Amendment Act (No 3) 1997 (1997 No 23).
 
-> Schedule 9 clause 5: substituted, on 1 October 1998, by section 56(2) of the Social Security Amendment Act 1998 (1998 No 19).
+> Schedule 9 clause 5: replaced, on 1 October 1998, by section 56(2) of the Social Security Amendment Act 1998 (1998 No 19).
 
 > Schedule 9 clause 6: repealed, on 1 October 1998, by section 40(2)(c) of the Social Security Amendment Act 1998 (1998 No 19).
 
@@ -161,7 +161,7 @@
 
 > Schedule 9 heading: amended, on 1 July 2001, by section 44(1) of the Social Security Amendment Act 2001 (2001 No 1).
 
-> Schedule 9 heading: substituted, on 1 July 2001, by section 44(1) of the Social Security Amendment Act 2001 (2001 No 1).
+> Schedule 9 heading: replaced, on 1 July 2001, by section 44(1) of the Social Security Amendment Act 2001 (2001 No 1).
 
 > Schedule 9 clause 1(aa): amended, on 1 July 2001, by section 44(2) of the Social Security Amendment Act 2001 (2001 No 1).
 
@@ -175,7 +175,7 @@
 
 > Schedule 9 clauses 1(aa) to 1(j), 2 and 5: amended, on 1 April 2004, by clause 5 of the Social Security (Rates of Benefits and Allowances) Order 2004 (SR 2004/52).
 
-> Schedule 9 clause 1(c) to (f): substituted, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+> Schedule 9 clause 1(c) to (f): replaced, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 
 > Schedule 9 clause 1(g) to (j): repealed, on 1 April 2005, by section 20(1) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 

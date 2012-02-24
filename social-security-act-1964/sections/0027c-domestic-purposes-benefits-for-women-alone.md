@@ -53,11 +53,11 @@
 ## History
 
 - Section 27C: inserted, on 14 November 1973, by section 6(1) of the Social Security Amendment Act 1973 (1973 No 34).
-- Section 27C(1) *relative*: substituted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 27C(1) *relative*: replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(1) *relative* paragraph (g): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(1) *relative* paragraph (h): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(1) *woman alone*: substituted, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(3): substituted, on 23 December 1977, by section 6(1) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
+- Section 27C(1) *woman alone*: replaced, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 27C(3): replaced, on 23 December 1977, by section 6(1) of the Social Security Amendment Act (No 2) 1977 (1977 No 133).
 - Section 27C(3): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 27C(3)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(3)(b): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
@@ -65,6 +65,6 @@
 - Section 27C(3)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(3)(c): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 27C(3)(c): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 27C(4): substituted, on 10 March 2003, by section 8 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
+- Section 27C(4): replaced, on 10 March 2003, by section 8 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 27C(5): repealed, on 10 March 2003, by section 8 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).
 - Section 27C(6): repealed, on 10 March 2003, by section 8 of the Social Security (Personal Development And Employment) Amendment Act 2002 (2002 No 28).

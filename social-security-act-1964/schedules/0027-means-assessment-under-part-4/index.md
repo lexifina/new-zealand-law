@@ -24,4 +24,4 @@
 
 ## History
 
-- Schedule 27: substituted, on 1 July 2005, by section 6 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Schedule 27: replaced, on 1 July 2005, by section 6 of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).

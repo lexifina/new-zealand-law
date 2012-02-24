@@ -4,6 +4,6 @@ Section 54B(1) to (3) (which relate to the requirement to include a medical cert
 
 ## History
 
-- Section 60FD: substituted, on 1 October 1998, by section 27 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 60FD: replaced, on 1 October 1998, by section 27 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 60FD: amended, on 1 July 2001, by section 15(4) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 60FD: amended, on 1 July 2001, by section 15(5) of the Social Security Amendment Act 2001 (2001 No 1).

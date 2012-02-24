@@ -28,7 +28,7 @@
 - Section 60S heading: amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60S heading: amended, on 24 September 2007, by section 31(1) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60S(1): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
-- Section 60S(2): substituted, on 24 September 2007, by section 31(2) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 60S(2): replaced, on 24 September 2007, by section 31(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60S(2): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 60S(3): repealed, on 24 September 2007, by section 31(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 60S(4): amended, on 27 September 2010, by section 35(1) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).

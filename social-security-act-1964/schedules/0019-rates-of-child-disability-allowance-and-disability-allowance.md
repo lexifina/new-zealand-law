@@ -35,7 +35,7 @@
 
 > Schedule 19 clause 3: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 19: substituted, on 6 November 1985, by section 25(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
+> Schedule 19: replaced, on 6 November 1985, by section 25(1) of the Social Security Amendment Act (No 2) 1985 (1985 No 159).
 
 > Schedule 19: amended, on 1 April 1992, by clause 2 of the Social Security (Rates of Benefits and Allowances) Order 1992 (1992 No 57).
 

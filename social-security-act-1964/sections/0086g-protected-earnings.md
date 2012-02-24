@@ -8,6 +8,6 @@
 
 - Section 86G: inserted, on 30 June 1993, by section 26 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
 - Section 86G(1): amended, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
-- Section 86G(2): substituted, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
+- Section 86G(2): replaced, on 1 April 2004, by section 91(2) of the Holidays Act 2003 (2003 No 129).
 - Section 86G(2): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
 - Section 86G(2): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).

@@ -14,5 +14,5 @@
 
 ## History
 
-- Section 97: substituted, on 1 July 2001, by section 24 of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 97: replaced, on 1 July 2001, by section 24 of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 97(2): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

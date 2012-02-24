@@ -5,4 +5,4 @@
 | Maximum rate | $1 a week. |
 | --- | --- |
 
-> Schedule 12: substituted, on 20 July 1983, by section 12(1) of the Social Security Amendment Act 1983 (1983 No 138).
+> Schedule 12: replaced, on 20 July 1983, by section 12(1) of the Social Security Amendment Act 1983 (1983 No 138).

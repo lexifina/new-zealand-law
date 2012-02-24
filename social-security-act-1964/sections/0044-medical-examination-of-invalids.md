@@ -11,4 +11,4 @@
 
 ## History
 
-- Section 44: substituted, on 1 September 1998, by section 14 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 44: replaced, on 1 September 1998, by section 14 of the Social Security Amendment Act 1998 (1998 No 19).

@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 90: substituted, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 90: replaced, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 90 heading: amended, on 1 July 2001, by section 21(4) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 90: amended, on 1 July 2001, by section 21(2) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 90(1): amended, on 1 July 2001, by section 21(1) of the Social Security Amendment Act 2001 (2001 No 1).

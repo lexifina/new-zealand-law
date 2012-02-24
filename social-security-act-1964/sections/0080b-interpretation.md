@@ -114,14 +114,14 @@ but does not include—
 
 ## History
 
-- Section 80B: substituted, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
-- Section 80B *average income*: substituted, on 1 May 2005, by section 9(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80B *average income calculation period*:substituted, on 1 May 2005, by section 9(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
-- Section 80B *income* paragraph (a)(iv): substituted, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 80B: replaced, on 1 April 1997, by section 35 of the Social Security Amendment Act 1996 (1996 No 20).
+- Section 80B *average income*: replaced, on 1 May 2005, by section 9(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 80B *average income calculation period*:replaced, on 1 May 2005, by section 9(1) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
+- Section 80B *income* paragraph (a)(iv): replaced, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80B *income* paragraph (a)(v): repealed, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80B *income* paragraph (a)(vi): repealed, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 80B *income* paragraph (a)(vii): repealed, on 1 October 1998, by section 50 of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 80B *income* paragraph (a)(iv): substituted, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 80B *income* paragraph (a)(iv): replaced, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80B *income* new paragraph (a)(v): inserted, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80B *income* new paragraph (a)(vI): inserted, on 1 July 2001, by section 15(9) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 80B *income* paragraph (a)(x): repealed, on 15 April 2005, by section 9(2) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).

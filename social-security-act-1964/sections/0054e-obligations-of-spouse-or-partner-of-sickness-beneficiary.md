@@ -12,4 +12,4 @@ From the time that payment of the sickness benefit commences, the spouse or part
 
 ## History
 
-- Section 54E: substituted, on 24 September 2007, by section 27 of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 54E: replaced, on 24 September 2007, by section 27 of the Social Security Amendment Act 2007 (2007 No 20).

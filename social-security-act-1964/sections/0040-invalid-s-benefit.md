@@ -30,7 +30,7 @@
 
 ## History
 
-- Section 40: substituted, on 1 September 1998, by section 13 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 40: replaced, on 1 September 1998, by section 13 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 40(1AA): inserted, on 2 July 2007, by section 10(2) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 40(3A): inserted, on 1 July 2004, by section 5(2) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
-- Section 40(6): added, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).
+- Section 40(6): inserted, on 24 September 2007, by section 30(4) of the Social Security Amendment Act 2007 (2007 No 20).

@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 61DE: substituted, on 1 August 1991, by section 16(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
+- Section 61DE: replaced, on 1 August 1991, by section 16(1) of the Social Security Amendment Act (No 2) 1991 (1991 No 78).
 - Section 61DE(1)(a): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).

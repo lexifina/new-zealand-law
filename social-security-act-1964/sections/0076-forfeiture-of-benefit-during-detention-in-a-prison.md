@@ -14,7 +14,7 @@
 
 ## History
 
-- Section 76: substituted, on 28 September 1982, by section 13(1) of the Social Security Amendment Act 1982 (1982 No 16).
+- Section 76: replaced, on 28 September 1982, by section 13(1) of the Social Security Amendment Act 1982 (1982 No 16).
 - Section 76 heading: amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).
 - Section 76(1): amended, on 30 June 1993, by section 19(1) of the Social Security Amendment Act 1993 (1993 No 57).
 - Section 76(1): amended, on 1 June 2005, by section 206 of the Corrections Act 2004 (2004 No 50).

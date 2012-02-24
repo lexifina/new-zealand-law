@@ -18,7 +18,7 @@
 
 ## History
 
-- Section 99: substituted, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 99: replaced, on 1 October 1998, by section 53 of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 99 heading : amended, on 1 July 2001, by section 26(6) of the Social Security Amendment Act 2001 (2001 No 1).
 - Section 99(1): amended, on 1 July 2001, by section 26(1) Social Security Amendment Act 2001 (2001 No 1).
 - Section 99(2): repealed, on 1 July 2001, by section 26(2) of the Social Security Amendment Act 2001 (2001 No 1).

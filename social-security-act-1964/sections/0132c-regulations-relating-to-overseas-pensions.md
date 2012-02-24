@@ -49,7 +49,7 @@
 ## History
 
 - Section 132C: inserted, on 2 September 1996, by section 5 of the Social Security Amendment Act (No 6) 1996 (1996 No 157).
-- Section 132C(1)(g): substituted, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
+- Section 132C(1)(g): replaced, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
 - Section 132C(h): repealed, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
 - Section 132C(i): repealed, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).
 - Section 132C(j): repealed, on 28 March 1998, by section 3(1) of the Social Security (Overseas Pensions) Amendment Act 1998 (1998 No 10).

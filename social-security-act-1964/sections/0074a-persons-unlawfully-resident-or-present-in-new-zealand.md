@@ -6,13 +6,19 @@
 
   - **(b)** lawfully resident or present in New Zealand but only by virtue of holding a temporary entry class visa.
 
-- **(1A)** Despite subsection (1), the chief executive may grant an emergency benefit under section 61 or temporary additional support under section 61G, or may continue, under section 23 of the Social Security (Working for Families) Amendment Act 2004, a special benefit already granted to the person if the chief executive is satisfied that the person is—
+- **(1A)** Despite subsection (1), the chief executive may take either or both of the actions specified in subsection (1B) if the chief executive is satisfied that the person is—
 
   - **(a)** a person lawfully present in New Zealand who is awaiting the outcome of his or her claim for recognition as a refugee or a protected person; or
 
   - **(b)** a person who is recognised as a refugee or a protected person; or
 
-  - **(c)** a person applying for a residence class visa under the Immigration Act 2009 who is compelled to remain in New Zealand because of unforeseen circumstances.
+  - **(c)** a person applying for a residence class visa under the Immigration Act 2009 who is compelled to remain in New Zealand because of unforeseen circumstances.
+
+- **(1B)** The actions referred to in subsection (1A) are—
+
+  - **(a)** grant the person an emergency benefit under section 61:
+
+  - **(b)** grant the person temporary additional support under section 61G or, as the case requires, continue, under section 23 of the Social Security (Working for Families) Amendment Act 2004, a special benefit already granted to the person.
 
 - **(2)** If subsection (3) applies to a person,—
 
@@ -37,10 +43,12 @@
 ## History
 
 - Section 74A: inserted, on 1 March 1991, by section 29 of the Social Security Amendment Act 1991 (1991 No 1)
-- Section 74A(1): substituted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
+- Section 74A(1): replaced, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 - Section 74A(1A): inserted, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
-- Section 74A(2): substituted, on 8 August 2001, by section 3 of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
-- Section 74A(2)(a): substituted, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 74A(1A): replaced, on 25 February 2012, by section 4 of the Social Security Amendment Act 2012 (2012 No 18).
+- Section 74A(1B): inserted, on 25 February 2012, by section 4 of the Social Security Amendment Act 2012 (2012 No 18).
+- Section 74A(2): replaced, on 8 August 2001, by section 3 of the Social Security Amendment Act (No 2) 2001 (2001 No 44).
+- Section 74A(2)(a): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(2)(a): amended, on 1 April 2007, by section 5 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(2)(b): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 74A(3): inserted, on 8 August 2001, by section 3 of the Social Security Amendment Act (No 2) 2001 (2001 No 44).

@@ -8,7 +8,7 @@
 
 ## History
 
-- Section 83: substituted, on 1 October 1986, by section 16(1) of the Social Security Amendment Act 1986 (1986 No 39).
+- Section 83: replaced, on 1 October 1986, by section 16(1) of the Social Security Amendment Act 1986 (1986 No 39).
 - Section 83 heading: amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
 - Section 83(1): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 83(1): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
