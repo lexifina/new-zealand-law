@@ -8,8 +8,6 @@ In this Act, unless the context requires otherwise,—
 
 **Court** means the High Court
 
-**Deputy Registrar** means a Deputy Registrar of Companies holding office under the Companies Act 1993
-
 **document** means—
 
 - **(a)** any material, whether or not it is signed or otherwise authenticated, that bears symbols (including words and figures), images, or sounds or from which symbols, images, or sounds can be derived, and includes—
@@ -52,6 +50,11 @@ In this Act, unless the context requires otherwise,—
 
     - **(C)** in the case of a limited partnership that has no place of business or neither its place of business nor its principal place of business is known, its registered office
 
-**Registrar** means the Registrar of Companies
+**Registrar** means the Registrar of Companies holding office under the Companies Act 1993 and includes a Deputy Registrar acting in accordance with section 357(2) of that Act
 
 **resolution of the limited partnership** means, unless the partnership agreement provides otherwise, a resolution passed or signed by partners having contributed at least 75% of the capital contributions of all the partners.
+
+## History
+
+- Section 4 *Deputy Registrar*: repealed, on 25 February 2012, by section 4(1) of the Limited Partnerships Amendment Act 2012 (2012 No 12).
+- Section 4 *Registrar*: replaced, on 25 February 2012, by section 4(2) of the Limited Partnerships Amendment Act 2012 (2012 No 12).
