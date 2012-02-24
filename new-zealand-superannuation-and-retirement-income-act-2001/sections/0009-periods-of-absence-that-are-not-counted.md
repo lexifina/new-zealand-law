@@ -11,3 +11,9 @@
   - **(d)** in the case of any applicant, any period of absence while serving in any capacity as an accredited volunteer appointed by Volunteer Service Abroad Incorporated.
 
 - **(2)** Subsection (1) applies only if the chief executive is satisfied that during the absence of the applicant he or she remained ordinarily resident in New Zealand.
+
+- **(3)** The reference in subsection (1)(d) to Volunteer Service Abroad Incorporated must for all purposes relating to the operation of subsection (1)(d) on or after its commencement on 12 October 2001, and despite any later changes to that body's name, be read as a reference to the body incorporated under the Incorporated Societies Act 1908 on 8 April 1963 as Volunteer Service Abroad Inc.
+
+## History
+
+- Section 9(3): inserted, on 25 February 2012, by section 4 of the New Zealand Superannuation and Retirement Income Amendment Act 2012 (2012 No 16).

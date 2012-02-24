@@ -162,6 +162,7 @@
 *Transitional and savings provision*
 
 - [Section 79: Transitional provision for existing New Zealand superannuation entitlements](sections/0079-transitional-provision-for-existing-new-zealand-superannuation-entitle.md)
+- [Section 79A: References to Volunteer Service Abroad Incorporated](sections/0079a-references-to-volunteer-service-abroad-incorporated.md)
 
 ### Part 4: Retirement Commissioner
 
