@@ -6,7 +6,7 @@
 
   - **(a)** in the case of a warrant issued under section 101, every member of the police:
 
-  - **(b)** in the case of a warrant issued under section 102 or 108, the Commissioner and every member of the police:
+  - **(b)** in the case of a warrant issued under section 102 or 108, the Commissioner:
 
   - **(c)** in the case of a warrant issued under section 110, the Official Assignee and every delegate of the Official Assignee.
 
@@ -31,3 +31,7 @@
   - **(e)** any conditions specified by the Judge under subsection (3)(b):
 
   - **(f)** if the warrant may be executed on more than one occasion, the number of times or the period of time over which the warrant may be executed.
+
+## History
+
+- Section 116(2)(b): amended, on 25 February 2012, by section 14 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).

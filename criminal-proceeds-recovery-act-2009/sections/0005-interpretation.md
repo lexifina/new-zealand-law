@@ -86,7 +86,7 @@
 
   **interim foreign restraining order** means an order applied for under section 128
 
-  **lawyer** means a barrister or solicitor, as those terms are defined in section 2 of the Law Practitioners Act 1982
+  **lawyer** means a lawyer within the meaning of section 6 of the Lawyers and Conveyancers Act 2006
 
   **Official Assignee** means the Official Assignee of New Zealand
 
@@ -169,3 +169,4 @@
 ## History
 
 - Section 5(1) *financial institution*: substituted, on 17 October 2009, by section 161(2) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 5(1) *lawyer*: replaced, on 25 February 2012, by section 4 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).

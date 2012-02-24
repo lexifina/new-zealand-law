@@ -18,9 +18,9 @@
 
   - **(b)** to answer questions with respect to any matter that the Commissioner has reason to believe may be relevant to the investigation or to any proceedings under this Act:
 
-  - **(c)** to supply any information specified in the notice with respect to any matter that the Commissioner has reason to believe may be relevant to the investigation or to any proceedings under this Act:
+  - **(c)** to supply any information specified in the order with respect to any matter that the Commissioner has reason to believe may be relevant to the investigation or to any proceedings under this Act:
 
-  - **(d)** to produce for inspection any documents that are specified in the notice and that the Commissioner has reason to believe are in the person’s possession or control and may be relevant to the investigation or to any proceedings under this Act.
+  - **(d)** to produce for inspection any documents that are specified in the order and that the Commissioner has reason to believe are in the person’s possession or control and may be relevant to the investigation or to any proceedings under this Act.
 
 - **(4)** If any document is produced under this section, the Commissioner may do any one or more of the following things:
 
@@ -37,3 +37,8 @@
 - **(6)** If any person is required to supply any information under this section, and does so by producing a document containing that information, the powers conferred by subsection (4) apply in all respects to that document.
 
 - **(7)** Any person who is required to attend before the Commissioner under this section must, before being required to comply with any requirements imposed under this section, be given a reasonable opportunity to arrange for a lawyer to accompany him or her.
+
+## History
+
+- Section 107(3)(c): amended, on 25 February 2012, by section 13(1) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 107(3)(d): amended, on 25 February 2012, by section 13(2) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).

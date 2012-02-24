@@ -10,11 +10,15 @@
 
   - **(d)** with the leave of the court, any other person.
 
-- **(2)** The application must be served on every person (other than the applicant) who is a party to the proceeding in which—
+- **(2)** The applicant for the further order must serve a copy of the application on—
 
-  - **(a)** the making of the associated restraining order is to be considered; or
+  - **(a)** every person, or every other person (if the applicant is a party), who is a party to the proceeding in which—
 
-  - **(b)** the associated restraining order was made.
+    - **(i)** the making of the associated restraining order is to be considered; or
+
+    - **(ii)** the associated restraining order was made; and
+
+  - **(b)** the Official Assignee.
 
 - **(3)** The following persons are entitled to appear and to adduce evidence at the hearing of an application for a further order:
 
@@ -25,3 +29,7 @@
   - **(c)** the Official Assignee:
 
   - **(d)** with the leave of the court, any other person.
+
+## History
+
+- Section 33(2): replaced, on 25 February 2012, by section 5 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).

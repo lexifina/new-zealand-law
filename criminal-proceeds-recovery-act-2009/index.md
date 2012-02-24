@@ -226,6 +226,8 @@
 
 #### Subpart 6: Role of police
 
+> Heading: amended, on 25 February 2012, by section 8 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
 - [Section 91: Interpretation](sections/0091-interpretation.md)
 
 *Functions of Commissioner of Police*
@@ -241,9 +243,9 @@
 
 - [Section 95: High Court must approve settlement between Commissioner and other party](sections/0095-high-court-must-approve-settlement-between-commissioner-and-other-part.md)
 
-*Delegation of functions or powers of Commissioner of Police*
+*Delegation of powers, functions, or duties of Commissioner of Police*
 
-- [Section 96: Delegation of functions or powers of Commissioner of Police](sections/0096-delegation-of-functions-or-powers-of-commissioner-of-police.md)
+- [Section 96: Delegation of powers, functions, or duties of Commissioner of Police](sections/0096-delegation-of-powers-functions-or-duties-of-commissioner-of-police.md)
 
 *Outside investigators appointed by Commissioner*
 
@@ -252,6 +254,10 @@
 - [Section 99: Destruction of information supplied under section 98](sections/0099-destruction-of-information-supplied-under-section-98.md)
 
 #### Subpart 7: Investigative powers
+
+> Heading: inserted, on 25 February 2012, by section 11 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+
+> Heading: repealed, on 25 February 2012, by section 12 of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
 
 - [Section 100: Interpretation](sections/0100-interpretation.md)
 
@@ -268,6 +274,9 @@
 
 - [Section 104: Application for production order](sections/0104-application-for-production-order.md)
 - [Section 105: Court may make production order](sections/0105-court-may-make-production-order.md)
+
+*Examination orders*
+
 - [Section 106: Application for examination order](sections/0106-application-for-examination-order.md)
 
 *Examination order*

@@ -18,7 +18,7 @@
 
 - **(4)** If the information or document consists wholly of payments, income, expenditure, or financial transactions of a specified person (whether a lawyer, his or her client, or any other person), it is not a privileged communication if it is contained in, or comprises the whole or part of, any book, account, statement or other record prepared or kept by the lawyer in connection with—
 
-  - **(a)** a trust account of the lawyer within the meaning of section 2 of the Law Practitioners Act 1982; or
+  - **(a)** a trust account of the lawyer within the meaning of section 6 of the Lawyers and Conveyancers Act 2006; or
 
   - **(b)** the operation of a financial institution within the meaning of section 3 of the Financial Transactions Reporting Act 1996.
 
@@ -26,4 +26,9 @@
 
 - **(6)** For the purposes of determining any application under subsection (5), the District Court Judge may require the information or document to be produced to him or her.
 
-- **(7)** For the purposes of this section, the term **lawyer** means a barrister or solicitor of the High Court, and references to a lawyer include a firm in which he or she is a partner or is held out to be a partner.
+- **(7)** For the purposes of this section, references to a lawyer include a firm in which he or she is a partner or is held out to be a partner.
+
+## History
+
+- Section 160(4)(a): amended, on 25 February 2012, by section 17(1) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
+- Section 160(7): amended, on 25 February 2012, by section 17(2) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
