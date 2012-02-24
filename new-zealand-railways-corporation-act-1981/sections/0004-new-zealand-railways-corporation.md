@@ -2,7 +2,7 @@
 
 - **(1)** There shall be a Corporation to be called the New Zealand Railways Corporation, which shall be an instrument of the Executive Government of New Zealand.
 
-- **(2)** The Corporation shall consist of not more than 7 directors appointed by the Minister.
+- **(2)** The Corporation shall consist of not more than 9 directors appointed by the Minister.
 
 - **(3)** The Minister shall appoint one of the directors to be chairperson of the Corporation, and may appoint any other director to be deputy chairperson of the Corporation.
 
@@ -25,6 +25,7 @@
 ## History
 
 - Section 4(2): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
+- Section 4(2): amended, on 25 February 2012, by section 4 of the New Zealand Railways Corporation Amendment Act 2012 (2012 No 15).
 - Section 4(3): substituted, on 28 August 1990, by section 34 of the New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105).
 - Section 4(3): amended, on 6 August 2010, by section 6(1) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 4(6): substituted, on 6 August 2010, by section 6(2) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
