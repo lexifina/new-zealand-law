@@ -110,7 +110,7 @@
 
     - **(i)** any deer (including wapiti or moose):
 
-    - **(ii)** any chamois, thar, wallaby, or possum *(Trichosurus vulpecula)*:
+    - **(ii)** any chamois, tahr, wallaby, or possum *(Trichosurus vulpecula)*:
 
     - **(iii)** any goat that is not—
 
@@ -161,6 +161,7 @@
 - Section 2(1) *warranted officer*: inserted, on 1 April 1987, by section 65(1) of the Conservation Act 1987 (1987 No 65).
 - Section 2(1) *wild animal* paragraph (a)(i): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
 - Section 2(1) *wild animal* paragraph (a)(ii): substituted, on 14 December 1979, by section 2(2) of the Wild Animal Control Amendment Act 1979 (1979 No 146).
+- Section 2(1) *wild animal* paragraph (a)(ii): amended, on 25 February 2012, by section 4 of the Wild Animal Control Amendment Act 2012 (2012 No 21).
 - Section 2(1) *wild animal* paragraph (a)(ii): amended, on 1 October 1997, by section 2(6) of the Wild Animal Control Amendment Act 1997 (1997 No 80).
 - Section 2(1) *wild animal* paragraph (a)(iii): substituted, on 25 November 1994, by section 2(2) of the Wild Animal Control Amendment Act 1994 (1994 No 114).
 - Section 2(1) *wild animal* paragraph (a)(iii)(B): amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
