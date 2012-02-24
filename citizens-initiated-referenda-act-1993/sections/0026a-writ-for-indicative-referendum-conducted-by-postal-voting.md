@@ -10,13 +10,10 @@
 
 - **(5)** The latest day for the return of the writ must be stated in the writ.
 
-- **(6)** The latest day for the return of the writ is,—
-
-  - **(a)** if the voting period for the indicative referendum ends on the polling day for a general election, the 60th day after the issue of the writ:
-
-  - **(b)** if the voting period for the indicative referendum ends on another day, the 50th day after the issue of the writ.
+- **(6)** The latest day for the return of the writ is the 60th day after the issue of the writ.
 
 ## History
 
 - Section 26A: substituted, on 28 February 2002, by section 101(2) of the Electoral Amendment Act 2002 (2002 No 1).
 - Section 26A(2): amended, on 1 October 2010, by section 32(1)(b) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
+- Section 26A(6): replaced, on 25 February 2012, by section 4 of the Citizens Initiated Referenda Amendment Act 2012 (2012 No 5).
