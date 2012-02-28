@@ -314,6 +314,8 @@ Commerce Commission
 
 Community arts providers designated under the Arts Council of New Zealand Toi Aotearoa Act 1994
 
+Crown Asset Management Limited
+
 Crown entities within the meaning of section 7 of the Crown Entities Act 2004 (other than the Independent Police Conduct Authority)
 
 Crown Fibre Holdings Limited
@@ -547,6 +549,8 @@ Veterans' Affairs New Zealand
 The Vice-Chancellors Committee.
 
 Te Waka Toi
+
+> Schedule 1 Part 2: amended, on 29 February 2012, by clause 3 of the Ombudsmen Act (Schedule 1––Crown Asset Management Limited) Order 2012 (SR 2012/14).
 
 > Schedule 1 Part 2: amended, on 21 February 2012, by section 75 of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 
