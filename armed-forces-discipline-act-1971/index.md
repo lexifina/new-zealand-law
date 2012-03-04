@@ -463,7 +463,7 @@
 
 > Heading: inserted, on 1 July 2009, by section 43 of the Armed Forces Discipline Amendment Act (No 2) 2007 (2007 No 98).
 
-- [Section 145: Application of sections 139 to 141 of Criminal Justice Act 1985 to proceedings under this Act](sections/0145-application-of-sections-139-to-141-of-criminal-justice-act-1985-to-pro.md)
+- [Section 145: Application of subpart 3 of Part 5 of the Criminal Procedure Act 2011 to proceedings under this Act](sections/0145-application-of-subpart-3-of-part-5-of-the-criminal-procedure-act-2011.md)
 - [Section 146: Witnesses may be compelled to attend courts-martial, etc](sections/0146-witnesses-may-be-compelled-to-attend-courts-martial-etc.md) *(repealed)*
 - [Section 147: Evidence in proceedings under this Act](sections/0147-evidence-in-proceedings-under-this-act.md) *(repealed)*
 - [Section 148: Evidence of civil conviction or acquittal](sections/0148-evidence-of-civil-conviction-or-acquittal.md)
