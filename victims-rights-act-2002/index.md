@@ -44,6 +44,7 @@
 - [Section 19: Form and verification of information ascertained](sections/0019-form-and-verification-of-information-ascertained.md)
 - [Section 20: Statements by others disadvantaged by offence](sections/0020-statements-by-others-disadvantaged-by-offence.md)
 - [Section 21: Information ascertained to be submitted to judicial officer](sections/0021-information-ascertained-to-be-submitted-to-judicial-officer.md)
+- [Section 21A: Victim impact statement may be used for purpose of sentence indication](sections/0021a-victim-impact-statement-may-be-used-for-purpose-of-sentence-indication.md)
 - [Section 22: Victim impact statement defined](sections/0022-victim-impact-statement-defined.md)
 - [Section 23: Offender not to be given statement to keep](sections/0023-offender-not-to-be-given-statement-to-keep.md)
 - [Section 24: Return of statements at end of proceedings](sections/0024-return-of-statements-at-end-of-proceedings.md)
