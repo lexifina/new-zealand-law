@@ -4,11 +4,7 @@
 
 - **(1A)** A Registrar may exercise the power conferred by subsection (1) to grant leave if the informant is a sworn or non-sworn member of the Police and has notified the Registrar in writing that the defendant has successfully completed a programme of diversion (being a programme conducted by the Police).
 
-- **(1B)** A Registrar may exercise the power conferred by section 140 of the Criminal Justice Act 1985 (which relates to orders prohibiting the publication of names) to make an order that has permanent effect if—
-
-  - **(a)** the Registrar grants leave under subsection (1A); and
-
-  - **(b)** the informant agrees to the making of that order.
+- **(1B)**
 
 - **(2)**
 
@@ -17,5 +13,5 @@
 ## History
 
 - Section 36(1A): inserted, on 1 April 1996, by section 3 of the Summary Proceedings Amendment Act 1995 (1995 No 64).
-- Section 36(1B): inserted, on 1 November 1998, by section 5 of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 36(1B): repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 36(2): repealed, by section 14(2) of the Costs in Criminal Cases Act 1967 (1967 No 129).

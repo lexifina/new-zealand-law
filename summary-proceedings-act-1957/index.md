@@ -20,7 +20,7 @@
 - [Section 9B: Jurisdiction of Community Magistrates in respect of summary offences](sections/0009b-jurisdiction-of-community-magistrates-in-respect-of-summary-offences.md)
 - [Section 9C: Jurisdiction of Community Magistrates to impose sentences in respect of certain summary offences](sections/0009c-jurisdiction-of-community-magistrates-to-impose-sentences-in-respect-o.md)
 - [Section 9D: Power to impose penalties provided for in Land Transport Act 1998](sections/0009d-power-to-impose-penalties-provided-for-in-land-transport-act-1998.md)
-- [Section 9E: Ancillary powers under Criminal Justice Act 1985, Sentencing Act 2002, and Land Transport Act 1998](sections/0009e-ancillary-powers-under-criminal-justice-act-1985-sentencing-act-2002-a.md)
+- [Section 9E: Ancillary powers under Criminal Justice Act 1985, Sentencing Act 2002, and Land Transport Act 1998, and Criminal Procedure Act 2011](sections/0009e-ancillary-powers-under-criminal-justice-act-1985-sentencing-act-2002-a.md)
 - [Section 9F: Power of Community Magistrates to decline jurisdiction](sections/0009f-power-of-community-magistrates-to-decline-jurisdiction.md)
 - [Section 9G: Power to transfer matter to Court presided over by District Court Judge](sections/0009g-power-to-transfer-matter-to-court-presided-over-by-district-court-judg.md)
 - [Section 10: Jurisdiction in respect of fugitive offenders](sections/0010-jurisdiction-in-respect-of-fugitive-offenders.md) *(repealed)*
@@ -91,7 +91,7 @@
 - [Section 45: Power to adjourn](sections/0045-power-to-adjourn.md)
 - [Section 45A: Power of Registrar to adjourn](sections/0045a-power-of-registrar-to-adjourn.md)
 - [Section 46: Dealing with defendant on adjournment](sections/0046-dealing-with-defendant-on-adjournment.md)
-- [Section 46A: Registrar may prohibit publication of names](sections/0046a-registrar-may-prohibit-publication-of-names.md)
+- [Section 46A: Registrar may prohibit publication of names](sections/0046a-registrar-may-prohibit-publication-of-names.md) *(repealed)*
 - [Section 46AB: Application of section 45 during epidemic](sections/0046ab-application-of-section-45-during-epidemic.md) *(repealed)*
 - [Section 46AC: Application of section 46 during epidemic](sections/0046ac-application-of-section-46-during-epidemic.md)
 - [Section 47: Warrant for detention of defendant remanded in custody](sections/0047-warrant-for-detention-of-defendant-remanded-in-custody.md)
@@ -545,7 +545,7 @@
 - [Section 185C: Evidence of complainant](sections/0185c-evidence-of-complainant.md)
 - [Section 185CA: Child complainant's evidence may be given by videotape](sections/0185ca-child-complainant-s-evidence-may-be-given-by-videotape.md) *(repealed)*
 - [Section 185D: Child complainant's evidence may be given by video record](sections/0185d-child-complainant-s-evidence-may-be-given-by-video-record.md)
-- [Section 185E: Power of Court to prohibit publication of certain details](sections/0185e-power-of-court-to-prohibit-publication-of-certain-details.md)
+- [Section 185E: Power of Court to prohibit publication of certain details](sections/0185e-power-of-court-to-prohibit-publication-of-certain-details.md) *(repealed)*
 - [Section 185F: Other powers of Court preserved](sections/0185f-other-powers-of-court-preserved.md)
 
 ### Part 6: Conservation of the peace
