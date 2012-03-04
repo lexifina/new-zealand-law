@@ -52,7 +52,7 @@
 
 - **(9)** Before the Corrections Act 2004 comes into force, section 26(2) of the Penal Institutions Act 1954 applies as if paragraph (a) of that subsection applies to an offender who is subject to an application for an extended supervision order.
 
-- **(10)** Sections 138 to 141 of the Criminal Justice Act 1985 (which relate generally to name suppression) apply, with all necessary modifications, to the hearing of an application for an extended supervision order as if the hearing were a proceeding in respect of an offence under any of sections 128 to 142A of the Crimes Act 1961.
+- **(10)** Subpart 3 of Part 5 of the Criminal Procedure Act 2011 (which relates generally to name suppression) applies, with all necessary modifications, to the hearing of an application for an extended supervision order as if the hearing were a proceeding in respect of an offence under any of sections 128 to 142A of the Crimes Act 1961.
 
 - **(11)** The Costs in Criminal Cases Act 1967 applies, with all necessary modifications, to proceedings under this Part.
 
@@ -60,3 +60,4 @@
 
 - Section 107G: inserted, on 7 July 2004, by section 11 of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107G(5)(b): amended, on 1 October 2007, by section 58 of the Parole Amendment Act 2007 (2007 No 28).
+- Section 107G(10): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).

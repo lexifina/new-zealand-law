@@ -30,7 +30,7 @@
 
   - **(j)** section 132(1) (sexual connection with child under 12):
 
-  - **(k)** section 130(2) (attempted sexual connection with child under 12):
+  - **(k)** section 132(2) (attempted sexual connection with child under 12):
 
   - **(l)** section 132(3) (indecent act on child under 12):
 
