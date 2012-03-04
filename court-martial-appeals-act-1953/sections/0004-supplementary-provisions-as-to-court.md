@@ -19,7 +19,7 @@
 ## History
 
 - Section 4(1): amended, on 1 July 2009, by section 8 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 4(1)(b): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
+- Section 4(1)﻿(b): amended, on 1 April 1980, pursuant to section 12 of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 4(2): amended, on 1 July 2009, by section 8 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 4(3): amended, on 1 July 2009, by section 8 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 4(4): amended, on 1 July 2009, by section 8 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).

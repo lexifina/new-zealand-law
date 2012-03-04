@@ -26,7 +26,7 @@
 
   - **(c)** set the decision aside.
 
-- **(5)** If subsection (4)(c) applies, the court may make any other decision that—
+- **(5)** If subsection (4)﻿(c) applies, the court may make any other decision that—
 
   - **(a)** could have been made in the first place; and
 

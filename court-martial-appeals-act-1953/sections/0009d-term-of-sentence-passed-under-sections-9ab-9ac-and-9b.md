@@ -29,11 +29,11 @@
 - Section 9D(1): amended, on 1 July 2009, by section 13(2) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 9D(2): substituted, on 1 July 2009, by section 13(3) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 9D(3): added, on 1 January 1986, by section 2 of the Courts Martial Appeals Amendment Act 1985 (1985 No 200).
-- Section 9D(3): amended, on 1 July 2009, by section 13(4)(a) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(3): amended, on 1 July 2009, by section 13(4)﻿(a) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 9D(4): added, on 1 January 1986, by section 2 of the Courts Martial Appeals Amendment Act 1985 (1985 No 200).
-- Section 9D(4): amended, on 1 July 2009, by section 13(4)(b) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 9D(4)(a): amended, on 1 July 2009, by section 13(4)(a) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 9D(4)(b): amended, on 1 July 2009, by section 13(4)(b) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(4): amended, on 1 July 2009, by section 13(4)﻿(b) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(4)﻿(a): amended, on 1 July 2009, by section 13(4)﻿(a) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(4)﻿(b): amended, on 1 July 2009, by section 13(4)﻿(b) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 9D(5): added, on 1 January 1986, by section 2 of the Courts Martial Appeals Amendment Act 1985 (1985 No 200).
-- Section 9D(5): amended, on 1 July 2009, by section 13(4)(b) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 9D(5)(a): amended, on 1 July 2009, by section 13(4)(a) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(5): amended, on 1 July 2009, by section 13(4)﻿(b) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 9D(5)﻿(a): amended, on 1 July 2009, by section 13(4)﻿(a) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).

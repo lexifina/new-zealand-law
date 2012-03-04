@@ -22,5 +22,5 @@
 - Section 19(1): amended, on 1 December 1983, by section 3(1) of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
 - Section 19(2): amended, on 1 July 2009, by section 25(1) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 19(2): amended, on 1 July 2009, by section 25(3) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 19(2)(d): amended, on 1 July 2009, by section 25(4) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 19(2)﻿(d): amended, on 1 July 2009, by section 25(4) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 19(3): repealed, on 1 December 1983, by section 3(2) of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).

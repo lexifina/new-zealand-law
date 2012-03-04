@@ -22,7 +22,7 @@
 
   - **(d)** may be removed from office only by the Sovereign or the Governor-General, acting upon the address of the House of Representatives.
 
-- **(3A)** An address under subsection (3)(d) may be moved only on the ground of—
+- **(3A)** An address under subsection (3)﻿(d) may be moved only on the ground of—
 
   - **(a)** the appointed Judge’s misbehaviour; or
 
@@ -36,14 +36,14 @@
 
   - **(c)** any additional allowances (being travelling allowances or other incidental or minor allowances) that may be determined by the Governor-General.
 
-- **(4)** Every person appointed under subsection (1)(b) has all the immunities of a Judge of the High Court for the purposes of carrying out his or her tasks and functions as a Judge of the Court Martial Appeal Court.
+- **(4)** Every person appointed under subsection (1)﻿(b) has all the immunities of a Judge of the High Court for the purposes of carrying out his or her tasks and functions as a Judge of the Court Martial Appeal Court.
 
 ## History
 
 - Section 3 heading: amended, on 1 July 2009, by section 7(1) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 3(1): amended, on 1 July 2009, by section 7(2) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 3(1)(a): substituted, on 1 December 1983, by section 2 of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
-- Section 3(1)(b): substituted, on 1 December 1983, by section 2 of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
+- Section 3(1)﻿(a): substituted, on 1 December 1983, by section 2 of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
+- Section 3(1)﻿(b): substituted, on 1 December 1983, by section 2 of the Courts Martial Appeals Amendment Act 1980 (1980 No 38).
 - Section 3(2): substituted, on 1 July 2009, by section 7(3) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 3(3): substituted, on 1 July 2009, by section 7(3) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 3(3A): inserted, on 1 July 2009, by section 7(3) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).

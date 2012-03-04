@@ -20,7 +20,7 @@
 
   and may issue any warrants necessary for enforcing the orders or sentences of the court.
 
-- **(2)** The court must not make an order under subsection (1)(b) for the purpose of obtaining a report from a military member of the Court Martial unless—
+- **(2)** The court must not make an order under subsection (1)﻿(b) for the purpose of obtaining a report from a military member of the Court Martial unless—
 
   - **(a)** it also makes an order for the purpose of obtaining a report from the Judge at the trial; or
 
@@ -28,6 +28,6 @@
 
 ## History
 
-- Section 11(1)(b): substituted, on 1 July 2009, by section 21(1) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
-- Section 11(1)(d): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 11(1)﻿(b): substituted, on 1 July 2009, by section 21(1) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 11(1)﻿(d): amended, on 26 April 2005, by section 7 of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 11(2): added, on 1 July 2009, by section 21(2) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).

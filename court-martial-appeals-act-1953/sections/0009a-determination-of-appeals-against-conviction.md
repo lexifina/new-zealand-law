@@ -18,7 +18,7 @@
 
 - **(3)** If the court allows an appeal, the court—
 
-  - **(a)** may squash the conviction; and
+  - **(a)** may quash the conviction; and
 
   - **(b)** may do any of the following:
 

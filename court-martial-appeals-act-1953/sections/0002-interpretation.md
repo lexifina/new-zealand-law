@@ -16,7 +16,7 @@
 
   **Judge Advocate General** means the Judge Advocate General of the Armed Forces appointed under section 203 of the Armed Forces Discipline Act 1971
 
-  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+  **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by section 114(1)﻿(a) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
 
   **Minister** means the Minister of Defence
 

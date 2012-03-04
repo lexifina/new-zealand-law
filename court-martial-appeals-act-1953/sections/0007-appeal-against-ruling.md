@@ -12,7 +12,7 @@
 
   - **(c)** set the ruling aside.
 
-- **(4)** If subsection (3)(c) applies, the court may make any other ruling that—
+- **(4)** If subsection (3)﻿(c) applies, the court may make any other ruling that—
 
   - **(a)** could have been made in the first place; and
 
@@ -34,14 +34,15 @@
 
   - **(g)** the admissibility of evidence:
 
-  - **(h)** an application for a ruling referred to in section 30(2)(a) of the Court Martial Act 2007:
+  - **(h)** an application for a ruling referred to in section 30(2)﻿(a) of the Court Martial Act 2007:
 
   - **(i)** an application for an order specified in section 39(2) of the Court Martial Act 2007:
 
-  - **(j)** an order under any of sections 139 to 141 of the Criminal Justice Act 1985 (as applied to proceedings under the Armed Forces Discipline Act 1971 by section 145 of that Act):
+  - **(j)** an order under subpart 3 of Part 5 of the Criminal Procedure Act 2011 (as applied to proceedings under the Armed Forces Discipline Act 1971 by section 145 of that Act):
 
   - **(k)** an application for discovery.
 
 ## History
 
 - Section 7: substituted, on 1 July 2009, by section 10 of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
+- Section 7(5)﻿(j): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).
