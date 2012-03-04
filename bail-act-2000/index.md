@@ -34,7 +34,7 @@
 *General provisions relating to bail hearings*
 
 - [Section 18: Bail hearing may be in private](sections/0018-bail-hearing-may-be-in-private.md)
-- [Section 19: Court may prohibit publication of matters relating to hearing](sections/0019-court-may-prohibit-publication-of-matters-relating-to-hearing.md)
+- [Section 19: Publication of matters relating to hearing](sections/0019-publication-of-matters-relating-to-hearing.md)
 - [Section 20: Evidence in bail hearing](sections/0020-evidence-in-bail-hearing.md)
 
 ### Part 2: Police bail

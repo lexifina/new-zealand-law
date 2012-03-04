@@ -21,9 +21,9 @@
 
 - **(4)** The constable executing the warrant—
 
-  - **(a)** must have the warrant with him or her; and
+  - **(a)** must have the warrant, or a copy of it, with him or her; and
 
-  - **(b)** must produce it on initial entry and, if requested, at any subsequent time; and
+  - **(b)** must produce it, or a copy of it, on initial entry and, if requested, at any subsequent time; and
 
   - **(c)** if he or she is not in uniform, produce evidence that he or she is a constable.
 
@@ -34,4 +34,6 @@
 - Section 36(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 36(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
 - Section 36(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 36(4)(a): amended, on 5 March 2012, by section 8(1) of the Bail Amendment Act 2011 (2011 No 82).
+- Section 36(4)(b): amended, on 5 March 2012, by section 8(2) of the Bail Amendment Act 2011 (2011 No 82).
 - Section 36(4)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
