@@ -10,13 +10,9 @@
 
   - **(d)** if the juror has, by the time he or she is discharged, been chosen as foreperson, another foreperson must be chosen under section 21 from among the other jurors (including any 1 or more replacement jurors selected and sworn under paragraph (b)).
 
-- **(2)** Despite section 22(1)(b), the court may proceed with fewer than 11 jurors only if—
+- **(2)**
 
-  - **(a)** all parties consent and the court, having regard to the interests of justice, considers that the court should proceed in accordance with that consent; or
-
-  - **(b)** the court considers that, because of exceptional circumstances relating to the trial (for example, the length or expected length of the trial), and having regard to the interests of justice, the court should proceed with fewer than 11 jurors; and in that case the court may proceed with 10 jurors but no fewer, even though all parties do not consent.
-
-- **(3)** If the court proceeds with fewer than 12 jurors, their verdict (whether unanimous or majority) has, despite section 17, the same effect as a verdict of 12 jurors.
+- **(3)** If the court proceeds with fewer than 12 jurors under section 22(1)(b), their verdict (whether unanimous or majority) has, despite section 17, the same effect as a verdict of 12 jurors.
 
 - **(4)** On discharging the jury under section 22(1)(a) or (3), the court must either—
 
@@ -27,3 +23,5 @@
 ## History
 
 - Section 22A: inserted, on 25 December 2008, by section 15(1) of the Juries Amendment Act 2008 (2008 No 40).
+- Section 22A(2): repealed, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 6(1) of the Juries Amendment Act 2011 (2011 No 90).
+- Section 22A(3): amended, on 5 March 2012 (applying only to a trial for which a jury is constituted after that date), by section 6(2) of the Juries Amendment Act 2011 (2011 No 90).
