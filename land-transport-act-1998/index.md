@@ -232,6 +232,8 @@
 
 > Heading: amended, on 10 May 2011, by section 29(1) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
+> Heading: repealed, on 5 March 2012, pursuant to section 393 of the Criminal Procedure Act 2011 (2011 No 81).
+
 
 *Offences and penalties*
 
@@ -255,7 +257,7 @@
 
 *Name suppression*
 
-- [Section 66: Names of drivers convicted of alcohol or drug-related offences may not be suppressed](sections/0066-names-of-drivers-convicted-of-alcohol-or-drug-related-offences-may-not.md)
+- [Section 66: Names of drivers convicted of alcohol or drug-related offences may not be suppressed](sections/0066-names-of-drivers-convicted-of-alcohol-or-drug-related-offences-may-not.md) *(repealed)*
 
 *Blood test fee*
 
