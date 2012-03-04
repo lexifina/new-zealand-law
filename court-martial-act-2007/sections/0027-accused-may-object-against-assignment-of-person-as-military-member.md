@@ -34,7 +34,7 @@
 
     - **(iii)** the accused.
 
-- **(5)** To avoid doubt, the impugned person must be treated as if that person had retired from the Court Martial on the date on which the notice under subsection (4)(b)(ii) is given.
+- **(5)** To avoid doubt, the impugned person must be treated as if that person had retired from the Court Martial on the date on which the notice under subsection (4)﻿(b)﻿(ii) is given.
 
 - **(6)** If the Registrar rejects the objection,—
 

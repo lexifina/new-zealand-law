@@ -14,7 +14,7 @@
 
     - **(iv)** the military members for the proceedings.
 
-- **(2)** At the beginning of the trial, the notice under subsection (1)(b) must—
+- **(2)** At the beginning of the trial, the notice under subsection (1)﻿(b) must—
 
   - **(a)** be accompanied by a copy of the charge sheet certified by the Director of Military Prosecutions in accordance with section 101F(c) of the 1971 Act and laid before the Registrar in accordance with section 101F(e) of that Act; and
 

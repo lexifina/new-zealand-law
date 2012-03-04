@@ -28,7 +28,7 @@
 
   - **(a)** ensure that no person other than one referred to in subsection (1) is present; and
 
-  - **(b)** advise the complainant of the complainant's right to request the presence of any person under subsection (1)(j).
+  - **(b)** advise the complainant of the complainant's right to request the presence of any person under subsection (1)﻿(j).
 
 - **(3)** If, in a case involving sexual violation, the Judge is of the opinion that the interests of the complainant so require, he or she may make an order forbidding publication of any report or account giving details of the criminal acts alleged to have been performed on the complainant or of any acts that the complainant is alleged to have been compelled or induced to perform or consent to or acquiesce in.
 

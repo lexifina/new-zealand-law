@@ -30,10 +30,10 @@
 
   - **(h)** if the military members declare a finding of guilty (including any finding authorised by sections 56 to 59) and the Judge is of the opinion that the finding is contrary to law, advise the military members once (but only once) more of the findings that are, in the Judge's opinion, open to them in law.
 
-- **(3)** For the purposes of subsection (2)(d), a Judge—
+- **(3)** For the purposes of subsection (2)﻿(d), a Judge—
 
   - **(a)** must not unnecessarily restrict the accused in the manner in which the accused makes the defence; and
 
   - **(b)** must not stop the presentation of the defence on the ground of irrelevance except in extreme cases (although the Judge may caution the accused to avoid the defence becoming irrelevant).
 
-- **(4)** Despite subsection (2)(e), a Judge must not prevent the accused from impeaching the evidence or motive of any witness, or charging any other person with any blame or criminality, if to do so is a part of the case for the defence (although the Judge may caution the accused of his or her liability to cross-examination if he or she follows that course).
+- **(4)** Despite subsection (2)﻿(e), a Judge must not prevent the accused from impeaching the evidence or motive of any witness, or charging any other person with any blame or criminality, if to do so is a part of the case for the defence (although the Judge may caution the accused of his or her liability to cross-examination if he or she follows that course).

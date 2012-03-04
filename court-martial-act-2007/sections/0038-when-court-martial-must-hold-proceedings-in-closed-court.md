@@ -12,8 +12,8 @@
 
 - **(3)** When the Court Martial holds its proceedings in closed court, only the following persons may be present:
 
-  - **(a)** the members of the court referred to in subsection (1)(a), (b), or (c) (as the case requires):
+  - **(a)** the members of the court referred to in subsection (1)﻿(a), (b), or (c) (as the case requires):
 
-  - **(b)** in the case of proceedings referred to in subsection (1)(a), the persons referred to in section 39(2)(c)(iii) to (vii):
+  - **(b)** in the case of proceedings referred to in subsection (1)﻿(a), the persons referred to in section 39(2)﻿(c)﻿(iii) to (vii):
 
   - **(c)** any other persons authorised by the Judge.

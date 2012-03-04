@@ -4,6 +4,6 @@
 
 - **(2)** The provisions of the Evidence Act 2006 referred to in subsection (1)—
 
-  - **(a)** include sections 32(2)(b), 45(3)(e) and (f), 76, 82, 83(1), 98(5)(a), 105(1)(b), 109(2) and (3), 121(2), and 122 to 127; but
+  - **(a)** include sections 32(2)﻿(b), 45(3)﻿(e) and (f), 76, 82, 83(1), 98(5)﻿(a), 105(1)﻿(b), 109(2) and (3), 121(2), and 122 to 127; but
 
   - **(b)** do not include sections 101 and 128.

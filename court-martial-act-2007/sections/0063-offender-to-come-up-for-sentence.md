@@ -6,7 +6,7 @@
 
   - **(b)** fails to comply with any other order referred to in section 62(4); or
 
-  - **(c)** fails to comply with any agreement, or fails to take any measure or action, of a kind referred to in section 10(1)(b), (d), or (e) of the Sentencing Act 2002 that was brought to the attention of the Court Martial at the time the Court Martial made the order under section 62.
+  - **(c)** fails to comply with any agreement, or fails to take any measure or action, of a kind referred to in section 10(1)﻿(b), (d), or (e) of the Sentencing Act 2002 that was brought to the attention of the Court Martial at the time the Court Martial made the order under section 62.
 
 - **(2)** The Director of Military Prosecutions may, at any time within the period specified in the order, apply to the Court Martial to have the offender brought before the Court Martial to be dealt with for the original offence.
 

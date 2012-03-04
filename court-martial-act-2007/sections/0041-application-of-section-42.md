@@ -14,4 +14,4 @@ Section 42 applies to any proceedings under the 1971 Act (**a case involving sex
 
   - **(v)** an offence against section 142A of the Crimes Act 1961 (compelling indecent act with an animal):
 
-- **(b)** section 75 of that Act, where the offence is one of aiding, abetting, inciting, counselling, procuring, or conspiring with any person to commit any offence referred to in paragraph (a)(i) to (v).
+- **(b)** section 75 of that Act, where the offence is one of aiding, abetting, inciting, counselling, procuring, or conspiring with any person to commit any offence referred to in paragraph (a)﻿(i) to (v).

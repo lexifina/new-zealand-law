@@ -6,7 +6,7 @@
 
   - **(b)** may discharge the military members if, before or after the beginning of a trial, the Judge considers it to be necessary or expedient in the interests of the administration of justice.
 
-- **(2)** Section 55(2) applies if subsection (1)(a) applies.
+- **(2)** Section 55(2) applies if subsection (1)﻿(a) applies.
 
 - **(3)** If, after the beginning of a trial, the Judge dies or is otherwise unable to attend,—
 

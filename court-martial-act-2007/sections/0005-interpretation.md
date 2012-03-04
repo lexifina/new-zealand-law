@@ -32,7 +32,7 @@
 
   **sentencing guidelines** means sentencing guidelines produced by the Discipline Committee and published by the Chief of Defence Force as Defence Force Orders
 
-  **serious offence** has the meaning given by section 21(1)(b)(i)
+  **serious offence** has the meaning given by section 21(1)﻿(b)﻿(i)
 
   **substitute military member** has the meaning given by section 27.
 

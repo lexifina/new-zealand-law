@@ -42,7 +42,7 @@ Section 3(8): repeal.
 
 ### Habeas Corpus Act 2001 (2001 No 31)
 
-Section 14(2)(a): repeal and substitute:
+Section 14(2)﻿(a): repeal and substitute:
 
 - **(a)** a conviction of an offence by a court of competent jurisdiction, the Court Martial of New Zealand established under section 8 of the Court Martial Act 2007, or a disciplinary officer acting under Part 5 of the Armed Forces Discipline Act 1971; or
 
@@ -50,7 +50,7 @@ Section 14(2)(a): repeal and substitute:
 
 ### Judicature Act 1908 (1908 No 89)
 
-Section 58D(4)(c): omit Courts in each place where it appears and substitute in each case Court.
+Section 58D(4)﻿(c): omit Courts in each place where it appears and substitute in each case Court.
 
 ### Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38)
 
@@ -118,15 +118,15 @@ Section 30(5): repeal and substitute:
 
 - **(5)** However, the Chief District Court Judge must consult with the Judge Advocate General before designating a Tribunal under this section if a claim to which the designation relates involves an offender convicted by the Court Martial, or found guilty by a disciplinary officer, under the Armed Forces Discipline Act 1971.
 
-Section 35(1)(a): repeal and substitute:
+Section 35(1)﻿(a): repeal and substitute:
 
 - **(a)** relate to criminal proceedings, proceedings of a disciplinary officer under the Armed Forces Discipline Act 1971, or proceedings of the Court Martial; and
 
 .
 
-Section 35(2)(c): omit court-martial and substitute Court Martial.
+Section 35(2)﻿(c): omit court-martial and substitute Court Martial.
 
-Section 35(2)(c): omit section 145 of the Armed Forces Discipline Act 1971 and substitute section 75 of the Court Martial Act 2007.
+Section 35(2)﻿(c): omit section 145 of the Armed Forces Discipline Act 1971 and substitute section 75 of the Court Martial Act 2007.
 
 Heading to section 36: omit *court-martial* and substitute *Court Martial*.
 

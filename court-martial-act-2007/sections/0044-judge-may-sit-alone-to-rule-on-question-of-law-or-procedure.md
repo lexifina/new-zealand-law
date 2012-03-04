@@ -6,7 +6,7 @@
 
   - **(b)** sit in the absence of the military members to determine the question of law or procedure if the Judge considers it would be desirable in the interests of justice to do so.
 
-- **(2)** To avoid doubt, the Judge may sit alone under subsection (1)(b) before or after the appointment of the military members.
+- **(2)** To avoid doubt, the Judge may sit alone under subsection (1)﻿(b) before or after the appointment of the military members.
 
 - **(3)** A ruling under subsection (1) must be followed by the military members.
 
@@ -26,12 +26,16 @@
 
   - **(g)** the admissibility of evidence:
 
-  - **(h)** an application for a ruling referred to in section 30(2)(a):
+  - **(h)** an application for a ruling referred to in section 30(2)﻿(a):
 
   - **(i)** an application for an order specified in section 39(2):
 
-  - **(j)** an order under any of sections 139 to 141 of the Criminal Justice Act 1985 (as applied to proceedings under the 1971 Act by section 145 of the 1971 Act):
+  - **(j)** an order under subpart 3 of Part 5 of the Criminal Procedure Act 2011 (as applied to proceedings under the 1971 Act by section 145 of the 1971 Act):
 
   - **(k)** an application for discovery:
 
   - **(l)** the fitness of the accused to stand trial.
+
+## History
+
+- Section 44(4)﻿(j): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).

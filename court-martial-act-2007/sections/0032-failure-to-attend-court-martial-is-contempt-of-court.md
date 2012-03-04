@@ -8,7 +8,7 @@
 
 - **(2)** For the purposes of subsection (1), the period of a person's membership of the Court Martial—
 
-  - **(a)** begins on the date on which the person receives the written notice referred to in section 26(1)(a) or 27(4)(b)(i), as the case may be; and
+  - **(a)** begins on the date on which the person receives the written notice referred to in section 26(1)﻿(a) or 27(4)﻿(b)﻿(i), as the case may be; and
 
   - **(b)** ends on the date on which the person—
 

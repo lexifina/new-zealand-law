@@ -10,7 +10,7 @@
 
     - **(ii)** any person lawfully having custody of any original record.
 
-- **(2)** On its being produced from the custody of a person referred to in subsection (1)(b), the original record to which this subsection applies is admissible in evidence in all proceedings under this Act or the 1971 Act and in all courts in New Zealand.
+- **(2)** On its being produced from the custody of a person referred to in subsection (1)﻿(b), the original record to which this subsection applies is admissible in evidence in all proceedings under this Act or the 1971 Act and in all courts in New Zealand.
 
 - **(3)** Subsection (4) applies to a document that appears—
 
