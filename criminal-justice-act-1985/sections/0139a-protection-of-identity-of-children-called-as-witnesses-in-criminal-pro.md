@@ -1,15 +1,7 @@
 # Section 139A: Protection of identity of children called as witnesses in criminal proceedings
 
-- **(1)** Subject to subsection (2), no person shall publish, in any report of any criminal proceedings in any court, the name of any person under the age of 17 years who is called as a witness in those proceedings or any particulars likely to lead to the identification of that person.
-
-- **(2)** Nothing in subsection (1) prevents the publication of the name of the defendant or the nature of the charge.
-
-- **(3)** Every person who acts in contravention of subsection (1) commits an offence and is liable on summary conviction,—
-
-  - **(a)** in the case of an individual, to imprisonment for a term not exceeding 3 months or to a fine not exceeding $1,000:
-
-  - **(b)** in the case of a body corporate, to a fine not exceeding $5,000.
+*[repealed]*
 
 ## History
 
-- Section 139A: inserted, on 1 November 1989, by section 454(1) of the Children, Young Persons, and Their Families Act 1989 (1989 No 24).
+- Section 139A: repealed, on 5 March 2012 (applying in relation to a proceeding for an offence that was committed before that date in accordance with the provisions of sections 397 and 399–401 of the Criminal Procedure Act 2011), by section 393 of the Criminal Procedure Act 2011 (2011 No 81).

@@ -305,6 +305,8 @@
 
 ### Part 8: Administration of Act
 
+> Part 8: repealed, on 1 June 2005, pursuant to section 208(1) of the Corrections Act 2004 (2004 No 50).
+
 - [Section 124: Probation officers](sections/0124-probation-officers.md) *(repealed)*
 - [Section 124A: Probation officer may delegate power to supervise offenders on community work](sections/0124a-probation-officer-may-delegate-power-to-supervise-offenders-on-communi.md) *(repealed)*
 - [Section 125: Duties of probation officers](sections/0125-duties-of-probation-officers.md) *(repealed)*
@@ -325,11 +327,11 @@
 ### Part 9: Miscellaneous provisions
 
 - [Section 137: Sentence not invalidated by mistake in age of offender](sections/0137-sentence-not-invalidated-by-mistake-in-age-of-offender.md) *(repealed)*
-- [Section 138: Power to clear court and forbid report of proceedings](sections/0138-power-to-clear-court-and-forbid-report-of-proceedings.md)
-- [Section 139: Prohibition against publication of names in specified sexual cases](sections/0139-prohibition-against-publication-of-names-in-specified-sexual-cases.md)
-- [Section 139A: Protection of identity of children called as witnesses in criminal proceedings](sections/0139a-protection-of-identity-of-children-called-as-witnesses-in-criminal-pro.md)
-- [Section 140: Court may prohibit publication of names](sections/0140-court-may-prohibit-publication-of-names.md)
-- [Section 141: Publication by or at request of Police, etc](sections/0141-publication-by-or-at-request-of-police-etc.md)
+- [Section 138: Power to clear court and forbid report of proceedings](sections/0138-power-to-clear-court-and-forbid-report-of-proceedings.md) *(repealed)*
+- [Section 139: Prohibition against publication of names in specified sexual cases](sections/0139-prohibition-against-publication-of-names-in-specified-sexual-cases.md) *(repealed)*
+- [Section 139A: Protection of identity of children called as witnesses in criminal proceedings](sections/0139a-protection-of-identity-of-children-called-as-witnesses-in-criminal-pro.md) *(repealed)*
+- [Section 140: Court may prohibit publication of names](sections/0140-court-may-prohibit-publication-of-names.md) *(repealed)*
+- [Section 141: Publication by or at request of Police, etc](sections/0141-publication-by-or-at-request-of-police-etc.md) *(repealed)*
 - [Section 142: Special provisions as to young persons remanded or committed for trial or sentence](sections/0142-special-provisions-as-to-young-persons-remanded-or-committed-for-trial.md)
 - [Section 142AA: Special provisions until 1 July 2004 as to young persons remanded or committed for trial or sentence](sections/0142aa-special-provisions-until-1-july-2004-as-to-young-persons-remanded-or-c.md) *(repealed)*
 - [Section 142AB: Expiry of section 142AA](sections/0142ab-expiry-of-section-142aa.md)
