@@ -1,3 +1,7 @@
 # Section 32: Notices to policyholders
 
-Any notice which is required by this Part of this Act to be sent to any policyholder may be addressed and sent to the person to whom notices respecting such policy are usually sent; and any notice so addressed and sent shall be deemed and taken to be notice to the holder of such policy.
+*[repealed]*
+
+## History
+
+- Section 32: repealed, on 7 March 2012, by section 239(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

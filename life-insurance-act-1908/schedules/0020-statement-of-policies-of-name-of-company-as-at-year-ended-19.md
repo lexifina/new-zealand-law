@@ -1,11 +1,7 @@
 # Schedule 20: Statement of policies of [*Name of company*] as at year ended 19______
 
-*Made under Sections 78, 79*
-
-### 1
-
-### 2: Particulars of policies issued during year ended 19______
+*Made under ss 78, 79*
 
 ## History
 
-- Schedule 20 was substituted, as from 6 December 1983, by section 19(1) Life Insurance Amendment Act 1983 (1983 No 50).
+- Schedule 20: repealed, on 7 March 2012, by section 239(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

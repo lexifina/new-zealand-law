@@ -8,79 +8,81 @@
 
 ### Part 1: Life insurance companies
 
-- [Section 2: Interpretation](sections/0002-interpretation.md)
-- [Section 3: Companies to make deposits](sections/0003-companies-to-make-deposits.md)
-- [Section 3A: Deposits by holding companies or subsidiaries in certain cases](sections/0003a-deposits-by-holding-companies-or-subsidiaries-in-certain-cases.md)
-- [Section 4: Voluntary deposits](sections/0004-voluntary-deposits.md)
-- [Section 4A: Compensation for lost deposits](sections/0004a-compensation-for-lost-deposits.md)
-- [Section 5: Income from deposits](sections/0005-income-from-deposits.md)
-- [Section 5A: Securities may be disclosed in statement of financial position of company making deposit](sections/0005a-securities-may-be-disclosed-in-statement-of-financial-position-of-comp.md)
-- [Section 6: Deposits may be withdrawn and others substituted](sections/0006-deposits-may-be-withdrawn-and-others-substituted.md)
-- [Section 6A: Increase of deposits where securities have depreciated](sections/0006a-increase-of-deposits-where-securities-have-depreciated.md)
-- [Section 7: Value of approved securities](sections/0007-value-of-approved-securities.md)
-- [Section 8: Securities to be held in trust for policyholders in New Zealand](sections/0008-securities-to-be-held-in-trust-for-policyholders-in-new-zealand.md)
-- [Section 8A: Application of Securities by Public Trust](sections/0008a-application-of-securities-by-public-trust.md)
+> Part 1: repealed, on 7 March 2012, by section 239(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+
+- [Section 2: Interpretation](sections/0002-interpretation.md) *(repealed)*
+- [Section 3: Companies to make deposits](sections/0003-companies-to-make-deposits.md) *(repealed)*
+- [Section 3A: Deposits by holding companies or subsidiaries in certain cases](sections/0003a-deposits-by-holding-companies-or-subsidiaries-in-certain-cases.md) *(repealed)*
+- [Section 4: Voluntary deposits](sections/0004-voluntary-deposits.md) *(repealed)*
+- [Section 4A: Compensation for lost deposits](sections/0004a-compensation-for-lost-deposits.md) *(repealed)*
+- [Section 5: Income from deposits](sections/0005-income-from-deposits.md) *(repealed)*
+- [Section 5A: Securities may be disclosed in statement of financial position of company making deposit](sections/0005a-securities-may-be-disclosed-in-statement-of-financial-position-of-comp.md) *(repealed)*
+- [Section 6: Deposits may be withdrawn and others substituted](sections/0006-deposits-may-be-withdrawn-and-others-substituted.md) *(repealed)*
+- [Section 6A: Increase of deposits where securities have depreciated](sections/0006a-increase-of-deposits-where-securities-have-depreciated.md) *(repealed)*
+- [Section 7: Value of approved securities](sections/0007-value-of-approved-securities.md) *(repealed)*
+- [Section 8: Securities to be held in trust for policyholders in New Zealand](sections/0008-securities-to-be-held-in-trust-for-policyholders-in-new-zealand.md) *(repealed)*
+- [Section 8A: Application of Securities by Public Trust](sections/0008a-application-of-securities-by-public-trust.md) *(repealed)*
 - [Section 9: Public Trustee to make periodical report, showing as to each company the value of the securities deposited, and the present value of policies charged thereon](sections/0009-public-trustee-to-make-periodical-report-showing-as-to-each-company-th.md) *(repealed)*
-- [Section 10: Certificate of incorporation not to be given to companies till deposit made](sections/0010-certificate-of-incorporation-not-to-be-given-to-companies-till-deposit.md)
-- [Section 11: Withdrawal of voluntary deposits](sections/0011-withdrawal-of-voluntary-deposits.md)
-- [Section 12: Withdrawal of compulsory deposits](sections/0012-withdrawal-of-compulsory-deposits.md)
-- [Section 13: After notice given of withdrawal of compulsory deposit, company not to carry on business](sections/0013-after-notice-given-of-withdrawal-of-compulsory-deposit-company-not-to.md)
-- [Section 13A: Remuneration of Public Trust](sections/0013a-remuneration-of-public-trust.md)
+- [Section 10: Certificate of incorporation not to be given to companies till deposit made](sections/0010-certificate-of-incorporation-not-to-be-given-to-companies-till-deposit.md) *(repealed)*
+- [Section 11: Withdrawal of voluntary deposits](sections/0011-withdrawal-of-voluntary-deposits.md) *(repealed)*
+- [Section 12: Withdrawal of compulsory deposits](sections/0012-withdrawal-of-compulsory-deposits.md) *(repealed)*
+- [Section 13: After notice given of withdrawal of compulsory deposit, company not to carry on business](sections/0013-after-notice-given-of-withdrawal-of-compulsory-deposit-company-not-to.md) *(repealed)*
+- [Section 13A: Remuneration of Public Trust](sections/0013a-remuneration-of-public-trust.md) *(repealed)*
 - [Section 14: Deposits by foreign companies](sections/0014-deposits-by-foreign-companies.md) *(repealed)*
-- [Section 15: Life funds separate](sections/0015-life-funds-separate.md)
-- [Section 16: Statements to be made by companies](sections/0016-statements-to-be-made-by-companies.md)
-- [Section 17: Statements by company doing other than life business](sections/0017-statements-by-company-doing-other-than-life-business.md)
-- [Section 17A: Statements to be audited](sections/0017a-statements-to-be-audited.md)
-- [Section 18: Actuarial report and abstract](sections/0018-actuarial-report-and-abstract.md)
-- [Section 19: Statement of life and annuity business](sections/0019-statement-of-life-and-annuity-business.md)
-- [Section 20: Forms may be altered](sections/0020-forms-may-be-altered.md)
-- [Section 21: Requirements as to statements and abstracts](sections/0021-requirements-as-to-statements-and-abstracts.md)
-- [Section 22: Statements and abstracts to be examined by chief executive](sections/0022-statements-and-abstracts-to-be-examined-by-chief-executive.md)
-- [Section 23: Copy of statement to be given to shareholders, etc](sections/0023-copy-of-statement-to-be-given-to-shareholders-etc.md)
-- [Section 24: List of shareholders](sections/0024-list-of-shareholders.md)
-- [Section 25: Deed of settlement to be printed](sections/0025-deed-of-settlement-to-be-printed.md)
-- [Section 26: Documents may be inspected](sections/0026-documents-may-be-inspected.md)
-- [Section 27: Documents to be received in evidence](sections/0027-documents-to-be-received-in-evidence.md)
-- [Section 28: Non-compliance with this Part of Act](sections/0028-non-compliance-with-this-part-of-act.md)
-- [Section 29: Falsifying statements, etc](sections/0029-falsifying-statements-etc.md)
-- [Section 30: Liquidation](sections/0030-liquidation.md)
-- [Section 30AA: Transitional provisions applying to winding up of companies](sections/0030aa-transitional-provisions-applying-to-winding-up-of-companies.md)
-- [Section 30A: Liquidator to value policies in liquidation](sections/0030a-liquidator-to-value-policies-in-liquidation.md)
-- [Section 30B: Liquidator to make distribution to policyholders](sections/0030b-liquidator-to-make-distribution-to-policyholders.md)
-- [Section 31: Power of Court to reduce contracts](sections/0031-power-of-court-to-reduce-contracts.md)
-- [Section 32: Notices to policyholders](sections/0032-notices-to-policyholders.md)
-- [Section 33: Statements, etc, to be laid before Parliament](sections/0033-statements-etc-to-be-laid-before-parliament.md)
-- [Section 34: General agent to be appointed](sections/0034-general-agent-to-be-appointed.md)
-- [Section 34A: Persons authorised to accept service on behalf of overseas companies](sections/0034a-persons-authorised-to-accept-service-on-behalf-of-overseas-companies.md)
-- [Section 35: Policy to contain certain statements](sections/0035-policy-to-contain-certain-statements.md)
-- [Section 36: Penalty for non-compliance](sections/0036-penalty-for-non-compliance.md)
-- [Section 36A: Overseas business](sections/0036a-overseas-business.md)
-- [Section 37: When contracts valid](sections/0037-when-contracts-valid.md)
-- [Section 38: Companies may be prohibited from transacting business in certain cases](sections/0038-companies-may-be-prohibited-from-transacting-business-in-certain-cases.md)
-- [Section 39: Fines, how to be recovered](sections/0039-fines-how-to-be-recovered.md)
+- [Section 15: Life funds separate](sections/0015-life-funds-separate.md) *(repealed)*
+- [Section 16: Statements to be made by companies](sections/0016-statements-to-be-made-by-companies.md) *(repealed)*
+- [Section 17: Statements by company doing other than life business](sections/0017-statements-by-company-doing-other-than-life-business.md) *(repealed)*
+- [Section 17A: Statements to be audited](sections/0017a-statements-to-be-audited.md) *(repealed)*
+- [Section 18: Actuarial report and abstract](sections/0018-actuarial-report-and-abstract.md) *(repealed)*
+- [Section 19: Statement of life and annuity business](sections/0019-statement-of-life-and-annuity-business.md) *(repealed)*
+- [Section 20: Forms may be altered](sections/0020-forms-may-be-altered.md) *(repealed)*
+- [Section 21: Requirements as to statements and abstracts](sections/0021-requirements-as-to-statements-and-abstracts.md) *(repealed)*
+- [Section 22: Statements and abstracts to be examined by chief executive](sections/0022-statements-and-abstracts-to-be-examined-by-chief-executive.md) *(repealed)*
+- [Section 23: Copy of statement to be given to shareholders, etc](sections/0023-copy-of-statement-to-be-given-to-shareholders-etc.md) *(repealed)*
+- [Section 24: List of shareholders](sections/0024-list-of-shareholders.md) *(repealed)*
+- [Section 25: Deed of settlement to be printed](sections/0025-deed-of-settlement-to-be-printed.md) *(repealed)*
+- [Section 26: Documents may be inspected](sections/0026-documents-may-be-inspected.md) *(repealed)*
+- [Section 27: Documents to be received in evidence](sections/0027-documents-to-be-received-in-evidence.md) *(repealed)*
+- [Section 28: Non-compliance with this Part of Act](sections/0028-non-compliance-with-this-part-of-act.md) *(repealed)*
+- [Section 29: Falsifying statements, etc](sections/0029-falsifying-statements-etc.md) *(repealed)*
+- [Section 30: Liquidation](sections/0030-liquidation.md) *(repealed)*
+- [Section 30AA: Transitional provisions applying to winding up of companies](sections/0030aa-transitional-provisions-applying-to-winding-up-of-companies.md) *(repealed)*
+- [Section 30A: Liquidator to value policies in liquidation](sections/0030a-liquidator-to-value-policies-in-liquidation.md) *(repealed)*
+- [Section 30B: Liquidator to make distribution to policyholders](sections/0030b-liquidator-to-make-distribution-to-policyholders.md) *(repealed)*
+- [Section 31: Power of Court to reduce contracts](sections/0031-power-of-court-to-reduce-contracts.md) *(repealed)*
+- [Section 32: Notices to policyholders](sections/0032-notices-to-policyholders.md) *(repealed)*
+- [Section 33: Statements, etc, to be laid before Parliament](sections/0033-statements-etc-to-be-laid-before-parliament.md) *(repealed)*
+- [Section 34: General agent to be appointed](sections/0034-general-agent-to-be-appointed.md) *(repealed)*
+- [Section 34A: Persons authorised to accept service on behalf of overseas companies](sections/0034a-persons-authorised-to-accept-service-on-behalf-of-overseas-companies.md) *(repealed)*
+- [Section 35: Policy to contain certain statements](sections/0035-policy-to-contain-certain-statements.md) *(repealed)*
+- [Section 36: Penalty for non-compliance](sections/0036-penalty-for-non-compliance.md) *(repealed)*
+- [Section 36A: Overseas business](sections/0036a-overseas-business.md) *(repealed)*
+- [Section 37: When contracts valid](sections/0037-when-contracts-valid.md) *(repealed)*
+- [Section 38: Companies may be prohibited from transacting business in certain cases](sections/0038-companies-may-be-prohibited-from-transacting-business-in-certain-cases.md) *(repealed)*
+- [Section 39: Fines, how to be recovered](sections/0039-fines-how-to-be-recovered.md) *(repealed)*
 - [Section 40: Exception](sections/0040-exception.md) *(repealed)*
 
 ### Part 1A: Judicial management of companies
 
-> Part 1A (sections 40A to 40Q) was inserted, as from 6 December 1983, by section 18 Life Insurance Amendment Act 1983 (1983 No 50).
+> Part 1A: repealed, on 7 March 2012, by section 239(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 
-- [Section 40A: Court may appoint judicial manager](sections/0040a-court-may-appoint-judicial-manager.md)
-- [Section 40B: Moratorium](sections/0040b-moratorium.md)
-- [Section 40C: Prohibition against removal of assets](sections/0040c-prohibition-against-removal-of-assets.md)
-- [Section 40D: Management of company to vest in judicial manager](sections/0040d-management-of-company-to-vest-in-judicial-manager.md)
-- [Section 40E: Revocation of order appointing judicial manager](sections/0040e-revocation-of-order-appointing-judicial-manager.md)
-- [Section 40F: Functions of judicial manager](sections/0040f-functions-of-judicial-manager.md)
-- [Section 40G: Powers of judicial manager](sections/0040g-powers-of-judicial-manager.md)
-- [Section 40H: Report of judicial manager to be filed](sections/0040h-report-of-judicial-manager-to-be-filed.md)
-- [Section 40I: Transfer of business pursuant to scheme of transfer](sections/0040i-transfer-of-business-pursuant-to-scheme-of-transfer.md)
-- [Section 40J: Scheme of transfer may provide for reduction of policies](sections/0040j-scheme-of-transfer-may-provide-for-reduction-of-policies.md)
-- [Section 40K: Public Trust to transfer securities on approval of scheme](sections/0040k-public-trust-to-transfer-securities-on-approval-of-scheme.md)
-- [Section 40L: Judicial manager may apply to have company put into liquidation](sections/0040l-judicial-manager-may-apply-to-have-company-put-into-liquidation.md)
-- [Section 40M: Provisions applying to recommendation by judicial manager that business of company be continued](sections/0040m-provisions-applying-to-recommendation-by-judicial-manager-that-busines.md)
-- [Section 40N: Judicial manager may apply to Court for directions](sections/0040n-judicial-manager-may-apply-to-court-for-directions.md)
-- [Section 40O: Indemnity](sections/0040o-indemnity.md)
-- [Section 40P: Expenses of judicial management](sections/0040p-expenses-of-judicial-management.md)
-- [Section 40Q: Termination of judicial management](sections/0040q-termination-of-judicial-management.md)
+- [Section 40A: Court may appoint judicial manager](sections/0040a-court-may-appoint-judicial-manager.md) *(repealed)*
+- [Section 40B: Moratorium](sections/0040b-moratorium.md) *(repealed)*
+- [Section 40C: Prohibition against removal of assets](sections/0040c-prohibition-against-removal-of-assets.md) *(repealed)*
+- [Section 40D: Management of company to vest in judicial manager](sections/0040d-management-of-company-to-vest-in-judicial-manager.md) *(repealed)*
+- [Section 40E: Revocation of order appointing judicial manager](sections/0040e-revocation-of-order-appointing-judicial-manager.md) *(repealed)*
+- [Section 40F: Functions of judicial manager](sections/0040f-functions-of-judicial-manager.md) *(repealed)*
+- [Section 40G: Powers of judicial manager](sections/0040g-powers-of-judicial-manager.md) *(repealed)*
+- [Section 40H: Report of judicial manager to be filed](sections/0040h-report-of-judicial-manager-to-be-filed.md) *(repealed)*
+- [Section 40I: Transfer of business pursuant to scheme of transfer](sections/0040i-transfer-of-business-pursuant-to-scheme-of-transfer.md) *(repealed)*
+- [Section 40J: Scheme of transfer may provide for reduction of policies](sections/0040j-scheme-of-transfer-may-provide-for-reduction-of-policies.md) *(repealed)*
+- [Section 40K: Public Trust to transfer securities on approval of scheme](sections/0040k-public-trust-to-transfer-securities-on-approval-of-scheme.md) *(repealed)*
+- [Section 40L: Judicial manager may apply to have company put into liquidation](sections/0040l-judicial-manager-may-apply-to-have-company-put-into-liquidation.md) *(repealed)*
+- [Section 40M: Provisions applying to recommendation by judicial manager that business of company be continued](sections/0040m-provisions-applying-to-recommendation-by-judicial-manager-that-busines.md) *(repealed)*
+- [Section 40N: Judicial manager may apply to Court for directions](sections/0040n-judicial-manager-may-apply-to-court-for-directions.md) *(repealed)*
+- [Section 40O: Indemnity](sections/0040o-indemnity.md) *(repealed)*
+- [Section 40P: Expenses of judicial management](sections/0040p-expenses-of-judicial-management.md) *(repealed)*
+- [Section 40Q: Termination of judicial management](sections/0040q-termination-of-judicial-management.md) *(repealed)*
 
 ### Part 2: Life insurance policies
 
@@ -163,10 +165,10 @@
 
 *Annual statement, etc, by company*
 
-- [Section 78: Company to furnish annual statements of all its policies](sections/0078-company-to-furnish-annual-statements-of-all-its-policies.md)
-- [Section 78A: Minister may alter form](sections/0078a-minister-may-alter-form.md)
-- [Section 79: Separate statements of New Zealand business](sections/0079-separate-statements-of-new-zealand-business.md)
-- [Section 79A: Secretary of Commerce may require further information](sections/0079a-secretary-of-commerce-may-require-further-information.md)
+- [Section 78: Company to furnish annual statements of all its policies](sections/0078-company-to-furnish-annual-statements-of-all-its-policies.md) *(repealed)*
+- [Section 78A: Minister may alter form](sections/0078a-minister-may-alter-form.md) *(repealed)*
+- [Section 79: Separate statements of New Zealand business](sections/0079-separate-statements-of-new-zealand-business.md) *(repealed)*
+- [Section 79A: Secretary of Commerce may require further information](sections/0079a-secretary-of-commerce-may-require-further-information.md) *(repealed)*
 - [Section 80: Penalty for non-compliance with Act](sections/0080-penalty-for-non-compliance-with-act.md)
 
 ### Schedules

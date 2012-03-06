@@ -1,5 +1,7 @@
 # Section 13: After notice given of withdrawal of compulsory deposit, company not to carry on business
 
-A company having given any such notice as provided in the last preceding section shall not thereafter recommence to carry on the business of life insurance in New Zealand unless it first makes the compulsory deposit provided for in section 3 hereof as in the case of a company beginning to carry on such business; but such new deposit shall be treated as a separate deposit from any securities remaining deposited under the 2 last preceding sections:
+*[repealed]*
 
-Provided that the receipt of premiums or other money in respect of policies made before such notice, and the discharge of liabilities thereon, and the doing of other acts relating to such policies shall not be deemed to be a carrying on of business within the meaning of this section.
+## History
+
+- Section 13: repealed, on 7 March 2012, by section 239(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

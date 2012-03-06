@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Life Insurance Act 1908.
-The eprint incorporates all the amendments to the Act as at 1 May 2011.
+The eprint incorporates all the amendments to the Act as at 7 March 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -27,7 +27,7 @@ For more information about eprints and officialisation, please *see* http://www.
 
 Financial Markets Authority Act 2011 (2011 No 5): section 82
 
-Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 241(2)
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): sections 239(2), 241(2)
 
 Property Law Act 2007 (2007 No 91): section 364(1)
 

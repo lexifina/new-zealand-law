@@ -1,3 +1,7 @@
 # Section 5: Income from deposits
 
-Whether such deposit as aforesaid is compulsory or voluntary, the company shall be entitled to receive the income therefrom.
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 7 March 2012, by section 239(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

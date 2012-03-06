@@ -1,7 +1,7 @@
 # Section 78A: Minister may alter form
 
-The Minister, on application by or with the consent of a company, may alter the form in Schedule 20 to this Act for the purposes of adapting it to the circumstances of the company, or for the better carrying into effect of the objects of this Act.
+*[repealed]*
 
 ## History
 
-- Section 78A was inserted, as from 8 November 1974, by section 10 Life Insurance Amendment Act 1974 (1974 No 146).
+- Section 78A: repealed, on 7 March 2012, by section 239(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).

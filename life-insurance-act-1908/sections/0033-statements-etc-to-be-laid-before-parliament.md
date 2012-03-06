@@ -1,3 +1,7 @@
 # Section 33: Statements, etc, to be laid before Parliament
 
-The Minister shall lay annually before Parliament the statements and abstracts of reports deposited with him under this Part of this Act during the preceding year, although the Minister may be of opinion that they are not such statements or abstracts as are required to be prepared by this Act.
+*[repealed]*
+
+## History
+
+- Section 33: repealed, on 7 March 2012, by section 239(2) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
