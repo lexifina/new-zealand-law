@@ -2,25 +2,25 @@
 
 - **(1)** If any person who has made any deposit with Public Trust under any of the provisions of this Act (except subsection (1) of section 4) in respect of any class of insurance business ceases to carry on that class of business in New Zealand, the depositor may withdraw that deposit—
 
-  - **(a)** On the expiration of 6 months after service on Public Trust of a notice in writing, duly signed on behalf of the depositor, stating that the depositor has ceased to carry on that class of business in New Zealand and proposes to withdraw the deposit; and
+  - **(a)** on the expiration of 6 months after service on Public Trust of a notice in writing, duly signed on behalf of the depositor, stating that the depositor has ceased to carry on that class of business in New Zealand and proposes to withdraw the deposit; and
 
-  - **(b)** On satisfying Public Trust that from the date of the service of the notice the depositor has not, except as to policies or contracts granted or made before that date, carried on that class of business in New Zealand; and
+  - **(b)** on satisfying Public Trust that from the date of the service of the notice the depositor has not, except as to policies or contracts granted or made before that date, carried on that class of business in New Zealand; and
 
-  - **(c)** On satisfying Public Trust that all the liabilities of the depositor in New Zealand in respect of that class of business are fully liquidated or provided for.
+  - **(c)** on satisfying Public Trust that all the liabilities of the depositor in New Zealand in respect of that class of business are fully liquidated or provided for.
 
-- **(1A)** If any person who has made a deposit with Public Trust under subsection (1) of section 4 of this Act is no longer carrying on in New Zealand any class of insurance business, he may withdraw that deposit—
+- **(1A)** If any person who has made a deposit with Public Trust under subsection (1) of section 4 is no longer carrying on in New Zealand any class of insurance business, he may withdraw that deposit—
 
-  - **(a)** On the expiration of 6 months after the service on Public Trust of a notice in writing, duly signed on behalf of the depositor, stating that the depositor is no longer carrying on in New Zealand any class of insurance business, and that he proposes to withdraw the deposit;
+  - **(a)** on the expiration of 6 months after the service on Public Trust of a notice in writing, duly signed on behalf of the depositor, stating that the depositor is no longer carrying on in New Zealand any class of insurance business, and that he proposes to withdraw the deposit;
 
-  - **(b)** On satisfying Public Trust that from the date of the service of the notice the depositor has not, except as to policies or contracts granted or made before that date, carried on in New Zealand any class of insurance business; and
+  - **(b)** on satisfying Public Trust that from the date of the service of the notice the depositor has not, except as to policies or contracts granted or made before that date, carried on in New Zealand any class of insurance business; and
 
-  - **(c)** On satisfying Public Trust that all the liabilities of the depositor in New Zealand in respect of every class of insurance business previously carried on in New Zealand by the depositor are fully liquidated or provided for.
+  - **(c)** on satisfying Public Trust that all the liabilities of the depositor in New Zealand in respect of every class of insurance business previously carried on in New Zealand by the depositor are fully liquidated or provided for.
 
-- **(1B)** Any person who has made a deposit with Public Trust under section 3(1)(d) of this Act may withdraw that deposit to the extent that he is relieved from making such a deposit by virtue of section 3(5) of this Act.
+- **(1B)** Any person who has made a deposit with Public Trust under section 3(1)(d) may withdraw that deposit to the extent that he is relieved from making such a deposit by virtue of section 3(5).
 
-- **(1C)** Any person who has made a deposit with Public Trust under section 3(1)(e) of this Act as an agent of a Commonwealth underwriter or of a foreign underwriter in respect of marine insurance business, may withdraw that deposit to the extent that he is relieved from making such a deposit by virtue of section 3(5) of this Act.
+- **(1C)** Any person who has made a deposit with Public Trust under section 3(1)(e) as an agent of a Commonwealth underwriter or of a foreign underwriter in respect of marine insurance business, may withdraw that deposit to the extent that he is relieved from making such a deposit by virtue of section 3(5).
 
-- **(1D)** Any person who has made a deposit with Public Trust under section 3(1)(f) of this Act may withdraw that deposit to the extent that he is relieved from making such a deposit by virtue of section 3(5) of this Act.
+- **(1D)** Any person who has made a deposit with Public Trust under section 3(1)(f) may withdraw that deposit to the extent that he is relieved from making such a deposit by virtue of section 3(5).
 
 - **(2)** For the purposes of this section a person in New Zealand shall be deemed to be carrying on a class of insurance business in New Zealand not only if he does so on his own account but also if he acts as agent of a Commonwealth underwriter or of a foreign underwriter in respect of that class of business.
 

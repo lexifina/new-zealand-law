@@ -1,26 +1,25 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 25*
+*Made under s 25*
 
-1921-22, No 40—The Insurance Companies' Deposits Act 1921-22.
-(1931 Reprint, Vol IV, p 165.)
+### Finance Act 1937(1937 No 17)
 
-1922, No 15—The Insurance Companies' Deposits Amendment Act 1922.
-(1931 Reprint, Vol IV, p 169.)
+Amendment(s) incorporated in the Act(s).
 
-1923, No 3—The Insurance Companies' Deposits Amendment Act 1923.
-(1931 Reprint, Vol IV, p 170.)
+### Insurance Companies Act 1940 (1940 No 27)
 
-1927, No 71—The Insurance Companies' Deposits Amendment Act 1927.
-(1931 Reprint, Vol IV, p 171.)
+Amendment(s) incorporated in the Act(s).
 
-1937, No 17—The Finance Act 1937:
-Section 56.
+### Insurance Companies' Deposits Act 1921-22 (1921–22 No 40) (1931 Reprint, Vol IV, p 165)
 
-1940, No 27—The Insurance Companies Act 1940:
-Part 1 and the Schedule.
+### Insurance Companies' Deposits Amendment Act 1922 (1922 No 15) (1931 Reprint, Vol IV, p 169)
 
-1947, No 58—The Workers' Compensation Amendment Act 1947:
-Section 36.
+### Insurance Companies' Deposits Amendment Act 1923 (1923 No 3) (1931 Reprint, Vol IV, p 170)
 
-1950, No 82—The Insurance Companies' Deposits Amendment Act 1950.
+### Insurance Companies' Deposits Amendment Act 1927 (1927 No 71) (1931 Reprint, Vol IV, p 171)
+
+### Insurance Companies' Deposits Amendment Act 1950 (1950 No 82)
+
+### Workers' Compensation Amendment Act 1947 (1947 No 58)
+
+Amendment(s) incorporated in the Act(s).

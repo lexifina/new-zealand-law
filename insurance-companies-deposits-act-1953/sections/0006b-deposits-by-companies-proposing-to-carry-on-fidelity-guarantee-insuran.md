@@ -1,20 +1,20 @@
 # Section 6B: Deposits by companies proposing to carry on fidelity guarantee insurance or professional liability indemnity insurance
 
-- **(1)** Notwithstanding section 4(1) of this Act, in the case of any company that is, at any time after the commencement of this Act, proposing to carry on in New Zealand the business of fidelity guarantee insurance or professional liability indemnity insurance, and no other class of insurance business, the Minister may, if he is satisfied—
+- **(1)** Notwithstanding section 4(1), in the case of any company that is, at any time after the commencement of this Act, proposing to carry on in New Zealand the business of fidelity guarantee insurance or professional liability indemnity insurance, and no other class of insurance business, the Minister may, if he is satisfied—
 
-  - **(a)** That in terms of the company's memorandum of association or constitution or other rules the prospective policyholders must belong to a particular profession, calling, trade, or occupation, or to a particular association, society, or other body having a definable community of interest; and
+  - **(a)** that in terms of the company's memorandum of association or constitution or other rules the prospective policyholders must belong to a particular profession, calling, trade, or occupation, or to a particular association, society, or other body having a definable community of interest; and
 
-  - **(b)** That, having regard to the matters referred to in subsection (2) of this section, he would be justified in doing so,—
+  - **(b)** that, having regard to the matters referred to in subsection (2), he would be justified in doing so,—
 
-  exempt the company from the requirement to make a deposit under the said section 4(1) of this Act, subject to the condition specified in subsection (3) of this section.
+  exempt the company from the requirement to make a deposit under the said section 4(1), subject to the condition specified in subsection (3).
 
-- **(2)** The matters referred to in subsection (1) of this section are:
+- **(2)** The matters referred to in subsection (1) are:
 
-  - **(a)** The financial position of the company; and
+  - **(a)** the financial position of the company; and
 
-  - **(b)** Such other matters as the Minister considers relevant.
+  - **(b)** such other matters as the Minister considers relevant.
 
-- **(3)** The condition referred to in subsection (1) of this section is that the company shall make a deposit with Public Trust of such amount as the Minister shall specify, being not less than $10,000.
+- **(3)** The condition referred to in subsection (1) is that the company shall make a deposit with Public Trust of such amount as the Minister shall specify, being not less than $10,000.
 
 ## History
 

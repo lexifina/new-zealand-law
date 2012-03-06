@@ -1,6 +1,6 @@
 # Section 14: Income from deposits
 
-- **(1)** Except in so far as may otherwise be provided in any order made by the High Court under section 12 of this Act, every depositor shall be entitled to receive from time to time the income payable or derived in respect of securities deposited by him.
+- **(1)** Except in so far as may otherwise be provided in any order made by the High Court under section 12 , every depositor shall be entitled to receive from time to time the income payable or derived in respect of securities deposited by him.
 
 - **(2)**
 

@@ -2,7 +2,7 @@
 
 In sections 22A to 22I,—
 
-**industry association** means a non-profit association of members who work in the insurance industry that performs 1 or more of the following functions
+**industry association** means a non-profit association of members who work in the insurance industry that performs 1 or more of the following functions:
 
 - **(a)** representing members' views to non-members including the Government:
 
@@ -14,7 +14,7 @@ In sections 22A to 22I,—
 
 - **(e)** establishing rules or codes of conduct
 
-**New Zealand person** means any of the following
+**New Zealand person** means any of the following:
 
 - **(a)** a company registered in New Zealand under the Companies Act 1993:
 
@@ -26,7 +26,7 @@ In sections 22A to 22I,—
 
 **overseas company** means an overseas company registered on the overseas register kept under the Companies Act 1993
 
-**specified insurance business** means any of the following
+**specified insurance business** means any of the following:
 
 - **(a)** business for which a person is liable to pay a deposit under this Act:
 

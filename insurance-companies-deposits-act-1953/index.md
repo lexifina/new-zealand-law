@@ -42,17 +42,13 @@
 - [Section 22D: Exception for certain insurance workers and industry associations](sections/0022d-exception-for-certain-insurance-workers-and-industry-associations.md)
 - [Section 22E: Exemption from section 22C granted by Secretary](sections/0022e-exemption-from-section-22c-granted-by-secretary.md)
 
-### Part : Information gathering powers
-
-> This heading was inserted, as from 22 November 2006, by section 6 Insurance Companies' Deposits Amendment Act 2006 (2006 No 66).
+*Information gathering powers*
 
 - [Section 22F: Secretary's powers of inspection](sections/0022f-secretary-s-powers-of-inspection.md)
 - [Section 22G: Disclosure of information and reports](sections/0022g-disclosure-of-information-and-reports.md)
 - [Section 22H: Application of Official Information Act 1982 and Privacy Act 1993](sections/0022h-application-of-official-information-act-1982-and-privacy-act-1993.md)
 
-### Part : Appeals
-
-> This heading was inserted, as from 22 November 2006, by section 6 Insurance Companies' Deposits Amendment Act 2006 (2006 No 66).
+*Appeals*
 
 - [Section 22I: Appeals from certain decisions](sections/0022i-appeals-from-certain-decisions.md)
 - [Section 23: In any action incorporation of company need not be proved](sections/0023-in-any-action-incorporation-of-company-need-not-be-proved.md)

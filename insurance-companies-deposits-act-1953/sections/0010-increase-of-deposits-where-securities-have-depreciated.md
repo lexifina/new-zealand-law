@@ -4,7 +4,7 @@
 
 - **(2)** A notice under this section shall not be issued until after Public Trust has given an opportunity to the depositor to be heard in connection with the matter.
 
-- **(3)** If any person fails to deposit with Public Trust approved securities as required by Public Trust under this section, that failure shall, for the purposes of sections 20, 21, and 22 of this Act, be deemed to be a default in complying with a requirement of this Act.
+- **(3)** If any person fails to deposit with Public Trust approved securities as required by Public Trust under this section, that failure shall, for the purposes of sections 20, 21, and 22, be deemed to be a default in complying with a requirement of this Act.
 
 ## History
 

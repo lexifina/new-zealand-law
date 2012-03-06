@@ -2,23 +2,23 @@
 
 - **(1)** Deposits with Public Trust in accordance with the provisions of this Act shall be made by—
 
-  - **(a)** Every local company, Commonwealth company, or foreign company which at the passing of this Act is carrying on in New Zealand any class of insurance business (except marine insurance business), or which thereafter commences to do so:
+  - **(a)** every local company, Commonwealth company, or foreign company which at the passing of this Act is carrying on in New Zealand any class of insurance business (except marine insurance business), or which thereafter commences to do so:
 
-  - **(b)** Every mutual insurance association which at the passing of this Act is carrying on in New Zealand employers' liability insurance business, or which thereafter commences to do so, but only in respect of that class of insurance business:
+  - **(b)** every mutual insurance association which at the passing of this Act is carrying on in New Zealand employers' liability insurance business, or which thereafter commences to do so, but only in respect of that class of insurance business:
 
-  - **(c)** Every person (not being a mutual insurance association) who at the passing of this Act is acting in New Zealand as an underwriter in respect of any class of insurance business (except marine insurance business), or who thereafter commences so to act:
+  - **(c)** every person (not being a mutual insurance association) who at the passing of this Act is acting in New Zealand as an underwriter in respect of any class of insurance business (except marine insurance business), or who thereafter commences so to act:
 
-  - **(d)** Every person who at the passing of this Act is acting in New Zealand as agent of a Commonwealth underwriter or of a foreign underwriter in respect of any class of insurance business (except marine insurance business), or who thereafter commences so to act:
+  - **(d)** every person who at the passing of this Act is acting in New Zealand as agent of a Commonwealth underwriter or of a foreign underwriter in respect of any class of insurance business (except marine insurance business), or who thereafter commences so to act:
 
-  - **(e)** Every person who commences after the 26th day of August 1974 to carry on in New Zealand marine insurance business, or to act in New Zealand as an underwriter in respect of marine insurance business, or to act in New Zealand as agent of a Commonwealth underwriter or of a foreign underwriter in respect of marine insurance business.
+  - **(e)** every person who commences after 26 August 1974 to carry on in New Zealand marine insurance business, or to act in New Zealand as an underwriter in respect of marine insurance business, or to act in New Zealand as agent of a Commonwealth underwriter or of a foreign underwriter in respect of marine insurance business.
 
-  - **(f)** Every person who as at the 1st day of February 1983 acts or who thereafter commences to act in New Zealand as the agent of a company (being a Commonwealth company or a foreign company) which is deemed under subsection (2) of this section to be carrying on in New Zealand any class of insurance business.
+  - **(f)** Every person who as at 1 February 1983 acts or who thereafter commences to act in New Zealand as the agent of a company (being a Commonwealth company or a foreign company) which is deemed under subsection (2) to be carrying on in New Zealand any class of insurance business.
 
 - **(2)** For the purposes of this Act, every person who, in the course of his business, negotiates or attempts to negotiate, directly or indirectly (whether through a broker or otherwise), any contract of insurance between—
 
-  - **(a)** Any company engaged in carrying on any class of insurance business or any underwriter (in this section referred to as the insurer); and
+  - **(a)** any company engaged in carrying on any class of insurance business or any underwriter (in this section referred to as the insurer); and
 
-  - **(b)** Any other person in New Zealand (in this section referred to as the insured)—
+  - **(b)** any other person in New Zealand (in this section referred to as the insured)—
 
   shall be deemed to be the agent of the insurer (whether or not he is also the agent of the insured), and, if the insurer is a company and enters into the contract of insurance, the insurer shall be deemed to be carrying on in New Zealand the class of insurance business to which the contract belongs.
 

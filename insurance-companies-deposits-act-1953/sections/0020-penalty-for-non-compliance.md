@@ -8,9 +8,9 @@
 
 - **(2)** For the purposes of this section the expression **officer of that company or mutual insurance association who is in default** means any officer of the company or mutual insurance association who—
 
-  - **(a)** Knowingly and wilfully authorises or permits the default; or
+  - **(a)** knowingly and wilfully authorises or permits the default; or
 
-  - **(b)** Knew or ought to have known of the default, and did not take all reasonable steps to secure compliance by the company or mutual insurance association with the requirements of this Act.
+  - **(b)** knew or ought to have known of the default, and did not take all reasonable steps to secure compliance by the company or mutual insurance association with the requirements of this Act.
 
 ## History
 

@@ -6,9 +6,9 @@
 
 - **(3)** Nothing in this section shall apply to—
 
-  - **(a)** An agent of a company or an underwriter if that agent has made the deposit required to be made by him under this Act as the agent of that company or underwriter:
+  - **(a)** an agent of a company or an underwriter if that agent has made the deposit required to be made by him under this Act as the agent of that company or underwriter:
 
-  - **(b)** An agent of a Commonwealth underwriter or a foreign underwriter, or a Commonwealth company or a foreign company if that agent has made a deposit under section 4B of this Act.
+  - **(b)** an agent of a Commonwealth underwriter or a foreign underwriter, or a Commonwealth company or a foreign company if that agent has made a deposit under section 4B.
 
 - **(4)** It shall be a defence to a charge under this section if the agent proves that he had reasonable grounds for believing and did believe that the deposit had been made by the company or underwriter.
 

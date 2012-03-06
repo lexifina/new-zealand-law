@@ -1,14 +1,14 @@
 # Section 16: Statements to be supplied annually
 
-- **(1)** Every person required by this Act to make a deposit with Public Trust shall, at the expiration of each financial year, prepare a statement or statements in relation to the business, operations, or undertaking conducted in or from New Zealand by that person in that year in the form and containing the particulars prescribed by Schedule 2 to this Act.
+- **(1)** Every person required by this Act to make a deposit with Public Trust shall, at the expiration of each financial year, prepare a statement or statements in relation to the business, operations, or undertaking conducted in or from New Zealand by that person in that year in the form and containing the particulars prescribed by Schedule 2.
 
-- **(2)** The Governor-General may from time to time, on the recommendation of the Minister, by Order in Council add to, alter, or substitute a new form for the form contained in Schedule 2 to this Act.
+- **(2)** The Governor-General may from time to time, on the recommendation of the Minister, by Order in Council add to, alter, or substitute a new form for the form contained in Schedule 2.
 
-- **(3)** Before making any recommendation for the purposes of subsection (2) of this section, the Minister shall do everything reasonably possible to advise all persons, who in his opinion will be affected by any order made under that subsection of the proposed terms thereof and the reasons therefor, and shall give such persons a reasonable opportunity to make submissions to him.
+- **(3)** Before making any recommendation for the purposes of subsection (2), the Minister shall do everything reasonably possible to advise all persons, who in his opinion will be affected by any order made under that subsection of the proposed terms thereof and the reasons therefor, and shall give such persons a reasonable opportunity to make submissions to him.
 
-- **(4)** Failure to comply with subsection (3) of this section shall not affect the validity of any order made under subsection (2) of this section.
+- **(4)** Failure to comply with subsection (3) shall not affect the validity of any order made under subsection (2).
 
-- **(5)** Notwithstanding subsection (2) of this section, a company may in respect of any financial year commencing before the commencement of an Order in Council made under that subsection, deposit any statement required to be deposited under this section in the form contained in Schedule 2 to this Act immediately before the commencement of that order.
+- **(5)** Notwithstanding subsection (2), a company may in respect of any financial year commencing before the commencement of an Order in Council made under that subsection, deposit any statement required to be deposited under this section in the form contained in Schedule 2 immediately before the commencement of that order.
 
 - **(6)** Every such statement shall be audited by a person qualified to be the auditor of a company under section 199 of the Companies Act 1993, and shall be printed or typewritten, and, together with 2 printed or typewritten copies thereof, shall be deposited with the Secretary within 9 months after the close of the financial year to which it relates.
 

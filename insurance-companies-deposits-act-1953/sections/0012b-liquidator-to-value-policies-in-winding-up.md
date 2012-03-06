@@ -2,15 +2,15 @@
 
 - **(1)** In the liquidation of a company the liquidator shall determine the amount of the liability of the company to each policyholder under each policy of insurance issued, granted, or entered into in New Zealand by the company in such manner and upon such basis as the liquidator decides.
 
-- **(2)** Notice in writing of the amount of such liability under each policy of insurance determined under subsection (1) of this section shall be given by the liquidator to each policyholder by:
+- **(2)** Notice in writing of the amount of such liability under each policy of insurance determined under subsection (1) shall be given by the liquidator to each policyholder by:
 
-  - **(a)** Giving it personally to that person; or
+  - **(a)** giving it personally to that person; or
 
-  - **(b)** Sending it to that person by post addressed to that person either by name or office at that person's last known place of abode or business, or at any address given by that person.
+  - **(b)** sending it to that person by post addressed to that person either by name or office at that person's last known place of abode or business, or at any address given by that person.
 
-- **(3)** Notice given under subsection (2) of this section if by post, shall be deemed, in the absence of proof to the contrary, to be effected at the time when the notice would have been delivered in the ordinary course of post.
+- **(3)** Notice given under subsection (2) if by post, shall be deemed, in the absence of proof to the contrary, to be effected at the time when the notice would have been delivered in the ordinary course of post.
 
-- **(4)** The amount of the liability of the company as determined by the liquidator under subsection (1) of this section, shall be binding upon each policyholder to whom notice is given under subsection (2) of this section, unless, within 2 months after the date such notice was given, that person appeals to the High Court against the liquidator's determination.
+- **(4)** The amount of the liability of the company as determined by the liquidator under subsection (1), shall be binding upon each policyholder to whom notice is given under subsection (2), unless, within 2 months after the date such notice was given, that person appeals to the High Court against the liquidator's determination.
 
 - **(5)** On an appeal to the High Court against the liquidator's determination, the High Court may confirm, reverse, or modify the determination appealed against and may make such other order as it thinks just.
 

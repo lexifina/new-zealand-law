@@ -1,6 +1,6 @@
 # Section 12D: Section 12(4) not to apply where company in liquidation
 
-Where a company is being wound up or is in liquidation, no person shall make an application under section 12(4) of this Act and the Court shall not make any order under that subsection.
+Where a company is being wound up or is in liquidation, no person shall make an application under section 12(4) and the Court shall not make any order under that subsection.
 
 ## History
 
