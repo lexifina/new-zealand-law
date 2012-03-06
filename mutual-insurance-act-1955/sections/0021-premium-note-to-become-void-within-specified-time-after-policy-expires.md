@@ -4,8 +4,8 @@
 
   Provided that:
 
-  - **(a)** If the person liable under the premium note still has any policy or contract of insurance with the association, the premium note shall continue in force and the association may retain it unless the association holds some other sufficient premium note from that person:
+  - **(a)** if the person liable under the premium note still has any policy or contract of insurance with the association, the premium note shall continue in force and the association may retain it unless the association holds some other sufficient premium note from that person:
 
-  - **(b)** Nothing in this subsection shall release any person from liability for the amount of any call already made upon him.
+  - **(b)** nothing in this subsection shall release any person from liability for the amount of any call already made upon him.
 
 - **(2)** If an association holds a premium note from a member for a greater amount than is for the time being required, the Board may in its discretion authorise the return of that premium note to that member upon receiving from him such other premium note (if any) as may be required.

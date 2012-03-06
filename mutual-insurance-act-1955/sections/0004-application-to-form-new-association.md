@@ -2,15 +2,15 @@
 
 - **(1)** An application to the Governor-General for the grant of a warrant for the formation of an association may be made in any case where—
 
-  - **(a)** Two hundred or more persons who are eligible for membership of the association have subscribed their names to a declaration which—
+  - **(a)** two hundred or more persons who are eligible for membership of the association have subscribed their names to a declaration which—
 
-    - **(i)** Declares that they have bound themselves to form an association for the purpose of mutual insurance against fire or lightning or explosion, and to effect insurance against those risks with the proposed association amounting to not less than the sum specified as regards each subscriber and not less than $400,000 in the aggregate; and
+    - **(i)** declares that they have bound themselves to form an association for the purpose of mutual insurance against fire or lightning or explosion, and to effect insurance against those risks with the proposed association amounting to not less than the sum specified as regards each subscriber and not less than $400,000 in the aggregate; and
 
-    - **(ii)** States the proposed name of the association (of which name the words *Mutual Insurance Association* shall form part), the territorial authority district where its principal place of business will be situated, and the name of the interim secretary of the association; and
+    - **(ii)** states the proposed name of the association (of which name the words *Mutual Insurance Association* shall form part), the territorial authority district where its principal place of business will be situated, and the name of the interim secretary of the association; and
 
-  - **(b)** That declaration has been filed with the Registrar, and a copy thereof has been served on Public Trust; and
+  - **(b)** that declaration has been filed with the Registrar, and a copy thereof has been served on Public Trust; and
 
-  - **(c)** At the time of the filing of the last-mentioned declaration or subsequently, there has been filed with the Registrar a statutory declaration by a solicitor of the High Court engaged in the formation of the association, or by the said interim secretary, that he believes that all of the subscribers are eligible for membership of the proposed association, and that all of the requirements of this section have been complied with.
+  - **(c)** at the time of the filing of the last-mentioned declaration or subsequently, there has been filed with the Registrar a statutory declaration by a solicitor of the High Court engaged in the formation of the association, or by the said interim secretary, that he believes that all of the subscribers are eligible for membership of the proposed association, and that all of the requirements of this section have been complied with.
 
 - **(2)** The declaration by the subscribers may also state the number and names of the subscribers selected as the first directors of the association.
 

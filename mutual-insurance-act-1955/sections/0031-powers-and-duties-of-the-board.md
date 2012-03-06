@@ -8,31 +8,31 @@
 
 - **(4)** The Board shall cause minutes to be made in the books provided for the purpose—
 
-  - **(a)** Of all appointments of executive officers made by the Board:
+  - **(a)** of all appointments of executive officers made by the Board:
 
-  - **(b)** Of the names of the directors present at each meeting of the Board, and of any committee of the directors:
+  - **(b)** of the names of the directors present at each meeting of the Board, and of any committee of the directors:
 
-  - **(c)** Of all resolutions and proceedings at all meetings of the association, and of the Board, and of any committee of directors.
+  - **(c)** of all resolutions and proceedings at all meetings of the association, and of the Board, and of any committee of directors.
 
 - **(5)** Subject to such regulations as may be made by the association in general meeting, the Board shall have the following powers in particular, but without limiting the powers elsewhere in this Act conferred on it:
 
-  - **(a)** To appoint and dismiss executive officers and agents of the association and arrange and subsidise schemes of superannuation for employed officers:
+  - **(a)** to appoint and dismiss executive officers and agents of the association and arrange and subsidise schemes of superannuation for employed officers:
 
-  - **(b)** To purchase or acquire or take on lease property or premises required for the fulfilment of the objects of the association and to sell or grant leases of any property held by the association:
+  - **(b)** to purchase or acquire or take on lease property or premises required for the fulfilment of the objects of the association and to sell or grant leases of any property held by the association:
 
-  - **(bb)** To exercise any of the powers conferred on an association by section 11 of this Act:
+  - **(bb)** to exercise any of the powers conferred on an association by section 11 of this Act:
 
-  - **(bbb)** To purchase, take up, subscribe for, or otherwise acquire shares in any company, being shares which the association is empowered to hold pursuant to section 11B of this Act:
+  - **(bbb)** to purchase, take up, subscribe for, or otherwise acquire shares in any company, being shares which the association is empowered to hold pursuant to section 11B of this Act:
 
-  - **(c)** To arrange for the issue of policies of insurance for terms not exceeding 5 years in duration, upon such conditions as the Board considers fit and for the renewal of such policies whether by the issue of renewal receipts or of new policies:
+  - **(c)** to arrange for the issue of policies of insurance for terms not exceeding 5 years in duration, upon such conditions as the Board considers fit and for the renewal of such policies whether by the issue of renewal receipts or of new policies:
 
-  - **(d)** To enter into agreements with any insurance company or underwriters or with the State Insurance General Manager or with another association for one party to the agreement to act as agent for the other for such purposes and to such extent as may be specified in the agreement:
+  - **(d)** to enter into agreements with any insurance company or underwriters or with the State Insurance General Manager or with another association for one party to the agreement to act as agent for the other for such purposes and to such extent as may be specified in the agreement:
 
-  - **(e)** To adopt a tariff of rates for insurance and vary the tariff from time to time and to grant rebates in respect of cash premiums:
+  - **(e)** to adopt a tariff of rates for insurance and vary the tariff from time to time and to grant rebates in respect of cash premiums:
 
-  - **(f)** To subscribe to any public, general, or useful object:
+  - **(f)** to subscribe to any public, general, or useful object:
 
-  - **(g)** To do all such things as are incidental or conducive to the attainment of the objects and the exercise of the powers of the association.
+  - **(g)** to do all such things as are incidental or conducive to the attainment of the objects and the exercise of the powers of the association.
 
 ## History
 

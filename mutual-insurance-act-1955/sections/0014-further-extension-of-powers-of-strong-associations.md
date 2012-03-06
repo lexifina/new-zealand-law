@@ -8,8 +8,8 @@
 
 - **(3)** In determining whether an association has a reasonable margin of solvency within the meaning of this section, the Minister shall have regard to—
 
-  - **(a)** The amount by which its realisable assets (other than goodwill and money due by its members) exceeds the total of its liabilities, other than contingent or prospective liabilities in respect of events that have not yet happened; and
+  - **(a)** the amount by which its realisable assets (other than goodwill and money due by its members) exceeds the total of its liabilities, other than contingent or prospective liabilities in respect of events that have not yet happened; and
 
-  - **(b)** The total amount due under current premium notes which the association holds from its members.
+  - **(b)** the total amount due under current premium notes which the association holds from its members.
 
 - **(4)** An association shall be deemed to have a reasonable margin of solvency within the meaning of this section if, in the opinion of the Minister, whose decision shall be final and binding on all persons, the total of the amounts specified in subsection (3) of this section is not less than $150,000, and neither of those amounts is less than $50,000.

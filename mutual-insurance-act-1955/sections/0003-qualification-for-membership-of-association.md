@@ -2,17 +2,17 @@
 
 - **(1)** The persons eligible for membership of an association shall comprise:
 
-  - **(a)** Any owner or occupier of any farm:
+  - **(a)** any owner or occupier of any farm:
 
-  - **(b)** Any owner or occupier of any isolated property:
+  - **(b)** any owner or occupier of any isolated property:
 
-  - **(c)** Any co-operative dairy company registered as such under the Co-operative Dairy Companies Act 1949:
+  - **(c)** any co-operative dairy company registered as such under the Co-operative Dairy Companies Act 1949:
 
-  - **(d)** Any employee of any such co-operative dairy company:
+  - **(d)** any employee of any such co-operative dairy company:
 
-  - **(e)** Any body corporate or other organisation the principal object of which is to foster the social or economic welfare of persons living on farms or outside the boundaries of cities and boroughs:
+  - **(e)** any body corporate or other organisation the principal object of which is to foster the social or economic welfare of persons living on farms or outside the boundaries of cities and boroughs:
 
-  - **(f)** Any employee of any such body corporate or other organisation:
+  - **(f)** any employee of any such body corporate or other organisation:
 
   - **(g)** the wife, husband, civil union partner, or de facto partner of any member of the association and the widow, widower, surviving civil union partner, or surviving de facto partner of any person who was a member of the association at his or her death.
 

@@ -4,9 +4,9 @@
 
 - **(2)** Any policy issued by the association and signed by one or more persons shall be valid in favour of any person acting in good faith, notwithstanding—
 
-  - **(a)** Any defect in the appointment of any person who purports to have signed it as a director or employee of the association; or
+  - **(a)** any defect in the appointment of any person who purports to have signed it as a director or employee of the association; or
 
-  - **(b)** That any director or employee of the association who has signed it has not been authorised by the Board to do so.
+  - **(b)** that any director or employee of the association who has signed it has not been authorised by the Board to do so.
 
 - **(3)** The rights conferred by subsection (2) of this section on a person acting in good faith do not restrict any other rights of that person.
 

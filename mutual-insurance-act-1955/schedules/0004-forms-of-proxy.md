@@ -1,16 +1,27 @@
 # Schedule 4: Forms of proxy
 
-*Made under Section 29B*
+*Made under s 29B*
 
 ## 1: General form
 
-[Name of Association] I/We, ............, of ............, ..........., being a member/members of the above-named association, hereby appoint ............, of ............, as my/our proxy to vote for me/us on my/our behalf at the [annual or extraordinary, as the case may be] general meeting of the association to be held on the ............ day of ............ 19 ......, and at any adjournment thereof.
-Signed this ............ day of ............ 19......
+[*Name of Association*]
+
+I/we, ______, of ______, ______, being a member/members of the above-named association, hereby appoint ______, of ______ as my/our proxy to vote for me/us on my/our behalf at the [*annual or extraordinary, as the case may be*] general meeting of the association to be held on the ______ day of ______ 19______, and at any adjournment thereof.
+
+Signature:
 
 ## 2: Form in relation to a resolution
 
-[Name of Association] I/We, ............, of ............, ............, being a member/members of the above-named association, hereby appoint ............, of............, ............, or failing him, ............, of ............, ............, as my/our proxy to vote for me/us on my/our behalf at the [annual or extraordinary, as the case may be] general meeting of the association to be held on the ............ day of ............ 19....., and at any adjournment thereof.
-Signed this ............ day of ............ 19...... *This form is to be used †in favour of/against the resolution. *Unless otherwise instructed, the proxy will vote as he thinks fit. †Strike out whichever is not desired.
+[*Name of Association*]
+
+I/we, ______, of ______, ______, being a member/members of the above-named association, hereby appoint ______, of______, ______, or failing him, ______, of ______, ______, as my/our proxy to vote for me/us on my/our behalf at the [*annual or extraordinary, as the case may be*] general meeting of the association to be held on the ______ day of ______ 19______, and at any adjournment thereof.
+
+Signature:
+
+| **This form is to be used †in favour of/against the resolution. |
+| --- |
+| *Unless otherwise instructed, the proxy will vote as he thinks fit. |
+| †Strike out whichever is not desired. |
 
 ## History
 

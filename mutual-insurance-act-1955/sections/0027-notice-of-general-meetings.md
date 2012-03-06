@@ -4,8 +4,8 @@
 
 - **(2)** Such notice may be given either—
 
-  - **(a)** By being posted to each member at his last known place of abode or business; or
+  - **(a)** by being posted to each member at his last known place of abode or business; or
 
-  - **(b)** By being published in at least one newspaper or farming journal circulating in the district in which the business of the association is conducted.
+  - **(b)** by being published in at least one newspaper or farming journal circulating in the district in which the business of the association is conducted.
 
 - **(3)** The accidental omission to give notice of a meeting to, or the non-receipt of notice by, any member of the association when notices are posted as aforesaid shall not invalidate the proceedings at any meeting.

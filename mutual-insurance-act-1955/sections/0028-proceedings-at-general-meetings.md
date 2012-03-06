@@ -2,9 +2,9 @@
 
 - **(1)** All business shall be deemed special that is—
 
-  - **(a)** Transacted at an annual general meeting, with the exception of declaring a rebate, the consideration of the accounts, balance sheets, and the reports of the Board and auditors, the election of directors in the place of those retiring, the fixing of the remuneration of directors, and the appointment of and the fixing of the remuneration of auditors; or
+  - **(a)** transacted at an annual general meeting, with the exception of declaring a rebate, the consideration of the accounts, balance sheets, and the reports of the Board and auditors, the election of directors in the place of those retiring, the fixing of the remuneration of directors, and the appointment of and the fixing of the remuneration of auditors; or
 
-  - **(b)** Transacted at an extraordinary general meeting.
+  - **(b)** transacted at an extraordinary general meeting.
 
 - **(2)** No business shall be transacted at any general meeting unless a quorum of members is present at the time when the meeting proceeds to business.
 
@@ -17,9 +17,9 @@
 
 - **(6)** At any general meeting a resolution put to the vote of the meeting shall be decided on the voices, or on a show of hands if requested by one member, unless a poll is (before or on the declaration of the result of the show of hands) demanded—
 
-  - **(a)** By the chairman; or
+  - **(a)** by the chairman; or
 
-  - **(b)** By at least 2 members present in person or by proxy.
+  - **(b)** by at least 2 members present in person or by proxy.
 
 - **(7)** Unless a poll is so demanded, a declaration by the chairman that a resolution has been carried or lost, and an entry to that effect in the book containing the minutes of proceedings at general meetings of members, shall be conclusive evidence of the fact without proof of the number or proportion of the votes recorded in favour of or against the resolution.
 

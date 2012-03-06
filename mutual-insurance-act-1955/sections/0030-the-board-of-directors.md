@@ -21,19 +21,19 @@
 
 - **(10)** The office of director shall be vacated if the director,—
 
-  - **(a)** Ceases to be a member of the association or to have property insured against fire with the association to the amount of $1,000 at least; or
+  - **(a)** ceases to be a member of the association or to have property insured against fire with the association to the amount of $1,000 at least; or
 
-  - **(b)** Without the consent of the association in general meeting, holds any other office of profit under the association; or
+  - **(b)** without the consent of the association in general meeting, holds any other office of profit under the association; or
 
-  - **(c)** Becomes bankrupt or makes any arrangement or composition with his creditors generally; or
+  - **(c)** becomes bankrupt or makes any arrangement or composition with his creditors generally; or
 
-  - **(d)** Becomes a person subject to a property order within the meaning of the Protection of Personal and Property Rights Act 1988 (other than an order under section 30 of that Act); or
+  - **(d)** becomes a person subject to a property order within the meaning of the Protection of Personal and Property Rights Act 1988 (other than an order under section 30 of that Act); or
 
-  - **(e)** Resigns his office by notice in writing to the association; or
+  - **(e)** resigns his office by notice in writing to the association; or
 
-  - **(f)** Fails to declare, in accordance with section 30B of this Act, the nature of his interest in a contract or proposed contract with the association.
+  - **(f)** fails to declare, in accordance with section 30B of this Act, the nature of his interest in a contract or proposed contract with the association.
 
-  - **(g)** Absents himself from 3 consecutive regular meetings of the Board without leave being granted by resolution recorded in the minutes.
+  - **(g)** absents himself from 3 consecutive regular meetings of the Board without leave being granted by resolution recorded in the minutes.
 
 - **(10A)** A person's office as director is suspended while the director is subject to a property order made under section 30 of the Protection of Personal and Property Rights Act 1988 (which relates to temporary orders) and, during that period,—
 
@@ -51,13 +51,13 @@
 
   - **(a)**
 
-  - **(b)** They shall continue in office until the appointment is terminated by the Board:
+  - **(b)** they shall continue in office until the appointment is terminated by the Board:
 
-  - **(c)** They shall attend meetings of the Board by invitation only:
+  - **(c)** they shall attend meetings of the Board by invitation only:
 
-  - **(d)** They shall have no voting powers at meetings:
+  - **(d)** they shall have no voting powers at meetings:
 
-  - **(e)** They shall receive such fee for their services as may be determined by the Board.
+  - **(e)** they shall receive such fee for their services as may be determined by the Board.
 
 ## History
 

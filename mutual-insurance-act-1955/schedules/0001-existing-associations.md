@@ -1,6 +1,6 @@
 # Schedule 1: Existing associations
 
-*Made under Section 2*
+*Made under s 2*
 
 The Taranaki Farmers' Mutual Fire Insurance Association.
 

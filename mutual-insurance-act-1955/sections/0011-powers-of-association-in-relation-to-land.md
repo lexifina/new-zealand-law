@@ -2,15 +2,15 @@
 
 An association may from time to time, either solely or jointly with any other person or association,—
 
-- **(a)** Acquire by purchase, lease, sublease, or otherwise any land or interest in land with or without any building, or any building or structure or any part of any building or structure, or any interest therein:
+- **(a)** acquire by purchase, lease, sublease, or otherwise any land or interest in land with or without any building, or any building or structure or any part of any building or structure, or any interest therein:
 
-- **(b)** Dispose of by sale, lease, sublease, or otherwise any land or interest in land, or any building or structure or any part of any building or structure, or any interest therein:
+- **(b)** dispose of by sale, lease, sublease, or otherwise any land or interest in land, or any building or structure or any part of any building or structure, or any interest therein:
 
-- **(c)** Erect, alter, or improve any building or structure on any land acquired by that association:
+- **(c)** erect, alter, or improve any building or structure on any land acquired by that association:
 
-- **(d)** Enter into arrangements concerning the management and occupation of any land or any interest in land, or any building or structure or part of any building or structure, or interest therein on such terms and conditions as shall be mutually agreed upon between the association and any other person or association:
+- **(d)** enter into arrangements concerning the management and occupation of any land or any interest in land, or any building or structure or part of any building or structure, or interest therein on such terms and conditions as shall be mutually agreed upon between the association and any other person or association:
 
-- **(e)** Mortgage or otherwise charge any land or any interest in land.
+- **(e)** mortgage or otherwise charge any land or any interest in land.
 
 ## History
 

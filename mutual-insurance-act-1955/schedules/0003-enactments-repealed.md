@@ -1,19 +1,15 @@
 # Schedule 3: Enactments repealed
 
-*Made under Section 45(1)*
+*Made under s 45(1)*
 
-1908, No 125—The Mutual Fire Insurance Act 1908.
-(1931 Reprint, Vol IV, p 22.)
+### The Mutual Fire Insurance Act 1908 (1908, No 125)
 
-1913, No 39—The Mutual Fire Insurance Amendment Act 1913.
-(1931 Reprint, Vol IV, p 35.)
+### The Mutual Fire Insurance Amendment Act 1913 (1913 No 39)
 
-1925, No 29—The Mutual Fire Insurance Amendment Act 1925.
+### The Mutual Fire Insurance Amendment Act 1925 (1925 No 29)
 
-1934, No 9—The Mutual Fire Insurance Amendment Act 1934.
+### The Mutual Fire Insurance Amendment Act 1934 (1934 No 9)
 
-1943, No 9—The Finance Act (No 2) 1943:
-Section 16.
+### The Finance Act (No 2) 1943 (1943, No 9)
 
-1948, No 77—The Statutes Amendment Act 1948:
-Section 32.
+### The Statutes Amendment Act 1948 (1948 No 77)

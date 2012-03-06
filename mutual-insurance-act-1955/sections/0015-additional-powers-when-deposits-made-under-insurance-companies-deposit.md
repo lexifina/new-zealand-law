@@ -8,11 +8,11 @@
 
 - **(3)** Notwithstanding anything to the contrary in the Insurance Companies' Deposits Act 1953—
 
-  - **(a)** An association may make any such deposit with Public Trust:
+  - **(a)** an association may make any such deposit with Public Trust:
 
   - **(b)** Public Trust shall accept any such deposit if it is offered to it:
 
-  - **(c)** All the provisions of that Act, so far as they are applicable and with the necessary modifications, shall apply to any deposits made under this subsection.
+  - **(c)** all the provisions of that Act, so far as they are applicable and with the necessary modifications, shall apply to any deposits made under this subsection.
 
 - **(4)** Any such notice may at any time be revoked by the Minister by a further notice in the *Gazette* if in his opinion the circumstances are no longer such that publication of such a notice in respect of the association would be justified or for any other reason which seems to him sufficient; and thereupon no further insurances shall be granted by the association in reliance on the provisions of this section.
 
