@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Insurance Companies (Ratings and Inspections) Act 1994.
-It incorporates all the amendments to the Act as at 2 May 2008, as specified in the list of amendments at the end of these notes.
+It incorporates all the amendments to the Act as at 7 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -79,6 +79,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 - **(•)** format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
+
+Insurance (Prudential Supervision) Act 2010 (2010 No 111): section 240(b)
 
 Limited Partnerships Act 2008 (2008 No 1): section 121(2)
 
