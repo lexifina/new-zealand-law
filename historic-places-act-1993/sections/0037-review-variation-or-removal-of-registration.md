@@ -36,7 +36,7 @@
 
   - **(d)** in the case of an historic place, change or confirm the category of registration.
 
-- **(9)** If the Trust has, as part of its review, publicly notified a proposal to change the category of a registered historic place to Category I,—
+- **(9)** If the Trust has, as part of its review, publicly notified a proposal to change the category of a registered historic place to Category 1,—
 
   - **(a)** the Trust may apply section 194 of the Resource Management Act 1991 until the Trust has finally dealt with the application, as if the application were a notice of a requirement for a heritage order; and
 

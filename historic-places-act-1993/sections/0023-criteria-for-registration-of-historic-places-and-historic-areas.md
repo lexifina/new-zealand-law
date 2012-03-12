@@ -2,7 +2,7 @@
 
 - **(1)** The Trust may enter any historic place or historic area in the register if the place or area possesses aesthetic, archaeological, architectural, cultural, historical, scientific, social, spiritual, technological, or traditional significance or value.
 
-- **(2)** The Trust may assign Category I status or Category II status to any historic place, having regard to any of the following criteria:
+- **(2)** The Trust may assign Category 1 status or Category 2 status to any historic place, having regard to any of the following criteria:
 
   - **(a)** the extent to which the place reflects important or representative aspects of New Zealand history:
 
@@ -28,4 +28,4 @@
 
   - **(l)** such additional criteria for registration of wahi tapu, wahi tapu areas, historic places, and historic areas of Maori interest as may be prescribed in regulations made under this Act:
 
-  - **(m)** such additional criteria not inconsistent with those in paragraphs (a) to (k) for the purpose of assigning Category I or Category II status to any historic place, and for the purpose of registration of any historic area, as may be prescribed in regulations made under this Act.
+  - **(m)** such additional criteria not inconsistent with those in paragraphs (a) to (k) for the purpose of assigning Category 1 or Category 2 status to any historic place, and for the purpose of registration of any historic area, as may be prescribed in regulations made under this Act.

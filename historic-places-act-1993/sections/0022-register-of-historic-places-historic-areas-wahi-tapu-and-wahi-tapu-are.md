@@ -14,9 +14,9 @@
 
   - **(a)** a part relating to historic places, comprising the following categories:
 
-    - **(i)** Category I: places of special or outstanding historical or cultural heritage significance or value:
+    - **(i)** Category 1: places of special or outstanding historical or cultural heritage significance or value:
 
-    - **(ii)** Category II: places of historical or cultural heritage significance or value:
+    - **(ii)** Category 2: places of historical or cultural heritage significance or value:
 
   - **(b)** a part relating to historic areas:
 

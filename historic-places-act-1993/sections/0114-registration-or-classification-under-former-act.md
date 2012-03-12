@@ -1,10 +1,10 @@
 # Section 114: Registration or classification under former Act
 
-- **(1)** All buildings classified under paragraph (a) or paragraph (b) of section 35(1) of the Historic Places Act 1980, and all places recorded under section 51 of that Act, shall, notwithstanding subsection (8), be deemed to have final registration in Category I of the register.
+- **(1)** All buildings classified under paragraph (a) or paragraph (b) of section 35(1) of the Historic Places Act 1980, and all places recorded under section 51 of that Act, shall, notwithstanding subsection (8), be deemed to have final registration in Category 1 of the register.
 
 - **(2)** Where a proposal for classification made under section 35 or section 49 of the Historic Places Act 1980, or an application made under section 50(1) of that Act, has not been finally dealt with before the commencement of this Act, those proposals or applications shall be dealt with and completed after that date in accordance with the provisions of that Act as if this Act had not been enacted.
 
-- **(3)** The following shall be deemed to have final registration in Category II of the register:
+- **(3)** The following shall be deemed to have final registration in Category 2 of the register:
 
   - **(a)** all buildings classified under paragraph (c) or paragraph (d) of section 35(1) of the Historic Places Act 1980:
 
