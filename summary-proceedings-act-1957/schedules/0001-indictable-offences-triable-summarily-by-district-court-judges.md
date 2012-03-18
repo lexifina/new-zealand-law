@@ -46,7 +46,7 @@
 | 149A |  | Repealed |
 | 150 |  | Misconduct in respect of human remains |
 | *Part 8—Crimes Against the Person* |  |  |
-| 151, 152, 153 |  | Neglect to provide necessaries of life |
+| 153 |  | Duty of employers to provide necessaries |
 | 154 |  | Abandoning child under 6 |
 | 181 |  | Concealing dead body of child |
 | 185 |  | Procuring own miscarriage |
@@ -56,7 +56,8 @@
 | 192 |  | Aggravated assault |
 | 193 |  | Assault with intent to injure |
 | 194 |  | Assault on a child, or by a male on a female |
-| 195 |  | Cruelty to a child |
+| 195 |  | Ill-treatment or neglect of child or vulnerable adult |
+| 195A |  | Failure to protect child or vulnerable adult |
 | 196 |  | Common assault |
 | 198A(2) |  | Using any firearm to resist arrest |
 | 198B |  | Commission of Crime with firearm |
@@ -122,6 +123,16 @@
 | 307 |  | Threatening to destroy property |
 | 308 |  | Threatening acts |
 | 309 |  | Conspiring to prevent collection of rates or taxes |
+
+> Schedule 1 Part 1 section 151: item repealed, on 19 March 2012, by section 11(2) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+
+> Schedule 1 Part 1 section 152: item repealed, on 19 March 2012, by section 11(2) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+
+> Schedule 1 Part 1 section 153: item replaced, on 19 March 2012, by section 11(2) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+
+> Schedule 1 Part 1 section 195: item replaced, on 19 March 2012, by section 11(3) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+
+> Schedule 1 Part 1 section 195A: item inserted, on 19 March 2012, by section 11(3) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
 
 > Schedule 1 Part 1 section 223: item amended, on 30 October 2010, by section 4(a) of the Summary Proceedings Amendment Act (No 2) 2010 (2010 No 121).
 

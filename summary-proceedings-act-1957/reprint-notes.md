@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Summary Proceedings Act 1957.
-The eprint incorporates all the amendments to the Act as at 5 March 2012.
+The eprint incorporates all the amendments to the Act as at 12 March 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -28,6 +28,8 @@ For more information about eprints and officialisation, please *see* http://www.
 Summary Proceedings Amendment Act (No 2) 2011
 
 Criminal Procedure Act 2011 (2011 No 81): section 393
+
+Crimes Amendment Act (No 3) 2011 (2011 No 79): section 11
 
 Summary Proceedings Amendment Act 2011 Commencement Order 2011
 
