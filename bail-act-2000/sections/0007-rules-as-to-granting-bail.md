@@ -8,9 +8,9 @@
 
   - **(a)** section 111 (false statements or declarations):
 
-  - **(b)** section 151 (duty to provide the necessaries of life):
+  - **(b)** section 151 (duty to provide necessaries and protect from injury):
 
-  - **(c)** section 152 (duty of parent or guardian to provide necessaries):
+  - **(c)** section 152 (duty of parent or guardian to provide necessaries and protect from injury):
 
   - **(d)** section 153 (duty of employers to provide necessaries):
 
@@ -35,3 +35,5 @@
 ## History
 
 - Section 7(2): amended, on 28 October 2009, by section 4 of the Bail Amendment Act 2009 (2009 No 45).
+- Section 7(3)(b): replaced, on 19 March 2012, by section 9(2) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).
+- Section 7(3)(c): replaced, on 19 March 2012, by section 9(2) of the Crimes Amendment Act (No 3) 2011 (2011 No 79).

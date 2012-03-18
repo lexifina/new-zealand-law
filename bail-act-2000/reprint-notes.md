@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Bail Act 2000.
-The reprint incorporates all the amendments to the Act as at 5 March 2012, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 19 March 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -81,6 +81,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
 Bail Amendment Act 2011
+
+Crimes Amendment Act (No 3) 2011 (2011 No 79): section 9
 
 Bail Amendment Act 2009
 
