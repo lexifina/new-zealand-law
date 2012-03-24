@@ -26,7 +26,9 @@ The entity (being an airport authority as defined in section 2 of the Airport Au
 
 ## 6
 
-The port company (as defined in section 2(1) of the Port Companies Act 1988) that carries out port-related commercial activities at Auckland, Bluff, Port Chalmers, Gisborne, Lyttleton, Napier, Nelson, Picton, Port Taranaki, Tauranga, Timaru, Wellington, Westport, or Whangarei.
+The port company (as defined in section 2(1) of the Port Companies Act 1988) that carries out port-related commercial activities at Auckland, Bluff, Port Chalmers, Gisborne, Lyttelton, Napier, Nelson, Picton, Port Taranaki, Tauranga, Timaru, Wellington, Westport, or Whangarei.
+
+> Schedule 1 Part A clause 6: amended, on 25 March 2012, by section 10 of the Civil Defence Emergency Management Amendment Act 2012 (2012 No 6).
 
 ## 7
 
