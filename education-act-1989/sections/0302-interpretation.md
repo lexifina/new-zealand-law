@@ -14,9 +14,9 @@ In this Part of this Act, unless the context otherwise requires,—
 
 **Secretary** means the chief executive of the Ministry
 
-**student loan** has the same meaning as it has in section 2 of the Student Loan Scheme Act 1992
+**student loan** has the same meaning as in section 4(1) of the Student Loan Scheme Act 2011
 
-**student loan information** means information held by the Ministry for the purposes of the administration of the student loan scheme under the Student Loan Scheme Act 1992.
+**student loan information** means information held by the Ministry for the purposes of the administration of the student loan scheme under the Student Loan Scheme Act 2011.
 
 ## History
 
@@ -24,5 +24,6 @@ In this Part of this Act, unless the context otherwise requires,—
 - Section 302 *Minister*: added, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 *Ministry*: added, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 302 *Secretary*: added, on 1 January 1992, by section 2(6) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 302 *student loan*: added, on 1 November 1999, by section 5 of the Education Amendment Act 1999 (1999 No 107).
+- Section 302 *student loan*: replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 302 *student loan information*: added, on 1 November 1999, by section 5 of the Education Amendment Act 1999 (1999 No 107).
+- Section 302 *student loan information*: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

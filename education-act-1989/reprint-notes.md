@@ -23,6 +23,8 @@ Education (Freedom of Association) Amendment Act 2011
 
 Education Amendment Act 2011
 
+Student Loan Scheme Act 2011 (2011 No 62): section 223
+
 Education Amendment Act (No 3) 2010
 
 Research, Science, and Technology Act 2010 (2010 No 131): section 18

@@ -12,7 +12,9 @@
 
   **specified period** means any period specified in a notice under subsection (3)
 
-  **student loan** and **student loan scheme** have the same meanings as they have in section 2(1) of the Student Loan Scheme Act 1992.
+  **student loan** has the same meaning as in section 4(1) of the Student Loan Scheme Act 2011
+
+  **student loan scheme** has the same meaning as in section 4(1) of the Student Loan Scheme Act 2011.
 
 - **(2)** The purpose of this section is to facilitate the disclosure of information by governing bodies of private training establishments to the department, in order to verify—
 
@@ -67,3 +69,5 @@
 ## History
 
 - Section 235F: inserted, on 30 August 2011, by section 32 of the Education Amendment Act 2011 (2011 No 66).
+- Section 235F(1) *student loan*: replaced, on 1 April 2012, pursuant to section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 235F(1) *student loan scheme*: replaced, on 1 April 2012, pursuant to section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

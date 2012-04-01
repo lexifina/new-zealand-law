@@ -12,7 +12,9 @@
 
   **specified period** means any period specified in a notice under subsection (3)
 
-  **student loan** and **student loan scheme** have the same meaning as they have in section 2 of the Student Loan Scheme Act 1992.
+  **student loan** has the same meaning as in section 4(1) of the Student Loan Scheme Act 2011
+
+  **student loan scheme** has the same meaning as in section 4(1) of the Student Loan Scheme Act 2011.
 
 - **(2)** The purpose of this section is to facilitate the disclosure of information by institutions to the department, in order to verify—
 
@@ -69,7 +71,8 @@
 - Section 226A: substituted, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 226A(1) *allowance*: amended, on 17 May 2006, by section 44 of the Education Amendment Act 2006 (2006 No 19).
 - Section 226A(1) *benefit*: amended, on 1 July 2001, by section 45 of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 226A(1) *student loan* and *student loan scheme*: added, on 1 November 1999, by section 2(1) of the Education Amendment Act 1999 (1999 No 107).
+- Section 226A(1) *student loan*: replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 226A(1) *student loan scheme*: replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 226A(2)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(2)﻿(b): amended, on 1 November 1999, by section 2(2)﻿(a) of the Education Amendment Act 1999 (1999 No 107).
 - Section 226A(3)﻿(a): amended, on 1 November 1999, by section 2(2)﻿(b) of the Education Amendment Act 1999 (1999 No 107).
