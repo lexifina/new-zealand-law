@@ -401,7 +401,7 @@
 
 *Savings and transitional provisions*
 
-- [Section 218: Transitional provisions concerning loan manager and loan advances](sections/0218-transitional-provisions-concerning-loan-manager-and-loan-advances.md)
+- [Section 218: Transitional provisions concerning loan manager and loan advances](sections/0218-transitional-provisions-concerning-loan-manager-and-loan-advances.md) *(repealed)*
 - [Section 219: Early applications and issue of certificates for transition to this Act](sections/0219-early-applications-and-issue-of-certificates-for-transition-to-this-ac.md)
 - [Section 220: Savings and transitional provisions](sections/0220-savings-and-transitional-provisions.md)
 
@@ -420,7 +420,7 @@
 - [Schedule 2: Application of PAYE rules for purposes of section 70](schedules/0002-application-of-paye-rules-for-purposes-of-section-70.md)
 - [Schedule 3: Application of provisional tax rules for purposes of section 86](schedules/0003-application-of-provisional-tax-rules-for-purposes-of-section-86.md)
 - [Schedule 4: Application of provisional tax rules for purposes of section 99](schedules/0004-application-of-provisional-tax-rules-for-purposes-of-section-99.md)
-- [Schedule 5: Transitional provisions concerning loan manager and loan advances](schedules/0005-transitional-provisions-concerning-loan-manager-and-loan-advances/index.md)
+- [Schedule 5: Transitional provisions concerning loan manager and loan advances](schedules/0005-transitional-provisions-concerning-loan-manager-and-loan-advances.md) *(repealed)*
 - [Schedule 6: Savings and transitional provisions](schedules/0006-savings-and-transitional-provisions/index.md)
 - [Schedule 7: Amendments to this Act](schedules/0007-amendments-to-this-act/index.md)
 - [Schedule 8: Amendments to Student Loan Scheme Act 1992 and Credit Contracts and Consumer Finance Act 2003](schedules/0008-amendments-to-student-loan-scheme-act-1992-and-credit-contracts-and-co.md)
