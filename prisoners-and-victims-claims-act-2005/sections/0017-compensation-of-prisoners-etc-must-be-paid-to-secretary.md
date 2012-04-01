@@ -36,7 +36,7 @@
 
   - **(b)** liable to be attached or taken in execution at the instance of a creditor of the accused or the offender.
 
-- **(5)** In subsection (4), a **creditor** includes the Commissioner of Inland Revenue or any other person or body to whom any taxes, duties, fines, levies, or other charges, deductions, or amounts (for example, under the Child Support Act 1991 or the Student Loan Scheme Act 1992) are payable.
+- **(5)** In subsection (4), a **creditor** includes the Commissioner of Inland Revenue or any other person or body to whom any taxes, duties, fines, levies, or other charges, deductions, or amounts (for example, under the Child Support Act 1991 or the Student Loan Scheme Act 2011) are payable.
 
 - **(6)** No person has a right of action against the Crown, an agent of the Crown, or any other person, in respect of any investment or payment of money permitted or required by this subpart or by regulations made under section 57.
 
@@ -44,3 +44,4 @@
 
 - Section 17(1)(a): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
 - Section 17(1)(b): substituted, on 1 July 2010, by section 7 of the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010 (2010 No 44).
+- Section 17(5): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
