@@ -52,7 +52,7 @@
 
   - **(bc)** amounts of compulsory employer contributions that must be paid under Part 3, subpart 3A of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of that Act; or
 
-  - **(c)** repayment deductions or other deductions under the Student Loan Scheme Act 1992,—
+  - **(c)** salary or wage deductions under the Student Loan Scheme Act 2011,—
 
   where the relevant liabilities arise or are to be performed at the same time as the tax liabilities under the PAYE rules.
 
@@ -100,6 +100,7 @@
 - Section 4A(3)﻿(aa): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 4A(3)﻿(bb): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 4A(3)﻿(bc): inserted, on 1 April 2008, by section 16 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 4A(3)﻿(c): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 4A(4): substituted (with effect on 1 April 1997), on 23 September 1997, by section 69(3) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 4A(4): amended (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 597(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).

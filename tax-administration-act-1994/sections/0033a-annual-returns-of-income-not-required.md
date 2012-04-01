@@ -20,7 +20,7 @@
 
     - **(i)** income that is subject to the PAYE rules in relation to which the person's obligations under those rules are not met; and
 
-    - **(ii)** income that is subject to the PAYE rules and to a student loan repayment deduction under sections 19 and 20 of the Student Loan Scheme Act 1992, in relation to which the person's obligations under those rules are not met; and
+    - **(ii)**
 
     - **(iii)** income from employment from which the earner premium or earner levy is not withheld or deducted correctly; and
 
@@ -66,7 +66,7 @@
 
     - **(vii)** interest, dividends, or taxable Maori authority distributions, if the person is required to pay financial support in the tax year under the Child Support Act 1991; and
 
-    - **(viii)** interest, dividends, or taxable Maori authority distributions, if the person has an IRD loan balance (as defined in section 2 of the Student Loan Scheme Act 1992), other than a balance of nil on the last day of the tax year, and income that is more than the student loan repayment threshold (as defined in section 2 of the Student Loan Scheme Act 1992) for that tax year; and
+    - **(viii)**
 
     - **(ix)** salary or wages from employment as an election day worker, if the worker has used the EDW tax code; and
 
@@ -92,7 +92,7 @@
 
   - **(f)** or the person with whom the natural person lives in a marriage, civil union, or de facto relationship, is not paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under section MD 13 of the Income Tax Act 2007 is greater than zero; and
 
-  - **(g)** is a person who has a nil IRD loan balance on the last day of the tax year.
+  - **(g)**
 
   - **(h)**
 
@@ -179,7 +179,7 @@
 - Section 33A(1)﻿(a)﻿(iv): amended, on 1 July 2008, by section 197(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33A(1)﻿(a)﻿(iv): amended (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by section 107(3) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 33A(1)﻿(b)﻿(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)﻿(b)﻿(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 33A(1)﻿(b)﻿(ii): repealed, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 33A(1)﻿(b)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)﻿(b)﻿(iii): amended, on 1 April 2002, by section 338 of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 33A(1)﻿(b)﻿(iv): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
@@ -216,8 +216,7 @@
 - Section 33A(1)﻿(b)﻿(vib): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by section 17(1)﻿(j) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 33A(1)﻿(b)﻿(vii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 33A(1)﻿(b)﻿(vii): amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 90(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33A(1)﻿(b)﻿(viii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)﻿(b)﻿(viii): amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by section 90(3) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 33A(1)﻿(b)﻿(viii): repealed, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 33A(1)﻿(b)﻿(ixa): inserted, on 10 October 2000 (applying on and after 1 April 1999), by section 61(1) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 33A(1)﻿(b)﻿(ixb): repealed (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by section 146(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33A(1)﻿(b)﻿(ixc): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -234,8 +233,7 @@
 - Section 33A(1)﻿(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 33A(1)﻿(f): amended, on 1 April 2007, by section 3(2) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 33A(1)﻿(f): amended, on 26 April 2005, by section 3(1) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 33A(1)﻿(g): substituted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)﻿(g): amended, on 7 March 2010, by section 28(1) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
+- Section 33A(1)﻿(g): repealed, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 33A(1)﻿(h): repealed, on 7 March 2010, by section 28(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)﻿(i): repealed, on 7 March 2010, by section 28(2) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
 - Section 33A(1)﻿(j): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by section 146(4) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

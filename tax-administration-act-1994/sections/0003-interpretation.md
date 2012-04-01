@@ -652,7 +652,7 @@
 
       - **(CD)** an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006:
 
-      - **(D)** a repayment deduction (as defined in section 2 of the Student Loan Scheme Act 1992), or an amount required to be deducted in accordance with section 46 of the Student Loan Scheme Act 1992:
+      - **(D)** a salary or wage deduction (as defined in section 4(1) of the Student Loan Scheme Act 2011), or an amount recovered in accordance with section 193 of that Act:
 
     - **(iv)** a credit of tax under a tax law:
 
@@ -672,7 +672,7 @@
 
     - **(ix)** financial support (as defined in section 2(1) of the Child Support Act 1991):
 
-    - **(x)** a repayment obligation (as defined in section 2 of the Student Loan Scheme Act 1992):
+    - **(x)** a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011):
 
     - **(xi)** a tax credit under section 41A:
 
@@ -686,13 +686,19 @@
 
   - **(b)** for the purposes of section 4A and Parts 7, 8, 8A, 9, 10, and 11, also includes a civil penalty:
 
-  - **(c)** for the purpose of sections 6, 6A and 6B, includes any revenue collected under, entitlements arising from or repayment obligations required by, the Inland Revenue Acts, any interest charged on a loan balance (as that term is defined in the Student Loan Scheme Act 1992), and any contributions administered by the Commissioner under the KiwiSaver Act 2006:
+  - **(c)** for the purposes of sections 6, 6A, and 6B, includes—
+
+    - **(i)** revenue collected under, entitlements arising from, or amounts paid or payable under the Inland Revenue Acts; and
+
+    - **(ii)** loan interest charged on a loan balance (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011); and
+
+    - **(iii)** contributions administered by the Commissioner under the KiwiSaver Act 2006:
 
   - **(ca)** for the purpose of Part 10B, includes—
 
     - **(i)** financial support, as defined in section 2(1) of the Child Support Act 1991; and
 
-    - **(ii)** a repayment obligation, as defined in section 2 of the Student Loan Scheme Act 1992; and
+    - **(ii)** a repayment obligation, as defined in section 4(1) of the Student Loan Scheme Act 2011; and
 
     - **(iii)** a tax credit referred to in section 41A:
 
@@ -716,7 +722,7 @@
 
       - **(CC)** an amount of compulsory employer contributions unpaid, specified in a notice under section 101I(5) of the KiwiSaver Act 2006:
 
-      - **(D)** a repayment deduction, as defined in section 2 of the Student Loan Scheme Act 1992, or an amount required to be deducted in accordance with section 46 of that Act:
+      - **(D)** a salary or wage deduction (as defined in section 4(1) of the Student Loan Scheme Act 2011) or an amount recovered in accordance with section 193 of that Act:
 
     - **(iv)** a tax prescribed in section 173D:
 
@@ -732,7 +738,7 @@
 
     - **(viiib)** an amount of short payment under Part 3, subpart 3 of the KiwiSaver Act 2006 that does not relate to a compulsory employer contribution:
 
-    - **(ix)** a repayment obligation, as defined in section 2 of the Student Loan Scheme Act 1992
+    - **(ix)** a pre-taxed repayment obligation, an other income repayment obligation, or an overseas-based repayment obligation (as those terms are defined in section 4(1) of the Student Loan Scheme Act 2011)
 
   **tax advice document** is defined in section 20B(3)
 
@@ -1129,8 +1135,10 @@
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CB): inserted, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CC): inserted, on 1 April 2008, by section 14(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) *tax* paragraph (a)﻿(iii)﻿(CD): inserted, on 1 April 2008, by section 14(a) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) *tax* paragraph (a)﻿(iii)﻿(D): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) *tax* paragraph (a)﻿(v)﻿(A): substituted, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 430(g) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 3(1) *tax* paragraph (a)﻿(viii): substituted, on 1 April 2008, by section 14(b) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) *tax* paragraph (a)﻿(x): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) *tax* paragraph (a)﻿(xi): added, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by section 3(1)﻿(c) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) *tax* paragraph (a)﻿(xi): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax* paragraph (a)﻿(xii): added, on 8 September 1999 (applying on or after 20 May 1999), by section 58(1) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
@@ -1139,10 +1147,9 @@
 - Section 3(1) *tax* paragraph (a)﻿(xiv): added, on 29 August 2011, by section 142(10) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 3(1) *tax* paragraph (ab): inserted, on 21 December 2005, by section 9 of the Taxation (Urgent Measures) Act 2005 (2005 No 121).
 - Section 3(1) *tax* paragraph (ab): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 3(1) *tax* paragraph (c): added, on 10 October 2000 (applying on or after 1 October 1996), by section 60(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 3(1) *tax* paragraph (c): amended, on 28 March 2007, by section 44(2) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
-- Section 3(1) *tax* paragraph (c): amended, on 1 December 2006, by section 231 of the KiwiSaver Act 2006 (2006 No 40).
+- Section 3(1) *tax* paragraph (c): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) *tax* paragraph (ca): inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by section 73(7)﻿(a) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 3(1) *tax* paragraph (ca)﻿(ii): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) *tax* paragraph (ca)﻿(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax* paragraph (cb): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) *tax* paragraph (d): added, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by section 60(4) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -1150,8 +1157,10 @@
 - Section 3(1) *tax* paragraph (d)﻿(iii)﻿(A): repealed (with effect on 30 June 2009 and applying for all income years beginning on or after 1 July 2009), on 6 October 2009, by section 596(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 3(1) *tax* paragraph (d)﻿(iii)﻿(CB): inserted, on 1 April 2008, by section 14(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 3(1) *tax* paragraph (d)﻿(iii)﻿(CC): inserted, on 1 April 2008, by section 14(c) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) *tax* paragraph (d)﻿(iii)﻿(D): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) *tax* paragraph (d)﻿(vii): repealed, on 27 March 2001 (applying on first day of 2001–02 income year), by section 44(5)﻿(b) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 3(1) *tax* paragraph (d)﻿(viiib): inserted, on 1 April 2008, by section 14(d) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 3(1) *tax* paragraph (d)﻿(ix): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 3(1) *tax advice document*: inserted, on 21 June 2005, by section 120(5) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *tax advisor*: inserted, on 21 June 2005, by section 120(5) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) *tax agent*: substituted, on 19 December 2007, by section 188(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

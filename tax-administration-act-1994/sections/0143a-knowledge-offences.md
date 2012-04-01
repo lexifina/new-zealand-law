@@ -40,7 +40,7 @@
 
   - **(d)** a deduction of contribution that was payable under Part 3, subpart 1 of the KiwiSaver Act 2006:
 
-  - **(e)**
+  - **(e)** a salary or wage deduction made under the Student Loan Scheme Act 2011:
 
   - **(f)**
 
@@ -84,7 +84,7 @@
 - Section 143A(5)﻿(b): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)﻿(c): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)﻿(d): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
-- Section 143A(5)﻿(e): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 143A(5)﻿(e): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 143A(5)﻿(f): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 143A(5)﻿(g): substituted, on 1 April 2008, by section 262(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 143A(5)﻿(h): added, on 1 April 2009, by section 21 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).

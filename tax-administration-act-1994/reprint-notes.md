@@ -21,6 +21,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 141–190
 
+Student Loan Scheme Act 2011 (2011 No 62): section 223
+
 Tax Administration Amendment Act 2011
 
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): section 12

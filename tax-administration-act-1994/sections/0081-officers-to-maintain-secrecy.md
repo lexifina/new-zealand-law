@@ -108,9 +108,9 @@
 
     - **(iii)** the Commissioner considers is not undesirable to disclose and is reasonably necessary for the purposes specified in sections 280K and 280L of the Customs and Excise Act 1996:
 
-  - **(g)** communicating to any authorised person under section 62 of the Student Loan Scheme Act 1992 any information required for the purpose specified in subsection (2) or (2A) of that section:
+  - **(g)** communicating to an authorised person under section 207 of the Student Loan Scheme Act 2011 any information specified in subsection (1) or (2) of that section in accordance with subsection (1) of that section:
 
-  - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 62A of the Student Loan Scheme Act 1992 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
+  - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 208 of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 
   - **(gc)** communicating to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)﻿(b) of that section:
 
@@ -186,7 +186,7 @@
 
   - **(c)** any other person who by order of court administers the estate of any person.
 
-- **(7)** In this section **tax or duty**, **taxes or duties**, and **tax and duty** include any financial support within the meaning of the Child Support Act 1991 and any amount payable under the Student Loan Scheme Act 1992.
+- **(7)** In this section **tax or duty**, **taxes or duties**, and **tax and duty** include any financial support within the meaning of the Child Support Act 1991 and any amount payable under the Student Loan Scheme Act 2011.
 
 - **(8)** In this section,—
 
@@ -235,9 +235,8 @@
 - Section 81(4)﻿(fa): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 81(4)﻿(fb): inserted, on 1 November 2006, by section 71 of the Charities Act 2005 (2005 No 39).
 - Section 81(4)﻿(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 81(4)﻿(g): amended, on 7 March 2010, by section 29 of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 81(4)﻿(g): amended, on 26 November 1998, by section 27 of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
-- Section 81(4)﻿(gb): inserted, on 28 March 2007, by section 44(3) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 81(4)﻿(g): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 81(4)﻿(gb): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)﻿(gc): inserted, on 1 December 2009, by section 216 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 81(4)﻿(l): amended, on 29 August 2011, by section 162(4)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(4)﻿(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 23(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
@@ -259,4 +258,5 @@
 - Section 81(4)﻿(t): added (with effect on 19 December 2007), on 6 October 2009, by section 638(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)﻿(u): added, on 21 December 2010, by section 150 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 81(7): added (with effect on 1 April 1997), on 23 September 1997, by section 71 of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 81(7): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): added, on 29 August 2011, by section 162(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

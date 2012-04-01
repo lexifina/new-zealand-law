@@ -22,7 +22,7 @@
 
 - **(2)** A person who evades or attempts to evade the assessment or payment of tax by the person or another person under a tax law commits an offence against this Act.
 
-- **(3)**
+- **(3)** In this section, **tax** includes a repayment obligation as defined in section 4(1) of the Student Loan Scheme Act 2011.
 
 - **(4)** A person who is convicted of an offence against subsection (1) or subsection (2) is liable to—
 
@@ -36,4 +36,4 @@
 
 - Section 143B: inserted, on 26 July 1996, by section 43 of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143B(1)﻿(a): amended, on 29 August 2011, by section 184 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 143B(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 688(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 143B(3): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

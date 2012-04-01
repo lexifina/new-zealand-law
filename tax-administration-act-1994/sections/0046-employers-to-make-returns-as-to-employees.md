@@ -28,7 +28,7 @@
 
 - **(5A)** The employer must furnish the Commissioner with the consolidated employer monthly schedule on or before 5 April 2000.
 
-- **(5B)** The particulars required under subsection (4) do not include the name, tax file number, or any other particular relating to child support or student loan deductions made.
+- **(5B)** The particulars required under subsection (4) do not include the name, tax file number, or any other particular relating to child support deductions made, or salary or wage deductions made under the Student Loan Scheme Act 2011.
 
 - **(6)** Nothing in the employer monthly schedule requires information in relation to—
 
@@ -60,6 +60,7 @@
 - Section 46(5)﻿(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 46(5A): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 19(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(5B): inserted, on 7 October 1998 (applying on and after 1 April 1999), by section 19(2) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 46(5B): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 46(6): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 19(3)﻿(a) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(6)﻿(c): repealed, on 7 October 1998 (applying on and after 1 April 1999), by section 19(3)﻿(b) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 46(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
