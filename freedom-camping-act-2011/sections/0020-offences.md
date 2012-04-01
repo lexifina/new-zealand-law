@@ -16,11 +16,7 @@
 
   - **(e)** fails or refuses to leave a local authority area when required to do so by an enforcement officer acting under section 36; or
 
-  - **(f)** freedom camps on conservation land within 200 m of a sign to which section 16 applies—
-
-    - **(i)** that prohibits freedom camping; or
-
-    - **(ii)** in breach of any restrictions set out on the sign; or
+  - **(f)**
 
   - **(g)** freedom camps on conservation land in breach of any prohibition or restriction in a freedom camping notice that applies to the land; or
 
@@ -30,11 +26,7 @@
 
     - **(ii)** deposits waste in or on the land (other than into an appropriate waste receptacle); or
 
-  - **(i)** makes preparations to freedom camp on conservation land within 200 m of a sign to which section 16 applies—
-
-    - **(i)** in breach of any restrictions set out on the sign; or
-
-    - **(ii)** where the sign prohibits freedom camping; or
+  - **(i)**
 
   - **(j)** makes preparations to freedom camp on conservation land in breach of any prohibition or restriction in a freedom camping notice that applies to the land; or
 
@@ -67,3 +59,8 @@
   - **(b)** who incites any other person to do any act referred to in paragraph (a).
 
 - **(4)** In this section, **waste receptacle** means a receptacle or facility that is provided by a local authority or the Department for the purposes of disposing of waste (for example, a rubbish bin, public toilet, or bulk waste disposal unit).
+
+## History
+
+- Section 20(1)(f): repealed, on 1 April 2012, by section 8.
+- Section 20(1)(i): repealed, on 1 April 2012, by section 8.

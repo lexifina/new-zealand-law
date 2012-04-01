@@ -31,7 +31,7 @@
 #### Subpart 2: Freedom camping on conservation land
 
 - [Section 15: Where freedom camping permitted](sections/0015-where-freedom-camping-permitted.md)
-- [Section 16: Freedom camping restriction and prohibition signs](sections/0016-freedom-camping-restriction-and-prohibition-signs.md)
+- [Section 16: Freedom camping restriction and prohibition signs](sections/0016-freedom-camping-restriction-and-prohibition-signs.md) *(repealed)*
 - [Section 17: Freedom camping notices](sections/0017-freedom-camping-notices.md)
 - [Section 18: Public notification of freedom camping notices](sections/0018-public-notification-of-freedom-camping-notices.md)
 - [Section 19: Director-General to exercise powers as if Act specified in Schedule 1 of Conservation Act 1987](sections/0019-director-general-to-exercise-powers-as-if-act-specified-in-schedule-1.md)
