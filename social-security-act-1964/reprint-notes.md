@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Social Security Act 1964.
-The eprint incorporates all the amendments to the Act as at 25 February 2012.
+The eprint incorporates all the amendments to the Act as at 1 April 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -26,6 +26,10 @@ For more information about eprints and officialisation, please *see* http://www.
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
 Social Security Amendment Act 2012
+
+Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21): clauses 5–7
+
+Student Loan Scheme Act 2011 (2011 No 62): section 223
 
 Social Security Amendment Act 2011
 

@@ -8,7 +8,7 @@
 
   - **(c)** in respect of whom or whose spouse or partner, a means assessment under Part 4 has been conducted—
 
-    that should not have been, the chief executive may, subject to this section, issue a notice under section 11(1) requiring that employer to provide the following information within a specified period:
+  that should not have been, the chief executive may, subject to this section, issue a notice under section 11(1) requiring that employer to provide the following information within a specified period:
 
   - **(d)** the names and addresses of that employer's employees or a specified class of employees (including any former employees who were employed by that employer within a specified period); and
 
@@ -36,9 +36,9 @@
 
 - **(5)** Nothing in subsection (4) prevents the chief executive from taking adverse action against an individual if compliance with the requirements of that subsection would prejudice any investigation into the commission of an offence or the possible commission of an offence.
 
-- **(6)** The provisions of sections 100 to 102 and 104 to 106 of the Privacy Act 1993, and of the information matching rules specified in Schedule 4 to that Act, shall apply, with all necessary modifications, to any information obtained by the chief executive pursuant to subsection (1) of this section and to any information matching programme using that information; but, notwithstanding anything in rule 4 of those rules,—
+- **(6)** The provisions of sections 100 to 102 and 104 to 106 of the Privacy Act 1993, and of the information matching rules specified in Schedule 4 of that Act, shall apply, with all necessary modifications, to any information obtained by the chief executive pursuant to subsection (1) and to any information matching programme using that information; but, notwithstanding anything in rule 4 of those rules,—
 
-  - **(a)** the chief executive shall not be required to prepare more than one technical standards report in respect of information received from any employer or employers pursuant to subsection (1) where the standards in that report are to apply to information so obtained from any employers generally; and
+  - **(a)** the chief executive shall not be required to prepare more than 1 technical standards report in respect of information received from any employer or employers pursuant to subsection (1) where the standards in that report are to apply to information so obtained from any employers generally; and
 
   - **(b)** the chief executive shall not be required to make that report available to any employer given notice pursuant to subsection (1), and nor shall any such employer be required to hold a copy of that report.
 
@@ -53,9 +53,18 @@
 ## History
 
 - Section 11A: replaced, on 30 June 1993, by section 3 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Subsection Section 11A(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 11A(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11A(1)(c): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 11A(1)(c): amended, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 11A(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11A(2)(c): replaced, on 26 April 2005, by section 3 of the Social Security Amendment Act 2005 (2005 No 21).
-- Section 11A(10): amended, on 1 April 2008, by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).
-- Section 11A(10): amended, on 1 April 1995, by section YB 1 of the Income Tax Act 1994 (1994 No 164).
-- Section 11A(10): amended, on 1 April 2005, by section YA 2 of the Income Tax Act 2004 (2004 No 35).
+- Section 11A(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11A(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11A(4)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11A(4)(a)(i): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11A(5): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11A(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11A(6)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11A(6)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11A(7): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 11A(10): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by section ZA 2(1) of the Income Tax Act 2007 (2007 No 97).

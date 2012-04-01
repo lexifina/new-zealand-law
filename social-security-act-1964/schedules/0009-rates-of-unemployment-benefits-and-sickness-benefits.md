@@ -2,26 +2,26 @@
 
 *Made under ss 60JA, 99*
 
-| 1 | (aa) | To a single beneficiary under the age of 20 who is— |  | $134.26 a week, subject to Income Test 3. |  |
+| 1 | (aa) | To a single beneficiary under the age of 20 who is— |  | $136.64 a week, subject to Income Test 3. |  |
 | --- | --- | --- | --- | --- | --- |
 |  |  | (i) | Living with a parent (as that term is defined in section 3(1)); and |  |  |
 |  |  | (ii) | Whose benefit commenced on or after 1 July 1998. |  |  |
-|  | (a) | To any other single beneficiary under the age of 25 years without dependent children |  | $167.83 a week, subject to Income Test 3. |  |
-|  | (b) | To any other single beneficiary without dependent children |  | $201.40 a week, subject to Income Test 3. |  |
-|  | (c) | To a single beneficiary with 1 or more dependent children |  | $288.47 a week, subject to Income Test 3 |  |
-|  | (d) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) |  | $167.83 a week, subject to Income Test 4 |  |
-|  | (e) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is not granted a benefit in his or her own right |  | $167.83 a week, increased by $167.83 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3 |  |
-|  | (f) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a veteran's pension |  | $167.83 a week, subject to Income Test 3 |  |
+|  | (a) | To any other single beneficiary under the age of 25 years without dependent children |  | $170.80 a week, subject to Income Test 3. |  |
+|  | (b) | To any other single beneficiary without dependent children |  | $204.96 a week, subject to Income Test 3. |  |
+|  | (c) | To a single beneficiary with 1 or more dependent children |  | $293.58 a week, subject to Income Test 3 |  |
+|  | (d) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a benefit (other than a veteran's pension) |  | $170.80 a week, subject to Income Test 4 |  |
+|  | (e) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is not granted a benefit in his or her own right |  | $170.80 a week, increased by $170.80 a week in respect of his or her spouse or partner, the total rate to be subject to Income Test 3 |  |
+|  | (f) | To a beneficiary who is married or in a civil union or in a de facto relationship (with or without dependent children) whose spouse or partner is granted, in his or her own right, a veteran's pension |  | $170.80 a week, subject to Income Test 3 |  |
 |  | (g) |  |  |  |  |
 |  | (h) |  |  |  |  |
 |  | (i) |  |  |  |  |
 |  | (j) |  |  |  |  |
-| 2 |  | Maximum increase in respect of a housekeeper |  | $167.83 a week. |  |
+| 2 |  | Maximum increase in respect of a housekeeper |  | $170.80 a week. |  |
 | 3 |  |  |  |  |  |
 | 4 |  |  |  |  |  |
-| 5 |  | Special rate of benefit for persons to whom section 99(4) applies |  | $167.83 a week, subject to Income Test 4 |  |
+| 5 |  | Special rate of benefit for persons to whom section 99(4) applies |  | $170.80 a week, subject to Income Test 4 |  |
 
-> Schedule 9 clause 1(aa): amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 9 clause 1(aa): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 9 clause 1(aa): amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -29,7 +29,7 @@
 
 > Schedule 9 clause 1(aa): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 9 clause 1(a): amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 9 clause 1(a): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 9 clause 1(a): amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -37,7 +37,7 @@
 
 > Schedule 9 clause 1(a): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 9 clause 1(b): amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 9 clause 1(b): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 9 clause 1(b): amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -45,7 +45,7 @@
 
 > Schedule 9 clause 1(b): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 9 clause 1(c): amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 9 clause 1(c): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 9 clause 1(c): amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -53,7 +53,7 @@
 
 > Schedule 9 clause 1(c): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 9 clause 1(d): amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 9 clause 1(d): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 9 clause 1(d): amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -61,7 +61,7 @@
 
 > Schedule 9 clause 1(d): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 9 clause 1(e): amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 9 clause 1(e): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 9 clause 1(e): amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -69,7 +69,7 @@
 
 > Schedule 9 clause 1(e): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 9 clause 1(f): amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 9 clause 1(f): amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 9 clause 1(f): amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -77,7 +77,7 @@
 
 > Schedule 9 clause 1(f): amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 9 clause 2: amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 9 clause 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 9 clause 2: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -85,7 +85,7 @@
 
 > Schedule 9 clause 2: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 9 clause 5: amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 9 clause 5: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 9 clause 5: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 

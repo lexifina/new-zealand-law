@@ -4,13 +4,13 @@
 
 - **(1A)** If the appeal is against a decision or determination of the chief executive confirmed or varied by a benefits review committee, the notice of appeal must be lodged with the Secretary of the Appeal Authority within—
 
-  - **(a)** three months after the applicant is notified of the confirmation or variation under section 10A(9); or
+  - **(a)** 3 months after the applicant is notified of the confirmation or variation under section 10A(9); or
 
   - **(b)** an additional time allowed by the Appeal Authority, on an application made to it before or after the end of that period of 3 months.
 
 - **(1B)** If the appeal is against a decision or determination of the chief executive made other than pursuant to a delegation, the notice of appeal must be lodged with the Secretary of the Appeal Authority within—
 
-  - **(a)** three months after the applicant is notified of the decision or determination; or
+  - **(a)** 3 months after the applicant is notified of the decision or determination; or
 
   - **(b)** an additional time allowed by the Appeal Authority, on an application made to it before or after the end of that period of 3 months.
 
@@ -52,10 +52,14 @@
 
 ## History
 
-- Section 12K: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12K: inserted, on 1 May 1974, by section 4(1) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 12K(1): replaced, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12K(1A): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12K(1A): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(1B): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12K(1B): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(1C): inserted, on 17 September 1997, by section 7(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12K(1C)(b): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(3): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 12K(4): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12K(11): amended, on 17 September 1997, by section 7(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

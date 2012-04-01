@@ -9,5 +9,5 @@
 
 ## History
 
-- Section 12E: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12E: inserted, on 1 May 1974, by section 4(1) of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 12E(3): inserted, on 21 January 1981, by section 2 of the Social Security Amendment Act (No 2) 1980 (1980 No 158).

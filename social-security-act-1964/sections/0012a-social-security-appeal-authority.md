@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 12A: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
+- Section 12A: inserted, on 1 May 1974, by section 4(1) of the Social Security Amendment Act 1973 (1973 No 34).

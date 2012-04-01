@@ -1,6 +1,6 @@
 # Section 11: Power to obtain information
 
-- **(1)** Subject to this section and to the code of conduct established under section 11B, the chief executive, for any purpose specified in subsection (2), may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a Government department or public body (other than as an officer of a Court), in his or her official capacity,)—
+- **(1)** Subject to this section and to the code of conduct established under section 11B, the chief executive, for any purpose specified in subsection (2), may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court), in his or her official capacity,)—
 
   - **(a)** to provide the Department or a specified employee of the Department with such information as the chief executive requires; or
 
@@ -26,7 +26,7 @@
 
     - **(i)** this Act; or
 
-    - **(ii)** sections 27I to 27ZI (except section 27X) of, and Schedule 20 to, this Act (as preserved by section 256(1) of the Child Support Act 1991); or
+    - **(ii)** sections 27I to 27ZI (except section 27X) of, and Schedule 20 of, this Act (as preserved by section 256(1) of the Child Support Act 1991); or
 
     - **(iii)** section 61CA of this Act; or
 
@@ -42,7 +42,7 @@
 
 - **(4)** Nothing in subsection (1) requires any person to provide any information or produce any document that would be privileged in a court of law, except as provided in subsection (5).
 
-- **(5)** Nothing in subsection (1) of this section shall require any person to provide any information or to produce any document that is legally professionally privileged:
+- **(5)** Nothing in subsection (1) shall require any person to provide any information or to produce any document that is legally professionally privileged:
 
   provided that this subsection shall not apply to information or any document that consists wholly or partly of, or relates wholly or partly to,—
 
@@ -52,7 +52,7 @@
 
   and is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared by or kept in connection with a trust account of the law practitioner.
 
-- **(6)** Where any person refuses to disclose any information or document on the ground that it is privileged under subsection (4) or subsection (5), the chief executive or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the Judge may require the information or document to be produced to the Court.
+- **(6)** Where any person refuses to disclose any information or document on the ground that it is privileged under subsection (4) or subsection (5), the chief executive or that person or any other person to whom the information or document relates may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the Judge may require the information or document to be produced to the court.
 
 - **(7)**
 
@@ -65,19 +65,23 @@
 ## History
 
 - Section 11: replaced, on 30 June 1993, by section 3 of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 11(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(1): amended, on 17 September 1997, by section 4(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 11(2)(a): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 11(2)(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 11(2)(a): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 11(1)(a): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(2)(a): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 11(2)(a): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 11(2)(a): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 11(2)(a): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 11(2)(d): replaced, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 11(2)(da): inserted, on 17 September 1997, by section 4(2) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
-- Section 11(2)(e): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 11(2)(f): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
-- Section 11(2)(f): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 11(2)(e)(i): amended, on 1 July 1998, by section 2(3) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 11(2)(f): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
+- Section 11(2)(f): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
+- Section 11(2)(f): amended, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
+- Section 11(2)(f): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(3): amended, on 17 September 1997, by section 4(3) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(4): replaced, on 17 September 1997, by section 4(4) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 11(6): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 11(6): amended, on 17 September 1997, by section 4(5)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(6): amended, on 17 September 1997, by section 4(5)(b) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 11(7): repealed, on 17 September 1997, by section 4(6) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).

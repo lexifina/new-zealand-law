@@ -28,7 +28,7 @@
 
   - **(a)** an invalid's benefit; or
 
-  - **(b)** a child disability allowance under section 39A of this Act; or
+  - **(b)** a child disability allowance under section 39A; or
 
   - **(c)**
 
@@ -45,22 +45,21 @@
 - Section 12J: inserted, on 1 May 1974, by section 4 of the Social Security Amendment Act 1973 (1973 No 34).
 - Section 12J(1): replaced, on 17 September 1997, by section 6(1) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12J(1): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 12J(1)(a): amended, on 1 October 1998, by section 19(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(1)(a): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 12J(1)(a): amended, on 1 October 1998, by section 19(1) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(1)(c): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 12J(1)(ca): inserted, on 12 October 2001, by section 77 of the New Zealand Superannuation Act 2001 (2001 No 84).
 - Section 12J(1)(ca): amended, on 21 April 2005, by section 9(1) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
-- Section 12J(1)(e): amended, on 1 July 2005, by section13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 12J(1A): repealed, on 1 July 1992, by section 5(2) of the Social Security Amendment Act (No 5) 1991 (1991 No 143).
-- Section 12J(1A): inserted, on 23 November 2000, by section 8(1) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 12J(1)(e): amended, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
+- Section 12J(1A): replaced, on 23 November 2000, by section 8(2) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 12J(1B): inserted, on 1 July 2005, by section 13(1) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
-- Section 12J(2): amended by section 4 of the Social Security Amendment Act 1978 (1978 No 58).
-- Section 12J(2): amended, on 17 September 1997, by section 6(2)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12J(2): replaced, on 1 July 1993, by section 4(2) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
+- Section 12J(2): amended, on 1 October 1998, by section 11 of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 12J(2): amended, on 1 October 1998, by section 19(2)(a) of the Social Security Amendment Act 1998 (1998 No 19).
-- Section 12J(2)(b): amended, on 17 September 1997, by section 6(2)(b) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12J(2): amended, on 17 September 1997, by section 6(2)(a) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12J(2)(b): amended, on 1 September 1998, by section 12(4)(a) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(2)(c): repealed, on 17 November 2000, by section 7(2) of the Housing Restructuring (Income-Related Rents) Amendment Act 2000 (2000 No 22).
-- Section 12J(2)(d) and (e): amended, on 17 September 1997, by section 6(2)(c) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 12J(2)(d): inserted, on 17 September 1997, by section 6(2)(c) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
 - Section 12J(2)(d): amended, on 15 April 2003, by section 12(1) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Section 12J(2)(e): replaced, on 1 October 1998, by section 19(2)(b) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 12J(2)(e): amended, on 1 July 2001, by section 15(1)(a) of the Social Security Amendment Act 2001 (2001 No 1).

@@ -2,12 +2,12 @@
 
 *Made under ss 27B, 27C, 27H*
 
-| 1 | To a beneficiary with 1 or more dependent children |  | $288.47 a week, subject to Income Test 1 |
+| 1 | To a beneficiary with 1 or more dependent children |  | $293.58 a week, subject to Income Test 1 |
 | --- | --- | --- | --- |
-| 2 | To a beneficiary without any dependent children |  | $209.78 a week, subject to Income Test 1 |
+| 2 | To a beneficiary without any dependent children |  | $213.49 a week, subject to Income Test 1 |
 | 3 | For the purposes of clause 1, the chief executive may, in his or her discretion, disregard up to $20 a week of the beneficiary's personal earnings used to meet the cost of child care for any of the beneficiary's dependent children. |  |  |
 
-> Schedule 16 clause 1: amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 16 clause 1: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 16 clause 1: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
@@ -15,7 +15,7 @@
 
 > Schedule 16 clause 1: amended, on 1 April 2008, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2008 (SR 2008/53).
 
-> Schedule 16 clause 2: amended, on 1 April 2011 (applying to benefits (within the meaning of that Act) payable on and after that date), by clause 5(1) of the Social Security (Rates of Benefits and Allowances) Order 2011 (SR 2011/16).
+> Schedule 16 clause 2: amended, on 1 April 2012 (applying to benefits (within the meaning of this Act) payable on and after that date), by clause 6(1) of the Social Security (Rates of Benefits and Allowances) Order 2012 (SR 2012/21).
 
 > Schedule 16 clause 2: amended, on 1 April 2010, by clause 4 of the Social Security (Rates of Benefits and Allowances) Order 2010 (SR 2010/21).
 
