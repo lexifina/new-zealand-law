@@ -20,7 +20,7 @@
 
   **discrepancy** has the same meaning as in section 97 of the Privacy Act 1993
 
-  **student loan** has the meaning given to it by section 2 of the Student Loan Scheme Act 1992
+  **student loan** has the meaning given to it by section 4(1) of the Student Loan Scheme Act 2011
 
   **working day** has the same meaning as in section 2(1) of the Privacy Act 1993.
 
@@ -33,3 +33,4 @@
 ## History
 
 - Section 180C: inserted, on 9 April 2008, by section 5 of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180C(2) *student loan*: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
