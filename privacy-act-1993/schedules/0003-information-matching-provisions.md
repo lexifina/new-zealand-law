@@ -17,8 +17,10 @@
 | Motor Vehicle Sales Act 2003 |  | Sections 120 to 123 |
 | Social Security Act 1964 |  | Sections 126A and 126AB |
 | Social Welfare (Transitional Provisions) Act 1990 |  | Section 19D(3)(b) |
-| Student Loan Scheme Act 1992 |  | Section 62A |
+| Student Loan Scheme Act 2011 |  | Section 208 |
 | Tax Administration Act 1994 |  | Sections 46A, 82, 83, 84, 85, 85A, 85B, 85E, 85G, and 85H |
+
+> Schedule 3: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 
 > Schedule 3: amended, at 2 am on 29 November 2010, by section 406(1) of the Immigration Act 2009 (2009 No 51).
 
