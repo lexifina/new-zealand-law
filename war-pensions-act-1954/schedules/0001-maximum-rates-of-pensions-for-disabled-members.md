@@ -5,16 +5,16 @@
 |  | *Part 1—Members of forces* |  |
 | --- | --- | --- |
 | 1 | Under section 20— |  |
-|  | in every case | $199.05 a week. |
+|  | in every case | $202.57 a week. |
 | 2 | Under section 23— |  |
-|  | in certain cases of severe disablement (additional pension) | $119.43 a week. |
+|  | in certain cases of severe disablement (additional pension) | $121.54 a week. |
 | 3 | Under section 28— |  |
 |  | clothing allowance (additional pension) as follows— |  |
-|  | aloss of 2 limbs or parts | $22.20 a week. |
-|  | bloss of leg or part | $21.42 a week. |
-|  | closs of arm or part | $15.52 a week. |
-|  | duse of mechanical appliance, etc | $15.52 a week. |
-|  | esoiling of clothing | $15.52 a week. |
+|  | aloss of 2 limbs or parts | $22.59 a week. |
+|  | bloss of leg or part | $21.80 a week. |
+|  | closs of arm or part | $15.79 a week. |
+|  | duse of mechanical appliance, etc | $15.79 a week. |
+|  | esoiling of clothing | $15.79 a week. |
 |  | *Part 2—Members of mercantile marine* |  |
 | 4 | Under section 62— |  |
 |  | the same rates as those specified in Part 1. |  |
@@ -22,19 +22,19 @@
 | 5 | Under section 65— |  |
 |  | the same rates as those specified in Part 1. |  |
 
-> Schedule 1 item 1: amended, on 1 April 2011 (applying to veterans' pensions (within the meaning of this Act) payable on and after that date), by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011 (SR 2011/11).
+> Schedule 1 item 1: amended, on 1 April 2012, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26).
 
-> Schedule 1 item 2: amended, on 1 April 2011 (applying to veterans' pensions (within the meaning of this Act) payable on and after that date), by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011 (SR 2011/11).
+> Schedule 1 item 2: amended, on 1 April 2012, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26).
 
-> Schedule 1 item 3(a): amended, on 1 April 2011 (applying to veterans' pensions (within the meaning of this Act) payable on and after that date), by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011 (SR 2011/11).
+> Schedule 1 item 3(a): amended, on 1 April 2012, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26).
 
-> Schedule 1 item 3(b): amended, on 1 April 2011 (applying to veterans' pensions (within the meaning of this Act) payable on and after that date), by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011 (SR 2011/11).
+> Schedule 1 item 3(b): amended, on 1 April 2012, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26).
 
-> Schedule 1 item 3(c): amended, on 1 April 2011 (applying to veterans' pensions (within the meaning of this Act) payable on and after that date), by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011 (SR 2011/11).
+> Schedule 1 item 3(c): amended, on 1 April 2012, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26).
 
-> Schedule 1 item 3(d): amended, on 1 April 2011 (applying to veterans' pensions (within the meaning of this Act) payable on and after that date), by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011 (SR 2011/11).
+> Schedule 1 item 3(d): amended, on 1 April 2012, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26).
 
-> Schedule 1 item 3(e): amended, on 1 April 2011 (applying to veterans' pensions (within the meaning of this Act) payable on and after that date), by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2011 (SR 2011/11).
+> Schedule 1 item 3(e): amended, on 1 April 2012, by clause 4(1) of the War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2012 (SR 2012/26).
 
 ## History
 
