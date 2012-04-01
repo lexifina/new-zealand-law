@@ -4,7 +4,7 @@
 
 - **(1)** A multi-rate PIE must—
 
-  - **(a)** attribute income arising from the proceeds of an investment to an investor, and pay tax on the income based on the investor's tax rates, *see* sections HM 34 to HM 40:
+  - **(a)** attribute income arising from the proceeds of an investment to an investor, and pay tax on the income based on the investor's tax rates, *see* sections HM 34 to HM 40:
 
   - **(b)** calculate and pay its tax liability, choosing certain periods to do this, *see* sections HM 41 to HM 47:
 

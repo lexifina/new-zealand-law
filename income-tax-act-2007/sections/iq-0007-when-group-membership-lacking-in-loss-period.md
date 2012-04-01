@@ -14,7 +14,7 @@
 
 - **(2)** The amount that may be subtracted from the net income of the consolidated group in the tax year under section ID 2(2) must be no more than the total of—
 
-  - **(a)** the amount of ring-fenced tax loss referred to in subsection (1) that the company could use to reduce its net income in the tax year under IQ 2 or IQ 3 as applicable, if it were not in the tax year part of a consolidated group; and
+  - **(a)** the amount of ring-fenced tax loss referred to in subsection (1) that the company could use to reduce its net income in the tax year under section IQ 2 or IQ 3 as applicable, if it were not in the tax year part of a consolidated group; and
 
   - **(b)** the amount of ring-fenced tax loss referred to in subsection (1) that the company could group with other companies in the group under section IQ 4 or IQ 5, as applicable, determining—
 

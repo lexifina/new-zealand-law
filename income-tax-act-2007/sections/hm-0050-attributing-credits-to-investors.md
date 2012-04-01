@@ -19,9 +19,9 @@
 
 - **(3)** The formula is—
 
-|  | credit × class's percentage × investor's percentage |  |
-| --- | --- | --- |
-|  | days in period. |  |
+| credit × class's percentage × investor's percentage |
+| --- |
+| days in period. |
 
 ### Definition of items in formula
 

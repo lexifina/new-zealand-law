@@ -10,7 +10,7 @@
 
   - **(a)** have a tax credit under subparts LC and LD (which relate to tax credits for natural persons and for certain gifts):
 
-  - **(b)** be a cash basis person, unless section EW 60 (Trustee of deceased’s estate) applies.
+  - **(b)** be a cash basis person, unless section EW 60 (Trustee of deceased’s estate) applies.
 
 ### Beneficiary income of minors
 

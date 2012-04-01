@@ -8,7 +8,7 @@
 ### Exclusion
 
 - **(2)** For a returning share transfer, a share user does not have a tax credit for an imputation credit attached to a dividend derived in a period in which they hold a share acquired under the transfer.
-  However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see*section LF 5.
+  However, a person providing a share under a returning share transfer is allowed a tax credit for the amount of an imputation credit recorded in the credit transfer notice, *see* section LF 5.
 
 ### When amount adjusted
 

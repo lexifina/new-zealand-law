@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a person—
 
-  - **(a)** derives an amount on the disposal of timber and the amount is income of the person under section CB 24 (Disposal of timber or right to take timber) or CB 25 (Disposal of land with standing timber); and
+  - **(a)** derives an amount on the disposal of timber and the amount is income of the person under section CB 24 (Disposal of timber or right to take timber) or CB 25 (Disposal of land with standing timber); and
 
   - **(b)** has incurred expenditure in relation to the timber that is a cost of timber.
 
@@ -30,7 +30,7 @@
 
   - **(c)** the creation of a forestry right as defined in section 2 of the Forestry Rights Registration Act 1983, other than a right in favour of the proprietor in relation to establishing, maintaining, and harvesting timber.
 
-- **(4B)** Subsection (2) does not apply if the amount of income of the person under section CB 24 would be exempt income under section CW 1B (Treaty of Waitangi claim settlements: rights to take timber) but for section CW 1B(3).
+- **(4B)** Subsection (2) does not apply if the amount of income of the person under section CB 24 would be exempt income under section CW 1B (Treaty of Waitangi claim settlements: rights to take timber) but for section CW 1B(3).
 
 ### Link with subpart DA
 

@@ -1,4 +1,4 @@
-# Section CZ 3: Exchange variations on 8 August 1975
+# Section CZ 3: Exchange variations on 8 August 1975
 
 ### When this section applies
 
@@ -38,11 +38,11 @@
 
   - **(a)** the amount of the repayment expressed in New Zealand currency at the time at which the repayment was made; and
 
-  - **(b)** the amount expressed in New Zealand currency that would have been required to make that repayment on or at the later of 8 August 1975 and the time at which the loan was first made
+  - **(b)** the amount expressed in New Zealand currency that would have been required to make that repayment on or at the later of 8 August 1975 and the time at which the loan was first made
 
   **loan** means,—
 
-  - **(a)** for money lent, to a person, on or after 1 January 1974 and on or before 22 January 1985, money that—
+  - **(a)** for money lent, to a person, on or after 1 January 1974 and on or before 22 January 1985, money that—
 
     - **(i)** was lent with the consent of the Minister under the Capital Issues (Overseas) Regulations 1965 or the Overseas Investment Regulations 1974 or with the consent of the Reserve Bank under the Exchange Control Regulations 1978, as applicable; and
 
@@ -50,18 +50,18 @@
 
     - **(iii)** was expressed to be repayable in a currency other than New Zealand currency:
 
-  - **(b)** for money lent, by a person, on or after 1 January 1974 and on or before 22 January 1985, money that—
+  - **(b)** for money lent, by a person, on or after 1 January 1974 and on or before 22 January 1985, money that—
 
     - **(i)** was lent with the consent of the Reserve Bank under the Exchange Control Regulations 1978 if required; and
 
     - **(ii)** was expressed to be repayable in a currency other than New Zealand currency:
 
-  - **(c)** for money lent, to a person, on or after 23 January 1985, money that—
+  - **(c)** for money lent, to a person, on or after 23 January 1985, money that—
 
     - **(i)** is lent in a currency other than New Zealand currency; and
 
     - **(ii)** is expressed to be repayable in a currency other than New Zealand currency:
 
-  - **(d)** in relation to money lent, by a person, on or after 23 January 1985, money that is expressed to be repayable in a currency other than New Zealand currency.
+  - **(d)** in relation to money lent, by a person, on or after 23 January 1985, money that is expressed to be repayable in a currency other than New Zealand currency.
 
 *Defined in this Act: amount, business, deduction, exchange variation, financial arrangement, financial arrangements rules, income, loan, money lent, New Zealand, pay*

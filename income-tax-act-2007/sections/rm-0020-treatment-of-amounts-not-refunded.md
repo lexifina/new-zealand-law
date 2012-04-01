@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when, through the application of section RM 18(1), an overpayment is not refunded.
+- **(1)** This section applies when, through the application of section RM 18(1), an overpayment is not refunded.
 
 ### Satisfying liabilities or retained
 

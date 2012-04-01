@@ -1,8 +1,8 @@
-# Section EZ 3: Petroleum development expenditure from 1 October 1990 to 15 December 1991
+# Section EZ 3: Petroleum development expenditure from 1 October 1990 to 15 December 1991
 
 ### Timing of deduction
 
-- **(1)** Expenditure that is allowed as a deduction under section DZ 3 (Petroleum mining: development expenditure from 1 October 1990 to 15 December 1991) must be deducted in equal amounts over the 10 years starting with the later of—
+- **(1)** Expenditure that is allowed as a deduction under section DZ 3 (Petroleum mining: development expenditure from 1 October 1990 to 15 December 1991) must be deducted in equal amounts over the 10 years starting with the later of—
 
   - **(a)** the income year in which commercial production starts; and
 

@@ -10,7 +10,7 @@
 
 ### Income derived during the period
 
-- **(2)** The person is treated as deriving income under section CV 15 (Amounts derived from trusts while person absent from New Zealand) to the extent to which they would have been treated as deriving an amount of beneficiary income or a taxable distribution from a foreign trust or a non-complying trust if they had remained in New Zealand for the period of their absence.
+- **(2)** The person is treated as deriving income under section CV 15 (Amounts derived from trusts while person absent from New Zealand) to the extent to which they would have been treated as deriving an amount of beneficiary income or a taxable distribution from a foreign trust or a non-complying trust if they had remained in New Zealand for the period of their absence.
 
 ### Allocation
 

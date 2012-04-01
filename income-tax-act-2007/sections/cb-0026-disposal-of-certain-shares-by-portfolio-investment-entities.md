@@ -16,8 +16,7 @@
 
 - **(2)** The entity is treated as deriving an amount of income calculated using the formula—
 
-|  | (shares at declaration – shares on distribution) × dividend. |  |
-| --- | --- | --- |
+> (shares at declaration – shares on distribution) × dividend.
 
 ### Definition of items in formula
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person derives income under section CB 13 (Disposal: amount from major development or division and not already in income) that is not their income under any other provision of this Act.
+- **(1)** This section applies when a person derives income under section CB 13 (Disposal: amount from major development or division and not already in income) that is not their income under any other provision of this Act.
 
 ### Deduction
 

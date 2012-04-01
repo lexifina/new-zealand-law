@@ -11,11 +11,11 @@
 
 ### Application of subparts RB and RC
 
-- **(2)** The PIE must calculate its tax liability for the income year corresponding to the tax year under section HM 47 and pay provisional tax for the tax year as required by subpart RC (Provisional tax) and terminal tax for the tax year as required by subpart RB (Terminal tax).
+- **(2)** The PIE must calculate its tax liability for the income year corresponding to the tax year under section HM 47 and pay provisional tax for the tax year as required by subpart RC (Provisional tax) and terminal tax for the tax year as required by subpart RB (Terminal tax).
 
 ### Treatment of losses
 
-- **(3)** If the calculation of the liability results in a negative amount, the loss must be carried forward to a later tax year, and section HM 64 does not apply.
+- **(3)** If the calculation of the liability results in a negative amount, the loss must be carried forward to a later tax year, and section HM 64 does not apply.
 
 *Defined in this Act: foreign investment PIE, income tax liability, income year, multi-rate PIE, notify, pay, PIE, provisional tax, tax year*
 

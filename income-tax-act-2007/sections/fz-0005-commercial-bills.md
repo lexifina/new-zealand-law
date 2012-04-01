@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section CZ 6 (Commercial bills before 31 July 1986) when a commercial bill is transferred under a settlement of relationship property.
+- **(1)** This section applies for the purposes of section CZ 6 (Commercial bills before 31 July 1986) when a commercial bill is transferred under a settlement of relationship property.
 
 ### Transfer at cost
 

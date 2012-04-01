@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a CFC makes a supply—
 
-  - **(a)** to a person who would not meet the requirements of section EX 21D(1)(a) to (c) (Non-attributing active CFC: default test) for the person to be a member of a test group, under that section, with the CFC; and
+  - **(a)** to a person who would not meet the requirements of section EX 21D(1)(a) to (c) (Non-attributing active CFC: default test) for the person to be a member of a test group, under that section, with the CFC; and
 
   - **(b)** with the purpose of increasing the amount given by the denominator in the formula in section EX 21D(4) for the CFC.
 

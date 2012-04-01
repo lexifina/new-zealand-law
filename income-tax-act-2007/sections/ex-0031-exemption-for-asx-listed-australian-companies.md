@@ -45,6 +45,6 @@
 - Section EX 31(2)(c)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 168(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 31(2)(c)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 168(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 31(2)(c)(iii): added (with effect on 1 April 2008), on 6 October 2009, by section 168(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 31 list of defined terms *cancellation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 168(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 31 list of defined terms *direct income interest*: repealed, on 1 April 2008, by section 385(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 31 list of defined terms *cancellation*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 168(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 31 list of defined terms *direct income interest*: repealed, on 1 April 2008, by section 385(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 31 list of defined terms *income tax*: repealed, on 1 April 2008, by section 385(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

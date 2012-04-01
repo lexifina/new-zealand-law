@@ -8,9 +8,9 @@
 
 - **(2)** The supplementary dividend holding company derives assessable income equal to an amount calculated using the formula—
 
-|  |  | attached credit + dividend |  |  |
-| --- | --- | --- | --- | --- |
-|  | tax rate. |  |  |  |
+|  | attached credit + dividend |  |
+| --- | --- | --- |
+|  | tax rate. |  |
 
 ### Definition of items in formula
 

@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A CTR company has a CTR debit for a tax year for a breach of the benchmark dividend rules in section OD 21 for an amount calculated using the formula—
+- **(1)** A CTR company has a CTR debit for a tax year for a breach of the benchmark dividend rules in section OD 21 for an amount calculated using the formula—
 
 > (net dividends × CTR ratio) – credits attached.
 
@@ -27,7 +27,7 @@
 
 ### Ratio change declaration
 
-- **(5)** A debit under subsection (1) does not arise if the CTR company provides a ratio change declaration under section OD 21(6).
+- **(5)** A debit under subsection (1) does not arise if the CTR company provides a ratio change declaration under section OD 21(6).
 
 ### Debit date
 

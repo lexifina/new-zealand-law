@@ -1,4 +1,4 @@
-# Section EE 45: Consideration for purposes of section EE 44
+# Section EE 45: Consideration for purposes of section EE 44
 
 ### General rule
 
@@ -74,7 +74,7 @@
 
 ### Item leaving New Zealand permanently
 
-- **(11)** The amount that a person derives from the event referred to in section EE 47(10) is described in section EZ 21(1) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
+- **(11)** The amount that a person derives from the event referred to in section EE 47(10) is described in section EZ 21(1) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
 
 *Defined in this Act: amount, consideration, deduction, depreciation loss, dispose, geothermal well, GST, GST charged, New Zealand, registered person, relationship agreement, services, taxable supply*
 
@@ -93,6 +93,6 @@
 - Section EE 45(8): amended (with effect on 4 September 2010), on 29 August 2011, by section 25(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EE 45(8): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(5) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(9): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section EE 45(9)(b): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EE 45(9)(a): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(6)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(10): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 45(11): amended (with effect on 1 April 2008), on 21 December 2010, by section 52(8) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

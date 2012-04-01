@@ -9,7 +9,7 @@
 
 - **(2)** A debit under subsection (1) does not arise if—
 
-  - **(a)** the payment of FDP giving rise to the refund was made before an FDP debit arises under section OP 73; and
+  - **(a)** the payment of FDP giving rise to the refund was made before an FDP debit arises under section OP 73; and
 
   - **(b)** the debit for the refund is no more than the debit for loss of shareholder continuity.
 

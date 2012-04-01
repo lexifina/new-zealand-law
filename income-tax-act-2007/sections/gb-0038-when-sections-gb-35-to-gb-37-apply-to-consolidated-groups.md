@@ -1,4 +1,4 @@
-# Section GB 38: When sections GB 35 to GB 37 apply to consolidated groups
+# Section GB 38: When sections GB 35 to GB 37 apply to consolidated groups
 
 ### Tax advantage arrangements
 

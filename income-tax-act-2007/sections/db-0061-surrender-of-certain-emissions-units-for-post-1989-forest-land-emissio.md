@@ -13,4 +13,3 @@
 ## History
 
 - Section DB 61: substituted (with effect on 1 July 2010), on 7 September 2010, by section 22 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section DB 61: added, on 26 September 2008, by section 71 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).

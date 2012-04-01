@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when an employee (**person A**) makes a payment to another person (**person B**) in the following circumstances:
 
-  - **(a)** person A derives assessable income under section CE 9 (Restrictive covenants); and
+  - **(a)** person A derives assessable income under section CE 9 (Restrictive covenants); and
 
   - **(b)** person A breaches a term of the undertaking they gave to person B; and
 
@@ -18,7 +18,7 @@
 
 - **(3)** The amount of the deduction is the lesser of the following:
 
-  - **(a)** the assessable income that person A derives under section CE 9; and
+  - **(a)** the assessable income that person A derives under section CE 9; and
 
   - **(b)** the payment that person A makes to person B, excluding interest, punitive damages, exemplary damages, and person B’s legal costs and other expenses.
 

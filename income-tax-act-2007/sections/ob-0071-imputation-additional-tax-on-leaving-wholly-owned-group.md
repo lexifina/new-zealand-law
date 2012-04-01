@@ -29,7 +29,7 @@
 
 ### Liability arising from excess entitlement
 
-- **(4)** Company A is liable for an amount of imputation additional tax equal to the amount of the excess entitlement described in subsection (5) reduced, to no less than zero, by the amount of any payment that Company A—
+- **(4)** Company A is liable for an amount of imputation additional tax equal to the amount of the excess entitlement described in subsection (5) reduced, to no less than zero, by the amount of any payment that company A—
 
   - **(a)** made as provisional tax or income tax; and
 
@@ -43,7 +43,7 @@
 
     - **(i)** the amount in the tax pooling account provided by or for the benefit of company A that is more than its liability to pay income tax or provisional tax at the time; or
 
-    - **(ii)** the entitlement company A would have to a refund under sections RM 2, and RM 4 to RM 6 (which relate to refunds of excess tax) as if sections RM 13 to RM 17 (which relate to limits on refunds) did not apply; or
+    - **(ii)** the entitlement company A would have to a refund under sections RM 2, and RM 4 to RM 6 (which relate to refunds of excess tax) as if sections RM 13 to RM 17 (which relate to limits on refunds) did not apply; or
 
   - **(b)** the total of the amounts referred to in paragraph (a)(i) and (ii) if no credit balance exists at the time; or
 
@@ -71,8 +71,6 @@
 
 ## History
 
-- Section OB 71(1) heading: substituted (with effect on 1 April 2008), on 7 September 2010, by section 100(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section OB 71(1): substituted (with effect on 1 April 2008), on 7 September 2010, by section 100(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(1)(b): repealed (with effect on 1 April 2008), on 6 October 2009, by section 398(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 71(1B) heading: inserted (with effect on 1 April 2008), on 7 September 2010, by section 100(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(1B): inserted (with effect on 1 April 2008), on 7 September 2010, by section 100(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

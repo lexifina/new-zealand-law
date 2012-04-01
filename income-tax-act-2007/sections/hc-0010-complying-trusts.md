@@ -6,7 +6,7 @@
 
   - **(a)** the following requirements are met for the life of the trust up to the time of distribution:
 
-    - **(i)** no trustee income derived includes an amount of non-resident passive income, or non-residents’ foreign-sourced income, or exempt income under section CW 54 (Foreign-sourced amounts derived by trustees); and
+    - **(i)** no trustee income derived includes an amount of non-resident passive income, or non-residents’ foreign-sourced income, or exempt income under section CW 54 (Foreign-sourced amounts derived by trustees); and
 
     - **(ii)** the tax obligations relating to the trustee’s income tax liability have been satisfied for every tax year; or
 
@@ -14,13 +14,13 @@
 
 ### Foreign trust choosing to become complying trust
 
-- **(2)** A foreign trust may become a complying trust to the extent set out in section HC 30 by—
+- **(2)** A foreign trust may become a complying trust to the extent set out in section HC 30 by—
 
-  - **(a)** an election being made under section HC 30(2)—
+  - **(a)** an election being made under section HC 30(2)—
 
     - **(i)** before the time of distribution; and
 
-    - **(ii)** within 12 months of the date on which the settlor referred to in section HC 30(1) becomes resident in New Zealand; and
+    - **(ii)** within 12 months of the date on which the settlor referred to in section HC 30(1) becomes resident in New Zealand; and
 
   - **(b)** the requirements of subsection (1)(a) are met for trustee income derived after the election date.
 
@@ -34,6 +34,6 @@
 
   - **(a)** section HC 29(6) does not apply in determining whether the requirements are met:
 
-  - **(b)** the requirements may be met by a person who has made an election under section HC 33.
+  - **(b)** the requirements may be met by a person who has made an election under section HC 33.
 
 *Defined in this Act: amount, complying trust, distribution, exempt income, foreign-sourced amount, foreign trust, income tax liability, income year, non-resident passive income, non-residents’ foreign-sourced income, resident in New Zealand, settlement, settlor, superannuation fund, tax year, trustee, trustee income*

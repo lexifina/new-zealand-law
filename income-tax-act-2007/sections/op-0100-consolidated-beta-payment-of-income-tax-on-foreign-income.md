@@ -24,9 +24,9 @@
 
   - **(c)** **tax rate** is the basic rate of income tax set out in—
 
-    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
+    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
 
-    - **(ii)** schedule 1, part A, clause 7 if the company is a Maori authority:
+    - **(ii)** schedule 1, part A, clause 7 if the company is a Maori authority:
 
   - **(d)** **foreign tax** is the amount of foreign tax credits allowed under sections LK 1 to LK 7 (which relate to tax credits relating to attributed CFC income), as applicable, relating to the group’s income tax liability for the income year:
 

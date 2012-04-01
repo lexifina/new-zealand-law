@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated group has a CTR debit for an amount to the extent to which the amount would, in the absence of section OP 54(3), give rise to—
+- **(1)** A consolidated group has a CTR debit for an amount to the extent to which the amount would, in the absence of section OP 54(3), give rise to—
 
   - **(a)** a CTR debit described in a row of table O6:
     CTR debits, in the CTR account of a group company; and

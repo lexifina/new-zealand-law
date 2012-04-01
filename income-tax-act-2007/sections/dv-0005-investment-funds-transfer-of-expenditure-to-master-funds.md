@@ -82,12 +82,8 @@
 ## History
 
 - Section DV 5(7B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 105(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 5(7B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 105(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5(7B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 105(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 5(7B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 105(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5 list of defined terms *investor interest*: repealed (with effect on 1 April 2010), on 21 December 2010, by section 44 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DV 5 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 105(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5 list of defined terms *portfolio investor interest*: repealed, on 1 April 2010, by section 105(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 5 list of defined terms *portfolio investor interest*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 105(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 5 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 105(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 5 list of defined terms *portfolio tax rate entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 105(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

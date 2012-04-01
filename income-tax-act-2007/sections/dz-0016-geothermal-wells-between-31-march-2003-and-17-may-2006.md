@@ -1,16 +1,16 @@
-# Section DZ 16: Geothermal wells between 31 March 2003 and 17 May 2006
+# Section DZ 16: Geothermal wells between 31 March 2003 and 17 May 2006
 
 ### When this section applies
 
 - **(1)** This section applies to a person’s geothermal well when—
 
-  - **(a)** the well’s geothermal energy proving period ends between 31 March 2003 and 17 May 2006; and
+  - **(a)** the well’s geothermal energy proving period ends between 31 March 2003 and 17 May 2006; and
 
   - **(b)** the well is—
 
-    - **(i)** both started and completed between 31 March 2003 and 17 May 2006:
+    - **(i)** both started and completed between 31 March 2003 and 17 May 2006:
 
-    - **(ii)** acquired between 31 March 2003 and 17 May 2006; and
+    - **(ii)** acquired between 31 March 2003 and 17 May 2006; and
 
   - **(c)** a deduction for expenditure on the well is denied under another provision.
 

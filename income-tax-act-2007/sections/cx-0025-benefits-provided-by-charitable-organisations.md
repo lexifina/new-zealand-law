@@ -10,7 +10,7 @@
 
 ### When employer provides charge facilities
 
-- **(2)** Subsection (1)does not apply, and the benefit provided is a fringe benefit, if a charitable organisation provides a benefit to an employee by way of short-term charge facilities and the value of the benefit from the short-term charge facilities for the employee in a tax year is more than 5% of the employee’s salary or wages for the tax year.
+- **(2)** Subsection (1) does not apply, and the benefit provided is a fringe benefit, if a charitable organisation provides a benefit to an employee by way of short-term charge facilities and the value of the benefit from the short-term charge facilities for the employee in a tax year is more than 5% of the employee’s salary or wages for the tax year.
 
 ### Meaning of short-term charge facilities
 

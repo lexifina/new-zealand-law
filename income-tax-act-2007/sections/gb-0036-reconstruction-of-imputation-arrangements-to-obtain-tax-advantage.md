@@ -10,7 +10,7 @@
 
 ### Reconstruction of streaming arrangement
 
-- **(2)** In the case of a streaming arrangement described in section GB 35(3) in which the company is the only party, or if the Commissioner decides this subsection should apply, the company has a debit to its imputation credit account or FDP account, as applicable, in the tax year in which the arrangement began.
+- **(2)** In the case of a streaming arrangement described in section GB 35(3) in which the company is the only party, or if the Commissioner decides this subsection should apply, the company has a debit to its imputation credit account or FDP account, as applicable, in the tax year in which the arrangement began.
   Subsection (1) does not apply to the extent to which this subsection applies to the arrangement.
 
 ### Amount of adjustment
@@ -29,7 +29,7 @@
 
   - **(a)** a credit arising to an imputation credit account under sections OB 4 to OB 29 (which relate to credits arising to imputation credit accounts); or
 
-  - **(b)** a credit arising to an FDP account under sections OC 6 to OC 12 (which relate to credits arising to FDP accounts)
+  - **(b)** a credit arising to an FDP account under sections OC 6 to OC 12 (which relate to credits arising to FDP accounts)
 
   **tax credit advantage** means—
 

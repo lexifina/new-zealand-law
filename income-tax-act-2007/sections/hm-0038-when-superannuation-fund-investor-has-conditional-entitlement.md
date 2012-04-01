@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section HM 37 in relation to an attribution period when a person has a conditional entitlement to an investor interest in a multi-rate PIE that is a superannuation fund that meets the requirements of subsection (4) in income or property of the PIE.
+- **(1)** This section applies for the purposes of section HM 37 in relation to an attribution period when a person has a conditional entitlement to an investor interest in a multi-rate PIE that is a superannuation fund that meets the requirements of subsection (4) in income or property of the PIE.
 
 ### Attribution
 
@@ -14,7 +14,13 @@
 
   - **(a)** the investor interest is bought by or for the person’s employer; and
 
-  - **(b)** the person and the employer have agreed that the person will have an unconditional entitlement to the interest before the end of a vesting period that is no longer than 5 years; and
+  - **(b)** the person and the employer have agreed that the person will have an unconditional entitlement to the interest at the end of a vesting period that—
+
+    - **(i)** starts on the date when a contribution to the fund is made; and
+
+    - **(ii)** ends on the date when the employee becomes unconditionally entitled to the investor interest to which the contribution relates; and
+
+  - **(bb)** the vesting period is within 5 years of its end as described in paragraph (b)(ii); and
 
   - **(c)** the agreement exists before the attribution period; and
 
@@ -33,3 +39,5 @@
 ## History
 
 - Section HM 38: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HM 38(3)(b): replaced, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 38(3)(bb): inserted, on 1 April 2012 (applying for the 2012–13 and later income years), by section 71(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

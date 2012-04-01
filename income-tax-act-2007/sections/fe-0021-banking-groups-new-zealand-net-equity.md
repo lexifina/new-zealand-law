@@ -40,7 +40,7 @@
 
 - **(4)** *Adjustment 1* is the financial value of fixed-rate foreign equities or fixed-rate shares that are—
 
-  - **(a)** issued by a member of the group on or after 1 January 2005, or before that date if the measurement period starts on or after 1 January 2010; and
+  - **(a)** issued by a member of the group on or after 1 January 2005, or before that date if the measurement period starts on or after 1 January 2010; and
 
   - **(b)** owned by a person resident in New Zealand; and
 
@@ -157,16 +157,12 @@
 ## History
 
 - Section FE 21(3)(d)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 218(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 21(3)(d)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 218(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4): amended (with effect on 30 June 2009), on 6 October 2009, by section 218(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 218(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(4B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 218(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(7)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 218(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 21(7)(a)(i): substituted (with effect on 1 April 2008), on 6 October 2009, by section 218(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(7)(a)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 218(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 21(7)(a)(ii): substituted (with effect on 1 April 2008), on 6 October 2009, by section 218(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(8): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 218(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 21(8): substituted (with effect on 1 April 2008), on 6 October 2009, by section 218(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

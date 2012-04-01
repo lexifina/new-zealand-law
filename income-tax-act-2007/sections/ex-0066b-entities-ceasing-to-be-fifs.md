@@ -16,11 +16,11 @@
 
 ### Calculation of reduction in FIF income or loss
 
-- **(3)** If the change occurs during an accounting period of the FIF and the person uses the accounting profits method or branch equivalent method to calculate FIF income or FIF loss from the rights for that period, section EX 24 does not apply and the FIF income or FIF loss is reduced by subtracting the amount calculated using the formula—
+- **(3)** If the change occurs during an accounting period of the FIF and the person uses the accounting profits method or branch equivalent method to calculate FIF income or FIF loss from the rights for that period, section EX 24 does not apply and the FIF income or FIF loss is reduced by subtracting the amount calculated using the formula—
 
-|  | FIF income or loss × | days after change |  |
-| --- | --- | --- | --- |
-|  | days in period. |  |  |
+| FIF income or loss |  | × |  | days after change |
+| --- | --- | --- | --- | --- |
+|  |  | days in period. |  |  |
 
 ### Definition of items in formula
 

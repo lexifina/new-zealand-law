@@ -8,6 +8,10 @@
 
 - **(2)** The formula is—
 
+| $780 × dependent children × |  | days in entitlement period |  |
+| --- | --- | --- | --- |
+|  | 365. |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

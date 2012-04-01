@@ -2,7 +2,7 @@
 
 ### Policyholder base allowable deduction
 
-- **(1)** For an income year that includes 1 July 2010 and later income years, a life insurer may choose, by a notice received by the Commissioner on or before the last day for furnishing a return of income for the relevant income year or within such further time as the Commissioner may allow, that an amount (the *deduction amount*) is included as their policyholder base allowable deduction for the income year, if––
+- **(1)** For an income year that includes 1 July 2010 and later income years, a life insurer may choose, by a notice received by the Commissioner on or before the last day for furnishing a return of income for the relevant income year or within such further time as the Commissioner may allow, that an amount (the *deduction amount*) is included as their policyholder base allowable deduction for the income year, if––
 
   - **(a)** the life insurer has no taxable income, other than in relation to its policyholder base, for the tax year corresponding to the income year, and no taxable income, other than in relation to its policyholder base, for every earlier tax year going back to, and including, the tax year that corresponds with the income year that includes 1 July 2010; and
 
@@ -18,9 +18,7 @@
 
 - **(2)** For the purposes of subsection (1), the available concession amount for the income year is a positive amount calculated using the formula—
 
-| base concession amount − used. |
-| --- |
-|  |
+> base concession amount − used.
 
 ### Definition of items in formula
 
@@ -30,7 +28,7 @@
 
     - **(i)** the cancelled amount described in section IT 1 (Cancellation of life insurer's policyholder net losses); and
 
-    - **(ii)** the amount of available tax loss for the tax year that corresponds with the income year that includes 1 July 2010, before applying this section for the year:
+    - **(ii)** the amount of available tax loss for the tax year that corresponds with the income year that includes 1 July 2010, before applying this section for the year:
 
   - **(b)** *used* is the total amount of policyholder base allowable deductions that have arisen under this section for income years before the income year.
 

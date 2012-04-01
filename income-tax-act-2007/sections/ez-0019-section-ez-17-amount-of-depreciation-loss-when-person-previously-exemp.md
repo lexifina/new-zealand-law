@@ -6,7 +6,7 @@
 
   - **(a)** starts in an income year to derive income that is not exempt income; and
 
-  - **(b)** would have had an amount of depreciation loss under section EZ 17 for an item and an income year if the person had been deriving income that was not exempt income at the time they acquired the item to which section EZ 17 applies or made a qualifying improvement to the item to which section EZ 17 applies.
+  - **(b)** would have had an amount of depreciation loss under section EZ 17 for an item and an income year if the person had been deriving income that was not exempt income at the time they acquired the item to which section EZ 17 applies or made a qualifying improvement to the item to which section EZ 17 applies.
 
 ### How qualifying capital value determined
 

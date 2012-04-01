@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section IA 4 (Using loss balances carried forward to tax year) if a breach occurs in the requirements for continuity of ownership of section IA 5 (Restrictions on companies’ loss balances carried forward) that enable a tax loss component included in a company’s loss balance to be carried forward to or from a tax year.
+- **(1)** This section applies for the purposes of section IA 4 (Using loss balances carried forward to tax year) if a breach occurs in the requirements for continuity of ownership of section IA 5 (Restrictions on companies’ loss balances carried forward) that enable a tax loss component included in a company’s loss balance to be carried forward to or from a tax year.
 
 ### Tax loss components for earlier income years
 
@@ -16,7 +16,7 @@
 
 ### Limit on tax loss components carried forward to year A
 
-- **(3)** The total tax loss components carried forward under subsection (2) must be no more than the amount calculated under subsection (2)(b) and (c), although the amount may be increased if IP 5 applies.
+- **(3)** The total tax loss components carried forward under subsection (2) must be no more than the amount calculated under subsection (2)(b) and (c), although the amount may be increased if section IP 5 applies.
 
 ### Tax loss components of year of breach
 

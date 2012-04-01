@@ -34,6 +34,10 @@
 
 - **(5)** The formula is—
 
+| 2 |
+| --- |
+| estimated useful life. |
+
 ### Definition of item in formula
 
 - **(6)** In the formula, **estimated useful life** is the estimated useful life of the item expressed in years.

@@ -6,9 +6,9 @@
 
   - **(a)** on the last day of a quarter (the **first quarter**),—
 
-    - **(i)** the entity no longer meets a requirement of sections HM 11 to HM 13; or
+    - **(i)** the entity no longer meets a requirement of sections HM 11 to HM 13; or
 
-    - **(ii)** an investor class of the entity no longer meets a requirement of sections HM 13 to HM 15; and
+    - **(ii)** an investor class of the entity no longer meets a requirement of sections HM 13 to HM 15; and
 
   - **(b)** the failure to meet the requirements—
 

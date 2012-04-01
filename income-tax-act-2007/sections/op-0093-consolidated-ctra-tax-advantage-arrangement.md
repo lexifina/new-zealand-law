@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated group has a CTR debit for the amount of a debit for a tax advantage arrangement determined under sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage) which apply to a CTR credit as if it were an FDP credit.
+- **(1)** A consolidated group has a CTR debit for the amount of a debit for a tax advantage arrangement determined under sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage) which apply to a CTR credit as if it were an FDP credit.
 
 ### Table reference
 

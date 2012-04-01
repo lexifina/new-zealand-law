@@ -10,7 +10,7 @@
 
     - **(i)** of a kind listed in schedule 19, in either part A or B (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 19, part C; and
 
-    - **(ii)** not incurred in relation to revenue account property other than land that is subject to section CB 8 (Disposal: land used for landfill, if notice of election); and
+    - **(ii)** not incurred in relation to revenue account property other than land that is subject to section CB 8 (Disposal: land used for landfill, if notice of election); and
 
   - **(c)** no other provision allows a deduction for the expenditure.
 
@@ -63,6 +63,10 @@
 ### Formula for rate for expenditure with assumed life
 
 - **(7)** The formula for the straight-line rate for a kind of expenditure to which subsection (4)(b) applies is—
+
+| 100% |
+| --- |
+| assumed life. |
 
 ### Definition of item in formula
 

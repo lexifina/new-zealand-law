@@ -16,11 +16,11 @@
 
     - **(i)** the fair dividend rate method if it is practical to use it; and
 
-    - **(ii)** the cost method if it is not practical to use the fair dividend rate method.
+    - **(ii)** the cost method if it is not practical to use the fair dividend rate method:
 
   - **(b)** for any other interest,—
 
-    - **(i)** the accounting profits method, if section EX 46(2) allows the use of that method and it is practical to use it; or
+    - **(i)** the accounting profits method, if section EX 46(2) allows the use of that method and it is practical to use it; or
 
     - **(ii)** the comparative value method, if use of the accounting profits method is not allowed or is not practical, and it is practical to use the comparative value method; or
 

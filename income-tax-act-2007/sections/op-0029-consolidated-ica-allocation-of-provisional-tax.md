@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated imputation group has an imputation debit for an amount of provisional tax allocated by the group under section RC 32 (Wholly-owned groups of companies) to an underpaid company.
+- **(1)** A consolidated imputation group has an imputation debit for an amount of provisional tax allocated by the group under section RC 32 (Wholly-owned groups of companies) to an underpaid company.
 
 ### Table reference
 

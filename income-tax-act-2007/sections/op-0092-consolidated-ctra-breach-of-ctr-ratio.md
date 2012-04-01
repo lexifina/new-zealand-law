@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated group has a CTR debit for a tax year for the amount of a debit under section OD 17 (CTRA breach of CTR ratio) that would arise in the CTR account of a group company in the absence of OP 79.
+- **(1)** A consolidated group has a CTR debit for a tax year for the amount of a debit under section OD 17 (CTRA breach of CTR ratio) that would arise in the CTR account of a group company in the absence of section OP 79.
 
 ### Table references
 

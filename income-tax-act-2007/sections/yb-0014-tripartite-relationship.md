@@ -4,9 +4,9 @@
 
 - **(1)** Two persons (**person A** and **person B**) are associated persons if—
 
-  - **(a)** person B is associated with a third person (**person C**) under any of sections YB 2 to YB 13; and
+  - **(a)** person B is associated with a third person (**person C**) under any of sections YB 2 to YB 13; and
 
-  - **(b)** person C is associated with person A under any of sections YB 2 to YB 13, excluding the section under which person B is associated with person C.
+  - **(b)** person C is associated with person A under any of sections YB 2 to YB 13, excluding the section under which person B is associated with person C.
 
 ### Exception: companies tests
 
@@ -18,7 +18,7 @@
 
 ### Association for purposes of research and development tax credits
 
-- **(3)** Subsection (1) does not apply in relation to the association of a company and a person, for the purposes of section LH 1(2) (Who this subpart applies to).
+- **(3)** Subsection (1) does not apply in relation to the association of a company and a person, for the purposes of section LH 1(2) (Who this subpart applies to).
 
 *Defined in this Act: associated person, company, tax credit*
 

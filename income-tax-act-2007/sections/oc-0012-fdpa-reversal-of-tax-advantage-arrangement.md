@@ -6,7 +6,7 @@
 
 ### Credit
 
-- **(2)** The company has an FDP credit for an amount equal to the amount of a debit in the company’s FDP account under section OC 25.
+- **(2)** The company has an FDP credit for an amount equal to the amount of a debit in the company’s FDP account under section OC 25.
 
 ### Table references
 

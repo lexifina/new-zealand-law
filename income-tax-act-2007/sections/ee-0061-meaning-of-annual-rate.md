@@ -15,11 +15,11 @@
 
 ### 1995–96 income year or later: international aircraft
 
-- **(3)** The rate is the rate set by section EE 31(2)(c), or by section EE 31(3)(b), as applicable, if the item is an international aircraft that the person acquires in their 1995–96 income year or a later income year.
+- **(3)** The rate is the rate set by section EE 31(2)(c), or by section EE 31(3)(b), as applicable, if the item is an international aircraft that the person acquires in their 1995–96 income year or a later income year.
 
 ### 1995–1996 income year or later: buildings with estimated useful lives of 50 years or more
 
-- **(3B)** The rate is the rate set by section EE 31(2)(d), or by section EE 31(3)(c), as applicable, if the item is a building that––
+- **(3B)** The rate is the rate set by section EE 31(2)(d), or by section EE 31(3)(c), as applicable, if the item is a building that––
 
   - **(a)** has an economic rate or provisional rate of more than 0% due to an estimated useful life of 50 years or more; and
 
@@ -33,7 +33,7 @@
 
   - **(b)** the item is not an item of excluded depreciable property.
 
-### Patents, applications: complete specification before 1 April 2005
+### Patents, applications: complete specification before 1 April 2005
 
 - **(5)** The rate is the rate set by section EE 34 if the item is a patent and section EE 34 applies to the item and the person.
 

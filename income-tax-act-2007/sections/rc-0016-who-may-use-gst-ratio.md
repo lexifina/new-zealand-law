@@ -6,7 +6,7 @@
 
 ### Requirements for preceding tax year
 
-- **(2)** For the purposes of determining their eligibility for a tax year, the person must meet the following requirements in the preceding tax year and corresponding income year::
+- **(2)** For the purposes of determining their eligibility for a tax year, the person must meet the following requirements in the preceding tax year and corresponding income year:
 
   - **(a)** their residual income tax, as calculated, was more than $2,500 but no more than $150,000; and
 
@@ -20,7 +20,7 @@
 
 ### When election applies
 
-- **(4)** A person’s election under section RC 15 to use a GST ratio applies for the tax year for which the election is made and in later tax years, unless the person changes their calculation method under RC 18.
+- **(4)** A person’s election under section RC 15 to use a GST ratio applies for the tax year for which the election is made and in later tax years, unless the person changes their calculation method under section RC 18.
 
 ### References to preceding tax year
 

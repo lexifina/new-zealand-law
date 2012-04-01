@@ -1,8 +1,8 @@
-# Section EE 42: Transfer of radiocommunications licence right on or after 24 September 1997
+# Section EE 42: Transfer of radiocommunications licence right on or after 24 September 1997
 
 ### When this section applies
 
-- **(1)** This section applies when, on or after 24 September 1997, the holder of management rights created under the Radiocommunications Act 1989 grants a licence right under that Act to an associated person.
+- **(1)** This section applies when, on or after 24 September 1997, the holder of management rights created under the Radiocommunications Act 1989 grants a licence right under that Act to an associated person.
 
 ### Exclusion
 

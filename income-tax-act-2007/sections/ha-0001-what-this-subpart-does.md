@@ -10,7 +10,7 @@
 
 ### Requirements for qualifying companies
 
-- **(2)** A qualifying company must meet the requirements of sections HA 5 to HA 9, and must maintain the conditions set out in section HA 4.
+- **(2)** A qualifying company must meet the requirements of sections HA 5 to HA 9, and must maintain the conditions set out in section HA 4.
 
 ### Requirements for loss-attributing qualifying companies
 
@@ -29,7 +29,7 @@
 
 - **(6)** A shareholder who makes an election referred to in subsection (5) must agree to take personal liability to the extent described in section HA 8.
 
-*Defined in this Act: company, director, exempt income, income year, loss-attributing qualifying company, pay, qualifying company, share, shareholder, tax, tax loss*
+*Defined in this Act: company, director, exempt income, income year, pay, qualifying company, share, shareholder, tax, tax loss*
 
 ## History
 

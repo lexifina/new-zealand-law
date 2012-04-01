@@ -3,7 +3,7 @@
 ### Discount payment date
 
 - **(1)** An amount of base premium for the 1998–99 premium year that is paid on or before the discount payment date is treated as expenditure in the tax year in which the discount payment date falls if the discount payment date is before the date on the invoice that specifies when payment is due.
-  This subsection overrides section EF 3(1) (Accident compensation levies and premiums).
+  This subsection overrides section EF 3(1) (Accident compensation levies and premiums).
 
 ### Monthly instalment plan
 

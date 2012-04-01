@@ -16,7 +16,7 @@
 
 - **(3)** The formula is—
 
-> income (new method) - expenditure (new method) - income (old method) + expenditure (old method).
+> income (new method) − expenditure (new method) − income (old method) + expenditure (old method).
 
 ### Definition of items in formula
 

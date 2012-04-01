@@ -6,7 +6,7 @@
 
   - **(a)** for policies that are not profit participation policies, under section EY 19: *see also* subsection (3), for reserves:
 
-  - **(b)** for profit participation policies, under sections EY 21, EY 28, and EY 29:
+  - **(b)** for profit participation policies, under sections EY 21, EY 28, and EY 29:
 
   - **(c)** for annuities, under section EY 31.
 
@@ -16,9 +16,9 @@
 
   - **(a)** for policies that are not profit participation policies, under section EY 20: *see also* subsection (3), for reserves:
 
-  - **(b)** for profit participation policies, under sections EY 22 and EY 28:
+  - **(b)** for profit participation policies, under sections EY 22 and EY 28:
 
-  - **(c)** for the period and policies described in section EY 30, under that section:
+  - **(c)** for the period and policies described in section EY 30, under that section:
 
   - **(d)** for annuities, under section EY 31.
 

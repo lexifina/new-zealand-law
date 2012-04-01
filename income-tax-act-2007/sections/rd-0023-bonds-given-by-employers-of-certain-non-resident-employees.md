@@ -29,7 +29,8 @@
 
 ### Treatment of amount paid under subsection (5)
 
-- **(6)** An amount paid to the Commissioner under subsection (5) is treated as the amount of tax for a PAYE income payment made on the date of the Commissioner’s notice. section 120U of the Tax Administration Act 1994 overrides this subsection.
+- **(6)** An amount paid to the Commissioner under subsection (5) is treated as the amount of tax for a PAYE income payment made on the date of the Commissioner’s notice.
+  Section 120U of the Tax Administration Act 1994 overrides this subsection.
 
 *Defined in this Act: amount, amount of tax, arrangement, Commissioner, double tax agreement, employee, employer, employer monthly schedule, exempt income, income tax, notify, pay, PAYE income payment, PAYE intermediary*
 

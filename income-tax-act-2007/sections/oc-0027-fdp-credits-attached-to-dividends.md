@@ -13,6 +13,10 @@
 
 - **(3)** A dividend with an FDP credit attached has an FDP ratio calculated using the formula—
 
+|  | credit attached |  |
+| --- | --- | --- |
+|  | net dividends. |  |
+
 ### Definition of items in formula
 
 - **(4)** In the formula,—

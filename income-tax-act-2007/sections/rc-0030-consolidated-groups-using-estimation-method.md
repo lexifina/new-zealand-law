@@ -10,7 +10,7 @@
 
 ### When company part of another consolidated group
 
-- **(3)** The consolidated group, in the case of a company that is part of another consolidated group, must make an estimate of residual income tax on or before the date of instalment F for the following income year that corresponds to the tax year, and the consolidated group is treated as a person to which section RC 7 applies for the purposes of its estimate.
+- **(3)** The consolidated group, in the case of a company that is part of another consolidated group, must make an estimate of residual income tax on or before the date of instalment F for the following income year that corresponds to the tax year, and the consolidated group is treated as a person to which section RC 7 applies for the purposes of its estimate.
 
 ### When company no longer part of group
 

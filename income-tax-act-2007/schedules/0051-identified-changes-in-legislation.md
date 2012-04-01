@@ -22,7 +22,8 @@
 | MC 6 | The reference to veteran's pension is omitted because the in-work tax credit is an incentive to return to work. |
 | RD 36(2) | A dividend payable to a shareholder by a company when the amount is applied under section RD 36(1) by the shareholder against a loan from the company to the shareholder includes a dividend that is paid without any withholding of an amount of resident withholding tax or non-resident withholding tax. |
 | YA 1, definition of **land** | The provision is simplified and structured so that the first 3 paragraphs of the rewritten definition are to apply generally for the Act. This is consistent with the objectives of plain accessible legislation and is thought highly unlikely to result in any material change in law. However, as this change in drafting could conceivably result in a change in outcome in some circumstances, the change should be identified for readers. |
-| YA 1, definition of **mortgage** | The definition of mortgage was introduced at a time when mortgages were subject to tax as a subset of land tax. The drafting in the bill provides for an updated and simplified term to apply generally for the Act. This is consistent with the objectives of plain accessible and up-to-date legislation and is thought highly unlikely to result in any material change in law. However, as this change in drafting could conceivably result in a change in outcome in some circumstances, the change should be identified for readers. |
+| YA 1, definition of **mortgage** | The definition of mortgage was introduced at a time when mortgages were subject to tax as a subset of land tax. The drafting in the bill provides for an updated and simplified term to apply generally for the Act. This is consistent with the objectives of plain accessible and up-to-date legislation and is thought highly unlikely to result in any material change in law. |
+|  | However, as this change in drafting could conceivably result in a change in outcome in some circumstances, the change should be identified for readers. |
 | YA 1, definition of **natural resource** | A definition of **natural resource** is inserted for the purposes of section BH 1, and the definitions of **land** and **New Zealand**. |
 | YA 1, definition of **pay** | The provision is simplified and structured so it is to apply generally for the Act. This is consistent with the objectives of plain accessible legislation and is thought highly unlikely to result in any material change in law. However, as this change in drafting could conceivably result in a change in outcome in some circumstances, the change should be identified for readers. |
 
@@ -36,7 +37,7 @@
 
 > Schedule 51: amended (with effect on 1 April 2008), on 6 October 2009, by section 592 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-### Appendix: tax year omitted, or changed to income year
+### *Appendix: tax year omitted, or changed to income year*
 
 | CC 11 | FO 20 |
 | --- | --- |

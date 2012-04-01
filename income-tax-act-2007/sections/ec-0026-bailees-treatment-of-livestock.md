@@ -16,7 +16,7 @@
 
 - **(2)** Person A is treated as owning, and must take into account at the end of an income year, the total number for all classes calculated using the formula—
 
-> total livestock - bailed livestock.
+> total livestock − bailed livestock.
 
 ### Definition of items in formula
 

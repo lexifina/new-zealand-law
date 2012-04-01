@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated FDP group has an FDP debit for a tax year for the amount of a debit that would arise under section OC 23 (FDPA breach of FDP ratio by PCA company) in the FDP account of a group company in the absence of section OP 54(4)(d).
+- **(1)** A consolidated FDP group has an FDP debit for a tax year for the amount of a debit that would arise under section OC 23 (FDPA breach of FDP ratio by PCA company) in the FDP account of a group company in the absence of section OP 54(4)(d).
 
 ### Table references
 

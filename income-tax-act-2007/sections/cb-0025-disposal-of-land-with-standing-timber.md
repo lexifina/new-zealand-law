@@ -12,7 +12,7 @@
 
   - **(b)** trees in a crop subject to a forestry right, as defined in section 2 of the Forestry Rights Registration Act 1983, registered under the Land Transfer Act 1952; or
 
-  - **(c)** trees subject to a right to take a benefit (in the form of a profit a prendre) granted before 1 January 1984.
+  - **(c)** trees subject to a right to take a benefit (in the form of a profit a prendre) granted before 1 January 1984.
 
 ### Income
 

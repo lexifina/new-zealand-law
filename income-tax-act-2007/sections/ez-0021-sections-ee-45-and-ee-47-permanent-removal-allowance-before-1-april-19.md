@@ -1,4 +1,4 @@
-# Section EZ 21: Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995
+# Section EZ 21: Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995
 
 ### Section EE 45(11)
 

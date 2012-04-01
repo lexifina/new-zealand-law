@@ -12,6 +12,10 @@
 
 - **(3)** The person’s tax credit is equal to an amount calculated using the formula—
 
+|  | person's taxable distribution |  | × foreign tax paid. |
+| --- | --- | --- | --- |
+|  | total distribution |  |  |
+
 ### Definition of items in formula
 
 - **(4)** In the formula,—

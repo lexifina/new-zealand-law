@@ -10,7 +10,7 @@
 
   - **(a)** the threshold levels in section IC 2 are met; and
 
-  - **(b)** the companies meet all the requirements of section IC 5.
+  - **(b)** the companies meet all the requirements of section IC 5.
 
 ### Losing continuity or commonality in tax year
 

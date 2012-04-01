@@ -6,7 +6,7 @@
 
 ### Exceptions
 
-- **(2)** Sections HM 21(2) to (4) and HM 22 override this section.
+- **(2)** Sections HM 21(2) to (4) and HM 22 override this section.
 
 *Defined in this Act: investor, investor class, investor interest*
 

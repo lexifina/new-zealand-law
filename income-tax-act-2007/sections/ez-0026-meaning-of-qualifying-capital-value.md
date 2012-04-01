@@ -12,7 +12,7 @@
 
 - **(2)** The formula referred to in subsection (1)(a) is—
 
-> (acquisition cost + improvement cost) - item’s depreciation.
+> (acquisition cost + improvement cost) − item's depreciation.
 
 ### Definition of items in formula
 
@@ -21,7 +21,7 @@
 ### Acquisition cost
 
 - **(4)** **Acquisition cost** is the amount of capital expenditure the person incurs in acquiring the asset or item.
-  In the case of a constructed item, the amount of capital expenditure is reduced by the amount of capital expenditure the person incurs on the construction on or after 1 April 1993, other than under a binding contract that the person entered into before 1 April 1993.
+  In the case of a constructed item, the amount of capital expenditure is reduced by the amount of capital expenditure the person incurs on the construction on or after 1 April 1993, other than under a binding contract that the person entered into before 1 April 1993.
 
 ### Improvement cost
 
@@ -35,7 +35,7 @@
 
 - **(7)** The formula referred to in subsection (1)(b) is—
 
-> capital expenditure - improvement’s depreciation.
+> capital expenditure − improvement’s depreciation.
 
 ### Definition of items in formula
 

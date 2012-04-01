@@ -4,9 +4,9 @@
 
 - **(1)** In this subpart, **maximum account balance** for a person and an income year means—
 
-  - **(a)** if the person does not meet the requirements of section EK 2 for the income year, zero:
+  - **(a)** if the person does not meet the requirements of section EK 2 for the income year, zero:
 
-  - **(b)** if the person meets the requirements of section EK 2 for the income year, the amount calculated using the formula—
+  - **(b)** if the person meets the requirements of section EK 2 for the income year, the amount calculated using the formula—
 
 > provision × tax rate.
 
@@ -28,7 +28,7 @@
 
 ### Meaning of environmental restoration account
 
-- **(3)** In this subpart, **environmental restoration account**, for a person, means the account that the Commissioner keeps in the person’s name under section EK 4.
+- **(3)** In this subpart, **environmental restoration account**, for a person, means the account that the Commissioner keeps in the person’s name under section EK 4.
 
 *Defined in this Act: business, Commissioner, environmental restoration account, income tax, income year, taxable income*
 

@@ -24,6 +24,5 @@
 
 - Section DB 23(2) heading: substituted, on 29 August 2011, by section 15(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DB 23(2)(a): repealed, on 1 April 2010 (applying for the 2010–11 and later income years), by section 73(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DB 23(2)(a): substituted, on 1 April 2008, by section 337(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DB 23(2)(b): amended, on 29 August 2011, by section 15(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section DB 23 list of defined terms *portfolio investment entity*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 73(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

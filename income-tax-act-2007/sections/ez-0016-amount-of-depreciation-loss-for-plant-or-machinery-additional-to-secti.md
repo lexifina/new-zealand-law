@@ -1,4 +1,4 @@
-# Section EZ 16: Amount of depreciation loss for plant or machinery additional to section EZ 15 amount
+# Section EZ 16: Amount of depreciation loss for plant or machinery additional to section EZ 15 amount
 
 ### When this section applies
 
@@ -30,7 +30,7 @@
 
 ### Additional amount of depreciation loss
 
-- **(3)** The person has an amount of depreciation loss for the plant or machinery under this section in addition to any amounts of depreciation loss that they have for the plant or machinery under section EZ 15.
+- **(3)** The person has an amount of depreciation loss for the plant or machinery under this section in addition to any amounts of depreciation loss that they have for the plant or machinery under section EZ 15.
 
 ### Relevant income years
 

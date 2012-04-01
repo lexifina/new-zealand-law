@@ -6,9 +6,9 @@
 
   - **(a)** the investor interest of the investor in a multi-rate PIE reaches the exit level or the investor has an exit period in a quarter in which they are attributed income from the PIE; and
 
-  - **(b)** the PIE calculates and pays tax using the quarterly calculation option under section HM 43; and
+  - **(b)** the PIE calculates and pays tax using the quarterly calculation option under section HM 43; and
 
-  - **(c)** the PIE does not choose to make voluntary payments under section HM 45.
+  - **(c)** the PIE does not choose to make voluntary payments under section HM 45.
 
 ### Notified foreign investors
 

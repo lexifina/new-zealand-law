@@ -1,4 +1,4 @@
-# Section EZ 22: Base value and total deductions in section EE 56: before 1 April 1995
+# Section EZ 22: Base value and total deductions in section EE 56: before 1 April 1995
 
 ### Base value in section EE 56 when section 108 of the Income Tax Act 1976 applies
 
@@ -6,7 +6,7 @@
 
 ### Section EE 57(3)(d)
 
-- **(2)** For the purposes of section EE 57(3)(d) (Base value in section EE 56 when none of sections EE 58, EE 59, and EZ 22(1) applies),—
+- **(2)** For the purposes of section EE 57(3)(d) (Base value in section EE 56 when none of sections EE 58, EE 59, and EZ 22(1) applies),—
 
   - **(a)** the expenditure is expenditure for which a person has been allowed a deduction for depreciation under any of sections 108 to 108N or section 113A of the Income Tax Act 1976; or
 

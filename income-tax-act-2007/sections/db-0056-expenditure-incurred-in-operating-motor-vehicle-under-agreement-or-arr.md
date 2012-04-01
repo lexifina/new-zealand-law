@@ -2,7 +2,7 @@
 
 ### Deduction
 
-- **(1)** A party to an agreement or arrangement referred to in section CX 7 (Employer or associated person treated as having right to use vehicle under arrangement) is allowed a deduction for expenditure or an amount of depreciation loss incurred in operating a motor vehicle during a period for which an employer or associated person is treated under that section as having a right to use the vehicle.
+- **(1)** A party to an agreement or arrangement referred to in section CX 7 (Employer or associated person treated as having right to use vehicle under arrangement) is allowed a deduction for expenditure or an amount of depreciation loss incurred in operating a motor vehicle during a period for which an employer or associated person is treated under that section as having a right to use the vehicle.
 
 ### Link with subpart DA
 

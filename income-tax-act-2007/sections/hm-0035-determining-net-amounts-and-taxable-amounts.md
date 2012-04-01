@@ -2,14 +2,13 @@
 
 ### What this section applies to
 
-- **(1)** This section applies for the purposes of a calculation under section HM 36(2).
+- **(1)** This section applies for the purposes of a calculation under section HM 36(2).
 
 ### Net amounts
 
 - **(2)** The net amount for an investor class of a multi-rate PIE for an attribution period is calculated using the formula—
 
-|  | assessable income – deductions. |  |
-| --- | --- | --- |
+> assessable income – deductions.
 
 ### Definition of items in formula
 
@@ -32,8 +31,7 @@
 
 - **(5)** The taxable amount for an investor class of a multi-rate PIE for an attribution period is calculated using the formula—
 
-|  | net income – net loss – other loss used. |  |
-| --- | --- | --- |
+> net income – net loss – other loss used.
 
 ### Definition of items in formula
 
@@ -45,7 +43,7 @@
 
   - **(c)** *other loss used* is the lesser of the following amounts:
 
-    - **(i)** the total amount for the class of formation loss that is attributable for the attribution period under sections HM 66 to HM 70 and any amount of land loss under section HM 65 that has not been used for an earlier period:
+    - **(i)** the total amount for the class of formation loss that is attributable for the attribution period under sections HM 66 to HM 70 and any amount of land loss under section HM 65 that has not been used for an earlier period:
 
     - **(ii)** the total amount of net income referred to in paragraph (a).
 

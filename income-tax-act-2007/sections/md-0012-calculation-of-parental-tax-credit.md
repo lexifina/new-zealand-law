@@ -8,6 +8,10 @@
 
 - **(2)** The formula is—
 
+| prescribed amount × |  | days |  |
+| --- | --- | --- | --- |
+|  | 56. |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

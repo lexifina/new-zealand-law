@@ -10,11 +10,11 @@
 
     - **(i)** relate to branch equivalent tax debits in the branch equivalent tax account that each arose under section OE 12 in relation to a foreign dividend; and
 
-    - **(ii)** equal, for each branch equivalent tax debit, the reduction under section RG 7 (Reduction of payments for conduit tax relief) of the company's liability to pay FDP to the Commissioner for the foreign dividend.
+    - **(ii)** equal, for each branch equivalent tax debit, the reduction under section RG 7 (Reduction of payments for conduit tax relief) of the company's liability to pay FDP to the Commissioner for the foreign dividend.
 
 ### Use of CTR-relief amount
 
-- **(2)** The BETA company may not choose under section OE 7 to apply the CTR-relief amount to satisfy an income tax liability except by an election—
+- **(2)** The BETA company may not choose under section OE 7 to apply the CTR-relief amount to satisfy an income tax liability except by an election—
 
   - **(a)** relating to attributed CFC income that the company allocates to an income year beginning before 1 July 2009; and
 
@@ -28,7 +28,7 @@
 
 - **(3)** The CTR-relief amount in a branch equivalent tax account is found by—
 
-  - **(a)** treating a branch equivalent tax debit that arises partly from a reduction of FDP under section RG 7 and partly from a payment of FDP as being 2 debits, one equal to the reduction of FDP and the other equal to the amount of the payment of FDP; and
+  - **(a)** treating a branch equivalent tax debit that arises partly from a reduction of FDP under section RG 7 and partly from a payment of FDP as being 2 debits, one equal to the reduction of FDP and the other equal to the amount of the payment of FDP; and
 
   - **(b)** if a branch equivalent tax credit arises before the first affected year other than from an election relating to attributed CFC income allocated to an affected year or arises in an affected year from an election meeting the requirements of the exception to subsection (2), treating the credit as—
 
@@ -40,7 +40,7 @@
 
     - **(i)** reducing branch equivalent tax debits arising from the payment of FDP in the order in which the debits arise; and
 
-    - **(ii)** after all branch equivalent tax debits arising from the payment of FDP are reduced to zero, reducing debits arising from a reduction of FDP under section RG 7 in the order in which the debits arise; and
+    - **(ii)** after all branch equivalent tax debits arising from the payment of FDP are reduced to zero, reducing debits arising from a reduction of FDP under section RG 7 in the order in which the debits arise; and
 
     - **(iii)** for branch equivalent tax debits subject to the same subparagraph and arising at the same time and not reduced to zero by the credit, reducing each debit in proportion to the contribution of the debit to the total of the debits; and
 

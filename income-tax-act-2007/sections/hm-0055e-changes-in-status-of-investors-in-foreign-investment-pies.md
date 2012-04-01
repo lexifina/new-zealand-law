@@ -8,9 +8,9 @@
 
     - **(i)** becomes resident in New Zealand in a tax year; or
 
-    - **(ii)** cancels their notified foreign investor status in a tax year under section HM 55D(8):
+    - **(ii)** cancels their notified foreign investor status in a tax year under section HM 55D(8):
 
-  - **(b)** a person who is an investor in a foreign investment PIE and who is resident in New Zealand becomes non-resident in a tax year and chooses under section HM 55D(2) to have notified foreign investor status.
+  - **(b)** a person who is an investor in a foreign investment PIE and who is resident in New Zealand becomes non-resident in a tax year and chooses under section HM 55D(2) to have notified foreign investor status.
 
 ### Time for changing treatment
 

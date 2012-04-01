@@ -8,7 +8,7 @@
 
     - **(i)** mining exploration expenditure or mining development expenditure:
 
-    - **(ii)** the exploration expenditure or development expenditure referred to in section DZ 12(2)(a) (Mineral mining: 1954–2005); and
+    - **(ii)** the exploration expenditure or development expenditure referred to in section DZ 12(2)(a) (Mineral mining: 1954–2005); and
 
   - **(b)** to the extent to which the mining company uses the share or interest for the purpose of deriving income from mining.
 

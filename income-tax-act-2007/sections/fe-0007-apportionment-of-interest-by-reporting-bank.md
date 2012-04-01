@@ -12,11 +12,15 @@
 
 - **(2)** The reporting bank is treated as deriving an amount of income under section CH 10 (Interest apportionment: reporting bank) calculated using the formula—
 
+| amount of threshold |  | × |  | interest expenditure |  | × |  | days in period |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | group funding debt |  |  | days in year. |  |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—
 
-  - **(a)** **amount below threshold** is the amount by which the New Zealand net equity for the New Zealand banking group is less than the equity threshold under section FE 19:
+  - **(a)** **amount below threshold** is the amount by which the New Zealand net equity for the New Zealand banking group is less than the equity threshold under section FE 19:
 
   - **(b)** **interest expenditure** is the financial value for the New Zealand banking group of interest expenditure measured under generally accepted accounting practice that is incurred—
 

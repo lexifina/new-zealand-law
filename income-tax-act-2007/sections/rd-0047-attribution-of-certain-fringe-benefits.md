@@ -16,7 +16,7 @@
 
     - **(iii)** a contribution to a sickness, accident, or death benefit fund under section CX 14 (Contributions to sickness, accident, or death benefit funds):
 
-    - **(iv)** a contribution to a funeral trust under section CX 15 (Contributions to funeral trusts):
+    - **(iv)** a contribution to a funeral trust under section CX 15 (Contributions to funeral trusts):
 
     - **(v)** the payment of a specified insurance premium or a contribution to an insurance fund of a friendly society under section CX 16 (Contributions to life or health insurance):
 

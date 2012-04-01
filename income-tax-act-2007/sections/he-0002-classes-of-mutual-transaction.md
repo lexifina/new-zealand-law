@@ -2,11 +2,11 @@
 
 ### When mutual transactions arise
 
-- **(1)** In this subpart, and sections CB 33, CB 34, and DV 19 (which relate to income and deductions relating to mutual transactions), a mutual transaction arises when an association—
+- **(1)** In this subpart, and sections CB 33, CB 34, and DV 19 (which relate to income and deductions relating to mutual transactions), a mutual transaction arises when an association—
 
   - **(a)** enters into a transaction with members of the association, or a transaction with members of the association and other persons; and
 
-  - **(b)** the association takes the transaction into account in an income year in determining its net income or net loss under section BC 4 (Net income and net loss).
+  - **(b)** the association takes the transaction into account in an income year in determining its net income or net loss under section BC 4 (Net income and net loss).
 
 ### Types of transaction
 

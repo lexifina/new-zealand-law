@@ -38,9 +38,9 @@
 
   - **(c)** received for the disposal and paid for the reacquisition an amount equal to,—
 
-    - **(i)** for a person changing from the cost method, what would have been the interest’s opening value under section EX 56 if the person had applied the cost method for the income year; or
+    - **(i)** for a person changing from the cost method, what would have been the interest’s opening value under section EX 56 if the person had applied the cost method for the income year; or
 
-    - **(ii)** for a person changing from the deemed rate of return method, the interest’s closing book value under section EX 55(7) for the preceding income year.
+    - **(ii)** for a person changing from the deemed rate of return method, the interest’s closing book value under section EX 55(7) for the preceding income year.
 
 ### Changes between comparative value method and fair dividend rate method
 

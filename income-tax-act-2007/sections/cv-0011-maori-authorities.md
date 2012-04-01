@@ -6,7 +6,7 @@
 
   - **(a)** a notional distribution under section HF 5 (Notional distributions of co-operative companies); or
 
-  - **(b)** a taxable Maori authority distribution under section HF 7 (Taxable Maori authority distributions).
+  - **(b)** a taxable Maori authority distribution under section HF 7 (Taxable Maori authority distributions).
 
 ### When credits attached
 

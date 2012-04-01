@@ -10,7 +10,7 @@
 
   - **(a)** the 20th day of the month in which they withhold an amount of tax for a PAYE income payment in a first payment period described in section RA 15(3) (Payment dates for interim and other tax payments):
 
-  - **(b)** the 5th day of the month following that in which they withhold an amount of tax for a PAYE income payment in a second payment period described in section RA 15(3), or if the month is December, by the 15th day of January.
+  - **(b)** the 5th day of the month following that in which they withhold an amount of tax for a PAYE income payment in a second payment period described in section RA 15(3), or if the month is December, by the 15th day of January.
 
 ### Employer monthly schedule
 

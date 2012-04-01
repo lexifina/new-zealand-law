@@ -12,7 +12,7 @@
 
 ### Special group of broodmares to which this section applies
 
-- **(2)** This section also applies to a broodmare that is 2 years of age or older at the end of a person’s first income year after 1 April 2001 in which the person—
+- **(2)** This section also applies to a broodmare that is 2 years of age or older at the end of a person’s first income year after 1 April 2001 in which the person—
 
   - **(a)** first uses the broodmare for breeding in their breeding business; or
 
@@ -26,6 +26,6 @@
 
 ### Determination of reduction
 
-- **(4)** The reduction that applies is determined under section EC 41, EC 42, EZ 5, or EZ 6 (which relate to bloodstock).
+- **(4)** The reduction that applies is determined under section EC 41, EC 42, EZ 5, or EZ 6 (which relate to bloodstock).
 
 *Defined in this Act: bloodstock, broodmare, business, cost price, income year, year*

@@ -8,6 +8,10 @@
 
 - **(2)** The amount of the deduction is calculated using the formula—
 
+| transfer |
+| --- |
+| tax rate. |
+
 ### Definition of items in formula
 
 - **(3)** The items in the formula are defined in subsections (4) and (5).

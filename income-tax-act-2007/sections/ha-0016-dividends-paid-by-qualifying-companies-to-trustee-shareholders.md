@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a dividend referred to in section HA 14(2) is derived by a trustee to the extent to which the dividend is exempt income of the trustee under section CW 15(1) (Dividends paid by qualifying companies).
+- **(1)** This section applies when a dividend referred to in section HA 14(2) is derived by a trustee to the extent to which the dividend is exempt income of the trustee under section CW 15(1) (Dividends paid by qualifying companies).
 
 ### Exempt income
 

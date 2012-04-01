@@ -6,13 +6,13 @@
 
   - **(a)** a person derives a dividend in the period from 1 October 2010 to 31 March 2013; and
 
-  - **(b)** the dividend and the imputation credits and FDP credits attached to the dividend, as applicable, have —
+  - **(b)** the dividend and the imputation credits and FDP credits attached to the dividend, as applicable, have—
 
-  - **(i)** an imputation ratio greater than 28/72 and less than or equal to 30/70; or
+    - **(i)** an imputation ratio greater than 28/72 and less than or equal to 30/70; or
 
-  - **(ii)** an FDP ratio greater than 28/72 and less than or equal to 30/70; or
+    - **(ii)** an FDP ratio greater than 28/72 and less than or equal to 30/70; or
 
-  - **(iii)** a combined imputation and FDP ratio greater than 28/72 and less than or equal to 30/70.
+    - **(iii)** a combined imputation and FDP ratio greater than 28/72 and less than or equal to 30/70.
 
 ### Ratio applying
 

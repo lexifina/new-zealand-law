@@ -46,7 +46,7 @@
 
     - **(i)** to which section ED 1B applies; and
 
-    - **(ii)** that have not been assigned a cost under section ED 1B(3)(a).
+    - **(ii)** that have not been assigned a cost under section ED 1B(3)(a).
 
 ### Exceptions: types of emissions units pooled with other types
 
@@ -106,7 +106,7 @@
 
   - **(a)** the closing value of the excepted financial arrangement for the purposes of section CH 1 (Adjustment for closing values of trading stock, livestock, and excepted financial arrangements); and
 
-  - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
+  - **(b)** the opening value of the excepted financial arrangement for the next income year for the purposes of section DB 49 (Adjustment for opening values of trading stock, livestock, and excepted financial arrangements).
 
 *Defined in this Act: emissions unit, excepted financial arrangement, excluded income, exempt income, fishing quota emissions unit, forest land emissions unit, forest sink emissions unit, generally accepted accounting practice, identical share, income tax liability, income year, NZIAS 8, original share, pay, post-1989 forest land emissions unit, pre-1990 forest land, pre-1990 forest land emissions unit, replacement forest land emissions unit, revenue account property, share-lending arrangement, share-lending right, share supplier, share user*
 
@@ -119,7 +119,6 @@
 - Section ED 1(5B)(db): inserted (with effect on 1 July 2010), on 7 September 2010, by section 28(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section ED 1(5C) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(5C): substituted (with effect on 1 July 2010), on 7 September 2010, by section 28(4) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section ED 1(5C): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(6): amended, on 1 April 2008, by section 355(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ED 1(7B) heading: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(7B): inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -127,8 +126,6 @@
 - Section ED 1(7B)(cb): inserted (with effect on 1 July 2010), on 21 December 2010, by section 47(2) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section ED 1(8B) heading: repealed (with effect on 1 January 2009), on 6 October 2009, pursuant to section 115(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1(8B): repealed (with effect on 1 January 2009), on 6 October 2009, by section 115(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section ED 1(8B) heading: inserted, on 26 September 2008, by section 73(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
-- Section ED 1(8B): inserted, on 26 September 2008, by section 73(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section ED 1 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *excluded income*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section ED 1 list of defined terms *exempt income*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 115(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

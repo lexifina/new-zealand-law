@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if, as part of the taxable activity of an entity referred to in section RC 16(2) and (3), a person who is liable to pay provisional tax, disposes of an asset—
+- **(1)** This section applies if, as part of the taxable activity of an entity referred to in section RC 16(2) and (3), a person who is liable to pay provisional tax, disposes of an asset—
 
   - **(a)** that is not revenue account property; and
 

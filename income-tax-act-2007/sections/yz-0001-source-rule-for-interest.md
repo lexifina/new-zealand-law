@@ -4,11 +4,11 @@
 
 - **(1)** Section YD 4(11)(a) and (b) (Classes of income treated as having New Zealand source) applies to—
 
-  - **(a)** interest derived from money lent under a binding contract entered into on or after 29 July 1983:
+  - **(a)** interest derived from money lent under a binding contract entered into on or after 29 July 1983:
 
   - **(b)** a redemption payment made on a commercial bill if—
 
-    - **(i)** it was issued on or after 29 July 1983; and
+    - **(i)** it was issued on or after 29 July 1983; and
 
     - **(ii)** it was not issued under a binding contract entered into before that date.
 

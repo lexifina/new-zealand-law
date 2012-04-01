@@ -21,11 +21,11 @@
 
   - **(a)** in the absence of section CD 32 (Employee benefits), be dividends under section CD 4 (Transfers of value generally) if provided to a person in their capacity as a shareholder; and
 
-  - **(b)** in the absence of section CX 4 , be unclassified benefits if provided to a person in their capacity as an employee.
+  - **(b)** in the absence of section CX 4, be unclassified benefits if provided to a person in their capacity as an employee.
 
 ### Notice of election
 
-- **(5)** The company or trustee must give notice to the Commissioner of the election referred to in subsection (2)in the time allowed for filing a fringe benefit tax return for the period in which the benefit was provided.
+- **(5)** The company or trustee must give notice to the Commissioner of the election referred to in subsection (2) in the time allowed for filing a fringe benefit tax return for the period in which the benefit was provided.
 
 *Defined in this Act: Commissioner, company, dividend, employee, employment, FBT rules, fringe benefit, fringe benefit tax, group investment fund, investor, non-executive director, notice, return, share, shareholder, trustee, unclassified benefit*
 

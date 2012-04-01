@@ -1,6 +1,6 @@
 # Section EX 47: Method required for certain non-ordinary shares
 
-A person must calculate FIF income or loss for an income year from an attributing interest that is a non-ordinary share described in section EX 46(10) using—
+A person must calculate FIF income or loss for an income year from an attributing interest that is a non-ordinary share described in section EX 46(10) using—
 
 - **(a)** the comparative value method; or
 

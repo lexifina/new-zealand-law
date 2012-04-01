@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** An ICA company has an imputation debit for the amount of an imputation credit attached under section OB 64 to a replacement payment paid by the company under a share-lending arrangement.
+- **(1)** An ICA company has an imputation debit for the amount of an imputation credit attached under section OB 64 to a replacement payment paid by the company under a share-lending arrangement.
 
 ### Table reference
 

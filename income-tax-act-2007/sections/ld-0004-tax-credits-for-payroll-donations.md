@@ -16,8 +16,7 @@
 
 - **(2)** The person has a tax credit for the pay period equal to an amount calculated using the formula—
 
-|  | total donations × 3313%. |  |
-| --- | --- | --- |
+> total donations × 33⅓%.
 
 ### Definition of item in formula
 

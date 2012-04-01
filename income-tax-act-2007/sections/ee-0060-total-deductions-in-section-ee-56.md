@@ -20,7 +20,7 @@
 
   - **(c)** section EG 19(5) of the Income Tax Act 1994:
 
-  - **(d)** the provision described in section EZ 22(4) (Base value and total deductions in section EE 56: before 1 April 1995).
+  - **(d)** the provision described in section EZ 22(4) (Base value and total deductions in section EE 56: before 1 April 1995).
 
 ### Second amount for purposes of subsection (1)
 
@@ -30,7 +30,7 @@
 
     - **(i)** if the item is a patent, for the patent application in relation to which the item was granted:
 
-    - **(ii)** if the item is a geothermal well that a person acquired under section EE 53(2), for the well before the person acquired it under that section; or
+    - **(ii)** if the item is a geothermal well that a person acquired under section EE 53(2), for the well before the person acquired it under that section; or
 
   - **(b)** the person would have been allowed if they had used the item wholly in deriving assessable income or carrying on a business for the purpose of deriving assessable income.
 

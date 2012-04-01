@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies, despite sections EW 42 and GB 21 (which relate to non-market transfers of financial arrangements) in an income year in which the obligations that an amalgamating company has under a financial arrangement pass to the amalgamated company on a resident’s restricted amalgamation when—
+- **(1)** This section applies, despite sections EW 42 and GB 21 (which relate to non-market transfers of financial arrangements) in an income year in which the obligations that an amalgamating company has under a financial arrangement pass to the amalgamated company on a resident’s restricted amalgamation when—
 
   - **(a)** the method of calculating income and expenditure from the financial arrangement does not change after the amalgamation; and
 

@@ -8,7 +8,7 @@
 
 - **(2)** A credit is an **imputation credit** if it is an amount—
 
-  - **(a)** set out in any of sections OA 7, OB 4 to OB 29, and OP 7 to OP 27:
+  - **(a)** set out in any of sections OA 7, OB 4 to OB 29, and OP 7 to OP 27:
 
   - **(b)** described in a row of table O1: imputation credits or table O19: imputation credits of consolidated imputation groups:
 
@@ -18,7 +18,7 @@
 
 - **(3)** A credit is an **FDP credit** if it is an amount—
 
-  - **(a)** set out in any of sections OA 7, OC 6 to OC 12, and OP 56 to OP 63:
+  - **(a)** set out in any of sections OA 7, OC 6 to OC 12, and OP 56 to OP 63:
 
   - **(b)** described in a row of table O3:
     FDP credits or table O21:
@@ -28,7 +28,7 @@
 
 - **(4)** A credit is a **CTR credit** if it is an amount—
 
-  - **(a)** set out in any of sections OA 7, OD 5 to OD 9, and OP 81 to OP 86:
+  - **(a)** set out in any of sections OA 7, OD 5 to OD 9, and OP 81 to OP 86:
 
   - **(b)** described in a row of table O5:
     CTR credits or table O23:
@@ -40,7 +40,7 @@
 
   - **(a)** for a branch equivalent tax account (BETA) company,—
 
-    - **(i)** set out in any of sections OA 7 and OE 6 to OE 11:
+    - **(i)** set out in any of sections OA 7 and OE 6 to OE 11:
 
     - **(ii)** described in a row of table O7: branch equivalent tax credits:
 
@@ -52,7 +52,7 @@
 
   - **(c)** for a consolidated BETA group,—
 
-    - **(i)** set out in any of sections OA 7 and OP 100 to OP 104:
+    - **(i)** set out in any of sections OA 7 and OP 100 to OP 104:
 
     - **(ii)** described in a row of table O25: branch equivalent tax credits of consolidated BETA groups.
 

@@ -67,9 +67,9 @@
 - Section EW 15G(1)(c)(ii): amended (with effect on 1 April 2008), on 7 September 2010, by section 38 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15G(1)(c)(iii): added (with effect on 1 April 2008), on 7 September 2010, by section 38 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EW 15G(1)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 138(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15G(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 138(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 138(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 138(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 138(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(3) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 138(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15G(3): added (with effect on 1 April 2008), on 6 October 2009, by section 138(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15G list of defined terms *wholly-owned group*: added (with effect on 1 April 2008), on 6 October 2009, by section 138(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15G list of defined terms *wholly-owned group*: added (with effect on 1 April 2008), on 6 October 2009, by section 138(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

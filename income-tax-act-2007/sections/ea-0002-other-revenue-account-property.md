@@ -10,7 +10,7 @@
 
   - **(c)** an excepted financial arrangement valued under subpart ED (Valuation of excepted financial arrangements):
 
-  - **(d)** a film or a film right to which sections EJ 4 to EJ 8 (which relate to films) apply:
+  - **(d)** a film or a film right to which sections EJ 4 to EJ 8 (which relate to films) apply:
 
   - **(e)** a specified lease or a lease to which section EJ 10 (Personal property lease payments) applies:
 

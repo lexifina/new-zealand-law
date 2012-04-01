@@ -19,7 +19,7 @@
 
 ### Ratio change declaration
 
-- **(5)** A Maori authority may notify the Commissioner that the distribution is not part of an arrangement to obtain a tax advantage by providing a ratio change declaration stating that the distribution is not part of an arrangement to which sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage) apply.
+- **(5)** A Maori authority may notify the Commissioner that the distribution is not part of an arrangement to obtain a tax advantage by providing a ratio change declaration stating that the distribution is not part of an arrangement to which sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage) apply.
   The Maori authority must provide the declaration before the distribution is made, or by a later date if the Commissioner allows.
   For the purposes of this subsection, the distribution must not be part of an arrangement to obtain a tax advantage.
   This subsection overrides subsection (4).

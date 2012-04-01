@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when an entity becomes a multi-rate PIE that—
 
-  - **(a)** calculates and pays tax using the exit calculation or quarterly calculation option under section HM 42 or HM 43; and
+  - **(a)** calculates and pays tax using the exit calculation or quarterly calculation option under section HM 42 or HM 43; and
 
   - **(b)** has a formation loss.
 

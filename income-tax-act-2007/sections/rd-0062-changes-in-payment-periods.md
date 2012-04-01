@@ -6,7 +6,7 @@
 
 ### When requirements for yearly basis no longer met
 
-- **(2)** If an employer who has chosen for a tax year to pay FBT on an income year basis or on an annual basis no longer meets the relevant requirements of section RD 60(1) or RD 61(1), the employer must pay their FBT liability for fringe benefits provided to employees on or after the first day of the tax year under the single rate option or the alternate rate option.
+- **(2)** If an employer who has chosen for a tax year to pay FBT on an income year basis or on an annual basis no longer meets the relevant requirements of section RD 60(1) or RD 61(1), the employer must pay their FBT liability for fringe benefits provided to employees on or after the first day of the tax year under the single rate option or the alternate rate option.
 
 ### Choosing to change to quarterly basis
 

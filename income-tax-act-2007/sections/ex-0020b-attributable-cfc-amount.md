@@ -2,10 +2,9 @@
 
 ### Attributable CFC amount
 
-- **(1)** **Attributable CFC amount**, for an accounting period and a CFC, means the amount calculated under the rules in section EX 21 using the formula—
+- **(1)** **Attributable CFC amount**, for an accounting period and a CFC, means the amount calculated under the rules in section EX 21 using the formula—
 
-|  | gross + arrangement. |  |
-| --- | --- | --- |
+> gross + arrangement.
 
 ### Definition of items in formula
 
@@ -107,7 +106,7 @@
 
     - **(iii)** from property that the CFC has created or developed, or to which the CFC has added substantial value; and
 
-    - **(iv)** an arm's length amount determined under section GC 13 (Calculation of arm's length amounts) for the arrangement between the CFC and the associated person:
+    - **(iv)** an arm's length amount determined under section GC 13 (Calculation of arm's length amounts) for the arrangement between the CFC and the associated person:
 
   - **(c)** the royalty is—
 
@@ -175,7 +174,7 @@
 
   - **(b)** the personal services are not essential support for a product supplied by the CFC; and
 
-  - **(c)** the working person is associated with the CFC under section YB 3 (Company and person other than company) at the time the services are performed or is a relative, at the beginning of the accounting period, of a person associated with the CFC under section YB 3; and
+  - **(c)** the working person is associated with the CFC under section YB 3 (Company and person other than company) at the time the services are performed or is a relative, at the beginning of the accounting period, of a person associated with the CFC under section YB 3; and
 
   - **(d)** 80% or more of the CFC's total income in the accounting period from supplying personal services is derived through personal services meeting the requirements of paragraph (a) performed by working persons meeting the requirements of paragraph (b); and
 

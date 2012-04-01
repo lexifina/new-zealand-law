@@ -74,7 +74,7 @@
 
 ### Generally accepted accounting practice without IFRS for CFC's test group
 
-- **(7)** The interest holder may use generally accepted accounting practice without IFRS for the CFC's test group under section EX 21D(1), if the interest holder or another person is a company resident in New Zealand that—
+- **(7)** The interest holder may use generally accepted accounting practice without IFRS for the CFC's test group under section EX 21D(1), if the interest holder or another person is a company resident in New Zealand that—
 
   - **(a)** has no revenue under Financial Reporting Standard 34 and Financial Reporting Standard 35; and
 

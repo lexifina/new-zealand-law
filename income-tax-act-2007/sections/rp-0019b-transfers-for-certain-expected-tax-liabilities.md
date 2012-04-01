@@ -36,7 +36,7 @@
 
     - **(ii)** an increased amount of tax under section RP 17B(5):
 
-    - **(iii)** an obligation to pay deferrable tax under section RP 17B(6):
+    - **(iii)** an obligation to pay deferrable tax under section RP 17B(6):
 
   - **(b)** second, the amount is transferred with an effective date that is no earlier than the date on which the Commissioner received the later request:
 

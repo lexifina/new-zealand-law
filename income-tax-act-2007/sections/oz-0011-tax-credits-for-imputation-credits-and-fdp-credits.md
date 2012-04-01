@@ -22,7 +22,7 @@
 
 ### Imputation ratio and FDP ratio
 
-- **(2)** For a ratio described in subsection (1)(b)(i) or (ii), the amount of the tax credit that the person has is calculated using the formula
+- **(2)** For a ratio described in subsection (1)(b)(i) or (ii), the amount of the tax credit that the person has is calculated using the formula—
 
 > dividend and credits × 0.28.
 
@@ -38,7 +38,7 @@
 
 ### Definition of item in formula
 
-- **(5)** In the formula in subsection (4), **dividend and credits** is the total amount of the imputation credit and FDP credit included in the person's assessable income for the purposes of section LE 1(1) and LF 1(1), together with the amount of the dividend to which the credits are attached.
+- **(5)** In the formula in subsection (4), **dividend and credits** is the total amount of the imputation credit and FDP credit included in the person's assessable income for the purposes of sections LE 1(1) and LF 1(1), together with the amount of the dividend to which the credits are attached.
   For the purposes of the calculation of the total tax credit, imputation credits are reduced before FDP credits.
 
 *Defined in this Act: amount, assessable income, basic tax rate, combined imputation and FDP ratio, dividend, FDP credit, FDP ratio, imputation credit, imputation ratio, multi-rate PIE, new company tax rate person, tax credit, total tax credit, transitional period*

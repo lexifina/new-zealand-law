@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person has, under section EA 4 (Deferred payment of employment income), an unpaid amount of expenditure on employment income in an income year for which the person is to be allowed a deduction in the following income year.
+- **(1)** This section applies when a person has, under section EA 4 (Deferred payment of employment income), an unpaid amount of expenditure on employment income in an income year for which the person is to be allowed a deduction in the following income year.
 
 ### Deduction
 

@@ -1,6 +1,6 @@
 # Section EZ 11: Amounts of depreciation recovery income and depreciation loss for part business use up to 2004–05 income year
 
-For the purposes of sections EE 49(1)(b)(ii) and EE 50(5)(b)(ii) (which relate to depreciation for partial income-producing use), the item is an item of property to which 1 or more of the following applies:
+For the purposes of sections EE 49(1)(b)(ii) and EE 50(5)(b)(ii) (which relate to depreciation for partial income-producing use), the item is an item of property to which 1 or more of the following applies:
 
 - **(a)** the item is, at any time during the period the person owns it, subject to section FB 7 of the Income Tax Act 2004:
 

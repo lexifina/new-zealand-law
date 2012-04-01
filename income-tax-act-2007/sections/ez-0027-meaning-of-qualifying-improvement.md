@@ -6,11 +6,11 @@
 
   - **(a)** the person incurred the expenditure on the improvement—
 
-    - **(i)** in the period starting on 16 December 1991 and ending with the close of 31 March 1993, other than under a binding contract they entered into before 16 December 1991; or
+    - **(i)** in the period starting on 16 December 1991 and ending with the close of 31 March 1993, other than under a binding contract they entered into before 16 December 1991; or
 
-    - **(ii)** in the period starting on 1 April 1993 and ending with the close of 31 March 1994, under a binding contract they entered into in the period starting on 16 December 1991 and ending with the close of 31 March 1993; and
+    - **(ii)** in the period starting on 1 April 1993 and ending with the close of 31 March 1994, under a binding contract they entered into in the period starting on 16 December 1991 and ending with the close of 31 March 1993; and
 
-  - **(b)** the person used the item in its improved form before 1 April 1994; and
+  - **(b)** the person used the item in its improved form before 1 April 1994; and
 
   - **(c)** the person is allowed a deduction for depreciation under the Income Tax Act 1976 for the improvement for the income year.
 
@@ -22,12 +22,12 @@
 
   - **(b)** an improvement requiring construction, if—
 
-    - **(i)** the construction started before 16 December 1991; or
+    - **(i)** the construction started before 16 December 1991; or
 
-    - **(ii)** the construction started on or after 16 December 1991 under a binding contract that the person entered into before 16 December 1991; or
+    - **(ii)** the construction started on or after 16 December 1991 under a binding contract that the person entered into before 16 December 1991; or
 
-    - **(iii)** the construction was not completed before 1 April 1994; or
+    - **(iii)** the construction was not completed before 1 April 1994; or
 
-    - **(iv)** the improvement was not first used by the person before 1 April 1994.
+    - **(iv)** the improvement was not first used by the person before 1 April 1994.
 
 *Defined in this Act: income year, qualifying improvement*

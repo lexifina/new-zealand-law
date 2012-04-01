@@ -1,4 +1,4 @@
-# Section EZ 55: Expected death strain formulas: option when more than 1 life insured
+# Section EZ 55: Expected death strain formulas: option when more than 1 life insured
 
 ### When this section applies
 

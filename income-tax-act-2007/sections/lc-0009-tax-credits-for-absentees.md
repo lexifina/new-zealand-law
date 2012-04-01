@@ -12,6 +12,10 @@
 
 - **(2)** The absentee has a tax credit under the applicable section equal to an amount calculated using the formula—
 
+| credit amount × |  | days |  |
+| --- | --- | --- | --- |
+|  | 365. |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

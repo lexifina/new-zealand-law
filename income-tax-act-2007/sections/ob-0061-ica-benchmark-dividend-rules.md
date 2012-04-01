@@ -41,7 +41,7 @@
 
 ### Group debit
 
-- **(8)** Under section OP 2(2) (When credits and debits arise only in group accounts), a breach of an imputation ratio alternatively gives rise to an imputation debit under section OP 43 (Consolidated ICA breach of imputation ratio) (table O20: imputation debits of consolidated imputation groups, row 17 (breach of imputation ratio)) if the company is part of a consolidated imputation group.
+- **(8)** Under section OP 2(2) (When credits and debits arise only in group accounts), a breach of an imputation ratio alternatively gives rise to an imputation debit under section OP 43 (Consolidated ICA breach of imputation ratio) (table O20: imputation debits of consolidated imputation groups, row 17 (breach of imputation ratio)) if the company is part of a consolidated imputation group.
 
 ### Treatment of group dividends
 

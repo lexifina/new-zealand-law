@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person is entitled to a refund of an amount of tax under sections RM 2 and RM 4 to RM 6.
+- **(1)** This section applies when a person is entitled to a refund of an amount of tax under sections RM 2 and RM 4 to RM 6.
   An amount of tax under this section includes an amount of a refundable tax credit under section LA 5(5) (Treatment of remaining credits).
   Section LB 4 (Tax credits for families) may apply to adjust the amount available.
 

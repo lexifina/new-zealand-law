@@ -1,11 +1,9 @@
 # Schedule 12: Old banded rates of depreciation
 
-*Made under ss DB 46, EC 34, EC 35, EE 30, EZ 23*
+*Made under ss DB 46, EC 34, EC 35, EE 30, EZ 23*
 
-| *Column 1* | *Column 2* |
+| *Column 1* *Diminishing value depreciation rate* (%) | *Column 2* *Straight-line equivalent* (%) |
 | --- | --- |
-| *Diminishing value depreciation rate* | *Straight-line equivalent* |
-| *(%)* | *(%)* |
 | 2 | 1.5 |
 | 4 | 3 |
 | 6 | 4 |

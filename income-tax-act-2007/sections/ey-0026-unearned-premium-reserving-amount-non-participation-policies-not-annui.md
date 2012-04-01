@@ -4,8 +4,7 @@
 
 - **(1)** For an income year (the *current year*), a life insurer has an unearned premium reserving amount for a class of policies calculated using the formula—
 
-|  | opening unearned premium reserve − closing unearned premium reserve. |  |
-| --- | --- | --- |
+> opening unearned premium reserve − closing unearned premium reserve.
 
 ### Definition of items in formula
 

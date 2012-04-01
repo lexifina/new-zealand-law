@@ -24,7 +24,7 @@
 
 - **(4)** When an overpayment or amount of provisional tax for a tax year has been applied or refunded under subsection (2) or (3)—
 
-  - **(a)** a later instalment payable under section RC 10 or RC 11 (which relate to the methods used to calculate the amount of an instalment), as applicable, is calculated as if the total instalments previously payable were reduced by the amount of the overpayment or amount; and
+  - **(a)** a later instalment payable under section RC 10 or RC 11 (which relate to the methods used to calculate the amount of an instalment), as applicable, is calculated as if the total instalments previously payable were reduced by the amount of the overpayment or amount; and
 
   - **(b)** the overpayment or amount applied or refunded is, from the date of action taken by the Commissioner, treated as not being provisional tax paid for the tax year.
 

@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsection (2), where, in relation to any person, a financial arrangement matures or is remitted (other than by way of being written off as a bad debt), sold, or otherwise transferred by the person in any income year, the amount of the base price adjustment in relation to that income year, that person, and that financial arrangement is an amount calculated in accordance with the following formula:
 
-> a - (b + c)
+> a − (b + c)
 
   where—
 
@@ -18,7 +18,7 @@
 
       - **(A)** the amount of all consideration that has been paid, and all further consideration that has or will become payable, by the person; and
 
-      - **(B)** the amount paid by the person associated with the issuer if the issuer is the debtor of a debt to which section EZ 41 applies—
+      - **(B)** the amount paid by the person associated with the issuer if the issuer is the debtor of a debt to which section EZ 41 applies—
 
     in relation to the financial arrangement
 
@@ -26,19 +26,19 @@
 
   - **(c)** is,—
 
-    - **(i)** in the case of a holder, all amounts that are income derived, less the aggregate of amounts of expenditure deemed to be incurred under section EZ 35 or EZ 42 or deemed to be a deduction under section EZ 37 by the person in respect of the financial arrangement in all previous income years since the acquisition of the financial arrangement; and
+    - **(i)** in the case of a holder, all amounts that are income derived, less the aggregate of amounts of expenditure deemed to be incurred under section EZ 35 or EZ 42 or deemed to be a deduction under section EZ 37 by the person in respect of the financial arrangement in all previous income years since the acquisition of the financial arrangement; and
 
     - **(ii)** in the case of an issuer, all amounts of expenditure incurred in respect of the financial arrangement in all previous income years since the issue of the financial arrangement, less the aggregate of—
 
-      - **(A)** all amounts that are income deemed to be derived under section EZ 35 or EZ 37 or EZ 42 by the person in respect of the financial arrangement in all previous income years since the issue of the financial arrangement; and
+      - **(A)** all amounts that are income deemed to be derived under section EZ 35 or EZ 37 or EZ 42 by the person in respect of the financial arrangement in all previous income years since the issue of the financial arrangement; and
 
       - **(B)** all amounts that are dividends derived by the person from the release of the obligation to repay the amount lent; and
 
-      - **(C)** all amounts that are income of the person under section CF 2 in respect of the financial arrangement.
+      - **(C)** all amounts that are income of the person under section CF 2 in respect of the financial arrangement.
 
 - **(2)** Where, in relation to a financial arrangement, a person is a cash basis holder, and the financial arrangement matures or is remitted (other than by way of being written off as a bad debt), sold, or otherwise transferred by that person in any income year, the amount of the cash base price adjustment in relation to that income year, that person, and that financial arrangement is an amount calculated in accordance with the following formula:
 
-> a - (b + c)
+> a − (b + c)
 
   where—
 
@@ -46,7 +46,7 @@
 
   - **(b)** is the acquisition price of the financial arrangement
 
-  - **(c)** is the sum of all amounts that are income derived by the person, less the aggregate of amounts of expenditure deemed to be incurred under sections EZ 35 and EZ 42 or deemed to be a deduction under section EZ 37.
+  - **(c)** is the sum of all amounts that are income derived by the person, less the aggregate of amounts of expenditure deemed to be incurred under sections EZ 35 and EZ 42 or deemed to be a deduction under section EZ 37.
 
 - **(3)** Subject to subsection (5), the amount of the base price adjustment in relation to any financial arrangement and any income year is,—
 
@@ -68,7 +68,7 @@
 
   - **(b)** where it is a negative amount, deemed to be a deduction of the cash basis holder in the income year.
 
-- **(5)** Notwithstanding anything in section EZ 50(3), where a financial arrangement is sold or otherwise transferred by a person for a consideration influenced by—
+- **(5)** Notwithstanding anything in section EZ 50(3), where a financial arrangement is sold or otherwise transferred by a person for a consideration influenced by—
 
   - **(a)** a decline in the creditworthiness of the issuer between the date of acquisition of the financial arrangement by the holder and the date of sale or other transfer; or
 
@@ -124,7 +124,7 @@
 
     - **(iii)** all of the remaining payments under the financial arrangement have become irrecoverable or unenforceable by action through the lapse of time; or
 
-    - **(iv)** the financial arrangement is a debt that is sold at a discount to a person associated with the debtor under the circumstances described in section EZ 41; and
+    - **(iv)** the financial arrangement is a debt that is sold at a discount to a person associated with the debtor under the circumstances described in section EZ 41; and
 
   - **(e)** where a person ceases to be a New Zealand resident any financial arrangement in relation to which that person is an issuer or a holder is deemed, in relation to the person, to have been transferred for its market value at that date.
 

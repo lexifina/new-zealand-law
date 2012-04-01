@@ -7,7 +7,7 @@
 
   - **(a)** a non-resident settlor becomes resident in New Zealand, *see* section HC 30:
 
-  - **(b)** a charitable trust loses its charitable status, *see* section HC 13.
+  - **(b)** a charitable trust loses its charitable status, *see* section HC 13.
 
 ### Person able to make choice
 

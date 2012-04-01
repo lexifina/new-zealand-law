@@ -31,9 +31,9 @@
 
   - **(c)** CTR additional dividends, to the extent to which subpart LQ (Tax credits of conduit tax relief companies) applies:
 
-  - **(d)** imputation credits, to the extent to which section LE 6 (Partners in partnerships) applies:
+  - **(d)** imputation credits, to the extent to which section LE 6 (Partners in partnerships) applies:
 
-  - **(e)** FDP credits, to the extent to which section LF 4 (Partners in partnerships) applies.
+  - **(e)** FDP credits, to the extent to which section LF 4 (Partners in partnerships) applies.
 
 *Defined in this Act: arrangement, CTR additional dividend, FDP credit, imputation credit, income, partner, partnership, partnership share, supplementary dividend, tax credit*
 

@@ -59,9 +59,7 @@
 
 - Section IC 3(1): amended, on 29 August 2011, by section 90(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(2B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 298(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IC 3(2B) heading: inserted, on 1 April 2008, by section 432(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section IC 3(2B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 298(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section IC 3(2B): inserted, on 1 April 2008, by section 432(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section IC 3(2B)(b): substituted, on 29 August 2011, by section 90(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(2C) heading: inserted, on 29 August 2011, by section 90(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3(2C): inserted, on 29 August 2011, by section 90(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -81,3 +79,4 @@
 - Section IC 3 list of defined terms *portfolio land company*: repealed, on 1 April 2010, by section 298(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms *portfolio land company*: inserted, on 1 April 2008, by section 432(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section IC 3 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 298(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section IC 3 list of defined terms *voting interest*: inserted, on 1 April 2010, by section 298(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

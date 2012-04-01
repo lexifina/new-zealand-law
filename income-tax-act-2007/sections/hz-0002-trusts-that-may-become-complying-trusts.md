@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in relation to a settlement made on a trust on or before 17 December 1987, whether or not further settlements have been made on the trust after that date, when a settlor, trustee, or beneficiary of the trust chose under section 228(7) of the Income Tax Act 1976 on or before 31 May 1989 to pay income tax on trustee income derived in the 1988–89 tax year and later tax years.
+- **(1)** This section applies in relation to a settlement made on a trust on or before 17 December 1987, whether or not further settlements have been made on the trust after that date, when a settlor, trustee, or beneficiary of the trust chose under section 228(7) of the Income Tax Act 1976 on or before 31 May 1989 to pay income tax on trustee income derived in the 1988–89 tax year and later tax years.
 
 ### Trustee income derived in earlier tax years
 

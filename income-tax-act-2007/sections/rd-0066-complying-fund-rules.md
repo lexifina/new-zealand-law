@@ -1,13 +1,7 @@
 # Section RD 66: Complying fund rules
 
-The complying fund rules, for a superannuation fund and an employee's superannuation accumulation, means rules that—
-
-- **(a)** meet all the requirements set out in schedule 28 (Requirements for complying fund rules); and
-
-- **(b)** do not detract from those requirements.
-
-*Defined in this Act: complying fund rules, employee's superannuation accumulation, superannuation fund*
+*[repealed]*
 
 ## History
 
-- Section RD 66: substituted, on 1 April 2008, by section 134 of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section RD 66: repealed, on 1 April 2012, by section 10 of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).

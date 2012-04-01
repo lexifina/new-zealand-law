@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated FDP group has an FDP debit for a tax year for an amount equal to a CTR credit under section OP 85 for the transfer of a credit balance to the group’s CTR account.
+- **(1)** A consolidated FDP group has an FDP debit for a tax year for an amount equal to a CTR credit under section OP 85 for the transfer of a credit balance to the group’s CTR account.
 
 ### Table references
 

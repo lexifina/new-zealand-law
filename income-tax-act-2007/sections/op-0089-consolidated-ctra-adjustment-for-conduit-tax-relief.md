@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated group has a CTR debit for a tax year for the amount of an adjustment allowed under section FF 7(8) (Surplus to foreign dividends) to a group company that is part of the group on the last day of the income year corresponding to the tax year for which the adjustment is allowed.
+- **(1)** A consolidated group has a CTR debit for a tax year for the amount of an adjustment allowed under section FF 7(8) (Surplus to foreign dividends) to a group company that is part of the group on the last day of the income year corresponding to the tax year for which the adjustment is allowed.
 
 ### Table reference
 

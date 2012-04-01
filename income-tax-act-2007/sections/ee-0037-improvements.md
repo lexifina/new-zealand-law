@@ -58,16 +58,14 @@
 
   - **(a)** the pool’s adjusted tax value is increased by the improvement’s adjusted tax value on the date it is included in the pool; and
 
-  - **(b)** the improvement’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section EE 21(5).
+  - **(b)** the improvement’s adjusted tax value at the end of the previous income year is included in **starting adjusted tax value** in section EE 21(5).
 
 *Defined in this Act: adjusted tax value, building, depreciable property, diminishing value method, grandparented structure, improvement, income year, international aircraft, maximum pooling value, New Zealand, pool, pool method, straight-line method*
 
 ## History
 
 - Section EE 37(3)(a): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37(3)(a): substituted (with effect on 30 July 2009), on 28 May 2010, by section 79(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37(3)(ab): substituted (with effect on 20 May 2010), on 28 May 2010, by section 79(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section EE 37(3)(ab): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37(3)(ab)(i): substituted (with effect on 20 May 2010), on 21 December 2010, by section 50 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EE 37(3B) heading: inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section EE 37(3B): inserted (with effect on 30 July 2009), on 28 May 2010, by section 79(3) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

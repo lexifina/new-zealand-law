@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person wants a refund of some or all of the amount in their main income equalisation account, and none of sections EH 8, EH 10, EH 15, EH 17, EH 19, EH 23, and EH 25 applies.
+- **(1)** This section applies when a person wants a refund of some or all of the amount in their main income equalisation account, and none of sections EH 8, EH 10, EH 15, EH 17, EH 19, EH 23, and EH 25 applies.
 
 ### Refund
 

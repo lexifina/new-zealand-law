@@ -34,6 +34,10 @@
 
 - **(5)** The part-year formula is—
 
+| (opening book value + costs) |  | × |  | (deemed rate |  | × |  | days |  | ) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 365. |  |  |  |  |  |  |  |  |
+
 ### Definition of items in part-year formula
 
 - **(6)** In the part-year formula,—
@@ -54,7 +58,7 @@
 
 - **(7)** The book value, at the end of an income year or, in a case in which subsection (5) applies, a part of an income year, of an attributing interest of a person in a FIF under the deemed rate of return method is, unless subsection (9) applies, calculated using the formula (the **closing book value formula**)—
 
-> (opening book value + costs + deemed income + top-up amounts) - gains.
+> (opening book value + costs + deemed income + top-up amounts) − gains.
 
 ### Definition of items in closing book value formula
 
@@ -70,9 +74,9 @@
 
   - **(c)** **deemed income** is the FIF income from the interest for the year or the part of the income year calculated under subsection (3) or (5):
 
-  - **(d)** **top-up amounts** is amounts, gains from holding or disposing of the interest, that are top-up FIF income in the year under section EX 60 or EX 61:
+  - **(d)** **top-up amounts** is amounts, gains from holding or disposing of the interest, that are top-up FIF income in the year under section EX 60 or EX 61:
 
-  - **(e)** **gains** is the total of all amounts that the person derives during the year or the part of the income year from holding or disposing of the interest; the amounts including any foreign withholding tax or other amount that the person is allowed as a credit under section LE 1 (Tax credits for imputation credits) or LJ 2 (Tax credits for foreign income tax).
+  - **(e)** **gains** is the total of all amounts that the person derives during the year or the part of the income year from holding or disposing of the interest; the amounts including any foreign withholding tax or other amount that the person is allowed as a credit under section LE 1 (Tax credits for imputation credits) or LJ 2 (Tax credits for foreign income tax).
 
 ### Closing book value zero if changing method
 
@@ -100,7 +104,7 @@
 
 ### Top-up income if gains more than deemed income
 
-- **(12)** A person calculating FIF income under the deemed rate of return method can also have additional FIF income under section EX 60.
+- **(12)** A person calculating FIF income under the deemed rate of return method can also have additional FIF income under section EX 60.
 
 ### FIF income reduced on disposal if deemed rate excessive
 

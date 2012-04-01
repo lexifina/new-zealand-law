@@ -30,7 +30,7 @@
 
   - **(c)** pay income tax on the investment income for the period; and
 
-  - **(d)** adjust the investor interest of the investor or distributions to the investor under section HM 48; and
+  - **(d)** adjust the investor interest of the investor or distributions to the investor under section HM 48; and
 
   - **(db)** for a foreign investment PIE, collect information required from the notified foreign investors and act generally on behalf of the PIE in relation to its notified foreign investors; and
 

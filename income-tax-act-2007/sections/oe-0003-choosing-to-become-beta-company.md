@@ -20,6 +20,6 @@
 
 ### Effect of election
 
-- **(3)** A BETA company must maintain a branch equivalent tax account referred to in section OE 2(1) from the first day of the tax year in which the company makes the election.
+- **(3)** A BETA company must maintain a branch equivalent tax account referred to in section OE 2(1) from the first day of the tax year in which the company makes the election.
 
 *Defined in this Act: BETA company, branch equivalent tax account, Commissioner, company, income year, notify, return of income, tax year*

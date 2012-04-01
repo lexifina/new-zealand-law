@@ -1,4 +1,4 @@
-# Section EE 32: Election in relation to certain depreciable property acquired on or after 1 April 2005
+# Section EE 32: Election in relation to certain depreciable property acquired on or after 1 April 2005
 
 ### When this section applies
 
@@ -8,9 +8,9 @@
 
   - **(b)** before the commencement of the person’s income year corresponding to the 2006–07 tax year.
 
-### Election to use economic depreciation rate determined under section EZ 23
+### Election to use economic depreciation rate determined under section EZ 23
 
-- **(2)** The person may choose to calculate the depreciation loss for the item of depreciable property for income years corresponding to the 2005–06 tax year and later tax years in accordance with the economic depreciation rate determined for the kind of item under section EZ 23 (Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005).
+- **(2)** The person may choose to calculate the depreciation loss for the item of depreciable property for income years corresponding to the 2005–06 tax year and later tax years in accordance with the economic depreciation rate determined for the kind of item under section EZ 23 (Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005).
 
 ### Election to be made in return of income
 

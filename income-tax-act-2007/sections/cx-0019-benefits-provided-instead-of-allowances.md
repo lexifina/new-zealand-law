@@ -16,7 +16,7 @@
 
     - **(ii)** would have been attributable to any 1 or more of the factors set out in section CW 18(3) (Allowance for additional transport costs); or
 
-    - **(c)** an amount that, if it had been paid, would have been exempt income under section CW 17B (Relocation payments).
+  - **(c)** an amount that, if it had been paid, would have been exempt income under section CW 17B (Relocation payments).
 
 ### Temporary change in workplace
 

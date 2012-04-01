@@ -1,4 +1,4 @@
-# Section GB 28: Interpretation of terms used in section GB 27
+# Section GB 28: Interpretation of terms used in section GB 27
 
 ### When this section applies
 
@@ -61,7 +61,6 @@
 ## History
 
 - Section GB 28(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 239(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GB 28(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 239(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 28 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 28 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 28 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

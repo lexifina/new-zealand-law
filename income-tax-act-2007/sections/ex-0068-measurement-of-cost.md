@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when the cost of a person’s attributing interest in a FIF is being measured for the purposes of—
 
-  - **(a)** the natural person $50,000 threshold in sections CQ 5(1)(d) or (e) (When FIF income arises) and DN 6(1)(d) or (e) (When FIF loss arises):
+  - **(a)** the natural person $50,000 threshold in sections CQ 5(1)(d) or (e) (When FIF income arises) and DN 6(1)(d) or (e) (When FIF loss arises):
 
   - **(b)** the comparative value method:
 
@@ -52,17 +52,17 @@
 
 - **(9)** The cost of the interest does not include any expenditure under the financial arrangements rules or interest on money borrowed to acquire it, or other holding costs, incurred after its acquisition.
 
-### Transitional rule: interests acquired before 1 January 2000
+### Transitional rule: interests acquired before 1 January 2000
 
-- **(10)** Subsection (11) applies, for the purposes of the $50,000 threshold in sections CQ 5(1)(d) or (e) and DN 6(1)(d) or (e), if—
+- **(10)** Subsection (11) applies, for the purposes of the $50,000 threshold in sections CQ 5(1)(d) or (e) and DN 6(1)(d) or (e), if—
 
-  - **(a)** the interest was acquired before 1 January 2000; and
+  - **(a)** the interest was acquired before 1 January 2000; and
 
-  - **(b)** the person chooses, for the income year for which the relevant paragraph is applied or an earlier income year, that subsection (11) applies to all interests acquired before 1 January 2000.
+  - **(b)** the person chooses, for the income year for which the relevant paragraph is applied or an earlier income year, that subsection (11) applies to all interests acquired before 1 January 2000.
 
 ### Cost treated as half 1 April 2007 value
 
-- **(11)** Despite subsections (1) to (9), the cost of the interest is treated as equal to half the market value of the interest on 1 April 2007.
+- **(11)** Despite subsections (1) to (9), the cost of the interest is treated as equal to half the market value of the interest on 1 April 2007.
 
 *Defined in this Act: accounting period, amount, attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, financial arrangements rules, income, income year, interest, life insurance, life insurance policy, market value, non-taxable bonus issue, premium, share*
 

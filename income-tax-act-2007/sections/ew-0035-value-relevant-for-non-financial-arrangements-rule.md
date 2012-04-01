@@ -6,6 +6,6 @@
 
 ### Value
 
-- **(2)** The person is treated as having acquired or disposed of the property for a value determined by applying section EW 32(2).
+- **(2)** The person is treated as having acquired or disposed of the property for a value determined by applying section EW 32(2).
 
 *Defined in this Act: consideration, deduction, financial arrangement, financial arrangements rules, income, property*

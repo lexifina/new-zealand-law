@@ -18,7 +18,7 @@
 - **(3B)** Subsection (2) does not apply to a qualifying company.
   But, if section HA 11(1) (When requirements no longer met) applies to the company,—
 
-  - **(a)** an adjustment must be made under section HA 18 (Treatment of dividends when qualifying company status ends) to the company's imputation credit account and FDP account, as applicable; and
+  - **(a)** an adjustment must be made under section HA 18 (Treatment of dividends when qualifying company status ends) to the company's imputation credit account and FDP account, as applicable; and
 
   - **(b)** the shareholder continuity requirements apply to the company from the day on which the status as a qualifying company ends.
 
@@ -28,7 +28,7 @@
 
 ### Modification: CTR accounts
 
-- **(5)** The general rule in subsection (2) is modified by section OD 16 (CTRA increase in resident shareholding) for CTR accounts.
+- **(5)** The general rule in subsection (2) is modified by section OD 16 (CTRA increase in resident shareholding) for CTR accounts.
 
 ### When continuity lost
 
@@ -59,7 +59,7 @@
 
 ### Modifications
 
-- **(8)** The following rules apply for the purposes of subsection (7)
+- **(8)** The following rules apply for the purposes of subsection (7):
 
   - **(a)** the minimum interest referred to in subsection (7)(a) or (b) of a person must be counted if their interests change after the credit arises; and
 

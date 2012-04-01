@@ -8,13 +8,13 @@
 
 - **(2)** The cancelled amount—
 
-  - **(a)** is removed from the life insurer's available tax loss for the tax year, except as provided by section EY 5(2) (Part-year tax calculations) for the first part-year; and
+  - **(a)** is removed from the life insurer's available tax loss for the tax year, except as provided by section EY 5(2) (Part-year tax calculations) for the first part-year; and
 
   - **(b)** must not be subtracted from the life insurer's net income under section BC 5 (Taxable income) for the tax year, except as provided by section EY 5(2) for the first part-year; and
 
-  - **(c)** is not a tax loss component on and after 1 July 2010; and
+  - **(c)** is not a tax loss component on and after 1 July 2010; and
 
-  - **(d)** is cancelled on and after 1 July 2010.
+  - **(d)** is cancelled on and after 1 July 2010.
 
 *Defined in this Act: available tax loss, income year, life insurer, net income, policyholder net loss, ring-fenced tax loss, tax loss, tax loss component, tax year*
 

@@ -10,7 +10,7 @@
 
 ### Balance dates between 1 October and 6 April
 
-- **(3)** If a person’s income year ends on a balance date falling between 1 October and 6 April (both dates inclusive), an ACC levy or premium that is due on a date in schedule 3, part A, column H (Payment of provisional tax and terminal tax) is treated as if it were due and payable on the relevant date in schedule 3, part A, column G for the person’s corresponding income year.
+- **(3)** If a person’s income year ends on a balance date falling between 1 October and 6 April (both dates inclusive), an ACC levy or premium that is due on a date in schedule 3, part A, column H (Payment of provisional tax and terminal tax) is treated as if it were due and payable on the relevant date in schedule 3, part A, column G for the person’s corresponding income year.
 
 ### References to dates in schedule 3
 
@@ -18,7 +18,7 @@
 
   - **(a)** the definition of **instalment date** in section YA 1 (Definitions); and
 
-  - **(b)** sections RA 3 (Terminal tax obligations), RC 1(2), and RC 20 to RC 24 (which relate to provisional tax instalments in transitional years).
+  - **(b)** sections RA 3 (Terminal tax obligations), RC 1(2), and RC 20 to RC 24 (which relate to provisional tax instalments in transitional years).
 
 ### Meaning of ACC levy or premium
 

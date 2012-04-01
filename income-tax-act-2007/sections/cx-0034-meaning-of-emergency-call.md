@@ -1,6 +1,6 @@
 # Section CX 34: Meaning of emergency call
 
-**Emergency call** means a visit that an employee is required to make, to which all the following apply
+**Emergency call** means a visit that an employee is required to make, to which all the following apply:
 
 - **(a)** the employee makes the visit from their home in the course of their employment; and
 

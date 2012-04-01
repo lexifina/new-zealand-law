@@ -2,7 +2,7 @@
 
 ### Groups of companies
 
-- **(1)** In a tax year in which a company is a mining company, section IC 5 (Company B using company A’s tax loss) does not apply, and the company is not included in a group of companies for the purposes of the section.
+- **(1)** In a tax year in which a company is a mining company, section IC 5 (Company B using company A’s tax loss) does not apply, and the company is not included in a group of companies for the purposes of the section.
 
 ### Consolidated groups
 

@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A Maori authority has a Maori authority debit for a breach in a tax year of the Maori authority credit ratio under section OK 20(3) for an amount calculated using the formula—
+- **(1)** A Maori authority has a Maori authority debit for a breach in a tax year of the Maori authority credit ratio under section OK 20(3) for an amount calculated using the formula—
 
 > (net distributions × Maori authority credit ratio) – credits attached.
 
@@ -18,7 +18,7 @@
 
 ### Ratio change declaration
 
-- **(3)** A debit under subsection (1) does not arise if the Maori authority provides a ratio change declaration under section OK 20(5).
+- **(3)** A debit under subsection (1) does not arise if the Maori authority provides a ratio change declaration under section OK 20(5).
 
 ### Table reference
 

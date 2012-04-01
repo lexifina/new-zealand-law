@@ -17,7 +17,7 @@
 
 - **(4)** Unless a limit in subsection (5) applies, in circumstances where the meaning of a taxation law that comes into force at the commencement of this Act (the **new law**) is unclear or gives rise to absurdity—
 
-  - **(a)** the wording of a taxation law that is repealed by section ZA 1 and that corresponds to the new law (the **old law**) must be used to determine the correct meaning of the new law; and
+  - **(a)** the wording of a taxation law that is repealed by section ZA 1 and that corresponds to the new law (the **old law**) must be used to determine the correct meaning of the new law; and
 
   - **(b)** it can be assumed that a corresponding old law provision exists for each new law provision.
 

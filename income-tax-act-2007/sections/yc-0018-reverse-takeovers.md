@@ -4,13 +4,13 @@
 
 - **(1)** Subsections (2) and (3) apply if—
 
-  - **(a)** a limited attribution company (the **initial parent**) is treated under section YC 11(3) as holding all ownership interests in another company (the **subsidiary**); and
+  - **(a)** a limited attribution company (the **initial parent**) is treated under section YC 11(3) as holding all ownership interests in another company (the **subsidiary**); and
 
   - **(b)** a change in the ownership of the initial parent occurs, or the initial parent ends its existence on an amalgamation (the **changeover**); and
 
-  - **(c)** immediately after the changeover, another limited attribution company (the **new parent**) is treated under section YC 11(3) as holding all ownership interests in the subsidiary; and
+  - **(c)** immediately after the changeover, another limited attribution company (the **new parent**) is treated under section YC 11(3) as holding all ownership interests in the subsidiary; and
 
-  - **(d)** immediately after the changeover, all or part of the ownership interests in the new parent are treated under section YC 11(3) as being held by persons (the **initial owners**) who were treated as holding ownership interests in the initial parent immediately before the changeover; and
+  - **(d)** immediately after the changeover, all or part of the ownership interests in the new parent are treated under section YC 11(3) as being held by persons (the **initial owners**) who were treated as holding ownership interests in the initial parent immediately before the changeover; and
 
   - **(e)** in the case of each initial owner, the percentage ownership interest in the initial parent that the initial owner holds immediately before the changeover is the same as the percentage ownership interest in the new parent that the initial owner holds immediately after the changeover.
 
@@ -46,13 +46,13 @@
 
 - **(6)** In this section, **ownership interest**, for a company means—
 
-  - **(a)** a voting interest in the company as determined under section YC 4(2):
+  - **(a)** a voting interest in the company as determined under section YC 4(2):
 
-  - **(b)** a market value interest in the company as determined under section YC 4(5).
+  - **(b)** a market value interest in the company as determined under section YC 4(5).
 
-### Limited application to changeovers before 3 April 2006
+### Limited application to changeovers before 3 April 2006
 
-- **(7)** Subsections (2) and (3) apply for a person for a changeover occurring before 3 April 2006 only if, before that date, the person files a return of income on the basis that the requirements of a continuity provision are satisfied in relation to the company and the changeover.
+- **(7)** Subsections (2) and (3) apply for a person for a changeover occurring before 3 April 2006 only if, before that date, the person files a return of income on the basis that the requirements of a continuity provision are satisfied in relation to the company and the changeover.
 
 *Defined in this Act: amalgamation, company, continuity provisions, limited attribution company, market value interest, ownership interest, return of income, voting interest*
 

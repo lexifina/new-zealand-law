@@ -1,8 +1,8 @@
-# Section DB 40: Patent applications or patent rights acquired on or after 1 April 1993
+# Section DB 40: Patent applications or patent rights acquired on or after 1 April 1993
 
 ### When this section applies
 
-- **(1)** This section applies when a person sells a patent application with a complete specification or patent rights that they acquired on or after 1 April 1993.
+- **(1)** This section applies when a person sells a patent application with a complete specification or patent rights that they acquired on or after 1 April 1993.
 
 ### Deduction
 
@@ -18,7 +18,7 @@
 
 - **(4)** In the formula,—
 
-  - **(a)** **total cost** is the total cost to the person of the patent application with a complete specification or of the patent rights, excluding any expenditure for which the person has been allowed a deduction under section DZ 15 (Patent applications before 1 April 2005):
+  - **(a)** **total cost** is the total cost to the person of the patent application with a complete specification or of the patent rights, excluding any expenditure for which the person has been allowed a deduction under section DZ 15 (Patent applications before 1 April 2005):
 
   - **(b)** **total amounts of depreciation loss** is the total of the amounts of depreciation loss, for which the person is allowed a deduction, for the patent application with a complete specification or for the patent rights and the patent application relating to the patent rights.
 

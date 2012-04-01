@@ -12,13 +12,13 @@
 
   - **(a)** **1 July 1994 balance** is,—
 
-    - **(i)** if the company existed before 1 July 1994, the amount calculated under subsection (3); and
+    - **(i)** if the company existed before 1 July 1994, the amount calculated under subsection (3); and
 
     - **(ii)** in any other case, zero:
 
-  - **(b)** **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring section HB 1 (Look-through companies are transparent):
+  - **(b)** **subscriptions**, subject to subsections (6) to (21), is the total amount of consideration that the company received, after 30 June 1994 and before the calculation time, for the issue of shares of the same class (the **class**) as the share, ignoring section HB 1 (Look-through companies are transparent):
 
-  - **(c)** **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22 or CD 24 or a corresponding provision of an earlier Act:
+  - **(c)** **returns**, subject to subsections (22) and (23), is the total amount of consideration that the company paid, after 30 June 1994 and before the calculation time, on the cancellation of shares in the relevant class and that was not a dividend because of section CD 22 or CD 24 or a corresponding provision of an earlier Act:
 
   - **(d)** *look-through company returns* is the total amount of consideration that the company paid, before the calculation time, on the cancellation or buyback of shares in the relevant class while the company was a look-through company, ignoring section HB 1.
 
@@ -26,21 +26,25 @@
 
 - **(3)** The 1 July 1994 balance is calculated using the formula—
 
+| paid-up capital + premiums |  | × |  | 30 June 1994 shares. |
+| --- | --- | --- | --- | --- |
+| all shares issued |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(4)** In the formula in subsection (3),—
 
-  - **(a)** **paid-up capital**, subject to subsection (5) relating to bonus issues, is the total amount of capital paid up before 1 July 1994 for shares in the class:
+  - **(a)** **paid-up capital**, subject to subsection (5) relating to bonus issues, is the total amount of capital paid up before 1 July 1994 for shares in the class:
 
-  - **(b)** **premiums** is the total amount of qualifying share premium paid to the company before 1 July 1994 for shares in the class, but not including amounts applied before 1 July 1994 in paying up capital:
+  - **(b)** **premiums** is the total amount of qualifying share premium paid to the company before 1 July 1994 for shares in the class, but not including amounts applied before 1 July 1994 in paying up capital:
 
-  - **(c)** **all shares issued** is the number of shares in the class ever issued at the end of 30 June 1994:
+  - **(c)** **all shares issued** is the number of shares in the class ever issued at the end of 30 June 1994:
 
-  - **(d)** **30 June 1994 shares** is the number of shares in the class on issue at the end of 30 June 1994.
+  - **(d)** **30 June 1994 shares** is the number of shares in the class on issue at the end of 30 June 1994.
 
-### 1 July 1994 balance: bonus issues after 30 September 1988
+### 1 July 1994 balance: bonus issues after 30 September 1988
 
-- **(5)** The capital amount included in calculating the 1 July 1994 amount does not include an amount paid up by way of a bonus issue made after 30 September 1988, unless—
+- **(5)** The capital amount included in calculating the 1 July 1994 amount does not include an amount paid up by way of a bonus issue made after 30 September 1988, unless—
 
   - **(a)** the bonus issue was a taxable bonus issue; or
 
@@ -154,7 +158,7 @@
 
 ### Subscriptions amount: no double counting
 
-- **(18)** The subscriptions amount does not include amounts included in calculating the 1 July 1994 balance.
+- **(18)** The subscriptions amount does not include amounts included in calculating the 1 July 1994 balance.
 
 ### Subscriptions amount: treasury stock sales excluded
 
@@ -162,7 +166,7 @@
 
 ### Subscriptions amount: superannuation fund’s interest in GIF
 
-- **(20)** The subscriptions amount of a company that is a group investment fund includes the value of the interest of a superannuation fund in the group investment fund at the end of 31 March 1999.
+- **(20)** The subscriptions amount of a company that is a group investment fund includes the value of the interest of a superannuation fund in the group investment fund at the end of 31 March 1999.
 
 ### 1 July 1994 and subscriptions amount: foreign currency conversions
 
@@ -193,6 +197,10 @@
 ### Meaning of fully credited
 
 - **(26)** In this section, the part of a dividend that is **fully credited** is the part that is calculated using the formula—
+
+| dividend excluding credits |  | × |  | actual ratio |
+| --- | --- | --- | --- | --- |
+|  | maximum ratio. |  |  |  |
 
 ### Definition of items in formula
 

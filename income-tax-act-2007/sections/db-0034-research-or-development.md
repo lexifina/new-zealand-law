@@ -57,7 +57,7 @@
 
     - **(iv)** intangible property, other than depreciable intangible property; or
 
-    - **(v)** property that its owner chooses, under section EE 8 (Election that property not be depreciable) to treat as not depreciable.
+    - **(v)** property that its owner chooses, under section EE 8 (Election that property not be depreciable) to treat as not depreciable.
 
 ### Choice for allocation of deduction
 
@@ -65,7 +65,7 @@
 
   - **(a)** to an income year after the income year in which the person incurs the expenditure; and
 
-  - **(b)** in the way required by section EJ 23 (Allocation of deductions for research, development, and resulting market development).
+  - **(b)** in the way required by section EJ 23 (Allocation of deductions for research, development, and resulting market development).
 
 ### Section need not be applied
 
@@ -73,7 +73,7 @@
 
 ### Relationship with section EA 2
 
-- **(9)** If expenditure to which this section applies is incurred in devising an invention that is patented, the expenditure is not treated as part of the cost of revenue account property for the purposes of section EA 2 (Other revenue account property).
+- **(9)** If expenditure to which this section applies is incurred in devising an invention that is patented, the expenditure is not treated as part of the cost of revenue account property for the purposes of section EA 2 (Other revenue account property).
 
 ### Link with subpart DA
 

@@ -24,7 +24,7 @@
 - **(4)** **Income interest** is the person’s income interest in the FIF for the accounting period.
   The income interest is calculated under all the following CFC rules, applying as if the FIF were a CFC:
 
-  - **(a)** sections EX 8 to EX 11 and EX 13:
+  - **(a)** sections EX 8 to EX 11and EX 13:
 
   - **(b)** sections EX 16 and EX 17:
 
@@ -34,11 +34,11 @@
 
 - **(5)** If the FIF derives a taxable distribution from a non-complying trust in the accounting period,—
 
-  - **(a)** the taxable distribution is excluded when calculating the FIF’s branch equivalent income or loss, due to the combined effect of subsection (1) and section EX 21(32); and
+  - **(a)** the taxable distribution is excluded when calculating the FIF’s branch equivalent income or loss, due to the combined effect of subsection (1) and section EX 21(32); and
 
   - **(b)** the person has additional attributed CFC income calculated by multiplying the taxable distribution by the person’s income interest in the FIF; and
 
-  - **(c)** the person is liable for income tax on the additional attributed CFC income at the rate in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) that applies to amounts under section HC 22 (Use of tax losses to reduce taxable distributions from non-complying trusts).
+  - **(c)** the person is liable for income tax on the additional attributed CFC income at the rate in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) that applies to amounts under section HC 22 (Use of tax losses to reduce taxable distributions from non-complying trusts).
 
 ### Calculation of additional FIF income or loss
 

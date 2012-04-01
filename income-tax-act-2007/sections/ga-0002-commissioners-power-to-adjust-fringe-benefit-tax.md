@@ -10,7 +10,7 @@
 
 ### Commissioner’s power in relation to excluded income
 
-- **(2)** The Commissioner may adjust the excluded income under section CX 3 (Excluded income) of a person affected by the arrangement in a way the Commissioner thinks appropriate, in order to counteract a tax advantage obtained by the person from or under the arrangement.
+- **(2)** The Commissioner may adjust the excluded income under section CX 3 (Excluded income) of a person affected by the arrangement in a way the Commissioner thinks appropriate, in order to counteract a tax advantage obtained by the person from or under the arrangement.
 
 ### Commissioner’s identification of hypothetical situation
 

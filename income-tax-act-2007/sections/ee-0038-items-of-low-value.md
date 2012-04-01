@@ -24,9 +24,9 @@
 
 - **(2)** The threshold value for an item is—
 
-  - **(a)** $200, if the item is acquired before 19 May 2005:
+  - **(a)** $200, if the item is acquired before 19 May 2005:
 
-  - **(b)** $500, if the item is acquired on or after 19 May 2005.
+  - **(b)** $500, if the item is acquired on or after 19 May 2005.
 
 ### Amount of depreciation loss
 

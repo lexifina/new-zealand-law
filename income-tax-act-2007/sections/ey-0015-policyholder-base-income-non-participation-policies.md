@@ -18,9 +18,9 @@
 
 - **(2)** Despite subsection (1), if an amount of investment income is included in a life insurer's policyholder base income under subsection (1), but may also be shareholder base income under section EY 19, ignoring section EY 19(1)(d), then the investment income is included in policyholder base income to the extent provided by the formula—
 
-|  | income × | average surrender value |  |
-| --- | --- | --- | --- |
-|  | average savings assets. |  |  |
+| income |  | × |  | average surrender value |
+| --- | --- | --- | --- | --- |
+|  |  | average savings assets. |  |  |
 
 ### Definition of items in formula
 

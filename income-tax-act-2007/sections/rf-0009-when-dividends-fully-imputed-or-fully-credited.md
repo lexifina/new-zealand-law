@@ -8,6 +8,10 @@
 
 - **(2)** The extent to which a dividend is fully imputed is calculated using the formula—
 
+|  | (imputation credit amount + supplementary dividend amount) | × | 1 − tax rate |  |
+| --- | --- | --- | --- | --- |
+|  | tax rate. |  |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula in subsection (2),—
@@ -22,6 +26,10 @@
 
 - **(4)** The extent to which a dividend is fully credited for FDP is calculated using the formula—
 
+|  | FDP credit amount |  |
+| --- | --- | --- |
+|  | tax rate. |  |
+
 ### Definition of items in formula
 
 - **(5)** In the formula in subsection (4),—
@@ -33,6 +41,10 @@
 ### Fully credited for conduit tax relief
 
 - **(6)** The extent to which a dividend is fully credited for conduit tax relief is calculated using the formula—
+
+| CTR credit attached to dividend × |  | (1 − tax rate) |  |
+| --- | --- | --- | --- |
+|  | tax rate. |  |  |
 
 ### Definition of item in formula
 

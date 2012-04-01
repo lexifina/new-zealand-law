@@ -4,11 +4,11 @@
 
 - **(1)** The options available to a multi-rate PIE for calculating and paying its income tax liability are—
 
-  - **(a)** the payment of tax calculated under the exit calculation option, *see* section HM 42; or
+  - **(a)** the payment of tax calculated under the exit calculation option, *see* section HM 42; or
 
-  - **(b)** the payment of tax calculated under the quarterly calculation option, *see* section HM 43; or
+  - **(b)** the payment of tax calculated under the quarterly calculation option, *see* section HM 43; or
 
-  - **(c)** the payment of provisional tax and terminal tax calculated on an income-year basis, *see* section HM 44.
+  - **(c)** the payment of provisional tax and terminal tax calculated on an income-year basis, *see* section HM 44.
 
 ### Default option
 
@@ -16,7 +16,7 @@
 
 ### Income tax liability
 
-- **(3)** The income tax liability of the PIE for the tax year is equal to the total amount calculated under the relevant method for periods in the tax year or, in the case of the provisional tax calculation option under section HM 44, for the PIE's income year corresponding to the tax year.
+- **(3)** The income tax liability of the PIE for the tax year is equal to the total amount calculated under the relevant method for periods in the tax year or, in the case of the provisional tax calculation option under section HM 44, for the PIE's income year corresponding to the tax year.
 
 ### Foreign investment PIEs
 

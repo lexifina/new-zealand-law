@@ -4,9 +4,9 @@
 
 - **(1)** For an income year, a life insurer has an amount, for profit participation policies that are existing business, that is calculated using the formula––
 
-|  | other profit × | gate |  |  |
+| other profit |  | × |  | gate |
 | --- | --- | --- | --- | --- |
-| (1 + gate). |  |  |  |  |
+|  |  | (1 + gate). |  |  |
 
 ### Definition of items in formula
 
@@ -57,7 +57,7 @@
 
 ### Meaning of existing business
 
-- **(8)** For the purposes of this section and section EY 29, **existing business** means, for a policy, that it is––
+- **(8)** For the purposes of this section and section EY 29, **existing business** means, for a policy, that it is––
 
   - **(a)** issued on or before 30 June 2009; or
 

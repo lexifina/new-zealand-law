@@ -1,8 +1,8 @@
-# Section EZ 7: Buying patent rights before 1 April 1993
+# Section EZ 7: Buying patent rights before 1 April 1993
 
 ### When this section applies
 
-- **(1)** This section applies when section DZ 8 (Buying patent rights before 1 April 1993) applies.
+- **(1)** This section applies when section DZ 8 (Buying patent rights before 1 April 1993) applies.
 
 ### Amount of deduction
 

@@ -18,7 +18,7 @@
 
 ### Meaning of public entertainer
 
-- **(3)** In this section, **public entertainer includes**—
+- **(3)** In this section, **public entertainer** includes—
 
   - **(a)** circus performers, dancers, lecturers, motion picture artists, musicians, radio artists, singers, television artists, and theatre artists; and
 

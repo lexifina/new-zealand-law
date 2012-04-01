@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person has a direct voting interest or direct market value interest of less than 10% in a company (the **issuing company**), calculated before YC 4, as modified by section YC 11, is applied:
+  - **(a)** a person has a direct voting interest or direct market value interest of less than 10% in a company (the **issuing company**), calculated before section YC 4, as modified by section YC 11, is applied:
 
   - **(b)** the person is not a company that is associated with the issuing company.
 

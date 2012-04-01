@@ -20,8 +20,7 @@
 
 - **(3)** For the purposes of subsection (1), the amount of income is a positive amount calculated using the following formula:
 
-|  | untaxed reserves × effective interest. |  |
-| --- | --- | --- |
+> untaxed reserves × effective interest.
 
 ### Definition of items in formula
 
@@ -35,9 +34,9 @@
 
 - **(5)** For the purposes of subsections (3) and (4), the amount of untaxed reserves is calculated using the following formula:
 
-|  | dividends + balances – assessable income – | balances | – exit exemption. |  |
-| --- | --- | --- | --- | --- |
-|  | tax rate |  |  |  |
+| dividends |  | + |  | balances |  | − |  | assessable income |  | − |  | balances |  | − |  | exit exemption. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  | tax rate |  |  |  |  |  |  |  |  |  |  |
 
 ### Definition of items in formula
 

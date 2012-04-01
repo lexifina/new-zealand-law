@@ -6,7 +6,7 @@
 
   - **(a)** a person dies; and
 
-  - **(b)** herd livestock owned by the person is disposed of before the 1 February that precedes the determination of the national average market values for the income year in which the person dies; and
+  - **(b)** herd livestock owned by the person is disposed of before the 1 February that precedes the determination of the national average market values for the income year in which the person dies; and
 
   - **(c)** the person’s return of income to the date of death is filed before the national average market values for the income year are determined.
 

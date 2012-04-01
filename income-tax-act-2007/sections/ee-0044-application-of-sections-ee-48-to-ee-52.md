@@ -1,16 +1,16 @@
-# Section EE 44: Application of sections EE 48 to EE 52
+# Section EE 44: Application of sections EE 48 to EE 52
 
 ### When sections apply
 
 - **(1)** Sections EE 48 to EE 52 apply when a person has consideration from the disposal of an item or from an event involving an item, if—
 
-  - **(a)** the consideration is consideration of a kind described in section EE 45; and
+  - **(a)** the consideration is consideration of a kind described in section EE 45; and
 
   - **(b)** either—
 
-    - **(i)** the item is an item of a kind described in section EE 46; or
+    - **(i)** the item is an item of a kind described in section EE 46; or
 
-    - **(ii)** the event is an event of a kind described in section EE 47.
+    - **(ii)** the event is an event of a kind described in section EE 47.
 
 ### Exclusions
 
@@ -20,7 +20,7 @@
 
   - **(b)** a person’s patent application has concluded because a patent is granted to the person in relation to the application:
 
-  - **(c)** a person’s geothermal well becomes unavailable for use under section EE 6(4) because the geothermal energy proving period has ended:
+  - **(c)** a person’s geothermal well becomes unavailable for use under section EE 6(4) because the geothermal energy proving period has ended:
 
   - **(d)** a person receives, for an item of property, an amount of insurance to which section EZ 23B (Property acquired after depreciable property affected by Canterbury earthquakes) applies.
 

@@ -14,10 +14,9 @@
 
 ### Formula for net attributable CFC income or loss
 
-- **(2)** The amount of a CFC's net attributable CFC income or loss for an accounting period is calculated using the rules in section EX 21 and the formula—
+- **(2)** The amount of a CFC's net attributable CFC income or loss for an accounting period is calculated using the rules in section EX 21 and the formula—
 
-|  | attributable CFC − (limited funding costs × fraction) − other deductions − later losses. |  |
-| --- | --- | --- |
+> attributable CFC − (limited funding costs × fraction) − other deductions − later losses.
 
 ### Definition of items in formula
 
@@ -35,9 +34,9 @@
 
   - **(b)** if the item *funding* in subsection (6)(b) is not zero and the interest holder chooses to rely on this paragraph, the amount calculated using the formula—
 
-|  | funding costs × | funding – group funding |  |
-| --- | --- | --- | --- |
-|  | funding. |  |  |
+| funding costs |  | × |  | funding − group funding |
+| --- | --- | --- | --- | --- |
+|  |  | funding. |  |  |
 
 ### Definition of items in formula
 
@@ -55,7 +54,7 @@
 
     - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies); and
 
-    - **(ii)** which produce for the CFC an amount included in the item *arrangement* under section EX 20B(4).
+    - **(ii)** which produce for the CFC an amount included in the item *arrangement* under section EX 20B(4).
 
 ### Financial arrangements and shares contributing to funding costs
 
@@ -73,13 +72,13 @@
 
 - **(8)** *Fraction* is,—
 
-  - **(a)** if the CFC is not excessively debt funded under section EX 20D, the amount calculated under subsection (10); or
+  - **(a)** if the CFC is not excessively debt funded under section EX 20D, the amount calculated under subsection (10); or
 
-  - **(b)** if the CFC is excessively debt funded under section EX 20D, the lesser of—
+  - **(b)** if the CFC is excessively debt funded under section EX 20D, the lesser of—
 
     - **(i)** the amount calculated under subsection (10):
 
-    - **(ii)** the amount calculated under section EX 20D.
+    - **(ii)** the amount calculated under section EX 20D.
 
 ### Other deductions
 
@@ -95,7 +94,7 @@
 
   - **(b)** if consisting of deductions relating to financial arrangements and shares referred to in subsection (7)(a) and (b), exceeds the amount of the item *limited funding costs* referred to in subsection (5):
 
-  - **(c)** if consisting of deductions relating to financial arrangements not referred to in subsection (7)(a), relates to a financial arrangement referred to in section EX 20B(4).
+  - **(c)** if consisting of deductions relating to financial arrangements not referred to in subsection (7)(a), relates to a financial arrangement referred to in section EX 20B(4).
 
 ### Later losses
 
@@ -105,9 +104,9 @@
 
 - **(10)** The amount referred to in subsection (8)(a) and (b)(i) is calculated using the formula—
 
-|  | attributable CFC's assets – group funding |  |
-| --- | --- | --- |
-|  | total CFC's assets – group funding. |  |
+| attributable CFC's assets – group funding |
+| --- |
+| total CFC's assets – group funding. |
 
 ### Definition of items in formula
 

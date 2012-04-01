@@ -30,7 +30,7 @@
 
   - **(a)** **credit balance** is some or all of the credit balance in the company’s ASC account that the ASC account company chooses to use:
 
-  - **(b)** **maximum imputation ratio** is the maximum permitted ratio calculated under section OA 18(2) (Calculation of maximum permitted ratios).
+  - **(b)** **maximum imputation ratio** is the maximum permitted ratio calculated under section OA 18(2) (Calculation of maximum permitted ratios).
 
 ### Timing of election
 

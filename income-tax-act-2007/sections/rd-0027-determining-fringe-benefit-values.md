@@ -3,7 +3,7 @@
 ### What sections RD 28 to RD 53 do
 
 - **(1)** Sections RD 28 to RD 53 set out the rules for determining the value of a fringe benefit provided by an employer to an employee in connection with their employment.
-  The taxable value of a fringe benefit when an employee pays an amount for receiving the benefit is dealt with in sections RD 54 to RD 57.
+  The taxable value of a fringe benefit when an employee pays an amount for receiving the benefit is dealt with in sections RD 54 to RD 57.
 
 ### When value cannot be ascertained
 

@@ -2,7 +2,7 @@
 
 ### Quarterly calculation
 
-- **(1)** A multi-rate PIE that does not choose to calculate and pay its income tax liability under the exit calculation or provisional tax calculation options, must calculate its tax liability for each quarter of the tax year using the formula set out in section HM 47.
+- **(1)** A multi-rate PIE that does not choose to calculate and pay its income tax liability under the exit calculation or provisional tax calculation options, must calculate its tax liability for each quarter of the tax year using the formula set out in section HM 47.
   The notice requirements are set out in section 31B of the Tax Administration Act 1994.
 
 ### Quarterly payment
@@ -11,8 +11,8 @@
 
 ### Exiting investors: zero-rated
 
-- **(3)** If the investor interest of an investor in the PIE has reached the exit level, they are treated under section HM 61 as a zero-rated investor for the exit period which includes a grace period of 5 working days after the end of the quarter.
-  This subsection does not apply if the PIE voluntarily chooses to pay an amount under section HM 45.
+- **(3)** If the investor interest of an investor in the PIE has reached the exit level, they are treated under section HM 61 as a zero-rated investor for the exit period which includes a grace period of 5 working days after the end of the quarter.
+  This subsection does not apply if the PIE voluntarily chooses to pay an amount under section HM 45.
 
 ### Exiting investors: remaining value to Commissioner
 

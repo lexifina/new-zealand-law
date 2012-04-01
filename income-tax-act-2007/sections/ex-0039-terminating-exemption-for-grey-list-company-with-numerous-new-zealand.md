@@ -28,7 +28,7 @@
 
 ### Notification requirement
 
-- **(2)** The exemption in subsection (1) does not apply unless the grey list company notified the Commissioner, by 17 January 2007, that the company met the requirements of subsection (1)(b) and (c) on 17 May 2006.
+- **(2)** The exemption in subsection (1) does not apply unless the grey list company notified the Commissioner, by 17 January 2007, that the company met the requirements of subsection (1)(b) and (c) on 17 May 2006.
 
 ### Exemption terminating after 2011–12 year
 
@@ -40,7 +40,7 @@
 
 ### Additional temporary exemption
 
-- **(5)** An additional temporary exemption for a grey list company with numerous New Zealand shareholders is contained in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian equities).
+- **(5)** An additional temporary exemption for a grey list company with numerous New Zealand shareholders is contained in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian equities).
 
 *Defined in this Act: attributing interest, company, direct income interest, FIF, grey list company, income year, recognised exchange, New Zealand, shareholder*
 

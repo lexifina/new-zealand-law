@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated imputation group that includes an Australian ICA company has an imputation debit for the amount of a refund of a payment of schedular income tax that gave rise to an imputation credit under section OP 27.
+- **(1)** A consolidated imputation group that includes an Australian ICA company has an imputation debit for the amount of a refund of a payment of schedular income tax that gave rise to an imputation credit under section OP 27.
 
 ### Table references
 

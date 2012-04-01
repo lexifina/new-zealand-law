@@ -3,7 +3,7 @@
 ### Amount of credit
 
 - **(1)** A person described in section LJ 1(2)(a) has a tax credit for a tax year for an amount of foreign income tax paid on a segment of foreign-sourced income, determined as if the segment were the net income of the person for the tax year.
-  The amount of the New Zealand tax payable is calculated under section LJ 5.
+  The amount of the New Zealand tax payable is calculated under section LJ 5.
 
 ### Limitation on amount of credit
 

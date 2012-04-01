@@ -12,7 +12,7 @@
 
   - **(b)** the binding ruling is about a provision of the Income Tax Act 2007 relating to portfolio investment entities (the *old law*) that corresponds to and is replaced by the PIE rules; and
 
-  - **(c)** the PIE rules corresponding to the old law (the *new law*) come into force on 1 April 2010; and
+  - **(c)** the PIE rules corresponding to the old law (the *new law*) come into force on 1 April 2010; and
 
   - **(d)** the binding ruling—
 

@@ -36,11 +36,11 @@
 
   - **(b)** pay the instalment of provisional tax for the part-period as their final taxable period—
 
-  - **(i)** 28 days after the end of the part period, unless subparagraph (ii) or (iii) applies; or
+    - **(i)** 28 days after the end of the part period, unless subparagraph (ii) or (iii) applies; or
 
-  - **(ii)** by 15 January if the part-period falls in November; or
+    - **(ii)** by 15 January if the part-period falls in November; or
 
-  - **(iii)** by 7 May if the part period falls in March.
+    - **(iii)** by 7 May if the part period falls in March.
 
 ### Aligning taxable periods
 

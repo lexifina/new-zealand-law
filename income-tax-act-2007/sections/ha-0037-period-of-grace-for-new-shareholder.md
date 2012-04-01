@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a company has been a qualifying company but fails to meet the requirement of section HA 5 when—
+- **(1)** This section applies when a company has been a qualifying company but fails to meet the requirement of section HA 5 when—
 
   - **(a)** a person other than an existing shareholder acquires shares in the company; or
 
@@ -14,6 +14,6 @@
 
 ### Extension of time
 
-- **(3)** The Commissioner may extend the 63-day period in subsection (2) on the application of the company, the new shareholder, the existing shareholder, or a person who is entitled to make an election as shareholder under section HA 5.
+- **(3)** The Commissioner may extend the 63-day period in subsection (2) on the application of the company, the new shareholder, the existing shareholder, or a person who is entitled to make an election as shareholder under section HA 5.
 
 *Defined in this Act: Commissioner, company, qualifying company, share, shareholder*

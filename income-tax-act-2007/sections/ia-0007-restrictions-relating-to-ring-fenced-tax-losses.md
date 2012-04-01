@@ -24,12 +24,12 @@
 
   - **(a)** the amount under section DV 5(4)(a) that the fund must treat as a tax loss component under section IA 2(4)(a)(i); and
 
-  - **(b)** the amount under section DV 7(2) that the fund chooses to treat as a tax loss component under section IA 2(4)(a)(ii).
+  - **(b)** the amount under section DV 7(2) that the fund chooses to treat as a tax loss component under section IA 2(4)(a)(ii).
 
 ### Attributed CFC net losses
 
 - **(5)** The general rules do not apply to an attributed CFC net loss except a surplus under section IQ 2(3) (Ring-fencing cap on attributed CFC net losses).
-  The provisions that deal with this net loss, other than the surplus amount, are sections IQ 2, IQ 4, and IQ 6 to IQ 9 (which relate to foreign losses).
+  The provisions that deal with this net loss, other than the surplus amount, are sections IQ 2, IQ 4, and IQ 6 to IQ 9 (which relate to foreign losses).
 
 ### FIF net losses
 
@@ -39,7 +39,7 @@
 ### Mining net losses
 
 - **(7)** The general rules do not apply to a net loss of a mining company, a resident mining operator, or a non-resident mining operator to the extent to which the net loss relates to a mining permit area.
-  The provisions that deal with these net losses are sections IS 1 to IS 4 and IS 6 (which relate to mining companies’ tax losses).
+  The provisions that deal with these net losses are sections IS 1 to IS 4and IS 6 (which relate to mining companies’ tax losses).
 
 ### Petroleum net losses
 
@@ -54,14 +54,13 @@
 
 - **(10)** The general rules do not apply to a multi-rate PIE's net loss when the PIE does not calculate and pay tax using the provisional tax calculation option under section HM 44 (Provisional tax calculation option).
 
-*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, LAQC, loss-attributing qualifying company, loss balance, mining company, mining permit area, multi-rate PIE, net loss, new start grant, non-resident mining operator, pay, permit area, petroleum mining company, PIE, provisional tax, ring-fenced tax loss, resident mining operator, tax, tax loss component*
+*Defined in this Act: amount, associated person, attributed CFC net loss, FIF net loss, loss balance, mining company, mining permit area, multi-rate PIE, net loss, new start grant, non-resident mining operator, pay, permit area, petroleum mining company, PIE, provisional tax, ring-fenced tax loss, resident mining operator, tax, tax loss component*
 
 ## History
 
 - Section IA 7(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 59(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 59(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 81(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section IA 7(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 59(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section IA 7(3) heading: repealed, on 1 July 2010, pursuant to section 296(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(3): repealed, on 1 July 2010, by section 296(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IA 7(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 296(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

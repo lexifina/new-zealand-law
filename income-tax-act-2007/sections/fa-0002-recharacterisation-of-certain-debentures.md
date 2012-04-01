@@ -6,7 +6,7 @@
 
 ### No deduction
 
-- **(2)** A company issuing either a profit-related debenture or a substituting debenture is denied a deduction under section DB 10 (Interest or expenditure connected to profit-related or substituting debentures) for—
+- **(2)** A company issuing either a profit-related debenture or a substituting debenture is denied a deduction under section DB 10 (Interest or expenditure connected to profit-related or substituting debentures) for—
 
   - **(a)** interest payable under the debenture; or
 
@@ -66,7 +66,7 @@
 
 ### Terminating provisions
 
-- **(8)** For the treatment of debentures issued before 8pm New Zealand standard time on 23 October 1986, *see* section FZ 1.
+- **(8)** For the treatment of debentures issued before 8 pm New Zealand standard time on 23 October 1986, *see* section FZ 1.
 
 ### Relationship with agency rules
 

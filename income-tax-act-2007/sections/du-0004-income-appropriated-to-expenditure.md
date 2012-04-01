@@ -24,7 +24,7 @@
 
 ### Mining expenditure
 
-- **(4)** The part of the amount to which subsection (2)(a) and (b) apply must be taken into account in the **mining expenditure** item of the formula in section DU 7(5).
+- **(4)** The part of the amount to which subsection (2)(a) and (b) apply must be taken into account in the **mining expenditure** item of the formula in section DU 7(5).
 
 ### Link with subpart DA
 

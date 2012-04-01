@@ -2,7 +2,7 @@
 
 ### Definitions
 
-- **(1)** In this section, and in sections DC 12 to DC 14,—
+- **(1)** In this section, and in sections DC 12 to DC 14,—
 
   **employee**—
 
@@ -32,9 +32,9 @@
 
 ### Meaning of period of restriction
 
-- **(2)** In this section, and in sections DC 13 and DC 14,—
+- **(2)** In this section, and in sections DC 13 and DC 14,—
 
-  - **(a)** period of restriction is defined in subsections (3) and (4); and
+  - **(a)** *period of restriction* is defined in subsections (3) and (4); and
 
   - **(b)** for the purposes of this definition, if an employing company is part of a group of companies, and an employee is transferred to another company in the group, the employee is treated as continuing in their employment.
 

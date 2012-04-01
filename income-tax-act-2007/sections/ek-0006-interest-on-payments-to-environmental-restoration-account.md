@@ -6,7 +6,7 @@
 
   - **(a)** a payment under section EK 2 to an environmental restoration account:
 
-  - **(b)** an amount that is treated under section EK 15, EK 16, or EK 19 as being a payment to an environmental restoration account.
+  - **(b)** an amount that is treated under section EK 15, EK 16, or EK 19 as being a payment to an environmental restoration account.
 
 ### Period
 
@@ -18,7 +18,7 @@
 
   - **(a)** 31 March in each year:
 
-  - **(b)** the day on which the payment is included in a refund under section EK 12 or in a transfer under section EK 15, EK 16, or EK 19.
+  - **(b)** the day on which the payment is included in a refund under section EK 12 or in a transfer under section EK 15, EK 16, or EK 19.
 
 ### Rate
 

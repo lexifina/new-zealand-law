@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** A consolidated imputation group has an imputation credit for an amount of a tax credit that a group company has under section LH 2 (Tax credits relating to expenditure on research and development).
+- **(1)** A consolidated imputation group has an imputation credit for an amount of a tax credit that a group company has under section LH 2 (Tax credits relating to expenditure on research and development).
 
 ### Table reference
 

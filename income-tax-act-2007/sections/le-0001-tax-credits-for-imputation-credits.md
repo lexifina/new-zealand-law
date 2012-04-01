@@ -44,7 +44,6 @@
 - Section LE 1(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 324(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 324(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 324(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section LE 1(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 324(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 324(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4): repealed (with effect on 1 April 2008), on 6 October 2009, by section 324(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LE 1(4B) heading: inserted, on 1 April 2008, by section 441(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

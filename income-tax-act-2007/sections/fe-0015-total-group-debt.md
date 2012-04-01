@@ -30,7 +30,7 @@
 
 ### Section 90A Tax Administration Act 1994
 
-- **(3)** For a determination on whether a financial arrangement provides funds, *see*section 90A of the Tax Administration Act 1994.
+- **(3)** For a determination on whether a financial arrangement provides funds, *see* section 90A of the Tax Administration Act 1994.
 
 *Defined in this Act: amount, deduction, excess debt entity, financial arrangement, fixed-rate foreign equity, natural person, New Zealand, proportional-stapling company, resident in New Zealand, stapled, stapled debt security*
 
@@ -38,7 +38,6 @@
 
 - Section FE 15(1) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 215(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15(1): substituted (with effect on 30 June 2009), on 6 October 2009, by section 215(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 15(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 215(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15(2) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 215(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 215(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 15 list of defined terms *fixed-rate foreign equity*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 215(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,7 +2,7 @@
 
 ### General rules
 
-- **(1)** The general rules on memorandum accounts set out in sections OA 2 and OA 3 (which relate to the treatment of memorandum accounts) apply to the CTR account of a CTR company.
+- **(1)** The general rules on memorandum accounts set out in sections OA 2 and OA 3 (which relate to the treatment of memorandum accounts) apply to the CTR account of a CTR company.
 
 ### Credits and debits of consolidated groups
 

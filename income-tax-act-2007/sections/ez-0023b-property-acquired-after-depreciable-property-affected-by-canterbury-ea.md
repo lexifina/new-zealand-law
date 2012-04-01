@@ -10,7 +10,7 @@
 
     - **(ii)** if a building or grandparented structure, is rendered useless for the purpose of deriving income, and demolished or abandoned for later demolition, because of damage to the building or grandparented structure or to the neighbourhood of the building or grandparented structure; and
 
-  - **(b)** in the absence of this section, would have in or before the current year, from insurance or compensation for the items of affected property (the *affected class*) in 1 of the categories referred to in subsection (10)(b), total depreciation recovery income under section EE 48 (Effect of disposal or event) exceeding the total amount for the affected class of depreciation loss, treated as a positive amount, under section EE 48; and
+  - **(b)** in the absence of this section, would have in or before the current year, from insurance or compensation for the items of affected property (the *affected class*) in 1 of the categories referred to in subsection (10)(b), total depreciation recovery income under section EE 48 (Effect of disposal or event) exceeding the total amount for the affected class of depreciation loss, treated as a positive amount, under section EE 48; and
 
   - **(c)** plans in the current year to acquire depreciable property (the *replacement property*) meeting the requirements of subsection (7); and
 
@@ -48,9 +48,9 @@
 
   - **(b)** the amount calculated using the formula—
 
-|  |  | limited replacement cost × excess |  |  |
-| --- | --- | --- | --- | --- |
-|  |  | affected cost. |  |  |
+| limited replacement cost × excess |
+| --- |
+| affected cost. |
 
 ### Definition of items in formula
 

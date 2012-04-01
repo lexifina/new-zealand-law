@@ -6,7 +6,7 @@
 
 ### Credit
 
-- **(2)** The consolidated imputation group has an imputation credit for an amount equal to the amount of a debit in the group’s account under section OP 46.
+- **(2)** The consolidated imputation group has an imputation credit for an amount equal to the amount of a debit in the group’s account under section OP 46.
 
 ### Table references
 

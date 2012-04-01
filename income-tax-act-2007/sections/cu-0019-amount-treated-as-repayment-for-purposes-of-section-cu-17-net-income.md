@@ -26,7 +26,7 @@
 
 - **(4)** If any of section CU 3(3)(a), (4), or (5) applies to the disposal of the asset, the amount is the consideration determined under whichever one of the provisions applies.
 
-### Amount for which asset disposed of: election of section CU 3(7)
+### Amount for which asset disposed of: election of section CU 3(7)
 
 - **(5)** If section CU 3(7) applies to the disposal of the asset, the amount is the greater of the following up to the limit of the market value that the asset has on the date of disposal:
 

@@ -30,7 +30,7 @@
 
   - **(b)** provides financial assistance to the trust or for the benefit of the trust with an obligation to pay on demand, and the right to demand is not exercised or is deferred:
 
-  - **(c)** is treated as a settlor under section HC 28.
+  - **(c)** is treated as a settlor under section HC 28.
 
 ### Trusts for retirement benefits for employees
 
@@ -67,7 +67,7 @@
 - Section HC 27(3B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 44(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *amount*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *assessable income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HC 27 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HC 27 list of defined terms *Commissioner*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *income*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *share*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HC 27 list of defined terms *share purchase agreement*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

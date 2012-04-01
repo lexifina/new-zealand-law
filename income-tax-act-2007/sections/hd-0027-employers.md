@@ -8,6 +8,6 @@
 ### Employment by non-resident traders
 
 - **(2)** A non-resident trader who employs a person in New Zealand is treated as an agent in relation to the person’s employment income.
-  If the trader has an agent in New Zealand, the agent must meet the trader’s obligations under section HD 3.
+  If the trader has an agent in New Zealand, the agent must meet the trader’s obligations under section HD 3.
 
 *Defined in this Act: agent, amount, Commissioner, employer, employment income, income tax, income tax liability, New Zealand, non-resident, non-resident trader, pay*

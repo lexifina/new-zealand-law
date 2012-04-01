@@ -7,20 +7,18 @@
 
 ### Quarterly payment
 
-- **(2)** If the amalgamating company pays FBT quarterly, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $22,500 referred to in section RD 45(2)(b) by an amount calculated using the formula—
+- **(2)** If the amalgamating company pays FBT quarterly, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $22,500 referred to in section RD 45(2)(b) by an amount calculated using the formula—
 
-|  | $22,500 |  |
+|  | $22,500 × number of days in the quarter after amalgamation |  |
 | --- | --- | --- |
-|  | × number of days in the quarter after amalgamation |  |
 |  | days in the quarter. |  |
 
 ### Adjustment in quarter of amalgamation
 
 - **(3)** If the amalgamated company pays FBT quarterly, and the amalgamated company is a new company established on amalgamation, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $22,500 referred to in section RD 45(2)(b) by an amount calculated using the formula—
 
-|  | $22,500 |  |
+|  | $22,500 × number of days in the quarter before amalgamation |  |
 | --- | --- | --- |
-|  | × number of days in the quarter before amalgamation |  |
 |  | days in the quarter. |  |
 
 ### Annual payment
@@ -35,9 +33,8 @@
 
 - **(5)** If the amalgamated company pays FBT annually, and the amalgamated company is a new company established on amalgamation, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $22,500 referred to in section RD 45(2)(b) by an amount calculated using the formula—
 
-|  | $22,500 |  |
+|  | $22,500 × number of days in the year before amalgamation |  |
 | --- | --- | --- |
-|  | × number of days in the year before amalgamation |  |
 |  | 365. |  |
 
 *Defined in this Act: amount, amalgamated company, amalgamating company, amalgamation, company, employer, FBT, pay, quarter, unclassified benefit, year*

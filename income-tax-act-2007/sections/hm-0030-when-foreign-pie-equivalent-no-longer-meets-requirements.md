@@ -6,7 +6,7 @@
 
 ### Continued failure
 
-- **(2)** A foreign PIE equivalent loses its status if it no longer meets the requirements set out in section HM 3(b) to (e) at the end of 2 consecutive quarters.
+- **(2)** A foreign PIE equivalent loses its status if it no longer meets the requirements set out in section HM 3(b) to (e) at the end of 2 consecutive quarters.
   The loss of status takes effect from the first day of the third quarter.
 
 *Defined in this Act: foreign PIE equivalent, quarter, resident in New Zealand*

@@ -10,7 +10,7 @@
 
 ### Effect of election
 
-- **(2)** If a consolidated FDP group makes an election under subsection (1)(b), it must maintain the FDP account referred to in section OC 2 (FDP accounts) from the date of election.
+- **(2)** If a consolidated FDP group makes an election under subsection (1)(b), it must maintain the FDP account referred to in section OC 2 (FDP accounts) from the date of election.
 
 ### Notifying Commissioner
 

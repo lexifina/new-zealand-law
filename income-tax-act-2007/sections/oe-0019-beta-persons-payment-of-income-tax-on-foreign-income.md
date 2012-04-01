@@ -4,6 +4,10 @@
 
 - **(1)** A BETA person has a branch equivalent tax credit for an income year for an amount calculated using the formula—
 
+| tax liability × |  | (CFC or taxable income) |  | − foreign tax credits. |  |
+| --- | --- | --- | --- | --- | --- |
+|  | (taxable income) |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(2)** In the formula,—
@@ -28,4 +32,4 @@
 
 - **(4)** The credit date is the day the person files the return of income for the tax year corresponding to the income year.
 
-*Defined in this Act: amount, attributed CFC income, BETA person, branch equivalent tax account, branch equivalent tax credit, foreign tax, income tax, income tax liability income year, return of income, tax year, taxable income*
+*Defined in this Act: amount, attributed CFC income, BETA person, branch equivalent tax account, branch equivalent tax credit, foreign tax, income tax, income tax liability, income year, return of income, tax year, taxable income*

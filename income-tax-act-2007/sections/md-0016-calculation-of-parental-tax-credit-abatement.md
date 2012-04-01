@@ -14,17 +14,17 @@
 
 - **(2)** Despite section MD 2, the amount of the person's parental tax credit abatement for the parental entitlement period is calculated using the formula—
 
-| full-year abatement × | 56 | – amount used. |
-| --- | --- | --- |
-| 365 |  |  |
+| full-year abatement × |  | 56 |  | − amount used. |  |
+| --- | --- | --- | --- | --- | --- |
+|  | 365 |  |  |  |  |
 
 ### Definition of items in formula
 
 - **(3)** In the formula,—
 
-  - **(a)** **full-year abatement** has the same meaning as the item full-year abatement in section MD 13(3)(a):
+  - **(a)** **full-year abatement** has the same meaning as the item *full-year abatement* in section MD 13(3)(a):
 
-  - **(b)** **amount used** means an amount of family credit abatement under section MD 13 for an entitlement period that ends on the last day of the tax year to the extent to which the abatement would be applied under section MD 2(2)(c)(i) and (ii) in calculating a net contribution.
+  - **(b)** **amount used** means an amount of family credit abatement under section MD 13 for an entitlement period that ends on the last day of the tax year to the extent to which the abatement would be applied under section MD 2(2)(c)(i) and (ii) in calculating a net contribution.
 
 *Defined in this Act: amount, entitlement period, family credit abatement, parental entitlement period, parental tax credit, pay, tax year*
 

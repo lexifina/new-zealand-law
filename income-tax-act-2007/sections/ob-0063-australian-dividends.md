@@ -12,7 +12,7 @@
 
 ### Exclusion: groups of companies
 
-- **(2)** Subsection (1) does not apply in relation to a share issued before 21 July 2005 if, when the dividend is paid, the shareholder and the ICA company—
+- **(2)** Subsection (1) does not apply in relation to a share issued before 21 July 2005 if, when the dividend is paid, the shareholder and the ICA company—
 
   - **(a)** are not part of the same group of companies:
 
@@ -20,7 +20,7 @@
 
 ### Exclusion: reasons for acquisition of shares
 
-- **(3)** Subsection (1) does not apply in relation to a share issued before 21 July 2005 if—
+- **(3)** Subsection (1) does not apply in relation to a share issued before 21 July 2005 if—
 
   - **(a)** the shareholder and the ICA company are part of the same group of companies; and
 

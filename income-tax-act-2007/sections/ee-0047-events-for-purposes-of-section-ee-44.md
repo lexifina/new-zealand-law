@@ -1,4 +1,4 @@
-# Section EE 47: Events for purposes of section EE 44
+# Section EE 47: Events for purposes of section EE 44
 
 ### Events to which sections EE 48 to EE 52 apply
 
@@ -46,9 +46,9 @@
 
 - **(8)** The seventh event is the cessation of ownership of a fixture or improvement—
 
-  - **(a)** that a lessee is treated as having under section EE 4(2); or
+  - **(a)** that a lessee is treated as having under section EE 4(2); or
 
-  - **(b)** that a person is treated as having under section EE 5(3).
+  - **(b)** that a person is treated as having under section EE 5(3).
 
 ### Cessation of rights in intangible property
 
@@ -56,7 +56,7 @@
 
 ### Item leaving New Zealand permanently
 
-- **(10)** The ninth event is described in section EZ 21(2) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
+- **(10)** The ninth event is described in section EZ 21(2) (Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995).
 
 *Defined in this Act: amount, assessable income, business, deduction, depreciation loss, geothermal energy proving period, geothermal well, improvement, income year, lessee, New Zealand, own, pay, property*
 

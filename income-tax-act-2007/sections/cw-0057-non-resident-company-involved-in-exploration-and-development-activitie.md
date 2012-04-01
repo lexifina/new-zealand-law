@@ -12,7 +12,7 @@
 
 - **(2)** In this section,—
 
-  **exploration and development activities** means the following activities undertaken for the purposes of identifying and developing exploitable petroleum deposits or occurrences in an offshore permit area
+  **exploration and development activities** means the following activities undertaken for the purposes of identifying and developing exploitable petroleum deposits or occurrences in an offshore permit area:
 
   - **(a)** operating a ship to provide seismic survey readings:
 

@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person who is a lessor receives an amount for non-compliance with a covenant for repair that is assessable income under section CC 2 (Non-compliance with covenant for repair); and
+  - **(a)** a person who is a lessor receives an amount for non-compliance with a covenant for repair that is assessable income under section CC 2 (Non-compliance with covenant for repair); and
 
   - **(b)** in the income year in which the lessor receives the amount or in any of the following 4 income years,—
 

@@ -1,8 +1,8 @@
-# Section EZ 20: Adjusted tax value for software acquired before 1 April 1993
+# Section EZ 20: Adjusted tax value for software acquired before 1 April 1993
 
 ### What this section applies to
 
-- **(1)** This section applies to any of the following items for the acquisition of which a person was allowed a deduction before 1 April 1993:
+- **(1)** This section applies to any of the following items for the acquisition of which a person was allowed a deduction before 1 April 1993:
 
   - **(a)** the copyright in software:
 

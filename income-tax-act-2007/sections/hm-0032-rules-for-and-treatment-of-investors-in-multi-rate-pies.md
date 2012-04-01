@@ -8,7 +8,7 @@
 
 - **(2)** An amount of income attributed by a multi-rate PIE to an investor in the PIE is—
 
-  - **(a)** income of the investor under section CP 1 (Attributed income of investors in multi-rate PIEs):
+  - **(a)** income of the investor under section CP 1 (Attributed income of investors in multi-rate PIEs):
 
   - **(b)** for certain investors, excluded income of the investor under section CX 56 (Attributed income of certain investors in multi-rate PIEs).
 

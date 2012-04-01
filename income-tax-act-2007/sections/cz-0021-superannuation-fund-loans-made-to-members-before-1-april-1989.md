@@ -1,4 +1,4 @@
-# Section CZ 21: Superannuation fund loans made to members before 1 April 1989
+# Section CZ 21: Superannuation fund loans made to members before 1 April 1989
 
 ### When this section applies
 
@@ -12,7 +12,7 @@
 
 - **(2)** The prescribed rate of interest is treated as being—
 
-  - **(a)** the non-concessionary rate of interest for the tax year in which the loan agreement was signed or, if not in writing, agreed to by all parties, in the case of a loan made before 1 April 1985:
+  - **(a)** the non-concessionary rate of interest for the tax year in which the loan agreement was signed or, if not in writing, agreed to by all parties, in the case of a loan made before 1 April 1985:
 
   - **(b)** the prescribed rate of interest for the quarter in which the loan agreement was signed or, if not in writing, agreed to by all parties, in any other case.
 

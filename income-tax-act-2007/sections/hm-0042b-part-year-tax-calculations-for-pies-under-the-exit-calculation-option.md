@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a PIE for the 2010–11 tax year if section HM 42 applies to the PIE for that year and the PIE chooses to apply this section by filing a return under section 57B(5) or (7) of the Tax Administration Act 1994 in accordance with this section.
+- **(1)** This section applies to a PIE for the 2010–11 tax year if section HM 42 applies to the PIE for that year and the PIE chooses to apply this section by filing a return under section 57B(5) or (7) of the Tax Administration Act 1994 in accordance with this section.
 
 ### Part-year tax calculations: description
 
@@ -16,7 +16,7 @@
 
 ### Foreign tax credits: special rule
 
-- **(4)** Despite subsections (2) and (3), tax credits under subpart LJ (Tax credits for foreign income tax) may be used in accordance with section HM 51 in either part-year, if they are attributable to the first part-year.
+- **(4)** Despite subsections (2) and (3), tax credits under subpart LJ (Tax credits for foreign income tax) may be used in accordance with section HM 51 in either part-year, if they are attributable to the first part-year.
 
 *Defined in this Act: deduction, income, income tax liability, income year, notified investor rate, PIE, tax credit, tax year*
 

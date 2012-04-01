@@ -7,13 +7,13 @@
 
 ### Refund giving rise to debit
 
-- **(2)** A refund under subsection (1) must be a refund of a payment of FDP that gave rise to a debit under section OP 105.
+- **(2)** A refund under subsection (1) must be a refund of a payment of FDP that gave rise to a debit under section OP 105.
 
 ### Reduction
 
 - **(3)** The amount of the credit under subsection (1) is reduced to the extent to which—
 
-  - **(a)** the payment of FDP is made before a branch equivalent tax credit arises under section OP 104 in the group’s branch equivalent tax account; and
+  - **(a)** the payment of FDP is made before a branch equivalent tax credit arises under section OP 104 in the group’s branch equivalent tax account; and
 
   - **(b)** the amount of the refund is no more than the amount of the credit for the loss of shareholder continuity.
 

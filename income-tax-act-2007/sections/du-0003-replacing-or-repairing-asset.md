@@ -4,7 +4,7 @@
 
 - **(1)** Subsections (2) to (4) apply when—
 
-  - **(a)** a mining company complies with section CU 6(2) (Compensation and scrap payment: use to replace or repair asset); and
+  - **(a)** a mining company complies with section CU 6(2) (Compensation and scrap payment: use to replace or repair asset); and
 
   - **(b)** the company incurs expenditure in replacing or repairing the asset; and
 
@@ -20,7 +20,7 @@
 
 ### Mining expenditure
 
-- **(3)** The excess amount must be taken into account in the **mining expenditure** item of the formula in section DU 7(5).
+- **(3)** The excess amount must be taken into account in the **mining expenditure** item of the formula in section DU 7(5).
 
 ### No other deduction
 
@@ -30,7 +30,7 @@
 
 - **(5)** Subsections (7) and (8) apply when—
 
-  - **(a)** a mining company complies with section CU 6(2); and
+  - **(a)** a mining company complies with section CU 6(2); and
 
   - **(b)** the Commissioner considers a period to be a reasonable period within which to complete the replacement or repair; and
 
@@ -52,7 +52,7 @@
 
 ### Mining expenditure
 
-- **(8)** The expenditure incurred after the last day of the period must be taken into account in the **mining expenditure** item of the formula in section DU 7(5).
+- **(8)** The expenditure incurred after the last day of the period must be taken into account in the **mining expenditure** item of the formula in section DU 7(5).
 
 ### Link with subpart DA
 

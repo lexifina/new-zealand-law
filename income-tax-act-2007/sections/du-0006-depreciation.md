@@ -8,7 +8,7 @@
 
     - **(i)** mining exploration expenditure or mining development expenditure; or
 
-    - **(ii)** the exploration expenditure or development expenditure referred to in section DZ 12(2)(a) (Mineral mining: 1954–2005); and
+    - **(ii)** the exploration expenditure or development expenditure referred to in section DZ 12(2)(a) (Mineral mining: 1954–2005); and
 
   - **(b)** the company is allowed a deduction for the expenditure; and
 
@@ -18,7 +18,7 @@
 
 - **(2)** This section also applies when—
 
-  - **(a)** a mining company complies with section CU 6(2) (Compensation and scrap payment: use to replace or repair asset); and
+  - **(a)** a mining company complies with section CU 6(2) (Compensation and scrap payment: use to replace or repair asset); and
 
   - **(b)** the company incurs expenditure in replacing or repairing the asset; and
 
@@ -32,7 +32,7 @@
 
 ### Amount of depreciation loss
 
-- **(4)** The asset has the value described in section CU 10(2) (Mining asset used to derive income other than income from mining) for the purpose of calculating the amount of depreciation loss that the company has for its use of the asset wholly or mainly to derive income other than income from mining.
+- **(4)** The asset has the value described in section CU 10(2) (Mining asset used to derive income other than income from mining) for the purpose of calculating the amount of depreciation loss that the company has for its use of the asset wholly or mainly to derive income other than income from mining.
 
 ### Link with subpart DA
 

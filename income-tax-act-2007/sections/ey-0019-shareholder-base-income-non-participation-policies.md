@@ -10,7 +10,7 @@
 
   - **(c)** relates to the life risk component of life reinsurance claims:
 
-  - **(d)** is investment income that is not included as their policyholder base income under section EY 15:
+  - **(d)** is investment income that is not included as their policyholder base income under section EY 15:
 
   - **(e)** is not otherwise accounted for in this subpart, for the income year.
 
@@ -20,7 +20,7 @@
 
   - **(a)** the life insurer has actuarially determined that the life risk is 1% or less of the premium or life reinsurance claim; and
 
-  - **(b)** chooses to apply section EY 15(5) for the policy.
+  - **(b)** chooses to apply section EY 15(5) for the policy.
 
 ### No double-counting
 

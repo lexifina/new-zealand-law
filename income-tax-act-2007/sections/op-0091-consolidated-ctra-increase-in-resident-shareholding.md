@@ -16,7 +16,7 @@
 
 ### Supporting rules
 
-- **(3)** The following rules apply for the purposes of subsection (2)
+- **(3)** The following rules apply for the purposes of subsection (2):
 
   - **(a)** the percentage of shareholders resident in New Zealand at any time is found by taking the highest of the following percentages:
 
@@ -26,7 +26,7 @@
 
     - **(iii)** if not all shares held by the group’s shareholders are shares of the same class, the percentage of total dividends that would be derived by residents if the group were liquidated:
 
-  - **(b)** a credit retains its separate character and is not treated as part of a credit referred to in section OA 7 (Opening balances of memorandum accounts) in a later tax year; and
+  - **(b)** a credit retains its separate character and is not treated as part of a credit referred to in section OA 7 (Opening balances of memorandum accounts) in a later tax year; and
 
   - **(c)** the amount by which a credit is reduced by an earlier or later debit is found by—
 
@@ -34,7 +34,7 @@
 
     - **(ii)** counting a debit, whether some or all, only once in the reduction of a credit; and
 
-  - **(d)** the credit date for a credit arising under section OP 84 is the credit date when the credit arose in the CTR account of the group company; and
+  - **(d)** the credit date for a credit arising under section OP 84 is the credit date when the credit arose in the CTR account of the group company; and
 
   - **(e)** the debit still arises despite an arrangement affecting the company’s shares that has a purpose or effect of defeating the intent and application of the resident shareholding requirements.
 

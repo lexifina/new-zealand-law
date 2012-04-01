@@ -4,9 +4,7 @@
 
 - **(1)** For an income year, a life insurer has shareholder base income to the extent to which they have an amount for profit participation policies calculated using the formula—
 
-|  | asset base gross income × (retained earnings average + future shareholder transfers average) − net transfers. |  |
-| --- | --- | --- |
-|  |  |  |
+> asset base gross income × (retained earnings average + future shareholder transfers average) − net transfers.
 
 ### Definition of items in formula
 

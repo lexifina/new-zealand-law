@@ -16,6 +16,10 @@
 
 - **(2)** The amount of the total tax credits that the person has under this subpart is adjusted using the formula—
 
+| person's total credit × |  | days |  |
+| --- | --- | --- | --- |
+|  | 365. |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a multi-rate PIE pays an amount of tax under section HM 42 or HM 43.
+- **(1)** This section applies when a multi-rate PIE pays an amount of tax under section HM 42 or HM 43.
 
 ### Voluntary payment
 

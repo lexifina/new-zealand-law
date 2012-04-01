@@ -10,7 +10,7 @@
 
 ### Cost of land
 
-- **(3)** If the land is transferred to a person who disposes of it within 10 years of its acquisition by the deceased person, and the person derives income under any of sections CB 9 to CB 11 and CB 14, the cost of land to the person is—
+- **(3)** If the land is transferred to a person who disposes of it within 10 years of its acquisition by the deceased person, and the person derives income under any of sections CB 9 to CB 11 and CB 14, the cost of land to the person is—
 
   - **(a)** the cost of the land incurred by the deceased person; and
 

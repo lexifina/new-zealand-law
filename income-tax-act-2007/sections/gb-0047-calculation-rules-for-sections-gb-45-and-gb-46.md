@@ -1,4 +1,4 @@
-# Section GB 47: Calculation rules for sections GB 45 and GB 46
+# Section GB 47: Calculation rules for sections GB 45 and GB 46
 
 ### Consolidation of assessable income and deductions, and cost of property
 
@@ -14,4 +14,4 @@
 
   - **(c)** an LAQC and the shareholders in the LAQC.
 
-*Defined in this Act: arrangement, assessable income, deduction, generally accepted accounting practice, LAQC, shareholder*
+*Defined in this Act: arrangement, assessable income, deduction, generally accepted accounting practice, shareholder*

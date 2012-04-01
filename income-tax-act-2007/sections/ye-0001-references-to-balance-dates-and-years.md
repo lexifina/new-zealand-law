@@ -18,21 +18,21 @@
 
 ### Standard balance date or accounting years
 
-- **(4)** A reference to a person with a standard balance date, a standard accounting year, or a standard income year is a reference to a person who files a return of income under section 33 of the Tax Administration Act 1994 for a tax year on the basis of a corresponding income year also ending on 31 March.
+- **(4)** A reference to a person with a standard balance date, a standard accounting year, or a standard income year is a reference to a person who files a return of income under section 33 of the Tax Administration Act 1994 for a tax year on the basis of a corresponding income year also ending on 31 March.
 
 ### Non-standard balance date, accounting year, or income year
 
-- **(5)** A reference to a person with a non-standard balance date, non-standard accounting year, or non-standard income year is a reference to a person who has approval under section 38 of the Tax Administration Act 1994 to file a return of income for a tax year on the basis of a corresponding income year ending other than 31 March.
+- **(5)** A reference to a person with a non-standard balance date, non-standard accounting year, or non-standard income year is a reference to a person who has approval under section 38 of the Tax Administration Act 1994 to file a return of income for a tax year on the basis of a corresponding income year ending other than 31 March.
   Unless the context requires otherwise, the non-standard year is the accounting year that corresponds to the tax year for which the reference is made.
 
 ### Early balance date
 
-- **(6)** A reference to a person with an early balance date is a reference to a person who has approval under section 38 of the Tax Administration Act 1994 to file a return of income for a tax year on the basis of a corresponding income year that ends in a date between 1 October and the following 31 March, both days inclusive.
+- **(6)** A reference to a person with an early balance date is a reference to a person who has approval under section 38 of the Tax Administration Act 1994 to file a return of income for a tax year on the basis of a corresponding income year that ends in a date between 1 October and the following 31 March, both days inclusive.
   Unless the context requires otherwise, the year with the early balance date is the accounting year that corresponds with the tax year for which the reference is made.
 
 ### Late balance date
 
-- **(7)** A reference to a person with a late balance date is a reference to a person who has approval under section 38 of the Tax Administration Act 1994 to file a return of income for a tax year on the basis of a corresponding income year that ends in a date between 1 April and the following 30 September, both days inclusive.
+- **(7)** A reference to a person with a late balance date is a reference to a person who has approval under section 38 of the Tax Administration Act 1994 to file a return of income for a tax year on the basis of a corresponding income year that ends in a date between 1 April and the following 30 September, both days inclusive.
   Unless the context otherwise requires, the year with the late balance date is the accounting year that corresponds with the tax year in relation to which the reference is made.
 
 *Defined in this Act: accounting year, corresponding income year, early balance date, income year, late balance date, non-standard accounting year, non-standard balance date, non-standard income year, return of income, standard accounting year, standard balance date, standard income year*

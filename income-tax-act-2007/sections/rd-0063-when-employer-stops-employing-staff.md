@@ -11,7 +11,7 @@
 
 ### Single rate option
 
-- **(3)** As an alternative to the application of section RD 50(2) or RD 53(3), the employer may choose to pay FBT under the single rate option—
+- **(3)** As an alternative to the application of section RD 50(2) or RD 53(3), the employer may choose to pay FBT under the single rate option—
 
   - **(a)** making the calculation in relation to the period from the start of the tax year to the date on which the employer stops employing staff; and
 

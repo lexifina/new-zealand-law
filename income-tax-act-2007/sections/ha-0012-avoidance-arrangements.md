@@ -16,4 +16,4 @@
 
   - **(b)** may have more than 1 purpose, and it is sufficient that 1 purpose among those other purposes has the effect described.
 
-*Defined in this Act: arrangement, company, income year, LAQC, share*
+*Defined in this Act: arrangement, company, income year, share*

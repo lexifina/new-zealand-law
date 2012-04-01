@@ -14,7 +14,7 @@
 
 ### Paramount section
 
-- **(3)** A company that stops being an ICA company on the last day of a tax year is liable to pay further income tax under this section and not under section OB 65.
+- **(3)** A company that stops being an ICA company on the last day of a tax year is liable to pay further income tax under this section and not under section OB 65.
 
 *Defined in this Act: Commissioner, company, further income tax, ICA company, imputation credit account, pay, portfolio investment entity, tax year*
 

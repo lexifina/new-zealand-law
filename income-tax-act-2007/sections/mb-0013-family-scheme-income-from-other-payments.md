@@ -32,7 +32,7 @@
 
   - **(f)** an educational scholarship:
 
-  - **(g)** a student loan under the Student Loan Scheme Act 1992:
+  - **(g)** a student loan under the Student Loan Scheme Act 2011:
 
   - **(h)** a grant for the payment of expenses relating to medical treatment or a funeral:
 
@@ -69,5 +69,6 @@
 ## History
 
 - Section MB 13: added, on 1 April 2011, by section 112 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section MB 13(2)(g): amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)(q): amended (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).
 - Section MB 13(2)(r): added (with effect on 1 April 2011), on 24 May 2011, by section 7 of the Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24).

@@ -8,7 +8,7 @@
 
 - **(2)** Despite subsection (1), this section—
 
-  - **(a)** does not apply to property that is a financial arrangement, *see*sections FO 12 to FO 15:
+  - **(a)** does not apply to property that is a financial arrangement, *see* sections FO 12 to FO 15:
 
   - **(b)** is subject to the rules for—
 
@@ -38,7 +38,7 @@
 ### Revenue account property
 
 - **(6)** If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation.
-  But this subsection does not apply to land that is revenue account property merely because of the 10-year rule in sections CB 9 to CB 11 and CB 14 (which relate to the disposal of land), in which case section FO 17(3) may apply.
+  But this subsection does not apply to land that is revenue account property merely because of the 10-year rule in sections CB 9 to CB 11and CB 14 (which relate to the disposal of land), in which case section FO 17(3) may apply.
 
 ### Depreciation loss
 

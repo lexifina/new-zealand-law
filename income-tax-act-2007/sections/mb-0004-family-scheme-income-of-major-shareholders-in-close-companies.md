@@ -9,6 +9,10 @@
 
 - **(2)** The person’s family scheme income includes an amount calculated using the formula—
 
+|  | person's shares |  | × company's income. |
+| --- | --- | --- | --- |
+|  | company's shares |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

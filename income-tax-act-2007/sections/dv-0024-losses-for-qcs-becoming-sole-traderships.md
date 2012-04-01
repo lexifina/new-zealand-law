@@ -20,8 +20,7 @@
 
 - **(4)** For the purposes of subsection (3), the amount is calculated using the following formula:
 
-| loss balance extinguished − subsequent deductions. |
-| --- |
+> loss balance extinguished − subsequent deductions.
 
 ### Definition of items in formula
 

@@ -7,12 +7,12 @@
 
 ### Maintaining CTR account
 
-- **(2)** A CTR company must maintain the CTR account referred to in section OD 1(2) from the first day of the tax year referred to in subsection (1), whether or not the company is treated as a CTR company for the purposes of sections LQ 5, OD 20, or RG 7 (which relate to credits attached to dividends).
+- **(2)** A CTR company must maintain the CTR account referred to in section OD 1(2) from the first day of the tax year referred to in subsection (1), whether or not the company is treated as a CTR company for the purposes of sections LQ 5, OD 20, or RG 7 (which relate to credits attached to dividends).
   The company must continue to maintain the account until it chooses to stop being a CTR company under section OD 4.
 
 ### Treatment of company for certain provisions
 
-- **(3)** Despite subsection (1), the company is not treated as a CTR company for the purposes of applying sections LQ 5, OD 20, or RG 7 until the date on which the company notifies the Commissioner of its election.
+- **(3)** Despite subsection (1), the company is not treated as a CTR company for the purposes of applying sections LQ 5, OD 20, or RG 7 until the date on which the company notifies the Commissioner of its election.
 
 *Defined in this Act: Commissioner, company, CTR account, CTR company, FDPA company, income year, notify, return of income, tax year*
 

@@ -14,9 +14,9 @@
 
 - **(2)** The formula is—
 
-|  | percentage × (income – loss) | – (expenses – credits for fees). |
-| --- | --- | --- |
-|  | days in period |  |
+| percentage × (income − loss) |  | − |  | (expenses − credits for fees). |
+| --- | --- | --- | --- | --- |
+| days in period |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -24,9 +24,9 @@
 
   - **(a)** *percentage* is the percentage of the investor’s entitlement to a distribution by the PIE to the investor class:
 
-  - **(b)** *income* is the amount of taxable income determined under section HM 35(5) and (7) for the period:
+  - **(b)** *income* is the amount of taxable income determined under section HM 35(5) and (7) for the period:
 
-  - **(c)** *loss* is the amount of tax loss determined under section HM 35(5) and (7) for the period:
+  - **(c)** *loss* is the amount of tax loss determined under section HM 35(5) and (7) for the period:
 
   - **(d)** *days in period* is the number of days in the period:
 
@@ -40,7 +40,7 @@
 
 ### Treatment of attributed loss for PIEs paying provisional tax
 
-- **(4)** Despite subsection (3), an investor in a multi-rate PIE that chooses under section HM 44 to pay provisional tax has no attributed PIE loss.
+- **(4)** Despite subsection (3), an investor in a multi-rate PIE that chooses under section HM 44 to pay provisional tax has no attributed PIE loss.
 
 ### When derived or incurred
 

@@ -20,9 +20,9 @@
 
 - **(2)** If the total of amounts derived by the dependent child in the income year and referred to in subsection (1) is more than $500, the family scheme income of the person for the income year includes an amount calculated using the formula—
 
-|  |  | child's amounts − $500 |  |  |
-| --- | --- | --- | --- | --- |
-|  |  | principal caregivers. |  |  |
+|  | child's amounts − $500 |  |
+| --- | --- | --- |
+|  | principal caregivers. |  |
 
 ### Definitions of items in formula
 

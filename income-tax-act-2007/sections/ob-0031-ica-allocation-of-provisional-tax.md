@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** An ICA company has an imputation debit for an amount of provisional tax allocated by the company under section RC 32 (Wholly-owned groups of companies) to an underpaid company.
+- **(1)** An ICA company has an imputation debit for an amount of provisional tax allocated by the company under section RC 32 (Wholly-owned groups of companies) to an underpaid company.
 
 ### Table reference
 

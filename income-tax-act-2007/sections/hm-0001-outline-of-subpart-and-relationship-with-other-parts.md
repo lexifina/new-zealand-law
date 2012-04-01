@@ -10,9 +10,9 @@
 
   - **(c)** what a multi-rate PIE must do in relation to its investors and its investments, *see* sections HM 31 to HM 63:
 
-  - **(d)** the treatment of losses by PIEs, *see* sections HM 64 to HM 70:
+  - **(d)** the treatment of losses by PIEs, *see* sections HM 64 to HM 70:
 
-  - **(e)** how an entity makes an election to become a PIE, and the consequences of making the election, *see* sections HM 71 to HM 76.
+  - **(e)** how an entity makes an election to become a PIE, and the consequences of making the election, *see* sections HM 71 to HM 76.
 
 ### Relationship with Parts C and D
 

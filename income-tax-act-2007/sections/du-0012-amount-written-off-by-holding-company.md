@@ -32,7 +32,7 @@
 
 ### Reduction of amount
 
-- **(5)** The amount calculated under subsection (3) is reduced in the circumstances described in section DZ 12(4) (Mineral mining: 1954–2005).
+- **(5)** The amount calculated under subsection (3) is reduced in the circumstances described in section DZ 12(4) (Mineral mining: 1954–2005).
 
 ### Link with subpart DA
 

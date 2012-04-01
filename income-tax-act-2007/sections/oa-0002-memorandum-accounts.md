@@ -2,7 +2,7 @@
 
 ### Types of account in this Part
 
-- **(1)** The following accounts are dealt with in this Part
+- **(1)** The following accounts are dealt with in this Part:
 
   - **(a)** an imputation credit account, *see* subparts OB and OP:
 

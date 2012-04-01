@@ -4,7 +4,7 @@
 
 - **(1)** This section applies for the purposes of sections LA 3 and LA 4 (which relate to the treatment of a person's total tax credits) when—
 
-  - **(a)** a person has an entitlement to a tax credit under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit); and
+  - **(a)** a person has an entitlement to a tax credit under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit); and
 
   - **(b)** the person applies under section MF 1 to have the tax credit paid by instalment; and
 

@@ -1,12 +1,16 @@
-# Section EZ 1: Life insurers acquiring property before 1 April 1988
+# Section EZ 1: Life insurers acquiring property before 1 April 1988
 
 ### When this section applies
 
-- **(1)** This section applies when section DZ 2 (Life insurers acquiring property before 1 April 1988) applies.
+- **(1)** This section applies when section DZ 2 (Life insurers acquiring property before 1 April 1988) applies.
 
 ### Amount of deduction
 
 - **(2)** The amount of the deduction is calculated using the formula—
+
+| specific liability |  | × |  | property sum. |
+| --- | --- | --- | --- | --- |
+| total liability |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -36,11 +40,11 @@
 
 ### Property acquired after end of 1982–83 income year: not financial arrangement
 
-- **(8)** For property acquired after the end of the 1982–83 income year that is not a financial arrangement, the property sum is calculated by subtracting the cost price or acquisition value of the property from the market value of the property on 1 April 1988.
+- **(8)** For property acquired after the end of the 1982–83 income year that is not a financial arrangement, the property sum is calculated by subtracting the cost price or acquisition value of the property from the market value of the property on 1 April 1988.
 
 ### Property acquired after end of 1982–83 income year: financial arrangement
 
-- **(9)** For property acquired after the end of the 1982–83 income year that is a financial arrangement, the property sum is the base price adjustment for the arrangement, calculated as if the arrangement had matured on 1 April 1988 but using the formula in section EW 31 (Base price adjustment formula).
+- **(9)** For property acquired after the end of the 1982–83 income year that is a financial arrangement, the property sum is the base price adjustment for the arrangement, calculated as if the arrangement had matured on 1 April 1988 but using the formula in section EW 31 (Base price adjustment formula).
 
 ### Timing of deduction
 

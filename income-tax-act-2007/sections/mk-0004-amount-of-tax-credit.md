@@ -20,7 +20,7 @@
 
 - **(4)** The part-year maximum amount referred to in subsection (3) is calculated using the formula—
 
-|  | $521.43 × | days |  |
+| $521.43 × |  | days |  |
 | --- | --- | --- | --- |
 |  | 365. |  |  |
 

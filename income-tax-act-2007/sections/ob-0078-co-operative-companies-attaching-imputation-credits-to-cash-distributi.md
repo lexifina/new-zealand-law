@@ -20,17 +20,25 @@
 
 - **(3)** The total amount of imputation credit attached to the distribution is calculated using the formula—
 
+| total net dividend × |  | tax rate |  |
+| --- | --- | --- | --- |
+|  | 1 − tax rate. |  |  |
+
 ### Definition of items in formula
 
 - **(4)** In the formula in subsection (3),—
 
   - **(a)** **total net dividend** is the total amount of the distribution excluding the amount of imputation credit:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year.
 
 ### Shareholder’s credit
 
 - **(5)** The amount of a shareholder’s share of the imputation credit attached as described in subsection (3) is calculated using the formula—
+
+|  | shareholder's distribution |  | × total imputation credit attached. |
+| --- | --- | --- | --- |
+|  | total distribution |  |  |
 
 ### Definition of items in formula
 

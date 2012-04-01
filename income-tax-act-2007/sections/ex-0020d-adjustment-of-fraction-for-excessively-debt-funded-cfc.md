@@ -24,9 +24,9 @@
 
 - **(4)** The formula for the CFC's debt-asset ratio referred to in subsection (2)(a) is—
 
-|  | total CFC's debts – group funding |  |
-| --- | --- | --- |
-|  | total CFC's assets – group funding. |  |
+| total CFC's debts – group funding |
+| --- |
+| total CFC's assets – group funding. |
 
 ### Definition of items in formula
 
@@ -56,7 +56,7 @@
 
     - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies); and
 
-    - **(ii)** which produce for the CFC an amount included in the item *arrangement* under section EX 20B(4).
+    - **(ii)** which produce for the CFC an amount included in the item *arrangement* under section EX 20B(4).
 
 ### Total CFC's assets
 
@@ -74,9 +74,9 @@
 
 - **(10)** The formula for the CFC's fraction is—
 
-|  | attributable CFC assets |  |
-| --- | --- | --- |
-|  | total CFC assets. |  |
+| attributable CFC assets |
+| --- |
+| total CFC assets. |
 
 ### Definition of items in formula
 

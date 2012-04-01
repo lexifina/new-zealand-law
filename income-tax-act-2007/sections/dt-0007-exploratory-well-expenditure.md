@@ -8,7 +8,7 @@
 
   - **(b)** the miner then uses the exploratory well for the commercial production of petroleum; and
 
-  - **(c)** the exploratory well expenditure is then treated, under section CT 3 (Exploratory well used for commercial production), as income of the miner.
+  - **(c)** the exploratory well expenditure is then treated, under section CT 3 (Exploratory well used for commercial production), as income of the miner.
 
 ### Treatment of expenditure
 

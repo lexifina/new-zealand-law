@@ -4,7 +4,7 @@
 
 | *Country or territory* | *Types of income* |
 | --- | --- |
-|  |  |
+| ______ |  |
 
 ## History
 

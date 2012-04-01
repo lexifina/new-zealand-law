@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a creditor sells a debt on or after 20 May 1999 to a person associated with the debtor and at a discount.
+- **(1)** This section applies when a creditor sells a debt on or after 20 May 1999 to a person associated with the debtor and at a discount.
 
 ### At a discount
 
@@ -31,7 +31,7 @@
 
   - **(a)** income, under section CC 3(1) (Financial arrangements), of the person associated with the debtor; and
 
-  - **(b)** a deduction that the debtor is allowed under section DB 13(1) (Repayment of debt sold at discount to associate of debtor).
+  - **(b)** a deduction that the debtor is allowed under section DB 13(1) (Repayment of debt sold at discount to associate of debtor).
 
 *Defined in this Act: amount, associated person, deduction, income, pay*
 

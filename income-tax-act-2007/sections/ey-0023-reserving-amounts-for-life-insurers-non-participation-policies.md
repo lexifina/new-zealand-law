@@ -10,8 +10,8 @@
 
 ### Positive and negative amounts: shareholder base income or shareholder base allowable deduction
 
-- **(3)** If a reserving amount calculated under sections EY 24 to EY 27 is a positive amount, the life insurer has that amount as income included in their shareholder base income.
-  If a reserving amount calculated under sections EY 24 to EY 27 is a negative amount, the life insurer has that amount as a deduction included in their shareholder base allowable deductions.
+- **(3)** If a reserving amount calculated under sections EY 24 to EY 27 is a positive amount, the life insurer has that amount as income included in their shareholder base income.
+  If a reserving amount calculated under sections EY 24 to EY 27 is a negative amount, the life insurer has that amount as a deduction included in their shareholder base allowable deductions.
 
 ### Which reserve can be used when?
 

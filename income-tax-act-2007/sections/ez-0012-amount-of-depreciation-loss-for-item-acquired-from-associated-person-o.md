@@ -1,8 +1,8 @@
-# Section EZ 12: Amount of depreciation loss for item acquired from associated person on or before 23 September 1997
+# Section EZ 12: Amount of depreciation loss for item acquired from associated person on or before 23 September 1997
 
 ### When this section applies
 
-- **(1)** This section applies when, on or before 23 September 1997, a person (**person A**) acquires an item from an associated person entitled to a deduction for an amount of depreciation loss for it.
+- **(1)** This section applies when, on or before 23 September 1997, a person (**person A**) acquires an item from an associated person entitled to a deduction for an amount of depreciation loss for it.
 
 ### Exclusions
 
@@ -18,9 +18,9 @@
 
 - **(3)** Whether or not the associated person has been allowed a deduction for an amount of depreciation loss, person A does not have a greater amount of depreciation loss for the item than that which the associated person would have had if the associated person had kept the item.
 
-### Amount of depreciation loss dealt with under section EE 48
+### Amount of depreciation loss dealt with under section EE 48
 
-- **(4)** If the associated person has an amount of depreciation loss that has been dealt with under section EE 48 (Effect of disposal or event), person A has an amount of depreciation loss for the item based on the total of—
+- **(4)** If the associated person has an amount of depreciation loss that has been dealt with under section EE 48 (Effect of disposal or event), person A has an amount of depreciation loss for the item based on the total of—
 
   - **(a)** all amounts dealt with under section EE 48; and
 
@@ -28,7 +28,7 @@
 
 ### When subsection (6) applies and does not apply
 
-- **(5)** Subsection (6) applies when, on or before 23 September 1997, the holder of management rights created under the Radiocommunications Act 1989 grants a licence right under that Act to an associated person.
+- **(5)** Subsection (6) applies when, on or before 23 September 1997, the holder of management rights created under the Radiocommunications Act 1989 grants a licence right under that Act to an associated person.
   However, it does not apply when the Crown acting by and through the Secretary of Commerce is named as the manager under section 11(1) of the Radiocommunications Act 1989.
 
 ### Licence right price

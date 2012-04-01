@@ -6,7 +6,7 @@
 
 ### Meaning of expenditure
 
-- **(2)** In subsection (1), **expenditure** includes a provision that is treated as expenditure or loss in the nature of interest under sections HR 5 and HR 6 (which relate to airport operators).
+- **(2)** In subsection (1), **expenditure** includes a provision that is treated as expenditure or loss in the nature of interest under sections HR 5 and HR 6 (which relate to airport operators).
 
 ### Link with subpart DA
 

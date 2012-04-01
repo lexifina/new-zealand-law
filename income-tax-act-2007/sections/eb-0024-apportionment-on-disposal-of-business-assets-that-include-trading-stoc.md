@@ -25,7 +25,7 @@
 
     - **(ii)** timber subject to a forestry right, as defined in section 2 of the Forestry Rights Registration Act 1983, registered under the Land Transfer Act 1952; or
 
-    - **(iii)** timber subject to a profit a prendre granted before 1 January 1984.
+    - **(iii)** timber subject to a profit a prendre granted before 1 January 1984.
 
 ### Transfers under settlement of relationship property
 

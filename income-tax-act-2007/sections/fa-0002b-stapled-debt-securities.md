@@ -54,9 +54,9 @@
 
 - **(6)** This section does not apply if the debt security is stapled to the share using a shareholder agreement for a company that is not a widely-held company.
 
-### Exclusion: stapling before 25 February 2008
+### Exclusion: stapling before 25 February 2008
 
-- **(7)** This section does not apply if the debt security was stapled to the share before 25 February 2008.
+- **(7)** This section does not apply if the debt security was stapled to the share before 25 February 2008.
 
 *Defined in this Act: amount, associated person, company, debt security, deduction, dividend, financial arrangement, fixed-rate share, interest, non-contingent fee, share, shareholder agreement, stapled, widely-held company*
 

@@ -2,12 +2,12 @@
 
 ### Requirement for New Zealand group
 
-- **(1)** An excess debt entity must calculate the debt percentage of its New Zealand group under the rules set out in sections FE 14 to FE 16.
-  A natural person or an excess debt entity must calculate their debt percentage under the rules set out in sections FE 13 to FE 16 and FE 18.
+- **(1)** An excess debt entity must calculate the debt percentage of its New Zealand group under the rules set out in sections FE 14 to FE 16.
+  A natural person or an excess debt entity must calculate their debt percentage under the rules set out in sections FE 13 to FE 16 and FE 18.
 
 ### Requirement for worldwide group
 
-- **(2)** If the debt percentage of the New Zealand group is, as applicable, more than 60% as described in section FE 5(1)(a), or more than 75% as described in section FE 5(1)(b), then the entity must calculate the debt percentage of their worldwide group under the rules set out in sections FE 17 and FE 18.
+- **(2)** If the debt percentage of the New Zealand group is, as applicable, more than 60% as described in section FE 5(1)(a), or more than 75% as described in section FE 5(1)(b), then the entity must calculate the debt percentage of their worldwide group under the rules set out in sections FE 17 and FE 18.
 
 ### Debt percentage of group
 
@@ -21,7 +21,7 @@
 
 ### Membership of company’s New Zealand group
 
-- **(4)** For an excess debt entity that is a company, the New Zealand group is made up of all companies, traced tier by tier, that are identified as within the control threshold of the New Zealand parent, *see*section FE 27.
+- **(4)** For an excess debt entity that is a company, the New Zealand group is made up of all companies, traced tier by tier, that are identified as within the control threshold of the New Zealand parent, *see* section FE 27.
   Section FE 25 provides the process for determining who is a member of a group based on the identification of a New Zealand parent and the establishment of the control threshold.
 
 ### Membership of company’s worldwide group
@@ -38,7 +38,7 @@
 
 ### Trustees: membership of New Zealand and worldwide groups
 
-- **(7)** For a trustee, the memberships of the New Zealand group and the worldwide group are determined as described in section FE 3(1) and (2), as applicable.
+- **(7)** For a trustee, the memberships of the New Zealand group and the worldwide group are determined as described in section FE 3(1) and (2), as applicable.
 
 *Defined in this Act: accounting year, amount, company, excess debt entity, excess debt outbound company, income year, natural person, New Zealand, non-resident, total group assets, total group debt, trustee, ultimate parent*
 

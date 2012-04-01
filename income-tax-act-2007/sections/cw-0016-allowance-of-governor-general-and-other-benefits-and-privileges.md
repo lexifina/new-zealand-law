@@ -8,4 +8,4 @@ The following are exempt income:
 
 ## History
 
-- Section CW 16: substituted, on 23 November 2010, by section 23of the Governor-General Act 2010 (2010 No 122).
+- Section CW 16: substituted, on 23 November 2010, by section 23 of the Governor-General Act 2010 (2010 No 122).

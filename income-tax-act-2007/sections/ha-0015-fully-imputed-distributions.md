@@ -9,9 +9,13 @@
 
 - **(2)** The amount of a fully imputed distribution is calculated using the formula—
 
+| attached imputation credit + attached FDP credit |
+| --- |
+| tax rate. |
+
 ### Definition of items in formula
 
-- **(3)** In the formula in subsection (2), —
+- **(3)** In the formula in subsection (2),—
 
   - **(a)** **attached imputation credit** is the amount determined under subsection (4), and the amount is zero if no imputation credit is attached:
 
@@ -40,6 +44,10 @@
 ### Formula
 
 - **(6)** The formula referred to in subsections (4) and (5) is—
+
+| attached credits × amount of dividend |
+| --- |
+| amount paid before credits attached. |
 
 ### Definition of items in formula
 

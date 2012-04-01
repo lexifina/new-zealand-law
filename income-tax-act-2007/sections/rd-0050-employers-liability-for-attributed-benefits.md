@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an employer is required to attribute the value of a fringe benefit to an employee under sections RD 47 and RD 49.
+- **(1)** This section applies when an employer is required to attribute the value of a fringe benefit to an employee under sections RD 47 and RD 49.
 
 ### Tax liability
 
@@ -14,13 +14,13 @@
 
 - **(3)** In the formula,—
 
-  - **(a)** **tax on all-inclusive pay** is the amount determined at the rate set out in schedule 1, part C, table 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in section RD 51(2):
+  - **(a)** **tax on all-inclusive pay** is the amount determined at the rate set out in schedule 1, part C, table 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in section RD 51(2):
 
-  - **(b)** **tax on cash pay** is the amount calculated under section RD 51(3)(b) or (4)(b).
+  - **(b)** **tax on cash pay** is the amount calculated under section RD 51(3)(b) or (4)(b).
 
 ### Exception for shareholder-employees and persons with attributed income
 
-- **(4)** If the employer has an exception for an employee under section RD 52 in a tax year, and the employer pays FBT at the rate of 42.86% of the taxable value of the attributed fringe benefits under RD 52(3)(a), the employer must deduct the FBT payable in the tax year from the result of the formula in subsection (2).
+- **(4)** If the employer has an exception for an employee under section RD 52 in a tax year, and the employer pays FBT at the rate of 42.86% of the taxable value of the attributed fringe benefits under section RD 52(3)(a), the employer must deduct the FBT payable in the tax year from the result of the formula in subsection (2).
 
 ### Further option
 

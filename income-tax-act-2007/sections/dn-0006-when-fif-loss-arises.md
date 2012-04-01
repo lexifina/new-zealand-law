@@ -20,7 +20,7 @@
 
     - **(iii)** the exemption for Australian regulated superannuation savings in section EX 33 (Exemption for Australian regulated superannuation savings):
 
-    - **(iv)** the CFC regime exemption in section EX 34 (CFC rules exemption):
+    - **(iv)** the CFC regime exemption in section EX 34 (CFC rules exemption):
 
     - **(v)** the exemption for a 10% or greater interest in a grey list company in section EX 35 (Exemption for 10% or greater interest in grey list company):
 
@@ -28,31 +28,31 @@
 
     - **(vii)** the 10-year exemption for a grey list company owning a New Zealand venture capital company in section EX 37 (Grey list company owning New Zealand venture capital company: 10-year exemption):
 
-    - **(viii)** the exemption for an employee share purchase scheme of a grey list company in section EX 38 (Exemption for employee share purchase scheme of grey list company):
+    - **(viii)** the exemption for an employee share purchase scheme of a grey list company in section EX 38 (Exemption for employee share purchase scheme of grey list company):
 
     - **(ix)** the terminating exemption for a grey list company with numerous New Zealand shareholders in section EX 39 (Terminating exemption for grey list company with numerous New Zealand shareholders):
 
-    - **(x)** the terminating exemption for a grey list company investing in Australasian equities in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian listed equities):
+    - **(x)** the terminating exemption for a grey list company investing in Australasian equities in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian listed equities):
 
-    - **(xi)** the foreign exchange control exemption in section EX 40 (Foreign exchange control exemption):
+    - **(xi)** the foreign exchange control exemption in section EX 40 (Foreign exchange control exemption):
 
     - **(xii)** the exemption for a non-resident or transitional resident, in section EX 41 (Income interest of non-resident or transitional resident):
 
     - **(xiii)** the immigrant’s accrued superannuation entitlement exemption in section EX 42 (New resident’s accrued superannuation entitlement exemption):
 
-    - **(xiv)** the annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exemption); and
+    - **(xiv)** the annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exemption); and
 
-  - **(d)** if the person is a natural person and not acting as a trustee, the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000:
+  - **(d)** if the person is a natural person and not acting as a trustee, the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000:
 
   - **(e)** if the person is acting as trustee of a trust that meets the requirements of subsection (4), the total cost, calculated under section EX 68, of attributing interests in FIFs that the person holds at any time in the year is more than $50,000; and
 
   - **(f)** at any time in the year, the person is a New Zealand resident who is not a transitional resident and holds the attributing interest; and
 
-  - **(g)** under the relevant calculation method chosen by the person, a loss amount is calculated for the income year or relevant accounting period under sections EX 44 to EX 56 (which relate to the calculation of FIF income or loss), EX 60 or EX 61 (which relate to top-up FIF income).
+  - **(g)** under the relevant calculation method chosen by the person, a loss amount is calculated for the income year or relevant accounting period under sections EX 44 to EX 56 (which relate to the calculation of FIF income or loss), EX 60 or EX 61 (which relate to top-up FIF income).
 
-### Treatment of transaction under section EX 63, EX 65, or EX 67
+### Treatment of transaction under section EX 63, EX 65, or EX 67
 
-- **(1B)** If a person is treated under section EX 63(5), EX 65 or EX 67 (which relate to changes in method or application of FIF rules) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)(d) and (e).
+- **(1B)** If a person is treated under section EX 63(5), EX 65 or EX 67 (which relate to changes in method or application of FIF rules) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)(d) and (e).
 
 ### Look-through calculation methods
 

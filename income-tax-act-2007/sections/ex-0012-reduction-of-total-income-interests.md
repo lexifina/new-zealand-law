@@ -8,4 +8,8 @@
 
 - **(2)** Each person’s income interest for the period is reduced to the amount calculated using the formula—
 
+| income interest before reduction |  | × |  | 100 |
+| --- | --- | --- | --- | --- |
+|  |  | total income interests before reduction. |  |  |
+
 *Defined in this Act: accounting period, amount, CFC, income interest, shareholder*

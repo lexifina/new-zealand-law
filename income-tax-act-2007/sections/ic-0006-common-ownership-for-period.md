@@ -15,6 +15,6 @@
 
 ### Relationship with section IZ 7
 
-- **(4)** section IZ 7(1) and (2) (Grouping tax losses for tax years before 1981–82 and between 1981–82 and 1991–92) overrides subsections (1) and (2).
+- **(4)** Section IZ 7(1) and (2)(Grouping tax losses for tax years before 1981–82 and between 1981–82 and 1991–92) overrides subsections (1) and (2).
 
 *Defined in this Act: commonality period, company, income year, net income, tax loss, tax loss component*

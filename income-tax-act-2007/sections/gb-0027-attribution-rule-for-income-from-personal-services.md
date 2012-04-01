@@ -40,11 +40,11 @@
 
     - **(i)** is an attributable CFC amount for the CFC under section EX 20B(3)(h) (Attributable CFC amount):
 
-    - **(ii)** gives rise to attributed CFC income under section CQ 2(2B) (When attributed CFC income arises) or attributed CFC loss under section DN 2(2) (When attributed CFC loss arises).
+    - **(ii)** gives rise to attributed CFC income under section CQ 2(2B) (When attributed CFC income arises) or attributed CFC loss under section DN 2(2) (When attributed CFC loss arises).
 
 ### Treatment of certain dividends
 
-- **(4)** If a company that is required to attribute an amount to the working person under this section pays a dividend, sections HA 14 to HA 19 (which relate to qualifying companies) are treated as applying to the company and the dividend if the company—
+- **(4)** If a company that is required to attribute an amount to the working person under this section pays a dividend, sections HA 14 to HA 19 (which relate to qualifying companies) are treated as applying to the company and the dividend if the company—
 
   - **(a)** has no net income for the tax year in which it pays the dividend other than income attributed under this section, ignoring interest income that is incidental to the company's business; and
 

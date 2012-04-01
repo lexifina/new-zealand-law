@@ -8,6 +8,10 @@
 
 - **(2)** The formula is—
 
+| full-year abatement × |  | days |  |
+| --- | --- | --- | --- |
+|  | 365. |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—
@@ -22,7 +26,7 @@
 
 ### When 56-day period includes 31 March
 
-- **(4)** If a person who qualifies under section MC 2 (Who qualifies for entitlements under family scheme?) receives fortnightly instalments of the parental tax credit in a 56-day period that includes 31 March, the formula is applied so that—
+- **(4)** If a person who qualifies under section MC 2 (Who qualifies for entitlements under family scheme?) receives fortnightly instalments of the parental tax credit in a 56-day period that includes 31 March, the formula is applied so that—
 
   - **(a)** instalments of the parental tax credit received in the first tax year are abated against the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for that tax year; and
 

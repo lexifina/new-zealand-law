@@ -8,11 +8,11 @@
 
 - **(2)** The WFF tax credit is the amount of a person's entitlement and tax credit made up of—
 
-  - **(a)** the family tax credit calculated under section MD 3 (Calculation of family tax credit):
+  - **(a)** the family tax credit calculated under section MD 3 (Calculation of family tax credit):
 
-  - **(b)** the in-work tax credit, *see* sections MD 4 to MD 10 (which relate to the entitlement to and calculation of the in-work tax credit), or the child tax credit continued under section MZ 1 (Entitlement to child tax credit):
+  - **(b)** the in-work tax credit, *see* sections MD 4 to MD 10 (which relate to the entitlement to and calculation of the in-work tax credit), or the child tax credit continued under section MZ 1 (Entitlement to child tax credit):
 
-  - **(c)** the parental tax credit, *see* sections MD 11 and MD 12 (which relate to the entitlement to and calculation of the parental tax credit):
+  - **(c)** the parental tax credit, *see* sections MD 11 and MD 12 (which relate to the entitlement to and calculation of the parental tax credit):
 
   - **(d)** the minimum family tax credit, *see* section ME 1 (Minimum family tax credit).
 
@@ -40,7 +40,7 @@
 - Section MC 1(4) heading: repealed, on 1 April 2008, by section 458(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1(4): repealed, on 1 April 2008, by section 458(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 458(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 1 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 458(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 1 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 458(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1 list of defined terms *family plus*: repealed, on 1 April 2008, by section 458(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1 list of defined terms *family support*: repealed, on 1 April 2008, by section 458(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 1 list of defined terms *in-work payment,*: repealed, on 1 April 2008, by section 458(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

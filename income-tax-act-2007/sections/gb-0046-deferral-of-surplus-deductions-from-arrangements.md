@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** an arrangement of the type described in section GB 45 is made; and
+  - **(a)** an arrangement of the type described in section GB 45 is made; and
 
   - **(b)** a person (the **participant**) is a party to the arrangement or affected by it; and
 
@@ -19,6 +19,10 @@
 ### Income for participant
 
 - **(2)** The participant is treated as deriving in the income year an amount of assessable income calculated using the formula—
+
+| participant's excess deductions |  | × |  | total ineligible amount. |
+| --- | --- | --- | --- | --- |
+| total individual excess deductions |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -66,4 +70,4 @@
 
   - **(b)** income of a person excludes an amount of income arising under subsection (2).
 
-*Defined in this Act: arrangement, assessable income, associated person, deduction, income year, LAQC, limited-recourse amount, limited-recourse loan, tax loss*
+*Defined in this Act: arrangement, assessable income, associated person, deduction, income year, limited-recourse amount, limited-recourse loan, tax loss*

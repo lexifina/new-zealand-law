@@ -54,7 +54,7 @@
 
 - **(10)** In this section,—
 
-  **member** means a partner, joint venturer, a trustee, or a member of a body
+  **member** means a partner, joint venturer, a trustee, or a member of a body.
 
 *Defined in this Act: amount, member, partner, partnership, pay, RWT, RWT exemption certificate, RWT rules, taxable activity, trustee*
 

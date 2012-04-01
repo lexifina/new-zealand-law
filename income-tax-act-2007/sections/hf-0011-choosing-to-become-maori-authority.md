@@ -2,7 +2,7 @@
 
 ### Notice
 
-- **(1)** A person who is eligible under section HF 2 may choose to become a Maori authority by notifying the Commissioner.
+- **(1)** A person who is eligible under section HF 2 may choose to become a Maori authority by notifying the Commissioner.
 
 ### Acceptance notified
 

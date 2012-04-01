@@ -30,7 +30,7 @@
 
   - **(a)** **amount carried forward** is the amount of the credit carried forward under section LK 9(2) before applying section LK 10 and this section:
 
-  - **(b)** **part-year credits** is the amount of the credit carried forward that the company may use under section LA 2 or LA 4 (which relate to the company’s income tax liability) for the part of the tax year before the company becomes part of the consolidated group:
+  - **(b)** **part-year credits** is the amount of the credit carried forward that the company may use under section LA 2 or LA 4 (which relate to the company’s income tax liability) for the part of the tax year before the company becomes part of the consolidated group:
 
   - **(c)** **pre-consolidation credits** is the amount of the credits carried forward that the company must make available for another consolidated group of which it was part before becoming part of the consolidated group.
 

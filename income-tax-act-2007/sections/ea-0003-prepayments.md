@@ -14,7 +14,7 @@
 
 - **(2)** This section does not apply to expenditure incurred on—
 
-  - **(a)** revenue account property to which section EA 2 applies:
+  - **(a)** revenue account property to which section EA 2 applies:
 
   - **(b)** trading stock valued under subpart EB (Valuation of trading stock (including dealer’s livestock)):
 
@@ -22,11 +22,11 @@
 
   - **(d)** an excepted financial arrangement valued under subpart ED (Valuation of excepted financial arrangements):
 
-  - **(e)** a film or a film right to which sections EJ 4 to EJ 8 (which relate to films) apply:
+  - **(e)** a film or a film right to which sections EJ 4 to EJ 8 (which relate to films) apply:
 
-  - **(f)** a specified lease or a lease to which section EJ 10 (Personal property lease payments) applies:
+  - **(f)** a specified lease or a lease to which section EJ 10 (Personal property lease payments) applies:
 
-  - **(g)** property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which sections EJ 12 to EJ 20 (which relate to petroleum mining) apply:
+  - **(g)** property that arises as a result of petroleum development expenditure or petroleum exploration expenditure to which sections EJ 12 to EJ 20 (which relate to petroleum mining) apply:
 
   - **(h)** a financial arrangement valued under subpart EW (Financial arrangements rules).
 
@@ -34,9 +34,9 @@
 
 - **(3)** The unexpired portion of a person’s expenditure at the end of an income year—
 
-  - **(a)** is income of the person in the income year under section CH 2 (Adjustment for prepayments); and
+  - **(a)** is income of the person in the income year under section CH 2 (Adjustment for prepayments); and
 
-  - **(b)** is an amount for which the person is allowed a deduction in the following income year under section DB 50 (Adjustment for prepayments).
+  - **(b)** is an amount for which the person is allowed a deduction in the following income year under section DB 50 (Adjustment for prepayments).
 
 ### Unexpired portion: expenditure on goods
 
@@ -56,7 +56,7 @@
 
 ### Allowances reimbursing employees
 
-- **(7)** In the case of expenditure subject to sections CW 17, CW 17B, CW 17C, and CW 18 (which relate to expenditure, reimbursement, and allowances of employees), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
+- **(7)** In the case of expenditure subject to sections CW 17, CW 17B, CW 17C, and CW 18 (which relate to expenditure, reimbursement, and allowances of employees), this section applies on the basis that the relevant services were performed in the income year in which the employee’s expenditure is expected to occur.
 
 ### Commissioner’s discretionary relief
 

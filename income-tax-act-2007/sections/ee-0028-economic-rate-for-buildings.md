@@ -2,7 +2,7 @@
 
 ### What this section is about
 
-- **(1)** This section is about setting the economic depreciation rate that applies to a kind of item of depreciable property that is a building and for which an economic rate is not set under section EE 30 or EZ 23 (Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005).
+- **(1)** This section is about setting the economic depreciation rate that applies to a kind of item of depreciable property that is a building and for which an economic rate is not set under section EE 30 or EZ 23 (Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005).
 
 ### Rate set by Commissioner
 
@@ -30,13 +30,17 @@
 
 - **(4)** The formula is—
 
+| 1 |
+| --- |
+| estimated useful life. |
+
 ### Definition of item in formula
 
 - **(5)** In the formula, **estimated useful life** is the estimated useful life of the item expressed in years.
 
-### Contracts existing at 19 May 2005
+### Contracts existing at 19 May 2005
 
-- **(6)** Despite subsection (1), a person who before 19 May 2005 enters into a binding contract for the purchase or construction of a building must apply to the building the economic rate for the kind of the building determined under EZ 23.
+- **(6)** Despite subsection (1), a person who before 19 May 2005 enters into a binding contract for the purchase or construction of a building must apply to the building the economic rate for the kind of the building determined under section EZ 23.
 
 *Defined in this Act: building, Commissioner, depreciable property, diminishing value rate, economic rate, estimated useful life, excluded depreciable property, fixed life intangible property*
 

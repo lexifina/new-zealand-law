@@ -12,9 +12,9 @@
 
   - **(b)** the alternate rate option, *see* section RD 59; or
 
-  - **(c)** if eligible, the close company option, *see* section RD 60; or
+  - **(c)** if eligible, the close company option, *see* section RD 60; or
 
-  - **(d)** if eligible, the small business option, *see* section RD 61.
+  - **(d)** if eligible, the small business option, *see* section RD 61.
 
 ### Election
 

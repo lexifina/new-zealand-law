@@ -10,7 +10,7 @@
 
 ### Amount of deduction
 
-- **(2)** The deduction for the total of all donations and gifts made in an income year is limited to of the amount that would be the Maori authority’s net income in the corresponding tax year in the absence of this section.
+- **(2)** The deduction for the total of all donations and gifts made in an income year is limited to the amount that would be the Maori authority’s net income in the corresponding tax year in the absence of this section.
 
 ### Link with subpart DA
 

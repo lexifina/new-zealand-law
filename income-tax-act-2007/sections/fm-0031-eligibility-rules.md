@@ -8,7 +8,7 @@
 
   - **(b)** it is not a foreign company; and
 
-  - **(c)** it is not a company that derives only exempt income, except exempt income under sections CW 9 to CW 11 (which relate to income from equity); and
+  - **(c)** it is not a company that derives only exempt income, except exempt income under sections CW 9 to CW 11 (which relate to income from equity); and
 
   - **(d)** it is incorporated in New Zealand or carrying on a business in New Zealand through a fixed establishment; and
 
@@ -50,7 +50,7 @@
 
   - **(b)** have rights attaching to them extinguished or altered directly or indirectly by any means.
 
-*Defined in this Act: arrangement, business, company, consolidated group, consolidation rules, exempt income, fixed establishment, foreign company, grandparented consolidated company, income, income tax, LAQC, mining company, New Zealand, non-standard balance date, qualifying company, resident in New Zealand, share*
+*Defined in this Act: arrangement, business, company, consolidated group, consolidation rules, exempt income, fixed establishment, foreign company, grandparented consolidated company, income, income tax, mining company, New Zealand, non-standard balance date, qualifying company, resident in New Zealand, share*
 
 ## History
 

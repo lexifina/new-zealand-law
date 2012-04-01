@@ -10,7 +10,7 @@
 
 ### Disposal and acquisition upon entry
 
-- **(2)** Immediately before the application day, all of the property of a life insurer that supports actuarial reserves for the purposes of the policyholder income formula in section EY 43 (Policyholder income formula) is treated as disposed of, for market value  consideration,  to  a  third  person,  and  immediately re-acquired from that person for the same consideration.
+- **(2)** Immediately before the application day, all of the property of a life insurer that supports actuarial reserves for the purposes of the policyholder income formula in section EY 43 (Policyholder income formula) is treated as disposed of, for market value  consideration,  to  a  third  person,  and  immediately re-acquired from that person for the same consideration.
 
 ### Exclusion
 

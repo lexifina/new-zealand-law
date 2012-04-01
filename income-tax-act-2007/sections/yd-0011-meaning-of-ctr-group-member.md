@@ -34,7 +34,7 @@
 
 ### No application of look-through rules
 
-- **(6)** In the application of subsection (4)(b), the look-through rules in section YC 4(2) and (5) (Look-through rule for corporate shareholders) do not apply to treat the other member’s interests as held by others.
+- **(6)** In the application of subsection (4)(b), the look-through rules in section YC 4(2) and (5) (Look-through rule for corporate shareholders) do not apply to treat the other member’s interests as held by others.
 
 ### Associated CFC or non-complying trust treated as resident
 

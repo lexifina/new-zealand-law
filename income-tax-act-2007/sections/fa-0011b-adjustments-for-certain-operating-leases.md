@@ -4,11 +4,11 @@
 
 - **(1)** This section applies when a lease is an operating lease that—
 
-  - **(a)** is entered into on or after 20 May 1999 and before 20 June 2007; and
+  - **(a)** is entered into on or after 20 May 1999 and before 20 June 2007; and
 
-  - **(b)** is an arrangement, or part of an arrangement that, on 20 June 2007, meets the requirements of paragraph (c)(i) to (iii) of the definition of *finance lease*; and
+  - **(b)** is an arrangement, or part of an arrangement that, on 20 June 2007, meets the requirements of paragraph (c)(i) to (iii) of the definition of *finance lease*; and
 
-  - **(c)** has a term of the lease ending after the end of the income year in which 20 June 2007 falls (the **adjustment year**); and
+  - **(c)** has a term of the lease ending after the end of the income year in which 20 June 2007 falls (the **adjustment year**); and
 
   - **(d)** does not meet the requirements of section FA 11(1) before the end of the income year after the adjustment year.
 
@@ -38,7 +38,7 @@
 
 ### Depreciation loss
 
-- **(7)** For an income year beginning after 20 June 2007 in which the lease is an operating lease, the amount of depreciation loss allowed for the lease asset other than under section EE 48 (Effect of disposal or event) is five-sixths of the amount of depreciation loss that would be allowed for the lease asset in the absence of this subsection.
+- **(7)** For an income year beginning after 20 June 2007 in which the lease is an operating lease, the amount of depreciation loss allowed for the lease asset other than under section EE 48 (Effect of disposal or event) is five-sixths of the amount of depreciation loss that would be allowed for the lease asset in the absence of this subsection.
 
 *Defined in this Act: adjusted tax value, amount, arrangement, deduction, depreciation loss, finance lease, income, income year, lease, lessee, lessor, operating lease, return of income, tax year, term of the lease*
 

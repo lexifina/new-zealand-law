@@ -1,6 +1,6 @@
 # Section HM 20: Re-entering as PIE: 5-year rule
 
-If an entity loses PIE status through the application of sections HM 24 to HM 29, it cannot choose to become a PIE again until 5 years have passed from the date of loss of status to the date on which a new election takes effect.
+If an entity loses PIE status through the application of sections HM 24 to HM 29, it cannot choose to become a PIE again until 5 years have passed from the date of loss of status to the date on which a new election takes effect.
 
 *Defined in this Act: PIE*
 

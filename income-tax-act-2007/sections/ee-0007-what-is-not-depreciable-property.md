@@ -2,7 +2,7 @@
 
 The following property is not **depreciable property**:
 
-- **(a)** land, although buildings, fixtures, and the improvements listed in schedule 13 (Depreciable land improvements) are depreciable property if they are described by section EE 6(1):
+- **(a)** land, although buildings, fixtures, and the improvements listed in schedule 13 (Depreciable land improvements) are depreciable property if they are described by section EE 6(1):
 
 - **(b)** trading stock:
 

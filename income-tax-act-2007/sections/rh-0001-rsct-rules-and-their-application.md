@@ -18,7 +18,7 @@
 
   - **(g)** section MB 1(5B) (Adjustments for calculation of family scheme income); and
 
-  - **(h)** section MB 6 (Treatment of distributions from retirement savings schemes); and—
+  - **(h)** section MB 6 (Treatment of distributions from retirement savings schemes); and
 
   - **(i)** schedule 1, part D, clause 7; and
 
@@ -26,7 +26,7 @@
 
 ### Application
 
-- **(2)** (2) The RSCT rules apply to a retirement scheme contributor who makes a retirement scheme contribution.
+- **(2)** The RSCT rules apply to a retirement scheme contributor who makes a retirement scheme contribution.
 
 *Defined in this Act: retirement scheme contribution, retirement scheme contributor, RSCT rules*
 

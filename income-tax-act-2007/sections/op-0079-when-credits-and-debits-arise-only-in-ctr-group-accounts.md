@@ -6,7 +6,7 @@
 
 ### Particular credits
 
-- **(2)** The credit referred to in subsection (1) is a credit under section OD 7, described in table O5, row 4.
+- **(2)** The credit referred to in subsection (1) is a credit under section OD 7, described in table O5, row 4.
 
 ### Debits only in the group accounts
 
@@ -15,7 +15,7 @@
 ### Particular debits
 
 - **(4)** The debit referred to in subsection (3) is a debit under the following sections and described in the following rows of table O6:
-  CTR debits
+  CTR debits:
 
   - **(a)** section OD 10 (CTRA payment of dividend), row 2 (payment of dividend):
 

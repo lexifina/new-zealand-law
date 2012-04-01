@@ -13,7 +13,7 @@
 
     - **(i)**
 
-    - **(ii)** is acting in the capacity of trustee, not being a company that is a trustee, of a group investment fund to which paragraph (c) of the definition of **company** in YA 1 (Definitions) applies; or
+    - **(ii)** is acting in the capacity of trustee, not being a company that is a trustee, of a group investment fund to which paragraph (c) of the definition of **company** in section YA 1 (Definitions) applies; or
 
     - **(iii)** has a constitution that prohibits a distribution to a shareholder; or
 

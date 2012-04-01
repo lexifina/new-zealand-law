@@ -16,9 +16,9 @@
 
 - **(2)** For the tax year corresponding to the income year in which the company pays the dividend, the company has a tax credit equal to an amount calculated using the formula—
 
-| attached imputation credit × | 54 |
-| --- | --- |
-| 119. |  |
+| attached imputation credit × |  | 54 |  |
+| --- | --- | --- | --- |
+|  | 119. |  |  |
 
 ### Definition of item in formula
 
@@ -52,6 +52,7 @@
 - Section LP 2(2) formula: amended, on 1 April 2008, by section 450(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 2(5) heading: repealed, on 1 April 2011, pursuant to section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(5): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2(6) heading: repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(6): repealed, on 1 April 2011, by section 78(5) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2(7): added, on 1 April 2008, by section 450(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 2 list of defined terms *direct voting interest*: inserted (with effect on 1 April 2008), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

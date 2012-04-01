@@ -38,7 +38,7 @@
 
 - **(2)** The person is treated as having paid, on the date on which the liability is forgiven or remitted, the part of the amount owing that is the greater of zero and the amount calculated using the formula—
 
-> remitted amount - current loss - loss balance - other loss.
+> remitted amount − current loss − loss balance − other loss.
 
 ### Definition of items in formula
 

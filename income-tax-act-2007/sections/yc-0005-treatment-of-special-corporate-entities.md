@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections YC 2 to YC 6 to a company that is a special corporate entity.
+- **(1)** This section applies for the purposes of sections YC 2 to YC 6 to a company that is a special corporate entity.
 
 ### Company treated as issuing shares
 

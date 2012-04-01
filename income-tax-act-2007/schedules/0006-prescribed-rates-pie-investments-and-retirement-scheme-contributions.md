@@ -6,32 +6,35 @@
 
 The prescribed investor rate for a person who is an investor in a multi-rate PIE is set out in table 1.
 
-| *Table 1* |  |  |  |
-| --- | --- | --- | --- |
-| *Row* | *Conditions* | *Prescribed rate* |  |
-| 1 | For a natural person who is resident in New Zealand, other than a person described in row 4 or 6. | 0.280 |  |
-| 2 | For a non-resident person other than a person described in row 7B or 9. | 0.280 |  |
-| 3 | For a person who— |  |  |
-|  | (a) | is resident in New Zealand and who derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under section CW 41 or CW 42; and |  |
-|  | (b) | notifies this rate for the relevant tax year. | 0.280 |
-| 4 | For a natural person who is resident in New Zealand and is not a person described in row 6 and who, in either of the 2 income years before the relevant tax year, derives— |  |  |
-|  | (a) | $48,000 or less in taxable income; and |  |
-|  | (b) | $70,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.175 |
-| 5 | For a person who— |  |  |
-|  | (a) | is resident in New Zealand and derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under section CW 41 or CW 42; and |  |
-|  | (b) | notifies this rate for the relevant tax year. | 0.175 |
-| 6 | For a natural person who is resident in New Zealand and who, in either of the 2 income years before the relevant tax year, derives— |  |  |
-|  | (a) | $14,000 or less in taxable income; and |  |
-|  | (b) | $48,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.105 |
-| 7 | For a person who— |  |  |
-|  | (a) | is resident in New Zealand and derives income for the relevant tax year as a trustee of a testamentary trust to which section HC 37 applies other than a trust with income that is exempt income under section CW 41 or CW 42; and |  |
-|  | (b) | notifies this rate for the relevant tax year. | 0.105 |
-| 7B |  | For a non-resident person who is a notified foreign investor in a foreign investment variable-rate PIE, *see* *table 1B* for the applicable rate for the amount of income. | variable |
-| 8 | For a person who is a zero-rated investor. | 0.000 |  |
-| 9 |  | For a non-resident person who is a notified foreign investor in a foreign investment zero-rate PIE. | 0.000 |
-| 10 |  | For a transitional resident who is an investor in a foreign investment zero-rate PIE. | 0.000 |
-| *How to use this table* |  |  |  |
-| Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |
+| *Table 1* |
+| --- |
+
+| *Row* | *Conditions* | *Prescribed rate* |
+| --- | --- | --- |
+| 1 | For a natural person who is resident in New Zealand, other than a person described in row 4 or 6. | 0.280 |
+| 2 | For a non-resident person other than a person described in row 7B or 9. | 0.280 |
+| 3 | For a person who— |  |
+|  | ais resident in New Zealand and who derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under section CW 41 or CW 42; and |  |
+|  | bnotifies this rate for the relevant tax year. | 0.280 |
+| 4 | For a natural person who is resident in New Zealand and is not a person described in row 6 and who, in either of the 2 income years before the relevant tax year, derives— |  |
+|  | a$48,000 or less in taxable income; and |  |
+|  | b$70,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss | 0.175 |
+| 5 | For a person who— |  |
+|  | ais resident in New Zealand and derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under section CW 41 or CW 42; and |  |
+|  | bnotifies this rate for the relevant tax year. | 0.175 |
+| 6 | For a natural person who is resident in New Zealand and who, in either of the 2 income years before the relevant tax year, derives— |  |
+|  | a$14,000 or less in taxable income; and |  |
+|  | b$48,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.105 |
+| 7 | For a person who— |  |
+|  | ais resident in New Zealand and derives income for the relevant tax year as a trustee of a testamentary trust to which section HC 37 applies other than a trust with income that is exempt income under section CW 41 or CW 42; and |  |
+|  | bnotifies this rate for the relevant tax year. | 0.105 |
+| 7B | For a non-resident person who is a notified foreign investor in a foreign investment variable-rate PIE, *see* *table 1B* for the applicable rate for the amount of income. | variable |
+| 8 | For a person who is a zero-rated investor. | 0.000 |
+| 9 | For a non-resident person who is a notified foreign investor in a foreign investment zero-rate PIE. | 0.000 |
+| 10 | For a transitional resident who is an investor in a foreign investment zero-rate PIE. | 0.000 |
+
+| *How to use this table*Find the applicable condition, in the second column, in order to find the relevant rate to apply, in the third column. |
+| --- |
 
 > Schedule 6 table 1: substituted (with effect on 1 April 2010), on 7 September 2010, by section 122 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -59,9 +62,11 @@ The prescribed investor rate for a person who is an investor in a multi-rate PIE
 
 A foreign investment variable-rate PIE must apply the prescribed investor rates set out in table 1B in relation to income attributed to notified foreign investors in the PIE.
 
-| *Table 1B* |  |  |
+| *Table 1B* |
+| --- |
+
+| *Row* | *Amounts* | *Prescribed rate* |
 | --- | --- | --- |
-| Row | Amounts | Prescribed rate |
 | 1 | To the extent to which it is not fully imputed, a dividend derived from a company resident in New Zealand attributed to an investor who does not reside in a country with which New Zealand has a double tax agreement. | 0.3000 |
 | 2 | An amount other than an amount referred to in rows 1, and 3 to 5, that has a source in New Zealand. | 0.2800 |
 | 3 | To the extent to which it is not fully imputed, a dividend derived from a company resident in New Zealand attributed to an investor who resides in a country with which New Zealand has a double tax agreement. | 0.1500 |
@@ -76,19 +81,21 @@ A foreign investment variable-rate PIE must apply the prescribed investor rates 
 
 The retirement scheme prescribed rate for a person in relation to a retirement scheme contribution made for them is set out in table 2.
 
-| *Table 2* |  |  |  |  |
-| --- | --- | --- | --- | --- |
-| *Row* | *Conditions* | *Prescribed rate* |  |  |
-| 1 | For a person other than a person described in any of rows 2 to 7. | 0.330 |  |  |
-| 2 | For a person who, in either of the 2 income years before the income year in which the contribution is made, derives more than $48,000 but not more than $70,000 in taxable income. | 0.300 |  |  |
-| 3 | For a person who is not a person described in row 2 and who, in either of the 2 income years before the income year in which the contribution is made, derives more than $14,000 but not more than $48,000 in taxable income. | 0.175 |  |  |
-| 4 | For a person who is not a person described in row 2 or 3 and who, in either of the 2 income years before the income year in which the contribution is made, derives taxable income of $14,000 or less. | 0.105 |  |  |
-| 5 | For a non-resident person to whom a distribution of no more than $200 is made by a retirement scheme contributor that is a Maori authority. | 0.105 |  |  |
-| 6 | For a non-resident person who supplies a retirement scheme contributor that is a Maori authority with a notice under section 28C of the Tax Administration Act 1994. | 0.105 |  |  |
-| 7 | For a non-resident person in relation to a contribution that consists of non-resident passive income. | 0.000 |  |  |
-| *How to use this table* |  |  |  |  |
-| Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |  |
-|  |  |  |  |  |
+| *Table 2* |
+| --- |
+
+| *Row* | *Conditions* | *Prescribed rate* |
+| --- | --- | --- |
+| 1 | For a person other than a person described in any of rows 2 to 7. | 0.330 |
+| 2 | For a person who, in either of the 2 income years before the income year in which the contribution is made, derives more than $48,000 but not more than $70,000 in taxable income. | 0.300 |
+| 3 | For a person who is not a person described in row 2 and who, in either of the 2 income years before the income year in which the contribution is made, derives more than $14,000 but not more than $48,000 in taxable income. | 0.175 |
+| 4 | For a person who is not a person described in row 2 or 3 and who, in either of the 2 income years before the income year in which the contribution is made, derives taxable income of $14,000 or less. | 0.105 |
+| 5 | For a non-resident person to whom a distribution of no more than $200 is made by a retirement scheme contributor that is a Maori authority. | 0.105 |
+| 6 | For a non-resident person who supplies a retirement scheme contributor that is a Maori authority with a notice under section 28C of the Tax Administration Act 1994. | 0.105 |
+| 7 | For a non-resident person in relation to a contribution that consists of non-resident passive income. | 0.000 |
+
+| *How to use this table*Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |
+| --- |
 
 > Schedule 6 table 2 row 1: amended, on 1 October 2010, by section 40(a) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 

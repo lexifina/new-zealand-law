@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** A consolidated imputation group has an imputation credit for an amount equal to the amount transferred under section FM 30(3) and (4) (Application of certain provisions to consolidated groups) from the FDP account of a consolidated group.
+- **(1)** A consolidated imputation group has an imputation credit for an amount equal to the amount transferred under section FM 30(3) and (4) (Application of certain provisions to consolidated groups) from the FDP account of a consolidated group.
 
 ### Table reference
 

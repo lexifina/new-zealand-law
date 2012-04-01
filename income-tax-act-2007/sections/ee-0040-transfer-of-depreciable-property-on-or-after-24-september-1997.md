@@ -1,13 +1,13 @@
-# Section EE 40: Transfer of depreciable property on or after 24 September 1997
+# Section EE 40: Transfer of depreciable property on or after 24 September 1997
 
 ### When this section applies
 
-- **(1)** This section applies when, on or after 24 September 1997, a person (**person A**) acquires, directly or indirectly, an item of property from an associated person to whom any of subsections (2) to (6) applies.
+- **(1)** This section applies when, on or after 24 September 1997, a person (**person A**) acquires, directly or indirectly, an item of property from an associated person to whom any of subsections (2) to (6) applies.
   The income year referred to is the income year of the associated person.
 
 ### Deduction for depreciation loss allowed in year of acquisition
 
-- **(2)** The associated person is allowed a deduction for an amount of depreciation loss for the item for the income year in which person A acquires it, or would have been allowed the deduction if section EE 11(1) had not applied.
+- **(2)** The associated person is allowed a deduction for an amount of depreciation loss for the item for the income year in which person A acquires it, or would have been allowed the deduction if section EE 11(1) had not applied.
 
 ### Deduction for depreciation loss allowed in year before acquisition
 
@@ -15,7 +15,7 @@
 
 ### When section DZ 9 applies
 
-- **(4)** The associated person has been allowed a deduction for the item under section DZ 9 (Premium paid on land leased before 1 April 1993)—
+- **(4)** The associated person has been allowed a deduction for the item under section DZ 9 (Premium paid on land leased before 1 April 1993)—
 
   - **(a)** for the income year in which person A acquired it; or
 
@@ -27,13 +27,13 @@
 
 - **(5)** The associated person would have been allowed a deduction for an amount of depreciation loss for the item—
 
-  - **(a)** for the income year in which person A acquired it, if they had incurred a cost for the item for which they were denied any other deduction and if section EE 11(1) had not applied; or
+  - **(a)** for the income year in which person A acquired it, if they had incurred a cost for the item for which they were denied any other deduction and if section EE 11(1) had not applied; or
 
   - **(b)** for the income year before that in which person A acquired it, if they had incurred a cost for the item for which they were denied any other deduction.
 
 ### When section EE 8 applies
 
-- **(6)** The associated person would have been a person to whom any of subsections (2) to (5) applied, if they had not made an election under section EE 8.
+- **(6)** The associated person would have been a person to whom any of subsections (2) to (5) applied, if they had not made an election under section EE 8.
 
 ### Cost of item to person A
 
@@ -57,9 +57,9 @@
 
   - **(a)** the item is not depreciable intangible property, and the Commissioner decides that it is appropriate to use the cost of the item to person A for the purposes of determining the amount of depreciation loss that person A has for the item:
 
-  - **(b)** the cost to person A is income of the associated person, other than under section EE 48(1):
+  - **(b)** the cost to person A is income of the associated person, other than under section EE 48(1):
 
-  - **(c)** person A acquires the item on a settlement of relationship property to which section FB 21 (Depreciable property) applies.
+  - **(c)** person A acquires the item on a settlement of relationship property to which section FB 21 (Depreciable property) applies.
 
 ### Rate
 
@@ -71,7 +71,7 @@
 
 ### Fixed life intangible property
 
-- **(10)** Subsection (6) does not apply to an item of fixed life intangible property whose rate is set in section EE 33.
+- **(10)** Subsection (6) does not apply to an item of fixed life intangible property whose rate is set in section EE 33.
 
 ### Relationship with section EE 41 and subpart FC
 

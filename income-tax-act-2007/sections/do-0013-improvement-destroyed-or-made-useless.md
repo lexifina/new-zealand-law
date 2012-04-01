@@ -6,13 +6,13 @@
 
   - **(a)** the person carries on an aquacultural business in New Zealand—
 
-    - **(i)** that meets the requirements of section DO 12(1)(b); and
+    - **(i)** that meets the requirements of section DO 12(1)(b); and
 
     - **(ii)** for the purposes of which an improvement described in schedule 20 (Expenditure on farming, horticultural, aquacultural, and forestry improvements) has been made; and
 
   - **(b)** the improvement is destroyed or irreparably damaged and made useless for the purpose of deriving income; and
 
-  - **(c)** the person would be entitled for the income year to a deduction under section DO 12 for expenditure on the improvement if the improvement had not been destroyed or irreparably damaged and made useless; and
+  - **(c)** the person would be entitled for the income year to a deduction under section DO 12 for expenditure on the improvement if the improvement had not been destroyed or irreparably damaged and made useless; and
 
   - **(d)** the damage occurs in an income year that corresponds to the 2005–06 tax year or a later tax year; and
 

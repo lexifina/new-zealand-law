@@ -18,7 +18,7 @@
 
 ### Spreading method adjustment
 
-- **(2)** Despite sections EW 26 and EW 27 (which relate to changes of spreading method), the person must not calculate a spreading method adjustment under section EW 27 for the change of spreading method, for the financial arrangement, from *Determination G22* to *Determination G22A*.
+- **(2)** Despite sections EW 26 and EW 27 (which relate to changes of spreading method), the person must not calculate a spreading method adjustment under section EW 27 for the change of spreading method, for the financial arrangement, from *Determination G22* to *Determination G22A*.
 
 ### Part years under Determinations instead of spreading method adjustment
 

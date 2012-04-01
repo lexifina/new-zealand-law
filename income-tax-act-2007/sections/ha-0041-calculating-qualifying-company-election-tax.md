@@ -4,6 +4,10 @@
 
 - **(1)** The amount of qualifying company election tax that a company must pay under section HA 40 is calculated using the formula—
 
+| ( | dividends |  | + |  | balances |  | − |  | assessable income |  | − |  | balances |  | ) |  | × |  | tax rate. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| tax rate |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(2)** The items in the formula are defined in subsections (3) to (6).
@@ -48,7 +52,7 @@
 
   - **(a)** income tax payable is income tax that would, when paid, give rise to a credit in the company’s imputation credit account under sections OB 4 to OB 29 (which relate to imputation credits):
 
-  - **(b)** a refund of income tax due is the amount that would, when paid, give rise to a debit to the company’s imputation credit account under section OB 30 to OB 59 (which relate to imputation debits):
+  - **(b)** a refund of income tax due is the amount that would, when paid, give rise to a debit to the company’s imputation credit account under section OB 30 to OB 59 (which relate to imputation debits):
 
   - **(c)** if the company pays income tax with a purpose or intention of reducing the amount of election tax, the amount of credit in the imputation credit account is reduced by the amount of the credit arising from the company's action, unless that purpose is merely incidental.
 

@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A CTR company has a CTR debit for the amount of an adjustment under section FF 7(8) (Surplus to foreign dividends).
+- **(1)** A CTR company has a CTR debit for the amount of an adjustment under section FF 7(8) (Surplus to foreign dividends).
 
 ### Table reference
 

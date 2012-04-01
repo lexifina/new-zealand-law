@@ -4,6 +4,10 @@
 
 - **(1)** For the purposes of the comparison of amounts required by section EE 14(2), the amount dealt with in this section is calculated using the formula—
 
+| annual rate |  | × |  | value or cost |  | × |  | days |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 365. |  |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(2)** The items in the formula are defined in subsections (3) to (5).
@@ -19,7 +23,7 @@
 
   - **(a)** when the person uses the diminishing value method, the item’s adjusted tax value at the end of the income year before the deduction of an amount of depreciation loss for the item for the income year:
 
-  - **(b)** when the person uses the straight-line method, the item’s cost to the person; a variation to **cost** is in section EE 18.
+  - **(b)** when the person uses the straight-line method, the item’s cost to the person; a variation to **cost** is in section EE 18.
 
 ### Days
 

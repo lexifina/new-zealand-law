@@ -4,9 +4,9 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person incurs expenditure on acquiring, on or after 1 April 1975, plant or machinery; and
+  - **(a)** a person incurs expenditure on acquiring, on or after 1 April 1975, plant or machinery; and
 
-  - **(b)** the person first uses the plant or machinery on or after 1 April 1975; and
+  - **(b)** the person first uses the plant or machinery on or after 1 April 1975; and
 
   - **(c)** the person uses the plant or machinery mainly in developing land in New Zealand for use in a forestry business to be carried on by them on the land.
 
@@ -14,9 +14,9 @@
 
 - **(2)** This section also applies when—
 
-  - **(a)** a person carrying on a forestry business on land in New Zealand incurs expenditure on acquiring, on or after 1 April 1975, plant or machinery; and
+  - **(a)** a person carrying on a forestry business on land in New Zealand incurs expenditure on acquiring, on or after 1 April 1975, plant or machinery; and
 
-  - **(b)** the person first uses the plant or machinery on or after 1 April 1975; and
+  - **(b)** the person first uses the plant or machinery on or after 1 April 1975; and
 
   - **(c)** the person uses the plant or machinery mainly in planting or maintaining trees on the land.
 

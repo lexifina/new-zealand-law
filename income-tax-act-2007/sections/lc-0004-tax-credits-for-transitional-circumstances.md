@@ -16,6 +16,10 @@
 
 - **(2)** The person has a tax credit equal to an amount calculated using the formula—
 
+| person's net income × |  | weekly periods |  |
+| --- | --- | --- | --- |
+|  | 52. |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula in subsection (2),—
@@ -38,7 +42,7 @@
 
 - **(5)** In the formula in subsection (4), **person’s net income** means the person’s net income for the tax year in complete dollars.
 
-*Defined in this Act: amount, civil union partner, de facto partner, engaged in fulltime work, net income, resident in New Zealand, spouse, tax credit, tax year*
+*Defined in this Act: amount, civil union partner, de facto partner, engaged in full-time work, net income, resident in New Zealand, spouse, tax credit, tax year*
 
 ## History
 

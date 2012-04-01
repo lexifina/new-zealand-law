@@ -2,7 +2,7 @@
 
 ### Deduction
 
-- **(1)** A person is allowed a deduction for an amount that is a deduction under section EZ 37(6) (Cash basis holder) or EZ 38(3) or (4) (Income and expenditure where financial arrangement redeemed or disposed of).
+- **(1)** A person is allowed a deduction for an amount that is a deduction under section EZ 37(6) (Cash basis holder) or EZ 38(3) or (4) (Income and expenditure where financial arrangement redeemed or disposed of).
 
 ### Link with subpart DA
 

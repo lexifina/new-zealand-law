@@ -3,7 +3,7 @@
 ### When this section applies
 
 - **(1)** This section applies when a CTR company pays a dividend to a non-resident, and a CTR credit is attached to the dividend.
-  The rules for determining residence in sections YD 9 to YD 11 (which relate to CTR companies) apply for the purposes of this section.
+  The rules for determining residence in sections YD 9 to YD 11 (which relate to CTR companies) apply for the purposes of this section.
 
 ### Payment of additional dividend required
 

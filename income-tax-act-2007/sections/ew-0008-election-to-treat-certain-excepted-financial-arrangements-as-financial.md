@@ -2,7 +2,7 @@
 
 ### Election
 
-- **(1)** A person may choose to treat as financial arrangements all the excepted financial arrangements to which the person is a party that are described in any of section EW 5(21) to (25).
+- **(1)** A person may choose to treat as financial arrangements all the excepted financial arrangements to which the person is a party that are described in any of section EW 5(21) to (25).
 
 ### Election for class of short-term agreements
 

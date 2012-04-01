@@ -2,15 +2,13 @@
 
 ### Meaning
 
-- **(1)**
-
-  **Film reimbursement scheme** means an arrangement to which subsections (2) to (4) apply.
+- **(1)** **Film reimbursement scheme** means an arrangement to which subsections (2) to (4) apply.
 
 ### Deduction allowed
 
 - **(2)** The first requirement for a film reimbursement scheme is that it is a scheme under which a person may incur expenditure for which they are allowed a deduction under—
 
-  - **(a)** section DS 1 or DS 2, or would be allowed a deduction in the absence of section DS 3:
+  - **(a)** section DS 1 or DS 2, or would be allowed a deduction in the absence of section DS 3:
 
   - **(b)** subpart DA (General rules), if the expenditure is for—
 
@@ -36,12 +34,11 @@
 
 - **(5)** For the purposes of subsection (3), a shareholder in a loss-attributing qualifying company and the company are associated persons, in addition to the associated persons described in subpart YB (Associated persons and nominees).
 
-*Defined in this Act: amount, arrangement, associated person, deduction, film income, film reimbursement scheme, film right, income, loss-attributing qualifying company, shareholder*
+*Defined in this Act: amount, arrangement, associated person, deduction, film income, film reimbursement scheme, film right, income, shareholder*
 
 ## History
 
 - Section DS 4(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 96(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DS 4(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 96(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 96(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms *1973 version provisions*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 96(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DS 4 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 96(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

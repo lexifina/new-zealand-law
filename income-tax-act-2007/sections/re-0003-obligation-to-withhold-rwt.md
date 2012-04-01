@@ -4,7 +4,7 @@
 
 - **(1)** A person to whom section RE 1(2) applies is liable to withhold resident withholding tax (RWT) and pay the amount to the Commissioner if they make the payment and—
 
-  - **(a)** they have an obligation to withhold an amount of tax under section RE 4 and are not excluded under sections RE 5 and RE 6 from meeting the obligation:
+  - **(a)** they have an obligation to withhold an amount of tax under section RE 4 and are not excluded under sections RE 5 and RE 6 from meeting the obligation:
 
   - **(b)**
 

@@ -8,8 +8,7 @@
 
 - **(2)** For the income year, a life insurer has an amount calculated for the relevant annuities using the formula—
 
-| closing actuarial reserves − (0.99 × expected death strain). |
-| --- |
+> closing actuarial reserves − (0.99 × expected death strain).
 
 ### Definition of items in formula
 

@@ -2,7 +2,7 @@
 
 ### What this section does
 
-- **(1)** This section defines an **effective interest** in a company, which is the measure of a person’s liability under section HA 8.
+- **(1)** This section defines an **effective interest** in a company, which is the measure of a person’s liability under section HA 8.
 
 ### Effective interest
 

@@ -34,9 +34,9 @@
 
     - **(ii)** for the second payment period, the last day of the month:
 
-  - **(b)** for PAYE, RWT, NRWT, and RSCT payable monthly under section RD 4(1)(a), RE 21(2) and (7), RF 13(3), or RH 2(2) (which set out the basis for payment of PAYE, RWT, NRWT, and RSCT), as applicable, the last day of a month:
+  - **(b)** for PAYE, RWT, NRWT, and RSCT payable monthly under section RD 4(1)(a), RE 21(2) and (7), RF 13(3), or RH 2(2) (which set out the basis for payment of PAYE, RWT, NRWT, and RSCT), as applicable, the last day of a month:
 
-  - **(c)** for FBT payable quarterly under sections RD 58, RD 59, and RD 62 (which set out the basis for payment of FBT), the last day of a quarter:
+  - **(c)** for FBT payable quarterly under sections RD 58, RD 59, and RD 62 (which set out the basis for payment of FBT), the last day of a quarter:
 
   - **(d)** for RWT and NRWT payable by instalment under section RE 21(3) or RF 13(2) (which set out the basis for payment of RWT and NRWT)—
 
@@ -80,7 +80,6 @@
 - Section RA 15(1)(c): added, on 1 April 2008, by section 524(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 15(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)(c): substituted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RA 15(2)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by section 492(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 492(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(3)(b): substituted, on 1 April 2008, by section 524(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

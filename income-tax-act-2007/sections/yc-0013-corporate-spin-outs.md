@@ -24,7 +24,7 @@
 
   - **(b)** for the purposes of applying the continuity provisions from the date of the transfer or issue; and
 
-  - **(c)** to the extent to which, immediately after the transfer or issue, a group of persons exists who hold common interests in the original parent and the spun-out company, calculated on the assumption that the only voting interests and market value interests in those companies are those treated as held by those companies under section YC 11(3).
+  - **(c)** to the extent to which, immediately after the transfer or issue, a group of persons exists who hold common interests in the original parent and the spun-out company, calculated on the assumption that the only voting interests and market value interests in those companies are those treated as held by those companies under section YC 11(3).
 
 ### Meaning of relevant period
 
@@ -72,7 +72,7 @@
 
 ### Common interests: look-through rules partially overridden
 
-- **(7)** For the purposes of measuring common interests, neither section YB 21 (Transparency of nominees) nor YC 4 apply to treat a nominee’s or company’s voting interest or market value interest in the original parent or the spun-out company to be held by another person, if the interest the other person would be treated as holding would be less than 10%.
+- **(7)** For the purposes of measuring common interests, neither section YB 21 (Transparency of nominees) nor YC 4 apply to treat a nominee’s or company’s voting interest or market value interest in the original parent or the spun-out company to be held by another person, if the interest the other person would be treated as holding would be less than 10%.
 
 *Defined in this Act: common interest, common market value interest, common voting interest, company, continuity provision, group of persons, limited attribution company, market value circumstance, market value interest, relevant period, share, shareholder, voting interest*
 

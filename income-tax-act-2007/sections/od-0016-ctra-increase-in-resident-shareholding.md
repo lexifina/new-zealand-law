@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A CTR company has a CTR debit for an amount of a CTR credit in the company’s CTR account if the resident shareholding requirements of subsection (2) and section OA 8 (Shareholder continuity requirements for memorandum accounts) are not met.
+- **(1)** A CTR company has a CTR debit for an amount of a CTR credit in the company’s CTR account if the resident shareholding requirements of subsection (2) and section OA 8 (Shareholder continuity requirements for memorandum accounts) are not met.
 
 ### Table reference
 
@@ -31,7 +31,7 @@
 
     - **(iii)** if not all shares in the company are shares of the same class, the percentage of total dividends that would be derived by residents if the company were liquidated; and
 
-  - **(b)** a credit retains its separate character and is not treated as part of a credit referred to in section OA 7 (Opening balances of memorandum accounts) in a later tax year; and
+  - **(b)** a credit retains its separate character and is not treated as part of a credit referred to in section OA 7 (Opening balances of memorandum accounts) in a later tax year; and
 
   - **(c)** the amount by which a credit is reduced by an earlier or later debit is found by—
 
@@ -39,7 +39,7 @@
 
     - **(ii)** counting a debit, whether some or all, only once in the reduction of a credit; and
 
-  - **(d)** the requirement of subsection (3)(b) is met if the increase in shareholders resident in New Zealand is solely because the requirements of section YD 10(4) (Meaning of CTR holding company) are not met; and
+  - **(d)** the requirement of subsection (3)(b) is met if the increase in shareholders resident in New Zealand is solely because the requirements of section YD 10(4) (Meaning of CTR holding company) are not met; and
 
   - **(e)** a debit still arises despite an arrangement affecting the company’s shares that has a purpose or effect of defeating the intent and application of the resident shareholding requirements.
 

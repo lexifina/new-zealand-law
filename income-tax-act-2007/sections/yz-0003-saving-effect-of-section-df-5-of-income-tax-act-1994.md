@@ -4,11 +4,11 @@
 
 - **(1)** This section applies when a person—
 
-  - **(a)** has made a payment to which section DC 1 (Lump sum payments on retirement) would otherwise apply in the absence of this section; and
+  - **(a)** has made a payment to which section DC 1 (Lump sum payments on retirement) would otherwise apply in the absence of this section; and
 
-  - **(b)** has allocated the deduction for the payment to an income year relying on the wording used in section DF 5 (Retiring allowances payable to employees) of the Income Tax Act 1994; and
+  - **(b)** has allocated the deduction for the payment to an income year relying on the wording used in section DF 5 (Retiring allowances payable to employees) of the Income Tax Act 1994; and
 
-  - **(c)** has taken the tax position for the allocation on or before 22 February 2011.
+  - **(c)** has taken the tax position for the allocation on or before 22 February 2011.
 
 ### Savings provision
 

@@ -4,8 +4,7 @@
 
 - **(1)** This section applies when a person (the *exiting owner*) disposes of some or all of their owner's interests (the *current interests*) for a look-through company, if the amount calculated using the formula is less than zero—
 
-|  | disposal payment + previous payments − (gross tax value − liabilities) − $50,000. |
-| --- | --- |
+> disposal payment + previous payments − (gross tax value − liabilities) − $50,000.
 
 ### Definition of items in formula
 
@@ -48,4 +47,4 @@
 
 ## History
 
-- Section HB 6: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+- Section HB 5: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by section 78(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).

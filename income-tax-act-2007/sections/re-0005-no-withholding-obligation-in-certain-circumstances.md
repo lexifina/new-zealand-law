@@ -10,7 +10,7 @@
 
 ### No obligation if person B exempt
 
-- **(2)** For the purposes of determining whether person A is required under section RE 4 to withhold RWT, the payment is treated as not consisting of resident passive income if person A has established that person B holds an RWT exemption certificate issued under section RE 27.
+- **(2)** For the purposes of determining whether person A is required under section RE 4 to withhold RWT, the payment is treated as not consisting of resident passive income if person A has established that person B holds an RWT exemption certificate issued under section RE 27.
 
 ### No obligation if person B transitional resident
 

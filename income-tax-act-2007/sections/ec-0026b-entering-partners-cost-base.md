@@ -12,9 +12,9 @@
 
 - **(3)** For the purposes of determining the value of the specified livestock at the end of an income year for the purposes of section EC 2, the entering partner must add to the existing cost base, described in subsection (2), the amount for the income year (the *current year*) calculated using the following formula:
 
-|  | livestock cost base difference × current year count |  |
-| --- | --- | --- |
-|  | allowed years. |  |
+| livestock cost base difference × current year count |
+| --- |
+| allowed years. |
 
 ### Definition of items in formula
 

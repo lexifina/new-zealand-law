@@ -45,7 +45,7 @@
 
 - **(7)** Examples of the circumstances that may apply for the purposes of subsection (6)(a) are a reasonable expectation or belief that—
 
-  - **(a)** the company would continue to meet the requirements through an extension under section HA 34, HA 35, or HA 37; or
+  - **(a)** the company would continue to meet the requirements through an extension under section HA 34, HA 35, or HA 37; or
 
   - **(b)** an amount of foreign non-dividend income that the company derives would not breach the threshold in section HA 9; or
 
@@ -61,7 +61,7 @@
 
   - **(c)** the kinds of transactions that the company made during the periods of time described in paragraphs (a) and (b).
 
-*Defined in this Act: amount, beneficiary income, Commissioner, company, dividend, foreign non-dividend income, income year, LAQC, qualifying company, trustee*
+*Defined in this Act: amount, beneficiary income, Commissioner, company, dividend, foreign non-dividend income, income year, qualifying company, trustee*
 
 ## History
 

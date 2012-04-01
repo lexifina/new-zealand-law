@@ -1,4 +1,4 @@
-# Section RZ 5C: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year
+# Section RZ 5C: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year
 
 *[repealed]*
 

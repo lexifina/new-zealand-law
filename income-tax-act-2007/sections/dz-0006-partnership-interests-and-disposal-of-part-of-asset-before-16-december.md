@@ -1,4 +1,4 @@
-# Section DZ 6: Partnership interests and disposal of part of asset before 16 December 1991
+# Section DZ 6: Partnership interests and disposal of part of asset before 16 December 1991
 
 In sections DZ 3 to DZ 5, unless the context requires otherwise,—
 

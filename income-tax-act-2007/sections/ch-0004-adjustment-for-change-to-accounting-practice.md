@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person has, under section EG 2(2)(a) or (3)(a) (Adjustment for changes to accounting practice), an amount owing to them or an amount owed by them as quantified in those paragraphs.
+- **(1)** This section applies when a person has, under section EG 2(2)(a) or (3)(a) (Adjustment for changes to accounting practice), an amount owing to them or an amount owed by them as quantified in those paragraphs.
 
 ### Income
 

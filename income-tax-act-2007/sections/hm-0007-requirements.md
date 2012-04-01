@@ -2,7 +2,7 @@
 
 For an entity to be a PIE, it must—
 
-- **(a)** meet the requirements of the entry rules in sections HM 8 to HM 10, HM 17, HM 18, and HM 20, as applicable; and
+- **(a)** meet the requirements of the entry rules in sections HM 8 to HM 10, HM 17, HM 18, and HM 20, as applicable; and
 
 - **(b)** be 1 of the types of entity referred to in section HM 2(2); and
 

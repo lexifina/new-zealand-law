@@ -10,7 +10,7 @@
 
   - **(a)** if the amount or the property being settled would have been beneficiary income of, or a taxable distribution to, a beneficiary, had it been distributed at the time to a beneficiary resident in New Zealand; or
 
-  - **(b)** when sections EW 50 or EZ 39 (which relate to forgiveness of debt) applies, if the property being settled is an amount forgiven and treated as paid as described in section EW 44(1) or (2) (Consideration when debt forgiven for natural love and affection) or EZ 39(1).
+  - **(b)** when sections EW 50 or EZ 39 (which relate to forgiveness of debt) applies, if the property being settled is an amount forgiven and treated as paid as described in section EW 44(1) or (2) (Consideration when debt forgiven for natural love and affection) or EZ 39(1).
 
 ### When distribution made
 

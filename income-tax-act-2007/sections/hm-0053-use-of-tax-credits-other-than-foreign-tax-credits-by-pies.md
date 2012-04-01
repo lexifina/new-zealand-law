@@ -10,13 +10,13 @@
 
     - **(i)** a zero-rated investor:
 
-    - **(ii)** an exiting investor who is treated under section HM 61 as zero-rated:
+    - **(ii)** an exiting investor who is treated under section HM 61 as zero-rated:
 
     - **(iii)** a notified foreign investor in a foreign investment PIE, in relation to a credit that is an imputation credit.
 
 ### Using tax credit to satisfy income tax liability
 
-- **(2)** The PIE may use the tax credit under section LS 1 (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor as a member of the class or of another investor class.
+- **(2)** The PIE may use the tax credit under section LS 1 (Tax credits for multi-rate PIEs) to satisfy its income tax liability for the tax year in relation to the investor as a member of the class or of another investor class.
   A tax credit under this section is used only after the use of any credit under section HM 51.
 
 ### Amount

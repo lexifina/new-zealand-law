@@ -1,8 +1,8 @@
-# Section EZ 18: Section EZ 17 amount of depreciation loss when items transferred between companies in wholly-owned group before 1 April 1993
+# Section EZ 18: Section EZ 17 amount of depreciation loss when items transferred between companies in wholly-owned group before 1 April 1993
 
 ### When this section applies
 
-- **(1)** This section applies when, before 1 April 1993, a company in a wholly-owned group of companies disposes of a qualifying asset, or an item to which the company has made a qualifying improvement, to another company in the same wholly-owned group.
+- **(1)** This section applies when, before 1 April 1993, a company in a wholly-owned group of companies disposes of a qualifying asset, or an item to which the company has made a qualifying improvement, to another company in the same wholly-owned group.
 
 ### Transferee has amount of depreciation loss
 

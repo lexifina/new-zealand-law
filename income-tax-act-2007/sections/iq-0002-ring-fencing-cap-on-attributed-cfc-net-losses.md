@@ -42,7 +42,7 @@
 
   - **(a)** calculating a deduction under sections DN 4 or DN 8 (which relate to ring-fencing caps); or
 
-  - **(b)** establishing their entitlement to make available, under sections IC 5 (Company B using company A's tax loss) or IQ 4, an amount of attributed CFC net loss or FIF net loss carried forward; or
+  - **(b)** establishing their entitlement to make available, under section IC 5 (Company B using company A's tax loss) or IQ 4, an amount of attributed CFC net loss or FIF net loss carried forward; or
 
   - **(c)** applying subsection (1) in relation to another attributed CFC net loss or FIF net loss.
 

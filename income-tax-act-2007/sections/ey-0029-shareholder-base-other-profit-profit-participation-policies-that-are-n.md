@@ -4,9 +4,9 @@
 
 - **(1)** For an income year, a life insurer has an amount, for profit participation policies that are new business, that is calculated using the formula—
 
-|  | other profit × | gate | – previous negative amount. |  |
-| --- | --- | --- | --- | --- |
-| (1 + gate) |  |  |  |  |
+| other profit |  | × |  | gate |  | − |  | previous negative amount. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | (1 + gate) |  |  |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -70,11 +70,10 @@
 
 ### Meaning of new business
 
-- **(10)** For the purposes of this section, **new business** means, for a policy, that it is not existing business under section EY 28.
+- **(10)** For the purposes of this section, **new business** means, for a policy, that it is not existing business under section EY 28.
 
 *Defined in this Act: actuarially determined, amount, best estimate assumptions, claim, existing business, income year, life insurance policy, life insurer, life reinsurance, new business, premium, present value (net), profit participation policy, valuation premiums*
 
 ## History
 
 - Section EY 29: substituted, on 1 July 2010, by section 190(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EY 24(2)(a)(ii): amended (with effect on 1 July 2010), on 21 December 2010, by section 58(1) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).

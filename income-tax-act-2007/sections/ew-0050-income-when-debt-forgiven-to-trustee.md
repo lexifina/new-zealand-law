@@ -24,7 +24,7 @@
 
     - **(ii)** not an organisation or a trust whose income is exempt under section CW 41 or CW 42; and
 
-  - **(g)** the distribution is made on or after 20 May 1999.
+  - **(g)** the distribution is made on or after 20 May 1999.
 
 ### Exclusion
 
@@ -60,7 +60,7 @@
 
 ### Distribution is income of trustee
 
-- **(4)** The distribution is income of the trustee, under section CC 3(2) (Financial arrangements), to the extent to which it is less than or equal to the total amount of the debts of the trust forgiven to it by the creditor.
+- **(4)** The distribution is income of the trustee, under section CC 3(2) (Financial arrangements), to the extent to which it is less than or equal to the total amount of the debts of the trust forgiven to it by the creditor.
 
 ### Distribution subtracted from total amount forgiven
 

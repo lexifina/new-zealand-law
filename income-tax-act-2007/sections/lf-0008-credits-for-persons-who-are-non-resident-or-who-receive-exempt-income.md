@@ -6,7 +6,7 @@
 
   - **(a)** the person is non-resident; or
 
-  - **(b)** the person is resident in New Zealand and the dividend is exempt income other than under sections CW 9 to CW 11 (which relate to dividends that are exempt income).
+  - **(b)** the person is resident in New Zealand and the dividend is exempt income other than under sections CW 9 to CW 11 (which relate to dividends that are exempt income).
 
 ### Amount of tax credit
 
@@ -28,7 +28,7 @@
 
 - **(5)** To obtain a refund of the credit, the person must—
 
-  - **(a)** ask the Commissioner for the refund after the 31 May that follows the end of the tax year; and
+  - **(a)** ask the Commissioner for the refund after the 31 May that follows the end of the tax year; and
 
   - **(b)** meet the requirements of section 78D of the Tax Administration Act 1994.
 

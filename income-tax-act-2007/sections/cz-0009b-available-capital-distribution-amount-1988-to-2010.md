@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section CD 44 (Available capital distribution amount) in relation to capital gain amounts derived or capital loss amounts incurred in the period that starts on 1 April 1988 and ends on 31 March 2010.
+- **(1)** This section applies for the purposes of section CD 44 (Available capital distribution amount) in relation to capital gain amounts derived or capital loss amounts incurred in the period that starts on 1 April 1988 and ends on 31 March 2010.
 
 ### Related person transactions
 

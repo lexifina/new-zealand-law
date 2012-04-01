@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections RM 2 and RM 4 to RM 6 when a company pays further income tax under sections OB 65 and OB 66 (which relate to further tax payable by ICA companies).
+- **(1)** This section applies for the purposes of sections RM 2 and RM 4 to RM 6 when a company pays further income tax under sections OB 65 and OB 66 (which relate to further tax payable by ICA companies).
 
 ### No refund
 

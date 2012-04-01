@@ -2,7 +2,7 @@
 
 ### Refund
 
-- **(1)** A CTR company has a refund for the amount of a CTR credit under section OD 6 (table O5:
+- **(1)** A CTR company has a refund for the amount of a CTR credit under section OD 6 (table O5:
   CTR credits, row 3 (transfer from FDP account)) in the company’s CTR account.
 
 ### Application of refund

@@ -2,7 +2,7 @@
 
 ### Adjustment
 
-- **(1)** When a multi-rate PIE pays a tax liability or receives a tax credit under section LS 1 (Tax credits for multi-rate PIEs) in relation to an investor, it must make an adjustment to the investor interest of the investor to reflect the rate applying under section HM 60 or HM 61.
+- **(1)** When a multi-rate PIE pays a tax liability or receives a tax credit under section LS 1 (Tax credits for multi-rate PIEs) in relation to an investor, it must make an adjustment to the investor interest of the investor to reflect the rate applying under section HM 60 or HM 61.
   The PIE may choose to adjust—
 
   - **(a)** the investor interest of the investor in an investor class; or

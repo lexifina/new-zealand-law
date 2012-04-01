@@ -8,19 +8,19 @@
 
   - **(b)** is calculating the FIF income or loss from the interest using the deemed rate of return method; and
 
-  - **(c)** derives in the period, from holding or disposing of the interest, an amount that would have been income if section EX 59(2) had not applied.
+  - **(c)** derives in the period, from holding or disposing of the interest, an amount that would have been income if section EX 59(2) had not applied.
 
 ### Formula
 
 - **(2)** The gain is FIF income to the extent to which the amount calculated using the following formula is positive:
 
-> total income gains - total FIF income.
+> total income gains − total FIF income.
 
 ### Definition of items in formula
 
 - **(3)** In the formula,—
 
-  - **(a)** **total income gains** is the total of amounts, including the amount in question, derived by the person until that time from holding or disposing of the interest that would have been income if EX 59(2) had not applied:
+  - **(a)** **total income gains** is the total of amounts, including the amount in question, derived by the person until that time from holding or disposing of the interest that would have been income if section EX 59(2) had not applied:
 
   - **(b)** **total FIF income** is the total of FIF income, reduced by the total of any FIF losses, derived by the person from the interest until, and including, the relevant period.
 

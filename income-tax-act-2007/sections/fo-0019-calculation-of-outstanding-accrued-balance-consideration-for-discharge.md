@@ -12,7 +12,7 @@
 
   - **(a)** **consideration** is the consideration paid to the amalgamating company under the financial arrangement:
 
-  - **(b)** **prior expenditure** is the expenditure that the amalgamating company incurs less the income that it derives from the financial arrangement calculated under either a spreading method or EW 53 (Adjustment required) in all income years other than the current income year from the time the financial arrangement was entered into:
+  - **(b)** **prior expenditure** is the expenditure that the amalgamating company incurs less the income that it derives from the financial arrangement calculated under either a spreading method or section EW 53 (Adjustment required) in all income years other than the current income year from the time the financial arrangement was entered into:
 
   - **(c)** **expenditure accrued in year** is the expenditure that the amalgamating company accrues from the financial arrangement for the period from the first day of the income year in which the amalgamation occurs to the date of the amalgamation, calculated either—
 

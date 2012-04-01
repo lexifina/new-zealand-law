@@ -5,9 +5,9 @@
 - **(1)** This section applies when a person incurs expenditure in devising an invention for which a patent has been granted.
   The section applies whether the person devised the invention alone or in conjunction with another person.
 
-### Deduction: expenditure before 1 April 1993
+### Deduction: expenditure before 1 April 1993
 
-- **(2)** When the person uses the patent in deriving income in an income year, they are allowed a deduction for expenditure incurred before 1 April 1993, but not if a deduction has been allowed for the expenditure under any other provision of this Act or an earlier Act.
+- **(2)** When the person uses the patent in deriving income in an income year, they are allowed a deduction for expenditure incurred before 1 April 1993, but not if a deduction has been allowed for the expenditure under any other provision of this Act or an earlier Act.
 
 ### Deduction: devising invention
 

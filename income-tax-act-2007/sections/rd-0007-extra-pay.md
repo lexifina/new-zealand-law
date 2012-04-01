@@ -24,7 +24,7 @@
 
     - **(iv)** as a result of a retrospective increase in salary or wages, but only to the extent described in subsection (2); and
 
-  - **(c)** includes an amount of income that a person derives under section CE 9 (Restrictive covenants) or CE 10 (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
+  - **(c)** includes an amount of income that a person derives under section CE 9 (Restrictive covenants) or CE 10 (Exit inducements) if the income is derived in connection with an employment relationship between the person and the person who paid the amount; and
 
   - **(d)** does not include a payment of exempt income.
 

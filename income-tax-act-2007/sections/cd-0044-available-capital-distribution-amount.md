@@ -4,6 +4,10 @@
 
 - **(1)** For a share (the **share**) on the liquidation of the company, the **available capital distribution amount** is calculated using the formula—
 
+| (receipt − asc per share) |  | × |  | capital gains +(capital property distributed− cost) − capital losses |
+| --- | --- | --- | --- | --- |
+|  |  | total receipts − total asc. |  |  |
+
 ### Definition of items in formula
 
 - **(2)** In the formula,—
@@ -48,20 +52,20 @@
 
   This subsection is overridden by subsection (6).
 
-### Capital gain amount: capital gains after 31 March 1988 and before 1992–93
+### Capital gain amount: capital gains after 31 March 1988 and before 1992–93
 
-- **(6)** A capital gain amount, derived after 31 March 1988 and before the 1992–93 tax year, is not available for distribution to the extent to which a capital loss amount has arisen for the company in the tax year in which the capital gain amount was derived or in a later tax year before the 1992–93 tax year.
+- **(6)** A capital gain amount, derived after 31 March 1988 and before the 1992–93 tax year, is not available for distribution to the extent to which a capital loss amount has arisen for the company in the tax year in which the capital gain amount was derived or in a later tax year before the 1992–93 tax year.
   Capital loss amounts are offset against capital gain amounts in the chronological order in which each arose and, to the extent offset, are then disregarded for the purposes of this subsection.
 
 ### Capital gain amount: when capital gain amounts arise
 
 - **(7)** For the purposes of this section, a company derives a capital gain amount if,—
 
-  - **(a)** after 31 March 1988, it disposes of capital property for an amount of consideration that is more than the cost of the property to the company, including a disposal that the company is treated as making under section DB 26 (Amount from profit-making undertaking or scheme and not already in income) or DB 27 (Amount from major development or division and not already in income); the capital gain amount is the excess; or
+  - **(a)** after 31 March 1988, it disposes of capital property for an amount of consideration that is more than the cost of the property to the company, including a disposal that the company is treated as making under section DB 26 (Amount from profit-making undertaking or scheme and not already in income) or DB 27 (Amount from major development or division and not already in income); the capital gain amount is the excess; or
 
   - **(b)** after 31 March 1988, it receives a capital gain, including a gift, and no part is assessable income of the company; the capital gain amount is the amount of the capital gain; or
 
-  - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 26(2)(b) and this section; or
+  - **(c)** an amount is derived by the company from another company on liquidation of the other company that is excluded from being a dividend as a result of section CD 26(2)(b) and this section; or
 
   - **(d)** an amount is derived by the company that is attributable to a revaluation of livestock in the 1992–93 tax year or a later tax year under section 86D of the Income Tax Act 1976 or section EC 16 (Valuation under herd scheme) or EC 20 (Herd livestock disposed of before values determined); or
 
@@ -80,11 +84,11 @@
 - **(9)** For the purposes of this section, a company incurs a capital loss if it disposes of capital property for an amount of consideration less than the cost of the property to the company.
   The capital loss amount is the deficit.
 
-### Capital losses amount: company existing before 1 April 1988
+### Capital losses amount: company existing before 1 April 1988
 
-- **(10)** In the case of a company that existed before 1 April 1988, the capital losses amount cannot be more than the total of —
+- **(10)** In the case of a company that existed before 1 April 1988, the capital losses amount cannot be more than the total of —
 
-  - **(a)** the amount of the **capital gains** item in the formula in subsection (1) to the extent derived after 31 March 1988; and
+  - **(a)** the amount of the **capital gains** item in the formula in subsection (1) to the extent derived after 31 March 1988; and
 
   - **(b)** the amount of the **capital property distributed** item, minus the amount of the **cost** item, in the formula.
 
@@ -123,9 +127,9 @@
 
   - **(b)** because it was attributed to the write-up,—
 
-    - **(i)** an amount paid before 11 June 1965 is treated as described in section CZ 9(2)(a); or
+    - **(i)** an amount paid before 11 June 1965 is treated as described in section CZ 9(2)(a); or
 
-    - **(ii)** an issue of a share before 1 April 1988 is treated as described in section CZ 9(2)(b).
+    - **(ii)** an issue of a share before 1 April 1988 is treated as described in section CZ 9(2)(b).
 
 ### Relationship with section CZ 9B
 

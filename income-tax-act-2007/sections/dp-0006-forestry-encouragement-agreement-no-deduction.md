@@ -6,7 +6,7 @@
 
   - **(a)** an advance is made to the person under the agreement; and
 
-  - **(b)** the advance is exempt income of the person under section CW 2 (Forestry encouragement agreements); and
+  - **(b)** the advance is exempt income of the person under section CW 2 (Forestry encouragement agreements); and
 
   - **(c)** the person is later relieved from some or all of their liability to repay the principal.
 

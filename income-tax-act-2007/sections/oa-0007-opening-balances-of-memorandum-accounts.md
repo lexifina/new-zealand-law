@@ -33,11 +33,11 @@
 - **(3)** If a consolidated group, company, or person starts a memorandum account during a tax year, no credit for an opening balance arises in the account.
   But this subsection does not apply—
 
-  - **(a)** when the companies of 2 or more consolidated imputation groups choose to combine to form, or to join, an imputation group, for which *see*section OP 3(2) (Changes in consolidated imputation groups):
+  - **(a)** when the companies of 2 or more consolidated imputation groups choose to combine to form, or to join, an imputation group, for which *see* section OP 3(2) (Changes in consolidated imputation groups):
 
-  - **(b)** when the companies that are part of an imputation group choose to convert their status to that of a consolidated group that is a consolidated imputation group, for which *see*section OP 3(3):
+  - **(b)** when the companies that are part of an imputation group choose to convert their status to that of a consolidated group that is a consolidated imputation group, for which *see* section OP 3(3):
 
-  - **(c)** to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see*section OP 4 (Resident imputation subgroups).
+  - **(c)** to a resident imputation subgroup associated with a trans-Tasman imputation group, for which *see* section OP 4 (Resident imputation subgroups).
 
 *Defined in this Act: ASC account, BETA company, BETA person, branch equivalent tax account, company, CTR account, consolidated BETA account, consolidated group, consolidated imputation group, FDP account, imputation credit account, imputation group, income year, Maori authority credit account, memorandum account, PCA company, PCA person, resident imputation subgroup, tax year, trans-Tasman imputation group*
 

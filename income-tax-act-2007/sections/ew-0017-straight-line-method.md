@@ -8,7 +8,7 @@
 
   - **(b)** the person complies with section EW 25(1); and
 
-  - **(c)** the person is not required to use a method under section EW 15B.
+  - **(c)** the person is not required to use a method under section EW 15B.
 
 ### Calculation of total value of financial arrangements
 

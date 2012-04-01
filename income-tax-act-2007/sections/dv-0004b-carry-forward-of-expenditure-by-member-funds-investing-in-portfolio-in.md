@@ -4,9 +4,9 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a master fund that is a multi-rate PIE has a deduction under section DV 2(8B) for an income year for expenditure transferred to it by a member fund; and
+  - **(a)** a master fund that is a multi-rate PIE has a deduction under section DV 2(8B) for an income year for expenditure transferred to it by a member fund; and
 
-  - **(b)** the amount of the expenditure that meets the tests set out in section DV 2(2) is more than the amount transferred for the income year, so there is surplus expenditure for the member fund.
+  - **(b)** the amount of the expenditure that meets the tests set out in section DV 2(2) is more than the amount transferred for the income year, so there is surplus expenditure for the member fund.
 
 ### Member fund carrying expenditure forward
 
@@ -21,4 +21,3 @@
 ## History
 
 - Section DV 4B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 4B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 104(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

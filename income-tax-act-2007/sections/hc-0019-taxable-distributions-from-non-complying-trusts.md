@@ -2,7 +2,7 @@
 
 ### Excluded income
 
-- **(1)** An amount that a person derives in an income year as a taxable distribution from a non-complying trust is excluded income of the person under section CX 59 (Taxable distributions from non-complying trusts).
+- **(1)** An amount that a person derives in an income year as a taxable distribution from a non-complying trust is excluded income of the person under section CX 59 (Taxable distributions from non-complying trusts).
 
 ### Relationship with other provisions
 

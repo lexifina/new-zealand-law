@@ -6,11 +6,11 @@
 
 ### Fully crediting distributions
 
-- **(2)** When a listed PIE distributes an amount to an investor in an investor class, the distribution must be fully credited as described in section CD 43(26) (Available subscribed capital (ASC) amount) to the extent permitted by the imputation credits or FDP credits that the directors of the company determine are available.
+- **(2)** When a listed PIE distributes an amount to an investor in an investor class, the distribution must be fully credited as described in section CD 43(26) (Available subscribed capital (ASC) amount) to the extent permitted by the imputation credits or FDP credits that the directors of the company determine are available.
 
 ### Relationship with section CX 56C
 
-- **(3)** For the treatment of imputation credits when a shareholder chooses to include the distribution as income in their return of income, *see* section CX 56C(2) (Distributions to investors by listed PIEs).
+- **(3)** For the treatment of imputation credits when a shareholder chooses to include the distribution as income in their return of income, *see* section CX 56C(2) (Distributions to investors by listed PIEs).
 
 *Defined in this Act: amount, company, director, FDP credit, imputation credit, income, investor, investor class, life fund PIE, listed PIE, return of income, shareholder*
 

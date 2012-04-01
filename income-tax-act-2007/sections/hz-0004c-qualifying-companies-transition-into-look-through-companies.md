@@ -22,7 +22,7 @@
 
 ### Effect of elections and methods
 
-- **(5)** After subsection (4) applies, section HB 1 (Look-through companies are transparent) applies, so that the elections and methods are those of an owner of an effective look-through interest for the look-through company.
+- **(5)** After subsection (4) applies, section HB 1 (Look-through companies are transparent) applies, so that the elections and methods are those of an owner of an effective look-through interest for the look-through company.
 
 *Defined in this Act: effective look-through interest, income year, Inland Revenue Acts, look-through company, owner's interests, qualifying company*
 

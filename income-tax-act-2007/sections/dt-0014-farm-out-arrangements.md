@@ -14,7 +14,7 @@
 
 ### Relationship with section DZ 5
 
-- **(4)** Farm-in expenditure that is incurred before 16 December 1991 is dealt with in section DZ 5 (Farm-out arrangements for petroleum mining before 16 December 1991).
+- **(4)** Farm-in expenditure that is incurred before 16 December 1991 is dealt with in section DZ 5 (Farm-out arrangements for petroleum mining before 16 December 1991).
 
 ### Link with subpart DA
 

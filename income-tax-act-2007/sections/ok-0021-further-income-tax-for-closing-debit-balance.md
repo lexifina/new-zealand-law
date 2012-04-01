@@ -6,7 +6,7 @@
 
 ### Due date
 
-- **(2)** The Maori authority must pay the further income tax to the Commissioner no later than 20 June following the end of the tax year.
+- **(2)** The Maori authority must pay the further income tax to the Commissioner no later than 20 June following the end of the tax year.
 
 ### Application of other provisions
 

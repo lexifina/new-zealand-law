@@ -2,9 +2,9 @@
 
 ### When this section applies
 
-- **(1)** This section applies, subject to sections FA 16 and FA 17, when—
+- **(1)** This section applies, subject to sections FA 16 and FA 17, when—
 
-  - **(a)** a hire purchase agreement described in section FA 12 ends by the date on which its term ends or after that date; and
+  - **(a)** a hire purchase agreement described in section FA 12 ends by the date on which its term ends or after that date; and
 
   - **(b)** the buyer does not acquire ownership of the property; and
 

@@ -3,7 +3,7 @@
 ### What this section does
 
 - **(1)** This section determines the value of a benefit that an employee receives under a share purchase agreement and the allocation of the benefit to a particular income year.
-  If restrictions apply to the disposal of shares received under a share purchase agreement, CE 3 applies.
+  If restrictions apply to the disposal of shares received under a share purchase agreement, section CE 3 applies.
 
 ### If employees acquire shares
 
@@ -45,5 +45,9 @@
   - **(a)** if, when the employee acquires the shares under the share purchase agreement or disposes of the rights under the share purchase agreement, the employee is a transitional resident; and
 
   - **(b)** by an amount calculated using the formula—
+
+| value before reduction |  | × |  | period employed as non-resident |
+| --- | --- | --- | --- | --- |
+|  |  | period employed. |  |  |
 
 *Defined in this Act: amount, associated person, employee, employer, income year, non-resident, pay, share, share purchase agreement, share purchase scheme, transitional resident*

@@ -23,5 +23,5 @@
 - Section MC 9(1): amended, on 1 April 2008, by section 463(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 9(2): amended, on 1 April 2008, by section 463(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 9 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 463(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 9 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 463(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 9 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 463(3)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 9 list of defined terms *minimum family tax credit*: inserted, on 1 April 2008, by section 463(3)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

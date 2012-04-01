@@ -1,4 +1,4 @@
-# Section EZ 23: Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005
+# Section EZ 23: Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005
 
 ### What this section is about
 
@@ -40,18 +40,22 @@
 
 - **(4)** The formula is—
 
+| 1 |  | − |  | (( |  | residual value |  | ) |  | 1 |  | ) | . |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| cost | estimated useful life |  |  |  |  |  |  |  |  |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(5)** In the formula,—
 
   - **(a)** **residual value** is the greater of—
 
-    - **(i)** estimated residual market value, which is defined in section EE 67 (Other definitions):
+    - **(i)** estimated residual market value, which is defined in section EE 67 (Other definitions):
 
     - **(ii)** 13.5% of cost:
 
   - **(b)** **cost** is the cost of items of the kind to which the formula is applied:
 
-  - **(c)** **estimated useful life** is defined in section EE 63 (Meaning of estimated useful life).
+  - **(c)** **estimated useful life** is defined in section EE 63 (Meaning of estimated useful life).
 
 *Defined in this Act: Commissioner, depreciable property, diminishing value rate, economic rate, estimated residual market value, estimated useful life, excluded depreciable property, fixed life intangible property*

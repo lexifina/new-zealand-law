@@ -4,9 +4,9 @@
 
 - **(1)** The methods available for valuing specified livestock are—
 
-  - **(a)** the herd scheme described in sections EC 14 to EC 21:
+  - **(a)** the herd scheme described in sections EC 14 to EC 21:
 
-  - **(b)** the national standard cost scheme described in sections EC 22 to EC 24:
+  - **(b)** the national standard cost scheme described in sections EC 22 to EC 24:
 
   - **(c)** 1 of the cost price, replacement price, or market value methods described in section EC 25:
 
@@ -27,6 +27,6 @@
 
 ### Restrictions
 
-- **(5)** Restrictions apply to the use of valuation methods, as described in sections EC 8 to EC 10, and the making of elections, as described in section EC 11.
+- **(5)** Restrictions apply to the use of valuation methods, as described in sections EC 8 to EC 10, and the making of elections, as described in section EC 11.
 
 *Defined in this Act: Commissioner, cost price, herd scheme, income year, national standard cost scheme, return of income, specified livestock*

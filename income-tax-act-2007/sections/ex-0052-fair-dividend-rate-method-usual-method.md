@@ -8,9 +8,9 @@
 
   - **(b)** is neither—
 
-    - **(i)** a unit-valuing fund that is subject to section EX 53; nor
+    - **(i)** a unit-valuing fund that is subject to section EX 53; nor
 
-    - **(ii)** another person that determines the market value of the attributing interest for each period of a day in the income year and that chooses to apply the method in section EX 53.
+    - **(ii)** another person that determines the market value of the attributing interest for each period of a day in the income year and that chooses to apply the method in section EX 53.
 
 ### FIF income
 
@@ -78,7 +78,7 @@
 
     - **(ii)** the difference between the greatest shareholding in the year and the shareholding at the end of the year; or
 
-  - **(b)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
+  - **(b)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
 
 ### Average cost
 
@@ -86,13 +86,13 @@
 
   - **(a)** if no share reorganisation occurs in the income year, the total amount of expenditure that the person incurs in acquiring or increasing during the income year the attributing interest in the FIF divided by the total for the year of the shareholding increase in the attributing interest in the FIF for each acquisition or increase; or
 
-  - **(b)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
+  - **(b)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
 
 ### Quick sale gain amount formula
 
 - **(12)** The formula, for each acquisition or increase in the attributing interest that is disposed of or reduced in the income year, is—
 
-> gain - (interest × average cost).
+> gain − (interest × average cost).
 
 ### Definition of items in formula
 
@@ -106,13 +106,13 @@
 
     - **(i)** if no share reorganisation occurs in the income year, the total amount of expenditure that the person incurs in acquiring or increasing the attributing interest in the FIF divided by the total for the income year of the shareholding increase in the interest for each acquisition or increase; or
 
-    - **(ii)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
+    - **(ii)** if a share reorganisation occurs in the income year, the amount calculated under section EX 54 for the year.
 
 ### LIFO for identifying attributing interests disposed of
 
 - **(14)** For the purposes of subsection (12), attributing interests in a FIF are treated as being disposed of in the reverse order of their acquisition (last in-first out).
 
-### Treatment of transaction under section EX 63 or EX 67
+### Treatment of transaction under section EX 63 or EX 67
 
 - **(14B)** For the purposes of subsection (7), if the person is treated as disposing of or acquiring an attributing interest in an income year under section EX 63(5) or EX 67, the disposal or acquisition is ignored.
 
@@ -151,7 +151,6 @@
 - Section EX 52(14C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(14C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 177(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 52 list of defined terms *foreign investment vehicle*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 177(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *original share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

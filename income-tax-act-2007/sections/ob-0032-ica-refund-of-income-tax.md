@@ -31,6 +31,10 @@
 
 - **(4)** The amount of the debit that arises if the company is an ICA company for only part of a tax year is an amount calculated using the formula—
 
+|  | ICA days |  | × refund. |
+| --- | --- | --- | --- |
+|  | 365 |  |  |
+
 ### Definition of items in formula
 
 - **(5)** In the formula,—

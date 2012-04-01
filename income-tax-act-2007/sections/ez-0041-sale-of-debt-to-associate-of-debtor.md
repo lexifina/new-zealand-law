@@ -1,6 +1,6 @@
 # Section EZ 41: Sale of debt to associate of debtor
 
-- **(1)** This section applies to a financial arrangement that is a debt which is sold at a discount to a person associated with the debtor on or after 20 May 1999.
+- **(1)** This section applies to a financial arrangement that is a debt which is sold at a discount to a person associated with the debtor on or after 20 May 1999.
 
 - **(2)** A creditor is treated as having sold a debt at a discount if the debt is sold to a person associated under the 1988 version provisions with the debtor for 80% or less of the market value of the debt.
 

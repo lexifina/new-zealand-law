@@ -2,7 +2,7 @@
 
 ### Base price adjustment year
 
-- **(1)** A person does not use any of the spreading methods for a financial arrangement in the income year in which section EW 29 requires them to calculate a base price adjustment for it.
+- **(1)** A person does not use any of the spreading methods for a financial arrangement in the income year in which section EW 29 requires them to calculate a base price adjustment for it.
 
 ### Trustee of personal injury compensation trust
 

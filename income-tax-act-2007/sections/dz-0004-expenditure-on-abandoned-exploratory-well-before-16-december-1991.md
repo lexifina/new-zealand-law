@@ -1,8 +1,8 @@
-# Section DZ 4: Expenditure on abandoned exploratory well before 16 December 1991
+# Section DZ 4: Expenditure on abandoned exploratory well before 16 December 1991
 
 ### Deduction
 
-- **(1)** A petroleum miner is allowed a deduction for expenditure that they incur before 16 December 1991 in drilling, testing, completing, and abandoning an exploratory well if—
+- **(1)** A petroleum miner is allowed a deduction for expenditure that they incur before 16 December 1991 in drilling, testing, completing, and abandoning an exploratory well if—
 
   - **(a)** the miner seals and abandons the well before commercial production from the well starts; and
 

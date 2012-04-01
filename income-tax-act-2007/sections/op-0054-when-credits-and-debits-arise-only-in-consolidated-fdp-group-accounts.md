@@ -6,7 +6,7 @@
 
 ### Particular credits
 
-- **(2)** The credit referred to in subsection (1) is a credit under section OP 58, described in table O21, row 4.
+- **(2)** The credit referred to in subsection (1) is a credit under section OP 58, described in table O21, row 4.
 
 ### Debits only in group accounts
 

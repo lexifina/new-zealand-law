@@ -4,8 +4,7 @@
 
 - **(1)** For an income year (the *current year*), a life insurer has an outstanding claims reserving amount for a class of policies calculated using the formula—
 
-|  | opening outstanding claims reserve − closing outstanding claims reserve. |
-| --- | --- |
+> opening outstanding claims reserve − closing outstanding claims reserve.
 
 ### Definition of items in formula
 
@@ -23,8 +22,7 @@
 
 - **(3)** A life insurer’s outstanding claims reserve is calculated for the relevant policies using the formula—
 
-| life risk claims incurred + life risk claims reported + risk margin. |
-| --- |
+> life risk claims incurred + life risk claims reported + risk margin.
 
 ### Definition of items in formula
 

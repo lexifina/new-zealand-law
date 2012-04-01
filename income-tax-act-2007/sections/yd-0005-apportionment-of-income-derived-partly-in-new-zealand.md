@@ -14,9 +14,9 @@
 
 - **(1B)** This section does not apply to limit the effect of—
 
-  - **(a)** any of the source rules in section YD 4 other than those in section YD 4(2) and (3); or
+  - **(a)** any of the source rules in section YD 4 other than those in section YD 4(2) and (3); or
 
-  - **(b)** the source rules in section YD 4(2) and (3) to the extent to which the income referred to is also income referred to in any source rule other than those in section YD 4(2) and (3).
+  - **(b)** the source rules in section YD 4(2) and (3) to the extent to which the income referred to is also income referred to in any source rule other than those in section YD 4(2) and (3).
 
 ### Apportionment
 

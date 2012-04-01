@@ -8,6 +8,10 @@
 
 - **(2)** A dividend with combined credits attached has a combined imputation and CTR ratio calculated using the formula—
 
+|  | combined credits |  |
+| --- | --- | --- |
+|  | net dividends. |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula in subsection (2),—
@@ -18,7 +22,7 @@
 
 ### Maximum permitted ratio
 
-- **(4)** A dividend with combined credits attached must not have a combined imputation and CTR ratio that is more than the maximum permitted ratio calculated under section OA 18(2) (Calculation of maximum permitted ratios).
+- **(4)** A dividend with combined credits attached must not have a combined imputation and CTR ratio that is more than the maximum permitted ratio calculated under section OA 18(2) (Calculation of maximum permitted ratios).
 
 ### Combined ratio breach
 

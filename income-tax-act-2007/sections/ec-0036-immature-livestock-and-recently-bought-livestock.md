@@ -2,7 +2,7 @@
 
 ### Immature livestock
 
-- **(1)** This section applies to high-priced livestock that is less than 1 year old at the end of the income year in which it is bought.
+- **(1)** This section applies to high-priced livestock that is less than 1 year old at the end of the income year in which it is bought.
 
 ### Recently bought livestock
 

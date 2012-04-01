@@ -32,8 +32,7 @@
 
 - **(2)** For a funding arrangement having a loan currency amount for an accounting period (the *currency movement period*) in the offset period that is included in the calculation of an item, other than later losses, in the formula in section EX 20C(2), an amount (the *included currency amount*) relating to the currency movement period is calculated for the item, the funding arrangement, and the current period using the formula—
 
-|  | currency contribution × fraction − earlier adjustments. |  |
-| --- | --- | --- |
+> currency contribution × fraction − earlier adjustments.
 
 ### Definition of items in formula
 
@@ -69,8 +68,7 @@
 
   - **(c)** the total of the amounts calculated, for each accounting period in the offset period and each funding arrangement, using the formula—
 
-|  | loan contribution × fraction − earlier adjustments. |  |
-| --- | --- | --- |
+> loan contribution × fraction − earlier adjustments.
 
 ### Definition of items in formula
 
@@ -104,9 +102,9 @@
 
   - **(d)** applied for each such funding arrangement, for the accounting period, by subtracting from the included currency amount for the funding arrangement an amount calculated using the formula—
 
-|  | difference |  | × |  | available |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  |  |  | total differences. |  |  |  |
+| difference |  | × |  | available |
+| --- | --- | --- | --- | --- |
+|  |  | total differences. |  |  |
 
 ### Definition of items in formula
 
@@ -124,7 +122,7 @@
 
   - **(a)** the accounting period is the current period or 1 of the 4 accounting periods immediately before the current period; and
 
-  - **(b)** the accounting period begins on or after 1 July 2009; and
+  - **(b)** the accounting period begins on or after 1 July 2009; and
 
   - **(c)** the CFC is resident under section YD 3 (Country of residence of foreign companies) in the same country or territory for the period (the *continuity period*) consisting of the current period, the accounting period, and the accounting periods between the accounting period and the current period; and
 

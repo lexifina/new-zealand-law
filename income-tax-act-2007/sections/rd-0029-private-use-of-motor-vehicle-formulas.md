@@ -8,6 +8,10 @@
 
 - **(2)** If FBT is paid quarterly, the value of the benefit is calculated using the formula—
 
+|  | days × schedule 5 amount |  |
+| --- | --- | --- |
+|  | 90. |  |
+
 ### Annual payment
 
 - **(3)** If FBT is paid on an annual basis, the value of the benefit is the total of the amounts calculated under subsection (2) for the 4 quarters in the applicable tax year.
@@ -15,6 +19,10 @@
 ### Payment by income year
 
 - **(4)** If FBT is paid on an income year basis, the value of the benefit is calculated using the formula—
+
+|  | days × schedule 5 amount |  |
+| --- | --- | --- |
+|  | 365. |  |
 
 ### Definition of items in formulas
 

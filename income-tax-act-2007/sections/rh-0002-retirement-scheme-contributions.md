@@ -19,7 +19,7 @@
 ### Payment of amount of tax
 
 - **(4)** A retirement scheme contributor who pays an amount that represents a retirement scheme contribution must withhold and pay to the Commissioner the amount of tax for the contribution.
-  The amount is payable monthly under section RA 15 (Payment dates for interim and other tax payments).
+  The amount is payable monthly under section RA 15 (Payment dates for interim and other tax payments).
 
 ### Appointment of agent
 

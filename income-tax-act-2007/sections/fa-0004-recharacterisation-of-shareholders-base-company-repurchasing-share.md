@@ -30,6 +30,10 @@
 
 - **(4)** The formula referred to in subsection (3)(a) is—
 
+| share cost |  | − |  | (cost pre-cancellation |  | × |  | amount from cancellation | ) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  | market value. |  |  |
+
 ### Definition of items in formula
 
 - **(5)** In the formula,—

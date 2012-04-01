@@ -7,7 +7,7 @@
 
 ### Treatment of amalgamating company
 
-- **(1B)** The amalgamating company is treated as neither deriving income nor having a deduction under sections EE 24 to EE 53 (which relate to disposals of depreciable property) as a result of the deemed disposal.
+- **(1B)** The amalgamating company is treated as neither deriving income nor having a deduction under sections EE 24 to EE 53 (which relate to disposals of depreciable property) as a result of the deemed disposal.
 
 ### Value: all pool property
 
@@ -15,7 +15,7 @@
 
 ### Value: part pool property
 
-- **(3)** If the amortising property forms part of a pool of property of the amalgamating company that is depreciated under sections EE 20 to EE 24, the consideration for the disposal and acquisition is taken as the lesser of—
+- **(3)** If the amortising property forms part of a pool of property of the amalgamating company that is depreciated under sections EE 20 to EE 24, the consideration for the disposal and acquisition is taken as the lesser of—
 
   - **(a)** the market value of the property; or
 

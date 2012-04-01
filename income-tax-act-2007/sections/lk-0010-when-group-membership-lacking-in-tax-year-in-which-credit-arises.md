@@ -14,7 +14,7 @@
 
     - **(i)** the consolidation of the companies is ignored; and
 
-    - **(ii)** all required steps are presumed taken for section LK 6 to apply.
+    - **(ii)** all required steps are presumed taken for section LK 6 to apply.
 
 ### Relationship with section FM 3
 

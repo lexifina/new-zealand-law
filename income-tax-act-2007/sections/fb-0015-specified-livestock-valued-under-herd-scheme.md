@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections EC 8 to EC 26 (which relate to the valuation of specified livestock) when—
+- **(1)** This section applies for the purposes of sections EC 8 to EC 26 (which relate to the valuation of specified livestock) when—
 
   - **(a)** specified livestock is transferred on a settlement of relationship property and the transferor—
 

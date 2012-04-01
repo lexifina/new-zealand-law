@@ -16,6 +16,6 @@
 ### Time of providing election
 
 - **(4)** The person must notify the Commissioner of an election under subsection (1) within the time allowed for filing a return of income for the income year.
-  If section HC 30 applies, they must give notification by the election expiry date.
+  If section HC 30 applies, they must give notification by the election expiry date.
 
 *Defined in this Act: agent, Commissioner, election expiry date, income tax, income tax liability, income year, notify, pay, return of income, settlor, trustee*

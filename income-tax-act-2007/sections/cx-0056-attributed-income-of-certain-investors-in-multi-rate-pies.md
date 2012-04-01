@@ -31,7 +31,9 @@
 
   - **(a)** the PIE calculates its income tax liability using the quarterly calculation option under section HM 43 (Quarterly calculation option) and the amount is attributed to an investor who is treated under section HM 61 (Certain exiting investors zero-rated) as zero-rated:
 
-  - **(b)** an amount of attributed PIE income is derived by a trustee who has chosen a prescribed investor rate referred to in schedule 6, table 1, row 5 or 7, as applicable.
+  - **(b)** an amount of attributed PIE income is derived by a trustee who has chosen a prescribed investor rate referred to in schedule 6, table 1, row 5 or 7, as applicable:
+
+  - **(c)** a person to whom section HM 57B (Prescribed investor rates for new residents) applies chooses not to apply the section to determine their prescribed investor rate for a resident year.
 
 ### Excluded income
 
@@ -45,8 +47,10 @@
 - Section CX 56(1)(b): amended, on 1 October 2010, by section 5(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section CX 56(1B) heading: inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 9(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56(1B): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by section 9(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section CX 56(2)(b): amended, on 1 April 2012 (applying for the 2012–13 and later income years), by section 9(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56(2)(b): amended, on 29 August 2011, by section 9(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56(2)(b): amended, on 1 April 2010 (applying for income years beginning on or after 1 April 2010), by section 8(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section CX 56(2)(c): inserted, on 1 April 2012 (applying for the 2012–13 and later income years), by section 9(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56 list of defined terms *foreign investment PIE*: inserted, on 29 August 2011, by section 9(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56 list of defined terms *notified foreign investor*: inserted, on 29 August 2011, by section 9(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section CX 56 list of defined terms *notified investor rate*: inserted, on 1 October 2010, by section 5(2) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

@@ -4,8 +4,9 @@
 
 - **(1)** This section applies when a person (the **exiting partner**) disposes of some or all of their partner’s interests (the **current interests**) in a partnership, if the amount calculated using the following formula is less than zero:
 
-|  | disposal payment | + | previous payments | − | (gross tax value − liabilities) | − | $50,000. |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| disposal payment |  | + |  | previous payments |  | − |  | (gross tax value − liabilities) |  | − |  | $50,000. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -38,7 +39,7 @@
 ### Entering partner: stepping in
 
 - **(6)** For the purposes of calculating the income and deductions of an entering partner for the part of the income year after the disposal of the interests occurs and later income years (the *post-disposal periods*), the entering partner is treated for the post-disposal periods as if they had originally acquired and held the current interests, not the exiting partner.
-  However, this subsection does not apply to a deduction carried forward under section HG 12.
+  However, this subsection does not apply to a deduction carried forward under section HG 12.
 
 ### Exclusion by election
 

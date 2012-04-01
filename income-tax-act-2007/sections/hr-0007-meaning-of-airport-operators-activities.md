@@ -2,7 +2,7 @@
 
 ### Meaning of airport operator’s activities
 
-- **(1)** In sections HR 5 and HR 6, **airport operator’s activities** means the following activities undertaken for the purposes of the airport operator’s joint venture agreement concerning the airport, including the airport’s approaches, buildings and equipment:
+- **(1)** In sections HR 5 and HR 6, **airport operator’s activities** means the following activities undertaken for the purposes of the airport operator’s joint venture agreement concerning the airport, including the airport’s approaches, buildings and equipment:
 
   - **(a)** its establishment:
 

@@ -10,7 +10,7 @@
 
 ### Additional attributed CFC income
 
-- **(2)** The taxable distribution is excluded under section EX 21(32) when calculating the CFC’s net attributable CFC income or loss, and instead the person has additional attributed CFC income.
+- **(2)** The taxable distribution is excluded under section EX 21(32) when calculating the CFC’s net attributable CFC income or loss, and instead the person has additional attributed CFC income.
 
 ### Calculation of additional attributed CFC income
 
@@ -20,7 +20,7 @@
 
 ### Non-complying trust tax rate
 
-- **(4)** The person is liable for income tax on the additional attributed CFC income at the rate in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) that applies to amounts under HC 19 (Taxable distributions from non-complying trusts).
+- **(4)** The person is liable for income tax on the additional attributed CFC income at the rate in schedule 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) that applies to amounts under section HC 19 (Taxable distributions from non-complying trusts).
 
 ### Disclosure restrictions on grey list CFCs
 

@@ -40,11 +40,15 @@
 
   - **(a)** **credits attached** is the total amount of all imputation credits and FDP credits attached to dividends derived by the group company in the income year in the circumstances set out in subsection (2):
 
-  - **(b)** **imputation debits** is the amount of imputation debits in the income year under section OP 42 in the group’s imputation credit account.
+  - **(b)** **imputation debits** is the amount of imputation debits in the income year under section OP 42 in the group’s imputation credit account.
 
 ### Second amount
 
 - **(6)** The second amount is calculated using the formula—
+
+|  | total dividends |  | × (tax liability − continuity debits). |
+| --- | --- | --- | --- |
+|  | taxable income |  |  |
 
 ### Definition of items in formula
 

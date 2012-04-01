@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated imputation group has an imputation debit for the amount of an imputation credit attached under section OB 64 (Replacement payments) to a replacement payment paid under a share-lending arrangement by a company that is part of the consolidated imputation group at the time of payment.
+- **(1)** A consolidated imputation group has an imputation debit for the amount of an imputation credit attached under section OB 64 (Replacement payments) to a replacement payment paid under a share-lending arrangement by a company that is part of the consolidated imputation group at the time of payment.
 
 ### Table reference
 

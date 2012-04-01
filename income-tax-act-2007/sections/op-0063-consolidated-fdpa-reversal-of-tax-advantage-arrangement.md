@@ -6,7 +6,7 @@
 
 ### Credit
 
-- **(2)** The consolidated FDP group has an FDP credit for an amount equal to a debit in the group’s FDP account under section OP 76.
+- **(2)** The consolidated FDP group has an FDP credit for an amount equal to a debit in the group’s FDP account under section OP 76.
 
 ### Table references
 

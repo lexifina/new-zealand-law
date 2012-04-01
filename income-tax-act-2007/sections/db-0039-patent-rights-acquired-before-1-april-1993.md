@@ -1,8 +1,8 @@
-# Section DB 39: Patent rights acquired before 1 April 1993
+# Section DB 39: Patent rights acquired before 1 April 1993
 
 ### When this section applies
 
-- **(1)** This section applies when a person sells patent rights that they acquired before 1 April 1993.
+- **(1)** This section applies when a person sells patent rights that they acquired before 1 April 1993.
 
 ### Deduction
 
@@ -11,6 +11,10 @@
 ### Amount of deduction
 
 - **(3)** The amount is calculated using the formula—
+
+| unexpired term of thepatent rights at the date of sale |  | × |  | cost. |
+| --- | --- | --- | --- | --- |
+| unexpired term of the patent rightsat the date of acquisition |  |  |  |  |
 
 ### Link with subpart DA
 

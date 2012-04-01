@@ -60,7 +60,7 @@
 
   - **(a)** with the employee’s agreement, to vary the terms of the repayment of a loan under the scheme; or
 
-  - **(b)** with the employee’s agreement, to allow the employee to withdraw from the scheme as if they had ended their employment in the circumstances described in section DC 14(4).
+  - **(b)** with the employee’s agreement, to allow the employee to withdraw from the scheme as if they had ended their employment in the circumstances described in section DC 14(4).
 
 ### Withdrawal from scheme
 
@@ -68,7 +68,7 @@
 
   - **(a)** an employee to be able to withdraw from the scheme on giving 3 months’ notice to the trustee; and
 
-  - **(b)** the employee to be treated for the purposes of the scheme as if they ended their employment with the company on the date the notice takes effect, with the effect that section DC 14(4) and (5) then apply.
+  - **(b)** the employee to be treated for the purposes of the scheme as if they ended their employment with the company on the date the notice takes effect, with the effect that section DC 14(4) and (5) then apply.
 
 *Defined in this Act: amount, Commissioner, company, dividend, employee, interest, notice, pay, period of restriction, share, share purchase scheme, trustee, year*
 

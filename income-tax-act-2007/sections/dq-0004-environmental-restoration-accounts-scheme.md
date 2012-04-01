@@ -6,7 +6,7 @@
 
 ### Timing of deduction
 
-- **(2)** The deduction under subsection (1) is allocated to the income year referred to in section EK 7.
+- **(2)** The deduction under subsection (1) is allocated to the income year referred to in section EK 7.
 
 ### Deduction for transfer
 
@@ -20,7 +20,7 @@
 
 ### Timing of deduction
 
-- **(4)** A deduction under subsection (3) is allocated to the income year referred to in section EK 8.
+- **(4)** A deduction under subsection (3) is allocated to the income year referred to in section EK 8.
 
 ### Link with subpart DA
 

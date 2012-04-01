@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated imputation group that includes an Australian ICA company has an imputation debit for the amount of a refund of NRWT that gave rise to an imputation credit under section OP 25.
+- **(1)** A consolidated imputation group that includes an Australian ICA company has an imputation debit for the amount of a refund of NRWT that gave rise to an imputation credit under section OP 25.
 
 ### Table references
 

@@ -18,7 +18,7 @@
 
 ### Formula
 
-- **(4)** The amount that may be made available under section ID 2(2) and referred to in subsection (2) is calculated using the formula—
+- **(4)** The amount that may be made available under section ID 2(2) and referred to in subsection (2) is calculated using the formula—
 
 > unused amount − (part-year net income + part-year net loss).
 
@@ -26,7 +26,7 @@
 
 - **(5)** In the formula,—
 
-  - **(a)** **unused amount** is the loss balance carried forward from an earlier tax year or years that would be subtracted from the consolidated group’s net income for the tax year in the absence of ID 3 or this section:
+  - **(a)** **unused amount** is the loss balance carried forward from an earlier tax year or years that would be subtracted from the consolidated group’s net income for the tax year in the absence of section ID 3 or this section:
 
   - **(b)** **part-year net income** is the company’s net income for the part of the tax year before the company joins the consolidated group:
 

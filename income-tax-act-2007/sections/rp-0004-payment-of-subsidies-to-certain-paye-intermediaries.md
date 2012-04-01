@@ -6,7 +6,7 @@
 
   - **(a)** has a contract with the employer to provide the services; and
 
-  - **(b)** has met their obligations under sections RP 13 to RP 16; and
+  - **(b)** has met their obligations under sections RP 13 to RP 16; and
 
   - **(c)** files a correct subsidy claim form under section 15M of the Tax Administration Act 1994.
 

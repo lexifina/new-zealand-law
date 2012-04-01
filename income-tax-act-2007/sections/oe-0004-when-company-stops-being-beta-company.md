@@ -2,7 +2,7 @@
 
 ### Election
 
-- **(1)** A BETA company may choose to stop being a BETA company only in a tax year that is later than the tax year in which the company chooses under section OE 3 to become a BETA company.
+- **(1)** A BETA company may choose to stop being a BETA company only in a tax year that is later than the tax year in which the company chooses under section OE 3 to become a BETA company.
 
 ### When company’s status ends
 

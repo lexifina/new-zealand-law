@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated FDP group has an FDP debit for the amount of a transfer or refund under section LA 6(2)(d) or (e) (Remaining refundable credits:
+- **(1)** A consolidated FDP group has an FDP debit for the amount of a transfer or refund under section LA 6(2)(d) or (e) (Remaining refundable credits:
   PAYE, RWT, and certain other items) to the extent to which the amount transferred or refunded is a tax credit under subpart LF (Tax credits for FDP credits) relating to a dividend derived by a group company that is part of the group at the time it derives the dividend.
 
 ### Table reference

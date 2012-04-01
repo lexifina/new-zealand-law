@@ -8,7 +8,7 @@
 
   - **(b)** has, or intends to have, investors who are not resident in New Zealand; and
 
-  - **(c)** does not calculate its income tax liability using the provisional tax calculation option in section HM 44.
+  - **(c)** does not calculate its income tax liability using the provisional tax calculation option in section HM 44.
 
 ### Foreign investment zero-rate PIEs
 

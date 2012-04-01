@@ -12,7 +12,7 @@
 
 - **(2)** An association rebate does not include—
 
-  - **(a)** a cash distribution in relation to which the association has made an election under section OB 73(1) or OB 78(1) (which relate to imputation credits of statutory producer boards or co-operative companies); or
+  - **(a)** a cash distribution in relation to which the association has made an election under section OB 73(1) or OB 78(1) (which relate to imputation credits of statutory producer boards or co-operative companies); or
 
   - **(b)** a distribution described in section CD 26 (Capital distributions on liquidation or emigration) or CD 33 (Payments corresponding to notional distributions of producer boards and co-operative companies).
 

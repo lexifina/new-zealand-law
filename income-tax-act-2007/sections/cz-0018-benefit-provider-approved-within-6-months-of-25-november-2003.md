@@ -1,4 +1,4 @@
-# Section CZ 18: Benefit provider approved within 6 months of 25 November 2003
+# Section CZ 18: Benefit provider approved within 6 months of 25 November 2003
 
 ### When this section applies
 
@@ -14,13 +14,13 @@
 
   - **(c)** either—
 
-    - **(i)** was approved as a sickness, accident, or death benefit fund by the Commissioner on or before 24 November 2003; or
+    - **(i)** was approved as a sickness, accident, or death benefit fund by the Commissioner on or before 24 November 2003; or
 
-    - **(ii)** administers a fund that was approved as a sickness, accident, or death benefit fund by the Commissioner on or before 24 November 2003; and
+    - **(ii)** administers a fund that was approved as a sickness, accident, or death benefit fund by the Commissioner on or before 24 November 2003; and
 
   - **(d)** has been approved by the Commissioner as an organisation that the Commissioner considers operates on the principles of mutuality for recipients—
 
-    - **(i)** within the 6 months starting on 25 November 2003; or
+    - **(i)** within the 6 months starting on 25 November 2003; or
 
     - **(ii)** in a further period allowed by the Commissioner, if the provider satisfies the Commissioner that the provider was not aware of the requirement for the Commissioner’s approval in sufficient time to obtain the approval under subparagraph (i).
 

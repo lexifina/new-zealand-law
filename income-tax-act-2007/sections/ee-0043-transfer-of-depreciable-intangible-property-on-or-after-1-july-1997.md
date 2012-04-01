@@ -1,8 +1,8 @@
-# Section EE 43: Transfer of depreciable intangible property on or after 1 July 1997
+# Section EE 43: Transfer of depreciable intangible property on or after 1 July 1997
 
 ### When this section applies
 
-- **(1)** This section applies when, on or after 1 July 1997, a person (**person A**) acquires, directly or indirectly, from an associated person an item of depreciable intangible property that—
+- **(1)** This section applies when, on or after 1 July 1997, a person (**person A**) acquires, directly or indirectly, from an associated person an item of depreciable intangible property that—
 
   - **(a)** was not depreciable property of the associated person because it was not of a kind listed in schedule 14 (Depreciable intangible property) at the time the associated person acquired it; and
 

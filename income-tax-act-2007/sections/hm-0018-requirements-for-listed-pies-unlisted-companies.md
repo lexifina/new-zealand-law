@@ -2,7 +2,7 @@
 
 ### Choosing to become listed PIE
 
-- **(1)** A company that is not listed on a recognised exchange in New Zealand may choose under section HM 71 to become a listed PIE if it—
+- **(1)** A company that is not listed on a recognised exchange in New Zealand may choose under section HM 71 to become a listed PIE if it—
 
   - **(a)** has 100 shareholders or more; and
 

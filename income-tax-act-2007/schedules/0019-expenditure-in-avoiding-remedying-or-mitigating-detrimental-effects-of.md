@@ -1,8 +1,8 @@
 # Schedule 19: Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant
 
-*Made under ss CB 28, DB 46, EK 2, EK 11, EK 12, EK 20, EK 23*
+*Made under ss CB 28, DB 46, EK 2, EK 11, EK 12, EK 20, EK 23*
 
-### A: Expenditure relating to activity or improvement to land
+### Part A: Expenditure relating to activity or improvement to land
 
 ## 1
 
@@ -24,7 +24,7 @@ expenditure on riparian planting, on land in New Zealand, incurred in order to a
 
 expenditure on an activity that is intended to avoid or mitigate the future discharge of a contaminant
 
-### B: Expenditure relating to monitoring, remedies, and mitigation
+### Part B: Expenditure relating to monitoring, remedies, and mitigation
 
 ## 1
 
@@ -54,7 +54,7 @@ expenditure, incurred after the discharge of a contaminant, on replanting land i
 
 expenditure, incurred in the cessation of a business, on disposing of a stored substance that is a potential contaminant in a way that avoids detrimental effects on the environment
 
-### C: Excluded expenditure
+### Part C: Excluded expenditure
 
 ## 1
 

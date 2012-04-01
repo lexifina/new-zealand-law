@@ -6,7 +6,7 @@
 
   - **(a)** the business tool is provided mainly for business use; and
 
-  - **(b)** the cost of the business tool to the employer, including the amount of any deduction for the cost of the business tool that the employer may make under section 20(3)of the Goods and Services Tax Act 1985 , is no more than $5,000.
+  - **(b)** the cost of the business tool to the employer, including the amount of any deduction for the cost of the business tool that the employer may make under section 20(3) of the Goods and Services Tax Act 1985, is no more than $5,000.
 
 ### Use away from employer’s premises
 

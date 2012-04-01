@@ -4,7 +4,7 @@
 
 - **(1)** The following steps are used to determine the membership of the New Zealand group of an excess debt entity that is a company:
 
-  - **(a)** identifying the New Zealand parent, *see* section FE 26:
+  - **(a)** identifying the New Zealand parent, *see* section FE 26:
 
   - **(b)** establishing the companies under the parent’s control, *see* section FE 27:
 

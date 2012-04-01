@@ -27,10 +27,9 @@
 
 ### When secondary tax codes apply
 
-- **(3)** Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under section 24B(3)(bb), (c), (d), or (e) of the Tax Administration Act 1994 applies, the rate under schedule 2, part B, table 1 applying to the extra pay is determined using the formula—
+- **(3)** Despite subsection (2), if the person pays an amount of extra pay to an employee in relation to which the employee has notified the person that a secondary code under section 24B(3)(bb), (c), (d), or (e)of the Tax Administration Act 1994 applies, the rate under schedule 2, part B, table 1 applying to the extra pay is determined using the formula—
 
-| extra pay + annualised amount + low threshold amount. |  |
-| --- | --- |
+> extra pay + annualised amount + low threshold amount.
 
 ### Definition of items in formula
 
@@ -56,18 +55,11 @@
 
 - Section RD 17(1) heading: substituted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1): substituted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 511(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 17(1B) heading: inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(1B): inserted (with effect on 1 April 2008), on 7 December 2009, by section 104(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(2) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(2) heading: substituted, on 1 April 2009, by section 5(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 17(2) heading: substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 17(2): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(2): substituted, on 1 April 2009, by section 5(1) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section RD 17(2): substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 17(3) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(3) heading: substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section RD 17(3): substituted, on 1 October 2008, by section 15(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by section 104(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

@@ -1,8 +1,8 @@
 # Section FE 3: Interest apportionment for individuals
 
-### Natural persons and trustees: inbound, not described in section FE 2(1)(g)
+### Natural persons and trustees: inbound, not described in section FE 2(1)(g)
 
-- **(1)** This subpart applies to a natural person or trustee not described in section FE 2(1)(g) with the following modifications:
+- **(1)** This subpart applies to a natural person or trustee not described in section FE 2(1)(g) with the following modifications:
 
   - **(a)** the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who––
 
@@ -20,9 +20,9 @@
 
   - **(c)** in the calculation of the amount of the natural person's total assets, private and domestic assets are excluded.
 
-### Natural persons and trustees: outbound, described in section FE 2(1)(g)
+### Natural persons and trustees: outbound, described in section FE 2(1)(g)
 
-- **(2)** This subpart applies to a natural person or trustee described in section FE 2(1)(g) with the following modifications:
+- **(2)** This subpart applies to a natural person or trustee described in section FE 2(1)(g) with the following modifications:
 
   - **(a)** the New Zealand group of the natural person or trustee is made up of the natural person or trustee and all associated persons who are not excess debt outbound companies and are not included in a New Zealand group of an excess debt outbound company, and who––
 

@@ -6,7 +6,7 @@
 
 ### Determining amount of tax
 
-- **(2)** The amount of tax for a payment of salary or wages for the pay period in which the change occurs is determined as follows
+- **(2)** The amount of tax for a payment of salary or wages for the pay period in which the change occurs is determined as follows:
 
   - **(a)** for a pay period of 1 month or less, the amount of tax for the full payment for the pay period is the altered amount:
 

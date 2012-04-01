@@ -29,13 +29,17 @@
 
 - **(7)** For the purposes of subsection (5), the amount of the tax loss for the payment of further income tax is calculated using the formula—
 
+|  | further income tax paid |  |
+| --- | --- | --- |
+|  | tax rate. |  |
+
 ### Definition of items in formula
 
 - **(8)** In the formula,—
 
   - **(a)** **further income tax paid** is the amount of further income tax paid that is not credited against an income tax liability:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the further income tax is paid.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) at the time the further income tax is paid.
 
 ### Benefit of the loss
 

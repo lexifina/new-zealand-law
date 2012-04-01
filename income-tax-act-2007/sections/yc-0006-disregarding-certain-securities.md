@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections YC 2 to YC 5 if—
+- **(1)** This section applies for the purposes of sections YC 2 to YC 5 if—
 
   - **(a)** a company has issued an excluded fixed rate security:
 

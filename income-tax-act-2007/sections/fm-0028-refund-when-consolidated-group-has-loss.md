@@ -25,6 +25,10 @@
 
 - **(3)** The amount of the tax loss component is reduced by an amount calculated using the formula—
 
+| amount of refund |
+| --- |
+| tax rate. |
+
 ### Definition of items in formula
 
 - **(4)** In the formula,—

@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A Maori authority has a Maori authority debit for an amount of provisional tax treated under section RC 32 (Wholly-owned groups of companies) as allocated by the Maori authority to another Maori authority as an underpaid company.
+- **(1)** A Maori authority has a Maori authority debit for an amount of provisional tax treated under section RC 32 (Wholly-owned groups of companies) as allocated by the Maori authority to another Maori authority as an underpaid company.
 
 ### Table reference
 

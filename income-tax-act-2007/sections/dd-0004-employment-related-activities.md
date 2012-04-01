@@ -20,7 +20,7 @@
 
 - **(3)** The limitation rule does not apply to a deduction for expenditure on—
 
-  - **(a)** an amount that is exempt income of an employee under sections CW 17B and CW 17C (which relate to relocation expenses, expenditure on overtime meals, and sustenance allowances):
+  - **(a)** an amount that is exempt income of an employee under sections CW 17B and CW 17C (which relate to relocation expenses, expenditure on overtime meals, and sustenance allowances):
 
   - **(b)** a light meal consumed as part of the employee’s employment duties in an area of the person’s business premises that at the time is reserved for senior employees and their guests to use and is not open to all the person’s employees working in the premises.
 

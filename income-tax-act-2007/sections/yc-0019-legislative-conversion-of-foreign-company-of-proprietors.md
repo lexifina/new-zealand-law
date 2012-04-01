@@ -18,7 +18,7 @@
 
 ### Company and person treated as always having held interest
 
-- **(3)** With effect from the date of acquisition but subject to section YC 10,—
+- **(3)** With effect from the date of acquisition but subject to section YC 10,—
 
   - **(a)** the company of proprietors is treated as having been a company with shareholders at all times before the conversion; and
 

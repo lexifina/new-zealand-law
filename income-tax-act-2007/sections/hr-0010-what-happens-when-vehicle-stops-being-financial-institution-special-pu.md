@@ -4,11 +4,11 @@
 
 - **(1)** When a company or a trustee of a trust (the *vehicle*) stops being an financial institution special purpose vehicle for any reason, other than on unwind, the following apply:
 
-  - **(a)** the relevant financial institution is treated as disposing of its property (the *property*) that has been subject to section HR 9(b) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
+  - **(a)** the relevant financial institution is treated as disposing of its property (the *property*) that has been subject to section HR 9(b) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
 
   - **(b)** the vehicle is treated as acquiring the property immediately after the vehicle stops being an financial institution special purpose vehicle:
 
-  - **(c)** the relevant financial institution is treated as not being a party to an arrangement (the *arrangement*) that it was treated as being a party to under section HR 9(c) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
+  - **(c)** the relevant financial institution is treated as not being a party to an arrangement (the *arrangement*) that it was treated as being a party to under section HR 9(c) in relation to the vehicle immediately before the vehicle stops being an financial institution special purpose vehicle:
 
   - **(d)** the vehicle is treated as being a party to the arrangement immediately after the vehicle stops being an financial institution special purpose vehicle.
 

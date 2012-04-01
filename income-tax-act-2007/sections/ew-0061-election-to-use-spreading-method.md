@@ -6,7 +6,7 @@
 
 ### Election not allowed
 
-- **(2)** A cash basis person may not choose to use a spreading method for a financial arrangement in the income year in which section EW 29 requires them to calculate a base price adjustment for the arrangement.
+- **(2)** A cash basis person may not choose to use a spreading method for a financial arrangement in the income year in which section EW 29 requires them to calculate a base price adjustment for the arrangement.
 
 ### How election made
 

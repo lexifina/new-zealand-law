@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person wants a refund of some or all of the amount in the person’s thinning operations income equalisation account, and neither section EH 73 nor EH 75 applies.
+- **(1)** This section applies when a person wants a refund of some or all of the amount in the person’s thinning operations income equalisation account, and neither section EH 73 nor EH 75 applies.
 
 ### Refund
 

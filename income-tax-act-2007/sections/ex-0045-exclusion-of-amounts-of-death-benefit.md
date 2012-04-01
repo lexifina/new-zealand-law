@@ -20,6 +20,6 @@
 
   - **(a)** before 2 July 1992 the person or the contracting party entered into a binding contract giving rise to the benefit; and
 
-  - **(b)** the benefit was not increased by a voluntary action taken on or after 2 July 1992.
+  - **(b)** the benefit was not increased by a voluntary action taken on or after 2 July 1992.
 
 *Defined in this Act: amount, FIF income, life insurance policy, New Zealand resident, year*

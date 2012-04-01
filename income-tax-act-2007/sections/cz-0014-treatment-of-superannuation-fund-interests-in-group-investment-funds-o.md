@@ -10,10 +10,10 @@
 
 ### Trustee’s election
 
-- **(3)** If a trustee of a group investment fund chose on or before 31 March 1999 to treat a superannuation fund interest in a group investment fund as subject to section CD 22(4),—
+- **(3)** If a trustee of a group investment fund chose on or before 31 March 1999 to treat a superannuation fund interest in a group investment fund as subject to section CD 22(4),—
 
   - **(a)** subsection (2) does not apply to the interest:
 
-  - **(b)** section CD 22(2) applies to the interest on and after 1 April 1999.
+  - **(b)** section CD 22(2) applies to the interest on and after 1 April 1999.
 
 *Defined in this Act: dividend, group investment fund, interest, superannuation fund, trustee*

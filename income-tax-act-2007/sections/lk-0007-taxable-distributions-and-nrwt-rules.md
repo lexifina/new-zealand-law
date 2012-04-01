@@ -12,6 +12,10 @@
 
 - **(3)** The amount of tax that gives rise to the credit must not be more than an amount calculated using the formula—
 
+|  | person's taxable distribution |  | × foreign tax paid. |
+| --- | --- | --- | --- |
+|  | total distribution |  |  |
+
 ### Definition of items in formula
 
 - **(4)** In the formula in subsection (3),—

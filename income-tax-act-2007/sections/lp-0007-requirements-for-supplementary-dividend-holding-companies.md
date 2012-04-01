@@ -6,7 +6,7 @@
 
   - **(a)** is a supplementary dividend holding company when it derives a dividend and a related supplementary dividend; and
 
-  - **(b)** is not part of the same consolidated group as the company paying the dividends, as described in section LP 2(1)(b).
+  - **(b)** is not part of the same consolidated group as the company paying the dividends, as described in section LP 2(1)(b).
 
 ### When requirements no longer met
 

@@ -8,9 +8,9 @@
 
   - **(b)** the dividend and imputation credit, to the extent to which, in the absence of subpart LP (Tax credits for supplementary dividends),—
 
-  - **(i)** the combined imputation and FDP ratio is greater than 28/72 and less than or equal to 30/70; or
+    - **(i)** the combined imputation and FDP ratio is greater than 28/72 and less than or equal to 30/70; or
 
-  - **(ii)** the imputation ratio is greater than 28/72 and less than or equal to 30/70; and
+    - **(ii)** the imputation ratio is greater than 28/72 and less than or equal to 30/70; and
 
   - **(c)** section LP 2(1) (Tax credits for supplementary dividends) applies to the company, or the company is a supplementary dividend holding company.
 
@@ -24,7 +24,7 @@
 
 ### Benchmark calculations
 
-- **(4)** In the application of sections GB 35, GB 36, OA 18, OB 60, OB 61, OC 28 (which relate to imputation and FDP credit ratios) under section LP 5 (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
+- **(4)** In the application of sections GB 35, GB 36, OA 18, OB 60, OB 61, OC 28 (which relate to imputation and FDP credit ratios) under section LP 5 (Application of benchmark dividend rules and imputation credit ratio), the provisions apply using the ratio 30/70 and the old company tax rates.
 
 ### Relationship with exempt income rules
 

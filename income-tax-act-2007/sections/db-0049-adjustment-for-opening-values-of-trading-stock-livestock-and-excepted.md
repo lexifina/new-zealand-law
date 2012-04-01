@@ -29,4 +29,4 @@
 - **(5)** This section supplements the general permission.
   The general limitations still apply.
 
-*Defined in this Act: deduction, excepted financial arrangement, general limitation, general permission, income year, original share, revenue account property, share-lending right, share supplier, supplement*
+*Defined in this Act: deduction, excepted financial arrangement, general limitation, general permission, income year, original share, revenue account property, share-lending right, share supplier, supplement, trading stock*

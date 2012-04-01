@@ -1,10 +1,10 @@
-# Section DZ 11: Film reimbursement scheme on or before 30 June 2001
+# Section DZ 11: Film reimbursement scheme on or before 30 June 2001
 
 ### Film reimbursement scheme
 
 - **(1)** Section DS 3 (Clawback of deductions for film reimbursement schemes) does not apply to a deduction for expenditure that relates to a film and is incurred by a person (**person A**) under a film reimbursement scheme if—
 
-  - **(a)** the scheme is entered into on or before 30 June 2001; and
+  - **(a)** the scheme is entered into on or before 30 June 2001; and
 
   - **(b)** the film has, under section EJ 6 (Certification of New Zealand films),—
 
@@ -12,7 +12,7 @@
 
     - **(ii)** a provisional certificate, not obtained by the provision of materially incorrect information to the New Zealand Film Commission, that it is a New Zealand film; and
 
-  - **(c)** the film had not been completed before 7 July 1999; and
+  - **(c)** the film had not been completed before 7 July 1999; and
 
   - **(d)** before 7 July 1999,—
 
@@ -22,9 +22,9 @@
 
   - **(e)** on or before 1 November 1999, a person who entered into a contract referred to in paragraph (d)(i) gave notice to the Commissioner that the requirements of paragraphs (c) and (d) were met; and
 
-  - **(f)** the expenditure for which persons are allowed a deduction under section DS 1 (Acquiring film rights) or DS 2 (Film production expenditure) is no more than 140% of the physical cost of production of the film; and
+  - **(f)** the expenditure for which persons are allowed a deduction under section DS 1 (Acquiring film rights) or DS 2 (Film production expenditure) is no more than 140% of the physical cost of production of the film; and
 
-  - **(g)** without limiting the application of section BG 1 (Tax avoidance), on the date the film reimbursement scheme is entered into, there is an expectation based on reasonable commercial assumptions that the income to be derived by person A as a result of the expenditure will be at least equal to the sum of—
+  - **(g)** without limiting the application of section BG 1 (Tax avoidance), on the date the film reimbursement scheme is entered into, there is an expectation based on reasonable commercial assumptions that the income to be derived by person A as a result of the expenditure will be at least equal to the sum of—
 
     - **(i)** all expenditure incurred by person A under the scheme; and
 

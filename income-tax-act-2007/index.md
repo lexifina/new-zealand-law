@@ -733,11 +733,11 @@
 - [Section CX 48: Amounts remitted as condition of new start grant](sections/cx-0048-amounts-remitted-as-condition-of-new-start-grant.md)
 - [Section CX 48B: Issue of post-1989 forest land units](sections/cx-0048b-issue-of-post-1989-forest-land-units.md) *(repealed)*
 
-**Government funding of film and television**
+*Government funding of film and television*
 
 - [Section CX 48C: Government funding additional to government screen production payments](sections/cx-0048c-government-funding-additional-to-government-screen-production-payments.md)
 
-**Research and development**
+*Research and development*
 
 - [Section CX 48D: Tax credits for expenditure on research and development](sections/cx-0048d-tax-credits-for-expenditure-on-research-and-development.md)
 
@@ -751,7 +751,7 @@
 
 - [Section CX 51: Income equalisation schemes](sections/cx-0051-income-equalisation-schemes.md)
 
-**Emissions units under Climate Change Response Act 2002**
+*Emissions units under Climate Change Response Act 2002*
 
 - [Section CX 51B: Disposal of pre-1990 forest land emissions units](sections/cx-0051b-disposal-of-pre-1990-forest-land-emissions-units.md)
 - [Section CX 51C: Disposal of fishing quota emissions units](sections/cx-0051c-disposal-of-fishing-quota-emissions-units.md)
@@ -801,27 +801,27 @@
 
 - [Section CZ 1: Share purchase agreement income before 19 July 1968](sections/cz-0001-share-purchase-agreement-income-before-19-july-1968.md)
 - [Section CZ 2: Mining company’s 1970–71 tax year](sections/cz-0002-mining-companys-197071-tax-year.md)
-- [Section CZ 3: Exchange variations on 8 August 1975](sections/cz-0003-exchange-variations-on-8-august-1975.md)
-- [Section CZ 4: Mineral mining: company making loan before 1 April 1979](sections/cz-0004-mineral-mining-company-making-loan-before-1-april-1979.md)
-- [Section CZ 5: Exempt interest: overseas money lent to government or local or public authority before 29 July 1983](sections/cz-0005-exempt-interest-overseas-money-lent-to-government-or-local-or-public-a.md)
-- [Section CZ 6: Commercial bills before 31 July 1986](sections/cz-0006-commercial-bills-before-31-july-1986.md)
+- [Section CZ 3: Exchange variations on 8 August 1975](sections/cz-0003-exchange-variations-on-8-august-1975.md)
+- [Section CZ 4: Mineral mining: company making loan before 1 April 1979](sections/cz-0004-mineral-mining-company-making-loan-before-1-april-1979.md)
+- [Section CZ 5: Exempt interest: overseas money lent to government or local or public authority before 29 July 1983](sections/cz-0005-exempt-interest-overseas-money-lent-to-government-or-local-or-public-a.md)
+- [Section CZ 6: Commercial bills before 31 July 1986](sections/cz-0006-commercial-bills-before-31-july-1986.md)
 - [Section CZ 7: Primary producer co-operative companies: 1987–88 income year](sections/cz-0007-primary-producer-co-operative-companies-198788-income-year.md)
-- [Section CZ 8: Farm-out arrangements for petroleum mining before 16 December 1991](sections/cz-0008-farm-out-arrangements-for-petroleum-mining-before-16-december-1991.md)
+- [Section CZ 8: Farm-out arrangements for petroleum mining before 16 December 1991](sections/cz-0008-farm-out-arrangements-for-petroleum-mining-before-16-december-1991.md)
 - [Section CZ 9: Available capital distribution amount: 1965 and 1985–1992](sections/cz-0009-available-capital-distribution-amount-1965-and-19851992.md)
 - [Section CZ 9B: Available capital distribution amount: 1988 to 2010](sections/cz-0009b-available-capital-distribution-amount-1988-to-2010.md)
-- [Section CZ 10: Transitional relief for calculation of attributed repatriation dividends: 2 July 1992](sections/cz-0010-transitional-relief-for-calculation-of-attributed-repatriation-dividen.md)
-- [Section CZ 11: Recovery of deductions for software acquired before 1 April 1993](sections/cz-0011-recovery-of-deductions-for-software-acquired-before-1-april-1993.md)
-- [Section CZ 12: General insurance with risk period straddling 1 July 1993](sections/cz-0012-general-insurance-with-risk-period-straddling-1-july-1993.md)
+- [Section CZ 10: Transitional relief for calculation of attributed repatriation dividends: 2 July 1992](sections/cz-0010-transitional-relief-for-calculation-of-attributed-repatriation-dividen.md)
+- [Section CZ 11: Recovery of deductions for software acquired before 1 April 1993](sections/cz-0011-recovery-of-deductions-for-software-acquired-before-1-april-1993.md)
+- [Section CZ 12: General insurance with risk period straddling 1 July 1993](sections/cz-0012-general-insurance-with-risk-period-straddling-1-july-1993.md)
 - [Section CZ 13: Treatment of units and interests in unit trusts and group investment funds on issue as at 1 April 1996](sections/cz-0013-treatment-of-units-and-interests-in-unit-trusts-and-group-investment-f.md)
 - [Section CZ 14: Treatment of superannuation fund interests in group investment funds on 1 April 1999](sections/cz-0014-treatment-of-superannuation-fund-interests-in-group-investment-funds-o.md)
 - [Section CZ 15: Accident insurance contracts before 1 July 2000](sections/cz-0015-accident-insurance-contracts-before-1-july-2000.md)
 - [Section CZ 16: Interest payable to exiting company: 2001](sections/cz-0016-interest-payable-to-exiting-company-2001.md)
 - [Section CZ 17: Dividend of exiting company: 2001](sections/cz-0017-dividend-of-exiting-company-2001.md)
-- [Section CZ 18: Benefit provider approved within 6 months of 25 November 2003](sections/cz-0018-benefit-provider-approved-within-6-months-of-25-november-2003.md)
+- [Section CZ 18: Benefit provider approved within 6 months of 25 November 2003](sections/cz-0018-benefit-provider-approved-within-6-months-of-25-november-2003.md)
 - [Section CZ 19: Community trust receipts in 2004–05 or 2005–06 tax year](sections/cz-0019-community-trust-receipts-in-200405-or-200506-tax-year.md)
 - [Section CZ 20: Disposal of personal property lease asset under specified lease](sections/cz-0020-disposal-of-personal-property-lease-asset-under-specified-lease.md)
-- [Section CZ 21: Superannuation fund loans made to members before 1 April 1989](sections/cz-0021-superannuation-fund-loans-made-to-members-before-1-april-1989.md)
-- [Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006](sections/cz-0022-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
+- [Section CZ 21: Superannuation fund loans made to members before 1 April 1989](sections/cz-0021-superannuation-fund-loans-made-to-members-before-1-april-1989.md)
+- [Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006](sections/cz-0022-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
 - [Section CZ 23: Insurance or compensation for buildings replaced as revenue account property affected by Canterbury earthquakes](sections/cz-0023-insurance-or-compensation-for-buildings-replaced-as-revenue-account-pr.md)
 - [Section CZ 24: Employee benefits for Canterbury earthquake relief: not fringe benefits](sections/cz-0024-employee-benefits-for-canterbury-earthquake-relief-not-fringe-benefits.md)
 
@@ -842,8 +842,6 @@
 > Heading: inserted, on 1 April 2008, by section 341 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Heading: substituted (with effect on 1 January 2009), on 6 October 2009, by section 80 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: added, on 26 September 2008, by section 71 of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 
 > Heading: added, on 1 April 2009, by section 4 of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 
@@ -914,8 +912,8 @@
 - [Section DB 36: Patent expenses](sections/db-0036-patent-expenses.md)
 - [Section DB 37: Expenses of failed or withdrawn patent application](sections/db-0037-expenses-of-failed-or-withdrawn-patent-application.md)
 - [Section DB 38: Patent rights: devising patented inventions](sections/db-0038-patent-rights-devising-patented-inventions.md)
-- [Section DB 39: Patent rights acquired before 1 April 1993](sections/db-0039-patent-rights-acquired-before-1-april-1993.md)
-- [Section DB 40: Patent applications or patent rights acquired on or after 1 April 1993](sections/db-0040-patent-applications-or-patent-rights-acquired-on-or-after-1-april-1993.md)
+- [Section DB 39: Patent rights acquired before 1 April 1993](sections/db-0039-patent-rights-acquired-before-1-april-1993.md)
+- [Section DB 40: Patent applications or patent rights acquired on or after 1 April 1993](sections/db-0040-patent-applications-or-patent-rights-acquired-on-or-after-1-april-1993.md)
 
 *Marketing*
 
@@ -974,7 +972,7 @@
 - [Section DB 58: Adjustment for avoidance arrangements](sections/db-0058-adjustment-for-avoidance-arrangements.md)
 - [Section DB 59: Market value substituted](sections/db-0059-market-value-substituted.md)
 
-**Emissions units and liabilities under Climate Change Response Act 2002**
+*Emissions units and liabilities under Climate Change Response Act 2002*
 
 - [Section DB 60: Acquisition of emissions units](sections/db-0060-acquisition-of-emissions-units.md)
 - [Section DB 60B: Liabilities for emissions](sections/db-0060b-liabilities-for-emissions.md)
@@ -1055,7 +1053,7 @@
 
 - [Section DF 1: Government grants to businesses](sections/df-0001-government-grants-to-businesses.md)
 - [Section DF 2: Repayment of grant-related suspensory loans](sections/df-0002-repayment-of-grant-related-suspensory-loans.md)
-- [Section DF 3: Identifying expenditure for purposes of sections DF 1 and DF 2](sections/df-0003-identifying-expenditure-for-purposes-of-sections-df-1-and-df-2.md)
+- [Section DF 3: Identifying expenditure for purposes of sections DF 1 and DF 2](sections/df-0003-identifying-expenditure-for-purposes-of-sections-df-1-and-df-2.md)
 - [Section DF 4: Payments for social rehabilitation](sections/df-0004-payments-for-social-rehabilitation.md)
 - [Section DF 5: Government funding additional to government screen production payments](sections/df-0005-government-funding-additional-to-government-screen-production-payments.md)
 
@@ -1251,22 +1249,22 @@
 
 #### Subpart DZ: Terminating provisions
 
-- [Section DZ 1: Commercial bills before 31 July 1986](sections/dz-0001-commercial-bills-before-31-july-1986.md)
-- [Section DZ 2: Life insurers acquiring property before 1 April 1988](sections/dz-0002-life-insurers-acquiring-property-before-1-april-1988.md)
-- [Section DZ 3: Petroleum mining: development expenditure from 1 October 1990 to 15 December 1991](sections/dz-0003-petroleum-mining-development-expenditure-from-1-october-1990-to-15-dec.md)
-- [Section DZ 4: Expenditure on abandoned exploratory well before 16 December 1991](sections/dz-0004-expenditure-on-abandoned-exploratory-well-before-16-december-1991.md)
-- [Section DZ 5: Farm-out arrangements for petroleum mining before 16 December 1991](sections/dz-0005-farm-out-arrangements-for-petroleum-mining-before-16-december-1991.md)
-- [Section DZ 6: Partnership interests and disposal of part of asset before 16 December 1991](sections/dz-0006-partnership-interests-and-disposal-of-part-of-asset-before-16-december.md)
-- [Section DZ 7: Petroleum mining operations outside New Zealand before 16 December 1991](sections/dz-0007-petroleum-mining-operations-outside-new-zealand-before-16-december-199.md)
-- [Section DZ 8: Buying patent rights before 1 April 1993](sections/dz-0008-buying-patent-rights-before-1-april-1993.md)
-- [Section DZ 9: Premium paid on land leased before 1 April 1993](sections/dz-0009-premium-paid-on-land-leased-before-1-april-1993.md)
-- [Section DZ 10: General insurance with risk period straddling 1 July 1993](sections/dz-0010-general-insurance-with-risk-period-straddling-1-july-1993.md)
-- [Section DZ 11: Film reimbursement scheme on or before 30 June 2001](sections/dz-0011-film-reimbursement-scheme-on-or-before-30-june-2001.md)
+- [Section DZ 1: Commercial bills before 31 July 1986](sections/dz-0001-commercial-bills-before-31-july-1986.md)
+- [Section DZ 2: Life insurers acquiring property before 1 April 1988](sections/dz-0002-life-insurers-acquiring-property-before-1-april-1988.md)
+- [Section DZ 3: Petroleum mining: development expenditure from 1 October 1990 to 15 December 1991](sections/dz-0003-petroleum-mining-development-expenditure-from-1-october-1990-to-15-dec.md)
+- [Section DZ 4: Expenditure on abandoned exploratory well before 16 December 1991](sections/dz-0004-expenditure-on-abandoned-exploratory-well-before-16-december-1991.md)
+- [Section DZ 5: Farm-out arrangements for petroleum mining before 16 December 1991](sections/dz-0005-farm-out-arrangements-for-petroleum-mining-before-16-december-1991.md)
+- [Section DZ 6: Partnership interests and disposal of part of asset before 16 December 1991](sections/dz-0006-partnership-interests-and-disposal-of-part-of-asset-before-16-december.md)
+- [Section DZ 7: Petroleum mining operations outside New Zealand before 16 December 1991](sections/dz-0007-petroleum-mining-operations-outside-new-zealand-before-16-december-199.md)
+- [Section DZ 8: Buying patent rights before 1 April 1993](sections/dz-0008-buying-patent-rights-before-1-april-1993.md)
+- [Section DZ 9: Premium paid on land leased before 1 April 1993](sections/dz-0009-premium-paid-on-land-leased-before-1-april-1993.md)
+- [Section DZ 10: General insurance with risk period straddling 1 July 1993](sections/dz-0010-general-insurance-with-risk-period-straddling-1-july-1993.md)
+- [Section DZ 11: Film reimbursement scheme on or before 30 June 2001](sections/dz-0011-film-reimbursement-scheme-on-or-before-30-june-2001.md)
 - [Section DZ 12: Mineral mining: 1954–2005](sections/dz-0012-mineral-mining-19542005.md)
 - [Section DZ 13: Enhancements to land unamortised at end of 2004–05 year](sections/dz-0013-enhancements-to-land-unamortised-at-end-of-200405-year.md)
 - [Section DZ 14: Deductions under specified leases](sections/dz-0014-deductions-under-specified-leases.md)
-- [Section DZ 15: Patent applications before 1 April 2005](sections/dz-0015-patent-applications-before-1-april-2005.md)
-- [Section DZ 16: Geothermal wells between 31 March 2003 and 17 May 2006](sections/dz-0016-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
+- [Section DZ 15: Patent applications before 1 April 2005](sections/dz-0015-patent-applications-before-1-april-2005.md)
+- [Section DZ 16: Geothermal wells between 31 March 2003 and 17 May 2006](sections/dz-0016-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
 - [Section DZ 17: Expenditure on improvements to aquacultural business before 1995–96 income year](sections/dz-0017-expenditure-on-improvements-to-aquacultural-business-before-199596-inc.md)
 - [Section DZ 18: Expenditure on improvements to forestry land before 1995–96 income year](sections/dz-0018-expenditure-on-improvements-to-forestry-land-before-199596-income-year.md)
 - [Section DZ 19: Attributed CFC loss carried back under section EZ 32C](sections/dz-0019-attributed-cfc-loss-carried-back-under-section-ez-32c.md)
@@ -1445,7 +1443,7 @@
 
 *Amount of depreciation loss under diminishing value method or straight-line method*
 
-- [Section EE 13: Application of sections EE 14 to EE 19](sections/ee-0013-application-of-sections-ee-14-to-ee-19.md)
+- [Section EE 13: Application of sections EE 14 to EE 19](sections/ee-0013-application-of-sections-ee-14-to-ee-19.md)
 - [Section EE 14: Diminishing value or straight-line method: calculating amount of depreciation loss](sections/ee-0014-diminishing-value-or-straight-line-method-calculating-amount-of-deprec.md)
 - [Section EE 15: Amount of adjusted tax value](sections/ee-0015-amount-of-adjusted-tax-value.md)
 - [Section EE 16: Amount resulting from standard calculation](sections/ee-0016-amount-resulting-from-standard-calculation.md)
@@ -1455,7 +1453,7 @@
 
 *Amount of depreciation loss under pool method*
 
-- [Section EE 20: Application of sections EE 21 to EE 24](sections/ee-0020-application-of-sections-ee-21-to-ee-24.md)
+- [Section EE 20: Application of sections EE 21 to EE 24](sections/ee-0020-application-of-sections-ee-21-to-ee-24.md)
 - [Section EE 21: Pool method: calculating amount of depreciation loss](sections/ee-0021-pool-method-calculating-amount-of-depreciation-loss.md)
 - [Section EE 22: Cases affecting pool](sections/ee-0022-cases-affecting-pool.md)
 - [Section EE 23: Combined pools](sections/ee-0023-combined-pools.md)
@@ -1470,7 +1468,7 @@
 - [Section EE 29: Economic rate for certain aircraft and motor vehicles](sections/ee-0029-economic-rate-for-certain-aircraft-and-motor-vehicles.md)
 - [Section EE 30: Economic rate for plant, equipment, or building, with high residual value](sections/ee-0030-economic-rate-for-plant-equipment-or-building-with-high-residual-value.md)
 - [Section EE 31: Annual rate for item acquired in person’s 1995–96 or later income year](sections/ee-0031-annual-rate-for-item-acquired-in-persons-199596-or-later-income-year.md)
-- [Section EE 32: Election in relation to certain depreciable property acquired on or after 1 April 2005](sections/ee-0032-election-in-relation-to-certain-depreciable-property-acquired-on-or-af.md)
+- [Section EE 32: Election in relation to certain depreciable property acquired on or after 1 April 2005](sections/ee-0032-election-in-relation-to-certain-depreciable-property-acquired-on-or-af.md)
 - [Section EE 33: Annual rate for fixed life intangible property](sections/ee-0033-annual-rate-for-fixed-life-intangible-property.md)
 - [Section EE 34: Annual rate for patent granted in 2005–06 or later income year](sections/ee-0034-annual-rate-for-patent-granted-in-200506-or-later-income-year.md)
 - [Section EE 35: Special rate or provisional rate](sections/ee-0035-special-rate-or-provisional-rate.md)
@@ -1484,17 +1482,17 @@
 
 *Transfers of depreciable property: associated persons and certain amalgamations*
 
-- [Section EE 40: Transfer of depreciable property on or after 24 September 1997](sections/ee-0040-transfer-of-depreciable-property-on-or-after-24-september-1997.md)
-- [Section EE 41: Transfer of depreciable property on certain amalgamations on or after 14 May 2002](sections/ee-0041-transfer-of-depreciable-property-on-certain-amalgamations-on-or-after.md)
-- [Section EE 42: Transfer of radiocommunications licence right on or after 24 September 1997](sections/ee-0042-transfer-of-radiocommunications-licence-right-on-or-after-24-september.md)
-- [Section EE 43: Transfer of depreciable intangible property on or after 1 July 1997](sections/ee-0043-transfer-of-depreciable-intangible-property-on-or-after-1-july-1997.md)
+- [Section EE 40: Transfer of depreciable property on or after 24 September 1997](sections/ee-0040-transfer-of-depreciable-property-on-or-after-24-september-1997.md)
+- [Section EE 41: Transfer of depreciable property on certain amalgamations on or after 14 May 2002](sections/ee-0041-transfer-of-depreciable-property-on-certain-amalgamations-on-or-after.md)
+- [Section EE 42: Transfer of radiocommunications licence right on or after 24 September 1997](sections/ee-0042-transfer-of-radiocommunications-licence-right-on-or-after-24-september.md)
+- [Section EE 43: Transfer of depreciable intangible property on or after 1 July 1997](sections/ee-0043-transfer-of-depreciable-intangible-property-on-or-after-1-july-1997.md)
 
 *Disposals and similar events*
 
-- [Section EE 44: Application of sections EE 48 to EE 52](sections/ee-0044-application-of-sections-ee-48-to-ee-52.md)
-- [Section EE 45: Consideration for purposes of section EE 44](sections/ee-0045-consideration-for-purposes-of-section-ee-44.md)
-- [Section EE 46: Items for purposes of section EE 44](sections/ee-0046-items-for-purposes-of-section-ee-44.md)
-- [Section EE 47: Events for purposes of section EE 44](sections/ee-0047-events-for-purposes-of-section-ee-44.md)
+- [Section EE 44: Application of sections EE 48 to EE 52](sections/ee-0044-application-of-sections-ee-48-to-ee-52.md)
+- [Section EE 45: Consideration for purposes of section EE 44](sections/ee-0045-consideration-for-purposes-of-section-ee-44.md)
+- [Section EE 46: Items for purposes of section EE 44](sections/ee-0046-items-for-purposes-of-section-ee-44.md)
+- [Section EE 47: Events for purposes of section EE 44](sections/ee-0047-events-for-purposes-of-section-ee-44.md)
 - [Section EE 48: Effect of disposal or event](sections/ee-0048-effect-of-disposal-or-event.md)
 - [Section EE 49: Amount of depreciation recovery income when item partly used for business](sections/ee-0049-amount-of-depreciation-recovery-income-when-item-partly-used-for-busin.md)
 - [Section EE 50: Amount of depreciation loss when item partly used to produce income](sections/ee-0050-amount-of-depreciation-loss-when-item-partly-used-to-produce-income.md)
@@ -1510,8 +1508,8 @@
 
 - [Section EE 55: Meaning of adjusted tax value](sections/ee-0055-meaning-of-adjusted-tax-value.md)
 - [Section EE 56: Formula](sections/ee-0056-formula.md)
-- [Section EE 57: Base value in section EE 56 when none of sections EE 58, EE 59, and EZ 22(1) applies](sections/ee-0057-base-value-in-section-ee-56-when-none-of-sections-ee-58-ee-59-and-ez-2.md)
-- [Section EE 58: Base value in section EE 56 when no previous deduction](sections/ee-0058-base-value-in-section-ee-56-when-no-previous-deduction.md)
+- [Section EE 57: Base value in section EE 56 when none of sections EE 58, EE 59, and EZ 22(1) applies](sections/ee-0057-base-value-in-section-ee-56-when-none-of-sections-ee-58-ee-59-and-ez-2.md)
+- [Section EE 58: Base value in section EE 56 when no previous deduction](sections/ee-0058-base-value-in-section-ee-56-when-no-previous-deduction.md)
 - [Section EE 59: Base value in section EE 56 when property is petroleum-related depreciable property](sections/ee-0059-base-value-in-section-ee-56-when-property-is-petroleum-related-depreci.md)
 - [Section EE 60: Total deductions in section EE 56](sections/ee-0060-total-deductions-in-section-ee-56.md)
 
@@ -2091,7 +2089,7 @@
 - [Section EX 65: Changes in application of FIF exemptions](sections/ex-0065-changes-in-application-of-fif-exemptions.md)
 - [Section EX 66: Entities emigrating from New Zealand](sections/ex-0066-entities-emigrating-from-new-zealand.md)
 - [Section EX 66B: Entities ceasing to be FIFs](sections/ex-0066b-entities-ceasing-to-be-fifs.md)
-- [Section EX 67: FIF rules first applying to interest on or after 1 April 2007](sections/ex-0067-fif-rules-first-applying-to-interest-on-or-after-1-april-2007.md)
+- [Section EX 67: FIF rules first applying to interest on or after 1 April 2007](sections/ex-0067-fif-rules-first-applying-to-interest-on-or-after-1-april-2007.md)
 
 *Measurement of cost*
 
@@ -2228,44 +2226,44 @@
 
 *Life insurance*
 
-- [Section EZ 1: Life insurers acquiring property before 1 April 1988](sections/ez-0001-life-insurers-acquiring-property-before-1-april-1988.md)
+- [Section EZ 1: Life insurers acquiring property before 1 April 1988](sections/ez-0001-life-insurers-acquiring-property-before-1-april-1988.md)
 - [Section EZ 2: Deductions for disposal of property: 1982–83 and 1989–90 income years](sections/ez-0002-deductions-for-disposal-of-property-198283-and-198990-income-years.md)
 
 *Petroleum mining*
 
-- [Section EZ 3: Petroleum development expenditure from 1 October 1990 to 15 December 1991](sections/ez-0003-petroleum-development-expenditure-from-1-october-1990-to-15-december-1.md)
+- [Section EZ 3: Petroleum development expenditure from 1 October 1990 to 15 December 1991](sections/ez-0003-petroleum-development-expenditure-from-1-october-1990-to-15-december-1.md)
 
 *Livestock*
 
-- [Section EZ 4: Valuation of livestock bailed or leased as at 2 September 1992](sections/ez-0004-valuation-of-livestock-bailed-or-leased-as-at-2-september-1992.md)
-- [Section EZ 5: Reduction: bloodstock not previously used for breeding in New Zealand: pre-1 August 2006](sections/ez-0005-reduction-bloodstock-not-previously-used-for-breeding-in-new-zealand-p.md)
-- [Section EZ 6: Reduction: broodmare previously used for breeding in New Zealand: pre-1 August 2006](sections/ez-0006-reduction-broodmare-previously-used-for-breeding-in-new-zealand-pre-1.md)
+- [Section EZ 4: Valuation of livestock bailed or leased as at 2 September 1992](sections/ez-0004-valuation-of-livestock-bailed-or-leased-as-at-2-september-1992.md)
+- [Section EZ 5: Reduction: bloodstock not previously used for breeding in New Zealand: pre-1 August 2006](sections/ez-0005-reduction-bloodstock-not-previously-used-for-breeding-in-new-zealand-p.md)
+- [Section EZ 6: Reduction: broodmare previously used for breeding in New Zealand: pre-1 August 2006](sections/ez-0006-reduction-broodmare-previously-used-for-breeding-in-new-zealand-pre-1.md)
 
 *Patent rights*
 
-- [Section EZ 7: Buying patent rights before 1 April 1993](sections/ez-0007-buying-patent-rights-before-1-april-1993.md)
+- [Section EZ 7: Buying patent rights before 1 April 1993](sections/ez-0007-buying-patent-rights-before-1-april-1993.md)
 
 *Leases of land*
 
-- [Section EZ 8: Premium paid on land leased before 1 April 1993](sections/ez-0008-premium-paid-on-land-leased-before-1-april-1993.md)
+- [Section EZ 8: Premium paid on land leased before 1 April 1993](sections/ez-0008-premium-paid-on-land-leased-before-1-april-1993.md)
 
 *Depreciation*
 
 - [Section EZ 9: Pool method for items accounted for by globo method for 1992–93 income year](sections/ez-0009-pool-method-for-items-accounted-for-by-globo-method-for-199293-income.md)
 - [Section EZ 10: Pool items accounted for by globo method for 1992–93 income year](sections/ez-0010-pool-items-accounted-for-by-globo-method-for-199293-income-year.md)
 - [Section EZ 11: Amounts of depreciation recovery income and depreciation loss for part business use up to 2004–05 income year](sections/ez-0011-amounts-of-depreciation-recovery-income-and-depreciation-loss-for-part.md)
-- [Section EZ 12: Amount of depreciation loss for item acquired from associated person on or before 23 September 1997](sections/ez-0012-amount-of-depreciation-loss-for-item-acquired-from-associated-person-o.md)
-- [Section EZ 13: Annual rate for item acquired on or after 1 April 1993 and before end of person’s 1994–95 income year](sections/ez-0013-annual-rate-for-item-acquired-on-or-after-1-april-1993-and-before-end.md)
+- [Section EZ 12: Amount of depreciation loss for item acquired from associated person on or before 23 September 1997](sections/ez-0012-amount-of-depreciation-loss-for-item-acquired-from-associated-person-o.md)
+- [Section EZ 13: Annual rate for item acquired on or after 1 April 1993 and before end of person’s 1994–95 income year](sections/ez-0013-annual-rate-for-item-acquired-on-or-after-1-april-1993-and-before-end.md)
 - [Section EZ 14: Pre-1993 depreciation rate](sections/ez-0014-pre-1993-depreciation-rate.md)
 - [Section EZ 15: Annual rate for excluded depreciable property: 1992–93 tax year](sections/ez-0015-annual-rate-for-excluded-depreciable-property-199293-tax-year.md)
-- [Section EZ 16: Amount of depreciation loss for plant or machinery additional to section EZ 15 amount](sections/ez-0016-amount-of-depreciation-loss-for-plant-or-machinery-additional-to-secti.md)
-- [Section EZ 17: Additional amount of depreciation loss: between 16 December 1991 and 1 April 1994](sections/ez-0017-additional-amount-of-depreciation-loss-between-16-december-1991-and-1.md)
-- [Section EZ 18: Section EZ 17 amount of depreciation loss when items transferred between companies in wholly-owned group before 1 April 1993](sections/ez-0018-section-ez-17-amount-of-depreciation-loss-when-items-transferred-betwe.md)
+- [Section EZ 16: Amount of depreciation loss for plant or machinery additional to section EZ 15 amount](sections/ez-0016-amount-of-depreciation-loss-for-plant-or-machinery-additional-to-secti.md)
+- [Section EZ 17: Additional amount of depreciation loss: between 16 December 1991 and 1 April 1994](sections/ez-0017-additional-amount-of-depreciation-loss-between-16-december-1991-and-1.md)
+- [Section EZ 18: Section EZ 17 amount of depreciation loss when items transferred between companies in wholly-owned group before 1 April 1993](sections/ez-0018-section-ez-17-amount-of-depreciation-loss-when-items-transferred-betwe.md)
 - [Section EZ 19: Section EZ 17 amount of depreciation loss when person previously exempt from tax acquires item](sections/ez-0019-section-ez-17-amount-of-depreciation-loss-when-person-previously-exemp.md)
-- [Section EZ 20: Adjusted tax value for software acquired before 1 April 1993](sections/ez-0020-adjusted-tax-value-for-software-acquired-before-1-april-1993.md)
-- [Section EZ 21: Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995](sections/ez-0021-sections-ee-45-and-ee-47-permanent-removal-allowance-before-1-april-19.md)
-- [Section EZ 22: Base value and total deductions in section EE 56: before 1 April 1995](sections/ez-0022-base-value-and-total-deductions-in-section-ee-56-before-1-april-1995.md)
-- [Section EZ 23: Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005](sections/ez-0023-economic-rate-for-plant-or-equipment-acquired-before-1-april-2005-and.md)
+- [Section EZ 20: Adjusted tax value for software acquired before 1 April 1993](sections/ez-0020-adjusted-tax-value-for-software-acquired-before-1-april-1993.md)
+- [Section EZ 21: Sections EE 45 and EE 47: permanent removal: allowance before 1 April 1995](sections/ez-0021-sections-ee-45-and-ee-47-permanent-removal-allowance-before-1-april-19.md)
+- [Section EZ 22: Base value and total deductions in section EE 56: before 1 April 1995](sections/ez-0022-base-value-and-total-deductions-in-section-ee-56-before-1-april-1995.md)
+- [Section EZ 23: Economic rate for plant or equipment acquired before 1 April 2005 and buildings acquired before 19 May 2005](sections/ez-0023-economic-rate-for-plant-or-equipment-acquired-before-1-april-2005-and.md)
 - [Section EZ 23B: Property acquired after depreciable property affected by Canterbury earthquakes](sections/ez-0023b-property-acquired-after-depreciable-property-affected-by-canterbury-ea.md)
 
 *Definitions*
@@ -2291,7 +2289,7 @@
 *Old financial arrangements rules*
 
 - [Section EZ 33: Application of old financial arrangements rules](sections/ez-0033-application-of-old-financial-arrangements-rules.md)
-- [Section EZ 34: Election to apply financial arrangements rules in subpart EW](sections/ez-0034-election-to-apply-financial-arrangements-rules-in-subpart-ew.md)
+- [Section EZ 34: Election to apply financial arrangements rules in subpart EW](sections/ez-0034-election-to-apply-financial-arrangements-rules-in-subpart-ew.md)
 - [Section EZ 35: Accruals in relation to income and expenditure in respect of financial arrangements](sections/ez-0035-accruals-in-relation-to-income-and-expenditure-in-respect-of-financial.md)
 - [Section EZ 36: Excepted financial arrangement that is part of financial arrangement](sections/ez-0036-excepted-financial-arrangement-that-is-part-of-financial-arrangement.md)
 - [Section EZ 37: Cash basis holder](sections/ez-0037-cash-basis-holder.md)
@@ -2321,7 +2319,7 @@
 
 - [Section EZ 53: How expected death strain is calculated](sections/ez-0053-how-expected-death-strain-is-calculated.md)
 - [Section EZ 54: Expected death strain formulas](sections/ez-0054-expected-death-strain-formulas.md)
-- [Section EZ 55: Expected death strain formulas: option when more than 1 life insured](sections/ez-0055-expected-death-strain-formulas-option-when-more-than-1-life-insured.md)
+- [Section EZ 55: Expected death strain formulas: option when more than 1 life insured](sections/ez-0055-expected-death-strain-formulas-option-when-more-than-1-life-insured.md)
 - [Section EZ 56: Expected death strain formula (life): when annuity payable on death](sections/ez-0056-expected-death-strain-formula-life-when-annuity-payable-on-death.md)
 - [Section EZ 57: Expected death strain formulas: when annuity payable on survival to date or age specified in policy](sections/ez-0057-expected-death-strain-formulas-when-annuity-payable-on-survival-to-dat.md)
 - [Section EZ 58: Expected death strain formula (life): when partial reinsurance exists](sections/ez-0058-expected-death-strain-formula-life-when-partial-reinsurance-exists.md)
@@ -2771,7 +2769,7 @@
 *Attribution rule for income from personal services*
 
 - [Section GB 27: Attribution rule for income from personal services](sections/gb-0027-attribution-rule-for-income-from-personal-services.md)
-- [Section GB 28: Interpretation of terms used in section GB 27](sections/gb-0028-interpretation-of-terms-used-in-section-gb-27.md)
+- [Section GB 28: Interpretation of terms used in section GB 27](sections/gb-0028-interpretation-of-terms-used-in-section-gb-27.md)
 - [Section GB 29: Attribution rule: calculation](sections/gb-0029-attribution-rule-calculation.md)
 
 *Arrangements involving restrictive covenants*
@@ -2793,7 +2791,7 @@
 - [Section GB 35: Imputation arrangements to obtain tax advantage](sections/gb-0035-imputation-arrangements-to-obtain-tax-advantage.md)
 - [Section GB 36: Reconstruction of imputation arrangements to obtain tax advantage](sections/gb-0036-reconstruction-of-imputation-arrangements-to-obtain-tax-advantage.md)
 - [Section GB 37: Arrangements for payment of dividend by other companies](sections/gb-0037-arrangements-for-payment-of-dividend-by-other-companies.md)
-- [Section GB 38: When sections GB 35 to GB 37 apply to consolidated groups](sections/gb-0038-when-sections-gb-35-to-gb-37-apply-to-consolidated-groups.md)
+- [Section GB 38: When sections GB 35 to GB 37 apply to consolidated groups](sections/gb-0038-when-sections-gb-35-to-gb-37-apply-to-consolidated-groups.md)
 
 *Arrangements involving foreign dividends*
 
@@ -2814,7 +2812,7 @@
 
 - [Section GB 45: Arrangements involving money not at risk](sections/gb-0045-arrangements-involving-money-not-at-risk.md)
 - [Section GB 46: Deferral of surplus deductions from arrangements](sections/gb-0046-deferral-of-surplus-deductions-from-arrangements.md)
-- [Section GB 47: Calculation rules for sections GB 45 and GB 46](sections/gb-0047-calculation-rules-for-sections-gb-45-and-gb-46.md)
+- [Section GB 47: Calculation rules for sections GB 45 and GB 46](sections/gb-0047-calculation-rules-for-sections-gb-45-and-gb-46.md)
 - [Section GB 48: Defined terms for sections GB 45 and GB 46](sections/gb-0048-defined-terms-for-sections-gb-45-and-gb-46.md)
 
 *Arrangements involving returning share transfers*
@@ -3101,6 +3099,9 @@
 
 *Changing status*
 
+
+**Table HI**Consequences of change in entity status for purposes of Maori authority rules**
+
 - [Section HF 9: Treatment of companies and trusts that choose to apply this subpart](sections/hf-0009-treatment-of-companies-and-trusts-that-choose-to-apply-this-subpart.md)
 - [Section HF 10: Market value calculations](sections/hf-0010-market-value-calculations.md)
 - [Section HF 11: Choosing to become Maori authority](sections/hf-0011-choosing-to-become-maori-authority.md)
@@ -3197,7 +3198,7 @@
 *Calculating portfolio entity tax liability*
 
 - [Section HL 19: Portfolio class net income and portfolio class net loss for portfolio allocation period](sections/hl-0019-portfolio-class-net-income-and-portfolio-class-net-loss-for-portfolio.md) *(repealed)*
-- [Section HL 19B: Treatment of certain provisions made by portfolio tax rate entity](sections/hl-0019b-treatment-of-certain-provisions-made-by-portfolio-tax-rate-entity.md)
+- [Section HL 19B: Treatment of certain provisions made by portfolio tax rate entity](sections/hl-0019b-treatment-of-certain-provisions-made-by-portfolio-tax-rate-entity.md) *(repealed)*
 - [Section HL 20: Portfolio class taxable income and portfolio class taxable loss for portfolio allocation period](sections/hl-0020-portfolio-class-taxable-income-and-portfolio-class-taxable-loss-for-po.md) *(repealed)*
 - [Section HL 21: Portfolio entity tax liability and tax credits of portfolio tax rate entity for period](sections/hl-0021-portfolio-entity-tax-liability-and-tax-credits-of-portfolio-tax-rate-e.md) *(repealed)*
 
@@ -3375,6 +3376,7 @@
 
 - [Section HM 56: Prescribed investor rates: schedular rates](sections/hm-0056-prescribed-investor-rates-schedular-rates.md)
 - [Section HM 57: Prescribed investor rates for certain investors: 0%](sections/hm-0057-prescribed-investor-rates-for-certain-investors-0.md)
+- [Section HM 57B: Prescribed investor rates for new residents](sections/hm-0057b-prescribed-investor-rates-for-new-residents.md)
 - [Section HM 58: Transition of rate for certain investors](sections/hm-0058-transition-of-rate-for-certain-investors.md)
 - [Section HM 59: Prescribed investor rates for certain investors: 0%](sections/hm-0059-prescribed-investor-rates-for-certain-investors-0.md) *(repealed)*
 - [Section HM 60: Notified investor rates](sections/hm-0060-notified-investor-rates.md)
@@ -3427,7 +3429,7 @@
 *Funds*
 
 - [Section HR 2: Group investment funds](sections/hr-0002-group-investment-funds.md)
-- [Section HR 3: Definitions for section HR 2: group investment funds](sections/hr-0003-definitions-for-section-hr-2-group-investment-funds.md)
+- [Section HR 3: Definitions for section HR 2: group investment funds](sections/hr-0003-definitions-for-section-hr-2-group-investment-funds.md)
 - [Section HR 4: Government Superannuation Fund](sections/hr-0004-government-superannuation-fund.md)
 - [Section HR 4B: Crown activities through New Zealand Superannuation Fund](sections/hr-0004b-crown-activities-through-new-zealand-superannuation-fund.md)
 
@@ -3969,8 +3971,8 @@
 - [Section MF 2: When person not entitled to payment by instalment](sections/mf-0002-when-person-not-entitled-to-payment-by-instalment.md)
 - [Section MF 3: Calculating amount of interim WFF tax credit](sections/mf-0003-calculating-amount-of-interim-wff-tax-credit.md)
 - [Section MF 4: Requirements for calculating instalment of tax credit](sections/mf-0004-requirements-for-calculating-instalment-of-tax-credit.md)
-- [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md)
-- [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md)
+- [Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008](sections/mf-0004b-calculation-of-instalments-1-april-2008-to-30-september-2008.md)
+- [Section MF 4C: Calculation of instalments: 1 October 2008 to 31 March 2009](sections/mf-0004c-calculation-of-instalments-1-october-2008-to-31-march-2009.md)
 - [Section MF 4D: Calculation of instalments: 1 April 2010 to 30 September 2010](sections/mf-0004d-calculation-of-instalments-1-april-2010-to-30-september-2010.md)
 - [Section MF 4E: Calculation of instalments: 1 October 2010 to 31 March 2011](sections/mf-0004e-calculation-of-instalments-1-october-2010-to-31-march-2011.md)
 - [Section MF 5: Recovery of overpaid tax credit](sections/mf-0005-recovery-of-overpaid-tax-credit.md)
@@ -4072,16 +4074,6 @@
 - [Section OA 18: Calculation of maximum permitted ratios](sections/oa-0018-calculation-of-maximum-permitted-ratios.md)
 
 #### Subpart OB: Imputation credit accounts (ICA)
-
-> Table O2 row 7B: inserted, on 1 July 2010, by section 400(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O2 row 9: substituted (with effect on 1 April 2008), on 6 October 2009, by section 400(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O2 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 400(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O2 row 14: amended (with effect on 1 April 2008), on 7 December 2009, by section 88 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-
-> Table O2 row 20: substituted, on 1 July 2010, by section 400(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 
 *Introductory provisions*
@@ -4193,7 +4185,13 @@
 - [Section OB 81: Co-operative companies attaching FDP credits](sections/ob-0081-co-operative-companies-attaching-fdp-credits.md)
 - [Section OB 82: When and how co-operative company makes election](sections/ob-0082-when-and-how-co-operative-company-makes-election.md)
 
-*Tables of credits and debits in memorandum accounts*
+**Tables of credits and debits in memorandum accounts**
+
+
+**Table O1: imputation credits**
+
+
+**Table 02: imputation debits**
 
 
 #### Subpart OC: Foreign dividend payment accounts (FDPA)
@@ -4279,10 +4277,10 @@
 - [Section OC 38: Meaning of reduced deficit debit](sections/oc-0038-meaning-of-reduced-deficit-debit.md) *(repealed)*
 - [Section OC 39: Meaning of shareholder FDP ratio](sections/oc-0039-meaning-of-shareholder-fdp-ratio.md) *(repealed)*
 
-*Table O3: FDP credits*
+**Table O3: FDP credits**
 
 
-*Table O4: FDP debits*
+**Table O4: FDP debits**
 
 
 #### Subpart OD: Conduit tax relief accounts (CTRA)
@@ -4336,10 +4334,10 @@
 - [Section OD 24: FDP payable on resident’s restricted amalgamation](sections/od-0024-fdp-payable-on-residents-restricted-amalgamation.md) *(repealed)*
 - [Section OD 25: Refunds on transfers to CTR account](sections/od-0025-refunds-on-transfers-to-ctr-account.md)
 
-*Table O5: conduit tax relief credits*
+**Table O5: conduit tax relief credits**
 
 
-*Table O6: conduit tax relief debits*
+**Table O6: conduit tax relief debits**
 
 
 #### Subpart OE: Branch equivalent tax accounts (BETA)
@@ -4414,16 +4412,16 @@
 - [Section OE 21: BETA person’s refund of income tax](sections/oe-0021-beta-persons-refund-of-income-tax.md)
 - [Section OE 22: BETA person’s final balance](sections/oe-0022-beta-persons-final-balance.md)
 
-*Table O7 branch equivalent tax credits*
+**Table O7: branch equivalent tax credits**
 
 
-*Table O8 branch equivalent tax debits*
+**Table O8: branch equivalent tax debits**
 
 
-*Table O9 person's equivalent tax credits*
+**Table O9: person's equivalent tax credits**
 
 
-*Table O10 person's equivalent tax debits*
+**Table O10: person's branch equivalent tax debits**
 
 
 #### Subpart OF: Available subscribed capital accounts (ASCA)
@@ -4443,39 +4441,39 @@
 
 - [Section OF 5: ASCA transfer to imputation credit account](sections/of-0005-asca-transfer-to-imputation-credit-account.md)
 
-*Table O11 ASC credits*
+**Table O11: ASC credits**
 
 
-*Table O12 ASC debits*
+**Table O12: ASC debits**
 
 
 #### Subpart OJ: Policyholder credit accounts (PCA)
 
 > Subpart OJ: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O13: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O14: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Heading: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O13: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O14: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O15: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Table O15: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O16: repealed, on 1 July 2010, by section 439(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4525,16 +4523,16 @@
 - [Section OJ 17: PCA person’s equivalent debit](sections/oj-0017-pca-persons-equivalent-debit.md) *(repealed)*
 - [Section OJ 18: PCA person’s debit for transfer of life insurance business](sections/oj-0018-pca-persons-debit-for-transfer-of-life-insurance-business.md) *(repealed)*
 
-*Table O13 policy holder credits*
+**Table O13: policy holder credits**
 
 
-*Table O14 policyholder debits*
+**Table O14: policyholder debits**
 
 
-*Table O15 person's policyholder credits*
+**Table O15: person's policyholder credits**
 
 
-*Table O16 person's policyholder debits*
+**Table O16: person's policyholder debits**
 
 
 #### Subpart OK: Maori authority credit accounts (MACA)
@@ -4586,10 +4584,10 @@
 - [Section OK 23: Further income tax paid satisfying liability for income tax](sections/ok-0023-further-income-tax-paid-satisfying-liability-for-income-tax.md)
 - [Section OK 24: Income tax paid satisfying liability for further income tax](sections/ok-0024-income-tax-paid-satisfying-liability-for-further-income-tax.md)
 
-*Table O17 Maori authority credits*
+**Table O17: Maori authority credits**
 
 
-*Table O18 Maori authority debits*
+**Table O18: Maori authority debits**
 
 
 #### Subpart OP: Memorandum accounts of consolidated groups
@@ -4600,11 +4598,9 @@
 
 > Table O20 row 12: repealed (with effect on 30 June 2009), on 6 October 2009, by section 460(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
+> Table O20 row 16: amended (with effect on 1 April 2008), on 7 December 2009, by section 96 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+
 > Table O20 row 18: substituted, on 1 July 2010, by section 460(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O20 row 18: amended (with effect on 1 April 2008), on 6 October 2009, by section 460(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Table O20 row 20: amended (with effect on 1 April 2008), on 7 December 2009, by section 96 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 > Table O21 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 468(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4631,8 +4627,6 @@
 > Heading: repealed (with effect on 30 June 2009), on 6 October 2009, by section 479(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Heading: repealed (with effect on 30 June 2009), on 7 September 2010, by section 110 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-
-> Heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 480(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Table O25 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 481(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -4720,10 +4714,10 @@
 - [Section OP 49: Consolidated ICA refund of amount of tax for schedular payment](sections/op-0049-consolidated-ica-refund-of-amount-of-tax-for-schedular-payment.md)
 - [Section OP 50: Consolidated ICA refund of schedular income tax](sections/op-0050-consolidated-ica-refund-of-schedular-income-tax.md)
 
-*Table O19 imputation credits of consolidated imputation groups*
+**Table O19: imputation credits of consolidated imputation groups**
 
 
-*Table O20 imputation debits of consolidated imputation groups*
+**Table O20: imputation debits of consolidated imputation groups**
 
 
 *Consolidated groups and FDP accounts*
@@ -4765,10 +4759,10 @@
 - [Section OP 76: Consolidated FDPA tax advantage arrangement](sections/op-0076-consolidated-fdpa-tax-advantage-arrangement.md)
 - [Section OP 77: Consolidated FDPA final balance](sections/op-0077-consolidated-fdpa-final-balance.md)
 
-*Table O21 : credits of consolidated FDP groups*
+**Table O21: FDP credits of consolidated FDP groups**
 
 
-*Table O22 : FDP debits of consolidated FDP groups*
+**Table O22: FDP debits of consolidated FDP groups**
 
 
 *Consolidated groups and CTR credits*
@@ -4805,10 +4799,10 @@
 - [Section OP 95: FDP payable for credits and debits in group’s CTR account](sections/op-0095-fdp-payable-for-credits-and-debits-in-groups-ctr-account.md) *(repealed)*
 - [Section OP 96: Refund on transfer from group’s FDP account](sections/op-0096-refund-on-transfer-from-groups-fdp-account.md)
 
-*Table O23 : conduit tax relief credits of consolidated groups*
+**Table O23: conduit tax relief credits of consolidated groups**
 
 
-*Table O24 : conduit tax relief debits of consolidated groups*
+**Table O24: conduit tax relief debits of consolidated groups**
 
 
 *Consolidated groups and branch equivalent tax accounts*
@@ -4843,10 +4837,10 @@
 
 - [Section OP 108B: Consolidated BETA group with credit balance at beginning of first affected income year](sections/op-0108b-consolidated-beta-group-with-credit-balance-at-beginning-of-first-affe.md) *(repealed)*
 
-*Table O25 : branch equivalent tax credits of consolidated BETA groups*
+**Table O25: branch equivalent tax credits of consolidated BETA groups**
 
 
-*Table O26 : branch equivalent tax debits of consolidated BETA groups*
+**Table O26: branch equivalent tax debits of consolidated BETA groups**
 
 
 *Consolidated groups and policyholder credit accounts*
@@ -4869,10 +4863,10 @@
 - [Section OP 115: Consolidated PCA payment of tax relating to policyholder base](sections/op-0115-consolidated-pca-payment-of-tax-relating-to-policyholder-base.md) *(repealed)*
 - [Section OP 116: Consolidated PCA transfer to imputation credit account](sections/op-0116-consolidated-pca-transfer-to-imputation-credit-account.md) *(repealed)*
 
-*Table O27: policyholder credits of consolidated groups*
+**Table O27: policyholder credits of consolidated groups**
 
 
-*Table O28: policyholder debits of consolidated groups*
+**Table O28: policyholder debits of consolidated groups**
 
 
 #### Subpart OZ: Terminating provisions
@@ -4978,6 +4972,9 @@
 *Instalments of provisional tax*
 
 - [Section RC 9: Provisional tax payable in instalments](sections/rc-0009-provisional-tax-payable-in-instalments.md)
+
+**Table R1: Summary of instalment dates and calculation methods for provisional tax**
+
 - [Section RC 10: Calculating amount of instalment under standard and estimation methods](sections/rc-0010-calculating-amount-of-instalment-under-standard-and-estimation-methods.md)
 - [Section RC 11: Calculating amount of instalment using GST ratio](sections/rc-0011-calculating-amount-of-instalment-using-gst-ratio.md)
 - [Section RC 12: Voluntary payments](sections/rc-0012-voluntary-payments.md)
@@ -5149,13 +5146,13 @@
 
 - [Section RD 64: ESCT rules and their application](sections/rd-0064-esct-rules-and-their-application.md)
 - [Section RD 65: Employer's superannuation cash contributions](sections/rd-0065-employer-s-superannuation-cash-contributions.md)
-- [Section RD 66: Complying fund rules](sections/rd-0066-complying-fund-rules.md)
+- [Section RD 66: Complying fund rules](sections/rd-0066-complying-fund-rules.md) *(repealed)*
 
 *Calculating amounts of tax*
 
 - [Section RD 67: Calculating amounts of tax for employer's superannuation cash contributions](sections/rd-0067-calculating-amounts-of-tax-for-employer-s-superannuation-cash-contribu.md)
 - [Section RD 68: Choosing to have amount treated as salary or wages](sections/rd-0068-choosing-to-have-amount-treated-as-salary-or-wages.md)
-- [Section RD 69: Choosing different rates for employer's superannuation cash contributions](sections/rd-0069-choosing-different-rates-for-employer-s-superannuation-cash-contributi.md)
+- [Section RD 69: Choosing different rates for employer's superannuation cash contributions](sections/rd-0069-choosing-different-rates-for-employer-s-superannuation-cash-contributi.md) *(repealed)*
 - [Section RD 70: Calculating amounts of tax on failure to withhold](sections/rd-0070-calculating-amounts-of-tax-on-failure-to-withhold.md)
 - [Section RD 71: Amounts of tax treated as paid to and received by superannuation funds](sections/rd-0071-amounts-of-tax-treated-as-paid-to-and-received-by-superannuation-funds.md)
 
@@ -5414,8 +5411,8 @@
 - [Section RZ 3: Standard method: 2010–11 to 2012–13 income years](sections/rz-0003-standard-method-201011-to-201213-income-years.md)
 - [Section RZ 4: GST ratio method: 2010–11 to 2013–14 income years](sections/rz-0004-gst-ratio-method-201011-to-201314-income-years.md)
 - [Section RZ 5: Calculating amounts under standard method: 2010–11 to 2012–13 income years](sections/rz-0005-calculating-amounts-under-standard-method-201011-to-201213-income-year.md)
-- [Section RZ 5B: Standard method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005b-standard-method-new-personal-tax-rate-persons-from-1-october-2008-to-e.md) *(repealed)*
-- [Section RZ 5C: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005c-gst-ratio-method-new-personal-tax-rate-persons-from-1-october-2008-to.md) *(repealed)*
+- [Section RZ 5B: Standard method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005b-standard-method-new-personal-tax-rate-persons-from-1-october-2008-to-e.md) *(repealed)*
+- [Section RZ 5C: GST ratio method: new personal tax rate persons from 1 October 2008 to end 2009–10 income year](sections/rz-0005c-gst-ratio-method-new-personal-tax-rate-persons-from-1-october-2008-to.md) *(repealed)*
 - [Section RZ 5D: Standard method or GST method: transition for Maori authorities](sections/rz-0005d-standard-method-or-gst-method-transition-for-maori-authorities.md)
 
 *Refunds*
@@ -5435,18 +5432,18 @@
 
 #### Subpart YA: General definitions
 
-> Table Y1: repealed, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
 - [Section YA 1: Definitions](sections/ya-0001-definitions.md)
 - [Section YA 2: Meaning of income tax varied](sections/ya-0002-meaning-of-income-tax-varied.md)
 - [Section YA 3: Treatment of qualifying company election tax, FBT, FDP penalty tax, imputation penalty tax, and withdrawal tax](sections/ya-0003-treatment-of-qualifying-company-election-tax-fbt-fdp-penalty-tax-imput.md) *(repealed)*
 
-*Table Y1 Associated person rules*
-
-
 #### Subpart YB: Associated persons and nominees
 
+> Table Y1: repealed, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Heading: substituted, on 1 April 2010, by section 563(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+
+**Table Y1: Associated person rules**
 
 
 *Associated persons*

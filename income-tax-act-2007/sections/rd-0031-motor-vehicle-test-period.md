@@ -7,7 +7,7 @@
 ### Number used in calculations
 
 - **(2)** The number of days on which a vehicle is available for an employee’s private use that is ascertained in the test period is the number used in the calculation in section RD 29(2).
-  For the calculation in RD 29(4), the relevant number is the number of days ascertained in the test period multiplied by 4.
+  For the calculation in section RD 29(4), the relevant number is the number of days ascertained in the test period multiplied by 4.
 
 ### Quarter or 3 months for test period
 

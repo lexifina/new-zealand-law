@@ -19,7 +19,7 @@
 
     - **(ii)** section OP 84, row 5 (group company’s credit); and
 
-  - **(b)** the credit balance in the FDP account is determined after an FDP credit arises under section OP 62 before the end of the tax year.
+  - **(b)** the credit balance in the FDP account is determined after an FDP credit arises under section OP 62 before the end of the tax year.
 
 ### Amount of credit and debit
 
@@ -27,11 +27,11 @@
 
   - **(a)** the CTR credit; and
 
-  - **(b)** the FDP debit under section OP 70.
+  - **(b)** the FDP debit under section OP 70.
 
 ### Table references
 
-- **(4)** The table references are as follows
+- **(4)** The table references are as follows:
 
   - **(a)** the CTR credit in subsection (1) is referred to in table O23:
     CTR credits of consolidated groups, row 6 (transfer from group’s FDP account):

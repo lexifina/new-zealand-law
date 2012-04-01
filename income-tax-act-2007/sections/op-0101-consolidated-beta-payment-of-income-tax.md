@@ -16,7 +16,7 @@
 
     - **(ii)** by reducing a tax loss:
 
-    - **(iii)** to reduce an FDP liability under section RG 7 (Reduction of payments for conduit tax relief).
+    - **(iii)** to reduce an FDP liability under section RG 7 (Reduction of payments for conduit tax relief).
 
 ### Election
 

@@ -63,11 +63,11 @@
 
 - **(5)** The calculations that a reporting bank must make for the purposes of section FE 7 are set out as follows:
 
-  - **(a)** for the banking group’s equity threshold, *see* section FE 19:
+  - **(a)** for the banking group’s equity threshold, *see* section FE 19:
 
   - **(b)** for the banking group’s New Zealand net equity, *see* section FE 21:
 
-  - **(c)** for the banking group’s funding debt, *see* section FE 23.
+  - **(c)** for the banking group’s funding debt, *see* section FE 23.
 
 *Defined in this Act: CFC, company, excess debt entity, excess debt outbound company, group funding debt, income interest, income year, interest, natural person, New Zealand, New Zealand banking group, New Zealand net equity, reporting bank, tax year, total group assets, trustee*
 

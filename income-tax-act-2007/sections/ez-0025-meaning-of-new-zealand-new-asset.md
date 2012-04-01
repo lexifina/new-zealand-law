@@ -12,21 +12,21 @@
 
 - **(3)** The item is—
 
-  - **(a)** acquired by the person in the period starting on 16 December 1991 and ending with the close of 31 March 1993, other than under a binding contract that they entered into before 16 December 1991; or
+  - **(a)** acquired by the person in the period starting on 16 December 1991 and ending with the close of 31 March 1993, other than under a binding contract that they entered into before 16 December 1991; or
 
-  - **(b)** acquired by the person in the period starting on 1 April 1993 and ending with the close of 31 March 1994, under a binding contract that they entered into in the period starting on 16 December 1991 and ending with the close of 31 March 1993; or
+  - **(b)** acquired by the person in the period starting on 1 April 1993 and ending with the close of 31 March 1994, under a binding contract that they entered into in the period starting on 16 December 1991 and ending with the close of 31 March 1993; or
 
   - **(c)** one to which all the following apply:
 
-    - **(i)** it was acquired by the person before 16 December 1991 as trading stock; and
+    - **(i)** it was acquired by the person before 16 December 1991 as trading stock; and
 
-    - **(ii)** it was used by the person as a capital item for the first time in the period starting on 16 December 1991 and ending with the close of 31 March 1993; and
+    - **(ii)** it was used by the person as a capital item for the first time in the period starting on 16 December 1991 and ending with the close of 31 March 1993; and
 
-    - **(iii)** it qualified for a deduction for depreciation under section 108 of the Income Tax Act 1976 in the period starting on 16 December 1991 and ending with the close of 31 March 1993.
+    - **(iii)** it qualified for a deduction for depreciation under section 108 of the Income Tax Act 1976 in the period starting on 16 December 1991 and ending with the close of 31 March 1993.
 
 ### Used before 1 April 1994
 
-- **(4)** The item is used by the person before 1 April 1994.
+- **(4)** The item is used by the person before 1 April 1994.
 
 ### Not used
 

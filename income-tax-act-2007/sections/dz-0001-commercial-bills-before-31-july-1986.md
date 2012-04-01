@@ -1,8 +1,8 @@
-# Section DZ 1: Commercial bills before 31 July 1986
+# Section DZ 1: Commercial bills before 31 July 1986
 
 ### Deduction
 
-- **(1)** A person is allowed a deduction if they acquire a commercial bill from another person, other than under a relationship agreement, and derive income under section CZ 6 (Commercial bills before 31 July 1986) on the redemption or disposal of the commercial bill.
+- **(1)** A person is allowed a deduction if they acquire a commercial bill from another person, other than under a relationship agreement, and derive income under section CZ 6 (Commercial bills before 31 July 1986) on the redemption or disposal of the commercial bill.
 
 ### Amount of deduction
 

@@ -38,9 +38,9 @@
 
 - **(4)** The formula referred to in subsection (3)(b) is—
 
-| (net income resident passive − income) × | 10.5 |  |
-| --- | --- | --- |
-| 100. |  |  |
+| (net income resident passive − income) × |  | 10.5 |  |
+| --- | --- | --- | --- |
+|  | 100. |  |  |
 
 ### Definition of items in formula
 

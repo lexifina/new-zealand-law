@@ -12,7 +12,7 @@
 
 ### Consideration adjustment
 
-- **(2)** For the financial arrangement, the consideration referred to in section EW 31(7) (Base price adjustment formula) is adjusted in accordance with subsections (3) to (6).
+- **(2)** For the financial arrangement, the consideration referred to in section EW 31(7) (Base price adjustment formula) is adjusted in accordance with subsections (3) to (6).
 
 ### Issuer
 
@@ -26,14 +26,13 @@
 
 - **(5)** For the purposes of subsections (3) and (4) the amount is calculated using the following formula:
 
-| X − Z. |
-| --- |
+> X − Z.
 
 ### Definition of items in formula
 
 - **(6)** In the formula,––
 
-  - **(a)** **X** is, for the financial arrangement, an amount equal to the item *s* in *Determination G22*, clause 6(1), if that item were calculated in accordance with that Determination at the time immediately before the change of spreading method described in section EZ 52C(2):
+  - **(a)** **X** is, for the financial arrangement, an amount equal to the item *s* in *Determination G22*, clause 6(1), if that item were calculated in accordance with that Determination at the time immediately before the change of spreading method described in section EZ 52C(2):
 
   - **(b)** **Z** is, for the financial arrangement, an amount equal to the item *s* in *Determination G22*, clause 6(1), if that item were calculated in accordance with that Determination at the time when it first applied.
 

@@ -8,6 +8,10 @@
 
 - **(2)** The person’s tax credit is limited to an amount calculated using the formula—
 
+|  | person's distributions |  | × | total beneficiary credits − person's supplementary dividend. |
+| --- | --- | --- | --- | --- |
+|  | trust distributions |  |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

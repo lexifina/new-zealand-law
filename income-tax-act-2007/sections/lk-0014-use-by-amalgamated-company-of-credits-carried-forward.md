@@ -10,7 +10,7 @@
 
   - **(a)** the requirements of sections LK 1 to LK 5 are met; and
 
-  - **(b)** the credit could be made available under section LK 6 for the part of the tax year ending with the date of the amalgamation to each amalgamating company.
+  - **(b)** the credit could be made available under section LK 6 for the part of the tax year ending with the date of the amalgamation to each amalgamating company.
 
 ### Restrictions on carrying credit forward: order
 

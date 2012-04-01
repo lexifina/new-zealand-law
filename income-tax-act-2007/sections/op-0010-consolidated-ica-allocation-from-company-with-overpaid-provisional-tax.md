@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** A consolidated imputation group has an imputation credit for an amount allocated under section RC 32 (Wholly-owned groups of companies) by a company that has overpaid its provisional tax.
+- **(1)** A consolidated imputation group has an imputation credit for an amount allocated under section RC 32 (Wholly-owned groups of companies) by a company that has overpaid its provisional tax.
 
 ### Table reference
 

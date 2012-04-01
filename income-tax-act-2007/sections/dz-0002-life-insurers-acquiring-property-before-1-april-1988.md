@@ -1,4 +1,4 @@
-# Section DZ 2: Life insurers acquiring property before 1 April 1988
+# Section DZ 2: Life insurers acquiring property before 1 April 1988
 
 ### When this section applies
 
@@ -14,13 +14,13 @@
 
     - **(iii)** annuities that had been granted; and
 
-  - **(c)** the life insurer, as part of the business, acquired property before 1 April 1988; and
+  - **(c)** the life insurer, as part of the business, acquired property before 1 April 1988; and
 
   - **(d)** the life insurer, as part of the business, disposes of the property; and
 
   - **(e)** either—
 
-    - **(i)** the life insurer has not already been allowed a deduction for the property, whether under section DR 2 (Disposal of property) or any other provision; or
+    - **(i)** the life insurer has not already been allowed a deduction for the property, whether under section DR 2 (Disposal of property) or any other provision; or
 
     - **(ii)** the life insurer has been allowed a deduction for the property, but only for an amount of depreciation loss or because of the application of the old financial arrangements rules or the financial arrangements rules; and
 
@@ -28,17 +28,15 @@
 
 ### Deduction
 
-- **(2)** The life insurer is allowed a deduction for the amount quantified in section EZ 1 (Life insurers acquiring property before 1 April 1988).
+- **(2)** The life insurer is allowed a deduction for the amount quantified in section EZ 1 (Life insurers acquiring property before 1 April 1988).
 
 ### Meaning of superannuation policy
 
-- **(3)**
-
-  **Superannuation policy means** a life insurance policy—
+- **(3)** **Superannuation policy** means a life insurance policy—
 
   - **(a)** that—
 
-    - **(i)** is vested in a superannuation fund that was or was treated as being a superannuation category 1 scheme on or before 17 December 1987, not including a scheme that was classified by the Government Actuary as a personal pension superannuation scheme and that admitted new members after 17 December 1987; or
+    - **(i)** is vested in a superannuation fund that was or was treated as being a superannuation category 1 scheme on or before 17 December 1987, not including a scheme that was classified by the Government Actuary as a personal pension superannuation scheme and that admitted new members after 17 December 1987; or
 
     - **(ii)** was effected for the purposes of any such superannuation fund; or
 

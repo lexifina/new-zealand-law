@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of a calculation of the value of a benefit under section RD 29.
+- **(1)** This section applies for the purposes of a calculation of the value of a benefit under section RD 29.
 
 ### Meaning of day
 

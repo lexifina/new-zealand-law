@@ -22,7 +22,7 @@
 
 ### Exclusion by election
 
-- **(6)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
+- **(6)** This section does not apply for the partners of a small partnership if section HG 3(2) applies.
 
 ### Relationship with section HG 4
 

@@ -14,7 +14,7 @@
 
   - **(d)** subpart LF (Tax credits for foreign dividend payment (FDP) credits):
 
-  - **(db)** subpart LH (Tax credits for expenditure on research and development), although modified by section LH 2(6) (Tax credits relating to expenditure on research and development):
+  - **(db)** subpart LH (Tax credits for expenditure on research and development), although modified by section LH 2(6) (Tax credits relating to expenditure on research and development):
 
   - **(e)** subpart LO (Tax credits for Maori authority credits):
 
@@ -32,7 +32,7 @@
 
   - **(d)** fourth, treat a tax credit as tax paid in excess and as transferable under Part 10B of the Tax Administration Act 1994:
 
-  - **(e)** fifth, refund a tax credit by applying sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable, and the Tax Administration Act 1994.
+  - **(e)** fifth, refund a tax credit by applying sections RB 4, RM 2 to RM 8, and RM 10 (which relate to refunds and their use), as applicable, and the Tax Administration Act 1994.
 
 ### Time bar
 

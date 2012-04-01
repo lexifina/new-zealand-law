@@ -19,7 +19,7 @@
 
 ### Table references
 
-- **(4)** The table references are as follows
+- **(4)** The table references are as follows:
 
   - **(a)** the branch equivalent tax credit in subsection (1) is referred to in table O7: branch equivalent tax credits, row 4 (refund of FDP):
 

@@ -20,5 +20,5 @@
 
 - Section OC 32 heading: amended (with effect on 30 June 2009), on 6 October 2009, by section 415(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OC 32(1): amended (with effect on 30 June 2009), on 6 October 2009, by section 415(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OC 32 list of defined terms *further FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 415(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OC 32 list of defined terms *further FDP*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 415(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OC 32 list of defined terms *further income tax*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 415(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

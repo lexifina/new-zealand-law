@@ -41,7 +41,7 @@
 
 ### Person's credit
 
-- **(4)** *Person's credit* is, if the person's net income for the tax year is equal to or more than $24,000, $520.
+- **(4)** *Person's credit* is, if the person's net income for the tax year is equal to or more than $24,000, $780.
   Otherwise it is zero.
 
 ### Full year abatement

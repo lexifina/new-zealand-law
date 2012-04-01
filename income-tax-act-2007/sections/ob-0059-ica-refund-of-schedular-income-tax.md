@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** An Australian ICA company has an imputation debit for the amount of a refund of schedular income tax that gave rise to an imputation credit under section OB 29.
+- **(1)** An Australian ICA company has an imputation debit for the amount of a refund of schedular income tax that gave rise to an imputation credit under section OB 29.
 
 ### Table references
 

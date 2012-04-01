@@ -2,7 +2,7 @@
 
 ### Refund
 
-- **(1)** A consolidated FDP group is entitled to a refund for the amount referred to in section OP 85 for a transfer from the group’s CTR account.
+- **(1)** A consolidated FDP group is entitled to a refund for the amount referred to in section OP 85 for a transfer from the group’s CTR account.
 
 ### Table reference
 

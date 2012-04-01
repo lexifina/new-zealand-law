@@ -16,6 +16,10 @@
 
 - **(3)** The amount of a shareholder’s share of an imputation credit attached to a notional distribution is calculated using the formula—
 
+|  | produce payments |  | × credit attached. |
+| --- | --- | --- | --- |
+|  | total payments |  |  |
+
 ### Definition of items in formula
 
 - **(4)** In the formula,—

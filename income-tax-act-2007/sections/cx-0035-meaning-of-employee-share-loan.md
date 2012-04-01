@@ -2,9 +2,7 @@
 
 ### Meaning
 
-- **(1)**
-
-  **Employee share loan** means a loan made to an employee if—
+- **(1)** **Employee share loan** means a loan made to an employee if—
 
   - **(a)** the loan is made for the sole purpose of enabling the employee to acquire, under a scheme of acquisition,—
 

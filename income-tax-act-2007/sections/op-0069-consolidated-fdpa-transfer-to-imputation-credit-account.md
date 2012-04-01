@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated FDP group has an FDP debit for a tax year for an amount equal to a closing credit balance transferred under section FM 29 (Treatment of credit balance in consolidated group’s FDP account) to the group’s imputation credit account.
+- **(1)** A consolidated FDP group has an FDP debit for a tax year for an amount equal to a closing credit balance transferred under section FM 29 (Treatment of credit balance in consolidated group’s FDP account) to the group’s imputation credit account.
 
 ### Table reference
 

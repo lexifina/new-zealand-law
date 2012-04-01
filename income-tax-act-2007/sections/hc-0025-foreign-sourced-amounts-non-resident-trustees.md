@@ -24,7 +24,7 @@
 
   - **(a)** the trustee is resident outside New Zealand at all times in the income year; and
 
-  - **(b)** no settlement has been made on the trust after 17 December 1987 and, if an election has been made under section HZ 2 (Trusts that may become complying trusts), the election has not been made by the trustee.
+  - **(b)** no settlement has been made on the trust after 17 December 1987 and, if an election has been made under section HZ 2 (Trusts that may become complying trusts), the election has not been made by the trustee.
 
 ### Second exception
 
@@ -32,11 +32,11 @@
 
   - **(a)** the trustee is resident outside New Zealand at all times in the income year; and
 
-  - **(b)** when a settlement has been made on the trust after 17 December 1987, it was made only by a settlor who is not resident in New Zealand—
+  - **(b)** when a settlement has been made on the trust after 17 December 1987, it was made only by a settlor who is not resident in New Zealand—
 
     - **(i)** at the date of the settlement; and
 
-    - **(ii)** at any time between 17 December 1987 and the date of settlement.
+    - **(ii)** at any time between 17 December 1987 and the date of settlement.
 
 ### Extent to which subsections (3) and (4) apply
 
@@ -44,7 +44,7 @@
 
   - **(a)** affect a settlor’s income tax liability under the trust rules:
 
-  - **(b)** apply to determine whether the tax obligations in relation to the trustee’s income tax liability are met for the purposes of section HC 10(1)(a)(ii) and meeting the requirements for a complying trust.
+  - **(b)** apply to determine whether the tax obligations in relation to the trustee’s income tax liability are met for the purposes of section HC 10(1)(a)(ii) and meeting the requirements for a complying trust.
 
 ### Treatment of non-resident trustee in other provisions
 

@@ -11,7 +11,7 @@
 
   - **(a)** a refund of income tax paid by a life insurer to satisfy its schedular income tax liability for schedular policyholder base income; or
 
-  - **(b)** a refund of income tax paid before a debit arises under section OP 42 to the extent to which the amount of the refund is less than the amount of the debit.
+  - **(b)** a refund of income tax paid before a debit arises under section OP 42 to the extent to which the amount of the refund is less than the amount of the debit.
 
 ### Table references
 
@@ -24,7 +24,7 @@
 
 ### Relationship with section OP 35
 
-- **(5)** This section does not apply to an amount that gives rise to a debit under section OP 35.
+- **(5)** This section does not apply to an amount that gives rise to a debit under section OP 35.
 
 *Defined in this Act: amount, consolidated imputation group, imputation debit, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income*
 

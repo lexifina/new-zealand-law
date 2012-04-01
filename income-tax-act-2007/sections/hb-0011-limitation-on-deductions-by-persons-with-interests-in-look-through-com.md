@@ -12,8 +12,7 @@
 
 - **(3)** For the purposes of subsection (2), the amount that is the owner’s basis is calculated using the following formula:
 
-|  | investments − distributions + income − deductions − disallowed amount. |
-| --- | --- |
+> investments − distributions + income − deductions − disallowed amount.
 
 ### Definition of items in formula
 

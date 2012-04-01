@@ -56,7 +56,7 @@
 
   the amount of income or expenditure of the person in respect of that financial arrangement for that first income year is an amount calculated in accordance with the following formula:
 
-> a - b - c + d
+> a − b − c + d
 
   where—
 
@@ -120,7 +120,7 @@
 
   - **(a)** to a cash basis holder; or
 
-  - **(b)** in relation to a financial arrangement and a person, in any income year where section EZ 38 applies to that person and to that financial arrangement; or
+  - **(b)** in relation to a financial arrangement and a person, in any income year where section EZ 38 applies to that person and to that financial arrangement; or
 
   - **(c)** in relation to a financial arrangement where—
 

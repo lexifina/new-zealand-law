@@ -48,23 +48,21 @@
 
 - **(4)** The formula referred to in subsection (3)(c) is—
 
-|  | 1.05 × preceding opening. |  |
-| --- | --- | --- |
+> 1.05 × preceding opening.
 
 ### Opening value formula: shareholding increase
 
 - **(5)** The formula referred to in subsection (3)(d) is—
 
-|  | 1.05 × preceding opening + (increase × average cost). |  |
-| --- | --- | --- |
+> 1.05 × preceding opening + (increase × average cost).
 
 ### Opening value formula: shareholding decrease
 
 - **(6)** The formula referred to in subsection (3)(e) is—
 
-|  | opening shareholding | × 1.05 × preceding opening. |  |
-| --- | --- | --- | --- |
-| preceding shareholding |  |  |  |
+| opening shareholding |  | × |  | 1.05 |  | × |  | preceding opening. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| preceding shareholding |  |  |  |  |  |  |  |  |
 
 ### Definition of items in formulas
 
@@ -84,7 +82,7 @@
 
   - **(a)** if no share reorganisation occurs in the preceding income year, the difference between the person’s shareholding at the start of the relevant income year and the person’s shareholding at the start of the preceding income year:
 
-  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
+  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
 
 ### Average cost
 
@@ -92,7 +90,7 @@
 
   - **(a)** if no share reorganisation occurs in the preceding income year, the total amount of expenditure that the person incurs in acquiring or increasing during the preceding income year the attributing interest in the FIF divided by the total for the preceding income year of the increase in the attributing interest in the FIF for each acquisition or increase; or
 
-  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
+  - **(b)** if a share reorganisation occurs in the preceding income year, the amount calculated under section EX 54 for the preceding income year.
 
 ### Opening shareholding
 
@@ -111,8 +109,7 @@
 
 - **(15)** **Quick sale adjustment** is calculated using the formula—
 
-|  | 0.05 × peak holding differential × average cost. |  |
-| --- | --- | --- |
+> 0.05 × peak holding differential × average cost.
 
 ### Definition of items in formula
 
@@ -128,7 +125,7 @@
 
     - **(ii)** the difference between the greatest shareholding in the year and the shareholding at the end of the year; or
 
-  - **(b)** if a share reorganisation occurs in the relevant income year, the amount calculated under section EX 54 for the year.
+  - **(b)** if a share reorganisation occurs in the relevant income year, the amount calculated under section EX 54 for the year.
 
 ### Average cost
 
@@ -146,9 +143,9 @@
 
 ## History
 
+- Section EX 56(3)(ab): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)(ac)(ii): amended (with effect on 1 April 2008), on 6 October 2009, by section 179(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 56(3)(ac)(iii): added (with effect on 1 April 2008), on 6 October 2009, by section 179(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 56(3)(ab): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)(ac): inserted, on 1 April 2008, by section 396(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)(b): amended, on 1 April 2008, by section 396(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56(3)(b)(i): amended, on 1 April 2008, by section 396(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -161,6 +158,6 @@
 - Section EX 56(9) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 179(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 56(9): repealed (with effect on 1 April 2008), on 6 October 2009, by section 179(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 56(11)(a): amended, on 1 April 2008, by section 396(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 56(15) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 56(15) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 179(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 56(18)(a): amended, on 1 April 2008, by section 396(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 56 list of defined terms *close of trading spot exchange rate*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 179(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

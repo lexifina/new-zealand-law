@@ -40,7 +40,7 @@
 
 ### Notification requirement
 
-- **(3)** The exemption in subsection (1) does not apply unless the grey list company notified the Commissioner, by 17 January 2007, that the company met the requirements of subsection (1)(b) and (c) on 17 May 2006.
+- **(3)** The exemption in subsection (1) does not apply unless the grey list company notified the Commissioner, by 17 January 2007, that the company met the requirements of subsection (1)(b) and (c) on 17 May 2006.
 
 ### Exemption terminating after 2008–09 year
 

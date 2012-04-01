@@ -36,7 +36,7 @@
 
   - **(a)** has the features of an expected value approach described in *Determinations G9C and G14B*; and
 
-  - **(b)** allocates a reasonable amount for each income year of the term of the financial arrangement, having regard to the purposes of the financial arrangements rules under section EW 1(3).
+  - **(b)** allocates a reasonable amount for each income year of the term of the financial arrangement, having regard to the purposes of the financial arrangements rules under section EW 1(3).
 
 ### Meaning of derivative instrument
 
@@ -55,5 +55,5 @@
 - Section EW 15F(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(3) heading: repealed (with effect on 1 October 2008), on 6 October 2009, pursuant to section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F(3): repealed (with effect on 1 October 2008), on 6 October 2009, by section 137(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EW 15F list of defined terms *associated person*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15F list of defined terms *associated person*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 137(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15F list of defined terms *NZIAS 39*: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

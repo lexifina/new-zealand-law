@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an investor class of a PIE that calculates and pays tax using the exit calculation or quarterly calculation options under section HM 42 and HM 43 has a tax loss under section HM 35(7) for a calculation period.
+- **(1)** This section applies when an investor class of a PIE that calculates and pays tax using the exit calculation or quarterly calculation options under section HM 42 and HM 43 has a tax loss under section HM 35(7) for a calculation period.
   But this section does not apply to a land loss as defined in section HM 65(3).
 
 ### Amount not carried forward
@@ -11,8 +11,8 @@
 
 ### Tax credits
 
-- **(3)** To the extent to which the amount relates to an investor other than a zero-rated investor, the PIE has a tax credit under section LS 1 (Tax credits for multi-rate PIEs).
-  The amount of the credit is calculated under section HM 47(5).
+- **(3)** To the extent to which the amount relates to an investor other than a zero-rated investor, the PIE has a tax credit under section LS 1 (Tax credits for multi-rate PIEs).
+  The amount of the credit is calculated under section HM 47(5).
 
 ### Foreign investment PIEs
 

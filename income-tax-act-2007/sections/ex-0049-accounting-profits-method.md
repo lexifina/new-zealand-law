@@ -4,7 +4,7 @@
 
 - **(1)** If a person is using the **accounting profits method** to calculate FIF income or loss from an attributing interest in a FIF, the total FIF income or loss from all their attributing interests in the FIF for the relevant accounting period is calculated using the formula—
 
-> (accounting profits or losses - foreign tax) × income interest.
+> (accounting profits or losses − foreign tax) × income interest.
 
 ### Definition of items in formula
 
@@ -27,7 +27,7 @@
 - **(5)** **Income interest** is the person’s income interest in the FIF for the accounting period.
   The income interest is calculated under all the following CFC rules, applying as if the FIF were a CFC:
 
-  - **(a)** sections EX 8 to EX 11 and EX 13:
+  - **(a)** sections EX 8 to EX 11and EX 13:
 
   - **(b)** sections EX 16 and EX 17:
 
@@ -44,7 +44,7 @@
 
   - **(a)** irrevocable and applies to the person and all their attributing interests in the FIF in later years; and
 
-  - **(b)** overridden by the anti-avoidance rules in sections GB 9 to GB 16 (which relate to CFCs).
+  - **(b)** overridden by the anti-avoidance rules in sections GB 9 to GB 16 (which relate to CFCs).
 
 ### Conversion to New Zealand dollars
 

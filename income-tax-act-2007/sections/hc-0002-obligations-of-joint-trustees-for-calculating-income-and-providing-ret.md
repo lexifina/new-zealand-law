@@ -2,7 +2,7 @@
 
 ### What this section applies to
 
-- **(1)** This section applies for the purposes of the obligations imposed by section BB 2 (Main obligations) on 2 or more persons who derive income jointly as trustees of a trust.
+- **(1)** This section applies for the purposes of the obligations imposed by section BB 2 (Main obligations) on 2 or more persons who derive income jointly as trustees of a trust.
 
 ### Single person
 

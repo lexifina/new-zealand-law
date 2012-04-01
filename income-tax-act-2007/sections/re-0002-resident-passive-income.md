@@ -18,7 +18,7 @@
 
 ### Exclusions from interest
 
-- **(3)** The following amounts are excluded from interest under this section
+- **(3)** The following amounts are excluded from interest under this section:
 
   - **(a)** exempt interest:
 
@@ -54,7 +54,7 @@
 
   - **(a)** a dividend that is exempt income—
 
-    - **(i)** through the application of any of sections CW 9 to CW 11 (which relate to income from equity); or
+    - **(i)** through the application of any of sections CW 9 to CW 11 (which relate to income from equity); or
 
     - **(ii)** under section CW 27 (Certain income derived by transitional resident); or
 
@@ -78,7 +78,7 @@
 
   - **(g)** a dividend paid by a company and derived by another company when both are part of the same group of companies at the time of the payment:
 
-  - **(h)** a dividend that is excluded income under section CX 50B (Contributions to retirement savings schemes) or would be excluded income under that section in the absence of subsection (2)(a) and (b):
+  - **(h)** a dividend that is excluded income under section CX 50B (Contributions to retirement savings schemes) or would be excluded income under that section in the absence of subsection (2)(a) and (b):
 
   - **(i)** a dividend other than a non-cash dividend that—
 

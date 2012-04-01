@@ -14,6 +14,10 @@
 
 - **(2)** For the income year in which the plant variety rights are granted, the person is allowed a deduction for expenditure on the plant variety rights application of an amount calculated using the formula—
 
+| cost |  | × |  | months of ownership |
+| --- | --- | --- | --- | --- |
+|  |  | depreciation months. |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

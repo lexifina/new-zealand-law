@@ -36,6 +36,6 @@
 
 ### Recording in imputation credit account
 
-- **(4)** If the amalgamated company does not maintain a memorandum account referred to in subsection (1)(b), (c), and (e), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See*sections OA 11 to OA 13.
+- **(4)** If the amalgamated company does not maintain a memorandum account referred to in subsection (1)(b), (c), and (e), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See* sections OA 11 to OA 13.
 
 *Defined in this Act: amalgamated company, amalgamating company, branch equivalent tax account, CTR account, FDP account, imputation credit, imputation credit account, imputation debit, memorandum account, policyholder credit account, resident’s restricted amalgamation*

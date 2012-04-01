@@ -1,11 +1,9 @@
 # Schedule 10: Straight-line equivalents of diminishing value rates of depreciation
 
-*Made under ss EE 40, EE 41, EZ 14, EZ 15*
+*Made under ss EE 40, EE 41, EZ 14, EZ 15*
 
-| *Column 1* | *Column 2* |
+| *Column 1* *Diminishing value depreciation rate* (%) | *Column 2* *Straight-line equivalent* (%) |
 | --- | --- |
-| *Diminishing value depreciation rate* | *Straight-line equivalent* |
-| *(%)* | *(%)* |
 | 1 | 1 |
 | 2 | 1.5 |
 | 2.5 | 2 |

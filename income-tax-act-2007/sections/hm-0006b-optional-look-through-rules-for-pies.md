@@ -14,7 +14,7 @@
 
 ### Foreign investment PIEs
 
-- **(3)** When a retail PIE that is a foreign investment variable-rate PIE derives an amount allowable under section HM 55G from a wholesale PIE that meets the requirements of section HM 19B(1), the retail PIE may treat the amount as a foreign-sourced amount.
+- **(3)** When a retail PIE that is a foreign investment variable-rate PIE derives an amount allowable under section HM 55G from a wholesale PIE that meets the requirements of section HM 19B(1), the retail PIE may treat the amount as a foreign-sourced amount.
 
 *Defined in this Act: amount, attributed PIE income, foreign investment variable-rate PIE, foreign investment zero-rate PIE, foreign-sourced amount, income, pay, PIE*
 

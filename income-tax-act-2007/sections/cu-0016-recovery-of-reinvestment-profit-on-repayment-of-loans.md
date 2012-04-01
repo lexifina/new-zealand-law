@@ -18,6 +18,10 @@
 
 - **(3)** The formula is—
 
+| reinvestment profit amount |  | × |  | repayment. |
+| --- | --- | --- | --- | --- |
+| loan amount |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(4)** In the formula,—

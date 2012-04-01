@@ -8,6 +8,10 @@
 
 - **(2)** The formula is—
 
+| (amount A + (amount B × (children − 3))) × |  | weekly periods |
+| --- | --- | --- |
+|  | 52. |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—
@@ -24,7 +28,7 @@
 
   - **(d)** **weekly periods**—
 
-    - **(i)** for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which MD 9(2) refers:
+    - **(i)** for 2 or more entitlement periods forming 1 continuous period, is the number of whole periods of 1 week in the continuous period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which section MD 9(2) refers:
 
     - **(ii)** for an entitlement period to which paragraph (i) does not apply, is the number of whole periods of 1 week in the entitlement period for which the person or their spouse, civil union partner, or de facto partner has, from the work activity, income to which section MD 9(2) refers.
 

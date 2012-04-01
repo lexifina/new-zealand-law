@@ -22,6 +22,6 @@
 
 ### Person paying withdrawal tax
 
-- **(6)** A person who derives withdrawal income under section RZ 7(3) must pay to the Commissioner within the time allowed the amount of withdrawal tax payable for the income.
+- **(6)** A person who derives withdrawal income under section RZ 7(3) must pay to the Commissioner within the time allowed the amount of withdrawal tax payable for the income.
 
 *Defined in this Act: amount, amount of tax, authorised savings institution, Commissioner, gross, pay, special home ownership account, withdrawal income, withdrawal tax*

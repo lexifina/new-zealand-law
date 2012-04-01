@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in the circumstances described in section FC 1(1)(a) or (b) when property is transferred on a person’s death to the surviving spouse, civil union partner, or de facto partner of the deceased person.
+- **(1)** This section applies in the circumstances described in section FC 1(1)(a) or (b) when property is transferred on a person’s death to the surviving spouse, civil union partner, or de facto partner of the deceased person.
   However, this section does not apply if—
 
   - **(a)** the property is tax-base property; and
@@ -13,4 +13,4 @@
 
 - **(2)** The transfer of property to the surviving spouse, civil union partner, or de facto partner of the deceased person, including any intervening transfer to an executor or administrator, is treated as a transfer of property under a settlement of relationship property under subpart FB (Transfers of relationship property).
 
-*Defined in this Act: close relative, de facto partner, settlement of relationship property, tax base property*
+*Defined in this Act: close relative, de facto partner, settlement of relationship property, tax-base property*

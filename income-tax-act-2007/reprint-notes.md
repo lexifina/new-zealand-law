@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 2 December 2011.
+The eprint incorporates all the amendments to the Act as at 1 April 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -25,13 +25,19 @@ For more information about eprints and officialisation, please *see* http://www.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
 
+Income Tax (Minimum Family Tax Credit) Order 2011 (SR 2011/404): clause 3
+
+Income Tax (Family Tax Credit) Order 2011 (SR 2011/403): clause 3
+
 Local Government Borrowing Act 2011 (2011 No 77): section 14
 
-Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 4 to 140
+Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 4–5, 7, 9(3), (5), 11–13, 17–20, 21(1), (3), 22–35, 37(1), (3), (5), 39–43, 44(1), (3), 45(1), (3), (4), (6), 46–50, 53, 54(1), (5), 59(1)–(2), 65, 71, 80(1), (3), (4)–(5), 81, 88–89, 91, 92(1)-(3), 93, 94(1)–(12), 95, 96(1)–(6), 97(1)–(10), 98–104, 106(1)–(4), 107–110, 112–124, 130(2)–(3), (5)–(6), (8)–(10), (13)–(20), 131–135, 136(1)–(9), 138–140
+
+Student Loan Scheme Act 2011 (2011 No 62): section 223
 
 Taxation (Canterbury Earthquake Measures) Act 2011 (2011 No 24): sections 4, 5, 7–9, 11(2)
 
-Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): sections 6, 7
+Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23): sections 6, 7, 8–14
 
 Financial Reporting Amendment Act 2011 (2011 No 22): section 12
 

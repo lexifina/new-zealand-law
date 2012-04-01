@@ -32,7 +32,7 @@
 
     - **(i)** would be identified under section FE 27 as being under the control of the entity if the entity were treated as the New Zealand parent; or
 
-    - **(ii)** if the entity is identified under section FE 27 as being under the control of another company (*company A*), would be identified under section FE 27 as under the control of company A if company A were included in the New Zealand group and treated as the New Zealand parent; or
+    - **(ii)** if the entity is identified under section FE 27 as being under the control of another company (*company A*), would be identified under section FE 27 as under the control of company A if company A were included in the New Zealand group and treated as the New Zealand parent; or
 
     - **(iii)** would be identified under section FE 27 as under the control of a company (*company B*) included in the entity's New Zealand group under subparagraph (ii), if company B were treated as the New Zealand parent; or
 

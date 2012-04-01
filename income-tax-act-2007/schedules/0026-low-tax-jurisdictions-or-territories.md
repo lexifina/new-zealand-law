@@ -2,46 +2,16 @@
 
 *Made under s LZ 1*
 
-### A: All companies resident in following countries or territories
+### Part A: All companies resident in following countries or territories
 
-| 1 | Andorra | 32 | Luxembourg |
-| --- | --- | --- | --- |
-| 2 | Angola | 33 | Macau |
-| 3 | Anguilla | 34 | Madeira |
-| 4 | Antigua and Barbuda | 35 | Maldives |
-| 5 | Bahamas | 36 | Marshall Islands |
-| 6 | Bahrain | 37 | Monaco |
-| 7 | Barbados | 38 | Montserrat |
-| 8 | Bermuda | 39 | Nauru |
-| 9 | British Channel Islands | 40 | Netherlands Antilles |
-| 10 | British Virgin Islands |  | and/or Aruba |
-| 11 | Campione | 41 | Nevis |
-| 12 | Cayman Island | 42 | New Caledonia |
-| 13 | Cook Islands | 43 | Norfolk Island |
-| 14 | Costa Rica | 44 | Oman |
-| 15 | Cyprus | 45 | Palau |
-| 16 | Djibouti | 46 | Panama |
-| 17 | Dominica | 47 | Puerto Rico |
-| 18 | Ecuador | 48 | Saint Helena |
-| 19 | French Polynesia | 49 | Saint Kitts |
-| 20 | Greece | 50 | Saint Lucia |
-| 21 | Grenada | 51 | Saint Vincent |
-| 22 | Gibraltar | 52 | San Marino |
-| 23 | Guatemala | 53 | Seychelles |
-| 24 | Hong Kong | 54 | Solomon Islands |
-| 25 | Isle of Man | 55 | Sri Lanka |
-| 26 | Jamaica | 56 | Switzerland |
-| 27 | Jordan | 57 | Turks and Caicos Islands |
-| 28 | Kuwait | 58 | United Arab Emirates |
-| 29 | Lebanon | 59 | Uruguay |
-| 30 | Liberia | 60 | Vanuatu |
-| 31 | Liechtenstein | 61 | Venezuela |
+| 1Andorra2Angola3Anguilla4Antigua and Barbuda5Bahamas6Bahrain7Barbados8Bermuda9British Channel Islands10British Virgin Islands11Campione12Cayman Island13Cook Islands14Costa Rica15Cyprus16Djibouti17Dominica18Ecuador19French Polynesia20Greece21Grenada22Gibraltar23Guatemala24Hong Kong25Isle of Man26Jamaica27Jordan28Kuwait29Lebanon30Liberia31Liechtenstein | 32Luxembourg33Macau34Madeira35Maldives36Marshall Islands37Monaco38Montserrat39Nauru40Netherlands Antillesand/or Aruba41Nevis42New Caledonia43Norfolk Island44Oman45Palau46Panama47Puerto Rico48Saint Helena49Saint Kitts50Saint Lucia51Saint Vincent52San Marino53Seychelles54Solomon Islands55Sri Lanka56Switzerland57Turks and Caicos Islands58United Arab Emirates59Uruguay60Vanuatu61Venezuela |
+| --- | --- |
 
-### B: Specified companies resident in following countries or territories
+### Part B: Specified companies resident in following countries or territories
 
 | 1 | Belgium | (a) | companies that are regarded as Foreign Sales Corporations by the United States of America and which therefore qualify for reduced Belgian taxation: |  |
 | --- | --- | --- | --- | --- |
-|  |  | (b) | companies approved under Royal Decree No 187 of 30 December 1982 as Co-ordination Centres (as defined by the original Royal Decree or by subsequent amending laws) |  |
+|  |  | (b) | companies approved under Royal Decree No 187 of 30 December 1982 as Co-ordination Centres (as defined by the original Royal Decree or by subsequent amending laws) |  |
 | 2 | Brunei | (a) | companies deriving income from sources outside Brunei |  |
 | 3 | Ireland | (a) | companies obtaining relief or exemption from tax under Part 5 of the Corporation Tax Act 1976 or section 43 of the Finance Act 1980 (profits from trading within Shannon Airport): |  |
 |  |  | (b) | companies obtaining relief or exemption from tax under Part 4 of the Corporation Tax Act 1976 or section 42 of the Finance Act 1980 (profits from exporting certain goods): |  |
@@ -83,8 +53,8 @@
 | 11 | Samoa | (a) | companies that by virtue of section 28(a) of the Off-Shore Banking Act 1987 are exempt from income tax in relation to an offshore banking business conducted within Samoa: |  |
 |  |  | (b) | companies that by virtue of section 28(b) of the Off-Shore Banking Act 1987 are exempt from income tax in relation to dividends or earnings or interest derived in relation to shares or securities of a licensee under that Act |  |
 
-> Schedule 26 Part B clause 3(f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+> Schedule 26 part B clause 3(f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
-> Schedule 26 Part B clause 11(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+> Schedule 26 part B clause 11(a): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
-> Schedule 26 Part B clause 11(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+> Schedule 26 part B clause 11(b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

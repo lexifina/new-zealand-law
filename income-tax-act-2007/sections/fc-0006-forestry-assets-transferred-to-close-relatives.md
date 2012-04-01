@@ -2,7 +2,7 @@
 
 ### What this section applies to
 
-- **(1)** This section applies in the circumstances described in section FC 1(1)(a) or (b) when forestry assets are transferred on a person’s death to a close relative of the person.
+- **(1)** This section applies in the circumstances described in section FC 1(1)(a) or (b) when forestry assets are transferred on a person’s death to a close relative of the person.
 
 ### Forestry assets
 

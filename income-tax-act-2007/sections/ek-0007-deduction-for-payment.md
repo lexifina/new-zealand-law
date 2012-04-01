@@ -2,11 +2,15 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person is allowed a deduction under section DQ 4 (Environmental restoration accounts scheme) for a payment to their environmental restoration account under EK 2.
+- **(1)** This section applies when a person is allowed a deduction under section DQ 4 (Environmental restoration accounts scheme) for a payment to their environmental restoration account under section EK 2.
 
 ### Amount of deduction
 
 - **(2)** The amount of the deduction is calculated using the formula—
+
+| payment |
+| --- |
+| tax rate. |
 
 ### Definition of items in formula
 

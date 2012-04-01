@@ -6,7 +6,7 @@
 
 ### No deduction (with exception)
 
-- **(2)** The person is denied a deduction for expenditure that they incur on the forms of entertainment set out in section DD 2, except for 50% of the amount that they would have been allowed in the absence of this subsection.
+- **(2)** The person is denied a deduction for expenditure that they incur on the forms of entertainment set out in section DD 2, except for 50% of the amount that they would have been allowed in the absence of this subsection.
 
 ### Meaning of limitation rule
 

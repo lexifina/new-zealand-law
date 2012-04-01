@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in relation to a consolidated group of companies for the purposes of section FM 10 (Expenditure: intra-group transactions).
+- **(1)** This section applies in relation to a consolidated group of companies for the purposes of section FM 10 (Expenditure: intra-group transactions).
 
 ### No deduction (with exception)
 

@@ -6,7 +6,7 @@ This subpart applies to a person with an attributing interest in a foreign inves
 
   - **(i)** under the accounting profits method or the branch equivalent method; or
 
-  - **(ii)** under a method to which section EX 50(6) or EX 58 (which relate to the calculation of FIF income) applies; and
+  - **(ii)** under a method to which section EX 50(6) or EX 58 (which relate to the calculation of FIF income) applies; and
 
 - **(b)** the fund as a CFC; and
 

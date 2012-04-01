@@ -6,7 +6,7 @@
 
   - **(a)** a foreign-sourced amount:
 
-  - **(b)** an amount allowable under section HM 55G, as measured under section HM 55H.
+  - **(b)** an amount allowable under section HM 55G, as measured under section HM 55H.
 
 ### Residence
 

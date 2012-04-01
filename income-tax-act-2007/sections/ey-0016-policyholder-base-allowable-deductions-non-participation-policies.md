@@ -8,7 +8,7 @@
 
 - **(2)** Despite subsection (1), if a deduction is included in a life insurer's policyholder base allowable deduction under subsection (1), but may also be a shareholder base allowable deduction under section EY 20, ignoring section EY 20(1)(d), the life insurer must use a basis of apportionment for the deduction which is––
 
-  - **(a)** the same as in section EY 15(2) and (3) with necessary modifications; or
+  - **(a)** the same as in section EY 15(2) and (3)with necessary modifications; or
 
   - **(b)** is the same as in section EY 15(4) with necessary modifications.
 

@@ -12,6 +12,10 @@
 
 - **(3)** The formula is—
 
+| income interest for day |
+| --- |
+| days in period. |
+
 ### Definition of items in formula
 
 - **(4)** In the formula,—

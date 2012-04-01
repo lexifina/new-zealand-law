@@ -2,7 +2,7 @@
 
 ### Persons to whom interest apportionment rules may apply
 
-- **(1)** The interest apportionment rules in sections FE 6 and FE 7 may apply to the following persons if, at a time in an income year, they are:
+- **(1)** The interest apportionment rules in sections FE 6 and FE 7 may apply to the following persons if, at a time in an income year, they are:
 
   - **(a)** a non-resident who is not a company:
 

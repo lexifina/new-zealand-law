@@ -6,9 +6,9 @@
 
   - **(a)** stops deriving income from specified livestock; and
 
-  - **(b)** disposes of herd livestock before the 1 February that precedes the determination of the national average market values for the income year; and
+  - **(b)** disposes of herd livestock before the 1 February that precedes the determination of the national average market values for the income year; and
 
-  - **(c)** gives notice to the Commissioner before that 1 February that they choose that this section applies to the valuation of the herd livestock.
+  - **(c)** gives notice to the Commissioner before that 1 February that they choose that this section applies to the valuation of the herd livestock.
 
 ### Value of herd livestock
 

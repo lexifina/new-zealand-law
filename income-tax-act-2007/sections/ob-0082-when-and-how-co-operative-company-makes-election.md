@@ -2,7 +2,7 @@
 
 ### One a year
 
-- **(1)** A co-operative company may make an election under section OB 78, OB 79, or OB 81 in relation to a distribution for—
+- **(1)** A co-operative company may make an election under section OB 78, OB 79, or OB 81 in relation to a distribution for—
 
   - **(a)** only 1 cash distribution during the income year:
 

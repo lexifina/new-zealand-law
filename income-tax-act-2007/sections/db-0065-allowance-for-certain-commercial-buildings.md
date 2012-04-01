@@ -20,9 +20,9 @@
 
 - **(2)** Except as provided by subsection (6), the person is treated as having a loss for the income year equal to the amount calculated using the formula—
 
-|  | starting pool × 0.02 × | whole months |  |
-| --- | --- | --- | --- |
-|  | 12. |  |  |
+| starting pool |  | × |  | 0.02 |  | × |  | whole months |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  | 12. |  |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -36,8 +36,7 @@
 
 - **(4)** For the purposes of subsection (3)(a), the amount is calculated using the formula—
 
-| (0.15 × building atv) – fitout atv. |
-| --- |
+> (0.15 × building atv) – fitout atv.
 
 ### Definition of items in formula
 

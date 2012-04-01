@@ -10,6 +10,6 @@
 
 ### Treatment of distribution
 
-- **(2)** The distribution is not income, and the provisions of this Act and the Tax Administration Act 1994 that correspond to the provisions of the Income Tax Act 1976, the Income Tax Act 1994, the Income Tax Act 2004, and the Income Tax Amendment Act (No 5) 1988 specified in the proviso to section 9 of the Act last referred to, do not apply.
+- **(2)** The distribution is not income, and the provisions of this Act and the Tax Administration Act 1994 that correspond to the provisions of the Income Tax Act 1976, the Income Tax Act 1994, the Income Tax Act 2004, and the Income Tax Amendment Act (No 5) 1988 specified in the proviso to section 9 of the Act last referred to, do not apply.
 
 *Defined in this Act: beneficiary income, distribution, group investment fund, income, superannuation scheme, tax year, trustee, trustee income, unit trust*

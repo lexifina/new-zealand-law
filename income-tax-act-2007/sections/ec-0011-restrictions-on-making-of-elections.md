@@ -12,14 +12,14 @@
 
   - **(a)** an election to value livestock of a particular type under the herd scheme, as described in section EC 14; and
 
-  - **(b)** an election to adopt a herd value ratio or the Chatham Islands adjustment to the herd value ratio for livestock of any type when the income year is the first income year in which the particular livestock is valued under the herd scheme, as described in sections EC 17 to EC 19.
+  - **(b)** an election to adopt a herd value ratio or the Chatham Islands adjustment to the herd value ratio for livestock of any type when the income year is the first income year in which the particular livestock is valued under the herd scheme, as described in sections EC 17 to EC 19.
 
 ### When 2 years’ notice required
 
 - **(3)** For the elections described in this subsection, a person must give notice by the date of filing their return of income for an income year that is at least 2 income years before the income year in which the election is first to apply.
   The elections are—
 
-  - **(a)** an election to stop valuing specified livestock of a particular type under the herd scheme, except when the person continues to value some livestock of that type under the herd scheme or when another valuation method is available, as described in EC 14(2); and
+  - **(a)** an election to stop valuing specified livestock of a particular type under the herd scheme, except when the person continues to value some livestock of that type under the herd scheme or when another valuation method is available, as described in section EC 14(2); and
 
   - **(b)** an election, after the herd scheme has been adopted, to adopt a herd value ratio or recalculated herd value ratio or the Chatham Islands adjustment for any livestock type, as described in sections EC 17 to EC 19; and
 

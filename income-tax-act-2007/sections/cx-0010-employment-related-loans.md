@@ -16,7 +16,7 @@
 
   - **(d)** as an advance of salary and wages, if,—
 
-    - **(i)** in the period for which the employer is required to forward a return to the Commissioner under sections RD 25to RD 63 (which relate to fringe benefit tax), the total outstanding of such advances to the employee is no more than $2,000; and
+    - **(i)** in the period for which the employer is required to forward a return to the Commissioner under sections RD 25 to RD 63 (which relate to fringe benefit tax), the total outstanding of such advances to the employee is no more than $2,000; and
 
     - **(ii)** the contract of employment does not require the employer to make the advance.
 

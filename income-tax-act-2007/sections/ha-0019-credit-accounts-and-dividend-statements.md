@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a qualifying company pays a dividend that is treated either as a fully imputed distribution under section HA 15 or as exempt income under sections HA 14 and HA 16.
+- **(1)** This section applies when a qualifying company pays a dividend that is treated either as a fully imputed distribution under section HA 15 or as exempt income under sections HA 14 and HA 16.
 
 ### Credit accounts
 
@@ -19,7 +19,7 @@
 
 ### Date for completing statements
 
-- **(4)** The company must complete the statements in subsection (3) by 31 May after the end of the tax year in which the dividends were paid.
+- **(4)** The company must complete the statements in subsection (3) by 31 May after the end of the tax year in which the dividends were paid.
 
 ### Non-cash dividends
 

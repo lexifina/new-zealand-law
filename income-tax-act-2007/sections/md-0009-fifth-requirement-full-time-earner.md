@@ -4,7 +4,7 @@
 
 - **(1)** The fifth requirement for an entitlement to an in-work tax credit is that either or both the person referred to in section MD 4 and their spouse, civil union partner, or de facto partner, is normally a full-time earner receiving income from a work activity, and derives—
 
-  - **(a)** income as set out in subsections (2) and (3) as a fulltime earner; or
+  - **(a)** income as set out in subsections (2) and (3) as a full-time earner; or
 
   - **(b)** an amount of compensation described in subsection (4).
 
@@ -16,7 +16,7 @@
 
     - **(i)** not excluded under subsection (3), although it does not matter if the person also derives income of the type described in subsection (3); and
 
-    - **(ii)** not a benefit or allowance described in section MD 8; or
+    - **(ii)** not a benefit or allowance described in section MD 8; or
 
   - **(b)** income to which section RD 3(2) to (4) (PAYE income payments) applies; or
 
@@ -24,9 +24,9 @@
 
   - **(d)** an amount paid or benefit provided—
 
-    - **(i)** by a person (the *claimant*), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in schedule 4, part I (Rates of tax for schedular payments) or under section RD 18 (Schedular payments without notification); and
+    - **(i)** by a person (the *claimant*), who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in schedule 4, part I (Rates of tax for schedular payments) or under section RD 18 (Schedular payments without notification); and
 
-    - **(ii)** to another person for providing to the claimant a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in section YA 1 (Definitions).
+    - **(ii)** to another person for providing to the claimant a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in section YA 1 (Definitions).
 
 ### Exclusions from income
 
@@ -40,13 +40,13 @@
 
   - **(d)** a schedular payment that is a contract payment for a contract activity or service of a non-resident contractor:
 
-  - **(e)** an amount paid as a result of incapacity, suffered before 1 January 2006, due to personal injury by accident within the meaning of section 26 of the Accident Compensation Act 2001.
+  - **(e)** an amount paid as a result of incapacity, suffered before 1 January 2006, due to personal injury by accident within the meaning of section 26 of the Accident Compensation Act 2001.
 
 ### Compensation payments for personal injury
 
 - **(4)** A person meets the fifth requirement if—
 
-  - **(a)** they receive a child tax credit for an entitlement period ending on 31 March 2006; and
+  - **(a)** they receive a child tax credit for an entitlement period ending on 31 March 2006; and
 
   - **(b)** on or after 1 January 2006, they or their spouse, civil union partner, or de facto partner suffers an incapacity due to personal injury by accident within the meaning of section 26 of the Accident Compensation Act 2001; and
 

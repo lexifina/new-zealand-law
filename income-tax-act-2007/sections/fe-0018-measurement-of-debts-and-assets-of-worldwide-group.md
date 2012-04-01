@@ -20,7 +20,7 @@
 
 ### Measurement of amounts
 
-- **(3)** Despite subsection (1), an excess debt entity must measure the amount of total group debt by applying section FE 15 as if it referred to a deduction that would be allowed if the entity, or another group member, were resident in New Zealand.
+- **(3)** Despite subsection (1), an excess debt entity must measure the amount of total group debt by applying section FE 15 as if it referred to a deduction that would be allowed if the entity, or another group member, were resident in New Zealand.
 
 ### Commissioner’s estimate
 

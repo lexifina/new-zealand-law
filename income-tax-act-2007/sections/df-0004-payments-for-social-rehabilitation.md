@@ -10,7 +10,7 @@
 
 | amount paid |
 | --- |
-| 1 – tax rate. |
+| 1 − tax rate. |
 
 ### Definition of items in formula
 

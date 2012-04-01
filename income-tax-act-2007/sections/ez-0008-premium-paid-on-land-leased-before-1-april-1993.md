@@ -1,8 +1,8 @@
-# Section EZ 8: Premium paid on land leased before 1 April 1993
+# Section EZ 8: Premium paid on land leased before 1 April 1993
 
 ### When this section applies
 
-- **(1)** This section applies when section DZ 9 (Premium paid on land leased before 1 April 1993) applies.
+- **(1)** This section applies when section DZ 9 (Premium paid on land leased before 1 April 1993) applies.
 
 ### Amount of deduction
 

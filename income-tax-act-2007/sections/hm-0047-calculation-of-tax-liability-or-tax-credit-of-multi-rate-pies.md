@@ -24,8 +24,7 @@
 
 - **(3)** The formula is—
 
-|  | rate × amount. |  |
-| --- | --- | --- |
+> rate × amount.
 
 ### Definition of items in formula
 
@@ -33,20 +32,20 @@
 
   - **(a)** *rate* is—
 
-    - **(i)** the tax rate under section HM 58 or HM 60, as applicable, that relates to the investor for each day for the period; or
+    - **(i)** the tax rate under section HM 58 or HM 60, as applicable, that relates to the investor for each day for the period; or
 
     - **(ib)** the tax rates applying under schedule 6, table 1B (Prescribed rates:
       PIE investments and retirement scheme contributions) for an amount attributed to a notified foreign investor in relation to each income source and investment type; or
 
-    - **(ii)** 28%, if the PIE is treated as the sole investor under section HM 37:
+    - **(ii)** 28%, if the PIE is treated as the sole investor under section HM 37:
 
-  - **(b)** *amount* is the amount calculated under sections HM 36(1) and (2) and HM 37, as applicable, for the investor.
+  - **(b)** *amount* is the amount calculated under sections HM 36(1) and (2) and HM 37, as applicable, for the investor.
 
 ### Result of formula: tax liability or tax credit
 
 - **(5)** If the result of the formula in subsection (3) is positive, the amount is the PIE’s tax liability for the calculation period.
-  If the result is negative, the amount is a tax credit of the PIE under section LS 1 (Tax credits for multi-rate PIEs), *see* section HM 55.
-  However, a tax credit does not arise under section LS 1 for a multi-rate PIE that chooses to use the provisional tax calculation option.
+  If the result is negative, the amount is a tax credit of the PIE under section LS 1 (Tax credits for multi-rate PIEs), *see* section HM 55.
+  However, a tax credit does not arise under section LS 1 for a multi-rate PIE that chooses to use the provisional tax calculation option.
 
 ### Negative result and foreign investment PIEs
 

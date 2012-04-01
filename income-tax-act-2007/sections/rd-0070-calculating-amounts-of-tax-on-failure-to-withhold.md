@@ -8,6 +8,10 @@
 
 - **(2)** The amount of tax is calculated using the formula—
 
+|  | tax rate |  | × contribution to fund − tax already paid. |
+| --- | --- | --- | --- |
+|  | 1 − tax rate |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

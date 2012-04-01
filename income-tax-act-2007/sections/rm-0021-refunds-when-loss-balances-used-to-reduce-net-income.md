@@ -38,6 +38,10 @@
 
 - **(5)** When a refund is paid under this section, the amount of tax loss is reduced by an amount calculated using the formula—
 
+|  | refund |  |
+| --- | --- | --- |
+|  | tax rate. |  |
+
 ### Definition of items in formula
 
 - **(6)** In the formula,—

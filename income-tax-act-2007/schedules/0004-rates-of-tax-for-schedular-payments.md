@@ -44,9 +44,9 @@ In this part, **examiner’s fee** means fees or remuneration for work or servic
 
 - **(d)** examining a candidate’s practical work or performance.
 
-> Schedule 4 Part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by section 121(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Schedule 4 part B heading: amended (with effect on 1 April 2008), on 7 September 2010, by section 121(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 4 Part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by section 121(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Schedule 4 part B clause 1B: inserted (with effect on 1 April 2008), on 7 September 2010, by section 121(2) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 ### Part C: Payments for work or services relating to primary production
 
@@ -92,7 +92,7 @@ In this part,—
 
   - **(ii)** a management entity under a formal management agreement under which the entity is responsible for payment for the work or services provided
 
-**farming contract work** means work that is related to land that is used or intended to be used for farming or agriculture, if the work has the following nature
+**farming contract work** means work that is related to land that is used or intended to be used for farming or agriculture, if the work has the following nature:
 
 - **(a)** firewood cutting, or post or rail splitting:
 
@@ -108,11 +108,9 @@ In this part,—
 
 - **(g)** threshing, chaffcutting, hay making, hay baling, or harvesting or gathering crops
 
-> Schedule 4 Part C clause 2 *cultivation contract work*: substituted (with effect on 1 April 2010), on 7 September 2010, by section 121(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+> Schedule 4 part C clause 2 *cultivation contract work*: substituted (with effect on 1 April 2010), on 7 September 2010, by section 121(3) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
-> Schedule 4 Part C clause 2 *cultivation contract work*: added, on 1 April 2010, by section 579(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Schedule 4 Part C clause 2 *horticultural contract work*: repealed, on 1 April 2010, by section 579(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 4 part C clause 2 *horticultural contract work*: repealed, on 1 April 2010, by section 579(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### Part D: Payments for commercial cleaning and maintenance work, or for general contracting
 
@@ -140,7 +138,7 @@ A payment for work or services referred to in the following paragraphs has a 0.1
 
 In this part,—
 
-**commercial cleaning or maintenance work** means work or services that are related to schedular commercial land, if the work or services have the following nature
+**commercial cleaning or maintenance work** means work or services that are related to schedular commercial land, if the work or services have the following nature:
 
 - **(a)** cleaning all or part of premises:
 
@@ -172,7 +170,7 @@ In this part,—
 
 **labour-only fishing boat work** means work or services under a contract, arrangement, or agreement for profit-sharing which is exclusively or substantially for the supply of labour in connection with operating or maintaining a fishing boat that is required to be registered under section 103 of the Fisheries Act 1996
 
-**labour-only building work** means work or services under a contract or arrangement which is exclusively or substantially for the supply of labour in connection with a building or a construction (including pre-fabrication and pre-cutting for the relevant building or construction), if the work or services have the following nature
+**labour-only building work** means work or services under a contract or arrangement which is exclusively or substantially for the supply of labour in connection with a building or a construction (including pre-fabrication and pre-cutting for the relevant building or construction), if the work or services have the following nature:
 
 - **(a)** work or services that, customarily, may form part of the work or services of a carpenter under a building contract:
 
@@ -184,7 +182,7 @@ In this part,—
 
 ### Part F: Payments for activities related to sports, media, entertainment, and public speaking
 
-> Schedule 2 Part F heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 2 part F heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 1
 
@@ -208,7 +206,7 @@ A payment for services connected with a non-resident entertainer providing or pe
 
 - **(c)** to a person acting on behalf of the non-resident entertainer.
 
-> Schedule 2 Part F clause 4: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 2 part F clause 4: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 5
 
@@ -220,7 +218,7 @@ A payment for services connected with a New Zealand resident providing or perfor
 
 - **(c)** to a person acting on behalf of the resident.
 
-> Schedule 2 Part F clause 5: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 2 part F clause 5: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 6
 
@@ -232,7 +230,7 @@ A payment for services connected with a New Zealand resident providing or perfor
 
 - **(c)** to a person acting on behalf of the apprentice jockey or apprentice driver.
 
-> Schedule 2 Part F clause 6: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 2 part F clause 6: amended (with effect on 1 April 2008), on 6 October 2009, by section 579(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ## 7
 
@@ -240,7 +238,7 @@ In this part,—
 
 **media contribution fee** means fees or remuneration, paid to a contributor, that relate to a contribution for television, radio, theatre, stage, or printed media
 
-**media production work** means work or services that relate to television, videos, or films, if the work or services have the following nature
+**media production work** means work or services that relate to television, videos, or films, if the work or services have the following nature:
 
 - **(a)** on-set and off-set pre-production work or services:
 
@@ -272,9 +270,9 @@ In this part,—
 
 **promotional appearance fee** means fees or remuneration that relate to a personal attendance for exhibiting or demonstrating goods
 
-> Schedule 2 Part F clause 7 *Part F activity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 579(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 2 part F clause 7 *Part F activity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 579(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Schedule 2 Part F clause 7 *schedular entertainment activities*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 579(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 2 part F clause 7 *schedular entertainment activities*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 579(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 ### Part G: Sales commission
 
@@ -328,14 +326,14 @@ In this part,—
 
 ### Part I: Personal service rehabilitation payments
 
-> Schedule 4 Part I: added, on 1 April 2008, by section 556 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 4 part I: added, on 1 April 2008, by section 556 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 ## 1
 
 A personal service rehabilitation payment for a person under the Accident Compensation Act 2001 has a 0.105 rate of tax for each dollar of the payment.
 
-> Schedule 4 Part 1 clause 1: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+> Schedule 4 part 1 clause 1: amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
-> Schedule 4 Part I clause 1: amended, on 1 October 2010, by section 38 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+> Schedule 4 part I clause 1: amended, on 1 October 2010, by section 38 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 
-> Schedule 4 Part I clause 1: amended, on 1 October 2008, by section 51 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+> Schedule 4 part I clause 1: amended, on 1 October 2008, by section 51 of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).

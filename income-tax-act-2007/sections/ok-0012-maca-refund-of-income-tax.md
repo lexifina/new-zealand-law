@@ -26,6 +26,10 @@
 
 - **(4)** If a Maori authority maintains a Maori authority credit account for only part of a tax year, the amount of the debit is calculated using the formula—
 
+|  | account days |  | × refund. |
+| --- | --- | --- | --- |
+|  | 365 |  |  |
+
 ### Definition of items in formula
 
 - **(5)** In the formula,—

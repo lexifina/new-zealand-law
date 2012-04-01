@@ -13,7 +13,7 @@
 
   - **(b)** paid for a tax year before the 2004–05 tax year; or
 
-  - **(c)** that relates to income tax paid before a Maori authority debit arises under section OK 15 when the amount is no more than the amount of the debit for loss of shareholder continuity.
+  - **(c)** that relates to income tax paid before a Maori authority debit arises under section OK 15 when the amount is no more than the amount of the debit for loss of shareholder continuity.
 
 ### Table references
 
@@ -28,7 +28,7 @@
 
 ### Relationship with section OK 14B
 
-- **(5)** This section does not apply to an amount that gives rise to a debit under section OK 14B.
+- **(5)** This section does not apply to an amount that gives rise to a debit under section OK 14B.
 
 *Defined in this Act: amount, income tax, income tax liability, income year, Inland Revenue Acts, Maori authority, Maori authority debit, pay, provisional tax, shareholder, tax year*
 

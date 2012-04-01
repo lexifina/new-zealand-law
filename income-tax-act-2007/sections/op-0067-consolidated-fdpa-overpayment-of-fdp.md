@@ -14,7 +14,7 @@
 
   - **(a)** applied to satisfy a liability for FDP; or
 
-  - **(b)** for a payment of FDP before an FDP debit arises under section OP 73, no more than the debit for loss of shareholder continuity.
+  - **(b)** for a payment of FDP before an FDP debit arises under section OP 73, no more than the debit for loss of shareholder continuity.
 
 ### Table references
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a tax pooling intermediary asks to transfer an amount under section RP 19.
+- **(1)** This section applies when a tax pooling intermediary asks to transfer an amount under section RP 19.
 
 ### Tax avoidance
 
@@ -10,7 +10,7 @@
 
 ### Non-compliance
 
-- **(2B)** If the Commissioner considers that the request does not comply with sections RP 17 to RP 21, the Commissioner may—
+- **(2B)** If the Commissioner considers that the request does not comply with sections RP 17 to RP 21, the Commissioner may—
 
   - **(a)** decline to process the request:
 

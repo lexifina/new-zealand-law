@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies in the circumstances described in section FC 1(1)(b) when tax-base property is transferred on a person's death when the only beneficiaries of the deceased person are—
+- **(1)** This section applies in the circumstances described in section FC 1(1)(b) when tax-base property is transferred on a person's death when the only beneficiaries of the deceased person are—
 
   - **(a)** a close relative of the deceased person:
 
@@ -27,7 +27,6 @@
 ## History
 
 - Section FC 4(1): substituted, on 6 October 2009, by section 205(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FC 4(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 205(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FC 4(2): amended, on 6 October 2009, by section 205(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FC 4 list of defined terms *tax base property*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 205(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FC 4 list of defined terms *tax-base property*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 205(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

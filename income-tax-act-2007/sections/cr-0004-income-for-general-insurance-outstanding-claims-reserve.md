@@ -16,9 +16,7 @@
 
 - **(2)** For an income year (the *current year*), an insurer has income of the amount by which zero is less than the amount calculated using the formula—
 
-| opening outstanding claims reserve − closing outstanding claims reserve. |
-| --- |
-|  |
+> opening outstanding claims reserve − closing outstanding claims reserve.
 
 ### Definition of items in formula
 

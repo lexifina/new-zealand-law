@@ -16,9 +16,9 @@
 
 - **(2)** The unpaid amount is—
 
-  - **(a)** income of the person in the income year under section CH 3 (Adjustment for deferred payment of employment income); and
+  - **(a)** income of the person in the income year under section CH 3 (Adjustment for deferred payment of employment income); and
 
-  - **(b)** an amount for which the person is allowed a deduction in the following income year under section DB 51 (Adjustment for deferred payment of employment income).
+  - **(b)** an amount for which the person is allowed a deduction in the following income year under section DB 51 (Adjustment for deferred payment of employment income).
 
 ### Extension of payment period for shareholder-employee
 
@@ -54,7 +54,7 @@
 
 - **(6)** If section DC 11 (Transfers of employment income obligations to associates) applies,—
 
-  - **(a)** the amount of employment income is not treated as income of the transferor (**person A**) in any income year following the sale, despite subsection (2)(a) and CH 3; and
+  - **(a)** the amount of employment income is not treated as income of the transferor (**person A**) in any income year following the sale, despite subsection (2)(a) and section CH 3; and
 
   - **(b)** the transferor is denied a deduction for the amount of employment income in any income year following the sale, despite subsection (2)(b) and section DB 51; and
 

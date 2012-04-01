@@ -2,7 +2,7 @@
 
 ### Traders complying with generally accepted accounting practice
 
-- **(1)** In determining the value of closing stock at cost, discounted selling price, or replacement price, a low-turnover trader who complies with generally accepted accounting practice must comply with the consistency and disclosure requirements of NZIAS 8 or an equivalent standard issued in its place.
+- **(1)** In determining the value of closing stock at cost, discounted selling price, or replacement price, a low-turnover trader who complies with generally accepted accounting practice must comply with the consistency and disclosure requirements of NZIAS 8 or an equivalent standard issued in its place.
 
 ### Other traders
 

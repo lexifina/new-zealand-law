@@ -10,6 +10,6 @@
 
 ### Relationship with NRWT rules
 
-- **(3)** section RF 2(3) and (4) (Non-resident passive income) overrides this section.
+- **(3)** Section RF 2(3) and (4) (Non-resident passive income) overrides this section.
 
 *Defined in this Act: absentee, agent, banking company, business, company, interest, local authority, NRWT rules, pay, public authority*

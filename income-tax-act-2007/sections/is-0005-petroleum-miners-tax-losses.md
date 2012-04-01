@@ -6,7 +6,7 @@
 
   - **(a)** relinquishes a petroleum permit for which they have a deduction under section DT 7 (Exploratory well expenditure); or
 
-  - **(b)** incurs expenditure on removal or restoration operations for which they have a deduction under section DT 16 (Removal or restoration operations).
+  - **(b)** incurs expenditure on removal or restoration operations for which they have a deduction under section DT 16 (Removal or restoration operations).
 
 ### Net losses reduced
 

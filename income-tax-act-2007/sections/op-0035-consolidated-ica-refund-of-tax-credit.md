@@ -42,6 +42,7 @@
 ## History
 
 - Section OP 35(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 455(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OP 35(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 455(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 35(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 455(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 35(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 455(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 35 list of defined terms *FDP*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 455(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

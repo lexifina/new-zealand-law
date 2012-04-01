@@ -22,9 +22,17 @@
 
 - **(3)** The formula referred to in subsection (2)(a) is—
 
+| person's net income × |  | 365 |  |
+| --- | --- | --- | --- |
+|  | days. |  |  |
+
 ### Formula: reducing amount of credit
 
 - **(4)** The formula referred to in subsection (2)(c) is—
+
+| person's total credit × |  | days |  |
+| --- | --- | --- | --- |
+|  | 365. |  |  |
 
 ### Definition of items in formulas
 

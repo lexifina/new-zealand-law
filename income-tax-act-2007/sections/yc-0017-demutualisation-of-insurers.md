@@ -44,13 +44,13 @@
 
   - **(a)** subsection (5) applies; and
 
-  - **(b)** the notional single person referred to in section YC 10 acquires a voting interest or market value interest in the life insurer on—
+  - **(b)** the notional single person referred to in section YC 10 acquires a voting interest or market value interest in the life insurer on—
 
     - **(i)** the distribution by the trustee of the shares from the trust:
 
     - **(ii)** the issue of shares by the holding company; and
 
-  - **(c)** the person referred to in section YC 10(1), whose direct voting interest or direct market value interest is treated under YC 10 as that of the notional single person resulting in the notional single person’s interest in the life insurer,—
+  - **(c)** the person referred to in section YC 10(1), whose direct voting interest or direct market value interest is treated under section YC 10 as that of the notional single person resulting in the notional single person’s interest in the life insurer,—
 
     - **(i)** was a member of the life insurer immediately before the demutualisation, or is a trustee of a trust for the members; and
 
@@ -94,13 +94,13 @@
 
 - **(11)** Despite section IZ 5 (Companies’ tax losses for tax years before 1991–92 tax year) for the purposes of Part I (Treatment of tax losses), with effect from the date on which the insurer stops being a special corporate entity on the demutualisation, the loss is treated as having arisen on the first day of the loss company’s 1992–93 tax year and not to have arisen in the earlier tax year.
 
-### Credit account credits arising before 1 April 2002
+### Credit account credits arising before 1 April 2002
 
 - **(12)** Subsection (13) applies if—
 
   - **(a)** an insurer undergoes demutualisation; and
 
-  - **(b)** the insurer or another company that is part of the same group of companies has, at the time of the commencement of the process of demutualisation, a credit that arose before 1 April 1992 in—
+  - **(b)** the insurer or another company that is part of the same group of companies has, at the time of the commencement of the process of demutualisation, a credit that arose before 1 April 1992 in—
 
     - **(i)** its imputation credit account:
 
@@ -108,8 +108,8 @@
 
     - **(iii)** its branch equivalent tax account.
 
-### Credit treated as arising on 1 April 1992
+### Credit treated as arising on 1 April 1992
 
-- **(13)** Despite section OZ 4 (Terminating modifications to debits for loss of shareholder continuity), for the purposes of Part O (Memorandum accounts), with effect from the date on which the insurer stops being a special corporate entity on the demutualisation, the credit is treated as having first arisen in the account on 1 April 1992 and not when it actually arose.
+- **(13)** Despite section OZ 4 (Terminating modifications to debits for loss of shareholder continuity), for the purposes of Part O (Memorandum accounts), with effect from the date on which the insurer stops being a special corporate entity on the demutualisation, the credit is treated as having first arisen in the account on 1 April 1992 and not when it actually arose.
 
 *Defined in this Act: branch equivalent tax account, community trust, company, direct market value interest, direct voting interest, FDP account, imputation credit account, insurer, life insurer, market value interest, net income, net loss, share, special corporate entity, tax year, trustee, voting interest*

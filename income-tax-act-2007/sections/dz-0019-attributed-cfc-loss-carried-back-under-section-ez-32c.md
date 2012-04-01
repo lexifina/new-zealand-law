@@ -1,6 +1,6 @@
 # Section DZ 19: Attributed CFC loss carried back under section EZ 32C
 
-For the purposes of subpart DN (Attributed losses from foreign equity), an amount of net loss carried back to an income year under section EZ 32C(12) (Treatment in section EX 20C of currency effects on CFC's borrowing) for a CFC is treated as being an attributed CFC loss from the CFC in the income year.
+For the purposes of subpart DN (Attributed losses from foreign equity), an amount of net loss carried back to an income year under section EZ 32C(12) (Treatment in section EX 20C of currency effects on CFC's borrowing) for a CFC is treated as being an attributed CFC loss from the CFC in the income year.
 
 *Defined in this Act: attributed CFC loss, CFC, income year, net loss*
 

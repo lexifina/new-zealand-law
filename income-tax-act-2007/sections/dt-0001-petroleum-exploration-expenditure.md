@@ -6,7 +6,7 @@
 
 ### Relationship with section DT 2
 
-- **(2)** This section is overridden by section DT 2.
+- **(2)** This section is overridden by section DT 2.
 
 ### Link with subpart DA
 

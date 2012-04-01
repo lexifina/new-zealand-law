@@ -8,13 +8,13 @@
 
 - **(2)** The amount of the deduction that the miner is allowed on relinquishing the permit is the difference between—
 
-  - **(a)** the amount of the deduction allowed under section DT 5 (Petroleum development expenditure) and attributable to—
+  - **(a)** the amount of the deduction allowed under section DT 5 (Petroleum development expenditure) and attributable to—
 
     - **(i)** the permit; or
 
-    - **(ii)** an asset of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset) held solely in connection with the permit; and
+    - **(ii)** an asset of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset) held solely in connection with the permit; and
 
-  - **(b)** any part of the deduction allocated to earlier income years under section EJ 12(2) or EJ 12B(3).
+  - **(b)** any part of the deduction allocated to earlier income years under section EJ 12(2) or EJ 12B(3).
 
 ### Timing of deduction
 

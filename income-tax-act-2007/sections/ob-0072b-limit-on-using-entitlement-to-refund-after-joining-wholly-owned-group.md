@@ -6,14 +6,13 @@
 
   - **(a)** an ICA company joins a wholly-owned group of companies (the *new group*) from another wholly-owned group of companies (the *former group*); and
 
-  - **(b)** the ICA company is not liable for imputation additional tax under section OB 72(5).
+  - **(b)** the ICA company is not liable for imputation additional tax under section OB 72(5).
 
 ### Restricted refund amount for company and new group
 
 - **(2)** Subsections (3) to (8) apply to an amount (the *restricted refund amount*) for the ICA company and the new group that is greater than zero and calculated using the formula—
 
-|  | refund amount | – | ICA credit balance. |  |
-| --- | --- | --- | --- | --- |
+> refund amount – ICA credit balance.
 
 ### Definition of items in formula
 
@@ -23,7 +22,7 @@
 
     - **(i)** the amount in the tax pooling account provided by or for the benefit of the ICA company that is more than the company's liability to pay income tax or provisional tax at the time:
 
-    - **(ii)** the amount of the refund to which the ICA company is entitled under sections RM 2 and RM 4 to RM 6 (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
+    - **(ii)** the amount of the refund to which the ICA company is entitled under sections RM 2 and RM 4 to RM 6 (which relate to refunds of excess tax) other than an amount affected by a restriction under subsection (5) for the company and another group:
 
   - **(b)** *ICA credit balance* is the credit balance of the ICA company's imputation credit account immediately before the company joins the new group.
 
@@ -61,7 +60,7 @@
 
   - **(c)** a payment of imputation additional tax under subsection (8) relating to the restricted refund amount:
 
-  - **(d)** a payment of imputation additional tax under section OB 71(4) relating to the restricted refund amount.
+  - **(d)** a payment of imputation additional tax under section OB 71(4) relating to the restricted refund amount.
 
 ### Liability for imputation additional tax
 

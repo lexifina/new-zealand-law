@@ -6,7 +6,7 @@
 
   - **(a)** an entity with a non-standard income year chooses to become a PIE; and
 
-  - **(b)** the entity calculates and pays its tax liability using the exit calculation or quarterly calculation option under section HM 42 or HM 43.
+  - **(b)** the entity calculates and pays its tax liability using the exit calculation or quarterly calculation option under section HM 42 or HM 43.
 
 ### Consequential changes in balance date
 

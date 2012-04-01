@@ -2,7 +2,7 @@
 
 A person in the following circumstances is entitled to a tax credit:
 
-- **(a)** the person’s income in the accounting year in question includes a refund of the kind described in section EH 31(1) and of the amount described in section EH 31(2); and
+- **(a)** the person’s income in the accounting year in question includes a refund of the kind described in section EH 31(1) and of the amount described in section EH 31(2); and
 
 - **(b)** because of the refund, the person’s income tax liability for the tax year corresponding to the accounting year is increased; and
 

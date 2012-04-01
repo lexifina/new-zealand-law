@@ -24,7 +24,7 @@
 
   **accident insurance contract** is defined in section 13 of the Accident Insurance Act 1998
 
-  **payment relating to incapacity for work** means a payment of 1 of the following kinds made to a person because they are, or another person is, incapacitated for work
+  **payment relating to incapacity for work** means a payment of 1 of the following kinds made to a person because they are, or another person is, incapacitated for work:
 
   - **(a)** a payment by a friendly society, but not a payment referred to in paragraph (d) or (e) of the definition of **accident compensation payment** in section CF 1(2) (Benefits, pensions, compensation, and government grants):
 

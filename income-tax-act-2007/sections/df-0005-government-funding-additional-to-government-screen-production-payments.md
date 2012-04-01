@@ -12,7 +12,7 @@
 
   - **(d)** the person would be allowed a deduction for the expenditure in the absence of this section; and
 
-  - **(e)** the payment is excluded income under section CX 48C (Government funding additional to government screen production payments).
+  - **(e)** the payment is excluded income under section CX 48C (Government funding additional to government screen production payments).
 
 ### No deduction for expenditure
 

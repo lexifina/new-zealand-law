@@ -14,7 +14,7 @@
 
   - **(c)** the credit has not been cancelled by a later debit; and
 
-  - **(d)** the company is no longer part of the wholly-owned group because the requirements of section YD 11(4) (Meaning of CTR group member) are no longer met.
+  - **(d)** the company is no longer part of the wholly-owned group because the requirements of section YD 11(4) (Meaning of CTR group member) are no longer met.
 
 ### Table references
 
@@ -27,7 +27,7 @@
 
 - **(4)** To determine whether a credit has been cancelled by a later debit under subsection (2)(c),—
 
-  - **(a)** credits retain their separate character and are not treated as part of a credit for an opening credit balance under section OA 7 (Opening balances of memorandum accounts); and
+  - **(a)** credits retain their separate character and are not treated as part of a credit for an opening credit balance under section OA 7 (Opening balances of memorandum accounts); and
 
   - **(b)** a debit is counted only once in the cancellation of a credit; and
 

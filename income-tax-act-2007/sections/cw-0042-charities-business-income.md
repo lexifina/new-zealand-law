@@ -9,7 +9,8 @@
   - **(b)** the trustee or trustees of the trust, the society, or the institution is or are, at the time that the income is derived, a tax charity; and
 
   - **(c)** no person with some control over the business is able to direct or divert, to their own benefit or advantage, an amount derived from the business.
-    Subsections (3) to (8) expand on this subsection.
+
+  Subsections (3) to (8) expand on this subsection.
 
 ### Exclusion
 
@@ -25,9 +26,9 @@
 
   - **(a)** the trustee derives rents, fines, premiums, or other revenues from an asset of the trust; and
 
-  - **(b)** the asset was disposed of to the trust by a person of a kind described in subsection (5)(b);
+  - **(b)** the asset was disposed of to the trust by a person of a kind described in subsection (5)(b); and
 
-  - **(c)** and either—
+  - **(c)** either—
 
     - **(i)** the person retains or reserves an interest in the asset; or
 

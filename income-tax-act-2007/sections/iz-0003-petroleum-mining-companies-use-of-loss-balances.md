@@ -6,9 +6,9 @@
 
   - **(a)** some or all of a loss balance of a petroleum mining company for the 1990–91 tax year or earlier tax year arises from the allowance of—
 
-    - **(i)** a deduction of an amount of petroleum exploration expenditure that the company incurs on or before 30 September 1990 in exploring or searching for petroleum in an area that is or is subsequently comprised in an existing privilege that was a mining licence or in 2 or more such areas; or
+    - **(i)** a deduction of an amount of petroleum exploration expenditure that the company incurs on or before 30 September 1990 in exploring or searching for petroleum in an area that is or is subsequently comprised in an existing privilege that was a mining licence or in 2 or more such areas; or
 
-    - **(ii)** a deduction of an amount for petroleum development expenditure that the company incurs before 30 September 1990; and
+    - **(ii)** a deduction of an amount for petroleum development expenditure that the company incurs before 30 September 1990; and
 
   - **(b)** at the start of a tax year following the tax year in which the tax loss arose, a loss balance relating to the permit area remains after taking into account any deductions that the petroleum mining company, or another company, has for the expenditure or any amounts the company has subtracted from its net income for earlier tax years; and
 

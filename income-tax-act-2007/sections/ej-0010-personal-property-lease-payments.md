@@ -18,13 +18,17 @@
 
 - **(3)** The expenditure that the lessee incurs is allocated to income years using the formula—
 
+| part of term |  | × |  | total of payments. |
+| --- | --- | --- | --- | --- |
+| term of the lease |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(4)** In the formula,—
 
   - **(a)** **part of term** is the part of the term of the lease that falls within the income year:
 
-  - **(b)** **term of the lease** has the meaning given in section YA 1 (Definitions):
+  - **(b)** **term of the lease** has the meaning given in section YA 1 (Definitions):
 
   - **(c)** **total of payments** is the total amount of the personal property lease payments.
 

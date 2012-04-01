@@ -20,6 +20,10 @@
 
 - **(2)** The deduction the person is allowed for the amount of depreciation loss must not be more than the amount calculated using the formula—
 
+| depreciation loss |  | × |  | qualifying use days |
+| --- | --- | --- | --- | --- |
+|  |  | all days. |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula in subsection (2),—
@@ -52,6 +56,10 @@
 
 - **(6)** The deduction the person is allowed for the amount of depreciation loss is calculated using the formula—
 
+| disposal depreciation loss |  | × |  | all deductions |
+| --- | --- | --- | --- | --- |
+|  |  | (base value − adjusted tax value at date). |  |  |
+
 ### Definition of items in formula
 
 - **(7)** In the formula in subsection (6),—
@@ -83,6 +91,10 @@
 ### Partial use: formula
 
 - **(9)** The deduction the person is allowed for the amount of depreciation loss is calculated using the formula—
+
+| disposal depreciation loss |  | × |  | qualifying use days |
+| --- | --- | --- | --- | --- |
+|  |  | all days. |  |  |
 
 ### Definition of items in formula
 

@@ -36,7 +36,7 @@
 
     - **(i)** all the expenditure or loss that the mining company incurs in the income year relating to deriving income from mining and for which it would be allowed a deduction that would be allocated to the income year; and
 
-    - **(ii)** any part of an amount described in section DU 4(4):
+    - **(ii)** any part of an amount described in section DU 4(4):
 
   - **(b)** **income from mining** is the income from mining of the mining company allocated to the income year.
 

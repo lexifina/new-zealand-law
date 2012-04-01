@@ -8,6 +8,10 @@
 
 - **(2)** The amount of tax for the payment that the person must pay under subsection (4) to the Commissioner is calculated using the formula—
 
+|  | (tax rate × dividend paid) |  | − tax paid or credit attached. |
+| --- | --- | --- | --- |
+|  | 1 − tax rate |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

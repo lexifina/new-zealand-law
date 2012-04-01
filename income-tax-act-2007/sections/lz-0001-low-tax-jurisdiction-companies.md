@@ -2,7 +2,7 @@
 
 ### Earnings and income tax
 
-- **(1)** If a company is treated under section YD 3 (Country of residence of foreign companies) for the purposes of the international tax rules as resident in a country or territory listed in schedule 26 (Low tax jurisdictions or territories) during any part of an accounting year ending before 28 September 1993 (a **low tax year**), the earnings of, and the income tax paid or payable by, the company for the low tax year are treated as not existing for the purposes of subpart LL (Underlying foreign tax credits (UFTC)), unless—
+- **(1)** If a company is treated under section YD 3 (Country of residence of foreign companies) for the purposes of the international tax rules as resident in a country or territory listed in schedule 26 (Low tax jurisdictions or territories) during any part of an accounting year ending before 28 September 1993 (a **low tax year**), the earnings of, and the income tax paid or payable by, the company for the low tax year are treated as not existing for the purposes of subpart LL (Underlying foreign tax credits (UFTC)), unless—
 
   - **(a)** the earnings are dividends derived from another company that is not a company listed in schedule 26:
 

@@ -12,7 +12,7 @@
 
   - **(b)** the binding ruling is about—
 
-    - **(i)** a taxation law that is repealed by section ZA 1 (the **old law**); or
+    - **(i)** a taxation law that is repealed by section ZA 1 (the **old law**); or
 
     - **(ii)** a taxation law in the Income Tax Act 1994 that preceded and corresponded to the old law; and
 

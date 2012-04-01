@@ -6,7 +6,7 @@
 
 ### When election made
 
-- **(2)** The election referred to in subsection (1) may be made during a tax year that is later than the tax year in which the group chooses under section OP 51 to become a consolidated FDP group.
+- **(2)** The election referred to in subsection (1) may be made during a tax year that is later than the tax year in which the group chooses under section OP 51 to become a consolidated FDP group.
 
 ### When company’s status ends
 
@@ -16,7 +16,7 @@
 
     - **(i)** files an annual FDPA return for the year of election in the time allowed by section 71 of the Tax Administration Act 1994; and
 
-    - **(ii)** pays further FDP, if any, under section OC 30 (Payment of further FDP for closing debit balance) for the year of election; and
+    - **(ii)** pays further FDP, if any, under section OC 30 (Payment of further FDP for closing debit balance) for the year of election; and
 
   - **(b)** no group company is an FDPA company in the tax year after the year of election.
 

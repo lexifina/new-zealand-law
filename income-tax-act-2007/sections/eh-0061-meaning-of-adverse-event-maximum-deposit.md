@@ -30,6 +30,10 @@
 - **(5)** This subsection applies when subsection (4) does not.
   Under this subsection, the cost of livestock sold is calculated using the formula—
 
+| number at start × value + number bought × price |
+| --- |
+| number at start + number bought. |
+
 ### Definition of items in formula
 
 - **(6)** In the formula,—
@@ -40,6 +44,6 @@
 
   - **(c)** **price** is the average purchase price of the number bought:
 
-  - **(d)** **value** is the opening value of the number at the start, determined without applying section (2) (Valuation under herd scheme).
+  - **(d)** **value** is the opening value of the number at the start, determined without applying section EC 16(2) (Valuation under herd scheme).
 
 *Defined in this Act: accounting year, adverse event income equalisation account, adverse event maximum deposit, amount, corresponding income year, deduction, deposit, income, net income, person, self-assessed adverse event, tax year*

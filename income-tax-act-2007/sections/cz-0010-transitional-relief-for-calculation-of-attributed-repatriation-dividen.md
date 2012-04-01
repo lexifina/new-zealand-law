@@ -1,10 +1,10 @@
-# Section CZ 10: Transitional relief for calculation of attributed repatriation dividends: 2 July 1992
+# Section CZ 10: Transitional relief for calculation of attributed repatriation dividends: 2 July 1992
 
-### Loans made by CFC to intermediary before 2 July 1992
+### Loans made by CFC to intermediary before 2 July 1992
 
 - **(1)** Subsection (2) applies for the purposes of calculating attributed repatriation from a controlled foreign company (CFC) to the extent to which—
 
-  - **(a)** the CFC made a loan before 8.00 pm New Zealand standard time on 2 July 1992; and
+  - **(a)** the CFC made a loan before 8.00 pm New Zealand standard time on 2 July 1992; and
 
   - **(b)** the loan enabled another person (the **intermediary**) to make a loan to a New Zealand resident associated with the CFC; and
 

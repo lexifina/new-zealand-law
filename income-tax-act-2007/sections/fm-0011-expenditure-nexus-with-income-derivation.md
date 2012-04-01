@@ -10,7 +10,7 @@
 
 ### Deduction
 
-- **(2)** The company is allowed a deduction for the amount under section DV 17 (Consolidated groups: expenditure or loss incurred by group companies) if the consolidated group would be allowed a deduction for the amount, treating the group as if it were 1 company, because of a connection between—
+- **(2)** The company is allowed a deduction for the amount under section DV 17 (Consolidated groups: expenditure or loss incurred by group companies) if the consolidated group would be allowed a deduction for the amount, treating the group as if it were 1 company, because of a connection between—
 
   - **(a)** the incurring of the expenditure or loss or amount of depreciation loss; and
 

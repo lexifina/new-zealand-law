@@ -1,4 +1,4 @@
-# Section DZ 15: Patent applications before 1 April 2005
+# Section DZ 15: Patent applications before 1 April 2005
 
 ### When this section applies
 
@@ -8,13 +8,17 @@
 
   - **(b)** the patent is granted in relation to a patent application owned by the person; and
 
-  - **(c)** the patent application, with a complete specification, was first lodged with the Intellectual Property Office of New Zealand or a similar office in another jurisdiction before 1 April 2005; and
+  - **(c)** the patent application, with a complete specification, was first lodged with the Intellectual Property Office of New Zealand or a similar office in another jurisdiction before 1 April 2005; and
 
   - **(d)** a deduction for expenditure on the patent application is denied under another provision.
 
 ### Calculation of deduction
 
 - **(2)** The person is allowed, in the income year in which the patent is granted, a deduction for expenditure on the patent application in any income year, calculated using the formula—
+
+| months of ownership |  | × |  | cost. |
+| --- | --- | --- | --- | --- |
+| 240 |  |  |  |  |
 
 ### Definition of items in formula
 

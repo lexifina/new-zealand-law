@@ -8,7 +8,7 @@
 
 - **(2)** The person must pay an instalment other than a final instalment on—
 
-  - **(a)** the 28th day of the months set out in schedule 3 part B (Payment of provisional tax and terminal tax) unless paragraph (b) or (c) applies:
+  - **(a)** the 28th day of the months set out in schedule 3, part B (Payment of provisional tax and terminal tax) unless paragraph (b) or (c) applies:
 
   - **(b)** 15 January, when the month set out in schedule 3, part B is December and the year is a transitional year:
 
@@ -30,7 +30,7 @@
 
   - **(a)** the date of instalment B, if section RC 13 would have applied if the year were not a transitional year; or
 
-  - **(b)** the dates of instalments B and D, if section RC 14(1)(a) and (b) would have applied if the year were not a transitional year; or
+  - **(b)** the dates of instalments B and D, if section RC 14(1)(a) and (b) would have applied if the year were not a transitional year; or
 
   - **(c)** the dates of instalments B, D, and F, if the person liable to pay provisional tax is a person with an initial provisional tax liability whose first business day occurs within 30 days of the date of instalment F; or
 

@@ -4,8 +4,7 @@
 
 - **(1)** For an income year (the *current year*), a life insurer has a premium smoothing reserving amount for a class of policies, during the policies' PSR periods, calculated using the formula––
 
-|  | opening premium smoothing reserve − closing premium smoothing reserve. |
-| --- | --- |
+> opening premium smoothing reserve − closing premium smoothing reserve.
 
 ### Definition of items in formula
 

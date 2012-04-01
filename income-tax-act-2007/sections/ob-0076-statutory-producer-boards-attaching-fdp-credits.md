@@ -7,7 +7,7 @@
 
 ### Application of provisions
 
-- **(2)** Sections OB 73 to OB 75 and OB 77 apply, modified as necessary, to the producer board, the distribution, and the FDP credit.
+- **(2)** Sections OB 73 to OB 75and OB 77 apply, modified as necessary, to the producer board, the distribution, and the FDP credit.
 
 ### Both credits at once
 

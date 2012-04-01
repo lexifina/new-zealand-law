@@ -10,7 +10,7 @@
 
   - **(c)** it is not treated under a double tax agreement as resident in a country other than New Zealand or Australia, as applicable, for the purposes of taxation in the relevant country; and
 
-  - **(d)** it is required to maintain an imputation credit account under section OB 1 (General rules for companies with imputation credit accounts), or chooses to maintain an account under OB 2 (Australian companies with imputation credit accounts); and
+  - **(d)** it is required to maintain an imputation credit account under section OB 1 (General rules for companies with imputation credit accounts), or chooses to maintain an account under section OB 2 (Australian companies with imputation credit accounts); and
 
   - **(e)** if it is a company that is part of a consolidated group, it meets the criteria set out in subsection (2); and
 
@@ -46,4 +46,4 @@
 
   - **(b)** have rights attaching to them extinguished or altered, either directly or indirectly, by any means.
 
-*Defined in this Act: arrangement, company, consolidated group, double tax agreement, imputation credit account, imputation group, imputation rules, LAQC, mining company, New Zealand, qualifying company, resident in Australia, resident in New Zealand, wholly-owned group*
+*Defined in this Act: arrangement, company, consolidated group, double tax agreement, imputation credit account, imputation group, imputation rules, mining company, New Zealand, qualifying company, resident in Australia, resident in New Zealand, wholly-owned group*

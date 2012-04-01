@@ -8,7 +8,7 @@
 
   - **(b)** either—
 
-    - **(i)** arises in a way described in any of sections CX 6, CX 9, CX 10, or CX 12 to CX 16; or
+    - **(i)** arises in a way described in any of sections CX 6, CX 9, CX 10, or CX 12 to CX 16; or
 
     - **(ii)** is an unclassified benefit; and
 
@@ -22,9 +22,9 @@
 
 - **(3)** It is not necessary to the existence of a fringe benefit that an employment relationship exists when the employee receives the benefit.
 
-### Relationship with subpartRD
+### Relationship with subpart RD
 
-- **(4)** SectionsRD 25to RD 63 (which relate to fringe benefit tax) deal with the calculation of the taxable value of fringe benefits.
+- **(4)** Sections RD 25 to RD 63 (which relate to fringe benefit tax) deal with the calculation of the taxable value of fringe benefits.
 
 ### Arrangements
 

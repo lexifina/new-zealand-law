@@ -10,7 +10,7 @@
 
 ### Shareholding in investments
 
-- **(2)** If a PIE holds an investment in a foreign PIE equivalent, no maximum limit on shareholding in investments under section HM 13 applies to that investment.
+- **(2)** If a PIE holds an investment in a foreign PIE equivalent, no maximum limit on shareholding in investments under section HM 13 applies to that investment.
 
 *Defined in this Act: foreign PIE equivalent, investor, investor class, investor interest, PIE*
 

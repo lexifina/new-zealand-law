@@ -18,7 +18,7 @@
 
 ### Requirements for person and payment
 
-- **(3)** In addition to meeting a requirement of subsection (2), 1 of the following requirements must be met at the time the payment is made
+- **(3)** In addition to meeting a requirement of subsection (2), 1 of the following requirements must be met at the time the payment is made:
 
   - **(a)** the person holds an RWT exemption certificate:
 

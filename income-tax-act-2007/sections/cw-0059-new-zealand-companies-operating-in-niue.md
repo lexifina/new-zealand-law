@@ -40,7 +40,7 @@
 
 ### Attributed CFC income and FIF income
 
-- **(6)** This section does not restrict the application of section CQ 1 (Attributed controlled foreign company income), or CQ 4 (Foreign investment fund income), or the FIF rules.
+- **(6)** This section does not restrict the application of section CQ 1 (Attributed controlled foreign company income), or CQ 4 (Foreign investment fund income), or the FIF rules.
   For the purposes of the FIF rules, a company that derives its income wholly or mainly from Niue and has exempt income under subsection (1) is treated as a foreign company.
 
 ### Order in Council declaring Niue development project

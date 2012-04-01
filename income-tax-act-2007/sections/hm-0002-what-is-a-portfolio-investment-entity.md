@@ -26,7 +26,7 @@
 
 ### Listed PIEs becoming multi-rate PIEs
 
-- **(3)** Despite subsection (2), an entity that chooses to become a listed PIE may choose to become a multi-rate PIE if it meets the requirements of the entry rules set out in sections HM 7 to HM 30.
+- **(3)** Despite subsection (2), an entity that chooses to become a listed PIE may choose to become a multi-rate PIE if it meets the requirements of the entry rules set out in sections HM 7 to HM 30.
 
 ### Foreign investment PIEs
 

@@ -6,7 +6,7 @@
 
 ### No election
 
-- **(2)** An election under subsection (1) may be made during a tax year that is later than the tax year in which the group chooses under section OP 97 to become a consolidated BETA group.
+- **(2)** An election under subsection (1) may be made during a tax year that is later than the tax year in which the group chooses under section OP 97 to become a consolidated BETA group.
 
 ### When group ends status
 

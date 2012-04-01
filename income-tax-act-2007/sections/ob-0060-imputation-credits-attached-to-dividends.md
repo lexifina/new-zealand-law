@@ -7,11 +7,15 @@
 
 ### Retrospective attachment
 
-- **(2)** The ICA company may determine that an imputation credit is retrospectively attached to a dividend in the circumstances described in section OB 62
+- **(2)** The ICA company may determine that an imputation credit is retrospectively attached to a dividend in the circumstances described in section OB 62.
 
 ### Imputation ratio for dividend
 
 - **(3)** A dividend with an imputation credit attached has an imputation ratio calculated using the formula—
+
+|  | credit attached |  |
+| --- | --- | --- |
+|  | net dividend paid. |  |
 
 ### Definition of items in formula
 

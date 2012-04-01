@@ -4,9 +4,9 @@
 
 - **(1)** A person who disposes of property under a film reimbursement scheme must use the formula in subsection (3) to reduce—
 
-  - **(a)** the total deductions that they have been allowed for the disposal under the scheme under section DS 1 or DS 2; or
+  - **(a)** the total deductions that they have been allowed for the disposal under the scheme under section DS 1 or DS 2; or
 
-  - **(b)** the total deductions that they would be allowed for the disposal under the scheme under section DS 1 or DS 2 in the absence of this section.
+  - **(b)** the total deductions that they would be allowed for the disposal under the scheme under section DS 1 or DS 2 in the absence of this section.
 
 ### Order of reduction
 
@@ -24,9 +24,9 @@
 
   - **(a)** **total deductions** is the total amount of deductions that—
 
-    - **(i)** the person has been allowed under section DS 1 or DS 2; or
+    - **(i)** the person has been allowed under section DS 1 or DS 2; or
 
-    - **(ii)** the person would be allowed under section DS 1 or DS 2 in the absence of this section:
+    - **(ii)** the person would be allowed under section DS 1 or DS 2 in the absence of this section:
 
   - **(b)** **total consideration** is the total amount of consideration for the disposal of the property that the person derives and that is not film income.
 
@@ -40,6 +40,6 @@
 
 ### Exclusion
 
-- **(7)** This section does not apply to a deduction for expenditure excluded under section DZ 11 (Film reimbursement scheme on or before 30 June 2001).
+- **(7)** This section does not apply to a deduction for expenditure excluded under section DZ 11 (Film reimbursement scheme on or before 30 June 2001).
 
 *Defined in this Act: amount, assessment, Commissioner, deduction, film income, film reimbursement scheme, time bar*

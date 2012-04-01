@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person’s payment under section EK 2 for an income year is—
+- **(1)** This section applies when a person’s payment under section EK 2 for an income year is—
 
   - **(a)** more than the person’s maximum payment for the income year:
 
-  - **(b)** made without providing the details required by section EK 5.
+  - **(b)** made without providing the details required by section EK 5.
 
 ### Refund
 
@@ -18,6 +18,6 @@
 
 ### No interest payable by Commissioner
 
-- **(3)** No interest is payable by the Commissioner under section EK 6 on the amount of the payment.
+- **(3)** No interest is payable by the Commissioner under section EK 6 on the amount of the payment.
 
 *Defined in this Act: Commissioner, income year, interest, maximum payment, pay*

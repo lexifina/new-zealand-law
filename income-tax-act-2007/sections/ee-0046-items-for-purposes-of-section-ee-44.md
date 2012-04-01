@@ -1,4 +1,4 @@
-# Section EE 46: Items for purposes of section EE 44
+# Section EE 46: Items for purposes of section EE 44
 
 ### Items to which sections EE 48 to EE 52 apply
 
@@ -6,7 +6,7 @@
 
   - **(a)** an item for which the person has been allowed a deduction for an amount of depreciation loss they have had under section EE 33; and
 
-  - **(b)** an item to which section CZ 11 (Recovery of deductions for software acquired before 1 April 1993) applies.
+  - **(b)** an item to which section CZ 11 (Recovery of deductions for software acquired before 1 April 1993) applies.
 
 ### Exclusions
 

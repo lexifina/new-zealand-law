@@ -28,7 +28,7 @@
 
     - **(i)** is not a member of the New Zealand group; and
 
-    - **(ii)** is a person to whom this subpart may apply under section FE 2.
+    - **(ii)** is a person to whom this subpart may apply under section FE 2.
 
 ### Debt percentage of worldwide group
 

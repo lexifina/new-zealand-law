@@ -24,11 +24,11 @@
 
   - **(c)** **tax rate** is the basic rate of income tax set out in—
 
-    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
+    - **(i)** schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) if the company is not a Maori authority; or
 
-    - **(ii)** schedule 1, part A, clause 7 if the company is a Maori authority:
+    - **(ii)** schedule 1, part A, clause 7 if the company is a Maori authority:
 
-  - **(d)** **foreign tax credits** is the amount of foreign tax credits allowed for the income year corresponding to the tax year referred to in subsection (3) under sections LK 1 to LK 7 (which relate to foreign tax credits of CFCs), as applicable:
+  - **(d)** **foreign tax credits** is the amount of foreign tax credits allowed for the income year corresponding to the tax year referred to in subsection (3) under sections LK 1 to LK 7 (which relate to foreign tax credits of CFCs), as applicable:
 
   - **(e)** **debit balances** is the total amount of all debit balances in a branch equivalent tax account applied to satisfy the company’s income tax liability for the income year corresponding to the tax year referred to in subsection (3).
 

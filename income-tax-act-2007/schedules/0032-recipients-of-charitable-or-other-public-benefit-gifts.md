@@ -1,6 +1,6 @@
 # Schedule 32: Recipients of charitable or other public benefit gifts
 
-*Made under ss DB 41, DV 12, LD 3, YA 1*
+*Made under ss DB 41, DV 12, LD 3, YA 1*
 
 Adventist Development and Relief Agency
 
@@ -66,6 +66,8 @@ Ingwavuma Orphan Trust Fund of New Zealand
 
 International Christian Aid (ICA)
 
+Jasmine Charitable Trust No 2
+
 Karunai Illam Trust
 
 Kyrgyzstan New Zealand Rural Trust
@@ -84,9 +86,13 @@ Nelson Mandela Trust (New Zealand)
 
 New Zealand Disaster Assistance Response Team Trust
 
+New Zealand Good Samaritan Heart Mission to Samoa Trust
+
 New Zealand Jesuits in India Trust
 
 New Zealand Sports Foundation (Incorporated)
+
+NZ-Iraqi Relief Charitable Trust
 
 New Zealand Viet Nam Health Trust
 
@@ -106,6 +112,10 @@ Raphael (The Ryder-Cheshire Foundations of New Zealand)
 
 Register of Engineers for Disaster Relief New Zealand
 
+RNZWCS Limited
+
+Ruel Foundation
+
 Sampoerna Foundation Limited
 
 Save the Children New Zealand (and its branches)
@@ -122,6 +132,8 @@ Volunteer Service Abroad Incorporated
 Tender Trust
 
 The Band Aid Box
+
+The Cambodia Charitable Trust
 
 The Bouganville Library Trust
 
@@ -163,6 +175,8 @@ The Sir Edmund Hillary Trust
 
 The Sir Walter Nash Vietnam Appeal
 
+The Unions Aotearoa International Development Trust
+
 The United Nations International Children’s Emergency Fund (UNICEF)
 
 The Winston Churchill Memorial Trust
@@ -185,15 +199,7 @@ World Vision of New Zealand (Incorporated)
 
 Zonta International District 16 (New Zealand) Charitable Trust
 
-> Schedule 32: amended, on 1 April 2011 (applying for the 2011–12 to 2018–19 tax years), by section 139(1)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-
-> Schedule 32: amended, on 1 April 2011, by section 139(1)(c) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-
-> Schedule 32: amended, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by section 139(1)(d) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-
-> Schedule 32: amended, on 6 October 2009, by section 589(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-
-> Schedule 32: amended, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Schedule 32 *Bright Hope International Trust*: repealed, on 6 October 2009, by section 589(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 > Schedule 32 *Childfund New Zealand Limited*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -201,20 +207,64 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 > Schedule 32 *Cure Kids*: inserted (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by section 124(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
+> Schedule 32 *Education Aid for International Development Trust Board*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *Global Hope*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Schedule 32 *Hamlin Charitable Fistula Hospitals Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 32 *Hope Foundation Development Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 > Schedule 32 *Hope International Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Schedule 32 *Ingwavuma Orphan Trust Fund of New Zealand*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *Jasmine Charitable Trust No 2*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(a) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 32 *Kyrgyzstan New Zealand Rural Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *L Women of Africa Fund*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
 > Schedule 32 *Limbs 4 All Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
-> Schedule 32 *New Zealand Disaster Assistance Response Team Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+> Schedule 32 *New Zealand Disaster Assistance Response Team Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *New Zealand Good Samaritan Heart Mission to Samoa Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(b) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 32 *NZ-Iraqi Relief Charitable Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 32 *Operation Restore Hope Charitable Trust*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
+> Schedule 32 *Partners Relief and Development NZ*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *RNZWCS Limited*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(d) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 32 *Ruel Foundation*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(e) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
 > Schedule 32 *Te Tuao Tawahi: Volunteer Service Abroad Incorporated*: inserted, on 21 December 2010, by section 139(1)(a) of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
+
+> Schedule 32 *Tender Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *The Band Aid Box*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *The Bouganville Library Trust*: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by section 139(1)(b) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+> Schedule 32 *The Branch Foundation*: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by section 139(1)(c) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+> Schedule 32 *The Cambodia Charitable Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(f) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+
+> Schedule 32 *The Destitute Children's Home, Pokhara, Charitable Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *The Mutima Charitable Trust*: inserted, on 1 April 2011 (applying for the 2011–12 to 2016–17 tax years), by section 139(1)(d) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+
+> Schedule 32 *The Palestine Children's Relief Fund Charitable Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *The Unions Aotearoa International Development Trust*: inserted, on 1 April 2012 (applying for the 2012–13 and later tax years), by section 138(1)(g) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 > Schedule 32 *The Volunteer Service Abroad (Incorporated)*: repealed, on 21 December 2010, by section 139(1)(e) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 > Schedule 32 *The World Swim for Malaria Foundation (New Zealand)*: inserted, on 1 April 2008, by section 559 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+> Schedule 32 *Triyog Himalaya Trust*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+
+> Schedule 32 *UNHCR (United Nations High Commissioner for Refugees)*: inserted, on 6 October 2009, by section 589(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

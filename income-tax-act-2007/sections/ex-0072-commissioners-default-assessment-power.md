@@ -20,7 +20,7 @@
 
   - **(a)** the accounts of the CFC or FIF for the relevant period prepared for tax authorities, creditors, shareholders, or others:
 
-  - **(b)** the application of a rate of presumed increase of 10% or more, compounding annually, to the CFC’s or FIF’s branch equivalent income calculated under section EX 21 for a previous period:
+  - **(b)** the application of a rate of presumed increase of 10% or more, compounding annually, to the CFC’s or FIF’s branch equivalent income calculated under section EX 21 for a previous period:
 
   - **(c)** the application of a rate of presumed increase of 10% or more, compounding annually, to the CFC’s or FIF’s accounting profits as shown in its accounts for a previous period:
 

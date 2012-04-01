@@ -73,7 +73,7 @@
 
   - **(a)** land is transferred under a settlement of relationship property; and
 
-  - **(b)** the transferor conducted a specified activity on the land as at 1 October 1982, and the conduct of the activity constituted their livelihood or sole source of income; and
+  - **(b)** the transferor conducted a specified activity on the land as at 1 October 1982, and the conduct of the activity constituted their livelihood or sole source of income; and
 
   - **(c)** the transferee conducts the same specified activity on the land.
 
@@ -92,9 +92,9 @@
 
   **conduct** means carry on or engage in or hold an interest in a specified activity, whether or not jointly with another person
 
-  **established activity**, for a person who is an existing farmer, means a specified activity, except an activity within the meaning of paragraph (j) of the definition of **specified activity** in section YA 1, that the person conducted on 11 October 1982, if the Commissioner considers the conduct of the specified activity constituted the livelihood of the person and their principal source of income
+  **established activity**, for a person who is an existing farmer, means a specified activity, except an activity within the meaning of paragraph (j) of the definition of **specified activity** in section YA 1, that the person conducted on 11 October 1982, if the Commissioner considers the conduct of the specified activity constituted the livelihood of the person and their principal source of income
 
-  **existing farmer** means a person to whom both the following apply
+  **existing farmer** means a person to whom both the following apply:
 
   - **(a)** the person conducts in an income year 1 or more of the specified activities described in paragraphs (a) to (i) of the definition of **specified activity**; and
 

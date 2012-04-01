@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections HD 8 to HD 27 in relation to all income derived by a principal through a business carried on in New Zealand by an agent.
+- **(1)** This section applies for the purposes of sections HD 8 to HD 27 in relation to all income derived by a principal through a business carried on in New Zealand by an agent.
 
 ### Assessments, returns, and payment of tax
 

@@ -28,7 +28,7 @@
 
 ### Shareholder continuity requirements
 
-- **(7)** The carrying forward of a credit in a company’s FDP account is subject to the shareholder continuity requirements of section OA 8 (Shareholder continuity requirements for memorandum accounts).
+- **(7)** The carrying forward of a credit in a company’s FDP account is subject to the shareholder continuity requirements of section OA 8 (Shareholder continuity requirements for memorandum accounts).
 
 ### Imputation credits
 

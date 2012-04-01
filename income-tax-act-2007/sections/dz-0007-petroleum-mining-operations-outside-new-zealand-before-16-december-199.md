@@ -1,4 +1,4 @@
-# Section DZ 7: Petroleum mining operations outside New Zealand before 16 December 1991
+# Section DZ 7: Petroleum mining operations outside New Zealand before 16 December 1991
 
 Sections DZ 3 to DZ 6 apply, with any necessary modifications, to a petroleum miner undertaking petroleum mining operations that are—
 

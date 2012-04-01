@@ -24,7 +24,7 @@
 
     - **(v)** the exemption for a 10% or greater interest in a grey list company in section EX 35 (Exemption for 10% or greater interest in grey list company):
 
-    - **(vi)** the 10-year exemption for a venture capital company emigrating to a grey list country in section EX 36 (Venture capital company emigrating to grey list country: 10-year exemption):
+    - **(vi)** the 10-year exemption for a venture capital company emigrating to a grey list country in section EX 36 (Venture capital company emigrating to grey list country: 10-year exemption):
 
     - **(vii)** the 10-year exemption for a grey list company owning a New Zealand venture capital company in section EX 37 (Grey list company owning New Zealand venture capital company: 10-year exemption):
 
@@ -32,7 +32,7 @@
 
     - **(ix)** the terminating exemption for a grey list company with numerous New Zealand shareholders in section EX 39 (Terminating exemption for grey list company with numerous New Zealand shareholders):
 
-    - **(x)** the terminating exemption for a grey list company investing in Australasian equities in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian listed equities):
+    - **(x)** the terminating exemption for a grey list company investing in Australasian equities in section EZ 32 (Terminating exemption for grey list FIF investing in Australasian listed equities):
 
     - **(xi)** the foreign exchange control exemption in section EX 40 (Foreign exchange control exemption):
 
@@ -42,17 +42,17 @@
 
     - **(xiv)** the non-resident’s annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exemption); and
 
-  - **(d)** if the person is a natural person and not acting as a trustee, the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000; and
+  - **(d)** if the person is a natural person and not acting as a trustee, the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000; and
 
   - **(e)** if the person is acting as trustee of a trust that meets the requirements of subsection (5), the total cost, calculated under section EX 68, of attributing interests in FIFs that the person holds at any time in the year is more than $50,000; and
 
   - **(f)** at any time in the year, the person is a New Zealand resident who is not a transitional resident and holds the attributing interest; and
 
-  - **(g)** under the relevant calculation method chosen by the person, an income amount is calculated for the year under sections EX 44 to EX 56 (which relate to the calculation of FIF income or loss), EX 60 or EX 61 (which relate to top-up FIF income).
+  - **(g)** under the relevant calculation method chosen by the person, an income amount is calculated for the year under sections EX 44 to EX 56(which relate to the calculation of FIF income or loss), EX 60 or EX 61 (which relate to top-up FIF income).
 
 ### Treatment of transaction under section EX 63, EX 65, or EX 67
 
-- **(1B)** If a person is treated under section EX 63(5), EX 65, or EX 67 (which relate to changes in method or application of FIF rules) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)(d) and (e).
+- **(1B)** If a person is treated under section EX 63(5), EX 65, or EX 67 (which relate to changes in method or application of FIF rules) as disposing of or acquiring rights in an income year, the disposal or acquisition is ignored for the purposes of subsection (1)(d) and (e).
 
 ### Look-through calculation methods
 

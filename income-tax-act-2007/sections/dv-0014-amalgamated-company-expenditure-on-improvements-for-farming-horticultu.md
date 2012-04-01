@@ -8,11 +8,11 @@
 
   - **(b)** the amalgamated company acquires land or a business from the amalgamating company; and
 
-  - **(c)** the amalgamating company would have been allowed a deduction under any of section DO 4, DO 5, DO 6, DO 12, or DP 3 (which relate to improvements and expenditure on land) for the land or business if the amalgamation had not occurred.
+  - **(c)** the amalgamating company would have been allowed a deduction under any of section DO 4, DO 5, DO 6, DO 12, or DP 3 (which relate to improvements and expenditure on land) for the land or business if the amalgamation had not occurred.
 
 ### Deduction
 
-- **(2)** While the amalgamated company holds the land or carries on the business, it is allowed the deduction that the amalgamating company would have been allowed under section DO 4, DO 5, DO 6, DO 12, or DP 3.
+- **(2)** While the amalgamated company holds the land or carries on the business, it is allowed the deduction that the amalgamating company would have been allowed under section DO 4, DO 5, DO 6, DO 12, or DP 3.
 
 ### Link with subpart DA
 

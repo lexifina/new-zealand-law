@@ -6,7 +6,7 @@
 
   - **(a)** at a time, for a company and a continuity provision, the requirements of the provision are not met; but
 
-  - **(b)** the requirements would have been met but for the application to a particular extent of sections YC 10 to YC 13.
+  - **(b)** the requirements would have been met but for the application to a particular extent of sections YC 10 to YC 13.
 
 ### Requirements of continuity provision treated as met
 

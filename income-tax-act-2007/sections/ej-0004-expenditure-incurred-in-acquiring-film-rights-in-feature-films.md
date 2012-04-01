@@ -24,6 +24,10 @@
 
 - **(3)** The apportioned amount is calculated for the income year using the formula—
 
+| completed months |  | × |  | deduction. |
+| --- | --- | --- | --- | --- |
+| non-completed months |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(4)** In the formula,—
@@ -54,5 +58,4 @@
 - Section EJ 4(1)(b): substituted, on 1 January 2010, by section 123(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EJ 4(1)(b): amended (with effect on 1 January 2010), on 7 September 2010, by section 32(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EJ 4 list of defined terms *government screen production payment*: repealed (with effect on 1 January 2010), on 7 September 2010, by section 32(2)(a) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section EJ 4 list of defined terms *government screen production payment*: inserted, on 1 January 2010, by section 123(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EJ 4 list of defined terms *large budget film grant*: inserted (with effect on 1 January 2010), on 7 September 2010, by section 32(2)(b) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

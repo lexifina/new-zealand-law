@@ -14,7 +14,7 @@
 
   - **(a)** a reference to a company were a reference to the consolidated group:
 
-  - **(b)** a reference to a provision of this Act applying to a company were a reference to the equivalent of sections OA 2 to OA 4, OA 7, OA 8, OC 2, OC 21, OC 23(4), OC 28(7), OC 34(3), OP 1, OP 2, and OP 51 to OP 77 (which relate to FDP accounts) applying to a consolidated group.
+  - **(b)** a reference to a provision of this Act applying to a company were a reference to the equivalent of sections OA 2 to OA 4, OA 7, OA 8, OC 2, OC 21, OC 23(4), OC 28(7), OC 34(3), OP 1, OP 2, and OP 51 to OP 77 (which relate to FDP accounts) applying to a consolidated group.
 
 ### Section OC 27: FDP credits
 

@@ -4,7 +4,7 @@
 
 - **(1)** This section applies and section EW 15C(1) does not apply when—
 
-  - **(a)** a person is not required to use a method under section EW 15H for a financial arrangement; and
+  - **(a)** a person is not required to use a method under section EW 15H for a financial arrangement; and
 
   - **(b)** the financial arrangement—
 
@@ -29,7 +29,7 @@
 
   - **(d)** a method other than those set out in paragraphs (a) to (c) if the alternative—
 
-    - **(i)** has regard to the purposes of the financial arrangements rules under section EW 1(3); and
+    - **(i)** has regard to the purposes of the financial arrangements rules under section EW 1(3); and
 
     - **(ii)** is for a financial arrangement similar to 1 to which the methods set out in paragraphs (a) to (c) may apply; and
 
@@ -37,7 +37,7 @@
 
 ### Meaning of equity instrument
 
-- **(3)** For the purposes of this section, equity instrument has the same meaning as in NZIAS 32.
+- **(3)** For the purposes of this section, *equity instrument* has the same meaning as in NZIAS 32.
 
 *Defined in this Act: agreement for the sale and purchase of property or services, amount, Commissioner, equity instrument, excepted financial arrangement, financial arrangement, financial arrangements rules, IFRS, income year, issue, NZIAS 17, NZIAS 32*
 

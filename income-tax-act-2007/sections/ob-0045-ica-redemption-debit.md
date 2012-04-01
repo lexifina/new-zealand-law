@@ -36,7 +36,7 @@
 
 ### Definition of items in formula
 
-- **(5)** In the formula in subsection (4), —
+- **(5)** In the formula in subsection (4),—
 
   - **(a)** **credits attached** is the total amount of all imputation credits and FDP credits attached to dividends derived in the circumstances set out in subsection (2) by the company for the income year:
 
@@ -49,6 +49,10 @@
 ### Second amount
 
 - **(6)** The second amount is calculated using the formula—
+
+|  | total dividends |  | × (tax liability − debits). |
+| --- | --- | --- | --- |
+|  | taxable income |  |  |
 
 ### Definition of items in formula
 

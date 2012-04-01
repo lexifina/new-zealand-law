@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a public unit trust or a group investment fund that derives category A income—
 
-  - **(a)** is in existence between 17 October 2002 and 30 September 2003 (both dates inclusive); and
+  - **(a)** is in existence between 17 October 2002 and 30 September 2003 (both dates inclusive); and
 
   - **(b)** has redeemed a unit in the trust or fund; and
 

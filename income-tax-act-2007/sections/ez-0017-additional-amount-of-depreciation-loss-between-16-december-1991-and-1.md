@@ -1,4 +1,4 @@
-# Section EZ 17: Additional amount of depreciation loss: between 16 December 1991 and 1 April 1994
+# Section EZ 17: Additional amount of depreciation loss: between 16 December 1991 and 1 April 1994
 
 ### When this section applies
 
@@ -15,7 +15,7 @@
 ### Additional amount of depreciation loss
 
 - **(3)** The person has an amount of depreciation loss for the asset or item under this section in addition to any amount of depreciation loss they have for it under subpart EE (Depreciation) and section EZ 16.
-  This subsection is overridden by section EE 48(2) (Effect of disposal or event).
+  This subsection is overridden by section EE 48(2) (Effect of disposal or event).
 
 ### Amount
 

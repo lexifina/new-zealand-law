@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a lease is entered into on or after 20 May 1999 and—
+- **(1)** This section applies when a lease is entered into on or after 20 May 1999 and—
 
   - **(a)** the lease is a consecutive or a successive lease—
 
-    - **(i)** that is treated as 1 lease under the definition of *lease* ; and
+    - **(i)** that is treated as 1 lease under the definition of *lease*; and
 
     - **(ii)** with a term of the lease that the lessor and lessee do not contemplate, at the start of the term, will be more than 75% of the personal property lease asset's estimated useful life; and
 

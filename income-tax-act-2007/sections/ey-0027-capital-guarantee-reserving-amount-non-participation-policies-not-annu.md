@@ -4,8 +4,7 @@
 
 - **(1)** For an income year (the *current year*), a life insurer has a reserving amount for a class of policies calculated using the formula—
 
-| opening capital guarantee reserve − closing capital guarantee reserve. |
-| --- |
+> opening capital guarantee reserve − closing capital guarantee reserve.
 
 ### Definition of items in formula
 

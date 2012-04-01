@@ -23,7 +23,7 @@
 
   - **(a)** provide the notice within 20 working days after the date on which the company’s eligibility or entitlement ended, although the Commissioner may agree to extend this period if it is reasonable to do so in the circumstances; and
 
-  - **(b)** provide part-year financial statements under section FM 14.
+  - **(b)** provide part-year financial statements under section FM 14.
 
 ### Anti-avoidance measure
 

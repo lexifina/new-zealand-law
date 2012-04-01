@@ -18,11 +18,11 @@
 
 ### Timing of deduction
 
-- **(3)** The deduction is allocated under section EJ 4 (Expenditure incurred in acquiring film rights in feature films) or EJ 5 (Expenditure incurred in acquiring film rights in films other than feature films).
+- **(3)** The deduction is allocated under section EJ 4 (Expenditure incurred in acquiring film rights in feature films) or EJ 5 (Expenditure incurred in acquiring film rights in films other than feature films).
 
 ### No other deduction
 
-- **(4)** No other deduction for expenditure incurred in acquiring a film right is allowed under a provision of this Act other than section DS 2B.
+- **(4)** No other deduction for expenditure incurred in acquiring a film right is allowed under a provision of this Act other than section DS 2B.
 
 ### Avoidance arrangements
 
@@ -42,6 +42,4 @@
 ## History
 
 - Section DS 1(2): substituted (with effect on 1 April 2008), on 7 December 2009, by section 16(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section DS 1(2) first paragraph (c): amended, on 1 April 2008, by section 345(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DS 1(2) second paragraph (c): added, on 1 April 2008, by section 345(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DS 1(4): amended, on 1 April 2008, by section 345(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

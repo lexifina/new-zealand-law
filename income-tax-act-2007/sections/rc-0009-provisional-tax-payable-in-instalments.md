@@ -12,7 +12,7 @@
 ### Provisional tax payable in 3 instalments
 
 - **(3)** A person pays provisional tax in 3 instalments on the interest instalment dates for the tax year in the months set out in schedule 3, part A, columns B, D, and F (Payment of provisional tax and terminal tax) for the person’s corresponding income year.
-  The amount of each instalment is calculated under section RC 10.
+  The amount of each instalment is calculated under section RC 10.
   Subsection (4) overrides this subsection.
 
 ### Exclusions
@@ -55,7 +55,7 @@
 ### Changing cycle of taxable periods
 
 - **(8)** A person who changes the cycle of their taxable periods under section 15C of the Goods and Services Tax Act 1985 must pay provisional tax for the tax year on the instalment dates set out in section RC 27 after the change in taxable period takes effect.
-  The amount of each instalment is calculated under section RC 10.
+  The amount of each instalment is calculated under section RC 10.
 
 ### Persons with initial provisional tax liability
 

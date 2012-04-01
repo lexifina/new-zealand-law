@@ -6,15 +6,15 @@
 
   - **(a)** an investor class of the entity includes at least 1 investor listed in schedule 29, part A (Portfolio investment entities: listed investors):
 
-  - **(b)** the only income that the investor derives is exempt income under section CW 41 or CW 42 (which relate to charities).
+  - **(b)** the only income that the investor derives is exempt income under section CW 41 or CW 42 (which relate to charities).
 
 ### Certain investors
 
-- **(2)** The rule for maximum investor interests in section HM 15(1) does not apply if the investor is—
+- **(2)** The rule for maximum investor interests in section HM 15(1) does not apply if the investor is—
 
   - **(a)** listed in schedule 29, part A or B:
 
-  - **(b)** a person whose only income is exempt income under section CW 41 or CW 42.
+  - **(b)** a person whose only income is exempt income under section CW 41 or CW 42.
 
 ### Certain investors in listed PIEs
 

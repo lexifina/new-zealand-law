@@ -24,7 +24,7 @@
 
 - **(3)** The amount must not be more than the net gain calculated using the formula—
 
-> gross proceeds - value of breeding stock.
+> gross proceeds − value of breeding stock.
 
 ### Definition of items in formula
 

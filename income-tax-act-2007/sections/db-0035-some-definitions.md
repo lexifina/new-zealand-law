@@ -2,7 +2,7 @@
 
 ### Definitions
 
-- **(1)** In this section, and in section DB 34,—
+- **(1)** In this section, and in section DB 34,—
 
   **development** is defined in paragraph 8 of the reporting standard
 

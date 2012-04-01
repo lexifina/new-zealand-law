@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** An FDPA company has an FDP debit for the amount of a debit for a tax advantage arrangement determined under sections GB 35 and GB 36 (which relate to imputation arrangements to obtain tax advantage).
+- **(1)** An FDPA company has an FDP debit for the amount of a debit for a tax advantage arrangement determined under sections GB 35 and GB 36 (which relate to imputation arrangements to obtain tax advantage).
 
 ### Table reference
 

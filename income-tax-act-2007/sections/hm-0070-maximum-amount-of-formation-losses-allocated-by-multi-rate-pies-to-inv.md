@@ -4,15 +4,15 @@
 
 - **(1)** Despite sections HM 68 and HM 69, the maximum amount of formation loss that may be allocated, when calculating under section HM 35(5) the taxable amount of an investor class for an attribution period, is calculated using the formula—
 
-|  | class net income – | credits |  |
-| --- | --- | --- | --- |
-|  | rate. |  |  |
+| class net income |  | − |  | credits |
+| --- | --- | --- | --- | --- |
+|  |  | rate. |  |  |
 
 ### Definition of items in formula
 
 - **(2)** In the formula,—
 
-  - **(a)** *class net income* is the amount of the net income of the investor class for the period under section HM 35(4):
+  - **(a)** *class net income* is the amount of the net income of the investor class for the period under section HM 35(4):
 
   - **(b)** *credits* is the total amount attributed to the investor class for the period of—
 

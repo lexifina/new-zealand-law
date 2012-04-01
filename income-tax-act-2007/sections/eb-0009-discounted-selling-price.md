@@ -17,7 +17,7 @@
 
   - **(b)** calculate the normal gross profit margin for each income year for each department or category of goods; and
 
-  - **(c)** include all costs that sections EB 6 to EB 8 require to be included.
+  - **(c)** include all costs that sections EB 6 to EB 8 require to be included.
 
 ### Retailers with turnover of $1,000,000 or less
 

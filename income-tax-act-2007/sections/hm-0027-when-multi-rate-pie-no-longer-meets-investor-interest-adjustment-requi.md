@@ -1,6 +1,6 @@
 # Section HM 27: When multi-rate PIE no longer meets investor interest adjustment requirements
 
-A multi-rate PIE loses PIE status immediately if it fails to meet a requirement of section HM 48.
+A multi-rate PIE loses PIE status immediately if it fails to meet a requirement of section HM 48.
 
 *Defined in this Act: investor interest, multi-rate PIE, PIE*
 

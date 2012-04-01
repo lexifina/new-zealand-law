@@ -12,7 +12,7 @@
 
 ### Definition of item in formula
 
-- **(3)** In the formula, **tax rate** is the rate set out in sections RF 7 to RF 10, and RF 12 (which relate to the calculation of NRWT) that applies to the class of non-resident passive income.
+- **(3)** In the formula, **tax rate** is the rate set out in sections RF 7 to RF 10, and RF 12 (which relate to the calculation of NRWT) that applies to the class of non-resident passive income.
 
 ### No imputation credits
 

@@ -28,7 +28,7 @@
 
   - **(c)** the date on which the Commissioner receives the notice.
 
-*Defined in this Act: Commissioner, foreign investment PIE, notice, PIE*
+*Defined in this Act: Commissioner, foreign investment PIE, notice, PIE, quarter*
 
 ## History
 

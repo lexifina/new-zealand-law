@@ -15,7 +15,7 @@
 
 ### Determining balances
 
-- **(3)** For the purposes of subsection (2), —
+- **(3)** For the purposes of subsection (2),—
 
   - **(a)** the credit balance in the FDP account is found by including an FDP credit under section OC 9; and
 

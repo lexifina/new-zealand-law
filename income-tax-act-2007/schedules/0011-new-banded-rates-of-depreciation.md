@@ -5,8 +5,7 @@
 | *Other assets (excluding fixed life intangible property, excluded depreciable property, and buildings)* | *Buildings* |  |  |
 | --- | --- | --- | --- |
 | *Column 1* | *Column 2* | *Column 3* | *Column 4* |
-| *DV rate* | *Straight-line rate* | *DV rate* | *Straight-line rate* |
-| *(%)* | *(%)* | *(%)* | *(%)* |
+| *D.V. rate* (%) | *Straight-line rate* (%) | *D.V. rate* (%) | *Straight-line rate* (%) |
 | 100 | 100 | 0 | 0 |
 | 67 | 67 | 0 | 0 |
 | 50 | 40 | 0 | 0 |

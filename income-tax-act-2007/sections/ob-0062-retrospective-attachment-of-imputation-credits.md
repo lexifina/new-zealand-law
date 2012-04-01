@@ -4,9 +4,9 @@
 
 - **(1)** This section applies in relation to a dividend arising from a transfer pricing arrangement or under subpart FL (Emigration of resident companies) when—
 
-  - **(a)** an ICA company pays a non-cash dividend whose amount is later adjusted under section GC 7 or GC 8 (which relate to transfer pricing arrangements):
+  - **(a)** an ICA company pays a non-cash dividend whose amount is later adjusted under section GC 7 or GC 8 (which relate to transfer pricing arrangements):
 
-  - **(b)** an emigrating company that was an ICA company immediately before the time of emigration and is treated under section FL 2 (Treatment of emigrating companies and their shareholders) as paying a distribution to shareholders.
+  - **(b)** an emigrating company that was an ICA company immediately before the time of emigration and is treated under section FL 2 (Treatment of emigrating companies and their shareholders) as paying a distribution to shareholders.
 
 ### Imputation credits attached retrospectively
 

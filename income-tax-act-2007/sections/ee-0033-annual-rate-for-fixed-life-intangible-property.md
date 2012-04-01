@@ -4,13 +4,17 @@
 
 - **(1)** This section is about the annual rate that applies to an item of fixed life intangible property, not including—
 
-  - **(a)** an item of excluded depreciable property for which a rate is set in section EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year):
+  - **(a)** an item of excluded depreciable property for which a rate is set in section EZ 15 (Annual rate for excluded depreciable property: 1992–93 tax year):
 
-  - **(b)** a patent for which a rate is set in section EE 34.
+  - **(b)** a patent for which a rate is set in section EE 34.
 
 ### Rate
 
 - **(2)** The rate is the rate calculated using the formula—
+
+| 1 |
+| --- |
+| legal life. |
 
 ### Definition of item in formula
 

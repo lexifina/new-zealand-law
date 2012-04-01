@@ -8,7 +8,7 @@
 
   - **(b)** in each of which the interest holder holds an income interest of more than 50%; and
 
-  - **(c)** each of which is required to use the same currency under section EX 21(4); and
+  - **(c)** each of which is required to use the same currency under section EX 21(4); and
 
   - **(d)** that are consolidated for the purposes of this section—
 
@@ -56,9 +56,9 @@
 
 - **(4)** The amount that determines whether the CFC is a non-attributing active CFC is calculated using the formula—
 
-|  | attributable − attributable adjustments |  |
-| --- | --- | --- |
-|  | gross – gross adjustments. |  |
+| attributable − attributable adjustments |
+| --- |
+| gross – gross adjustments. |
 
 ### Definition of items in formula
 
@@ -74,9 +74,9 @@
 
   - **(a)** if the interest holder chooses that this paragraph apply, income derived from the supply of personal services—
 
-    - **(i)** included in an attributable CFC amount under section EX 20B(3)(h); and
+    - **(i)** included in an attributable CFC amount under section EX 20B(3)(h); and
 
-    - **(ii)** not included in an attributable CFC amount under another paragraph of section EX 20B(3) and (4):
+    - **(ii)** not included in an attributable CFC amount under another paragraph of section EX 20B(3) and (4):
 
   - **(b)** if the interest holder chooses that this paragraph apply, the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)(k) to the extent, not exceeding the included amount, to which—
 
@@ -94,11 +94,11 @@
 
   - **(a)** the amount of the item attributable adjustments in subsection (7):
 
-  - **(b)** expenditure or loss that is included in the calculation of the attributable CFC amount under section EX 20B:
+  - **(b)** expenditure or loss that is included in the calculation of the attributable CFC amount under section EX 20B:
 
   - **(c)** income derived from a company that would meet the requirements of subsection (1)(a) to (c) for a member of a test group with the CFC:
 
-  - **(d)** income from a supply that meets the requirements of section GB 15B (Supplies affecting default test for non-attributing active CFC).
+  - **(d)** income from a supply that meets the requirements of section GB 15B (Supplies affecting default test for non-attributing active CFC).
 
 *Defined in this Act: accounting period, annual gross income, associated non-attributing active CFC, attributable CFC amount, CFC, company, group of companies, income, interest, non-attributing active CFC, resident in New Zealand, royalty*
 

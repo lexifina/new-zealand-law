@@ -6,7 +6,7 @@
 
 ### Credit
 
-- **(2)** The company has a CTR credit for an amount that equals the amount of the debit in the company’s CTR account under section OD 18.
+- **(2)** The company has a CTR credit for an amount that equals the amount of the debit in the company’s CTR account under section OD 18.
 
 ### Table references
 

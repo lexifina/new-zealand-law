@@ -10,7 +10,7 @@
 
     - **(i)** subpart DE (Motor vehicle expenditure); or
 
-    - **(ii)** any applicable paragraph in section EZ 11 (Amounts of depreciation recovery income and depreciation loss for part business use up to 2004–05 income year); or
+    - **(ii)** any applicable paragraph in section EZ 11 (Amounts of depreciation recovery income and depreciation loss for part business use up to 2004–05 income year); or
 
     - **(iii)** section EE 50.
 
@@ -22,6 +22,10 @@
 
 - **(3)** The formula is—
 
+| all deductions |  | × |  | amount of depreciation recovery income. |
+| --- | --- | --- | --- | --- |
+| (base value − adjusted tax value) |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(4)** The items in the formula are defined in subsections (5) to (8).
@@ -32,7 +36,7 @@
 
 ### Base value
 
-- **(6)** **Base value** has the applicable one of the meanings in sections EE 57 to EE 59.
+- **(6)** **Base value** has the applicable one of the meanings in sections EE 57 to EE 59.
 
 ### Adjusted tax value
 

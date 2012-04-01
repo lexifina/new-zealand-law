@@ -10,7 +10,7 @@
 
     - **(ii)** is a life insurer who has general insurance contracts; and
 
-  - **(b)** general insurance contracts, excluding contracts having premiums to which section CR 3 (Income of non-resident general insurer) applies.
+  - **(b)** general insurance contracts, excluding contracts having premiums to which section CR 3 (Income of non-resident general insurer) applies.
 
 ### No deduction on account of claims
 
@@ -20,9 +20,7 @@
 
 - **(3)** For an income year (the *current year*), an insurer is allowed a deduction for the amount by which zero is greater than the amount calculated using the formula—
 
-| opening outstanding claims reserve − closing outstanding claims reserve. |
-| --- |
-|  |
+> opening outstanding claims reserve − closing outstanding claims reserve.
 
 ### Definition of items in formula
 

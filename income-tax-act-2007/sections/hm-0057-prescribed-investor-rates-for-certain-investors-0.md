@@ -8,7 +8,7 @@ An investor (a *zero-rated investor*) in a multi-rate PIE has a prescribed inves
 
 - **(c)** a proxy acting under section HM 33:
 
-- **(d)** an exiting investor referred to in section HM 61:
+- **(d)** an exiting investor referred to in section HM 61:
 
 - **(e)** a PIE or superannuation fund, other than a trustee who chooses a rate under schedule 6, table 1, row 3 or 5 (Prescribed rates:
   PIE investments and retirement scheme contributions):
@@ -20,4 +20,3 @@ An investor (a *zero-rated investor*) in a multi-rate PIE has a prescribed inves
 ## History
 
 - Section HM 57: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 49(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section HM 57: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 292(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -4,7 +4,7 @@
 
 - **(1)** A person is allowed a deduction for expenditure that they incur in connection with the grant, maintenance, or extension of a patent if they—
 
-  - **(a)** acquired the patent before 23 September 1997; and
+  - **(a)** acquired the patent before 23 September 1997; and
 
   - **(b)** use the patent in deriving income in the income year in which they incur the expenditure.
 

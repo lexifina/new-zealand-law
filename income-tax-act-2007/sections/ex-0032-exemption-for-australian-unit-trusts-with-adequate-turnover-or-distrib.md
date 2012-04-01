@@ -34,7 +34,7 @@
 
 - **(3)** The amount of total net realised gains is calculated using the formula—
 
-> total disposal gain − total cost
+> total disposal gain − total cost.
 
 ### Definition of items in formula
 
@@ -70,7 +70,8 @@
 
 - **(8)** The amount of total distributable gains is calculated using the formula—
 
-> closing equity + distributions − opening equity − contributions.
+| closing equity + distributions − opening equity − contributions. |
+| --- |
 
 ### Definition of items in formula
 

@@ -6,7 +6,7 @@
 
   - **(a)** it is a public unit trust or a group investment fund that derives category A income; and
 
-  - **(b)** it has issued shares on terms that their redemption will be subject to section CD 22(4) (Returns of capital: off-market share cancellations).
+  - **(b)** it has issued shares on terms that their redemption will be subject to section CD 22(4) (Returns of capital: off-market share cancellations).
 
 ### Notifying Commissioner
 
@@ -14,6 +14,6 @@
 
 ### Effect of election
 
-- **(3)** An ASC account company must maintain the ASC account referred to in section OF 1(2) from the day the company chooses to become an ASC account company.
+- **(3)** An ASC account company must maintain the ASC account referred to in section OF 1(2) from the day the company chooses to become an ASC account company.
 
 *Defined in this Act: ASC account company, category A income, Commissioner, company, group investment fund, income year, notify, public unit trust, return of income, share, tax year*

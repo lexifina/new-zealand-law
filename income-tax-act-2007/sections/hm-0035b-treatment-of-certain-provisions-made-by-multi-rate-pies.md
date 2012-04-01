@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section HM 35 when—
+- **(1)** This section applies for the purposes of section HM 35 when—
 
   - **(a)** a multi-rate PIE—
 
@@ -18,7 +18,7 @@
 
 ### Future amounts
 
-- **(2)** For the purposes of determining a net amount under section HM 35(2) for an attribution period, a multi-rate PIE may take account of an amount of future income or future expenditure or loss that is—
+- **(2)** For the purposes of determining a net amount under section HM 35(2) for an attribution period, a multi-rate PIE may take account of an amount of future income or future expenditure or loss that is—
 
   - **(a)** for future income, an amount that, when derived, would be assessable income under section HM 35(3)(a):
 

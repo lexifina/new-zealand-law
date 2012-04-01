@@ -44,8 +44,7 @@
 
 - **(6)** The maximum number of units valued under subsection (8)(a) for the income year is the greater of zero and the number calculated using the formula—
 
-| unit entitlement | – | disposals at zero value. |
-| --- | --- | --- |
+> unit entitlement − disposals at zero value.
 
 ### Definition of items in formula
 

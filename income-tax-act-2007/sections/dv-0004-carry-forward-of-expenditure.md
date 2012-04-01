@@ -4,11 +4,11 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** the expenditure treated as being incurred by the master superannuation fund, under section DV 2(3), is more than the maximum amount for which it is allowed a deduction, as calculated under DV 3, so there is surplus expenditure; and
+  - **(a)** the expenditure treated as being incurred by the master superannuation fund, under section DV 2(3), is more than the maximum amount for which it is allowed a deduction, as calculated under section DV 3, so there is surplus expenditure; and
 
   - **(b)** the member superannuation fund chooses to deal with the surplus expenditure under this section, rather than deducting it itself; and
 
-  - **(c)** the member superannuation fund has funds invested in the master superannuation fund at the time referred to in section DV 2(1)(b) and while its election under section DV 2(3) continues and while it deals with the surplus expenditure under this section.
+  - **(c)** the member superannuation fund has funds invested in the master superannuation fund at the time referred to in section DV 2(1)(b) and while its election under section DV 2(3) continues and while it deals with the surplus expenditure under this section.
 
 ### What this section does not apply to
 
@@ -24,7 +24,7 @@
 
   - **(a)** it gets the combined expenditure by adding the surplus expenditure to the expenditure, if any, incurred by it in the income year that it chooses to treat as being incurred by the master superannuation fund:
 
-  - **(b)** it calculates the maximum deduction for the income year, using the formula in section DV 3:
+  - **(b)** it calculates the maximum deduction for the income year, using the formula in section DV 3:
 
   - **(c)** if the combined expenditure is the same as or less than the maximum deduction, it—
 
@@ -49,7 +49,7 @@
 
 ### Amount of deduction
 
-- **(6)** The maximum amount of a deduction under subsection (5) is the maximum deduction for the income year, calculated using the formula in section DV 3.
+- **(6)** The maximum amount of a deduction under subsection (5) is the maximum deduction for the income year, calculated using the formula in section DV 3.
 
 ### Deducted expenditure not incurred by member superannuation fund
 
@@ -72,11 +72,8 @@
 ## History
 
 - Section DV 4(1B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 4(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(1B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 103(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 4(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4(2) heading: repealed, on 1 May 2011, by section 56 of the Kiwisaver Amendment Act 2011 (2011 No 8).
 - Section DV 4(2): repealed, on 1 May 2011, by section 56 of the Kiwisaver Amendment Act 2011 (2011 No 8).
 - Section DV 4 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 103(4)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DV 4 list of defined terms *portfolio tax rate entity*: repealed, on 1 April 2010, by section 103(4)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section DV 4 list of defined terms *portfolio tax rate entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 103(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

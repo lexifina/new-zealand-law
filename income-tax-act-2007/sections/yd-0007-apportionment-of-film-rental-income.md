@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies if a non-resident person derives an amount that would be treated as having a source in New Zealand under section YD 4 from 1 or more of the following activities
+- **(1)** This section applies if a non-resident person derives an amount that would be treated as having a source in New Zealand under section YD 4 from 1 or more of the following activities:
 
   - **(a)** renting, exhibiting, or issuing a film or making other arrangements for its exhibition:
 
@@ -20,7 +20,7 @@
 
 ### No deduction
 
-- **(4)** The non-resident is denied a deduction under section DW 3 (Non-resident general insurers, shippers, and film renters) for expenditure or loss incurred.
+- **(4)** The non-resident is denied a deduction under section DW 3 (Non-resident general insurers, shippers, and film renters) for expenditure or loss incurred.
 
 ### Insignificant proportion
 

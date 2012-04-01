@@ -1,6 +1,6 @@
 # Section HM 55: Tax credits for losses
 
-A multi-rate PIE that has a negative amount arising under section HM 47(5) and has not chosen to calculate its tax liability using the provisional tax calculation option under section HM 44 has a tax credit for a tax year under section LS 1 (Tax credits for multi-rate PIEs).
+A multi-rate PIE that has a negative amount arising under section HM 47(5) and has not chosen to calculate its tax liability using the provisional tax calculation option under section HM 44 has a tax credit for a tax year under section LS 1 (Tax credits for multi-rate PIEs).
 
 *Defined in this Act: amount, multi-rate PIE, provisional tax, tax credit, tax year*
 

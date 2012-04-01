@@ -16,8 +16,8 @@
 
 - **(3)** For the purposes of subsection (2), the amount is calculated using the formula—
 
-|  | (loss balance extinguished − subsequent deductions) × effective interest. |  |
-| --- | --- | --- |
+| (loss balance extinguished − subsequent deductions) × effective interest. |
+| --- |
 
 ### Definition of items in formula
 

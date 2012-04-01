@@ -10,7 +10,7 @@
 
     - **(i)** a body of persons, incorporated or otherwise:
 
-    - **(ii)** the spouse, civil union partner, or de facto partner of a person eligible to be a transitional resident who has not made an election under section HR 8(4) (Transitional residents):
+    - **(ii)** the spouse, civil union partner, or de facto partner of a person eligible to be a transitional resident who has not made an election under section HR 8(4) (Transitional residents):
 
     - **(iii)** a person who is the proprietor of, or employed in, a residence established under the Children, Young Persons, and Their Families Act 1989, or a residential disability care institution as defined in section 58(4) of the Health and Disability Services (Safety) Act 2001, or another institution in which a child is cared for.
 
@@ -62,8 +62,8 @@
 - Section MC 10(4) heading: amended, on 1 April 2008, by section 464(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10(4): amended (with effect on 1 April 2008), on 6 October 2009, by section 357(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MC 10(4): amended, on 1 April 2008, by section 464(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 10 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 464(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section MC 10 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 464(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10 list of defined terms *abating WFF tax credit*: inserted, on 1 April 2008, by section 464(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MC 10 list of defined terms *family assistance credit*: repealed, on 1 April 2008, by section 464(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10 list of defined terms *family support*: repealed, on 1 April 2008, by section 464(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10 list of defined terms *family tax credit*: inserted, on 1 April 2008, by section 464(6)(a) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MC 10 list of defined terms *in-work payment*: repealed, on 1 April 2008, by section 464(6)(b) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

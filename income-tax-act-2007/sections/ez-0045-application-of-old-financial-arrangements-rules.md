@@ -6,11 +6,11 @@ The old financial arrangements rules do not apply—
 
 - **(b)** in relation to a financial arrangement, where the issue, in the case of an issuer, or acquisition, in the case of a holder, of the financial arrangement is under a binding contract in existence before the implementation date in relation to that financial arrangement:
 
-  provided that this paragraph does not apply in relation to a rollover, extension, or advance provided for before the implementation date in relation to the financial arrangement where the rollover, extension, or advance occurs on or after 1 April 1990; or
+  provided that this paragraph does not apply in relation to a rollover, extension, or advance provided for before the implementation date in relation to the financial arrangement where the rollover, extension, or advance occurs on or after 1 April 1990; or
 
 - **(c)** in relation to a person and a financial arrangement, where the person acquired the financial arrangement in accordance with a relationship agreement and the transferor, in relation to the financial arrangement, was a person to whom paragraph (a) or (b) applied; or
 
-- **(d)** in relation to a financial arrangement, where the issue, in the case of an issuer, or acquisition, in the case of a holder, of the financial arrangement is under and in terms of a rollover, extension, or advance provided for before the implementation date in relation to the financial arrangement and the rollover, extension, or advance occurs before 1 April 1990; or
+- **(d)** in relation to a financial arrangement, where the issue, in the case of an issuer, or acquisition, in the case of a holder, of the financial arrangement is under and in terms of a rollover, extension, or advance provided for before the implementation date in relation to the financial arrangement and the rollover, extension, or advance occurs before 1 April 1990; or
 
 - **(e)** to the determination of—
 

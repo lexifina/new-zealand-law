@@ -6,7 +6,7 @@
 
   - **(a)** the arrangement involves transactions—
 
-    - **(i)** undertaken between 4 December 2007 and the beginning of the first affected income year; and
+    - **(i)** undertaken between 4 December 2007 and the beginning of the first affected income year; and
 
     - **(ii)** giving rise to CTR credits in the CTRA; and
 

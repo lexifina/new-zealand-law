@@ -48,7 +48,7 @@
 
   - **(a)** the FIF is a company; and
 
-  - **(b)** the person can provide to the Commissioner, if requested, sufficient information to enable the Commissioner to check the calculations required by section EX 50.
+  - **(b)** the person can provide to the Commissioner, if requested, sufficient information to enable the Commissioner to check the calculations required by section EX 50.
 
 ### Deemed rate of return method: general rule
 
@@ -62,7 +62,7 @@
 
   - **(b)** the person is a natural person and at all times during the income year the total value of attributing interests in FIFs held by the person is $250,000 or less, the value of each interest being—
 
-    - **(i)** its book value, calculated under section EX 55(7), at the end of the previous income year, if the person held the interest then and used the deemed rate of return method to calculate FIF income for all attributing interests in the previous income year:
+    - **(i)** its book value, calculated under section EX 55(7), at the end of the previous income year, if the person held the interest then and used the deemed rate of return method to calculate FIF income for all attributing interests in the previous income year:
 
     - **(ii)** its market value, in any other case; or
 
@@ -70,13 +70,13 @@
 
   - **(d)** section EX 62 requires the person to continue using that method.
 
-### Deemed rate of return method: exception when section EX 47 applies
+### Deemed rate of return method: exception when section EX 47 applies
 
 - **(5)** Despite subsection (4), a person may use the deemed rate of return method to calculate FIF income or loss from an attributing interest in a FIF if—
 
   - **(a)** the interest is a direct income interest in a foreign company of less than 10%; and
 
-  - **(b)** the person is required by section EX 47 to use the deemed rate of return method for the interest.
+  - **(b)** the person is required by section EX 47 to use the deemed rate of return method for the interest.
 
 ### Comparative value method: shares in foreign companies
 
@@ -90,7 +90,7 @@
 
     - **(ii)** at all times in the income year, is a complying trust for a distribution made at the time; and
 
-    - **(iii)** is, at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection (or had natural love and affection when alive) or is mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities); and
+    - **(iii)** is, at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection (or had natural love and affection when alive) or is mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities); and
 
     - **(iv)** is not a superannuation scheme:
 
@@ -152,7 +152,7 @@
 
     - **(i)** the non-resident holds directly or indirectly assets of which 80% or more by value at a time in the income year consist of fixed-rate foreign equities or financial arrangements providing funds to a person ignoring financial arrangements between the non-resident and other members of a group of companies that it is a member of; and
 
-    - **(ii)** the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign PIE equivalent, ignoring section HL 10(4) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
+    - **(ii)** the non-resident is not listed on a recognised exchange or is listed on a recognised exchange but is a foreign PIE equivalent, ignoring section HL 10(4) (Further eligibility requirements relating to investments) for the purposes of this subparagraph; and
 
     - **(iii)** the interest is, under NZIAS 39, a hedged item having a value in New Zealand dollars governed by a hedging instrument that is highly effective:
 
@@ -189,9 +189,8 @@
 - Section EX 46(6)(b)(iv): added (with effect on 1 April 2008), on 6 October 2009, by section 173(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(6)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(7)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 173(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(7)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(8)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(a): substituted (with effect on 30 June 2009), on 29 August 2011, by section 39(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 46(10)(c): substituted, on 1 April 2008, by section 392(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

@@ -1,4 +1,4 @@
-# Section EX 67: FIF rules first applying to interest on or after 1 April 2007
+# Section EX 67: FIF rules first applying to interest on or after 1 April 2007
 
 ### When this section applies
 

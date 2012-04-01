@@ -10,11 +10,11 @@
 
 ### Refunds of adverse event deposit
 
-- **(3)** An amount of adverse event deposit made under section EH 39 (Adverse event income equalisation account) in relation to the 2002–03 or earlier income year that is refunded to the person in the 2003–04 or later income year under any of sections EH 45, EH 47, and EH 53 (which relate to refunds on application) is not included in family scheme income.
+- **(3)** An amount of adverse event deposit made under section EH 39 (Adverse event income equalisation account) in relation to the 2002–03 or earlier income year that is refunded to the person in the 2003–04 or later income year under any of sections EH 45, EH 47, and EH 53 (which relate to refunds on application) is not included in family scheme income.
 
 ### Treatment of interest
 
-- **(4)** The amount of a refund under subsections (2) and (3) does not include an amount of interest payable under section EH 6 or EH 40 (which relate to interest on deposits), as applicable.
+- **(4)** The amount of a refund under subsections (2) and (3) does not include an amount of interest payable under section EH 6 or EH 40 (which relate to interest on deposits), as applicable.
 
 *Defined in this Act: adverse event deposit, amount, family scheme, family scheme income, income year, interest, main deposit, tax credit*
 

@@ -17,4 +17,3 @@
 ## History
 
 - Section OB 9B: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 384(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OB 9B: inserted (with effect on 1 April 2008), on 6 October 2009, by section 383 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

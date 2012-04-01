@@ -8,19 +8,19 @@
 
 - **(2)** The person may change if it is not practical to continue with the same method because—
 
-  - **(a)** in the case of the accounting profits method, section EX 46(2) prevents its continued use or it is impossible to obtain enough information to continue to use it:
+  - **(a)** in the case of the accounting profits method, section EX 46(2) prevents its continued use or it is impossible to obtain enough information to continue to use it:
 
   - **(b)** in the case of the branch equivalent method, it is impossible to obtain enough information to continue to use it:
 
   - **(c)** in the case of the comparative value method, it is impossible to find out the end-of-year market value of the interest:
 
-  - **(d)** in the case of the deemed rate of return method, if the person was entitled to use that method only by falling under the $250,000 threshold in section EX 46(4)(b), the threshold is exceeded:
+  - **(d)** in the case of the deemed rate of return method, if the person was entitled to use that method only by falling under the $250,000 threshold in section EX 46(4)(b), the threshold is exceeded:
 
-  - **(e)** in the case of the deemed rate of return method, if it was the default method under section EX 48, it ceases to be the default method:
+  - **(e)** in the case of the deemed rate of return method, if it was the default method under section EX 48, it ceases to be the default method:
 
   - **(f)** in the case of the fair dividend rate method, it is impossible to find out the start-of-year market value of the interest except by an independent valuation:
 
-  - **(g)** in the case of the cost method, if it was the default method under section EX 48, it ceases to be the default method.
+  - **(g)** in the case of the cost method, if it was the default method under section EX 48, it ceases to be the default method.
 
 ### Choosing to change
 
@@ -86,7 +86,7 @@
 
     - **(i)** at all times in the income year, mainly for the benefit of a natural person for whom the gifting settlors of the trust have natural love and affection, or had natural love and affection when alive:
 
-    - **(ii)** mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities); and
+    - **(ii)** mainly for the benefit of an organisation or trust with income that is exempt income under section CW 41 or CW 42 (which relate to the income of charities); and
 
   - **(d)** is not a superannuation scheme.
 
@@ -110,5 +110,5 @@
 - Section EX 62(9) heading: added (with effect on 1 April 2008), on 6 October 2009, by section 182(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62(9): added (with effect on 1 April 2008), on 6 October 2009, by section 182(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62 list of defined terms *return*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 62 list of defined terms *return of income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 62 list of defined terms *return of income*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 62 list of defined terms *tax year*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 182(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

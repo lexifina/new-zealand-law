@@ -25,4 +25,3 @@
 ## History
 
 - Section MB 3: substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 93(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
-- Section MB 3: substituted, on 1 April 2008 (applying for the 2008–09 and later income years), by section 92(1) of the Taxation (Budget Measures) Act 2010 (2010 No 27).

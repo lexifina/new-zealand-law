@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** An ICA company that is not a qualifying company has an imputation credit for an amount equal to 38.89% of the personal services attribution under section GB 29 (Attribution rule: calculation).
+- **(1)** An ICA company that is not a qualifying company has an imputation credit for an amount equal to 38.89% of the personal services attribution under section GB 29 (Attribution rule: calculation).
 
 ### Table reference
 

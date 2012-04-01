@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a multi-rate PIE has income or property in which no investor has an interest, or income or property in which no person has a conditional entitlement under section HM 38.
+- **(1)** This section applies when a multi-rate PIE has income or property in which no investor has an interest, or income or property in which no person has a conditional entitlement under section HM 38.
 
 ### Sole investor
 

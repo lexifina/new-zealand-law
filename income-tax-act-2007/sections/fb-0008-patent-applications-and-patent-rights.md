@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections CB 30 and DB 38 to DB 40 (which relate to patent applications and patent rights) when a patent application with complete specifications or a patent right is transferred on a settlement of relationship property.
+- **(1)** This section applies for the purposes of sections CB 30 and DB 38 to DB 40 (which relate to patent applications and patent rights) when a patent application with complete specifications or a patent right is transferred on a settlement of relationship property.
 
 ### Transfer: part of expenditure or cost of rights
 
@@ -10,6 +10,6 @@
 
   - **(a)** expenditure referred to in section DB 38 (Patent rights: devising patented inventions) for which the transferor is denied a deduction; or
 
-  - **(b)** the cost of the applications or rights referred to in section DB 39 (Patent rights acquired before 1 April 1993) for which the transferor is denied a deduction.
+  - **(b)** the cost of the applications or rights referred to in section DB 39 (Patent rights acquired before 1 April 1993) for which the transferor is denied a deduction.
 
 *Defined in this Act: amount, deduction, patent rights, settlement of relationship property*

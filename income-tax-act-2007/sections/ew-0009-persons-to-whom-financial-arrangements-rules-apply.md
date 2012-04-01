@@ -2,7 +2,7 @@
 
 ### Residents
 
-- **(1)** A person who is a party to a financial arrangement must calculate and allocate income or expenditure under the arrangement for an income year under the financial arrangements rules, if the arrangement is one to which the rules apply under section EW 10.
+- **(1)** A person who is a party to a financial arrangement must calculate and allocate income or expenditure under the arrangement for an income year under the financial arrangements rules, if the arrangement is one to which the rules apply under section EW 10.
   This subsection is overridden by subsection (2).
 
 ### Non-residents
@@ -19,6 +19,6 @@
 
   - **(a)** the person is a trustee for a settlor who is resident in New Zealand; and
 
-  - **(b)** the trustee is not a person to whom section HC 25 (Foreign-sourced amounts: non-resident trustees) apply.
+  - **(b)** the trustee is not a person to whom section HC 25 (Foreign-sourced amounts: non-resident trustees) apply.
 
 *Defined in this Act: financial arrangement, financial arrangements rules, fixed establishment, income, New Zealand, resident in New Zealand, trustee*

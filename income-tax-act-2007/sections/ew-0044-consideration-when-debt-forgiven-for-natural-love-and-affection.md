@@ -20,7 +20,7 @@
 
     - **(i)** a natural person for whom the creditor has natural love and affection:
 
-    - **(ii)** an organisation or a trust whose income is exempt under section CW 41 (Charities: non-business income) or CW 42 (Charities: business income); and
+    - **(ii)** an organisation or a trust whose income is exempt under section CW 41 (Charities: non-business income) or CW 42 (Charities: business income); and
 
   - **(c)** the creditor is a natural person; and
 

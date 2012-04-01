@@ -8,7 +8,7 @@
 
     - **(i)** derives a dividend that is not fully imputed from a company resident in New Zealand; and
 
-    - **(ii)** pays an amount that represents some or all of the amount of the dividend to a notified foreign investor in the PIE by the date on which the PIE is required to pay its income tax liability under section HM 42 or HM 43, as applicable; and
+    - **(ii)** pays an amount that represents some or all of the amount of the dividend to a notified foreign investor in the PIE by the date on which the PIE is required to pay its income tax liability under section HM 42 or HM 43, as applicable; and
 
   - **(b)** the PIE chooses to calculate and pay the tax liability in relation to the amount under subpart RF (Withholding tax on non-resident passive income).
 

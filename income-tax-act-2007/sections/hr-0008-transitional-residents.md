@@ -46,7 +46,7 @@
 
     - **(i)** the day before the person stops being a New Zealand resident:
 
-    - **(ii)** the last day of the 48th month after the month in which they meet the requirements of section YD 1(2) or (3), ignoring the rule in section YD 1(4),.
+    - **(ii)** the last day of the 48th month after the month in which they meet the requirements of section YD 1(2) or (3), ignoring the rule in section YD 1(4).
 
 ### Choosing not to be transitional resident
 

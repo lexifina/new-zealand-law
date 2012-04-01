@@ -34,13 +34,13 @@
 
   - **(b)** the employer or the associated person owned, leased, or rented the vehicle—
 
-    - **(i)** during the period of the first return, if the period begins before 1 April 2006:
+    - **(i)** during the period of the first return, if the period begins before 1 April 2006:
 
     - **(ii)** before 1 April 2006.
 
 ### Exception: vehicle not subject to arrangement
 
-- **(6)** Subsection (5) does not apply if a first return for the vehicle is for a period that starts on or after 1 April 2006 and the vehicle is not the subject of an agreement or arrangement referred to in section CX 7 (Employer or associated person treated as having right to use vehicle under arrangement).
+- **(6)** Subsection (5) does not apply if a first return for the vehicle is for a period that starts on or after 1 April 2006 and the vehicle is not the subject of an agreement or arrangement referred to in section CX 7 (Employer or associated person treated as having right to use vehicle under arrangement).
 
 ### Exception: 5 years after first return
 

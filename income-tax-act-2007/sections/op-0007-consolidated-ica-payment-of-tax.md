@@ -29,7 +29,7 @@
 
   - **(g)** income tax paid by crediting an amount under subpart LP (Tax credits for supplementary dividends); or
 
-  - **(h)** further income tax applied under section OB 65 or OB 66 (which relate to further income tax) to pay income tax or provisional tax; or
+  - **(h)** further income tax applied under section OB 65 or OB 66 (which relate to further income tax) to pay income tax or provisional tax; or
 
   - **(i)** income tax paid by crediting further income tax under section OB 69(3) (Further income tax paid satisfying liability for income tax).
 
@@ -43,7 +43,6 @@
 
 - Section OP 7(3)(d): substituted, on 1 July 2010, by section 447(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7(3)(fb): substituted (with effect on 1 April 2008), on 6 October 2009, by section 447(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section OP 7(3)(fb): inserted, on 1 April 2008, by section 514 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OP 7 list of defined terms *policyholder base income tax liability*: repealed, on 1 July 2010, by section 447(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7 list of defined terms *schedular income tax liability*: inserted, on 1 July 2010, by section 447(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 7 list of defined terms *schedular policyholder base income*: inserted, on 1 July 2010, by section 447(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

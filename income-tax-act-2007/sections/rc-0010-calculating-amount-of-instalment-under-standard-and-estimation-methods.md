@@ -16,6 +16,10 @@
 
 - **(2)** The amount of an instalment of provisional tax is calculated using the formula—
 
+|  | residual income tax× instalment number |  | − provisional tax. |
+| --- | --- | --- | --- |
+|  | total instalments |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

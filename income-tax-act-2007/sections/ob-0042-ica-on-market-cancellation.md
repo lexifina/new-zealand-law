@@ -4,9 +4,9 @@
 
 - **(1)** When an ICA company acquires its shares in an on-market cancellation, it has an imputation debit for an amount calculated using the formula—
 
-| ASC per share excess × | tax rate |  |
-| --- | --- | --- |
-| 1 – tax rate. |  |  |
+| ASC per share excess × |  | tax rate |  |
+| --- | --- | --- | --- |
+|  | 1 − tax rate. |  |  |
 
 ### Definitions of items in formula
 
@@ -14,7 +14,7 @@
 
   - **(a)** **ASC per share excess** is the amount distributed on the on-market cancellation that is more than the amount of the available subscribed capital per share calculated under the ordering rule:
 
-  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the acquisition occurs.
+  - **(b)** **tax rate** is the basic rate of income tax set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the acquisition occurs.
 
 ### Table reference
 

@@ -2,9 +2,9 @@
 
 A multi-rate PIE must use 1 of the following periods for attributing an amount for a tax year to an investor and an investor class:
 
-- **(a)** for an entity that uses the quarterly calculation option under section HM 43, but chooses the attribution period by notifying the Commissioner before the start of the tax year or on choosing to become a PIE, a day, a month, or a quarter; or
+- **(a)** for an entity that uses the quarterly calculation option under section HM 43, but chooses the attribution period by notifying the Commissioner before the start of the tax year or on choosing to become a PIE, a day, a month, or a quarter; or
 
-- **(b)** for an entity that chooses under section HM 44 to pay provisional tax and chooses the attribution period by notifying the Commissioner before the start of the tax year or on choosing to become a PIE, a day, a month, a quarter, or an income year; or
+- **(b)** for an entity that chooses under section HM 44 to pay provisional tax and chooses the attribution period by notifying the Commissioner before the start of the tax year or on choosing to become a PIE, a day, a month, a quarter, or an income year; or
 
 - **(c)** for an entity that does not make a choice under paragraphs (a) and (b), a day.
 

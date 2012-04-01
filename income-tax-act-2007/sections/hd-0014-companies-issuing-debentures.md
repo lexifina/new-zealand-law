@@ -12,7 +12,7 @@
 
 - **(2)** Subsection (1) does not apply to a debenture if—
 
-  - **(a)** it is a profit-related debenture or substituting debenture to which section FA 2 (Recharacterisation of certain debentures) applies or a stapled debt security to which section FA 2B (Stapled debt securities) applies; or
+  - **(a)** it is a profit-related debenture or substituting debenture to which section FA 2 (Recharacterisation of certain debentures) applies or a stapled debt security to which section FA 2B (Stapled debt securities) applies; or
 
   - **(b)** it is issued to a New Zealand resident, and the company provides the Commissioner with a certified list containing particulars of the debentures, the name and details of each person to whom a debenture has been issued, and details of the interest payments before an assessment is made in a tax year of the debenture holder.
 

@@ -58,7 +58,7 @@
 
 - **(8)**
 
-*Defined in this Act: associated person, company, loss-attributing qualifying company, low-turnover trader, New Zealand resident, nominee, non-resident, relative, settlor, shareholder, supplementary dividend holding company, trustee*
+*Defined in this Act: associated person, company, low-turnover trader, New Zealand resident, nominee, non-resident, relative, settlor, shareholder, supplementary dividend holding company, trustee*
 
 ## History
 

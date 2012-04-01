@@ -2,8 +2,8 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person who has a tax credit under section LE 1 receives an imputation credit attached to a dividend, and the dividend has an imputation ratio greater than the maximum permitted ratio calculated under section OA 18 (Calculation of maximum permitted ratios).
-  Section OZ 10 (Modifying ratios for imputation credits and FDP credits) may apply to modify this section.
+- **(1)** This section applies when a person who has a tax credit under section LE 1 receives an imputation credit attached to a dividend, and the dividend has an imputation ratio greater than the maximum permitted ratio calculated under section OA 18 (Calculation of maximum permitted ratios).
+  Section OZ 10 (Modifying ratios for imputation credits and FDP credits) may apply to modify this section.
 
 ### Amount of reduction
 

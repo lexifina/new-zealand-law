@@ -2,7 +2,7 @@
 
 ### Debit
 
-- **(1)** A consolidated imputation group has an imputation debit for a tax year for the amount of a debit under section OB 43 (ICA breach of imputation ratio) that would arise in the imputation credit account of a group company in the absence of section OP 5(3).
+- **(1)** A consolidated imputation group has an imputation debit for a tax year for the amount of a debit under section OB 43 (ICA breach of imputation ratio) that would arise in the imputation credit account of a group company in the absence of section OP 5(3).
 
 ### Table references
 

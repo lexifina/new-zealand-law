@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person is claiming or receiving a child tax credit for a child for an entitlement period ending on 31 March 2006; and
+  - **(a)** a person is claiming or receiving a child tax credit for a child for an entitlement period ending on 31 March 2006; and
 
   - **(b)** the person is not entitled to an in-work tax credit under section MD 4 (Entitlement to in-work tax credit).
 

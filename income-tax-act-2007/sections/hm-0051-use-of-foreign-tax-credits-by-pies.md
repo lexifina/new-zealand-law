@@ -6,7 +6,7 @@
 
   - **(a)** a zero-rated investor:
 
-  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated:
+  - **(b)** an exiting investor who is treated under section HM 61 as zero-rated:
 
   - **(c)** a notified foreign investor in a foreign investment PIE.
 
@@ -25,7 +25,7 @@
 
 ### Use under exit calculation option
 
-- **(4)** For a multi-rate PIE that calculates its tax liability for a tax year using the exit calculation option under section HM 42, the amount may be used for calculation periods earlier or later in the tax year, and in relation to different classes for the same investor.
+- **(4)** For a multi-rate PIE that calculates its tax liability for a tax year using the exit calculation option under section HM 42, the amount may be used for calculation periods earlier or later in the tax year, and in relation to different classes for the same investor.
 
 ### Use under quarterly option
 

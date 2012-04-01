@@ -24,7 +24,7 @@
 
   - **(b)**
 
-  - **(c)** sections FM 8(3)(c), FM 27 to FM 30, GB 38, GB 40, and OP 3 to OP 50 (which relate to dividends and consolidated groups):
+  - **(c)** sections FM 8(3)(c), FM 27 to FM 30, GB 38, GB 40, and OP 3 to OP 50 (which relate to dividends and consolidated groups):
 
   - **(d)** subpart OE (Branch equivalent tax accounts (BETA)):
 
@@ -47,6 +47,5 @@
 - Section FM 6(3)(e): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6(5) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6(5): substituted (with effect on 30 June 2009), on 6 October 2009, by section 230(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FM 6(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 230(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6 list of defined terms *FDP account*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 230(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 6 list of defined terms *FDP rules*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 230(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

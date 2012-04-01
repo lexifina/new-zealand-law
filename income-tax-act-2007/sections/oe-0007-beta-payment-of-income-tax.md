@@ -14,7 +14,7 @@
 
     - **(ii)** by reducing a tax loss; or
 
-    - **(iii)** to reduce an FDP liability under section RG 7 (Reduction of payments for conduit tax relief).
+    - **(iii)** to reduce an FDP liability under section RG 7 (Reduction of payments for conduit tax relief).
 
 ### Group companies
 
@@ -22,12 +22,12 @@
 
 ### Election
 
-- **(3)** The company or company B may choose to apply some or all of the debit balance under section BC 8 (Satisfaction of income tax liability) to satisfy an income tax liability in relation to the attributed CFC income.
+- **(3)** The company or company B may choose to apply some or all of the debit balance under section BC 8 (Satisfaction of income tax liability) to satisfy an income tax liability in relation to the attributed CFC income.
   The election is made by recording a credit in the branch equivalent tax account with the debit balance.
 
 ### Maximum amount
 
-- **(3B)** Despite subsection (3) and section OP 101(2) (Consolidated BETA payment of income tax), the amount of BETA debits applied under elections under subsection (3) and section OP 101(2) relating to the attributed CFC income referred to in subsection (3) must be no more than the amount calculated under section OE 6(1) for the company that has the attributed CFC income, treating the item debit balances as zero.
+- **(3B)** Despite subsection (3) and section OP 101(2) (Consolidated BETA payment of income tax), the amount of BETA debits applied under elections under subsection (3) and section OP 101(2) relating to the attributed CFC income referred to in subsection (3) must be no more than the amount calculated under section OE 6(1) for the company that has the attributed CFC income, treating the item **debit balances** as zero.
 
 ### Credit
 
@@ -63,7 +63,7 @@
 
 - **(8)** For the purposes of this section, the income tax liability —
 
-  - **(a)** is calculated by applying the formula in section OE 6(1) on the basis that the item **debit balances** is zero:
+  - **(a)** is calculated by applying the formula in section OE 6(1) on the basis that the item **debit balances** is zero:
 
   - **(b)** is satisfied to the extent to which the liability is no more than the income tax payable in relation to the amount of the attributed CFC income.
 

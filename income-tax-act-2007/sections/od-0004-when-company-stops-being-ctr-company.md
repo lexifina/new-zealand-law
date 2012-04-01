@@ -6,11 +6,11 @@
 
   - **(a)** by election under subsection (2); or
 
-  - **(b)** when the company stops being an FDPA company under section OC 4 (When company chooses to stop being FDPA company).
+  - **(b)** when the company stops being an FDPA company under section OC 4 (When company chooses to stop being FDPA company).
 
 ### When election made
 
-- **(2)** A CTR company may make an election under subsection (1)(a) only in a tax year that is later than the tax year in which the company chooses under section OD 3 to become a CTR company.
+- **(2)** A CTR company may make an election under subsection (1)(a) only in a tax year that is later than the tax year in which the company chooses under section OD 3 to become a CTR company.
 
 ### When company’s status ends
 
@@ -18,7 +18,7 @@
 
   - **(a)** files an annual imputation credit account (ICA) return for the year of election in the time allowed by section 69 of the Tax Administration Act 1994; and
 
-  - **(b)** pays further FDP, if any, under section OD 23 or OD 24 for the year of election.
+  - **(b)** pays further FDP, if any, under section OD 23 or OD 24 for the year of election.
 
 ### Continuation of account
 

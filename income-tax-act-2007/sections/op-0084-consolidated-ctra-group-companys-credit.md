@@ -23,7 +23,7 @@
 
 - **(3)** For the purposes of subsection (1)(c), to determine whether a debit has been offset by a credit in the group account,—
 
-  - **(a)** a credit retains its separate character and is not treated as part of a credit under section OA 7 (Opening balances of memorandum accounts); and
+  - **(a)** a credit retains its separate character and is not treated as part of a credit under section OA 7 (Opening balances of memorandum accounts); and
 
   - **(b)** credits are treated as reducing debits in the order in which the credits arise; and
 

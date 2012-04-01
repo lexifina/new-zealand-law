@@ -10,19 +10,19 @@
 
 ### Positive base price adjustment
 
-- **(3)** A base price adjustment, if positive, is income, under section CC 3 (Financial arrangements), derived by the person in the income year for which the calculation is made.
+- **(3)** A base price adjustment, if positive, is income, under section CC 3 (Financial arrangements), derived by the person in the income year for which the calculation is made.
   However, it is not income to the extent to which it arises from expenditure incurred by the person under the financial arrangement in earlier income years and for which a deduction was denied in those income years.
 
 ### Negative base price adjustment
 
 - **(4)** A base price adjustment, if negative, is expenditure incurred by the person in the income year for which the calculation is made.
-  The person is allowed a deduction for the expenditure under sections DB 6 to DB 8 (which relate to deductions for interest) or, if none of those sections applies, under section DB 11 (Negative base price adjustment).
+  The person is allowed a deduction for the expenditure under sections DB 6 to DB 8 (which relate to deductions for interest) or, if none of those sections applies, under section DB 11 (Negative base price adjustment).
 
 ### Formula
 
 - **(5)** The formula is—
 
-> consideration - income + expenditure + amount remitted.
+> consideration − income + expenditure + amount remitted.
 
 ### Definition of items in formula
 

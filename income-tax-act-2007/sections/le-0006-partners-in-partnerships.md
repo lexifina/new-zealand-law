@@ -8,6 +8,10 @@
 
 - **(2)** The person’s credit is limited to an amount calculated using the formula—
 
+|  | partner's income |  | × | partnership imputation credits − partner's supplementary dividend. |
+| --- | --- | --- | --- | --- |
+|  | partnership income |  |  |  |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—

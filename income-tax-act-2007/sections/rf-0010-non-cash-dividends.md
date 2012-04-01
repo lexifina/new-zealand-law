@@ -2,15 +2,15 @@
 
 ### When subsections (2) to (5) apply
 
-- **(1)** Subsections (2) to (5) apply when a person makes a payment of non-resident passive income that consists of a non-cash dividend to the extent to which the amount is not fully imputed.”
+- **(1)** Subsections (2) to (5) apply when a person makes a payment of non-resident passive income that consists of a non-cash dividend to the extent to which the amount is not fully imputed.
 
 ### When amount not taxable bonus issue
 
 - **(2)** The amount of tax, when the payment is not a taxable bonus issue, is calculated using the formula—
 
-|  | rate A | × dividend payment + rate B × amount paid. |  |
+|  | (rate A |  | × dividend payment) + (rate B × amount paid). |
 | --- | --- | --- | --- |
-|  | 1 – rate A |  |  |
+|  | (1 − rate A |  |  |
 
 ### Definition of items in formula
 
@@ -63,7 +63,7 @@
 
 ### Amount part of dividend
 
-- **(7)** For the purposes of this section and sections OD 20 to OD 22 (which relate to CTR credits attached to dividends), an amount subtracted from a non-cash dividend to the extent it is fully credited for conduit tax relief is treated as part of the non-cash dividend.
+- **(7)** For the purposes of this section and sections OD 20 to OD 22 (which relate to CTR credits attached to dividends), an amount subtracted from a non-cash dividend to the extent it is fully credited for conduit tax relief is treated as part of the non-cash dividend.
 
 *Defined in this Act: amount, amount of tax, Commissioner, CTR additional dividend, dividend, FDP, FDP credit, fully credited for conduit tax relief, fully imputed, non-cash dividend, non-resident passive income, NRWT, NRWT rules, pay, tax, taxable bonus issue*
 

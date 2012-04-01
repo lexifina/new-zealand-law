@@ -8,9 +8,9 @@
 
 - **(2)** The life insurer has a deduction included as their policyholder base allowable deduction, for the income year corresponding to the tax year after the surplus credit year equal to an amount calculated using the formula––
 
-|  |  | policyholder remaining credit |  |  |
-| --- | --- | --- | --- | --- |
-|  | policyholder rate. |  |  |  |
+|  | policyholder remaining credit |  |
+| --- | --- | --- |
+|  | policyholder rate. |  |
 
 ### Definition of items in formula
 

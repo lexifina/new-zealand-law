@@ -14,7 +14,7 @@
 
 ### Tax liability
 
-- **(3)** An entity that becomes a PIE in a tax year and is liable to pay an amount of income tax because of the disposal and reacquisition referred to in section HM 75 may satisfy the tax liability by paying the Commissioner at least—
+- **(3)** An entity that becomes a PIE in a tax year and is liable to pay an amount of income tax because of the disposal and reacquisition referred to in section HM 75 may satisfy the tax liability by paying the Commissioner at least—
 
   - **(a)** one third of the liability in the tax year; and
 

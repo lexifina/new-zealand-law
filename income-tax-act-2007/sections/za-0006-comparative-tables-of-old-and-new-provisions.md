@@ -6,7 +6,7 @@
 
 ### Parts of schedule
 
-- **(2)** The schedule has the following 4 parts
+- **(2)** The schedule has the following 4 parts:
 
   - **(a)** part A lists each provision in the Income Tax Act 2004 and—
 

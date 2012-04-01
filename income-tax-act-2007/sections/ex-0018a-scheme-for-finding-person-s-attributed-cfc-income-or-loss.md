@@ -12,15 +12,15 @@
 
 ### Determination of attributed CFC income or loss from attributable CFC amount
 
-- **(2)** An interest holder with an income interest of a fraction (the *fraction*) in a CFC with an attributable CFC amount under section EX 20B for an accounting period has under section EX 18, for the CFC and accounting period,—
+- **(2)** An interest holder with an income interest of a fraction (the *fraction*) in a CFC with an attributable CFC amount under section EX 20B for an accounting period has under section EX 18, for the CFC and accounting period,—
 
-  - **(a)** attributed CFC income or loss equal to the fraction of the CFC's net attributable CFC income or loss under sections EX 20C to EX 20E and the rules in sections EX 21 and EX 24 to EX 27, if paragraph (b) does not apply:
+  - **(a)** attributed CFC income or loss equal to the fraction of the CFC's net attributable CFC income or loss under sections EX 20C to EX 20E and the rules in sections EX 21 and EX 24 to EX 27, if paragraph (b) does not apply:
 
   - **(b)** no attributed CFC income or attributed CFC loss, if the CFC is—
 
     - **(i)** a non-attributing active CFC under section EX 21B, determined as described in subsection (3):
 
-    - **(ii)** a non-attributing Australian CFC under section EX 22.
+    - **(ii)** a non-attributing Australian CFC under section EX 22.
 
 ### Non-attributing active CFCs
 

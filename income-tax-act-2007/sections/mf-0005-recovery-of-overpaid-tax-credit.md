@@ -17,7 +17,7 @@
 
   - **(b)** was eligible to be a transitional resident at the time of the application; and
 
-  - **(c)** notified the Commissioner before 1 June 2007 that they did not wish the application to be treated under section HR 8(5) (Transitional residents) as an election under section HR 8(4).
+  - **(c)** notified the Commissioner before 1 June 2007 that they did not wish the application to be treated under section HR 8(5) (Transitional residents) as an election under section HR 8(4).
 
 *Defined in this Act: amount, civil union partner, Commissioner, de facto partner, income tax, notify, pay, shortfall penalty, spouse, tax credit, tax year, transitional resident*
 

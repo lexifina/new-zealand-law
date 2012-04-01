@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an amount would, in the absence of this section, be income of a company under section CU 16 (Recovery of reinvestment profit on repayment of loans).
+- **(1)** This section applies when an amount would, in the absence of this section, be income of a company under section CU 16 (Recovery of reinvestment profit on repayment of loans).
 
 ### Excluded income
 

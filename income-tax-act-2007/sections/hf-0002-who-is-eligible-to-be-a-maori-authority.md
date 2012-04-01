@@ -2,7 +2,7 @@
 
 ### What this section does
 
-- **(1)** This section sets out the persons eligible to choose under section HF 11 to become a Maori authority.
+- **(1)** This section sets out the persons eligible to choose under section HF 11 to become a Maori authority.
 
 ### Companies
 

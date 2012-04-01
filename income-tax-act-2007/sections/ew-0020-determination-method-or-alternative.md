@@ -12,7 +12,7 @@
 
     - **(ii)** may use the straight-line method or a market valuation method but chooses not to do so; and
 
-  - **(c)** the person is not required to use a method under section EW 15B.
+  - **(c)** the person is not required to use a method under section EW 15B.
 
 ### Who may use alternative
 
@@ -26,7 +26,7 @@
 
     - **(ii)** may use the straight-line method or a market valuation method but chooses not to do so; and
 
-  - **(bb)** the person is not required to use a method under section EW 15B; and
+  - **(bb)** the person is not required to use a method under section EW 15B; and
 
   - **(c)** the alternative has regard to the principles of accrual accounting; and
 
@@ -34,7 +34,7 @@
 
   - **(e)** the alternative results in the allocation to each income year of amounts that are not materially different from those that would have been allocated using the determination method; and
 
-  - **(f)** the alternative is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangements although section EW 23 may apply if the alternative is not used in this way.
+  - **(f)** the alternative is also used by the person for financial reporting purposes for financial arrangements that are the same as, or similar to, the arrangements although section EW 23 may apply if the alternative is not used in this way.
 
 *Defined in this Act: amount, Commissioner, financial arrangement, IFRS*
 

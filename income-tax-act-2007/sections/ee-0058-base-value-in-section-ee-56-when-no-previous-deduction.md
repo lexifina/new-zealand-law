@@ -1,4 +1,4 @@
-# Section EE 58: Base value in section EE 56 when no previous deduction
+# Section EE 58: Base value in section EE 56 when no previous deduction
 
 ### When this section applies
 
@@ -20,7 +20,7 @@
 
     - **(i)** it was acquired by the person after the end of that income year; or
 
-    - **(ii)** it was an item described in section EZ 22(3) (Base value and total deductions in section EE 56: before 1 April 1995).
+    - **(ii)** it was an item described in section EZ 22(3) (Base value and total deductions in section EE 56: before 1 April 1995).
 
 ### Base value
 

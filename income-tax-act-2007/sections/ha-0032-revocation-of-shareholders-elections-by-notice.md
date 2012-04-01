@@ -11,7 +11,7 @@
 
 ### Measuring effective interests
 
-- **(3)** For measuring the effective interest in the company, as defined in section HA 43 and measured under section HA 44, of the person revoking the election, the revocation takes effect—
+- **(3)** For measuring the effective interest in the company, as defined in section HA 43 and measured under section HA 44, of the person revoking the election, the revocation takes effect—
 
   - **(a)** when both the company and the Commissioner have received the notice; or
 

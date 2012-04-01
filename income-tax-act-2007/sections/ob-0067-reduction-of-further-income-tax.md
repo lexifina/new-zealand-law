@@ -14,8 +14,7 @@
 
 - **(2)** In relation to 2 tax years that are consecutive, the liability for further income tax at the end of the second tax year is reduced by the amount calculated using the formula—
 
-| debit balance at end of second year | − | first year adjustment. |
-| --- | --- | --- |
+> debit balance at end of second year − first year adjustment.
 
 ### Definition of items in formula
 

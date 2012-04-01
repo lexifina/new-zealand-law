@@ -4,7 +4,7 @@
 
 - **(1)** An amount that a person derives from disposing of land is income of the person if—
 
-  - **(a)** the amount is not income under any of sections CB 6 to CB 12 ; and
+  - **(a)** the amount is not income under any of sections CB 6 to CB 12; and
 
   - **(b)** the person disposed of the land within 10 years of acquiring it; and
 

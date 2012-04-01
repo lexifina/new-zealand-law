@@ -24,7 +24,7 @@
 
     - **(i)** relieving the borrower from the obligation to repay all or some of the money, whether the relief is contingent or not:
 
-    - **(ii)** requiring the borrower to make no repayment for a period of 10 or more years from the date on which the loan is made, other than repayments for the purpose of defeating the intent and application of section GB 46:
+    - **(ii)** requiring the borrower to make no repayment for a period of 10 or more years from the date on which the loan is made, other than repayments for the purpose of defeating the intent and application of section GB 46:
 
     - **(iii)** providing that the repayment of the money is in substance secured solely against assets that are employed in the arrangement:
 
@@ -36,12 +36,11 @@
 
   - **(e)** if the lender is an associated person of the borrower, the lender obtains the money under an arrangement that meets the requirements of paragraphs (a) to (c).
 
-*Defined in this Act: affected associate, arrangement, associated person, excepted financial arrangement, financial arrangement, fixed establishment, LAQC, limited-recourse amount, limited-recourse loan, listed company, money, resident in New Zealand*
+*Defined in this Act: affected associate, arrangement, associated person, excepted financial arrangement, financial arrangement, fixed establishment, limited-recourse amount, limited-recourse loan, listed company, money, resident in New Zealand*
 
 ## History
 
 - Section GB 48(1)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section GB 48(1)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 242(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48(3)(d): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48(3)(e): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 242(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GB 48 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

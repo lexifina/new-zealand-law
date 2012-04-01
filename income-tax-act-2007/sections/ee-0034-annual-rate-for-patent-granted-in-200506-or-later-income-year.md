@@ -8,6 +8,10 @@
 
 - **(2)** The rate is the rate calculated using the formula—
 
+| 1 |
+| --- |
+| legal life. |
+
 ### Definition of item in formula
 
 - **(3)** In the formula, **legal life** is set out in whichever of subsections (4) to (7) applies to the patent.

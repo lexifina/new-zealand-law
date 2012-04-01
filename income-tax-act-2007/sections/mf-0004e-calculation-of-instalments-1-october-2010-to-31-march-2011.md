@@ -8,7 +8,7 @@
 
 - **(2)** The instalments for the relevant tax credit are calculated using, for the calculation of the *family tax credit*, the following formula:
 
-|  | prescribed amount × | days |  |
+| prescribed amount × |  | days |  |
 | --- | --- | --- | --- |
 |  | 365. |  |  |
 
@@ -46,13 +46,13 @@
 
 ### When another person cares for dependent child
 
-- **(6)** A family tax credit must be reduced in proportion to the time in the entitlement period that a dependent child spends in the exclusive care of another person who qualifies under section MC 2 (Who qualifies for entitlements under family scheme?).
+- **(6)** A family tax credit must be reduced in proportion to the time in the entitlement period that a dependent child spends in the exclusive care of another person who qualifies under section MC 2 (Who qualifies for entitlements under family scheme?).
 
 ### Family credit abatement formula: section MD 13
 
 - **(7)** The instalments for the relevant tax credit are calculated using, for the calculation of the *family credit abatement*, the following formula:
 
-|  | full-year abatement × | days |  |
+| full-year abatement × |  | days |  |
 | --- | --- | --- | --- |
 |  | 365. |  |  |
 
@@ -84,9 +84,9 @@
 
 - **(11)** The instalments for the relevant tax credit are calculated using, for the calculation of the *minimum family tax credit*, the following formula:
 
-|  | prescribed amount – net family scheme income × | weekly periods |  |
-| --- | --- | --- | --- |
-|  | 52. |  |  |
+| prescribed amount − net family scheme income × |  | weekly periods |
+| --- | --- | --- |
+|  | 52. |  |
 
 ### Definition of items in formula in subsection (11)
 
@@ -94,7 +94,7 @@
 
   - **(a)** *prescribed amount* is $21,216:
 
-  - **(b)** *net family scheme income* is the net family scheme income, calculated using the formula in section ME 3 (Meaning of net family scheme income), for a relationship period containing the entitlement period, of––
+  - **(b)** *net family scheme income* is the net family scheme income, calculated using the formula in section ME 3 (Meaning of net family scheme income), for a relationship period containing the entitlement period, of––
 
     - **(i)** the person; or
 
@@ -106,7 +106,7 @@
 
 ### Relationship with subject matter
 
-- **(13)** Sections ME 2 (Meaning of employment for this subpart) and ME 3, with necessary modifications, apply to the calculation of the *minimum family tax credit* in subsection (11).
+- **(13)** Sections ME 2 (Meaning of employment for this subpart) and ME 3, with necessary modifications, apply to the calculation of the *minimum family tax credit* in subsection (11).
 
 *Defined in this Act: amount, child, civil union partner, de facto partner, dependent child, entitlement period, family credit abatement, family scheme income, family tax credit, full-time earner, minimum family tax credit, net family scheme income, parental tax credit, principal caregiver, protected family tax credit, relationship period, spouse, tax credit, tax year*
 

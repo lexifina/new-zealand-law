@@ -12,9 +12,7 @@
 
 - **(1B)** The amount for the purposes of subsection (1)(b) is given by the following formula:
 
-|  | item depreciation loss + CZ 11 item amount + DB 64 item amount. |  |
-| --- | --- | --- |
-|  |  |  |
+> item depreciation loss + CZ 11 item amount + DB 64 item amount.
 
 ### Definition of items in formula
 

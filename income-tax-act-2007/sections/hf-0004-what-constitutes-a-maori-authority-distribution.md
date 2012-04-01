@@ -6,7 +6,7 @@
 
 ### Distributions
 
-- **(2)** A Maori authority distribution includes an amount advanced to a member by a Maori authority, to the extent to which the advance is not a genuine investment by the authority entered into but in effect a distribution of an amount that falls within sections BD 1(1) and CA 1(2) (which relate to amounts that are income).
+- **(2)** A Maori authority distribution includes an amount advanced to a member by a Maori authority, to the extent to which the advance is not a genuine investment by the authority entered into but in effect a distribution of an amount that falls within sections BD 1(1) and CA 1(2) (which relate to amounts that are income).
 
 ### Taxable bonus issues
 
@@ -22,7 +22,7 @@
 
 ### Dividends
 
-- **(6)** A Maori authority distribution that, but for this subsection, would be a dividend for a member, is treated as not being a dividend except for the purposes of section CW 10 (Dividend within New Zealand wholly-owned group).
+- **(6)** A Maori authority distribution that, but for this subsection, would be a dividend for a member, is treated as not being a dividend except for the purposes of section CW 10 (Dividend within New Zealand wholly-owned group).
 
 ### Value of distribution by reference to market values
 

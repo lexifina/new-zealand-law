@@ -6,7 +6,7 @@
 
   - **(a)** before the 1995–96 income year in making an improvement for the purposes of an aquacultural business; and
 
-  - **(b)** for which they would be allowed under section DO 12 (Improvements to aquacultural business) a deduction in the income year if the expenditure had been incurred in the 1995–96 income year or a later income year.
+  - **(b)** for which they would be allowed under section DO 12 (Improvements to aquacultural business) a deduction in the income year if the expenditure had been incurred in the 1995–96 income year or a later income year.
 
 ### Deduction
 

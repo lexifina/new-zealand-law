@@ -7,12 +7,12 @@
 
 ### Calculation for exiting investors
 
-- **(2)** For an investor whose interest has reached the exit level during the tax year, the PIE must calculate its income tax liability under section HM 47 for the investor and the relevant exit period.
-  The exit level and exit periods are determined under sections HM 62 and HM 63.
+- **(2)** For an investor whose interest has reached the exit level during the tax year, the PIE must calculate its income tax liability under section HM 47 for the investor and the relevant exit period.
+  The exit level and exit periods are determined under sections HM 62 and HM 63.
 
 ### Calculations for investors for non-exit periods
 
-- **(3)** For investors and periods in the income year other than exit periods, the PIE must calculate its income tax liability under section HM 47 for the relevant period.
+- **(3)** For investors and periods in the income year other than exit periods, the PIE must calculate its income tax liability under section HM 47 for the relevant period.
 
 ### Payment to Commissioner
 
@@ -24,7 +24,7 @@
 
     - **(ii)** if the month of withdrawal is November, by the following 15 January; and
 
-  - **(b)** the rest of the PIE's income tax liability for the tax year within 1 month after the end of the tax year for remaining investors in the PIE at the end of the tax year, after allowing for any payment under paragraph (a) or any voluntary payment under section HM 45.
+  - **(b)** the rest of the PIE's income tax liability for the tax year within 1 month after the end of the tax year for remaining investors in the PIE at the end of the tax year, after allowing for any payment under paragraph (a) or any voluntary payment under section HM 45.
 
 ### Provisional tax rules
 

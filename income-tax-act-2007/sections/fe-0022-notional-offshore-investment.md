@@ -8,6 +8,10 @@
 
 - **(2)** The amount of notional offshore investment is calculated using the formula—
 
+| (foreign tax credits − threshold) × 12 |
+| --- |
+| tax rate × interest rate of return × months. |
+
 ### Definition of items in formula
 
 - **(3)** In the formula,—
@@ -16,15 +20,15 @@
 
     - **(i)** attributed CFC income or from FIF income; or
 
-    - **(ii)** income derived before 1 July 2005.
+    - **(ii)** income derived before 1 July 2005.
 
   - **(b)** **threshold** is—
 
     - **(i)** the amount set by the Governor-General by Order in Council as the threshold amount for the purposes of this subsection; or
 
-    - **(ii)** $416,667 multiplied by the number of months beginning on or after 1 July 2005 in the income year that includes that date, if no threshold is set under subparagraph (i):
+    - **(ii)** $416,667 multiplied by the number of months beginning on or after 1 July 2005 in the income year that includes that date, if no threshold is set under subparagraph (i):
 
-  - **(iii)** $5,000,000 if no threshold amount is set under subparagraph (i) or (ii):
+    - **(iii)** $5,000,000 if no threshold amount is set under subparagraph (i) or (ii):
 
   - **(c)** **tax rate** is the rate of tax for companies set out in schedule 1, part A, clause 2 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year corresponding to the income year referred to in subsection (1):
 
@@ -34,7 +38,7 @@
 
     - **(ii)** 7%, if no interest rate of return is set under subparagraph (i):
 
-  - **(e)** **months** is the number of months beginning on or after 1 July 2005 in the corresponding income year.
+  - **(e)** **months** is the number of months beginning on or after 1 July 2005 in the corresponding income year.
 
 *Defined in this Act: amount, attributed CFC income, corresponding income year, FIF income, income, income tax liability, income year, interest, New Zealand banking group, notional offshore investment amount, tax year*
 

@@ -36,6 +36,10 @@
 
 - **(3)** The formula is—
 
+| (0.05 |  | × |  | opening value |  | × |  | period |  | ) |  | + |  | quick sale adjustment. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | year |  |  |  |  |  |  |  |  |  |  |
+
 ### Definition of items in formula
 
 - **(4)** The items in the formula in subsection (3) are defined in subsections (5) to (15).
@@ -100,7 +104,7 @@
 
     - **(ii)** the difference between the greatest shareholding in the period and the shareholding at the end of the period; or
 
-  - **(b)** if a share reorganisation occurs in the period, the amount calculated under section EX 54 for the period.
+  - **(b)** if a share reorganisation occurs in the period, the amount calculated under section EX 54 for the period.
 
 ### Average cost
 
@@ -108,13 +112,13 @@
 
   - **(a)** if no share reorganisation occurs in the unit valuation period, the total amount of expenditure that the interest holder incurs in acquiring or increasing during the period the attributing interest in the FIF divided by the total for the period of the shareholding increase in the attributing interest in the FIF for each acquisition or increase; or
 
-  - **(b)** if a share reorganisation occurs in the period, the amount calculated under section EX 54 for the period.
+  - **(b)** if a share reorganisation occurs in the period, the amount calculated under section EX 54 for the period.
 
 ### Quick sale gain amount formula
 
 - **(14)** The formula, for each acquisition or increase in the attributing interest that is disposed of or reduced in the unit valuation period, is—
 
-> gain - (interest × average cost).
+> gain − (interest × average cost).
 
 ### Definition of items in formula
 
@@ -132,7 +136,7 @@
 
 ### Deemed transaction under section EX 67 ignored
 
-- **(16B)** For the purposes of subsection (9), if the person is treated as disposing of or acquiring an attributing interest in an income year under section EX 67, the disposal or acquisition is ignored.
+- **(16B)** For the purposes of subsection (9), if the person is treated as disposing of or acquiring an attributing interest in an income year under section EX 67, the disposal or acquisition is ignored.
 
 ### Treatment of attributing interests subject to returning share transfer
 
@@ -153,7 +157,6 @@
 - Section EX 53(1B): inserted, on 1 April 2008, by section 395(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(1B)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 178(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(2): substituted (with effect on 1 April 2008), on 6 October 2009, by section 178(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 53(2): amended, on 1 April 2008, by section 395(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 178(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(5): amended, on 1 April 2008, by section 395(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(5)(a): added, on 1 April 2008, by section 395(5) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -162,15 +165,12 @@
 - Section EX 53(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(5B)(b): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 178(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(8): substituted (with effect on 1 April 2008), on 6 October 2009, by section 178(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 53(8): amended, on 1 April 2008, by section 395(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(9)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 178(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(9)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 178(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(13)(a): amended, on 1 April 2008, by section 395(7) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(14) formula: amended, on 1 April 2008, by section 395(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(15)(a): substituted, on 1 April 2008, by section 395(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(15)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 178(9)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(15)(b): substituted, on 1 April 2008, by section 395(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(15)(c): added, on 1 April 2008, by section 395(9) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(15)(c): amended (with effect on 1 April 2008), on 6 October 2009, by section 178(9)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(16B) heading: inserted, on 1 April 2008, by section 395(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 53(16B): inserted, on 1 April 2008, by section 395(10) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -179,9 +179,9 @@
 - Section EX 53 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 178(12)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *foreign investment vehicle*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 178(12)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 53 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 53 list of defined terms *original share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 list of defined terms *original share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *portfolio investment entity*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *returning share transfer*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms *share*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 53 list of defined terms *share supplier*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 list of defined terms *share supplier*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 178(11) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

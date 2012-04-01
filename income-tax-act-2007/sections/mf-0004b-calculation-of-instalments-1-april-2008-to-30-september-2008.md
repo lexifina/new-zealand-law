@@ -1,4 +1,4 @@
-# Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008
+# Section MF 4B: Calculation of instalments: 1 April 2008 to 30 September 2008
 
 ## History
 

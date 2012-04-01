@@ -9,7 +9,7 @@
 ### Chatham Islands livestock
 
 - **(2)** Herd value ratios calculated under subsection (5) do not apply to livestock on the Chatham Islands.
-  The Chatham Islands adjustment to the herd value ratio is dealt with in section EC 19.
+  The Chatham Islands adjustment to the herd value ratio is dealt with in section EC 19.
 
 ### When herd value ratio applies
 
@@ -34,11 +34,15 @@
 
 - **(6)** The formula is—
 
+| Σ(average value × number) |
+| --- |
+| Σ(herd value × number). |
+
 ### Definition of items in formula
 
 - **(7)** In the formula,—
 
-  - **(a)** Σ is the total of the individual calculations for all applicable classes of livestock type valued under the herd scheme:
+  - **(a)** *Σ* is the total of the individual calculations for all applicable classes of livestock type valued under the herd scheme:
 
   - **(b)** **average value** is the average value of an animal in a class as described in subsection (4):
 

@@ -8,7 +8,7 @@
 
   - **(b)** either—
 
-    - **(i)** the rights become an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 ceases to apply; or
+    - **(i)** the rights become an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 ceases to apply; or
 
     - **(ii)** the person starts having FIF income or loss from the rights because they incur a cost on an attributing interest in a FIF and exceed the $50,000 threshold in sections CQ 5(1)(d) or (e) (When FIF income arises) and DN 6(1)(d) or (e) (When FIF loss arises).
 
@@ -25,6 +25,10 @@
 ### Calculation of reduction in FIF income or loss
 
 - **(3)** If the change occurs during an accounting period of the FIF and the person uses the accounting profits method or the branch equivalent method to calculate FIF income or loss from the rights for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
+
+| FIF income or loss |  | × |  | days before change |
+| --- | --- | --- | --- | --- |
+|  |  | days in period. |  |  |
 
 ### Definition of items in formula
 
@@ -44,9 +48,9 @@
 
   - **(b)** either—
 
-    - **(i)** the interest ceases to be an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 starts to apply; or
+    - **(i)** the interest ceases to be an attributing interest in a FIF because 1 of the exemptions in sections EX 31 to EX 43 starts to apply; or
 
-    - **(ii)** the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in sections CQ 5(1)(d) or (e) and DN 6(1)(d) or (e).
+    - **(ii)** the person ceases having FIF income or loss from the interest because they dispose of an attributing interest in a FIF and fall below the $50,000 threshold in sections CQ 5(1)(d) or (e) and DN 6(1)(d) or (e).
 
 ### Market value for cost-based methods
 
@@ -61,6 +65,10 @@
 ### Calculation of reduction in FIF income or loss
 
 - **(7)** If the change occurs during an accounting period of the FIF and the person uses the accounting profits methods or the branch equivalent method to calculate FIF income or loss from the interest for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
+
+| FIF income or loss |  | × |  | days after change |
+| --- | --- | --- | --- | --- |
+|  |  | days in period. |  |  |
 
 ### Definition of items in formula
 

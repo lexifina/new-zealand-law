@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when a public unit trust or group investment fund—
 
-  - **(a)** is entitled to a refund under sections RM 2 or RM 4 to RM 6; and
+  - **(a)** is entitled to a refund under sections RM 2 or RM 4 to RM 6; and
 
   - **(b)** goes into liquidation or chooses to become a portfolio investment entity; and
 

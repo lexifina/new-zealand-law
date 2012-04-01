@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** A consolidated imputation group has an imputation credit for an amount equal to the amount of an FDP debit under section OC 18 (FDPA transfer to imputation credit account) transferred from the FDP account of a group company.
+- **(1)** A consolidated imputation group has an imputation credit for an amount equal to the amount of an FDP debit under section OC 18 (FDPA transfer to imputation credit account) transferred from the FDP account of a group company.
 
 ### Table references
 

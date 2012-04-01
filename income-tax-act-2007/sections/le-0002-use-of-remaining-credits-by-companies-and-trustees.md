@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when––
 
-  - **(a)** a person described in subsection (2) has an amount of tax credit remaining for a tax year under section LA 5(4) (Treatment of remaining credits):
+  - **(a)** a person described in subsection (2) has an amount of tax credit remaining for a tax year under section LA 5(4) (Treatment of remaining credits):
 
   - **(b)** a life insurer has an amount of tax credit remaining for a tax year under section LA 5(4), but only to the extent to which the amount is for their shareholder base.
 
@@ -21,6 +21,10 @@
 ### Calculating amount of tax loss component
 
 - **(3)** The person or the life insurer, as applicable, has a tax loss component for the corresponding income year equal to an amount calculated using the formula—
+
+|  | person's remaining credit |  |
+| --- | --- | --- |
+|  | tax rate. |  |
 
 ### Definition of items in formula
 

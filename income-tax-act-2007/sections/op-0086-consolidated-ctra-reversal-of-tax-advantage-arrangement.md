@@ -6,7 +6,7 @@
 
 ### Credit
 
-- **(2)** The consolidated group has a CTR credit for an amount equal to a debit in the group’s CTR account under section OP 93.
+- **(2)** The consolidated group has a CTR credit for an amount equal to a debit in the group’s CTR account under section OP 93.
 
 ### Table references
 

@@ -20,7 +20,7 @@
 
   - **(d)** property leased under a hire purchase agreement when the property—
 
-    - **(i)** is treated as having been acquired by the lessor under section FA 15 (Treatment when agreement ends: seller acquiring property); and
+    - **(i)** is treated as having been acquired by the lessor under section FA 15 (Treatment when agreement ends: seller acquiring property); and
 
     - **(ii)** is an asset of a business that the lessor carries on.
 
@@ -36,7 +36,7 @@
 
   - **(d)** an excepted financial arrangement that a life insurer has:
 
-  - **(e)** an excepted financial arrangement held by a person if section CX 55 (Proceeds from disposal of investment shares) applies to the income of the person from a disposal of the excepted financial arrangement:
+  - **(e)** an excepted financial arrangement held by a person if section CX 55 (Proceeds from disposal of investment shares) applies to the income of the person from a disposal of the excepted financial arrangement:
 
   - **(f)** livestock not used in a dealing business:
 
@@ -55,9 +55,7 @@
 - Section EB 2(3)(e): amended, on 1 April 2010, by section 112(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EB 2(3)(h): amended, on 26 September 2008, by section 72(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EB 2(3)(i): substituted (with effect on 1 January 2009), on 6 October 2009, by section 112(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EB 2(3)(i): added, on 26 September 2008, by section 72(1) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EB 2(3)(j): added (with effect on 1 January 2009), on 6 October 2009, by section 112(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EB 2 list of defined terms *emissions unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 112(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EB 2 list of defined terms *ETS unit*: repealed (with effect on 1 January 2009), on 6 October 2009, by section 112(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EB 2 list of defined terms *ETS unit*: inserted, on 26 September 2008, by section 72(2) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section EB 2 list of defined terms *non-Kyoto greenhouse gas unit*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 112(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections RM 2 and RM 4 to RM 6 when a Maori authority pays further income tax under section OK 21 or OK 22 (which relate to further income tax for closing debit balance or when Maori authority stops being a Maori authority).
+- **(1)** This section applies for the purposes of sections RM 2 and RM 4 to RM 6 when a Maori authority pays further income tax under section OK 21 or OK 22 (which relate to further income tax for closing debit balance or when Maori authority stops being a Maori authority).
 
 ### No refund
 

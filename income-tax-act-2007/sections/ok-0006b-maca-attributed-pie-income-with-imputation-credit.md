@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** A Maori authority that is an investor in a multi-rate PIE has a Maori authority credit for the amount of an imputation credit attributed to it under section HM 54 (Use of tax credits other than foreign tax credits by investors).
+- **(1)** A Maori authority that is an investor in a multi-rate PIE has a Maori authority credit for the amount of an imputation credit attributed to it under section HM 54 (Use of tax credits other than foreign tax credits by investors).
 
 ### Table reference
 

@@ -46,7 +46,7 @@
 
 ### Deduction: bad debt representing loss already offset
 
-- **(5)** A person is allowed a deduction for a bad debt only to the extent to which it is more than the total of the amounts offset under section IC 1 (Company A making tax loss available to company B) that are described in paragraphs (e) and (f) if—
+- **(5)** A person is allowed a deduction for a bad debt only to the extent to which it is more than the total of the amounts offset under section IC 1 (Company A making tax loss available to company B) that are described in paragraphs (e) and (f) if—
 
   - **(a)** the person writing off the amount of debt is a company (**company A**); and
 
@@ -60,7 +60,7 @@
 
   - **(d)** company B or company C has a tax loss, in the calculation of which the amount used is taken into account; and
 
-  - **(e)** company A, or a company that is part of the same group of companies as company A at any time in the income year in which company B or company C has the tax loss, offsets an amount for the tax loss under section IC 1; and
+  - **(e)** company A, or a company that is part of the same group of companies as company A at any time in the income year in which company B or company C has the tax loss, offsets an amount for the tax loss under section IC 1; and
 
   - **(f)** the offset is in a tax year before the tax year that corresponds to the income year in which company A writes off the amount of debt, but not before the 1993–94 tax year.
 

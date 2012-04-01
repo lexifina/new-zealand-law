@@ -8,11 +8,11 @@
 
 - **(2)** The persons referred to in subsection (1) are—
 
-  - **(a)** a non-resident person who derives income under section CR 3 (Income of non-resident general insurer):
+  - **(a)** a non-resident person who derives income under section CR 3 (Income of non-resident general insurer):
 
-  - **(b)** a non-resident person who derives income under section CV 16 (Non-resident shippers) for cargo, mail, or passengers shipped outside New Zealand:
+  - **(b)** a non-resident person who derives income under section CV 16 (Non-resident shippers) for cargo, mail, or passengers shipped outside New Zealand:
 
-  - **(c)** a non-resident person who derives income under section CV 17 (Non-resident film renters) from the activities described in that section.
+  - **(c)** a non-resident person who derives income under section CV 17 (Non-resident film renters) from the activities described in that section.
 
 ### Non-resident shipper’s expenditure on depreciation
 

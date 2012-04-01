@@ -8,7 +8,7 @@
 
   - **(b)** is not treated under, and for the purposes of, a double tax agreement as resident in another country; and
 
-  - **(c)** is not a company that derives only exempt income, except income exempt under sections CW 9 to CW 11 (which relate to income from equity); and
+  - **(c)** is not a company that derives only exempt income, except income exempt under sections CW 9 to CW 11 (which relate to income from equity); and
 
   - **(d)** if the amalgamated company is a qualifying company, it meets the condition in subsection (2); and
 
@@ -30,4 +30,4 @@
 
 - **(5)** Even if they meet the requirements of subsection (1), the companies may choose that the amalgamation will not be treated as a resident’s restricted amalgamation by notifying the Commissioner in the way set out in section 75 of the Tax Administration Act 1994.
 
-*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amalgamation rules, Commissioner, company, council-controlled organisation, double tax agreement, exempt income, LAQC, local authority, New Zealand, notify, qualifying company, resident in New Zealand, resident’s restricted amalgamation*
+*Defined in this Act: amalgamated company, amalgamating company, amalgamation, amalgamation rules, Commissioner, company, council-controlled organisation, double tax agreement, exempt income, local authority, New Zealand, notify, qualifying company, resident in New Zealand, resident’s restricted amalgamation*

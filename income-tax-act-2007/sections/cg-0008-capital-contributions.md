@@ -8,9 +8,9 @@
 
 - **(2)** For an income year, the amount given by the following formula is income of the person derived in that income year:
 
-|  | capital contribution |  |
-| --- | --- | --- |
-|  | 10. |  |
+| capital contribution |
+| --- |
+| 10. |
 
 ### Definition of item in formula
 

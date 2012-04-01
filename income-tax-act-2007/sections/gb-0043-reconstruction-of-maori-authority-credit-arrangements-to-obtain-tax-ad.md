@@ -27,6 +27,6 @@
 
   **account advantage** means a credit arising to a Maori authority credit account under sections OK 2 to OK 9 (which relate to credits arising to Maori authority credit accounts)
 
-  **tax credit advantage** means a tax credit allowed under section LO 1 (Tax credits for Maori authority credits).
+  **tax credit advantage** means a tax credit allowed under section LO 1 (Tax credits for Maori authority credits).
 
 *Defined in this Act: account advantage, arrangement, Commissioner, Maori authority, Maori authority credit, Maori authority credit account, member, notice, tax credit advantage, tax year*

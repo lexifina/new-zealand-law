@@ -2,13 +2,11 @@
 
 ### Meaning
 
-- **(1)**
+- **(1)** **Adjusted tax value** means,—
 
-  **Adjusted tax value** means,—
+  - **(a)** for an item of depreciable property, the amount calculated using the formula in section EE 56:
 
-  - **(a)** for an item of depreciable property, the amount calculated using the formula in section EE 56:
-
-  - **(b)** for a pool, the total adjusted tax value determined under section EE 21.
+  - **(b)** for a pool, the total adjusted tax value determined under section EE 21.
 
 ### Exception
 

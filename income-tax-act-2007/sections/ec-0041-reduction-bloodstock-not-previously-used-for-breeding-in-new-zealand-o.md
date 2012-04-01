@@ -4,7 +4,7 @@
 
 - **(1)** This section applies to bloodstock that—
 
-  - **(a)** was not used for breeding in New Zealand before 16 December 1991; and
+  - **(a)** was not used for breeding in New Zealand before 16 December 1991; and
 
   - **(b)** before a person (*person A*) acquired it, was not used for breeding in New Zealand by any other person.
 
@@ -12,7 +12,7 @@
 
 - **(1B)** This section also applies to bloodstock that, before person A acquired it, was used by another person for breeding in New Zealand if—
 
-  - **(a)** the other person transferred the bloodstock to person A under a matrimonial agreement to which section FB 18 (Bloodstock) applies:
+  - **(a)** the other person transferred the bloodstock to person A under a matrimonial agreement to which section FB 18 (Bloodstock) applies:
 
   - **(b)** the other person was a company in the same wholly-owned group as person A at the time person A acquired the bloodstock from the other person:
 
@@ -33,9 +33,13 @@
 - **(3)** When person A chooses to value the stallion by the reducing value method, the reduction applying to the value of the stallion is 75% of its cost price in the first income year and 75% of its opening value in each later income year.
   Person A must give notice to the Commissioner of their election in their return of income for the first income year.
 
-### Broodmare when first used on or after 1 April 2001
+### Broodmare when first used on or after 1 April 2001
 
-- **(4)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare to which section EC 39(2) applies is calculated using the formula—
+- **(4)** For the purposes of sections EC 39 and EC 40, the reduction applying to the value of a broodmare to which section EC 39(2) applies is calculated using the formula—
+
+| 1.25 × cost price of broodmare |
+| --- |
+| 9 − age of broodmare. |
 
 ### Definition of item in formula
 
@@ -47,7 +51,7 @@
 
 ### Relationship with section EZ 5
 
-- **(6)** This section is overridden by section EZ 5 (Reduction: bloodstock not previously used for breeding in New Zealand: pre-1 August 2006).
+- **(6)** This section is overridden by section EZ 5 (Reduction: bloodstock not previously used for breeding in New Zealand: pre-1 August 2006).
 
 *Defined in this Act: bloodstock, broodmare, Commissioner, company, cost price, income year, matrimonial agreement, New Zealand, notice, return of income, stallion, wholly-owned group, year*
 

@@ -26,7 +26,7 @@
 
 - **(3)** For the purposes of subsection (1), the person is allowed a deduction for—
 
-  - **(a)** the amount of any payment, made by the person during the income year, of the kind referred to in section CW 32 (Maintenance payments); and
+  - **(a)** the amount of any payment, made by the person during the income year, of the kind referred to in section CW 32 (Maintenance payments); and
 
   - **(b)** the amount of any payment made by the person during the income year under section 27K of the Social Security Act 1964, as saved by section 256 of the Child Support Act 1991.
 
@@ -67,7 +67,7 @@
 
 - **(7)** The amounts described in section MZ 2 (Calculation of child tax credit) are not included in the person’s family scheme income.
 
-*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income statement, income tax, income-tested benefit, income year, LAQC, listed PIE, main income equalisation account, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year*
+*Defined in this Act: amount, assessable income, business, Commissioner, deduction, depreciation loss, excluded income, exempt income, family scheme, family scheme income, income, income from employment, income statement, income tax, income-tested benefit, income year, listed PIE, main income equalisation account, net income, pay, portfolio investment entity, qualifying company, relationship period, retirement savings scheme, retirement scheme contribution, salary or wages, shareholder, superannuation fund, tax credit, tax loss, tax year*
 
 ## History
 

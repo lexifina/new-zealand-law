@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** the trustee does not make an election under section EH 51; and
+  - **(a)** the trustee does not make an election under section EH 51; and
 
   - **(b)** the trustee chooses to allocate some or all of the amount that is in the person’s adverse event income equalisation account on the date of the person’s death to an accounting year or years after that date.
 
@@ -22,7 +22,7 @@
 
 ### Different year of income
 
-- **(4)** An amount allocated by the trustee to a later accounting year is income, under section CB 27 (Income equalisation schemes), derived by the person in the corresponding income year.
+- **(4)** An amount allocated by the trustee to a later accounting year is income, under section CB 27 (Income equalisation schemes), derived by the person in the corresponding income year.
 
 ### How election made
 

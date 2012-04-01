@@ -15,7 +15,9 @@
 
   - **(a)** 25% of the highest fare the employer charges the public for the equivalent transport in terms of class, extent, and occasion; and
 
-  - **(b)** 25% of the highest fare the third person charges the public for the equivalent transport in terms of class, extent, and occasion, if the third person is a company in the same group of companies as the employer; and (c) the amount that the employer has paid or is liable to pay the person for the benefit provided.
+  - **(b)** 25% of the highest fare the third person charges the public for the equivalent transport in terms of class, extent, and occasion, if the third person is a company in the same group of companies as the employer; and
+
+  - **(c)** the amount that the employer has paid or is liable to pay the person for the benefit provided.
 
 ### GST
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when, through the application of sections RM 22 and RM 23, an overpayment of income tax by a Maori authority is not refunded to the authority.
+- **(1)** This section applies when, through the application of sections RM 22 and RM 23, an overpayment of income tax by a Maori authority is not refunded to the authority.
 
 ### Satisfying liabilities or retained
 

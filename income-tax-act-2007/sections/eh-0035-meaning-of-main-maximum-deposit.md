@@ -22,7 +22,7 @@
 
     - **(i)** the farmer derived income only from the farming or agricultural business in the accounting year; and
 
-    - **(ii)** the farmer did not make a payment under section EH 38 for the farming or agricultural business for the accounting year.
+    - **(ii)** the farmer did not make a payment under section EH 38 for the farming or agricultural business for the accounting year.
 
 ### Maximum deposit of fisher
 

@@ -16,13 +16,13 @@
 
     - **(ii)** section MD 3(4)(b)(iii) to equal the corresponding amount in section MD 3(4)(b)(ii), if the amount in section MD 3(4)(b)(ii) would otherwise be the greater:
 
-  - **(b)** increase the amounts appearing as items in the formula for the in-work tax credit set out in section MD 10(3) (Calculation of in-work tax credit):
+  - **(b)** increase the amounts appearing as items in the formula for the in-work tax credit set out in section MD 10(3) (Calculation of in-work tax credit):
 
-  - **(c)** increase the amount appearing as an item in the formula for the parental tax credit set out in section MD 12(3) (Calculation of parental tax credit):
+  - **(c)** increase the amount appearing as an item in the formula for the parental tax credit set out in section MD 12(3) (Calculation of parental tax credit):
 
   - **(cb)** increase the amounts appearing as the amount of the threshold set out in section MD 13(3):
 
-  - **(d)** increase the amount appearing as an item in the formula for the minimum family tax credit in section ME 1(3) (minimum family tax credit):
+  - **(d)** increase the amount appearing as an item in the formula for the minimum family tax credit in section ME 1(3) (Minimum family tax credit):
 
   - **(e)** replace schedule 31 (Annualised equivalent amount for Part M).
 
@@ -30,7 +30,7 @@
 
 - **(2)** An Order in Council under subsection (1)(a),—
 
-  - **(a)** in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
+  - **(a)** in the case of the first Order in Council made under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on 1 October 2008 is 5% or more:
 
   - **(b)** in the case of a subsequent Order in Council under subsection (1)(a), must be made when the total percentage increase in the movement in the New Zealand Consumers Price Index measured from that applying on the date when the requirement to make the immediately preceding adjustment arose is 5% or more.
 
@@ -60,7 +60,7 @@
 
 ### Timing of Order in Council
 
-- **(3)** An Order in Council made under this section must be made no later than 1 December in each year and must apply from 1 April following that date.
+- **(3)** An Order in Council made under this section must be made no later than 1 December in each year and must apply from 1 April following that date.
 
 ### Review of in-work tax credit and parental tax credit
 
@@ -70,9 +70,9 @@
 
 - **(5)** A review undertaken under subsection (4) must occur,—
 
-  - **(a)** in the case of the first review, not later than 30 June 2008; and
+  - **(a)** in the case of the first review, not later than 30 June 2008; and
 
-  - **(b)** in the case of subsequent reviews, not later than 30 June in the third year after each preceding review.
+  - **(b)** in the case of subsequent reviews, not later than 30 June in the third year after each preceding review.
 
 *Defined in this Act: amount, family tax credit, in-work tax credit, minimum family tax credit, parental tax credit*
 

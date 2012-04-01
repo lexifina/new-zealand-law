@@ -23,6 +23,6 @@
 ### What sections CU 5 to CU 8 apply to
 
 - **(2)** Sections CU 5 to CU 8 apply to any asset (**asset A**) that a mining company acquires by incurring mining exploration expenditure or mining development expenditure, except for an asset (**asset B**) used to derive income other than income from mining to which section CU 10 is applied.
-  Sections CU 5 to CU 8 apply to asset B only if it is later used to derive income from mining and section DU 5 (Non-mining asset used to derive income from mining) is applied to it.
+  Sections CU 5 to CU 8 apply to asset B only if it is later used to derive income from mining and section DU 5 (Non-mining asset used to derive income from mining) is applied to it.
 
 *Defined in this Act: asset, company, deduction, income, income from mining, mining company, mining development expenditure, mining exploration expenditure, pay*

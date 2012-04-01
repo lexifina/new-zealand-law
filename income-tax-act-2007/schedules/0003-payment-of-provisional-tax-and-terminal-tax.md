@@ -1,8 +1,8 @@
 # Schedule 3: Payment of provisional tax and terminal tax
 
-*Made under ss EF 3, RA 13, RA 14, RC 1, RC 21, RC 25, RM 24, YA 1*
+*Made under ss EF 3, RA 13, RA 14, RC 1, RC 21, RC 25, RM 24, YA 1*
 
-### A: Dates for payment of provisional tax and terminal tax
+### Part A: Dates for payment of provisional tax and terminal tax
 
 | *Month of balance date* | *A* | *B* | *C* | *D* | *E* | *F* | *G* | *H* |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -19,15 +19,18 @@
 | August | 28 Nov | 28 Jan | 28 Mar | 28 May | 28 Jul | 28 Sep | Feb | Apr |
 | September | 15 Jan | 28 Feb | 7 May | 28 Jun | 28 Aug | 28 Oct | Feb | Apr |
 
-For the purposes of this schedule, **balance date**, in relation to provisional tax or terminal tax payable by a person for a tax year to which an income year corresponds, means —
+For the purposes of this schedule, **balance date**, in relation to provisional tax or terminal tax payable by a person for a tax year to which an income year corresponds, means—
 
 - **(a)** if neither of paragraphs (b) and (c) apply, the person’s annual balance date for their accounts for the income year:
 
-- **(b)** if the person has an income year that coincides with the tax year or is not required to provide a return of income for the tax year, 31 March:
+- **(b)** if the person has an income year that coincides with the tax year or is not required to provide a return of income for the tax year, 31 March:
 
-- **(c)** if the person is a non-resident company that does not have a fixed establishment in New Zealand, 31 March.
+- **(c)** if the person is a non-resident company that does not have a fixed establishment in New Zealand, 31 March.
 
-### B: Months for payment under sections RC 9 and RC 22 to RC 25
+### Part B: Months for payment under sections RC 9 and RC 22 to RC 25
+
+| *Monthly and 2-monthly non-ratio and non-GST provisional taxpayers* |
+| --- |
 
 | *Transitional year length* | *New instalment months* |  |
 | --- | --- | --- |
@@ -38,12 +41,18 @@ For the purposes of this schedule, **balance date**, in relation to provisional 
 | 17–20 mths | 5 | 5th, 9th, 13th, 17th months, month following final month |
 | 21–24 mths | 6 | 5th, 9th, 13th, 17th, 21st months, month following final month |
 
+| *6-monthly non-ratio provisional taxpayers* |
+| --- |
+
 | *Transitional year length* | *New instalment months* |  |
 | --- | --- | --- |
 | 0–6 mths | 1 | month following final month |
 | 7–12 mths | 2 | 7th month, month following final month |
 | 13–18 mths | 3 | 7th, 13th months, month following final month |
 | 19–24 mths | 4 | 7th, 13th, 19th months, month following final month |
+
+| *GST ratio provisional taxpayers* |
+| --- |
 
 | *Transitional year length* | *New instalment months* |  |
 | --- | --- | --- |

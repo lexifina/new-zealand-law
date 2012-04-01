@@ -2,7 +2,7 @@
 
 ### Third requirement
 
-- **(1)** The third requirement for an entitlement to an in-work tax credit is that the person or child referred to in section MD 4 meet the residence requirements of subsections (2) and (3), as applicable.
+- **(1)** The third requirement for an entitlement to an in-work tax credit is that the person or child referred to in section MD 4 meet the residence requirements of subsections (2) and (3), as applicable.
 
 ### When person meets residence requirements
 
