@@ -1,12 +1,12 @@
-# Section 280H: Disclosure of arrival and departure information for purposes of Student Loan Scheme Act 1992
+# Section 280H: Disclosure of arrival and departure information for purposes of Student Loan Scheme Act 2011
 
 - **(1)** The purpose of this section is to facilitate the exchange of information between the Customs and the Department for the purpose of assisting the Commissioner to verify—
 
-  - **(a)** borrowers' entitlements to a full interest write-off under section 38AA of the Student Loan Scheme Act 1992:
+  - **(a)** whether borrowers are New Zealand-based or overseas-based for the purposes of the Student Loan Scheme Act 2011:
 
-  - **(b)** whether borrowers are New Zealand based or overseas based for the purposes of that Act:
+  - **(b)** whether borrowers are New Zealand residents for the purposes of that Act.
 
-  - **(c)** whether borrowers are resident or non-resident for the purposes of that Act.
+  - **(c)**
 
 - **(2)** For the purpose of this section, the Commissioner may supply any identifying information to the chief executive.
 
@@ -33,3 +33,7 @@
 ## History
 
 - Section 280H: inserted, on 28 March 2007, by section 41 of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
+- Section 280H heading: amended, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280H(1)(a): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280H(1)(b): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 280H(1)(c): repealed, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).

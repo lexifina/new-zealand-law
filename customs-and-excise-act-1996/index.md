@@ -204,6 +204,7 @@
 - [Section 54: Prohibited imports](sections/0054-prohibited-imports.md)
 - [Section 55: Duration of Orders in Council prohibiting imports](sections/0055-duration-of-orders-in-council-prohibiting-imports.md)
 - [Section 56: Prohibited exports](sections/0056-prohibited-exports.md)
+- [Section ](sections/9999.md)
 - [Section 57: Duration of Orders in Council prohibiting exports](sections/0057-duration-of-orders-in-council-prohibiting-exports.md)
 - [Section 58: Production of licence or permit for goods](sections/0058-production-of-licence-or-permit-for-goods.md)
 
@@ -581,8 +582,8 @@
 - [Section 280E: No Crown liability to third parties for fines enforcement action](sections/0280e-no-crown-liability-to-third-parties-for-fines-enforcement-action.md)
 - [Section 280F: Customs may supply information concerning specified fines defaulters to chief executive of Department of Labour](sections/0280f-customs-may-supply-information-concerning-specified-fines-defaulters-t.md)
 - [Section 280G: Defined terms for sections 280H and 280I](sections/0280g-defined-terms-for-sections-280h-and-280i.md)
-- [Section 280H: Disclosure of arrival and departure information for purposes of Student Loan Scheme Act 1992](sections/0280h-disclosure-of-arrival-and-departure-information-for-purposes-of-studen.md)
-- [Section 280I: Direct access to arrival and departure information for purposes of Student Loan Scheme Act 1992](sections/0280i-direct-access-to-arrival-and-departure-information-for-purposes-of-stu.md)
+- [Section 280H: Disclosure of arrival and departure information for purposes of Student Loan Scheme Act 2011](sections/0280h-disclosure-of-arrival-and-departure-information-for-purposes-of-studen.md)
+- [Section 280I: Direct access to arrival and departure information for purposes of Student Loan Scheme Act 2011](sections/0280i-direct-access-to-arrival-and-departure-information-for-purposes-of-stu.md)
 - [Section 280J: Defined terms for sections 280K and 280L](sections/0280j-defined-terms-for-sections-280k-and-280l.md)
 - [Section 280K: Disclosure of arrival and departure information for purposes of Child Support Act 1991](sections/0280k-disclosure-of-arrival-and-departure-information-for-purposes-of-child.md)
 - [Section 280L: Direct access to arrival and departure information for purposes of Child Support Act 1991](sections/0280l-direct-access-to-arrival-and-departure-information-for-purposes-of-chi.md)
