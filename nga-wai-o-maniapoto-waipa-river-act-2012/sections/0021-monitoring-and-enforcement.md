@@ -1,0 +1,29 @@
+# Section 21: Monitoring and enforcement
+
+- **(1)** This section applies to monitoring and enforcement relating to the Waipa River and activities within its catchment affecting the Waipa River.
+
+- **(2)** The part of the joint management agreement on monitoring and enforcement must provide for the local authority and the Trust to—
+
+  - **(a)** meet no less than twice each year to—
+
+    - **(i)** discuss and agree the priorities for the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991:
+
+    - **(ii)** discuss and agree the methods for and extent of the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991:
+
+    - **(iii)** discuss the potential for the Trust to participate in the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991:
+
+  - **(b)** meet no less than twice each year to discuss appropriate responses to address the outcomes of the monitoring of those matters set out in section 35(2)(a) to (e) of the Resource Management Act 1991, including—
+
+    - **(i)** the potential for review of Resource Management Act 1991 planning documents; and
+
+    - **(ii)** enforcement under the Resource Management Act 1991, including criteria for the commencement of prosecutions, applications for enforcement orders, the service of abatement notices, and the service of infringement notices:
+
+  - **(c)** agree appropriate procedures for reporting back to the Trust on the enforcement action taken by the local authority:
+
+  - **(d)** discuss and agree the role of the Trust in the 5-yearly review provided for in section 35(2A) of the Resource Management Act 1991:
+
+  - **(e)** discuss the potential for persons nominated by the Trust to participate in enforcement action under the Resource Management Act 1991.
+
+- **(3)** The local authority and the Trust each bears its own costs of complying with this section.
+
+- **(4)** Schedule 7 of the Local Government Act 2002 does not apply to the local authority and the Trust when, under the joint management agreement, they carry out the duties and functions or exercise the powers described in this section.
