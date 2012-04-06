@@ -30,9 +30,25 @@
 
   - **(b)** the Ngāti Awa governance entity were the local iwi authority of the land.
 
+- **(7)** No person may, for the purpose of carrying out a minimum impact activity, enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in section 10 of the Ngāti Whare Claims Settlement Act 2012 and section 10 of the Ngāti Manawa Claims Settlement Act 2012), if the land is registered in the names of Wharepakau and Tangiharuru as tenants in common.
+
+- **(8)** Subsection (1)(b) applies in relation to land registered in the names of Wharepakau and Tangiharuru as tenants in common under section 104 of the Ngāti Whare Claims Settlement Act 2012 and section 88 of the Ngāti Manawa Claims Settlement Act 2012 as if that land were Māori land and as if the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in section 10 of the Ngāti Whare Claims Settlement Act 2012 and section 10 of the Ngāti Manawa Claims Settlement Act 2012) were jointly the local iwi authority of that land.
+
+- **(9)** No person may, for the purpose of carrying out a minimum impact activity enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare (as defined in section 10 of the Ngāti Whare Claims Settlement Act 2012), if the land is—
+
+  - **(a)** registered in the name of Wharepakau as protected land under section 104 of that Act; and
+
+  - **(b)** regarded as wāhi tapu by the trustees.
+
+- **(10)** Subsection (1)(b) applies in relation to land registered in the name of Wharepakau as protected land under section 104 of the Ngāti Whare Claims Settlement Act 2012 as if that land were Māori land and as if the trustees were the local iwi authority of that land.
+
 ## History
 
 - Section 51(3): added, on 15 November 1995, by section 35 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 51(4): added, on 15 November 1995, by section 35 of the Waikato Raupatu Claims Settlement Act 1995 (1995 No 58).
 - Section 51(5): added, on 25 March 2005, by section 160 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
 - Section 51(6): added, on 25 March 2005, by section 160 of the Ngāti Awa Claims Settlement Act 2005 (2005 No 28).
+- Section 51(7): inserted, on 6 April 2012, by section 90(5) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+- Section 51(8): inserted, on 6 April 2012, by section 90(5) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+- Section 51(9): inserted, on 6 April 2012, by section 105(6) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+- Section 51(10): inserted, on 6 April 2012, by section 105(6) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
