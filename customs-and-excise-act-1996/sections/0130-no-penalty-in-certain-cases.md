@@ -1,6 +1,6 @@
 # Section 130: No penalty in certain cases
 
-A person is not liable to the imposition of a penalty under section 128, if—
+A person is not liable to the imposition of a penalty under section 128A, if—
 
 - **(a)** that person has voluntarily disclosed the error or omission to the Customs before the Customs has notified the person that—
 
@@ -14,7 +14,7 @@ A person is not liable to the imposition of a penalty under section 128, if—
 
 - **(c)** that person satisfies the chief executive that he or she acted in good faith on information provided by the importer, exporter, or supplier of the goods to which the entry relates, and reliance on the accuracy or completeness of the information so provided was reasonable in the circumstances; or
 
-- **(d)** the total correct value for duty of the goods to which the error on the entry relates is less than $1,000; or
+- **(d)**
 
 - **(e)** an information for an offence against this Act has been laid in relation to the error or omission; or
 
@@ -24,4 +24,6 @@ A person is not liable to the imposition of a penalty under section 128, if—
 
 ## History
 
+- Section 130: amended, on 6 April 2012, by section 17(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 130(c): amended, on 8 December 2009, by section 16(7) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 130(d): repealed, on 6 April 2012, by section 17(2) of the Customs and Excise Amendment Act 2012 (2012 No 25).

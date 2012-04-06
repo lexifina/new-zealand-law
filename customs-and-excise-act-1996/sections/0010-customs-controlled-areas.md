@@ -1,6 +1,6 @@
 # Section 10: Customs controlled areas
 
-Subject to such exemptions as may be prescribed and to sections 12(4), 68A, and 68B, no area shall be used for—
+Subject to such exemptions as may be prescribed and to sections 12(4), 68A, 68B, and 68C, no area shall be used for—
 
 - **(a)** the manufacture of goods specified in Part A of the Excise and Excise-equivalent Duties Table; or
 
@@ -18,5 +18,6 @@ unless that area is licensed as a Customs controlled area.
 
 ## History
 
+- Section 10: amended, on 6 April 2012, by section 5 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 10: amended, on 8 December 2009, by section 7(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 10(a): substituted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).

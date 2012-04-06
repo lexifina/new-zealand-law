@@ -22,6 +22,10 @@
 
   **beer** means the product of the alcoholic fermentation by yeast of liquid derived from a mash of drinking water and malt grains with hops or their extract
 
+  **biofuel** means any gaseous or liquid fuel produced from biomass that can be used as a fuel for engines
+
+  **biofuel blend** means a product that results from blending biofuel with petrol, diesel, or other substances
+
   **boat** means a vessel other than a ship
 
   **chief executive** means the person holding office under the State Sector Act 1988 as the chief executive of the New Zealand Customs Service
@@ -83,6 +87,8 @@
   **Customs controlled area** means an area that is required, for 1 or more of the purposes described in section 10, to be licensed and that is so licensed
 
   **Customs direction** means a lawful request, order, command, or instruction given by a Customs officer to any person to do or to refrain from doing an act or to submit to a procedure for the purposes of this Act; and includes any notice, poster, or sign publicly displayed in a Customs place or Customs controlled area; and includes a direction contained in a form prescribed under this Act
+
+  **Customs dog** means a dog that is being used or intended for use by the Customs
 
   **Customs officer** or **officer**,—
 
@@ -364,10 +370,13 @@
 
 - Section 2(1) *2010 Excise and Excise-equivalent Document*: inserted, on 1 January 2010, by section 11(3) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *authorised person*: amended, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 2(1) *biofuel*: inserted, on 6 April 2012, by section 4 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 2(1) *biofuel blend*: inserted, on 6 April 2012, by section 4 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 2(1) *Customs-approved area for storing exports* or *CASE*: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *Customs-approved secure exports scheme*: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *Customs-approved secure exports scheme* paragraph (a): amended, on 8 December 2009, by section 4(1) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *Customs-approved secure package*: inserted, on 2 July 2004, by section 3(1) of the Customs and Excise Amendment Act 2004 (2004 No 55).
+- Section 2(1) *Customs dog*: inserted, on 6 April 2012, by section 4 of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Section 2(1) *Customs officer* or *officer*: substituted, on 8 December 2009, by section 5(2) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 - Section 2(1) *Customs seal*: inserted, on 2 July 2004, by section 3(2) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 2(1) *Customs seal*: amended, on 8 December 2009, by section 4(2)(a) of the Customs and Excise Amendment Act 2009 (2009 No 61).

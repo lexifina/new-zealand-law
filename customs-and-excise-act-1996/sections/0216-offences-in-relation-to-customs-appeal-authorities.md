@@ -16,7 +16,7 @@
 
   - **(c)** fails to produce any paper, document, record, or thing.
 
-- **(4)** No person summoned to attend proceedings before an Authority shall be convicted of an offence against subsection (3) of this section unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed under section 265(2).
+- **(4)** No person summoned to attend proceedings before an Authority shall be convicted of an offence against subsection (3) unless at the time of the service of the summons, or at some other reasonable time before the date on which that person was required to attend, there was made to that person a payment or tender of the amount fixed under section 265(2).
 
 - **(5)** Every person commits an offence who—
 

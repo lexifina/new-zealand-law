@@ -160,6 +160,7 @@
 *Importation of goods*
 
 - [Section 39: Entry of imported goods](sections/0039-entry-of-imported-goods.md)
+- [Section 39A: Entry of imported goods in multiple or split shipments](sections/0039a-entry-of-imported-goods-in-multiple-or-split-shipments.md)
 - [Section 40: Regulations relating to entry of imported goods](sections/0040-regulations-relating-to-entry-of-imported-goods.md)
 - [Section 40A: Fees and charges relating to importation of goods](sections/0040a-fees-and-charges-relating-to-importation-of-goods.md)
 - [Section 41: Imported goods to be dealt with according to entry](sections/0041-imported-goods-to-be-dealt-with-according-to-entry.md)
@@ -234,6 +235,7 @@
 - [Section 68: Manufacture of excisable goods](sections/0068-manufacture-of-excisable-goods.md)
 - [Section 68A: Exemption for tobacco manufactured for personal use](sections/0068a-exemption-for-tobacco-manufactured-for-personal-use.md)
 - [Section 68B: Exemption for alcohol manufactured for personal use](sections/0068b-exemption-for-alcohol-manufactured-for-personal-use.md)
+- [Section 68C: Exemption for biofuel and biofuel blends manufactured for personal use](sections/0068c-exemption-for-biofuel-and-biofuel-blends-manufactured-for-personal-use.md)
 - [Section 69: Goods deemed to have been manufactured](sections/0069-goods-deemed-to-have-been-manufactured.md)
 - [Section 70: Entry of excisable goods](sections/0070-entry-of-excisable-goods.md)
 - [Section 71: Regulations relating to entry of excisable goods](sections/0071-regulations-relating-to-entry-of-excisable-goods.md)
@@ -320,8 +322,12 @@
 
 ### Part 10: Administrative penalties
 
-- [Section 128: Imposition of penalty](sections/0128-imposition-of-penalty.md)
-- [Section 129: Obligation to pay penalty not suspended by appeal](sections/0129-obligation-to-pay-penalty-not-suspended-by-appeal.md)
+- [Section 128: Definitions for Part](sections/0128-definitions-for-part.md)
+- [Section 128A: Imposition of penalty](sections/0128a-imposition-of-penalty.md)
+- [Section 128B: Calculation of amount of penalty](sections/0128b-calculation-of-amount-of-penalty.md)
+- [Section 128C: Additional penalty may be imposed](sections/0128c-additional-penalty-may-be-imposed.md)
+- [Section 128D: Right of appeal to Customs Appeal Authority](sections/0128d-right-of-appeal-to-customs-appeal-authority.md)
+- [Section 129: Obligation to pay penalty not suspended by review or appeal](sections/0129-obligation-to-pay-penalty-not-suspended-by-review-or-appeal.md)
 - [Section 130: No penalty in certain cases](sections/0130-no-penalty-in-certain-cases.md)
 
 ### Part 11: Customs computerised entry processing systems
@@ -354,6 +360,7 @@
 - [Section 148B: Detention of persons committing or about to commit certain offences](sections/0148b-detention-of-persons-committing-or-about-to-commit-certain-offences.md)
 - [Section 148C: Detention for public health or law enforcement purposes](sections/0148c-detention-for-public-health-or-law-enforcement-purposes.md)
 - [Section 149: Persons to whom sections 149A, 149B(1), and 149BA apply](sections/0149-persons-to-whom-sections-149a-149b-1-and-149ba-apply.md)
+- [Section 149AA: Powers in relation to unauthorised persons remaining in certain Customs controlled areas](sections/0149aa-powers-in-relation-to-unauthorised-persons-remaining-in-certain-custom.md)
 - [Section 149A: Preliminary search of persons by use of aids](sections/0149a-preliminary-search-of-persons-by-use-of-aids.md)
 - [Section 149B: Searching of persons if reasonable cause to suspect items hidden](sections/0149b-searching-of-persons-if-reasonable-cause-to-suspect-items-hidden.md)
 - [Section 149BA: Searching of persons for dangerous items](sections/0149ba-searching-of-persons-for-dangerous-items.md)
@@ -407,6 +414,7 @@
 
 - [Section 176: Threatening or resisting Customs officer](sections/0176-threatening-or-resisting-customs-officer.md)
 - [Section 177: Obstructing Customs officer or interfering with Customs property](sections/0177-obstructing-customs-officer-or-interfering-with-customs-property.md)
+- [Section 177AA: Killing or injuring Customs dog](sections/0177aa-killing-or-injuring-customs-dog.md)
 - [Section 177A: False allegation or report to Customs officer](sections/0177a-false-allegation-or-report-to-customs-officer.md)
 - [Section 178: Personation of Customs officer](sections/0178-personation-of-customs-officer.md)
 - [Section 179: Counterfeit seals, stamps, markings, substances, or devices](sections/0179-counterfeit-seals-stamps-markings-substances-or-devices.md)
@@ -562,6 +570,12 @@
 
 ### Part 17: Miscellaneous provisions
 
+> Heading: inserted, on 6 April 2012, by section 26 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+> Heading: inserted, on 6 April 2012, by section 26 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
+> Heading: inserted, on 6 April 2012, by section 26 of the Customs and Excise Amendment Act 2012 (2012 No 25).
+
 > Heading: repealed, on 1 January 2010, by section 9(6) of the Tariff Amendment Act 2009 (2009 No 62).
 
 - [Section 274A: Use of automated electronic systems by Customs to make decisions, exercise powers, comply with obligations, and take related actions](sections/0274a-use-of-automated-electronic-systems-by-customs-to-make-decisions-exerc.md)
@@ -590,10 +604,32 @@
 - [Section 281: Disclosure of information overseas](sections/0281-disclosure-of-information-overseas.md)
 - [Section 282: Information that may be disclosed](sections/0282-information-that-may-be-disclosed.md)
 - [Section 282A: Customs may for certain purposes collect, use, or disclose certain information](sections/0282a-customs-may-for-certain-purposes-collect-use-or-disclose-certain-infor.md)
+- [Section 282B: Access by accessing agency to border information](sections/0282b-access-by-accessing-agency-to-border-information.md)
+- [Section 282C: Chief executive must review operation of section 282B](sections/0282c-chief-executive-must-review-operation-of-section-282b.md)
+
+*Definitions for information-sharing provisions*
+
+- [Section 282D: Definitions](sections/0282d-definitions.md)
+
+*Interim arrangements for information sharing*
+
+- [Section 282E: Purpose of sections 282F to 282H](sections/0282e-purpose-of-sections-282f-to-282h.md)
+- [Section 282F: Interim collection of border information](sections/0282f-interim-collection-of-border-information.md)
+- [Section 282G: Requirement by or under this Act to supply border information is complied with if information is supplied to Ministry or other agency](sections/0282g-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md)
+- [Section 282H: Interim access to border information](sections/0282h-interim-access-to-border-information.md)
+- [Section 282I: Expiry of sections 282E to 282H and agreements made under section 282H](sections/0282i-expiry-of-sections-282e-to-282h-and-agreements-made-under-section-282h.md)
+
+*Information sharing for joint border management*
+
+- [Section 282J: Collection of border information](sections/0282j-collection-of-border-information.md)
+- [Section 282K: Requirement by or under this Act to supply border information is complied with if information is supplied to Ministry or other agency](sections/0282k-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md)
+- [Section 282L: Customs may access border information](sections/0282l-customs-may-access-border-information.md)
 - [Section 283: Chief executive to give written reasons for decisions open to appeal to Customs Appeal Authority](sections/0283-chief-executive-to-give-written-reasons-for-decisions-open-to-appeal-t.md)
 - [Section 284: Giving of notice](sections/0284-giving-of-notice.md)
 - [Section 285: Additional provision relating to notices under this Act](sections/0285-additional-provision-relating-to-notices-under-this-act.md)
 - [Section 286: Regulations](sections/0286-regulations.md)
+- [Section 286A: Regulations relating to information sharing](sections/0286a-regulations-relating-to-information-sharing.md)
+- [Section 286B: Regulations made under section 286A to be confirmed](sections/0286b-regulations-made-under-section-286a-to-be-confirmed.md)
 - [Section 287: Regulations for fees, charges, and expenses](sections/0287-regulations-for-fees-charges-and-expenses.md)
 - [Section 287A: Incorporation of provisions by reference in regulations](sections/0287a-incorporation-of-provisions-by-reference-in-regulations.md)
 - [Section 287B: Effect of amendments to, or replacement of, provisions incorporated by reference](sections/0287b-effect-of-amendments-to-or-replacement-of-provisions-incorporated-by-r.md)

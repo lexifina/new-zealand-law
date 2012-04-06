@@ -1,24 +1,36 @@
 # Section 223: Power of chief executive to deal with petty offences
 
-- **(1)** Subsection (2) applies to the following offences:
+- **(1)** This section applies to the following offences:
 
-  - **(a)** an offence against this Act that is committed in relation to goods—
+  - **(a)** an offence against this Act that is committed—
 
-    - **(i)** the Customs value of which does not exceed $1,000; or
+    - **(i)** in relation to goods; and
 
-    - **(ii)** on which duty payable under this Act does not exceed $1,000; or
+    - **(ii)** in circumstances that the chief executive is satisfied would not amount to more than minor offending:
 
-    - **(iii)** on which the duty evaded or attempted to be evaded does not exceed $1,000:
+  - **(b)** an offence against this Act that is not punishable by imprisonment.
 
-  - **(b)** an offence against any of sections 180, 181, 186, and 194A.
+- **(2)** At any time before an information is laid against a person for an offence to which this section applies, the chief executive may accept from the person—
 
-- **(2)** If a person admits in writing that he or she has committed an offence to which this subsection applies and requests that the offence be dealt with summarily by the chief executive, the chief executive may, at any time before an information has been laid in respect of the offence, accept from that person payment of any sum, not exceeding $500, that the chief executive thinks just in the circumstances of the case in full satisfaction of any fine or other penalty to which the person would otherwise be liable under this Act.
+  - **(a)** a written admission that he or she committed the offence; and
 
-- **(3)** If the chief executive accepts any sum under subsection (2), the offender is not liable to be prosecuted for the offence in respect of which the payment was made.
+  - **(b)** a request that the offence be dealt with summarily by the chief executive; and
+
+  - **(c)** payment of an amount, not exceeding the limit specified in subsection (2B), that the chief executive thinks just in the circumstances of the case in full satisfaction of any fine or other penalty to which the person would otherwise be liable under this Act.
+
+- **(2A)** For the purposes of subsection (2), the chief executive may indicate to the person at the time of the commission of the alleged offence or as soon as practicable after that whether the chief executive considers that the offence is an offence to which this section applies.
+
+- **(2B)** The amount referred to in subsection (2)(c) must not exceed one-third of the maximum total monetary penalty to which the person would be liable if the person were convicted of the offence by a court.
+
+- **(3)** If the chief executive accepts payment of an amount under subsection (2)(c), the offender is not liable to be prosecuted for the offence in respect of which the payment was made.
 
 - **(4)** If the chief executive declines to exercise his or her power under subsection (2), the admission in writing made by the offender is not admissible as evidence in any prosecution for that offence.
 
 ## History
 
 - Section 223: substituted, on 9 October 2002, by section 21 of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
-- Section 223(1)(b): amended, on 6 March 2007, by section 34 of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 223(1): replaced, on 6 April 2012, by section 24(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(2): replaced, on 6 April 2012, by section 24(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(2A): inserted, on 6 April 2012, by section 24(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(2B): inserted, on 6 April 2012, by section 24(1) of the Customs and Excise Amendment Act 2012 (2012 No 25).
+- Section 223(3): amended, on 6 April 2012, by section 24(2) of the Customs and Excise Amendment Act 2012 (2012 No 25).

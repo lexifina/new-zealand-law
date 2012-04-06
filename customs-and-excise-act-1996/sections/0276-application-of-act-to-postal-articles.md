@@ -14,6 +14,9 @@
 
   - **(b)** prescribing the persons who are to be deemed for the purposes of this Act to be the importers or exporters of such postal articles or goods.
 
+- **(4)** For the purposes of this Act, a postal article is deemed to have been produced or delivered to a Customs officer when it is brought within a Customs controlled area.
+
 ## History
 
 - Section 276(2): substituted, on 1 April 1998, by section 62(1) of the Postal Services Act 1998 (1998 No 2).
+- Section 276(4): inserted, on 6 April 2012, by section 25 of the Customs and Excise Amendment Act 2012 (2012 No 25).
