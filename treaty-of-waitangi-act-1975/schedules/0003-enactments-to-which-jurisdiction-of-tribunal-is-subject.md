@@ -14,7 +14,13 @@ Ngāti Apa (North Island) Claims Settlement Act 2010, section 13(3) and (4)
 
 Ngāti Awa Claims Settlement Act 2005, section 15(3) and (4)
 
+Ngāti Manawa Claims Settlement Act 2012, section 13(3) to (6)
+
 Ngāti Mutunga Claims Settlement Act 2006, section 15(2) and (3)
+
+Ngāti Pāhauwera Treaty Claims Settlement Act 2012, section 14(4) and (5)
+
+Ngati Porou Claims Settlement Act 2012, section 13(4) and (5)
 
 Ngati Ruanui Claims Settlement Act 2003, section 15(3) and (4)
 
@@ -23,6 +29,8 @@ Ngati Tama Claims Settlement Act 2003, section 12(3) and (4)
 Ngāti Tūrangitukua Claims Settlement Act 1999, section 9(3) and (4)
 
 Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005, section 15(3) and (4)
+
+Ngāti Whare Claims Settlement Act 2012, section 13(3) to (6)
 
 Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009, section 10(4) and (5)
 
@@ -37,6 +45,14 @@ Te Uri o Hau Claims Settlement Act 2002, section 17(3) and (4)
 Waikato Raupatu Claims Settlement Act 1995, section 9(2)
 
 Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010, section 90(2)
+
+> Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
+
+> Schedule 3: amended, on 6 April 2012, by section 15(2) of the Ngāti Pāhauwera Treaty Claims Settlement Act 2012 (2012 No 30).
+
+> Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngāti Whare Claims Settlement Act 2012 (2012 No 28).
+
+> Schedule 3: amended, on 6 April 2012, by section 14(2) of the Ngāti Manawa Claims Settlement Act 2012 (2012 No 27).
 
 > Schedule 3: amended, on 16 December 2010, by section 14(2) of the Ngāti Apa (North Island) Claims Settlement Act 2010 (2010 No 129).
 
