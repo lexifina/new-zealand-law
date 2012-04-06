@@ -2,7 +2,7 @@
 
 - **(1)** A national pest management strategy shall impose obligations and costs on the Crown according to its tenor.
 
-- **(2)** The Governor-General may, by Order in Council, approve the application of a regional pest management strategy or any part of it to the Crown; and—
+- **(2)** The Governor-General May, by Order in Council, approve the application of a regional pest management strategy or any part of it to the Crown; and—
 
   - **(a)** except to the extent that such an order so provides, the strategy shall not have the effect of imposing costs or obligations on the Crown; and
 

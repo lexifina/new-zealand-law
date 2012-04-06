@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 162A: inserted, on 1 October 1998, by section 106(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 162A: inserted, on 1 October 1998, by section 106(1) of the Biosecurity Amendment Act 1997 (1997 No 89).

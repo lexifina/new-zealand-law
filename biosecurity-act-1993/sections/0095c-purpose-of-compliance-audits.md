@@ -18,4 +18,4 @@
 
 ## History
 
-- Section 95C: inserted, on 26 November 1997, by section 62 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 95C: inserted, on 26 November 1997, by section 62 of the Biosecurity Amendment Act 1997 (1997 No 89).

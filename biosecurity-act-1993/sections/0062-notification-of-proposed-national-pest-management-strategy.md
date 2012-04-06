@@ -14,7 +14,7 @@
 
   - **(a)** a description of the proposed strategy:
 
-  - **(b)** a statement that submissions on the proposed strategy may be made in writing to the Minister by any person:
+  - **(b)** a statement that submissions on the proposed strategy May be made in writing to the Minister by any person:
 
   - **(c)** a closing date for submissions (which must not be earlier than 20 working days after notification under this section):
 
@@ -30,15 +30,15 @@
 
     - **(v)** whether the person making the submission wishes to be heard in respect of that submission if an inquiry is held:
 
-  - **(e)** a list of the places where a copy of the proposal for the strategy may be obtained or inspected:
+  - **(e)** a list of the places where a copy of the proposal for the strategy May be obtained or inspected:
 
   - **(f)** an address for submissions.
 
-- **(3)** Any person may make a submission to the Minister about a proposed national pest management strategy notified in accordance with this section, and every submission must contain the matters specified in subsection (2)(d).
+- **(3)** Any person May make a submission to the Minister about a proposed national pest management strategy notified in accordance with this section, and every submission must contain the matters specified in subsection (2)(d).
 
 ## History
 
-- Section 62(1)(aa): inserted, on 26 November 1997, by section 37(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 62(1)(c): amended, on 26 November 1997, by section 37(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 62(2): substituted, on 26 November 1997, by section 37(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 62(3): added, on 26 November 1997, by section 37(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 62(1)(aa): inserted, on 26 November 1997, by section 37(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 62(1)(c): amended, on 26 November 1997, by section 37(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 62(2): substituted, on 26 November 1997, by section 37(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 62(3): added, on 26 November 1997, by section 37(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

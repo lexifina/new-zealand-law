@@ -20,7 +20,7 @@
 
   - **(b)** an unwanted organism—
 
-  that may be transmitted by any animal to which the Wild Animal Control Act 1977 applies.
+  that May be transmitted by any animal to which the Wild Animal Control Act 1977 applies.
 
 - **(6)** The provisions of the Wildlife Act 1953 (including any regulations made under that Act)—
 
@@ -30,8 +30,8 @@
 
 ## History
 
-- Section 7: substituted, on 26 November 1997, by section 4 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 7(2): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
-- Section 7(2)(a): amended, on 8 July 2003, by section 4(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 7(5): amended, on 8 July 2003, by section 4(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 7(6): added, on 8 July 2003, by section 4(3) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7: substituted, on 26 November 1997, by section 4 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 7(2): amended, on 1 January 2000, by section 194 of the Animal Welfare Act 1999 (1999 No 142).
+- Section 7(2)(a): amended, on 8 July 2003, by section 4(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(5): amended, on 8 July 2003, by section 4(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 7(6): added, on 8 July 2003, by section 4(3) of the Biosecurity Amendment Act 2003 (2003 No 38).

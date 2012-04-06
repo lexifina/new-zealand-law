@@ -1,14 +1,14 @@
 # Section 114A: Application of articles or substances from aircraft
 
-- **(1)** A chief technical officer or principal officer may, by notice in writing, give approval for a specified person or any specified class of persons to apply any article or substance to any place from the airspace above that place for the purposes of—
+- **(1)** A chief technical officer or principal officer May, by notice in writing, give approval for a specified person or any specified class of persons to apply any article or substance to any place from the airspace above that place for the purposes of—
 
   - **(a)** eradicating or managing any pest or unwanted organism; or
 
   - **(b)** ascertaining the presence or absence of any pest or unwanted organism.
 
-- **(2)** An approval given under subsection (1) may be given subject to any conditions that the chief technical officer or principal officer thinks fit.
+- **(2)** An approval given under subsection (1) May be given subject to any conditions that the chief technical officer or principal officer thinks fit.
 
-- **(3)** Any person specified in an approval or person of the class specified in an approval given in accordance with subsection (1) may, after public notice has been given in accordance with this section, act in accordance with that approval.
+- **(3)** Any person specified in an approval or person of the class specified in an approval given in accordance with subsection (1) May, after public notice has been given in accordance with this section, act in accordance with that approval.
 
 - **(4)** Nothing in this section derogates from any provision of the Civil Aviation Act 1990 or any rule or regulation made under that Act.
 
@@ -28,9 +28,9 @@
 
   - **(b)** the 2 weeks' notice requirement does not then apply, but the chief technical officer must give as much public notice of the matters specified in subsection (5)(a) to (d) as is consistent with avoiding prejudice to the chances of eradicating or containing the organism; and
 
-  - **(c)** the public notice may be given by whatever means the chief technical officer considers effective and appropriate to inform the persons who may be affected (including by radio or television announcement).
+  - **(c)** the public notice May be given by whatever means the chief technical officer considers effective and appropriate to inform the persons who May be affected (including by radio or television announcement).
 
-- **(7)** The kinds of organism in respect of which shorter notification may be given under subsection (6) are organisms that—
+- **(7)** The kinds of organism in respect of which shorter notification May be given under subsection (6) are organisms that—
 
   - **(a)** are not established or not known to be established in New Zealand, or are established in New Zealand but restricted to certain parts of New Zealand; and
 
@@ -44,7 +44,7 @@
 
 ## History
 
-- Section 114A: inserted, on 26 November 1997, by section 78 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 114A(5): amended, on 8 July 2003, by section 18(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 114A(6): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 114A(7): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A: inserted, on 26 November 1997, by section 78 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 114A(5): amended, on 8 July 2003, by section 18(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(6): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 114A(7): added, on 8 July 2003, by section 18(2) of the Biosecurity Amendment Act 2003 (2003 No 38).

@@ -10,7 +10,7 @@
 
   - **(a)** a description of the proposed strategy:
 
-  - **(b)** a statement that submissions on the proposed strategy may be made in writing to the regional council by any person:
+  - **(b)** a statement that submissions on the proposed strategy May be made in writing to the regional council by any person:
 
   - **(c)** a closing date for submissions (which must not be earlier than 20 working days after notification under this section):
 
@@ -26,26 +26,26 @@
 
     - **(v)** whether the person making the submission wishes to be heard in respect of that submission:
 
-  - **(e)** a list of the places where a copy of the proposed strategy may be obtained or inspected:
+  - **(e)** a list of the places where a copy of the proposed strategy May be obtained or inspected:
 
   - **(f)** an address for submissions.
 
-- **(2A)** Any person may make a submission to the regional council about a proposed regional pest management strategy notified in accordance with this section, and every submission must contain the matters specified in subsection (2)(d).
+- **(2A)** Any person May make a submission to the regional council about a proposed regional pest management strategy notified in accordance with this section, and every submission must contain the matters specified in subsection (2)(d).
 
 - **(3)** A regional council shall provide 1 copy of a proposed pest management strategy without charge to—
 
-  - **(a)** the responsible Minister and every other Minister whose responsibilities may be affected by the strategy; and
+  - **(a)** the responsible Minister and every other Minister whose responsibilities May be affected by the strategy; and
 
-  - **(b)** all territorial authorities in the region and adjacent local authorities that may be so affected; and
+  - **(b)** all territorial authorities in the region and adjacent local authorities that May be so affected; and
 
-  - **(c)** the tangata whenua of the area that may be so affected, through iwi authorities and tribal runanga.
+  - **(c)** the tangata whenua of the area that May be so affected, through iwi authorities and tribal runanga.
 
 - **(4)** A regional council shall make a proposed regional pest management strategy that it has notified available in every place in its region that it considers appropriate, having regard to the nature and distribution of the organism concerned and the persons likely to have an interest in the proposal.
 
 ## History
 
-- Section 78(1): substituted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 78(2): substituted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 78(2A): inserted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 78(3)(a): amended, on 26 November 1997, by section 49(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 78(4): amended, on 26 November 1997, by section 49(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(1): substituted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(2): substituted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(2A): inserted, on 26 November 1997, by section 49(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(3)(a): amended, on 26 November 1997, by section 49(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 78(4): amended, on 26 November 1997, by section 49(3) of the Biosecurity Amendment Act 1997 (1997 No 89).

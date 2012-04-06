@@ -1,6 +1,6 @@
-# Section 59: Minister may refuse to notify suggested strategy in certain circumstances
+# Section 59: Minister May refuse to notify suggested strategy in certain circumstances
 
-The Minister may refuse to notify a proposal under section 62, if satisfied on reasonable grounds that—
+The Minister May refuse to notify a proposal under section 62, if satisfied on reasonable grounds that—
 
 - **(a)** it does not comply with this Part; or
 
@@ -20,4 +20,4 @@ The Minister may refuse to notify a proposal under section 62, if satisfied on r
 
 ## History
 
-- Section 59(c): repealed, on 26 November 1997, by section 34 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 59(c): repealed, on 26 November 1997, by section 34 of the Biosecurity Amendment Act 1997 (1997 No 89).

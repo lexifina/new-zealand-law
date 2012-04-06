@@ -12,4 +12,4 @@
 
 ## History
 
-- Section 51(3): amended, on 26 November 1997, by section 26(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 51(3): amended, on 26 November 1997, by section 26(3) of the Biosecurity Amendment Act 1997 (1997 No 89).

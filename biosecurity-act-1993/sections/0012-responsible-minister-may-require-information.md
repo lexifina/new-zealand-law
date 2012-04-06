@@ -1,6 +1,6 @@
-# Section 12: Responsible Minister may require information
+# Section 12: Responsible Minister May require information
 
-- **(1)** The responsible Minister may ask any regional council or management agency to give the responsible Minister, in a form the responsible Minister specifies, any information relating to the exercise or performance of any of its functions, powers, or duties under this Act or under any pest management strategy—
+- **(1)** The responsible Minister May ask any regional council or management agency to give the responsible Minister, in a form the responsible Minister specifies, any information relating to the exercise or performance of any of its functions, powers, or duties under this Act or under any pest management strategy—
 
   - **(a)** in the possession of the council or agency; or
 

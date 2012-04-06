@@ -12,9 +12,9 @@
 
   - **(c)** the organism is able to go to that facility,—
 
-  any inspector may authorise that organism to go to that containment facility.
+  any inspector May authorise that organism to go to that containment facility.
 
 ## History
 
-- Section 28: substituted, on 29 July 1998, by section 130 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 28(1A): inserted, on 9 April 2008, by section 7 of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
+- Section 28: substituted, on 29 July 1998, by section 130 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 28(1A): inserted, on 9 April 2008, by section 7 of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).

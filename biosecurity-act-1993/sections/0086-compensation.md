@@ -8,7 +8,7 @@
 
   - **(c)** in respect of loss suffered before the time when an inspector or authorised person establishes the presence of the pest on the premises of the person.
 
-- **(2)** A pest management strategy may provide for or permit the payment of compensation to a person who at the time an organism is declared to be a pest is deriving income from domesticated organisms of the species whose feral or wild population is a pest and whose organisms are necessarily destroyed in the course of implementing the strategy.
+- **(2)** A pest management strategy May provide for or permit the payment of compensation to a person who at the time an organism is declared to be a pest is deriving income from domesticated organisms of the species whose feral or wild population is a pest and whose organisms are necessarily destroyed in the course of implementing the strategy.
 
 - **(3)** Subject to subsection (4), where—
 

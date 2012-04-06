@@ -1,6 +1,6 @@
 # Section 69D: Exemption power of Minister
 
-- **(1)** The Minister may, upon such conditions as he or she considers appropriate, exempt any person from any requirement in any rule included in a national pest management strategy made under this Act.
+- **(1)** The Minister May, upon such conditions as he or she considers appropriate, exempt any person from any requirement in any rule included in a national pest management strategy made under this Act.
 
 - **(2)** Before granting an exemption under this section, the Minister must be satisfied in the circumstances of each case that—
 
@@ -14,7 +14,7 @@
 
   and that the granting of the exemption will not significantly prejudice the attainment of the objectives of the strategy.
 
-- **(3)** The Minister may, upon such conditions as he or she thinks fit, exempt all persons, or any specified class of persons, persons in any specified place, or persons responsible for specified goods or things from any requirement in any rule included in a national pest management strategy made under this Act, if the Minister is satisfied that events have occurred that make the prescribed requirements unnecessary or inappropriate.
+- **(3)** The Minister May, upon such conditions as he or she thinks fit, exempt all persons, or any specified class of persons, persons in any specified place, or persons responsible for specified goods or things from any requirement in any rule included in a national pest management strategy made under this Act, if the Minister is satisfied that events have occurred that make the prescribed requirements unnecessary or inappropriate.
 
 - **(4)** The number and nature of exemptions granted under this section must be notified as soon as practicable in the *Gazette*.
 
@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 69D: inserted, on 26 November 1997, by section 42 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69D: inserted, on 26 November 1997, by section 42 of the Biosecurity Amendment Act 1997 (1997 No 89).

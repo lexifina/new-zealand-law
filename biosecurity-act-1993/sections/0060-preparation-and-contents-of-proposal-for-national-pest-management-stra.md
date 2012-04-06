@@ -40,8 +40,8 @@ A proposal for a national pest management strategy must specify the following ma
 
 - **(q)** the proposed means for measuring the extent to which the objectives of the strategy are being achieved:
 
-- **(r)** the actions (including the making of contributions towards the costs of implementation) that it is proposed may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
+- **(r)** the actions (including the making of contributions towards the costs of implementation) that it is proposed May be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
 
 ## History
 
-- Section 60: substituted, on 26 November 1997, by section 35(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 60: substituted, on 26 November 1997, by section 35(1) of the Biosecurity Amendment Act 1997 (1997 No 89).

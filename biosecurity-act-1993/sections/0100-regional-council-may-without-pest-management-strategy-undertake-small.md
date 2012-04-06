@@ -1,4 +1,4 @@
-# Section 100: Regional council may without pest management strategy undertake small-scale management of unwanted organisms
+# Section 100: Regional council May without pest management strategy undertake small-scale management of unwanted organisms
 
 - **(1)** If satisfied that—
 
@@ -14,7 +14,7 @@
 
   - **(d)** the taking of those measures is unlikely to result in significant monetary loss to any person, other than a person who has contributed to the presence or spread of the organism by failing to comply with this Act or any pest management strategy,—
 
-  a regional council may, by giving such public notice as the regional council thinks fit having regard to the distribution of the unwanted organism and the persons likely to be affected by the measures taken, declare a small-scale management programme.
+  a regional council May, by giving such public notice as the regional council thinks fit having regard to the distribution of the unwanted organism and the persons likely to be affected by the measures taken, declare a small-scale management programme.
 
 - **(2)** Every public notice declaring a small-scale management programme must specify—
 
@@ -26,7 +26,7 @@
 
 - **(3)** Before any powers to enter a place and carry out work are exercised in accordance with a small-scale management programme, a notice specifying the matters in subsection (2) and the work to be carried out on the place must be given to the occupier of the place not less than 5 working days before the work is carried out.
 
-- **(4)** Subsection (3) does not apply where the regional council is satisfied that there are reasonable grounds to believe that the unwanted organism may spread beyond the place before the expiry of 5 working days.
+- **(4)** Subsection (3) does not apply where the regional council is satisfied that there are reasonable grounds to believe that the unwanted organism May spread beyond the place before the expiry of 5 working days.
 
 - **(5)** A small-scale management programme ceases to have effect—
 
@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 100: substituted, on 26 November 1997, by section 65 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 100: substituted, on 26 November 1997, by section 65 of the Biosecurity Amendment Act 1997 (1997 No 89).

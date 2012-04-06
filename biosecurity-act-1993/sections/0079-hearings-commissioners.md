@@ -1,6 +1,6 @@
 # Section 79: Hearings commissioners
 
-- **(1)** A regional council may appoint a hearings commissioner to inquire into and report on a proposal for a regional pest management strategy it has notified.
+- **(1)** A regional council May appoint a hearings commissioner to inquire into and report on a proposal for a regional pest management strategy it has notified.
 
 - **(2)** The council shall pay the hearings commissioner—
 

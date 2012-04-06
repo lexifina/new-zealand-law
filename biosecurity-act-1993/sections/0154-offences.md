@@ -30,7 +30,7 @@ Every person commits an offence against this Act who—
 
   - **(i)** knowing that they are unauthorised goods; or
 
-  - **(ii)** knowing that they may be unauthorised goods, and reckless as to whether they are or not:
+  - **(ii)** knowing that they May be unauthorised goods, and reckless as to whether they are or not:
 
 - **(h)** knowing that goods are risk goods that have been seized by, or are otherwise under the control of, an inspector or authorised person,—
 
@@ -92,14 +92,14 @@ Every person commits an offence against this Act who—
 
 ## History
 
-- Section 154(l)(iii): amended, on 8 July 2003, by section 26(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 154(l)(iv): added, on 8 July 2003, by section 26(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 154(ma): inserted, on 8 July 2003, by section 26(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 154(n): amended, on 26 November 1997, by section 101(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 154(o): substituted, on 26 November 1997, by section 101(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 154(q): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 154(r): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 154(s): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 154(t): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 154(u): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 154(v): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(l)(iii): amended, on 8 July 2003, by section 26(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 154(l)(iv): added, on 8 July 2003, by section 26(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 154(ma): inserted, on 8 July 2003, by section 26(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 154(n): amended, on 26 November 1997, by section 101(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(o): substituted, on 26 November 1997, by section 101(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(q): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(r): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(s): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(t): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(u): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 154(v): added, on 26 November 1997, by section 101(3) of the Biosecurity Amendment Act 1997 (1997 No 89).

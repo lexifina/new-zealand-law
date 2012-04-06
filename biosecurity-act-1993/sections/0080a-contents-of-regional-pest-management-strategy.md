@@ -18,11 +18,11 @@ A regional pest management strategy must specify the following matters:
 
 - **(h)** the basis, if any, on which compensation is to be paid by the management agency in respect of losses incurred as a direct result of the strategy:
 
-- **(i)** the sources of funding for the implementation of the strategy, and the limitations, if any, on how the funds collected from those sources may be used to implement the strategy:
+- **(i)** the sources of funding for the implementation of the strategy, and the limitations, if any, on how the funds collected from those sources May be used to implement the strategy:
 
-- **(j)** the actions (including the making of contributions towards the costs of implementation) that may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
+- **(j)** the actions (including the making of contributions towards the costs of implementation) that May be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
 
 ## History
 
-- Section 80A: inserted, on 26 November 1997, by section 51 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 80A(b): substituted, on 8 July 2003, by section 8(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 80A: inserted, on 26 November 1997, by section 51 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 80A(b): substituted, on 8 July 2003, by section 8(1) of the Biosecurity Amendment Act 2003 (2003 No 38).

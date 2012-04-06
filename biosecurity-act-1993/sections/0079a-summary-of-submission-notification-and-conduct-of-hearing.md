@@ -4,4 +4,4 @@ Every proposal for a regional pest management strategy must be subject to an inq
 
 ## History
 
-- Section 79A: inserted, on 26 November 1997, by section 50(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 79A: inserted, on 26 November 1997, by section 50(1) of the Biosecurity Amendment Act 1997 (1997 No 89).

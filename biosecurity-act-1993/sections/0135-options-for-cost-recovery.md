@@ -12,7 +12,7 @@
 
   - **(b)** any over-recovery of costs in respect of the preceding year.
 
-- **(3)** A recovering authority may recover costs of administering this Act and performing the functions, powers, and duties provided for in this Act by such methods as he or she or it believes on reasonable grounds to be the most suitable and equitable in the circumstances, including any 1 or more of the following methods:
+- **(3)** A recovering authority May recover costs of administering this Act and performing the functions, powers, and duties provided for in this Act by such methods as he or she or it believes on reasonable grounds to be the most suitable and equitable in the circumstances, including any 1 or more of the following methods:
 
   - **(a)** fixed charges:
 

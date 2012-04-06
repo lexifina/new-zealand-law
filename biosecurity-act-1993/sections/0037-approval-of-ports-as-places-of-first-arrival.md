@@ -1,8 +1,8 @@
 # Section 37: Approval of ports as places of first arrival
 
-- **(1)** The Director-General may, by written notice to the operator of a port, approve a port as a place of first arrival for all craft or craft of specified kinds or descriptions if satisfied that there are available, and capable of operating to approved standards, all arrangements, facilities (other than office and parking facilities), and systems that the Director-General for the time being reasonably requires, in relation to that port, for the purposes of this Part.
+- **(1)** The Director-General May, by written notice to the operator of a port, approve a port as a place of first arrival for all craft or craft of specified kinds or descriptions if satisfied that there are available, and capable of operating to approved standards, all arrangements, facilities (other than office and parking facilities), and systems that the Director-General for the time being reasonably requires, in relation to that port, for the purposes of this Part.
 
-- **(2)** An approval given under subsection (1) may limit the arrival of craft to arrivals for the purposes specified in the approval.
+- **(2)** An approval given under subsection (1) May limit the arrival of craft to arrivals for the purposes specified in the approval.
 
 - **(3)** The Director-General must, when considering the arrangements, facilities, and systems available at a port in accordance with subsection (1), have regard to—
 
@@ -16,7 +16,7 @@
 
 - **(5)** The Director-General must,—
 
-  - **(a)** within 28 days after approving a port in accordance with subsection (1), publish in the *Gazette* a notice specifying the name of the port, the day on which it was so approved, any limitation on the kind or description of craft for which the port was approved, any limitation on arrivals to specified purposes, and a place where the notice of approval may be inspected; and
+  - **(a)** within 28 days after approving a port in accordance with subsection (1), publish in the *Gazette* a notice specifying the name of the port, the day on which it was so approved, any limitation on the kind or description of craft for which the port was approved, any limitation on arrivals to specified purposes, and a place where the notice of approval May be inspected; and
 
   - **(b)** at all reasonable times make the written notice available for inspection at the place specified in the *Gazette* notice.
 
@@ -30,4 +30,4 @@
 
 ## History
 
-- Section 37: substituted, on 26 November 1997, by section 19 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 37: substituted, on 26 November 1997, by section 19 of the Biosecurity Amendment Act 1997 (1997 No 89).

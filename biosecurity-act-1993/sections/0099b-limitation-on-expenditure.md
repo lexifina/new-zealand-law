@@ -4,4 +4,4 @@ A management agency must not spend funds to meet the costs of implementing a pes
 
 ## History
 
-- Section 99B: inserted, on 26 November 1997, by section 64 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 99B: inserted, on 26 November 1997, by section 64 of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -2,9 +2,9 @@
 
 - **(1)**
 
-- **(2)** The Governor-General may, by Order in Council, declare any organism to be a notifiable organism.
+- **(2)** The Governor-General May, by Order in Council, declare any organism to be a notifiable organism.
 
-- **(3)** The Governor-General may, by Order in Council, made on the recommendation of the responsible Minister, declare any pest to which a regional pest management strategy relates to be an organism notifiable within the region, or within any specified part of the region, of the regional council or regional councils concerned.
+- **(3)** The Governor-General May, by Order in Council, made on the recommendation of the responsible Minister, declare any pest to which a regional pest management strategy relates to be an organism notifiable within the region, or within any specified part of the region, of the regional council or regional councils concerned.
 
 - **(4)** The responsible Minister shall not recommend the making of an order under subsection (3), unless—
 
@@ -16,5 +16,5 @@
 
 ## History
 
-- Section 45(1): repealed, on 26 November 1997, by section 35(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 45(5): added, on 29 July 1998, by section 132 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 45(1): repealed, on 26 November 1997, by section 35(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 45(5): added, on 29 July 1998, by section 132 of the Biosecurity Amendment Act 1997 (1997 No 89).

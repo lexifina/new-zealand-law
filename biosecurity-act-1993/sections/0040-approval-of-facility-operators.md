@@ -1,8 +1,8 @@
 # Section 40: Approval of facility operators
 
-- **(1)** Any person may apply, in an approved form, to the Director-General for approval as the operator of a specified transitional facility or specified containment facility.
+- **(1)** Any person May apply, in an approved form, to the Director-General for approval as the operator of a specified transitional facility or specified containment facility.
 
-- **(2)** Every application must be accompanied by such further information as the Director-General may require.
+- **(2)** Every application must be accompanied by such further information as the Director-General May require.
 
 - **(3)** The Director-General must consider every application made under subsection (1) and, if satisfied—
 
@@ -12,7 +12,7 @@
 
   may approve the applicant as the operator of that facility.
 
-- **(4)** The Director-General may, by written notice to a person, cancel that person's approval to operate a specified transitional facility or a specified containment facility where—
+- **(4)** The Director-General May, by written notice to a person, cancel that person's approval to operate a specified transitional facility or a specified containment facility where—
 
   - **(a)** the person is no longer operating the facility in compliance with the operating standards for the facility; or
 
@@ -22,8 +22,8 @@
 
 - **(5)** In exercising a power under subsection (4), the Director-General must observe the rules of natural justice.
 
-- **(6)** No person may operate or purport to operate a transitional facility or a containment facility unless the person is approved as an operator of that facility.
+- **(6)** No person May operate or purport to operate a transitional facility or a containment facility unless the person is approved as an operator of that facility.
 
 ## History
 
-- Section 40: substituted, on 26 November 1997, by section 21 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 40: substituted, on 26 November 1997, by section 21 of the Biosecurity Amendment Act 1997 (1997 No 89).

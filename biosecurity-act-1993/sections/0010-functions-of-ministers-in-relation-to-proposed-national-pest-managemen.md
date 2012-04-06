@@ -32,8 +32,8 @@
 
   - **(f)** recommending under section 90 the making of Orders in Council imposing levies payable to the management agency that is responsible for implementing the strategy and performing other functions in relation to levies.
 
-- **(2)** No Minister may delegate to any person the performance of any of the functions specified in subsection (1)(c)(i), (d), (e), and (f).
+- **(2)** No Minister May delegate to any person the performance of any of the functions specified in subsection (1)(c)(i), (d), (e), and (f).
 
 ## History
 
-- Section 10: substituted, on 26 November 1997, by section 6 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 10: substituted, on 26 November 1997, by section 6 of the Biosecurity Amendment Act 1997 (1997 No 89).

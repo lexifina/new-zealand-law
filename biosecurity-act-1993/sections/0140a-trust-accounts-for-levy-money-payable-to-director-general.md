@@ -38,4 +38,4 @@
 
 ## History
 
-- Section 140A: inserted, on 26 November 1997, by section 94 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 140A: inserted, on 26 November 1997, by section 94 of the Biosecurity Amendment Act 1997 (1997 No 89).

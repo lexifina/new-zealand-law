@@ -6,4 +6,4 @@ Any inspector or authorised person who believes on reasonable grounds that—
 
 - **(b)** any bag, baggage, box, container, conveyance, craft, mail, parcel, receptacle, or thing contains, or is likely to contain, those risk goods (or any of them or any part of them),—
 
-may open it (using such force as is reasonable in the circumstances) and inspect the contents for the presence of risk goods; and may stop any conveyance or craft for the purpose.
+may open it (using such force as is reasonable in the circumstances) and inspect the contents for the presence of risk goods; and May stop any conveyance or craft for the purpose.

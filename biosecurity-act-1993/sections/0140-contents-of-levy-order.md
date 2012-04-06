@@ -22,11 +22,11 @@
 
   - **(j)** whether or not the persons collecting the levy are entitled to recover the cost of levy collection and the estimated amount.
 
-- **(2)** The order may prescribe any of the following matters:
+- **(2)** The order May prescribe any of the following matters:
 
   - **(a)** the making of returns to the Director-General or some other person or body for the purpose of enabling or assisting the determination of amounts of levy payable:
 
-  - **(b)** the circumstances in which, and conditions subject to which, persons may be allowed extensions of time for the payment of any levy:
+  - **(b)** the circumstances in which, and conditions subject to which, persons May be allowed extensions of time for the payment of any levy:
 
   - **(c)** the payment of additional or increased levy when amounts of levy otherwise payable have been paid late, paid in part or not paid at all.
 
@@ -34,4 +34,4 @@
 
 ## History
 
-- Section 140(2)(d): added, on 26 November 1997, by section 93 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 140(2)(d): added, on 26 November 1997, by section 93 of the Biosecurity Amendment Act 1997 (1997 No 89).

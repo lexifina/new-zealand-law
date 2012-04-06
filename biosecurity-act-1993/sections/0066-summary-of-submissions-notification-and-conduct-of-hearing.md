@@ -4,5 +4,5 @@ Schedule 2 shall apply in respect of an inquiry by a board of inquiry into a pro
 
 ## History
 
-- Section 66: amended, on 26 November 1997, by section 39(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 66: amended, on 26 November 1997, by section 39(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 66: amended, on 26 November 1997, by section 39(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 66: amended, on 26 November 1997, by section 39(b) of the Biosecurity Amendment Act 1997 (1997 No 89).

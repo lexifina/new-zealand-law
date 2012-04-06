@@ -22,7 +22,7 @@
 
 ## History
 
-- Section 69(1): amended, on 26 November 1997, by section 41(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 69(1A): inserted, on 26 November 1997, by section 41(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 69(2): amended, on 26 November 1997, by section 41(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 69(2)(c): repealed, on 26 November 1997, by section 41(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69(1): amended, on 26 November 1997, by section 41(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69(1A): inserted, on 26 November 1997, by section 41(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69(2): amended, on 26 November 1997, by section 41(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69(2)(c): repealed, on 26 November 1997, by section 41(c) of the Biosecurity Amendment Act 1997 (1997 No 89).

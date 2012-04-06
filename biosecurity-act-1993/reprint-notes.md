@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Biosecurity Act 1993.
-The reprint incorporates all the amendments to the Act as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 6 April 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -27,7 +27,7 @@ For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
 Under section 16D of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment.
 This presumption applies even though editorial changes authorised by section 17C of the Acts and Regulations Publication Act 1989 have been made in the reprint.
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+This presumption May be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
 
 ### 3: How reprints are prepared
 
@@ -80,13 +80,15 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
-Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+Biosecurity Amendment Act 2012
 
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
+Environmental Protection Authority Act 2011 (2011 No 14): section 53(1)
+
+New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): section 10
 
 Biosecurity Amendment Act 2009
 
-Policing Act 2008 (2008 No 72): section 116(a)(ii)
+Policing Act 2008 (2008 No 72): section 116(a)(ii)
 
 Biosecurity Amendment Act (No 2) 2008
 
@@ -94,7 +96,7 @@ Biosecurity Amendment Act 2008
 
 Biosecurity Amendment Act 2007
 
-Summary Proceedings Amendment Act 2006 (2006 No 13): section 31
+Summary Proceedings Amendment Act 2006 (2006 No 13): section 31
 
 Biosecurity (Status of Specified Ports) Amendment Act 2005
 
@@ -106,38 +108,38 @@ Biosecurity Amendment Act (No 2) 2003
 
 Biosecurity Amendment Act 2003
 
-Local Government Act 2002 (2002 No 84): section 262
+Local Government Act 2002 (2002 No 84): section 262
 
-Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
+Local Government (Rating) Act 2002 (2002 No 6): section 137(1)
 
-Animal Welfare Act 1999 (1999 No 142): section 194
+Animal Welfare Act 1999 (1999 No 142): section 194
 
 Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): section 60(1)(a)
 
 Biosecurity Amendment Act 1999
 
-District Courts Amendment Act 1998 (1998 No 76): section 7
+District Courts Amendment Act 1998 (1998 No 76): section 7
 
 Biosecurity (Rabbit Calicivirus) Amendment Act 1998
 
-Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)(d)
+Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100): section 5(1)(d)
 
 Biosecurity Amendment Act 1997
 
-Biosecurity Amendment Act (No 2) 1996 (1996 No 78)
+Biosecurity Amendment Act (No 2) 1996 (1996 No 78)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
-Customs and Excise Act 1996 (1996 No 27): section 289(1)
+Customs and Excise Act 1996 (1996 No 27): section 289(1)
 
 Biosecurity Amendment Act 1996
 
 Biosecurity (Transition and Savings) Regulations 1996 (SR 1996/123): regulation 5
 
-Chatham Islands Council Act 1995 (1995 No 41): section 36
+Chatham Islands Council Act 1995 (1995 No 41): section 36
 
 Biosecurity Amendment Act 1994
 
-Biosecurity Amendment Act 1993 (1993 No 129)
+Biosecurity Amendment Act 1993 (1993 No 129)
 
-Public Finance Act 1989 (1989 No 44): section 65R(3)
+Public Finance Act 1989 (1989 No 44): section 65R(3)

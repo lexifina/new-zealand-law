@@ -40,11 +40,11 @@
 
   - **(q)** the proposed means for measuring the extent to which the objectives of the strategy are being achieved:
 
-  - **(r)** the actions (including the making of contributions towards the costs of implementation) that it is proposed may be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
+  - **(r)** the actions (including the making of contributions towards the costs of implementation) that it is proposed May be taken in relation to the strategy by local authorities, local authorities of a specified kind or description, or specified local authorities.
 
 - **(2)**
 
-- **(3)** A proposal for a regional pest management strategy may provide that the regional council shall itself be the management agency for the strategy, or may specify a department, body, or other authority as the management agency.
+- **(3)** A proposal for a regional pest management strategy May provide that the regional council shall itself be the management agency for the strategy, or May specify a department, body, or other authority as the management agency.
 
 - **(4)** A proposal for a regional pest management strategy shall not be inconsistent with—
 
@@ -56,5 +56,5 @@
 
 ## History
 
-- Section 76(1): substituted, on 26 November 1997, by section 47 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 76(2): repealed, on 26 November 1997, by section 47 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 76(1): substituted, on 26 November 1997, by section 47 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 76(2): repealed, on 26 November 1997, by section 47 of the Biosecurity Amendment Act 1997 (1997 No 89).

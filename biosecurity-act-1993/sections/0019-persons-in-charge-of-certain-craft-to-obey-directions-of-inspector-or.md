@@ -16,7 +16,7 @@
 
     - **(iii)** measures (including any bond required under section 18(2)) to ensure that any risk goods not intended to be unloaded or discharged from the craft are maintained in a secure place under the control of that person; and
 
-  - **(b)** within the required time or times, deliver to an inspector a report, in such manner and form, and containing such particulars verified by declaration, and with such supporting documents, as may be required; and
+  - **(b)** within the required time or times, deliver to an inspector a report, in such manner and form, and containing such particulars verified by declaration, and with such supporting documents, as May be required; and
 
   - **(c)** answer all questions relating to the craft or its cargo, crew, passengers, stores, or voyage, asked by an inspector;—
 

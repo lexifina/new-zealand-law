@@ -38,4 +38,4 @@ Every territorial authority has power to—
 
 - Section 14(d): substituted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
 - Section 14(da): inserted, on 1 July 1994, by section 3 of the Biosecurity Amendment Act 1994 (1994 No 24).
-- Section 14(db): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 14(db): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

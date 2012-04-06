@@ -20,4 +20,4 @@
 
 ## History
 
-- Section 9: substituted, on 26 November 1997, by section 5 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 9: substituted, on 26 November 1997, by section 5 of the Biosecurity Amendment Act 1997 (1997 No 89).

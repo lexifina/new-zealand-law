@@ -10,7 +10,7 @@
 
 ### Agricultural Pests (Exemption of Domestic Rabbits) Order 1985 (SR 1985/97)
 
-### Agricultural Pests (Exemption of Domestic Rabbits) Order 1985, Amendment No 1 (SR 1991/289)
+### Agricultural Pests (Exemption of Domestic Rabbits) Order 1985, Amendment No 1 (SR 1991/289)
 
 ### Animals Diseases Order 1976 (SR 1976/213)
 
@@ -30,7 +30,7 @@
 
 ### Introduction and Quarantine of Plants Regulations 1973(SR 1973/109)
 
-### Introduction and Quarantine of Plants Regulations 1973, Amendment No 4 (SR 1987/349)
+### Introduction and Quarantine of Plants Regulations 1973, Amendment No 4 (SR 1987/349)
 
 ### Pest Destruction Board Postal Voting Regulations 1971(SR 1971/166)
 
@@ -38,7 +38,7 @@
 
 ### Pests of Local Importance Order 1974 (*Gazette* 1974, Vol 3, p 2070)
 
-### Pests of Local Importance Order 1976, No 1 (*Gazette* 1976, Vol 1, p 288)
+### Pests of Local Importance Order 1976, No 1 (*Gazette* 1976, Vol 1, p 288)
 
 ### Pests of Local Importance Order 1976, No 2 (*Gazette*1976, Vol 1, p 288)
 

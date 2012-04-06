@@ -2,7 +2,7 @@
 
 - **(1)** Subject to subsections (2) and (3), a constable who—
 
-  - **(a)** suspects on reasonable grounds that a person to whom section 107(1) applies may be in possession of any uncleared risk goods; or
+  - **(a)** suspects on reasonable grounds that a person to whom section 107(1) applies May be in possession of any uncleared risk goods; or
 
   - **(b)** has been told by an inspector, and believes, that the inspector suspects on reasonable grounds that a person—
 
@@ -32,11 +32,11 @@
 
 ## History
 
-- Section 108(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 108(1): amended, on 8 July 2003, by section 15 of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 108(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 108(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 108(2)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 108(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 108(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
-- Section 108(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 108(1): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 108(1): amended, on 8 July 2003, by section 15 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 108(2): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 108(2)(b): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 108(2)(c): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 108(3): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 108(4): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).
+- Section 108(5): amended, on 1 October 2008, pursuant to section 116(a)(ii) of the Policing Act 2008 (2008 No 72).

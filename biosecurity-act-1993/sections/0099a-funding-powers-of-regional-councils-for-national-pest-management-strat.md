@@ -8,4 +8,4 @@ The powers of a regional council under the Local Government (Rating) Act 2002 to
 
 ## History
 
-- Section 99A: substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 99A: substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

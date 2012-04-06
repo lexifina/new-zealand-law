@@ -72,4 +72,4 @@ Tauranga
 
 ## History
 
-- Schedule 9: added, on 13 December 2005, by section 5 of the Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).
+- Schedule 9: added, on 13 December 2005, by section 5 of the Biosecurity (Status of Specified Ports) Amendment Act 2005 (2005 No 124).

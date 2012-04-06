@@ -1,6 +1,6 @@
 # Section 97: Regional strategy to be funded by rates
 
-- **(1)** To the extent only that a regional pest management strategy provides for that strategy to be wholly or partially funded from the proceeds of a rate, the strategy may be funded—
+- **(1)** To the extent only that a regional pest management strategy provides for that strategy to be wholly or partially funded from the proceeds of a rate, the strategy May be funded—
 
   - **(a)** from the proceeds of a general rate set and assessed under the Local Government (Rating) Act 2002; or
 
@@ -29,6 +29,6 @@
 ## History
 
 - Section 97: substituted, on 1 July 1996, by section 2 of the Biosecurity Amendment Act 1996 (1996 No 23).
-- Section 97(1): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 97(2)(b): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
-- Section 97(2)(c): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 97(1): substituted, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 97(2)(b): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).
+- Section 97(2)(c): amended, on 1 July 2003, by section 137(1) of the Local Government (Rating) Act 2002 (2002 No 6).

@@ -1,6 +1,6 @@
 # Section 69C: Incorporation by reference
 
-- **(1)** Any written material or document that, in the opinion of the Minister, is too large or otherwise impractical to be printed as part of a rule included in a pest management strategy may be incorporated by reference.
+- **(1)** Any written material or document that, in the opinion of the Minister, is too large or otherwise impractical to be printed as part of a rule included in a pest management strategy May be incorporated by reference.
 
 - **(2)** Any material incorporated by reference under this section is deemed for all purposes to form part of the rule, but any amendment to the material by the person or organisation originating it does not come into force as a rule until a rule to that effect has been made under this Act.
 
@@ -8,4 +8,4 @@
 
 ## History
 
-- Section 69C: inserted, on 26 November 1997, by section 42 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69C: inserted, on 26 November 1997, by section 42 of the Biosecurity Amendment Act 1997 (1997 No 89).

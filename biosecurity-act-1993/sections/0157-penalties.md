@@ -40,7 +40,7 @@
 
 ## History
 
-- Section 157: substituted, on 26 November 1997, by section 103 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 157(5): amended, on 8 July 2003, by section 27 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 157: substituted, on 26 November 1997, by section 103 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 157(5): amended, on 8 July 2003, by section 27 of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 157(7): amended, on 22 April 2010, by section 5 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 157(7): amended, on 7 May 1999, by section 3 of the Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 157(7): amended, on 7 May 1999, by section 3 of the Biosecurity Amendment Act 1999 (1999 No 29).

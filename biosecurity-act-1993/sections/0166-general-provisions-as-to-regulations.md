@@ -1,10 +1,10 @@
 # Section 166: General provisions as to regulations
 
-- **(1)** Any regulation made under this Act may apply generally or may apply or be applied from time to time by the Minister by notice in the *Gazette* within any specified district or region of any local authority or within any specified part of New Zealand or may apply to any specified category or categories of persons.
+- **(1)** Any regulation made under this Act May apply generally or May apply or be applied from time to time by the Minister by notice in the *Gazette* within any specified district or region of any local authority or within any specified part of New Zealand or May apply to any specified category or categories of persons.
 
 - **(2)** All regulations made under section 165(1)(w) that are still in force on the day that is 5 years after the commencement of section 165 shall expire at the close of that day.
 
-- **(3)** Any regulations made under this Act may confer power to issue directions, orders, requirements, permits, or notices for the purposes of this Act on all or any of the following:
+- **(3)** Any regulations made under this Act May confer power to issue directions, orders, requirements, permits, or notices for the purposes of this Act on all or any of the following:
 
   - **(a)** all Ministers, Ministers of a specified kind or description, or any specified Minister or Ministers:
 
@@ -18,7 +18,7 @@
 
   - **(f)** all authorised persons, or authorised persons of a specified kind or description.
 
-- **(4)** Regulations made under this Act may authorise the Director-General to exempt—
+- **(4)** Regulations made under this Act May authorise the Director-General to exempt—
 
   - **(a)** any conveyance; or
 

@@ -4,4 +4,4 @@ Any person who moves or wants to move risk goods within a biosecurity control ar
 
 ## History
 
-- Section 36: amended, on 26 November 1997, by section 18 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 36: amended, on 26 November 1997, by section 18 of the Biosecurity Amendment Act 1997 (1997 No 89).

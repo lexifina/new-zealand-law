@@ -10,11 +10,11 @@
 
   - **(a)** go directly to a biosecurity control area; and
 
-  - **(b)** remain there for such reasonable time as an inspector may require to ascertain the presence of any risk goods.
+  - **(b)** remain there for such reasonable time as an inspector May require to ascertain the presence of any risk goods.
 
-- **(3)** This subsection applies to a person and a biosecurity control area if the person is required by subsection (2) to go directly to the biosecurity control area and remain there for such reasonable time as an inspector may require to ascertain the presence of any risk goods.
+- **(3)** This subsection applies to a person and a biosecurity control area if the person is required by subsection (2) to go directly to the biosecurity control area and remain there for such reasonable time as an inspector May require to ascertain the presence of any risk goods.
 
-- **(4)** An inspector, and any person the inspector calls to the inspector's assistance, may use such force as is reasonably necessary to—
+- **(4)** An inspector, and any person the inspector calls to the inspector's assistance, May use such force as is reasonably necessary to—
 
   - **(a)** compel to go to the biosecurity control area concerned a person to whom subsection (3) applies who has been directed by the inspector to go directly there; but—
 

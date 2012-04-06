@@ -1,6 +1,6 @@
 # Section 164A: Procedure for giving directions or making requirements
 
-- **(1)** A direction may be given or a requirement made under this Act by a written notice delivered—
+- **(1)** A direction May be given or a requirement made under this Act by a written notice delivered—
 
   - **(a)** to a natural person,—
 
@@ -50,10 +50,10 @@
 
     - **(iv)** by sending the notice by facsimile to the head office of the appropriate department.
 
-- **(2)** Where reasonable attempts have been made to find the occupier of a place and no occupier can be found, a written notice under this section may be delivered to the occupier of that place by affixing the notice in some conspicuous location in or on the place.
+- **(2)** Where reasonable attempts have been made to find the occupier of a place and no occupier can be found, a written notice under this section May be delivered to the occupier of that place by affixing the notice in some conspicuous location in or on the place.
 
 - **(3)** Where a written notice is delivered in accordance with this section by post, the direction or requirement contained in the notice is deemed to be given or made at the time at which the notice would have been delivered in the ordinary course of the post in the absence of evidence to the contrary.
 
 ## History
 
-- Section 164A: inserted, on 26 November 1997, by section 107 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 164A: inserted, on 26 November 1997, by section 107 of the Biosecurity Amendment Act 1997 (1997 No 89).

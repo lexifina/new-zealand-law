@@ -8,7 +8,7 @@
 
 ## History
 
-- Section 174(1): amended, on 1 October 1993, by section 2(1)(a) of the Biosecurity Amendment Act 1993 (1993 No 129).
-- Section 174(1): amended, on 1 October 1993, by section 2(1)(b) of the Biosecurity Amendment Act 1993 (1993 No 129).
-- Section 174(2): amended, on 1 October 1993, by section 2(2) of the Biosecurity Amendment Act 1993 (1993 No 129).
-- Section 174(3): added, on 28 September 1993, by section 2(3) of the Biosecurity Amendment Act 1993 (1993 No 129).
+- Section 174(1): amended, on 1 October 1993, by section 2(1)(a) of the Biosecurity Amendment Act 1993 (1993 No 129).
+- Section 174(1): amended, on 1 October 1993, by section 2(1)(b) of the Biosecurity Amendment Act 1993 (1993 No 129).
+- Section 174(2): amended, on 1 October 1993, by section 2(2) of the Biosecurity Amendment Act 1993 (1993 No 129).
+- Section 174(3): added, on 28 September 1993, by section 2(3) of the Biosecurity Amendment Act 1993 (1993 No 129).

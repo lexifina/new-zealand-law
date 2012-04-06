@@ -20,9 +20,9 @@ Every order under section 90 that provides for the imposition of a levy shall pr
 
 ## History
 
-- Section 96: amended, on 26 November 1997, by section 63(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 96(a): amended, on 26 November 1997, by section 63(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 96(b): amended, on 26 November 1997, by section 63(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 96(c): amended, on 26 November 1997, by section 63(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 96(d): amended, on 26 November 1997, by section 63(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 96(e): amended, on 26 November 1997, by section 63(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 96: amended, on 26 November 1997, by section 63(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 96(a): amended, on 26 November 1997, by section 63(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 96(b): amended, on 26 November 1997, by section 63(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 96(c): amended, on 26 November 1997, by section 63(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 96(d): amended, on 26 November 1997, by section 63(3) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 96(e): amended, on 26 November 1997, by section 63(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

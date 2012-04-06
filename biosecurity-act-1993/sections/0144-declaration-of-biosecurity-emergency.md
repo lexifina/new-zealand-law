@@ -1,6 +1,6 @@
 # Section 144: Declaration of biosecurity emergency
 
-- **(1)** On the recommendation of a Minister, the Governor-General may, by Proclamation, declare a biosecurity emergency if satisfied on reasonable grounds after having regard to all available information that—
+- **(1)** On the recommendation of a Minister, the Governor-General May, by Proclamation, declare a biosecurity emergency if satisfied on reasonable grounds after having regard to all available information that—
 
   - **(a)** it is likely that—
 
@@ -22,10 +22,10 @@
 
 - **(5)** The Minister shall publish notice of the declaration not later than 24 hours after it is made by such means as the Minister considers practical and appropriate and shall cause the Proclamation to be published in the *Gazette* without delay.
 
-- **(6)** On the recommendation of the Minister, the Governor-General may by further Proclamation amend or revoke a Proclamation under this section and the Minister shall publish notice of an amendment or revocation in the manner provided by subsection (5).
+- **(6)** On the recommendation of the Minister, the Governor-General May by further Proclamation amend or revoke a Proclamation under this section and the Minister shall publish notice of an amendment or revocation in the manner provided by subsection (5).
 
 ## History
 
-- Section 144(1): amended, on 26 November 1997, by section 97(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 144(1)(b): amended, on 26 November 1997, by section 97(2)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 144(1)(b): amended, on 26 November 1997, by section 97(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 144(1): amended, on 26 November 1997, by section 97(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 144(1)(b): amended, on 26 November 1997, by section 97(2)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 144(1)(b): amended, on 26 November 1997, by section 97(2)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).

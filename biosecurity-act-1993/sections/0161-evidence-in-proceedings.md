@@ -74,5 +74,5 @@
 
 ## History
 
-- Section 161: substituted, on 26 November 1997, by section 105 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 161(2)(g): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 161: substituted, on 26 November 1997, by section 105 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 161(2)(g): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).

@@ -2,9 +2,9 @@
 
 - **(1)** If an inspector has reason to believe that a person (in this section referred to as the defendant) has committed a border infringement offence,—
 
-  - **(a)** the defendant may be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
+  - **(a)** the defendant May be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
 
-  - **(b)** the inspector may issue an infringement notice in respect of the alleged offence.
+  - **(b)** the inspector May issue an infringement notice in respect of the alleged offence.
 
 - **(2)** Any employee of the Ministry (not necessarily the inspector who issued the notice)—
 
@@ -20,11 +20,11 @@
 
   - **(b)** the amount of the infringement fee for the offence; and
 
-  - **(c)** where the fee may be paid; and
+  - **(c)** where the fee May be paid; and
 
-  - **(d)** the time within which the fee may be paid; and
+  - **(d)** the time within which the fee May be paid; and
 
-  - **(e)** how and where payment may be made under subsection (5); and
+  - **(e)** how and where payment May be made under subsection (5); and
 
   - **(f)** a summary of how the provisions of section 21(10) of the Summary Proceedings Act 1957 apply to the offence alleged; and
 
@@ -34,9 +34,9 @@
 
   - **(i)** such other particulars as are prescribed by regulations made under this Act.
 
-- **(5)** If the infringement notice is served by delivering it to a person at a port approved under section 37 or section 37A, that person may choose to pay immediately the infringement fee in the manner specified in the notice.
+- **(5)** If the infringement notice is served by delivering it to a person at a port approved under section 37 or section 37A, that person May choose to pay immediately the infringement fee in the manner specified in the notice.
 
-- **(6)** The Ministry may provide particulars of an infringement notice in accordance with section 21(4) and (4A) of the Summary Proceedings Act 1957, after a period of 14 days from the date of service of the infringement notice, or a copy of the infringement notice, if—
+- **(6)** The Ministry May provide particulars of an infringement notice in accordance with section 21(4) and (4A) of the Summary Proceedings Act 1957, after a period of 14 days from the date of service of the infringement notice, or a copy of the infringement notice, if—
 
   - **(a)** the infringement fee for the offence has not by then been paid to the Ministry at the address specified in the notice (or immediately under subsection (5)); and
 
@@ -68,14 +68,14 @@
 
 - **(8)**
 
-- **(9)** Despite section 203(1) of the Summary Proceedings Act 1957, an infringement notice under this section may be issued and served on a Sunday.
+- **(9)** Despite section 203(1) of the Summary Proceedings Act 1957, an infringement notice under this section May be issued and served on a Sunday.
 
 ## History
 
-- Section 159A: inserted, on 7 May 1999, by section 4 of the Biosecurity Amendment Act 1999 (1999 No 29).
+- Section 159A: inserted, on 7 May 1999, by section 4 of the Biosecurity Amendment Act 1999 (1999 No 29).
 - Section 159A heading: substituted, on 22 April 2010, by section 7(1) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(1): amended, on 22 April 2010, by section 7(2) of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 159A(4)(b): substituted, on 22 April 2010, by section 7(3) of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 159A(6): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 159A(7): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
-- Section 159A(8): repealed, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(6): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(7): substituted, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).
+- Section 159A(8): repealed, on 1 March 2007, by section 31 of the Summary Proceedings Amendment Act 2006 (2006 No 13).

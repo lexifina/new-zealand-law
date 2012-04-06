@@ -1,6 +1,6 @@
 # Section 15: Transfer of powers, etc, by local authorities
 
-- **(1)** Subject to subsections (2) and (3), a local authority that has an operation under this Act (in this section referred to as the transferor) may transfer the performance of the operation to another local authority (in this section referred to as the transferee), if—
+- **(1)** Subject to subsections (2) and (3), a local authority that has an operation under this Act (in this section referred to as the transferor) May transfer the performance of the operation to another local authority (in this section referred to as the transferee), if—
 
   - **(a)** it has used the special consultative procedure specified in section 83 of the Local Government Act 2002; and
 
@@ -28,9 +28,9 @@
 
 - **(3)** The agreement shall contain provisions dealing with the revocation and relinquishment of the transfer; and
 
-  - **(a)** the transferor may change or revoke the transfer; and
+  - **(a)** the transferor May change or revoke the transfer; and
 
-  - **(b)** the transferee may relinquish the transfer,—
+  - **(b)** the transferee May relinquish the transfer,—
 
   accordingly.
 
@@ -48,6 +48,6 @@
 
 ## History
 
-- Section 15(1): amended, on 26 November 1997, by section 9(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 15(1)(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 15(2)(a): amended, on 26 November 1997, by section 9(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 15(1): amended, on 26 November 1997, by section 9(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 15(1)(a): substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 15(2)(a): amended, on 26 November 1997, by section 9(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

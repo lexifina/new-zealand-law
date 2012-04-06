@@ -30,9 +30,9 @@
 
 ## History
 
-- Section 92(1): amended, on 26 November 1997, by section 58 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 92(1)(d): substituted, on 8 July 2003, by section 9(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 92(1)(e): repealed, on 8 July 2003, by section 9(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 92(1)(f): repealed, on 8 July 2003, by section 9(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 92(1)(g): repealed, on 8 July 2003, by section 9(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
-- Section 92(2): repealed, on 8 July 2003, by section 9(2) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(1): amended, on 26 November 1997, by section 58 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 92(1)(d): substituted, on 8 July 2003, by section 9(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(1)(e): repealed, on 8 July 2003, by section 9(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(1)(f): repealed, on 8 July 2003, by section 9(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(1)(g): repealed, on 8 July 2003, by section 9(1) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 92(2): repealed, on 8 July 2003, by section 9(2) of the Biosecurity Amendment Act 2003 (2003 No 38).

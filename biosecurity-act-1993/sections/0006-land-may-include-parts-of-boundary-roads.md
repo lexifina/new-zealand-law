@@ -1,6 +1,6 @@
-# Section 6: Land may include parts of boundary roads
+# Section 6: Land May include parts of boundary roads
 
-- **(1)** Where any pest management strategy applies to land adjoining a road, that strategy may state that the land includes, for the purposes of the strategy, all or any of the portions of road bounded by—
+- **(1)** Where any pest management strategy applies to land adjoining a road, that strategy May state that the land includes, for the purposes of the strategy, all or any of the portions of road bounded by—
 
   - **(a)** the boundary of that land abutting that road; and
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 6: substituted, on 26 November 1997, by section 3 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 6: substituted, on 26 November 1997, by section 3 of the Biosecurity Amendment Act 1997 (1997 No 89).

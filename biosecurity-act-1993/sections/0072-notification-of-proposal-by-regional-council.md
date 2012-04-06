@@ -1,6 +1,6 @@
 # Section 72: Notification of proposal by regional council
 
-- **(1)** A regional council may notify, in accordance with section 78, a proposal for a regional pest management strategy only if it is of the opinion that—
+- **(1)** A regional council May notify, in accordance with section 78, a proposal for a regional pest management strategy only if it is of the opinion that—
 
   - **(a)** the benefits of having a regional pest management strategy in relation to each organism to which the strategy would apply outweigh the costs, after taking account of the likely consequences of inaction or alternative courses of action; and
 
@@ -30,11 +30,11 @@
 
 ## History
 
-- Section 72 heading: amended, on 26 November 1997, by section 44 of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 72(1): amended, on 26 November 1997, by section 44(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 72(1)(a): amended, on 26 November 1997, by section 44(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 72(1)(ba): inserted, on 26 November 1997, by section 44(1)(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 72(1)(c): amended, on 26 November 1997, by section 44(1)(d) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 72(1)(c)(ii): amended, on 26 November 1997, by section 44(1)(e) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 72(2): repealed, on 26 November 1997, by section 44(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 72(3): repealed, on 26 November 1997, by section 44(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72 heading: amended, on 26 November 1997, by section 44 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(1): amended, on 26 November 1997, by section 44(1)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(1)(a): amended, on 26 November 1997, by section 44(1)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(1)(ba): inserted, on 26 November 1997, by section 44(1)(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(1)(c): amended, on 26 November 1997, by section 44(1)(d) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(1)(c)(ii): amended, on 26 November 1997, by section 44(1)(e) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(2): repealed, on 26 November 1997, by section 44(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 72(3): repealed, on 26 November 1997, by section 44(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

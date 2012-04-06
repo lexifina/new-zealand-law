@@ -26,4 +26,4 @@
 
 ## History
 
-- Section 46(1)(b): amended, on 26 November 1997, by section 35(2)(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 46(1)(b): amended, on 26 November 1997, by section 35(2)(c) of the Biosecurity Amendment Act 1997 (1997 No 89).

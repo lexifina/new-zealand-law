@@ -16,4 +16,4 @@ A proposal for a regional pest management strategy must specify, in relation to 
 
 ## History
 
-- Section 77: substituted, on 26 November 1997, by section 48 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 77: substituted, on 26 November 1997, by section 48 of the Biosecurity Amendment Act 1997 (1997 No 89).

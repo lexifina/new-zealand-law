@@ -12,7 +12,7 @@
 - [Section 3: Application of Act to syndromes of uncertain origin](sections/0003-application-of-act-to-syndromes-of-uncertain-origin.md)
 - [Section 4: Application of Act to fish and mammals taken in exclusive economic zone](sections/0004-application-of-act-to-fish-and-mammals-taken-in-exclusive-economic-zon.md)
 - [Section 5: Act binds the Crown](sections/0005-act-binds-the-crown.md)
-- [Section 6: Land may include parts of boundary roads](sections/0006-land-may-include-parts-of-boundary-roads.md)
+- [Section 6: Land May include parts of boundary roads](sections/0006-land-may-include-parts-of-boundary-roads.md)
 - [Section 7: Relationship with other enactments](sections/0007-relationship-with-other-enactments.md)
 - [Section 7A: Relationship with Resource Management Act 1991](sections/0007a-relationship-with-resource-management-act-1991.md)
 
@@ -25,7 +25,7 @@
 - [Section 9: Powers of responsible Minister](sections/0009-powers-of-responsible-minister.md)
 - [Section 10: Functions of Ministers in relation to proposed national pest management strategies](sections/0010-functions-of-ministers-in-relation-to-proposed-national-pest-managemen.md)
 - [Section 11: Other powers of Ministers](sections/0011-other-powers-of-ministers.md)
-- [Section 12: Responsible Minister may require information](sections/0012-responsible-minister-may-require-information.md)
+- [Section 12: Responsible Minister May require information](sections/0012-responsible-minister-may-require-information.md)
 
 *Local authorities*
 
@@ -35,7 +35,13 @@
 
 ### Part 3: Importation of risk goods
 
-> Heading: substituted, on 26 November 1997, by section 12(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+> Heading: substituted, on 26 November 1997, by section 12(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+
+> Heading: inserted, on 6 April 2012, by section 4 of the Biosecurity Amendment Act 2012 (2012 No 26).
+
+> Heading: inserted, on 6 April 2012, by section 4 of the Biosecurity Amendment Act 2012 (2012 No 26).
+
+> Heading: inserted, on 6 April 2012, by section 4 of the Biosecurity Amendment Act 2012 (2012 No 26).
 
 - [Section 16: Purpose of Part 3](sections/0016-purpose-of-part-3.md)
 
@@ -85,6 +91,24 @@
 - [Section 40: Approval of facility operators](sections/0040-approval-of-facility-operators.md)
 - [Section 41: Designation of quarantine area](sections/0041-designation-of-quarantine-area.md)
 
+*Definitions for information-sharing provisions*
+
+- [Section 41A: Definitions](sections/0041a-definitions.md)
+
+*Interim arrangements for information sharing*
+
+- [Section 41B: Purpose of sections 41C to 41E](sections/0041b-purpose-of-sections-41c-to-41e.md)
+- [Section 41C: Interim collection of border information](sections/0041c-interim-collection-of-border-information.md)
+- [Section 41D: Requirement by or under this Act to supply border information is complied with if information is supplied to Customs or other agency](sections/0041d-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md)
+- [Section 41E: Interim access to border information](sections/0041e-interim-access-to-border-information.md)
+- [Section 41F: Expiry of sections 41B to 41E and agreements made under section 41E](sections/0041f-expiry-of-sections-41b-to-41e-and-agreements-made-under-section-41e.md)
+
+*Information sharing for joint border management*
+
+- [Section 41G: Collection of border information](sections/0041g-collection-of-border-information.md)
+- [Section 41H: Requirement by or under this Act to supply border information is complied with if information is supplied to Customs or other agency](sections/0041h-requirement-by-or-under-this-act-to-supply-border-information-is-compl.md)
+- [Section 41I: Ministry May access border information](sections/0041i-ministry-may-access-border-information.md)
+
 ### Part 4: Surveillance and prevention
 
 - [Section 42: Purpose of Part 4](sections/0042-purpose-of-part-4.md)
@@ -110,7 +134,7 @@
 - [Section 56: Preparation of national pest management strategy](sections/0056-preparation-of-national-pest-management-strategy.md)
 - [Section 57: Notification of proposal by Minister](sections/0057-notification-of-proposal-by-minister.md)
 - [Section 58: Request to notify national proposal](sections/0058-request-to-notify-national-proposal.md)
-- [Section 59: Minister may refuse to notify suggested strategy in certain circumstances](sections/0059-minister-may-refuse-to-notify-suggested-strategy-in-certain-circumstan.md)
+- [Section 59: Minister May refuse to notify suggested strategy in certain circumstances](sections/0059-minister-may-refuse-to-notify-suggested-strategy-in-certain-circumstan.md)
 - [Section 60: Preparation and contents of proposal for national pest management strategy](sections/0060-preparation-and-contents-of-proposal-for-national-pest-management-stra.md)
 - [Section 61: Funding information required in proposal](sections/0061-funding-information-required-in-proposal.md)
 - [Section 62: Notification of proposed national pest management strategy](sections/0062-notification-of-proposed-national-pest-management-strategy.md)
@@ -133,7 +157,7 @@
 - [Section 72: Notification of proposal by regional council](sections/0072-notification-of-proposal-by-regional-council.md)
 - [Section 73: Consultation](sections/0073-consultation.md)
 - [Section 74: Request to notify regional proposal](sections/0074-request-to-notify-regional-proposal.md)
-- [Section 75: Council may refuse to notify suggested strategy in certain circumstances](sections/0075-council-may-refuse-to-notify-suggested-strategy-in-certain-circumstanc.md)
+- [Section 75: Council May refuse to notify suggested strategy in certain circumstances](sections/0075-council-may-refuse-to-notify-suggested-strategy-in-certain-circumstanc.md)
 - [Section 76: Preparation and contents of proposal for regional pest management strategy](sections/0076-preparation-and-contents-of-proposal-for-regional-pest-management-stra.md)
 - [Section 77: Funding information required in proposal](sections/0077-funding-information-required-in-proposal.md)
 - [Section 78: Notification of proposed regional pest management strategy](sections/0078-notification-of-proposed-regional-pest-management-strategy.md)
@@ -150,8 +174,8 @@
 - [Section 80C: Incorporation by reference](sections/0080c-incorporation-by-reference.md)
 - [Section 80D: Exemption power of regional council](sections/0080d-exemption-power-of-regional-council.md)
 - [Section 81: Implementation of regional pest management strategy](sections/0081-implementation-of-regional-pest-management-strategy.md)
-- [Section 82: Powers that may not be delegated](sections/0082-powers-that-may-not-be-delegated.md)
-- [Section 83: Councils may act jointly](sections/0083-councils-may-act-jointly.md)
+- [Section 82: Powers that May not be delegated](sections/0082-powers-that-may-not-be-delegated.md)
+- [Section 83: Councils May act jointly](sections/0083-councils-may-act-jointly.md)
 
 *National and regional pest management strategies*
 
@@ -161,11 +185,11 @@
 - [Section 87: Crown obligations](sections/0087-crown-obligations.md)
 - [Section 88: Duration and review of pest management strategies](sections/0088-duration-and-review-of-pest-management-strategies.md)
 - [Section 88A: Minor changes to strategy](sections/0088a-minor-changes-to-strategy.md)
-- [Section 89: Strategy may relate to several pests](sections/0089-strategy-may-relate-to-several-pests.md)
+- [Section 89: Strategy May relate to several pests](sections/0089-strategy-may-relate-to-several-pests.md)
 
 *Funding of strategies*
 
-- [Section 90: Strategy may impose levy](sections/0090-strategy-may-impose-levy.md)
+- [Section 90: Strategy May impose levy](sections/0090-strategy-may-impose-levy.md)
 - [Section 91: Orders to be confirmed](sections/0091-orders-to-be-confirmed.md)
 - [Section 92: Restrictions on levies](sections/0092-restrictions-on-levies.md)
 - [Section 93: Contents of levy provisions in strategy](sections/0093-contents-of-levy-provisions-in-strategy.md)
@@ -186,7 +210,7 @@
 
 *Management of unwanted organisms present on small scale*
 
-- [Section 100: Regional council may without pest management strategy undertake small-scale management of unwanted organisms](sections/0100-regional-council-may-without-pest-management-strategy-undertake-small.md)
+- [Section 100: Regional council May without pest management strategy undertake small-scale management of unwanted organisms](sections/0100-regional-council-may-without-pest-management-strategy-undertake-small.md)
 - [Section 100A: Exercise of powers in respect of unwanted organism](sections/0100a-exercise-of-powers-in-respect-of-unwanted-organism.md)
 
 ### Part 6: Administrative provisions
@@ -291,6 +315,7 @@
 - [Section 164B: Application of section 164A](sections/0164b-application-of-section-164a.md)
 - [Section 164C: Registration of unwanted organisms](sections/0164c-registration-of-unwanted-organisms.md)
 - [Section 165: Regulations](sections/0165-regulations.md)
+- [Section 165A: Regulations relating to definition of biosecurity-related border management function in section 41A](sections/0165a-regulations-relating-to-definition-of-biosecurity-related-border-manag.md)
 - [Section 166: General provisions as to regulations](sections/0166-general-provisions-as-to-regulations.md)
 - [Section 167: Repeals and revocations](sections/0167-repeals-and-revocations.md)
 - [Section 168: Enactments amended](sections/0168-enactments-amended.md)

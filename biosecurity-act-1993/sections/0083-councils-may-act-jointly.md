@@ -1,6 +1,6 @@
-# Section 83: Councils may act jointly
+# Section 83: Councils May act jointly
 
-- **(1)** Any 2 or more regional councils may separately notify and make a joint regional pest management strategy; and in that case,—
+- **(1)** Any 2 or more regional councils May separately notify and make a joint regional pest management strategy; and in that case,—
 
   - **(a)** the strategy shall indicate—
 
@@ -28,8 +28,8 @@
 
 ## History
 
-- Section 83(1): amended, on 26 November 1997, by section 53(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 83(1)(b): amended, on 26 November 1997, by section 53(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 83(1)(b): amended, on 26 November 1997, by section 53(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 83(1)(c): amended, on 26 November 1997, by section 53(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 83(1)(d)(ii): amended, on 26 November 1997, by section 53(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 83(1): amended, on 26 November 1997, by section 53(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 83(1)(b): amended, on 26 November 1997, by section 53(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 83(1)(b): amended, on 26 November 1997, by section 53(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 83(1)(c): amended, on 26 November 1997, by section 53(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 83(1)(d)(ii): amended, on 26 November 1997, by section 53(c) of the Biosecurity Amendment Act 1997 (1997 No 89).

@@ -22,4 +22,4 @@
 
 ## History
 
-- Section 22A: inserted, on 9 April 2008, by section 6 of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
+- Section 22A: inserted, on 9 April 2008, by section 6 of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).

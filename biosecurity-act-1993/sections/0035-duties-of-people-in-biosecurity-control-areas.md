@@ -6,4 +6,4 @@ Every person who is at any time in a biosecurity control area shall, for the pur
 
 - **(b)** answer all questions asked by an inspector that are necessary for the inspector to ascertain the presence, nature, origin, or itinerary of any risk goods; and
 
-- **(c)** make available for examination by an inspector any goods in his or her possession or under his or her immediate control so that the inspector may ascertain the presence of risk goods.
+- **(c)** make available for examination by an inspector any goods in his or her possession or under his or her immediate control so that the inspector May ascertain the presence of risk goods.

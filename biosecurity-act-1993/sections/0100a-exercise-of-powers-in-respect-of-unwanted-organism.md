@@ -1,6 +1,6 @@
 # Section 100A: Exercise of powers in respect of unwanted organism
 
-- **(1)** The powers under Part 6 in relation to an unwanted organism may be exercised by—
+- **(1)** The powers under Part 6 in relation to an unwanted organism May be exercised by—
 
   - **(a)** the Director-General:
 
@@ -14,4 +14,4 @@
 
 ## History
 
-- Section 100A: inserted, on 26 November 1997, by section 65 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 100A: inserted, on 26 November 1997, by section 65 of the Biosecurity Amendment Act 1997 (1997 No 89).

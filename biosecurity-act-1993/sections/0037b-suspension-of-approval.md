@@ -1,6 +1,6 @@
 # Section 37B: Suspension of approval
 
-- **(1)** If the Director-General is no longer satisfied that the provisions of section 37(1) are being met for a port, the Director-General may,—
+- **(1)** If the Director-General is no longer satisfied that the provisions of section 37(1) are being met for a port, the Director-General May,—
 
   - **(a)** by written notice to its operator, suspend the port's approval under section 37(1) for a specified period or until a specified action is taken; or
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Section 37B: inserted, on 26 November 1997, by section 19 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 37B: inserted, on 26 November 1997, by section 19 of the Biosecurity Amendment Act 1997 (1997 No 89).

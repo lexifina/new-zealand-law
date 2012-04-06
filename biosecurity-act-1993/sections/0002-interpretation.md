@@ -100,7 +100,7 @@
 
   - **(a)** organisms of all kinds; and
 
-  - **(b)** the air, water, and soil in or on which any organism lives or may live; and
+  - **(b)** the air, water, and soil in or on which any organism lives or May live; and
 
   - **(c)** landscape and land form; and
 
@@ -174,7 +174,7 @@
 
   and includes an acting chief executive
 
-  **quarantine** means confinement of organisms or organic material that may be harbouring pests or unwanted organisms
+  **quarantine** means confinement of organisms or organic material that May be harbouring pests or unwanted organisms
 
   **quarantine area** means a place so designated under section 41
 
@@ -192,7 +192,7 @@
 
   **restricted place** means any place that an inspector or an authorised person has declared to be a restricted place under section 130
 
-  **risk goods** means any organism, organic material, or other thing, or substance, that (by reason of its nature, origin, or other relevant factors) it is reasonable to suspect constitutes, harbours, or contains an organism that may—
+  **risk goods** means any organism, organic material, or other thing, or substance, that (by reason of its nature, origin, or other relevant factors) it is reasonable to suspect constitutes, harbours, or contains an organism that May—
 
   - **(a)** cause unwanted harm to natural and physical resources or human health in New Zealand; or
 
@@ -264,7 +264,7 @@
 
 - **(2)** No goods are an organic material by virtue only of being or containing cardboard, coal, paper, petroleum oil, or a substance derived from coal or petroleum oil.
 
-- **(3)** For the purposes of this Act any organism may be specified, whether in a pest management strategy or for any other purpose, by reference to—
+- **(3)** For the purposes of this Act any organism May be specified, whether in a pest management strategy or for any other purpose, by reference to—
 
   - **(a)** its scientific name; or
 
@@ -276,42 +276,42 @@
 
 ## History
 
-- Section 2(1) *Authority*: substituted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
-- Section 2(1) *biosecurity control area*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *Authority*: substituted, on 1 July 2011, by section 53(1) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 2(1) *biosecurity control area*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) *border infringement offence*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 2(1) *confine*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *containment facility*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *designated port of entry*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *exclusive economic zone*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) *import health permit*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *import health standard*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *incidentally imported new organism*: inserted, on 9 April 2008, by section 4 of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
+- Section 2(1) *confine*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *containment facility*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *designated port of entry*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *exclusive economic zone*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) *import health permit*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *import health standard*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *incidentally imported new organism*: inserted, on 9 April 2008, by section 4 of the Biosecurity Amendment Act (No 2) 2008 (2008 No 21).
 - Section 2(1) *infringement fee*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
 - Section 2(1) *infringement offence*: inserted, on 22 April 2010, by section 4 of the Biosecurity Amendment Act 2009 (2009 No 66).
-- Section 2(1) *Minister*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *natural and physical resources*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *natural resources*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *new organism*: inserted, on 29 July 1998, by section 128(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *New Zealand territory*: amended, on 26 November 1997, by section 2(3)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *New Zealand territory*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
-- Section 2(1) *organism* paragraph (f): added, on 26 November 1997, by section 2(3)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *pest management strategy* and *strategy*: amended, on 26 November 1997, by section 2(4) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *principal officer*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *quarantine*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *quarantine facility*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *regional council*: amended, on 1 November 1995, by section 36 of the Chatham Islands Council Act 1995 (1995 No 41).
-- Section 2(1) *restricted organism*: substituted, on 29 July 1998, by section 128(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *restricted place*: amended, on 26 November 1997, by section 2(5) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *risk goods*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *road*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *rule*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *small-scale management programme*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *threatened species*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *transitional facility*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *treatment*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *unauthorised goods*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *unitary authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) *unwanted organism*: substituted, on 29 July 1998, by section 128(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(1) *working day* paragraph (ab): inserted, on 26 November 1997, by section 2(6) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 2(4): repealed, on 8 July 2003, by section 3 of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 2(1) *Minister*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *natural and physical resources*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *natural resources*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *new organism*: inserted, on 29 July 1998, by section 128(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *New Zealand territory*: amended, on 26 November 1997, by section 2(3)(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *New Zealand territory*: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
+- Section 2(1) *organism* paragraph (f): added, on 26 November 1997, by section 2(3)(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *pest management strategy* and *strategy*: amended, on 26 November 1997, by section 2(4) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *principal officer*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *quarantine*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *quarantine facility*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *regional council*: amended, on 1 November 1995, by section 36 of the Chatham Islands Council Act 1995 (1995 No 41).
+- Section 2(1) *restricted organism*: substituted, on 29 July 1998, by section 128(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *restricted place*: amended, on 26 November 1997, by section 2(5) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *risk goods*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *road*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *rule*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *small-scale management programme*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *territorial authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *threatened species*: inserted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *transitional facility*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *treatment*: repealed, on 26 November 1997, by section 2(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *unauthorised goods*: substituted, on 26 November 1997, by section 2(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *unitary authority*: substituted, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) *unwanted organism*: substituted, on 29 July 1998, by section 128(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(1) *working day* paragraph (ab): inserted, on 26 November 1997, by section 2(6) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 2(4): repealed, on 8 July 2003, by section 3 of the Biosecurity Amendment Act 2003 (2003 No 38).

@@ -14,7 +14,7 @@
 
 - **(2A)** Where the Minister appoints a board of inquiry in accordance with subsection (1), the Minister must forward all submissions received under section 62 to that board.
 
-- **(3)** Every board of inquiry shall be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951 and there may, if the Minister so directs, be paid to any member of the board of inquiry, out of money appropriated by Parliament for the purpose,—
+- **(3)** Every board of inquiry shall be a statutory Board within the meaning of the Fees and Travelling Allowances Act 1951 and there May, if the Minister so directs, be paid to any member of the board of inquiry, out of money appropriated by Parliament for the purpose,—
 
   - **(a)** remuneration by way of fees, salary, or allowances in accordance with the Act; and
 
@@ -24,5 +24,5 @@
 
 ## History
 
-- Section 63(1): substituted, on 26 November 1997, by section 38(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 63(2A): inserted, on 26 November 1997, by section 38(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 63(1): substituted, on 26 November 1997, by section 38(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 63(2A): inserted, on 26 November 1997, by section 38(2) of the Biosecurity Amendment Act 1997 (1997 No 89).

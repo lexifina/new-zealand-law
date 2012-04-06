@@ -20,8 +20,8 @@ Every order under section 137 shall provide for—
 
 ## History
 
-- Section 142(a): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 142(b): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 142(c): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 142(d): amended, on 26 November 1997, by section 96(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 142(e): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 142(a): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 142(b): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 142(c): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 142(d): amended, on 26 November 1997, by section 96(2) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 142(e): amended, on 26 November 1997, by section 96(1) of the Biosecurity Amendment Act 1997 (1997 No 89).

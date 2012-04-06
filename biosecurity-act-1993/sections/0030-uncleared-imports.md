@@ -1,6 +1,6 @@
 # Section 30: Uncleared imports
 
-- **(1)** An inspector may require people arriving in New Zealand—
+- **(1)** An inspector May require people arriving in New Zealand—
 
   - **(a)** to make declarations in a specified manner as to whether they have any specified goods in their possession as part of their personal effects or baggage; and
 

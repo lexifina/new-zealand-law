@@ -1,6 +1,6 @@
-# Section 75: Council may refuse to notify suggested strategy in certain circumstances
+# Section 75: Council May refuse to notify suggested strategy in certain circumstances
 
-A regional council may refuse to notify a proposal for a strategy under section 78, if satisfied on reasonable grounds that—
+A regional council May refuse to notify a proposal for a strategy under section 78, if satisfied on reasonable grounds that—
 
 - **(a)** it does not comply with this Part; or
 
@@ -20,6 +20,6 @@ A regional council may refuse to notify a proposal for a strategy under section 
 
 ## History
 
-- Section 75: amended, on 26 November 1997, by section 46(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 75(c): repealed, on 26 November 1997, by section 46(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
-- Section 75(d)(i): substituted, on 26 November 1997, by section 46(c) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 75: amended, on 26 November 1997, by section 46(a) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 75(c): repealed, on 26 November 1997, by section 46(b) of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 75(d)(i): substituted, on 26 November 1997, by section 46(c) of the Biosecurity Amendment Act 1997 (1997 No 89).

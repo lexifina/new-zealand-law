@@ -1,6 +1,6 @@
 # Section 69B: Strategy rules
 
-- **(1)** A national pest management strategy made by Order in Council under section 68, may include rules made for all or any of the following purposes:
+- **(1)** A national pest management strategy made by Order in Council under section 68, May include rules made for all or any of the following purposes:
 
   - **(a)** requiring any person to take specified actions which will enable the management agency to determine or monitor the presence or distribution of the pest or any pest agent:
 
@@ -8,13 +8,13 @@
 
   - **(c)** requiring the identification of specified goods:
 
-  - **(d)** prohibiting or regulating specified methods that may be used in the management of the pest:
+  - **(d)** prohibiting or regulating specified methods that May be used in the management of the pest:
 
-  - **(e)** prohibiting or regulating activities which may affect measures taken to implement the strategy:
+  - **(e)** prohibiting or regulating activities which May affect measures taken to implement the strategy:
 
   - **(f)** requiring audits or inspections of specified actions:
 
-  - **(g)** specifying, for the purposes of section 52(a), the circumstances in which the pest may be communicated, released, or otherwise spread:
+  - **(g)** specifying, for the purposes of section 52(a), the circumstances in which the pest May be communicated, released, or otherwise spread:
 
   - **(h)** requiring the occupier of any place to take specified actions to control or eradicate the pest or a specified pest agent on that place:
 
@@ -30,15 +30,15 @@
 
   - **(n)** requiring the owners or persons in charge of goods to carry out specified treatments or procedures to assist in preventing the spread of the pest:
 
-  - **(o)** requiring the destruction of goods in circumstances where the goods may contain or harbour the pest, or otherwise pose a risk of spreading the pest:
+  - **(o)** requiring the destruction of goods in circumstances where the goods May contain or harbour the pest, or otherwise pose a risk of spreading the pest:
 
-  - **(p)** prohibiting or regulating specified uses of goods that may promote the spread or survival of the pest:
+  - **(p)** prohibiting or regulating specified uses of goods that May promote the spread or survival of the pest:
 
   - **(q)** prohibiting or regulating the holding or disposal of organic material:
 
-  - **(r)** prohibiting or regulating the use of specified practices in the management of organisms that may promote the spread or survival of the pest:
+  - **(r)** prohibiting or regulating the use of specified practices in the management of organisms that May promote the spread or survival of the pest:
 
-  - **(s)** prohibiting or regulating the movement of goods that may contain or harbour the pest or otherwise pose a risk of spreading the pest.
+  - **(s)** prohibiting or regulating the movement of goods that May contain or harbour the pest or otherwise pose a risk of spreading the pest.
 
 - **(2)** A Minister must not recommend the making of an Order in Council under section 68 unless the Minister has had regard to—
 
@@ -46,11 +46,11 @@
 
   - **(b)** the extent to which each rule included in the strategy is likely to restrict the rights of individuals.
 
-- **(3)** A rule may specify that a breach of the rule creates an offence under section 154(q).
+- **(3)** A rule May specify that a breach of the rule creates an offence under section 154(q).
 
-- **(4)** A rule may provide that no exemptions from any requirement of the rule may be granted under section 69D.
+- **(4)** A rule May provide that no exemptions from any requirement of the rule May be granted under section 69D.
 
-- **(5)** A rule may—
+- **(5)** A rule May—
 
   - **(a)** apply generally throughout New Zealand or within a specified part or parts of New Zealand:
 
@@ -58,10 +58,10 @@
 
   - **(c)** apply generally or at any specified time of each year.
 
-- **(6)** Where a rule applies to a specified part or parts of New Zealand, other rules relating to the same subject matter may be made for other specified parts of New Zealand.
+- **(6)** Where a rule applies to a specified part or parts of New Zealand, other rules relating to the same subject matter May be made for other specified parts of New Zealand.
 
 - **(7)** So far as the bylaws of any local authority are inconsistent with or repugnant to any rule made under this Act in force in the same locality, the bylaws must be construed subject to the rules.
 
 ## History
 
-- Section 69B: inserted, on 26 November 1997, by section 42 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 69B: inserted, on 26 November 1997, by section 42 of the Biosecurity Amendment Act 1997 (1997 No 89).

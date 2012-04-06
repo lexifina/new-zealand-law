@@ -2,9 +2,9 @@
 
 - **(1)** Where an inspector has reason to believe that a person (in this section referred to as the defendant) has committed an infringement offence (other than a border infringement offence),—
 
-  - **(a)** the defendant may be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
+  - **(a)** the defendant May be proceeded against for the alleged offence under the Summary Proceedings Act 1957; or
 
-  - **(b)** the inspector may issue an infringement notice in respect of the alleged offence.
+  - **(b)** the inspector May issue an infringement notice in respect of the alleged offence.
 
 - **(2)** Any inspector (not necessarily the inspector who issued the notice)—
 
@@ -18,9 +18,9 @@
 
   - **(b)** the amount of the infringement fee for the offence; and
 
-  - **(c)** where the fee may be paid; and
+  - **(c)** where the fee May be paid; and
 
-  - **(d)** the time within which the fee may be paid; and
+  - **(d)** the time within which the fee May be paid; and
 
   - **(e)** a summary of the provisions of section 21(10) of the Summary Proceedings Act 1957; and
 

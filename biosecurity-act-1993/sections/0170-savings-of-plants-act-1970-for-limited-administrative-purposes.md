@@ -4,4 +4,4 @@ Notwithstanding section 167(1) of this Act, the Plants Act 1970 shall continue i
 
 ## History
 
-- Section 170: amended, on 29 July 1998, by section 134 of the Biosecurity Amendment Act 1997 (1997 No 89).
+- Section 170: amended, on 29 July 1998, by section 134 of the Biosecurity Amendment Act 1997 (1997 No 89).
