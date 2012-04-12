@@ -112,6 +112,8 @@
 
   - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 208 of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 
+  - **(gba)** communicating to a contact person (within the meaning of section 193A of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
+
   - **(gc)** communicating to any authorised person (as defined in section 98(1) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)﻿(b) of that section:
 
   - **(h)** communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner:
@@ -237,6 +239,7 @@
 - Section 81(4)﻿(fc): inserted, on 8 August 2008, by section 220(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 81(4)﻿(g): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)﻿(gb): replaced, on 1 April 2012, by section 223 of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 81(4)﻿(gba): inserted (with effect on 1 April 2012), on 12 April 2012, pursuant to section 58 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 81(4)﻿(gc): inserted, on 1 December 2009, by section 216 of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 81(4)﻿(l): amended, on 29 August 2011, by section 162(4)﻿(c) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(4)﻿(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by section 23(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).

@@ -19,6 +19,8 @@ See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4: Amendments incorporated in this reprint
 
+Student Loan Scheme Amendment Act 2012 (2012 No 32): section 58
+
 Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): sections 141–190
 
 Student Loan Scheme Act 2011 (2011 No 62): section 223

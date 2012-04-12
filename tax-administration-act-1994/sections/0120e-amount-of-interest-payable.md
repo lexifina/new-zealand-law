@@ -8,7 +8,7 @@
 
   is calculated for each day in the interest period in accordance with the following formula:
 
-> t × r ÷ 365.
+> t × r ÷ 365
 
   where—
 
