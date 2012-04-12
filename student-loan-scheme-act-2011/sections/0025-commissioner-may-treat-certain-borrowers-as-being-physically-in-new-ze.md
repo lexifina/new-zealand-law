@@ -22,4 +22,8 @@
 
   - **(j)** the borrower is in 1 or more of Niue, the Cook Islands, Tokelau, or the Ross Dependency.
 
-- **(2)** Subsection (1)(b) to (j) are subject to the conditions set out in, as applicable, clauses 2 to 10 of Schedule 1.
+- **(2)** Subsection (1)(b) to (j) are subject to the conditions set out in, as applicable, clauses 2 to 11 of Schedule 1.
+
+## History
+
+- Section 25(2): amended (with effect on 1 April 2012), on 12 April 2012, by section 8 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

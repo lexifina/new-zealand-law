@@ -2,6 +2,8 @@
 
 - **(1)** In this Act, unless the context otherwise requires,—
 
+  **adjusted net income** has the meaning given to it in section 88A
+
   **annual gross income** has the same meaning as in section BC 2 of the Income Tax Act 2007, except that for a borrower who is a non-resident it includes non-residents' foreign-sourced income as if the borrower were a New Zealand resident
 
   **annual repayment threshold** means—
@@ -40,7 +42,9 @@
 
   - **(a)** the loan balance; and
 
-  - **(b)** any unpaid amount
+  - **(b)** any unpaid amount; and
+
+  - **(c)** any interest calculated and accrued under section 135(1)
 
   **declaration of pre-taxed income** means a declaration in accordance with section 74
 
@@ -104,19 +108,7 @@
 
   **loan manager** means any person who is appointed by the lender to make, charge, and administer loan advances under the student loan scheme
 
-  **net income** means a borrower's net income calculated in accordance with the formula—
-
-> a = b − c
-
-  where—
-
-  - **(a)** is the borrower's net income
-
-  - **(b)** is the borrower's annual gross income
-
-  - **(c)** is the borrower's annual total deductions
-
-  however, if the sum of b − c is less than zero, then a must be treated as if it were zero
+  **net pre-taxed income** has the meaning given to it in section 73
 
   **New Zealand-based** has the meaning given to it in section 22
 
@@ -130,11 +122,11 @@
 
   **other income**, in relation to a tax year, means,—
 
-  - **(a)** if a borrower is required to file a return of income for that tax year, the borrower's net income for that tax year other than from salary or wages or pre-taxed income:
+  - **(a)** if a borrower is required to file a return of income for that tax year, the borrower's adjusted net income for that tax year other than from pre-taxed income:
 
-  - **(b)** if a borrower is required to provide details of his or her annual gross income and annual total deductions under section 114 for that tax year, the borrower's net income for that tax year other than from salary or wages or pre-taxed income
+  - **(b)** if a borrower is required to provide details of his or her annual gross income and annual total deductions under section 114 for that tax year, the borrower's adjusted net income for that tax year other than from pre-taxed income
 
-  **other income repayment obligation** means the repayment obligation of a New Zealand-based borrower for the other income the borrower derives for a tax year, calculated in accordance with section 91
+  **other income repayment obligation** means the repayment obligation of a New Zealand-based borrower for the adjusted net income the borrower derives for a tax year, calculated in accordance with section 90 or 91
 
   **overseas-based** has the meaning given to it in section 23
 
@@ -226,7 +218,7 @@
 
     - **(ii)** salary or wages from employment as an election day worker, as defined in section YA 1 of the Income Tax Act 2007
 
-  **significant over-deduction** means a standard deduction, from a borrower who does not derive other income in the tax year in which the deduction is made, that—
+  **significant over-deduction** means a standard deduction that—
 
   - **(a)** is more than the amount that is required to be deducted in accordance with section 37; and
 
@@ -246,7 +238,7 @@
 
   - **(a)** section 45 (special deduction rate certificate for unused repayment threshold); or
 
-  - **(b)** section 102 (special deduction rate certificate for lower repayment obligation); or
+  - **(b)**
 
   - **(c)** section 148 (special deduction rate certificate for hardship relief)
 
@@ -269,3 +261,16 @@
   - **(a)** **estimating his or her pre-taxed repayment obligation** is a reference to a borrower making a fair and reasonable estimate of his or her pre-taxed repayment obligation for a tax year in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 86 and Schedule 3 of this Act; and
 
   - **(b)** **estimating his or her other income repayment obligation** is a reference to a borrower making a fair and reasonable estimate of his or her other income repayment obligation for a tax year in accordance with section RC 7 of the Income Tax Act 2007, as applied by section 99 and Schedule 4 of this Act.
+
+## History
+
+- Section 4(1) *adjusted net income*: inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(7) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *consolidated loan balance* paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *consolidated loan balance* paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *net income*: repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *net pre-taxed income*: inserted (with effect on 1 April 2012), on 12 April 2012, by section 5(7) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *other income* paragraph (a): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *other income* paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by section 5(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *other income repayment obligation*: amended (with effect on 1 April 2012), on 12 April 2012, by section 5(4) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *significant over-deduction*: amended (with effect on 1 April 2012), on 12 April 2012, by section 5(5) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) *special deduction rate* paragraph (b): repealed (with effect on 1 April 2012), on 12 April 2012, by section 5(6) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

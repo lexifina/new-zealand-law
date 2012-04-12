@@ -2,9 +2,9 @@
 
 - **(1)** A borrower may—
 
-  - **(a)** make an application under section 42, 101, or 145(1)(b); and
+  - **(a)** make an application under section 42 or 145(1)(b); and
 
-  - **(b)** if applicable, notify his or her employer in writing (in accordance with section 34(2)(b)) that a special deduction rate applies to the borrower; and
+  - **(b)** if applicable, notify his or her employer in writing that a special deduction rate applies to the borrower; and
 
   - **(c)** request his or her employer or PAYE intermediary (in accordance with section 39) to make borrower deductions; and
 
@@ -12,7 +12,7 @@
 
 - **(2)** The Commissioner may—
 
-  - **(a)** issue a special deduction rate certificate under section 45, 102, or 148; and
+  - **(a)** issue a special deduction rate certificate under section 45 or 148; and
 
   - **(b)** issue an additional deduction rate notice under section 49(2); and
 
@@ -27,3 +27,9 @@
   - **(a)** 1 April 2012; and
 
   - **(b)** any later date specified in the special deduction rate certificate, the additional deduction rate notice, the notice issued under section 56(b), or the request under subsection (1)(c).
+
+## History
+
+- Section 219(1)(a): amended (with effect on 1 April 2012), on 12 April 2012, by section 51(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 219(1)(b): amended (with effect on 1 April 2012), on 12 April 2012, by section 51(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 219(2)(a): amended (with effect on 1 April 2012), on 12 April 2012, by section 51(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

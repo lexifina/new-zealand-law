@@ -1,10 +1,6 @@
 # Section 110: Repayment obligations of overseas-based borrowers
 
-- **(1)** This section applies to an overseas-based borrower—
-
-  - **(a)** whose 3-year repayment holiday has ended; or
-
-  - **(b)** who has chosen to have an opt-out period.
+- **(1)** This section applies to an overseas-based borrower who is not, or is no longer, entitled to a repayment holiday under section 107B or 108A(2).
 
 - **(2)** If the borrower's consolidated loan balance is less than $1,000, the borrower's repayment obligation for a tax year (or, if applicable, part of a tax year) during which this section applies to the borrower is the amount of the borrower's consolidated loan balance.
 
@@ -46,4 +42,9 @@
 
     - **(ii)** including the amount of any annual administration fee charged under section 189 for the previous year; and
 
-    - **(iii)** excluding any 10% bonus the borrower is entitled to under Part 3 for an excess repayment for the previous year.
+    - **(iii)** subtracting any 10% bonus the borrower is entitled to under Part 3 for an excess repayment for the previous year.
+
+## History
+
+- Section 110(1): replaced (with effect on 1 April 2012), on 12 April 2012, by section 31(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 110(6)(b)(iii): amended (with effect on 1 April 2012), on 12 April 2012, by section 31(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

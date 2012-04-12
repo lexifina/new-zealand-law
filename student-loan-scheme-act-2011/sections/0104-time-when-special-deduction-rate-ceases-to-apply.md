@@ -1,9 +1,7 @@
 # Section 104: Time when special deduction rate ceases to apply
 
-The special deduction rate applies until the earlier of—
+*[repealed]*
 
-- **(a)** the end of the period specified in the special deduction rate certificate; or
+## History
 
-- **(b)** the date on which the Commissioner notifies the employer in writing otherwise; or
-
-- **(c)** the date on which the borrower notifies the employer otherwise.
+- Section 104: repealed (with effect on 1 April 2012), on 12 April 2012, by section 29 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

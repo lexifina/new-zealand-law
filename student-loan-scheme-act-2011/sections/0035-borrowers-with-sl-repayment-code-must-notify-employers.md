@@ -10,6 +10,11 @@
 
     - **(ii)** the time at which the borrower becomes a borrower; and
 
-  - **(b)** if a special deduction rate ceases to apply to the borrower; and
+  - **(b)** if an STC repayment code ceases to apply to the borrower.
 
-  - **(c)** if the borrower wants a special deduction rate to cease to apply to him or her.
+  - **(c)**
+
+## History
+
+- Section 35(2)(b): replaced (with effect on 1 April 2012), on 12 April 2012, by section 10 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 35(2)(c): repealed (with effect on 1 April 2012), on 12 April 2012, by section 10 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

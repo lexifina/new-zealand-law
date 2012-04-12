@@ -4,7 +4,7 @@
 
   - **(a)** there is a significant under-deduction in relation to the borrower in the current tax year or in any prior tax year that the Commissioner reasonably believes has occurred because of—
 
-    - **(i)** an error by the borrower's employer; or
+    - **(i)** an error or omission by the borrower's employer or PAYE intermediary; or
 
     - **(ii)** an error or omission by the borrower; or
 
@@ -19,3 +19,7 @@
   - **(c)** requires some or all of the borrower's employers or PAYE intermediaries to make Commissioner deductions at the additional deduction rate until those deductions equal the amount specified in accordance with paragraph (b).
 
 - **(3)** The additional deduction rate specified under subsection (2)(a) must be 5% or less.
+
+## History
+
+- Section 49(1)(a)(i): replaced (with effect on 1 April 2012), on 12 April 2012, by section 19 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

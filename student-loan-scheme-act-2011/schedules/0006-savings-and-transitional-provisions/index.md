@@ -18,7 +18,7 @@
 - [Clause 6: Small amounts of unpaid and uncollected repayment obligations](0006-small-amounts-of-unpaid-and-uncollected-repayment-obligations.md)
 - [Clause 7: New Zealand-based and overseas-based borrowers](0007-new-zealand-based-and-overseas-based-borrowers.md)
 - [Clause 8: Exemptions to the 183-day rule continue](0008-exemptions-to-the-183-day-rule-continue.md)
-- [Clause 9: Overseas-based borrowers' repayment holidays](0009-overseas-based-borrowers-repayment-holidays.md)
+- [Clause 9: Overseas-based borrowers' repayment holidays](0009-overseas-based-borrowers-repayment-holidays.md) *(repealed)*
 - [Clause 10: Deduction rates and deduction rate certificates](0010-deduction-rates-and-deduction-rate-certificates.md)
 - [Clause 11: Pay period that spans 1 April 2012](0011-pay-period-that-spans-1-april-2012.md)
 - [Clause 12: Instalment arrangements](0012-instalment-arrangements.md)

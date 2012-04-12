@@ -26,6 +26,10 @@
 
       - **(A)** section 45 of this Act (special deduction rate certificate for unused repayment threshold); or
 
-      - **(B)** section 102 of this Act (special deduction rate certificate for lower repayment obligation); or
+      - **(B)**
 
       - **(C)** section 148 of this Act (special deduction rate certificate for hardship relief).
+
+## History
+
+- Schedule 6 clause 10(4)(b)(ii)(B): repealed (with effect on 1 April 2012), on 12 April 2012, by section 56(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

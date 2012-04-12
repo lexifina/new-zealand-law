@@ -130,7 +130,7 @@
 #### Subpart 2: New Zealand-based borrowers' repayment obligations for pre-taxed income
 
 - [Section 72: Application of this subpart](sections/0072-application-of-this-subpart.md)
-- [Section 73: Definitions relating to net pre-taxed income](sections/0073-definitions-relating-to-net-pre-taxed-income.md)
+- [Section 73: Meaning of net pre-taxed income](sections/0073-meaning-of-net-pre-taxed-income.md)
 
 *Declaration of pre-taxed income and assessment of pre-taxed repayment obligation*
 
@@ -157,7 +157,10 @@
 
 #### Subpart 3: New Zealand-based borrowers' repayment obligations for other income
 
+> Heading: repealed (with effect on 1 April 2012), on 12 April 2012, by section 29 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
 - [Section 88: Application of this subpart](sections/0088-application-of-this-subpart.md)
+- [Section 88A: Meaning of adjusted net income](sections/0088a-meaning-of-adjusted-net-income.md)
 
 *Assessment of other income repayment obligation*
 
@@ -165,8 +168,8 @@
 
 *Calculation of other income repayment obligations*
 
-- [Section 90: Certain borrowers have no other income repayment obligations](sections/0090-certain-borrowers-have-no-other-income-repayment-obligations.md)
-- [Section 91: Calculating borrower's other income repayment obligation](sections/0091-calculating-borrower-s-other-income-repayment-obligation.md)
+- [Section 90: Calculation of borrower's other income repayment obligation where salary or wages below threshold](sections/0090-calculation-of-borrower-s-other-income-repayment-obligation-where-sala.md)
+- [Section 91: Calculation of borrower's other income repayment obligation where salary or wages equal to or above threshold](sections/0091-calculation-of-borrower-s-other-income-repayment-obligation-where-sala.md)
 
 *Payment of other income repayment obligations*
 
@@ -182,20 +185,25 @@
 
 *Reduction of deduction rate for borrower with lower repayment obligation*
 
-- [Section 101: Borrower may apply for reduction of deduction rate to reflect lower repayment obligation](sections/0101-borrower-may-apply-for-reduction-of-deduction-rate-to-reflect-lower-re.md)
-- [Section 102: Special deduction rate certificate for lower repayment obligation](sections/0102-special-deduction-rate-certificate-for-lower-repayment-obligation.md)
-- [Section 103: Issue and application of special deduction rate certificate](sections/0103-issue-and-application-of-special-deduction-rate-certificate.md)
-- [Section 104: Time when special deduction rate ceases to apply](sections/0104-time-when-special-deduction-rate-ceases-to-apply.md)
+- [Section 101: Borrower may apply for reduction of deduction rate to reflect lower repayment obligation](sections/0101-borrower-may-apply-for-reduction-of-deduction-rate-to-reflect-lower-re.md) *(repealed)*
+- [Section 102: Special deduction rate certificate for lower repayment obligation](sections/0102-special-deduction-rate-certificate-for-lower-repayment-obligation.md) *(repealed)*
+- [Section 103: Issue and application of special deduction rate certificate](sections/0103-issue-and-application-of-special-deduction-rate-certificate.md) *(repealed)*
+- [Section 104: Time when special deduction rate ceases to apply](sections/0104-time-when-special-deduction-rate-ceases-to-apply.md) *(repealed)*
 
 #### Subpart 4: Overseas-based borrowers' repayment obligations
 
+> Heading: replaced (with effect on 1 April 2012), on 12 April 2012, by section 30 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+
 - [Section 105: Application of this subpart](sections/0105-application-of-this-subpart.md)
-- [Section 106: Definitions used in this subpart](sections/0106-definitions-used-in-this-subpart.md)
+- [Section 106: Meaning of repayment holiday](sections/0106-meaning-of-repayment-holiday.md)
 
 *Repayment holiday from overseas-based repayment obligations*
 
-- [Section 107: Overseas-based borrowers are entitled to 3-year repayment holiday](sections/0107-overseas-based-borrowers-are-entitled-to-3-year-repayment-holiday.md)
-- [Section 108: Borrowers may choose to opt out of repayment holiday](sections/0108-borrowers-may-choose-to-opt-out-of-repayment-holiday.md)
+- [Section 107: Borrowers who intend to be overseas-based may apply for repayment holidays](sections/0107-borrowers-who-intend-to-be-overseas-based-may-apply-for-repayment-holi.md)
+- [Section 107A: Contact person to be nominated](sections/0107a-contact-person-to-be-nominated.md)
+- [Section 107B: Grant of repayment holiday](sections/0107b-grant-of-repayment-holiday.md)
+- [Section 108: Duration of repayment holiday](sections/0108-duration-of-repayment-holiday.md)
+- [Section 108A: Borrowers who have had, or are having, repayment holidays under Student Loan Scheme Act 1992](sections/0108a-borrowers-who-have-had-or-are-having-repayment-holidays-under-student.md)
 
 *Assessment of overseas-based repayment obligation*
 
@@ -211,6 +219,7 @@
 #### Subpart 5: New Zealand-based non-resident borrowers and borrowers with New Zealand-based and overseas-based repayment obligations
 
 - [Section 114: Notification of worldwide income by New Zealand-based non-resident borrowers](sections/0114-notification-of-worldwide-income-by-new-zealand-based-non-resident-bor.md)
+- [Section 114A: Extension of time for making notification of worldwide income](sections/0114a-extension-of-time-for-making-notification-of-worldwide-income.md)
 - [Section 115: Repayment obligations of borrowers who are overseas-based for part of tax year](sections/0115-repayment-obligations-of-borrowers-who-are-overseas-based-for-part-of.md)
 - [Section 116: Overseas-based borrowers who derive salary or wages from New Zealand](sections/0116-overseas-based-borrowers-who-derive-salary-or-wages-from-new-zealand.md)
 - [Section 117: Overseas-based borrower's standard and Commissioner deductions satisfy overseas-based repayment obligation](sections/0117-overseas-based-borrower-s-standard-and-commissioner-deductions-satisfy.md)
@@ -227,7 +236,7 @@
 
 - [Section 123: Borrower's entitlement to 10% bonus for excess repayment of $500 or more](sections/0123-borrower-s-entitlement-to-10-bonus-for-excess-repayment-of-500-or-more.md)
 - [Section 124: Borrower's entitlement to bonus if loan balance is less than $550](sections/0124-borrower-s-entitlement-to-bonus-if-loan-balance-is-less-than-550.md)
-- [Section 125: Borrower may be entitled to 10% bonus if under-deduction is due to PAYE system](sections/0125-borrower-may-be-entitled-to-10-bonus-if-under-deduction-is-due-to-paye.md)
+- [Section 125: Borrower may be entitled to 10% bonus if under-deduction is due to PAYE system](sections/0125-borrower-may-be-entitled-to-10-bonus-if-under-deduction-is-due-to-paye.md) *(repealed)*
 - [Section 126: Time at which 10% bonus is credited](sections/0126-time-at-which-10-bonus-is-credited.md)
 - [Section 127: Restriction on amount of 10% bonus](sections/0127-restriction-on-amount-of-10-bonus.md)
 - [Section 128: Application of sections 118 to 122 and this subpart to part years](sections/0128-application-of-sections-118-to-122-and-this-subpart-to-part-years.md)
@@ -359,6 +368,8 @@
 - [Section 191: Limit on repayment obligation for pay period or tax year](sections/0191-limit-on-repayment-obligation-for-pay-period-or-tax-year.md)
 - [Section 192: Payment date not otherwise specified](sections/0192-payment-date-not-otherwise-specified.md)
 - [Section 193: Recovery of unpaid amount](sections/0193-recovery-of-unpaid-amount.md)
+- [Section 193A: Contact person may be requested to assist](sections/0193a-contact-person-may-be-requested-to-assist.md)
+- [Section 193B: Changes relating to identity and details of contact person](sections/0193b-changes-relating-to-identity-and-details-of-contact-person.md)
 - [Section 194: Order in which salary or wage deductions and payments offset against borrower's consolidated loan balance](sections/0194-order-in-which-salary-or-wage-deductions-and-payments-offset-against-b.md)
 - [Section 195: Date on which salary or wage deductions and payments treated as being made and credited](sections/0195-date-on-which-salary-or-wage-deductions-and-payments-treated-as-being.md)
 - [Section 196: Cancellation of interest if consolidated loan balance repaid early](sections/0196-cancellation-of-interest-if-consolidated-loan-balance-repaid-early.md)

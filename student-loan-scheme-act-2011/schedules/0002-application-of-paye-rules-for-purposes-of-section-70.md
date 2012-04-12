@@ -12,9 +12,11 @@
 
   - **((c))** every reference to a taxpayer or a person were a reference to a borrower; and
 
-  - **((d))** every reference to a tax code were a reference to, as applicable, the repayment code SL or STC, or the tax code SLCIR or SLBOR; and
+  - **((d))** every reference to a tax code were a reference to, as applicable, the repayment codes SL, STC, SLCIR, or SLBOR; and
 
   - **((e))** every reference to basic tax rates were a reference to the repayment percentage.
+
+> Schedule 2 clause 1 paragraph (d): replaced (with effect on 1 April 2012), on 12 April 2012, by section 54 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 
 - **(2)** However,—
 

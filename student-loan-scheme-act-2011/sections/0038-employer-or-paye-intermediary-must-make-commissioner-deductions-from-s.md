@@ -8,7 +8,7 @@
 
   - **(a)** be made in addition to standard deductions and, if applicable, borrower deductions; and
 
-  - **(b)** have the tax code SLCIR applied to them; and
+  - **(b)** have the repayment code SLCIR applied to them; and
 
   - **(c)** continue to be made until the earlier of the date on which—
 
@@ -17,3 +17,7 @@
     - **(ii)** the deductions equal the amount specified in the additional deduction rate notice in accordance with section 49(2)(b).
 
 - **(4)** Nothing in this section limits section 36, 37, or 39.
+
+## History
+
+- Section 38(3)(b): amended (with effect on 1 April 2012), on 12 April 2012, by section 13 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

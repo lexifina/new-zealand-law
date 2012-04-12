@@ -12,4 +12,8 @@
 
   - **(b)** so much of a Commissioner deduction for the purposes set out in section 49(1)(a) as the Commissioner considers relates to a significant under-deduction that occurred while the borrower was overseas-based.
 
-- **(3)** This section overrides section 194.
+- **(3)**
+
+## History
+
+- Section 117(3): repealed (with effect on 1 April 2012), on 12 April 2012, by section 36 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

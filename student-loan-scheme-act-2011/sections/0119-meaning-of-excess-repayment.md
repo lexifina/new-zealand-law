@@ -4,19 +4,11 @@
 
 - **(2)** In determining whether an excess repayment has been made, the Commissioner must—
 
-  - **(a)** disregard a standard deduction that is more than the amount that is required to be deducted unless—
+  - **(a)** disregard a salary or wage deduction or a payment made to the Commissioner that is subsequently refunded; and
 
-    - **(i)** it is a significant over-deduction; or
+  - **(b)** treat a borrower's repayment obligation as if any relief granted under section 147 had not been granted; and
 
-    - **(ii)** it is made from a New Zealand-based borrower who derives other income; or
-
-    - **(iii)** it is made (in accordance with section 116) from the salary or wages an overseas-based borrower derives from New Zealand; and
-
-  - **(b)** disregard a salary or wage deduction or a payment made to the Commissioner that is subsequently refunded; and
-
-  - **(c)** treat a borrower's repayment obligation as if any relief granted under section 147 had not been granted; and
-
-  - **(d)** disregard any fee refunded by an education provider to the loan manager or the Commissioner.
+  - **(c)** disregard any fee refunded by an education provider to the loan manager or the Commissioner.
 
 - **(3)** In this section,—
 
@@ -24,11 +16,27 @@
 
   - **(a)** all unpaid amounts; and
 
-  - **(b)** all repayment obligations for the tax year
+  - **(b)** any standard deductions that were deducted in the tax year except—
+
+    - **(i)** a significant over-deduction; or
+
+    - **(ii)** a standard deduction or Commissioner deduction for the purposes set out in section 49(1)(a) made (in accordance with section 116) from the salary or wages an overseas-based borrower derives from New Zealand; and
+
+  - **(c)** any Commissioner deductions for the purposes set out in section 49(1)(a) that were deducted in the tax year; and
+
+  - **(d)** any other income repayment obligations for the tax year; and
+
+  - **(e)** any pre-taxed repayment obligation for the tax year; and
+
+  - **(f)** any overseas-based repayment obligation for the tax year; and
+
+  - **(g)** any amount that must be paid by a borrower in accordance with a written notification under section 52 for the tax year; and
+
+  - **(h)** penalties imposed under subpart 3 of Part 4
 
   **total payments** means—
 
-  - **(a)** all salary or wage deductions required to be made during the tax year; and
+  - **(a)** all salary or wage deductions that were deducted in the tax year (including salary and wage deductions made in accordance with section 116 from the salary or wages an overseas-based borrower derives from New Zealand); and
 
   - **(b)** all payments received by the Commissioner during the tax year for a borrower who—
 
@@ -49,3 +57,9 @@
     - **(ii)** are for the tax year; and
 
   - **(e)** any excess repayment from a prior tax year that is used to satisfy a repayment obligation for the tax year in accordance with section 132(1)(b).
+
+## History
+
+- Section 119(2): replaced (with effect on 1 April 2012), on 12 April 2012, by section 38(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 119(3) *total obligations*: replaced (with effect on 1 April 2012), on 12 April 2012, by section 38(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 119(3) *total payments* paragraph (a): replaced (with effect on 1 April 2012), on 12 April 2012, by section 38(3) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

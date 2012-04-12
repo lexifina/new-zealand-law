@@ -12,6 +12,8 @@
 
   - **(b)** must make a deduction from the income-tested benefit of an amount determined by the Commissioner in consultation with the chief executive.
 
+- **(2A)** If the amount of the deduction determined under subsection (2)(b) is zero, then sections 34 and 35 do not apply.
+
 - **(3)** This section overrides sections 36(2), 38, and 39.
 
 - **(4)** In this section,—
@@ -23,3 +25,7 @@
   - **(b)** any amount that was paid to the Commissioner in accordance with section 83A of the Social Security Act 1964 for income tax payable on that income-tested benefit
 
   **income-tested benefit** means an income-tested benefit as defined in section YA 1 of the Income Tax Act 2007.
+
+## History
+
+- Section 40(2A): inserted (with effect on 1 April 2012), on 12 April 2012, by section 15 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

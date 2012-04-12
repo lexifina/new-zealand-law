@@ -1,12 +1,12 @@
 # Section 37: Deduction rates that apply to standard deductions from salary or wages
 
-- **(1)** If a borrower's repayment code is SL, deductions must be made at the rate of 10 cents in each complete dollar from—
+- **(1)** If the employer of a borrower has not been notified that a special deduction rate applies to the borrower, deductions must be made at the rate of 10 cents in each complete dollar from—
 
   - **(a)** so much of the primary employment earnings paid to the borrower as exceeds the pay period repayment threshold; and
 
   - **(b)** any secondary employment earnings paid to the borrower.
 
-- **(2)** If a borrower's repayment code is STC, deductions must be made at the special deduction rate specified in the applicable special deduction rate certificate from—
+- **(2)** If the employer has been notified that a special deduction rate applies to the borrower, deductions must be made at the special deduction rate specified in the applicable special deduction rate certificate from—
 
   - **(a)** the primary employment earnings paid to the borrower; and
 
@@ -27,3 +27,8 @@
   - **(e)** if the salary or wages are paid monthly, an amount equal to one-twelfth of the annual repayment threshold; and
 
   - **(f)** if the salary or wages are paid other than as set out in paragraphs (a) to (e), an amount determined by the Commissioner to reflect the pay period.
+
+## History
+
+- Section 37(1): amended (with effect on 1 April 2012), on 12 April 2012, by section 12(1) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 37(2): amended (with effect on 1 April 2012), on 12 April 2012, by section 12(2) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

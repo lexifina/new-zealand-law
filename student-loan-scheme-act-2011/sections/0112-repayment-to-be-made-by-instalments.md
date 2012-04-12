@@ -8,8 +8,8 @@
 
 - **(2)** If the total amount payable is not divisible into equal amounts, then the final payment carries the difference.
 
-- **(3)** However, a borrower's overseas-based repayment obligation for a tax year must be paid by the borrower in instalments as determined by the Commissioner if—
+- **(3)** However, a borrower’s overseas-based repayment obligation for a tax year must be paid by the borrower in instalments as determined by the Commissioner if any repayment holiday granted to the borrower under section 107B or continued under section 108A(2) ends part-way through the tax year.
 
-  - **(a)** the borrower's 3-year repayment holiday ends part-way through the tax year; or
+## History
 
-  - **(b)** the borrower chooses part-way through the tax year to have an opt-out period.
+- Section 112(3): replaced (with effect on 1 April 2012), on 12 April 2012, by section 33 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

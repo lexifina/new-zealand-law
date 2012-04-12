@@ -22,4 +22,8 @@
 
     - **(ii)** including the amount of any annual administration fee charged under section 189 for the previous year; and
 
-    - **(iii)** excluding any 10% bonus the borrower is entitled to under Part 3 for an excess repayment for the previous year.
+    - **(iii)** subtracting any 10% bonus the borrower is entitled to under Part 3 for an excess repayment for the previous year.
+
+## History
+
+- Section 111(5)(b)(iii): amended (with effect on 1 April 2012), on 12 April 2012, by section 32 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

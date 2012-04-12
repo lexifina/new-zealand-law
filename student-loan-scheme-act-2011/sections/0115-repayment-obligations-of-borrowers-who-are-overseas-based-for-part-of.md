@@ -6,12 +6,12 @@
 
   - **(b)** only the income that the borrower derived during the period that the borrower was New Zealand-based during the year must be taken into account when calculating the borrower’s repayment obligation under subparts 1 to 3; and
 
-  - **(c)** section 110(4) or 111 (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and—
-
-    - **(i)** is not entitled to a repayment holiday (as defined in section 106); or
-
-    - **(ii)** has chosen to have an opt-out period (as defined in section 106); and
+  - **(c)** section 110(4) or 111 (as applicable) applies to any portion of the tax year during which the borrower is overseas-based and is not entitled to a repayment holiday (as defined in section 106); and
 
   - **(d)** the borrower's overseas-based repayment obligation is payable in instalments as determined by the Commissioner.
 
 - **(2)** Subsection (1) applies despite anything to the contrary in this Act.
+
+## History
+
+- Section 115(1)(c): replaced (with effect on 1 April 2012), on 12 April 2012, by section 35 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).

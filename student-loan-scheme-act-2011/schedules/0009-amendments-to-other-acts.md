@@ -195,6 +195,8 @@ Section 81(4)(g) and (gb): repeal and substitute:
 
 - **(gb)** communicating to the chief executive of the New Zealand Customs Service under section 208 of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 
+- **(gba)** communicating to a contact person (within the meaning of section 193A of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
+
 .
 
 Section 81(7): omit Student Loan Scheme Act 1992 and substitute Student Loan Scheme Act 2011.
@@ -235,3 +237,5 @@ Section 184A(5)(f): repeal and substitute:
 
 Item relating to the Student Loan Scheme Act 1992 in the Schedule: omit and substitute:
 Student Loan Scheme Act 2011.
+
+> Schedule 9: amended (with effect on 1 April 2012), on 12 April 2012, by section 58 of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
