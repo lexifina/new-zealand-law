@@ -1,13 +1,7 @@
 # Section 200L: Restriction on production of documents relating to application
 
-- **(1)** No party to any proceedings is entitled to demand the production of any documents held in safe custody under section 200K.
-
-- **(2)** Subsection (1)—
-
-  - **(a)** is subject to sections 200M to 200P; but
-
-  - **(b)** otherwise overrides any enactment or rule of law or any rules of court entitling a party to any proceedings to demand the production of any documents.
+*[repealed]*
 
 ## History
 
-- Section 200L: inserted, on 31 October 2003, by section 4 of the Summary Proceedings Amendment Act 2003 (2003 No 110).
+- Section 200L: repealed, on 18 April 2012, by section 337(4) of the Search and Surveillance Act 2012 (2012 No 24).

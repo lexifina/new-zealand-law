@@ -579,7 +579,7 @@
 
 ### Part 8: General provisions
 
-> Section 200 heading: inserted, on 31 October 2003, by section 4 of the Summary Proceedings Amendment Act 2003 (2003 No 110).
+> Section 200 heading: repealed, on 18 April 2012, by section 337(4) of the Search and Surveillance Act 2012 (2012 No 24).
 
 
 *Search*
@@ -592,22 +592,22 @@
 
 *Tracking devices*
 
-- [Section 200A: Interpretation](sections/0200a-interpretation.md)
-- [Section 200B: Application for tracking device warrant](sections/0200b-application-for-tracking-device-warrant.md)
-- [Section 200C: Issue of tracking device warrant](sections/0200c-issue-of-tracking-device-warrant.md)
-- [Section 200D: Effect of tracking device warrant](sections/0200d-effect-of-tracking-device-warrant.md)
-- [Section 200E: Expiry of warrant](sections/0200e-expiry-of-warrant.md)
-- [Section 200F: Renewal of warrant](sections/0200f-renewal-of-warrant.md)
-- [Section 200G: Use of tracking device without warrant](sections/0200g-use-of-tracking-device-without-warrant.md)
-- [Section 200H: Reports](sections/0200h-reports.md)
-- [Section 200I: Warrant for removal of tracking device](sections/0200i-warrant-for-removal-of-tracking-device.md)
-- [Section 200J: Agencies to give information to Parliament](sections/0200j-agencies-to-give-information-to-parliament.md)
-- [Section 200K: Security of applications for tracking device warrants](sections/0200k-security-of-applications-for-tracking-device-warrants.md)
-- [Section 200L: Restriction on production of documents relating to application](sections/0200l-restriction-on-production-of-documents-relating-to-application.md)
-- [Section 200M: Application for production of documents](sections/0200m-application-for-production-of-documents.md)
-- [Section 200N: Request for production made in course of proceedings](sections/0200n-request-for-production-made-in-course-of-proceedings.md)
-- [Section 200O: Application referred to Judge](sections/0200o-application-referred-to-judge.md)
-- [Section 200P: Judges entitled to inspect relevant documents](sections/0200p-judges-entitled-to-inspect-relevant-documents.md)
+- [Section 200A: Interpretation](sections/0200a-interpretation.md) *(repealed)*
+- [Section 200B: Application for tracking device warrant](sections/0200b-application-for-tracking-device-warrant.md) *(repealed)*
+- [Section 200C: Issue of tracking device warrant](sections/0200c-issue-of-tracking-device-warrant.md) *(repealed)*
+- [Section 200D: Effect of tracking device warrant](sections/0200d-effect-of-tracking-device-warrant.md) *(repealed)*
+- [Section 200E: Expiry of warrant](sections/0200e-expiry-of-warrant.md) *(repealed)*
+- [Section 200F: Renewal of warrant](sections/0200f-renewal-of-warrant.md) *(repealed)*
+- [Section 200G: Use of tracking device without warrant](sections/0200g-use-of-tracking-device-without-warrant.md) *(repealed)*
+- [Section 200H: Reports](sections/0200h-reports.md) *(repealed)*
+- [Section 200I: Warrant for removal of tracking device](sections/0200i-warrant-for-removal-of-tracking-device.md) *(repealed)*
+- [Section 200J: Agencies to give information to Parliament](sections/0200j-agencies-to-give-information-to-parliament.md) *(repealed)*
+- [Section 200K: Security of applications for tracking device warrants](sections/0200k-security-of-applications-for-tracking-device-warrants.md) *(repealed)*
+- [Section 200L: Restriction on production of documents relating to application](sections/0200l-restriction-on-production-of-documents-relating-to-application.md) *(repealed)*
+- [Section 200M: Application for production of documents](sections/0200m-application-for-production-of-documents.md) *(repealed)*
+- [Section 200N: Request for production made in course of proceedings](sections/0200n-request-for-production-made-in-course-of-proceedings.md) *(repealed)*
+- [Section 200O: Application referred to Judge](sections/0200o-application-referred-to-judge.md) *(repealed)*
+- [Section 200P: Judges entitled to inspect relevant documents](sections/0200p-judges-entitled-to-inspect-relevant-documents.md) *(repealed)*
 
 *Miscellaneous*
 
