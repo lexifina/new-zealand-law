@@ -730,8 +730,6 @@ OPENED FOR SIGNATURE at New York, this fourth day of December, one thousand nine
 
 ### Article 1––: General principles
 
-##
-
 - **(1.)** The timely collection, compilation and analysis of data are fundamental to the effective conservation and management of straddling fish stocks and highly migratory fish stocks.
   To this end, data from fisheries for these stocks on the high seas and those in areas under national jurisdiction are required and should be collected and compiled in such a way as to enable statistically meaningful analysis for the purposes of fishery resource conservation and management.
   These data include catch and fishing effort statistics and other fishery-related information, such as vessel-related and other data for standardizing fishing effort.
@@ -745,8 +743,6 @@ OPENED FOR SIGNATURE at New York, this fourth day of December, one thousand nine
   The fullest possible involvement of developing State scientists and managers in conservation and management of straddling fish stocks and highly migratory fish stocks should be promoted.
 
 ### Article 2—: Principles of data collection, compilation and exchange
-
-##
 
 The following general principles should be considered in defining the parameters for collection, compilation and exchange of data from fishing operations for straddling fish stocks and highly migratory fish stocks:
 
@@ -765,8 +761,6 @@ The following general principles should be considered in defining the parameters
 - **(f)** scientists of the flag State and from the relevant subregional or regional fisheries management organization or arrangement should analyse the data separately or jointly, as appropriate.
 
 ### Article 3—: Basic fishery data
-
-##
 
 - **(1.)** States shall collect and make available to the relevant subregional or regional fisheries management organization or arrangement the following types of data in sufficient detail to facilitate effective stock assessment in accordance with agreed procedures:
 
@@ -790,8 +784,6 @@ The following general principles should be considered in defining the parameters
 
 ### Article 4—: Vessel data and information
 
-##
-
 - **(1.)** States should collect the following types of vessel-related data for standardizing fleet composition and vessel fishing power and for converting between different measures of effort in the analysis of catch and effort data:
 
   - **(a)** vessel identification, flag and port of registry;
@@ -812,14 +804,10 @@ The following general principles should be considered in defining the parameters
 
 ### Article 5—: Reporting
 
-##
-
 A State shall ensure that vessels flying its flag send to its national fisheries administration and, where agreed, to the relevant subregional or regional fisheries management organization or arrangement, logbook data on catch and effort, including data on fishing operations on the high seas, at sufficiently frequent intervals to meet national requirements and regional and international obligations.
 Such data shall be transmitted, where necessary, by radio, telex, facsimile or satellite transmission or by other means.
 
 ### Article 6—: Data verification
-
-##
 
 States or, as appropriate, subregional or regional fisheries management organizations or arrangements should establish mechanisms for verifying fishery data, such as:
 
@@ -832,8 +820,6 @@ States or, as appropriate, subregional or regional fisheries management organiza
 - **(d)** port sampling.
 
 ### Article 7—: Data exchange
-
-##
 
 - **(1.)** Data collected by flag States must be shared with other flag States and relevant coastal States through appropriate subregional or regional fisheries management organizations or arrangements.
   Such organizations or arrangements shall compile data and make them available in a timely manner and in an agreed format to all interested States under the terms and conditions established by the organization or arrangement, while maintaining confidentiality of non-aggregated data, and should, to the extent feasible, develop database systems which provide efficient access to data.

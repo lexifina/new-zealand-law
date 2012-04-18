@@ -597,7 +597,8 @@
 
 *Powers of entry, search, and questioning*
 
-- [Section 199: Powers of entry and search](sections/0199-powers-of-entry-and-search.md)
+- [Section 199: Powers of entry and examination for regulatory purposes](sections/0199-powers-of-entry-and-examination-for-regulatory-purposes.md)
+- [Section 199A: Powers of entry and search for law enforcement purposes](sections/0199a-powers-of-entry-and-search-for-law-enforcement-purposes.md)
 - [Section 200: Conditions relating to exercise of powers of entry, etc](sections/0200-conditions-relating-to-exercise-of-powers-of-entry-etc.md)
 - [Section 201: Power to question persons and require production of documents](sections/0201-power-to-question-persons-and-require-production-of-documents.md)
 - [Section 202: Powers for purpose of ascertaining financial status or interest in forfeit property of certain persons](sections/0202-powers-for-purpose-of-ascertaining-financial-status-or-interest-in-for.md)
