@@ -15,4 +15,4 @@
 
 ## History
 
-- Subsection (1) was amended, as from 2 September 1996, by section 3 Ombudsmen Act 1996 (1996 No 137) by omitting the words With the prior approval of the Prime Minister,.
+- Section 28(1): amended, on 2 September 1996, by section 3 of the Ombudsmen Amendment Act 1996 (1996 No 137).

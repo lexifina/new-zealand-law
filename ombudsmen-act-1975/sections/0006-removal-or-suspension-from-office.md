@@ -6,4 +6,5 @@
 
 ## History
 
-- Subsections (1) and (2) was amended, as from 1 January 2002, by section 70(1) Human Rights Amendment Act 2001 (2001 No 96), by substituting the words inability to perform the functions of the office for the word disability.
+- Section 6(1): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 6(2): amended, on 1 January 2002, by section 70(1) of the Human Rights Amendment Act 2001 (2001 No 96).

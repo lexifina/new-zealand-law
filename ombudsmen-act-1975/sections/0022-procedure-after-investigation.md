@@ -1,6 +1,6 @@
 # Section 22: Procedure after investigation
 
-- **(1)** The provisions of this section shall apply in every case where, after making any investigation under this Act, an Ombudsman is of opinion that the decision, recommendation, act, or omission which was the subject-matter of the investigation—
+- **(1)** The provisions of this section shall apply in every case where, after making any investigation under this Act, an Ombudsman is of opinion that the decision, recommendation, act, or omission which was the subject matter of the investigation—
 
   - **(a)** appears to have been contrary to law; or
 
@@ -28,19 +28,19 @@
 
   - **(g)** that any other steps should be taken—
 
-  the Ombudsman shall report his opinion, and his reasons therefor, to the appropriate Department or organisation, and may make such recommendations as he thinks fit.
-  In any such case he may request the Department or organisation to notify him, within a specified time, of the steps (if any) that it proposes to take to give effect to his recommendations.
-  The Ombudsman shall also, in the case of an investigation relating to a Department or organisation named or specified in Parts 1 and 2 of Schedule 1 to this Act, send a copy of his report or recommendations to the Minister concerned, and, in the case of an investigation relating to an organisation named or specified in Part 3 of Schedule 1 to this Act, send a copy of his report or recommendations to the Mayor or chairperson of the organisation concerned.
+  the Ombudsman shall report his opinion, and his reasons therefor, to the appropriate department or organisation, and may make such recommendations as he thinks fit.
+  In any such case he may request the department or organisation to notify him, within a specified time, of the steps (if any) that it proposes to take to give effect to his recommendations.
+  The Ombudsman shall also, in the case of an investigation relating to a department or organisation named or specified in Parts 1 and 2 of Schedule 1, send a copy of his report or recommendations to the Minister concerned, and, in the case of an investigation relating to an organisation named or specified in Part 3 of Schedule 1, send a copy of his report or recommendations to the mayor or chairperson of the organisation concerned.
 
-- **(4)** If within a reasonable time after the report is made no action is taken which seems to an Ombudsman to be adequate and appropriate, the Ombudsman, in his discretion, after considering the comments (if any) made by or on behalf of any Department or organisation affected, may send a copy of the report and recommendations to the Prime Minister, and may thereafter make such report to the House of Representatives on the matter as he thinks fit.
+- **(4)** If within a reasonable time after the report is made no action is taken which seems to an Ombudsman to be adequate and appropriate, the Ombudsman, in his discretion, after considering the comments (if any) made by or on behalf of any department or organisation affected, may send a copy of the report and recommendations to the Prime Minister, and may thereafter make such report to the House of Representatives on the matter as he thinks fit.
 
-- **(5)** The Ombudsman shall attach to every report sent or made under subsection (4) of this section a copy of any comments made by or on behalf of the Department or organisation affected.
+- **(5)** The Ombudsman shall attach to every report sent or made under subsection (4) a copy of any comments made by or on behalf of the department or organisation affected.
 
-- **(6)** Subsections (4) and (5) of this section shall not apply in the case of an investigation relating to an organisation named or specified in Part 3 of Schedule 1 to this Act.
+- **(6)** Subsections (4) and (5) shall not apply in the case of an investigation relating to an organisation named or specified in Part 3 of Schedule 1.
 
 - **(7)** Notwithstanding anything in this section, an Ombudsman shall not, in any report made under this Act, make any comment that is adverse to any person unless the person has been given an opportunity to be heard.
 
 ## History
 
-- Subsection (3) was amended, as from 1 July 2003, by section 262 Local Government Act 2002 (2002 No 84) by substituting the word chairperson for the words Chairman. *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Subsection (4) was amended, as from 1 November 1987, by section 27 Constitution Act 1986 (1986 No 114) by substituting the words the House of Representatives for the word Parliament.
+- Section 22(3): amended, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
+- Section 22(4): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).

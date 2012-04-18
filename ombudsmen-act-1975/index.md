@@ -7,7 +7,7 @@
 - [Section 1: Short Title and commencement](sections/0001-short-title-and-commencement.md)
 - [Section 2: Interpretation](sections/0002-interpretation.md)
 
-### Part : Ombudsmen
+*Ombudsmen*
 
 - [Section 3: Ombudsmen](sections/0003-ombudsmen.md)
 - [Section 4: Ombudsmen to hold no other office](sections/0004-ombudsmen-to-hold-no-other-office.md)
@@ -20,7 +20,7 @@
 - [Section 11: Staff](sections/0011-staff.md)
 - [Section 12: Superannuation or retiring allowances of Ombudsmen and staff](sections/0012-superannuation-or-retiring-allowances-of-ombudsmen-and-staff.md)
 
-### Part : Functions of Ombudsmen
+*Functions of Ombudsmen*
 
 - [Section 13: Functions of Ombudsmen](sections/0013-functions-of-ombudsmen.md)
 - [Section 14: Limitation of time for certain complaints in respect of local organisations](sections/0014-limitation-of-time-for-certain-complaints-in-respect-of-local-organisa.md)
@@ -43,7 +43,7 @@
 - [Section 25: Proceedings not to be questioned or to be subject to review](sections/0025-proceedings-not-to-be-questioned-or-to-be-subject-to-review.md)
 - [Section 26: Proceedings privileged](sections/0026-proceedings-privileged.md)
 
-### Part : Miscellaneous provisions
+*Miscellaneous provisions*
 
 - [Section 27: Power of entry on premises](sections/0027-power-of-entry-on-premises.md)
 - [Section 28: Delegation of powers by Ombudsman](sections/0028-delegation-of-powers-by-ombudsman.md)

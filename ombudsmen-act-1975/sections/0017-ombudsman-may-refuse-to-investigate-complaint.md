@@ -8,14 +8,14 @@
 
 - **(2)** Without limiting the generality of the powers conferred on Ombudsmen by this Act, it is hereby declared that an Ombudsman may in his discretion decide not to investigate, or, as the case may require, not to investigate further, any complaint if it relates to any decision, recommendation, act, or omission of which the complainant has had knowledge for more than 12 months before the complaint is received by the Ombudsman, or if in his opinion—
 
-  - **(a)** the subject-matter of the complaint is trivial; or
+  - **(a)** the subject matter of the complaint is trivial; or
 
   - **(b)** the complaint is frivolous or vexatious or is not made in good faith; or
 
-  - **(c)** the complainant has not a sufficient personal interest in the subject-matter of the complaint.
+  - **(c)** the complainant has not a sufficient personal interest in the subject matter of the complaint.
 
 - **(3)** In any case where an Ombudsman decides not to investigate or make further investigation of a complaint he shall inform the complainant of that decision, and shall state his reasons therefor.
 
 ## History
 
-- Subsection (1)(a) was amended, as from 1 January 1987, by section 27 Constitution Act 1986 (1986 No 114) by substituting the words the House of Representatives for the word Parliament.
+- Section 17(1)(a): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).

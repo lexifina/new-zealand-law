@@ -1,8 +1,8 @@
 # Section 32: Power to amend Schedule 1 by Order in Council
 
-- **(1)** Where any Department or organisation named or specified in Schedule 1 to this Act is abolished, or its name is altered, or where any new Department of State is created, the Governor-General may, by Order in Council, make such amendments to the said Schedule as may be necessary to give effect to the abolition or alteration, or to include the name of the new Department therein.
+- **(1)** Where any department or organisation named or specified in Schedule 1 is abolished, or its name is altered, or where any new department of State is created, the Governor-General may, by Order in Council, make such amendments to the said schedule as may be necessary to give effect to the abolition or alteration, or to include the name of the new department therein.
 
-- **(2)** The Governor-General may from time to time, by Order in Council, amend Part 2 or Part 3 of Schedule 1 to this Act by—
+- **(2)** The Governor-General may from time to time, by Order in Council, amend Part 2 or Part 3 of Schedule 1 by—
 
   - **(a)** including therein the name of any local organisation or other organisation or the description of any class of local organisations or other organisations:
 

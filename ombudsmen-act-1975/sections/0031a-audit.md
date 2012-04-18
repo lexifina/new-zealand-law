@@ -8,5 +8,4 @@
 
 ## History
 
-- Section 31A was inserted, as from 1 October 1988, by section 67(1) Parliamentary Service Act 1985 (1985 No 128).
-- Section 31A was substituted, as from 1 July 2001, by section 53 Public Audit Act 2001 (2001 No 10).
+- Section 31A: replaced, on 1 July 2001, by section 53 of the Public Audit Act 2001 (2001 No 10).

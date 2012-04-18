@@ -4,4 +4,4 @@ Nothing in this Act limits the operation of Part 2 of the Crimes of Torture Act 
 
 ## History
 
-- Section 32A was inserted, as from 5 December 2006, by section 13 Crimes of Torture Amendment Act 2006 (2006 No 68).
+- Section 32A: inserted, on 5 December 2006, by section 13 of the Crimes of Torture Amendment Act 2006 (2006 No 68).

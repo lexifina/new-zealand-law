@@ -1,8 +1,8 @@
 # Section 21B: Consultation with Health and Disability Commissioner
 
-Notwithstanding anything in section 21 of this Act, an Ombudsman may from time to time undertake consultation with the Health and Disability Commissioner under the Health and Disability Commissioner Act 1994 in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
+Notwithstanding anything in section 21, an Ombudsman may from time to time undertake consultation with the Health and Disability Commissioner under the Health and Disability Commissioner Act 1994 in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
 
-- **(a)** for the purposes of making a determination under section 17B of this Act:
+- **(a)** for the purposes of making a determination under section 17B:
 
 - **(b)** in relation to any matter arising out of or in the course of an investigation under this Act or any other enactment:
 
@@ -12,4 +12,4 @@ and, for the purposes of any such consultation, an Ombudsman may disclose to the
 
 ## History
 
-- Section 21B was inserted, as from 1 July 1996, by section 76(2) Health and Disability Commissioner Act 1994 (1994 No 88). *See* clause 2 Health and Disability Commissioner Act Commencement Order 1996 (SR 1996/79).
+- Section 21B: inserted, on 1 July 1996, by section 76(2) of the Health and Disability Commissioner Act 1994 (1994 No 88).

@@ -4,7 +4,7 @@
 
 - **(2)** If any vacancy in the office of an Ombudsman occurs at any time while Parliament is in session, it shall be filled by the appointment of an Ombudsman by the Governor-General on the recommendation of the House of Representatives:
 
-  Provided that if the vacancy occurs less than 2 months before the close of that session and no such recommendation is made in that session, the provisions of subsection (3) of this section shall apply as if the vacancy had occurred while Parliament was not in session.
+  provided that if the vacancy occurs less than 2 months before the close of that session and no such recommendation is made in that session, the provisions of subsection (3) shall apply as if the vacancy had occurred while Parliament was not in session.
 
 - **(3)** If any such vacancy occurs at any time while Parliament is not in session, the following provisions shall apply:
 
