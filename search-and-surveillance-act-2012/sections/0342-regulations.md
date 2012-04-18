@@ -1,0 +1,21 @@
+# Section 342: Regulations
+
+- **(1)** The Governor-General may, by Order in Council, make regulations for any or all of the following purposes:
+
+  - **(a)** prescribing the form of an examination order, a surveillance device warrant, declaratory order, production order, search warrant, warrant authorising entry to a dwellinghouse or marae, or similar kinds of warrants:
+
+  - **(b)** prescribing procedures to be followed for the purposes of making and resolving claims of privilege under subpart 5 of Part 4:
+
+  - **(c)** authorising a chief executive to omit from any annual report information about search or surveillance generally, or of a particular kind, or in a particular area, or in an area of a particular kind:
+
+  - **(d)** providing for any other matters contemplated by the Act, necessary for its administration, or necessary for giving it full effect.
+
+- **(2)** Regulations made under subsection (1)(a) may do any or all of the following:
+
+  - **(a)** prescribe different forms of warrant or order for use under different enactments:
+
+  - **(b)** prescribe any form of warrant or order by listing the minimum information requirements to be included:
+
+  - **(c)** authorise a chief executive or any other specified person or class of person to authorise variations in the language, provisions, or format of any form of warrant or order in the warrant or order:
+
+  - **(d)** authorise a chief executive or any other specified class of person to include additional information in a prescribed form of warrant or order.
