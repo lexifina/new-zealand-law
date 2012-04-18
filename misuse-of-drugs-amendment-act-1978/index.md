@@ -19,7 +19,11 @@
 
 ### Part 2: Special provisions relating to detection, enforcement, and sentencing
 
-> This heading Applications for interception warrants in relation to drug dealing offences was substituted for the previous heading Listening Devices, as from 1 February 1998, by section 4 Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
+> Heading: repealed, on 18 April 2012, by section 334(7) of the Search and Surveillance Act 2012 (2012 No 24).
+
+> Heading: repealed, on 18 April 2012, by section 334(7) of the Search and Surveillance Act 2012 (2012 No 24).
+
+> Heading: repealed, on 18 April 2012, by section 334(7) of the Search and Surveillance Act 2012 (2012 No 24).
 
 > This heading was repealed, as from 30 June 2002, by section 182(a) Sentencing Act 2002 (2002 No 9). *See* sections 148 to 160 of that Act for the transitional and savings provisions. *See* clause 2 Sentencing Act Commencement Order 2002 (SR 2002/176).
 
@@ -58,30 +62,30 @@
 
 *Applications for interception warrants in relation to drug dealing offences*
 
-- [Section 14: Application by Police for warrant to intercept private communications](sections/0014-application-by-police-for-warrant-to-intercept-private-communications.md)
-- [Section 15: Matters on which Judge must be satisfied in respect of applications](sections/0015-matters-on-which-judge-must-be-satisfied-in-respect-of-applications.md)
+- [Section 14: Application by Police for warrant to intercept private communications](sections/0014-application-by-police-for-warrant-to-intercept-private-communications.md) *(repealed)*
+- [Section 15: Matters on which Judge must be satisfied in respect of applications](sections/0015-matters-on-which-judge-must-be-satisfied-in-respect-of-applications.md) *(repealed)*
 
 *Applications for interception warrants in relation to prescribed cannabis offences*
 
-- [Section 15A: Application by Police for warrant to intercept private communications in relation to prescribed cannabis offences](sections/0015a-application-by-police-for-warrant-to-intercept-private-communications.md)
-- [Section 15B: Matters on which Judge must be satisfied in respect of applications relating to prescribed cannabis offences](sections/0015b-matters-on-which-judge-must-be-satisfied-in-respect-of-applications-re.md)
+- [Section 15A: Application by Police for warrant to intercept private communications in relation to prescribed cannabis offences](sections/0015a-application-by-police-for-warrant-to-intercept-private-communications.md) *(repealed)*
+- [Section 15B: Matters on which Judge must be satisfied in respect of applications relating to prescribed cannabis offences](sections/0015b-matters-on-which-judge-must-be-satisfied-in-respect-of-applications-re.md) *(repealed)*
 
 *General provisions relating to interception of private communications*
 
-- [Section 16: Contents and term of warrant](sections/0016-contents-and-term-of-warrant.md)
-- [Section 17: Effect of warrant](sections/0017-effect-of-warrant.md)
-- [Section 18: Renewal of warrants](sections/0018-renewal-of-warrants.md)
-- [Section 19: Emergency permits](sections/0019-emergency-permits.md)
-- [Section 20: Security of applications](sections/0020-security-of-applications.md)
-- [Section 21: Destruction of irrelevant records made by use of interception device](sections/0021-destruction-of-irrelevant-records-made-by-use-of-interception-device.md)
-- [Section 22: Destruction of relevant records made by use of interception device](sections/0022-destruction-of-relevant-records-made-by-use-of-interception-device.md)
-- [Section 23: Prohibition on disclosure of private communications lawfully intercepted](sections/0023-prohibition-on-disclosure-of-private-communications-lawfully-intercept.md)
-- [Section 24: Notice to be given of intention to produce evidence of private communication](sections/0024-notice-to-be-given-of-intention-to-produce-evidence-of-private-communi.md)
-- [Section 25: Inadmissibility of evidence of private communications unlawfully intercepted](sections/0025-inadmissibility-of-evidence-of-private-communications-unlawfully-inter.md)
-- [Section 26: Restriction on admissibility of evidence of private communications lawfully intercepted](sections/0026-restriction-on-admissibility-of-evidence-of-private-communications-law.md)
-- [Section 27: Privileged evidence](sections/0027-privileged-evidence.md)
-- [Section 28: Report to be made to Judge on use of warrant or permit](sections/0028-report-to-be-made-to-judge-on-use-of-warrant-or-permit.md)
-- [Section 29: Commissioner of Police to give information to Parliament](sections/0029-commissioner-of-police-to-give-information-to-parliament.md)
+- [Section 16: Contents and term of warrant](sections/0016-contents-and-term-of-warrant.md) *(repealed)*
+- [Section 17: Effect of warrant](sections/0017-effect-of-warrant.md) *(repealed)*
+- [Section 18: Renewal of warrants](sections/0018-renewal-of-warrants.md) *(repealed)*
+- [Section 19: Emergency permits](sections/0019-emergency-permits.md) *(repealed)*
+- [Section 20: Security of applications](sections/0020-security-of-applications.md) *(repealed)*
+- [Section 21: Destruction of irrelevant records made by use of interception device](sections/0021-destruction-of-irrelevant-records-made-by-use-of-interception-device.md) *(repealed)*
+- [Section 22: Destruction of relevant records made by use of interception device](sections/0022-destruction-of-relevant-records-made-by-use-of-interception-device.md) *(repealed)*
+- [Section 23: Prohibition on disclosure of private communications lawfully intercepted](sections/0023-prohibition-on-disclosure-of-private-communications-lawfully-intercept.md) *(repealed)*
+- [Section 24: Notice to be given of intention to produce evidence of private communication](sections/0024-notice-to-be-given-of-intention-to-produce-evidence-of-private-communi.md) *(repealed)*
+- [Section 25: Inadmissibility of evidence of private communications unlawfully intercepted](sections/0025-inadmissibility-of-evidence-of-private-communications-unlawfully-inter.md) *(repealed)*
+- [Section 26: Restriction on admissibility of evidence of private communications lawfully intercepted](sections/0026-restriction-on-admissibility-of-evidence-of-private-communications-law.md) *(repealed)*
+- [Section 27: Privileged evidence](sections/0027-privileged-evidence.md) *(repealed)*
+- [Section 28: Report to be made to Judge on use of warrant or permit](sections/0028-report-to-be-made-to-judge-on-use-of-warrant-or-permit.md) *(repealed)*
+- [Section 29: Commissioner of Police to give information to Parliament](sections/0029-commissioner-of-police-to-give-information-to-parliament.md) *(repealed)*
 
 *Bail*
 
