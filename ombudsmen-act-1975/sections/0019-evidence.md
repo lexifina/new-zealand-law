@@ -56,5 +56,5 @@
 - Section 19(4): replaced, on 1 April 1987, by section 24(1) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 19(5A): inserted, on 17 September 1997, by section 2 of the Ombudsman Amendment Act 1997 (1997 No 72).
 - Section 19(5A): amended, on 15 December 2005, by section 3 of the Ombudsmen Amendment Act 2005 (2005 No 109).
-- Section 19(5B): inserted, on 17 September 1997, by section 2 of the Ombudsman Amendment Act 1997 (1997 No 72).
+- Section 19(5B): inserted, on 17 September 1997, by section 2 of the Ombudsmen Amendment Act 1997 (1997 No 72).
 - Section 19(7): amended, on 1 July 1983, by section 3(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).

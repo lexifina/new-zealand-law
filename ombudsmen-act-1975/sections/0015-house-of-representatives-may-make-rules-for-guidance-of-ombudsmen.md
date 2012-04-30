@@ -12,7 +12,7 @@
 - Section 15(1): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 15(1): amended, on 1 July 1983, by section 2(1) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
 - Section 15(2): amended, on 22 October 2003, by section 3 of the Ombudsmen Amendment Act 2003 (2003 No 91).
-- Section 15(2): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
 - Section 15(2): amended, on 1 March 1988, by section 57(1) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 15(2): amended, on 1 January 1987, by section 27 of the Constitution Act 1986 (1986 No 114).
 - Section 15(2): amended, on 1 July 1983, by section 2(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
 - Section 15(3): amended, on 19 December 1989, by section 28 of the Acts and Regulations Publication Act 1989 (1989 No 142).
