@@ -28,9 +28,9 @@ Land Information New Zealand
 
 Ministry for Culture and Heritage
 
-Ministry for the Environment
+Ministry for Primary Industries
 
-Ministry of Agriculture and Forestry
+Ministry for the Environment
 
 Ministry of Defence
 
@@ -112,11 +112,13 @@ The Treasury
 
 > Schedule 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by section 12 of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 
+> Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by clause 3(2) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
+
 > Schedule 1 Ministry of Agriculture: repealed, on 1 March 1998, by section 4 of the Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 
 > Schedule 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by section 5 of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 
-> Schedule 1 Ministry of Agriculture and Forestry: inserted, on 1 March 1998, by clause 2 of the State Sector Order 1997 (SR 1997/164).
+> Schedule 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by clause 3(1) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
 
 > Schedule 1 Ministry of Commerce: repealed, on 7 September 2000, by section 8(1) of the Ministry of Economic Development Act 2000 (2000 No 28).
 
