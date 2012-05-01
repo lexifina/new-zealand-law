@@ -356,6 +356,8 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 
 **Sufentanil** (N-[4-(methoxymethyl)-1-[2-(2-thienyl)ethyl]-4-piperidyl] propionanilide)
 
+**Tapentadol** (3-[(1R,2R)-3-(dimethylamino)-1-ethyl-2-methylpropyl]phenol hydrochloride)
+
 **Thebacon** (acetyldihydrocodeinone)
 
 **Thebaine**
@@ -399,6 +401,8 @@ Substances containing any proportion of a substance mentioned in clause 1, claus
 > Schedule 2 Part 3 clause 1 *Remifentanil*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
 > Schedule 2 Part 3 clause 1 *Sufentanil*: inserted, on 21 May 1981, by clause 3(2) of the Misuse of Drugs Order 1981 (SR 1981/114).
+
+> Schedule 2 Part 3 clause 1 *Tapentadol*: inserted, on 1 May 2012, by clause 3 of the Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247).
 
 > Schedule 2 Part 3 clause 1 *Thiofentanyl*: inserted, on 2 September 1996, by section 7(4) of the Misuse of Drugs Amendment Act 1996 (1996 No 133).
 
