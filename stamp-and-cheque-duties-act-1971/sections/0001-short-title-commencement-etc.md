@@ -8,5 +8,4 @@
 
 ## History
 
-- In subsection (3) the former reference to the Inland Revenue Department Act 1974 was substituted, as from 1 January 1973, for the repealed Inland Revenue Department Act 1952, and words have been omitted as impliedly repealed by section 49(1) Inland Revenue Department Act 1974 (1974 No 133).
-- Subsection (3) was further amended, as from 1 April 1995, by section YB 1 Income Tax Act 1994 (1994 No 164) by substituting the words Tax Administration Act 1994 for the words Inland Revenue Department Act 1974.
+- Section 1(3): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).

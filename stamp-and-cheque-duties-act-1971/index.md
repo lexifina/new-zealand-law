@@ -19,7 +19,15 @@
 
 ### Part 2: Liability for stamp duty
 
-> Parts 2, 3, 4, and 7 were repealed, as from 20 May 1999, by section 5 Stamp Duty Abolition Act 1999 (1999 No 61). *See* section 2 of that Act as to the application of this amendment.
+> Part 2: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+
+> Heading: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+
+> Heading: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+
+> Heading: repealed, on 17 March 1988, pursuant to section 6(1) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
+
+> Heading: repealed, on 17 March 1988, pursuant to section 6(2) of the Stamp and Cheque Duties Amendment Act (No 2) 1988 (1988 No 16).
 
 - [Section 10: Stamp duty payable](sections/0010-stamp-duty-payable.md) *(repealed)*
 - [Section 11: No stamp duty payable on certain instruments](sections/0011-no-stamp-duty-payable-on-certain-instruments.md) *(repealed)*
@@ -70,6 +78,8 @@
 
 ### Part 3: Valuation
 
+> Part 3: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
+
 - [Section 40: Value of property as at date instrument executed](sections/0040-value-of-property-as-at-date-instrument-executed.md) *(repealed)*
 - [Section 41: Valuation not to be less than value expressed in instrument](sections/0041-valuation-not-to-be-less-than-value-expressed-in-instrument.md) *(repealed)*
 - [Section 42: Valuation of land](sections/0042-valuation-of-land.md) *(repealed)*
@@ -81,6 +91,8 @@
 - [Section 48: Valuation by Commissioner](sections/0048-valuation-by-commissioner.md) *(repealed)*
 
 ### Part 4: Assessment and collection of stamp duty
+
+> Part 4: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 - [Section 49: Presentation for stamping](sections/0049-presentation-for-stamping.md) *(repealed)*
 - [Section 50: Time for presentation](sections/0050-time-for-presentation.md) *(repealed)*
@@ -105,16 +117,16 @@
 - [Section 68: Refund of duty or penalty on application](sections/0068-refund-of-duty-or-penalty-on-application.md) *(repealed)*
 - [Section 69: Unstamped instruments inadmissible in evidence](sections/0069-unstamped-instruments-inadmissible-in-evidence.md) *(repealed)*
 - [Section 70: Unstamped instruments ineligible for registration](sections/0070-unstamped-instruments-ineligible-for-registration.md) *(repealed)*
-- [Section 71: Refunds payable out of Consolidated Account](sections/0071-refunds-payable-out-of-consolidated-account.md) *(repealed)*
+- [Section 71: Refunds payable out of Crown Bank Account](sections/0071-refunds-payable-out-of-crown-bank-account.md) *(repealed)*
 - [Section 71A: Application of Parts 4A and 8A of Tax Administration Act 1994](sections/0071a-application-of-parts-4a-and-8a-of-tax-administration-act-1994.md) *(repealed)*
 
 ### Part 5: Objections to assessments
 
-> Part 5 (comprising sections 72 to 75) was repealed, as from 1 October 1996, by section 14(1) Stamp and Cheque Duties Amendment Act 1996 (1996 No 60). *See* section 14(2) and (3) of that Act as to the transitional provisions. See section 1(4) of that Act as to the application of this amendment in relation to other provisions of this Act.
+> Part 5: repealed, on 1 October 1996, by section 14(1) of the Stamp and Cheque Duties Amendment Act 1996 (1996 No 60).
 
 - [Section 72: Objections to assessments](sections/0072-objections-to-assessments.md) *(repealed)*
-- [Section 73: Objections against exercise of Commissioner's discretion](sections/0073-objections-against-exercise-of-commissioner-s-discretion.md) *(repealed)*
-- [Section 74: Stating case for High Court](sections/0074-stating-case-for-high-court.md) *(repealed)*
+- [Section 73: Commissioner may alter assessment, or objection may be submitted to Taxation Review Authority](sections/0073-commissioner-may-alter-assessment-or-objection-may-be-submitted-to-tax.md) *(repealed)*
+- [Section 74: When objection may be referred in first instance to High Court](sections/0074-when-objection-may-be-referred-in-first-instance-to-high-court.md) *(repealed)*
 - [Section 74A: Test case procedure](sections/0074a-test-case-procedure.md) *(repealed)*
 - [Section 75: Removal of case into Court of Appeal](sections/0075-removal-of-case-into-court-of-appeal.md) *(repealed)*
 
@@ -130,11 +142,11 @@
 - [Section 83: Cheque duty payable by other licensees](sections/0083-cheque-duty-payable-by-other-licensees.md)
 - [Section 84: Cheque duty payable otherwise than under a licence](sections/0084-cheque-duty-payable-otherwise-than-under-a-licence.md)
 - [Section 85: Refund of cheque duty](sections/0085-refund-of-cheque-duty.md)
-- [Section 86: Refunds payable out of Consolidated Account](sections/0086-refunds-payable-out-of-consolidated-account.md)
+- [Section 86: Refunds payable out of Crown Bank Account](sections/0086-refunds-payable-out-of-crown-bank-account.md)
 
 ### Part 6A: Credit card transaction duty
 
-> Part 6A (comprising sections 86A–86E) was repealed, as from 1 April 1998, by section 56(1) Taxation (Remedial Provisions) Act 1998 (1998 No 7). *See* also section 56(2) of that Act as to this Part continuing to apply to transactions occurring before 1 April 1998.
+> Part 6A: repealed, on 1 April 1998, by section 56(1) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 
 - [Section 86A: Interpretation](sections/0086a-interpretation.md) *(repealed)*
 - [Section 86B: Credit card transaction duty payable](sections/0086b-credit-card-transaction-duty-payable.md) *(repealed)*
@@ -144,12 +156,13 @@
 
 ### Part 6B: Approved issuer levy
 
-> Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+> Part 6B: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
 
 - [Section 86F: Interpretation](sections/0086f-interpretation.md)
 - [Section 86G: Application to register securities](sections/0086g-application-to-register-securities.md)
 - [Section 86H: Registration of securities by Commissioner](sections/0086h-registration-of-securities-by-commissioner.md)
 - [Section 86I: Application of approved issuer levy and zero-rating](sections/0086i-application-of-approved-issuer-levy-and-zero-rating.md)
+- [Section 86IB: Zero rate of approved issuer levy—requirements for securities](sections/0086ib-zero-rate-of-approved-issuer-levyrequirements-for-securities.md)
 - [Section 86J: Approved issuer levy](sections/0086j-approved-issuer-levy.md)
 - [Section 86K: Payment of approved issuer levy](sections/0086k-payment-of-approved-issuer-levy.md)
 - [Section 86KA: Payment of approved issuer levy in instalments](sections/0086ka-payment-of-approved-issuer-levy-in-instalments.md)
@@ -158,6 +171,8 @@
 - [Section 86N: Offence to give false information](sections/0086n-offence-to-give-false-information.md) *(repealed)*
 
 ### Part 7: Miscellaneous offences
+
+> Part 7: repealed, on 20 May 1999, by section 6 of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 - [Section 87: Time for laying informations](sections/0087-time-for-laying-informations.md) *(repealed)*
 - [Section 88: Offence to defraud Crown of duty or penalty payable under this Act](sections/0088-offence-to-defraud-crown-of-duty-or-penalty-payable-under-this-act.md) *(repealed)*

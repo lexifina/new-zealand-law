@@ -1,23 +1,19 @@
 # Section 86I: Application of approved issuer levy and zero-rating
 
-- **(1)** This section applies for the purposes of—
+For the purposes of the NRWT rules of the Income Tax Act 2007 and section 86J of this Act, and notwithstanding any provision of the NRWT rules of the Income Tax Act 2007, a payment of interest shall be treated as being paid by an approved issuer in respect of a registered security only where,—
 
-  - **(a)** the NRWT rules of the Income Tax Act 2007:
+- **(a)** and to the extent that, payment is made by or on behalf of the approved issuer of approved issuer levy on the leviable value of the registered security at the time of the payment of interest—
 
-  - **(b)** an exemption under a double tax agreement:
+  - **(i)** at the rate specified in section 86J; and
 
-  - **(c)** section 86J.
+  - **(ii)** by the date specified in either section 86K or 86KA, or by a later date upon the payment of any interest or penalties imposed under Part 7 or 9 of the Tax Administration Act 1994 respectively; or
 
-- **(2)** Despite the NRWT rules, a payment of interest under a registered security is treated as paid by an approved issuer only to the extent to which—
+- **(b)** the registered security meets the requirements of section 86IB and the approved issuer provides a statement to the Commissioner—
 
-  - **(a)** approved issuer levy in relation to the security is paid by or on behalf of the approved issuer; and
+  - **(i)** showing the details prescribed by the Commissioner under section 86K(2) for a statement relating to payments of interest under such a registered security and provided to the Commissioner within the time given by subparagraph (ii); and
 
-  - **(b)** the amount of the levy, based on the leviable value of the registered security at the time of the payment of the interest, is paid—
-
-    - **(i)** at the rate set out in section 86J; and
-
-    - **(ii)** by the date set out in section 86K or 86KA or, subject to the payment of interest or penalties imposed under Part 7 or 9 of the Tax Administration Act 1994, by a later date.
+  - **(ii)** by the time that would be required by section 86K(1)(b) for a payment of the levy in relation to the payment of interest, or by a later date for the statement if that date is set by the Commissioner in a notice given to the approved issuer.
 
 ## History
 
-- Section 86I: substituted (with effect on 1 August 2010), on 21 December 2010, by section 182 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 86I: replaced, on 7 May 2012, by section 149 of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

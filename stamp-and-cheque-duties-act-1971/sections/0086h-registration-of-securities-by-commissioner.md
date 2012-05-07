@@ -4,7 +4,7 @@
 
   - **(a)** the Commissioner has received from any approved issuer any duly completed application for registration in accordance with section 86G; and
 
-  - **(b)** except in any case where the Government of New Zealand is the approved issuer, the Commissioner is satisfied that the money lent or to be lent under the transaction or class of transactions in respect of which registration is sought was or is to be lent on or after 1 August 1991,—
+  - **(b)** except in any case where the Government of New Zealand is the approved issuer, the Commissioner is satisfied that the money lent or to be lent under the transaction or class of transactions in respect of which registration is sought was or is to be lent on or after 1 August 1991,—
 
   the Commissioner shall, within 20 working days after receipt of the application and by notice in writing,—
 
@@ -16,4 +16,4 @@
 
 ## History
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86H: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).

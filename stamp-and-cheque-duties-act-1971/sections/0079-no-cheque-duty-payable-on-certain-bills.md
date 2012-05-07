@@ -30,11 +30,10 @@
 
 ## History
 
-- Subsection (1)(b) was repealed, as from 19 December 1989, by section 5 Stamp and Cheque Duties Amendment Act 1989 (1989 No 154).
-- Subsection (1)(ba) was inserted, as from 9 December 1976, by section 3 Stamp and Cheque Duties Amendment Act 1976 (1976 No 120).
-- Subsection (1)(e) was repealed, as from 1 July 2003, by section 266 Local Government Act 2002 (2002 No 84). *See* sections 273 to 314 of that Act as to the savings and transitional provisions.
-- Subsection (1)(f) was amended, as from 1 October 1987, by section 5 Stamp and Cheque Duties Amendment Act 1988 (1988 No 8) by substituting the words the Patriotic and Canteen Funds Board for the words the New Zealand Patriotic Fund Board, the Canteen Fund Board.
-- Subsection (1)(f) was amended, as from 17 May 2005, by section 23 Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65) by omitting the words the Patriotic and Canteen Funds Board,.
-- Subsection (1)(g) was substituted, as from 1 April 1983, by section 6(1) Stamp and Cheque Duties Amendment Act 1983 (1983 No 39).
-- Subsection 1(i) was repealed, as from 1 April 1987, by section 11(1) State-Owned Enterprises Amendment Act 1987 (1987 No 117).
-- Subsection (2) was substituted, as from 21 September 1972, by section 7 Stamp and Cheque Duties Amendment Act 1972 (1972 No 6).
+- Section 79(1)(b): repealed, on 19 December 1989, by section 5 of the Stamp and Cheque Duties Amendment Act 1989 (1989 No 154).
+- Section 79(1)(ba): inserted, on 9 December 1976, by section 3 of the Stamp and Cheque Duties Amendment Act 1976 (1976 No 120).
+- Section 79(1)(e): repealed, on 1 July 2003, by section 266 of the Local Government Act 2002 (2002 No 84).
+- Section 79(1)(f): amended, on 17 May 2005, by section 23 of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Section 79(1)(g): replaced, on 1 April 1983, by section 6(1) of the Stamp and Cheque Duties Amendment Act 1983 (1983 No 39).
+- Section 79(1)(i): repealed, on 1 April 1987, by section 11(1) of the State-Owned Enterprises Amendment Act 1987 (1987 No 117).
+- Section 79(2): replaced, on 21 September 1972, by section 7 of the Stamp and Cheque Duties Amendment Act 1972 (1972 No 6).

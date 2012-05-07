@@ -4,7 +4,7 @@
 
   - **(a)** the 14th day of the following month, where the levy is paid in relation to payments of interest made before 1 June 1992:
 
-  - **(b)** the 20th day of the following month, where the levy is paid in relation to payments of interest made on or after 1 June 1992.
+  - **(b)** the 20th day of the following month, where the levy is paid in relation to payments of interest made on or after 1 June 1992.
 
 - **(2)** Any payment by a person of approved issuer levy shall be accompanied by a statement in such form as the Commissioner may approve showing such particulars as the Commissioner may prescribe in relation to—
 
@@ -18,5 +18,5 @@
 
 ## History
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
-- Subsection (1) was amended by section 73(1) Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4) by substituting the words Any approved issuer or person on behalf of an approved issuer for the words Any approved issuer, with application as from 1 August 1991.
+- Section 86K: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86K(1): amended, on 27 March 2001 (applying on and after 1 August 1991), by section 73(1) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).

@@ -14,7 +14,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Companies Act 1955 (1955 No 63) (Reprinted 1968, Vol 3, pp 1779, 1784)
+### Companies Act 1955 (1955 No 63) (Reprinted 1968, Vol 3, pp 1779, 1784)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -34,7 +34,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Earthquake and War Damage Act 1944 (1944 No 15) (1957 Reprint, Vol 4, p 297)
+### Earthquake and War Damage Act 1944 (1944 No 15) (1957 Reprint, Vol 4, p 297)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -58,7 +58,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Fire Services Act 1949 (1949 No 18) (1957 Reprint, Vol 5, pp 244, 246)
+### Fire Services Act 1949 (1949 No 18) (1957 Reprint, Vol 5, pp 244, 246)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -66,7 +66,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Historic Places Act 1954 (1954 No 14) (1957 Reprint, Vol 6, p 113)
+### Historic Places Act 1954 (1954 No 14) (1957 Reprint, Vol 6, p 113)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -78,15 +78,15 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Inland Revenue Department Amendment Act 1966 (1966 No 29)
-
-*Amendment(s) incorporated in the Act(s).*
-
 ### Industrial and Provident Societies Act 1908 (1908 No 81) (1957 Reprint, Vol 6, p 401)
 
 *Amendment(s) incorporated in the Act(s).*
 
 ### Industrial Conciliation and Arbitration Act 1954 (1954 No 72) (1957 Reprint, Vol 6, p 559)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Inland Revenue Department Amendment Act 1966 (1966 No 29)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -122,6 +122,10 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
+### Mining Act 1971 (1971 No 25)
+
+*Amendment(s) incorporated in the Act(s).*
+
 ### National Expenditure Adjustment Act 1932 (1932 No 8) (1957 Reprint, Vol 10, p 723)
 
 *Amendment(s) incorporated in the Act(s).*
@@ -134,11 +138,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### New Zealand Loans Act 1953 (1953 No 74) (1957 Reprint, Vol 11, pp 208, 209)
-
-*Amendment(s) incorporated in the Act(s).*
-
-### Rural Intermediate Credit Act 1927 (1927 No 45) (1957 Reprint, Vol 13, p 608)
+### New Zealand Loans Act 1953 (1953 No 74) (1957 Reprint, Vol 11, pp 208, 209)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -146,7 +146,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Patriotic and Canteen Funds Amendment Act 1950 (1950 No 64) (1957 Reprint, Vol 11, p 646)
+### Patriotic and Canteen Funds Amendment Act 1950 (1950 No 64) (1957 Reprint, Vol 11, p 646)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -154,7 +154,7 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-### Property Law Act 1952 (1952 No 51) (1957 Reprint, Vol 12, pp 197, 220)
+### Property Law Act 1952 (1952 No 51) (1957 Reprint, Vol 12, pp 197, 220)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -163,6 +163,10 @@
 *Amendment(s) incorporated in the Act(s).*
 
 ### Rating Act 1967 (1967 No 123)
+
+*Amendment(s) incorporated in the Act(s).*
+
+### Rural Intermediate Credit Act 1927 (1927 No 45) (1957 Reprint, Vol 13, p 608)
 
 *Amendment(s) incorporated in the Act(s).*
 
@@ -226,8 +230,6 @@
 
 *Amendment(s) incorporated in the Act(s).*
 
-> Vocational Training Council Act 1968: omitted, as from 16 November 1982, by section 50 Vocational Training Council Act 1982 (1982 No 54).
+### Vocational Training Council Act 1968 (1968 No 12)
 
-> Mining Act 1971: omitted by section 362 Resource Management Act 1991 (1991 No 69).
-
-> The Earthquake and War Damage Act 1944 was repealed, as from 1 January 1994, by section 39(1) Earthquake Commission Act 1993 (1993 No 84).
+*Amendment(s) incorporated in the Act(s).*

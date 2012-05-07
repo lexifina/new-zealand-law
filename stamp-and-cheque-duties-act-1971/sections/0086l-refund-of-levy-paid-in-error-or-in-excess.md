@@ -10,6 +10,6 @@
 
 ## History
 
-- Part 6B (comprising sections 86F to 86N) was inserted, as from 1 August 1991, by section 2 Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
-- Subsection (1A) was inserted by section 83 Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101) with application top levies paid in error or in excess on and after 1 April 2000.
-- Section 86L(2): substituted (with effect on 1 August 2010), on 21 December 2010, by section 183 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 86L: inserted, on 1 August 1991, by section 2 of the Stamp and Cheque Duties Amendment Act (No 2) 1991 (1991 No 76).
+- Section 86L(1A): inserted, on 7 October 1998 (applying to levies paid in error or in excess on and after 1 April 2000), by section 83(1) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 86L(2): replaced (with effect on 1 August 2010), on 21 December 2010, by section 183 of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
