@@ -32,7 +32,11 @@
 
   - **(a)** the person holds at the start of the income year; and
 
-  - **(b)** are not, at the beginning of the income year, included in a direct income interest of 10% or more in a grey list company.
+  - **(b)** are not, at the beginning of the income year, included in a direct income interest of 10% or more in a FIF that, at the beginning of the year,—
+
+    - **(i)** meets the requirements of section EX 35(b)(i) to (iii); and
+
+    - **(ii)** does not have its liability for income tax reduced by an exemption, allowance, or relief referred to in section EX 35(c)(i) or (ii).
 
 ### Exclusion for certain managed funds
 
@@ -124,7 +128,7 @@
 
 - **(15)** In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-*Defined in this Act: amount, attributing interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier*
+*Defined in this Act: amount, attributing interest, direct income interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier*
 
 ## History
 
@@ -134,7 +138,7 @@
 - Section EX 52(5): amended (with effect on 1 April 2008), on 6 October 2009, by section 177(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(5): amended, on 1 April 2008, by section 394(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(5)(a): added, on 1 April 2008, by section 394(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 52(5)(b): added, on 1 April 2008, by section 394(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 52(5)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 37(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 52(5B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(5B)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 177(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -150,6 +154,7 @@
 - Section EX 52(14B): inserted, on 1 April 2008, by section 394(6) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(14C): inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(9) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52 list of defined terms *direct income interest*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 37(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 52 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 177(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *foreign PIE equivalent*: inserted, on 1 April 2010, by section 177(11)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms *life insurance*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 177(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

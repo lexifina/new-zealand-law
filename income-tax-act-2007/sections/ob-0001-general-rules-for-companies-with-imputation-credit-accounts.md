@@ -17,7 +17,7 @@
 
     - **(iii)** has a constitution that prohibits a distribution to a shareholder; or
 
-    - **(iv)** derives only exempt income other than income exempt under sections CW 9 to CW 11 (which relate to income from equity); or
+    - **(iv)** derives only exempt income other than income exempt under sections CW 9 and CW 10 (which relate to income from equity); or
 
     - **(v)** under a double tax agreement, is treated as not being resident in New Zealand; or
 
@@ -41,6 +41,7 @@
 
 - Section OB 1(1): amended (with effect on 1 April 2008), on 6 October 2009, by section 378(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1(2)(a)(i): repealed (with effect on 1 April 2008), on 6 October 2009, by section 378(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 1(2)(a)(iv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 91(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 1(2)(e): amended, on 21 December 2010, by section 189 of the Taxation (GST and Remedial Matters) Act 2010 (2010, No 130).
 - Section OB 1(2)(f): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 378(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 1(3) heading: repealed (with effect on 1 April 2008), on 6 October 2009, pursuant to section 378(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

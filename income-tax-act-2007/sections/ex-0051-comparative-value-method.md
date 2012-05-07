@@ -39,23 +39,20 @@
 
 ### Losses from some attributing interests not subject to rule
 
-- **(7)** Subsection (8) applies to a person who calculates under subsection (1) an amount of FIF loss for an attributing interest in a FIF (the *affected interest*) that is neither of the following:
-
-  - **(a)** a direct income interest in a foreign company equal to or more than 10% at all times in the relevant income year:
-
-  - **(b)** a non-ordinary share described in section EX 46(10).
+- **(7)** Subsection (8) applies to a person who calculates under subsection (1) an amount of FIF loss for an attributing interest in a FIF (the *affected interest*) that is not a non-ordinary share described in section EX 46(10).
 
 ### No total FIF loss from other attributing interests
 
 - **(8)** If, in the absence of this subsection, the person would have under subsection (1) a total FIF loss for the income year from all the person's affected interests, the FIF loss for the income year for the person from each affected interest is reduced to the extent necessary for the total FIF loss from the affected interests to be zero.
 
-*Defined in this Act: amount, attributing interest, calculation method, comparative value method, direct income interest, FIF, FIF income, FIF loss, foreign company, foreign withholding tax, income year, loss, market value, pay, tax*
+*Defined in this Act: amount, attributing interest, calculation method, comparative value method, FIF, FIF income, FIF loss, foreign company, foreign withholding tax, income year, loss, market value, pay, tax*
 
 ## History
 
 - Section EX 51(4): amended, on 1 April 2008, by section 393 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 51(5): substituted (with effect on 1 April 2008), on 6 October 2009, by section 176(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 51(7) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 51(7): substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51(7): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 36(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 51(8) heading: substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 51(8): substituted (with effect on 1 April 2009), on 6 October 2009, by section 176(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 51 list of defined terms *direct income interest*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 36(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

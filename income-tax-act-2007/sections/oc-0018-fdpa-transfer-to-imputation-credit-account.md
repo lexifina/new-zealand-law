@@ -45,10 +45,16 @@
 
 ### CTR companies
 
-- **(5)** Despite subsection (1), an FDPA company that is also a CTR company may not choose to make the transfer.
+- **(5)**
 
 ### Debit date
 
 - **(6)** The debit date is the last day of the tax year.
 
-*Defined in this Act: amount, CTR company, consolidated imputation group, FDP, FDP account, FDP debit, FDPA company, imputation credit, imputation credit account, imputation group, tax year*
+*Defined in this Act: amount, consolidated imputation group, FDP, FDP account, FDP debit, FDPA company, imputation credit, imputation credit account, imputation group, tax year*
+
+## History
+
+- Section OC 18(5) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 96(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OC 18(5): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 96(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OC 18 list of defined terms *CTR company*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 96(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

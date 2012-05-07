@@ -1,11 +1,7 @@
 # Section CW 11: Dividend of conduit tax relief holding company
 
-### Exempt income: credit
+*[repealed]*
 
-- **(1)** If a conduit tax relief (CTR) holding company derives a dividend with a CTR credit attached, the dividend is exempt income to the extent to which it is fully credited for conduit tax relief.
+## History
 
-### Exempt income: additional dividend
-
-- **(2)** If a CTR holding company derives a CTR additional dividend, the CTR additional dividend is exempt income.
-
-*Defined in this Act: CTR additional dividend, CTR credit, CTR holding company, dividend, exempt income, fully credited for conduit tax relief*
+- Section CW 11: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 10(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

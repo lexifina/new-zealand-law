@@ -23,8 +23,7 @@
 
   - **(a)** a debit for loss of shareholder continuity in an imputation credit account arising under section OP 42 (Consolidated ICA debit for loss of shareholder continuity) and described in table O20: imputation debits of consolidated imputation groups, row 16 (debit for loss of shareholder continuity):
 
-  - **(b)** a debit for an increase in resident shareholding in a CTR account arising under section OP 91 (Consolidated CTRA increase in resident shareholding) and described in table O24:
-    CTR debits of consolidated groups, row 6 (increase in resident shareholding):
+  - **(b)**
 
   - **(c)** a credit or debit in a branch equivalent tax account arising—
 
@@ -36,4 +35,9 @@
 
 - **(4)** If the amalgamated company does not maintain a memorandum account referred to in subsection (1)(b) or (d), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See* sections OA 16 and OA 17.
 
-*Defined in this Act: amalgamated company, branch equivalent tax account, CTR account, consolidated group, FDP account, imputation credit account, policyholder credit account, resident’s restricted amalgamation, shareholder, voting interest*
+*Defined in this Act: amalgamated company, branch equivalent tax account, consolidated group, FDP account, imputation credit account, policyholder credit account, resident’s restricted amalgamation, shareholder, voting interest*
+
+## History
+
+- Section OA 15(3)(b): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 89(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 15 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 89(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

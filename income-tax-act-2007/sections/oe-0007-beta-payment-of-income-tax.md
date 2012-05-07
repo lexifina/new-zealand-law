@@ -22,8 +22,8 @@
 
 ### Election
 
-- **(3)** The company or company B may choose to apply some or all of the debit balance under section BC 8 (Satisfaction of income tax liability) to satisfy an income tax liability in relation to the attributed CFC income.
-  The election is made by recording a credit in the branch equivalent tax account with the debit balance.
+- **(3)** The company or company B may choose to apply under section BC 8 (Satisfaction of income tax liability) some or all of the debit balance to satisfy an income tax liability in relation to attributed CFC income that is allocated to an income year beginning before 1 July 2011.
+  The election must be made before the end of the first income year beginning on or after 1 July 2011, for the company having the branch equivalent tax account with the debit balance, by recording a credit in that branch equivalent tax account.
 
 ### Maximum amount
 
@@ -76,6 +76,7 @@
 ## History
 
 - Section OE 7(2): amended, on 1 April 2008, by section 508(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OE 7(3): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 106(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OE 7(3B): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 115(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OE 7(4) heading: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to section 115(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OE 7(4): repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 115(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

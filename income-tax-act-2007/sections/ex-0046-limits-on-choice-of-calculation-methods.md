@@ -10,73 +10,41 @@
 
 ### Accounting profits method
 
-- **(2)** A person may use the accounting profits method for an accounting period to calculate FIF income or loss from an attributing interest in a FIF only if—
+- **(2)**
 
-  - **(a)** the FIF is a company; and
+### Attributable FIF income method
 
-  - **(b)** at all times during the accounting period when the FIF exists, interests in the FIF similar to the person’s attributing interest were—
+- **(3)** A person may use the attributable FIF income method to calculate FIF income or loss from an attributing interest in a FIF for an accounting period only if the person can provide to the Commissioner, if requested, sufficient information to enable the Commissioner to check the calculations required by section EX 50 and,—
 
-    - **(i)** quoted on the official list of a recognised exchange; or
+  - **(a)** at all times in the accounting period,—
 
-    - **(ii)** offered widely by or for the FIF to the public in 1 or more countries; and
+    - **(i)** the FIF is a company; and
 
-  - **(c)** the net after-tax accounting profits or losses of the FIF for the accounting period are calculated under generally accepted accounting practice, or an equivalent standard for consistent and undistorted reporting of net profits, of the country in which the FIF is resident; and
+    - **(ii)** the item income interest given by section EX 50(4) for the person and the FIF is 10% or more; and
 
-  - **(d)** the net after-tax accounting profits or losses are detailed in financial statements—
+    - **(iii)** the person is not a portfolio investment entity:
 
-    - **(i)** sent or made available to shareholders in the FIF; and
+  - **(b)** the FIF is a CFC and the person cannot determine the market value of the attributing interest at the beginning of the accounting period except by independent valuation and neither the person nor a person who has a direct income interest of 10% or more in the FIF is—
 
-    - **(ii)** readily available to interested members of the public; and
+    - **(i)** a listed company:
 
-    - **(iii)** audited by a chartered accountant, or accountant of equivalent professional standard in the country in which the FIF is resident; and
+    - **(ii)** a group investment fund:
 
-    - **(iv)** for which such an accountant has given a standard audit opinion, without qualifications, to the effect that the financial statements represent the income and financial position of the FIF to the degree of validity normally required in the country in which the FIF is resident; and
+    - **(iii)** a portfolio investment entity:
 
-  - **(e)** the net after-tax accounting profits or losses are calculated, in any case in which the FIF has 1 or more subsidiaries, on a consolidated basis; and
+    - **(iv)** a superannuation scheme:
 
-  - **(f)** the net after-tax accounting profits or losses include any extraordinary items; and
+    - **(v)** a unit trust:
 
-  - **(g)** the person has no reason to believe that the net after-tax accounting profits or losses do not fairly represent the net after-tax profits or losses of the FIF for the accounting period; and
-
-  - **(h)** the FIF is not an entity described in schedule 25, part C (Foreign investment funds); and
-
-  - **(i)** the Commissioner has not concluded that the net after-tax accounting profits or losses do not fairly represent the net after-tax profits or losses of the FIF for the accounting period.
-
-### Branch equivalent method
-
-- **(3)** A person may use the branch equivalent method to calculate FIF income or loss from an attributing interest in a FIF for an accounting period only if—
-
-  - **(a)** the FIF is a company; and
-
-  - **(b)** the person can provide to the Commissioner, if requested, sufficient information to enable the Commissioner to check the calculations required by section EX 50.
+    - **(vi)** a trustee of a trust with a beneficiary described in 1 or more of subparagraphs (i) to (iv).
 
 ### Deemed rate of return method: general rule
 
-- **(4)** A person may use the deemed rate of return method to calculate FIF income or loss from an attributing interest in a FIF for an income year only if the interest is not a direct income interest of less than 10% in a foreign company and any of the following applies:
+- **(4)**
 
-  - **(a)** it is not reasonably practicable for the person to use—
+### Deemed rate of return method
 
-    - **(i)** the comparative value method, because the person cannot determine the market value of the attributing interest at the end of the income year; or
-
-    - **(ii)** the accounting profits method for any accounting period that falls wholly or partly in the year; or
-
-  - **(b)** the person is a natural person and at all times during the income year the total value of attributing interests in FIFs held by the person is $250,000 or less, the value of each interest being—
-
-    - **(i)** its book value, calculated under section EX 55(7), at the end of the previous income year, if the person held the interest then and used the deemed rate of return method to calculate FIF income for all attributing interests in the previous income year:
-
-    - **(ii)** its market value, in any other case; or
-
-  - **(c)** section EX 48 requires the person to use that method; or
-
-  - **(d)** section EX 62 requires the person to continue using that method.
-
-### Deemed rate of return method: exception when section EX 47 applies
-
-- **(5)** Despite subsection (4), a person may use the deemed rate of return method to calculate FIF income or loss from an attributing interest in a FIF if—
-
-  - **(a)** the interest is a direct income interest in a foreign company of less than 10%; and
-
-  - **(b)** the person is required by section EX 47 to use the deemed rate of return method for the interest.
+- **(5)** A person may use the deemed rate of return method to calculate FIF income or loss from an attributing interest in a FIF only if the person is required by section EX 47 to use the deemed rate of return method for the interest.
 
 ### Comparative value method: shares in foreign companies
 
@@ -94,29 +62,17 @@
 
     - **(iv)** is not a superannuation scheme:
 
-  - **(c)** the person’s direct income interest in the FIF, increased for the purposes of this paragraph by each direct income interest of a person associated with them, is 10% or more at any time in the income year:
+  - **(c)**
 
   - **(d)** the share is a non-ordinary share described in subsection (10).
 
 ### Fair dividend rate method: shares in foreign companies
 
-- **(7)** A person may use the fair dividend rate method to calculate FIF income or loss from an attributing interest in a FIF that is a share in a foreign company for an income year only if—
-
-  - **(a)** the person’s direct income interest in the FIF, increased for the purposes of this paragraph by each direct income interest of a person associated with them, is less than 10%—
-
-    - **(i)** at any time in the year, if the FIF is a grey list company; or
-
-    - **(ii)** at all times in the year, if the FIF is not a grey list company:
-
-  - **(b)** the FIF is a foreign PIE equivalent and the person is—
-
-    - **(i)** a portfolio investment entity or an entity that qualifies for PIE status:
-
-    - **(ii)** a life insurance company.
+- **(7)**
 
 ### Fair dividend rate method: exemption for shares in foreign companies
 
-- **(8)** Despite subsection (7), a person must not use the fair dividend rate method to calculate FIF income or loss from an attributing interest in a FIF that is a share in a foreign company for an income year if—
+- **(8)** A person must not use the fair dividend rate method to calculate FIF income or loss from an attributing interest in a FIF that is a share in a foreign company for an income year if—
 
   - **(a)** the share is a non-ordinary share described in subsection (10):
 
@@ -126,11 +82,7 @@
 
 - **(9)** A person may use the cost method to calculate FIF income or loss from an attributing interest in a FIF that is a share in a foreign company only if—
 
-  - **(a)** the person’s direct income interest in the FIF, increased for the purposes of this paragraph by each direct income interest of a person associated with them, is less than 10%—
-
-    - **(i)** at any time in the income year, if the FIF is a grey list company; or
-
-    - **(ii)** at all times in the income year, if the FIF is not a grey list company; and
+  - **(a)**
 
   - **(b)** use of the fair dividend rate method is allowed but is not practical because the person cannot determine the market value of the attributing interest at the start of the income year except by an independent valuation.
 
@@ -180,16 +132,28 @@
 
   - **(b)** is not the trustee of a trust.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, foreign company, foreign PIE equivalent, generally accepted accounting practice, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, share, shareholder, superannuation scheme, tax, trustee*
+*Defined in this Act: accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, foreign company, foreign PIE equivalent, generally accepted accounting practice, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, share, shareholder, superannuation scheme, tax, trustee*
 
 ## History
 
+- Section EX 46(2) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 32(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(2): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(3) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(3): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 32(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(5) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(5): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(6)(b): substituted, on 1 April 2008, by section 392(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(6)(b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(6)(b)(iv): added (with effect on 1 April 2008), on 6 October 2009, by section 173(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(6)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(6)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 46(7)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 173(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(7) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 32(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(7): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46(8): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(8)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46(9)(a): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 32(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46(10) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 173(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10): amended (with effect on 1 April 2008), on 6 October 2009, by section 173(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46(10)(a): substituted (with effect on 30 June 2009), on 29 August 2011, by section 39(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -202,6 +166,8 @@
 - Section EX 46(11): amended, on 1 April 2008, by section 392(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12) heading: added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 46(12): added, on 1 April 2008, by section 392(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 46 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 32(9)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 46 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 32(9)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 46 list of defined terms *fixed-rate foreign equity*: inserted (with effect on 1 January 2009), on 6 October 2009, by section 173(13) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *foreign investment vehicle*: repealed, on 1 April 2010, by section 173(12)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms *foreign investment vehicle*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 173(11)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

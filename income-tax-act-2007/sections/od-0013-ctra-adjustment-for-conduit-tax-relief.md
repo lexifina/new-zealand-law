@@ -1,16 +1,7 @@
 # Section OD 13: CTRA adjustment for conduit tax relief
 
-### Debit
+*[repealed]*
 
-- **(1)** A CTR company has a CTR debit for the amount of an adjustment under section FF 7(8) (Surplus to foreign dividends).
+## History
 
-### Table reference
-
-- **(2)** The CTR debit in subsection (1) is referred to in table O6:
-  CTR debits, row 5 (adjustment for conduit tax relief).
-
-### Debit date
-
-- **(3)** The debit date is the day the company files a return of income for the tax year corresponding to the income year in which the adjustment occurred.
-
-*Defined in this Act: amount, CTR account, CTR company, CTR debit, income year, return of income, tax year*
+- Section OD 13: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

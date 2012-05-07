@@ -14,7 +14,7 @@
 
     - **(ii)** carrying on business in New Zealand through a fixed establishment in New Zealand:
 
-    - **(iii)** deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
+    - **(iii)** deriving income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
   - **(d)** a single non-resident has ownership interests of 50% or more in both—
 
@@ -38,7 +38,7 @@
 
     - **(ii)** carrying on business in New Zealand through a fixed establishment in New Zealand:
 
-    - **(iii)** deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
+    - **(iii)** deriving income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
   - **(c)** either—
 
@@ -46,14 +46,18 @@
 
     - **(ii)** the single non-resident has ownership interests of 50% or more in company B.
 
-*Defined in this Act: business, company, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, New Zealand, non-resident, resident in New Zealand, source in New Zealand*
+*Defined in this Act: business, company, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, New Zealand, non-resident, non-resident passive income, resident in New Zealand, source in New Zealand, tax*
 
 ## History
 
 - Section FE 30(1)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 223(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30(1)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by section 223(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30(1)(c)(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 62(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 30(3)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by section 223(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30(3)(b)(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 62(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 30 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 223(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 30 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 223(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30 list of defined terms *non-resident passive income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 62(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 30 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 223(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 30 list of defined terms *tax*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 62(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

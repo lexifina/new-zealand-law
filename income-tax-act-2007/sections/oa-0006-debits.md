@@ -24,13 +24,7 @@
 
 ### CTR debits
 
-- **(4)** A debit is a **CTR debit** if it is an amount—
-
-  - **(a)** set out in any of sections OA 7, OD 10 to OD 19, and OP 87 to OP 94:
-
-  - **(b)** described in a row of table O6:
-    CTR debits or table O24:
-    CTR debits of consolidated groups.
+- **(4)**
 
 ### Branch equivalent tax debits
 
@@ -76,10 +70,13 @@
   - **(b)** described in a row of table O18:
     Maori authority debits.
 
-*Defined in this Act: amount, ASC debit, BETA company, BETA person, branch equivalent tax debit, CTR debit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account, PCA company, PCA person*
+*Defined in this Act: amount, ASC debit, BETA company, BETA person, branch equivalent tax debit, consolidated BETA group, consolidated FDP group, consolidated group, consolidated imputation group, FDP debit, imputation debit, Maori authority debit, memorandum account, PCA company, PCA person*
 
 ## History
 
+- Section OA 6(4) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 83(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 6(4): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 83(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6(7) heading: repealed, on 1 July 2010, pursuant to section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 6(7): repealed, on 1 July 2010, by section 374(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 6 list of defined terms *CTR debit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 83(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 6 list of defined terms *policyholder debit*: repealed, on 1 July 2010, by section 374(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

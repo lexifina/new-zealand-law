@@ -28,7 +28,7 @@
 
 ### Modification: CTR accounts
 
-- **(5)** The general rule in subsection (2) is modified by section OD 16 (CTRA increase in resident shareholding) for CTR accounts.
+- **(5)**
 
 ### When continuity lost
 
@@ -73,7 +73,7 @@
 
     - **(iii)** applying any relevant terminating modifications set out in section OZ 4 (Terminating modifications to debits for loss of shareholder continuity) for a credit arising before 1 April 1992.
 
-*Defined in this Act: amount, ASC account, branch equivalent tax account, company, CTR account, consolidated group, FDP account, group of persons, imputation credit account, Maori authority credit account, market value circumstance, market value interest, memorandum account, minimum market value interest, minimum voting interest, shareholder, tax year, voting interest*
+*Defined in this Act: amount, ASC account, branch equivalent tax account, company, consolidated group, FDP account, group of persons, imputation credit account, Maori authority credit account, market value circumstance, market value interest, memorandum account, minimum market value interest, minimum voting interest, shareholder, tax year, voting interest*
 
 ## History
 
@@ -82,4 +82,7 @@
 - Section OA 8(3B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 376(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(4) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 376(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OA 8(4): substituted (with effect on 1 April 2008), on 6 October 2009, by section 376(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OA 8(5) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 85(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8(5): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 85(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 8 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 85(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OA 8 list of defined terms *policyholder credit account*: repealed (with effect on 1 April 2008), on 6 October 2009, by section 376(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

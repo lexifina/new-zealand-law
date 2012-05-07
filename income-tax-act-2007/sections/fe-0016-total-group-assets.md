@@ -16,13 +16,13 @@
 
 ### CFC investments excluded
 
-- **(1B)** If the excess debt entity or another member of the New Zealand group has an investment in a CFC in which the entity or member has an income interest, the value of the total group assets calculated and measured under this section does not include the value of the investment, except––
+- **(1B)** If the excess debt entity or another member of the New Zealand group has an investment in a CFC in which the entity or member has an income interest, or an investment in a FIF in which the entity or member has an interest meeting the requirements of section EX 35 (Exemption for interest for FIF resident in Australia) or for which the person uses the attributable FIF income method, the value of the total group assets calculated and measured under this section does not include the value of the investment, except––
 
   - **(a)** to the extent to which—
 
     - **(i)** the value of the investment represents the outstanding balances of financial arrangements to which section FE 13 applies:
 
-    - **(ii)** the CFC derives income with a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable:
+    - **(ii)** the CFC or FIF derives income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable:
 
   - **(b)** that the value of the total group assets is treated as being $1 if the value would otherwise be zero as a result of this subsection.
 
@@ -32,21 +32,28 @@
 
   - **(a)** carry on business in New Zealand through a fixed establishment in New Zealand:
 
-  - **(b)** derive income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable.
+  - **(b)** derive income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable.
 
 ### Generally accepted accounting practice
 
 - **(2)** The amount of total group assets must be calculated under generally accepted accounting practice, with the exception of the values referred to in subsection (1)(c) or (d).
 
-*Defined in this Act: adjusted tax value, amount, CFC, double tax agreement, excess debt entity, finance lease, generally accepted accounting practice, income interest, income tax liability, income year, lease, market value, natural person, New Zealand, personal property lease asset, source in New Zealand, specified lease*
+*Defined in this Act: adjusted tax value, amount, attributable FIF income method, CFC, double tax agreement, excess debt entity, FIF, finance lease, generally accepted accounting practice, income interest, income tax liability, income year, lease, market value, natural person, New Zealand, non-resident passive income, personal property lease asset, source in New Zealand, specified lease, tax*
 
 ## History
 
 - Section FE 16(1B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 16(1B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16(1B): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 58(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 16(1B)(a)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 58(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 16(1C) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 16(1C): inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16(1C)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 58(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 16 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 58(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 16 list of defined terms *CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 16 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16 list of defined terms *FIF*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 58(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 16 list of defined terms *income interest*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16 list of defined terms *non-resident passive income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 58(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 16 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 216(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 16 list of defined terms *tax*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 58(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

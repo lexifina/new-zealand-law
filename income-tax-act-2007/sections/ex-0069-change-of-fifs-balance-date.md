@@ -6,7 +6,7 @@
 
   - **(a)** has an attributing interest in a FIF; and
 
-  - **(b)** calculates their FIF income or loss from the FIF using the accounting profits method or the branch equivalent method; and
+  - **(b)** calculates their FIF income or loss from the FIF using the attributable FIF income method; and
 
   - **(c)** has calculated FIF income or loss from the FIF on the basis of 1 accounting year (the **old accounting year**); and
 
@@ -38,4 +38,11 @@
 
 - **(6)** For the transitional accounting period, the FIF income is divided by the number of days in the period and the resulting amount is FIF income of the person derived on each day in the period.
 
-*Defined in this Act: accounting period, accounting profits method, accounting year, amount, attributing interest, branch equivalent method, business, Commissioner, FIF, FIF income, income tax, income year, loss, year*
+*Defined in this Act: accounting period, accounting year, amount, attributable FIF income method, attributing interest, business, Commissioner, FIF, FIF income, income tax, income year, loss, year*
+
+## History
+
+- Section EX 69(1)(b): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 48(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 69 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 48(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 69 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 48(2)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 69 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 48(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

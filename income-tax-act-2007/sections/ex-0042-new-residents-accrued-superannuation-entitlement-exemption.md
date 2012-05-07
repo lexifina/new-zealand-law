@@ -4,35 +4,31 @@
 
 - **(1)** The rights of a natural person to benefit, as a beneficiary or a member, from a foreign superannuation scheme at any time are not an attributing interest in a FIF—
 
-  - **(a)** to the extent to which the requirements of subsections (2) to (4) are met at the time; and
+  - **(a)** to the extent to which the requirements of subsection (2) are met at the time; and
 
   - **(b)** if the requirements of subsections (5) to (9) are met at the time.
 
-### Rights accruing before or after becoming resident
+### Requirements for accrual of rights
 
-- **(2)** The rights must have accrued during a period—
+- **(2)** The rights must have accrued—
 
-  - **(a)** for which the person is not a New Zealand resident:
+  - **(a)** when the person is not a New Zealand resident:
 
-  - **(b)** for which the person is a New Zealand resident and that—
+  - **(b)** during a period for which the person is a New Zealand resident that—
 
     - **(i)** begins when the person becomes a New Zealand resident; and
 
-    - **(ii)** ends before the first day of the fifth income year following the income year in which the person becomes a New Zealand resident.
+    - **(ii)** ends before the first day of the fifth income year following the income year in which the person becomes a New Zealand resident:
+
+  - **(c)** as a result of rights that satisfy paragraph (a) or (b).
 
 ### Calculation of rights accruing
 
-- **(3)** The extent to which the rights have accrued during a period referred to in subsection (2) is calculated using the formula—
-
-> closing value − opening value.
+- **(3)**
 
 ### Definition of items in formula
 
-- **(4)** In the formula,—
-
-  - **(a)** **closing value** is the market value of the rights on the day that ends the period:
-
-  - **(b)** **opening value** is the market value of the rights on the day that begins the period.
+- **(4)**
 
 ### Employee scheme or self-employed
 
@@ -83,3 +79,13 @@
 - **(9)** When the person has obtained the rights by their being assigned under a relationship agreement, the exemption in this section applies if the assignor spouse would have been entitled to it.
 
 *Defined in this Act: amount, associated person, attributing interest, employer, FIF, foreign superannuation scheme, income, income from employment, market value, New Zealand resident, relationship agreement, superannuation scheme*
+
+## History
+
+- Section EX 42(1)(a): amended, on 7 May 2012, by section 30(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 42(2) heading: replaced, on 7 May 2012, by section 30(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 42(2): replaced, on 7 May 2012, by section 30(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 42(3) heading: repealed, on 7 May 2012, pursuant to section 30(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 42(3): repealed, on 7 May 2012, by section 30(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 42(4) heading: repealed, on 7 May 2012, pursuant to section 30(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 42(4): repealed, on 7 May 2012, by section 30(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

@@ -22,8 +22,14 @@
 
 - **(3)** A CFC that is an insurer meeting the requirements of a determination made by the Commissioner under section 91AAQ of the Tax Administration Act 1994 is a non-attributing active CFC.
 
+### Single test for each CFC
+
+- **(4)** In determining whether CFCs are non-attributing active CFCs for an accounting period under a test in section EX 21D or EX 21E, an interest holder must not use the result of a test applied to a test group that includes a CFC if the person uses for the period a result of the same or a different test applied to the CFC, alone or as part of a different test group.
+
 *Defined in this Act: accounting period, CFC, non-attributing active CFC*
 
 ## History
 
 - Section EX 21B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21B(4) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 24(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21B(4): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 24(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

@@ -1,16 +1,7 @@
 # Section OD 10: CTRA payment of dividend
 
-### Debit
+*[repealed]*
 
-- **(1)** A CTR company has a CTR debit for the amount of a CTR credit attached to a dividend paid by the company.
+## History
 
-### Table reference
-
-- **(2)** The CTR debit in subsection (1) is referred to in table O6:
-  CTR debits, row 2 (payment of dividend).
-
-### Debit date
-
-- **(3)** The debit date is the day of payment.
-
-*Defined in this Act: amount, CTR company, CTR credit, CTR debit, dividend, pay*
+- Section OD 10: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

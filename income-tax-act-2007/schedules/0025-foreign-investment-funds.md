@@ -10,6 +10,8 @@
 
 ### Part C: Foreign entities for which accounting profits method may not be used
 
+> Schedule 25 Part C heading: repealed (with effect on 1 July 2011), on 7 May 2012 (applying for the income years beginning on or after 1 July 2011), by section 137(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
 ## History
 
 - Schedule 25 heading: amended (with effect on 1 April 2008), on 6 October 2009, by section 585(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

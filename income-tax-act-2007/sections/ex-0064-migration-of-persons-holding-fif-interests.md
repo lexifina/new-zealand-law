@@ -68,10 +68,17 @@
 
   - **(b)** holds an attributing interest in a FIF at the time; and
 
-  - **(c)** for the accounting period in which the change occurs, uses the accounting profits method or branch equivalent method to calculate FIF income or loss from the interest.
+  - **(c)** for the accounting period in which the change occurs, uses the attributable FIF income method to calculate FIF income or loss from the interest.
 
 ### Income interest rules
 
 - **(6)** The income interest rule in section EX 16 is relevant to the calculation of the amount of FIF income or loss for the period.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, FIF loss, income interest, loss, market value, New Zealand, New Zealand resident, non-resident, resident in New Zealand, transitional resident*
+*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, FIF loss, income interest, loss, market value, New Zealand, New Zealand resident, non-resident, resident in New Zealand, transitional resident*
+
+## History
+
+- Section EX 64(5)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 43(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 64 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 43(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 64 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 43(2)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 64 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 43(2)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

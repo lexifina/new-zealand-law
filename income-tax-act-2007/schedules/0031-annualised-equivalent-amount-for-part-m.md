@@ -6,8 +6,8 @@
 | --- | --- |
 | *Annual amount, calculated in accordance with* *section MF 3(2)(a)* | *Annualised equivalent amount for section MF 3(2)(b)* |
 |  | $ |
-| Amount does not exceed $36,827 | 36,827 |
-| Amount exceeds $36,827 but does not exceed $38,000 | 38,000 |
+| Amount does not exceed $36,350 | $36,350 |
+| Amount exceeds $36,350 but does not exceed $38,000 | 38,000 |
 | Amount exceeds $38,000 but does not exceed $39,500 | 39,500 |
 | Amount exceeds $39,500 but does not exceed $41,000 | 41,000 |
 | Amount exceeds $41,000 but does not exceed $42,500 | 42,500 |
@@ -64,6 +64,8 @@
 | Amount exceeds $117,500 but does not exceed $119,000 | 119,000 |
 | Amount exceeds $119,000 but does not exceed $120,500 | 120,500 |
 | Amount exceeds $120,500 | the number of dollars of the annual amount |
+
+> Schedule 31: amended (with effect on 1 April 2012), on 7 May 2012, by section 138 of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 > Schedule 31: amended, on 1 October 2008, by section 52(a) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 

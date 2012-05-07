@@ -14,7 +14,7 @@
 
   - **(a)** carry on business in New Zealand through a fixed establishment in New Zealand:
 
-  - **(b)** derive income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable.
+  - **(b)** derive income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable.
 
 ### Treatment of specified leases and particular interest expenditure
 
@@ -30,7 +30,7 @@
 
     - **(ii)** section DV 10(1)(a) or (b) (Building societies).
 
-*Defined in this Act: amount, associated person, business, company, deduction, double tax agreement, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, resident in New Zealand, source in New Zealand, specified lease, total group assets, total group debt, trustee*
+*Defined in this Act: amount, associated person, business, company, deduction, double tax agreement, excess debt entity, financial arrangement, fixed establishment, generally accepted accounting practice, interest, issuer, lessee, New Zealand, non-resident passive income, resident in New Zealand, source in New Zealand, specified lease, tax, total group assets, total group debt, trustee*
 
 ## History
 
@@ -38,5 +38,8 @@
 - Section FE 14(2): substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 14(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 214(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 14(3)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 57(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 14 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 214(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 14 list of defined terms *non-resident passive income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 57(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 14 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 214(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 14 list of defined terms *tax*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 57(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

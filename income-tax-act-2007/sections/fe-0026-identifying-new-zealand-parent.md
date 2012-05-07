@@ -14,7 +14,7 @@
 
     - **(i)** a non-resident has a direct ownership interest in the entity of 50% or more, as determined under section FE 39; and
 
-    - **(ii)** no single non-resident who is carrying on business in New Zealand through a fixed establishment in New Zealand or who derives income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable has an ownership interest in the entity of 50% or more; or
+    - **(ii)** no single non-resident who is carrying on business in New Zealand through a fixed establishment in New Zealand or who derives income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable has an ownership interest in the entity of 50% or more; or
 
   - **(c)** the entity is an excess debt outbound company and no single company resident in New Zealand has an ownership interest in the entity of 50% or more.
 
@@ -28,7 +28,7 @@
 
     - **(ii)** not resident in New Zealand but carrying on business in New Zealand through a fixed establishment in New Zealand; or
 
-    - **(iii)** not resident in New Zealand but deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
+    - **(iii)** not resident in New Zealand but deriving income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
   - **(b)** company A has an ownership interest in the entity; and
 
@@ -48,7 +48,7 @@
 
     - **(ii)** not resident in New Zealand but carrying on business in New Zealand through a fixed establishment in New Zealand; or
 
-    - **(iii)** not resident in New Zealand but deriving income that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
+    - **(iii)** not resident in New Zealand but deriving income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax under a double tax agreement is unavailable; and
 
   - **(b)** company B has an ownership interest in the entity; and
 
@@ -84,19 +84,18 @@
 
 - **(7)** In subsections (3) to (4B), ownership interests are determined under sections FE 38 to FE 41, but for the purpose of identifying a New Zealand parent, the ownership interests of an associated person are ignored.
 
-*Defined in this Act: associated person, business, company, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, interest, New Zealand, non-resident, non-resident company, resident in New Zealand, source in New Zealand*
+*Defined in this Act: associated person, business, company, double tax agreement, excess debt entity, excess debt outbound company, fixed establishment, interest, New Zealand, non-resident, non-resident company, non-resident passive income, resident in New Zealand, source in New Zealand, tax*
 
 ## History
 
-- Section FE 26(2)(b)(ii): substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 26(2)(b)(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(2)(b)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 60(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 26(2)(c): added (with effect on 30 June 2009), on 6 October 2009, by section 220(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(3): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(3)(a)(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 26(3)(a)(iii): added (with effect on 30 June 2009), on 6 October 2009, by section 220(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(3)(a)(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 60(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 26(4)(a)(ii): amended (with effect on 30 June 2009), on 6 October 2009, by section 220(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section FE 26(4)(a)(iii): added (with effect on 30 June 2009), on 6 October 2009, by section 220(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26(4)(a)(iii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 60(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 26(4B) heading: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(4B): inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(7) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26(6): substituted (with effect on 30 June 2009), on 6 October 2009, by section 220(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -104,4 +103,6 @@
 - Section FE 26 list of defined terms *control*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26 list of defined terms *double tax agreement*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 26 list of defined terms *excess debt outbound company*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26 list of defined terms *non-resident passive income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 60(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 26 list of defined terms *source in New Zealand*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 220(10) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 26 list of defined terms *tax*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 60(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

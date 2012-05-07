@@ -10,7 +10,7 @@
 
   - **(a)** the group consists of companies required under the applicable accounting standard to consolidate, whether or not with companies that are not in the group; and
 
-  - **(b)** each company is subject to the laws of the same country or territory under which the company is liable to income tax on its income because of its domicile, residence, place of incorporation, or centre of management; and
+  - **(b)** each company is subject to the laws of the same country or territory and has a taxed CFC connection with the country or territory; and
 
   - **(c)** the interest holder holds an income interest of more than 50% in each company; and
 
@@ -146,6 +146,8 @@
 
   - **(c)** rent that would be included in the attributable CFC amount for the accounting period but for section EX 20B(7)(a) to (c):
 
+  - **(cb)** gain or loss from a financial asset that is a financial arrangement or agreement referred to in section EX 20B(12):
+
   - **(d)** the cost of revenue account property producing an amount (the *included amount*) included in the attributable CFC amount under section EX 20B(3)(k) to the extent, not exceeding the included amount, to which—
 
     - **(i)** the cost would be a deduction of the CFC in the accounting period if the CFC were a resident of New Zealand; and
@@ -161,6 +163,8 @@
     - **(i)** operating revenue, if the applicable accounting standard is generally accepted accounting practice without IFRS; or
 
     - **(ii)** revenue, if subparagraph (i) does not apply:
+
+  - **(ab)** income from rent:
 
   - **(b)** income, other than rent, from a finance lease or operating lease:
 
@@ -250,12 +254,16 @@
 
     - **(iii)** incompetence of the auditor.
 
-*Defined in this Act: accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, financial arrangement, finance lease, group of companies, IFRS, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty*
+*Defined in this Act: accounting period, associated non-attributing active CFC, attributable CFC amount, CFC, company, dividend, financial arrangement, finance lease, group of companies, IFRS, income, life insurance policy, non-attributing active CFC, operating lease, premium, revenue account property, royalty, taxed CFC connection*
 
 ## History
 
 - Section EX 21E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21E(2)(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21E(7)(g)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 21E(8)(e): added, on 29 August 2011, by section 38 of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 21E(9)(cb): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21E(9)(d): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E(10)(ab): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 27(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21E(10)(d)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 28(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21E list of defined terms *taxed CFC connection*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 27(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

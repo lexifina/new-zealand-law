@@ -3,7 +3,7 @@
 ### Credit
 
 - **(1)** A BETA company has a branch equivalent tax credit for the amount of a refund of FDP paid to the company.
-  Subsections (2) and (3) override this subsection.
+  Subsections (2) to (3B) override this subsection.
 
 ### Refund giving rise to debit
 
@@ -16,6 +16,10 @@
   - **(a)** the payment of FDP is made before a branch equivalent tax credit arises under section OE 10 in the company’s branch equivalent tax account; and
 
   - **(b)** the amount of the refund is no more than the amount of the credit for loss of shareholder continuity.
+
+### Limit on amount
+
+- **(3B)** The amount of the credit under subsection (1), after any reduction under subsection (3), is limited to the amount of the debit in the company's branch equivalent tax account at the time of the refund.
 
 ### Table references
 
@@ -32,3 +36,9 @@
 - **(5)** The credit date is the day the refund is made.
 
 *Defined in this Act: amount, BETA company, branch equivalent tax account, branch equivalent tax credit, branch equivalent tax debit, FDP, pay, shareholder*
+
+## History
+
+- Section OE 9(1): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 108(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OE 9(3B) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 108(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OE 9(3B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 108(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

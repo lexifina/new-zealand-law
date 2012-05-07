@@ -46,13 +46,13 @@
 
     - **(i)** for which the CFC would have a deduction relating to a financial arrangement referred to in subsection (7)(a):
 
-    - **(ii)** that are distributions relating to fixed-rate foreign equity or deductible foreign equity distributions of the CFC and paid by the CFC to companies resident in New Zealand or to CFCs:
+    - **(ii)** that are distributions relating to fixed-rate foreign equity or deductible foreign equity distributions of the CFC and are paid by the CFC to a company resident in New Zealand, to another CFC, or to a FIF for which the interest holder uses the attributable FIF income method:
 
   - **(b)** *funding* is the total amount of outstanding balances for financial arrangements referred to in subsection (7)(a) and of shares referred to in subsection (7)(b):
 
   - **(c)** *group funding* is the lesser of the item *funding* and the total amount of outstanding balances for financial arrangements—
 
-    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies); and
+    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2; and
 
     - **(ii)** which produce for the CFC an amount included in the item *arrangement* under section EX 20B(4).
 
@@ -64,7 +64,7 @@
 
   - **(b)** a share that is—
 
-    - **(i)** held by a company that is a New Zealand resident or a CFC; and
+    - **(i)** held by a company that is a New Zealand resident, a CFC, or a FIF for which the interest holder uses the attributable FIF income method; and
 
     - **(ii)** a fixed-rate foreign equity or a share giving a right to a deductible foreign equity distribution.
 
@@ -132,7 +132,9 @@
 
 - Section EX 20C: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 20C(2) formula: substituted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009; and before 1 July 2013), by section 37(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EX 20C(6)(c)(i): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 158(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20C(6)(a)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 20(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20C(6)(c)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 20(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20C(6)(c)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by section 24(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20C(7)(b)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 20(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20C(9B) heading: inserted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009; and before 1 July 2013), by section 37(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20C(9B): inserted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009; and before 1 July 2013), by section 37(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

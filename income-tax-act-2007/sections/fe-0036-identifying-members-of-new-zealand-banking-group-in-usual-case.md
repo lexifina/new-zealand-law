@@ -1,8 +1,8 @@
-# Section FE 36: Identifying members of New Zealand banking group
+# Section FE 36: Identifying members of New Zealand banking group in usual case
 
 ### Entities included in group
 
-- **(1)** The New Zealand banking group of a registered bank includes the entities described in subsection (2), and may also include the entities described in subsections (3) to (6) if the conditions set out in those subsections are met.
+- **(1)** The New Zealand banking group of a registered bank to which section FE 36B does not apply includes the entities described in subsection (2), and may also include the entities described in subsections (3) to (6) if the conditions set out in those subsections are met.
 
 ### Registered bank or fixed establishment
 
@@ -52,6 +52,8 @@
 
 ## History
 
+- Section FE 36 heading: amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 64(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section FE 36(1): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 64(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 36(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 227(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 36(4)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 36(5)(a): amended (with effect on 1 April 2008), on 6 October 2009, by section 227(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

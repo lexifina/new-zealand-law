@@ -8,7 +8,7 @@
 
   - **(b)** an FDP account:
 
-  - **(c)** a CTR account:
+  - **(c)**
 
   - **(d)** a branch equivalent tax account:
 
@@ -25,8 +25,7 @@
 
   - **(a)** a debit for loss of shareholder continuity in an imputation credit account arising under section OB 41 (ICA debit for loss of shareholder continuity) and described in table O2: imputation debits, row 14 (debit for loss of shareholder continuity):
 
-  - **(b)** a debit for an increase in resident shareholding in a CTR account arising under section OD 16 (CTRA increase in resident shareholding) and described in table O6:
-    CTR debits, row 8 (increase in resident shareholding):
+  - **(b)**
 
   - **(c)** a credit or debit in a branch equivalent tax account arising—
 
@@ -36,6 +35,13 @@
 
 ### Recording in imputation credit account
 
-- **(4)** If the amalgamated company does not maintain a memorandum account referred to in subsection (1)(b), (c), and (e), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See* sections OA 11 to OA 13.
+- **(4)** If the amalgamated company does not maintain a memorandum account referred to in subsection (1)(b) and (e), the credit or debit is recorded in the imputation credit account of the amalgamated company. *See* sections OA 11 to OA 13.
 
-*Defined in this Act: amalgamated company, amalgamating company, branch equivalent tax account, CTR account, FDP account, imputation credit, imputation credit account, imputation debit, memorandum account, policyholder credit account, resident’s restricted amalgamation*
+*Defined in this Act: amalgamated company, amalgamating company, branch equivalent tax account, FDP account, imputation credit, imputation credit account, imputation debit, memorandum account, policyholder credit account, resident’s restricted amalgamation*
+
+## History
+
+- Section OA 10(1)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 87(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10(3)(b): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 87(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10(4): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 87(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OA 10 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 87(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

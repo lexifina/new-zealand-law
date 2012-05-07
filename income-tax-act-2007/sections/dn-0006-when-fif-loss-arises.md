@@ -22,7 +22,7 @@
 
     - **(iv)** the CFC regime exemption in section EX 34 (CFC rules exemption):
 
-    - **(v)** the exemption for a 10% or greater interest in a grey list company in section EX 35 (Exemption for 10% or greater interest in grey list company):
+    - **(v)** the exemption in section EX 35 (Exemption for interest in FIF resident in Australia):
 
     - **(vi)** the 10-year exemption for a venture capital company emigrating to a grey list country in section EX 36 (Venture capital company emigrating to grey list country: 10-year exemption):
 
@@ -40,11 +40,25 @@
 
     - **(xiii)** the immigrant’s accrued superannuation entitlement exemption in section EX 42 (New resident’s accrued superannuation entitlement exemption):
 
-    - **(xiv)** the annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exemption); and
+    - **(xiv)** the annuity or pension exemption in section EX 43 (Non-resident’s pension or annuity exception):
 
-  - **(d)** if the person is a natural person and not acting as a trustee, the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000:
+    - **(xv)** an exemption given by sections EX 50, EX 18A(2)(b)(i), and EX 21B (which relate to the attributable FIF income method and FIFs corresponding to non-attributing active CFCs); and
 
-  - **(e)** if the person is acting as trustee of a trust that meets the requirements of subsection (4), the total cost, calculated under section EX 68, of attributing interests in FIFs that the person holds at any time in the year is more than $50,000; and
+  - **(d)** if the person is a natural person and not acting as a trustee,—
+
+    - **(i)** the total cost, calculated under section EX 68 (Measurement of cost), of attributing interests in FIFs that the person holds at any time in the year when the person is a New Zealand resident is more than $50,000:
+
+    - **(ii)** the person includes, in a return for the year, FIF income or loss from an attributing interest in a FIF:
+
+    - **(iii)** the person has, in the return for 1 of the preceding 4 income years (the *earlier year*), included FIF income or loss from attributing interests in FIFs with a total cost of $50,000 or less, calculated under section EX 68, at all times in the earlier year when the person is a New Zealand resident; and
+
+  - **(e)** if the person is acting as trustee of a trust that meets the requirements of subsection (4),—
+
+    - **(i)** the total cost, calculated under section EX 68, of attributing interests in FIFs that the person holds at any time in the year is more than $50,000:
+
+    - **(ii)** the person includes, in a return for the year, FIF income or loss from an attributing interest in a FIF:
+
+    - **(iii)** the person has, in a return for 1 of the preceding 4 income years (the *earlier year*), included FIF income or loss from attributing interests in FIFs with a total cost of $50,000 or less, calculated under section EX 68, at all times in the earlier year; and
 
   - **(f)** at any time in the year, the person is a New Zealand resident who is not a transitional resident and holds the attributing interest; and
 
@@ -56,7 +70,7 @@
 
 ### Look-through calculation methods
 
-- **(2)** Despite subsection (1), if the calculation method is the accounting profits method or branch equivalent method,—
+- **(2)** Despite subsection (1), if the calculation method is the attributable FIF income method,—
 
   - **(a)** FIF loss arises in the income year only if the relevant accounting period of the FIF ends during the year; and
 
@@ -86,14 +100,23 @@
 
   - **(d)** the settlor of the trust is the Accident Compensation Corporation.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, CFC, FIF, FIF loss, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, New Zealand resident, non-attributing Australian CFC, non-resident, relative, share, shareholder, transitional resident, trustee, unit trust*
+*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, calculation method, CFC, FIF, FIF loss, foreign company, foreign superannuation scheme, grey list, grey list company, income interest, income year, life insurance policy, loss, New Zealand resident, non-attributing Australian CFC, non-resident, relative, share, shareholder, transitional resident, trustee, unit trust*
 
 ## History
 
-- Section DN 6(1)(d): amended, on 1 April 2008, by section 344(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section DN 6(1)(e): amended, on 1 April 2008, by section 344(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DN 6(1)(c)(v): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)(c)(xiv): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)(c)(xv): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)(d): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6(1)(e): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DN 6(1B) heading: inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section DN 6(1B): inserted, on 1 April 2008, by section 344(3) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section DN 6(2): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 15(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DB 6(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DB 6(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 91(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section DN 6 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section DN 6 list of defined terms *loss*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 15(5)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section DB 6 list of defined terms *non-attributing Australian CFC*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 91(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

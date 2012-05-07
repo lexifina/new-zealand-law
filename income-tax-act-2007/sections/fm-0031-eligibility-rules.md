@@ -8,7 +8,7 @@
 
   - **(b)** it is not a foreign company; and
 
-  - **(c)** it is not a company that derives only exempt income, except exempt income under sections CW 9 to CW 11 (which relate to income from equity); and
+  - **(c)** it is not a company that derives only exempt income, except exempt income under sections CW 9 and CW 10 (which relate to income from equity); and
 
   - **(d)** it is incorporated in New Zealand or carrying on a business in New Zealand through a fixed establishment; and
 
@@ -55,5 +55,6 @@
 ## History
 
 - Section FM 31(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 232(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FM 31(1)(c): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 67(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FM 31(3): substituted (with effect on 1 April 2008), on 6 October 2009, by section 232(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FM 31 list of defined terms *income tax*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 232(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

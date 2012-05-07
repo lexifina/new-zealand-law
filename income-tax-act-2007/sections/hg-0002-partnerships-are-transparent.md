@@ -29,7 +29,7 @@
 
   - **(b)** supplementary dividends, to the extent to which subpart LP (Tax credits for supplementary dividends) applies:
 
-  - **(c)** CTR additional dividends, to the extent to which subpart LQ (Tax credits of conduit tax relief companies) applies:
+  - **(c)**
 
   - **(d)** imputation credits, to the extent to which section LE 6 (Partners in partnerships) applies:
 
@@ -40,3 +40,4 @@
 ## History
 
 - Section HG 2: inserted, on 1 April 2008, by section 19(1) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section HG 2(4)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 76(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

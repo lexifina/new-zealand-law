@@ -7,7 +7,7 @@
 
 ### Exclusion
 
-- **(2)** Subsection (1) does not apply to an FDPA company that is also a CTR company.
+- **(2)**
 
 ### FDP ratio for dividend
 
@@ -29,4 +29,10 @@
 
 - **(5)** A dividend with an FDP credit attached must not have an FDP ratio that is more than the maximum permitted ratio calculated under section OA 18(2) (Calculation of maximum permitted ratios).
 
-*Defined in this Act: amount, company, CTR company, dividend, FDP, FDP account, FDP credit, FDP ratio, FDPA company, imputation credit, maximum permitted ratio, pay*
+*Defined in this Act: amount, company, dividend, FDP, FDP account, FDP credit, FDP ratio, FDPA company, imputation credit, maximum permitted ratio, pay*
+
+## History
+
+- Section OC 27(2) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 98(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OC 27(2): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 98(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OC 27 list of defined terms *CTR company*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 98(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

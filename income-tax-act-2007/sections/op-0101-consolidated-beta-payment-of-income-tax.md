@@ -20,7 +20,8 @@
 
 ### Election
 
-- **(2)** A company that is allowed under subsection (6) to make an election under this subsection may choose to apply some or all of the debit balance in the branch equivalent tax account to satisfy an income tax liability arising from attributed CFC income of the consolidated BETA group or the BETA group company.
+- **(2)** The nominated company of the consolidated BETA group may choose to apply some or all of the debit balance to satisfy an income tax liability of the group or of group company B in relation to attributed CFC income that is allocated to an income year beginning before 1 July 2011.
+  The election must be made before the end of the first income year beginning on or after 1 July 2011.
 
 ### Maximum amount
 
@@ -91,7 +92,7 @@
 ## History
 
 - Section OP 101(1): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 119(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section OP 101(2): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 119(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section OP 101(2): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 119(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OP 101(2B) heading: inserted, on 1 April 2008, by section 519(1) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OP 101(2B): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 119(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OP 101(3) heading: repealed (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), pursuant to section 119(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

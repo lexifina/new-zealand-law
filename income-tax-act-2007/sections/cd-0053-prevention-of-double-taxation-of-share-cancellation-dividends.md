@@ -24,7 +24,7 @@
 
 ### Non-taxable dividends
 
-- **(3)** Subsection (2) does not apply to the extent to which the dividend is exempt income of the person under sections CW 9 to CW 11 (which relate to income from equity).
+- **(3)** Subsection (2) does not apply to the extent to which the dividend is exempt income of the person under sections CW 9 and CW 10 (which relate to income from equity).
 
 ### Subsection (3)(b): formula
 
@@ -48,6 +48,7 @@
 
 - Section CD 53(3) heading: substituted (with effect on 30 June 2009), on 6 October 2009, by section 23(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 53(3): substituted (with effect on 30 June 2009), on 6 October 2009, by section 23(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CD 53(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 6(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section CD 53(4) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 53(4): repealed (with effect on 30 June 2009), on 6 October 2009, by section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section CD 53(5) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to section 23(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

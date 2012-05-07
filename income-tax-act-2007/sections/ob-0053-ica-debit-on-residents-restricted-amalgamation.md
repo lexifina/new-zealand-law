@@ -16,7 +16,7 @@
 
   - **(b)** section OA 11 (FDP account on resident’s restricted amalgamation) for FDP debits in the FDP account of an amalgamating company because the amalgamated company does not maintain an FDP account:
 
-  - **(c)** section OA 12 (CTR account on resident’s restricted amalgamation) for the CTR debits in the CTR account of an amalgamating company because the amalgamated company does not maintain a CTR account:
+  - **(c)**
 
   - **(d)** section OA 13 (Policyholder credit account on resident’s restricted amalgamation) for the policyholder debits in the policyholder credit account of an amalgamating company because the amalgamated company does not maintain a policyholder credit account:
 
@@ -26,4 +26,10 @@
 
   - **(g)** section OA 17 (When policyholder credit account ends on resident’s restricted amalgamation) for the policyholder debits on the policyholder credit account of a consolidated group because the amalgamated company does not maintain a policyholder credit account.
 
-*Defined in this Act: amalgamated company, amalgamating company, amount, consolidated group, consolidated imputation group, CTR account, CTR debit, FDP account, FDP debit, ICA company, imputation credit account, imputation debit, policyholder credit account, policyholder debit, resident’s restricted amalgamation*
+*Defined in this Act: amalgamated company, amalgamating company, amount, consolidated group, consolidated imputation group, FDP account, FDP debit, ICA company, imputation credit account, imputation debit, policyholder credit account, policyholder debit, resident’s restricted amalgamation*
+
+## History
+
+- Section OB 53(3)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 94(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 53 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 94(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 53 list of defined terms *CTR debit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 94(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

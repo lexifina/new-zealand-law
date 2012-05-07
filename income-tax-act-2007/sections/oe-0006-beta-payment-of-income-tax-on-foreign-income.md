@@ -2,7 +2,7 @@
 
 ### Credit
 
-- **(1)** A BETA company has a branch equivalent tax credit for an amount calculated using the formula—
+- **(1)** A BETA company has a branch equivalent tax credit for the lesser of the amount by which the branch equivalent tax account is in debit and the amount calculated using the formula—
 
 > ((CFC income for year – deductions for year) × tax rate) – foreign tax credits – debit balances.
 
@@ -44,4 +44,5 @@
 
 ## History
 
+- Section OE 6(1): amended (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 104(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OE 6(2)(c)(i): amended, on 1 April 2008, by section 562 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

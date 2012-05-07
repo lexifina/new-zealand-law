@@ -13,7 +13,7 @@
 ### 1: General
 
 This is an eprint of the Income Tax Act 2007.
-The eprint incorporates all the amendments to the Act as at 1 April 2012.
+The eprint incorporates all the amendments to the Act as at 7 May 2012.
 The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
@@ -24,6 +24,8 @@ This eprint has not been officialised.
 For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
 
 ### 3: List of amendments incorporated in this eprint(most recent first)
+
+Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34): sections 4–16, 18, 19(1)–(11), 20–29, 31–37, 39(1)–(6), 40–46, 48, 49(1)–(5), 50, 51(1)–(7), 52, 53(1)–(8), 54, 55(1)–(5), 56–69, 71–74, 76, 77(1)–(10), 78–80, 81(1), (3), 82(1), (3), (5), 83(1), (3), (5), 84(1), (3), (5), 85(1), (3), (4), 87(1), (3), (5), (6), (8), 89(2), (4), (7), 90, 93–99, 102, 104, 106, 108, 111–115, 117, 119, 121, 126–131, 132(2)–(37), 135–138
 
 Income Tax (Minimum Family Tax Credit) Order 2011 (SR 2011/404): clause 3
 

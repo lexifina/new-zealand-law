@@ -24,7 +24,7 @@
 
 ### Calculation of reduction in FIF income or loss
 
-- **(3)** If the change occurs during an accounting period of the FIF and the person uses the accounting profits method or the branch equivalent method to calculate FIF income or loss from the rights for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
+- **(3)** If the change occurs during an accounting period of the FIF and the person uses the attributable FIF income method to calculate FIF income or loss from the rights for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
 | FIF income or loss |  | × |  | days before change |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@
 
 ### Calculation of reduction in FIF income or loss
 
-- **(7)** If the change occurs during an accounting period of the FIF and the person uses the accounting profits methods or the branch equivalent method to calculate FIF income or loss from the interest for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
+- **(7)** If the change occurs during an accounting period of the FIF and the person uses the attributable FIF income method to calculate FIF income or loss from the interest for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
 | FIF income or loss |  | × |  | days after change |
 | --- | --- | --- | --- | --- |
@@ -80,9 +80,14 @@
 
   - **(c)** **days in period** is the number of days in the period.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, loss, market value, pay*
+*Defined in this Act: accounting period, amount, attributable FIF income method, attributing interest, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, loss, market value, pay*
 
 ## History
 
 - Section EX 65(1)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 65(3): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 44(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 65(5)(b)(i): amended (with effect on 1 April 2008), on 6 October 2009, by section 183(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 65(7): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 44(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 65 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 44(3)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 65 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 44(3)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 65 list of defined terms *branch equivalent method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 44(3)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

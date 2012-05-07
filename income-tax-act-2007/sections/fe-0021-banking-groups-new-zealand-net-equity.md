@@ -116,11 +116,7 @@
 
 - **(12)** **Adjustment 9** is the financial value of shares in a non-resident company that—
 
-  - **(a)** are held by—
-
-    - **(i)** a member or potential member of the group; or
-
-    - **(ii)** a company resident in New Zealand in which a member or potential member of the group holds a direct voting interest of 10% or more and that, in the income year, pays to the member or potential member a dividend to which a conduit tax relief (CTR) credit is attached; and
+  - **(a)** are held by a member or potential member of the group; and
 
   - **(b)** are not interests in a foreign investment fund (FIF) for which the FIF income or FIF loss is calculated using the comparative value method, the deemed rate of return method, the fair dividend rate method, or the cost method; and
 
@@ -163,6 +159,7 @@
 - Section FE 21(7)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 218(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(7)(a)(ii): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 218(6) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21(8): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 218(8) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FE 21(12)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 59(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section FE 21 list of defined terms *1973 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21 list of defined terms *1988 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 21 list of defined terms *1990 version provisions*: repealed, on 1 April 2010, by section 594 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

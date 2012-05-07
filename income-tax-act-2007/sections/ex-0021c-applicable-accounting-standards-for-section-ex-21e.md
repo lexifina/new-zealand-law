@@ -122,15 +122,17 @@
 
   - **(c)** the Commissioner does not have reasonable grounds to suspect—
 
-    - **(i)** fraudulent activity by the interest holder, the CFC, a CFC in the CFC's test group, or the auditor:
+    - **(i)** fraudulent activity by the interest holder, the CFC, a company in the CFC's test group, or the auditor:
 
     - **(ii)** preparation of the accounts with an intent to mislead:
 
     - **(iii)** incompetence of the auditor.
 
-*Defined in this Act: accounting period, annual gross income, associated, attributable CFC amount, CFC, generally accepted accounting practice, IFRS, IFRSE, insurer, New Zealand resident, non-attributing active CFC, rent, royalty*
+*Defined in this Act: accounting period, annual gross income, associated, attributable CFC amount, CFC, company, generally accepted accounting practice, IFRS, IFRSE, insurer, New Zealand resident, non-attributing active CFC, rent, royalty*
 
 ## History
 
 - Section EX 21C: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21C(6): amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Section EX 21C(9)(c)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 25(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 21C list of defined terms *company*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 25(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

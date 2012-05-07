@@ -8,7 +8,7 @@
 
 - **(2)** Subsection (1) does not apply to a dividend if the dividend is paid in relation to rights that are—
 
-  - **(a)** a direct income interest of less than 10% in a foreign company described in—
+  - **(a)** a direct income interest that meets the requirements of neither section EX 34 (CFC rules exemption) nor section EX 35 (Exemption for interest in FIF resident in Australia) and is excluded from being an attributing interest by—
 
     - **(i)** section EX 31 (Exemption for ASX-listed Australian companies):
 
@@ -26,14 +26,22 @@
 
   - **(c)** rights to a deductible foreign equity distribution.
 
-### Non-application to dividends derived by certain PIEs
+### Non-application to certain dividends
 
-- **(3)** This section does not apply to a dividend derived by a multi-rate PIE.
+- **(3)** This section does not apply to a dividend—
 
-*Defined in this Act: company, dividend, deductible foreign equity distribution, exempt income, fixed-rate foreign equity, multi-rate PIE, portfolio tax rate entity, resident in New Zealand*
+  - **(a)** derived by a portfolio investment entity:
+
+  - **(b)** excluded by section CD 36(2) (Foreign investment fund income) from the effect of section CD 36(1).
+
+*Defined in this Act: company, dividend, deductible foreign equity distribution, exempt income, fixed-rate foreign equity, portfolio investment entity, resident in New Zealand*
 
 ## History
 
 - Section CW 9: substituted (with effect on 30 June 2009), on 6 October 2009, by section 41(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CW 9(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 41(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section CW 9 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 41(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CW 9(2)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9(3) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9(3): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 9(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9 list of defined terms *multi-rate PIE*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 9(3)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9 list of defined terms *portfolio investment entity*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 9(3)(b) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section CW 9 list of defined terms *portfolio tax rate entity*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 9(3)(a) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

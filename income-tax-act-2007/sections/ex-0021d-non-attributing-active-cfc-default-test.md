@@ -4,7 +4,7 @@
 
 - **(1)** A person (the *interest holder*) with an interest in a CFC may choose to apply this section for the CFC as a member of a group (a *test group*) if the group consists of companies—
 
-  - **(a)** each subject to the laws of the same country or territory under which the company is liable to income tax on its income because of its domicile, residence, place of incorporation, or centre of management; and
+  - **(a)** each subject to the laws of the same country or territory and having a taxed CFC connection with the country or territory; and
 
   - **(b)** in each of which the interest holder holds an income interest of more than 50%; and
 
@@ -100,10 +100,12 @@
 
   - **(d)** income from a supply that meets the requirements of section GB 15B (Supplies affecting default test for non-attributing active CFC).
 
-*Defined in this Act: accounting period, annual gross income, associated non-attributing active CFC, attributable CFC amount, CFC, company, group of companies, income, interest, non-attributing active CFC, resident in New Zealand, royalty*
+*Defined in this Act: accounting period, annual gross income, associated non-attributing active CFC, attributable CFC amount, CFC, company, group of companies, income, interest, non-attributing active CFC, resident in New Zealand, royalty, taxed CFC connection*
 
 ## History
 
 - Section EX 21D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 162(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21D(1)(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 26(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 21D(7): amended (with effect on 30 June 2009), on 7 September 2010, by section 44 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EX 21D(7)(b): amended (with effect on 30 June 2009), on 7 December 2009, by section 27(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 21D list of defined terms *taxed CFC connection*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 26(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

@@ -14,7 +14,7 @@
 
 - **(3)** *Gross* is the total amount of income derived in the accounting period by the CFC that is 1 or more of the following:
 
-  - **(a)** a dividend that is paid in relation to rights that are a direct income interest of less than 10% in a foreign company and are described in—
+  - **(a)** a dividend that is paid in relation to rights that are a direct income interest in a foreign company, meet the requirements of neither section EX 34 nor section EX 35, and are excluded from being an attributing interest by—
 
     - **(i)** section EX 31:
 
@@ -58,13 +58,15 @@
 
     - **(i)** physically located outside any country or territory; and
 
-    - **(ii)** owned by the CFC or by another CFC that is associated with the CFC; and
+    - **(ii)** owned by the CFC or by a FIF that is associated with the CFC; and
 
     - **(iii)** not a mobile telephone handset or a radio receiver and transmitter for a ship or aircraft:
 
   - **(n)** income from a telecommunications service to the extent to which the service is physically performed in New Zealand and is not described in subsection (11):
 
   - **(o)** attributed PIE income that, for a CFC, is not excluded income under section CX 56 (Attributed income of certain investors in multi-rate PIEs).
+
+  - **(p)** a dividend that is excluded by section CD 36(2) (Foreign investment fund income) from the effect of section CD 36(1).
 
 ### Arrangement
 
@@ -116,11 +118,11 @@
 
   - **(d)** the royalty is—
 
-    - **(i)** paid to the CFC by a person who is not associated with the CFC under section YB 2, or by a CFC associated with the CFC under section YB 2 that has received a corresponding royalty payment from such a person; and
+    - **(i)** paid to the CFC by a person not associated with the CFC under section YB 2, or by a CFC associated with the CFC under section YB 2 that has received a royalty payment from such a person or a royalty payment arising from such a royalty payment; and
 
-    - **(ii)** from property owned by a New Zealand resident who is not treated as a non-resident under a double tax agreement; and
+    - **(ii)** from property owned by a New Zealand resident who is resident in no other country under all applicable double tax agreements; and
 
-    - **(iii)** from property licensed to the CFC by the New Zealand resident for an arm's length amount determined under section GC 13 for the arrangement between the CFC and the New Zealand resident.
+    - **(iii)** from property licensed to the CFC, or to a CFC associated with the CFC under section YB 2, (the *licensee*) by the New Zealand resident for an arm's length amount determined under section GC 13 for the arrangement between the licensee and the New Zealand resident.
 
 ### Attributable CFC amount: rent
 
@@ -138,7 +140,7 @@
 
 - **(7)** Rent derived by a CFC from a source referred to in subsection (6) is not included in an attributable CFC amount under subsection (3)(e) if the rent is—
 
-  - **(a)** from land in a country or territory under the laws of which the CFC is liable to income tax on the CFC's income because of its domicile, residence, place of incorporation, or centre of management:
+  - **(a)** from land in a country or territory with which the CFC has a taxed CFC connection:
 
   - **(b)** from property other than land, to the extent to which the rent relates to the use of the property in a country or territory referred to in paragraph (a):
 
@@ -196,7 +198,7 @@
 
 - **(11)** Income of a CFC from a telecommunications service physically performed in New Zealand is not included in an attributable CFC amount under subsection (3)(n) if—
 
-  - **(a)** the service is the transmission, emission, or reception of information between New Zealand and the country or territory in which the CFC is liable to income tax on its income because of its domicile, residence, place of incorporation, or centre of management; and
+  - **(a)** the service is the transmission, emission, or reception of information between New Zealand and a country or territory with which the CFC has a taxed CFC connection; and
 
   - **(b)** the CFC is a network operator under the Telecommunications (Interception Capability) Act 2004 (a **network operator**), or—
 
@@ -204,9 +206,17 @@
 
     - **(ii)** the group of persons also has, for the whole of the CFC's accounting period, voting interests and, if a market value circumstance exists, market value interests, of more than 50% in a network operator; and
 
-  - **(c)** the service is not performed using equipment that at the time is physically located in New Zealand and is in the possession of the CFC or of another CFC that is associated with the CFC; and
+  - **(c)** the service is performed by a person, other than the CFC, who—
 
-  - **(d)** the service is not performed by a person who at the time is physically located in New Zealand and is an employee or contractor of the CFC or of another CFC that is associated with the CFC.
+    - **(i)** is resident in New Zealand, and is resident in no other country under all applicable double tax agreements:
+
+    - **(ii)** has a fixed establishment in New Zealand that is a permanent establishment under all applicable double tax agreements; and
+
+  - **(d)** the service is performed by the person as part of a business in New Zealand of providing telecommunication services in New Zealand—
+
+    - **(i)** carried on through the person's fixed establishment, if the person is not resident in New Zealand; and
+
+    - **(ii)** from which the person derives assessable income of more than $5,000,000 per annum.
 
 ### Exclusions from attributable CFC amount: income from financial arrangements other than derivative instruments
 
@@ -262,22 +272,34 @@
 
   - **(b)** is not associated with a person who has owned the property while it had a link with New Zealand.
 
-*Defined in this Act: accounting period, agreement for the sale or purchase of property or services, associated, associated non-attributing active CFC, attributable CFC amount, attributed PIE income, business, CFC, comparative value method, deductible foreign equity distribution, deduction, deemed rate of return method, depreciable property, derivative instrument, dividend, excluded income, exempt income, fair dividend rate method, finance lease, financial arrangement, fixed-rate foreign equity, fully imputed, general insurance, group of persons, hire purchase agreement, income, insurance contract, interest, land, life insurance, life insurance policy, loan, loss, market value circumstance, market value interest, money lent, New Zealand, New Zealand resident, non-attributing active CFC, non-resident, reinsurance contract, relative, resident in New Zealand, revenue account property, royalty, share, short-term agreement for sale and purchase, telecommunications service, voting interest*
+*Defined in this Act: accounting period, agreement for the sale or purchase of property or services, associated, associated non-attributing active CFC, attributable CFC amount, attributable FIF income method, attributed PIE income, business, CFC, comparative value method, deductible foreign equity distribution, deduction, deemed rate of return method, depreciable property, derivative instrument, dividend, excluded income, exempt income, fair dividend rate method, finance lease, financial arrangement, fixed-rate foreign equity, fully imputed, general insurance, group of persons, hire purchase agreement, income, insurance contract, interest, land, life insurance, life insurance policy, loan, loss, market value circumstance, market value interest, money lent, New Zealand, New Zealand resident, non-attributing active CFC, non-resident, reinsurance contract, relative, resident in New Zealand, revenue account property, royalty, share, short-term agreement for sale and purchase, taxed CFC connection, telecommunications service, voting interest*
 
 ## History
 
 - Section EX 20B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(3)(a): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(3)(m)(ii): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(3)(n): amended, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B(3)(o): added, on 29 August 2011, by section 36(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EX 20B(3)(p): inserted (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(4) heading: substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(4)(b)(iii): amended (with effect on 30 June 2009), on 7 December 2009, by section 23(2) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(5)(a)(i): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(5)(d)(i): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(5)(d)(ii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(5)(d)(iii): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(7)(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(9)(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 157(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20B(11)(a): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B(11)(b): substituted (with effect on 30 June 2009), on 7 December 2009, by section 23(3) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B(11)(b)(i): amended (with effect on 30 June 2009), on 7 September 2010 (applying for the income years beginning on or after 1 July 2009), by section 43(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EX 20B(11)(c): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B(11)(d): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 19(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20B list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 19(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B list of defined terms *attributed PIE income*: inserted, on 29 August 2011, by section 36(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B list of defined terms *excluded income*: inserted, on 29 August 2011, by section 36(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EX 20B list of defined terms *group of persons*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms *market value circumstance*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EX 20B list of defined terms *market value interest*: inserted (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20B list of defined terms *taxed CFC connection*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 19(9) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20B list of defined terms *voting interest*: added (with effect on 30 June 2009), on 7 December 2009, by section 126 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

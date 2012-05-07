@@ -1,16 +1,7 @@
 # Section OP 94: Consolidated CTRA final balance
 
-### Debit
+*[repealed]*
 
-- **(1)** A consolidated group has a CTR debit for a credit balance in the CTR account when the group is no longer required to maintain the account.
+## History
 
-### Table reference
-
-- **(2)** The CTR debit in subsection (1) is referred to in table O24:
-  CTR debits of consolidated groups, row 9 (final balance).
-
-### Debit date
-
-- **(3)** The debit date is the day before the group is no longer required to maintain a CTR account.
-
-*Defined in this Act: consolidated group, CTR account, CTR debit*
+- Section OP 94: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 114(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

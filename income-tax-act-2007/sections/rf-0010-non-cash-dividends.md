@@ -16,11 +16,7 @@
 
 - **(3)** In the formula in subsection (2),—
 
-  - **(a)** **rate A** is—
-
-    - **(i)** for a CTR additional dividend paid under subpart LQ (Tax credits of conduit tax relief companies) or a dividend to the extent to which the amount of the dividend is fully credited for conduit tax relief as described in subsection (7), the rate set out in section RF 7; and
-
-    - **(ii)** in any other case, the rate of tax set out in section RF 8:
+  - **(a)** *rate A* is the rate of tax set out in section RF 8:
 
   - **(b)** **dividend payment** is the amount of the dividend paid to the extent to which the amount of the dividend is not fully imputed or fully credited for FDP, as described in section RF 9(2) and (4), disregarding the amount of tax to be withheld:
 
@@ -32,7 +28,7 @@
 
 - **(4)** The amount of tax, when the payment is a taxable bonus issue, is calculated using the formula—
 
-> (rate A × dividend payment) + (rate B × (amount paid + credit amount)).
+> (rate A × dividend payment) + (rate B × amount paid).
 
 ### Definition of items in formula
 
@@ -48,9 +44,9 @@
 
   - **(c)** **rate B** is the rate of tax set out in section RF 7:
 
-  - **(d)** **amount paid** is the amount of the dividend calculated under section CD 7(2) or CD 8(3) together with the amount of an FDP credit attached to the dividend to the extent to which the amount of the dividend is fully credited for FDP, as described in section RF 9(4), before the amount of tax is withheld:
+  - **(d)** **amount paid** is the amount of the dividend calculated under section CD 7(2) or CD 8(3) together with the amount of an FDP credit attached to the dividend to the extent to which the amount of the dividend is fully credited for FDP, as described in section RF 9(4), before the amount of tax is withheld.
 
-  - **(e)** **credit amount** is the amount of the dividend to the extent to which it is fully credited for conduit tax relief as described in subsection (7) together with a CTR additional dividend paid for the taxable bonus issue under subpart LQ.
+  - **(e)**
 
 ### Fully imputed non-cash dividends
 
@@ -63,16 +59,24 @@
 
 ### Amount part of dividend
 
-- **(7)** For the purposes of this section and sections OD 20 to OD 22 (which relate to CTR credits attached to dividends), an amount subtracted from a non-cash dividend to the extent it is fully credited for conduit tax relief is treated as part of the non-cash dividend.
+- **(7)**
 
-*Defined in this Act: amount, amount of tax, Commissioner, CTR additional dividend, dividend, FDP, FDP credit, fully credited for conduit tax relief, fully imputed, non-cash dividend, non-resident passive income, NRWT, NRWT rules, pay, tax, taxable bonus issue*
+*Defined in this Act: amount, amount of tax, Commissioner, dividend, FDP, FDP credit, fully imputed, non-cash dividend, non-resident passive income, NRWT, NRWT rules, pay, tax, taxable bonus issue*
 
 ## History
 
 - Section RF 10(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by section 534(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(1): substituted (with effect on 1 April 2008), on 6 October 2009, by section 534(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(2) formula: substituted (with effect on 1 April 2008), on 6 October 2009, by section 534(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 10(3)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10(4) formula: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10(5)(d): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10(5)(e): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 10(5B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by section 534(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10(5B): inserted (with effect on 1 April 2008), on 6 October 2009, by section 534(3) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 10(7) heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, pursuant to section 130(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10(7): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 130(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10 list of defined terms *CTR additional dividend*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 130(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section RF 10 list of defined terms *fully credited for conduit tax relief*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 130(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 10 list of defined terms *fully imputed*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 534(4) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RF 10 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by section 534(5) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

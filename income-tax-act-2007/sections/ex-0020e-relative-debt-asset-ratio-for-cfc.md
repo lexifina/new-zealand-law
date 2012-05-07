@@ -42,9 +42,9 @@
 
     - **(ii)** gives rise to an amount for which a group member would have a deduction:
 
-  - **(b)** fixed-rate foreign equity issued by a member of the group and held by a company that is a New Zealand resident or a CFC:
+  - **(b)** fixed-rate foreign equity issued by a member of the group and held by a company that is a New Zealand resident, a CFC, or a FIF for which the interest holder uses the attributable FIF income method:
 
-  - **(c)** equity interests issued by a member of the group in relation to which the member makes deductible foreign equity distributions to a company that is a New Zealand resident or a CFC.
+  - **(c)** equity interests issued by a member of the group in relation to which the member makes deductible foreign equity distributions to a company that is a New Zealand resident, a CFC, or a FIF for which the interest holder uses the attributable FIF income method.
 
 ### Total group assets
 
@@ -66,8 +66,11 @@
 
   - **(b)** *group debt-asset ratio* is the CFC's group debt-asset ratio under subsection (3).
 
-*Defined in this Act: accounting period, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, New Zealand resident*
+*Defined in this Act: accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, New Zealand resident*
 
 ## History
 
 - Section EX 20E: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20E(5)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 22(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20E(5)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 22(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20E list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 22(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

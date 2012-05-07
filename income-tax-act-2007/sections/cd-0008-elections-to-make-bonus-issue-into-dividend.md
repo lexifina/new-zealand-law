@@ -8,7 +8,7 @@
 
     - **(i)** is issued fully paid from reserves of the company:
 
-    - **(ii)** if a dividend, would not be exempt income under section CW 10 (Dividend within New Zealand wholly-owned group) or CW 11 (Dividend of conduit tax relief holding company); and
+    - **(ii)** if a dividend, would not be exempt income under section CW 10 (Dividend within New Zealand wholly-owned group); and
 
   - **(b)** the company chooses under this section to treat the bonus issue as a dividend.
 
@@ -27,3 +27,7 @@
 - **(3)** The amount of the dividend is the amount chosen by the company.
 
 *Defined in this Act: amount, bonus issue, bonus issue in lieu, Commissioner, company, dividend, notice, pay*
+
+## History
+
+- Section CD 8(1)(a)(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 4(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

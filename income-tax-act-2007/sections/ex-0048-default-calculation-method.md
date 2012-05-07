@@ -8,22 +8,20 @@
 
   - **(b)** sections EX 46, EX 47, and EX 62 do not have the effect of requiring a particular calculation method to be used.
 
-### Default choice for direct income interests in FIF of less than 10%
+### Default choice
 
 - **(2)** The person is treated as having chosen to use, for the period,—
 
-  - **(a)** for a direct income interest in a foreign company of less than 10% for which section EX 46(7) allows the use of the fair dividend rate method,—
+  - **(a)** the fair dividend rate method if it is practical to use it; and
 
-    - **(i)** the fair dividend rate method if it is practical to use it; and
+  - **(b)** the cost method if it is not practical to use the fair dividend rate method.
 
-    - **(ii)** the cost method if it is not practical to use the fair dividend rate method:
+*Defined in this Act: attributing interest, calculation method, cost method, direct income interest, fair dividend rate method, FIF income, foreign company, loss*
 
-  - **(b)** for any other interest,—
+## History
 
-    - **(i)** the accounting profits method, if section EX 46(2) allows the use of that method and it is practical to use it; or
-
-    - **(ii)** the comparative value method, if use of the accounting profits method is not allowed or is not practical, and it is practical to use the comparative value method; or
-
-    - **(iii)** the deemed rate of return method, if use of the accounting profits method is not allowed or is not practical, and it is not practical to use the comparative value method.
-
-*Defined in this Act: accounting profits method, attributing interest, calculation method, comparative value method, cost method, deemed rate of return method, direct income interest, fair dividend rate method, FIF income, foreign company, loss*
+- Section EX 48(2) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 33(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 48(2): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 33(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 48 list of defined terms *accounting profits method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 33(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 48 list of defined terms *comparative value method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 33(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 48 list of defined terms *deemed rate of return method*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 33(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

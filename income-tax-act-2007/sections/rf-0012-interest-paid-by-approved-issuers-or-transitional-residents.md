@@ -8,7 +8,7 @@
 
     - **(i)** is paid by an approved issuer under a registered security; and
 
-    - **(ii)** is derived by a person not associated with the approved issuer; and
+    - **(ii)** is derived by a person not associated with the approved issuer except by being a beneficiary of a trust established for the main purpose of protecting and enforcing beneficiaries' rights under the registered security; and
 
     - **(iii)** is not a payment to which section RF 12B applies:
 
@@ -35,4 +35,5 @@
 ## History
 
 - Section RF 12: substituted (with effect on 1 April 2008), on 6 October 2009, by section 536(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 12(1)(a)(ii): replaced (with effect on 1 April 2010), on 7 May 2012 (applying for the 2010–11 and later income years), by section 131(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section RF 12(3): amended (with effect on 1 April 2008), on 7 December 2009, by section 116 of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).

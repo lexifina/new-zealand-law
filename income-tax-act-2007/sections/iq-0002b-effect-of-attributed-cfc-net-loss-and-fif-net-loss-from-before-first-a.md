@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person has an amount (the *available BE loss*) of attributed CFC net loss, or FIF net loss calculated using the branch equivalent method, that—
+- **(1)** This section applies for a person and a country (the *jurisdiction*) when the person has an amount (the *available BE loss*) of attributed CFC net loss, or FIF net loss calculated using the branch equivalent method, that—
 
-  - **(a)** relates to a tax year before the first tax year for which this section applies to the person; and
+  - **(a)** relates to a tax year (the *loss year*) before the first tax year for which this section applies to the person; and
 
-  - **(b)** relates to a CFC or FIF that is resident in a country (the *jurisdiction*) in which the loss arose; and
+  - **(b)** relates to a CFC or FIF that is resident in the jurisdiction in the loss year; and
 
   - **(c)** is carried forward to a tax year (the *conversion year*) in which this section applies to the person or is made available to the person for the conversion year by another company in the same group.
 
@@ -14,13 +14,13 @@
 
 - **(2)** In this section, subsection (3) gives the person an option that available BE loss for a jurisdiction not be carried forward and subsections (4) to (7) give, for whichever of the 4 possible alternative situations is relevant for the person,—
 
-  - **(a)** the amount of the available BE loss (the *converted BE loss*) that is—
+  - **(a)** the amount of the available BE loss (the *converted BE loss*) for the jurisdiction that is—
 
     - **(i)** treated as being converted into an amount referred to in paragraph (b) in the conversion year; and
 
-    - **(ii)** is not available to the person to be carried forward as available BE loss for a later tax year:
+    - **(ii)** not available to the person to be carried forward as available BE loss for the jurisdiction and a later tax year:
 
-  - **(b)** the amount (the *equivalent CFC loss*) of attributed CFC net loss or FIF net loss that, for the purposes of the rest of this subpart, is treated as arising on the last day of the conversion year.
+  - **(b)** the amount (the *equivalent CFC loss*) of attributed CFC net loss or FIF net loss for the jurisdiction that, for the purposes of the rest of this subpart, is treated as arising on the last day of the conversion year.
 
 ### Option: loss not carried forward
 
@@ -84,7 +84,7 @@
 
   - **(a)** equal to the average of the jurisdictional income ratios for the person or group, under paragraph (b) of the definition in subsection (9), for 2 consecutive tax years—
 
-    - **(i)** beginning at or after the beginning of the 2010–11 tax year; and
+    - **(i)** corresponding to an income year beginning on or after 1 July 2011; and
 
     - **(ii)** in each of which the person or group has jurisdictional BE income; and
 
@@ -100,7 +100,7 @@
 
     - **(i)** finding, for each CFC resident in the jurisdiction, the attributed CFC income or loss of the person from the CFC for the tax year:
 
-    - **(ii)** finding, for each FIF resident in the jurisdiction for which the person uses the branch equivalent method, the FIF income or loss of the person from the FIF for the tax year:
+    - **(ii)** finding, for each FIF resident in the jurisdiction for which the person uses the attributable FIF income method, the FIF income or loss of the person from the FIF for the tax year:
 
     - **(iii)** subtracting the total of loss amounts under subparagraphs (i) and (ii) from the total of income amounts under subparagraphs (i) and (ii):
 
@@ -112,7 +112,7 @@
 
     - **(i)** multiplying, for each CFC resident in the jurisdiction, the person's income interest in the CFC for the tax year by the branch equivalent income or loss of the CFC for the tax year or, if the person chooses, by the amount given by subsection (10) for the CFC for the tax year:
 
-    - **(ii)** finding, for each FIF resident in the jurisdiction for which the person uses the branch equivalent method, the FIF income or loss of the person from the FIF for the tax year:
+    - **(ii)** finding, for each FIF resident in the jurisdiction for which the person uses the attributable FIF income method, the FIF income or loss calculated under the branch equivalent method of the person from the FIF for the tax year:
 
     - **(iii)** subtracting the total of loss amounts under subparagraphs (i) and (ii) from the total of income amounts under subparagraphs (i) and (ii):
 
@@ -146,13 +146,29 @@
 
   - **(c)** are given an unqualified opinion or an opinion of equivalent standard in the country in which the accounts are prepared.
 
-*Defined in this Act: attributed CFC income, attributed CFC loss, branch equivalent income, branch equivalent loss, CFC, company, FIF net loss, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
+### Conversion of income from accounts into New Zealand currency
+
+- **(11)** If a person or wholly-owned group chooses under subsection (10) to use the profit or loss before taxation of a CFC given by accounts expressed in a currency other than New Zealand currency, the person or group must convert the profit or loss into New Zealand currency—
+
+  - **(a)** by applying the close of trading spot exchange rate on the last day of the accounting period for the accounts; or
+
+  - **(b)** applying the average of the close of trading spot exchange rates for the 15th day of each complete month that falls in the accounting period.
+
+*Defined in this Act: accounting period, attributed CFC income, attributed CFC loss, branch equivalent income, branch equivalent loss, CFC, close of trading spot exchange rate, company, FIF net loss, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies*
 
 ## History
 
 - Section IQ 2B: inserted (with effect on 30 June 2009), on 6 October 2009, by section 303(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IQ 2B heading: substituted (with effect on 30 June 2009), on 29 August 2011, by section 95(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section IQ 2B(1)(c): substituted (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 95(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section IQ 2B(2)(b): amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by section 95(3) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2B(1): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 77(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 2B(2): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 77(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 2B(8)(a)(i): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 77(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 2B(9) *jurisdictional attributed income* paragraph (a)(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 77(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 2B(9) *jurisdictional BE income* paragraph (a)(ii): amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 77(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 2B(11) heading: inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 77(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 2B(11): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 77(6) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 2B list of defined terms *accounting period*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 77(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 2B list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 77(8) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section IQ 2B list of defined terms *close of trading spot exchange rate*: inserted (with effect on 1 July 2009), on 7 May 2012, by section 77(7) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section IQ 2B list of defined terms *company*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 95(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2B list of defined terms *FIF net loss*: inserted (with effect on 30 June 2009), on 29 August 2011, by section 95(4) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).

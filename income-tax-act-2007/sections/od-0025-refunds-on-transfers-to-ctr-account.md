@@ -1,13 +1,7 @@
 # Section OD 25: Refunds on transfers to CTR account
 
-### Refund
+*[repealed]*
 
-- **(1)** A CTR company has a refund for the amount of a CTR credit under section OD 6 (table O5:
-  CTR credits, row 3 (transfer from FDP account)) in the company’s CTR account.
+## History
 
-### Application of refund
-
-- **(2)** The Commissioner may apply the refund to pay an amount due under the Inland Revenue Acts.
-  This subsection overrides subpart RM (Refunds).
-
-*Defined in this Act: amount, Commissioner, CTR account, CTR company, CTR credit, Inland Revenue Acts*
+- Section OD 25: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

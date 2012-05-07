@@ -561,7 +561,7 @@
 
 - [Section CW 9: Dividend derived from foreign company](sections/cw-0009-dividend-derived-from-foreign-company.md)
 - [Section CW 10: Dividend within New Zealand wholly-owned group](sections/cw-0010-dividend-within-new-zealand-wholly-owned-group.md)
-- [Section CW 11: Dividend of conduit tax relief holding company](sections/cw-0011-dividend-of-conduit-tax-relief-holding-company.md)
+- [Section CW 11: Dividend of conduit tax relief holding company](sections/cw-0011-dividend-of-conduit-tax-relief-holding-company.md) *(repealed)*
 - [Section CW 12: Proceeds of share disposal by qualifying foreign equity investor](sections/cw-0012-proceeds-of-share-disposal-by-qualifying-foreign-equity-investor.md)
 - [Section CW 13: Proceeds from share or option acquired under venture investment agreement](sections/cw-0013-proceeds-from-share-or-option-acquired-under-venture-investment-agreem.md)
 - [Section CW 14: Dividends derived by qualifying companies](sections/cw-0014-dividends-derived-by-qualifying-companies.md)
@@ -823,6 +823,7 @@
 - [Section CZ 21: Superannuation fund loans made to members before 1 April 1989](sections/cz-0021-superannuation-fund-loans-made-to-members-before-1-april-1989.md)
 - [Section CZ 22: Geothermal wells between 31 March 2003 and 17 May 2006](sections/cz-0022-geothermal-wells-between-31-march-2003-and-17-may-2006.md)
 - [Section CZ 23: Insurance or compensation for buildings replaced as revenue account property affected by Canterbury earthquakes](sections/cz-0023-insurance-or-compensation-for-buildings-replaced-as-revenue-account-pr.md)
+- [Section CZ 23: Employee benefits for Canterbury earthquake relief: exempt income](sections/cz-0023-employee-benefits-for-canterbury-earthquake-relief-exempt-income.md)
 - [Section CZ 24: Employee benefits for Canterbury earthquake relief: not fringe benefits](sections/cz-0024-employee-benefits-for-canterbury-earthquake-relief-not-fringe-benefits.md)
 
 ### Part D: Deductions
@@ -1072,7 +1073,7 @@
 - [Section DN 5: Foreign investment fund loss](sections/dn-0005-foreign-investment-fund-loss.md)
 - [Section DN 6: When FIF loss arises](sections/dn-0006-when-fif-loss-arises.md)
 - [Section DN 7: Calculation of FIF loss](sections/dn-0007-calculation-of-fif-loss.md)
-- [Section DN 8: Ring-fencing cap on deduction: branch equivalent method](sections/dn-0008-ring-fencing-cap-on-deduction-branch-equivalent-method.md)
+- [Section DN 8: Ring-fencing cap on deduction: attributable FIF income method](sections/dn-0008-ring-fencing-cap-on-deduction-attributable-fif-income-method.md)
 
 #### Subpart DO: Farming and aquacultural business expenditure
 
@@ -1974,7 +1975,7 @@
 
 *Ten percent threshold and variations in income interest level*
 
-- [Section EX 14: Attribution: 10% threshold](sections/ex-0014-attribution-10-threshold.md)
+- [Section EX 14: Attribution: 10% threshold, not PIE](sections/ex-0014-attribution-10-threshold-not-pie.md)
 - [Section EX 15: Associates and 10% threshold](sections/ex-0015-associates-and-10-threshold.md)
 - [Section EX 16: Income interests for certain purposes](sections/ex-0016-income-interests-for-certain-purposes.md)
 - [Section EX 17: Income interest if variations within period](sections/ex-0017-income-interest-if-variations-within-period.md)
@@ -2043,7 +2044,7 @@
 - [Section EX 32: Exemption for Australian unit trusts with adequate turnover or distributions](sections/ex-0032-exemption-for-australian-unit-trusts-with-adequate-turnover-or-distrib.md)
 - [Section EX 33: Exemption for Australian regulated superannuation savings](sections/ex-0033-exemption-for-australian-regulated-superannuation-savings.md)
 - [Section EX 34: CFC rules exemption](sections/ex-0034-cfc-rules-exemption.md)
-- [Section EX 35: Exemption for 10% or greater interest in grey list company](sections/ex-0035-exemption-for-10-or-greater-interest-in-grey-list-company.md)
+- [Section EX 35: Exemption for interest in FIF resident in Australia](sections/ex-0035-exemption-for-interest-in-fif-resident-in-australia.md)
 - [Section EX 36: Venture capital company emigrating to grey list country: 10-year exemption](sections/ex-0036-venture-capital-company-emigrating-to-grey-list-country-10-year-exempt.md)
 - [Section EX 37: Grey list company owning New Zealand venture capital company: 10-year exemption](sections/ex-0037-grey-list-company-owning-new-zealand-venture-capital-company-10-year-e.md)
 - [Section EX 37B: Share in grey list company acquired under venture investment agreement](sections/ex-0037b-share-in-grey-list-company-acquired-under-venture-investment-agreement.md)
@@ -2056,13 +2057,13 @@
 
 *Calculation of FIF income or loss*
 
-- [Section EX 44: Six calculation methods](sections/ex-0044-six-calculation-methods.md)
+- [Section EX 44: Five calculation methods](sections/ex-0044-five-calculation-methods.md)
 - [Section EX 45: Exclusion of amounts of death benefit](sections/ex-0045-exclusion-of-amounts-of-death-benefit.md)
 - [Section EX 46: Limits on choice of calculation methods](sections/ex-0046-limits-on-choice-of-calculation-methods.md)
 - [Section EX 47: Method required for certain non-ordinary shares](sections/ex-0047-method-required-for-certain-non-ordinary-shares.md)
 - [Section EX 48: Default calculation method](sections/ex-0048-default-calculation-method.md)
-- [Section EX 49: Accounting profits method](sections/ex-0049-accounting-profits-method.md)
-- [Section EX 50: Branch equivalent method](sections/ex-0050-branch-equivalent-method.md)
+- [Section EX 49: Accounting profits method](sections/ex-0049-accounting-profits-method.md) *(repealed)*
+- [Section EX 50: Attributable FIF income method](sections/ex-0050-attributable-fif-income-method.md)
 - [Section EX 51: Comparative value method](sections/ex-0051-comparative-value-method.md)
 - [Section EX 52: Fair dividend rate method: usual method](sections/ex-0052-fair-dividend-rate-method-usual-method.md)
 - [Section EX 53: Fair dividend rate method for unit-valuing funds and others by choice](sections/ex-0053-fair-dividend-rate-method-for-unit-valuing-funds-and-others-by-choice.md)
@@ -2090,6 +2091,7 @@
 - [Section EX 66: Entities emigrating from New Zealand](sections/ex-0066-entities-emigrating-from-new-zealand.md)
 - [Section EX 66B: Entities ceasing to be FIFs](sections/ex-0066b-entities-ceasing-to-be-fifs.md)
 - [Section EX 67: FIF rules first applying to interest on or after 1 April 2007](sections/ex-0067-fif-rules-first-applying-to-interest-on-or-after-1-april-2007.md)
+- [Section EX 67B: Revaluation of inherited interests in grey list companies](sections/ex-0067b-revaluation-of-inherited-interests-in-grey-list-companies.md)
 
 *Measurement of cost*
 
@@ -2432,6 +2434,7 @@
 
 - [Section FE 5: Thresholds for application of interest apportionment rules](sections/fe-0005-thresholds-for-application-of-interest-apportionment-rules.md)
 - [Section FE 6: Apportionment of interest by excess debt entity](sections/fe-0006-apportionment-of-interest-by-excess-debt-entity.md)
+- [Section FE 6B: Alternative apportionment of interest by some excess debt entities](sections/fe-0006b-alternative-apportionment-of-interest-by-some-excess-debt-entities.md)
 - [Section FE 7: Apportionment of interest by reporting bank](sections/fe-0007-apportionment-of-interest-by-reporting-bank.md)
 - [Section FE 8: Measurement dates](sections/fe-0008-measurement-dates.md)
 - [Section FE 9: Elections](sections/fe-0009-elections.md)
@@ -2441,6 +2444,7 @@
 *Calculations*
 
 - [Section FE 12: Calculation of debt percentages](sections/fe-0012-calculation-of-debt-percentages.md)
+- [Section FE 12B: Calculations for group for test and apportionment using interest-income ratio](sections/fe-0012b-calculations-for-group-for-test-and-apportionment-using-interest-incom.md)
 - [Section FE 13: Financial arrangements entered into with persons outside group](sections/fe-0013-financial-arrangements-entered-into-with-persons-outside-group.md)
 
 *Debt percentage of New Zealand group*
@@ -2487,7 +2491,8 @@
 - [Section FE 33: New Zealand banking group](sections/fe-0033-new-zealand-banking-group.md)
 - [Section FE 34: Identifying ultimate parent](sections/fe-0034-identifying-ultimate-parent.md)
 - [Section FE 35: Persons who may be excluded from banking groups](sections/fe-0035-persons-who-may-be-excluded-from-banking-groups.md)
-- [Section FE 36: Identifying members of New Zealand banking group](sections/fe-0036-identifying-members-of-new-zealand-banking-group.md)
+- [Section FE 36: Identifying members of New Zealand banking group in usual case](sections/fe-0036-identifying-members-of-new-zealand-banking-group-in-usual-case.md)
+- [Section FE 36B: Identifying members of New Zealand banking group: Crown-owned, no interest apportionment](sections/fe-0036b-identifying-members-of-new-zealand-banking-group-crown-owned-no-intere.md)
 - [Section FE 37: Reporting bank for New Zealand banking group](sections/fe-0037-reporting-bank-for-new-zealand-banking-group.md)
 
 *Measuring ownership interests in companies*
@@ -2854,7 +2859,7 @@
 #### Subpart GZ: Terminating provisions
 
 - [Section GZ 1: Limitation on section GB 20: petroleum mining arrangements](sections/gz-0001-limitation-on-section-gb-20-petroleum-mining-arrangements.md)
-- [Section GZ 2: Arrangements involving cancellation of conduit tax relief credits](sections/gz-0002-arrangements-involving-cancellation-of-conduit-tax-relief-credits.md)
+- [Section GZ 2: Arrangements involving cancellation of conduit tax relief credits](sections/gz-0002-arrangements-involving-cancellation-of-conduit-tax-relief-credits.md) *(repealed)*
 - [Section GZ 3: Donations of trading stock for relief of Canterbury earthquakes](sections/gz-0003-donations-of-trading-stock-for-relief-of-canterbury-earthquakes.md)
 
 ### Part H: Taxation of certain entities
@@ -3829,7 +3834,7 @@
 - [Section LQ 2: Limitation on amount of credit](sections/lq-0002-limitation-on-amount-of-credit.md) *(repealed)*
 - [Section LQ 3: Determining percentage of non-resident shareholders](sections/lq-0003-determining-percentage-of-non-resident-shareholders.md) *(repealed)*
 - [Section LQ 4: Date for determining percentage of non-resident shareholders](sections/lq-0004-date-for-determining-percentage-of-non-resident-shareholders.md) *(repealed)*
-- [Section LQ 5: CTR additional dividends](sections/lq-0005-ctr-additional-dividends.md)
+- [Section LQ 5: CTR additional dividends](sections/lq-0005-ctr-additional-dividends.md) *(repealed)*
 
 #### Subpart LR: Tax credits for policyholder income
 
@@ -4246,7 +4251,7 @@
 - [Section OC 16: FDPA refund of tax credit](sections/oc-0016-fdpa-refund-of-tax-credit.md)
 - [Section OC 17: FDPA credit transfer by company](sections/oc-0017-fdpa-credit-transfer-by-company.md)
 - [Section OC 18: FDPA transfer to imputation credit account](sections/oc-0018-fdpa-transfer-to-imputation-credit-account.md)
-- [Section OC 19: FDPA transfer to CTR account](sections/oc-0019-fdpa-transfer-to-ctr-account.md)
+- [Section OC 19: FDPA transfer to CTR account](sections/oc-0019-fdpa-transfer-to-ctr-account.md) *(repealed)*
 - [Section OC 20: Debit for policyholder base FDP credits](sections/oc-0020-debit-for-policyholder-base-fdp-credits.md)
 - [Section OC 21: FDPA transfer to group account](sections/oc-0021-fdpa-transfer-to-group-account.md)
 - [Section OC 22: FDPA breach of FDP ratio](sections/oc-0022-fdpa-breach-of-fdp-ratio.md)
@@ -4285,54 +4290,62 @@
 
 #### Subpart OD: Conduit tax relief accounts (CTRA)
 
-> Table O5 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 430(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Subpart OD: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Table O5 row 5: repealed (with effect on 30 June 2009), on 6 October 2009, by section 430(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Table O6 row 2: amended (with effect on 1 April 2008), on 6 October 2009, by section 431(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Table O6 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 431(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Section OD 25 Table O5: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Section OD 25 Table O6: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 99(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 
 *Introductory provisions*
 
-- [Section OD 1: General rules for companies with CTR accounts](sections/od-0001-general-rules-for-companies-with-ctr-accounts.md)
-- [Section OD 2: CTR accounts](sections/od-0002-ctr-accounts.md)
-- [Section OD 3: Choosing to become CTR company](sections/od-0003-choosing-to-become-ctr-company.md)
-- [Section OD 4: When company stops being CTR company](sections/od-0004-when-company-stops-being-ctr-company.md)
+- [Section OD 1: General rules for companies with CTR accounts](sections/od-0001-general-rules-for-companies-with-ctr-accounts.md) *(repealed)*
+- [Section OD 2: CTR accounts](sections/od-0002-ctr-accounts.md) *(repealed)*
+- [Section OD 3: Choosing to become CTR company](sections/od-0003-choosing-to-become-ctr-company.md) *(repealed)*
+- [Section OD 4: When company stops being CTR company](sections/od-0004-when-company-stops-being-ctr-company.md) *(repealed)*
 
 *CTR credits*
 
 - [Section OD 5: CTRA tax credit for conduit tax relief](sections/od-0005-ctra-tax-credit-for-conduit-tax-relief.md) *(repealed)*
-- [Section OD 6: CTRA transfer from FDP account](sections/od-0006-ctra-transfer-from-fdp-account.md)
-- [Section OD 7: CTRA dividend derived with CTR credit](sections/od-0007-ctra-dividend-derived-with-ctr-credit.md)
+- [Section OD 6: CTRA transfer from FDP account](sections/od-0006-ctra-transfer-from-fdp-account.md) *(repealed)*
+- [Section OD 7: CTRA dividend derived with CTR credit](sections/od-0007-ctra-dividend-derived-with-ctr-credit.md) *(repealed)*
 - [Section OD 8: CTRA reduction of FDP](sections/od-0008-ctra-reduction-of-fdp.md) *(repealed)*
-- [Section OD 9: CTRA reversal of tax advantage arrangement](sections/od-0009-ctra-reversal-of-tax-advantage-arrangement.md)
+- [Section OD 9: CTRA reversal of tax advantage arrangement](sections/od-0009-ctra-reversal-of-tax-advantage-arrangement.md) *(repealed)*
 
 *CTR debits*
 
-- [Section OD 10: CTRA payment of dividend](sections/od-0010-ctra-payment-of-dividend.md)
+- [Section OD 10: CTRA payment of dividend](sections/od-0010-ctra-payment-of-dividend.md) *(repealed)*
 - [Section OD 11: CTRA transfer to FDP account](sections/od-0011-ctra-transfer-to-fdp-account.md) *(repealed)*
-- [Section OD 12: CTRA transfer to group account](sections/od-0012-ctra-transfer-to-group-account.md)
-- [Section OD 13: CTRA adjustment for conduit tax relief](sections/od-0013-ctra-adjustment-for-conduit-tax-relief.md)
-- [Section OD 14: CTRA break in shareholding chain for group company](sections/od-0014-ctra-break-in-shareholding-chain-for-group-company.md)
-- [Section OD 15: CTRA break in shareholding chain for company](sections/od-0015-ctra-break-in-shareholding-chain-for-company.md)
-- [Section OD 16: CTRA increase in resident shareholding](sections/od-0016-ctra-increase-in-resident-shareholding.md)
-- [Section OD 17: CTRA breach of CTR ratio](sections/od-0017-ctra-breach-of-ctr-ratio.md)
-- [Section OD 18: CTRA tax advantage arrangement](sections/od-0018-ctra-tax-advantage-arrangement.md)
-- [Section OD 19: CTRA final balance](sections/od-0019-ctra-final-balance.md)
+- [Section OD 12: CTRA transfer to group account](sections/od-0012-ctra-transfer-to-group-account.md) *(repealed)*
+- [Section OD 13: CTRA adjustment for conduit tax relief](sections/od-0013-ctra-adjustment-for-conduit-tax-relief.md) *(repealed)*
+- [Section OD 14: CTRA break in shareholding chain for group company](sections/od-0014-ctra-break-in-shareholding-chain-for-group-company.md) *(repealed)*
+- [Section OD 15: CTRA break in shareholding chain for company](sections/od-0015-ctra-break-in-shareholding-chain-for-company.md) *(repealed)*
+- [Section OD 16: CTRA increase in resident shareholding](sections/od-0016-ctra-increase-in-resident-shareholding.md) *(repealed)*
+- [Section OD 17: CTRA breach of CTR ratio](sections/od-0017-ctra-breach-of-ctr-ratio.md) *(repealed)*
+- [Section OD 18: CTRA tax advantage arrangement](sections/od-0018-ctra-tax-advantage-arrangement.md) *(repealed)*
+- [Section OD 19: CTRA final balance](sections/od-0019-ctra-final-balance.md) *(repealed)*
 
 *CTR credits attached to dividends*
 
-- [Section OD 20: CTR credits attached to dividends](sections/od-0020-ctr-credits-attached-to-dividends.md)
-- [Section OD 21: CTRA benchmark dividend rules](sections/od-0021-ctra-benchmark-dividend-rules.md)
-- [Section OD 22: CTR credits and imputation credits attached to dividends](sections/od-0022-ctr-credits-and-imputation-credits-attached-to-dividends.md)
+- [Section OD 20: CTR credits attached to dividends](sections/od-0020-ctr-credits-attached-to-dividends.md) *(repealed)*
+- [Section OD 21: CTRA benchmark dividend rules](sections/od-0021-ctra-benchmark-dividend-rules.md) *(repealed)*
+- [Section OD 22: CTR credits and imputation credits attached to dividends](sections/od-0022-ctr-credits-and-imputation-credits-attached-to-dividends.md) *(repealed)*
 
 *Payment of FDP and refunds*
 
 - [Section OD 23: FDP payable for CTR debits](sections/od-0023-fdp-payable-for-ctr-debits.md) *(repealed)*
 - [Section OD 24: FDP payable on resident’s restricted amalgamation](sections/od-0024-fdp-payable-on-residents-restricted-amalgamation.md) *(repealed)*
-- [Section OD 25: Refunds on transfers to CTR account](sections/od-0025-refunds-on-transfers-to-ctr-account.md)
+- [Section OD 25: Refunds on transfers to CTR account](sections/od-0025-refunds-on-transfers-to-ctr-account.md) *(repealed)*
 
 **Table O5: conduit tax relief credits**
 
@@ -4616,11 +4629,17 @@
 
 > Table O22 row 12: substituted, on 1 July 2010, by section 469(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
-> Table O23 row 2: repealed (with effect on 30 June 2009), on 6 October 2009, by section 476(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 112(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Table O23 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 476(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 112(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
-> Table O24 row 3: repealed (with effect on 30 June 2009), on 6 October 2009, by section 477(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+> Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 113(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Heading: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 115(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Table O23: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 115(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
+> Table O24: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 115(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 
 > Heading: inserted (with effect on 30 June 2009), on 7 September 2010 (applying for income years beginning on or after 1 July 2009), by section 109(1) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -4750,7 +4769,7 @@
 - [Section OP 67: Consolidated FDPA overpayment of FDP](sections/op-0067-consolidated-fdpa-overpayment-of-fdp.md)
 - [Section OP 68: Consolidated FDPA refund of tax credit](sections/op-0068-consolidated-fdpa-refund-of-tax-credit.md)
 - [Section OP 69: Consolidated FDPA transfer to imputation credit account](sections/op-0069-consolidated-fdpa-transfer-to-imputation-credit-account.md)
-- [Section OP 70: Consolidated FDPA transfer to group’s CTR account](sections/op-0070-consolidated-fdpa-transfer-to-groups-ctr-account.md)
+- [Section OP 70: Consolidated FDPA transfer to group’s CTR account](sections/op-0070-consolidated-fdpa-transfer-to-groups-ctr-account.md) *(repealed)*
 - [Section OP 71: Consolidated FDPA group company’s debit](sections/op-0071-consolidated-fdpa-group-companys-debit.md)
 - [Section OP 72: Consolidated FDPA breach of FDP ratio](sections/op-0072-consolidated-fdpa-breach-of-fdp-ratio.md)
 - [Section OP 73: Consolidated FDPA debit for loss of shareholder continuity](sections/op-0073-consolidated-fdpa-debit-for-loss-of-shareholder-continuity.md)
@@ -4770,34 +4789,34 @@
 
 *Introductory provisions*
 
-- [Section OP 78: CTR accounts of consolidated groups](sections/op-0078-ctr-accounts-of-consolidated-groups.md)
-- [Section OP 79: When credits and debits arise only in CTR group accounts](sections/op-0079-when-credits-and-debits-arise-only-in-ctr-group-accounts.md)
-- [Section OP 80: Provisions applying to consolidated groups with CTR accounts](sections/op-0080-provisions-applying-to-consolidated-groups-with-ctr-accounts.md)
+- [Section OP 78: CTR accounts of consolidated groups](sections/op-0078-ctr-accounts-of-consolidated-groups.md) *(repealed)*
+- [Section OP 79: When credits and debits arise only in CTR group accounts](sections/op-0079-when-credits-and-debits-arise-only-in-ctr-group-accounts.md) *(repealed)*
+- [Section OP 80: Provisions applying to consolidated groups with CTR accounts](sections/op-0080-provisions-applying-to-consolidated-groups-with-ctr-accounts.md) *(repealed)*
 
 *CTR credits of consolidated groups*
 
 - [Section OP 81: Consolidated CTRA tax credit for conduit tax relief](sections/op-0081-consolidated-ctra-tax-credit-for-conduit-tax-relief.md) *(repealed)*
 - [Section OP 82: Consolidated CTRA reduction of FDP](sections/op-0082-consolidated-ctra-reduction-of-fdp.md) *(repealed)*
-- [Section OP 83: Consolidated CTRA dividend derived with CTR credit](sections/op-0083-consolidated-ctra-dividend-derived-with-ctr-credit.md)
-- [Section OP 84: Consolidated CTRA group company’s credit](sections/op-0084-consolidated-ctra-group-companys-credit.md)
-- [Section OP 85: Consolidated CTRA transfer from group’s FDP account](sections/op-0085-consolidated-ctra-transfer-from-groups-fdp-account.md)
-- [Section OP 86: Consolidated CTRA reversal of tax advantage arrangement](sections/op-0086-consolidated-ctra-reversal-of-tax-advantage-arrangement.md)
+- [Section OP 83: Consolidated CTRA dividend derived with CTR credit](sections/op-0083-consolidated-ctra-dividend-derived-with-ctr-credit.md) *(repealed)*
+- [Section OP 84: Consolidated CTRA group company’s credit](sections/op-0084-consolidated-ctra-group-companys-credit.md) *(repealed)*
+- [Section OP 85: Consolidated CTRA transfer from group’s FDP account](sections/op-0085-consolidated-ctra-transfer-from-groups-fdp-account.md) *(repealed)*
+- [Section OP 86: Consolidated CTRA reversal of tax advantage arrangement](sections/op-0086-consolidated-ctra-reversal-of-tax-advantage-arrangement.md) *(repealed)*
 
 *CTR debits of consolidated groups*
 
-- [Section OP 87: Consolidated CTRA payment of dividend](sections/op-0087-consolidated-ctra-payment-of-dividend.md)
+- [Section OP 87: Consolidated CTRA payment of dividend](sections/op-0087-consolidated-ctra-payment-of-dividend.md) *(repealed)*
 - [Section OP 88: Consolidated CTRA transfer to group’s FDP account](sections/op-0088-consolidated-ctra-transfer-to-groups-fdp-account.md) *(repealed)*
-- [Section OP 89: Consolidated CTRA adjustment for conduit tax relief](sections/op-0089-consolidated-ctra-adjustment-for-conduit-tax-relief.md)
-- [Section OP 90: Consolidated CTRA group company’s debit](sections/op-0090-consolidated-ctra-group-companys-debit.md)
-- [Section OP 91: Consolidated CTRA increase in resident shareholding](sections/op-0091-consolidated-ctra-increase-in-resident-shareholding.md)
-- [Section OP 92: Consolidated CTRA breach of CTR ratio](sections/op-0092-consolidated-ctra-breach-of-ctr-ratio.md)
-- [Section OP 93: Consolidated CTRA tax advantage arrangement](sections/op-0093-consolidated-ctra-tax-advantage-arrangement.md)
-- [Section OP 94: Consolidated CTRA final balance](sections/op-0094-consolidated-ctra-final-balance.md)
+- [Section OP 89: Consolidated CTRA adjustment for conduit tax relief](sections/op-0089-consolidated-ctra-adjustment-for-conduit-tax-relief.md) *(repealed)*
+- [Section OP 90: Consolidated CTRA group company’s debit](sections/op-0090-consolidated-ctra-group-companys-debit.md) *(repealed)*
+- [Section OP 91: Consolidated CTRA increase in resident shareholding](sections/op-0091-consolidated-ctra-increase-in-resident-shareholding.md) *(repealed)*
+- [Section OP 92: Consolidated CTRA breach of CTR ratio](sections/op-0092-consolidated-ctra-breach-of-ctr-ratio.md) *(repealed)*
+- [Section OP 93: Consolidated CTRA tax advantage arrangement](sections/op-0093-consolidated-ctra-tax-advantage-arrangement.md) *(repealed)*
+- [Section OP 94: Consolidated CTRA final balance](sections/op-0094-consolidated-ctra-final-balance.md) *(repealed)*
 
 *Consolidated groups’ FDP payments and refunds*
 
 - [Section OP 95: FDP payable for credits and debits in group’s CTR account](sections/op-0095-fdp-payable-for-credits-and-debits-in-groups-ctr-account.md) *(repealed)*
-- [Section OP 96: Refund on transfer from group’s FDP account](sections/op-0096-refund-on-transfer-from-groups-fdp-account.md)
+- [Section OP 96: Refund on transfer from group’s FDP account](sections/op-0096-refund-on-transfer-from-groups-fdp-account.md) *(repealed)*
 
 **Table O23: conduit tax relief credits of consolidated groups**
 
@@ -4888,7 +4907,7 @@
 - [Section OZ 14: Dividends from qualifying companies](sections/oz-0014-dividends-from-qualifying-companies.md)
 - [Section OZ 15: Attaching imputation credits and notional distributions: modifying amounts](sections/oz-0015-attaching-imputation-credits-and-notional-distributions-modifying-amou.md)
 - [Section OZ 16: BETA reductions](sections/oz-0016-beta-reductions.md)
-- [Section OZ 17: CTRA reductions](sections/oz-0017-ctra-reductions.md)
+- [Section OZ 17: CTRA reductions](sections/oz-0017-ctra-reductions.md) *(repealed)*
 - [Section OZ 18: Credit-back of PCA balance](sections/oz-0018-credit-back-of-pca-balance.md)
 
 ### Part R: General collection rules
@@ -5512,6 +5531,8 @@
 
 #### Subpart YD: Residence and source in New Zealand
 
+> Heading: repealed (with effect on 1 July 2011), on 7 May 2012, by section 136(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+
 
 *Residence*
 
@@ -5530,9 +5551,9 @@
 
 *Conduit tax relief companies: special residence rules*
 
-- [Section YD 9: Residence of CTR company shareholders](sections/yd-0009-residence-of-ctr-company-shareholders.md)
-- [Section YD 10: Meaning of CTR holding company](sections/yd-0010-meaning-of-ctr-holding-company.md)
-- [Section YD 11: Meaning of CTR group member](sections/yd-0011-meaning-of-ctr-group-member.md)
+- [Section YD 9: Residence of CTR company shareholders](sections/yd-0009-residence-of-ctr-company-shareholders.md) *(repealed)*
+- [Section YD 10: Meaning of CTR holding company](sections/yd-0010-meaning-of-ctr-holding-company.md) *(repealed)*
+- [Section YD 11: Meaning of CTR group member](sections/yd-0011-meaning-of-ctr-group-member.md) *(repealed)*
 
 #### Subpart YE: References to balance dates and years
 

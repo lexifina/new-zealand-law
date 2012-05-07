@@ -4,9 +4,9 @@
 
 - **(1)** Subsection (2) applies if a person holding an attributing interest in a FIF changes the calculation method for calculating FIF income or loss from the interest—
 
-  - **(a)** from 1 of the 4 cost-based calculation methods (the comparative value method, the deemed rate of return method, the fair dividend rate method, or the cost method) to either of the look-through calculation methods (the accounting profits method or the branch equivalent method); or
+  - **(a)** from 1 of the 4 cost-based calculation methods (the comparative value method, the deemed rate of return method, the fair dividend rate method, or the cost method) to the attributable FIF income method; or
 
-  - **(b)** from either of the look-through calculation methods to 1 of the 4 cost-based calculation methods.
+  - **(b)** from a look-through calculation method (the attributable FIF income method, the accounting profits method, or the branch equivalent method) to 1 of the 4 cost-based calculation methods.
 
 ### Treatment as sale for market value
 
@@ -52,9 +52,12 @@
 
   - **(c)** received for the disposal and paid for the reacquisition an amount equal to the market value of the interest at the time of the disposal.
 
-*Defined in this Act: accounting period, accounting profits method, amount, attributing interest, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income year, loss, market value, pay*
+*Defined in this Act: accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, branch equivalent method, calculation method, comparative value method, cost method, deemed rate of return method, fair dividend rate method, FIF, FIF income, income year, loss, market value, pay*
 
 ## History
 
+- Section EX 63(1)(a): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 42(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 63(1)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 42(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 63(5) heading: added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 63(5): added, on 1 April 2008, by section 399 of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 63 list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 42(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

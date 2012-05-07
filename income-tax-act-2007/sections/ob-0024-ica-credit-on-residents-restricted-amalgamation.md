@@ -16,7 +16,7 @@
 
   - **(b)** section OA 11 (FDP account on resident’s restricted amalgamation) for an FDP credit in the FDP account of an amalgamating company because the amalgamated company does not maintain an FDP account:
 
-  - **(c)** section OA 12 (CTR account on resident’s restricted amalgamation) for the conduit tax relief (CTR) credits in the CTR account of an amalgamating company because the amalgamated company does not maintain a CTR account:
+  - **(c)**
 
   - **(d)** section OA 13 (Policyholder credit account on resident’s restricted amalgamation) for a policyholder credit in the policyholder credit account of an amalgamating company because the amalgamated company does not maintain a policyholder credit account:
 
@@ -26,4 +26,10 @@
 
   - **(g)** section OA 17 (When policyholder credit account ends on resident’s restricted amalgamation) for the policyholder credits in the policyholder credit account of a consolidated group because the company does not maintain a policyholder credit account.
 
-*Defined in this Act: amalgamated company, amalgamating company, amount, CTR account, CTR credit, consolidated FDP group, consolidated group, consolidated imputation group, FDP account, FDP credit, ICA company, imputation credit, imputation credit account, policyholder credit, policyholder credit account, resident’s restricted amalgamation*
+*Defined in this Act: amalgamated company, amalgamating company, amount, consolidated FDP group, consolidated group, consolidated imputation group, FDP account, FDP credit, ICA company, imputation credit, imputation credit account, policyholder credit, policyholder credit account, resident’s restricted amalgamation*
+
+## History
+
+- Section OB 24(3)(c): repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 93(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 24 list of defined terms *CTR account*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 93(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 24 list of defined terms *CTR credit*: repealed (with effect on 1 July 2011), on 7 May 2012, by section 93(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

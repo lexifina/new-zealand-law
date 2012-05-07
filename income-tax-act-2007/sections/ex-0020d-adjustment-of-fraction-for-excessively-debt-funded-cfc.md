@@ -42,9 +42,9 @@
 
     - **(ii)** gives rise to an amount for which the CFC would have a deduction:
 
-  - **(b)** fixed-rate foreign equity issued by the CFC and held by a company that is a New Zealand resident or another CFC:
+  - **(b)** fixed-rate foreign equity that is issued by the CFC and held by a company that is a New Zealand resident, a CFC, or a FIF for which the interest holder uses the attributable FIF income method:
 
-  - **(c)** shares issued by the CFC in relation to which the CFC makes deductible foreign equity distributions to a company that is a New Zealand resident or another CFC.
+  - **(c)** shares issued by the CFC in relation to which the CFC makes deductible foreign equity distributions to a company that is a New Zealand resident, a CFC, or a FIF for which the interest holder uses the attributable FIF income method.
 
 ### Group funding
 
@@ -54,7 +54,7 @@
 
   - **(b)** if the interest holder chooses to rely on this paragraph and the item *total CFC's assets* is greater than the item *total CFC's debts*, the lesser of the item *total CFC's debts* and the total amount of outstanding balances for financial arrangements—
 
-    - **(i)** under which the CFC provides funds to another CFC associated with the CFC under section YB 2 (Two companies); and
+    - **(i)** under which the CFC provides funds to another CFC that is associated with the CFC under section YB 2 (Two companies) or to a FIF for which the interest holder uses the attributable FIF income method and that is associated with the CFC under section YB 2; and
 
     - **(ii)** which produce for the CFC an amount included in the item *arrangement* under section EX 20B(4).
 
@@ -74,30 +74,40 @@
 
 - **(10)** The formula for the CFC's fraction is—
 
-| attributable CFC assets |
-| --- |
-| total CFC assets. |
+|  | attributable foreign company assets |  |
+| --- | --- | --- |
+|  | total foreign company assets. |  |
 
 ### Definition of items in formula
 
 - **(11)** The items in the formula in subsection (10) are defined in subsections (12) and (13).
 
-### Attributable CFC assets
+### Attributable foreign company assets
 
-- **(12)** *Attributable CFC assets* is the total value of assets, consolidated under generally accepted accounting practice for all the interest holder's CFCs and the accounting period, to the extent to which each asset is—
+- **(12)** *Attributable foreign company assets* is the total value of assets, consolidated under generally accepted accounting practice for the accounting period, of all the interest holder's CFCs and of all the FIFs for which the interest holder uses the attributable FIF income method, to the extent to which each asset is—
 
-  - **(a)** used for the purpose of deriving an attributable CFC amount; and
+  - **(a)** used for the purpose of deriving an attributable CFC amount or an amount that is included in net attributable FIF income or loss; and
 
-  - **(b)** not used for the purpose of deriving an amount that is not an attributable CFC amount.
+  - **(b)** not used for the purpose of deriving an amount other than an amount referred to in paragraph (a).
 
-### Total CFC assets
+### Total foreign company assets
 
-- **(13)** *Total CFC assets* is the total value of assets, consolidated under generally accepted accounting practice, for all the interest holder's CFCs and the accounting period.
+- **(13)** *Total foreign company assets* is the total value of assets, consolidated under generally accepted accounting practice for the accounting period, of all the interest holder's CFCs and of all the FIFs for which the interest holder uses the attributable FIF income method.
 
-*Defined in this Act: accounting period, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, New Zealand resident*
+*Defined in this Act: accounting period, attributable FIF income method, CFC, deductible foreign equity distribution, deduction, excess debt outbound company, financial arrangement, fixed-rate foreign equity, loss, net attributable FIF income, New Zealand resident*
 
 ## History
 
 - Section EX 20D: inserted (with effect on 30 June 2009), on 6 October 2009, by section 156(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 20D(7)(b)(i): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by section 159(1) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 20D(6)(b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D(6)(c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D(7)(b)(i): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 20D(7)(b)(ii): amended (with effect on 30 June 2009), on 7 December 2009, by section 25(1) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EX 20D(10): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(3) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D(12) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D(12): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D(13) heading: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D(13): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 21(4) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D list of defined terms *attributable FIF income method*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 21(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D list of defined terms *loss*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 21(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 20D list of defined terms *net attributable FIF income*: inserted (with effect on 1 July 2011), on 7 May 2012, by section 21(5) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
