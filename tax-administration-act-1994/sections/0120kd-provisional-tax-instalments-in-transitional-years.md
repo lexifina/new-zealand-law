@@ -31,15 +31,15 @@
 >
 > Four interest start dates apply:
 >
-> for credit interest, the interest start date is 11 September 2007 (s 120KE(6)):
+> for credit interest, the interest start date is 11 September 2007 (s 120KE(6)):
 >
 > for debit interest, the interest start dates are:
 >
-> 11 September for unpaid instalments under the GST ratio method (s 120KE(7))
+> 11 September for unpaid instalments under the GST ratio method (s 120KE(7))
 >
-> 16 January 2008 for unpaid instalments under estimation method (s 120C(1)﻿(a)﻿(i)﻿(A))
+> 16 January 2008 for unpaid instalments under estimation method (s 120C(1)﻿(a)﻿(i)﻿(A))
 >
-> 8 May 2008 for unpaid instalments under estimation method (s 120C(1)﻿(a)﻿(i)﻿(A)).
+> 8 May 2008 for unpaid instalments under estimation method (s 120C(1)﻿(a)﻿(i)﻿(A)).
 >
 > Files return for year and RIT is $30,000
 >

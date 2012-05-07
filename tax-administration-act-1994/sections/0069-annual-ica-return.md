@@ -16,11 +16,7 @@
 
     - **(ii)** the amount and source of all credits and debits to the company’s branch equivalent tax account for the tax year that have arisen as described in sections OA 5(5)﻿(a) and OA 6(5)﻿(a) of that Act:
 
-  - **(f)** when the company is a conduit tax relief (CTR) company for the tax year,—
-
-    - **(i)** the opening and closing balances of the company’s CTR account for the tax year:
-
-    - **(ii)** the amount and source of all credits and debits that have arisen in the company’s CTR account as described in sections OA 5(4) and OA 6(4) of that Act:
+  - **(f)**
 
   - **(g)** when the company is a policyholder credit account (PCA) company,—
 
@@ -45,3 +41,4 @@
 ## History
 
 - Section 69: substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 69(1)﻿(f): repealed (with effect on 1 July 2011 and applying for returns relating to income years beginning on or after that date), on 7 May 2012, by section 145(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

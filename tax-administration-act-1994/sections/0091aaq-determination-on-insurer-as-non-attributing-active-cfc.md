@@ -48,7 +48,7 @@
 
   - **(a)** is carried on with the main purpose of producing a commercial return on the capital of the CFC or group; and
 
-  - **(b)** produces all or nearly all of the income of the CFC or group from—
+  - **(b)** produces income of the CFC or group, other than income from claims under reinsurance contracts, that is all or nearly all from—
 
     - **(i)** premiums from insurance contracts, other than reinsurance contracts, covering risks arising in the country or territory in which the business of the CFC or group is located:
 
@@ -64,6 +64,12 @@
 
   - **(d)** the nature and amount of deductions that the company controlling the CFC or group has for expenditure or loss incurred in giving support in relation to the business compared with the nature and amount of the assessable income that the company has from the CFC or group in relation to the business.
 
+- **(5B)** In a determination, the Commissioner may stipulate conditions that must be satisfied,—
+
+  - **(a)** in addition to the requirements of subsection (2), for a CFC to be a non-attributing active CFC:
+
+  - **(b)** in addition to the requirements of subsection (3), for the members of a group of CFCs to be non-attributing active CFCs.
+
 - **(6)** A determination may be made for income years specified in the determination.
 
 - **(7)** A determination may provide for the extension, limitation, variation, cancellation, or revocation of an earlier determination.
@@ -73,4 +79,6 @@
 ## History
 
 - Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by section 652 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAQ(4)﻿(b): replaced (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 147(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 91AAQ(5B): inserted (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by section 147(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 91AAQ(8): amended, on 7 September 2010, by section 150 of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).

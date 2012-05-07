@@ -18,8 +18,11 @@
 
   - **(b)** a GST taxable period that includes 1 October 2010 and a later GST taxable period, if that later GST taxable period ends on or before 31 December 2010:
 
-  - **(c)** a GST taxable period for which the taxpayer is required to make a return that includes an adjustment under section 78B of the Goods and Services Tax Act 1985 because of the change in the rate of goods and services tax on 1 October 2010.
+  - **(c)** a GST taxable period for which the taxpayer is required to make a return that includes an adjustment under section 78B of the Goods and Services Tax Act 1985 because of the change in the rate of goods and services tax on 1 October 2010.
 
 ## History
 
 - Section 183AA: inserted, on 1 October 2010, by section 56 of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 183AA(4)﻿(b): further amended (with effect on 1 October 2010), on 7 May 2012, by section 148(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 183AA(4)﻿(b): amended (with effect on 7 September 2010), on 7 May 2012, by section 148(1) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section 183AA(4)﻿(c): replaced (with effect on 1 October 2010), on 7 May 2012, by section 148(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).

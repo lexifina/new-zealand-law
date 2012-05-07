@@ -56,7 +56,7 @@
 
   - **(j)**
 
-  - **(k)** every credit and debit to the person’s memorandum accounts (other than a CTR account and an ASC account), and the amount of a credit attached to a dividend or distribution paid by the person:
+  - **(k)** every credit and debit to the person’s memorandum accounts (other than an ASC account), and the amount of a credit attached to a dividend or distribution paid by the person:
 
   - **(kb)**
 
@@ -166,6 +166,7 @@
 - Section 22(2)﻿(h): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by section YA 2 of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)﻿(j): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by section 605(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 22(2)﻿(k): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
+- Section 22(2)﻿(k): amended (with effect on 1 July 2011 and applying for records relating to income years beginning on or after that date), on 7 May 2012, by section 140(2) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)﻿(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by section ZA 2 of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)﻿(kc): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)﻿(kd): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by section 189(4) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

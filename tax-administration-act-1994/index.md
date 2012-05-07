@@ -173,7 +173,7 @@
 - [Section 28D: Information required from notified foreign investors](sections/0028d-information-required-from-notified-foreign-investors.md)
 - [Section 29: Shareholder dividend statement to be provided by company](sections/0029-shareholder-dividend-statement-to-be-provided-by-company.md)
 - [Section 30: Statement to shareholder when FDP credit attached to dividend](sections/0030-statement-to-shareholder-when-fdp-credit-attached-to-dividend.md)
-- [Section 30A: Statement to shareholder when CTR credit attached to dividend](sections/0030a-statement-to-shareholder-when-ctr-credit-attached-to-dividend.md)
+- [Section 30A: Statement to shareholder when CTR credit attached to dividend](sections/0030a-statement-to-shareholder-when-ctr-credit-attached-to-dividend.md) *(repealed)*
 - [Section 30B: Statement to share supplier when share user makes replacement payment under share-lending arrangement](sections/0030b-statement-to-share-supplier-when-share-user-makes-replacement-payment.md)
 - [Section 30C: Credit transfer notice to share supplier and Commissioner when share user transfers imputation credit under share-lending arrangement](sections/0030c-credit-transfer-notice-to-share-supplier-and-commissioner-when-share-u.md)
 - [Section 31: Maori authority to give notice of amounts distributed](sections/0031-maori-authority-to-give-notice-of-amounts-distributed.md)
@@ -273,10 +273,11 @@
 - [Section 63: Commissioner to be notified of bonus issue](sections/0063-commissioner-to-be-notified-of-bonus-issue.md)
 - [Section 64: Co-operative company to provide particulars of deemed dividend](sections/0064-co-operative-company-to-provide-particulars-of-deemed-dividend.md)
 - [Section 65: Information to be furnished with return by petroleum mining entity making dispositions of shares or trust interests](sections/0065-information-to-be-furnished-with-return-by-petroleum-mining-entity-mak.md)
+- [Section 65B: Information to be furnished with return by entity apportioning interest expenditure under section FE 6B](sections/0065b-information-to-be-furnished-with-return-by-entity-apportioning-interes.md)
 - [Section 66: Annual and other returns for PCA persons](sections/0066-annual-and-other-returns-for-pca-persons.md) *(repealed)*
 - [Section 67: Company dividend statement when ICA company declares dividend](sections/0067-company-dividend-statement-when-ica-company-declares-dividend.md)
 - [Section 68: Statement when FDP credit attached to dividend](sections/0068-statement-when-fdp-credit-attached-to-dividend.md)
-- [Section 68A: Statement when CTR credit attached to dividend](sections/0068a-statement-when-ctr-credit-attached-to-dividend.md)
+- [Section 68A: Statement when CTR credit attached to dividend](sections/0068a-statement-when-ctr-credit-attached-to-dividend.md) *(repealed)*
 - [Section 68B: Distribution statement required when Maori authority makes distribution](sections/0068b-distribution-statement-required-when-maori-authority-makes-distributio.md)
 - [Section 68C: Tax credit relating to KiwiSaver and complying superannuation fund members: member credit form](sections/0068c-tax-credit-relating-to-kiwisaver-and-complying-superannuation-fund-mem.md)
 - [Section 68D: Statements in relation to research and development tax credits: single persons](sections/0068d-statements-in-relation-to-research-and-development-tax-credits-single.md)
