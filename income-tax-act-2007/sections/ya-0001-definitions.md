@@ -623,7 +623,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **child tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
-**civil union partner**, in subparts MA to MF and MZ (which relate to tax credits for families) and in sections LC 4 and LC 13 (which relate to tax credits for natural persons) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
+**civil union partner**, in subparts MA to MF and MZ (which relate to tax credits for families) and in section LC 13 (Tax credits for independent earners) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
 
 **claim**, in the life insurance rules, is defined in section EY 7 (Meaning of claim)
 
@@ -803,7 +803,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **comparative value method** means the method of calculating FIF income or FIF loss in section EX 51 (Comparative value method)
 
-**compensation** is defined in section LC 5(4) (Meaning of engaged in full-time work) for the purposes of that section
+**compensation**
 
 **completed**, for a film, means the completion of the film to—
 
@@ -1614,7 +1614,7 @@ GST) the sum of the following amounts, as applicable:
 
 **end date** is defined in section RA 15(3) (Payment dates for interim and other tax payments) for the purposes of that section
 
-**engaged in full-time work** is defined in section LC 5 (Meaning of engaged in full-time work) for the purposes of section LC 4 (Tax credits for transitional circumstances)
+**engaged in full-time work**
 
 **entering owner**––
 
@@ -2588,7 +2588,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** for a mining company, is defined in section CU 29 (Other definitions)
 
-**home** is defined in section LC 8 (Some definitions) for the purposes of section LC 7 (Meaning of housekeeper)
+**home**
 
 **home ownership requirements** means home ownership requirements as defined in the Home Ownership Savings Act 1974
 
@@ -2596,11 +2596,11 @@ GST) the sum of the following amounts, as applicable:
 
 **honorarium** is defined in section CW 62B (Voluntary activities) for the purposes of that section
 
-**household member** is defined in section LC 8 (Some definitions) for the purposes of section LC 7 (Meaning of housekeeper)
+**household member**
 
-**housekeeper** is defined in section LC 7 (Meaning of housekeeper) for the purposes of section LC 6 (Tax credits for housekeeping)
+**housekeeper**
 
-**housekeeping payments** is defined in section LC 8 (Some definitions) for the purposes of section LC 6 (Tax credits for housekeeping)
+**housekeeping payments**
 
 **ICA** means imputation credit account
 
@@ -2768,7 +2768,7 @@ GST) the sum of the following amounts, as applicable:
 
 **instalment period** is defined in section FZ 3(4) (Income of lessor under specified lease) for the purposes of that section
 
-**institution** is defined in section LC 8 (Some definitions) for the purposes of section LC 7 (Meaning of housekeeper)
+**institution**
 
 **insurance**,—
 
@@ -3896,7 +3896,7 @@ GST) the sum of the following amounts, as applicable:
 
 **non-refundable tax credit** means—
 
-- **(a)** a tax credit under subpart LC (Tax credits for natural persons), excluding section LC 6 (Tax credits for housekeeping):
+- **(a)** a tax credit under subpart LC (Tax credits for natural persons):
 
 - **(ab)** a tax credit under section LD 4 (Tax credits for payroll donations):
 
@@ -4110,7 +4110,7 @@ GST) the sum of the following amounts, as applicable:
 
 **owner's interests** means the relevant interests in rights and obligations and other property, status, and things that a person who has an effective look-through interest for a look-through company has as a result of applying section HB 1 (Look-through companies are transparent) or otherwise
 
-**paid work** is defined in section LC 5(5) (Meaning of engaged in full-time work) for the purposes of that section
+**paid work**
 
 **parental entitlement period** means the period of time described in section MD 11(1)(b)(i) (Entitlement to parental tax credit)
 
@@ -4248,7 +4248,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** is defined in section EH 63(2) (Persons to whom thinning operations income equalisation scheme applies) for the purposes of the thinning operations income equalisation scheme
 
-**personal injury by accident** is defined in section LC 5(4) (Meaning of engaged in full-time work) for the purposes of that section
+**personal injury by accident**
 
 **personal property**, in sections CB 4 (Personal property acquired for purpose of disposal) and CB 5 (Business of dealing in personal property) does not include land
 
@@ -5206,7 +5206,7 @@ PIE investments and retirement scheme contributions)
 
 - **(c)** is described, together with the effect on the business, by the person in a statutory declaration given to the Commissioner
 
-**separated person**, in section LC 7 (Meaning of housekeeper), subparts MA to MF and MZ (which relate to tax credits for families), and in the definitions of **spouse** and **civil union partner**, means a person who is separated and living apart from their spouse or civil union partner, whether under an agreement for separation, or under a court order, or otherwise
+**separated person**, in subparts MA to MF and MZ (which relate to tax credits for families), and in the definitions of **spouse** and **civil union partner**, means a person who is separated and living apart from their spouse or civil union partner, whether under an agreement for separation, or under a court order, or otherwise
 
 **services**,—
 
@@ -5564,7 +5564,7 @@ PIE investments and retirement scheme contributions)
 
 - **(c)** is defined in section EH 79 (Other definitions) for the purposes of the thinning operations income equalisation scheme
 
-**spouse**, in section LC 4 (Tax credits for transitional circumstances) and subparts MA to MF and MZ (which relate to tax credits for families), and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
+**spouse**, in subparts MA to MF and MZ (which relate to tax credits for families), and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
 
 **spreading method** means a method listed in section EW 14(2) (What spreading methods do)
 
@@ -6331,6 +6331,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *charitable purpose* paragraph (b)(i): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *child*: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by section 117(5) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 *child* paragraph (c): amended, on 1 April 2008, by section 550(8) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *civil union partner*: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by section 7(2) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 *civil union partner*: amended, on 1 April 2009, by section 36(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *class of policies*: inserted, on 1 July 2010, by section 557(27) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *combined imputation and CTR ratio*: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by section 132(10) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -6341,6 +6342,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *company* paragraph (abb): inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(7) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *company* paragraph (ac): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *company* paragraph (ad): inserted, on 1 April 2008, by section 23(3) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 *compensation*: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by section 7(3) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 *complying fund calculation period*: repealed, on 1 April 2009, by section 56(2) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *complying fund rules*: replaced, on 1 April 2012, by section 13(2) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section YA 1 *complying superannuation fund*: amended, on 1 May 2011, by section 82 of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -6417,6 +6419,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *employer's superannuation contribution*: substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(57) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *employment*: amended, on 23 November 2010, by section 25 of the Governor-General Act 2010 (2010 No 122).
 - Section YA 1 *employment* paragraph (b): amended, on 1 April 2008, by section 550(13) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *engaged in full-time work*: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by section 7(4) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 *entering owner*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(16) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *entering partner*: inserted, on 1 April 2008, by section 23(5) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 *equity instrument*: inserted, on 1 April 2008, by section 550(14) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6490,8 +6493,12 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *group life master policy*: inserted, on 1 July 2010, by section 557(90) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *group of companies*: amended, on 1 April 2008, by section 550(22) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *holding company* paragraph (a): substituted, on 1 April 2010, by section 557(91) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *home*: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 7(5) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 *honorarium*: inserted (with effect on 1 April 2009), on 6 October 2009, by section 557(92) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *honorarium*: amended (with effect on 1 April 2009), on 7 September 2010, by section 117(12) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 *household member*: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 7(6) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 *housekeeper*: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 7(7) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 *housekeeping payments*: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 7(8) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 *IFRS*: inserted, on 1 April 2008, by section 550(23) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *IFRS*: amended, on 1 July 2011, by section 12 of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section YA 1 *IFRS 4*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(93) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6505,6 +6512,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *independent living*: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by section 132(21) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *industry research co-operative*: repealed, on 1 October 2009, by section 20(3) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 *initial provisional tax liability* paragraph (b)(ii): amended, on 1 April 2009, by section 22(2) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section YA 1 *institution*: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 7(9) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 *internal software development*: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *internal software development controller*: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *internal software development group*: inserted, on 1 April 2008, by section 550(25) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -6517,6 +6525,11 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *investor* paragraph (c): repealed, on 1 April 2008, by section 550(26) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *investor class*: inserted, on 1 April 2010, by section 557(103) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *investor interest*: inserted, on 1 April 2010, by section 557(103) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *non-refundable tax credit*: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 7(10) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 *paid work*: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by section 7(11) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 *personal injury by accident*: repealed, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by section 7(12) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 *separated person*: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 7(13) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 *spouse*: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by section 7(14) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 *in-work payment*: repealed, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *in-work tax credit*: inserted, on 1 April 2008, by section 550(27) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *jurisdictional attributed income*: inserted (with effect on 30 June 2009), on 6 October 2009, by section 557(104) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

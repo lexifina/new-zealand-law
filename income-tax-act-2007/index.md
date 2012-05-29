@@ -621,6 +621,7 @@
 - [Section CW 54: Foreign-sourced amounts derived by trustees](sections/cw-0054-foreign-sourced-amounts-derived-by-trustees.md)
 - [Section CW 55: Maori authority distributions](sections/cw-0055-maori-authority-distributions.md)
 - [Section CW 55BA: Tertiary education institutions](sections/cw-0055ba-tertiary-education-institutions.md)
+- [Section CW 55BB: Minors' income, to limited extent](sections/cw-0055bb-minors-income-to-limited-extent.md)
 
 *Partners and partnerships*
 
@@ -1339,7 +1340,7 @@
 
 - [Section EC 6: Application of sections EC 7 to EC 27](sections/ec-0006-application-of-sections-ec-7-to-ec-27.md)
 - [Section EC 7: Valuation methods](sections/ec-0007-valuation-methods.md)
-- [Section EC 8: Restrictions on use of herd scheme](sections/ec-0008-restrictions-on-use-of-herd-scheme.md)
+- [Section EC 8: Restrictions arising from use of herd scheme](sections/ec-0008-restrictions-arising-from-use-of-herd-scheme.md)
 - [Section EC 9: Restrictions on use of national standard cost scheme](sections/ec-0009-restrictions-on-use-of-national-standard-cost-scheme.md)
 - [Section EC 10: Restrictions on use of cost price method](sections/ec-0010-restrictions-on-use-of-cost-price-method.md)
 - [Section EC 11: Restrictions on making of elections](sections/ec-0011-restrictions-on-making-of-elections.md)
@@ -3626,6 +3627,16 @@
 
 > Heading: repealed (with effect from 1 April 2008), on 29 May 2008, by section 24(1) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(a) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(c) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(e) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(g) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
+> Heading: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by section 6(1)(i) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+
 > Heading: added, on 1 April 2009, by section 31 of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 
 
@@ -3636,28 +3647,28 @@
 
 *Tax credits for children*
 
-- [Section LC 3: Child’s income](sections/lc-0003-childs-income.md)
+- [Section LC 3: Child’s income](sections/lc-0003-childs-income.md) *(repealed)*
 
 *Tax credits for transitional circumstances*
 
-- [Section LC 4: Tax credits for transitional circumstances](sections/lc-0004-tax-credits-for-transitional-circumstances.md)
-- [Section LC 5: Meaning of engaged in full-time work](sections/lc-0005-meaning-of-engaged-in-full-time-work.md)
+- [Section LC 4: Tax credits for transitional circumstances](sections/lc-0004-tax-credits-for-transitional-circumstances.md) *(repealed)*
+- [Section LC 5: Meaning of engaged in full-time work](sections/lc-0005-meaning-of-engaged-in-full-time-work.md) *(repealed)*
 
 *Tax credits for housekeeping*
 
-- [Section LC 6: Tax credits for housekeeping](sections/lc-0006-tax-credits-for-housekeeping.md)
-- [Section LC 7: Meaning of housekeeper](sections/lc-0007-meaning-of-housekeeper.md)
-- [Section LC 8: Some definitions](sections/lc-0008-some-definitions.md)
+- [Section LC 6: Tax credits for housekeeping](sections/lc-0006-tax-credits-for-housekeeping.md) *(repealed)*
+- [Section LC 7: Meaning of housekeeper](sections/lc-0007-meaning-of-housekeeper.md) *(repealed)*
+- [Section LC 8: Some definitions](sections/lc-0008-some-definitions.md) *(repealed)*
 
 *Tax credits for absentees*
 
-- [Section LC 9: Tax credits for absentees](sections/lc-0009-tax-credits-for-absentees.md)
+- [Section LC 9: Tax credits for absentees](sections/lc-0009-tax-credits-for-absentees.md) *(repealed)*
 
 *Adjustments to certain tax credits*
 
-- [Section LC 10: Adjustment for change in return date](sections/lc-0010-adjustment-for-change-in-return-date.md)
-- [Section LC 11: Adjustment when person is non-resident for part of tax year](sections/lc-0011-adjustment-when-person-is-non-resident-for-part-of-tax-year.md)
-- [Section LC 12: Assessment when person is non-resident](sections/lc-0012-assessment-when-person-is-non-resident.md)
+- [Section LC 10: Adjustment for change in return date](sections/lc-0010-adjustment-for-change-in-return-date.md) *(repealed)*
+- [Section LC 11: Adjustment when person is non-resident for part of tax year](sections/lc-0011-adjustment-when-person-is-non-resident-for-part-of-tax-year.md) *(repealed)*
+- [Section LC 12: Assessment when person is non-resident](sections/lc-0012-assessment-when-person-is-non-resident.md) *(repealed)*
 
 *Tax credits for independent earners*
 
