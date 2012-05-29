@@ -229,7 +229,7 @@
 - [Section 39B: Changes in return dates: taxpayers with provisional tax and GST liabilities](sections/0039b-changes-in-return-dates-taxpayers-with-provisional-tax-and-gst-liabili.md)
 - [Section 40: General requirements for returns](sections/0040-general-requirements-for-returns.md)
 - [Section 41: Annual returns by persons who receive family assistance credit](sections/0041-annual-returns-by-persons-who-receive-family-assistance-credit.md)
-- [Section 41A: Returns by persons with tax credits for housekeeping payments and charitable or other public benefit gifts](sections/0041a-returns-by-persons-with-tax-credits-for-housekeeping-payments-and-char.md)
+- [Section 41A: Returns by persons with tax credits for charitable or other public benefit gifts](sections/0041a-returns-by-persons-with-tax-credits-for-charitable-or-other-public-ben.md)
 - [Section 41B: Return by person applying for tax credit on redundancy payment](sections/0041b-return-by-person-applying-for-tax-credit-on-redundancy-payment.md)
 - [Section 42: Returns by joint venturers, partners, and partnerships](sections/0042-returns-by-joint-venturers-partners-and-partnerships.md)
 - [Section 42B: Returns by look-through companies and owners of interests](sections/0042b-returns-by-look-through-companies-and-owners-of-interests.md)
