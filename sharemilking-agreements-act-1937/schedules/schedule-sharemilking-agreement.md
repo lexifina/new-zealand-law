@@ -1,126 +1,118 @@
-# Schedule: Sharemilking agreement
+# Schedule: Sharemilking Agreement
 
-| *Contents* |  |
-| --- | --- |
-| *Definitions* | *Fuel and lubricants* |
-| *Description* | *Tagging of herd* |
-| *Warranty* | *Herd testing* |
-| *Records* | *Bulls, artificial insemination, and herd records* |
-| *Annual grazing off policy* | *Stock reponsibilities* |
-| *Stock* | *Animal health and veterinary expenses* |
-| *Machinery, implements, and vehicles* | *Weeds and pest control* |
-| *Fertiliser and lime* | *Harvesting* |
-| *Relationship* | *Forage crops and maize silage* |
-| *Term* | *Nitrogen* |
-| *Renewal* | *Purchased feed* |
-| *Remuneration* | *Grazing off* |
-| *Replacement calves and calves sold* | *Cash cropping* |
-| *Other calves reared* | *Freight* |
-| *Bonuses and dividends* | *Water* |
-| *Obligations* | *Irrigation* |
-| *Labour* | *Accommodation* |
-| *Management* | *Administration* |
-| *Alterations and improvements* | *Accident Compensation Insurance* |
-| *Herd* | *Occupational safety and health* |
-| *Feed on hand* | *Federated Farmers* |
-| *Saved pasture* | *Disease reactors* |
-| *Milking plant* | *Contract conclusion procedures* |
-| *Milking facilities* | *Death of party* |
-| *Milking times* | *Breach of agreement* |
-| *Milk collection* | *Notices* |
-| *Supply* | *Claims* |
-| *Milk and meat contamination insurance* | *Dispute resolution* |
-| *Produce and grading losses* | *Arbitration* |
-| *Effluent disposal* | *Public liability* |
-| *Rubberware* | *Sale of farm* |
-| *Utensils* | *Annex 1* |
-| *Electricity* | *Sharemilker's expenses* |
-| *Machinery, implements, and vehicles* | *Annex 2* |
-|  | *Management Report* |
+The terms and conditions of the Sharemilking Agreement (applicable in cases where the sharemilker does not provide the herd) as settled by the Sharemilkers' Section of Federated Farmers of New Zealand (Incorporated) and the Sharemilker Employers' Section of Federated Farmers of New Zealand (Incorporated).
 
-The terms and conditions of the sharemilking agreement (applicable in cases where the sharemilker does not provide the herd) as settled by the Sharemilkers' Section of Federated Farmers of New Zealand (Incorporated) and the Sharemilker Employer's Section of Federated Farmers of New Zealand (Incorporated).
+### *Definitions*
 
-### Definitions
+In this Agreement, the following definitions apply:
 
-**employer**, in relation to a sharemilker, means a person by agreement with whom a sharemilker is entitled, otherwise than as a servant under a contract of service, to receive a share of the returns or profits derived from the dairy farming operations that are the subject matter of the agreement
+**agreed share** is the agreed share specified in clause 19(b)
 
-**sharemilker** means a person who has undertaken to perform, in whole or in part, the work of a dairy farm otherwise than as a servant under a contract of service, and who is entitled under a sharemilking agreement to receive a share of the returns or profits derived from the dairy farming operations that are the subject matter of the agreement
+**dairy company** relates to any company that processes milk
 
-**sharemilking agreement** means an agreement between a sharemilker and an employer in relation to the carrying on by the sharemilker of the dairy farming operations that are the subject matter of the agreement.
+**farm owner** is the person named as the farm owner in the Agreement.
+A farm owner is any person by agreement with whom a sharemilker is entitled to receive a share of the returns or profits derived from the dairy farm operations
 
-References to the **farm owner** must be read as references to the *employer*.
+**notice of dispute** has the meaning given to it in clause 139
 
-Agreement made this ______ day of ______ 20 ______
+**season** means a dairy season beginning on 1 June in any year and ending on 31 May in the following year
 
-between
+**sharemilker** is the person named as the sharemilker in the Agreement.
+A sharemilker is any person contracted to perform work on a dairy farm (other than an employee) and who is entitled under a Sharemilking Agreement to receive a share of the returns or profits derived from the dairy farm operation
+
+**working day** means a day of the week other than Saturday or Sunday on which banks are open generally for business in New Zealand.
 
 ______
 
+Agreement made, pursuant to the Sharemilking Agreements Order 2011, on [*date*]
+
+______
+
+*between*
+
+Full name:
 (the *farm owner*)
 
-and
+Address:
+
+Telephone number:
+
+Fax number:
+
+Email address:
 
 ______
 
+*and*
+
+Full name:
 (the *sharemilker*)
 
-*The parties to this agreement are strongly advised to seek independent third party and legal advice on the terms of this agreement prior to signing the agreement.*
+Address:
 
-A sharemilking agreement to which section 3 of the Sharemilking Agreements Act 1937 applies must not operate less favourably to the sharemilker than if the terms and conditions specified in this schedule were incorporated in the agreement.
+Telephone number:
 
-### Description
+Fax number:
 
-### Warranty
+Email address:
+
+### *Descriptions*Warranty
 
 ## 1
 
-The farm owner unreservedly warrants the following information:
+The farm owner warrants that—
 
-- **(a)** the amount of milksolids (if any) produced on the farm during the preceding 3 seasons:
+- **(a)** the number of fully paid shares in the [*name of dairy company*] at the commencement of this Agreement is [*number*]:
 
-| *Season* | *Milksolids* | *Cows in milk 1 November* |
+- **(b)** the production entitlement is [*specify*]/unlimited*.
+  If neither is selected, it will be unlimited.
+  Before exceeding this production entitlement (if limited), the sharemilker must notify the farm owner:
+
+| *Select one. |
+| --- |
+
+- **(c)** the amount of milksolids (if any) produced on the farm during the previous 3 dairy seasons were:
+
+| *Season* | *Milksolids* | *Cows in milk 1 November* |
 | --- | --- | --- |
-|  |  |  |
-|  |  |  |
+| [*specify*] | [*specify*] | [*specify*] |
 
-- **(b)** the amount and type of fertiliser applied over each of those 3 seasons:
+- **(d)** the amount and type of fertiliser applied over each of those 3 seasons was:
 
-| *Season* | *Type (Spring)* | *Tonnes* | *Type (Autumn)* | Tonnes |
+| *Season* | *Type**(spring)* | *Tonnes* | *Type**(autumn)* | *Tonnes* |
 | --- | --- | --- | --- | --- |
-|  |  |  |  |  |
-|  |  |  |  |  |
+| [*specify*] | [*specify*] | [*specify*] | [*specify*] | [*specify*] |
 
-  If soil tests of the property are available, the farm owner must supply them to the sharemilker.
+*Note*:
+If there is likely to be a change in the shareholding during any year and that change has potential to disadvantage the sharemilker, then a separate agreement between the parties must be entered into.
 
-- **(c)** the amount of supplementary feed made, purchased, and sold in the year prior to the commencement of this agreement (expressed as small bale equivalents (15 kg DM = 1 small bale equivalent)):
+The farm owner must supply to the sharemilker any consents that are required and any soil tests and nutrient budgets of the property that are available.
+
+- **(e)** the amount of supplementary feed made, purchased, and sold in the year prior to the commencement of this Agreement (expressed as small bale equivalents (15 kg of dry matter (*DM*) equals 1 small bale equivalent)) is as follows:
 
 |  | *Made* | *Purchased* | *Sold* |
 | --- | --- | --- | --- |
-| Hay |  |  |  |
-| Silage |  |  |  |
-| Other |  |  |  |
+| Hay | [*specify*] | [*specify*] | [*specify*] |
+| Silage | [*specify*] | [*specify*] | [*specify*] |
+| Other | [*specify*] | [*specify*] | [*specify*] |
 
 ### Records
 
 ## 2
 
-If available, the farm owner must, prior to signing the agreement, provide to the sharemilker, for the past and present season, the following records concerning the herd's status:
+The farm owner must, before signing this Agreement, provide to the sharemilker, for the past and present dairy seasons, the following records, if available, concerning the herd's status:
 
-- **(a)** milk grading:
+|  | *Records* | *Received* | *Comments* |
+| --- | --- | --- | --- |
+| (a) | Brucellosis | [*specify*] | [*specify*] |
+| (b) | Enzootic bovine leucosis (EBL) | [*specify*] | [*specify*] |
+| (c) | Leptospirosis | [*specify*] | [*specify*] |
+| (d) | Milk grading | [*specify*] | [*specify*] |
+| (e) | Somatic cell counts | [*specify*] | [*specify*] |
+| (f) | Tuberculosis | [*specify*] | [*specify*] |
+| (g) | A copy of the herd profile and herd records | [*specify*] | [*specify*] |
 
-- **(b)** somatic cell counts:
-
-- **(c)** tuberculosis:
-
-- **(d)** brucellosis:
-
-- **(e)** leptospirosis:
-
-- **(f)** enzootic bovine leucosis (EBL):
-
-- **(g)** a copy of the herd profile and herd records.
-
-### Annual grazing off policy
+### Annual grazing-off policy
 
 ## 3
 
@@ -128,599 +120,753 @@ It is the policy of the farm to graze off the following stock annually:
 
 | *Class of stock* | *Numbers* |
 | --- | --- |
-| Winter grazing |  |
-| Rising 2-year heifers |  |
-| Calves (after weaning) |  |
-| Other stock |  |
+| Calves (after weaning) | [*specify*] |
+| Rising 2-year heifers | [*specify*] |
+| Winter grazing | [*specify*] |
+| Other stock | [*specify*] |
+
+### Legal description of land
 
 ## 4
 
-The farm owner possesses the farm shown on the plan attached to this agreement (the **land**), the legal description and area of which follows.
+The farm owner possesses the farm shown on the plan attached to this Agreement (the **land**), the legal description and area of which follow.
 
-| Legal description: |
-| --- |
-|  |
-|  |
-|  |
-| Area: ______ hectares |
+Area in hectares:
+
+Legal description:
+
+### Area of land to be used by sharemilker
 
 ## 5
 
-The area of land to be used for sharemilking identified in clause 4 includes ______ hectares, identified on the accompanying map:
+The area of land to be used for sharemilking identified in clause 4 includes [*number*] hectares, identified on the accompanying map.
 
 ### Stock
 
 ## 6
 
-The farm owner must provide the following details as at the commencement of the agreement:
+The farm owner must provide the following stock at the commencement of this Agreement:
 
-| In-calf cows: ______ |
-| --- |
-| In-calf heifers: ______ |
-| Yearling heifers ______ |
-| Other: ______ |
+| *Class of stock* | *Numbers* |
+| --- | --- |
+| In-calf cows | [*specify*] |
+| In-calf heifers | [*specify*] |
+| Yearling heifers | [*specify*] |
+| Other | [*specify*] |
 
 ## 7
 
-The cows must be of similar quality to the quality of the herd in the preceding 3 years unless otherwise agreed by the parties and recorded in writing.
+The cows must be of similar quality to the quality of the herd in the previous 3 years unless otherwise agreed by the parties and recorded in writing.
 
 ### Machinery, implements, and vehicles
 
 ## 8
 
-The farm owner must supply the following machinery, implements, and vehicles as at the commencement of the agreement:
-
-(a)
-
-(b)
-
-(c)
-
-(d)
+The farm owner must supply the following machinery, implements, and vehicles at the commencement of this Agreement: [*list*]
 
 ## 9
 
-The sharemilker agrees to supply the following machinery, implements, and vehicles as at the commencement of the agreement:
-
-(a)
-
-(b)
-
-(c)
-
-(d)
+The sharemilker agrees to supply the following machinery, implements, and vehicles at the commencement of this Agreement: [*list*]
 
 ## 10
 
-If the sharemilker is required to supply machinery, implements, and vehicles, the farm owner and the sharemilker will agree on a set figure to meet the running costs and supply of the machinery, implements, and vehicles identified in Annex 1.
+If the sharemilker is required to supply machinery, implements, and vehicles, the farm owner and the sharemilker must agree on a set amount to meet the running costs and supply of the machinery, implements, and vehicles.
+These amount(s) are to be specified in Annex 1.
+
+### Small tools
 
 ## 11
 
-The sharemilker will supply small tools at the commencement of the agreement, as specified below, to enable the sharemilker to perform the sharemilker's obligations under this agreement.
-
-______
+At the commencement of this Agreement, the sharemilker will supply the following small tools to enable the sharemilker to perform the sharemilker’s obligations under this Agreement: [*list*]
 
 ## 12
 
-The farm owner and the sharemilker must, on termination of the agreement, account to each other for the items of machinery, implements, and vehicles.
+The farm owner and the sharemilker must, on termination of this Agreement, account to each other for the items of machinery, implements, and vehicles.
 
-### Fertiliser and lime
+### Fertiliser and lime costs
 
 ## 13
 
-The farm owner must pay all costs associated with the purchase, cartage, and spreading of fertiliser and lime, if a contractor is used.
+If a contractor is used, the farm owner must pay all costs associated with the purchase, cartage, and spreading of fertiliser and lime.
+
+### Fertiliser
 
 ## 14
 
 The farm owner must supply and apply, in each season, the following minimum quantity and type of fertiliser:
 
-| Spring: ______ |
+| *Season* | *Minimum**quantity* | *Type of**fertiliser* |
+| --- | --- | --- |
+| [*specify*] | [*specify*] | [*specify*] |
+
+### Lime application
+
+## *15
+
+The farm owner must, in each season, supply and apply the following minimum quantity and type of lime:
+
+| *Omit this clause if it does not apply. |
 | --- |
-| Autumn: ______ |
 
-## 15
-
-Lime application (if any): ______
-
-### Relationship
+### *Relationship of parties*
 
 ## 16
 
-The relationship of the parties is that of farm owner and independent contractor and not that of employer and employee, nor that of a partnership.
+The relationship of the parties to this Agreement is that of farm owner and independent contractor and is not that of employer and employee, nor that of a partnership.
+
+- **(a)** The farm owner and the sharemilker must each nominate a single representative or point of contact (which could be the farm owner or the sharemilker) for the purposes of this Agreement and write the representative's name below:
+
+  Farm owner's representative: [*full name*]
+
+  Sharemilker's representative: [*full name*]
+
+- **(b)** Neither the farm owner nor the sharemilker may change their nominated representative without the written consent of the other party.
+  The other party must not unreasonably withhold consent.
+
+- **(c)** Subject to clauses 131 to 133, 135 to 137, and 161, the farm owner and the sharemilker understand that they will each remain liable to perform this Agreement for the full term of the Agreement specified in clause 18 unless the other party agrees to early termination of the Agreement.
+  Unless the other party agrees, neither the farm owner nor the sharemilker may assign or transfer this Agreement or the responsibility for performing their side of the Agreement to another person.
+  Before any of the parties to this Agreement may change, the Agreement must be renegotiated.
 
 ## 17
 
-This agreement is not a bailment of stock or chattels of either party.
+This Agreement is not a bailment of stock or chattels of either party.
 
-### Term
+### *Term and renewal of Agreement*
 
-## 18
+| 18 | aThis Agreement commences on 1 June [*year*] and terminates on 31 May [*year*], unless otherwise agreed in writing by the parties. |
+| --- | --- |
 
-- **(a)** This agreement commences on 1 June 20______ and continues until 31 May 20______, unless otherwise agreed in writing by the parties.
+|  | bIf the farm owner and the sharemilker indicate in writing, no later than 3 calendar months before the expiry of this Agreement, a willingness to renew or renegotiate the Agreement for a further term, then the Agreement may be renewed or renegotiated accordingly. If either or both of the parties indicate in writing an unwillingness to renew or renegotiate this Agreement, or the parties do not indicate either way, then this Agreement will terminate on the date specified in paragraph (a). |
+| --- | --- |
 
-### Renewal
-
-- **(b)** If the farm owner and the sharemilker indicate each to the other in writing, not later than *3 calendar months* prior to expiration of the agreement, a willingness to renew or renegotiate the agreement for a further term, then the agreement may be renewed or renegotiated accordingly, but, if either or both of the parties indicate in writing an unwillingness, or fail to indicate either way, then the agreement will terminate on the date originally appointed for its expiration.
-
-### Remuneration
+### *Remuneration*
 
 ## 19
 
-Remuneration of the sharemilker for work performed by the sharemilker and the sharemilker's employees under this agreement is as follows:
+Remuneration of the sharemilker for work performed by the sharemilker and the sharemilker's employees under this Agreement is as follows:
 
-- **(a)** for herds where the minimum number stipulated in clause 40 is not more than 300 cows, the sharemilker must receive not less than 21% of income derived from milk supplied to the dairy company during the duration of this agreement, including deferred payments from the herd milked by the sharemilker for the total cost of labour, the rearing of the replacement calves under clauses 21 to 25, and all aspects of the operation and management of the farm under this agreement.
-  The 21% is net of the sharemilker's farm operating expenses and must not be reduced in any way or by any means other than under clauses 61 to 64, and the result of a decision under the dispute resolution procedures provided for in the agreement.
+### Delete paragraph (a) or (b) as appropriate. Within paragraph (a) or (b), delete subparagraph (i) or (ii) as appropriate.
 
-The farm operating costs outlined in this agreement that must be paid by the sharemilker recorded in Annex 1 will be calculated as a percentage of milk income and added to the 21% to arrive at the agreed share.
+- **((a))** for herds where the minimum number stipulated in clause 42 is not more than 300 cows,—
 
-- **(b)** for all other herds where the minimum number is more than 300 cows (*see* clause 40), the agreed share is not limited by paragraph (a), and the sharemilker must receive a share of ______% (the **agreed share**) of the proceeds from all milk products from the herd milked by the sharemilker during the period of this agreement, including deferred payments.
+  - **(i)** *Milk price plus any dividend-related payment adjustment (DRPA)*
+
+    The sharemilker must receive not less than 21% of income derived from milk supplied to the dairy company during the duration of this Agreement, including deferred payments, from the herd milked by the sharemilker, for the total cost of labour, the rearing of replacement calves under clauses 21 to 25, and all aspects of the operation and management of the farm under this Agreement.
+    The 21% is net of the sharemilker’s farm operating expenses and must not be reduced in any way or by any means other than under clauses 63 to 66 or by the result of dispute resolution as provided for under this Agreement.
+
+    The farm operating costs outlined in this Agreement to be paid by the sharemilker recorded in Annex 1 will be calculated as a percentage of milk income and added to the 21% to arrive at the agreed share.
+
+    An agreed share of the milk price of the dairy company: [*number*]% to the farm owner and [*number*]% to the sharemilker plus an adjustment to the sharemilker's milk price, to reflect the agreed share of any dividend (distributable profit less retentions) paid to the farm owner.
+
+    The farm owner and the sharemilker agree to share the revenue from the dividend in the following proportions: [*number*]% to the farm owner and [*number*]% to the sharemilker, based on the option chosen below.
+
+    If the parties agree that part of the remuneration to the sharemilker is from the net dividend payment from the dairy company to shareholders, the farm owner will indicate the shares to calculate this as follows:
+
+### Delete 3 options
+
+    - **(•)** *Option 1*:
+      All shares.
+      Where this option is selected, the farm owner will advise the sharemilker of any change to the number of fully paid shares as stated in clause 1 during this Agreement.
+
+    - **(•)** *Option 2*:
+      Minimum required shares as stated on the dairy company's records (ie, production-backed shares relating to this supply number) at the start of each dairy season to which this Agreement applies.
+      The minimum number of required shares for the first season to which this Agreement applies is [*number*].
+      Where this option is selected, the farm owner must advise the sharemilker of any change to the minimum required shares at the start of each subsequent season to which this Agreement applies.
+
+    - **(•)** *Option 3*:
+      The following number of shares: [*number*].
+
+    - **(•)** *Option 4*:
+      Production.
+      Where this option is selected, the sharemilker is not entitled to the DRPA on production exceeding the fully paid shares as stated in clause 1 unless the farm owner, in the farm owner's sole discretion, chooses to purchase additional shares and also chooses to include those additional shares in the calculation of the sharemilker's DRPA.
+
+    *Note:* Where no option is selected (ie, 3 options have not been deleted), the default option will be:
+    Production.
+
+    The farm owner is to pay directly or through the dairy company an adjustment to the milk price to reflect this decision in the same month the farm owner receives the dividend.
+
+    During the term of this Agreement, the farm owner warrants that any shares held will not be disposed of without consultation between the parties, and the sharemilker must not be financially disadvantaged by any disposition.
+
+  - **((ii))** *Milk price only*
+
+    If the parties agree not to share the revenue from the dividend under the dividend-related payment adjustment (**DRPA**), the parties will agree to a minimum percentage under clause 19(a) to be increased by 1%, to 22%.
+
+- **((b))** for all other herds where the minimum number stipulated in clause 42(c) is more than 300 cows.
+  The agreed share is not limited by clause 19(a) and the sharemilker must receive [*number*]% (the *agreed share*) of the proceeds from all milk products (the *milk price*) from the herd milked by the sharemilker during the period of this Agreement, including deferred payments.
+
+  - **(i)** *Milk price plus any dividend-related payment adjustment (DRPA)*
+
+    An agreed share of the milk price of the dairy company: [*number*]% to the farm owner and [*number*]% to the sharemilker plus an adjustment to the sharemilker's milk price, to reflect the agreed share of any dividend (distributable profit less retentions) paid to the farm owner.
+
+    The farm owner and the sharemilker agree to share the revenue from the dividend in the following proportions: [*number*]% to the farm owner and [*number*]% to the sharemilker, based on the option selected below.
+
+    If the parties agree that part of the remuneration to the sharemilker is from the net dividend payment from the dairy company to shareholders, the farm owner will indicate the shares to calculate this as follows:
+
+### Delete 3 options
+
+    - **(•)** *Option 1*:
+      All shares.
+      Where this option is selected, the farm owner will advise the sharemilker of any change to the number of fully paid shares as stated in clause 1 during this Agreement.
+
+    - **(•)** *Option 2*:
+      Minimum required shares as stated on the dairy company's records (ie, production-backed shares relating to this supply number) at the start of each season to which this Agreement applies.
+      The minimum number of required shares for the first season to which this Agreement applies is [*number*].
+      Where this option is selected, the farm owner will advise the sharemilker of any change to the minimum required shares at the start of each subsequent season to which this Agreement applies.
+
+    - **(•)** *Option 3*:
+      The following number of shares: [*number*].
+
+    - **(•)** *Option 4*:
+      Production.
+      Where this option is selected, the sharemilker is not entitled to the DRPA on production exceeding the fully paid shares as stated in clause 1 unless the farm owner, in the farm owner's sole discretion, chooses to purchase additional shares and chooses to include those additional shares in the calculation of the sharemilker's DRPA.
+
+    *Note:* Where no option is selected (ie, 3 options have not been deleted), the default option will be:
+    Production.
+
+    The farm owner is to pay directly or through the dairy company an adjustment to the milk price to reflect this decision in the same month the farm owner receives the dividend.
+
+    During the term of this Agreement, the farm owner warrants that any shares held will not be disposed of without consultation between the parties, and the sharemilker is not to be financially disadvantaged by any disposition.
+
+  - **(ii)** *Milk price only*
+
+    The income from milk is to be shared in the following proportions of the paid milk price only of the dairy company: [*number*]% to the farm owner and [*number*]% to the sharemilker.
+
+- **(c)** the farm owner must ensure that the dairy company receives instructions as to the payments, deductions, and capacity adjustment payments as specified in this Agreement.
+
+- **(d)** any agreement to supply contract supply milk will be agreed by the parties in a separate agreement.
+
+- **(e)** if the farm owner decides to allow the sharemilker to own shares in a dairy company and the sharemilker honours the opportunity, the opportunity will be subject to a separate agreement between the parties involved and that separate agreement prevails over clause 28.
+
+### Penalties
 
 ## 20
 
-Penalties incurred by grades from the dairy company must be borne by the sharemilker, providing there is nothing outside the sharemilker's control that prevents the sharemilker from producing finest grade milk, subject to clauses 61 to 64.
+Penalties incurred by way of grades, or penalties or deductions incurred from the dairy company, must be paid by the sharemilker, unless there are matters outside the sharemilker's control that prevent the sharemilker from producing the finest-grade milk.
+This clause is subject to clauses 63 to 66.
+
+*Note*:
+Any historical soil contamination will be the farm owner’s responsibility.
 
 ### Replacement calves and calves sold
 
 ## 21
 
 The remuneration for rearing replacement calves is included in the net returns to the sharemilker from milk.
+Replacement calves must be reared by the farm owner/the sharemilker*.
 
-Replacement calves must be reared by—
-
-- **(a)** the farm owner*
-
-- **(b)** the sharemilker*
-
-*(delete whichever is inapplicable)
+| *Select one. |
+| --- |
 
 ## 22
 
-The farm owner is entitled to select for rearing, for herd improvement and replacement purposes (or, in the absence of that selection, the sharemilker must do so), up to 25% of the minimum number of the herd specified in clause 40.
-All other calves must be sold in the farm owner's name unless otherwise agreed to in writing.
+The farm owner is entitled to select for rearing for herd improvement and replacement purposes (or in the absence of that selection the sharemilker must do so) up to 25% of the total minimum number of the herd specified in clause 42.
+Unless otherwise agreed in writing, all other calves are to be sold in the farm owner's name.
 
 ## 23
 
-The sharemilker must tend and rear calves if required by clause 21 to do so, and must feed them according to the directions of the farm owner.
-Under clauses 37 and 38, in the absence of directions from the farm owner, the sharemilker must observe and follow recognised farming practice.
+The sharemilker must tend and rear calves if required by clause 21, and must feed the calves according to the directions of the farm owner.
+In the absence of directions from the farm owner, the sharemilker must observe good farm husbandry in accordance with clause 39.
 
 ## 24
 
-The farm owner and the sharemilker agree that the weaning date and/or body weight for the calves must be as follows:
-
-______
+The farm owner and the sharemilker agree that the weaning date and/or body weight for the calves is as follows: [*specify*]
 
 ## 25
 
-If the parties agree that the sharemilker receives a share of the income from the sale of calves not selected for rearing, payment is as follows:
+If the parties agree that the sharemilker is to receive a share of the income from the sale of calves not selected for rearing, the payment for that share is as follows: [*specify*]
 
-______
-
-*The intent of the parties is that there is an opportunity to pay an amount to the sharemilker for the calves not retained for rearing purposes.
-However, it is not compulsory to make a payment.*
+*Note*:
+The intention of the parties is that there is an opportunity to pay an amount to the sharemilker for the calves not retained for rearing purposes.
+However, it is not compulsory to make a payment.
 
 ### Other calves reared
 
 ## 26
 
-If additional calves are reared in excess of 25% (under clause 22) by either the farm owner or the sharemilker, the terms and conditions under which those calves are reared, including the sharemilker's remuneration, must be negotiated and recorded in writing and does not form part of the agreed share:
+If, under clause 22, additional calves are reared by either the farm owner or sharemilker in excess of 25%, the terms and conditions under which such calves are to be reared, including the sharemilker’s remuneration, must be negotiated and recorded in writing and do not form part of the agreed share.
 
-______
-
-### Bonuses and dividends
+### Capacity charge
 
 ## 27
 
-The sharemilker is not entitled to participate in capital distributions and bonuses covered by shares nor in the dividends on any supplier's shares held by the farm owner, nor is the sharemilker required to make a payment toward the purchase of shares in a dairy company.
+Unless the parties agree otherwise in writing, the farm owner and the sharemilker agree that the farm owner is responsible for 100% of any capacity adjustment and the sharemilker is responsible for 0%.
+
+### Capital distribution and additional shares
 
 ## 28
 
-If there is a change to the method by which payments are calculated and paid by the dairy company to the farm owner, it is the intention of this agreement that the sharemilker must not be disadvantaged.
-Therefore, the method by which the sharemilker's share of income is paid to the sharemilker must be revised by agreement between the parties and, failing agreement, by the dispute resolution procedures provided in this agreement.
+The sharemilker is not required to make a payment toward the purchase of shares in a dairy company.
+The sharemilker is not entitled to participate in capital distributions.
+
+### Change to method of payment
 
 ## 29
 
-The farm owner and sharemilker must complete a dairy company order that authorises the dairy company to pay the sharemilker's proceeds by direct credit to the sharemilker's bank account.
+If there is a change to the method by which payments are to be calculated and paid by the dairy company to the farm owner, it is the intention of this Agreement that the sharemilker must not be disadvantaged.
+Therefore, the method by which the sharemilker’s share of income is paid to the sharemilker must be revised by agreement between the parties and if there is no agreement, then by the dispute resolution procedures provided in this Agreement.
 
-*or*
+### Method of payment
 
-If the parties agree to the farm owner paying the sharemilker direct, that agreement will be recorded in writing and payment will be made no later than the 20th day of the month in which the farm owner received payment from the dairy company.
-The farm owner must provide the sharemilker with a copy of the dairy company statement, including an invoice detailing the deductions agreed between the parties.
+## *30
 
-### Obligations
+The farm owner and the sharemilker must complete a dairy company order that authorises the dairy company to pay the sharemilker’s proceeds by direct credit to the sharemilker’s bank account.
 
-### Labour
+**or**
 
-## 30
+- **(*30)** If the parties agree to the farm owner paying the sharemilker direct, that agreement must be recorded in writing and payment must be made no later than the 20th day of the month in which the farm owner received payment from the dairy company.
+  The farm owner must provide the sharemilker with a copy of the dairy company statement including an invoice detailing the deductions agreed between the parties.
 
-The sharemilker must, at all times, in addition to the sharemilker's own labour, provide the following employees:
+| *Select whichever applies. |
+| --- |
 
-- **(a)** ______ full-time labour units
-
-- **(b)** ______ casual labour units
+### *Obligations*Labour
 
 ## 31
 
-The sharemilker must personally supervise each milking.
+The sharemilker must at all times supply the following labour:
+
+Full-time labour units: [*number*]
+
+Casual labour units: [*number*]
 
 ## 32
 
-The sharemilker must devote a reasonable proportion of the sharemilker's time and that of the sharemilker's labour force to general maintenance and reasonable permanent improvement on the land.
-All materials must be supplied by the farm owner.
+The sharemilker must personally supervise each milking or delegate to a competent person in the sharemilker's absence.
 
 ## 33
 
-The staff requirements recorded above must not be reduced in number or varied except with the written consent of the farm owner.
+The sharemilker must devote a reasonable proportion of the sharemilker’s time and that of the sharemilker’s labour force to the general maintenance and reasonable permanent improvement of the land.
+The farm owner must supply all materials for that purpose.
 
 ## 34
 
-If extra labour is required for herd testing, the sharemilker must pay for that labour.
+The labour requirements recorded in clause 31 must not be reduced in number or varied except with the written consent of the farm owner.
 
 ## 35
 
-Prior to taking a holiday or time off (or if the sharemilker is unable, through sickness, to perform the sharemilker's duties), the sharemilker must arrange, at the sharemilker's expense, for a competent replacement, agreed to by the farm owner, to perform the sharemilker's duties during the sharemilker's absence and that agreement must not be unreasonably withheld.
+If extra labour is required for herd testing, the sharemilker must pay for that labour.
+
+### Replacement labour
 
 ## 36
 
-If a farm owner employs a sharemilker with young children and the partner of the sharemilker is required to milk the cows, the farm owner must ensure childcare facilities are provided at the farm dairy if it is necessary to accommodate children at the farm dairy during milking.
+Before taking a holiday or time off (or if the sharemilker is unable to perform the sharemilker’s duties because of sickness), the sharemilker must arrange, at the sharemilker’s expense, for a competent person agreed to by the farm owner to perform the sharemilker’s duties during the sharemilker's absence.
+The farm owner must not unreasonably withhold agreement.
 
-### Management
+### Children
 
 ## 37
 
-The farm owner or the farm owner's agent must retain the management and control of the farm, all of the farm's operations, and the management of the herd.
-All work that must be performed on the farm by the sharemilker under this agreement must be performed in accordance with any reasonable directions and instructions that the farm owner or the farm owner's agent may give from time to time.
-In the absence of any directions or instructions, the sharemilker must perform the duties in conformity with good farm husbandry.
+If a farm owner employs a sharemilker with young children and the farm owner requires the partner of the sharemilker to milk the cows, the farm owner must ensure a safe area is provided at the farm dairy if it is necessary to accommodate children at the farm dairy during milking.
+In these circumstances, the sharemilker should view and approve the safe area before the sharemilker signs this Agreement, and if the sharemilker does not do so, the farm owner must, at the farm owner's cost, provide a safe area or upgrade the safe area to a standard that meets the sharemilker's approval (which must not be unreasonably withheld).
 
 ## 38
 
-The sharemilker must not, without previous consent in writing of the farm owner, plough up any permanent pasture land, or cut down or damage or destroy any trees or hedges on the farm.
+If, after signing this Agreement, the sharemilker becomes responsible for young children and it is necessary to accommodate the children at the farm dairy during milking, then the sharemilker and the farm owner must, in good faith, negotiate to ensure a safe area is provided for the children.
+If there is a dispute about the provision of a safe area, the dispute must be submitted to conciliation as provided for in clauses 142 to 148.
 
-### Alterations and improvements
+### Management
 
 ## 39
 
-The farm owner agrees to carry out the following alterations and improvements to the house, farm dairy, or other facilities, prior to the commencement of this agreement.
-These must be identified in Annex 1 and must be done promptly.
-
-______
-
-### Herd
+The farm owner or the farm owner’s agent must retain the management and control of the farm, and all of the farm's operations, and of the management of the herd.
+All work to be performed on the farm by the sharemilker under this Agreement must be performed in accordance with any reasonable directions and instructions that the farm owner (or the farm owner's agent) may give from time to time.
+In the absence of any directions or instructions, the sharemilker must perform the work in a manner that conforms with good farm husbandry.
 
 ## 40
 
-The minimum and maximum number of cows in the herd to be milked are:
+The sharemilker must not, without the previous written consent of the farm owner, plough up any permanent pasture land, or cut down or damage or destroy any trees or hedges, on the farm.
 
-- **(a)** spring calving herd
-
-  maximum: ______
-
-  minimum: ______
-
-  calving must finish by: ______
-
-- **(b)** autumn calving herd
-
-  maximum: ______
-
-  minimum: ______
-
-  calving must finish by: ______
+### Alterations and improvements
 
 ## 41
 
-The spring herd must be in calf as at 1 June of the season.
-Cows or heifers found not to be in calf as at 1 June of the season do not form part of the maximum and minimum cow numbers and must be removed from the farm and replaced with in-calf cows or heifers of similar quality.
+Before the commencement of this Agreement, the farm owner agrees to carry out the alterations and improvements to the house, farm dairy, or other facilities specified in Annex 2.
+The alterations and improvements must be done promptly.
 
-Cows and heifers that are unsound at calving in 2 or more quarters and do not respond to treatment or any cows or heifers that fail to calve and come into profit by ______ must be removed from the farm.
-Where (and only where) the herd numbers are reduced to below the minimum number stipulated in clause 40 will these animals be replaced.
-The farm owner is not required to maintain the minimum number after ______
+### Herd
 
 ## 42
 
-The autumn herd must be in calf as at 1 January of the season.
-Cows or heifers not in calf as at 1 January of the season do not form part of the maximum and minimum cow numbers and must be removed from the farm and replaced with in-calf cows or heifers of similar quality.
+The minimum and maximum number of cows (*see*clause 19) in the herd to be milked are as follows:
 
-Cows and heifers that are unsound at calving in 2 or more quarters and do not respond to treatment or any cows or heifers that fail to calve and come into profit by ______ must be removed from the farm.
-Where (and only where) the herd numbers are reduced to below the minimum number stipulated in clause 40 will these animals be replaced.
-The farm owner is not required to maintain the minimum number after ______
+### Spring-calving herd
+
+- **(a)** maximum: [*specify*]
+
+  minimum: [*specify*]
+
+  calving must finish by: [*specify*]
+
+### Autumn-calving herd
+
+- **(b)** maximum: [*specify*]
+
+  minimum: [*specify*]
+
+  calving must finish by: [*specify*]
+
+### Total number of cows
+
+- **(c)** maximum: [*specify*]
+
+  minimum: [*specify*]
+
+### Spring herd
 
 ## 43
 
-Carry-over cows do not form part of the agreement unless mutually agreed in writing.
+The spring herd is to be in calf as at 1 June of the season.
+Cows or heifers found not to be in calf as at 1 June of the season do not form part of the maximum and minimum cow numbers and must be removed from the farm and replaced with in-calf cows or heifers of similar quality.
+
+Cows and heifers that are unsound at calving in 2 or more quarters and do not respond to treatment, or any cows or heifers that fail to calve and come into profit by [*date*], must be removed from the farm and only where the herd numbers are reduced to below the minimum number stipulated in clause 42 will these animals be replaced.
+The farm owner is not required to maintain the minimum number after [*date*].
+Before that date, failure by the farm owner to maintain the minimum number will be a serious breach of this Agreement (*see*clause 136).
+
+### Autumn herd
 
 ## 44
 
-All stock subject to this agreement must be vaccinated against leptospirosis at the expense of the farm owner in each year.
+The autumn herd is to be in calf as at 1 January of the season.
+Cows or heifers not in calf as at 1 January of the season do not form part of the maximum and minimum cow numbers and must be removed from the farm and replaced with in-calf cows or heifers of similar quality.
+
+Cows and heifers that are unsound at calving in 2 or more quarters and do not respond to treatment, or any cows or heifers that fail to calve and come into profit by [*date*], must be removed from the farm and only where the herd numbers are reduced to below the minimum number stipulated in clause 42 will these animals be replaced.
+The farm owner is not required to maintain the minimum number after [*date*].
+Before that date, failure by the farm owner to maintain the minimum number will be a serious breach of this Agreement (*see*clause 136).
+
+### Carry-over cows
 
 ## 45
 
-Neither party may graze on the land stock not subject to this agreement (other than replacement stock as provided in clauses 21 to 26) unless mutually agreed in writing.
-The sharemilker may graze ______ horse(s) if the parties agree.
+Unless the parties agree in writing, carry-over cows do not form part of this Agreement.
+
+### Leptospirosis
 
 ## 46
 
-The sharemilker is permitted to have ______ working dogs and ______ other dogs on the property.
+All stock subject to this Agreement must, at the farm owner's expense, be vaccinated against leptospirosis each year.
+
+### Other stock
 
 ## 47
 
-If stock are reared for home consumption, the condition of rearing and depasturing is recorded below.
+Neither party is to graze on the land stock that is not subject to this Agreement (except replacement stock as provided in clauses 21 to 26).
+If the parties agree, the sharemilker may graze [*number*] horse(s).
 
-______
-
-### Feed on hand
+### Dogs
 
 ## 48
 
-The farm owner or the farm owner's agent and the sharemilker together must, within 10 days of the commencement of the agreement, verify and record in writing the amount of pasture cover and supplementary feed on hand.
-If the parties do not agree, the farm owner must engage a suitably qualified person to carry out a count/measure, and that person must issue a certificate to cover the count/measure.
+The sharemilker is allowed to have [*number*] working dogs and [*number*] other dogs on the property.
+
+### Domestic consumption
 
 ## 49
 
-If there is insufficient feed available on the land at the commencement of the agreement for the requirements of the stock during the winter and spring immediately following, the farm owner must make good the shortfall promptly at the farm owner's expense.
-For the farm owner to be liable under this clause, the shortfall as at the commencement of the agreement must be recorded in writing (see clause 48) within 10 clear working days of the commencement of the agreement.
+If stock are reared for home consumption, the condition of rearing and depasturing is: [*specify*]
 
-### Both parties attention is drawn to the necessity to complete this procedure.
+### Feed on hand
 
 ## 50
 
-The landed cost of bought-in feed for the stock that is the subject of this agreement, other than in clause 49 but including meal purchased for calves, must be met by the farm owner unless otherwise stipulated in the table relating to clauses 97 to 104.
+The farm owner or the farm owner’s agent and the sharemilker together must, within 10 working days of the commencement of this Agreement, verify and record in writing the amount of pasture cover and supplementary feed on hand.
+If the parties do not agree, the farm owner must engage a suitably qualified person to carry out a count or measure and that person must issue a certificate recording the count or measure.
+
+### Insufficient feed
 
 ## 51
 
-If extra feed input is required over and above that agreed to in Annex 1 (Total C) at the commencement of the agreement, the cost of bought-in feed (eg, grazing, meal, nitrogen) must be negotiated and the agreed share must be recorded in writing between the parties prior to purchase.
+If there is insufficient feed available on the land at the commencement of this Agreement for the requirements of the stock during the winter and spring immediately following, the farm owner must, at the farm owner's expense, promptly make good the shortfall.
+For the farm owner to be liable under this clause, the shortfall as at the commencement of this Agreement must be recorded in writing within 10 working days of the commencement of this Agreement.
+
+### Landed cost of bought-in feed
 
 ## 52
 
-The sharemilker must, at the termination of this agreement, leave the property with the following minimum levels of supplementary feed:
+The landed cost of bought-in feed for the stock that is the subject of this Agreement, except in clause 51, and including meal purchased for calves, must be paid by the farm owner unless otherwise specified in the table in clause 106.
 
-- **(a)** Hay (conventional small bale equivalents) ______ bales
-
-  *1 small bale equivalent = 15 kg DM*
-
-- **(b)** Stack silage ______ m3
-
-  *1m3 of stacked grass silage = 10 small bale equivalents*
-
-- **(c)** Baled silage (conventional small bale equivalents) ______ bales
-
-- **(d)** Crop
-
-| Type:______ | hectares______ |
-| --- | --- |
-| Yield:______ | Kg DM/per hectare |
-
-### Saved pasture
+### Extra feed
 
 ## 53
 
-The sharemilker must, at the termination of this agreement, leave the property with an average pasture cover of not less than ______ kg of dry matter per hectare.
+If, at the commencement of this Agreement, extra feed input is required over and above that agreed to in Annex 1 (Total C), the cost of bought-in feed (eg, grazing, meal, nitrogen) must be agreed by the parties.
+The agreed share must be recorded in writing between the parties before purchase.
 
-*and/or*
-
-In the absence of a direction from the farm owner or the farm owner's agent to the contrary, the sharemilker must close up, on the dates specified below, the prescribed areas of pasture for winter feed that will not be grazed after that date.
-
-- **(a)** not less than ______ hectares to be closed by ______ and a further
-
-- **(b)** not less than ______ hectares to be closed by ______ and a further
-
-- **(c)** not less than ______ hectares to be closed by ______ and a further
-
-- **(d)** not less than ______ hectares to be closed by ______
-
-*and/or*
-
-The sharemilker, unless otherwise instructed by the farm owner or the farm owner's agent, must implement a grazing rotation of:
-
-- **(a)** 40 days by ______ = ______ ha/day grazed by all stock that is subject to this agreement and on the property
-
-- **(b)** 60 days by ______ = ______ ha/day grazed by all stock that is subject to this agreement and on the property
-
-- **(c)** 90 days by ______ = ______ ha/day grazed by all stock that is subject to this agreement and on the property.
+### Minimum cover and feed
 
 ## 54
 
-If, on termination of the agreement, the supplements, pasture cover, or area closed as specified above are not on hand, the cost of any shortfall must be met by the farm owner or according to the terms and conditions of clauses 97 to 104.
-There must be no payment to the sharemilker for feed left in excess of that stipulated in clauses 52 and 53.
+The sharemilker must, at the termination of this Agreement, leave the property with the following minimum levels of supplementary feed:
 
-### Milking plant
+- **(a)** hay (conventional small bale equivalents with 1 small bale equivalent equalling 15 kgs of dry matter): [*number*] bales
+
+- **(b)** stacked silage: [*number*] cubic metres (where 1 cubic metre of stacked grass silage equals 10 conventional small bale equivalents)
+
+- **(c)** baled silage (conventional small bale equivalents): [*number*]
+
+- **(d)** crop as follows:
+
+  Type: [*specify*]
+
+  Hectares: [*number*]
+
+  Yield: [*number*] kg of dry matter per hectare
+
+### Saved pasture
 
 ## 55
 
-The farm owner must provide an efficient milking plant and cooling system for the milking of the herd (except those accessories that are specifically required to be provided by the sharemilker (*see* clauses 72 to 74)).
-The sharemilker must have the milking plant, cooling system, and cleaning system checked for efficiency at the start of the season by a suitably qualified tester who is appointed and paid for by the farm owner.
-This agreement gives the sharemilker the authority and responsibility to organise the machine test.
+*Select the paragraph(s) that apply.*
+
+- **(a)** The sharemilker must, at the termination of this Agreement, leave the property with an average pasture cover of not less than [*number*] kgs of dry matter per hectare.
+
+- **(b)** In the absence of a direction from the farm owner or the farm owner’s agent to the contrary, the sharemilker must close up, on the dates specified below, the following areas of pasture for winter feed that will not be grazed after that date:
+
+  - **(i)** not less than [*number*] hectares to be closed by [*date*]; and
+
+  - **(ii)** not less than a further [*number*] hectares to be closed by [*date*]; and
+
+  - **(iii)** not less than a further [*number*] hectares to be closed by [*date*]; and
+
+  - **(iv)** not less than a further [*number*] hectares to be closed by [*date*].
+
+- **(c)** The sharemilker, unless otherwise instructed by the farm owner or the farm owner’s agent, must implement a grazing rotation of—
+
+  - **(i)** 40 working days by [*date*] = [*number*] ha/day grazed by all stock subject to this Agreement on the property; and
+
+  - **(ii)** 60 working days by [*date*] = [*number*] ha/day grazed by all stock subject to this Agreement on the property; and
+
+  - **(iii)** 90 working days by [*date*] = [*number*] ha/day grazed by all stock subject to this Agreement on the property.
+
+## 56
+
+If, on termination of this Agreement, the supplements, pasture cover, or area closed as specified above are not on hand, the cost of any shortfall must be met by the farm owner or according to the terms and conditions of clauses 98 to 105.
+No payment is to be made to the sharemilker for feed left in excess of that specified in clauses 54 and 55.
+
+### Milking plant
+
+## 57
+
+The farm owner must provide an efficient milking plant and cooling system for the milking of the herd (except those accessories that are specifically required to be provided by the sharemilker (*see*clauses 74 to 76).
+The sharemilker must have the milking plant, cooling system, and cleaning system checked for efficiency each season by a suitably qualified tester who is appointed and paid by the farm owner.
+This Agreement gives the sharemilker the authority and responsibility to organise the machine test.
 The sharemilker must deliver the result of the efficiency check to the farm owner and, until this is done, the farm owner is not liable for any inefficiency in the milking plant.
 
 ### Milking facilities
 
-## 56
+## 58
 
-The sharemilker must maintain, at all times, a minimum standard that is acceptable to the farm owner regarding the operation, cleanliness, and efficiency of yards, milking sheds and surrounds, plant, utensils, and appliances, used for milking the herd to ensure the highest value for milk supplied.
-All cleansing materials and cleaning costs are supplied and met by the sharemilker at the sharemilker's expense.
+The sharemilker must, at all times, maintain a minimum standard that is acceptable to the farm owner regarding the operation, cleanliness, and efficiency of yards, milking shed and surrounds, plant, utensils, and appliances used for milking the herd to ensure the highest value for milk supplied.
+All cleansing materials and cleaning costs are to be supplied and met by the sharemilker at the sharemilker's expense.
 
 ### Milking times
 
-## 57
+## 59
 
-The morning milking must be completed not later than 8.00 am and the afternoon milking must be commenced not earlier than 3.00 pm, except in the event of power failure, breakdown of the plant, or management requirements.
-The parties may, by consent, vary the milking times provided that the variation is recorded in writing.
+The milking times agreed between the parties are as follows:
+
+Start times: [*specify*] am and [*specify*] pm
+
+Finish times: [*specify*] am and [*specify*] pm
 
 ### Milk collection
 
-## 58
+## 60
 
-The sharemilker must, in accordance with the terms of the supply agreement with the dairy company, follow good farming practice, and in particular must—
+The sharemilker must, in accordance with the terms of the supply agreement with the dairy company, follow good farm husbandry, and in particular must—
 
 - **(a)** cool the milk to dairy company requirements and standards:
 
 - **(b)** have the milk ready for collection by the dairy company within the times advised by the dairy company:
 
-- **(c)** pending collection by the dairy company, take all reasonable precautions to prevent any contamination of the milk and must observe at all times the directives of the dairy company for the safeguarding and treatment of the milk in vats.
+- **(c)** pending collection by the dairy company, take all reasonable precautions to prevent any contamination of the milk and observe at all times the directives of the dairy company for the safeguarding and treatment of the milk in vats.
 
 ### Supply
 
-## 59
-
-The farm owner has the right to determine the dairy company or company to which the milk will be supplied.
-The farm owner may change supply from one company to another during the course of the season, as long as the sharemilker is not disadvantaged as to remuneration.
-
-## 60
-
-The sharemilker must read and comply with the supply agreement and winter milk contracts.
-
-### Milk and meat contamination insurance
-
 ## 61
 
-Despite the provisions set out in clause 62 and elsewhere in this agreement,—
-
-- **(a)** the farm owner and the sharemilker must ensure that, at the commencement of this agreement under their respective insurance policies, there is adequate protection to cover the following circumstances:
-
-  - **(i)** contamination of the farm owner's milk supply in the farm owner's vat occurs and the contamination results in the milk being down-graded and used for purposes other than those originally intended; or
-
-  - **(ii)** a dairy company that the farm owner supplies imposes a monetary penalty because the farm owner's milk contaminates other milk while it is contained in a milk tanker or milk trailer; and
-
-- **(b)** if there is a further penalty following a first offence as stated in clause 63, the sharemilker must pay liquidated damages to the farm owner/supplying shareholder, (the sum of money to compensate for losses imposed by a dairy company against the supplying shareholder); and
-
-- **(c)** the farm owner and the sharemilker must ensure that, at the commencement of this agreement, there is, under their respective insurance policies, adequate protection to cover any penalty of a monetary value on contaminated meat sold under the terms of this agreement.
-
-### Produce and grading losses
+The farm owner has the right to determine the dairy company or other company to which the milk will be supplied.
+The farm owner may change supply from one company to another during the course of the season, as long as the sharemilker is not disadvantaged in terms of remuneration.
+At the commencement of this Agreement, the company to be supplied is [*name of company*].
 
 ## 62
 
-The sharemilker bears all of the deductions in connection with the grading of milk, providing that there is nothing outside the sharemilker's control that prevents the sharemilker producing finest milk.
+The sharemilker must read and comply with the supply agreement.
+
+### Milk and meat contamination insurance
 
 ## 63
 
-The sharemilker is responsible to the farm owner to make good any loss or lowering in value of milk arising by reason of non-acceptance or downgrading by the dairy company due to—
+Despite clause 64 or any other provision of this Agreement,—
 
-- **(a)** the failure of the sharemilker to maintain a proper standard of cleanliness in sheds, utensils, or appliances, or to operate the plant and machinery in a skilful and workmanlike manner; and
+- **(a)** the farm owner and the sharemilker must ensure that at the commencement of this Agreement, under their respective insurance policies, there is adequate protection to cover the following circumstances:
 
-- **(b)** the negligent use and control by the sharemilker of any factors leading to the downgrading or non-acceptance of milk.
+  - **(i)** contamination of the farm owner’s milk supply in the farm owner’s vat occurs and the contamination results in the milk being downgraded and used for purposes other than those originally intended; or
+
+  - **(ii)** a dairy company that the farm owner supplies imposes a monetary penalty because the farm owner’s milk contaminates other milk while it is contained in a milk tanker or milk trailer; and
+
+- **(b)** if there is to be a further penalty following an action described in clause 65(a) or (b), the sharemilker must pay liquidated damages to the farm owner or supplying shareholder (the sum of money to compensate for losses imposed by a dairy company against the supplying shareholder); and
+
+- **(c)** the farm owner and the sharemilker must ensure that at the commencement of this Agreement there is, under their respective insurance policies, adequate protection to cover any penalty of a monetary value on contaminated meat sold under the terms of this Agreement.
+
+### Produce and grading losses
 
 ## 64
 
-In all other cases, including, but not limited to, somatic cell count grades, if there is a downgrading or lowering in value of milk or meat supplied, the party responsible for the downgrading or lowering in value must reimburse the other party to the extent of the loss.
+The sharemilker bears all of the deductions in connection with the grading of milk, subject to anything outside the sharemilker’s control that prevents the sharemilker producing the finest-grade milk.
 
-### Effluent disposal
+### Downgrades or loss of value
 
 ## 65
 
-The effluent disposal system used on the property is______
+The sharemilker is responsible for making good to the farm owner any loss or lowering in value of milk arising from non-acceptance or downgrading by the dairy company due to—
+
+- **(a)** a failure of the sharemilker to maintain a proper standard of cleanliness in sheds, utensils, or appliances, or to operate the plant and machinery in a proper and skilful manner; or
+
+- **(b)** the negligent use and control by the sharemilker of any factors leading to the non-acceptance or downgrading of the milk.
 
 ## 66
+
+In all other cases, including (without limitation) somatic cell count grades, if there is a downgrading or lowering in value of milk or meat supplied, the party responsible for the downgrading or lowering of value must reimburse the other party to the extent of the loss.
+
+### Effluent disposal
+
+*Note:* The parties to this Agreement must be aware of their responsibilities under the Resource Management Act 1991.
+The farm owner must obtain and supply to the sharemilker any resource consents that are required.
+
+## 67
+
+The effluent management system used on the property is [*state what type of system is used*].
+
+## 68
 
 The farm owner must—
 
 - **(a)** obtain the necessary resource consent from the local authority to dispose of effluent:
 
-- **(b)** provide the systems for the disposal of that effluent:
+- **(b)** provide the systems for the disposal of such effluent:
 
-- **(c)** indemnify the sharemilker against actions arising from the failure by the farm owner to comply with paragraphs (a) and (b), except to the extent that any charges or actions arise out of the failure of the sharemilker to operate the system in a proper and skilful manner.
-
-## 67
-
-The sharemilker must operate the effluent disposal system in an efficient and workmanlike manner and indemnify the farm owner against charges or actions arising out of the failure of the sharemilker to operate the system in a proper and skilful manner.
-
-## 68
-
-If a pump or spray system is used, the sharemilker must pay the cost of the electricity charges and shift the spray unit.
-The sharemilker must lubricate the pump and spray unit.
-The farm owner must meet the cost of the maintenance of the unit.
+- **(c)** indemnify the sharemilker against charges or actions arising from the failure by the farm owner to comply with paragraphs (a) and (b), except any charges or actions arising out of the failure of the sharemilker to operate the system in a proper and skilful manner.
 
 ## 69
 
-If the effluent disposal is by means of a ponding system or the use of long drains, the cost of cleaning those ponds and long drains must be met by the farm owner.
+The sharemilker must operate the effluent disposal system in a proper and skilful manner and in accordance with good practice and the standards set by the local authority.
+The sharemilker must indemnify the farm owner against any charges or actions arising out of the failure of the sharemilker to operate the system in a proper and skilful manner.
+The sharemilker must notify the farm owner immediately a deficiency or failure is discovered in the equipment or system.
+In the event that the sharemilker cannot contact the farm owner, the sharemilker is authorised to fix the fault immediately, at the cost of the farm owner.
+
+### Pump or spray effluent disposal systems
 
 ## 70
 
-If other systems of effluent disposal are used, the operation of those systems must be agreed on by the parties in writing at the commencement of this agreement.
+If a pump or spray effluent disposal system is used, the sharemilker must pay the cost of the electricity charges and shift the spray unit.
+The sharemilker must lubricate the pump and spray unit as required.
+The farm owner must meet the cost of the maintenance of the unit as required.
 
-### Rubberware
+### Effluent ponds
 
 ## 71
 
-The farm owner must provide the rubberware for the cooler and pulsators as and when necessary.
+The type of effluent pond must be noted in clause 67.
+Where an effluent pond and long drains exist, the cost of cleaning these systems must be paid by the farm owner/the sharemilker*.
+
+| *Select one. |
+| --- |
 
 ## 72
 
-The sharemilker must, at the commencement of the agreement, supply and install new rubberware and, where necessary, during the term maintain and replace all milking plant rubberware (excluding pulsator and cooler rubberware) and belting required for the efficient operation of the milking plant according to manufacturer's specifications, and must leave the rubberware and belting in working order.
+If other systems of effluent disposal are used, the operation of such systems must be agreed on by the parties in writing at the commencement of this Agreement.
 
-### Utensils
+### Rubberware
 
 ## 73
 
-The sharemilker must supply and retain ownership of all utensils, brushware, detergents, and other materials for cleaning the milking plant and appliances.
+The farm owner must provide the rubberware for the milking plant cooler and pulsators as required.
 
 ## 74
 
-The sharemilker must supply the filter socks and the washdown hose and nozzle.
+The sharemilker must, at the commencement of this Agreement, supply and install new milking plant rubberware and, where necessary during the term of the Agreement, maintain and replace all milking plant belting and rubberware (except pulsator and cooler rubberware) required for the efficient operation of the milking plant according to the manufacturer’s specifications.
+The sharemilker must leave the rubberware and belting in working order.
 
-### Electricity
+### Utensils
 
 ## 75
 
-The sharemilker must pay total milking shed and water pumping electricity, including the cost for milking machines, water heating, pumping of water, chiller, and effluent pumping.
-
-### Machinery, implements, and vehicles
+The sharemilker must supply and retain ownership of all utensils, brushware, and materials for cleaning the milking plant and appliances.
 
 ## 76
 
-The farm owner must provide a suitable cover or shed space for all machinery, implements, and vehicles supplied by the sharemilker.
+Unless otherwise agreed, the sharemilker must supply the filter socks and the washdown hose and nozzle.
+
+### Electricity
 
 ## 77
 
-The owner of the machinery, as stipulated in clauses 8 and 9 of this agreement, must meet the maintenance costs of the machinery.
+The sharemilker must pay for all electricity used by the milking shed and pumps, including the cost for milking machines, water heating, pumping of water, chiller, and effluent pumping.
+
+### Machinery, implements, and vehicles
 
 ## 78
 
-Expenses incurred by the farm owner or the sharemilker through damage to their plant or equipment (other than normal wear and tear) caused by the neglect of, or misuse by, the other party must (at the date the damage is repaired) be met by the party who caused the damage.
+The farm owner must provide a suitable cover or shed space for all machinery, implements, and vehicles supplied by the sharemilker.
+
+### Maintenance costs
 
 ## 79
 
-If the parties dispute liability, the dispute must be referred to conciliation under clauses 140 to 146.
+The supplier of machinery specified in clauses 8 and 9 must pay the maintenance costs of the machinery.
 
-### Fuel and lubricants
+### Damage to plant or equipment
 
 ## 80
 
-The owner of the machinery, milking plant, effluent disposal unit, and water pumps must supply the fuel and lubricants for the machinery and plant.
+Expenses incurred by the farm owner or the sharemilker through damage to plant or equipment (except normal wear and tear) caused by the neglect of, or misuse by, the other party must (at the date the damage is repaired) be paid by the party who caused the damage.
+
+### Fuel and lubricants
 
 ## 81
 
-If the sharemilker uses a motorbike on the farm, the sharemilker will provide it.
-All costs, including fuel, oil, and running expenses must be paid for by the sharemilker, the costs of which will be reflected and recorded in Annex 1.
+The owner of the machinery, milking plant, effluent disposal unit, and water pumps must supply the fuel and lubricants for the machinery, plant, unit, and pumps.
 
-### Tagging of herd
+### Motorbike
 
 ## 82
 
-The herd must be tagged at the commencement of the agreement and the sharemilker is responsible for maintaining the tagging of the herd with materials supplied by the farm owner.
+If the sharemilker uses a motorbike on the farm, the sharemilker will provide it.
+All costs, including fuel, oil, and running expenses, must be paid for by the sharemilker and recorded in Annex 1.
+
+### Tagging of herd
+
+## 83
+
+The herd must be tagged at the commencement of this Agreement and the sharemilker is responsible for maintaining the tagging of the herd with materials supplied by the farm owner.
 
 ### Herd testing
 
-## 83
+## 84
 
 If the farm owner requires the herd to be tested, the farm owner must pay all herd testing charges.
 If extra labour is required for herd testing, the sharemilker must pay for that labour.
 The sharemilker must co-operate with the tester in the work of herd testing and provide to the tester the records and assistance that the tester may require.
 
-## 84
-
-All herd records must be provided by the sharemilker to the farm owner when requested and at the termination of the agreement.
-All herd records remain the property of the farm owner and are confidential to the parties.
-
-### Bulls, artificial insemination, and herd records
-
 ## 85
 
-The farm owner must provide a bull, or bulls, as required.
-The farm owner must arrange for the supply of, and payment for, the semen, and the services of a trained technician.
-The sharemilker must present the herd and replacements for insemination or natural mating at the required times.
+All herd records must be provided by the sharemilker to the farm owner when requested and at the termination of the Agreement.
+All herd records remain the property of the farm owner and are confidential to the parties.
+
+### Bulls and artificial insemination
 
 ## 86
 
-The sharemilker must record and provide to the farm owner upon request and upon termination of the agreement details of—
+The farm owner must provide bulls as required.
+The farm owner must arrange for the supply of and payment for the bull semen and the services of a trained technician.
+The sharemilker must present the herd and replacements for insemination or natural mating at the required times.
+
+### Herd records
+
+## 87
+
+The sharemilker must record and provide to the farm owner on request, and on termination of this Agreement, details of—
 
 - **(a)** all calvings; and
 
@@ -740,582 +886,705 @@ The sharemilker must record and provide to the farm owner upon request and upon 
 
 - **(i)** cows with mastitis and a record of their treatment; and
 
-- **(j)** lame cows and a record of their treatment.
+- **(j)** lame cows and a record of their treatment; and
 
-## 87
+- **(k)** all antibiotics used; and
 
-The sharemilker must provide the farm owner with those details on the attached form (Annex 2) at the end of each month.
-
-### Stock responsibilities
+- **(l)** any other specific records the farm owner requires, as long as the sharemilker is notified at the start of the season.
 
 ## 88
 
-The sharemilker is responsible at all times for the total care and husbandry of all stock that is the subject of this agreement, including the calling of a veterinarian where necessary, unless otherwise instructed by the farm owner.
+Unless otherwise agreed, the sharemilker must provide the farm owner with a management report in the form specified in Annex 3 at the end of each month.
 
-The farm owner must ensure that adequate supplies of animal remedies are on hand at all times and must instruct the nominated supplier to provide to the sharemilker supplies of product to treat or prevent any diseases and conditions that require treatment or prevention.
+### Stock responsibilities
 
-The sharemilker has purchasing authority for any 1 purchase of the above supplies, up to a value of $ ______ per calendar month without recourse to the farm owner.
+## 89
+
+Unless otherwise instructed by the farm owner, the sharemilker is responsible at all times for the total care and husbandry of all stock that is the subject of this Agreement, including the calling of a veterinarian where necessary.
+
+The farm owner must ensure that adequate supplies of animal remedies are on hand at all times and must instruct the nominated supplier to provide to the sharemilker supplies of products to treat or prevent any diseases and conditions that require treatment or prevention.
+
+*Note*:
+Both parties must be aware of their responsibilities under the Animal Welfare Act 1999.
+
+The sharemilker has purchasing authority for any one purchase of supplies of animal remedies up to a value of $[*amount*] per calendar month without recourse to the farm owner.
 
 The following methods, materials, and period of administration must be used for the prevention of bloat, facial eczema, grass staggers, and mastitis:
 
 |  | *Method* | *Material* | *Period of administration* |
 | --- | --- | --- | --- |
-| Bloat |  |  |  |
-| Facial eczema |  |  |  |
-| Grass staggers |  |  |  |
+| Bloat | [*specify*] | [*specify*] | [*specify*] |
+| Facial eczema | [*specify*] | [*specify*] | [*specify*] |
+| Grass staggers | [*specify*] | [*specify*] | [*specify*] |
 
-|  | *Method* | *Cows to be treated* | *Period of administration* |
-| --- | --- | --- | --- |
-| Mastitis | Teat spray |  |  |
-|  | Dry cow |  |  |
-|  | therapy |  |  |
-
-## 89
-
-The sharemilker must immediately report to the farm owner any sickness or disease in the stock.
+|  | *Method* | *Cows to be treated* |  | *Period of administration* |
+| --- | --- | --- | --- | --- |
+| Mastitis | Teat spray | [*specify*] |  | [*specify*] |
+|  | Dry cow therapy | [*specify*] |  | [*specify*] |
 
 ## 90
 
-The farm owner must, after consultation with the sharemilker, decide when the cows are dried off and the sharemilker must take appropriate steps to dry off.
+The sharemilker must immediately report to the farm owner any sickness, disease, and death in the stock.
 
 ## 91
 
-The farm owner must provide a locker for storage of medicines and medicinal requisites at a convenient place at or near the milking shed.
+The farm owner must, after consultation with the sharemilker, decide when the cows are to be dried off and the sharemilker must take appropriate steps to dry off the cows.
+In the absence of this instruction, the sharemilker must seek the authority of the farm owner before the cows are dried off.
 
 ## 92
 
-The sharemilker must provide to the farm owner at the conclusion of each month a written report encompassing any information that is requested by the farm owner (Annex 2).
+The farm owner must provide a locker for storage of medicines and medicinal requisites at a convenient place at or near the milking shed.
+
+## 93
+
+The sharemilker must provide to the farm owner at end of each month a written monthly management report encompassing such information as requested by the farm owner (*see* Annex 3).
 
 ### Animal health and veterinary expenses
 
-## 93
+## 94
 
 The farm owner must pay all animal health and veterinary expenses.
 
 ### Weeds and pest control
 
-## 94
-
-The farm owner must, at the farm owner's expense, supply the chemicals and other materials required for weed and pest control and eradication and the sharemilker must provide the necessary labour.
-Subject to clauses 95 and 96, the sharemilker must, at appropriate times of the year, eradicate all noxious weeds and weeds of economic importance (except capital weeds as defined in clause 95) from the land.
-
 ## 95
 
-It is acknowledged by both parties that the control and eradication of the following nominated weeds (**capital weeds**) is a capital cost in the locations specified:
-
-| *Weed* | *Location* |
-| --- | --- |
-|  |  |
-|  |  |
+The farm owner must, at the farm owner’s expense, supply the chemicals and other materials required for weed and pest control and eradication and the sharemilker must provide the necessary labour.
+Subject to clauses 96 and 97, the sharemilker must at appropriate times of the year eradicate all noxious weeds and weeds of economic importance (except capital weeds as defined in clause 96) from the land.
 
 ## 96
 
-The responsibility of the sharemilker for the eradication and control of capital weeds is confined, as far as is practicable, to the prevention of any increase therein compared with the position at the commencement of this agreement or any subsequently improved position brought about at the farm owner's expense.
-If it is considered necessary, the parties may, at the commencement of this agreement, consult a farm consultant, or other acceptable third party, to record the degree and extent of capital weed infestation at the specified locations, the costs of that consultation must be shared in the same proportion as detailed in clause 19.
+It is acknowledged by both parties that the control and eradication of the following weeds (**capital weeds**) is a capital cost in the locations specified:
 
-### Harvesting
+|  | *Weed* | *Location* |
+| --- | --- | --- |
+|  | [*specify*] | [*specify*] |
 
 ## 97
 
-Unless otherwise agreed, the cost incurred in employing contractors for any harvesting, collection, carting, and stacking of surplus feed on the land, including the extra labour and machinery required, must be met by the farm owner.
-If the parties agree to share the cost, the share paid by the sharemilker must not exceed the agreed share and must be recorded in the table (*see* clause 105) and reflected in costs allocated in Annex 2.
-For the cost of harvesting maize silage see clause 100.
+The responsibility of the sharemilker for the control and eradication of capital weeds is confined, as far as is practicable, to the prevention of any increase in capital weed infestation compared with the extent of infestation at the commencement of this Agreement or any subsequently improved position brought about at the farm owner’s expense.
+If it is considered necessary, the parties may, at the commencement of this Agreement, consult a farm consultant or other acceptable third party to record the extent of capital weed infestation at the specified locations.
+The cost of any consultation is to be shared in the same proportion as specified in clause 19.
+
+### Harvesting
 
 ## 98
 
-The sharemilker must provide the sharemilker's labour and the labour of his or her employees at no cost to the farm owner for the harvesting of surplus feed.
-
-### Forage crops and maize silage
+Unless otherwise agreed, the costs incurred in employing contractors for any harvesting, collection, carting, and stacking of surplus feed on the land, including the extra labour and machinery required, must be paid by the farm owner.
+If the parties agree to share the costs, the share to be paid by the sharemilker must not exceed the agreed share and must be recorded in the table in clause 106 and reflected in costs allocated in Annex 1.
+For the cost of harvesting maize silage, *see*clause 101.
 
 ## 99
 
-The growing of green feed and/or other forage crops on the land is determined by the farm owner in consultation with the sharemilker and must be documented.
-The farm owner must provide seeds, fertiliser, fencing materials, and any other materials required to carry out this work.
-If outside contractors are used, the cost must be met by the farm owner.
+The sharemilker must provide the sharemilker’s labour and the labour of his or her employees at no cost to the farm owner for the harvesting of surplus feed.
+
+### Forage crops and maize silage
 
 ## 100
 
-Unless otherwise agreed, in the case of maize grown for silage on the land, the cost of growing and harvesting the crop must be borne by the farm owner.
-If the parties agree to share the cost, the share paid by the sharemilker must not exceed the agreed share in the table (*see* clause 105) and be reflected in costs allocated in Annex 1 and must be recorded in that annex.
+The growing of green feed or other forage crops on the land is to be determined by the farm owner in consultation with the sharemilker and must be recorded in writing.
+The farm owner must provide seeds, fertiliser, fencing materials, and any other materials required to carry out this work.
+If outside contractors are used, the farm owner must meet that cost.
 
 ## 101
 
-The sharemilker must provide the sharemilker's labour and the labour of his or her employees at no cost to the farm owner for the growing and harvesting of forage crops and maize silage.
-
-### Nitrogen
+Unless otherwise agreed, in the case of maize grown for silage on the land, the cost of growing and harvesting the crop must be paid by the farm owner.
+If the parties agree to share the cost, the share to be paid by the sharemilker must not exceed the agreed share recorded in the table in clause 106 and must be reflected in the costs allocated in Annex 1.
 
 ## 102
 
-Unless otherwise agreed, the costs, including cartage and spreading where a contractor is used, of applying urea to boost seasonal pasture growth on the land, except as provided in clause 49, must be borne and paid for by the farm owner.
-If the parties agree to share the cost, the share paid by the sharemilker must not exceed the agreed share and must be recorded in the table (*see* clause 105) and reflected in costs allocated in Annex 1.
-If the parties agree that the sharemilker will share the cost of the application of compound nitrogenous fertiliser to boost seasonal pasture growth, the cost to the sharemilker is determined by calculating the nitrogen content based on the equivalent cost of urea.
+The sharemilker must provide the sharemilker’s labour and the labour of his or her employees at no cost to the farm owner for the growing and harvesting of forage crops and maize silage.
 
-### Purchased feed
+### Nitrogen
 
 ## 103
 
-Unless otherwise agreed, the landed cost of bought-in supplementary feed for the stock that is the subject of this agreement, except as provided in clause 49, including meal purchased for calves, must be met by the farm owner.
-If the parties agree to share the cost, the share paid by the sharemilker must not exceed the agreed share and must be recorded in the table (*see* clause 105) and reflected in costs allocated in Annex 1.
+Unless otherwise agreed, the costs, including cartage and spreading where a contractor is used, of applying urea to boost seasonal pasture growth on the land, except as provided for in clause 50, must be paid by the farm owner.
+If the parties agree to share the cost, the share to be paid by the sharemilker must not exceed the agreed share and must be recorded in the table in clause 106 and reflected in costs allocated in Annex 1.
+If the parties agree that the sharemilker will share the cost of the application of compound nitrogenous fertiliser to boost seasonal pasture growth, the cost to the sharemilker will be determined by calculating the nitrogen content based on the equivalent cost of urea.
 
-### Grazing off
+### Purchased feed
 
 ## 104
 
-Unless otherwise agreed, the cost including cartage of the grazing off of any stock that is the subject of this agreement, except as provided in clause 49, must be borne and paid for by the farm owner.
-If the parties agree to share the cost, the share paid by the sharemilker must not exceed the agreed share and must be recorded in the table (*see* clause 105) and reflected in costs allocated in Annex 1.
-The conditions of grazing off must be recorded in writing prior to the stock being grazed off.
+Unless otherwise agreed, the landed cost of bought-in supplementary feed for the stock that is the subject of this Agreement, except as provided for in clause 50, including meal purchased for calves, must be met by the farm owner.
+If the parties agree to share the cost, the share to be paid by the sharemilker must not exceed the agreed share and must be recorded in the table in clause 106 and reflected in costs allocated in Annex 1.
+
+### Grazing off
 
 ## 105
 
-*Insert the percentage share relating to clauses 97 to 104:*
-
-|  | *Owner %* | *Sharemilker %* |  |
-| --- | --- | --- | --- |
-| Harvesting (clause 97) |  |  | 100% |
-| Forage crops and maize silage (clauses 99, 100, and 101) |  |  | 100% |
-| Nitrogen (clause 102) |  |  | 100% |
-| Purchased feed (clause 103) |  |  | 100% |
-| Grazing off (clause 104) |  |  | 100% |
-
-### Cash cropping
+Unless otherwise agreed, the cost including cartage of the grazing off of any stock that is the subject of this Agreement, except as provided for in clause 50, must be paid by the farm owner.
+If the parties agree to share the cost, the share to be paid by the sharemilker must not exceed the agreed share and must be recorded in the table in clause 106 and reflected in costs allocated in Annex 1.
+The conditions of grazing off must be recorded in writing before the stock is grazed off.
 
 ## 106
 
-If it is agreed that a cash crop will be grown on the dairying area, the terms and conditions of cropping including the sharemilker's return must be agreed in writing prior to the preparation of any land for this purpose.
+*Insert the % share relating to clauses 98 to 105:*
 
-### Freight
+|  | *Farm owner**(%)* | *Sharemilker**(%)* |
+| --- | --- | --- |
+| Harvesting (clauses 98 and 99) |  |  |
+| Forage crops and maize silage (clauses 100 to 102) |  |  |
+| Nitrogen (clause 103) |  |  |
+| Purchased feed (clause 104) |  |  |
+| Grazing off (clause 105) |  |  |
+
+### Cash cropping
 
 ## 107
 
-The cost of cartage incidental to the farming operations (except where it is provided for in this agreement) and all droving fees (except the droving by the sharemilker or the sharemilker's employees of the stock that is the subject of this agreement, to outside grazing) is the responsibility of, and must be paid for by, the farm owner.
+If the parties agree that a cash crop is to be grown on the dairying area, the terms and conditions of cropping including the sharemilker’s return must be agreed in writing before the preparation of any land for that purpose.
 
-### Water
+### Freight and droving fees
 
 ## 108
 
-The farm owner must provide a water supply system of sufficient capacity to provide water of acceptable quality, for stock, farm dairy, and household purposes.
-If satisfactory drinking water for domestic use cannot be obtained from other sources, sufficient tank accommodation for the collection of rain water must be provided at the sharemilker's house.
-The cost of purchased water for household purposes must be paid for by the farm owner.
+All costs of cartage incidental to the farming operations (except where otherwise provided for in this Agreement) and all droving fees (except for the droving by the sharemilker or the sharemilker’s employees of the stock that is the subject of this Agreement, to outside grazing) must be paid by the farm owner.
+
+### Water
 
 ## 109
 
-The cost of providing water to stock; the farm dairy, and for household purposes, must be paid for by the sharemilker as follows:
-
-- **(a)** if the farm owner provides a pressurised water reticulation system or if the farm is supplied through a pressurised system from a storage tank fed by a trickle feed community water scheme, the sharemilker must pay the cost of the electricity for pumping the water:
-
-- **(b)** if the farm is supplied from a pressurised community scheme, the parties must pay the cost of the water supplied from the community scheme in the agreed share.
-
-The sharemilker is responsible for minor repairs to the water system and regular maintenance of the water pump, the farm owner must provide the materials, where necessary, for this purpose.
-
-*Note:* The provision for the historical use of the community water supplied to the land must be included in Annex 2.
-
-*It is recommended that the sharemilker ascertains the costs of metered water prior to signing this agreement.*
+The farm owner must provide a water supply system of sufficient capacity to provide water of acceptable quality for stock, farm dairy, and household purposes.
+If satisfactory drinking water for domestic use cannot be obtained from other sources, sufficient tank accommodation for the collection of rainwater must be provided at the sharemilker’s house.
+The cost of purchased water for household purposes must be paid by the farm owner.
 
 ## 110
 
-In the event of a serious interruption to the supply or the need for major repairs to the supply, the sharemilker must immediately advise the farm owner who must take prompt steps at the farm owner's expense to remedy the situation.
+The cost of providing water to stock, the farm dairy, and for household purposes must be paid for by the sharemilker as follows:
+
+- **(a)** if the farm owner provides a pressurised water reticulation system or if the farm is supplied through a pressurised system from a storage tank fed by a trickle-feed community water scheme, the sharemilker must pay the cost of the electricity for pumping the water:
+
+- **(b)** if the farm is supplied from a pressurised community scheme, the parties must pay the cost of the water supplied from the community scheme in the agreed share.
+
+The sharemilker is responsible for minor repairs to the water system and regular maintenance of the water pump, and the farm owner must provide the materials, where necessary, for this purpose.
+Any provision for the historical use of the community water supplied to the land must be recorded in Annex 1.
+
+*Note:*It is recommended that the sharemilker ascertain the costs of metered water before signing this Agreement.
 
 ## 111
 
-If water is being used for a purpose for which the sharemilker does not receive a share of the returns, other than the farm owner's house, then all costs associated with the supply of water to those areas must be paid by the farm owner.
-
-### Irrigation
+In the event of a serious interruption to the water supply or the need for major repairs to the supply, the sharemilker must immediately advise the farm owner, who must take prompt steps, at the farm owner’s expense, to remedy the situation.
+If a shortfall is due to climatic conditions or a serious malfunction of the water supply system outside the sharemilker’s control, the farm owner must meet the cost of imported water.
 
 ## 112
 
-If irrigation of pastures is practised, the sharemilker is responsible for shifting the irrigation plant and equipment as required by the farm owner.
-The sharemilker is responsible for minor repairs and the regular maintenance of the irrigation system (the farm owner providing the materials where necessary for this purpose).
+If water is being used for a purpose for which the sharemilker does not receive a share of the returns, except for use at the farm owner’s house, then all costs associated with the supply of water to such areas must be paid by the farm owner.
+
+### Irrigation
 
 ## 113
 
-The sharing of the total cost of the irrigation operation must be decided prior to signing the agreement and must be recorded in Annex 1.
-
-### Accommodation
+If irrigation of pastures is practised, the sharemilker is responsible for shifting the irrigation plant and equipment as required by the farm owner.
+The sharemilker is responsible for minor repairs and the regular maintenance of the irrigation system, and must provide the farm owner with the materials, if necessary, for that purpose.
 
 ## 114
 
-At the commencement of this agreement, the farm owner or the farm owner's agent and sharemilker must inspect the house and surrounds together and—
+The sharing of the total cost of the irrigation operation is to be decided before the signing of this Agreement and must be recorded in Annex 1.
 
-- **(a)** a written record must be made of any existing damage and/or wear and tear; and
-
-- **(b)** any improvements to be undertaken by the farm owner must be recorded, with a date by which the work will be completed.
-  Both the farm owner and the sharemilker must have a copy of this record that is signed by both parties.
+### Accommodation
 
 ## 115
 
-The farm owner must provide and maintain in good order and condition suitable accommodation for the sharemilker and the sharemilker's employees.
-The accommodation must consist of suitable living room, kitchen (including a stove operating to the manufacturer's specifications), bedrooms, bathroom, laundry, and flush toilet.
-The accommodation must include:
+On the commencement of this Agreement, the farm owner (or the farm owner’s agent) and the sharemilker must inspect the house and surrounds together and—
 
-- **(a)** running water, a sewerage system, and fixtures suitable for modern-day laundry appliances; and
+- **(a)** a written record must be made of any existing damage or wear and tear using the Accommodation Checklist in Annex 2; and
+
+- **(b)** any improvements to be undertaken by the farm owner must be recorded, with a date by which the work will be completed.
+  Both the farm owner and the sharemilker must have a copy of this record, to be signed by both parties.
+
+## 116
+
+The farm owner must provide and maintain in good order and condition suitable accommodation for the sharemilker and the sharemilker’s employees.
+The sharemilker may make this house available to the farm manager.
+The accommodation must consist of suitable living room, kitchen, including a stove operating to the manufacturer’s specifications, bedrooms, bathroom, laundry, and flush toilet.
+The accommodation must include—
+
+- **(a)** running water, a sewerage system, and fixtures suitable for modern laundry appliances; and
 
 - **(b)** a suitable heating system supplied at the cost of the farm owner; and
 
 - **(c)** adequate drapes, fixed floor coverings, and light fittings; and
 
-- **(d)** a garage or carport for the sharemilker provided by the farm owner; and
+- **(d)** a garage or carport provided by the farm owner; and
 
-- **(e)** adequate telephone facility.
+- **(e)** adequate telephone facility; and
 
-## 116
-
-The cost of septic tank cleaning is borne by the farm owner.
+- **(f)** a secure stock-proof fence enclosing house and surrounds.
 
 ## 117
 
-The cost of electricity for lighting, heating, and power (including for pumping water) at the sharemilker's house is the responsibility of, and to be paid for by, the sharemilker.
+The cost of septic tank cleaning is to be paid by the farm owner.
 
 ## 118
 
-The sharemilker must keep the house accommodation and the surroundings in good and clean condition, and is responsible for any damage sustained to the house and pertinent buildings during the sharemilker's occupation, fair wear and tear excepted.
+The cost of electricity for lighting, heating, and power (including for pumping water) at the sharemilker's house is to be paid by the sharemilker.
 
 ## 119
 
-The sharemilker's house accommodation must include a suitable area surrounding it and be securely fenced.
+The sharemilker must keep the house and the surrounds in good and clean condition, and is responsible for any damage sustained to the house and pertinent buildings during the sharemilker's occupation (except fair wear and tear).
 
 ## 120
 
-Upon termination of the agreement, the sharemilker must leave the house, chattels, and surrounds in a clean and tidy condition.
-If the sharemilker fails to do so, the farm owner is entitled to have the premises cleaned and to deduct the cost of that work from any money due to the sharemilker.
+On termination of this Agreement, the sharemilker must leave the house, chattels, and surrounds in a clean and tidy condition.
+If the sharemilker fails to do so, the farm owner is entitled to have the premises cleaned and to deduct the cost of the cleaning from any money due to the sharemilker.
 
 ## 121
 
-The sharemilker is not a tenant of the land or of any building.
-If the sharemilker is given notice of early termination of the agreement, the sharemilker has 14 days to vacate any accommodation provided as part of the contract.
+Neither the sharemilker nor the sharemilker’s employees are a tenant of the land or any building.
+If the sharemilker or the sharemilker’s employees are given notice of early termination of this Agreement, the sharemilker or the sharemilker’s employees have 14 working days to vacate any accommodation provided as part of the contract.
 
 ## 122
 
-The farm owner or the farm owner's agent has the right to inspect the sharemilker's accommodation, provided the sharemilker is given 24 hours' notice of the inspection.
+The farm owner (or the farm owner's agent) has the right to inspect the sharemilker's accommodation.
+The farm owner (or the farm owner's agent) must give the sharemilker 24 hours' notice of the inspection.
 
-### Administration
-
-### Accident Compensation Insurance
+### *Administration***Accident compensation levies**
 
 ## 123
 
-The sharemilker is responsible during the continuance of the agreement for paying the sharemilker's and sharemilker's employees' accident compensation levies as required under legislation.
+The sharemilker is responsible during the term of this Agreement for paying the sharemilker's and sharemilker's employees' accident compensation levies as required under legislation.
 
 ### Occupational safety and health
 
 ## 124
 
 The farm owner and the sharemilker acknowledge that safety in the workplace is a priority to both parties and that both parties will take all practicable measures to ensure safe working conditions and to comply with the Health and Safety in Employment Act 1992.
+To this end, the parties agree to take all practicable steps to provide a safe working environment, and act in accordance with good practice and relevant standards set by the Department of Labour.
+If either of the parties brings people onto the farm, that party will be responsible for those person's safety.
 
 ### Federated Farmers
 
 ## 125
 
-The farm owner must agree to provide reasonable access to the officials of the Federation or any duly appointed representative of the sharemilker.
-
-*The farm owner and the sharemilker are encouraged to join Federated Farmers of New Zealand (Incorporated).*
+The farm owner agrees to provide reasonable access to officials of the Federation or any duly appointed representative of the sharemilker.
 
 ### Disease reactors
 
 ## 126
 
-If an in-milk cow is ordered to be slaughtered by the appropriate authority, and the slaughtering of the animal does not reduce the herd to below the minimum number specified by the agreement (clause 40), the farm owner may elect whether or not to replace it with a similar-producing animal.
+If an appropriate authority orders the slaughtering of an in-milk cow, and the slaughtering of the animal does not reduce the herd to below the minimum number specified in clause 42, the farm owner may elect whether or not to replace it with a similar-producing animal.
 
 ## 127
 
-If that slaughtering does reduce the herd to below the minimum number, the farm owner must, at the farm owner's expense, replace it, within 14 days of the animal leaving the farm, with a similar-producing animal, unless the parties mutually agree in writing that it is not replaced.
+If slaughtering referred to in clause 126 reduces the herd below the minimum number specified in this Agreement, the farm owner must, at the farm owner’s expense, within 14 working days of the animal leaving the farm, replace it with another similar-producing animal, unless the parties agree in writing that it should not be replaced.
 
 ## 128
 
-If there is a production compensation paid on account of the slaughtering of those animals, the sharemilker is entitled to receive the sharemilker's share of any compensation.
+If there is a production compensation paid on account of the slaughtering of such animals, then the sharemilker is entitled to receive the sharemilker’s share of the compensation.
 
-### Contract conclusion procedures
+### Termination procedures
 
 ## 129
 
-The farm owner must advise the sharemilker in writing 3 months before the end of the contract of the work required to be done to meet the terms and conditions of the agreement.
-This does not exonerate the sharemilker from carrying out maintenance work until the end of the agreement.
+The farm owner must advise the sharemilker in writing 3 months before the end of the contract of the work required to be done to meet the terms and conditions of this Agreement.
+This does not exempt the sharemilker from carrying out maintenance work until the end of this Agreement.
 
-*It is strongly recommended that the parties address and record in writing 3 months before the end of the contract, any action that may be required to fulfill the terms and conditions of the agreement relating to pasture and supplementary feed on hand upon termination (see clauses 52 and 53).*
+*Note:* It is strongly recommended that the parties record in writing 3 months before the end of the contract any action that may be required to fulfil the terms and conditions of this Agreement relating to pasture and supplementary feed on hand upon termination (*see*clauses 53 and 54).
 
 ## 130
 
-If there is a shortfall of feed on hand upon termination of the agreement, the cost of meeting the shortfall must be made good by the parties according to the terms and conditions of clause 54.
+If there is a shortfall of feed on hand on termination of this Agreement, then the cost of meeting the shortfall must be met by the parties according to the terms and conditions of clause 56.
 
 ### Death of party
 
 ## 131
 
-If the agreement is with a sole sharemilker, and if the sharemilker dies during the period of the agreement, the agreement will terminate as from the date of death, in which case the personal representatives of the estate of the sharemilker are entitled to all money due to the sharemilker, under clauses 19 to 29, at the time of the sharemilker's death, including deferred or final payments, but subject to adjustment for any other matters of income or outgoings or both that arise under this agreement.
+If this Agreement is made with a sole sharemilker and the sharemilker dies during the period of this Agreement, the Agreement will terminate as from the date of the sharemilker's death.
+In this case, the personal representatives of the estate of the sharemilker are entitled under clauses 19 to 29 to all money due to the sharemilker at the time of the sharemilker’s death, including deferred or final payments, but subject to adjustment in respect of any other matters of income or outgoings (or both) arising under this Agreement.
 
 ## 132
 
-If the agreement is with a sharemilking partnership, and one of the partners dies during the period of the agreement, the remaining partner or partners have the option of terminating the agreement immediately or at the conclusion of the season, but the farm owner has the prior option of terminating this agreement within 1 month of the date of death of the sharemilker in the event that the sharemilker cannot continue to the satisfaction of the farm owner.
+If this Agreement is with a sharemilking partnership and 1 of the partners dies during the period of this Agreement, the remaining partner or partners have the option of terminating this Agreement immediately or at the conclusion of the season, but the farm owner has the prior option of terminating the Agreement within 1 month of the date of death of the sharemilker in the event that the remaining partner or partners cannot continue to the satisfaction of the farm owner.
 
-In either case, the personal representatives of the estate of the deceased sharemilker and the remaining partner or partners are entitled to all money due to the partnership, under clauses 19 to 29, at the time of the conclusion of the agreement, including deferred or final payments up to the date of the conclusion of the agreement, but subject to adjustment for any other matters of income or outgoings or both that arise under the terms of this agreement.
+In either case, the personal representatives of the estate of the deceased sharemilker and the remaining partner or partners are entitled under clauses 19 to 29 to all money due to the partnership at the time of the conclusion of this Agreement, including deferred or final payments up to the date of the conclusion, but subject to adjustment in respect of any other matters of income or outgoings (or both) arising under the terms of this Agreement.
 
 ## 133
 
-If the farm owner dies during the period of the agreement, the agreement terminates at the end of the current dairy season.
+If the farm owner dies during the period of this Agreement, the Agreement will terminate at the end of the current season.
 
-### Breach of agreement
+### Matters not provided for
 
 ## 134
 
-If the sharemilker commits a serious breach of the agreement, the farm owner may give the sharemilker notice in writing to remedy the breach and, if the breach is not rectified within 10 working days or recurs, the farm owner may terminate the agreement immediately (in which case, the sharemilker is entitled only to money due to the sharemilker at the time of termination) but without prejudice to the rights of the farm owner to recover damages for breach of the agreement, and without prejudice to any other rights of the farm owner, and also without prejudice to the sharemilker's rights to refer the matter to conciliation under clauses 140 to 146.
+If this Agreement is silent on any matter or thing that becomes the subject of dispute between the parties, then that matter or thing must be determined in accordance with the custom prevailing in the district.
+If there is no custom prevailing in the district, the matter or thing must be determined in accordance with equity and good conscience.
+
+### Breach of Agreement
 
 ## 135
 
-If the farm owner commits a serious breach of the agreement, the sharemilker may give the farm owner notice in writing to remedy the breach and, if the breach is not rectified within 10 working days or recurs, the sharemilker may terminate the agreement immediately (in which case the sharemilker is entitled to money due to the sharemilker at the time of the termination and subsequent payments on production up to the date of termination) but without prejudice to the rights of the sharemilker to recover damages for breach of the agreement, and without prejudice to any other rights of the sharemilker, and also without prejudice to the farm owner's rights to refer the matter to conciliation under clauses 140 to 146.
+If the sharemilker commits a serious breach of this Agreement, the farm owner may give the sharemilker notice in writing to remedy the breach.
+If the breach is not rectified within 10 working days, or recurs, the farm owner may terminate this Agreement immediately and the sharemilker is entitled only to money actually due to the sharemilker at the time of termination, but without prejudice to—
+
+- **(a)** the rights of the farm owner to recover damages for breach of this Agreement:
+
+- **(b)** the right of the sharemilker to refer the matter to conciliation under clauses 142 to 148.
+
+Any sharemilker who uses, possesses, or cultivates any illegal substance or who commits an offence against the Misuse of Drugs Act 1975 is to be treated as having committed a serious breach of this Agreement and those actions constitute grounds for immediate termination of this Agreement.
 
 ## 136
 
-If either party disputes the right of the other party to terminate the agreement, the dispute must be referred to conciliation under clauses 140 to 146.
-
-*The parties' attention is drawn to the fact that a breach capable of rectification is not grounds for termination of the agreement.*
-
-### Notices
+If the farm owner commits a serious breach of this Agreement, the sharemilker may give the farm owner notice in writing to remedy the breach and, if the breach is not rectified within 10 working days or recurs, the sharemilker may terminate the Agreement immediately.
+If this Agreement is terminated under this clause, the sharemilker is entitled to money actually due to the sharemilker at the time of the termination and subsequent payments on production up to the date of termination.
+Termination of this Agreement under this clause does not affect the rights of the sharemilker to recover damages for breach of this Agreement, the rights of any other sharemilker, or the farm owner’s right to refer the matter to conciliation under clauses 142 to 148.
 
 ## 137
 
-A notice given to the farm owner or the sharemilker is sufficiently served if—
+If either party disputes the right of the other party to terminate this Agreement, the dispute must be referred to conciliation under clauses 142 to 148.
 
-- **(a)** it is sent by registered post to the addressee's last known address in New Zealand, and any notice sent by registered post is served on a day 2 clear working days after the day of posting, or
+*Note:* A breach capable of rectification is not grounds for termination of this Agreement.
 
-- **(b)** in the case of a company or other body corporate, it is sent to its registered office; or
-
-- **(c)** it is handed to the addressee; or
-
-- **(d)** it is served by any other legally recognised means of service.
-
-### Claims
+### Notices
 
 ## 138
 
-No claims by the farm owner against the sharemilker or the sharemilker against the farm owner in any way arising out of this agreement in relation to operations during any one milking season (whether the agreement is renewed or not) is recognised or sustainable, and no action in respect of any claim is enforceable, unless full details thereof in writing are served by the claimant on the respondent within 21 clear business working days of the claimant becoming aware of the alleged breach of the agreement but in any event no later than 21 clear business working days from the end of the season to which the breach relates, time being strictly of the essence of the contract.
-If a claim is made by either party, a period of 10 clear business working days after the claim has been lodged is permitted within which to make a counterclaim, but in no case is a counterclaim valid if made more than 30 clear business working days from the end of the season.
+A notice given to the farm owner or the sharemilker is to be treated as having been served if—
+
+- **(a)** the notice is handed to that person or that person's nominated representative under clause 16(a); or
+
+- **(b)** the notice is posted in a letter addressed to the person at that person’s place of residence or business in New Zealand.
+  A notice sent by post is to be treated as having been served on the 5th working day after the day it was posted; or
+
+- **(c)** in the case of a company or other body corporate, the notice is delivered to its registered office or is posted to its registered office.
+  A notice sent by post is to be treated as having been served on the 5th working day after the day it was posted; or
+
+- **(d)** the notice is sent by fax to a fax number recorded on this Agreement, or, if applicable, to a number supplied by the intended recipient to replace his or her fax number as recorded on this Agreement.
+  A notice sent by fax is, in the absence of proof to the contrary, served or given if the sender's fax machine generated a record of the transmission of the notice to the fax machine of the recipient, and the date of the record is to be treated as the date of receipt of the notice; or
+
+- **(e)** the notice is sent by email or other means of electronic communication to an email address recorded on this Agreement, or, if applicable, to an email address supplied by the intended recipient to replace his or her email address as recorded on this Agreement.
+  A notice sent by email or other means of electronic communication is, in the absence of proof to the contrary, to be treated as having been served or given,—
+
+  - **(i)** in the case of an addressee who has designated an email or electronic communication address for the purpose of being served, at the time the email or electronic message is sent; or
+
+  - **(ii)** in any other case, at the time the email or electronic communication comes to the attention of the addressee; or
+
+- **(f)** the notice is served by any other legally recognised means of service.
+
+### Claims
 
 ## 139
 
-The parties to this agreement must not withhold proceeds, commence court action, arbitration, or any other form of alternative dispute resolution including reference to the disputes tribunal under the Disputes Tribunals Act 1988, relating to any dispute arising out of this agreement unless that party has first completed the following dispute resolution procedures.
+No claim by the farm owner against the sharemilker or the sharemilker against the farm owner in any way arising out of this Agreement in relation to operations during any one milking season (whether the Agreement is renewed or not) will be recognised or sustainable, and no action in respect of any claim is enforceable, unless full details of the claim in writing (the **notice of dispute**) are served by the claimant on the respondent within 20 working days of the claimant becoming aware of the alleged breach of this Agreement, but in any event no later than 20 working days from the end of the season to which the alleged breach relates, time being strictly of the essence.
 
-### Dispute resolution
+### Counterclaims
 
 ## 140
 
-If a dispute arises out of and in relation to the agreement as a result of a claim made by a party under clause 138 or clause 139,—
-
-- **(a)** the respondent must reply in writing to the claimant within 10 clear business working days; and
-
-- **(b)** the parties to this agreement must negotiate in good faith and co-operate and use their best endeavours to resolve the dispute expeditiously.
-  The parties may ask an independent third party to assist them to resolve the dispute; and
-
-- **(c)** if the dispute is not resolved under paragraph (b), the parties will, within 10 clear business working days of receipt of the notice of dispute (or any further period that they may agree in writing), appoint a conciliator.
-  The conciliator will be appointed from a national panel.
-  If the parties cannot agree on an appointment, the appointment must be made by the chairperson of the panel; and
-
-- **(d)** the conciliator must convene a hearing within 7 clear business working days of appointment (or any further period that they may agree to in writing); and
-
-- **(e)** the conciliator must immediately assist the parties in an independent and impartial manner to reconcile their views on the dispute or difference to reach an amicable settlement or solution; and
-
-- **(f)** if they are unable to reach an agreement or solution, the conciliator must produce a written, reasoned proposal for the determination of the dispute in writing; and
-
-- **(g)** that proposal is binding on both parties unless, within 7 clear business working days of receiving the proposal, one party notifies the other in writing that they reject the conciliator's proposal; and
-
-- **(h)** if the conciliator is unable to convene a hearing because of lack of response from either party or for any other reason, the conciliator must notify both parties that the conciliation has been unsuccessful.
+If a claim is made by either party, a period of 10 working days after the claim has been served is permitted within which to make a counterclaim.
+No counterclaim will be recognised or sustainable, and no action in respect of any counterclaim will be enforceable, unless adequate details, in writing, of the counterclaim have been served by the respondent on the claimant within that 10-working-day period.
 
 ## 141
 
-The conciliation procedure is terminated—
+A party to this Agreement must not withhold proceeds or commence court action or arbitration relating to any dispute arising out of this Agreement unless that party has first completed the dispute resolution procedures set out in clauses 142 to 148.
+
+### Dispute resolution
+
+## 142
+
+If any dispute arises out of and in relation to this Agreement,—
+
+- **(a)** the parties to this Agreement will negotiate in good faith and co-operate and use their best endeavours to resolve the dispute expeditiously.
+  The parties may ask an independent third party to assist them to resolve the dispute; and
+
+- **(b)** if the dispute is not resolved under paragraph (a) within 10 working days of receipt of the notice of dispute (or any further period that may be agreed in writing), the parties must proceed to conciliation and appoint a conciliator; and
+
+- **(c)** if the parties are unable to agree on a conciliator within 5 working days of proceeding to conciliation under paragraph (b), the conciliator will be appointed from the National Panel of Conciliators and either party may request the Chairperson of the Panel to make an appointment; and
+
+- **(d)** the conciliator must convene a conciliation meeting as soon as practicable; and
+
+- **(e)** the conciliator must assist the parties in an independent and impartial manner to reconcile their views on the dispute or difference to reach an amicable settlement or a solution; and
+
+- **(f)** if the parties are unable to reach an agreement or a solution, the conciliator must produce a written reasoned proposal for the determination of the dispute; and
+
+- **(g)** the conciliator’s proposal for determination is binding on both parties unless within 5 working days of receiving the proposal at least one party notifies the other in writing that they reject the conciliator’s proposal; and
+
+- **(h)** if the conciliator is unable to convene a conciliation meeting within 20 working days of the notice of dispute (or any further period as may be agreed in writing) because of lack of response from either party or for any other reason, the conciliator must notify both parties that the conciliation has been unsuccessful.
+
+## 143
+
+The conciliation procedure terminates—
 
 - **(a)** by the signing of a settlement agreement by the parties; or
 
 - **(b)** by a written declaration of one party to the other and to the conciliator that the conciliation is terminated; or
 
-- **(c)** by a written declaration by the conciliator to the parties that further efforts at conciliation are no longer justified; or
+- **(c)** by a written declaration by the conciliator to the parties that the conciliation has been unsuccessful; or
 
-- **(d)** by the parties not objecting to the conciliator's determination or proposal, in writing, within 7 clear business working days.
+- **(d)** by the parties not objecting to the conciliator’s proposal for determination in writing within 5 working days of receipt of the conciliator’s proposal; or
 
-## 142
-
-The parties must bear half the costs of the conciliation as well as bearing their own costs of the conciliation procedure.
-
-## 143
-
-All discussions in the conciliation process are without prejudice and must not be referred to in any subsequent proceedings of any kind.
+- **(e)** by the passing of 20 working days or more from the date of service of the notice of dispute without a conciliated outcome and where the parties have not agreed to extend time for the conciliation process to continue.
 
 ## 144
 
-The conciliator must not, unless by consent of the parties, act as arbitrator, witness, counsel, adviser, or representative of any party in any subsequent arbitration or judicial proceedings in respect of any dispute that has been the subject of the conciliation procedure where he or she has been the conciliator.
+The parties must pay half the costs of the conciliation as well as paying their own costs of the conciliation procedure.
 
 ## 145
 
-If the dispute is not resolved by agreement within 21 clear business working days of the first written notice from one party to the other of the dispute, the parties' dispute is submitted to arbitration as provided for in clauses 147 to 158.
+All discussions in the conciliation process are without prejudice to, and must not be referred to in, any subsequent proceedings of any kind.
 
 ## 146
 
-If the dispute is not resolved by conciliation, the farm owner is entitled to withhold the sharemilker's proceeds to the value of the claim as follows:
-
-- **(a)** the farm owner must notify the sharemilker in writing of the intention to retain the sharemilker's payment:
-
-- **(b)** the farm owner must provide a copy of the conciliator's findings as evidence of the conciliation to the dairy company prior to retaining the sharemilker's money.
-  The farm owner must instruct the dairy company in writing and copy to the sharemilker that instruction:
-
-- **(c)** the farm owner is not entitled to retain or deduct from any one payment due, or to become due, to the sharemilker more than 75% of any such payment(s):
-
-- **(d)** all money deducted from the sharemilker must be paid into the farm owner's solicitor's interest-bearing trust account to be accounted for on request by either party.
-
-### Arbitration
+The conciliator must not, unless by consent of the parties, act as arbitrator, witness, counsel, adviser, or representative of any party in any subsequent arbitration or judicial proceedings in respect of any dispute that has been the subject of the conciliation procedure where he or she has been the conciliator.
 
 ## 147
 
-A dispute, difference, or question that arises between the parties or their respective representatives about the construction of this agreement or about any matter or thing connected with or arising out of this agreement that cannot be resolved by conciliation under clauses 140 to 146 must, in the absence of any provision to the contrary, be referred to arbitration in accordance with and subject to the Arbitration Act 1996.
-This clause operates as a submission to a sole arbitrator to be agreed upon by the parties or, if the parties are unable to agree on a sole arbitrator, then to 3 arbitrators; 1 appointed by each party and those arbitrators must appoint a third arbitrator.
-If the arbitrators are unable to agree upon a third arbitrator within 21 clear business working days of their appointment, the third arbitrator must be appointed by the president of the Arbitrators' and Mediators' Institute of New Zealand Incorporated or his/her nominee and otherwise under the Arbitration Act 1996.
-The arbitrators must not be persons who have participated in any conciliation procedure in respect of the dispute unless by consent of the parties.
-The arbitrators must proceed with maximum expedition to deliver an award within 2 months of their appointment, with the parties agreeing to co-operate fully.
+If the dispute is not resolved by agreement within 20 working days of the notice of dispute, the parties’ dispute must be treated as having been submitted to arbitration as provided for in clauses 149 to 159.
 
 ## 148
 
-The parties must proceed to arbitration within 21 clear business working days of either party giving notice in writing to the other, and it is the responsibility of the arbitrators to nominate the date and venue of the arbitration.
+If the dispute is not resolved by conciliation, the farm owner is entitled to withhold the sharemilker’s proceeds to the value of the claim as follows:
+
+- **(a)** the farm owner must notify the sharemilker in writing of the intention to retain the sharemilker’s payment:
+
+- **(b)** the farm owner is not entitled to retain or deduct from any one payment due or to become due to the sharemilker more than 75% of any such payment:
+
+- **(c)** all money deducted from the sharemilker will be paid into the farm owner’s solicitor’s interest-bearing trust account to be accounted for on request by either party.
+
+### Arbitration
 
 ## 149
 
-The third arbitrator must act as chairman of the arbitration hearing unless the arbitrators decide otherwise.
+If a dispute, difference, or question arises between the parties or a party's representative in relation to the construction of this Agreement or in relation to any matter or thing connected with or arising out of this Agreement (a **dispute**) that cannot be resolved by conciliation under clauses 142 to 148, the dispute must, in the absence of any provision to the contrary, be referred to arbitration with a sole arbitrator in accordance with and subject to the Arbitration Act 1996.
 
 ## 150
 
-The arbitrators must conduct the arbitration in such manner as they in their unfettered discretion decide.
+Arbitration is commenced by one party serving notice in writing on the other party.
 
 ## 151
 
-If the farm owner withholds more money from the sharemilker than the amount that the farm owner is claiming, then, in the absence of extenuating circumstances, the arbitrators will award interest on that money at a rate of 8% per month or part thereof compounding.
+The parties may agree on the arbitrator.
+If the parties are unable to agree on the arbitrator within 20 working days of the dispute being referred to arbitration, then the arbitrator is to be appointed by the President of the Arbitrators’ and Mediators’ Institute of New Zealand Incorporated (or the President's nominee) in accordance with the Arbitration Act 1996.
+The arbitrator must not be a person who has participated in any conciliation procedure in respect of the dispute unless by consent of the parties.
 
 ## 152
 
-If the farm owner withholds only the amount being claimed, and the farm owner's claims are subsequently not awarded in full, then, in the absence of extenuating circumstances, the arbitrators may award interest up to 5% per month or part thereof compounding, on the excess money withheld.
+The arbitrator must deliver an award within 3 months of the arbitrator's appointment.
+The parties agree to fully co-operate in the arbitration.
+Subject to the Arbitration Act 1996, the arbitrator may conduct the arbitration in the manner that the arbitrator considers appropriate.
 
 ## 153
 
-The arbitrators have the power to direct as to by whom, in what amounts, and in what manner any fees and charges must be met.
+If the farm owner withholds more money from the sharemilker than the amount the farm owner is claiming, then, in the absence of extenuating circumstances, the arbitrator must award interest on that money at a rate of 8% per month or part of the month compounding.
 
 ## 154
 
-The arbitrators have the power to require the parties to lodge with them a sum of money as a deposit against their fees and charges.
+If the farm owner withholds only the amount being claimed and the farm owner’s claims are subsequently not awarded in full, then, in the absence of extenuating circumstances, the arbitrator must award interest at a rate of up to 5% per month or part of the month compounding on the excess money withheld.
 
 ## 155
 
-In assessing any interest claims, the arbitrators are specifically permitted to set interest rates in excess of the judicature rate if they consider it appropriate to do so.
+The arbitrator has the power to direct by whom, in what amounts, and in what manner any fees and charges must be paid.
 
 ## 156
 
-The arbitrators must give their award in writing within 1 month of the hearing, provided that the arbitrators may enlarge this time by a further month by giving notice to the parties.
+The arbitrator may require the parties to lodge with the arbitrator a sum of money as a deposit against the arbitrator's fees and charges.
 
 ## 157
 
-If either party wishes to take any action whatsoever against the award, that action must be notified to the other party within 21 clear business working days of the publication of the award, time being of the essence.
+In assessing a claim for interest, the arbitrator may set interest rates in excess of the rate prescribed under section 87(3) of the Judicature Act 1908 if the arbitrator considers it appropriate to do so.
 
 ## 158
 
-If the party taking action against the award is directed by the award to pay a certain sum of money to the other party, that money must be paid into the solicitor's trust account of the party taking action at the same time that notice is given to the other party of the proposed action against the award.
-Failure by the party taking action to notify the other party within 21 business working days, or the failure of the party taking action against the award to pay the amount of money identified in the award into his or her solicitor's trust account, prevents that party taking any further action and the arbitration award must be settled promptly.
-
-### Public liability
+The arbitrator must give the award in writing within 1 month of the hearing.
+However, the arbitrator may extend the time for giving the award by a further month by giving notice in writing to the parties.
 
 ## 159
 
-The sharemilker must take all steps to prevent loss or damage to, or by, wandering stock, and that loss or damage is the responsibility of the sharemilker.
-The farm owner and the sharemilker must each take out public liability insurance to a recommended amount of at least $1,000,000.
-Each party must produce to the other a copy of the certificate of cover at the commencement of the agreement.
+The award in the arbitration is final and binding on the parties.
+The parties agree that clause 5(1)﻿(c) of Schedule 2 of the Arbitration Act 1996 (which allows the High Court to grant leave to appeal on any question of law arising out of an award) does not apply to the arbitration.
 
-### Sale of farm
+### Public liability insurance
 
 ## 160
 
-The farm owner has the right, at any time during the agreement, to sell the farm or any part thereof and, on doing so, to cancel the agreement.
-In that case, the sharemilker is entitled to receive from the farm owner the sharemilker's proportion of the actual, deferred, and final payment unpaid on milk or milksolids produced during the season up to the date on which the cancellation takes effect, together with an amount equal to the sharemilker's net proportion of the value of the estimated milk or milksolids for the unexpired period of the season, including deferred and final payment.
-If the farm owner and the sharemilker fail to agree on the estimated amount of milk or milksolids, the previous 3 years' average production is taken as a basis.
-The total production in the previous 3 seasons for the month in question must be divided by the number of cows milked during those months in the previous 3 seasons, giving, for the purposes of computation, a standard of production per cow.
-If the farm owner has not been dairying on the farm during the previous 3 years, the standard of production per cow for the purposes of computation is the declared average production per cow supplied during the said months in the previous year to the farm owner's dairy company from all its suppliers.
-From the sharemilker's proportion of the estimated gross value of the standard production per cow must be deducted the estimated cost of production per cow by way of labour charges, shed expenses, power costs, and all other charges that are the responsibility of the sharemilker.
-The difference must be multiplied by the number of cows milked at the date on which the cancellation takes effect, and the results are the sharemilker's net proportion of the value of the estimated milk or milksolids for the unexpired period of the season, including deferred and final payments thereon.
+The farm owner and the sharemilker must each take out public liability insurance to a recommended amount of at least $2 million.
+At the commencement of this Agreement, each party must produce to the other a copy of the certificate of insurance cover.
+
+### Sale of farm
 
 ## 161
 
-By signing this agreement the parties acknowledge that they have had the opportunity to seek advice from an independent third party and legal advice on the terms of this agreement.
+The farm owner has the right at any time during this Agreement to sell the farm or any part of the farm and, in doing so, to cancel this Agreement.
+If the farm owner sells the farm or any part of the farm, the sharemilker is entitled to receive from the farm owner the sharemilker’s proportion of the actual, deferred, and final payment unpaid on milk or milksolids produced during the season up to the date on which the cancellation takes effect, together with an amount equal to the sharemilker’s net proportion of the value of the estimated milk or milksolids for the unexpired period of the season, including deferred and final payment.
+If the farm owner and the sharemilker fail to agree as to the estimated amount of milk or milksolids, the previous 3 years’ average production must be used as the basis for the calculation.
+The total production in the previous 3 seasons for the month in question must be divided by the number of cows milked during those months in the previous 3 seasons, giving, for the purposes of the calculation, a standard of production per cow.
 
-| *Farm owner* |  |
+If the farm owner has not been dairying on the farm during the previous 3 years, the standard of production per cow for the purposes of the calculation is the declared average production per cow supplied during the months that milk was supplied to the farm owner's dairy company from all its suppliers in the previous year.
+From the sharemilker’s proportion of the estimated gross value of the standard production per cow must be deducted the estimated cost of production per cow by way of labour charges, shed expenses, power costs, and all other charges that are the responsibility of the sharemilker.
+The difference must then be multiplied by the number of cows milked at the date on which the cancellation takes effect, and the result is the sharemilker’s net proportion of the value of the estimated milk or milksolids for the unexpired period of the season, including deferred and final payments.
+
+### Acknowledgement
+
+## 162
+
+By signing this Agreement, the parties acknowledge that they have had the opportunity to seek advice from an independent third party and to seek legal advice on the terms of this Agreement.
+
+### *Signature and date*
+
+*Note:*Before signing this Agreement, parties should take particular note of clause 16.
+
+### Farm owner
+
+Name of farm owner (print):
+
+Date:
+
+Signature of farm owner:
+
+Name of witness (print):
+
+Signature of witness:
+
+Occupation of witness:
+
+Address of witness:
+
+### Sharemilker
+
+Name of sharemilker (print):
+
+Date:
+
+Signature of sharemilker:
+
+Name of witness (print):
+
+Signature of witness:
+
+Occupation of witness:
+
+Address of witness:
+
+### Annex 1: Sharemilker's expenses
+
+*Note*:
+Before completing this Annex, parties are advised to take independent advice.
+
+### Calculation of the percentage to be paid to the sharemilker
+
+|  | *($)* |
 | --- | --- |
-| Signed: ______ |  |
-| ______/ ______/ 20______ |  |
-|  |  |
-| *Witness* |  |
-| Signed: ______ |  |
-| ______/ ______/ 20______ |  |
-|  |  |
-| *Sharemilker* |  |
-| Signed: ______ |  |
-| ______/ ______/ 20______ |  |
-|  |  |
-| *Witness* |  |
-| Signed: |  |
-| ______/ ______/ 20______ |  |
-|  |  |
+| Minimum cow numbers (clause 42) |  |
+| Expected total production [*number*] cows × [*number*] kg/cow |  |
+| Expected payout $[*amount*] kg/milksolids |  |
+| Expected gross milk income______ |  |
+| *Total A* |  |
 
-### 1: Sharemilker's expenses
+### Sharemilker's expenses (to be quantified)
 
-Before completing this Annex, parties are advised to take advice.
-
-| Minimum cow numbers (clause 40) |  |
+|  | *($)* |
 | --- | --- |
-| Expected total production ______ cows x ______ kg/cow |  |
-| Expected payout $ ______ kg/MS |  |
-| Expected gross milk income *Total A* |  |
-
 | Electricity |  |
-| --- | --- |
 | Shed expenses |  |
-| Rubberware (to be based on manufacturers specifications) |  |
-| Machinery (provision and maintenance — agreed figure) |  |
-| tractor |  |
-| farm bike |  |
-| implements |  |
+| Rubberware (based on manufacturers' specifications) |  |
+| Machinery (provision and maintenance—agreed figure)______tractor______farm bike______implements |  |
 | Fuels and lubricants |  |
-| Administration |  |
+| Administration (agreed figure) |  |
 | ACC levy |  |
 | Insurance (public liability) |  |
+| Insurance (farm-related) |  |
 | *Total B* |  |
 
-|  | *Total* | *Owner* | *Owner* | *Sharemilker* | *Sharemilker* |
+### Shared expenses subject to the provisions of this Agreement
+
+|  | *Total**($)* | *Farm**owner**(%)* | *Farm**owner**($)* | *Sharemilker**(%)* | *Sharemilker**($)* |
 | --- | --- | --- | --- | --- | --- |
-|  | [$] | [%] | [$] | [%] | [$] |
-| Harvesting (clause 97) |  |  |  |  |  |
-| Forage crops and maize |  |  |  |  |  |
-| Silage (clause 99 & 100) |  |  |  |  |  |
-| Nitrogen (clause 102) |  |  |  |  |  |
-| Purchased feed (clause 103) |  |  |  |  |  |
-| Grazing off (clause 104) |  |  |  |  |  |
-| Water (clause 109(b) |  |  |  |  |  |
-| Irrigation (clause 112)) |  |  |  |  |  |
+| Harvesting(clauses 98 and 99) |  |  |  |  |  |
+| Forage crops and maize silage(clauses 100 to 102) |  |  |  |  |  |
+| Nitrogen(clause 103) |  |  |  |  |  |
+| Purchased feed(clause 104) |  |  |  |  |  |
+| Grazing off(clause 105) |  |  |  |  |  |
+| Water(clause 110(b)) |  |  |  |  |  |
+| Irrigation(clause 113) |  |  |  |  |  |
 | *Total C* |  |  |  |  |  |
-|  |  |  |  |  |  |
-| Total sharemilker expenses B + C | =D $ ______ |  |  |  |  |
-|  |  |  |  |  |  |
-| % of costs to be paid by the sharemilkers = D ÷ A x 100 = E______ % |  |  |  |  |  |
 
-*Labour and management*
+______
 
-Minimum 21% of milk returns for herds with a minimum number not exceeding 300 cows (clause 19(a)) ÷ A x 100 = F ______
+Total sharemilker expenses:
+B + C = D $[*amount*]
 
-*or*
+Percentage of costs to be paid by the sharemilker = D ÷ A × 100 = E [*number*]%
 
-For herds a minimum number exceeding 300 cows (clause 19(b)) ÷ A x 100 = F ______
+### Labour and management
 
-Gross % to be paid to the sharemilker E + F
+Minimum of 21% of milk returns for herds with a minimum number not exceeding 300 cows (clause 19(a)) ÷ A × 100 = F*%*
 
-(includes cost of all labour)
+**or**
 
-### 2: Management Report
+For herds with a minimum number exceeding 300 cows (clause 19(b)) ÷ A × 100 = F*%*
 
-Month ended: ______
+### *Gross percentage to be paid to the sharemilker: E + F (includes cost of all labour).*
 
-Stock numbers as at ______ 20
+### Annex 2: Accommodation checklist
 
-|  | *Stock on hand* | *Grazed off* |  | *Number* | *Type* |
+| *Room* | *Item* | *Condition acceptable* |  | *Damage (detail as required)* |  | *Agreement to modify (detail as required)* |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| *Farm owner* | *Sharemilker* |  |  |  |  |  |  |
+| Lounge | Walls/doors |  |  |  |  |  |  |
+| Lights/power points |  |  |  |  |  |  |  |
+| Floor/floor coverings |  |  |  |  |  |  |  |
+| Windows |  |  |  |  |  |  |  |
+| Blinds/curtains |  |  |  |  |  |  |  |
+| Kitchen/Dining | Walls/doors |  |  |  |  |  |  |
+| Lights/power points |  |  |  |  |  |  |  |
+| Floors/floor coverings |  |  |  |  |  |  |  |
+| Windows |  |  |  |  |  |  |  |
+| Blinds/curtains |  |  |  |  |  |  |  |
+| Cupboards |  |  |  |  |  |  |  |
+| Sink/benches |  |  |  |  |  |  |  |
+| Stove |  |  |  |  |  |  |  |
+| Refrigerator |  |  |  |  |  |  |  |
+| Bathroom | Walls/doors |  |  |  |  |  |  |
+| Lights/power points |  |  |  |  |  |  |  |
+| Floors/floor coverings |  |  |  |  |  |  |  |
+| Windows |  |  |  |  |  |  |  |
+| Blinds/curtains |  |  |  |  |  |  |  |
+| Mirror/cabinet |  |  |  |  |  |  |  |
+| Bath |  |  |  |  |  |  |  |
+| Shower |  |  |  |  |  |  |  |
+| Wash basin |  |  |  |  |  |  |  |
+| Toilet |  |  |  |  |  |  |  |
+| Laundry | Walls/doors |  |  |  |  |  |  |
+| Lights/power points |  |  |  |  |  |  |  |
+| Floors/floor coverings |  |  |  |  |  |  |  |
+|  | Windows |  |  |  |  |  |  |
+|  | Blinds/curtains |  |  |  |  |  |  |
+|  | Washing machine |  |  |  |  |  |  |
+|  | Wash tub |  |  |  |  |  |  |
+| Bedroom 1 | Walls/doors |  |  |  |  |  |  |
+| Lights/power points |  |  |  |  |  |  |  |
+| Floors/floor coverings |  |  |  |  |  |  |  |
+| Windows |  |  |  |  |  |  |  |
+| Blinds/curtains |  |  |  |  |  |  |  |
+| Bedroom 2 | Walls/doors |  |  |  |  |  |  |
+| Lights/power points |  |  |  |  |  |  |  |
+| Floors/floor coverings |  |  |  |  |  |  |  |
+| Windows |  |  |  |  |  |  |  |
+| Blinds/curtains |  |  |  |  |  |  |  |
+| Bedroom 3 | Walls/doors |  |  |  |  |  |  |
+| Lights/power points |  |  |  |  |  |  |  |
+| Floors/floor coverings |  |  |  |  |  |  |  |
+| Windows |  |  |  |  |  |  |  |
+| Blinds/curtains |  |  |  |  |  |  |  |
+| General | Telephone facility |  |  |  |  |  |  |
+| Rubbish bins |  |  |  |  |  |  |  |
+| Locks |  |  |  |  |  |  |  |
+| Garage/carport |  |  |  |  |  |  |  |
+| Grounds |  |  |  |  |  |  |  |
+| Number keys supplied |  |  |  |  |  |  |  |
+| Water supply |  |  |  |  |  |  |  |
+| Stock-proof fence(clause 116(f)) |  |  |  |  |  |  |  |
+
+### Annex 3: Monthly management report
+
+Ending: [*date*]
+
+Stock numbers as at [*date*]
+
+______
+
+|  | *Stock on hand* | *Grazed off* |  | *Number* | *Type* |
 | --- | --- | --- | --- | --- | --- |
 | Cows milking |  |  | Births |  |  |
 | Cows to calve |  |  | Deaths |  |  |
@@ -1325,12 +1594,22 @@ Stock numbers as at ______ 20
 | Bull beef calves |  |  |  |  |  |
 | Other |  |  |  |  |  |
 
-|  | *Current month* | *Year to date* |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-|  | *Actual* | *Budget* | *Last year* | *Actual* | *Budget* | *Last year* |
-| Protein (kg) |  |  |  |  |  |  |
-| Fat (kg) |  |  |  |  |  |  |
-| Milksolids (kg) |  |  |  |  |  |  |
+### Production
+
+|  | *Current month* |  | *Year to date* |  |  |  |  |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+|  | *Actual* | *Budget* | *Last year* |  | *Actual* | *Budget* | *Last year* |
+| Protein (kg) |  |  |  |  |  |  |  |
+| Fat (kg) |  |  |  |  |  |  |  |
+| Milksolids (kg) |  |  |  |  |  |  |  |
+
+### Maintenance
+
+| *Complete and proposed* | *Materials needed* |
+| --- | --- |
+| [*specify*] | [*specify*] |
+
+### Pasture
 
 |  | *Comment* |
 | --- | --- |
@@ -1343,6 +1622,8 @@ Stock numbers as at ______ 20
 | Supplements used |  |
 | Fertiliser applied/required |  |
 
+### Animal health
+
 |  | *Comment on problem areas or actions proposed* |
 | --- | --- |
 | Bloat/milk fever/staggers |  |
@@ -1351,17 +1632,12 @@ Stock numbers as at ______ 20
 | Blood/liver test results |  |
 | Facial eczema |  |
 
-| *Completed and proposed* | *Materials needed* |
-| --- | --- |
-|  |  |
-|  |  |
+### General
 
 | *List matters to be discussed* | *Maintenance/strategies the sharemilker believes need to be implemented* |
 | --- | --- |
-|  |  |
-|  |  |
+| [*specify*] | [*specify*] |
 
 ## History
 
-- The terms and conditions set out in this Schedule were substituted for the former terms and conditions (as substituted by the Sharemilking Agreements Order 1977 (SR 1977/313)) by the Sharemilking Agreements Order 1982 (SR 1982/103). That Order was revoked and substituted, as from 1 March 1990, by clause 4 Sharemilking Agreements Order 1990 (SR 1990/26).
-- The terms and condtions of the sharemilking agreement were substituted, as from 1 June 2001, by clause 4 Sharemilking Agreements Order 2001 (SR 2001/128).
+- Schedule: replaced, on 1 June 2012 (applying only to sharemilking agreements to which section 3(1) of this Act applies), by clause 4 of the Sharemilking Agreements Order 2011 (SR 2011/295).
