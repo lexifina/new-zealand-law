@@ -27,6 +27,40 @@
 | THE COMMONWEALTH GAMES FEDERATION EMBLEM(as depicted below, or in black) |
 | --- |
 
+> Schedule Part 1: amended, on 7 June 2012, by clause 3(2) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (2012/80).
+
+- **(1)** The expressions Innsbruck 2012, London 2012, Sochi 2014, Glasgow 2014, Rio de Janeiro 2016, Rio 2016, and any words in column A when used in connection with any words in column B.
+
+| *Column A* | *Column B* |
+| --- | --- |
+| Commonwealth | Innsbruck |
+| Games | London |
+| Olympiad | Sochi |
+| Olympian | Glasgow |
+| Olympic | Rio de Janeiro |
+| Olympics | Rio |
+| Winter Olympics | 2012 |
+|  | 2014 |
+|  | 2016 |
+|  | First |
+|  | 1st |
+|  | I |
+|  | Twentieth |
+|  | 20th |
+|  | XXth |
+|  | 26th |
+|  | Twenty-sixth |
+|  | XXVIth |
+|  | 29th |
+|  | Twenty-ninth |
+|  | XXIXth |
+
+- **(2)** The expressions Games City and Gold Games.
+
+- **(3)** Any abbreviation, extension, or derivation of a word or words in clause 1 or 2.
+
+- **(4)** Words that have the same meaning as, or a similar meaning to, a word or words in clause 1 or 2.
+
 *Made under s 28*
 
 ## Contents
@@ -43,7 +77,4 @@
 
 ### Part 3: Words relating to Olympic and Commonwealth Games
 
-- [Clause *1*: *The expressions Turin 2006, Torino 2006, Melbourne 2006, Beijing 2008, and any words in column A when used in connection with any words in column B.*](0001-the-expressions-turin-2006-torino-2006-melbourne-2006-beijing-2008-and.md)
-- [Clause *2*: *The expressions Games City, Gold Games, One Team One Spirit, and One Team Our Team.*](0002-the-expressions-games-city-gold-games-one-team-one-spirit-and-one-team.md)
-- [Clause *3*: *Any abbreviation, extension, or derivation of a word or words in clause 1 or 2.*](0003-any-abbreviation-extension-or-derivation-of-a-word-or-words-in-clause.md)
-- [Clause *4*: *Words that have the same meaning as, or a similar meaning to, a word or words in clause 1 or 2.*](0004-words-that-have-the-same-meaning-as-or-a-similar-meaning-to-a-word-or.md)
+> Schedule Part 3: replaced, on 7 June 2012, by clause 3(4) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (2012/80).
