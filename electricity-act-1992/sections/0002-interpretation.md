@@ -38,7 +38,7 @@
 
   - **(b)** does not include any electricity generator or any electricity distributor or electricity retailer, except where the electricity generator or, as the case may be, the electricity distributor or electricity retailer is supplied, or applies to be supplied, with electricity for its own consumption and not for the purposes of resupply to any other person
 
-  **corporation** means a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is a generator of electricity and includes any subsidiary of any such State enterprise
+  **corporation** means a State enterprise (within the meaning of section 2 of the State-Owned Enterprises Act 1986) or a mixed ownership model company (within the meaning of section 45P of the Public Finance Act 1989) that is a generator of electricity, and includes any of its subsidiaries
 
   **document** has the same meaning as in section 2(1) of the Official Information Act 1982
 
@@ -315,7 +315,7 @@
 - Section 2(1) *condition*: inserted, on 1 April 2010, by section 6(5) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 29(2)﻿(a) of the Commerce Amendment Act 2008 (2008 No 70).
 - Section 2(1) *consumer* paragraph (b): amended, on 14 October 2008, by section 29(2)﻿(b) of the Commerce Amendment Act 2008 (2008 No 70).
-- Section 2(1) *corporation*: substituted, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 2(1) *corporation*: replaced, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 2(1) *Council*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *customer trust*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) *domestic consumer*: repealed, on 1 November 2010, by section 164(1) of the Electricity Industry Act 2010 (2010 No 116).
