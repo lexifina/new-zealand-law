@@ -10,6 +10,8 @@ Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
 Parts 4 and 5 and Schedules 1 and 2 of the KiwiSaver Act 2006
 
+Sections 45U and 45V of the Public Finance Act 1989
+
 Securities Act 1978
 
 Securities Markets Act 1988
@@ -21,6 +23,8 @@ Securities Trustees and Statutory Supervisors Act 2011
 Superannuation Schemes Act 1989
 
 Unit Trusts Act 1960
+
+> Schedule 1 Part 1: amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 > Schedule 1 Part 1: amended, on 1 October 2011, by section 60(2) of the Securities Trustees and Statutory Supervisors Act 2011 (2011 No 10).
 
