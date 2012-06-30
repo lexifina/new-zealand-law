@@ -1,3 +1,7 @@
 # Section 1: Title
 
-This Act is the Prisoners' and Victims' Claims (Expiry and Application Dates) Amendment Act 2010.
+*[repealed]*
+
+## History
+
+- Section 1: repealed, on 30 June 2012, by section 9(1) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).

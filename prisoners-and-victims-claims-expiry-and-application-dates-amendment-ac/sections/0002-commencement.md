@@ -1,3 +1,7 @@
 # Section 2: Commencement
 
-This Act comes into force on the day after the date on which it receives the Royal assent.
+*[repealed]*
+
+## History
+
+- Section 2: repealed, on 30 June 2012, by section 9(1) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
