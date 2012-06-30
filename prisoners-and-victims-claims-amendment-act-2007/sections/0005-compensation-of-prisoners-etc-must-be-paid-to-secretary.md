@@ -1,3 +1,7 @@
 # Section 5: Compensation of prisoners, etc, must be paid to Secretary
 
-Section 17(1) is amended by omitting 1 July 2007 in each place where it appears and substituting in each case 1 July 2010.
+*[repealed]*
+
+## History
+
+- Section 5: repealed, on 30 June 2012, by section 9(2) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).

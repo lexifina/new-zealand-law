@@ -1,3 +1,7 @@
 # Section 4: Expiry of subpart
 
-Section 16 is amended by omitting 30 June 2007 and substituting 30 June 2010.
+*[repealed]*
+
+## History
+
+- Section 4: repealed, on 30 June 2012, by section 6(2) of the Prisoners' and Victims' Claims (2012 Expiry and Application Dates) Amendment Act 2012 (2012 No 49).
