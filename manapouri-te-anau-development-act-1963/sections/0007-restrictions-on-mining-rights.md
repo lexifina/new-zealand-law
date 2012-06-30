@@ -21,5 +21,5 @@ As from the commencement of this Act, no mining privilege or coal mining right s
 ## History
 
 - Section 7: amended, on 2 January 1990, by section 5 of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).
-- Section 7: amended, on 1 April 1978, by section 18(3)(a) of the Ministry of Energy Act 1977 (1977 No 33).
+- Section 7: amended, on 1 April 1978, by section 18(3)﻿(a) of the Ministry of Energy Act 1977 (1977 No 33).
 - Section 7: amended, on 1 April 1973, by section 245 of the Mining Act 1971 (1971 No 25).

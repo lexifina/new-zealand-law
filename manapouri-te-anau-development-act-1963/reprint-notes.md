@@ -17,7 +17,7 @@
 ### 1: General
 
 This is a reprint of the Manapouri - Te Anau Development Act 1963.
-The reprint incorporates all the amendments to the Act as at 25 January 2005, as specified in the list of amendments at the end of these notes.
+The reprint incorporates all the amendments to the Act as at 30 June 2012, as specified in the list of amendments at the end of these notes.
 
 Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order.
 For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
@@ -80,6 +80,8 @@ In outline, the editorial changes made in reprints under the authority of sectio
 
 ### 5: List of amendments incorporated in this reprint(most recent first)
 
+Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): section 11
+
 Public Finance Amendment Act 2004 (2004 No 113): section 37(1)
 
 Electricity Industry Reform Act 1998 (1998 No 88): section 100
@@ -92,7 +94,7 @@ Conservation Act 1987 (1987 No 65): section 65(1)
 
 Manapouri–Te Anau Development Amendment Act 1981 (1981 No 129)
 
-Ministry of Energy Act 1977 (1977 No 33): section 18(3)(a)
+Ministry of Energy Act 1977 (1977 No 33): section 18(3)﻿(a)
 
 Mining Act 1971 (1971 No 25): section 245
 

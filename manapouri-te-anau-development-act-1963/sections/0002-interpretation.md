@@ -6,7 +6,7 @@ In this Act, unless the context otherwise requires,—
 
 **the Company** means Consolidated Zinc Proprietary Limited, a company duly incorporated in Victoria, Australia, and includes its permitted assigns
 
-**corporation** means a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is for the time being the owner of the assets known as Manapouri Power Station
+**corporation** means a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986, or a mixed ownership model company (within the meaning of section 45P of the Public Finance Act 1989), that is for the time being the owner of the assets known as Manapouri Power Station
 
 **Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -17,4 +17,5 @@ In this Act, unless the context otherwise requires,—
 ## History
 
 - Section 2 *corporation*: inserted, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 2 *corporation*: amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 2 *Minister*: replaced, on 2 January 1990, by section 5 of the Energy (Fuels, Levies, and References) Act 1989 (1989 No 140).

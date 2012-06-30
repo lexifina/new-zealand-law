@@ -165,7 +165,7 @@ Subject to the provisions of clause 14 hereof:—
 |  |  | (iv) | shall be available continuously at a load factor of 100 per centum. |
 |  | (b) | The Company agrees to ensure that the power factor at the point of supply referred to in subparagraph (ii) of paragraph (a) of this clause at the time when the Company takes the full load of electrical power for which it is obliged from time to time to pay under the provisions of this agreement shall not be less than 0.9 lagging or such lesser figure as the Minister may from time to time determine. Power factor means the ratio of the number of kilowatt hours to the number of kilovolt ampere hours at the said point of supply during any period of thirty consecutive minutes commencing at any hour or at thirty minutes past any hour. |  |
 
-> Schedule clause 10(a)(ii): replaced, on 15 December 1969, by clause 3 of the Approving Agreement Varying the Agreements Relating to the Supply of Electrical Power from Manapouri Between Her Majesty the Queen and Comalco Power (New Zealand) Ltd as Assignee of Consolidated Zinc Proprietary Ltd (*Gazette* 1970, p 3).
+> Schedule clause 10(a)﻿(ii): replaced, on 15 December 1969, by clause 3 of the Approving Agreement Varying the Agreements Relating to the Supply of Electrical Power from Manapouri Between Her Majesty the Queen and Comalco Power (New Zealand) Ltd as Assignee of Consolidated Zinc Proprietary Ltd (*Gazette* 1970, p 3).
 
 > Schedule clause 10(b): amended, on 15 December 1969, by clause 4 of the Approving Agreement Varying the Agreements Relating to the Supply of Electrical Power from Manapouri Between Her Majesty the Queen and Comalco Power (New Zealand) Ltd as Assignee of Consolidated Zinc Proprietary Ltd (*Gazette* 1970, p 3).
 
@@ -441,7 +441,7 @@ Subject to the provisions of clause 9 hereof, the Crown shall debit Capital Acco
 
 > Schedule to the Agreement clause 10(b): amended, on 20 March 1967, by clause 4(b) of the Notice of Variation of Schedule to Agreement Between Her Majesty the Queen and Consolidated Zinc Proprietary Ltd (*Gazette* 1967, p 414).
 
-> Schedule to the Agreement clause 10(b)(ii): amended, on 20 March 1967, by clause 4(b) of the Notice of Variation of Schedule to Agreement Between Her Majesty the Queen and Consolidated Zinc Proprietary Ltd (*Gazette* 1967, p 414).
+> Schedule to the Agreement clause 10(b)﻿(ii): amended, on 20 March 1967, by clause 4(b) of the Notice of Variation of Schedule to Agreement Between Her Majesty the Queen and Consolidated Zinc Proprietary Ltd (*Gazette* 1967, p 414).
 
 | 11. | (a) | The price payable by the company for all electrical power under the agreement shall be based on a yearly amount per kilowatt, calculated as provided in clause 12 hereof (hereinafter called the yearly kilowatt price). The company shall pay for the said electrical power on a quarterly basis. |  |
 | --- | --- | --- | --- |

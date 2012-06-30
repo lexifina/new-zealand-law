@@ -28,12 +28,12 @@
 
 - **(2)**
 
-- **(3)** Except as otherwise provided in this Act or in the agreement all the provisions of the Public Works Act 1928 shall operate as if the powers conferred on the corporation by this section were conferred on him by an Order in Council made under section 311 of that Act.
+- **(3)** Except as otherwise provided in this Act or in the agreement all the provisions of the Public Works Act 1928 shall operate as if the powers conferred on the corporation by this section were conferred on it by an Order in Council made under section 311 of that Act.
 
 ## History
 
 - Section 4 heading: amended, on 14 May 1999, pursuant to section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
 - Section 4(1): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
-- Section 4(1)(c) provisos: repealed, on 23 October 1981, by section 2(2) of the Manapouri–Te Anau Development Amendment Act 1981 (1981 No 129).
+- Section 4(1)﻿(c) provisos: repealed, on 23 October 1981, by section 2(2) of the Manapouri–Te Anau Development Amendment Act 1981 (1981 No 129).
 - Section 4(2): repealed, on 23 October 1981, by section 2(2) of the Manapouri–Te Anau Development Amendment Act 1981 (1981 No 129).
 - Section 4(3): amended, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
