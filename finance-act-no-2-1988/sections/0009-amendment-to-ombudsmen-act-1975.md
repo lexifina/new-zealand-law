@@ -1,7 +1,7 @@
 # Section 9: Amendment to Ombudsmen Act 1975
 
-The Ombudsmen Act 1975 is hereby amended by omitting from Part 2 of Schedule 1 (as amended by section 32(1) of the State-Owned Enterprises Act 1986) the words Solid Energy New Zealand Limited.
+*[repealed]*
 
 ## History
 
-- Section 9: amended, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+- Section 9: repealed (without coming into force), on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).

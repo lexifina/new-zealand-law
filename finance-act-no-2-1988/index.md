@@ -8,16 +8,16 @@
 
 ### Part 1: Substantive provisions
 
-> Heading: repealed, on 31 March 1992, pursuant to section 4(3) of the Land Tax Abolition Act 1990 (1990 No 92).
+> Heading: repealed, on 31 March 1992, pursuant to section 4(3) of the Land Tax Abolition Act 1990 (1990 No 92).
 
-> Heading: repealed, on 23 March 1989, pursuant to section 39(2) of the Finance Act 1989 (1989 No 13).
+> Heading: repealed, on 23 March 1989, pursuant to section 39(2) of the Finance Act 1989 (1989 No 13).
 
 > Heading: repealed, on 31 July 1989, pursuant to section 10(2) of the Finance Act (No 2) 1989 (1989 No 51).
 
 
 *Land tax*
 
-- [Section 2: Rates of land tax for year commencing on 1 April 1988](sections/0002-rates-of-land-tax-for-year-commencing-on-1-april-1988.md) *(repealed)*
+- [Section 2: Rates of land tax for year commencing on 1 April 1988](sections/0002-rates-of-land-tax-for-year-commencing-on-1-april-1988.md) *(repealed)*
 
 *National Roads Fund*
 
@@ -33,17 +33,17 @@
 
 ### Part 2: Other substantive provisions
 
-> Heading: substituted, on 24 October 1997, by clause 3 of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
+> Heading: repealed (without coming into force), on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
-> Heading: substituted, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
+> Heading: substituted, on 31 May 1996, by clause 3 of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 
 - [Section 6: Commencement](sections/0006-commencement.md)
 
 *Solid Energy New Zealand Limited*
 
-- [Section 7: Amendment to State-Owned Enterprises Act 1986](sections/0007-amendment-to-state-owned-enterprises-act-1986.md)
-- [Section 8: Amendment to Official Information Act 1982](sections/0008-amendment-to-official-information-act-1982.md)
-- [Section 9: Amendment to Ombudsmen Act 1975](sections/0009-amendment-to-ombudsmen-act-1975.md)
+- [Section 7: Amendment to State-Owned Enterprises Act 1986](sections/0007-amendment-to-state-owned-enterprises-act-1986.md) *(repealed)*
+- [Section 8: Amendment to Official Information Act 1982](sections/0008-amendment-to-official-information-act-1982.md) *(repealed)*
+- [Section 9: Amendment to Ombudsmen Act 1975](sections/0009-amendment-to-ombudsmen-act-1975.md) *(repealed)*
 - [Section 10: Amendment to Income Tax Act 1976](sections/0010-amendment-to-income-tax-act-1976.md) *(repealed)*
 - [Section 11: Amendment to State Sector Act 1988](sections/0011-amendment-to-state-sector-act-1988.md) *(repealed)*
 - [Section 12: Amendment to Coal Mines Act 1979](sections/0012-amendment-to-coal-mines-act-1979.md) *(repealed)*
