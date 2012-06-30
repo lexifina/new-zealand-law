@@ -22,7 +22,7 @@
 
   **Crown body**—
 
-  - **(a)** means the Crown (whether acting through a Minister of the Crown or otherwise), a Crown entity, a State enterprise, or any company that is wholly-owned by a Crown entity or a State enterprise; and
+  - **(a)** means the Crown (whether acting through a Minister of the Crown or otherwise), a Crown entity, a State enterprise, a mixed ownership model company, or a company that is wholly-owned by a Crown entity, a State enterprise, or a mixed ownership model company; and
 
   - **(b)** includes—
 
@@ -57,6 +57,8 @@
       - **(B)** the reserve would revest in the Crown if its status as a reserve were subsequently revoked
 
   **lease** includes a concession in the form of a lease, and any right that grants exclusive possession
+
+  **mixed ownership model company** has the same meaning as in section 45P of the Public Finance Act 1989
 
   **public valuer** has the same meaning as in section 2 of the Valuers Act 1948
 
@@ -113,5 +115,7 @@
 ## History
 
 - Section 48(1) *dispose of relevant land* paragraph (a)﻿(iv): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
+- Section 48(1) *Crown body* paragraph (a): amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section 48(1) *mixed ownership model company*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 48(1) *relevant land* paragraph (c)﻿(iv): amended, on 12 April 2001, by clause 4 of the State-Owned Enterprises (Landcorp Farming Limited) Order 2001 (SR 2001/23).
 - Section 48(1) *relevant land* paragraph (c)﻿(vi): amended, on 1 August 2008, by section 50(1) of the Land Transport Management Amendment Act 2008 (2008 No 47).

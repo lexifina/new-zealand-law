@@ -76,7 +76,7 @@ In this Act, unless the context otherwise requires,—
 
 - **(b)** for the purposes of Part 9, has the same meaning as in section 2(1) of the Public Finance Act 1989
 
-**Crown body** means the Crown (whether acting through a Minister of the Crown or otherwise) or a Crown entity or a State enterprise or any company which is wholly-owned by a Crown entity or a State enterprise, and, for the purposes of Part 9, includes trustees to which section 50(j) applies and any person to whom section 50(m) applies
+**Crown body** means the Crown (whether acting through a Minister of the Crown or otherwise) or a Crown entity, a State enterprise, or a mixed ownership model company, or a company that is wholly-owned by a Crown entity, a State enterprise, or a mixed ownership model company, and, for the purposes of Part 9, includes trustees to which section 50(j) applies and any person to whom section 50(m) applies
 
 **Crown entity** has the same meaning as in section 2(1) of the Public Finance Act 1989 and, for the purposes of Part 9, includes the New Zealand Railways Corporation
 
@@ -205,6 +205,8 @@ In this Act, unless the context otherwise requires,—
 - **(a)** for the purposes of Part 13, means the Minister of Conservation; and
 
 - **(b)** for the purposes of Part 15, means the Minister in Charge of Treaty of Waitangi Negotiations
+
+**mixed ownership model company** has the same meaning as in section 45P of the Public Finance Act 1989
 
 **Mount Cook National Park** means the Mount Cook National Park established under the National Parks Act 1980
 
@@ -396,5 +398,7 @@ to which any redress is provided, or any property is transferred, pursuant to th
 
 ## History
 
+- Section 8 *Crown body*: amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 *District Land Registrar*: repealed, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
+- Section 8 *mixed ownership model company*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section 8 *Registrar*: inserted, on 1 February 1999, pursuant to section 31(2) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
