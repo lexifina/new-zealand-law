@@ -46,7 +46,7 @@
 
 ### Full year abatement
 
-- **(5)** *Full year abatement* is, if the person's net income is greater than $44,000 for the tax year, 13 cents for each complete dollar of the excess.
+- **(5)** *Full year abatement* is, if the person's net income is greater than $44,000 for the tax year, 13 cents for each complete dollar of the excess.
 
 ### Credit period months
 

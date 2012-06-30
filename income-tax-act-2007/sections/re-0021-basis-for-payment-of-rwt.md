@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** Subsections (2) to (5) apply for the purposes of section RA 6(1) (Withholding and payment obligations for passive income) to a person who is required under the RWT rules to withhold RWT for resident passive income consisting of interest.
+- **(1)** Subsections (2) to (5) apply for the purposes of section RA 6(1) (Withholding and payment obligations for passive income) to a person who is required under the RWT rules to withhold RWT for resident passive income consisting of interest.
 
 ### Interest of more than $500 in total
 
@@ -10,7 +10,7 @@
 
 ### Interest of less than $500 in total
 
-- **(3)** If the person estimates for a tax year that they will be required to withhold less than $500 in total for each month of the tax year, they must pay the amount of tax to the Commissioner in 2 instalments as described in section RA 15 (Payment dates for interim and other tax payments).
+- **(3)** If the person estimates for a tax year that they will be required to withhold less than $500 in total for each month of the tax year, they must pay the amount of tax to the Commissioner in 2 instalments as described in section RA 15 (Payment dates for interim and other tax payments).
 
 ### When subsection (5) applies
 
@@ -22,7 +22,7 @@
 
 ### When subsection (7) applies
 
-- **(6)** Subsection (7) applies for the purposes of section RA 6(1) to a person who is required under the RWT rules to withhold RWT for resident passive income consisting of a dividend, a replacement payment, or a taxable Maori authority distribution.
+- **(6)** Subsection (7) applies for the purposes of section RA 6(1) to a person who is required under the RWT rules to withhold RWT for resident passive income consisting of a dividend, a replacement payment, or a taxable Maori authority distribution.
 
 ### Dividends, replacement payments, and taxable Maori authority distributions
 

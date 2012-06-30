@@ -22,9 +22,9 @@
 
 - **(3)** The person or the life insurer, as applicable, has a tax loss component for the corresponding income year equal to an amount calculated using the formula—
 
-|  | person's remaining credit |  |
-| --- | --- | --- |
-|  | tax rate. |  |
+| person's remaining credit |
+| --- |
+| tax rate. |
 
 ### Definition of items in formula
 

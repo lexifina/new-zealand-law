@@ -14,7 +14,7 @@
 
   - **(a)** the amount of the refund:
 
-  - **(b)** the amount of New Zealand tax payable on the foreign-sourced income calculated under section LJ 5.
+  - **(b)** the amount of New Zealand tax payable on the foreign-sourced income calculated under section LJ 5.
 
 ### When refund received after assessment
 
@@ -22,7 +22,7 @@
 
   - **(a)** the amount of the refund:
 
-  - **(b)** the amount of New Zealand tax payable on the foreign income calculated under section LJ 5.
+  - **(b)** the amount of New Zealand tax payable on the foreign income calculated under section LJ 5.
 
 ### Date for payment
 

@@ -4,11 +4,11 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person has a tax credit under section LF 1 and an FDP credit is attached to a dividend; and
+  - **(a)** a person has a tax credit under section LF 1 and an FDP credit is attached to a dividend; and
 
   - **(b)** the dividend is paid by a company that has a debit balance in its FDP account at the end of the tax year; and
 
-  - **(c)** the company has not paid further income tax by the due date referred to in section OB 65(3) (Further income tax for ICA closing debit balance).
+  - **(c)** the company has not paid further income tax by the due date referred to in section OB 65(3) (Further income tax for ICA closing debit balance).
 
 ### Amount of reduction
 

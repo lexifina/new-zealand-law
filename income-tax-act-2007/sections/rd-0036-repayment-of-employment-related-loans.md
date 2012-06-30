@@ -2,7 +2,7 @@
 
 ### Repayment at start of tax year
 
-- **(1)** For the purposes of sections RD 34 and RD 35, an amount of income of an employee applied in an income year to repay an employment-related loan provided to the employee is treated as applied towards repayment on the first day of the income year or, if the date of the advance of the loan falls after that day, the later date.
+- **(1)** For the purposes of sections RD 34 and RD 35, an amount of income of an employee applied in an income year to repay an employment-related loan provided to the employee is treated as applied towards repayment on the first day of the income year or, if the date of the advance of the loan falls after that day, the later date.
 
 ### Limitation
 

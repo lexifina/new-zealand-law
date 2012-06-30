@@ -32,7 +32,7 @@
 
 - **(3)** For the purposes of section MD 6 (Second requirement: principal care), a person is a **principal caregiver** of a dependent child for an entitlement period if the person—
 
-  - **(a)** lives apart from another person who qualifies under section MC 2 in relation to the dependent child; and
+  - **(a)** lives apart from another person who qualifies under section MC 2 in relation to the dependent child; and
 
   - **(b)** has the dependent child in their exclusive care for periods, whether or not they coincide with the entitlement period, totalling at least one-third of a 4-month period or the tax year.
 
@@ -44,7 +44,7 @@
 
 - **(5)** For the purposes of section MD 11 (Entitlement to parental tax credit), a person is a **principal caregiver** of a dependent child if the person—
 
-  - **(a)** lives apart from another person who qualifies under section MC 2 in relation to the dependent child; and
+  - **(a)** lives apart from another person who qualifies under section MC 2 in relation to the dependent child; and
 
   - **(b)** has the dependent child in their exclusive care for periods totalling at least one-third of the parental entitlement period.
 

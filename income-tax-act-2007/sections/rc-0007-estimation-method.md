@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a person who is liable to pay provisional tax under section RC 5(5) and to the calculation of the amount of their provisional tax payable for a tax year under the estimation method.
+- **(1)** This section applies to a person who is liable to pay provisional tax under section RC 5(5) and to the calculation of the amount of their provisional tax payable for a tax year under the estimation method.
 
 ### Fair and reasonable estimate
 
@@ -12,7 +12,7 @@
 ### Revising estimates
 
 - **(3)** The person may choose to revise an estimate made under subsection (2) before an instalment date.
-  The amount last estimated is the amount taken into account under section RC 5(5).
+  The amount last estimated is the amount taken into account under section RC 5(5).
 
 ### Reasonable care in making and maintaining assessment
 
@@ -24,7 +24,7 @@
 
 ### Changing calculation method from GST ratio
 
-- **(6)** If, under section RC 18(5), a person changes the way they determine the amount of provisional tax after the date of an instalment, they must estimate their residual income tax for their corresponding income year, and must pay provisional tax on whichever of the following instalment dates for the income year occur after 30 days from their last ratio instalment date:
+- **(6)** If, under section RC 18(5), a person changes the way they determine the amount of provisional tax after the date of an instalment, they must estimate their residual income tax for their corresponding income year, and must pay provisional tax on whichever of the following instalment dates for the income year occur after 30 days from their last ratio instalment date:
 
   - **(a)** C and F for changes to a 6-monthly GST taxable period:
 

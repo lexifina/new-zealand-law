@@ -29,9 +29,9 @@
 
 - **(7)** For the purposes of subsection (5), the amount of the tax loss for the payment of further income tax is calculated using the formula—
 
-|  | further income tax paid |  |
-| --- | --- | --- |
-|  | tax rate. |  |
+| further income tax paid |
+| --- |
+| tax rate. |
 
 ### Definition of items in formula
 

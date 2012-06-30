@@ -2,7 +2,7 @@
 
 ### When subsection (2) applies
 
-- **(1)** Subsection (2) applies when a company that is liable to pay FDP to the Commissioner has a loss balance that may be used under sections IA 2 to IA 9 (which relate to the treatment of tax losses) to reduce its net income for the income year in which the foreign dividend is paid.
+- **(1)** Subsection (2) applies when a company that is liable to pay FDP to the Commissioner has a loss balance that may be used under sections IA 2 to IA 9 (which relate to the treatment of tax losses) to reduce its net income for the income year in which the foreign dividend is paid.
 
 ### Refund
 
@@ -20,7 +20,7 @@
 
   - **(a)** a company (**group company A**) pays FDP to the Commissioner; and
 
-  - **(b)** another company (**group company B**) that is part of the same group of companies as group company A, has a tax loss for the income year in which the foreign dividend is paid or an earlier income year that may be used under sections IA 2 to IA 9 to reduce the net income of group company A; and
+  - **(b)** another company (**group company B**) that is part of the same group of companies as group company A, has a tax loss for the income year in which the foreign dividend is paid or an earlier income year that may be used under sections IA 2 to IA 9 to reduce the net income of group company A; and
 
   - **(c)** group company B makes the tax loss available so that group company A is able to get a refund of some or all of the payment.
 
@@ -38,9 +38,9 @@
 
 - **(5)** When a refund is paid under this section, the amount of tax loss is reduced by an amount calculated using the formula—
 
-|  | refund |  |
-| --- | --- | --- |
-|  | tax rate. |  |
+| refund |
+| --- |
+| tax rate. |
 
 ### Definition of items in formula
 

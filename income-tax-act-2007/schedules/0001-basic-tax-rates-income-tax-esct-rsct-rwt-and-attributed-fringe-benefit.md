@@ -6,9 +6,9 @@
 
 To the extent to which a person does not have a basic rate under clauses 2 to 9, the basic rate of income tax for the person on each dollar of the person’s taxable income is calculated using the formula—
 
-|  | tax under table 1 |  |
-| --- | --- | --- |
-|  | taxable income. |  |
+| tax under table 1 |
+| --- |
+| taxable income. |
 
 - **(a)** **tax under table 1** means the total tax, calculated for each dollar in the person’s taxable income, using table 1:
 

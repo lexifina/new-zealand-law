@@ -6,7 +6,7 @@
 
 ### Minimum interests required
 
-- **(2)** The amount is available for use under section LP 3(4) if a group of persons exists that has, for the continuity period,—
+- **(2)** The amount is available for use under section LP 3(4) if a group of persons exists that has, for the continuity period,—
 
   - **(a)** minimum voting interests in the company that add up to 49% or more; and
 

@@ -2,7 +2,7 @@
 
 ### Requirements
 
-- **(1)** A person referred to in section RE 3(1)(a) must meet at least 1 requirement of each of subsections (2) and (3) in relation to a payment of resident passive income.
+- **(1)** A person referred to in section RE 3(1)(a) must meet at least 1 requirement of each of subsections (2) and (3) in relation to a payment of resident passive income.
 
 ### Requirement for person
 
@@ -60,7 +60,7 @@
 
   - **(a)** the close of trading spot exchange rate on the first working day of the month after the month in which the day the RWT is withheld; or
 
-  - **(b)** a conversion rate applying under section OB 60(6) (Imputation credits attached to dividends) if the resident passive income is a dividend and the person required to withhold RWT under subsection (5) is an Australian ICA company that chooses to use that rate.
+  - **(b)** a conversion rate applying under section OB 60(6) (Imputation credits attached to dividends) if the resident passive income is a dividend and the person required to withhold RWT under subsection (5) is an Australian ICA company that chooses to use that rate.
 
 *Defined in this Act: amount, Australian ICA company, close of trading spot exchange rate, Commissioner, company, dividend, fixed establishment, income tax, interest, money lent, New Zealand, pay, replacement payment, resident in New Zealand, resident passive income, RWT, RWT exemption certificate, share, share-lending arrangement, taxable activity, taxable Maori authority distribution, trustee, working day*
 

@@ -4,7 +4,7 @@
 
 - **(1)** This section applies if—
 
-  - **(a)** for a company at a time, the requirements of a continuity provision would not have been met but for the application of section YC 10, YC 11, or both; and
+  - **(a)** for a company at a time, the requirements of a continuity provision would not have been met but for the application of section YC 10, YC 11, or both; and
 
   - **(b)** the failure, but for that concessionary application, to meet the requirements would have occurred in the absence of transactions of the following types:
 

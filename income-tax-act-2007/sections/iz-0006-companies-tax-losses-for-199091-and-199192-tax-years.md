@@ -14,6 +14,6 @@
 
 ### Application of subsection (7B)
 
-- **(4)** In subsection (1), the reference to subsection (7B) applies to the extent to which regard was required to be had to that part of the period starting with 8.00pm New Zealand Standard Time on 30 July 1991 which falls within the tax year in which the tax loss component arises, and without prejudice to the application of that subsection to the extent to which it required regard to be had to later periods.
+- **(4)** In subsection (1), the reference to subsection (7B) applies to the extent to which regard was required to be had to that part of the period starting with 8.00 pm New Zealand Standard Time on 30 July 1991 which falls within the tax year in which the tax loss component arises, and without prejudice to the application of that subsection to the extent to which it required regard to be had to later periods.
 
 *Defined in this Act: amount, Commissioner, company, tax loss, tax loss component, tax year*

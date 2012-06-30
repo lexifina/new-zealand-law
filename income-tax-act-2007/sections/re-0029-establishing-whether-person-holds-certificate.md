@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of section RE 5(2) to set out the ways available to person A to establish whether person B is a person holding an RWT exemption certificate.
+- **(1)** This section applies for the purposes of section RE 5(2) to set out the ways available to person A to establish whether person B is a person holding an RWT exemption certificate.
 
 ### Requirements
 

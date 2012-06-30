@@ -15,7 +15,7 @@
 ### Payment of amount of tax
 
 - **(3)** An employer who makes an employer's superannuation cash contribution on behalf of an employee must pay to the Commissioner the amount of tax for the contribution.
-  The amount is payable in 2 payment periods in a month as set out in section RA 15 (Payment dates for interim and other tax payments) unless they are an employer to whom section RD 22(3) applies.
+  The amount is payable in 2 payment periods in a month as set out in section RA 15 (Payment dates for interim and other tax payments) unless they are an employer to whom section RD 22(3) applies.
   Subsection (4) overrides this subsection.
 
 ### Contributions to KiwiSaver schemes and complying superannuation funds

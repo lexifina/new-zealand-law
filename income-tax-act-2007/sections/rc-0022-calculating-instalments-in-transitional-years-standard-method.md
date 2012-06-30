@@ -2,21 +2,21 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a person liable to pay provisional tax using the standard method in relation to instalments of provisional tax payable in a transitional year under section RC 21.
+- **(1)** This section applies to a person liable to pay provisional tax using the standard method in relation to instalments of provisional tax payable in a transitional year under section RC 21.
 
 ### Instalment other than final instalment
 
 - **(2)** For an instalment date other than the date of the final instalment, the person must pay an amount calculated using the formula—
 
-|  | person's provisional tax× instalments payable |  | − tax previously payable. |
-| --- | --- | --- | --- |
-|  | total instalments |  |  |
+| person's provisional tax × instalments payable |  | − |  | tax previously payable. |
+| --- | --- | --- | --- | --- |
+| total instalments |  |  |  |  |
 
 ### Definition of items in formula
 
 - **(3)** In the formula in subsection (2),—
 
-  - **(a)** **person’s provisional tax** is the person’s provisional tax liability under section RC 5(2) or (3):
+  - **(a)** **person’s provisional tax** is the person’s provisional tax liability under section RC 5(2) or (3):
 
   - **(b)** **instalments payable** is the number of instalments that the person has in the transitional year on or before the instalment date:
 
@@ -32,9 +32,9 @@
 
 - **(4)** For the final instalment, the person must pay an amount calculated using the formula—
 
-|  | person's provisional tax× transitional year days |  | − tax previously payable. |
-| --- | --- | --- | --- |
-|  | preceding year days |  |  |
+| person's provisional tax × transitional year days |  | − |  | tax previously payable. |
+| --- | --- | --- | --- | --- |
+| preceding year days |  |  |  |  |
 
 ### Definition of items in formula
 

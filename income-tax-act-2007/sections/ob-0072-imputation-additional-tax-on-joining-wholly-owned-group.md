@@ -26,7 +26,7 @@
 
   - **(b)** an imputation debit arose when the company was part of the former group; and
 
-  - **(c)** the imputation additional tax liability of the company has not been paid under section OB 71 by the company or another company in the former group.
+  - **(c)** the imputation additional tax liability of the company has not been paid under section OB 71 by the company or another company in the former group.
 
 ### Amount of liability
 

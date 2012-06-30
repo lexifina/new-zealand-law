@@ -10,7 +10,7 @@
 
 ### Refundable credits
 
-- **(1B)** An amount of tax under subsection (1) includes an amount of a refundable tax credit to which section LA 5(5) (Treatment of remaining credits) applies.
+- **(1B)** An amount of tax under subsection (1) includes an amount of a refundable tax credit to which section LA 5(5) (Treatment of remaining credits) applies.
 
 ### Refunds arising from mistakes
 

@@ -16,7 +16,7 @@
 
 ### When payable
 
-- **(3)** The amount is due to be paid to the Commissioner on the relevant due date after the end date for the original liability set out in section RA 15.
+- **(3)** The amount is due to be paid to the Commissioner on the relevant due date after the end date for the original liability set out in section RA 15.
 
 ### Premiums and levies
 

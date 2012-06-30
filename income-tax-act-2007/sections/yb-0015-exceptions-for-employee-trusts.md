@@ -10,7 +10,7 @@
 
 ### Non-corporate settlors
 
-- **(2)** For a settlor that is not a company, sections YB 7, YB 8, and YB 9(1) do not apply if—
+- **(2)** For a settlor that is not a company, sections YB 7, YB 8, and YB 9(1) do not apply if—
 
   - **(a)** the settlor settles property on the terms of the trust only for the benefit of employees of the settlor; and
 
@@ -18,7 +18,7 @@
 
 ### Corporate settlors
 
-- **(3)** For a settlor that is a company, sections YB 7, YB 8, and YB 9(1) do not apply if—
+- **(3)** For a settlor that is a company, sections YB 7, YB 8, and YB 9(1) do not apply if—
 
   - **(a)** the settlor settles property on the terms of the trust only for the benefit of its employees; and
 

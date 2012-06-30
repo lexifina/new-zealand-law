@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a Maori authority stops being a Maori authority and is entitled to a refund under sections RM 2 or RM 4 to RM 6 for a tax year in which it maintained a Maori authority credit account.
+- **(1)** This section applies when a Maori authority stops being a Maori authority and is entitled to a refund under sections RM 2 or RM 4 to RM 6 for a tax year in which it maintained a Maori authority credit account.
 
 ### Limit on amount of refund
 

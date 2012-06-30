@@ -20,9 +20,9 @@
 
 - **(3)** The amount of the tax credit is calculated using the formula—
 
-|  | amount paid × tax rate |  |
-| --- | --- | --- |
-|  | 1 − tax rate. |  |
+| amount paid × tax rate |
+| --- |
+| 1 − tax rate. |
 
 ### Definition of items in formula
 

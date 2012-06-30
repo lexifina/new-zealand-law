@@ -6,7 +6,7 @@
 
 ### Limitation on amount
 
-- **(2)** The amount of the credit carried forward and made available for the consolidated group to use under section LK 9(2) is limited to the least of—
+- **(2)** The amount of the credit carried forward and made available for the consolidated group to use under section LK 9(2) is limited to the least of—
 
   - **(a)** the amount of the credit carried forward shown in financial statements provided with the consolidated group’s return of income for the income year corresponding to the tax year that—
 
@@ -28,7 +28,7 @@
 
 - **(4)** In the formula,—
 
-  - **(a)** **amount carried forward** is the amount of the credit carried forward under section LK 9(2) before applying section LK 10 and this section:
+  - **(a)** **amount carried forward** is the amount of the credit carried forward under section LK 9(2) before applying section LK 10 and this section:
 
   - **(b)** **part-year credits** is the amount of the credit carried forward that the company may use under section LA 2 or LA 4 (which relate to the company’s income tax liability) for the part of the tax year before the company becomes part of the consolidated group:
 

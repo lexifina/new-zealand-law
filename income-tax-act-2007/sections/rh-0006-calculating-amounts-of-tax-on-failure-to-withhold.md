@@ -2,15 +2,15 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a retirement scheme contributor or retirement savings scheme does not withhold an amount of tax for a retirement scheme contribution under section RH 2(4).
+- **(1)** This section applies when a retirement scheme contributor or retirement savings scheme does not withhold an amount of tax for a retirement scheme contribution under section RH 2(4).
 
 ### Calculation of amount
 
 - **(2)** The amount is calculated using the formula—
 
-|  | tax rate |  | × contribution to scheme – tax already paid. |
-| --- | --- | --- | --- |
-|  | 1 − tax rate |  |  |
+| tax rate |  | × |  | contribution to scheme |  | – |  | tax already paid. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 − tax rate |  |  |  |  |  |  |  |  |
 
 ### Definition of items in formula
 

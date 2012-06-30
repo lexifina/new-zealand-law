@@ -2,11 +2,11 @@
 
 ### Requirements for payment of subsidy
 
-- **(1)** The Commissioner may pay a subsidy to a listed PAYE intermediary for a payroll service that they provide to an employer to whom section RD 22(3) or (4) (PAYE income payment forms for amounts of tax paid to Commissioner) applies if the listed PAYE intermediary—
+- **(1)** The Commissioner may pay a subsidy to a listed PAYE intermediary for a payroll service that they provide to an employer to whom section RD 22(3) or (4) (PAYE income payment forms for amounts of tax paid to Commissioner) applies if the listed PAYE intermediary—
 
   - **(a)** has a contract with the employer to provide the services; and
 
-  - **(b)** has met their obligations under sections RP 13 to RP 16; and
+  - **(b)** has met their obligations under sections RP 13 to RP 16; and
 
   - **(c)** files a correct subsidy claim form under section 15M of the Tax Administration Act 1994.
 

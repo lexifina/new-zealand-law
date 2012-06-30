@@ -2,7 +2,7 @@
 
 ### Value of benefit
 
-- **(1)** The value of a benefit under section CX 25(2) (Benefits provided by charitable organisations) that a charitable organisation provides in a short-term charge facility is the sum of—
+- **(1)** The value of a benefit under section CX 25(2) (Benefits provided by charitable organisations) that a charitable organisation provides in a short-term charge facility is the sum of—
 
   - **(a)** the amount that the organisation pays for or towards buying or hiring the goods and services obtained by the employee under the short-term charge facility:
 
@@ -14,7 +14,7 @@
 
 - **(2)** Subsections (3) and (4) apply in a tax year to an employer that is a charitable organisation when—
 
-  - **(a)** the employer provides a benefit to their employee in a short-term charge facility that is a fringe benefit under section CX 25(1); and
+  - **(a)** the employer provides a benefit to their employee in a short-term charge facility that is a fringe benefit under section CX 25(1); and
 
   - **(b)** the employer is required to pay FBT for the tax year on a quarterly basis; and
 

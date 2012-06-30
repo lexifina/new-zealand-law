@@ -1,6 +1,10 @@
-# Schedule 36: State enterprises
+# Schedule 36: Government enterprises
 
 *Made under s YA 1*
+
+### Part A: State enterprises
+
+> Schedule 36 Part A heading: replaced, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 Agriquality New Zealand Limited
 
@@ -47,3 +51,13 @@ Timberlands West Coast Limited
 Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ)
+
+### Part B: Mixed-ownership enterprises
+
+> Schedule 36 Part B: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+
+Air New Zealand Limited
+
+## History
+
+- Schedule 36 heading: replaced, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).

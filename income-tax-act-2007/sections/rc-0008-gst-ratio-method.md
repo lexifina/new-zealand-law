@@ -2,7 +2,7 @@
 
 ### Using GST ratio
 
-- **(1)** A person liable to pay provisional tax who meets the requirements of section RC 16 and is not excluded by section RC 17 may choose to use a GST ratio to determine the amount of provisional tax payable for a tax year.
+- **(1)** A person liable to pay provisional tax who meets the requirements of section RC 16 and is not excluded by section RC 17 may choose to use a GST ratio to determine the amount of provisional tax payable for a tax year.
 
 ### Meaning of GST ratio
 
@@ -49,7 +49,7 @@
 
   - **(b)** a change in the value of the total taxable supplies for the corresponding income year; or
 
-  - **(c)** the disposal of an asset to which section RC 19 applies.
+  - **(c)** the disposal of an asset to which section RC 19 applies.
 
 ### New GST ratio
 
@@ -58,7 +58,7 @@
 
 ### Transitional years
 
-- **(7)** If a person has paid instalments of provisional tax in a transitional year, for the tax year that follows the transitional year, for the purposes of this section and section RC 11, they must—
+- **(7)** If a person has paid instalments of provisional tax in a transitional year, for the tax year that follows the transitional year, for the purposes of this section and section RC 11, they must—
 
   - **(a)** ignore the transitional year when determining their residual income tax or total taxable supplies; and
 
@@ -84,7 +84,7 @@
 
 ### Total taxable supplies
 
-- **(8)** In subsections (2), (5), and (7), and in sections RC 11, RC 19, and RC 31, **total taxable supplies**, for a person and a period, means the amount that is the total value of taxable supplies by the person for the period.
+- **(8)** In subsections (2), (5), and (7), and in sections RC 11, RC 19, and RC 31, **total taxable supplies**, for a person and a period, means the amount that is the total value of taxable supplies by the person for the period.
   The amount includes the GST charged on the supplies.
 
 ### Modification

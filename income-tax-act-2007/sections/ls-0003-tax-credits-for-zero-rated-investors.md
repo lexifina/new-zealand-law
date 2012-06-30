@@ -10,11 +10,11 @@
 
 ### Credit for PIE's foreign tax
 
-- **(3)** A zero-rated investor also has a tax credit for the tax year for the amount determined under section HM 52 (Use of foreign tax credits by zero-rated and certain exiting investors) for foreign income tax paid by the PIE.
+- **(3)** A zero-rated investor also has a tax credit for the tax year for the amount determined under section HM 52 (Use of foreign tax credits by zero-rated and certain exiting investors) for foreign income tax paid by the PIE.
 
 ### Credit for PIE's other tax credits
 
-- **(4)** A zero-rated investor also has a tax credit for the tax year for the amount determined under section HM 54 (Use of tax credits other than foreign tax credits by investors) for tax paid or withheld.
+- **(4)** A zero-rated investor also has a tax credit for the tax year for the amount determined under section HM 54 (Use of tax credits other than foreign tax credits by investors) for tax paid or withheld.
 
 ### Timing
 

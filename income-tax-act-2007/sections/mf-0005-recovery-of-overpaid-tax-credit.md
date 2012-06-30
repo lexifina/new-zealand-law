@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when the Commissioner considers that the amount of a tax credit under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit) set off or refunded to a person for a tax year is more than the proper amount.
+- **(1)** This section applies when the Commissioner considers that the amount of a tax credit under section MD 1 (Abating WFF tax credit) or ME 1 (Minimum family tax credit) set off or refunded to a person for a tax year is more than the proper amount.
 
 ### Recovery of overpayment
 
@@ -13,11 +13,11 @@
 
 - **(3)** The person is not liable for a shortfall penalty under Part 9 of the Tax Administration Act 1994 in relation to an amount that the Commissioner may recover under this section if the amount set off or refunded is more than the proper amount because the person—
 
-  - **(a)** applied for a tax credit under section 41 of that Act before 1 April 2007; and
+  - **(a)** applied for a tax credit under section 41 of that Act before 1 April 2007; and
 
   - **(b)** was eligible to be a transitional resident at the time of the application; and
 
-  - **(c)** notified the Commissioner before 1 June 2007 that they did not wish the application to be treated under section HR 8(5) (Transitional residents) as an election under section HR 8(4).
+  - **(c)** notified the Commissioner before 1 June 2007 that they did not wish the application to be treated under section HR 8(5) (Transitional residents) as an election under section HR 8(4).
 
 *Defined in this Act: amount, civil union partner, Commissioner, de facto partner, income tax, notify, pay, shortfall penalty, spouse, tax credit, tax year, transitional resident*
 

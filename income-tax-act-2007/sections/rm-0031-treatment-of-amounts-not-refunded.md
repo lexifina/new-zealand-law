@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when, through the application of sections RM 28 and RM 29, an overpayment of income tax by a PCA person is not refunded to the person.
+- **(1)** This section applies when, through the application of sections RM 28 and RM 29, an overpayment of income tax by a PCA person is not refunded to the person.
 
 ### Satisfying liabilities or retained
 

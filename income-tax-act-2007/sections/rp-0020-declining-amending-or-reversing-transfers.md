@@ -22,9 +22,9 @@
 
 - **(3)** The Commissioner must refuse the transfer if—
 
-  - **(a)** it relates to a deposit for which the details have not been provided under section RP 18(3) and the period of 5-working days has not expired:
+  - **(a)** it relates to a deposit for which the details have not been provided under section RP 18(3) and the period of 5-working days has not expired:
 
-  - **(b)** the details required under section RP 19(4) have not been provided.
+  - **(b)** the details required under section RP 19(4) have not been provided.
 
 *Defined in this Act: amount, Commissioner, intermediary, tax avoidance, working day*
 

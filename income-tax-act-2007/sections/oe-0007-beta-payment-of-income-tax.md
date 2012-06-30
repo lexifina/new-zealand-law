@@ -41,9 +41,9 @@
 
 - **(6)** If a company chooses under subsections (3) and (3B) to apply a debit amount that exceeds the total income tax liability for the attributed CFC income referred to in subsection (3), the excess amount is treated as an amount of tax loss component of the company having the attributed income calculated using the formula—
 
-|  | debit applied – tax liability |  |
-| --- | --- | --- |
-|  | tax rate. |  |
+| debit applied – tax liability |
+| --- |
+| tax rate. |
 
 ### Definition of items in formula
 
@@ -61,7 +61,7 @@
 
 ### Income tax paid
 
-- **(8)** For the purposes of this section, the income tax liability —
+- **(8)** For the purposes of this section, the income tax liability—
 
   - **(a)** is calculated by applying the formula in section OE 6(1) on the basis that the item **debit balances** is zero:
 

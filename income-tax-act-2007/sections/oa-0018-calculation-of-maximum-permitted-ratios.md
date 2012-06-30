@@ -20,9 +20,9 @@
 
 - **(2)** A dividend or distribution with a credit attached must not have a ratio for the amount of the credit to the amount of the dividend or distribution that is more than the maximum permitted ratio calculated using the formula—
 
-|  | tax rate |  |
-| --- | --- | --- |
-|  | 1 − tax rate. |  |
+| tax rate |
+| --- |
+| 1 − tax rate. |
 
 ### Definition of item in formula
 
@@ -32,11 +32,11 @@
 
   - **(b)** for subsection (1)(f), the basic rate of income tax set out in schedule 1, part A, clause 7 for the income year in which the distribution is paid.
 
-### Relationship with sections OZ 8 and OZ 9
+### Relationship with sections OZ 8 and OZ 9
 
 - **(4)** Sections OZ 8 and OZ 9 (which relate to the calculation of maximum permitted ratios in certain income years) may apply to modify this section.
 
-*Defined in this Act: amount, basic rate, combined imputation and CTR ratio, combined imputation and FDP ratio, dividend, FDP credit, imputation credit, income tax, income year, Maori authority credit ratio, maximum permitted ratio, pay, tax year*
+*Defined in this Act: amount, basic rate, combined imputation and FDP ratio, dividend, FDP credit, imputation credit, income tax, income year, Maori authority credit ratio, maximum permitted ratio, pay, tax year*
 
 ## History
 

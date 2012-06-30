@@ -8,9 +8,9 @@
 
 - **(2)** The amount of tax, when the payment is not a taxable bonus issue, is calculated using the formula—
 
-|  | (rate A |  | × dividend payment) + (rate B × amount paid). |
-| --- | --- | --- | --- |
-|  | (1 − rate A |  |  |
+| (rate A |  | × |  | dividend payment) |  | + |  | (rate B |  | × |  | amount paid). |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| (1 − rate A |  |  |  |  |  |  |  |  |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -34,17 +34,17 @@
 
 - **(5)** In the formula in subsection (4),—
 
-  - **(a)** **rate A** is the rate of tax set out in section RF 8:
+  - **(a)** **rate A** is the rate of tax set out in section RF 8:
 
-  - **(b)** **dividend payment** is the amount of the dividend paid calculated under section CD 7(2) or CD 8(3) (which relate to bonus issues)—
+  - **(b)** **dividend payment** is the amount of the dividend paid calculated under section CD 7(2) or CD 8(3) (which relate to bonus issues)—
 
     - **(i)** other than a dividend referred to in the item **bonus issue**:
 
-    - **(ii)** to the extent to which the amount of the dividend is not fully imputed or fully credited for FDP (as described in sections RF 9 and RF 14), before the amount of tax is withheld:
+    - **(ii)** to the extent to which the amount of the dividend is not fully imputed or fully credited for FDP (as described in sections RF 9 and RF 14), before the amount of tax is withheld:
 
-  - **(c)** **rate B** is the rate of tax set out in section RF 7:
+  - **(c)** **rate B** is the rate of tax set out in section RF 7:
 
-  - **(d)** **amount paid** is the amount of the dividend calculated under section CD 7(2) or CD 8(3) together with the amount of an FDP credit attached to the dividend to the extent to which the amount of the dividend is fully credited for FDP, as described in section RF 9(4), before the amount of tax is withheld.
+  - **(d)** **amount paid** is the amount of the dividend calculated under section CD 7(2) or CD 8(3) together with the amount of an FDP credit attached to the dividend to the extent to which the amount of the dividend is fully credited for FDP, as described in section RF 9(4), before the amount of tax is withheld.
 
   - **(e)**
 

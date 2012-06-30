@@ -15,6 +15,6 @@
 ### When payment less than amount of tax
 
 - **(3)** If the amount of a PAYE income payment is less than the amount of tax for the payment, the employee must pay the amount of the deficiency to their employer or PAYE intermediary.
-  If the employee does not pay the amount of the deficiency to their employer or PAYE intermediary, they must pay the amount to the Commissioner under section RD 4(2).
+  If the employee does not pay the amount of the deficiency to their employer or PAYE intermediary, they must pay the amount to the Commissioner under section RD 4(2).
 
 *Defined in this Act: amount, amount of tax, Commissioner, employee, employer, employer monthly schedule, pay, PAYE intermediary, PAYE income payment*

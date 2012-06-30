@@ -4,9 +4,9 @@
 
 - **(1)** A person who is an RWT proxy for a person paying resident passive income that consists of a dividend must withhold an amount of tax for the payment calculated using the formula—
 
-|  | tax rate × amount paid |  |
-| --- | --- | --- |
-|  | 1 − rate. |  |
+| tax rate × amount paid |
+| --- |
+| 1 − rate. |
 
 ### Definition of items in formula
 

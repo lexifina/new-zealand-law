@@ -10,7 +10,7 @@
 
 ### Specified insurance premium
 
-- **(3)** The value of the benefit that an employer provides in paying an insurance premium described in section CX 16 (Contributions to life or health insurance) for an employee is the amount of the premium paid by the employer.
+- **(3)** The value of the benefit that an employer provides in paying an insurance premium described in section CX 16 (Contributions to life or health insurance) for an employee is the amount of the premium paid by the employer.
 
 ### Insurance fund of friendly society
 

@@ -14,6 +14,6 @@ Despite sections RP 9 and RP 10, an employer may pay an employee’s salary or w
 
 - **(c)** the employer withholds for the salary or wages of the employee the amount of tax that would be required under the PAYE rules and the ESCT rules if the employer did not have an arrangement with a PAYE intermediary; and
 
-- **(d)** the employer pays the amount referred to in paragraph (c) in the way described in sections RP 9 to RP 11.
+- **(d)** the employer pays the amount referred to in paragraph (c) in the way described in sections RP 9 to RP 11.
 
 *Defined in this Act: amount of tax, arrangement, employee, employer, employment, ESCT rules, pay, pay period, PAYE rules, salary or wages*

@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a person who has a tax credit under section LF 1 receives an imputation credit and an FDP credit attached to a dividend; and
+  - **(a)** a person who has a tax credit under section LF 1 receives an imputation credit and an FDP credit attached to a dividend; and
 
   - **(b)** an excess credit amount arises in relation to the dividend; and
 

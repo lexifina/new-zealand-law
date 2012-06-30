@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person has overpaid either an amount of tax or FDP, and the 4-year period referred to in sections RM 2(1)(b) and RM 4(1)(c) has ended.
+- **(1)** This section applies when a person has overpaid either an amount of tax or FDP, and the 4-year period referred to in sections RM 2(1)(b) and RM 4(1)(c) has ended.
 
 ### Refund
 
@@ -24,7 +24,7 @@
 
 - **(4)** The refund must be made—
 
-  - **(a)** within a period of 4 years that starts at the end of the 4-year period referred to in sections RM 2(1)(b) and RM 4(1)(c); and
+  - **(a)** within a period of 4 years that starts at the end of the 4-year period referred to in sections RM 2(1)(b) and RM 4(1)(c); and
 
   - **(b)** on an application—
 

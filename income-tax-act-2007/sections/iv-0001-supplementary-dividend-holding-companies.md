@@ -8,9 +8,9 @@
 
 - **(2)** If the company has a tax loss that is a tax loss component under section IA 2(4) (Tax losses), and is entitled to use the amount under section IA 3, IA 4, IC 5, IS 3, or IS 4 (which relate to a company’s use of tax losses), the maximum amount that it may use must be no more than the amount calculated using the formula—
 
-| net income − |  | credits + supplementary divider |  |
-| --- | --- | --- | --- |
-|  | tax rate. |  |  |
+| net income |  | − |  | credits + supplementary divider |
+| --- | --- | --- | --- | --- |
+|  |  | tax rate. |  |  |
 
 ### Definition of items in formula
 

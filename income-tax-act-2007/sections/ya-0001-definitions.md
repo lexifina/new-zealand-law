@@ -2,7 +2,7 @@
 
 In this Act, unless the context requires otherwise,—
 
-**abating WFF tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**abating WFF tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **absentee**—
 
@@ -14,11 +14,11 @@ In this Act, unless the context requires otherwise,—
 
 **ACC** means the Accident Compensation Corporation continued by section 259 of the Accident Compensation Act 2001
 
-**ACC levy or premium** is defined in section EF 3(5) (Accident compensation levies and premiums) for the purposes of that section
+**ACC levy or premium** is defined in section EF 3(5) (Accident compensation levies and premiums) for the purposes of that section
 
-**acceptable property** is defined in section GB 45(3) (Arrangements involving money not at risk) for the purposes of that section
+**acceptable property** is defined in section GB 45(3) (Arrangements involving money not at risk) for the purposes of that section
 
-**accident compensation earnings-related payment** means a payment included in salary or wages of the following kinds and under the following Acts
+**accident compensation earnings-related payment** means a payment included in salary or wages of the following kinds and under the following Acts:
 
 - **(a)** under the Accident Compensation Act 1982, a payment of earnings related compensation, as defined in section 2, and of compensation under section 80(4), that are not payments of account made under section 88 in circumstances in which, at the time the payments are made, the nature of the compensation has not been determined:
 
@@ -44,11 +44,11 @@ In this Act, unless the context requires otherwise,—
 
 **accident compensation payment** is defined in section CF 1(2) (Benefits, pensions, compensation, and government grants) for the purposes of that section
 
-**accident compensation payment for attendant care** is defined in section LB 6(3) (Tax credits for caregivers) for the purposes of that section
+**accident compensation payment for attendant care** is defined in section LB 6(3) (Tax credits for caregivers) for the purposes of that section
 
 **accident insurance contract** is defined in section CW 34(2) (Compensation payments) for the purposes of that section
 
-**accommodation** is defined in section CE 1(2) (Amounts derived in connection with employment) for the purposes of that section and section CX 28 (Accommodation)
+**accommodation** is defined in section CE 1(2) (Amounts derived in connection with employment) for the purposes of that section and section CX 28 (Accommodation)
 
 **account advantage**—
 
@@ -61,8 +61,6 @@ In this Act, unless the context requires otherwise,—
 - **(a)** its accounting year; or
 
 - **(b)** the relevant period of other than 12 months, if a person’s attributed CFC income or loss or FIF income or loss from the foreign company is allowed or required to be calculated on the basis of a period other than 12 months because of a change of residence of the foreign company
-
-**accounting profits method**
 
 **accounting year**,—
 
@@ -88,11 +86,11 @@ In this Act, unless the context requires otherwise,—
 
 - **(c)** lodge, for a patent application or a plant variety rights application
 
-**acquisition** is defined in section GC 14 (Definitions for sections GC 6 to GC 13) for the purposes of sections GC 6 to GC 13 (which relate to transfer pricing arrangements)
+**acquisition** is defined in section GC 14 (Definitions for sections GC 6 to GC 13) for the purposes of sections GC 6 to GC 13 (which relate to transfer pricing arrangements)
 
 **acquisition price** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
-**active service area** is defined in section CW 24(2) (Deferred military pay for active service) for the purposes of that section
+**active service area** is defined in section CW 24(2) (Deferred military pay for active service) for the purposes of that section
 
 **actuarial reserves** is defined in section EZ 59 (Meaning of actuarial reserves)
 
@@ -116,21 +114,21 @@ In this Act, unless the context requires otherwise,—
 
 - **(b)** for software acquired before 1 April 1993, is defined in section EZ 20 (Adjusted tax value for software acquired before 1 April 1993):
 
-- **(c)** is defined in paragraphs (a) and (b) and sections EE 21 to EE 24 (which relate to depreciation) for the purposes of section FO 16 (Amortising property)
+- **(c)** is defined in paragraphs (a) and (b) and sections EE 21 to EE 24 (which relate to depreciation) for the purposes of section FO 16 (Amortising property)
 
 **adverse event deposit** is defined in section EH 62 (Other definitions)
 
-**adverse event income equalisation account** is defined in section EH 62 (Other definitions)
+**adverse event income equalisation account** is defined in section EH 62 (Other definitions)
 
-**adverse event income equalisation scheme** means the scheme referred to in section EH 1(2)(b) (Income equalisation schemes)
+**adverse event income equalisation scheme** means the scheme referred to in section EH 1(2)(b) (Income equalisation schemes)
 
 **adverse event maximum deposit** is defined in section EH 61 (Meaning of adverse event maximum deposit)
 
-**affected associate** is defined in section GB 48(1) (Defined terms for sections GB 45 and GB 46) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
+**affected associate** is defined in section GB 48(1) (Defined terms for sections GB 45 and GB 46) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
 
 **agent** means a person declared by this Act to be an agent for the purposes of income tax
 
-**agreement for the sale and purchase of property** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
+**agreement for the sale and purchase of property** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
 **agreement for the sale and purchase of property or services**—
 
@@ -146,15 +144,15 @@ In this Act, unless the context requires otherwise,—
 
 **air transport from New Zealand** is defined in section CW 56(3) (Non-resident aircraft operators) for the purposes of that section
 
-**airport** is defined in section HR 7(2) (Meaning of airport operator’s activities) for the purposes of that section
+**airport** is defined in section HR 7(2) (Meaning of airport operator’s activities) for the purposes of that section
 
-**airport asset** is defined in section HR 6(7) (Airport operator’s assets) for the purposes of that section
+**airport asset** is defined in section HR 6(7) (Airport operator’s assets) for the purposes of that section
 
 **airport authority** is defined in section 2 of the Airport Authorities Act 1966
 
 **airport operator** means the Crown, acting by and through the Minister of Transport, and any local authority that is an airport authority, in their respective capacities as joint venturers under a joint venture agreement
 
-**airport operator’s activities** is defined in section HR 7 (Meaning of airport operator’s activities) for the purposes of sections HR 5 and HR 6 (which relate to airport operators)
+**airport operator’s activities** is defined in section HR 7 (Meaning of airport operator’s activities) for the purposes of sections HR 5 and HR 6 (which relate to airport operators)
 
 **amalgamated company** means––
 
@@ -194,17 +192,17 @@ In this Act, unless the context requires otherwise,—
 
 - **(a)** is allowed a deduction for an amount of depreciation loss; or
 
-- **(b)** may make a deduction on account of amortisation of expenditure under section EZ 7 (Buying patent rights before 1 April 1993), EZ 8 (Premium paid on land leased before 1 April 1993), or any other amortisation provision
+- **(b)** may make a deduction on account of amortisation of expenditure under section EZ 7 (Buying patent rights before 1 April 1993), EZ 8 (Premium paid on land leased before 1 April 1993), or any other amortisation provision
 
 **amount**—
 
 - **(a)** includes an amount in money’s worth:
 
-- **(b)** in sections CB 24 (Disposal of timber or right to take timber), CB 25 (Disposal of land with standing timber), and CB 29 (Disposal of minerals), includes the amount treated as—
+- **(b)** in sections CB 24 (Disposal of timber or right to take timber), CB 25 (Disposal of land with standing timber), and CB 29 (Disposal of minerals), includes the amount treated as—
 
   - **(i)** the price paid or realised under section EB 24 (Apportionment on disposal of business assets that include trading stock):
 
-  - **(ii)** the consideration under sections FB 6 and FB 7 (which relate to the disposal of timber on a settlement of relationship property):
+  - **(ii)** the consideration under sections FB 6 and FB 7 (which relate to the disposal of timber on a settlement of relationship property):
 
   - **(iii)** the price realised under sections GC 1 and GC 2 (which relate to the disposal of trading stock for inadequate consideration):
 
@@ -212,7 +210,7 @@ In this Act, unless the context requires otherwise,—
 
 - **(d)** is defined in section EH 78(3) (Meaning of thinning operations maximum deposit) for the purposes of that section:
 
-- **(e)** is defined in section GC 14 (Definitions for sections GC 6 to GC 13) for the purposes of sections GC 6 to GC 13 (which relate to transfer pricing arrangements):
+- **(e)** is defined in section GC 14 (Definitions for sections GC 6 to GC 13) for the purposes of sections GC 6 to GC 13 (which relate to transfer pricing arrangements):
 
 - **(f)** is defined in section RD 33(4) (Subsidised transport) for the purposes of that section:
 
@@ -220,7 +218,7 @@ In this Act, unless the context requires otherwise,—
 
 - **(h)** is defined in section RD 41(4) (Services) for the purposes of that section
 
-**amount of all consideration** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
+**amount of all consideration** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
 **amount of tax**, for a payment, includes the amount of tax that must be withheld and paid, or paid to the Commissioner under the PAYE rules, ESCT rules, RSCT rules, RWT rules, or NRWT rules
 
@@ -260,7 +258,7 @@ In this Act, unless the context requires otherwise,—
 
 **annual FDPA return** means the return to be filed with the Commissioner by a company under sections 71 and 72 of the Tax Administration Act 1994
 
-**annual gross income** is defined in section BC 2 (Annual gross income)
+**annual gross income** is defined in section BC 2 (Annual gross income)
 
 **annual ICA return** means the return to be filed with the Commissioner by a company under section 69 of the Tax Administration Act 1994
 
@@ -278,19 +276,19 @@ In this Act, unless the context requires otherwise,—
 
 **approved issuer** means a person for whom an approval under section 32M of the Tax Administration Act 1994 is in force
 
-**arm's length amount**, for an arrangement that is a cross-border arrangement under section GC 6 (Purpose of rules and nature of arrangements) means an arm's length amount of consideration under section GC 13 (Calculation of arm's length amounts)
+**arm's length amount**, for an arrangement that is a cross-border arrangement under section GC 6 (Purpose of rules and nature of arrangements) means an arm's length amount of consideration under section GC 13 (Calculation of arm's length amounts)
 
 **arrangement** means an agreement, contract, plan, or understanding, whether enforceable or unenforceable, including all steps and transactions by which it is carried into effect
 
-**arrangement for assistance entered into by the government of New Zealand** is defined in section CW 22(3) (Amounts derived by overseas experts and trainees in New Zealand by government arrangement) for the purposes of that section
+**arrangement for assistance entered into by the government of New Zealand** is defined in section CW 22(3) (Amounts derived by overseas experts and trainees in New Zealand by government arrangement) for the purposes of that section
 
-**arrangement property** is defined in section GB 45(3) (Arrangements involving money not at risk) for the purposes of that section
+**arrangement property** is defined in section GB 45(3) (Arrangements involving money not at risk) for the purposes of that section
 
 **ASC** has the same meaning as **available subscribed capital**
 
-**ASC account** means a memorandum account established by an ASC account company under section OF 1(2) (General rules for companies with ASC accounts)
+**ASC account** means a memorandum account established by an ASC account company under section OF 1(2) (General rules for companies with ASC accounts)
 
-**ASC account company** means a company that chooses under section OF 1(1) and OF 3 (which relate to ASCA companies) to become an ASCA company
+**ASC account company** means a company that chooses under section OF 1(1) and OF 3 (which relate to ASCA companies) to become an ASCA company
 
 **ASC credit** means a credit referred to in section OA 5(6) (Credits)
 
@@ -298,23 +296,23 @@ In this Act, unless the context requires otherwise,—
 
 **ASCA** means available subscribed capital account
 
-**assessable income** is defined in section BD 1(5) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
+**assessable income** is defined in section BD 1(5) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
 
 **assessment** is defined in section 3(1) of the Tax Administration Act 1994
 
-**assessment period** is defined in section GB 45(3) (Arrangements involving money not at risk) for the purposes of that section
+**assessment period** is defined in section GB 45(3) (Arrangements involving money not at risk) for the purposes of that section
 
 **asset**—
 
-- **(a)** is defined in section CU 11 (Meaning of asset for sections CU 3 to CU 10) for the purposes of sections CU 3 to CU 10 (which relate to income from mining):
+- **(a)** is defined in section CU 11 (Meaning of asset for sections CU 3 to CU 10) for the purposes of sections CU 3 to CU 10 (which relate to income from mining):
 
-- **(b)** is defined in section DU 8 (Meaning of asset for sections DU 1 to DU 7) for the purposes of sections DU 1 to DU 7 (which relate to deductions for mining)
+- **(b)** is defined in section DU 8 (Meaning of asset for sections DU 1 to DU 7) for the purposes of sections DU 1 to DU 7 (which relate to deductions for mining)
 
 **asset base** means a segregated or identifiable group of assets or proportion of a group of assets attributable to profit participation policies
 
-**associated, associated person, person associated**, and other expressions indicating the association of persons with each other are defined in sections YB 1 to YB 16 (which relate to associated persons)
+**associated, associated person, person associated**, and other expressions indicating the association of persons with each other are defined in sections YB 1 to YB 16 (which relate to associated persons)
 
-**associated internal software developer** is defined in section LH 17 (Some definitions) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+**associated internal software developer** is defined in section LH 17 (Some definitions) for the purposes of subpart LH (Tax credits for expenditure on research and development)
 
 **associated mining operations** is defined in section CU 29 (Other definitions)
 
@@ -324,17 +322,17 @@ In this Act, unless the context requires otherwise,—
 
 - **(b)** the person and the CFC each have a taxed CFC connection with the same country or territory
 
-**association**, in subpart HE (Mutual associations), and sections CB 33, CB 34, and DV 19, (which relate to mutual associations), means a body or association of persons, whether incorporated or not
+**association**, in subpart HE (Mutual associations), and sections CB 33, CB 34, and DV 19, (which relate to mutual associations), means a body or association of persons, whether incorporated or not
 
-**association rebate** is defined in section HE 3 (Association rebates) for the purposes of subpart HE (Mutual associations) and sections CB 34 and DV 19 (which relate to mutual associations)
+**association rebate** is defined in section HE 3 (Association rebates) for the purposes of subpart HE (Mutual associations) and sections CB 34 and DV 19 (which relate to mutual associations)
 
 **attributable CFC amount** is defined in section EX 20B (Attributable CFC amount)
 
 **attributable FIF income method** means the method of calculating FIF income or FIF loss in section EX 50 (Attributable FIF income method)
 
-**attributed CFC income** is defined in section CQ 2 (When attributed CFC income arises)
+**attributed CFC income** is defined in section CQ 2 (When attributed CFC income arises)
 
-**attributed CFC loss** is defined in section DN 2 (When attributed CFC loss arises)
+**attributed CFC loss** is defined in section DN 2 (When attributed CFC loss arises)
 
 **attributed CFC net loss**, for a person and for an income year in which they have an attributed CFC loss, means the part of the loss that the person is denied as a deduction because of section DN 4 (Ring-fencing cap on deduction), but must instead deal with under Part I (Treatment of tax losses)
 
@@ -342,20 +340,20 @@ In this Act, unless the context requires otherwise,—
 
 **attributed PIE loss** means an amount of loss attributed by a multi-rate PIE to an investor in the PIE under section HM 36 (Calculating amounts attributed to investors)
 
-**attributed repatriation** is defined in section CD 45 (When does a person have attributed repatriation from a controlled foreign company?)
+**attributed repatriation** is defined in section CD 45 (When does a person have attributed repatriation from a controlled foreign company?)
 
-**attributing interest** means an attributing interest in a foreign investment fund as defined in sections EX 29 to EX 43 (which relate to attributing interests in FIFs)
+**attributing interest** means an attributing interest in a foreign investment fund as defined in sections EX 29 to EX 43 (which relate to attributing interests in FIFs)
 
-**attribution period**, for a multi-rate PIE, means a period described in section HM 34 (Attribution periods)
+**attribution period**, for a multi-rate PIE, means a period described in section HM 34 (Attribution periods)
 
 **Australian approved deposit fund** means an approved deposit fund as defined in section 10 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
 **Australian exempt public sector superannuation scheme** means an exempt public sector superannuation scheme as defined in section 10 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
-**Australian financial year** is defined in section CV 8(3) (Regulations:
+**Australian financial year** is defined in section CV 8(3) (Regulations:
 Australian wine producer rebate) for the purposes of that section
 
-**Australian ICA company** means a company referred to in section OB 2(1) (Australian companies with imputation credit accounts)
+**Australian ICA company** means a company referred to in section OB 2(1) (Australian companies with imputation credit accounts)
 
 **Australian regulated superannuation fund** means a regulated superannuation fund as defined in section 19 of the Superannuation Industry (Supervision) Act 1993 (Aust)
 
@@ -363,13 +361,13 @@ Australian wine producer rebate) for the purposes of that section
 
 **Australian wine producer rebate** means a producer rebate (under A New Tax System (Wine Equalisation Tax) Act 1999 (Aust) and regulations made under that Act) that relates to wine exported from New Zealand on or after 1 July 2005
 
-**author** is defined in section EI 3(6) (Assigning or granting copyright) for the purposes of that section
+**author** is defined in section EI 3(6) (Assigning or granting copyright) for the purposes of that section
 
 **authorised savings institution** means an authorised savings institution as defined in the Home Ownership Savings Act 1974
 
-**available capital distribution amount** means the amount calculated for a share in a company under section CD 44 (Available capital distribution amount)
+**available capital distribution amount** means the amount calculated for a share in a company under section CD 44 (Available capital distribution amount)
 
-**available subscribed capital** means the amount calculated for a share in a company under section CD 43 (Available subscribed capital (ASC) amount)
+**available subscribed capital** means the amount calculated for a share in a company under section CD 43 (Available subscribed capital (ASC) amount)
 
 **available tax loss**, for a person and their net income, means—
 
@@ -381,13 +379,13 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(d)** the amount of another company's attributed CFC net loss or FIF net loss that, under subpart IQ, is subtracted from the net income
 
-**balance date**, for the purposes of section RC 10 (Calculating amount of instalment under standard and estimation methods) and subpart RC (Provisional tax), section RP 17B (Tax pooling accounts and their use), and schedule 3 (Payment of provisional tax and terminal tax) means the date of the annual balance of a person’s financial statements for their tax year
+**balance date**, for the purposes of section RC 10 (Calculating amount of instalment under standard and estimation methods) and subpart RC (Provisional tax), section RP 17B (Tax pooling accounts and their use), and schedule 3 (Payment of provisional tax and terminal tax) means the date of the annual balance of a person’s financial statements for their tax year
 
-**balloted loan right** is defined in section DV 10(3) (Building societies) for the purposes of that section
+**balloted loan right** is defined in section DV 10(3) (Building societies) for the purposes of that section
 
 **banking company** means a person carrying on in New Zealand the business of banking
 
-**base amount** is defined in section RC 8(2) (GST ratio method) for the purposes of that section
+**base amount** is defined in section RC 8(2) (GST ratio method) for the purposes of that section
 
 **base premium for the 1998–99 premium year** is defined in section EZ 30(3) (Base premium for 1998–99 premium year under Accident Insurance Act 1998) for the purposes of that section
 
@@ -399,7 +397,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **benchmark distribution** means the first taxable Maori authority distribution by a Maori authority in a tax year
 
-**benchmark dividend**, means the first dividend paid by a company in a tax year that is not 1 of the following kinds
+**benchmark dividend**, means the first dividend paid by a company in a tax year that is not 1 of the following kinds:
 
 - **(a)** a dividend to which the company is not allowed by section OB 63 (Australian dividends) to attach an imputation credit:
 
@@ -407,17 +405,17 @@ Australian wine producer rebate) for the purposes of that section
 
 **beneficial interest** includes an interest that is contingent, discretionary or unvested
 
-**beneficiary** is defined in section DX 1(5) (Testamentary annuities) for the purposes of that section
+**beneficiary** is defined in section DX 1(5) (Testamentary annuities) for the purposes of that section
 
-**beneficiary income** is defined in section HC 6 (Beneficiary income)
+**beneficiary income** is defined in section HC 6 (Beneficiary income)
 
-**benefit** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
+**benefit** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
 
 **benefit fund PIE** means a defined benefit fund that—
 
 - **(a)** meets the requirements of section HM 7 (Requirements); and
 
-- **(b)** chooses to become a PIE under section HM 71 (Choosing to become PIE); and
+- **(b)** chooses to become a PIE under section HM 71 (Choosing to become PIE); and
 
 - **(c)** has not chosen to cancel PIE status under section HM 29 (Choosing to cancel status); and
 
@@ -433,9 +431,9 @@ Australian wine producer rebate) for the purposes of that section
 
 **BETA** has the same meaning as **branch equivalent tax account**
 
-**BETA company** means a company that chooses under sections OE 1(1) and OE 3 (which relate to companies with branch equivalent tax accounts) to become a BETA company
+**BETA company** means a company that chooses under sections OE 1(1) and OE 3 (which relate to companies with branch equivalent tax accounts) to become a BETA company
 
-**BETA person** means a person who chooses under sections OE 1(2) and OE 17 (which relate to persons with branch equivalent tax accounts) to become a BETA person
+**BETA person** means a person who chooses under sections OE 1(2) and OE 17 (which relate to persons with branch equivalent tax accounts) to become a BETA person
 
 **binding ruling** is defined in section 3 of the Tax Administration Act 1994
 
@@ -465,21 +463,19 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(d)** the investor interests of investors in all investor classes described in paragraph (a) of the entity add up to less than 10% of the total value of interests in the entity
 
-**branch equivalent company**
+**branch equivalent income**, for a foreign company and for an accounting period, means the amount of income for the accounting period calculated under section EX 21 (Branch equivalent income or loss: calculation rules) as that provision read immediately before being amended by section 161 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
-**branch equivalent income**, for a foreign company and for an accounting period, means the amount of income for the accounting period calculated under section EX 21 (Branch equivalent income or loss: calculation rules) as that provision read immediately before being amended by section 161 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
-
-**branch equivalent loss**, for a foreign company and for an accounting period, means the amount of loss for the accounting period calculated under section EX 21 (Branch equivalent income or loss: calculation rules) as that provision read immediately before being amended by section 161 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
+**branch equivalent loss**, for a foreign company and for an accounting period, means the amount of loss for the accounting period calculated under section EX 21 (Branch equivalent income or loss: calculation rules) as that provision read immediately before being amended by section 161 of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
 **branch equivalent method** means the method of calculating FIF income or FIF loss in section EX 50 (Branch equivalent method) as that provision read immediately before being amended by section 35 of the Taxation (International Investment and Remedial Matters) Act 2012
 
-**branch equivalent tax account** means the account maintained by a BETA company under section OE 2 (Branch equivalent tax accounts of companies) or a BETA person under section OE 17(3) (Person choosing to become BETA person)
+**branch equivalent tax account** means the account maintained by a BETA company under section OE 2 (Branch equivalent tax accounts of companies) or a BETA person under section OE 17(3) (Person choosing to become BETA person)
 
 **branch equivalent tax credit** means a credit referred to in section OA 5(5) (Credits)
 
 **branch equivalent tax debit** means a debit referred to in section OA 6(5) (Debits)
 
-**bribe** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
+**bribe** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
 
 **broodmare** means a broodmare that is bloodstock
 
@@ -527,25 +523,25 @@ Australian wine producer rebate) for the purposes of that section
 
 **capital contribution**—
 
-- **(a)** in sections CG 8, DB 64, and EE 48 (which relate to capital contributions), means an amount that––
+- **(a)** in sections CG 8, DB 64, and EE 48 (which relate to capital contributions), means an amount that––
 
   - **(i)** is paid by a person (the *payer*) to a person (the *recipient*) under an agreement between them that is not a contract of insurance; and
 
   - **(ii)** is paid by the payer other than in their capacity of settlor, partner, or shareholder of the recipient; and
 
-  - **(iii)** is not income of the recipient, ignoring section CG  8; and
+  - **(iii)** is not income of the recipient, ignoring section CG 8; and
 
   - **(iv)** is paid, under the express terms and conditions of the agreement, as a contribution for depreciable property owned or to be acquired by the recipient:
 
-- **(b)** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+- **(b)** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
 
-**capital limitation** is defined in section DA 2(1) (General limitations)
+**capital limitation** is defined in section DA 2(1) (General limitations)
 
-**capital property** is defined in section CD 44(18) (Available capital distribution amount) for the purposes of that section
+**capital property** is defined in section CD 44(18) (Available capital distribution amount) for the purposes of that section
 
 **car**,—
 
-- **(a)** in section EZ 16 (Amount of depreciation loss for plant or machinery additional to section EZ 15 amount), and in the definition of **qualifying asset**,—
+- **(a)** in section EZ 16 (Amount of depreciation loss for plant or machinery additional to section EZ 15 amount), and in the definition of **qualifying asset**,—
 
   - **(i)** means a motor vehicle designed exclusively or mainly to carry up to 9 people, including the driver; and
 
@@ -561,9 +557,9 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(iii)** does not include a minibus, moped, motorcycle, or taxi
 
-**cash accounting method** is defined in section EG 2(4) (Adjustment for changes to accounting practice) for the purposes of that section
+**cash accounting method** is defined in section EG 2(4) (Adjustment for changes to accounting practice) for the purposes of that section
 
-**cash basis person** is defined in section EW 54 (Meaning of cash basis person)
+**cash basis person** is defined in section EW 54 (Meaning of cash basis person)
 
 **casual agricultural employee** means—
 
@@ -575,17 +571,17 @@ Australian wine producer rebate) for the purposes of that section
 
 **casual agricultural worker** means a person engaged on a day to day basis for a period of no more than 3 months as a casual seasonal worker for the exclusive purpose of doing seasonal agricultural, horticultural, market gardening, nursery, orchard, or tobacco farming work, or other seasonal work that, in the opinion of the Commissioner, is work of a like nature to those classes of work
 
-**category A income** is defined in section HR 3(1) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
+**category A income** is defined in section HR 3(1) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
-**category B income** is defined in section HR 3(3) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
+**category B income** is defined in section HR 3(3) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **CFC** has the same meaning as **controlled foreign company**
 
-**charitable or other public benefit gift** is defined in section LD 3 (Meaning of charitable or other public benefit gift)
+**charitable or other public benefit gift** is defined in section LD 3 (Meaning of charitable or other public benefit gift)
 
 **charitable organisation**—
 
-- **(a)** means, for a quarter or an income year, an association, fund, institution, organisation, society, or trust to which section LD 3(2) (Meaning of charitable or other public benefit gift) or schedule 32 (Recipients of charitable or other public benefit gifts) applies—
+- **(a)** means, for a quarter or an income year, an association, fund, institution, organisation, society, or trust to which section LD 3(2) (Meaning of charitable or other public benefit gift) or schedule 32 (Recipients of charitable or other public benefit gifts) applies—
 
   - **(i)** in the quarter; or
 
@@ -603,9 +599,9 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** the funds of the marae are not used for a purpose other than the administration and maintenance of the land and of the physical structure of the marae, or not used for a purpose that is a charitable purpose other than under this paragraph
 
-**charitable trust** is defined in section HC 13 (Charitable trusts) for the purposes of the trust rules
+**charitable trust** is defined in section HC 13 (Charitable trusts) for the purposes of the trust rules
 
-**chief executive** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**chief executive** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **chief executive of the administering department**—
 
@@ -619,9 +615,9 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** is aged 16 or 17 years and is not financially independent; or
 
-- **(c)** is aged 18 years and is a person for whom a tax credit is allowed under section MD 1 (Abating WFF tax credit) or both sections MD 1 and ME 1 (Minimum family tax credit)
+- **(c)** is aged 18 years and is a person for whom a tax credit is allowed under section MD 1 (Abating WFF tax credit) or both sections MD 1 and ME 1 (Minimum family tax credit)
 
-**child tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**child tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **civil union partner**, in subparts MA to MF and MZ (which relate to tax credits for families) and in section LC 13 (Tax credits for independent earners) and in the definitions of **entitlement period**, **full-time earner**, and **separated person**, does not include a separated person
 
@@ -649,7 +645,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** at the time a market value circumstance exists for the company and there are 5 or fewer natural persons the total of whose market value interests in the company is more than 50% (treating all natural persons associated at the time as 1 natural person); and
 
-- **(b)** in section RD 3(2) to (4) (PAYE income payments), includes a company with 25 or fewer shareholders; and
+- **(b)** in section RD 3(2) to (4) (PAYE income payments), includes a company with 25 or fewer shareholders; and
 
 - **(c)** does not include a special corporate entity
 
@@ -663,7 +659,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(d)** if no such rate can be obtained, the rate determined by applying the method set out in paragraph 6(2) of determination G9A made under section 64E of the Income Tax Act 1976 (or in the corresponding paragraph of a determination issued in substitution for that determination)
 
-**close relative** is defined in section FC 1(2) (What this subpart does) for the purposes of subpart FC (Distribution, transmission, and gifts of property)
+**close relative** is defined in section FC 1(2) (What this subpart does) for the purposes of subpart FC (Distribution, transmission, and gifts of property)
 
 **closely-held company** means, at any time, a company to which 1 of the following applies:
 
@@ -677,9 +673,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **closing stock**, for a person and for an income year, means trading stock of the person at the end of the income year
 
-**combined imputation and CTR ratio**
-
-**combined imputation and FDP ratio** means the ratio set out in section OC 29 (FDP credits and imputation credits attached to dividends)
+**combined imputation and FDP ratio** means the ratio set out in section OC 29 (FDP credits and imputation credits attached to dividends)
 
 **combined tax and earner-related payment** means, for a PAYE income payment, the total of—
 
@@ -693,7 +687,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(iii)** section 221 of the Accident Compensation Act 2001, on account of the earner’s levy payable by employees under the Act
 
-**commencement of this Act**, in sections ZA 3 (Transitional provisions), ZA 4 (Saving of binding rulings), ZA 5 (Saving of accrual determinations), and ZA 6 (Comparative tables of old and new provisions), means commencement under section A 2(2) (Commencement)
+**commencement of this Act**, in sections ZA 3 (Transitional provisions), ZA 4 (Saving of binding rulings), ZA 5 (Saving of accrual determinations), and ZA 6 (Comparative tables of old and new provisions), means commencement under section A 2(2) (Commencement)
 
 **commercial bill**—
 
@@ -739,23 +733,23 @@ Australian wine producer rebate) for the purposes of that section
 
 **Commissioner** means the Commissioner of Inland Revenue as defined in section 3 of the Tax Administration Act 1994
 
-**common interest** is defined in section YC 13(4) (Corporate spin-outs) for the purposes of that section
+**common interest** is defined in section YC 13(4) (Corporate spin-outs) for the purposes of that section
 
 **common market value interest**—
 
-- **(a)** means the market value interest measured under section IC 3(4) (Common ownership: group of companies) for the purposes of that section and section IC 4:
+- **(a)** means the market value interest measured under section IC 3(4) (Common ownership: group of companies) for the purposes of that section and section IC 4:
 
-- **(b)** is defined in section YC 13(6) (Corporate spin-outs) for the purposes of that section
+- **(b)** is defined in section YC 13(6) (Corporate spin-outs) for the purposes of that section
 
-**common span** is defined in section IP 2(1) (Group companies’ common span) for the purposes of subpart IP (Meeting requirements for part-years)
+**common span** is defined in section IP 2(1) (Group companies’ common span) for the purposes of subpart IP (Meeting requirements for part-years)
 
 **common voting interest**—
 
-- **(a)** means the voting interest measured under section IC 3(3) (Common ownership: group of companies) for the purposes of that section and section IC 4:
+- **(a)** means the voting interest measured under section IC 3(3) (Common ownership: group of companies) for the purposes of that section and section IC 4:
 
-- **(b)** is defined in section YC 13(5) (Corporate spin-outs) for the purposes of that section
+- **(b)** is defined in section YC 13(5) (Corporate spin-outs) for the purposes of that section
 
-**commonality period** is defined in section IC 6(1) (Common ownership for period) for the purposes of Part I (Treatment of tax losses)
+**commonality period** is defined in section IC 6(1) (Common ownership for period) for the purposes of Part I (Treatment of tax losses)
 
 **Commonwealth**—
 
@@ -781,7 +775,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(c)** includes a group investment fund that is not a designated group investment fund, but only to the extent to which the fund results from investments made into it that are—
 
-  - **(i)** not from a designated source, as defined in section HR 3(5) (Definitions for section HR 2: group investment funds); and
+  - **(i)** not from a designated source, as defined in section HR 3(5) (Definitions for section HR 2: group investment funds); and
 
   - **(ii)** not made before 23 June 1983, including an amount treated as invested at that date under the definition of **pre-1983 investment** in section HR 3(8):
 
@@ -797,13 +791,11 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(i)** includes a building society:
 
-- **(j)** is further defined in section EX 30(7) (Direct income interests in FIFs) for the purposes of that section
+- **(j)** is further defined in section EX 30(7) (Direct income interests in FIFs) for the purposes of that section
 
 **company dividend statement** means a statement required by section 67 of the Tax Administration Act 1994 to be completed and retained by a company for a dividend
 
-**comparative value method** means the method of calculating FIF income or FIF loss in section EX 51 (Comparative value method)
-
-**compensation**
+**comparative value method** means the method of calculating FIF income or FIF loss in section EX 51 (Comparative value method)
 
 **completed**, for a film, means the completion of the film to—
 
@@ -819,19 +811,19 @@ Australian wine producer rebate) for the purposes of that section
 
 **complying superannuation fund** means a superannuation fund that is approved as a complying superannuation fund under section 35 of the Superannuation Schemes Act 1989
 
-**complying trust** is defined in section HC 10 (Complying trusts)
+**complying trust** is defined in section HC 10 (Complying trusts)
 
 **compulsory employer contribution** has the same meaning as in the KiwiSaver Act 2006
 
-**conduct** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
+**conduct** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
 
-**conduit company** is a company that meets the requirements of section FF 2 (When interest apportionment rule applies)
+**conduit company** is a company that meets the requirements of section FF 2 (When interest apportionment rule applies)
 
 **consideration**—
 
 - **(aa)** includes the amount owing under a stapled debt security when the security ceases to be a share, in section CD 43 (Available subscribed capital (ASC) amount):
 
-- **(a)** is defined in section EE 45 (Consideration for purposes of section EE 44) for the purposes of section EE 44 (Application of sections EE 48 to EE 52):
+- **(a)** is defined in section EE 45 (Consideration for purposes of section EE 44) for the purposes of section EE 44 (Application of sections EE 48 to EE 52):
 
 - **(b)** means an amount determined under the financial arrangements rules in—
 
@@ -839,7 +831,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** section EX 21(11) (Attributable CFC amount and net attributable CFC income or loss: calculation rules):
 
-  - **(iii)** sections FO 12 to FO 15 (which relate to the treatment of financial arrangements on amalgamation):
+  - **(iii)** sections FO 12 to FO 15 (which relate to the treatment of financial arrangements on amalgamation):
 
   - **(iv)** sections FO 18 to FO 20 (which relate to companies that are parties to financial arrangements):
 
@@ -849,7 +841,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **consolidated FDP group** is defined in section OP 51(1) (FDP accounts of consolidated FDP groups)
 
-**consolidated group** means, at any time, a consolidated group formed under section FM 35 (Forming consolidated group) as it is constituted at that time
+**consolidated group** means, at any time, a consolidated group formed under section FM 35 (Forming consolidated group) as it is constituted at that time
 
 **consolidated imputation group** means—
 
@@ -903,7 +895,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **contract of employment** is defined in section DC 3B(3) (Payments to working owners) for the purposes of that section and the definition of **working owner**
 
-**contract of service** is defined in section DC 4(5) (Payments to working partners) for the purposes of that section
+**contract of service** is defined in section DC 4(5) (Payments to working partners) for the purposes of that section
 
 **contract payment**, for a non-resident contractor, means any payment other than—
 
@@ -921,7 +913,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **control interest**, for a foreign company, is defined in sections EX 2 (Four categories for calculating control interests) and EX 7 (Indirect control interests)
 
-**control interest category** means 1 of the categories of control interest listed in section EX 2(2) (Four categories for calculating control interests)
+**control interest category** means 1 of the categories of control interest listed in section EX 2(2) (Four categories for calculating control interests)
 
 **controlled foreign company** is defined in section EX 1 (Meaning of controlled foreign company)
 
@@ -929,7 +921,7 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(a)** 90% or more in value of its outstanding shares are held, directly or indirectly, by or for 5 or fewer persons; and
 
-- **(b)** the market value of a petroleum permit, including an asset of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset) attributable to the permit, held by the company is at least 75% of the value of its assets minus its liabilities, as shown in the company’s audited financial statement or accounts prepared under generally accepted accounting practice
+- **(b)** the market value of a petroleum permit, including an asset of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset) attributable to the permit, held by the company is at least 75% of the value of its assets minus its liabilities, as shown in the company’s audited financial statement or accounts prepared under generally accepted accounting practice
 
 **controlled petroleum mining entity** means—
 
@@ -973,9 +965,9 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(a)** 90% or more in value of the trust is owned, directly or indirectly, by or for 5 or fewer persons; and
 
-- **(b)** the market value of a petroleum permit, including an asset of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset) attributable to the permit, held by the trust is at least 75% of the value of its assets minus its liabilities, as shown in the trust’s accounts prepared under generally accepted accounting practice
+- **(b)** the market value of a petroleum permit, including an asset of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset) attributable to the permit, held by the trust is at least 75% of the value of its assets minus its liabilities, as shown in the trust’s accounts prepared under generally accepted accounting practice
 
-**controlling shareholder** is defined in section HD 15(9) (Asset stripping of companies) for the purposes of that section
+**controlling shareholder** is defined in section HD 15(9) (Asset stripping of companies) for the purposes of that section
 
 **convert**, for a New Zealand emissions unit, means convert as defined in section 4(1) of the Climate Change Response Act 2002
 
@@ -1001,21 +993,21 @@ Australian wine producer rebate) for the purposes of that section
 
 **copyright in a sound recording** means the copyright in the version of the recording of which copies have been sold or offered for sale to the public
 
-**core acquisition price** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
+**core acquisition price** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
-**corpus** is defined in section HC 4 (Corpus of trust) for the purposes of the trust rules
+**corpus** is defined in section HC 4 (Corpus of trust) for the purposes of the trust rules
 
 **corresponding income year**, for a tax year, means an income year that ends in the period starting on 1 October in the tax year and ending on 30 September immediately after the tax year
 
 **cost**,—
 
-- **(a)** in subpart EB (Valuation of trading stock (including dealer’s livestock)), for trading stock, means costs incurred in the ordinary course of business to bring trading stock to its present location and condition, including purchase costs and costs of production, calculated under sections EB 6 to EB 8 (which relate to costs for standard valuations), EB 15 to EB 18 (which relate to costs for low-turnover traders), and EB 22 (Valuing closing stock consistently for low-turnover traders):
+- **(a)** in subpart EB (Valuation of trading stock (including dealer’s livestock)), for trading stock, means costs incurred in the ordinary course of business to bring trading stock to its present location and condition, including purchase costs and costs of production, calculated under sections EB 6 to EB 8 (which relate to costs for standard valuations), EB 15 to EB 18 (which relate to costs for low-turnover traders), and EB 22 (Valuing closing stock consistently for low-turnover traders):
 
-- **(b)** is defined in section RD 40(3) (Goods) for the purposes of that section:
+- **(b)** is defined in section RD 40(3) (Goods) for the purposes of that section:
 
 - **(c)** in sections RD 42 and RD 43 (which relate to goods provided with staff discount), for a registered person who may claim input tax for the cost of the goods, means the GST-inclusive cost of the goods to the person
 
-**cost method** means a method of calculating FIF income or FIF loss under section EX 56 (Cost method)
+**cost method** means a method of calculating FIF income or FIF loss under section EX 56 (Cost method)
 
 **cost of timber**, in sections DP 11, EJ 1, EW 2, EZ 44, FB 6, and FB 7 (which relate to the disposal of timber),—
 
@@ -1023,13 +1015,13 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(i)** before harvest, for a disposal of harvested timber:
 
-  - **(ii)** before the disposal of the timber or the relevant right, for a disposal of standing timber or a disposal of a right to take timber, or another right referred to in section DP 11(4) (Cost of timber); and
+  - **(ii)** before the disposal of the timber or the relevant right, for a disposal of standing timber or a disposal of a right to take timber, or another right referred to in section DP 11(4) (Cost of timber); and
 
-- **(b)** includes, for section DP 11,—
+- **(b)** includes, for section DP 11,—
 
   - **(i)** expenditure on planning, planting, and growing the timber:
 
-  - **(ii)** expenditure incurred in relation to the rights listed in section DP 11(4); and
+  - **(ii)** expenditure incurred in relation to the rights listed in section DP 11(4); and
 
 - **(c)** excludes—
 
@@ -1077,9 +1069,9 @@ Australian wine producer rebate) for the purposes of that section
 
 - **(b)** does not include Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009) or Auckland Regional Holdings (as established by section 18 of the Local Government (Auckland) Amendment Act 2004 or the New Zealand Local Government Funding Agency Limited
 
-**counted associate** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
+**counted associate** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
-**cover review period** is defined in section EY 30 (Transitional adjustments: life risk)
+**cover review period** is defined in section EY 30 (Transitional adjustments: life risk)
 
 **credit account continuity provisions** means—
 
@@ -1117,39 +1109,19 @@ Australian wine producer rebate) for the purposes of that section
 
 **Crown Research Institute** is defined in section 2 of the Crown Research Institutes Act 1992
 
-**CTR**
-
-**CTR account**
-
-**CTR additional dividend**
-
-**CTR company**
-
-**CTR credit**
-
-**CTR debit**
-
-**CTR group member**
-
-**CTR holding company**
-
-**CTR ratio**
-
-**CTRA**
-
-**current value** is defined in section HR 3(4) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
+**current value** is defined in section HR 3(4) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **date of transfer**, in subpart FB (Transfers of relationship property), and in the definitions of **year of transfer**, for property transferred under a relationship agreement, means the date on which the property was transferred
 
 **date the deposit ends**—
 
-- **(a)** is defined in section EH 36 (Other definitions) for the purposes of the main income equalisation scheme:
+- **(a)** is defined in section EH 36 (Other definitions) for the purposes of the main income equalisation scheme:
 
-- **(b)** is defined in section EH 62 (Other definitions) for the purposes of the adverse event income equalisation scheme:
+- **(b)** is defined in section EH 62 (Other definitions) for the purposes of the adverse event income equalisation scheme:
 
-- **(c)** is defined in section EH 79 (Other definitions) for the purposes of the thinning operations income equalisation scheme
+- **(c)** is defined in section EH 79 (Other definitions) for the purposes of the thinning operations income equalisation scheme
 
-**day** is defined in section RD 30(2) (Private use of motor vehicle: 24-hour period) for the purposes of section RD 29 (Private use of motor vehicle: formulas)
+**day** is defined in section RD 30(2) (Private use of motor vehicle: 24-hour period) for the purposes of section RD 29 (Private use of motor vehicle: formulas)
 
 **de facto partner** means a person who is party to a de facto relationship
 
@@ -1169,7 +1141,7 @@ Australian wine producer rebate) for the purposes of that section
 
   - **(ii)** the other company is allowed a deduction, in the calculation of the income tax imposed by a country or territory other than New Zealand on the income of the other company, for the amount paid to the foreign company
 
-**deductible output tax**, in sections DB 2 (Goods and services tax) and EE 54 (Cost:
+**deductible output tax**, in sections DB 2 (Goods and services tax) and EE 54 (Cost:
 GST) the sum of the following amounts, as applicable:
 
 - **(a)** an amount of output tax charged in relation to a supply of goods and services that the Goods and Services Tax Act 1985 treats a registered person as making under—
@@ -1186,11 +1158,11 @@ GST) the sum of the following amounts, as applicable:
 
 - **(d)** an amount of output tax that is the result of adjustment made in relation to the supply under sections 21 to 21H of that Act
 
-**deduction**, for a person, means a deduction of the person under section BD 2 (Deductions)
+**deduction**, for a person, means a deduction of the person under section BD 2 (Deductions)
 
-**deemed rate of return method** means the method of calculating FIF income or FIF loss in section EX 55 (Deemed rate of return method)
+**deemed rate of return method** means the method of calculating FIF income or FIF loss in section EX 55 (Deemed rate of return method)
 
-**deferred military pay** is defined in section CW 24(2) (Deferred military pay for active service) for the purposes of that section
+**deferred military pay** is defined in section CW 24(2) (Deferred military pay for active service) for the purposes of that section
 
 **defined benefit fund** means a superannuation scheme, registered under the Superannuation Schemes Act 1989, that must comply with section 15(1)(a) of that Act
 
@@ -1228,39 +1200,39 @@ GST) the sum of the following amounts, as applicable:
 
 **depreciable intangible property** is defined in section EE 62 (Meaning of depreciable intangible property)
 
-**depreciable property** is defined in sections EE 6 (What is depreciable property?) and EE 7 (What is not depreciable property?)
+**depreciable property** is defined in sections EE 6 (What is depreciable property?) and EE 7 (What is not depreciable property?)
 
 **depreciation loss**—
 
-- **(a)** means a loss that a person has in the circumstances set out in section EE 1(2) (What this subpart does); and
+- **(a)** means a loss that a person has in the circumstances set out in section EE 1(2) (What this subpart does); and
 
 - **(b)** includes a deduction for depreciation that a person was allowed under an earlier Act
 
-**depreciation method** is defined in section EE 12 (Depreciation methods)
+**depreciation method** is defined in section EE 12 (Depreciation methods)
 
-**depreciation percentage** means a percentage set by the Commissioner under section EC 33 (Determining depreciation percentages)
+**depreciation percentage** means a percentage set by the Commissioner under section EC 33 (Determining depreciation percentages)
 
 **depreciation recovery income**—
 
-- **(a)** means income that a person has in the circumstances set out in section EE 1(3) (What this subpart does); and
+- **(a)** means income that a person has in the circumstances set out in section EE 1(3) (What this subpart does); and
 
 - **(b)** includes income that a person had under the corresponding provision of an earlier Act
 
 **derivative instrument** means a derivative as defined in NZIAS 39
 
-**designated group investment fund** is defined in section HR 3(6) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
+**designated group investment fund** is defined in section HR 3(6) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
-**designated source investments** is defined in section HR 3(7) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
+**designated source investments** is defined in section HR 3(7) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
-**designated sources** is defined in section HR 3(5) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
+**designated sources** is defined in section HR 3(5) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
-**development** is defined in section DB 35 (Some definitions) for the purposes of that section and section DB 34 (Research or development)
+**development** is defined in section DB 35 (Some definitions) for the purposes of that section and section DB 34 (Research or development)
 
-**development investments** is defined in section LZ 5 (Some definitions) for the purposes of sections LZ 2 to LZ 4 (which relate to credits for certain development projects)
+**development investments** is defined in section LZ 5 (Some definitions) for the purposes of sections LZ 2 to LZ 4 (which relate to credits for certain development projects)
 
-**diminished value**, for an income year, means the value established by subtracting from the amount of expenditure described in sections DO 4 and DO 5, DO 12, or DP 3 (which relate to certain businesses on land) the following amounts:
+**diminished value**, for an income year, means the value established by subtracting from the amount of expenditure described in sections DO 4 and DO 5, DO 12, or DP 3 (which relate to certain businesses on land) the following amounts:
 
-- **(a)** the total income derived under section CB 28(8) (Environmental restoration accounts) in relation to the expenditure; and
+- **(a)** the total income derived under section CB 28(8) (Environmental restoration accounts) in relation to the expenditure; and
 
 - **(b)** the total amount allowed as a deduction for the expenditure to any person—
 
@@ -1270,11 +1242,11 @@ GST) the sum of the following amounts, as applicable:
 
 **diminishing value equivalent** is defined in section EC 34(4) (General rule) for the purposes of that section
 
-**diminishing value method**, for depreciation, is defined in section EE 67 (Other definitions)
+**diminishing value method**, for depreciation, is defined in section EE 67 (Other definitions)
 
-**diminishing value rate** is defined in section EE 67 (Other definitions)
+**diminishing value rate** is defined in section EE 67 (Other definitions)
 
-**direct control interest** is defined in section EX 5 (Direct control interests)
+**direct control interest** is defined in section EX 5 (Direct control interests)
 
 **direct income interest**—
 
@@ -1284,9 +1256,9 @@ GST) the sum of the following amounts, as applicable:
 
 **direct market value circumstance** means a market value circumstance for a company other than a market value circumstance described in paragraph (g) of the definition of **market value circumstance**
 
-**direct market value interest** means a market value interest of a person in a company other than a market value interest of the person in the company to the extent to which it is treated as arising only under section YC 4(5) (Look-through rule for corporate shareholders)
+**direct market value interest** means a market value interest of a person in a company other than a market value interest of the person in the company to the extent to which it is treated as arising only under section YC 4(5) (Look-through rule for corporate shareholders)
 
-**direct voting interest** means a voting interest of a person in a company other than a voting interest of the person in the company to the extent to which it is treated as arising only under section YC 4(2) (Look-through rule for corporate shareholders)
+**direct voting interest** means a voting interest of a person in a company other than a voting interest of the person in the company to the extent to which it is treated as arising only under section YC 4(2) (Look-through rule for corporate shareholders)
 
 **director**—
 
@@ -1304,21 +1276,21 @@ GST) the sum of the following amounts, as applicable:
 
 **disabled workshop payment** is defined in section CW 33(2) (Allowances and benefits) for the purposes of that section
 
-**discontinuance profit** means the amount calculated by a life insurer following the steps in section EY 36 (Discontinuance profit for income year)
+**discontinuance profit** means the amount calculated by a life insurer following the steps in section EY 36 (Discontinuance profit for income year)
 
-**discontinuance profit formula** means the formula in section EY 37 (Discontinuance profit formula (existing policies)) or the formula in section EY 38 (Discontinuance profit formula (new policies))
+**discontinuance profit formula** means the formula in section EY 37 (Discontinuance profit formula (existing policies)) or the formula in section EY 38 (Discontinuance profit formula (new policies))
 
-**discount payment date** is defined in section EZ 30(3) (Base premium for 1998–99 premium year under Accident Insurance Act 1998) for the purposes of that section
+**discount payment date** is defined in section EZ 30(3) (Base premium for 1998–99 premium year under Accident Insurance Act 1998) for the purposes of that section
 
 **dispose**,—
 
-- **(a)** in sections CB 6 to CB 16, CB 18, CB 19, CB 21, and CB 22 (which relate to the disposal of land), for land, includes—
+- **(a)** in sections CB 6 to CB 16, CB 18, CB 19, CB 21, and CB 22 (which relate to the disposal of land), for land, includes—
 
   - **(i)** compulsory acquisition under any Act by the Crown, a local authority, or a public authority:
 
   - **(ii)** if there is a mortgage secured on the land, a disposal by or for the mortgagee as a result of the mortgagor’s defaulting under the mortgage:
 
-- **(b)** in sections CB 24 (Disposal of timber or right to take timber), CB 25 (Disposal of land with standing timber), DP 10 (Cost of acquiring timber or right to take timber: other cases), DP 11 (Cost of timber), and GC 2 (Disposals of timber rights or standing timber), includes—
+- **(b)** in sections CB 24 (Disposal of timber or right to take timber), CB 25 (Disposal of land with standing timber), DP 10 (Cost of acquiring timber or right to take timber: other cases), DP 11 (Cost of timber), and GC 2 (Disposals of timber rights or standing timber), includes—
 
   - **(i)** to grant a licence or easement:
 
@@ -1336,7 +1308,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(d)** is defined in section CE 2 (Value and timing of benefits under share purchase agreements) for the purposes of that section:
 
-- **(e)** in sections CT 1, DT 2 to DT 4, DT 8 to DT 11, DT 13, DT 19, DZ 6, EJ 15, EJ 16, EJ 17, EZ 3, and GB 20 (which relate to petroleum mining),—
+- **(e)** in sections CT 1, DT 2 to DT 4, DT 8 to DT 11, DT 13, DT 19, DZ 6, EJ 15, EJ 16, EJ 17, EZ 3, and GB 20 (which relate to petroleum mining),—
 
   - **(i)** means to sell or transfer an asset, voluntarily or involuntarily; and
 
@@ -1346,7 +1318,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(i)** for a patent application, conclude the patent application because a patent is granted in relation to the patent application:
 
-  - **(ii)** for a geothermal well, have the well stop being available for use because section EE 6(4) (What is depreciable property) no longer applies:
+  - **(ii)** for a geothermal well, have the well stop being available for use because section EE 6(4) (What is depreciable property) no longer applies:
 
 - **(g)** in subpart FC (Distribution, transmission, and gifts of property) means a disposal of property in the manner provided for in that subpart:
 
@@ -1354,7 +1326,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(i)** includes surrendering or extinguishing some or all of their partner’s interests:
 
-  - **(ii)** does not include when their partner’s interests may be treated as disposed of by operation of law because another partner disposes of that partner’s interests, unless section HG 4 (Disposal upon final dissolution) applies
+  - **(ii)** does not include when their partner’s interests may be treated as disposed of by operation of law because another partner disposes of that partner’s interests, unless section HG 4 (Disposal upon final dissolution) applies
 
 **disposition of property** in the trust rules, and in the definition of **superannuation contribution**, but not for a unit trust,—
 
@@ -1378,7 +1350,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(e)** does not include a disclaimer of an interest under an intestacy
 
-**distinctive work clothing** is defined in section CX 30(2) (Distinctive work clothing) for the purposes of that section
+**distinctive work clothing** is defined in section CX 30(2) (Distinctive work clothing) for the purposes of that section
 
 **distribution** is defined in section HC 14 (Distributions from trusts) for the purposes of the trust rules
 
@@ -1386,25 +1358,25 @@ GST) the sum of the following amounts, as applicable:
 
 - **(a)** is defined in sections CD 3 to CD 20 (which relate to income from equity) for the purposes of this Act, except for the definition of **investment society dividend**:
 
-- **(b)** in the RWT rules, does not include any dividend of the kind listed in section RE 2(1)(b), (5) and (6) (Resident passive income):
+- **(b)** in the RWT rules, does not include any dividend of the kind listed in section RE 2(1)(b), (5) and (6) (Resident passive income):
 
 - **(c)** in the NRWT rules,—
 
   - **(i)** includes an FDP credit attached to the dividend; and
 
-  - **(ii)** includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 26(2)(b) (Capital distributions on liquidation or emigration) and CD 44; and
+  - **(ii)** includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 26(2)(b) (Capital distributions on liquidation or emigration) and CD 44; and
 
   - **(iii)** does not include the amount of any imputation credit attached to the dividend:
 
 - **(d)** in subpart LP (Tax credits for supplementary dividends),—
 
-  - **(i)** includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 26(2)(b) and CD 44; and
+  - **(i)** includes an amount paid to a shareholder that is a company and a person associated with the company paying the amount, if the amount is excluded from dividend treatment generally only as a result of sections CD 26(2)(b) and CD 44; and
 
   - **(ii)** does not include any non-cash dividend; and
 
-  - **(iii)** does not include any dividend derived by a life insurer from a company treated as resident in New Zealand because of the Commissioner granting an application under section EY 49 (Non-resident life insurer becoming resident):
+  - **(iii)** does not include any dividend derived by a life insurer from a company treated as resident in New Zealand because of the Commissioner granting an application under section EY 49 (Non-resident life insurer becoming resident):
 
-- **(e)** in sections FM 30, GB 38, OP 58, and OP 64 to OP 68 (which relate to consolidated groups), subpart OE (Branch equivalent tax accounts (BETA)), subpart OJ (Policyholder credit accounts (PCA)), in the FDP rules and the imputation rules, and in the definitions of **benchmark dividend**, **combined imputation and FDP ratio**, **company dividend statement**, **excess credit amount**, **FDP credit**, **FDP ratio**, **foreign dividend**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include any amount treated as a dividend under section CB 34(5) (Amounts derived by members from mutual associations), GB 23 (Excessive remuneration to relatives), or GB 25 (Close company remuneration to shareholders, directors, or relatives):
+- **(e)** in sections FM 30, GB 38, OP 58, and OP 64 to OP 68 (which relate to consolidated groups), subpart OE (Branch equivalent tax accounts (BETA)), subpart OJ (Policyholder credit accounts (PCA)), in the FDP rules and the imputation rules, and in the definitions of **benchmark dividend**, **combined imputation and FDP ratio**, **company dividend statement**, **excess credit amount**, **FDP credit**, **FDP ratio**, **foreign dividend**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include any amount treated as a dividend under section CB 34(5) (Amounts derived by members from mutual associations), GB 23 (Excessive remuneration to relatives), or GB 25 (Close company remuneration to shareholders, directors, or relatives):
 
 - **(f)** in sections FM 30, GB 38, OP 58, and OP 64 to OP 68 (which relate to consolidated groups), subpart OE (Branch equivalent tax accounts (BETA)), subpart OJ (Policyholder credit accounts (PCA)), in the FDP rules and the imputation rules, and in the definitions of **benchmark dividend**, **combined imputation and FDP ratio**, **company dividend statement**, **excess credit amount**, **FDP credit**, **FDP ratio**, **imputation credit**, **imputation ratio**, **pay**, and **shareholder dividend statement**, does not include an amount treated as a dividend under section GB 1(3) (Arrangements involving dividend stripping)
 
@@ -1420,7 +1392,7 @@ GST) the sum of the following amounts, as applicable:
 
 **donee organisation** means an entity described in section LD 3(2) (Meaning of charitable or other public benefit gift) or listed in schedule 32 (Recipients of charitable or other public benefit gifts)
 
-**double tax agreement** is defined in section BH 1 (Double tax agreements)
+**double tax agreement** is defined in section BH 1 (Double tax agreements)
 
 **dwelling**––
 
@@ -1444,13 +1416,13 @@ GST) the sum of the following amounts, as applicable:
 
 **early life regime application day** means, for a life insurer that chooses to apply the new life insurance rules, as provided in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009, for an income year that includes 1 July 2010, the first day of that income year
 
-**early-payment discount** is defined in section RC 40 (Some definitions) for the purposes of sections RC 37 to RC 39 (which relate to discounts of income tax)
+**early-payment discount** is defined in section RC 40 (Some definitions) for the purposes of sections RC 37 to RC 39 (which relate to discounts of income tax)
 
-**economic rate** is defined in section EE 67 (Other definitions)
+**economic rate** is defined in section EE 67 (Other definitions)
 
-**education grant** is defined in section CF 1(2) (Benefits, pensions, compensation, and government grants) for the purposes of that section
+**education grant** is defined in section CF 1(2) (Benefits, pensions, compensation, and government grants) for the purposes of that section
 
-**effective interest** is defined in section HA 43 (Meaning of effective interest)
+**effective interest** is defined in section HA 43 (Meaning of effective interest)
 
 **effective look-through interest** is defined in section HB 1(5) (Look-through companies are transparent)
 
@@ -1468,15 +1440,15 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** the person’s payment is exclusively for work done or services rendered immediately before, on, or immediately after the day on which the election or poll is held
 
-**election expiry date** is defined in section HC 30(5) (Treatment of foreign trusts when settlor becomes resident) for the purposes of that section
+**election expiry date** is defined in section HC 30(5) (Treatment of foreign trusts when settlor becomes resident) for the purposes of that section
 
 **electronic format** means the format and the electronic means by which a return or particulars that are filed electronically are provided
 
-**emergency call** is defined in section CX 34 (Meaning of emergency call)
+**emergency call** is defined in section CX 34 (Meaning of emergency call)
 
 **emergency event** means an event that was declared by the Governor-General to be an emergency event by Order in Council under section 183ABA of the Tax Administration Act 1994
 
-**emigrating company** is defined in section FL 1(1) (What this subpart does)
+**emigrating company** is defined in section FL 1(1) (What this subpart does)
 
 **emissions unit** means a unit as defined in section 4(1) of the Climate Change Response Act 2002
 
@@ -1496,23 +1468,23 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** in the FBT rules, and in the definition of **shareholder-employee** (paragraph (b)), does not include a person if the only PAYE income payment received or receivable is—
 
-  - **(i)** a payment referred to in section RD 5(1)(b)(iii), (3), (6)(b) and (c) and (7) (Salary or wages):
+  - **(i)** a payment referred to in section RD 5(1)(b)(iii), (3), (6)(b) and (c) and (7) (Salary or wages):
 
-  - **(ii)** a schedular payment referred to in schedule 4, parts A and I (Rates of tax for schedular payments) for which the person is liable for income tax under section BB 1 (Imposition of income tax):
+  - **(ii)** a schedular payment referred to in schedule 4, parts A and I (Rates of tax for schedular payments) for which the person is liable for income tax under section BB 1 (Imposition of income tax):
 
-- **(d)** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 14 (which relate to share purchase schemes):
+- **(d)** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 14 (which relate to share purchase schemes):
 
 - **(db)** does not include an owner of a look-through company or a person who has a look-through interest for a look-through company, unless the owner or person is a working owner:
 
 - **(e)** for an employer, means an employee of the employer
 
-**employee share loan** is defined in section CX 35 (Meaning of employee share loan)
+**employee share loan** is defined in section CX 35 (Meaning of employee share loan)
 
 **employee’s superannuation accumulation** means the total superannuation contributions, together with any return on them, to which the complying fund rules apply, and are—
 
 - **(a)** employer's superannuation cash contributions:
 
-- **(b)** the amount of a tax credit under section MK 3 (Payment of tax credits) that is treated as a Crown contribution for an employee under section MK 5 (Crown contributions for members):
+- **(b)** the amount of a tax credit under section MK 3 (Payment of tax credits) that is treated as a Crown contribution for an employee under section MK 5 (Crown contributions for members):
 
 - **(c)** withheld from the employee’s salary or wages
 
@@ -1598,7 +1570,7 @@ GST) the sum of the following amounts, as applicable:
 
 **employer’s superannuation contribution** means a superannuation contribution made by an employer for the benefit of 1 or more of their employees
 
-**employing company** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 14 (which relate to share purchase schemes)
+**employing company** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 14 (which relate to share purchase schemes)
 
 **employment** has a meaning corresponding to the meaning of **employee**, and—
 
@@ -1608,13 +1580,11 @@ GST) the sum of the following amounts, as applicable:
 
 **employment income** means an amount that is income under section CE 1 (Amounts derived in connection with employment)
 
-**employment limitation** is defined in section DA 2(4) (General limitations)
+**employment limitation** is defined in section DA 2(4) (General limitations)
 
 **employment-related loan** means a loan that is a fringe benefit
 
-**end date** is defined in section RA 15(3) (Payment dates for interim and other tax payments) for the purposes of that section
-
-**engaged in full-time work**
+**end date** is defined in section RA 15(3) (Payment dates for interim and other tax payments) for the purposes of that section
 
 **entering owner**––
 
@@ -1628,7 +1598,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** includes a person who is already a partner in the partnership when they acquire another partner’s interests
 
-**entitlement period** is defined in section MC 11(1) (Relationship periods and entitlement periods) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**entitlement period** is defined in section MC 11(1) (Relationship periods and entitlement periods) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **environmental restoration account** is defined in section EK 23(3) (Other definitions) for the purposes of subpart EK (Environmental restoration accounts)
 
@@ -1658,7 +1628,7 @@ GST) the sum of the following amounts, as applicable:
 
 **ESCT rules** means the provisions listed in section RD 64 (ESCT rules and their application)
 
-**established activity** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
+**established activity** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
 
 **estate**, for land,—
 
@@ -1700,9 +1670,9 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
-**excess credit amount** means an amount calculated under section OC 29(5) (FDP credits and imputation credits attached to dividends) for a dividend with a combined imputation and FDP ratio
+**excess credit amount** means an amount calculated under section OC 29(5) (FDP credits and imputation credits attached to dividends) for a dividend with a combined imputation and FDP ratio
 
-**excess debt entity** is defined in section FE 4 (Some definitions) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
+**excess debt entity** is defined in section FE 4 (Some definitions) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
 **excess debt outbound company** is defined in section FE 4 (Some definitions) for the purposes of subpart FE (Interest apportionment)
 
@@ -1714,7 +1684,7 @@ GST) the sum of the following amounts, as applicable:
 
 **excess tax payment**, for a company at a time, and for the purposes of Part O (Memorandum accounts), means the amount at the time by which a payment made by or on behalf of the company to the Commissioner for income tax or provisional tax is more than the liability at the time of the company to pay income tax and provisional tax
 
-**exchange variation** is defined in section CZ 3(5) (Exchange variations on 8 August 1975) for the purposes of that section
+**exchange variation** is defined in section CZ 3(5) (Exchange variations on 8 August 1975) for the purposes of that section
 
 **excluded ancillary tax** means—
 
@@ -1738,7 +1708,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** at the time of the issue of the share or debenture, is not expected to arise
 
-**excluded income** is defined in section BD 1(3) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
+**excluded income** is defined in section BD 1(3) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
 
 **excluded option** means, for a company, an option to acquire or dispose of a share in the company if—
 
@@ -1772,11 +1742,11 @@ GST) the sum of the following amounts, as applicable:
 
   - **(iii)** is not an option any term of which is altered at any time after the specified time (whether under a provision for roll-over or extension or under an option held at the specified time by the option holder or the grantor of the option, or both, or any other person, or otherwise), except when the term is altered under a binding contract entered into before the specified time no term of which is altered at any time after the specified time
 
-**excluded preference share** is defined in section YC 18B (Corporate reorganisations not affecting economic ownership) for the purposes of that section
+**excluded preference share** is defined in section YC 18B (Corporate reorganisations not affecting economic ownership) for the purposes of that section
 
-**exempt income** is defined in section BD 1(2) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
+**exempt income** is defined in section BD 1(2) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
 
-**exempt income limitation** is defined in section DA 2(3) (General limitations)
+**exempt income limitation** is defined in section DA 2(3) (General limitations)
 
 **exempt interest** means interest that is—
 
@@ -1784,7 +1754,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** payable under a hire purchase agreement, the definition of which applies, for this purpose, as if it did not contain paragraph (g); or
 
-- **(c)** exempt income under section CW 8 (Money lent to government of New Zealand) or CW 64 (Exemption under other Acts); or
+- **(c)** exempt income under section CW 8 (Money lent to government of New Zealand) or CW 64 (Exemption under other Acts); or
 
 - **(d)** payable under a specified lease or a finance lease; or
 
@@ -1796,9 +1766,9 @@ GST) the sum of the following amounts, as applicable:
 
 **exemption certificate** means a certificate provided by the Commissioner under section 24M of the Tax Administration Act 1994
 
-**existing business** is defined in section EY 28 (Shareholder base other profit: profit participation policies that are existing business) for the purposes of that section and section EY 29 (Shareholder base other profit: profit participation policies that are new business)
+**existing business** is defined in section EY 28 (Shareholder base other profit: profit participation policies that are existing business) for the purposes of that section and section EY 29 (Shareholder base other profit: profit participation policies that are new business)
 
-**existing farmer** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
+**existing farmer** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
 
 **existing privilege** is defined in section 106 of the Crown Minerals Act 1991, and includes mining privilege and mining licence under the Mining Act 1971 and prospecting licence or mining licence under the Petroleum Act 1937
 
@@ -1836,23 +1806,23 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** does not include residual expenditure
 
-**extended return date** is defined in section IC 9(3) (Date for payment and notice to Commissioner) for the purposes of Part I (Treatment of tax losses)
+**extended return date** is defined in section IC 9(3) (Date for payment and notice to Commissioner) for the purposes of Part I (Treatment of tax losses)
 
 **extra pay** is defined in section RD 7 (Extra pay)
 
-**fair dividend rate method** means the method of calculating FIF income or FIF loss under sections EX 52 (Fair dividend rate method: usual method) and EX 53 (Fair dividend rate method for unit-valuing funds and others by choice)
+**fair dividend rate method** means the method of calculating FIF income or FIF loss under sections EX 52 (Fair dividend rate method: usual method) and EX 53 (Fair dividend rate method for unit-valuing funds and others by choice)
 
 **fair value method** means a method under section EW 15D (IFRS financial reporting method) of calculating income or expenditure for an income year that takes into account movements in fair value as determined under IFRSs
 
-**family credit abatement** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**family credit abatement** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
-**family scheme** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**family scheme** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **family scheme income** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
-**family tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**family tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
-**farmer** is defined in section EH 3(1)(a) (Persons to whom main income equalisation scheme applies) for the purposes of the main income equalisation scheme
+**farmer** is defined in section EH 3(1)(a) (Persons to whom main income equalisation scheme applies) for the purposes of the main income equalisation scheme
 
 **farm-in expenditure** means expenditure that a farm-in party under a farm-out arrangement agrees that they will incur
 
@@ -1884,21 +1854,21 @@ GST) the sum of the following amounts, as applicable:
 
 **FBT** has the same meaning as **fringe benefit tax**
 
-**FBT rules** means the provisions listed in section RD 25 (FBT rules and their application), and **fringe benefit tax rules** has the same meaning
+**FBT rules** means the provisions listed in section RD 25 (FBT rules and their application), and **fringe benefit tax rules** has the same meaning
 
 **FDP** means **foreign dividend payment** and refers to an amount payable under the FDP rules to the Commissioner in relation to a foreign dividend
 
-**FDP account** means a memorandum account referred to in section OA 2(1)(b) (Memorandum accounts)
+**FDP account** means a memorandum account referred to in section OA 2(1)(b) (Memorandum accounts)
 
-**FDP credit** is a credit referred to in section OA 5(3) (Credits)
+**FDP credit** is a credit referred to in section OA 5(3) (Credits)
 
-**FDP debit** is a debit referred to in section OA 6(3) (Debits)
+**FDP debit** is a debit referred to in section OA 6(3) (Debits)
 
 **FDP penalty tax** means tax payable under section 140C of the Tax Administration Act 1994
 
-**FDP ratio** means the ratio set out in section OC 27 (FDP credits attached to dividends)
+**FDP ratio** means the ratio set out in section OC 27 (FDP credits attached to dividends)
 
-**FDP reference period** is defined in section OC 35(2) (Meaning of FDP reference period) for the purposes of sections OC 23, and OC 36 to OC 39 (which relate to FDP credits and debits)
+**FDP reference period** is defined in section OC 35(2) (Meaning of FDP reference period) for the purposes of sections OC 23, and OC 36 to OC 39 (which relate to FDP credits and debits)
 
 **FDP rules** means—
 
@@ -1912,7 +1882,7 @@ GST) the sum of the following amounts, as applicable:
 
 **FDPA** means foreign dividend payment account
 
-**FDPA company** means a company that chooses under sections OC 1(1) and OC 3 (which relate to companies with FDP accounts) to maintain an FDP account
+**FDPA company** means a company that chooses under sections OC 1(1) and OC 3 (which relate to companies with FDP accounts) to maintain an FDP account
 
 **feature film** means a film that—
 
@@ -1922,7 +1892,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** has a continuous running time of no less than 75 minutes
 
-**fee** is defined in section RD 41(4) (Services) for the purposes of that section
+**fee** is defined in section RD 41(4) (Services) for the purposes of that section
 
 **FIF** means a foreign investment fund as defined in section EX 28 (Meaning of FIF)
 
@@ -1932,7 +1902,7 @@ GST) the sum of the following amounts, as applicable:
 
 **FIF net loss**, for a person and for an income year in which the person has a FIF loss, means the part of the FIF loss for which the person is denied a deduction because of section DN 8 (Ring-fencing cap on deduction: attributable FIF income method), but must instead deal with under Part I (Treatment of tax losses)
 
-**FIF rules** means sections EX 28 to EX 72 (which relate to foreign investment funds)
+**FIF rules** means sections EX 28 to EX 72 (which relate to foreign investment funds)
 
 **fifteen percent capital reduction** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
@@ -1944,7 +1914,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** a person that is an unincorporated body of persons, if section 42 of the Tax Administration Act 1994 applies to require the members of the body to file separate returns of income for the applicable tax year
 
-**film**, except in section CC 9 (Royalties),—
+**film**, except in section CC 9 (Royalties),—
 
 - **(a)** means a recording on any medium from which a moving image may by any means be produced; and
 
@@ -1960,7 +1930,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** an amount of depreciation loss on property used in producing the film:
 
-  - **(iii)** an amount of depreciation loss from disposing of depreciable property used in producing the film allowed under section EE 48 (Effect of disposal or event); and
+  - **(iii)** an amount of depreciation loss from disposing of depreciable property used in producing the film allowed under section EE 48 (Effect of disposal or event); and
 
 - **(b)** does not include an expenditure incurred—
 
@@ -2024,7 +1994,7 @@ GST) the sum of the following amounts, as applicable:
 
 **financial asset** has the same meaning as in NZIAS 32
 
-**financial assistance** is defined in section HC 36(5) (Trusts and minor beneficiary rule) for the purposes of that section
+**financial assistance** is defined in section HC 36(5) (Trusts and minor beneficiary rule) for the purposes of that section
 
 **financial institution** means a registered bank or an entity subject to the Deposit Takers (Credit Ratings) Regulations 2009 that must use IFRSs to prepare financial statements and to which section 15 of the Financial Reporting Act 1993 applies
 
@@ -2050,11 +2020,11 @@ GST) the sum of the following amounts, as applicable:
 
 - **(f)** has financial statements that are prepared using IFRSs and are audited
 
-**financial risk** is defined in section EY 12 (Meaning of life reinsurance)
+**financial risk** is defined in section EY 12 (Meaning of life reinsurance)
 
 **financial statements** is defined in section 8 of the Financial Reporting Act 1993, but the references in the definition to an entity and to a reporting entity are to be read as references to a person
 
-**financial value** is defined in section FE 20(1) (Financial value and regulatory value) for the purposes of sections FE 7, FE 19, and FE 21 to FE 23 (which relate to a New Zealand banking group’s equity threshold)
+**financial value** is defined in section FE 20(1) (Financial value and regulatory value) for the purposes of sections FE 7, FE 19, and FE 21 to FE 23 (which relate to a New Zealand banking group’s equity threshold)
 
 **financially independent** means—
 
@@ -2080,17 +2050,17 @@ GST) the sum of the following amounts, as applicable:
 
 **first payment period** means the period starting on the 1st day of a month and ending with the 15th day of the month
 
-**first publication** is defined in section EI 3(6) (Assigning or granting copyright) for the purposes of that section
+**first publication** is defined in section EI 3(6) (Assigning or granting copyright) for the purposes of that section
 
-**fisher** is defined in section EH 3(1)(b) (Persons to whom main income equalisation scheme applies)
+**fisher** is defined in section EH 3(1)(b) (Persons to whom main income equalisation scheme applies)
 
-**fishing boat** is defined in section EJ 2(6) (Spreading forward of deductions for repairs to fishing boats) for the purposes of that section
+**fishing boat** is defined in section EJ 2(6) (Spreading forward of deductions for repairs to fishing boats) for the purposes of that section
 
 **fishing business**—
 
-- **(a)** is defined in section EH 36 (Other definitions) for the purposes of this Act except the provision to which paragraph (b) refers:
+- **(a)** is defined in section EH 36 (Other definitions) for the purposes of this Act except the provision to which paragraph (b) refers:
 
-- **(b)** is defined in section EJ 2(6) (Spreading forward of deductions for repairs to fishing boats) for the purposes of that section
+- **(b)** is defined in section EJ 2(6) (Spreading forward of deductions for repairs to fishing boats) for the purposes of that section
 
 **fishing quota emissions unit** means an emissions unit—
 
@@ -2122,7 +2092,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(a)** means a financial arrangement other than a variable principal debt instrument:
 
-- **(b)** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
+- **(b)** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
 **fixed-rate foreign equity** means an interest (the *equity*) in the capital of a foreign company held by a company (the *holder*) in relation to which the foreign company makes distributions—
 
@@ -2152,7 +2122,7 @@ GST) the sum of the following amounts, as applicable:
 
 **fixed-rate share**,—
 
-- **(a)** in sections CD 22 (Returns of capital: off-market share cancellations), GC 8, and GC 14 (which relate to transfer pricing arrangements between associated persons), and in the definitions of **excluded fixed rate security** and **pre-1991 budget security**, means a share issued by a company if the only dividend payable on the share, disregarding any dividend payable on the issue of the share, and any imputation credits or FDP credits attached to any dividend, is payable at a rate that—
+- **(a)** in sections CD 22 (Returns of capital: off-market share cancellations), GC 8, and GC 14 (which relate to transfer pricing arrangements between associated persons), and in the definitions of **excluded fixed rate security** and **pre-1991 budget security**, means a share issued by a company if the only dividend payable on the share, disregarding any dividend payable on the issue of the share, and any imputation credits or FDP credits attached to any dividend, is payable at a rate that—
 
   - **(i)** is described in paragraph (b), (c), or (d); and
 
@@ -2196,7 +2166,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(i)** in section EX 46(10)(a) and subpart FE (Interest apportionment on thin capitalisation), means a share meeting the requirements of paragraph (f)(i) and (iii)
 
-**flat-owning company** is defined in section CD 31(2) (Flat-owning companies) for the purposes of that section and section HA 6 (Corporate requirements)
+**flat-owning company** is defined in section CD 31(2) (Flat-owning companies) for the purposes of that section and section HA 6 (Corporate requirements)
 
 **FMA** means the Financial Markets Authority established under Part 2 of the Financial Markets Authority Act 2011
 
@@ -2205,8 +2175,6 @@ GST) the sum of the following amounts, as applicable:
 - **(a)** attributed CFC income:
 
 - **(b)** FIF income calculated under the attributed FIF income method
-
-**foreign attributed loss offsets**
 
 **foreign company** means a company that—
 
@@ -2220,19 +2188,19 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** is treated as a separate legal entity under the laws (other than taxation laws) of the country, territory, or jurisdiction where it is established
 
-**foreign country** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
+**foreign country** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
 
-**foreign exempt entity** is defined in section CW 12(4) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
+**foreign exempt entity** is defined in section CW 12(4) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
 
-**foreign exempt partnership** is defined in section CW 12(4) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
+**foreign exempt partnership** is defined in section CW 12(4) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
 
-**foreign exempt person** is defined in section CW 12(4) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
+**foreign exempt person** is defined in section CW 12(4) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
 
-**foreign expenditure** is defined in section EG 1(10) (Election to use balance date used in foreign country) for the purposes of that section
+**foreign expenditure** is defined in section EG 1(10) (Election to use balance date used in foreign country) for the purposes of that section
 
-**foreign income tax** is defined in section LJ 3 (Meaning of foreign income tax) for the purposes of Part L (Tax credits and other credits)
+**foreign income tax** is defined in section LJ 3 (Meaning of foreign income tax) for the purposes of Part L (Tax credits and other credits)
 
-**foreign investment fund** is defined in section EX 28 (Meaning of FIF)
+**foreign investment fund** is defined in section EX 28 (Meaning of FIF)
 
 **foreign investment PIE** means a multi-rate PIE that—
 
@@ -2242,19 +2210,19 @@ GST) the sum of the following amounts, as applicable:
 
 **foreign investment variable-rate PIE** means a foreign investment PIE that—
 
-- **(a)** meets the requirements of section HM 19C (Requirements for foreign investment variable-rate PIEs); and
+- **(a)** meets the requirements of section HM 19C (Requirements for foreign investment variable-rate PIEs); and
 
 - **(b)** chooses under section HM 71B (Choosing to become a foreign investment PIE) to become a foreign investment variable-rate PIE
 
 **foreign investment vehicle** means an entity that—
 
-- **(a)** has become a foreign investment vehicle under section HL 5(1) (Foreign investment vehicles); and
+- **(a)** has become a foreign investment vehicle under section HL 5(1) (Foreign investment vehicles); and
 
-- **(b)** has not ceased to be a foreign investment vehicle under section HL 5(2)
+- **(b)** has not ceased to be a foreign investment vehicle under section HL 5(2)
 
 **foreign investment zero-rate PIE** means a foreign investment PIE that—
 
-- **(a)** meets the requirements of section HM 19B (Requirements for foreign investment variable-rate PIEs); and
+- **(a)** meets the requirements of section HM 19B (Requirements for foreign investment variable-rate PIEs); and
 
 - **(b)** chooses under section HM 71B (Choosing to become a foreign investment PIE) to become a foreign investment zero-rate PIE
 
@@ -2266,19 +2234,19 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** is not FIF income calculated under the fair dividend rate method
 
-**foreign PIE equivalent**is defined in section HM 3 (Foreign PIE equivalents)
+**foreign PIE equivalent**is defined in section HM 3 (Foreign PIE equivalents)
 
-**foreign public official** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
+**foreign public official** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
 
-**foreign source income** is defined in section EG 1(10) (Election to use balance date used in foreign country) for the purposes of that section
+**foreign source income** is defined in section EG 1(10) (Election to use balance date used in foreign country) for the purposes of that section
 
-**foreign-sourced amount** means an amount of income that is not treated as having a source in New Zealand under sections YD 4 (Classes of income treated as having New Zealand source) and YZ 1 (Source rule for interest)
+**foreign-sourced amount** means an amount of income that is not treated as having a source in New Zealand under sections YD 4 (Classes of income treated as having New Zealand source) and YZ 1 (Source rule for interest)
 
 **foreign superannuation scheme** means a superannuation scheme constituted outside New Zealand
 
 **foreign tax**, in subpart LJ (Tax credits for foreign income tax), means tax, other than New Zealand tax, that is the subject of a double tax agreement
 
-**foreign trust** is defined in section HC 11 (Foreign trusts)
+**foreign trust** is defined in section HC 11 (Foreign trusts)
 
 **foreign withholding tax** means a tax, other than a New Zealand tax, that—
 
@@ -2290,9 +2258,9 @@ GST) the sum of the following amounts, as applicable:
 
 **forest sink emissions unit** means an emissions unit issued to a person in relation to a forest sink covenant under section 67Y of the Forests Act 1949 entered by the person
 
-**forester** is defined in section EH 3(1)(c) (Persons to whom main income equalisation scheme applies)
+**forester** is defined in section EH 3(1)(c) (Persons to whom main income equalisation scheme applies)
 
-**forestry assets** is defined in section FC 6 (Forestry assets transferred to close relatives) for the purpose of that section
+**forestry assets** is defined in section FC 6 (Forestry assets transferred to close relatives) for the purpose of that section
 
 **forestry business** includes a PFSI forestry business
 
@@ -2302,7 +2270,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** carrying on a forestry business on the land
 
-**formation loss**, for a PIE, means an amount of tax loss or a loss balance arising from a period before the entity became a PIE as described in sections HM 66 to HM 70 (which relate to the treatment of formation losses)
+**formation loss**, for a PIE, means an amount of tax loss or a loss balance arising from a period before the entity became a PIE as described in sections HM 66 to HM 70 (which relate to the treatment of formation losses)
 
 **forward contract**,—
 
@@ -2316,29 +2284,27 @@ GST) the sum of the following amounts, as applicable:
 
 **friendly society** means a society or credit union or association of credit unions registered or treated as registered under the Friendly Societies and Credit Unions Act 1982
 
-**fringe benefit** is defined in section CX 2 (Meaning of fringe benefit)
+**fringe benefit** is defined in section CX 2 (Meaning of fringe benefit)
 
 **fringe benefit tax** means fringe benefit tax payable under section RD 26 (Liability for FBT), and **FBT** has the same meaning
 
 **fringe benefit tax rules** means the provisions listed in section RD 25 (FBT rules and their application) and **FBT rules** has the same meaning
 
-**full reinsurance** is defined in section EY 12(2) (Meaning of life reinsurance)
+**full reinsurance** is defined in section EY 12(2) (Meaning of life reinsurance)
 
-**full-time earner** is defined in section MA 7 (Meaning of full-time earner for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**full-time earner** is defined in section MA 7 (Meaning of full-time earner for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
-**fully credited** is defined in section CD 43(26) (Available subscribed capital (ASC) amount) for the purposes of that section
-
-**fully credited for conduit tax relief**
+**fully credited** is defined in section CD 43(26) (Available subscribed capital (ASC) amount) for the purposes of that section
 
 **fully imputed**,—
 
-- **(a)** for the purposes of sections CB 26, EX 20B, RF 8, and RF 10 (which relate to distributions by PIEs and certain dividends), means the amount calculated under section RF 9(2) (When dividends fully imputed or fully credited):
+- **(a)** for the purposes of sections CB 26, EX 20B, RF 8, and RF 10 (which relate to distributions by PIEs and certain dividends), means the amount calculated under section RF 9(2) (When dividends fully imputed or fully credited):
 
-- **(b)** for the purposes of sections CW 15, HA 14, HA 16, and HA 19 (which relate to dividends paid by qualifying companies), means the amount calculated under section HA 15(2) (Fully imputed distributions)
+- **(b)** for the purposes of sections CW 15, HA 14, HA 16, and HA 19 (which relate to dividends paid by qualifying companies), means the amount calculated under section HA 15(2) (Fully imputed distributions)
 
 **fund provider**, for a person and a KiwiSaver scheme or a complying superannuation fund of which they are a member, means the trustees of the scheme or fund
 
-**further FDP** means an amount that a company may be liable to pay under sections OC 30 to OC 34 (which relate to further FDP payable by companies)
+**further FDP** means an amount that a company may be liable to pay under sections OC 30 to OC 34 (which relate to further FDP payable by companies)
 
 **further income tax** means an amount of tax by way of further income tax that a company may be liable to pay under—
 
@@ -2364,7 +2330,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** includes a general partner of an **overseas limited partnership** as defined in section 4 of the Limited Partnerships Act 2008
 
-**general permission** is defined in section DA 1(1) (General permission)
+**general permission** is defined in section DA 1(1) (General permission)
 
 **general power of appointment**—
 
@@ -2396,11 +2362,11 @@ GST) the sum of the following amounts, as applicable:
 
 **geothermal well** means a bore or well solely for the purpose of investigating or exploiting geothermal energy in New Zealand
 
-**gifting settlor** is defined in section EX 46(12) (Limits on choice of calculation methods)
+**gifting settlor** is defined in section EX 46(12) (Limits on choice of calculation methods)
 
-**goods**, in sections CX 1 (Goods and services tax), DB 2 (Goods and services tax), and EA 3 (Prepayments), and in the definition of **services**, is defined in section 2 of the Goods and Services Tax Act 1985
+**goods**, in sections CX 1 (Goods and services tax), DB 2 (Goods and services tax), and EA 3 (Prepayments), and in the definition of **services**, is defined in section 2 of the Goods and Services Tax Act 1985
 
-**government stock** is defined in section DZ 11(3) (Film reimbursement scheme on or before 30 June 2001) for the purposes of that section
+**government stock** is defined in section DZ 11(3) (Film reimbursement scheme on or before 30 June 2001) for the purposes of that section
 
 **Government Superannuation Fund** means the fund established under the Government Superannuation Fund Act 1956
 
@@ -2470,7 +2436,7 @@ GST) the sum of the following amounts, as applicable:
 
 **gross gambling proceeds** means gross proceeds, as defined in regulation 3(1) of the Gambling (Class 4 New Proceeds) Regulations 2004, plus prizes
 
-**group funding debt** means the amount calculated under section FE 23 (Banking group’s funding debt)
+**group funding debt** means the amount calculated under section FE 23 (Banking group’s funding debt)
 
 **group investment fund** means a group investment fund established under the—
 
@@ -2480,9 +2446,9 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** Public Trust Office Act 1957
 
-**group life master policy** is defined in section EY 30 (Transitional adjustments: life risk)
+**group life master policy** is defined in section EY 30 (Transitional adjustments: life risk)
 
-**group of companies** is defined in section IC 3 (Common ownership: group of companies)
+**group of companies** is defined in section IC 3 (Common ownership: group of companies)
 
 **group of persons** includes 1 person
 
@@ -2490,9 +2456,9 @@ GST) the sum of the following amounts, as applicable:
 
 **GST charged** means GST charged under section 8(1) of the Goods and Services Tax Act 1985
 
-**GST payable** in sections CX 1 (Goods and services tax), DB 2 (Goods and services tax), and DB 3(3) (Determining tax liabilities), has the same meaning as **tax payable** in section 2 of the Goods and Services Tax Act 1985, but does not include interest payable under Part 7 of the Tax Administration Act 1994
+**GST payable** in sections CX 1 (Goods and services tax), DB 2 (Goods and services tax), and DB 3(3) (Determining tax liabilities), has the same meaning as **tax payable** in section 2 of the Goods and Services Tax Act 1985, but does not include interest payable under Part 7 of the Tax Administration Act 1994
 
-**GST ratio** is defined in section RC 8(2) (GST ratio method)
+**GST ratio** is defined in section RC 8(2) (GST ratio method)
 
 **guaranteed residual value** means an amount to which both the following apply:
 
@@ -2500,17 +2466,17 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** its receipt by the lessor, on the expiry of the term of the lease, is assured or guaranteed by the lessee
 
-**guardian** is defined in section HC 36(5) (Trusts and minor beneficiary rule) for the purposes of that section
+**guardian** is defined in section HC 36(5) (Trusts and minor beneficiary rule) for the purposes of that section
 
 **herd livestock** means a type of specified livestock that a person—
 
 - **(a)** chooses to value under the herd scheme; and
 
-- **(b)** values for an income year under sections EC 14 to EC 21 (which relate to the herd scheme)
+- **(b)** values for an income year under sections EC 14 to EC 21 (which relate to the herd scheme)
 
 **herd scheme**—
 
-- **(a)** means the livestock valuation method described in sections EC 14 to EC 21 (which relate to the herd scheme); and
+- **(a)** means the livestock valuation method described in sections EC 14 to EC 21 (which relate to the herd scheme); and
 
 - **(b)** includes the livestock valuation method set out in—
 
@@ -2580,7 +2546,7 @@ GST) the sum of the following amounts, as applicable:
 
 **hire purchase payment** means a payment made under a hire purchase agreement
 
-**holder** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
+**holder** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
 **holding company**,—
 
@@ -2588,19 +2554,11 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** for a mining company, is defined in section CU 29 (Other definitions)
 
-**home**
-
 **home ownership requirements** means home ownership requirements as defined in the Home Ownership Savings Act 1974
 
-**home vendor mortgage** is defined in section LZ 8 (Meaning of home vendor mortgage) for the purposes of sections LZ 6 and LZ 7 (which relate to credits for interest on home vendor mortgages)
+**home vendor mortgage** is defined in section LZ 8 (Meaning of home vendor mortgage) for the purposes of sections LZ 6 and LZ 7 (which relate to credits for interest on home vendor mortgages)
 
-**honorarium** is defined in section CW 62B (Voluntary activities) for the purposes of that section
-
-**household member**
-
-**housekeeper**
-
-**housekeeping payments**
+**honorarium** is defined in section CW 62B (Voluntary activities) for the purposes of that section
 
 **ICA** means imputation credit account
 
@@ -2618,11 +2576,11 @@ GST) the sum of the following amounts, as applicable:
 
 **impaired credit adjustment** is defined in section EW 15D(3) (IFRS financial reporting method) for the purposes of that section.
 
-**implementation date** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
+**implementation date** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
-**improvement**, for an item of depreciable property, is defined in section EE 67 (Other definitions)
+**improvement**, for an item of depreciable property, is defined in section EE 67 (Other definitions)
 
-**improvements**, in sections CB 7 (Disposal: land acquired for purposes of business relating to land) and CB 11 (Disposal within 10 years of improvement: building business), means improvements to land that—
+**improvements**, in sections CB 7 (Disposal: land acquired for purposes of business relating to land) and CB 11 (Disposal within 10 years of improvement: building business), means improvements to land that—
 
 - **(a)** are not minor; and
 
@@ -2632,21 +2590,21 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** by an associated person erecting a building or otherwise
 
-**imputation additional tax** means an amount of tax arising under section OB 71 (Imputation additional tax on leaving wholly-owned group) or OB 72 (Imputation additional tax on joining wholly-owned group)
+**imputation additional tax** means an amount of tax arising under section OB 71 (Imputation additional tax on leaving wholly-owned group) or OB 72 (Imputation additional tax on joining wholly-owned group)
 
 **imputation credit**—
 
-- **(a)** means a credit referred to in section OA 5(2) (Credits):
+- **(a)** means a credit referred to in section OA 5(2) (Credits):
 
 - **(b)** is further defined in section CD 16(4) (Certain dividends not increased by tax credits) for the purposes of that section:
 
 - **(c)** is further defined in section CD 17(4) (Credit transfer notice) for the purposes of that section
 
-**imputation credit account** means the account referred to in section OA 2(1)(a) (Memorandum accounts)
+**imputation credit account** means the account referred to in section OA 2(1)(a) (Memorandum accounts)
 
 **imputation debit** means a debit referred to in section OA 6(2) (Debits)
 
-**imputation group** means, at a time, an imputation group formed under section FN 7 (Forming imputation groups)
+**imputation group** means, at a time, an imputation group formed under section FN 7 (Forming imputation groups)
 
 **imputation penalty tax** means tax payable under section 140B of the Tax Administration Act 1994
 
@@ -2660,7 +2618,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(a)** means salary or wages or an extra pay:
 
-- **(b)** in sections DA 2(4) (General limitations) and DE 1 (What this subpart does), excludes payments referred to in section RD 5(1)(b)(iii) (Salary or wages) to the extent to which those payments are made to 1 of the following:
+- **(b)** in sections DA 2(4) (General limitations) and DE 1 (What this subpart does), excludes payments referred to in section RD 5(1)(b)(iii) (Salary or wages) to the extent to which those payments are made to 1 of the following:
 
   - **(i)** a self-employed person, as defined in section 2 of that Act, under the Accident Compensation Act 1982; or
 
@@ -2670,25 +2628,25 @@ GST) the sum of the following amounts, as applicable:
 
   - **(iv)** a self-employed person, as defined in section 6 of the Act, under the Accident Compensation Act 2001, for compensation paid under schedule 1, part 2, clause 32 of that Act:
 
-- **(c)** in sections DA 2(4) and DE 1, includes salary, wages, or other income to which section RD 3(2) to (4) (PAYE income payments) applies:
+- **(c)** in sections DA 2(4) and DE 1, includes salary, wages, or other income to which section RD 3(2) to (4) (PAYE income payments) applies:
 
 - **(d)** in section DA 2(4), includes excluded income derived by a person from employment
 
-**income from forestry** is defined in section EH 34 (Meaning of income from forestry)
+**income from forestry** is defined in section EH 34 (Meaning of income from forestry)
 
-**income from mining** is defined in section CU 21 (Meaning of income from mining)
+**income from mining** is defined in section CU 21 (Meaning of income from mining)
 
 **income from personal exertion** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
 
 **income interest**,—
 
-- **(a)** for a foreign company, is defined in sections EX 8 to EX 13 (which relate to the calculation of a person’s income interest):
+- **(a)** for a foreign company, is defined in sections EX 8 to EX 13 (which relate to the calculation of a person’s income interest):
 
-- **(b)** in subparts FE (Interest apportionment on thin capitalisation) and OE (Branch equivalent tax accounts (BETA)), and in the FDP rules and the imputation rules, means an income interest of 10% or greater under the rules in sections EX 14 to EX 17 (which relate to the 10% threshold and variations in the income interest level)
+- **(b)** in subparts FE (Interest apportionment on thin capitalisation) and OE (Branch equivalent tax accounts (BETA)), and in the FDP rules and the imputation rules, means an income interest of 10% or greater under the rules in sections EX 14 to EX 17 (which relate to the 10% threshold and variations in the income interest level)
 
 **income statement** means a statement issued by the Commissioner to a natural person that contains the information required by section 80E of the Tax Administration Act 1994
 
-**income tax** means income tax imposed under section BB 1 (Imposition of income tax) except to the extent to which it has a different meaning under section YA 2 (Meaning of income tax varied)
+**income tax** means income tax imposed under section BB 1 (Imposition of income tax) except to the extent to which it has a different meaning under section YA 2 (Meaning of income tax varied)
 
 **income tax liability**—
 
@@ -2698,7 +2656,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** income tax for the person and a tax year calculated under subpart HM (Portfolio investment entities), if the person is a multi-rate PIE; and
 
-- **(b)** in sections EF 5 (Use of money interest payable by person) and EF 6 (Different tax years), includes circumstances in which a person has no tax to pay or is entitled to a refund of tax
+- **(b)** in sections EF 5 (Use of money interest payable by person) and EF 6 (Different tax years), includes circumstances in which a person has no tax to pay or is entitled to a refund of tax
 
 **income year** means,—
 
@@ -2722,7 +2680,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(g)** widows’ benefit
 
-**increase in savings** is defined in section LZ 12 (Meaning of increase in savings) for the purposes of sections LZ 9 to LZ 11 (which relate to credits for savings in special accounts)
+**increase in savings** is defined in section LZ 12 (Meaning of increase in savings) for the purposes of sections LZ 9 to LZ 11 (which relate to credits for savings in special accounts)
 
 **independent living** means occupancy of a place under an arrangement that––
 
@@ -2730,9 +2688,9 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** has a level of compulsory care that is merely incidental to the occupancy
 
-**indirect income interest** is defined in section EX 10 (Indirect income interests)
+**indirect income interest** is defined in section EX 10 (Indirect income interests)
 
-**initial period** is defined in section FZ 3(4) (Income of lessor under specified lease) for the purposes of that section
+**initial period** is defined in section FZ 3(4) (Income of lessor under specified lease) for the purposes of that section
 
 **initial provisional tax liability**, means—
 
@@ -2746,7 +2704,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(iii)** in the tax year, they stopped deriving income from employment and then started to derive income from a taxable activity
 
-**initial treatment** is defined in section CU 29 (Other definitions)
+**initial treatment** is defined in section CU 29 (Other definitions)
 
 **Inland Revenue Acts** means the Acts listed in the schedule of the Tax Administration Act 1994
 
@@ -2758,7 +2716,7 @@ GST) the sum of the following amounts, as applicable:
 
 **instalment**, in sections FZ 2 to FZ 4 (which relate to specified leases), and in the definitions of **instalment period** and **outstanding balance**, means an amount payable by a lessee, under a lease, by way of—
 
-- **(a)** repayment of some or all of a loan that a lessor is treated as having advanced under section FZ 2(2) (Effect of specified lease on lessor and lessee); or
+- **(a)** repayment of some or all of a loan that a lessor is treated as having advanced under section FZ 2(2) (Effect of specified lease on lessor and lessee); or
 
 - **(b)** payment of interest; or
 
@@ -2766,33 +2724,31 @@ GST) the sum of the following amounts, as applicable:
 
 **instalment date** means a date for payment of provisional tax for a tax year that is the day and month specified for a person with a provisional tax liability in schedule 3, part A (Payment of provisional tax and terminal tax)
 
-**instalment period** is defined in section FZ 3(4) (Income of lessor under specified lease) for the purposes of that section
-
-**institution**
+**instalment period** is defined in section FZ 3(4) (Income of lessor under specified lease) for the purposes of that section
 
 **insurance**,—
 
 - **(a)** in section CR 3 (Income of non-resident general insurer) means insurance of a kind described in section CR 3(3):
 
-- **(b)** in section YD 8 (Apportionment of premiums derived by non-resident general insurers) means insurance of a kind described in section YD 8(4)(a)
+- **(b)** in section YD 8 (Apportionment of premiums derived by non-resident general insurers) means insurance of a kind described in section YD 8(4)(a)
 
 **insurance contract** includes a cover note and a renewal of an insurance contract
 
-**insured person**, in sections CR 3, HD 16, and YD 8 (which relate to non-resident general insurers),—
+**insured person**, in sections CR 3, HD 16, and YD 8 (which relate to non-resident general insurers),—
 
-- **(a)** in relation to general insurance as described in sections CR 3(3)(a) and YD 8(4)(a), means a person who is liable to pay a premium to an insurer for the insurance and is entitled by the payment of the premium to make a claim against the insurer:
+- **(a)** in relation to general insurance as described in sections CR 3(3)(a) and YD 8(4)(a), means a person who is liable to pay a premium to an insurer for the insurance and is entitled by the payment of the premium to make a claim against the insurer:
 
-- **(b)** in relation to a guarantee against risk as described in sections CR 3(3)(b) and (c) and YD 8(4)(b) and (c), means a person who is liable to pay a premium to an insurer for the guarantee, whether or not the payment of the premium entitles the person to make a claim against the insurer
+- **(b)** in relation to a guarantee against risk as described in sections CR 3(3)(b) and (c) and YD 8(4)(b) and (c), means a person who is liable to pay a premium to an insurer for the guarantee, whether or not the payment of the premium entitles the person to make a claim against the insurer
 
 **insurer**—
 
 - **(a)** means a person who assumes liability under a contract of insurance:
 
-- **(b)** in sections CR 3, DW 3, HD 16, HD 17, and YD 8 (which relate to non-resident general insurers),—
+- **(b)** in sections CR 3, DW 3, HD 16, HD 17, and YD 8 (which relate to non-resident general insurers),—
 
-  - **(i)** in relation to general insurance as described in sections CR 3(3)(a) and YD 8(4)(a), means a person who provides the insurance and to whom an insured person is liable to pay a premium:
+  - **(i)** in relation to general insurance as described in sections CR 3(3)(a) and YD 8(4)(a), means a person who provides the insurance and to whom an insured person is liable to pay a premium:
 
-  - **(ii)** in relation to a guarantee against risk as described in sections CR 3(3)(b) and (c) and YD 8(4)(b) and (c), means a person who provides the guarantee and to whom an insured person is liable to pay a premium
+  - **(ii)** in relation to a guarantee against risk as described in sections CR 3(3)(b) and (c) and YD 8(4)(b) and (c), means a person who provides the guarantee and to whom an insured person is liable to pay a premium
 
 **interest**,—
 
@@ -2806,7 +2762,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** for the RWT rules and the NRWT rules, includes a redemption payment:
 
-- **(c)** in sections DB 6 (Interest: not capital expenditure), DB 7 (Interest: most companies need no nexus with income), and DB 8 (Interest: money borrowed to acquire shares in group companies),—
+- **(c)** in sections DB 6 (Interest: not capital expenditure), DB 7 (Interest: most companies need no nexus with income), and DB 8 (Interest: money borrowed to acquire shares in group companies),—
 
   - **(i)** includes expenditure incurred under the financial arrangements rules or the old financial arrangements rules; and
 
@@ -2816,15 +2772,15 @@ GST) the sum of the following amounts, as applicable:
 
 **interest instalment date** means an instalment date—
 
-- **(a)** on which an instalment of provisional tax is due and payable under section RC 9 (Provisional tax payable in instalments); and
+- **(a)** on which an instalment of provisional tax is due and payable under section RC 9 (Provisional tax payable in instalments); and
 
 - **(b)** after which, except in a case to which section 120KC(1) of the Tax Administration Act 1994 applies, an instalment amount that is overpaid or underpaid attracts use of money interest, a late payment penalty, or a shortfall penalty, as applicable
 
-**interested shareholder** is defined in section HD 15(9) (Asset stripping of companies) for the purposes of that section
+**interested shareholder** is defined in section HD 15(9) (Asset stripping of companies) for the purposes of that section
 
-**intermediary** means a person described in section RP 2 or RP 17 (which relate to PAYE intermediaries and tax pooling intermediaries) for the purposes of subpart RP (Intermediaries)
+**intermediary** means a person described in section RP 2 or RP 17 (which relate to PAYE intermediaries and tax pooling intermediaries) for the purposes of subpart RP (Intermediaries)
 
-**internal software development** is defined in section LH 17 (Some definitions) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+**internal software development** is defined in section LH 17 (Some definitions) for the purposes of subpart LH (Tax credits for expenditure on research and development)
 
 **internal software development controller** is defined in section LH 17 (Some definitions) for the purposes of subpart LH (Tax credits for expenditure on research and development)
 
@@ -2872,7 +2828,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** section 61 of the Tax Administration Act 1994
 
-**investment activity** is defined in section MB 3 (When person carries on 1 or more businesses or investment activities) for the purpose of that section
+**investment activity** is defined in section MB 3 (When person carries on 1 or more businesses or investment activities) for the purpose of that section
 
 **investment society dividend** means—
 
@@ -2890,15 +2846,15 @@ GST) the sum of the following amounts, as applicable:
 
 - **(a)** for a group investment fund, a person who is entitled, by reason of the terms of the trust under which the group investment fund is established, to the income from the money, investments, and other property of the group investment fund:
 
-- **(b)** for a portfolio investment entity, is defined in section HM 4 (Who is an investor?)
+- **(b)** for a portfolio investment entity, is defined in section HM 4 (Who is an investor?)
 
 - **(c)**
 
-**investor class**, for a portfolio investment entity, is defined in section HM 5 (What is an investor class?)
+**investor class**, for a portfolio investment entity, is defined in section HM 5 (What is an investor class?)
 
 **investor interest**, for an investor in a portfolio investment entity, means an interest in the entity that gives the holder an entitlement to a distribution of proceeds from the entity’s investments
 
-**in-work tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**in-work tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **issue**,—
 
@@ -2906,7 +2862,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** is defined in section YZ 1 (Source rule for interest) for the purposes of that section
 
-**issuer** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
+**issuer** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
 **joint venture agreement**, for an airport operator,—
 
@@ -2932,7 +2888,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** does not include a mortgage:
 
-- **(d)** is defined in section CB 19(3) (Business exclusion from sections CB 6 to CB 11) for the purposes of that section:
+- **(d)** is defined in section CB 19(3) (Business exclusion from sections CB 6 to CB 11) for the purposes of that section:
 
 - **(e)** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section:
 
@@ -2956,9 +2912,9 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** has a market value of 90% or more of the market value of all the property of the company; and
 
-- **(c)** meets the requirements of section HM 12 (Income types)
+- **(c)** meets the requirements of section HM 12 (Income types)
 
-**land loss**is defined in section HM 65(3) (Use of land losses of investor classes) for the purposes of that section
+**land loss**is defined in section HM 65(3) (Use of land losses of investor classes) for the purposes of that section
 
 **land provisions** means the following provisions:
 
@@ -2986,7 +2942,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(a)** means a disposition that creates a leasehold estate:
 
-- **(b)** in sections DZ 9 (Premium paid on land leased before 1 April 1993) and EZ 8 (Premium paid on land leased before 1 April 1993),—
+- **(b)** in sections DZ 9 (Premium paid on land leased before 1 April 1993) and EZ 8 (Premium paid on land leased before 1 April 1993),—
 
   - **(i)** means a disposition by which a leasehold estate is created; and
 
@@ -2994,7 +2950,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** for the purposes of subpart EE (Depreciation), includes a licence to occupy:
 
-- **(d)** in sections EJ 10 (Personal property lease payments), EX 21(30) and (31) (Attributable CFC amount and net attributable CFC income or loss: calculation rules), FA 6 to FA 11 (which relate to finance leases), FZ 2 to FZ 4 (which relate to specified leases) and in the definitions of **cost price** (paragraphs (b) to (e)), **finance lease**, **guaranteed residual value**, **initial period**, **instalment**, **lessee** (paragraph (b)), **lessor** (paragraph (b)), **operating lease**, **outstanding balance**, **personal property lease asset**, **specified lease**, and **term of the lease**,—
+- **(d)** in sections EJ 10 (Personal property lease payments), EX 21(30) and (31) (Attributable CFC amount and net attributable CFC income or loss: calculation rules), FA 6 to FA 11 (which relate to finance leases), FZ 2 to FZ 4 (which relate to specified leases) and in the definitions of **cost price** (paragraphs (b) to (e)), **finance lease**, **guaranteed residual value**, **initial period**, **instalment**, **lessee** (paragraph (b)), **lessor** (paragraph (b)), **operating lease**, **outstanding balance**, **personal property lease asset**, **specified lease**, and **term of the lease**,—
 
   - **(i)** means an agreement under which a lessor transfers to a lessee for the term of the lease a personal property lease asset or the right to possess a personal property lease asset in consideration for a personal property lease payment; and
 
@@ -3010,7 +2966,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(vii)** does not include an assignment of a hire purchase agreement, the definition of which applies, for this purpose, as if it did not contain paragraph (f):
 
-- **(e)** is defined in section GC 5(5) (Leases for inadequate rent) for the purposes of that section:
+- **(e)** is defined in section GC 5(5) (Leases for inadequate rent) for the purposes of that section:
 
 - **(f)** in the financial arrangements rules, means—
 
@@ -3028,11 +2984,11 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** established by legal judgment
 
-**legal expenses** is defined in section DB 62 (Deduction for legal expenses) for the purposes of that section
+**legal expenses** is defined in section DB 62 (Deduction for legal expenses) for the purposes of that section
 
-**legal life** is defined in section EE 67 (Other definitions)
+**legal life** is defined in section EE 67 (Other definitions)
 
-**less than 10% holder** is defined in section YC 15(3) (Directors’ knowledge of failure to meet requirements of continuity provision) for the purposes of that section
+**less than 10% holder** is defined in section YC 15(3) (Directors’ knowledge of failure to meet requirements of continuity provision) for the purposes of that section
 
 **lessee**,—
 
@@ -3064,31 +3020,31 @@ GST) the sum of the following amounts, as applicable:
 
 **levy**, for a statutory producer board, means a sum payable by a member of the board under a power of the board to require or request the member to pay an amount of levy
 
-**licence-specific assets** is defined in section DZ 5(6) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
+**licence-specific assets** is defined in section DZ 5(6) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
 
-**life financial reinsurance** is defined in section EY 12 (Meaning of life reinsurance)
+**life financial reinsurance** is defined in section EY 12 (Meaning of life reinsurance)
 
-**life fund PIE**means a separate identifiable fund forming part of a life insurer that—
+**life fund PIE** means a separate identifiable fund forming part of a life insurer that—
 
-- **(a)** meets the requirements of section HM 7 (Requirements); and
+- **(a)** meets the requirements of section HM 7 (Requirements); and
 
-- **(b)** chooses to become a PIE under section HM 71 (Choosing to become PIE); and
+- **(b)** chooses to become a PIE under section HM 71 (Choosing to become PIE); and
 
 - **(c)** has not chosen to cancel PIE status under section HM 29 (Choosing to cancel status); and
 
 - **(d)** holds investment subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund
 
-**life insurance** is defined in sections EY 8 (Meaning of life insurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
+**life insurance** is defined in sections EY 8 (Meaning of life insurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
 
 **Life Insurance Fund** means a Life Insurance Fund as defined in section 15 of the Life Insurance Act 1908 and, for a life insurer, means the life insurer’s Life Insurance Fund
 
 **life insurance policy**—
 
-- **(a)** is defined in sections EY 9 (Meaning of life insurance policy) and EY 14 (Life insurance and life reinsurance: how sections relate); and
+- **(a)** is defined in sections EY 9 (Meaning of life insurance policy) and EY 14 (Life insurance and life reinsurance: how sections relate); and
 
 - **(b)** when referred to in relation to a life insurer, means a life insurance policy under which the life insurer is the insurer
 
-**life insurance rules** is defined in section EY 1(2) (What this subpart does)
+**life insurance rules** is defined in section EY 1(2) (What this subpart does)
 
 **life insured** means—
 
@@ -3098,21 +3054,21 @@ GST) the sum of the following amounts, as applicable:
 
 **life insurer**—
 
-- **(a)** is defined in sections EY 10 (Meaning of life insurer) and EY 14 (Life insurance and life reinsurance: how sections relate):
+- **(a)** is defined in sections EY 10 (Meaning of life insurer) and EY 14 (Life insurance and life reinsurance: how sections relate):
 
 - **(b)** is defined in section CX 11(3) (Employment-related loans: loans by life insurers) for the purposes of that section:
 
 - **(c)** in section YC 17 (Demutualisation of insurers), and in the FBT rules, means a person carrying on a business of providing life insurance
 
-**life reinsurance** is defined in sections EY 12 (Meaning of life reinsurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
+**life reinsurance** is defined in sections EY 12 (Meaning of life reinsurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
 
 **life reinsurance policy**—
 
-- **(a)** is defined in sections EY 13 (Meaning of life reinsurance policy) and EY 14 (Life insurance and life reinsurance: how sections relate); and
+- **(a)** is defined in sections EY 13 (Meaning of life reinsurance policy) and EY 14 (Life insurance and life reinsurance: how sections relate); and
 
 - **(b)** when referred to in relation to a life reinsurer, means a life reinsurance policy under which the life reinsurer is the reinsurer
 
-**life reinsurer** is defined in sections EY 12(4) (Meaning of life reinsurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
+**life reinsurer** is defined in sections EY 12(4) (Meaning of life reinsurance) and EY 14 (Life insurance and life reinsurance: how sections relate)
 
 **life risk** means an actuarially determined risk contingent on human life
 
@@ -3126,7 +3082,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** does not include an amount that is a savings component
 
-**limitation rule** is defined in section DD 1(3) (Entertainment expenditure generally)
+**limitation rule** is defined in section DD 1(3) (Entertainment expenditure generally)
 
 **limited attribution company** is a company that is—
 
@@ -3154,9 +3110,9 @@ GST) the sum of the following amounts, as applicable:
 
 **limited partnership deduction** is defined in section HG 11(12) (Limitations on deductions by partners in limited partnerships) for the purposes of that section
 
-**limited-recourse amount** is defined in section GB 48(2) (Defined terms for sections GB 45 and GB 46) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
+**limited-recourse amount** is defined in section GB 48(2) (Defined terms for sections GB 45 and GB 46) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
 
-**limited-recourse loan** is defined in section GB 48(3) (Defined terms for sections GB 45 and GB 46) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
+**limited-recourse loan** is defined in section GB 48(3) (Defined terms for sections GB 45 and GB 46) for the purposes of sections GB 45 and GB 46 (which relate to arrangements involving money not at risk)
 
 **lines trust** means a trustee of a trust that—
 
@@ -3186,7 +3142,7 @@ GST) the sum of the following amounts, as applicable:
 
 **listed company** means, at any time, a company any shares in which are at that time quoted on an official list of a recognised exchange
 
-**listed horticultural plant**, in sections DO 5 to DO 9 (which relate to deductions relating to horticultural plants),—
+**listed horticultural plant**, in sections DO 5 to DO 9 (which relate to deductions relating to horticultural plants),—
 
 - **(a)** means a horticultural plant, tree, vine, bush, cane, or similar plant that is cultivated on land, that is of a type that is listed in a determination made by the Commissioner under section 91AAB of the Tax Administration Act 1994:
 
@@ -3208,17 +3164,17 @@ GST) the sum of the following amounts, as applicable:
 
 **listed PIE** means a company that—
 
-- **(a)** is listed on a recognised exchange in New Zealand or meets the requirements of section HM 18 (Requirements for listed PIEs: unlisted companies); and
+- **(a)** is listed on a recognised exchange in New Zealand or meets the requirements of section HM 18 (Requirements for listed PIEs: unlisted companies); and
 
-- **(b)** meets the requirements of section HM 7 (Requirements); and
+- **(b)** meets the requirements of section HM 7 (Requirements); and
 
-- **(c)** chooses to become a PIE under section HM 71 (Choosing to become PIE); and
+- **(c)** chooses to become a PIE under section HM 71 (Choosing to become PIE); and
 
 - **(d)** has not chosen to cancel PIE status under section HM 29 (Choosing to cancel status); and
 
 - **(e)** is not a life fund PIE; and
 
-- **(f)** has not chosen under section HM 2(3) (What is a portfolio investment entity?) to become a multi-rate PIE
+- **(f)** has not chosen under section HM 2(3) (What is a portfolio investment entity?) to become a multi-rate PIE
 
 **livestock on the Chatham Islands** means livestock that are on hand on the Chatham Islands at the end of an income year
 
@@ -3238,7 +3194,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** for a holding company and a mining company, is defined in section CU 29 (Other definitions):
 
-- **(d)** is defined in section CZ 3(5) (Exchange variations on 8 August 1975) for the purposes of that section
+- **(d)** is defined in section CZ 3(5) (Exchange variations on 8 August 1975) for the purposes of that section
 
 **local authority**—
 
@@ -3264,9 +3220,9 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ix)** the New Zealand Local Government Funding Agency Limited while it is a council-controlled organisation within the meaning of section 6(1) of the Local Government Act 2002
 
-**logbook term** is defined in section DE 8 (Logbook term)
+**logbook term** is defined in section DE 8 (Logbook term)
 
-**long-term bailment** is defined in section EC 27 (Some definitions) for the purposes of subpart EC (Valuation of livestock)
+**long-term bailment** is defined in section EC 27 (Some definitions) for the purposes of subpart EC (Valuation of livestock)
 
 **look-through company** means an entity––
 
@@ -3340,11 +3296,11 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** does not include a tax loss component included in a company's loss balance at the end of the tax year if the requirements of section IA 5 (Restrictions on companies' loss balances carried forward), as modified by sections IZ 4 to IZ 6 (which relate to tax losses for tax years before 1992), have not been met
 
-**loss period** is defined in section IQ 7(4) (When group membership lacking in loss period) for the purposes of that section
+**loss period** is defined in section IQ 7(4) (When group membership lacking in loss period) for the purposes of that section
 
-**low-turnover trader** is defined in section EB 13(2) (Low-turnover valuation) for the purposes of subpart EB (Valuation of trading stock (including dealer’s livestock))
+**low-turnover trader** is defined in section EB 13(2) (Low-turnover valuation) for the purposes of subpart EB (Valuation of trading stock (including dealer’s livestock))
 
-**lump sum payment** is defined in section EI 3(6) (Assigning or granting copyright) for the purposes of that section
+**lump sum payment** is defined in section EI 3(6) (Assigning or granting copyright) for the purposes of that section
 
 **MACA** means **Maori authority credit account**
 
@@ -3414,7 +3370,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** in subpart EB (Valuation of trading stock (including dealer’s livestock)), does not include any GST that would be charged on the disposal by a person of their trading stock if the disposal would be a taxable supply:
 
-- **(d)** is defined in section EX 70 (Market value of life policy and superannuation entitlements) for certain purposes of sections EX 28 to EX 72 (which relate to the FIF rules):
+- **(d)** is defined in section EX 70 (Market value of life policy and superannuation entitlements) for certain purposes of sections EX 28 to EX 72 (which relate to the FIF rules):
 
 - **(e)** is defined in section RD 27(3) (Determining fringe benefit values) for the purposes of that section:
 
@@ -3426,7 +3382,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(i)** that is not an excluded fixed rate security or pre- 1991 budget security; and
 
-  - **(ii)** to which section FA 2 (Recharacterisation of certain debentures) or FA 2B (Stapled debt securities) applies:
+  - **(ii)** to which section FA 2 (Recharacterisation of certain debentures) or FA 2B (Stapled debt securities) applies:
 
 - **(b)** also means an occasion or situation in which, at the time,—
 
@@ -3464,13 +3420,13 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** the shareholder company is associated with the company; and
 
-  - **(iii)** under section YC 4 (Look-through rule for corporate shareholders), any fraction of any market value interest held, or treated under section YC 4 as held, by the shareholder company in the company is treated as held by any other person
+  - **(iii)** under section YC 4 (Look-through rule for corporate shareholders), any fraction of any market value interest held, or treated under section YC 4 as held, by the shareholder company in the company is treated as held by any other person
 
 **market value interest**—
 
-- **(a)** means, for a person and a company and a time, the percentage market value interest that the person is treated as holding in the company at the time under sections YC 2 to YC 20 (which relate to the measurement of control and ownership interests):
+- **(a)** means, for a person and a company and a time, the percentage market value interest that the person is treated as holding in the company at the time under sections YC 2 to YC 20 (which relate to the measurement of control and ownership interests):
 
-- **(b)** is further defined in section HA 44 (Measuring effective interests) for the purposes of subpart HA (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)) and the definition of **effective interest**
+- **(b)** is further defined in section HA 44 (Measuring effective interests) for the purposes of subpart HA (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)) and the definition of **effective interest**
 
 **master fund** means—
 
@@ -3502,7 +3458,7 @@ GST) the sum of the following amounts, as applicable:
 
 **member**,—
 
-- **(a)** in sections CD 33(1) (Payments corresponding to notional distributions of producer boards and co-operative companies) and OB 73 to OB 75 (which relate to imputation credit accounts of statutory producer boards), and in the definitions of **levy** and **produce transactions**, for a statutory producer board and for an income year, means a person who—
+- **(a)** in sections CD 33(1) (Payments corresponding to notional distributions of producer boards and co-operative companies) and OB 73 to OB 75 (which relate to imputation credit accounts of statutory producer boards), and in the definitions of **levy** and **produce transactions**, for a statutory producer board and for an income year, means a person who—
 
   - **(i)** is resident in New Zealand; and
 
@@ -3576,7 +3532,7 @@ GST) the sum of the following amounts, as applicable:
 
   - **(iii)** neither collapsible nor capable of being folded down
 
-**minimum family tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**minimum family tax credit** is defined in section MA8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **minimum market value interest**—
 
@@ -3622,11 +3578,13 @@ GST) the sum of the following amounts, as applicable:
 
 **Minister** means the Minister of Finance
 
-**minor** is defined in section HC 35(3) (Beneficiary income of minors) for the purposes of that section and sections HC 36, HC 37, LE 4, and LF 2 (which relate to beneficiary minors)
+**minor** is defined in section HC 35(3) (Beneficiary income of minors) for the purposes of that section and sections HC 36, HC 37, LE 4, and LF 2 (which relate to beneficiary minors)
+
+**mixed-ownership enterprise** means an entity specified in schedule 36, part B (Government enterprises)
 
 **money**,—
 
-- **(a)** in section GB 48 (Defined terms for sections GB 45 and GB 46), in the financial arrangements rules, and in the definition of **security payment**, includes—
+- **(a)** in section GB 48 (Defined terms for sections GB 45 and GB 46), in the financial arrangements rules, and in the definition of **security payment**, includes—
 
   - **(i)** money’s worth, whether or not convertible into money:
 
@@ -3672,9 +3630,9 @@ GST) the sum of the following amounts, as applicable:
 
 **multi-rate PIE** means a company, superannuation fund, or group investment fund that—
 
-- **(a)** meets the requirements of section HM 7 (Requirements); and
+- **(a)** meets the requirements of section HM 7 (Requirements); and
 
-- **(b)** chooses to become a PIE under section HM 71 (Choosing to become PIE); and
+- **(b)** chooses to become a PIE under section HM 71 (Choosing to become PIE); and
 
 - **(c)** has not chosen to cancel PIE status under section HM 29 (Choosing to cancel status); and
 
@@ -3684,11 +3642,11 @@ GST) the sum of the following amounts, as applicable:
 
 **mutual transaction** means a transaction of the kind described in section HE 2 (Classes of mutual transaction) entered into between an association and its members, or with members and other persons who are not members
 
-**national average market value**, for a class of livestock and for an income year, means the national average market value determined under section EC 15 (Determining national average market values) for livestock of the class for the income year
+**national average market value**, for a class of livestock and for an income year, means the national average market value determined under section EC 15 (Determining national average market values) for livestock of the class for the income year
 
-**national standard cost scheme** means the livestock valuation method specified in section EC 22 (National standard cost scheme)
+**national standard cost scheme** means the livestock valuation method specified in section EC 22 (National standard cost scheme)
 
-**natural person** is defined in section FE 4 (Some definitions) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
+**natural person** is defined in section FE 4 (Some definitions) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
 **natural resource** includes—
 
@@ -3714,9 +3672,9 @@ GST) the sum of the following amounts, as applicable:
 
 - **(k)** a right to or interest in an item referred to in any of the preceding paragraphs
 
-**net attributable CFC income**, for a foreign company and for an accounting period, means the amount calculated for the accounting period under section EX 20C(1)(a) (Net attributable CFC income or loss)
+**net attributable CFC income**, for a foreign company and for an accounting period, means the amount calculated for the accounting period under section EX 20C(1)(a) (Net attributable CFC income or loss)
 
-**net attributable CFC loss**, for a foreign company and for an accounting period, means the amount calculated for the accounting period under section EX 20C(1)(b) (Net attributable CFC income or loss)
+**net attributable CFC loss**, for a foreign company and for an accounting period, means the amount calculated for the accounting period under section EX 20C(1)(b) (Net attributable CFC income or loss)
 
 **net attributable FIF income**, for a FIF and for an accounting period, means an amount of zero or more calculated for the accounting period under section EX 50(3) (Attributable FIF income method)
 
@@ -3726,15 +3684,15 @@ GST) the sum of the following amounts, as applicable:
 
 **net gambling proceeds** means net proceeds as defined in section 4 of the Gambling Act 2003
 
-**net income** means net income for a tax year calculated under section BC 4 (Net income and net loss)
+**net income** means net income for a tax year calculated under section BC 4 (Net income and net loss)
 
 **net loss** means a net loss for a tax year calculated under section BC 4 (Net income and net loss) and reduced by the amount extinguished by the Commissioner under section 177C(5) of the Tax Administration Act 1994
 
 **net mining loss** is defined in section IS 1(3) (General treatment of mining companies' net losses) for the purposes of subpart IS (Mining companies' and petroleum miners' tax losses)
 
-**new asset** is defined in section EZ 24 (Meaning of new asset)
+**new asset** is defined in section EZ 24 (Meaning of new asset)
 
-**new business** is defined in section EY 29 (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
+**new business** is defined in section EY 29 (Shareholder base other profit: profit participation policies that are new business) for the purposes of that section
 
 **new company tax rate person**,––
 
@@ -3770,7 +3728,7 @@ GST) the sum of the following amounts, as applicable:
 
 **New Zealand emissions unit** means a New Zealand unit as defined in section 4(1) of the Climate Change Response Act 2002
 
-**New Zealand net equity**, for a New Zealand banking group is the amount referred to in section FE 21 (Banking group’s New Zealand net equity) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
+**New Zealand net equity**, for a New Zealand banking group is the amount referred to in section FE 21 (Banking group’s New Zealand net equity) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
 **New Zealand-new asset** is defined in section EZ 25 (Meaning of New Zealand-new asset)
 
@@ -3832,7 +3790,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** for an imputation group, means the company described in section FN 6 (Nominated companies) for the time being nominated as agent of the group under section FN 7 (Forming imputation groups)
 
-**nominee**, in sections RE 7 and RE 8 (which relate to resident passive income paid to trustees and nominees) means a person described in section YB 21(2) (Transparency of nominees)
+**nominee**, in sections RE 7 and RE 8 (which relate to resident passive income paid to trustees and nominees) means a person described in section YB 21(2) (Transparency of nominees)
 
 **non-attributing active CFC** is defined in section EX 21B (Non-attributing active CFCs)
 
@@ -3844,7 +3802,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** an unconditional credit in money to the balance of a shareholder’s current or other form of account with the company
 
-**non-complying trust** is defined in section HC 12 (Non-complying trusts)
+**non-complying trust** is defined in section HC 12 (Non-complying trusts)
 
 **non-concessionary rate of interest**, for an employment-related loan made on or before 31 March 1985, means the rate of interest declared by regulations to be the non-concessionary rate of interest for the period of 12 consecutive months, ending on 31 March, in which the loan was made
 
@@ -3882,7 +3840,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** not an emissions unit
 
-**non-listed horticultural plant**, in section DO 4 (Improvements to farm land) and schedule 20, part A, item 8 (Expenditure on farming, horticultural, aquacultural, and forestry improvements)—
+**non-listed horticultural plant**, in section DO 4 (Improvements to farm land) and schedule 20, part A, item 8 (Expenditure on farming, horticultural, aquacultural, and forestry improvements)—
 
 - **(a)** means—
 
@@ -3910,7 +3868,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(f)** an amount in a person’s branch equivalent tax account or policyholder credit account that the person chooses, under Part O (Memorandum accounts), to credit in payment of income tax:
 
-- **(g)** a tax credit under sections LS 3(3) and (4) and LS 4(3) and (4) (which relate to multi-rate PIEs and certain of their investors) and under section LS 1 (Tax credits for multi-rate PIEs) to the extent to which it arises under section HM 51 (Use of foreign tax credits by PIEs)
+- **(g)** a tax credit under sections LS 3(3) and (4) and LS 4(3) and (4) (which relate to multi-rate PIEs and certain of their investors) and under section LS 1 (Tax credits for multi-rate PIEs) to the extent to which it arises under section HM 51 (Use of foreign tax credits by PIEs)
 
 **non-resident** means a person who is not a New Zealand resident
 
@@ -3938,7 +3896,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)**
 
-**non-resident investment company** is defined in section LZ 5 (Some definitions) for the purposes of sections LZ 2 to LZ 4 (which relate to credits for certain development projects)
+**non-resident investment company** is defined in section LZ 5 (Some definitions) for the purposes of sections LZ 2 to LZ 4 (which relate to credits for certain development projects)
 
 **non-resident mining operator** is defined in section CU 29 (Other definitions)
 
@@ -3970,13 +3928,13 @@ GST) the sum of the following amounts, as applicable:
 
 **non-taxable bonus issue** means a bonus issue that is not a taxable bonus issue
 
-**normal retiring age** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 14 (which relate to share purchase schemes)
+**normal retiring age** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 14 (which relate to share purchase schemes)
 
 **notice** is defined in section 3(1) of the Tax Administration Act 1994
 
 **notice of entitlement** means a notice issued under section 80KD(2) of the Tax Administration Act 1994
 
-**notice period** is defined in section FM 38(6) (Notice requirements on forming or joining consolidated group) for the purposes of that section
+**notice period** is defined in section FM 38(6) (Notice requirements on forming or joining consolidated group) for the purposes of that section
 
 **notified investor rate**, for a multi-rate PIE and an investor, means an investor rate notified under section HM 60 (Notified investor rates) or a notified investor rate under section HM 58 (Transition of rate for certain investors)
 
@@ -3988,11 +3946,11 @@ GST) the sum of the following amounts, as applicable:
 
 **notify** means to give notice
 
-**notional offshore investment amount**, for a reporting bank, is the amount referred to in section FE 22(2) (Notional offshore investment) for the purposes of section FE 21(14) (Banking group’s New Zealand net equity)
+**notional offshore investment amount**, for a reporting bank, is the amount referred to in section FE 22(2) (Notional offshore investment) for the purposes of section FE 21(14) (Banking group’s New Zealand net equity)
 
-**notional sale price** is defined in section FA 10(2) (Treatment when lease ends: lessor acquiring asset) for the purposes of that section
+**notional sale price** is defined in section FA 10(2) (Treatment when lease ends: lessor acquiring asset) for the purposes of that section
 
-**novelty** is defined in section LH 7(4) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
+**novelty** is defined in section LH 7(4) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
 
 **NRWT** means non-resident withholding tax and refers to an amount payable as income tax under the NRWT rules
 
@@ -4014,7 +3972,7 @@ GST) the sum of the following amounts, as applicable:
 
 **NZIAS 39** means New Zealand Equivalent to International Accounting Standard 39, approved or issued under the Financial Reporting Act 1993 and as amended from time to time, or an equivalent standard issued in its place
 
-**NZIAS 41** is defined in section EB 6(3) (Cost) for the purposes of that section
+**NZIAS 41** is defined in section EB 6(3) (Cost) for the purposes of that section
 
 **offered or entered into in New Zealand**, for an insurance contract, a reinsurance contract, and a life insurance policy, means a contract or policy offered or entered into in New Zealand, whether or not—
 
@@ -4072,15 +4030,15 @@ GST) the sum of the following amounts, as applicable:
 
 **operational allowance** is defined in section CW 23(4) (Income for military or police service in operational area) for the purposes of that section
 
-**operational area** is defined in section CW 23(4) (Income for military or police service in operational area) for the purposes of that section
+**operational area** is defined in section CW 23(4) (Income for military or police service in operational area) for the purposes of that section
 
-**option**, in sections FB 10 (Continuity provisions: shares and options), GB 5 (Arrangements involving trust beneficiaries), and YC 2, YC 3, YC 5, YC 8, and YC 9 (which relate to the measurement of control and ownership interests), and in the definitions of **excluded option, market value** (paragraphs (a) and (b)), **market value circumstance** (paragraphs (c) to (f)), **pre-1991 budget security, recognised exchange**, and **shareholder decision-making right**, includes an agreement for sale at a time when beneficial ownership of the property sold has not completely passed to the purchaser
+**option**, in sections FB 10 (Continuity provisions: shares and options), GB 5 (Arrangements involving trust beneficiaries), and YC 2, YC 3, YC 5, YC 8, and YC 9 (which relate to the measurement of control and ownership interests), and in the definitions of **excluded option, market value** (paragraphs (a) and (b)), **market value circumstance** (paragraphs (c) to (f)), **pre-1991 budget security, recognised exchange**, and **shareholder decision-making right**, includes an agreement for sale at a time when beneficial ownership of the property sold has not completely passed to the purchaser
 
 **ordering rule** means the rule set out in section CD 23(1) (Ordering rule and slice rule) for calculating the amount of available subscribed capital per share
 
 **original share** means a share in a company that is described as the original share in the definition of **returning share transfer**
 
-**other amortisation provision** means a provision of this Act that has similar intent and application to sections EE 1 (What this subpart does), EZ 7 (Buying patent rights before 1 April 1993), and EZ 8 (Premium paid on land leased before 1 April 1993)
+**other amortisation provision** means a provision of this Act that has similar intent and application to sections EE 1 (What this subpart does), EZ 7 (Buying patent rights before 1 April 1993), and EZ 8 (Premium paid on land leased before 1 April 1993)
 
 **output tax** is defined in section 2 of the Goods and Services Tax Act 1985
 
@@ -4088,17 +4046,17 @@ GST) the sum of the following amounts, as applicable:
 
 - **(a)** in section FA 10 (Treatment when lease ends: lessor acquiring asset), includes principal, interest, and penalties that are owing by the lessee to the lessor on the date that the lease is terminated
 
-- **(b)** is defined in section FZ 2(9) (Effect of specified lease on lessor and lessee) for the purposes of sections FZ 2 and FZ 3 (which relate to specified leases)
+- **(b)** is defined in section FZ 2(9) (Effect of specified lease on lessor and lessee) for the purposes of sections FZ 2 and FZ 3 (which relate to specified leases)
 
 **outstanding claims reserve** means––
 
-- **(a)** for an insurer who uses IFRS 4, the amount of the insurer's outstanding claims liability for general insurance contracts, excluding contracts having premiums to which section CR 3 (Income of non-resident general insurer) applies, as that liability is measured under Appendix D, paragraphs 5.1 to 5.2.12 of IFRS 4 for the insurer's financial statements less the amount of reinsurance and non-reinsurance recoveries receivable, as measured for the financial statements:
+- **(a)** for an insurer who uses IFRS 4, the amount of the insurer's outstanding claims liability for general insurance contracts, excluding contracts having premiums to which section CR 3 (Income of non-resident general insurer) applies, as that liability is measured under Appendix D, paragraphs 5.1 to 5.2.12 of IFRS 4 for the insurer's financial statements less the amount of reinsurance and non-reinsurance recoveries receivable, as measured for the financial statements:
 
-- **(b)** for a life insurer, the amount that would be the life insurer's outstanding claims reserve under section EY 24(3) and (4) (Outstanding claims reserving amount: non-participation policies not annuities) for general insurance contracts, excluding contracts having premiums to which section CR 3 applies, if section EY 24(3) and (4) were modified so as to apply to general insurance contracts and reinsurance contracts, instead of to life insurance policies and reinsurance contracts
+- **(b)** for a life insurer, the amount that would be the life insurer's outstanding claims reserve under section EY 24(3) and (4) (Outstanding claims reserving amount: non-participation policies not annuities) for general insurance contracts, excluding contracts having premiums to which section CR 3 applies, if section EY 24(3) and (4) were modified so as to apply to general insurance contracts and reinsurance contracts, instead of to life insurance policies and reinsurance contracts
 
-**overseas pension** is defined in section CW 28(2) (Pensions) for the purposes of that section
+**overseas pension** is defined in section CW 28(2) (Pensions) for the purposes of that section
 
-**overtime** is defined in section CW 17C(4) (Payments for overtime meals and certain other allowances) for the purposes of that section
+**overtime** is defined in section CW 17C(4) (Payments for overtime meals and certain other allowances) for the purposes of that section
 
 **own**,—
 
@@ -4106,21 +4064,19 @@ GST) the sum of the following amounts, as applicable:
 
 - **(b)** for the ownership of depreciable property, is defined in sections EE 2 to EE 5 (which relate to depreciation)
 
-**ownership interest** is defined in section YC 18(6) (Reverse takeovers) for the purposes of that section and section YC 18B (Corporate reorganisations not affecting economic ownership)
+**ownership interest** is defined in section YC 18(6) (Reverse takeovers) for the purposes of that section and section YC 18B (Corporate reorganisations not affecting economic ownership)
 
 **owner's interests** means the relevant interests in rights and obligations and other property, status, and things that a person who has an effective look-through interest for a look-through company has as a result of applying section HB 1 (Look-through companies are transparent) or otherwise
 
-**paid work**
+**parental entitlement period** means the period of time described in section MD 11(1)(b)(i) (Entitlement to parental tax credit)
 
-**parental entitlement period** means the period of time described in section MD 11(1)(b)(i) (Entitlement to parental tax credit)
-
-**parental tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**parental tax credit** is defined in section MA 8 (Some definitions for family scheme) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **Part F activity** is defined in schedule 4, part F, clause 7 (Rates of tax for schedular payments)
 
-**partial reinsurance** is defined in section EY 12(3) (Meaning of life reinsurance)
+**partial reinsurance** is defined in section EY 12(3) (Meaning of life reinsurance)
 
-**participating share** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
+**participating share** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
 **partner**, in relation to a partnership,—
 
@@ -4132,9 +4088,9 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** a general partner of a limited partnership:
 
-  - **(iii)** a joint venturer or a co-owner, if they make the relevant choice to be treated as partnership:
+  - **(iii)** a joint venturer or a co-owner, if they make the relevant choice to be treated as partnership
 
-**partner’s associate** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
+**partner’s associate** is defined in section HG 11(12) (Limitation on deductions by partners in limited partnerships) for the purposes of that section
 
 **partner’s interests** means the relevant interests in rights and obligations and other property, status, and things that a partner has as a result of applying section HG 2 (Partnerships are transparent)
 
@@ -4218,25 +4174,25 @@ GST) the sum of the following amounts, as applicable:
 
 **payment relating to incapacity for work** is defined in section CW 34(2) (Compensation payments) for the purposes of that section
 
-**payroll donation** is defined in section LD 8 (Meaning and ranking of payroll donation)
+**payroll donation** is defined in section LD 8 (Meaning and ranking of payroll donation)
 
 **PCA** means policyholder credit account
 
 **PCA company** means a company described in section OJ 1(1) (General rules for companies and other persons with policyholder credit accounts)
 
-**PCA person** means a person who chooses under section OJ 1(2) and OJ 12 (which relate to persons with policyholder credit accounts) to maintain a policyholder credit account
+**PCA person** means a person who chooses under section OJ 1(2) and OJ 12 (which relate to persons with policyholder credit accounts) to maintain a policyholder credit account
 
-**penalties and interest** is defined in section HD 15(9) (Asset stripping of companies) for the purposes of that section
+**penalties and interest** is defined in section HD 15(9) (Asset stripping of companies) for the purposes of that section
 
 **pension** is defined in section CF 1(2) (Benefits, pensions, compensation, and government grants) for the purposes of that section
 
-**period of restriction** is defined in section DC 15(2) to (4) (Some definitions) for the purposes of sections DC 13 to DC 15 (which relate to share purchase schemes)
+**period of restriction** is defined in section DC 15(2) to (4) (Some definitions) for the purposes of sections DC 13 to DC 15 (which relate to share purchase schemes)
 
 **permit** is defined in section 2 of the Crown Minerals Act 1991
 
 **permit area** means the area of land covered by a petroleum permit
 
-**permit-specific asset** is defined in section DZ 5(6) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
+**permit-specific asset** is defined in section DZ 5(6) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
 
 **permitted withdrawal** means a withdrawal permitted under the KiwiSaver scheme rules as defined in section 4 of the KiwiSaver Act 2006 or under the complying fund rules
 
@@ -4248,9 +4204,7 @@ GST) the sum of the following amounts, as applicable:
 
 - **(c)** is defined in section EH 63(2) (Persons to whom thinning operations income equalisation scheme applies) for the purposes of the thinning operations income equalisation scheme
 
-**personal injury by accident**
-
-**personal property**, in sections CB 4 (Personal property acquired for purpose of disposal) and CB 5 (Business of dealing in personal property) does not include land
+**personal property**, in sections CB 4 (Personal property acquired for purpose of disposal) and CB 5 (Business of dealing in personal property) does not include land
 
 **personal property lease asset**—
 
@@ -4310,13 +4264,13 @@ GST) the sum of the following amounts, as applicable:
 
 **petroleum miner** is defined in section CT 6 (Meaning of petroleum miner)
 
-**petroleum mining asset** is defined in section CT 7 (Meaning of petroleum mining asset)
+**petroleum mining asset** is defined in section CT 7 (Meaning of petroleum mining asset)
 
 **petroleum mining company** means a company to which sections IZ 2 and IZ 3 (which relate to companies engaged in exploring for, searching for, or mining petroleum) apply
 
-**petroleum mining development** is defined in section EJ 20 (Meaning of petroleum mining development) for the purposes of sections EJ 12 and EJ 12B (which relate to petroleum development expenditure)
+**petroleum mining development** is defined in section EJ 20 (Meaning of petroleum mining development) for the purposes of sections EJ 12 and EJ 12B (which relate to petroleum development expenditure)
 
-**petroleum mining development expenditure** is defined in section DZ 3(4) (Petroleum mining: development expenditure from 1 October 1990 to 15 December 1991) for the purposes of that section
+**petroleum mining development expenditure** is defined in section DZ 3(4) (Petroleum mining: development expenditure from 1 October 1990 to 15 December 1991) for the purposes of that section
 
 **petroleum mining operations** is defined in section CT 6B (Meaning of petroleum mining operations)
 
@@ -4384,11 +4338,11 @@ GST) the sum of the following amounts, as applicable:
 
 **pleasure craft** is defined in section CW 21(2) (Amounts derived by visiting crew of pleasure craft) for the purposes of that section
 
-**plot** is defined in section DO 8 (Meaning of planting and plot) for the purposes of sections DO 5 to DO 8 (which relate to horticultural plants)
+**plot** is defined in section DO 8 (Meaning of planting and plot) for the purposes of sections DO 5 to DO 8 (which relate to horticultural plants)
 
-**policy liabilities** is defined in section EY 29(8) (Shareholder base other profit: profit participation policies that are new business) for the purposes of section EY 29
+**policy liabilities** is defined in section EY 29(8) (Shareholder base other profit: profit participation policies that are new business) for the purposes of section EY 29
 
-**policyholder base** means, for a life insurer, the base for policyholder base income and allowable deductions and to which income of a particular source or nature, and tax credits received are apportioned under section EY 4 (Apportionment of income of particular source or nature, and of tax credits)
+**policyholder base** means, for a life insurer, the base for policyholder base income and allowable deductions and to which income of a particular source or nature, and tax credits received are apportioned under section EY 4 (Apportionment of income of particular source or nature, and of tax credits)
 
 **policyholder base allowable deductions** means policyholder base allowable deductions described in section EY 2(2) (Policyholder base)
 
@@ -4400,7 +4354,7 @@ GST) the sum of the following amounts, as applicable:
 
 **pool method** is defined in section EE 67 (Other definitions)
 
-**poolable property** is defined in section EE 66 (Meaning of poolable property)
+**poolable property** is defined in section EE 66 (Meaning of poolable property)
 
 **portable New Zealand superannuation** means New Zealand superannuation paid or payable overseas under—
 
@@ -4452,9 +4406,9 @@ GST) the sum of the following amounts, as applicable:
 
   - **(ii)** held continuously by the person from the transfer by the recipient
 
-**post-treaty tax rate** means the rate of tax, after taking into account the overriding effect of a relevant double tax agreement, if there is one, as provided by section BH 1 (Double tax agreements)
+**post-treaty tax rate** means the rate of tax, after taking into account the overriding effect of a relevant double tax agreement, if there is one, as provided by section BH 1 (Double tax agreements)
 
-**pre-1983 investments** is defined in section HR 3(8) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
+**pre-1983 investments** is defined in section HR 3(8) (Definitions for section HR 2: group investment funds) for the purposes of section HR 2 (Group investment funds)
 
 **pre-1990 forest land** means pre-1990 forest land as defined in section 4(1) of the Climate Change Response Act 2002
 
@@ -4492,9 +4446,9 @@ GST) the sum of the following amounts, as applicable:
 
   - **(iii)** does not include consideration received by a life insurer for the transfer of life insurance business:
 
-- **(b)** in sections CR 3, HD 16, HD 17, and YD 8 (which relate to non-resident general insurers), for general insurance or guarantee against risk, means an amount payable in relation to the contract of insurance or guarantee, as applicable, entered into by the insured person:
+- **(b)** in sections CR 3, HD 16, HD 17, and YD 8 (which relate to non-resident general insurers), for general insurance or guarantee against risk, means an amount payable in relation to the contract of insurance or guarantee, as applicable, entered into by the insured person:
 
-- **(c)** in section EZ 8 (Premium paid on land leased before 1 April 1993) and for the purposes of section DZ 9 (Premium paid on land leased before 1 April 1993),—
+- **(c)** in section EZ 8 (Premium paid on land leased before 1 April 1993) and for the purposes of section DZ 9 (Premium paid on land leased before 1 April 1993),—
 
   - **(i)** includes a payment in the nature of a fine, a payment for goodwill attaching to the land, and a payment in consideration of the grant, transfer, or renewal of the lease; and
 
@@ -4515,13 +4469,13 @@ GST) the sum of the following amounts, as applicable:
 **prescribed interest** is defined in section RD 34(3) (Employment-related loans: value using prescribed interest rates) for the purposes of that section
 
 **prescribed investor rate**, for a multi-rate PIE and an investor, means an applicable tax rate set out in schedule 6, table 1 (Prescribed rates:
-PIE investments and retirement scheme contributions), modified as necessary by section HM 56(2) (Prescribed investor rates: schedular rates) or HM 57B (Prescribed investor rates for new residents)
+PIE investments and retirement scheme contributions), modified as necessary by section HM 56(2) (Prescribed investor rates: schedular rates) or HM 57B (Prescribed investor rates for new residents)
 
-**prescribed period** is defined in section CU 29 (Other definitions)
+**prescribed period** is defined in section CU 29 (Other definitions)
 
-**prescribed proportion** is defined in section CU 29 (Other definitions)
+**prescribed proportion** is defined in section CU 29 (Other definitions)
 
-**prescribed rate of interest** means the rate of interest declared by regulations made under section RA 21(3) (Regulations) to be the rate applying to employment-related loans
+**prescribed rate of interest** means the rate of interest declared by regulations made under section RA 21(3) (Regulations) to be the rate applying to employment-related loans
 
 **present value (gross)** means––
 
@@ -4545,7 +4499,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **primary producer co-operative company** is defined in section CZ 7(4) (Primary producer co-operative companies: 1987–88 income year) for the purposes of that section
 
-**principal caregiver** is defined in section MC 10 (Principal caregiver) for the purposes of the child tax credit, WFF tax credit, in-work tax credit, and parental tax credit
+**principal caregiver** is defined in section MC 10 (Principal caregiver) for the purposes of the child tax credit, WFF tax credit, in-work tax credit, and parental tax credit
 
 **private domestic worker** means a person employed by any other person if—
 
@@ -4557,11 +4511,11 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(d)** the employment is not regular full-time employment
 
-**private limitation** is defined in section DA 2(2) (General limitations)
+**private limitation** is defined in section DA 2(2) (General limitations)
 
 **private or domestic agreement for the sale and purchase of property** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
-**private use** is defined in section CX 36 (Meaning of private use)
+**private use** is defined in section CX 36 (Meaning of private use)
 
 **pro rata cancellation**, for shares of the same class in a company, means the cancellation of—
 
@@ -4573,13 +4527,13 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **produce transactions**,—
 
-- **(a)** in section CD 33 (Payments corresponding to notional distributions of producer boards and co-operative companies), subpart HE (Mutual associations), and sections OB 73 and OB 74 (which relate to imputation credit accounts of statutory producer boards), and in the definition of **member** (paragraph (a)), means transactions that—
+- **(a)** in section CD 33 (Payments corresponding to notional distributions of producer boards and co-operative companies), subpart HE (Mutual associations), and sections OB 73 and OB 74 (which relate to imputation credit accounts of statutory producer boards), and in the definition of **member** (paragraph (a)), means transactions that—
 
   - **(i)** are between a statutory producer board and its members; and
 
   - **(ii)** involve the acceptance by the board from its members, in terms of the board’s primary statutory functions, of produce that is trading stock or goods that are trading stock:
 
-- **(b)** in sections CD 33, OB 78, and OB 79 (which relate to imputation credit accounts of co-operative companies), and in the definition of **shareholder** (paragraph (c)), means transactions that—
+- **(b)** in sections CD 33, OB 78, and OB 79 (which relate to imputation credit accounts of co-operative companies), and in the definition of **shareholder** (paragraph (c)), means transactions that—
 
   - **(i)** are between a co-operative company and its shareholders; and
 
@@ -4587,7 +4541,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
   - **(iii)** are purchases or other acquisitions of the produce or goods by the company from its shareholders, if a principal activity of the company involves the acceptance of such produce or goods from its shareholders:
 
-- **(c)** in sections CD 33, OB 78, OB 79, and OB 82, and in the definition of **shareholder** (paragraph (c)), also means transactions that—
+- **(c)** in sections CD 33, OB 78, OB 79, and OB 82, and in the definition of **shareholder** (paragraph (c)), also means transactions that—
 
   - **(i)** are between a co-operative company and its shareholders; and
 
@@ -4597,7 +4551,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **producer board** has the same meaning as **statutory producer board**
 
-**profit** is defined in section DB 28(6) (Amount from land affected by change and not already in income) for the purposes of that section
+**profit** is defined in section DB 28(6) (Amount from land affected by change and not already in income) for the purposes of that section
 
 **profit participation policy**––
 
@@ -4643,7 +4597,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(ab)** in subpart FB (Transfers of relationship property), is defined in section FB 1(4) (What this subpart does):
 
-- **(ac)** in subpart FC (Distribution, transmission, and gifts of property), is defined in section FC 1(2) (What this subpart does):
+- **(ac)** in subpart FC (Distribution, transmission, and gifts of property), is defined in section FC 1(2) (What this subpart does):
 
 - **(b)** in the financial arrangements rules, and in the definitions of **agreement for the sale and purchase**, **forward contract**, **right**, **short-term agreement for sale and purchase**, **short-term option**, and **specified option** does not include a financial arrangement or foreign exchange:
 
@@ -4667,15 +4621,15 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **protected family tax credit**, for a person, means an amount of family scheme income derived in the way set out in section MD 14 (Person receiving protected family tax credit)
 
-**protective right** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
+**protective right** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
-**provisional rate** is defined in section EE 67 (Other definitions)
+**provisional rate** is defined in section EE 67 (Other definitions)
 
 **provisional tax** means an amount payable as provisional tax under the provisional tax rules
 
 **provisional tax rules** means the provisions listed in section RC 2 (Provisional tax rules and their application)
 
-**PSR period** is defined in section EY 23 (Reserving amounts for life insurers: non-participation policies)
+**PSR period** is defined in section EY 23 (Reserving amounts for life insurers: non-participation policies)
 
 **public authority**—
 
@@ -4685,11 +4639,13 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(c)** includes the Christmas Island Phosphate Commission, incorporated in Australia by the Christmas Island Agreement Act 1949 of the Parliament of Australia and continued under the Christmas Island Agreement Act 1958; and
 
-- **(d)** is further defined in section CW 38(6) (Public authorities) for the purposes of that section
+- **(d)** is further defined in section CW 38(6) (Public authorities) for the purposes of that section; and
 
-**public entertainer** is defined in section CW 19(3) (Amounts derived during short-term visits) for the purposes of that section
+- **(e)** does not include a mixed-ownership enterprise
 
-**public official** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
+**public entertainer** is defined in section CW 19(3) (Amounts derived during short-term visits) for the purposes of that section
+
+**public official** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
 
 **public unit trust** means—
 
@@ -4735,11 +4691,11 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **QCST transitional process** is defined in section HZ 4D(4) (Qualifying companies: transition into sole traderships)
 
-**qualifying asset** is defined in section EZ 28 (Meaning of qualifying asset)
+**qualifying asset** is defined in section EZ 28 (Meaning of qualifying asset)
 
-**qualifying capital value** is defined in section EZ 26 (Meaning of qualifying capital value)
+**qualifying capital value** is defined in section EZ 26 (Meaning of qualifying capital value)
 
-**qualifying company** is defined in section HA 2 (Meaning of qualifying company)
+**qualifying company** is defined in section HA 2 (Meaning of qualifying company)
 
 **qualifying company election tax** means the amount described in section HA 40 (Liability for qualifying company election tax)
 
@@ -4765,7 +4721,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **qualifying foreign equity investor** is defined in section CW 12(4) (Proceeds of share disposal by qualifying foreign equity investor) for the purposes of that section
 
-**qualifying improvement** is defined in section EZ 27 (Meaning of qualifying improvement)
+**qualifying improvement** is defined in section EZ 27 (Meaning of qualifying improvement)
 
 **qualifying resident foreign trustee** is defined in section 3(1) of the Tax Administration Act 1994
 
@@ -4805,7 +4761,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **redemption payment** means the amount by which a payment made on the redemption of a commercial bill by the person who issued it is more than the money lent to the person, **issue**, in this definition, having the meaning given to it by section 2 of the Bills of Exchange Act 1908
 
-**reduced deficit debit** is defined in section OC 38 (Meaning of reduced deficit debit) for the purposes of section OC 23 (FDPA breach of FDP ratio by PCA company)
+**reduced deficit debit** is defined in section OC 38 (Meaning of reduced deficit debit) for the purposes of section OC 23 (FDPA breach of FDP ratio by PCA company)
 
 **refundable tax credit** means—
 
@@ -4817,9 +4773,9 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(c)** a tax credit under subpart LO (Tax credits for Maori authority credits):
 
-- **(d)** a tax credit under sections LS 2, LS 3(2), and LS 4(2) (which relate to multi-rate PIEs and certain of their investors):
+- **(d)** a tax credit under sections LS 2, LS 3(2), and LS 4(2) (which relate to multi-rate PIEs and certain of their investors):
 
-- **(e)** a tax credit under section LS 1 (Tax credits for multi-rate PIEs) to the extent to which it arises under section HM 53 or HM 55 (which relate to the use of tax credits other than foreign tax credits)
+- **(e)** a tax credit under section LS 1 (Tax credits for multi-rate PIEs) to the extent to which it arises under section HM 53 or HM 55 (which relate to the use of tax credits other than foreign tax credits)
 
 **registered bank** means a registered bank as defined in section 2 of the Reserve Bank of New Zealand Act 1989
 
@@ -4827,7 +4783,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **registered security** is defined in section 86F of the Stamp and Cheque Duties Act 1971
 
-**regulatory value** is defined in section FE 20(2) (Financial value and regulatory value) for the purposes of section FE 19 (Banking group’s equity threshold)
+**regulatory value** is defined in section FE 20(2) (Financial value and regulatory value) for the purposes of section FE 19 (Banking group’s equity threshold)
 
 **reinsurance contract** includes—
 
@@ -4837,17 +4793,17 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **reinsurance grandparenting start day** is defined in section EZ 62 (Reinsurance transition: life financial reinsurance may be life reinsurance)
 
-**reinvestment profit** is defined in section CU 29 (Other definitions)
+**reinvestment profit** is defined in section CU 29 (Other definitions)
 
-**related activity** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
+**related activity** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
 
 **related by employment** is defined in section EY 11(14) (Superannuation schemes providing life insurance) for the purposes of that section
 
-**related company** is defined in section GC 5(5) (Leases for inadequate rent) for the purposes of that section
+**related company** is defined in section GC 5(5) (Leases for inadequate rent) for the purposes of that section
 
-**related employer** is defined in section RD 51(6) (Calculation of all-inclusive pay) for the purposes of that section
+**related employer** is defined in section RD 51(6) (Calculation of all-inclusive pay) for the purposes of that section
 
-**related person** is defined in section CZ 9B (Available capital distribution amount: 1988 to 2010) for the purposes of that section
+**related person** is defined in section CZ 9B (Available capital distribution amount: 1988 to 2010) for the purposes of that section
 
 **relationship agreement**, for a person, means—
 
@@ -4855,11 +4811,11 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(b)** an order under section 25 of the Property (Relationships) Act 1976 that is made by a court on or after 28 July 1983 in relation to the person and another person
 
-**relationship period** is defined in section MC 11(1) (Relationship periods and entitlement periods) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
+**relationship period** is defined in section MC 11(1) (Relationship periods and entitlement periods) for the purposes of subparts MA to MF and MZ (which relate to tax credits for families)
 
 **relative**,—
 
-- **(a)** for the purposes of only this Act, other than in section HC 36 (Trusts and minor beneficiary rule), means a person connected with another person by—
+- **(a)** for the purposes of only this Act, other than in section HC 36 (Trusts and minor beneficiary rule), means a person connected with another person by—
 
   - **(i)** being within the second degree of blood relationship to the other:
 
@@ -4885,9 +4841,9 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
   - **(v)** being the trustee of a trust under which a relative of the other person has benefited or is eligible to benefit
 
-**relevant balance date** is defined in section GB 45 (Arrangements involving money not at risk) for the purposes of that section
+**relevant balance date** is defined in section GB 45 (Arrangements involving money not at risk) for the purposes of that section
 
-**relevant period** is defined in section YC 13(3) (Corporate spin-outs) for the purposes of that section
+**relevant period** is defined in section YC 13(3) (Corporate spin-outs) for the purposes of that section
 
 **relinquishment**,—
 
@@ -4903,13 +4859,13 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(c)** is defined in section EJ 8(5) (Film production expenditure for films other than New Zealand films) for the purposes of that section
 
-**removal or restoration operations**, for a petroleum miner, means removing petroleum mining assets of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset), or restoring the site of petroleum mining operations, because of the relinquishment of the petroleum permit relating to the assets or the operations
+**removal or restoration operations**, for a petroleum miner, means removing petroleum mining assets of the kind described in section CT 7(1)(b) or (c) (Meaning of petroleum mining asset), or restoring the site of petroleum mining operations, because of the relinquishment of the petroleum permit relating to the assets or the operations
 
-**rent** is defined in section GC 5(5) (Leases for inadequate rent) for the purposes of that section
+**rent** is defined in section GC 5(5) (Leases for inadequate rent) for the purposes of that section
 
 **repairs**, in sections CC 2 (Non-compliance with covenant for repair) and DB 21 (Amounts paid for non-compliance with covenant for repair), includes painting and general maintenance
 
-**replaced area fraction** is defined in section DO 9 (Meaning of replaced area fraction and diminished value) for the purposes of sections DO 5 and DO 6 (which relate to horticultural plants)
+**replaced area fraction** is defined in section DO 9 (Meaning of replaced area fraction and diminished value) for the purposes of sections DO 5 and DO 6 (which relate to horticultural plants)
 
 **replacement forest land emissions unit** means an emissions unit acquired by a person if—
 
@@ -4933,11 +4889,11 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(b)** includes a sequential series of replacement permits to the extent to which each permit in the series replaces the previous permit in the series
 
-**replacement plant**, in sections DO 6, DO 7, and DO 9 (which relate to horticultural plants) means a listed horticultural plant that replaces a listed horticultural plant, whether or not it is of the same type of listed horticultural plant
+**replacement plant**, in sections DO 6, DO 7, and DO 9 (which relate to horticultural plants) means a listed horticultural plant that replaces a listed horticultural plant, whether or not it is of the same type of listed horticultural plant
 
-**reporting bank** is defined in section FE 4 (Some definitions) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
+**reporting bank** is defined in section FE 4 (Some definitions) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
-**research** is defined in section DB 35 (Some definitions) for the purposes of that section and section DB 34 (Research or development)
+**research** is defined in section DB 35 (Some definitions) for the purposes of that section and section DB 34 (Research or development)
 
 **research and development activities** is defined in section LH 7(1) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
 
@@ -4947,7 +4903,7 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **resident imputation subgroup** has the meaning given in section FN 8(2) (Trans-Tasman imputation groups and resident imputation subgroups)
 
-**resident in Australia**, for a company, means being resident under section YD 2(1) (Residence of companies) if Australia were treated as being New Zealand for the purposes of that section
+**resident in Australia**, for a company, means being resident under section YD 2(1) (Residence of companies) if Australia were treated as being New Zealand for the purposes of that section
 
 **resident in New Zealand** and **resident of New Zealand** have the same meaning as **New Zealand resident**
 
@@ -4961,13 +4917,13 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 **residential mortgage backed security** means a security that is backed by New Zealand-originated first mortgages on New Zealand residential property
 
-**residential purposes** is defined in section CB 18(3) (Residential exclusion from section CB 14) for the purposes of that section
+**residential purposes** is defined in section CB 18(3) (Residential exclusion from section CB 14) for the purposes of that section
 
 **resident’s restricted amalgamation** is defined in section FO 3(1) (Resident’s restricted amalgamations) for the purposes of the amalgamation rules
 
 **residual expenditure** means—
 
-- **(a)** expenditure for which a person is allowed a deduction under section DB 33 (Scientific research):
+- **(a)** expenditure for which a person is allowed a deduction under section DB 33 (Scientific research):
 
 - **(b)** expenditure incurred for—
 
@@ -5017,19 +4973,19 @@ PIE investments and retirement scheme contributions), modified as necessary by s
 
 - **(c)** the amount of any credit allowed against the income tax liability arising under subpart LP (Tax credits for supplementary dividends), other than through section LP 3(3) (Use of remaining credits):
 
-- **(d)** the amount of a debit balance used to pay income tax under section OE 7 or OP 101 (which relate to the payment of tax by BETA companies or consolidated groups):
+- **(d)** the amount of a debit balance used to pay income tax under section OE 7 or OP 101 (which relate to the payment of tax by BETA companies or consolidated groups):
 
-- **(e)** the amount of a credit used to pay income tax under section OJ 8 or OJ 18 (which relate to the policyholder base)
+- **(e)** the amount of a credit used to pay income tax under section OJ 8 or OJ 18 (which relate to the policyholder base)
 
 **resource consent** means a resource consent as defined in section 2 of the Resource Management Act 1991
 
-**restitution** is defined in section DB 44(3) (Restitution of stolen property) for the purposes of that section
+**restitution** is defined in section DB 44(3) (Restitution of stolen property) for the purposes of that section
 
-**retirement savings scheme** for a person means an entity eligible under section RH 3 (Retirement savings schemes)
+**retirement savings scheme** for a person means an entity eligible under section RH 3 (Retirement savings schemes)
 
 **retirement scheme contribution** is defined in section RH 2 (Retirement scheme contributions)
 
-**retirement scheme contributor** means an entity eligible under section RH 4 (Retirement scheme contributors)
+**retirement scheme contributor** means an entity eligible under section RH 4 (Retirement scheme contributors)
 
 **retirement scheme prescribed rate**, for a person and a retirement scheme contribution made for the person at a time in an income year, means a rate set out in schedule 6, table 2 (Prescribed rates:
 PIE investments and retirement scheme contributions)
@@ -5054,13 +5010,13 @@ PIE investments and retirement scheme contributions)
 
 - **(a)** is trading stock of the person:
 
-- **(b)** if disposed of for valuable consideration, would produce income for the person other than income under section EE 48 (Effect of disposal or event), FA 5 (Assets acquired or disposed of after deductions of payments under lease), or FA 9 (Treatment when lease ends: lessee acquiring asset):
+- **(b)** if disposed of for valuable consideration, would produce income for the person other than income under section EE 48 (Effect of disposal or event), FA 5 (Assets acquired or disposed of after deductions of payments under lease), or FA 9 (Treatment when lease ends: lessee acquiring asset):
 
 - **(c)** is an emissions unit of the person:
 
 - **(d)** is a non-Kyoto greenhouse gas unit
 
-**right**, in sections EW 32 (Consideration for agreement for sale and purchase of property or services, hire purchase agreement, specified option, or finance lease) and EW 34 (Consideration in foreign currency), and in the definitions of **short-term agreement for sale and purchase** and **short-term option**,—
+**right**, in sections EW 32 (Consideration for agreement for sale and purchase of property or services, hire purchase agreement, specified option, or finance lease) and EW 34 (Consideration in foreign currency), and in the definitions of **short-term agreement for sale and purchase** and **short-term option**,—
 
 - **(a)** means—
 
@@ -5084,15 +5040,15 @@ PIE investments and retirement scheme contributions)
 
 **ring-fenced tax loss** means an amount referred to in section IA 7 (Restrictions relating to ring-fenced tax losses)
 
-**rolling average value** is defined in section EZ 4(5) (Valuation of livestock bailed or leased as at 2 September 1992) for the purposes of that section
+**rolling average value** is defined in section EZ 4(5) (Valuation of livestock bailed or leased as at 2 September 1992) for the purposes of that section
 
 **routine government action** is defined in section DB 45(4) (Bribes paid to public officials) for the purposes of that section
 
-**royalty** is defined in section CC 9(2) and (3) (Royalties)
+**royalty** is defined in section CC 9(2) and (3) (Royalties)
 
 **RSCT** means retirement scheme contribution tax
 
-**RSCT rules** is defined in section RH 1 (RSCT rules and their application)
+**RSCT rules** is defined in section RH 1 (RSCT rules and their application)
 
 **RWT** means resident withholding tax and refers to an amount payable as income tax under the RWT rules
 
@@ -5102,7 +5058,7 @@ PIE investments and retirement scheme contributions)
 
 **RWT rules** means the provisions listed in section RE 1(1) (RWT rules and their application)
 
-**RWT substitution payment** means an RWT substitution payment described in section RE 2(7) (Resident passive income)
+**RWT substitution payment** means an RWT substitution payment described in section RE 2(7) (Resident passive income)
 
 **RWT withholding certificate** means a form provided under section 25 of the Tax Administration Act 1994
 
@@ -5148,7 +5104,7 @@ PIE investments and retirement scheme contributions)
 
 **schedular income tax liability** means the amount determined under section BC 7 (Income tax liability of person with schedular income)
 
-**schedular payment** is defined in section RD 8 (Schedular payments)
+**schedular payment** is defined in section RD 8 (Schedular payments)
 
 **schedular policyholder base income** means schedular policyholder base income described in section EY 2(3) (Policyholder base)
 
@@ -5178,7 +5134,7 @@ PIE investments and retirement scheme contributions)
 
 - **(a)** except in the old financial arrangements rules, means a financial arrangement that secures a party against another person failing to perform the person’s obligations under a secured arrangement:
 
-- **(b)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
+- **(b)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
 
 **security payment**,—
 
@@ -5188,7 +5144,7 @@ PIE investments and retirement scheme contributions)
 
   - **(ii)** the money is income of the party:
 
-- **(b)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
+- **(b)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
 
 **segment of foreign-sourced income** is defined in section LJ 4 (Meaning of segment of foreign-sourced income) for the purposes of Part L (Tax credits and other credits)
 
@@ -5228,7 +5184,7 @@ PIE investments and retirement scheme contributions)
 
 **settlor**,—
 
-- **(a)** is defined in section HC 27 (Who is a settlor?) for the purposes of section CW 59 (New Zealand companies operating in Niue), section MB 7 (Family scheme income of settlor of trust), subpart YB (Associated persons and nominees), the consolidation rules, the trust rules, and the definition of **settlement**:
+- **(a)** is defined in section HC 27 (Who is a settlor?) for the purposes of section CW 59 (New Zealand companies operating in Niue), section MB 7 (Family scheme income of settlor of trust), subpart YB (Associated persons and nominees), the consolidation rules, the trust rules, and the definition of **settlement**:
 
 - **(b)** in sections HC 36 and HC 37 (which relate to minor beneficiaries), has the meaning given in paragraph (a), with the following qualifications:
 
@@ -5238,13 +5194,13 @@ PIE investments and retirement scheme contributions)
 
   - **(iii)** in section HC 27(2) the transfer of value does not include services that are incidental to the operation of the trust, such as bookkeeping or accounting services or those provided in being a trustee:
 
-- **(c)** has the meaning given in paragraph (a) modified by section YB 10 (Who is a settlor?) for the purposes of sections YB 7 to YB 9 (which relate to associated persons)
+- **(c)** has the meaning given in paragraph (a) modified by section YB 10 (Who is a settlor?) for the purposes of sections YB 7 to YB 9 (which relate to associated persons)
 
 **share**—
 
 - **(a)** includes any interest in the capital of a company:
 
-- **(b)** includes a debenture to which section FA 2 (Recharacterisation of certain debentures) applies:
+- **(b)** includes a debenture to which section FA 2 (Recharacterisation of certain debentures) applies:
 
 - **(bb)** includes a stapled debt security to which section FA 2B(2) (Stapled debt securities) applies:
 
@@ -5256,13 +5212,13 @@ PIE investments and retirement scheme contributions)
 
   - **(ii)** the interest does not result from an investment from a designated source; and
 
-  - **(iii)** the investor’s interest does not result from an investment made in the fund on or before 22 June 1983, including an amount treated as invested at that date as **pre-1983 investments** under section HR 3(8) (Definitions for section HR 2: group investment funds):
+  - **(iii)** the investor’s interest does not result from an investment made in the fund on or before 22 June 1983, including an amount treated as invested at that date as **pre-1983 investments** under section HR 3(8) (Definitions for section HR 2: group investment funds):
 
 - **(e)** does not include a withdrawable share in a building society, except in the definitions of **investment society dividend** and **withdrawable share**:
 
-- **(f)** is further defined in section CE 6 (Meaning of share: when share acquired) for the purposes of sections CE 2 to CE 4and CE 7 (which relate to share purchase agreements):
+- **(f)** is further defined in section CE 6 (Meaning of share: when share acquired) for the purposes of sections CE 2 to CE 4and CE 7 (which relate to share purchase agreements):
 
-- **(g)** is further defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 15 (which relate to share purchase schemes)
+- **(g)** is further defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 15 (which relate to share purchase schemes)
 
 **share-lending arrangement** means an arrangement, entered into on or after 1 July 2006, that is a returning share transfer, and—
 
@@ -5292,9 +5248,9 @@ PIE investments and retirement scheme contributions)
 
 **share-lending right** means, for a share supplier under a share-lending arrangement, a conditional or unconditional right to acquire the original share or an identical share under the share-lending arrangement
 
-**share purchase agreement** is defined in sections CE 7 (Meaning of share purchase agreement) and CZ 1 (Share purchase agreement income before 19 July 1968) for the purposes of sections CE 1 to CE 4 (which relate to employment income) and HC 27(3B) (Who is a settlor?)
+**share purchase agreement** is defined in sections CE 7 (Meaning of share purchase agreement) and CZ 1 (Share purchase agreement income before 19 July 1968) for the purposes of sections CE 1 to CE 4 (which relate to employment income) and HC 27(3B) (Who is a settlor?)
 
-**share purchase scheme** is defined in sections CE 7 (Meaning of share purchase agreement) and CZ 1 (Share purchase agreement income before 19 July 1968) for the purposes of sections CE 1 to CE 4 (which relate to employment income) and section EX 38 (Exemption for employee share purchase scheme of grey list company)
+**share purchase scheme** is defined in sections CE 7 (Meaning of share purchase agreement) and CZ 1 (Share purchase agreement income before 19 July 1968) for the purposes of sections CE 1 to CE 4 (which relate to employment income) and section EX 38 (Exemption for employee share purchase scheme of grey list company)
 
 **share reorganisation**, in the FIF rules and for a person and an attributing interest in a FIF, means an action of the FIF that causes an increase or reduction, other than for consideration, of the attributing interests held by persons, including the person, who hold attributing interests in the FIF immediately before the action
 
@@ -5346,17 +5302,17 @@ PIE investments and retirement scheme contributions)
 
 **shareholder-employee**,—
 
-- **(a)** in sections EA 4 (Deferred payment of employment income) and EI 9 (Matching rule for employment income of shareholder-employee), means a person who receives or is entitled to receive salary, wages, or other income to which section RD 3(2) to (4) (PAYE income payments) applies:
+- **(a)** in sections EA 4 (Deferred payment of employment income) and EI 9 (Matching rule for employment income of shareholder-employee), means a person who receives or is entitled to receive salary, wages, or other income to which section RD 3(2) to (4) (PAYE income payments) applies:
 
 - **(b)** in the FBT rules and in section 177A of the Tax Administration Act 1994, means a person who is, in relation to a close company,—
 
   - **(i)** a shareholder in and an employee of the company; and
 
-  - **(ii)** a person to whom section RD 3(2) to (4) applies:
+  - **(ii)** a person to whom section RD 3(2) to (4) applies:
 
 - **(c)** does not include an owner of a look-through company or a person who has a look-through interest for a look-through company
 
-**shareholder FDP ratio** is defined in section OC 39 (Meaning of shareholder FDP ratio) for the purposes of sections OC 23 and OC 36 (which relate to FDP credits and debits)
+**shareholder FDP ratio** is defined in section OC 39 (Meaning of shareholder FDP ratio) for the purposes of sections OC 23 and OC 36 (which relate to FDP credits and debits)
 
 **shares of the same class** means any 2 or more shares of a company—
 
@@ -5486,9 +5442,9 @@ PIE investments and retirement scheme contributions)
 
 **special home ownership account** means a special home ownership account operated by a person under Part 2 of the Home Ownership Savings Act 1974
 
-**special rate** is defined in section EE 67 (Other definitions)
+**special rate** is defined in section EE 67 (Other definitions)
 
-**specified activity** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
+**specified activity** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
 
 **specified activity net income** is defined in section IZ 1(12) (Use of specified activity net losses) for the purposes of that section
 
@@ -5596,7 +5552,7 @@ PIE investments and retirement scheme contributions)
 
 **stapled debt security** means a debt security that is stapled to a share, if the share is not a fixed-rate share
 
-**state enterprise** means a person specified in schedule 36 (State enterprises)
+**state enterprise** means a person specified in schedule 36, part A (Government enterprises)
 
 **statutory producer board** means—
 
@@ -5636,9 +5592,9 @@ PIE investments and retirement scheme contributions)
 
 - **(f)** the amount of subsidy that the listed PAYE intermediary claims for the period to which the form relates
 
-**substantial business assets** is defined in section GB 28(6) (Interpretation of terms used in section GB 27) for the purposes of section GB 27 (Attribution rule for income from personal services)
+**substantial business assets** is defined in section GB 28(6) (Interpretation of terms used in section GB 27) for the purposes of section GB 27 (Attribution rule for income from personal services)
 
-**substituting debenture** is defined in section FA 2(5) (Recharacterisation of certain debentures)
+**substituting debenture** is defined in section FA 2(5) (Recharacterisation of certain debentures)
 
 **superannuation category 1 scheme** means a scheme or fund that was at the relevant time a superannuation category 1 scheme under the Income Tax Act 1976
 
@@ -5658,7 +5614,7 @@ PIE investments and retirement scheme contributions)
 
 - **(b)** for a superannuation fund that is a trust, means the trustees of the fund
 
-**superannuation policy** is defined in section DZ 2(3) (Life insurers acquiring property before 1 April 1988) for the purposes of that section and section EZ 1 (Life insurers acquiring property before 1 April 1988)
+**superannuation policy** is defined in section DZ 2(3) (Life insurers acquiring property before 1 April 1988) for the purposes of that section and section EZ 1 (Life insurers acquiring property before 1 April 1988)
 
 **superannuation savings scheme** means all the entitlements and tax credits arising under subpart MK (Tax credits for KiwiSaver schemes and complying superannuation funds)
 
@@ -5702,7 +5658,7 @@ PIE investments and retirement scheme contributions)
 
 - **(e)** that derives dividends that are not excluded income or exempt income other than income under sections CW 9 and CW 10 (which relate to income from equity)
 
-**supply** is defined in section GC 14 (Definitions for sections GC 6 to GC 13) for the purposes of sections GC 6, GC 9 and GC 10 (which relate to transfer pricing arrangements)
+**supply** is defined in section GC 14 (Definitions for sections GC 6 to GC 13) for the purposes of sections GC 6, GC 9 and GC 10 (which relate to transfer pricing arrangements)
 
 **supporting asset base** is defined in section EY 17 (Policyholder base income: profit participation policies)
 
@@ -5717,11 +5673,11 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **tax account with the Commissioner**, for a person, means an account dealing with the person’s transactions with the Commissioner in relation to income tax
 
-**tax advantage**, in sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage), GB 42 and GB 43 (which relate to Maori authority credit arrangements to obtain a tax advantage) and sections OB 61, OC 28, OD 21, and OK 20 (which relate to memorandum accounts), means—
+**tax advantage**, in sections GB 35 and GB 36 (which relate to imputation arrangements to obtain a tax advantage), GB 42 and GB 43 (which relate to Maori authority credit arrangements to obtain a tax advantage) and sections OB 61, OC 28, OD 21, and OK 20 (which relate to memorandum accounts), means—
 
-- **(a)** the allowance, wholly or partly, of a tax credit under section LE 1 (Tax credits for imputation credits):
+- **(a)** the allowance, wholly or partly, of a tax credit under section LE 1 (Tax credits for imputation credits):
 
-- **(b)** the allowance, wholly or partly, of a tax credit under section LF 1 (Tax credits for FDP credits):
+- **(b)** the allowance, wholly or partly, of a tax credit under section LF 1 (Tax credits for FDP credits):
 
 - **(c)** the obtaining of a refund of FDP under section LF 8 (Credits for persons who are non-resident or who receive exempt income):
 
@@ -5759,9 +5715,9 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(b)** has tax avoidance as 1 of its purposes or effects, whether or not any other purpose or effect is referable to ordinary business or family dealings, if the tax avoidance purpose or effect is not merely incidental
 
-**tax-base property** is defined in section FC 1(2) (What this subpart does) for the purposes of subpart FC (Distribution, transmission, and gifts of property)
+**tax-base property** is defined in section FC 1(2) (What this subpart does) for the purposes of subpart FC (Distribution, transmission, and gifts of property)
 
-**tax charity** is defined in section CW 41(5) for the purposes of that section and sections CW 42 and CW 43
+**tax charity** is defined in section CW 41(5) for the purposes of that section and sections CW 42 and CW 43
 
 **tax code**, for an employee, means the employee’s tax code under section 24B of the Tax Administration Act 1994
 
@@ -5795,7 +5751,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(a)** withheld from a PAYE income payment under the PAYE rules to the extent to which it is a tax credit under section LB 1 (Tax credits for PAYE income payments):
 
-- **(b)** withheld and paid to the Commissioner under the RWT and NRWT rules to the extent to which it is a tax credit under section LB 3 or LB 5 (which relate to tax credits for passive income):
+- **(b)** withheld and paid to the Commissioner under the RWT and NRWT rules to the extent to which it is a tax credit under section LB 3 or LB 5 (which relate to tax credits for passive income):
 
 - **(c)** paid under regulations made under section 225 of the Tax Administration Act 1994
 
@@ -5815,9 +5771,9 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(a)** a bonus issue in lieu:
 
-- **(b)** a bonus issue that a company chooses to treat as a dividend under section CD 8 (Elections to make bonus issue into dividend):
+- **(b)** a bonus issue that a company chooses to treat as a dividend under section CD 8 (Elections to make bonus issue into dividend):
 
-- **(c)** in the case of a bonus issue made before the enactment of this Act, a bonus issue that the company chose to treat as a dividend under a provision of an earlier Act corresponding to section CD 8:
+- **(c)** in the case of a bonus issue made before the enactment of this Act, a bonus issue that the company chose to treat as a dividend under a provision of an earlier Act corresponding to section CD 8:
 
 - **(d)** a bonus issue that is a dividend under section CD 10 (Bonus issue by foreign unit trust instead of money or property)
 
@@ -5831,7 +5787,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **taxable supply** has the meaning given in section 2(1) of the Goods and Services Tax Act 1985
 
-**taxation law**, in sections EZ 52 (References to new rules include old rules), ZA 3 (Transitional provisions), ZA 4 (Saving of binding rulings), and ZA 5 (Saving of accrual determinations), means—
+**taxation law**, in sections EZ 52 (References to new rules include old rules), ZA 3 (Transitional provisions), ZA 4 (Saving of binding rulings), and ZA 5 (Saving of accrual determinations), means—
 
 - **(a)** a provision that is a taxation law under section 91B of the Tax Administration Act 1994:
 
@@ -5891,8 +5847,6 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **taxi** is defined in section 2(1) of the Land Transport Act 1998
 
-**taxicab**
-
 **taxpayer** means a person who is, or may be, liable to perform or comply with an obligation imposed by this Act
 
 **technology** is defined in section LH 7(5) (Research and development activities and related terms) for the purposes of subpart LH (Tax credits for expenditure on research and development)
@@ -5943,7 +5897,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(b)** on the attainment of a result specified on the issue of the shares
 
-**thinning operations** is defined in section EH 79 (Other definitions)
+**thinning operations** is defined in section EH 79 (Other definitions)
 
 **thinning operations deposit** is defined in section EH 79 (Other definitions)
 
@@ -5977,7 +5931,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **time of emigration** for an emigrating company, is the time at which the emigrating company becomes a non-resident for the purposes of subpart FL (Emigration of resident companies)
 
-**time of the sale**, in sections DC 10 (Sale of business: transferred employment income obligations) and EA 4 (Deferred payment of employment income), means the date on which the agreement for sale of the business or part of the business is settled by the exchange of the seller’s business or the part for the buyer’s consideration
+**time of the sale**, in sections DC 10 (Sale of business: transferred employment income obligations) and EA 4 (Deferred payment of employment income), means the date on which the agreement for sale of the business or part of the business is settled by the exchange of the seller’s business or the part for the buyer’s consideration
 
 **Tokelau International Trust Fund** means the trust governed by the Deed concerning the Tokelau International Trust Fund dated 10 November 2004 and signed by Her Majesty the Queen in right of New Zealand and the Government of Tokelau
 
@@ -5987,15 +5941,15 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **total tax credit**, for a person, means the total amount of their tax credits under Part L (Tax credits and other credits)
 
-**total taxable supplies** is defined in section RC 8(8) (GST ratio method) for the purposes of that section and sections RC 11, RC 16, RC 19, and RC 31 (which relate to the calculation and payment of provisional tax using the GST ratio method)
+**total taxable supplies** is defined in section RC 8(8) (GST ratio method) for the purposes of that section and sections RC 11, RC 16, RC 19, and RC 31 (which relate to the calculation and payment of provisional tax using the GST ratio method)
 
-**trade credit** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
+**trade credit** is defined in section EZ 48 (Definitions) for the purposes of the old financial arrangements rules
 
 **trading stock**—
 
 - **(a)** is defined in section EB 2 (Meaning of trading stock) except for the provisions to which paragraphs (b) and (d) apply:
 
-- **(b)** in sections CG 6 (Receipts from insurance, indemnity, or compensation for trading stock), EB 24 (Apportionment on disposal of business assets that include trading stock), FB 13 (Trading stock), and GC 1 to GC 3 (which relate to the sale of trading stock for inadequate consideration),—
+- **(b)** in sections CG 6 (Receipts from insurance, indemnity, or compensation for trading stock), EB 24 (Apportionment on disposal of business assets that include trading stock), FB 13 (Trading stock), and GC 1 to GC 3 (which relate to the sale of trading stock for inadequate consideration),—
 
   - **(i)** includes anything produced or manufactured:
 
@@ -6005,15 +5959,15 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
   - **(iv)** includes timber or a right to take timber:
 
-  - **(v)** includes land whose disposal would produce income under any of sections CB 6 to CB 15 (which relate to income from land):
+  - **(v)** includes land whose disposal would produce income under any of sections CB 6 to CB 15 (which relate to income from land):
 
   - **(vi)** includes any thing for which expenditure is incurred and which would be trading stock if possession of it were taken:
 
   - **(vii)** does not include a financial arrangement to which the financial arrangements rules or the old financial arrangements rules apply:
 
-- **(c)** for the purposes of section GC 1 (Disposals of trading stock at below market value), has an expanded meaning as set out in section GC 1(4):
+- **(c)** for the purposes of section GC 1 (Disposals of trading stock at below market value), has an expanded meaning as set out in section GC 1(4):
 
-- **(d)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
+- **(d)** in the old financial arrangements rules, is defined in section EZ 48 (Definitions)
 
 **trading transactions** is defined in section CD 34B (Distributions to members of co-operative companies)
 
@@ -6021,7 +5975,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **transfer** means, for the purposes of sections HZ 4B and HZ 4D (which relate to the transition of a qualifying company into a partnership or sole tradership), a sale, purchase, disposal, acquisition, cessation, assumption, discharge, assignment, vesting, divesting, gift, supply, or other transfer in relation to liabilities and assets, and associated legal rights and obligations
 
-**transfer amount** is defined in section FB 19(3) (Leased assets) for the purposes of that section
+**transfer amount** is defined in section FB 19(3) (Leased assets) for the purposes of that section
 
 **transfer of value**—
 
@@ -6053,13 +6007,13 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(c)** in subpart FB (Transfers of relationship property), for property transferred under a relationship agreement, means the person from whom the property is transferred under the agreement
 
-**transitional period** is defined in section OZ 7 (Memorandum accounts in transitional period) for the purposes of sections OZ 8 to OZ 15
+**transitional period** is defined in section OZ 7 (Memorandum accounts in transitional period) for the purposes of sections OZ 8 to OZ 15
 
-**transitional resident** is defined in section HR 8(2) (Transitional residents)
+**transitional resident** is defined in section HR 8(2) (Transitional residents)
 
 **transitional year**, in relation to provisional tax, means the period for which a person files a return under section 39 of the Tax Administration Act 1994
 
-**trans-Tasman imputation group** means the group described in section FN 8(1) (Trans-Tasman imputation groups and resident imputation subgroups)
+**trans-Tasman imputation group** means the group described in section FN 8(1) (Trans-Tasman imputation groups and resident imputation subgroups)
 
 **trust**, in the definitions of **superannuation scheme** and **unit trust**, has the meaning given by the Trustee Act 1956
 
@@ -6077,7 +6031,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(f)** subpart HZ (Terminating provisions):
 
-- **(g)** sections LE 4, LE 5, LF 2, LF 3, and LO 2 (which relate to tax credits for beneficiary minors):
+- **(g)** sections LE 4, LE 5, LF 2, LF 3, and LO 2 (which relate to tax credits for beneficiary minors):
 
 - **(h)** sections 59 and 93B of the Tax Administration Act 1994
 
@@ -6097,11 +6051,11 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 - **(e)** for a superannuation scheme that is a trust or that is treated by this Act as a trust, includes a person by whom the investments of the scheme, or a part of the scheme, are managed or controlled:
 
-- **(f)** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 15 (which relate to share purchase schemes)
+- **(f)** is defined in section DC 15 (Some definitions) for the purposes of sections DC 12 to DC 15 (which relate to share purchase schemes)
 
 **trustee income** is defined in section HC 7 (Trustee income)
 
-**turnover**, in subpart EB (Valuation of trading stock (including dealer’s livestock)) and section HG 6 (Disposal of trading stock),—
+**turnover**, in subpart EB (Valuation of trading stock (including dealer’s livestock)) and section HG 6 (Disposal of trading stock),—
 
 - **(a)** means the total income that a business derives in an income year as a result of trading by that business; and
 
@@ -6111,13 +6065,13 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **ultimate owner** of a company means a person—
 
-- **(a)** who has an ownership interest in the company calculated under section FE 2 (When this subpart applies); and
+- **(a)** who has an ownership interest in the company calculated under section FE 2 (When this subpart applies); and
 
 - **(b)** in whom no ownership interest is held by a person who holds an ownership interest in the company of 50% or more
 
 **ultimate parent** is the company described in section FE 34 (Identifying ultimate parent) for the purposes of subpart FE (Interest apportionment on thin capitalisation)
 
-**unclassified benefit** is defined in section CX 37 (Meaning of unclassified benefit)
+**unclassified benefit** is defined in section CX 37 (Meaning of unclassified benefit)
 
 **unit holder**, for a unit trust, means a person who holds a beneficial interest in the property that is subject to the trust
 
@@ -6147,7 +6101,7 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
   - **(x)** any other trust of any specified kind that is declared by the Governor-General, by Order in Council, not to be a unit trust for the purposes of section HD 13 (Unit trusts)
 
-**unit trust manager** is defined in section CD 16(4) (Certain dividends not increased by tax credits) for the purposes of that section
+**unit trust manager** is defined in section CD 16(4) (Certain dividends not increased by tax credits) for the purposes of that section
 
 **unlisted trust** is defined in section CD 22(9) (Returns of capital: off-market share cancellations) for the purposes of that section
 
@@ -6183,11 +6137,11 @@ There is no netting off against the surrender amount of unpaid premiums, outstan
 
 **voting interest**—
 
-- **(a)** means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company at the time under sections YC 2 to YC 20 (which relate to the measurement of control and ownership interests):
+- **(a)** means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company at the time under sections YC 2 to YC 20 (which relate to the measurement of control and ownership interests):
 
 - **(b)** in subpart HA (Qualifying companies (QC) and loss-attributing qualifying companies (LAQC)), and in the definition of **effective interest**, is described in section HA 44 (Measuring effective interests):
 
-- **(c)** in section YC 13(4) and (5) (Corporate spin-outs), means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company under section YC 2 (Voting interests), as modified by section YC 13(7)
+- **(c)** in section YC 13(4) and (5) (Corporate spin-outs), means, for a person and a company and a time, the percentage voting interest that the person is treated as holding in the company under section YC 2 (Voting interests), as modified by section YC 13(7)
 
 **WFF tax credit** means Working for Families tax credit and is defined in section MA 8 (Some definitions for family scheme)
 
@@ -6240,7 +6194,7 @@ Australian wine producer rebate) for the purposes of that section
 
 **withdrawal certificate**, for a special account that is a special home ownership account, means a withdrawal certificate as defined in the Home Ownership Savings Act 1974
 
-**withdrawal income** means withdrawal income as determined under section RZ 7 (Withdrawal income)
+**withdrawal income** means withdrawal income as determined under section RZ 7 (Withdrawal income)
 
 **withdrawal tax** means withdrawal tax imposed by section RZ 8 (Payment and rate of withdrawal tax)
 
@@ -6264,9 +6218,9 @@ Australian wine producer rebate) for the purposes of that section
 
 **workplace group policy** is defined in section EY 30 (Transitional adjustments: life risk)
 
-**work-related relocation** is defined in section CW 17B(4) (Relocation payments)
+**work-related relocation** is defined in section CW 17B(4) (Relocation payments)
 
-**work-related vehicle** is defined in section CX 38 (Meaning of work-related vehicle)
+**work-related vehicle** is defined in section CX 38 (Meaning of work-related vehicle)
 
 **year** means a 12-month period
 
@@ -6590,6 +6544,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *member credit contribution* paragraph (a)(iib): inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(119)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *member credit contribution* paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by section 557(119)(c) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *minimum family tax credit*: inserted, on 1 April 2008, by section 550(29) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 *monthly instalment plan*: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *mortality profit*: repealed, on 1 July 2010, by section 557(120) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *mortality profit formula*: repealed, on 1 July 2010, by section 557(120) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -6759,6 +6714,8 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *protected family tax credit*: inserted, on 1 April 2008, by section 550(50) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 *PSR period*: inserted, on 1 July 2010, by section 557(172) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *public authority* paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section YA 1 *public authority* paragraph (d): amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YA 1 *public authority* paragraph (e): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 *qualifying event*: repealed, on 6 October 2009, by section 557(173) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *QCP transitional process*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(37) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 *QCST transitional process*: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by section 132(38) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -6837,6 +6794,7 @@ Australian wine producer rebate) for the purposes of that section
 - Section YA 1 *stapled*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(202) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *stapled debt security*: inserted (with effect on 1 April 2008), on 6 October 2009, by section 557(202) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 *starting date*: repealed (with effect on 30 June 2009), on 6 October 2009, by section 557(203) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 *state enterprise*: amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 *subsidy claim form* paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *subsidy claim form* paragraph (f): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by section 140(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 *substituting debenture*: amended (with effect on 1 April 2008), on 6 October 2009, by section 557(204) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).

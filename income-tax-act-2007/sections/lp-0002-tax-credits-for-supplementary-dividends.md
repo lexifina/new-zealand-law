@@ -16,9 +16,9 @@
 
 - **(2)** For the tax year corresponding to the income year in which the company pays the dividend, the company has a tax credit equal to an amount calculated using the formula—
 
-| attached imputation credit × |  | 54 |  |
-| --- | --- | --- | --- |
-|  | 119. |  |  |
+| attached imputation credit |  | × |  | 54 |
+| --- | --- | --- | --- | --- |
+|  |  | 119. |  |  |
 
 ### Definition of item in formula
 
@@ -26,7 +26,7 @@
 
 ### Limitation on use of credit
 
-- **(4)** A company that is a supplementary dividend holding company may choose under section LA 2 or LA 4 (which relate to the satisfaction of the company’s income tax liability) to limit the amount of a tax credit for a tax year.
+- **(4)** A company that is a supplementary dividend holding company may choose under section LA 2 or LA 4 (which relate to the satisfaction of the company’s income tax liability) to limit the amount of a tax credit for a tax year.
   The reduced amount must not be less than the amount of supplementary dividends that the company derives for the income year corresponding to the tax year.
 
 ### Meaning of year of payment

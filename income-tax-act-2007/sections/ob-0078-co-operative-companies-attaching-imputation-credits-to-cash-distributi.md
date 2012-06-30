@@ -20,9 +20,9 @@
 
 - **(3)** The total amount of imputation credit attached to the distribution is calculated using the formula—
 
-| total net dividend × |  | tax rate |  |
-| --- | --- | --- | --- |
-|  | 1 − tax rate. |  |  |
+| total net dividend |  | × |  | tax rate |
+| --- | --- | --- | --- | --- |
+|  |  | 1 − tax rate. |  |  |
 
 ### Definition of items in formula
 
@@ -36,9 +36,9 @@
 
 - **(5)** The amount of a shareholder’s share of the imputation credit attached as described in subsection (3) is calculated using the formula—
 
-|  | shareholder's distribution |  | × total imputation credit attached. |
-| --- | --- | --- | --- |
-|  | total distribution |  |  |
+| shareholder's distribution |  | × |  | total imputation credit attached. |
+| --- | --- | --- | --- | --- |
+| total distribution |  |  |  |  |
 
 ### Definition of items in formula
 

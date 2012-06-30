@@ -2,13 +2,13 @@
 
 ### Paying amount withheld with returns
 
-- **(1)** An employer or a PAYE intermediary who withholds an amount of tax from a PAYE income payment must pay the amount to the Commissioner under section RD 4 and provide an employer monthly schedule and a PAYE income payment form in relation to the amount.
+- **(1)** An employer or a PAYE intermediary who withholds an amount of tax from a PAYE income payment must pay the amount to the Commissioner under section RD 4 and provide an employer monthly schedule and a PAYE income payment form in relation to the amount.
 
 ### General rule
 
 - **(2)** The employer or PAYE intermediary must provide the PAYE income payment form referred to in subsection (1) by—
 
-  - **(a)** the 20th day of the month in which they withhold an amount of tax for a PAYE income payment in a first payment period described in section RA 15(3) (Payment dates for interim and other tax payments):
+  - **(a)** the 20th day of the month in which they withhold an amount of tax for a PAYE income payment in a first payment period described in section RA 15(3) (Payment dates for interim and other tax payments):
 
   - **(b)** the 5th day of the month following that in which they withhold an amount of tax for a PAYE income payment in a second payment period described in section RA 15(3), or if the month is December, by the 15th day of January.
 
@@ -26,7 +26,7 @@
 
   - **(a)** not be a new employer; and
 
-  - **(b)** have gross amounts of tax of less than $500,000 withheld under section RA 5(1)(a) and (c) (Tax obligations for employment-related taxes) for both—
+  - **(b)** have gross amounts of tax of less than $500,000 withheld under section RA 5(1)(a) and (c) (Tax obligations for employment-related taxes) for both—
 
     - **(i)** PAYE income payments:
 

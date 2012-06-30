@@ -8,9 +8,9 @@
 
 - **(2)** The formula is—
 
-| full-year abatement × |  | days |  |
-| --- | --- | --- | --- |
-|  | 365. |  |  |
+| full-year abatement |  | × |  | days |
+| --- | --- | --- | --- | --- |
+|  |  | 365. |  |  |
 
 ### Definition of items in formula
 

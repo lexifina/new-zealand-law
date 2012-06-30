@@ -25,9 +25,9 @@
 
 - **(4)** The amount of an imputation credit attached to a member’s distribution that is based on produce transactions is calculated using the formula—
 
-|  | member's payment |  | × credit attached. |
-| --- | --- | --- | --- |
-|  | total payments |  |  |
+| member's payment |  | × |  | credit attached. |
+| --- | --- | --- | --- | --- |
+| total payments |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -43,9 +43,9 @@
 
 - **(6)** An imputation credit attached to a member’s distribution that is based on members’ levies is calculated using the formula—
 
-|  | member's levies |  | × credit attached. |
-| --- | --- | --- | --- |
-|  | total levies |  |  |
+| member's levies |  | × |  | credit attached. |
+| --- | --- | --- | --- | --- |
+| total levies |  |  |  |  |
 
 ### Definition of items in formula
 

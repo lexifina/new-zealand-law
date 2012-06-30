@@ -14,7 +14,7 @@
 
 ### Reduction in assessment
 
-- **(3)** If the person’s residual income tax for the relevant tax year is no more than $2,500, and they apply in writing for the refund of an amount of provisional tax that has been determined under section RC 9 (Provisional tax payable in instalments) and already paid, other than on a final instalment, the Commissioner must—
+- **(3)** If the person’s residual income tax for the relevant tax year is no more than $2,500, and they apply in writing for the refund of an amount of provisional tax that has been determined under section RC 9 (Provisional tax payable in instalments) and already paid, other than on a final instalment, the Commissioner must—
 
   - **(a)** apply the amount as the person asks under section 173T of the Tax Administration Act 1994 or, if no request is made, in a way the Commissioner determines in payment of tax or another amount that is payable by them; and
 
@@ -24,7 +24,7 @@
 
 - **(4)** When an overpayment or amount of provisional tax for a tax year has been applied or refunded under subsection (2) or (3)—
 
-  - **(a)** a later instalment payable under section RC 10 or RC 11 (which relate to the methods used to calculate the amount of an instalment), as applicable, is calculated as if the total instalments previously payable were reduced by the amount of the overpayment or amount; and
+  - **(a)** a later instalment payable under section RC 10 or RC 11 (which relate to the methods used to calculate the amount of an instalment), as applicable, is calculated as if the total instalments previously payable were reduced by the amount of the overpayment or amount; and
 
   - **(b)** the overpayment or amount applied or refunded is, from the date of action taken by the Commissioner, treated as not being provisional tax paid for the tax year.
 

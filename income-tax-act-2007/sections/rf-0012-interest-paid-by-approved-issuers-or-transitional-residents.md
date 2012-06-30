@@ -10,7 +10,7 @@
 
     - **(ii)** is derived by a person not associated with the approved issuer except by being a beneficiary of a trust established for the main purpose of protecting and enforcing beneficiaries' rights under the registered security; and
 
-    - **(iii)** is not a payment to which section RF 12B applies:
+    - **(iii)** is not a payment to which section RF 12B applies:
 
   - **(b)** interest that—
 
@@ -20,7 +20,7 @@
 
     - **(iii)** is derived by a person not associated with the transitional resident; and
 
-    - **(iv)** is not a payment to which section RF 12B applies.
+    - **(iv)** is not a payment to which section RF 12B applies.
 
 ### Zero-rating
 

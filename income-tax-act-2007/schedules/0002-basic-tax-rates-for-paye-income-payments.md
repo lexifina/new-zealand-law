@@ -1,6 +1,6 @@
 # Schedule 2: Basic tax rates for PAYE income payments
 
-*Made under ss RD 9–RD 11, RD 13, RD 14, RD 17, YA 1*
+*Made under ss RD 9–RD 11, RD 13, RD 14, RD 17, YA 1*
 
 ### Part A: Salary or wages
 
@@ -20,9 +20,9 @@ The basic tax rate amount for a payment of salary or wages is set by applying th
 
 If an employee has notified their employer that the employee’s tax code is M, ME, or ML under section 24B(3) of the Tax Administration Act 1994, and the payment of salary or wages is for a pay period longer than a week, then the basic tax rate amount for the payment is calculated using the formula—
 
-|  | ( | total payment | ) | × weekly PAYE table amount. |
-| --- | --- | --- | --- | --- |
-| weekly portion of payment |  |  |  |  |
+| ( | total payment |  | ) |  | × |  | weekly PAYE table amount. |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| weekly portion of payment |  |  |  |  |  |  |  |
 
 - **(a)** **total payment** means the payment of salary or wages to which this clause applies:
 

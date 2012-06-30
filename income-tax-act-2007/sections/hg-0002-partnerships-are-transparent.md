@@ -35,7 +35,7 @@
 
   - **(e)** FDP credits, to the extent to which section LF 4 (Partners in partnerships) applies.
 
-*Defined in this Act: arrangement, CTR additional dividend, FDP credit, imputation credit, income, partner, partnership, partnership share, supplementary dividend, tax credit*
+*Defined in this Act: arrangement, FDP credit, imputation credit, income, partner, partnership, partnership share, supplementary dividend, tax credit*
 
 ## History
 

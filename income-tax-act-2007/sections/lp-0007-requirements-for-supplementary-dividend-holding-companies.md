@@ -2,7 +2,7 @@
 
 ### When this section and sections LP 8 and LP 9 apply
 
-- **(1)** This section, and sections LP 8 and LP 9, apply for an income year when a company—
+- **(1)** This section, and sections LP 8 and LP 9, apply for an income year when a company—
 
   - **(a)** is a supplementary dividend holding company when it derives a dividend and a related supplementary dividend; and
 

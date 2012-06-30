@@ -8,9 +8,9 @@
 
 - **(2)** The formula is—
 
-|  | (prescribed amount − net family scheme income) |  | × | weekly periods |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 52. |  |  |  |  |
+| (prescribed amount − net family scheme income) |  | × |  | weekly periods |
+| --- | --- | --- | --- | --- |
+|  |  | 52. |  |  |
 
 ### Definition of items in formula
 

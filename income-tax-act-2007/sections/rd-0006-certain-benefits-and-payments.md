@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when an employee receives—
 
-  - **(a)** an accommodation benefit treated as income under section CE 1(1B) (Amounts derived in connection with employment); or
+  - **(a)** an accommodation benefit treated as income under section CE 1(1B) (Amounts derived in connection with employment); or
 
   - **(b)** another benefit in kind that is included in their salary or wages; or
 

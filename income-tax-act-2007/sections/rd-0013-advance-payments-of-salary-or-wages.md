@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** an employee receives from an employer a payment of salary or wages referred to in section RA 5(1)(a) and (c) (Tax obligations for employment-related taxes); and
+  - **(a)** an employee receives from an employer a payment of salary or wages referred to in section RA 5(1)(a) and (c) (Tax obligations for employment-related taxes); and
 
   - **(b)** the amount of tax under schedule 2 (Basic tax rates for PAYE income payments) for all or part of the payment is increased; and
 

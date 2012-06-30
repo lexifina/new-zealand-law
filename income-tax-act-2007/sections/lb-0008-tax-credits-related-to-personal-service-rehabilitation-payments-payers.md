@@ -14,9 +14,9 @@
 
 - **(2)** The person has a tax credit for the tax year corresponding to the income year in which the period falls to the extent of the amount calculated using the formula—
 
-| total tax withheld − |  | amount paid × tax rate |  |
-| --- | --- | --- | --- |
-|  | 1 − tax rate. |  |  |
+| total tax withheld |  | − |  | amount paid × tax rate |
+| --- | --- | --- | --- | --- |
+|  |  | 1 − tax rate. |  |  |
 
 ### Definition of items in formula
 

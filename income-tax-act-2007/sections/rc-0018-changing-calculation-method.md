@@ -6,7 +6,7 @@
 
   - **(a)** chooses another way to calculate the amount of provisional tax payable for the tax year; or
 
-  - **(b)** is required under section RC 17(1) or (2) to stop using a GST ratio for the corresponding income year.
+  - **(b)** is required under section RC 17(1) or (2) to stop using a GST ratio for the corresponding income year.
 
 ### Informing Commissioner of decision to change
 
@@ -27,12 +27,12 @@
 
 ### Changing method before date of instalment A
 
-- **(4)** If the person is unable or decides not to use a GST ratio before the date of instalment A, they may choose to determine the amount of provisional tax payable under section RC 5(2), (3) or (5).
+- **(4)** If the person is unable or decides not to use a GST ratio before the date of instalment A, they may choose to determine the amount of provisional tax payable under section RC 5(2), (3) or (5).
   The person is treated as never having chosen to use the GST ratio method and, for the purposes of section 120KE(5) of the Tax Administration Act 1994, as never having changed the way they determine an amount of provisional tax under this section.
 
 ### Changing method after instalment date
 
-- **(5)** If the person is unable or decides not to use the GST ratio after an instalment date, they must determine the amount of provisional tax payable on instalment for the remainder of the income year under section RC 5(5) using the estimation method.
+- **(5)** If the person is unable or decides not to use the GST ratio after an instalment date, they must determine the amount of provisional tax payable on instalment for the remainder of the income year under section RC 5(5) using the estimation method.
   For this purpose, the person may provide the estimate in writing or by telephone.
 
 ### Date of application when method changed

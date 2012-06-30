@@ -22,13 +22,13 @@
 
     - **(ii)** the amount of child tax credit for the entitlement period calculated using the formula in section MZ 2 (Calculation of child tax credit), if the person is not entitled to the in-work tax credit for the entitlement period, and is entitled to the child tax credit for the entitlement period under section MZ 1 (Entitlement to child tax credit):
 
-  - **(c)** **parental tax credit** is the amount of parental tax credit for the entitlement period calculated using the formula in section MD 12:
+  - **(c)** **parental tax credit** is the amount of parental tax credit for the entitlement period calculated using the formula in section MD 12:
 
   - **(d)** **credit abatement** is the total amount, for the entitlement period, of—
 
-    - **(i)** a family credit abatement calculated using the formula in section MD 13(2) other than an amount used as described in section MD 16(3)(b); and
+    - **(i)** a family credit abatement calculated using the formula in section MD 13(2) other than an amount used as described in section MD 16(3)(b); and
 
-    - **(ii)** a parental tax credit abatement calculated using the formula in section MD 16(2).
+    - **(ii)** a parental tax credit abatement calculated using the formula in section MD 16(2).
 
 ### Extra instalment
 

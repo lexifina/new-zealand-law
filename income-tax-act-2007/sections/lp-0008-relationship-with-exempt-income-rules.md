@@ -2,15 +2,15 @@
 
 ### What this section applies to
 
-- **(1)** This section applies to a supplementary dividend holding company that derives a dividend and related supplementary dividend in an income year when, but for this section, both dividends would be exempt income under section CW 10 (Dividend within New Zealand wholly-owned group).
+- **(1)** This section applies to a supplementary dividend holding company that derives a dividend and related supplementary dividend in an income year when, but for this section, both dividends would be exempt income under section CW 10 (Dividend within New Zealand wholly-owned group).
 
 ### Income
 
 - **(2)** The supplementary dividend holding company derives assessable income equal to an amount calculated using the formula—
 
-|  | attached credit + dividend |  |
-| --- | --- | --- |
-|  | tax rate. |  |
+| attached credit + dividend |
+| --- |
+| tax rate. |
 
 ### Definition of items in formula
 

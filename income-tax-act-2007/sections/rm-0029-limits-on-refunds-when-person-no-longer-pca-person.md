@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a person stops being a PCA person and is entitled to a refund as described in section RM 28(1) for a tax year in which they were a PCA person.
+- **(1)** This section applies when a person stops being a PCA person and is entitled to a refund as described in section RM 28(1) for a tax year in which they were a PCA person.
 
 ### Limit on amount of refund
 

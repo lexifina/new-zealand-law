@@ -8,9 +8,9 @@
 
 - **(2)** A distribution referred to in subsection (1) must have a Maori authority credit ratio calculated using the formula—
 
-|  | credit attached |  |
-| --- | --- | --- |
-|  | net distribution. |  |
+| credit attached |
+| --- |
+| net distribution. |
 
 ### Definition of items in formula
 

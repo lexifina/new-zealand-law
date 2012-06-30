@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for a month when a registered person is required under section RA 6 to withhold and pay RWT or NRWT, and the person—
+- **(1)** This section applies for a month when a registered person is required under section RA 6 to withhold and pay RWT or NRWT, and the person—
 
   - **(a)** stops carrying on a taxable activity; or
 

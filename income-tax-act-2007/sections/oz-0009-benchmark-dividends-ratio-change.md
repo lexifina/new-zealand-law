@@ -6,13 +6,13 @@
 
   - **(a)** a company pays a dividend in the transitional period; and
 
-  - **(b)** the dividend is a later dividend for the purposes of sections OB 61(4) and OC 28(4) (which relate to the benchmark dividend rules), as applicable; and
+  - **(b)** the dividend is a later dividend for the purposes of sections OB 61(4) and OC 28(4) (which relate to the benchmark dividend rules), as applicable; and
 
   - **(c)** the relevant benchmark dividend—
 
-    - **(i)** was 1 to which section OZ 8 applied; or
+    - **(i)** was 1 to which section OZ 8 applied; or
 
-    - **(ii)** has a ratio of 30/70, for a reason other than the application of section OZ 8.
+    - **(ii)** has a ratio of 30/70, for a reason other than the application of section OZ 8.
 
 ### When ratio treated as same as ratio for benchmark dividend
 

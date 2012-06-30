@@ -8,9 +8,9 @@
 
 - **(2)** The amount of the dividend is calculated using the formula—
 
-|  | credit attached |  | − credit attached. |
-| --- | --- | --- | --- |
-|  | tax rate |  |  |
+| credit attached |  | − |  | credit attached. |
+| --- | --- | --- | --- | --- |
+| tax rate |  |  |  |  |
 
 ### Definitions of items in formula
 

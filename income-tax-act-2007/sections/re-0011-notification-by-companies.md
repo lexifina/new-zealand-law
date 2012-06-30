@@ -14,7 +14,7 @@
 
 ### Consequence of failure to notify
 
-- **(4)** If the company does not notify the person making the payment, the person must apply the higher withholding rate set out in section RE 19(3).
+- **(4)** If the company does not notify the person making the payment, the person must apply the higher withholding rate set out in section RE 19(3).
 
 *Defined in this Act: company, Maori authority, notify, pay, replacement payment, resident passive income, RWT, share-lending arrangement, trustee*
 

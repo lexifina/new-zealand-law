@@ -2,15 +2,15 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of sections RF 8, RF 10, and RF 11B to determine the extent to which a dividend is fully imputed or fully credited for FDP.
+- **(1)** This section applies for the purposes of sections RF 8, RF 10, and RF 11B to determine the extent to which a dividend is fully imputed or fully credited for FDP.
 
 ### Fully imputed
 
 - **(2)** The extent to which a dividend is fully imputed is calculated using the formula—
 
-|  | (imputation credit amount + supplementary dividend amount) | × | 1 − tax rate |  |
+| (imputation credit amount + supplementary dividend amount) |  | × |  | 1 − tax rate |
 | --- | --- | --- | --- | --- |
-|  | tax rate. |  |  |  |
+|  |  | tax rate. |  |  |
 
 ### Definition of items in formula
 
@@ -26,9 +26,9 @@
 
 - **(4)** The extent to which a dividend is fully credited for FDP is calculated using the formula—
 
-|  | FDP credit amount |  |
-| --- | --- | --- |
-|  | tax rate. |  |
+| FDP credit amount |
+| --- |
+| tax rate. |
 
 ### Definition of items in formula
 

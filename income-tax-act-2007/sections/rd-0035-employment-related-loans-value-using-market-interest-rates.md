@@ -18,7 +18,7 @@
 
 ### Notifying Commissioner of change to method
 
-- **(4)** An employer may not change the method of calculating the value of the benefit for an income year unless the employer notifies the Commissioner of the proposed change at least 1 year before the start of the income year in which the change is to occur.
+- **(4)** An employer may not change the method of calculating the value of the benefit for an income year unless the employer notifies the Commissioner of the proposed change at least 1 year before the start of the income year in which the change is to occur.
 
 ### Market interest
 

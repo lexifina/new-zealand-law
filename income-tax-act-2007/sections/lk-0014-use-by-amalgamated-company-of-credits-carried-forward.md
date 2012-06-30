@@ -8,13 +8,13 @@
 
 - **(2)** The credit may be carried forward to the tax year of amalgamation or a later tax year only if—
 
-  - **(a)** the requirements of sections LK 1 to LK 5 are met; and
+  - **(a)** the requirements of sections LK 1 to LK 5 are met; and
 
   - **(b)** the credit could be made available under section LK 6 for the part of the tax year ending with the date of the amalgamation to each amalgamating company.
 
 ### Restrictions on carrying credit forward: order
 
-- **(3)** If the tax credits of 2 or more amalgamating companies are credited under section LK 13 against the amalgamated company’s income tax liability for a tax year, those tax credits must—
+- **(3)** If the tax credits of 2 or more amalgamating companies are credited under section LK 13 against the amalgamated company’s income tax liability for a tax year, those tax credits must—
 
   - **(a)** if resulting from tax payable in 2 or more tax years, be credited in the same order as arising; and
 

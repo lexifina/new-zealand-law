@@ -8,9 +8,9 @@
 
 - **(2)** The amount of a shareholder’s dividend is calculated using the formula—
 
-|  | credit attached |  | − credit attached. |
-| --- | --- | --- | --- |
-|  | tax rate |  |  |
+| credit attached |  | − |  | credit attached. |
+| --- | --- | --- | --- | --- |
+| tax rate |  |  |  |  |
 
 ### Definition of items in formula
 

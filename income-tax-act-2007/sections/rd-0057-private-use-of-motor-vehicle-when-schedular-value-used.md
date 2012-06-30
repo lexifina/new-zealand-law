@@ -6,7 +6,7 @@
 
 ### Reduction
 
-- **(2)** In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under sections RD 28 to RD 30 is reduced by an amount that is the applicable percentage of the cost, determined excluding GST, under schedule 5, clause 6(a) in the following way:
+- **(2)** In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under sections RD 28 to RD 30 is reduced by an amount that is the applicable percentage of the cost, determined excluding GST, under schedule 5, clause 6(a) in the following way:
 
   - **(a)** when FBT is paid quarterly, by a percentage calculated using the formula—
 

@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to an emigrating company that is treated under section FL 2 (Treatment of emigrating companies and their shareholders) as paying a distribution to a shareholder.
+- **(1)** This section applies to an emigrating company that is treated under section FL 2 (Treatment of emigrating companies and their shareholders) as paying a distribution to a shareholder.
 
 ### Payment
 

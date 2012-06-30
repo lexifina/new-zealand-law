@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to determine the amount of an employee’s all-inclusive pay for the purposes of section RD 50.
+- **(1)** This section applies to determine the amount of an employee’s all-inclusive pay for the purposes of section RD 50.
 
 ### Calculation
 

@@ -2,7 +2,7 @@
 
 ### Employer to pay amount of tax to trust account
 
-- **(1)** If an employer has not authorised a PAYE intermediary to direct the transfer of funds as described in section RP 9, and the employer pays salary or wages directly to an employee for a pay period under section RP 12, the employer must pay the amount of tax for the payment required under the PAYE rules and ESCT rules into the PAYE intermediary’s trust account.
+- **(1)** If an employer has not authorised a PAYE intermediary to direct the transfer of funds as described in section RP 9, and the employer pays salary or wages directly to an employee for a pay period under section RP 12, the employer must pay the amount of tax for the payment required under the PAYE rules and ESCT rules into the PAYE intermediary’s trust account.
 
 ### Employer to pay salary or wages to trust account
 

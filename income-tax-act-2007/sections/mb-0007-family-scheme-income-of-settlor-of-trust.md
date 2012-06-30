@@ -22,9 +22,9 @@
 
 - **(3)** The person's family scheme income for the income year includes an amount calculated using the formula—
 
-|  | trustee + company – dividends |  |
-| --- | --- | --- |
-|  | settlor number. |  |
+| trustee + company – dividends |
+| --- |
+| settlor number. |
 
 ### Definition of items in formula
 

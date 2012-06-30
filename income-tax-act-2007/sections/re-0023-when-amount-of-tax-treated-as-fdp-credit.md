@@ -6,7 +6,7 @@
 
 ### FDP credit
 
-- **(2)** The amount is treated as an FDP credit attached to the dividend by the company which is treated as a FDPA company for the purposes of sections LE 6, LF 1, LF 3, LF 4, and LF 9 (which relate to the amount and treatment of FDP credits), and section 185 of the Tax Administration Act 1994.
+- **(2)** The amount is treated as an FDP credit attached to the dividend by the company which is treated as a FDPA company for the purposes of sections LE 6, LF 1, LF 3, LF 4, and LF 9 (which relate to the amount and treatment of FDP credits), and section 185 of the Tax Administration Act 1994.
 
 *Defined in this Act: company, dividend, dividend treated as interest, FDPA company, FDP credit, resident passive income, RWT*
 

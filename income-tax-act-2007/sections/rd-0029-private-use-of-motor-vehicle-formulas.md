@@ -8,9 +8,9 @@
 
 - **(2)** If FBT is paid quarterly, the value of the benefit is calculated using the formula—
 
-|  | days × schedule 5 amount |  |
-| --- | --- | --- |
-|  | 90. |  |
+| days × schedule 5 amount |
+| --- |
+| 90. |
 
 ### Annual payment
 
@@ -20,9 +20,9 @@
 
 - **(4)** If FBT is paid on an income year basis, the value of the benefit is calculated using the formula—
 
-|  | days × schedule 5 amount |  |
-| --- | --- | --- |
-|  | 365. |  |
+| days × schedule 5 amount |
+| --- |
+| 365. |
 
 ### Definition of items in formulas
 
@@ -36,6 +36,6 @@
 
 ### Test period
 
-- **(6)** To calculate the value of the benefit, an employer may choose to use a test period under section RD 31 to establish private use.
+- **(6)** To calculate the value of the benefit, an employer may choose to use a test period under section RD 31 to establish private use.
 
 *Defined in this Act: amount, employee, employer, FBT, income year, motor vehicle, private use, quarter, tax year, work-related vehicle*

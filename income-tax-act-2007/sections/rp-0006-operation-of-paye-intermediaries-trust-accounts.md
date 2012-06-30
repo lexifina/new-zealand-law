@@ -12,9 +12,9 @@
 
   - **(b)** an amount of employer's superannuation cash contribution paid by an employer:
 
-  - **(c)** an amount of tax for a payment of salary or wages required under the PAYE rules and ESCT rules, or made under section RP 12:
+  - **(c)** an amount of tax for a payment of salary or wages required under the PAYE rules and ESCT rules, or made under section RP 12:
 
-  - **(d)** an amount of a refund made by the Commissioner under section RM 7 (Refunds to PAYE intermediaries):
+  - **(d)** an amount of a refund made by the Commissioner under section RM 7 (Refunds to PAYE intermediaries):
 
   - **(e)** interest on the amount of the funds in the trust account.
 
@@ -26,7 +26,7 @@
 
   - **(b)** an amount of employer's superannuation cash contribution paid by an employer:
 
-  - **(c)** an amount of tax for a payment of salary or wages withheld under section RP 12:
+  - **(c)** an amount of tax for a payment of salary or wages withheld under section RP 12:
 
   - **(d)** a payment that an employer would be required to make but for the arrangement with the PAYE intermediary, in relation to an amount of tax for a payment of salary or wages to an employee or an employer's superannuation cash contribution made on behalf of an employee:
 

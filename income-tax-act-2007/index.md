@@ -3970,7 +3970,7 @@
 
 - [Section MD 13: Calculation of family credit abatement](sections/md-0013-calculation-of-family-credit-abatement.md)
 - [Section MD 14: Person receiving protected family tax credit](sections/md-0014-person-receiving-protected-family-tax-credit.md)
-- [Section MD 15: Family scheme income for purposes of section MD 14](sections/md-0015-family-scheme-income-for-purposes-of-section-md-14.md)
+- [Section MD 15: Family scheme income for purposes of section MD 14](sections/md-0015-family-scheme-income-for-purposes-of-section-md-14.md)
 - [Section MD 16: Calculation of parental tax credit abatement](sections/md-0016-calculation-of-parental-tax-credit-abatement.md)
 
 #### Subpart ME: Minimum family tax credit
@@ -4207,7 +4207,7 @@
 **Table O1: imputation credits**
 
 
-**Table 02: imputation debits**
+**Table O2: imputation debits**
 
 
 #### Subpart OC: Foreign dividend payment accounts (FDPA)
@@ -5520,6 +5520,7 @@
 - [Section YC 3: Market value interests](sections/yc-0003-market-value-interests.md)
 - [Section YC 4: Look-through rule for corporate shareholders](sections/yc-0004-look-through-rule-for-corporate-shareholders.md)
 - [Section YC 5: Treatment of special corporate entities](sections/yc-0005-treatment-of-special-corporate-entities.md)
+- [Section YC 5B: Treatment of mixed-ownership enterprises](sections/yc-0005b-treatment-of-mixed-ownership-enterprises.md)
 - [Section YC 6: Disregarding certain securities](sections/yc-0006-disregarding-certain-securities.md)
 
 *Voting and market value interests: modifications for continuity provisions*
@@ -5616,7 +5617,7 @@
 - [Schedule 29: Portfolio investment entities: listed investors](schedules/0029-portfolio-investment-entities-listed-investors.md)
 - [Schedule 31: Annualised equivalent amount for Part M](schedules/0031-annualised-equivalent-amount-for-part-m.md)
 - [Schedule 32: Recipients of charitable or other public benefit gifts](schedules/0032-recipients-of-charitable-or-other-public-benefit-gifts.md)
-- [Schedule 36: State enterprises](schedules/0036-state-enterprises.md)
+- [Schedule 36: Government enterprises](schedules/0036-government-enterprises.md)
 - [Schedule 37: Statutory producer boards](schedules/0037-statutory-producer-boards.md)
 - [Schedule 38: Acts exempting income from tax: income included in family scheme income](schedules/0038-acts-exempting-income-from-tax-income-included-in-family-scheme-income.md)
 - [Schedule 39: Items for purposes of definition of special excluded depreciable property](schedules/0039-items-for-purposes-of-definition-of-special-excluded-depreciable-prope.md)

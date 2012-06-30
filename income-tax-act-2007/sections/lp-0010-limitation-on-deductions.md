@@ -2,11 +2,11 @@
 
 ### Limitation on total annual deductions
 
-- **(1)** Despite section BD 4 (Allocation of deductions to particular income years), the annual total deduction of a supplementary dividend holding company under section BC 3 (Annual total deduction) for a tax year must not be more than an amount calculated using the formula—
+- **(1)** Despite section BD 4 (Allocation of deductions to particular income years), the annual total deduction of a supplementary dividend holding company under section BC 3 (Annual total deduction) for a tax year must not be more than an amount calculated using the formula—
 
-| company's income − |  | total credit's + supplementary dividends |  |
-| --- | --- | --- | --- |
-|  | tax rate. |  |  |
+| company's income |  | − |  | total credit's + supplementary dividends |
+| --- | --- | --- | --- | --- |
+|  |  | tax rate. |  |  |
 
 ### Definition of items in formula
 

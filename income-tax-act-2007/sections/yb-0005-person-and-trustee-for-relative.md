@@ -2,7 +2,7 @@
 
 ### Association
 
-- **(1)** Two persons (**person A** and **person B**) are associated persons if person A is the trustee of a trust under which a person associated under section YB 4 with person B has benefited or is eligible to benefit.
+- **(1)** Two persons (**person A** and **person B**) are associated persons if person A is the trustee of a trust under which a person associated under section YB 4 with person B has benefited or is eligible to benefit.
 
 ### Land provisions
 

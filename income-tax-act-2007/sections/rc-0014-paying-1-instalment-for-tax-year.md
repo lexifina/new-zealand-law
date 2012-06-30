@@ -20,7 +20,7 @@
 
 ### When instalment payable
 
-- **(2)** For the purposes of section RC 9(9)(c), the instalment is payable on the date of instalment F for the person’s corresponding income year.
+- **(2)** For the purposes of section RC 9(9)(c), the instalment is payable on the date of instalment F for the person’s corresponding income year.
 
 ### Amount of instalment
 

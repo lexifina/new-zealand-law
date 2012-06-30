@@ -4,7 +4,7 @@
 
 - **(1)** This section applies when—
 
-  - **(a)** a provision other than section YF 1 provides a rate or method for currency conversion; and
+  - **(a)** a provision other than section YF 1 provides a rate or method for currency conversion; and
 
   - **(b)** for the purposes of the provision, a person is required to convert an amount expressed in a currency other than New Zealand currency.
 

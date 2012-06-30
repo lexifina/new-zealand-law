@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when an employer provides a benefit to their employee in an employment-related loan and the employer does not choose to determine the value of the benefit under section RD 35.
+- **(1)** This section applies when an employer provides a benefit to their employee in an employment-related loan and the employer does not choose to determine the value of the benefit under section RD 35.
 
 ### Amount of interest or amount under financial arrangement
 
@@ -18,7 +18,7 @@
 
   - **(a)** except as provided in paragraph (b), the amount of interest that would have accrued on the loan during the quarter or tax year had the interest been calculated on the daily balance of that loan at the prescribed rate of interest:
 
-  - **(b)** for loans made on or before 31 March 1985, the interest on which is not subject to review, the amount of interest that would have accrued on the loan during the quarter or tax year had the interest been calculated on the daily balance of the loan at the non-concessionary rate of interest for—
+  - **(b)** for loans made on or before 31 March 1985, the interest on which is not subject to review, the amount of interest that would have accrued on the loan during the quarter or tax year had the interest been calculated on the daily balance of the loan at the non-concessionary rate of interest for—
 
     - **(i)** the tax year in which the agreement to make the loan was signed; or
 

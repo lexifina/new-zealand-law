@@ -16,7 +16,7 @@
 
 ### Ratio applying
 
-- **(2)** For the purposes of sections LE 8, LE 9, LF 6, and LF 7 (which relate to tax credits for imputation credits and FDP credits), if the amount of the imputation credit or FDP credit, as applicable, is limited by the maximum permitted ratio set out in section OA 18 (Calculation of maximum permitted ratios), the relevant ratio is treated as 30/70.
+- **(2)** For the purposes of sections LE 8, LE 9, LF 6, and LF 7 (which relate to tax credits for imputation credits and FDP credits), if the amount of the imputation credit or FDP credit, as applicable, is limited by the maximum permitted ratio set out in section OA 18 (Calculation of maximum permitted ratios), the relevant ratio is treated as 30/70.
 
 *Defined in this Act: combined imputation and FDP ratio, dividend, FDP credit, FDP ratio, imputation credit, imputation ratio, maximum permitted ratio, transitional period*
 

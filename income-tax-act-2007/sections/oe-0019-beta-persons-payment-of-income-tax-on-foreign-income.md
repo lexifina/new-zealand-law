@@ -4,9 +4,9 @@
 
 - **(1)** A BETA person has a branch equivalent tax credit for an income year for an amount calculated using the formula—
 
-| tax liability × |  | (CFC or taxable income) |  | − foreign tax credits. |  |
-| --- | --- | --- | --- | --- | --- |
-|  | (taxable income) |  |  |  |  |
+| tax liability |  | × |  | (CFC or taxable income) |  | − |  | foreign tax credits. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | (taxable income) |  |  |  |  |  |  |
 
 ### Definition of items in formula
 

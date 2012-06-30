@@ -14,9 +14,9 @@
 
 - **(3)** Despite subsection (2), if the resident passive income is not paid in cash, the amount of tax for the payment that the Maori authority must pay to the Commissioner is calculated using the formula—
 
-|  | (tax rate × distribution amount) |  | − credit attached. |
-| --- | --- | --- | --- |
-|  | 1 − tax rate |  |  |
+| (tax rate × distribution amount) |  | − |  | credit attached. |
+| --- | --- | --- | --- | --- |
+| 1 − tax rate |  |  |  |  |
 
 ### Definition of items in formulas
 

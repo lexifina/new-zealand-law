@@ -4,9 +4,9 @@
 
 - **(1)** Two persons (**person A** and **person B**) are associated persons if—
 
-  - **(a)** person B is associated with a third person (**person C**) under any of sections YB 2 to YB 13; and
+  - **(a)** person B is associated with a third person (**person C**) under any of sections YB 2 to YB 13; and
 
-  - **(b)** person C is associated with person A under any of sections YB 2 to YB 13, excluding the section under which person B is associated with person C.
+  - **(b)** person C is associated with person A under any of sections YB 2 to YB 13, excluding the section under which person B is associated with person C.
 
 ### Exception: companies tests
 

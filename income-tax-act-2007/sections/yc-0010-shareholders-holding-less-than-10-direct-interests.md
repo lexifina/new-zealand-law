@@ -22,6 +22,6 @@
 
 ### Overriding look-through rule for corporate shareholders
 
-- **(3)** This section overrides section YC 4.
+- **(3)** This section overrides section YC 4.
 
 *Defined in this Act: associated person, company, direct market value interest, direct voting interest, market value interest, shareholder, voting interest*

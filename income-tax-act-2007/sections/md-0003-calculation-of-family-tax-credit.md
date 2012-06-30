@@ -8,9 +8,9 @@
 
 - **(2)** The formula is—
 
-| prescribed amount × |  | days |  |
-| --- | --- | --- | --- |
-|  | 365. |  |  |
+| prescribed amount |  | × |  | days |
+| --- | --- | --- | --- | --- |
+|  |  | 356. |  |  |
 
 ### Definition of items in formula
 

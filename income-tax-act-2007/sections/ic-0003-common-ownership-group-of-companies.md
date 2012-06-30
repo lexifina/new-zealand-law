@@ -13,6 +13,10 @@
 - **(2)** A company is treated as part of a group of companies at a particular time or for a particular period if the minimum common interests referred to in subsection (1) exist at the relevant time or are kept for the whole of the relevant period.
   But it is not necessary that the group of persons holding the interests stays the same for the whole of the relevant period.
 
+### Restriction for mixed-ownership enterprises
+
+- **(2A)** A mixed-ownership enterprise may be included in a group of companies only if, at the particular time or for the particular period, no other company in the group is a mixed-ownership enterprise.
+
 ### When multi-rate PIEs included in group
 
 - **(2B)** In relation to 2 or more companies of which 1 is a multi-rate PIE, the companies are treated as a group of companies at a particular time or for a particular period if—
@@ -53,11 +57,13 @@
 
   - **(b)** for percentages that differ as between the companies, the lowest percentage interest in each company at the time.
 
-*Defined in this Act: common market value interest, common voting interest, company, foreign investment PIE, foreign PIE equivalent, group of companies, group of persons, listed PIE, land investment company, market value circumstance, market value interest, multi-rate PIE, voting interest*
+*Defined in this Act: common market value interest, common voting interest, company, foreign investment PIE, foreign PIE equivalent, group of companies, group of persons, listed PIE, land investment company, market value circumstance, market value interest, mixed-ownership enterprise, multi-rate PIE, voting interest*
 
 ## History
 
 - Section IC 3(1): amended, on 29 August 2011, by section 90(1) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IC 3(2A) heading: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section IC 3(2A): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section IC 3(2B) heading: substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 298(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3(2B): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by section 298(2) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3(2B)(b): substituted, on 29 August 2011, by section 90(2) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -75,6 +81,7 @@
 - Section IC 3 list of defined terms *foreign PIE equivalent*: inserted, on 29 August 2011, by section 90(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IC 3 list of defined terms *land investment company*: inserted, on 1 April 2010, by section 298(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms *listed PIE*: inserted, on 29 August 2011, by section 90(5) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IC 3 list of defined terms *mixed-ownership enterprise*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section IC 3 list of defined terms *multi-rate PIE*: inserted, on 1 April 2010, by section 298(3)(b) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms *portfolio land company*: repealed, on 1 April 2010, by section 298(3)(a) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section IC 3 list of defined terms *portfolio land company*: inserted, on 1 April 2008, by section 432(2) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).

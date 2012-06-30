@@ -36,7 +36,7 @@
 
 ### Payments to working partners
 
-- **(3)** A payment to a working partner under section DC 4 (Payments to working partners) is included in their salary or wages.
+- **(3)** A payment to a working partner under section DC 4 (Payments to working partners) is included in their salary or wages.
 
 ### Payments to working owners
 
@@ -62,7 +62,7 @@
 
 - **(6)** A payment of the following benefits or grants is included in salary or wages
 
-  - **(a)** a gratuitous payment as described in paragraph (a) of the definition of **pension** in section CF 1(2) (Benefits, pensions, compensation, and government grants):
+  - **(a)** a gratuitous payment as described in paragraph (a) of the definition of **pension** in section CF 1(2) (Benefits, pensions, compensation, and government grants):
 
   - **(b)** an income-tested benefit:
 
@@ -80,11 +80,11 @@
 
 ### Accommodation benefits
 
-- **(8)** A benefit treated as income under section CE 1(1B) (Amounts derived in connection with employment) is included in salary or wages.
+- **(8)** A benefit treated as income under section CE 1(1B) (Amounts derived in connection with employment) is included in salary or wages.
 
 ### Cash contributions
 
-- **(9)** An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under section RD 68 is included in salary or wages.
+- **(9)** An amount of an employer's superannuation cash contribution that an employee chooses to have treated as salary or wages under section RD 68 is included in salary or wages.
 
 *Defined in this Act: accident compensation earnings-related payment, accommodation, amount, de facto partner, employer's superannuation cash contribution, employer’s superannuation contribution, employment, exempt income, expenditure on account of an employee, extra pay, income, income-tested benefit, living alone payment, New Zealand superannuation, pay, salary or wages, schedular payment, veteran’s pension*
 

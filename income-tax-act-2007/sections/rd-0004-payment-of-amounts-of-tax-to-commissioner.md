@@ -4,7 +4,7 @@
 
 - **(1)** An employer or PAYE intermediary who withholds an amount of tax for a PAYE income payment must pay the amount to the Commissioner as follows
 
-  - **(a)** on a monthly basis, if they are an employer to whom section RD 22(3) or (4) applies:
+  - **(a)** on a monthly basis, if they are an employer to whom section RD 22(3) or (4) applies:
 
   - **(b)** for 2 payment periods in a month, if paragraph (a) does not apply.
 

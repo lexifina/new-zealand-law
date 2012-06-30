@@ -24,7 +24,7 @@
 
   - **(a)** section BB 3(1):
 
-  - **(b)** sections BG 1 (Tax avoidance) and GA 1 (Commissioner’s power to adjust):
+  - **(b)** sections BG 1 (Tax avoidance) and GA 1 (Commissioner’s power to adjust):
 
   - **(c)** the definition of **tax avoidance**.
 
@@ -32,9 +32,9 @@
 
 - **(4)** When section GA 1 is applied in the case of an ancillary tax,—
 
-  - **(a)** the words taxable income in section GA 1(2) are treated as replaced by the words liability to the ancillary tax; and
+  - **(a)** the words taxable income in section GA 1(2) are treated as replaced by the words liability to the ancillary tax; and
 
-  - **(b)** the following paragraph is treated as added to section GA 1(5):
+  - **(b)** the following paragraph is treated as added to section GA 1(5):
     (e) an amount subject to the ancillary tax.
 
 ### Tax of other countries

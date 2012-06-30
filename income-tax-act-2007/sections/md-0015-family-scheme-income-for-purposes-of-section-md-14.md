@@ -1,4 +1,4 @@
-# Section MD 15: Family scheme income for purposes of section MD 14
+# Section MD 15: Family scheme income for purposes of section MD 14
 
 For the purposes of section MD 14, in the calculation of family scheme income,—
 

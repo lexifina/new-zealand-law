@@ -43,9 +43,9 @@
 
   - **(b)** calculated using the formula—
 
-|  | debit applied – tax liability |  |
-| --- | --- | --- |
-|  | tax rate. |  |
+| debit applied – tax liability |
+| --- |
+| tax rate. |
 
 ### Definition of items in formula
 

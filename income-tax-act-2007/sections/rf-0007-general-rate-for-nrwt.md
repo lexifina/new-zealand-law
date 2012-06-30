@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a payment of non-resident passive income other than a payment to which sections RF 8 to RF 12 apply.
+- **(1)** This section applies to a payment of non-resident passive income other than a payment to which sections RF 8 to RF 12 apply.
 
 ### Calculation of amount of tax
 

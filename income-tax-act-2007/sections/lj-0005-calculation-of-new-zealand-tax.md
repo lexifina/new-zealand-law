@@ -8,9 +8,9 @@
 
 - **(2)** If the person has a notional income tax liability of more than zero, the amount of New Zealand tax for the income year relating to the allocated segment is calculated using the following formula, the result of which can not be less than zero:
 
-|  | (segment − person's deductions) |  | × notional liability. |
-| --- | --- | --- | --- |
-|  | person's net income |  |  |
+| (segment − person's deductions) |  | × |  | notional liability. |
+| --- | --- | --- | --- | --- |
+| person's net income |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -32,9 +32,9 @@
 
 - **(4B)** Each amount of New Zealand tax calculated under subsection (2) in relation to each segment of foreign-sourced income is adjusted by multiplying the amount by the following ratio:
 
-|  | person's notional income tax liability |  |
-| --- | --- | --- |
-|  | NZ tax. |  |
+| person's notional income tax liability |
+| --- |
+| NZ tax. |
 
 ### Definition of item in formula
 
@@ -54,7 +54,7 @@
 
   - **(b)** **losses**—
 
-    - **(i)** is the amount of the loss balance carried forward to the tax year that the person must subtract from their net income under section IA 4(1)(a) (Using loss balances carried forward to tax year):
+    - **(i)** is the amount of the loss balance carried forward to the tax year that the person must subtract from their net income under section IA 4(1)(a) (Using loss balances carried forward to tax year):
 
     - **(ii)** must be no more than the amount of the person's net income:
 

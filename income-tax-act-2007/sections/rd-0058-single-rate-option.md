@@ -6,7 +6,7 @@
 
 ### Replacing final quarter calculation
 
-- **(2)** Despite subsection (1), an employer may ask the Commissioner to replace the FBT liability determined for the final quarter under this section with an amount calculated under section RD 59(4).
+- **(2)** Despite subsection (1), an employer may ask the Commissioner to replace the FBT liability determined for the final quarter under this section with an amount calculated under section RD 59(4).
   The employer must provide the information necessary for the calculation.
 
 *Defined in this Act: amount, Commissioner, employer, FBT, fringe benefit, pay, quarter, tax year*

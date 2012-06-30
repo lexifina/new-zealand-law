@@ -46,9 +46,9 @@
 
 - **(6)** The second amount is calculated using the formula—
 
-|  | total dividends |  | × (tax liability − continuity debits). |
-| --- | --- | --- | --- |
-|  | taxable income |  |  |
+| total dividends |  | × |  | (tax liability − continuity debits). |
+| --- | --- | --- | --- | --- |
+| taxable income |  |  |  |  |
 
 ### Definition of items in formula
 

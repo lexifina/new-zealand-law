@@ -18,9 +18,9 @@
 
   - **(a)** an amount of exempt income:
 
-  - **(b)** an amount of income to which section CV 17 (Non-resident film renters) applies:
+  - **(b)** an amount of income to which section CV 17 (Non-resident film renters) applies:
 
-  - **(c)** an amount of excluded income under sections CX 56B and CX 56C (which relate to attributed PIE income), as applicable.
+  - **(c)** an amount of excluded income under sections CX 56B and CX 56C (which relate to attributed PIE income), as applicable.
 
 ### When subsection (4) applies
 
@@ -30,7 +30,7 @@
 
   - **(b)** a royalty for the use, production, or reproduction of, or for the right to use, produce, or reproduce, a literary, dramatic, musical, or artistic work in which copyright subsists:
 
-  - **(c)** interest or a royalty derived by a life insurer from a company resident in New Zealand when the interest or royalty is treated as arising as a result of the life insurer’s election under section EY 49 (Non-resident life insurer becoming resident):
+  - **(c)** interest or a royalty derived by a life insurer from a company resident in New Zealand when the interest or royalty is treated as arising as a result of the life insurer’s election under section EY 49 (Non-resident life insurer becoming resident):
 
   - **(d)** interest or an investment society dividend when the person paying and the person deriving the interest or dividend are not associated persons.
 

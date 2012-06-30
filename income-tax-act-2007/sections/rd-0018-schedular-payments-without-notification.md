@@ -10,7 +10,7 @@
 
 ### Additional amount of tax
 
-- **(3)** The person must withhold, in addition to the amount calculated under section RD 10(3), an amount of tax for the schedular payment determined as follows:
+- **(3)** The person must withhold, in addition to the amount calculated under section RD 10(3), an amount of tax for the schedular payment determined as follows:
 
   - **(a)** 5% of the amount of the schedular payment if—
 

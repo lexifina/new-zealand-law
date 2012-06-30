@@ -36,7 +36,7 @@
 
     - **(i)** during the period of the first return, if the period begins before 1 April 2006:
 
-    - **(ii)** before 1 April 2006.
+    - **(ii)** before 1 April 2006.
 
 ### Exception: vehicle not subject to arrangement
 

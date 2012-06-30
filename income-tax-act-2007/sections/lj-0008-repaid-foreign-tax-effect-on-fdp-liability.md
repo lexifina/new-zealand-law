@@ -14,7 +14,7 @@
 
   - **(a)** if the refund relates to foreign withholding tax on the dividend, the item *foreign tax* is the amount by which the foreign withholding tax paid is more than the amount of the refund:
 
-  - **(b)** if the refund relates to foreign income tax taken into account in the item *total tax paid* in section LL 2(5) (Tax credits for underlying foreign tax) or the item *tax withheld* in section LL 6(3) (Foreign dividend company lower tier UFTCs), the foreign dividend company's calculation of UFTC is modified as follows:
+  - **(b)** if the refund relates to foreign income tax taken into account in the item *total tax paid* in section LL 2(5) (Tax credits for underlying foreign tax) or the item *tax withheld* in section LL 6(3) (Foreign dividend company lower tier UFTCs), the foreign dividend company's calculation of UFTC is modified as follows:
 
     - **(i)** the item *foreign tax paid* is the amount by which the total income tax or foreign income tax paid by the foreign dividend company is more than the amount of the refund:
 
@@ -24,7 +24,7 @@
 
 - **(3)** Subsection (4) applies if—
 
-  - **(a)** the person or company receives the refund after the person has calculated the amount of FDP payable for a tax year under section RG 4; and
+  - **(a)** the person or company receives the refund after the person has calculated the amount of FDP payable for a tax year under section RG 4; and
 
   - **(b)** the person has taken the amount of foreign income tax paid or withheld into account in that calculation in the items *foreign tax* or *underlying credit* in section RG 4(1); and
 

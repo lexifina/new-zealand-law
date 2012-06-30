@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies when a company has a tax credit remaining for a tax year under section LA 5(3) (Treatment of remaining credits).
+- **(1)** This section applies when a company has a tax credit remaining for a tax year under section LA 5(3) (Treatment of remaining credits).
 
 ### Grouping amount
 

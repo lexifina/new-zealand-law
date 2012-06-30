@@ -8,9 +8,9 @@
 
 - **(2)** The instalments for the relevant tax credit are calculated using, for the calculation of the *family tax credit*, the following formula:
 
-| prescribed amount × |  | days |  |
-| --- | --- | --- | --- |
-|  | 365. |  |  |
+| prescribed amount |  | × |  | days |
+| --- | --- | --- | --- | --- |
+|  |  | 365. |  |  |
 
 ### Definition of items in formula in subsection (2)
 
@@ -52,9 +52,9 @@
 
 - **(7)** The instalments for the relevant tax credit are calculated using, for the calculation of the *family credit abatement*, the following formula:
 
-| full-year abatement × |  | days |  |
-| --- | --- | --- | --- |
-|  | 365. |  |  |
+| full-year abatement |  | × |  | days |
+| --- | --- | --- | --- | --- |
+|  |  | 365. |  |  |
 
 ### Definition of items in formula in subsection (7)
 
@@ -84,9 +84,9 @@
 
 - **(11)** The instalments for the relevant tax credit are calculated using, for the calculation of the *minimum family tax credit*, the following formula:
 
-| prescribed amount − net family scheme income × |  | weekly periods |
-| --- | --- | --- |
-|  | 52. |  |
+| prescribed amount |  | − |  | net family scheme income |  | × |  | weekly periods |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | 52. |  |  |  |  |
 
 ### Definition of items in formula in subsection (11)
 

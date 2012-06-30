@@ -8,6 +8,6 @@ For a period in which a person remains a listed PAYE intermediary, they must—
 
 - **(c)** continue to meet the requirements of section 15F of the Tax Administration Act 1994; and
 
-- **(d)** operate technology systems to enable them to return by electronic means a subsidy claim form that contains a correct calculation of the amount of a subsidy under section RP 5 and section 15M of the Tax Administration Act 1994.
+- **(d)** operate technology systems to enable them to return by electronic means a subsidy claim form that contains a correct calculation of the amount of a subsidy under section RP 5 and section 15M of the Tax Administration Act 1994.
 
 *Defined in this Act: amount, listed PAYE intermediary, PAYE intermediary, subsidy claim form*

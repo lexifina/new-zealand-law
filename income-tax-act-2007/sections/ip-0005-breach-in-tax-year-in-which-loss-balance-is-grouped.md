@@ -22,7 +22,7 @@
 
 ### Determining amounts
 
-- **(3)** For the purposes of determining the amount of the loss balance that company A and company B may use, Isections C 5 and IC 8 (which relate to the treatment of tax losses by companies) apply as if the common span were a tax year.
+- **(3)** For the purposes of determining the amount of the loss balance that company A and company B may use, sections IC 5 and IC 8 (which relate to the treatment of tax losses by companies) apply as if the common span were a tax year.
 
 *Defined in this Act: amount, Commissioner, common span, company, loss balance, notify, tax loss, tax loss component, tax year*
 

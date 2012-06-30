@@ -2,7 +2,7 @@
 
 In this subpart,—
 
-**early-payment discount** means a discount of income tax under sections RC 38 and RC 39
+**early-payment discount** means a discount of income tax under sections RC 38 and RC 39
 
 **small-business person** means a person who—
 

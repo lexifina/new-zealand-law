@@ -2,13 +2,13 @@
 
 ### Requirement to discontinue use of GST ratio
 
-- **(1)** Despite section RC 16, a person must stop using a GST ratio for a tax year and must apply section RC 18(4) or (5) if—
+- **(1)** Despite section RC 16, a person must stop using a GST ratio for a tax year and must apply section RC 18(4) or (5) if—
 
   - **(a)** their GST registration ends under section 52 of the Goods and Services Tax Act 1985 in the tax year; or
 
-  - **(b)** they no longer qualify under section RC 16(2) as a result of an amended assessment of their income tax liability or their GST liability for the preceding tax year; or
+  - **(b)** they no longer qualify under section RC 16(2) as a result of an amended assessment of their income tax liability or their GST liability for the preceding tax year; or
 
-  - **(c)** they no longer qualify under section RC 16(3) as a result of a change in their taxable period.
+  - **(c)** they no longer qualify under section RC 16(3) as a result of a change in their taxable period.
 
 ### No GST return
 
@@ -20,7 +20,7 @@
 
 ### Instalments following default
 
-- **(3)** A person who is required by subsection (2) to stop using a GST ratio must pay the provisional tax instalments required under section RC 18 for an instalment period beginning on or after the due date for filing the return referred to in subsection (2) that is not the subject of notification under subsection (4).
+- **(3)** A person who is required by subsection (2) to stop using a GST ratio must pay the provisional tax instalments required under section RC 18 for an instalment period beginning on or after the due date for filing the return referred to in subsection (2) that is not the subject of notification under subsection (4).
 
 ### Further use of GST ratio
 

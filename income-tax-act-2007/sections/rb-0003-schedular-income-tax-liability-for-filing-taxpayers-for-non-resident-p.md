@@ -2,11 +2,11 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of calculating a filing taxpayer’s terminal tax under section BC 8 (Satisfaction of income tax liability).
+- **(1)** This section applies for the purposes of calculating a filing taxpayer’s terminal tax under section BC 8 (Satisfaction of income tax liability).
 
 ### Calculating amount of liability
 
-- **(2)** The schedular income tax liability of the filing taxpayer under section BC 7 (Income tax liability of person with schedular income) for each class of non-resident passive income that is schedular income under paragraph (f) of the definition of **schedular income** is equal to an amount calculated using the formula—
+- **(2)** The schedular income tax liability of the filing taxpayer under section BC 7 (Income tax liability of person with schedular income) for each class of non-resident passive income that is schedular income under paragraph (f) of the definition of **schedular income** is equal to an amount calculated using the formula—
 
 > amount of income × tax rate.
 
@@ -16,7 +16,7 @@
 
 ### No imputation credits
 
-- **(4)** If the taxpayer derives a dividend to which subsection (2) applies, they do not have a credit under section LE 1 (Tax credits for imputation credits) for an imputation credit attached to the dividend.
+- **(4)** If the taxpayer derives a dividend to which subsection (2) applies, they do not have a credit under section LE 1 (Tax credits for imputation credits) for an imputation credit attached to the dividend.
 
 *Defined in this Act: amount, dividend, filing taxpayer, imputation credit, non-filing taxpayer, non-resident passive income, NRWT, schedular income, schedular income tax liability, terminal tax*
 

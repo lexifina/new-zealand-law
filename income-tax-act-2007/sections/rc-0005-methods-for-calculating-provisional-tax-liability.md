@@ -6,7 +6,7 @@
 
 ### Standard method: 5% uplift
 
-- **(2)** Under the standard method, the amount of provisional tax payable for the tax year is 105% of the person’s residual income tax for the preceding tax year, determined under section RC 6.
+- **(2)** Under the standard method, the amount of provisional tax payable for the tax year is 105% of the person’s residual income tax for the preceding tax year, determined under section RC 6.
   Subsection (3) overrides this subsection.
 
 ### Standard method: 10% uplift
@@ -28,11 +28,11 @@
 
 ### Estimation method
 
-- **(5)** The person may estimate their provisional tax liability for the tax year under section RC 7.
+- **(5)** The person may estimate their provisional tax liability for the tax year under section RC 7.
 
 ### GST ratio method
 
-- **(6)** A person who is eligible under section RC 16 and not excluded by section RC 17 may choose to use a goods and services tax (GST) ratio under section RC 8 to determine their provisional tax liability for the tax year.
+- **(6)** A person who is eligible under section RC 16 and not excluded by section RC 17 may choose to use a goods and services tax (GST) ratio under section RC 8 to determine their provisional tax liability for the tax year.
 
 ### Commissioner’s determination
 

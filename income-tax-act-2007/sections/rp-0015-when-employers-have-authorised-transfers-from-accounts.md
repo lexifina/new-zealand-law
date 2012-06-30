@@ -1,6 +1,6 @@
 # Section RP 15: When employers have authorised transfers from accounts
 
-If a PAYE intermediary has been given an authorisation by an employer under section RP 2(1), the intermediary must direct that, at or before the time of the transfer of the payment of salary or wages, an amount equal to the amount of tax for the payment required under the PAYE rules and ESCT rules is transferred to—
+If a PAYE intermediary has been given an authorisation by an employer under section RP 2(1), the intermediary must direct that, at or before the time of the transfer of the payment of salary or wages, an amount equal to the amount of tax for the payment required under the PAYE rules and ESCT rules is transferred to—
 
 - **(a)** the Commissioner; or
 

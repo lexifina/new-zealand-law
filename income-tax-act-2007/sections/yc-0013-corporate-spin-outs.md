@@ -6,13 +6,13 @@
 
   - **(a)** a share in a company (the **spun-out company**) is transferred or issued to a shareholder in another company (the **original parent**); and
 
-  - **(b)** before the transfer or issue, the original parent is treated, under section YC 11(3), as holding a voting interest or market value interest in another company (the **spun-out subsidiary**); and
+  - **(b)** before the transfer or issue, the original parent is treated, under section YC 11(3), as holding a voting interest or market value interest in another company (the **spun-out subsidiary**); and
 
-  - **(c)** before the transfer or issue, the original parent is treated as holding an interest in the spun-out company that is a voting interest of more than 50% or, if a market value circumstance exists, a market value interest of more than 50%, both calculated as if section YC 4 did not apply to treat the original parent's interests in the spun-out company as being held by others; and
+  - **(c)** before the transfer or issue, the original parent is treated as holding an interest in the spun-out company that is a voting interest of more than 50% or, if a market value circumstance exists, a market value interest of more than 50%, both calculated as if section YC 4 did not apply to treat the original parent's interests in the spun-out company as being held by others; and
 
   - **(d)** at the time of the transfer or issue, the original parent is a limited attribution company; and
 
-  - **(e)** after the transfer or issue, the spun-out company is treated under section YC 11(3) as holding the voting interest or market value interest in the spun-out subsidiary; and
+  - **(e)** after the transfer or issue, the spun-out company is treated under section YC 11(3) as holding the voting interest or market value interest in the spun-out subsidiary; and
 
   - **(f)** after the transfer or issue, the spun-out company is, at all times during the relevant period described in subsection (3), a limited attribution company.
 

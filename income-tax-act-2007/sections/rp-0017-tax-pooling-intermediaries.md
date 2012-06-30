@@ -2,19 +2,19 @@
 
 ### Meeting person A's obligations
 
-- **(1)** A person (**person A**) may ask a person who maintains a tax pooling account to act as a tax pooling intermediary between person A and the Commissioner in using funds in the tax pooling account to meet an obligation of person A to pay provisional tax, terminal tax, or an increase in an assessment of tax as described in section RP 17B(3).
+- **(1)** A person (**person A**) may ask a person who maintains a tax pooling account to act as a tax pooling intermediary between person A and the Commissioner in using funds in the tax pooling account to meet an obligation of person A to pay provisional tax, terminal tax, or an increase in an assessment of tax as described in section RP 17B(3).
 
 ### Person A and group companies
 
 - **(2)** For the purposes of this section, if person A is a company in a group of companies, person A also includes the other companies that are in the group at the time—
 
-  - **(a)** an amount is deposited in a tax pooling account under section RP 18; and
+  - **(a)** an amount is deposited in a tax pooling account under section RP 18; and
 
   - **(b)** as applicable,—
 
-    - **(i)** is used or transferred under section RP 17B:
+    - **(i)** is used or transferred under section RP 17B:
 
-    - **(ii)** is transferred under section RP 19.
+    - **(ii)** is transferred under section RP 19.
 
 *Defined in this Act: amount, Commissioner, company, group of companies, intermediary, provisional tax, tax pooling account*
 

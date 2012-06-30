@@ -8,9 +8,9 @@
 
     - **(i)** a payment of salary or wages, *see* section RD 5; or
 
-    - **(ii)** extra pay, *see* section RD 7; or
+    - **(ii)** extra pay, *see* section RD 7; or
 
-    - **(iii)** a schedular payment, *see* section RD 8:
+    - **(iii)** a schedular payment, *see* section RD 8:
 
   - **(b)** does not include—
 
@@ -18,7 +18,7 @@
 
     - **(ii)** an amount paid to a shareholder-employee in the circumstances set out in subsection (2):
 
-    - **(iii)** an amount paid or benefit provided, by a person (the *claimant*) who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in schedule 4, part I (Rates of tax for schedular payments) or under section RD 18 (Schedular payments without notification), to another person for providing a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in section YA 1 (Definitions).
+    - **(iii)** an amount paid or benefit provided, by a person (the *claimant*) who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in schedule 4, part I (Rates of tax for schedular payments) or under section RD 18 (Schedular payments without notification), to another person for providing a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in section YA 1 (Definitions).
 
 ### When subsections (3) and (4) apply: close companies
 

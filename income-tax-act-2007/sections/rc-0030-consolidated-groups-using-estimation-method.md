@@ -6,7 +6,7 @@
 
 ### Estimation before final instalment date
 
-- **(2)** The company must estimate its residual income tax on or before the date of instalment F for the following income year that corresponds to the tax year, and the company is treated as a person to which section RC 7 applies for the purposes of its estimate.
+- **(2)** The company must estimate its residual income tax on or before the date of instalment F for the following income year that corresponds to the tax year, and the company is treated as a person to which section RC 7 applies for the purposes of its estimate.
 
 ### When company part of another consolidated group
 

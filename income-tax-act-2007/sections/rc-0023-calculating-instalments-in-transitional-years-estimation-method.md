@@ -2,15 +2,15 @@
 
 ### When this section applies
 
-- **(1)** This section applies to a person liable to pay provisional tax using the estimation method in relation to instalments of provisional tax payable in a transitional year under section RC 21.
+- **(1)** This section applies to a person liable to pay provisional tax using the estimation method in relation to instalments of provisional tax payable in a transitional year under section RC 21.
 
 ### Instalment other than final instalment
 
 - **(2)** For an instalment date other than the date of the final instalment, the person must pay an amount calculated using the formula—
 
-|  | tax estimate× instalments payable |  | − tax previously payable. |
-| --- | --- | --- | --- |
-|  | transitional months |  |  |
+| tax estimate × instalments payable |  | − |  | tax previously payable. |
+| --- | --- | --- | --- | --- |
+| transitional months |  |  |  |  |
 
 ### Definition of items in formula
 
@@ -30,6 +30,6 @@
 
 ### Final instalment
 
-- **(4)** For the final instalment, the person must pay the amount calculated under section RC 5(5) less the amount of any instalment previously payable.
+- **(4)** For the final instalment, the person must pay the amount calculated under section RC 5(5) less the amount of any instalment previously payable.
 
 *Defined in this Act: amount, final instalment, instalment date, pay, provisional tax, tax year, transitional year*

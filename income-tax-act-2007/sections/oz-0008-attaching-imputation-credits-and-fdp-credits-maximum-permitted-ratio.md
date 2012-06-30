@@ -10,7 +10,7 @@
 
 ### Rate applying for transitional period
 
-- **(2)** If the amount of the imputation credit or FDP credit attached to the dividend is limited by the maximum permitted ratio set out in section OA 18 (Calculation of maximum permitted ratios), the company may choose to treat the item *tax rate* in the formula in section OA 18(2) as 30%.
+- **(2)** If the amount of the imputation credit or FDP credit attached to the dividend is limited by the maximum permitted ratio set out in section OA 18 (Calculation of maximum permitted ratios), the company may choose to treat the item *tax rate* in the formula in section OA 18(2) as 30%.
 
 *Defined in this Act: amount, company, dividend, FDP account, FDP credit, imputation credit, imputation credit account, income, maximum permitted ratio, tax credit, tax year, transitional period*
 

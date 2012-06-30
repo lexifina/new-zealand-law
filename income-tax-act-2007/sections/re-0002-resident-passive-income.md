@@ -22,13 +22,13 @@
 
   - **(a)** exempt interest:
 
-  - **(b)** interest derived by a person who holds an RWT exemption certificate issued under section RE 27:
+  - **(b)** interest derived by a person who holds an RWT exemption certificate issued under section RE 27:
 
   - **(c)** interest that is non-resident passive income:
 
   - **(d)** interest derived from outside New Zealand by a non-resident:
 
-  - **(e)** interest that is exempt income under section CW 27 (Certain income derived by transitional resident):
+  - **(e)** interest that is exempt income under section CW 27 (Certain income derived by transitional resident):
 
   - **(f)** interest paid by a company and derived by another company when both companies are part of the same group of companies at the time of the payment:
 
@@ -36,7 +36,7 @@
 
     - **(i)** by a client in relation to the operation of a tax pooling account; or
 
-    - **(ii)** by the Commissioner under section RP 18 (Deposits in tax pooling accounts):
+    - **(ii)** by the Commissioner under section RP 18 (Deposits in tax pooling accounts):
 
   - **(h)** interest payable under section 120D or Part 7 of the Tax Administration Act 1994.
 
@@ -70,7 +70,7 @@
 
   - **(c)** an amount of attributed repatriation:
 
-  - **(d)** a dividend derived by a person who holds an RWT exemption certificate issued under section RE 27:
+  - **(d)** a dividend derived by a person who holds an RWT exemption certificate issued under section RE 27:
 
   - **(e)** a dividend that is non-resident passive income:
 

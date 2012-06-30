@@ -10,7 +10,7 @@
 
   - **(a)** the person who derives the payment from which the amount of tax was withheld; or
 
-  - **(b)** the person who withheld the amount if they have paid the amount of the overpayment to the person deriving the payment and not subtracted the amount under section RA 12(5) and (6) (Adjustment to correct errors: certain excess amounts).
+  - **(b)** the person who withheld the amount if they have paid the amount of the overpayment to the person deriving the payment and not subtracted the amount under section RA 12(5) and (6) (Adjustment to correct errors: certain excess amounts).
 
 ### When subsections (4) and (5) apply
 

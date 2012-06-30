@@ -2,7 +2,7 @@
 
 ### When this section applies
 
-- **(1)** This section applies for the purposes of the provisional tax rules and Part 7 of the Tax Administration Act 1994 for provisional tax paid for income from personal services to which section GB 27 (Attribution rule for income from personal services) may apply.
+- **(1)** This section applies for the purposes of the provisional tax rules and Part 7 of the Tax Administration Act 1994 for provisional tax paid for income from personal services to which section GB 27 (Attribution rule for income from personal services) may apply.
   The references in this section to *working person* and *associated entity* reflect the terminology used in section GB 27.
 
 ### Associated entity transferring amount to working person

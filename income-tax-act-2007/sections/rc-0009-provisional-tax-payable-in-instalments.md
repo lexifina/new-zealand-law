@@ -23,7 +23,7 @@
 
     - **(i)** pays GST on a 6-monthly basis; or
 
-    - **(ii)** uses a GST ratio to determine the amount of provisional tax payable, or who changes their calculation method under section RC 18(5); or
+    - **(ii)** uses a GST ratio to determine the amount of provisional tax payable, or who changes their calculation method under section RC 18(5); or
 
     - **(iii)** changes the cycle of their taxable periods under section 15C of the Goods and Services Tax Act 1985:
 
@@ -69,7 +69,7 @@
 
     - **(ii)** if they pay GST on a 6-monthly basis and start a taxable activity at some time in the period that starts at the beginning of the corresponding income year and ends 30 days before the date of instalment C:
 
-  - **(c)** in 1 instalment in a case to which section RC 14 applies.
+  - **(c)** in 1 instalment in a case to which section RC 14 applies.
 
 ### Extension of time for return
 

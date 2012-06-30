@@ -8,9 +8,9 @@
 
 - **(2)** The formula is—
 
-| (amount A + (amount B × (children − 3))) × |  | weekly periods |
-| --- | --- | --- |
-|  | 52. |  |
+| (amount A |  | + |  | (amount B |  | × |  | (children − 3))) |  | × |  | weekly periods |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  |  |  | 52. |  |  |  |  |  |  |  |  |
 
 ### Definition of items in formula
 

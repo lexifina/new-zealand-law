@@ -3,7 +3,7 @@
 ### Withholding amount of tax
 
 - **(1)** A person who makes a payment of non-resident passive income must withhold the amount of tax for the payment and pay it to the Commissioner.
-  The obligation to withhold arises under section RA 6(2) (Withholding and payment obligations for passive income) at the time of payment.
+  The obligation to withhold arises under section RA 6(2) (Withholding and payment obligations for passive income) at the time of payment.
 
 ### Exclusion
 

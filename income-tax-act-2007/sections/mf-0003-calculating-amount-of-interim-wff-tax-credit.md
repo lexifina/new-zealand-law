@@ -18,9 +18,9 @@
 
 - **(3)** The formula is—
 
-| attributed net income × |  | 365 |  |
-| --- | --- | --- | --- |
-|  | days. |  |  |
+| attributed net income |  | × |  | 365 |
+| --- | --- | --- | --- | --- |
+|  |  | days. |  |  |
 
 ### Definition of items in formula
 

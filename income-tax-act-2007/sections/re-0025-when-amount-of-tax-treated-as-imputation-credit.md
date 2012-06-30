@@ -8,8 +8,8 @@
 
 - **(2)** The amount of tax withheld—
 
-  - **(a)** is treated for the share supplier as an imputation credit attached to the replacement payment in addition to an imputation credit that the share user attached to the payment under section OB 64 (Replacement payments); and
+  - **(a)** is treated for the share supplier as an imputation credit attached to the replacement payment in addition to an imputation credit that the share user attached to the payment under section OB 64 (Replacement payments); and
 
-  - **(b)** does not give rise under section LB 3 (Tax credits for resident withholding tax) to a tax credit or refund for the share supplier.
+  - **(b)** does not give rise under section LB 3 (Tax credits for resident withholding tax) to a tax credit or refund for the share supplier.
 
 *Defined in this Act: amount of tax, imputation credit, replacement payment, RWT rules, share-lending arrangement, share supplier, share user, tax credit*

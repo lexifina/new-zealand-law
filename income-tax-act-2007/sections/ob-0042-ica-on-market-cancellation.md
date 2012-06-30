@@ -4,9 +4,9 @@
 
 - **(1)** When an ICA company acquires its shares in an on-market cancellation, it has an imputation debit for an amount calculated using the formula—
 
-| ASC per share excess × |  | tax rate |  |
-| --- | --- | --- | --- |
-|  | 1 − tax rate. |  |  |
+| ASC per share excess |  | × |  | tax rate |
+| --- | --- | --- | --- | --- |
+|  |  | 1 − tax rate. |  |  |
 
 ### Definitions of items in formula
 

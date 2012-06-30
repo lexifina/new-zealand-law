@@ -14,7 +14,7 @@
 
 ### Amount adjusted
 
-- **(2)** The amount of the person’s credit in subsection (1) may be reduced or increased if section LK 7 applies.
+- **(2)** The amount of the person’s credit in subsection (1) may be reduced or increased if section LK 7 applies.
 
 ### Limitation to quarantined amount
 

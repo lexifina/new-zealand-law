@@ -14,9 +14,9 @@
 
 - **(2)** Despite section MD 2, the amount of the person's parental tax credit abatement for the parental entitlement period is calculated using the formula—
 
-| full-year abatement × |  | 56 |  | − amount used. |  |
-| --- | --- | --- | --- | --- | --- |
-|  | 365 |  |  |  |  |
+| full-year abatement |  | × |  | 56 |  | − |  | amount used. |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  |  | 365 |  |  |  |  |  |  |
 
 ### Definition of items in formula
 
