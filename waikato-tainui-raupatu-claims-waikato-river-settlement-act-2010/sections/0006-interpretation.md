@@ -106,6 +106,8 @@
 
   **memorialised lands** means the land described in Schedule 2 of the 1995 Act
 
+  **mixed ownership model company** has the meaning given to it by section 45P of the Public Finance Act 1989
+
   **principles described in the Kiingitanga Accord** means the principles set out in Schedule 1
 
   **public notice** means a notice published—
@@ -213,3 +215,7 @@
   - **(a)** means the objectives set out in the 2009 deed; and
 
   - **(b)** if the objectives have been amended, means the objectives in their most recently amended form.
+
+## History
+
+- Section 6(3) *mixed ownership model company*: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
