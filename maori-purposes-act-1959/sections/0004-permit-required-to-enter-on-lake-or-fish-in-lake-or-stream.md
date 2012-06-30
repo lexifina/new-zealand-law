@@ -45,7 +45,7 @@
 
   - **(k)** any Judge of the Maori Land Court entering in the exercise of his office as such:
 
-  - **(l)** any officer, employee, or agent of a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is a generator of electricity.
+  - **(l)** any officer, employee, or agent of a State enterprise within the meaning of section 2 of the State-Owned Enterprises Act 1986 that is a generator of electricity or of a mixed ownership model company (within the meaning of section 45P of the Public Finance Act 1989) that is a generator of electricity.
 
 ## History
 
@@ -62,3 +62,4 @@
 - Section 4(7)(i): amended, on 1 February 1982, pursuant to section 248(1) of the Public Works Act 1981 (1981 No 35).
 - Section 4(7)(j): amended, on 1 January 1992, pursuant to section 9(3)(a) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 4(7)(l): substituted, on 14 May 1999, by section 100 of the Electricity Industry Reform Act 1998 (1998 No 88).
+- Section 4(7)(l): amended, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
