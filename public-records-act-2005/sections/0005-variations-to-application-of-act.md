@@ -45,3 +45,9 @@
   - **(a)** consult with the Minister of the Crown for the time being responsible for the administration of the Local Government Act 2002; and
 
   - **(b)** have regard to advice received from the Archives Council.
+
+- **(7)** This Act continues to apply to a mixed ownership model company (within the meaning of section 45P of the Public Finance Act 1989) that was a public office immediately before becoming a mixed ownership model company, as if it were still a public office, but only in respect of its affairs before it ceased to be a public office (regardless of when the records of those affairs are created).
+
+## History
+
+- Section 5(7): inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
