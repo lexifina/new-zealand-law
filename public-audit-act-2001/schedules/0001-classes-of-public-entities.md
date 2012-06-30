@@ -28,6 +28,8 @@ Local authorities means local authorities as defined in section 5(1) of the Loca
 
 Marketing authorities as defined in section 2 of the Primary Products Marketing Act 1953.
 
+Mixed ownership model companies as listed in Schedule 5 of the Public Finance Act 1989
+
 Organisations named or described in Schedule 4 of the Public Finance Act 1989.
 
 Port companies as defined in section 2 of the Port Companies Act 1988.
@@ -59,6 +61,8 @@ Trustees as defined in section 2 of the Burial and Cremation Act 1964.
 > Schedule 1 Local authority trading enterprises: repealed, on 1 July 2003, by section 262 of the Local Government Act 2002 (2002 No 84).
 
 > Schedule 1 Maori Trust Boards: repealed, on 16 September 2011, by section 8(2) of the Maori Trust Boards Amendment Act 2011 (2011 No 75).
+
+> Schedule 1 Mixed ownership model companies: inserted, on 30 June 2012, by section 11 of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 > Schedule 1 Organisations: inserted, on 25 January 2005, by section 37(1) of the Public Finance Amendment Act 2004 (2004 No 113).
 
